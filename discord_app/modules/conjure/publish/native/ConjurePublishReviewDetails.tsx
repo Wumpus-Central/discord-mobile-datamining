@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/native/ConjurePublishReviewDetails.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import AppsLockIcon2 from "../../../../design/components/Icon/native/redesign/generated/AppsLockIcon.tsx";
 import Badge from "../../../../design/components/Badge/native/Badge.native.tsx";
@@ -215,8 +215,8 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9667).ScreenIcon, connect_user_to_voice: fn(6893).VoiceNormalIcon };
-const createStyles = fn(5299);
+let obj = { screen_capture: fn(9781).ScreenIcon, connect_user_to_voice: fn(6989).VoiceNormalIcon };
+const createStyles = fn(5396);
 let obj3 = {
   section: { gap: nativeDefault.space.PX_4 },
   row: null,
@@ -278,13 +278,13 @@ export default function ConjurePublishReviewDetails(onDescriptionSelectionChange
   items[1] = tmp8Result;
   const obj7 = { title: null, rows: null };
   let intl = util.intl;
-  obj7.title = intl.string(_modDef4434.BQlj3j);
+  obj7.title = intl.string(_modDef4497.BQlj3j);
   const botPermissions = review.botPermissions;
   obj7.rows = botPermissions.map((label) => closure_1_4(ContentRow, { icon: ShieldIcon.ShieldIcon, label }, label));
   items[2] = tmp11(RowSection, obj7);
   const obj8 = { title: null, rows: null };
   const intl2 = util.intl;
-  obj8.title = intl2.string(_modDef4434.LnqeFd);
+  obj8.title = intl2.string(_modDef4497.LnqeFd);
   const devicePermissions = review.devicePermissions;
   obj8.rows = devicePermissions.map((item) => {
     obj = { icon: closure_1_7[item], label: null };

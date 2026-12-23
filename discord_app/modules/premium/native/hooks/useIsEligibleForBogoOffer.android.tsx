@@ -4,7 +4,7 @@ import SubscriptionStore from "../../../../stores/billing/SubscriptionStore.tsx"
 import PromotionsStore from "../../promotions/PromotionsStore.tsx";
 
 const require = fn;
-const PremiumTypes = fn(1393).PremiumTypes;
+const PremiumTypes = fn(1394).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/hooks/useIsEligibleForBogoOffer.android.tsx");
 
@@ -19,13 +19,13 @@ export function useIsEligibleForBogoOffer() {
     premiumTypeSubscription.getPremiumTypeSubscription(),
   );
   const obj2 = forceUpdate(504);
-  const premiumTrialOffer = forceUpdate(6120).usePremiumTrialOffer();
-  const obj4 = forceUpdate(6120);
-  const premiumDiscountOffer = forceUpdate(10391).usePremiumDiscountOffer();
-  const obj5 = forceUpdate(10391);
-  const isPaymentsBlocked = forceUpdate(10338).useIsPaymentsBlocked();
-  const obj6 = forceUpdate(10338);
-  forceUpdate = forceUpdate(10569).useForceUpdate();
+  const premiumTrialOffer = forceUpdate(6216).usePremiumTrialOffer();
+  const obj4 = forceUpdate(6216);
+  const premiumDiscountOffer = forceUpdate(10449).usePremiumDiscountOffer();
+  const obj5 = forceUpdate(10449);
+  const isPaymentsBlocked = forceUpdate(10453).useIsPaymentsBlocked();
+  const obj6 = forceUpdate(10453);
+  forceUpdate = forceUpdate(10683).useForceUpdate();
   let valueOfResult = null;
   if (null != stateFromStores) {
     const endDate = stateFromStores.endDate;

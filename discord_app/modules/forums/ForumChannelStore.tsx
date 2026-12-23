@@ -9,10 +9,10 @@ const require = globalThis.__r;
 const require = fn;
 let set = new Set();
 let obj = {
-  layoutType: fn(5160).ForumLayout.LIST,
-  sortOrder: fn(5159).ThreadSortOrder.CREATION_DATE,
+  layoutType: fn(5257).ForumLayout.LIST,
+  sortOrder: fn(5256).ThreadSortOrder.CREATION_DATE,
   tagFilter: set,
-  tagSetting: fn(5161).ThreadSearchTagSetting.MATCH_SOME,
+  tagSetting: fn(5258).ThreadSearchTagSetting.MATCH_SOME,
 };
 let closure_6 = function ForumChannelStoreState(set, get) {
   obj = Object.create(new.target.prototype);
@@ -178,7 +178,7 @@ export function useForumChannelStore(parent_id) {
       if (!gameInvitesListViewEnabled) {
         const obj4 = {};
         const merged = Object.assign(channelState);
-        obj4.layoutType = tmp(5160).ForumLayout.GRID;
+        obj4.layoutType = tmp(5257).ForumLayout.GRID;
         tmp5 = obj4;
       }
     }

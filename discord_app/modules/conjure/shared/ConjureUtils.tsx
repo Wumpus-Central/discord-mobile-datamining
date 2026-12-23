@@ -24,7 +24,7 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5230);
+let GuildChannelStore = fn(5327);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
@@ -103,13 +103,13 @@ export function getConjureProjectAccessSettings(arg0) {
   };
 }
 export { conjureChannelAppId };
-export function isConjureProjectInGuild(item10020, arg1) {
-  let tmp = null != item10020;
+export function isConjureProjectInGuild(guild_id, arg1) {
+  let tmp = null != guild_id;
   if (tmp) {
-    let tmp3 = item10020.guild_id === arg1 || item10020.preview_guild_id === arg1;
+    let tmp3 = guild_id.guild_id === arg1 || guild_id.preview_guild_id === arg1;
     if (!tmp3) {
-      tmp3 = null == item10020.guild_id && null == item10020.preview_guild_id;
-      const tmp4 = null == item10020.guild_id && null == item10020.preview_guild_id;
+      tmp3 = null == guild_id.guild_id && null == guild_id.preview_guild_id;
+      const tmp4 = null == guild_id.guild_id && null == guild_id.preview_guild_id;
     }
     tmp = tmp3;
   }

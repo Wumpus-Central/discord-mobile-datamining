@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/MicrophoneSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef14682 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-1x.png.js";
-import _modDef14683 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-2x.png.js";
-import _modDef14684 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-3x.png.js";
+import _modDef14799 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-1x.png.js";
+import _modDef14800 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-2x.png.js";
+import _modDef14801 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class MicrophoneSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14682 }, 3: null };
-let obj2 = { uri: _modDef14682 };
-obj[2] = { uri: _modDef14683 };
-const obj3 = { uri: _modDef14683 };
-obj[3] = { uri: _modDef14684 };
+let obj = { 1: null, 2: { uri: _modDef14799 }, 3: null };
+let obj2 = { uri: _modDef14799 };
+obj[2] = { uri: _modDef14800 };
+const obj3 = { uri: _modDef14800 };
+obj[3] = { uri: _modDef14801 };
 MicrophoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

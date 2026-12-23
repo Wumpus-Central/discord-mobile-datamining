@@ -1,8 +1,9 @@
 // discord_app/modules/payments/OrderConstraintUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef3846 from "../premium/premium_group/PremiumGroup.messages.js";
-import PaymentConstants from "PaymentConstants.tsx";
+import _modDef3909 from "../premium/premium_group/PremiumGroup.messages.js";
+import BillingError from "../../errors/BillingError.tsx";
 import OrderConstants from "OrderConstants.tsx";
+import PaymentConstants from "PaymentConstants.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 function isSpendingLimitReasonCode(reason_code) {
@@ -12,20 +13,48 @@ function isOrderDriftReasonCode(reason_code) {
   return reason_code === ConstraintReasonCode.ORDER_HYDRATION_DRIFT;
 }
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
+({ ItemPurchaseType: closure_4, OrderStatus } = PaymentConstants);
 const items = [,];
 ({ SPENDING_LIMIT_REACHED: arr[0], SPENDING_LIMIT_WILL_EXCEED: arr[1] } = ConstraintReasonCode);
 const set = new Set(items);
 const items1 = [ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE];
 const set1 = new Set(items1);
-const items2 = [,];
-({ DRAFT: arr3[0], SIGNING_FAILED: arr3[1] } = PaymentConstants.OrderStatus);
+const items2 = [
+  BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_LINK_FAMILY_CENTER,
+  BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_PARENT_CONSENT_REQUIRED,
+  BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_PARENT_CONSENT_REQUIRED_REGULATED,
+  BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_VERIFY_AGE,
+  BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_FAMILY_CENTER_UNAVAILABLE,
+];
 const set2 = new Set(items2);
+const items3 = [,];
+({ DRAFT: arr4[0], SIGNING_FAILED: arr4[1] } = OrderStatus);
+const set3 = new Set(items3);
 const result = size.fileFinishedImporting("modules/payments/OrderConstraintUtils.tsx");
 
 export { isSpendingLimitReasonCode };
 export { isOrderDriftReasonCode };
+export function hasSubscriptionLineItem(arr) {
+  return arr.some((purchase_type) => purchase_type.purchase_type === constants.SUBSCRIPTION);
+}
+export function getPurchaseRestrictionConsentErrorCode(found) {
+  let billing_error_code = null;
+  if (null != found) {
+    billing_error_code = null;
+    if (found.reason_code === ConstraintReasonCode.PURCHASE_RESTRICTED) {
+      billing_error_code = null;
+      if (null != found.billing_error_code) {
+        billing_error_code = null;
+        if (set2.has(found.billing_error_code)) {
+          billing_error_code = found.billing_error_code;
+        }
+      }
+    }
+  }
+  return billing_error_code;
+}
 export function getBlockingConstraint(status, unsatisfiedConstraints) {
-  if (set2.has(status)) {
+  if (set3.has(status)) {
     let tmp2 = null;
     const iter = unsatisfiedConstraints[Symbol.iterator]();
     const nextResult = iter.next();
@@ -86,8 +115,8 @@ export function getOrderConstraintMessage(blockingConstraint) {
         const intl3 = util.intl;
         const obj = { premiumGroupProductName: null };
         const intl4 = util.intl;
-        obj.premiumGroupProductName = intl4.string(_modDef3846.aFBQ3d);
-        return intl3.formatToPlainString(_modDef3846.Mssjzg, obj);
+        obj.premiumGroupProductName = intl4.string(_modDef3909.aFBQ3d);
+        return intl3.formatToPlainString(_modDef3909.Mssjzg, obj);
       } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
         const intl2 = util.intl;
         return intl2.string(util.t["0LgOKH"]);

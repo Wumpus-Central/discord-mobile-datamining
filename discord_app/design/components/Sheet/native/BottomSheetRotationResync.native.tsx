@@ -1,5 +1,5 @@
 // discord_app/design/components/Sheet/native/BottomSheetRotationResync.native.tsx
-import LegacyBaseButton from "../../../../../_runtime/07091_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07187_LegacyBaseButton.js";
 import BottomSheetSnapPoints from "BottomSheetSnapPoints.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ let closure_3 = {
   code: "(function BottomSheetRotationResyncNativeTsx1(){let[animatedIndex,animatedAnimationState,ANIMATION_STATE,isResyncPending]=this.__closure;return{index:animatedIndex.get(),isAnimating:animatedAnimationState.get()===ANIMATION_STATE.RUNNING,isPending:isResyncPending.get()};})",
 };
 let closure_4 = {
-  code: "(function BottomSheetRotationResyncNativeTsx2({index:index,isAnimating:isAnimating,isPending:isPending}){let[settledIndex,wasAtHighestSnapPoint,animatedSnapPoints]=this.__closure;if(isPending||isAnimating){return;}const roundedIndex=Math.round(index);if(roundedIndex<0||Math.abs(index-roundedIndex)>0.01){return;}settledIndex.set(roundedIndex);wasAtHighestSnapPoint.set(roundedIndex===animatedSnapPoints.get().length-1);})",
+  code: "(function BottomSheetRotationResyncNativeTsx2({index:index,isAnimating:isAnimating,isPending:isPending}){let[animatedSnapPoints,isSingleSnapPointForced,shouldRecordRotationRestingIndex,settledIndex,wasAtHighestSnapPoint]=this.__closure;if(isPending||isAnimating){return;}const roundedIndex=Math.round(index);if(roundedIndex<0||Math.abs(index-roundedIndex)>0.01){return;}const snapPointCount=animatedSnapPoints.get().length;if(isSingleSnapPointForced&&!shouldRecordRotationRestingIndex({snapPointCount:snapPointCount,hasRestingIndex:settledIndex.get()>=0})){return;}settledIndex.set(roundedIndex);wasAtHighestSnapPoint.set(roundedIndex===snapPointCount-1);})",
 };
 let closure_5 = {
   code: "(function BottomSheetRotationResyncNativeTsx3(){let[animatedContainerHeight]=this.__closure;return animatedContainerHeight.get();})",
@@ -37,13 +37,14 @@ export function BottomSheetRotationResync(bottomSheetRef) {
   const animatedContentGestureState = bottomSheetInternal.animatedContentGestureState;
   c3 = animatedContentGestureState;
   const animatedHandleGestureState = bottomSheetInternal.animatedHandleGestureState;
+  c4 = animatedHandleGestureState;
   ({ animatedContainerHeight, animatedIndex, animatedAnimationState } = bottomSheetInternal);
   let obj = require("BottomSheetModal");
-  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(-1);
-  const obj2 = require("../../../../../_runtime/metro/01661__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  const obj3 = require("../../../../../_runtime/metro/01661__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
+  const sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(-1);
+  const obj2 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  const obj3 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
   const ref = noop.useRef(null);
   noop.useRef(null);
   items = [
@@ -61,7 +62,7 @@ export function BottomSheetRotationResync(bottomSheetRef) {
     if (!_undefined2.current) {
       value = _undefined4.get();
       if (value !== LegacyBaseButton.State.ACTIVE) {
-        const value2 = animatedHandleGestureState.get();
+        const value2 = _undefined5.get();
         if (value2 !== LegacyBaseButton.State.ACTIVE) {
           const obj = {
             settledIndex: sharedValue.get(),
@@ -113,7 +114,7 @@ export function BottomSheetRotationResync(bottomSheetRef) {
     },
     [],
   );
-  const obj4 = require("../../../../../_runtime/metro/01661__.js");
+  const obj4 = require("../../../../../_runtime/metro/01662__.js");
   const items2 = [c3, animatedIndex, animatedAnimationState, require("BottomSheetModal").ANIMATION_STATE, sharedValue2];
   _require = undefined;
   dependencyMap = undefined;
@@ -130,11 +131,20 @@ export function BottomSheetRotationResync(bottomSheetRef) {
   BottomSheetRotationResyncNativeTsx1.__closure = items3;
   BottomSheetRotationResyncNativeTsx1.__workletHash = 332265499455;
   BottomSheetRotationResyncNativeTsx1.__initData = tmp10;
-  const items4 = [animatedHandleGestureState, sharedValue, sharedValue1, animatedSnapPoints];
+  const items4 = [
+    c4,
+    animatedSnapPoints,
+    bottomSheetRef.isSingleSnapPointForced,
+    require("BottomSheetSnapPoints").shouldRecordRotationRestingIndex,
+    sharedValue,
+    sharedValue1,
+  ];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp15, tmp16, tmp17, tmp18] = items4;
+  c3 = undefined;
+  c4 = undefined;
+  [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items4;
   class BottomSheetRotationResyncNativeTsx2 {
     constructor(arg0) {
       index = bottomSheetRef.index;
@@ -144,51 +154,61 @@ export function BottomSheetRotationResync(bottomSheetRef) {
           _Math = Math;
           rounded = Math.round(index);
           num = 0;
-          tmp3 = rounded < 0;
-          if (!tmp3) {
+          if (rounded >= 0) {
             _Math2 = Math;
-            num2 = 0.01;
-            tmp3 = Math.abs(index - rounded) > 0.01;
-          }
-          if (!tmp3) {
-            tmp4 = closure_0;
-            result = closure_0.set(rounded);
-            tmp6 = closure_1;
-            tmp7 = closure_2;
-            num3 = 1;
-            result1 = closure_1.set(rounded === closure_2.get().length - 1);
+            num3 = 0.01;
+            if (Math.abs(index - rounded) <= 0.01) {
+              tmp3 = closure_0;
+              length = closure_0.get().length;
+              tmp4 = closure_1;
+              if (closure_1) {
+                tmp5 = closure_2;
+                obj = { snapPointCount: null, hasRestingIndex: null };
+                obj.snapPointCount = length;
+                tmp6 = closure_3;
+                obj.hasRestingIndex = closure_3.get() >= 0;
+                tmp4 = !closure_2(obj);
+              }
+              if (!tmp4) {
+                tmp7 = closure_3;
+                result = closure_3.set(rounded);
+                tmp9 = closure_4;
+                num2 = 1;
+                result1 = closure_4.set(rounded === length - 1);
+              }
+            }
           }
         }
       }
       return;
     }
   }
-  const items5 = [tmp16, tmp17, tmp18];
+  const items5 = [tmp16, tmp17, tmp18, tmp19, tmp20];
   BottomSheetRotationResyncNativeTsx2.__closure = items5;
-  BottomSheetRotationResyncNativeTsx2.__workletHash = 5550662404596;
+  BottomSheetRotationResyncNativeTsx2.__workletHash = 13949726618847;
   BottomSheetRotationResyncNativeTsx2.__initData = tmp15;
-  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     BottomSheetRotationResyncNativeTsx1,
     BottomSheetRotationResyncNativeTsx2,
   );
-  const obj5 = require("../../../../../_runtime/metro/01661__.js");
+  const obj5 = require("../../../../../_runtime/metro/01662__.js");
   const items6 = [sharedValue, animatedContainerHeight];
   _require = undefined;
-  [tmp20, tmp21] = items6;
+  [tmp22, tmp23] = items6;
   class BottomSheetRotationResyncNativeTsx3 {
     constructor() {
       return closure_0.get();
     }
   }
-  const items7 = [tmp21];
+  const items7 = [tmp23];
   BottomSheetRotationResyncNativeTsx3.__closure = items7;
   BottomSheetRotationResyncNativeTsx3.__workletHash = 91405314278;
-  BottomSheetRotationResyncNativeTsx3.__initData = tmp20;
-  const items8 = [sharedValue1, sharedValue2, require("../../../../../_runtime/metro/01661__.js").runOnJS, callback1];
+  BottomSheetRotationResyncNativeTsx3.__initData = tmp22;
+  const items8 = [sharedValue1, sharedValue2, require("../../../../../_runtime/metro/01662__.js").runOnJS, callback1];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp22, tmp23, tmp24, tmp25] = items8;
+  [tmp24, tmp25, tmp26, tmp27] = items8;
   class BottomSheetRotationResyncNativeTsx4 {
     constructor(arg0, arg1) {
       tmp = null == arg1;
@@ -214,32 +234,32 @@ export function BottomSheetRotationResync(bottomSheetRef) {
       return;
     }
   }
-  const items9 = [tmp23, tmp24, tmp25];
+  const items9 = [tmp25, tmp26, tmp27];
   BottomSheetRotationResyncNativeTsx4.__closure = items9;
   BottomSheetRotationResyncNativeTsx4.__workletHash = 10618511840168;
-  BottomSheetRotationResyncNativeTsx4.__initData = tmp22;
-  const animatedReaction1 = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  BottomSheetRotationResyncNativeTsx4.__initData = tmp24;
+  const animatedReaction1 = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     BottomSheetRotationResyncNativeTsx3,
     BottomSheetRotationResyncNativeTsx4,
   );
-  const tmpResult = require("../../../../../_runtime/metro/01661__.js");
+  const tmpResult = require("../../../../../_runtime/metro/01662__.js");
   const items10 = [sharedValue2, animatedSnapPoints];
   _require = undefined;
-  [tmp27, tmp28] = items10;
+  [tmp29, tmp30] = items10;
   class BottomSheetRotationResyncNativeTsx5 {
     constructor() {
       return closure_0.get();
     }
   }
-  const items11 = [tmp28];
+  const items11 = [tmp30];
   BottomSheetRotationResyncNativeTsx5.__closure = items11;
   BottomSheetRotationResyncNativeTsx5.__workletHash = 8125636855552;
-  BottomSheetRotationResyncNativeTsx5.__initData = tmp27;
-  const items12 = [ref, sharedValue2, require("../../../../../_runtime/metro/01661__.js").runOnJS, callback1];
+  BottomSheetRotationResyncNativeTsx5.__initData = tmp29;
+  const items12 = [ref, sharedValue2, require("../../../../../_runtime/metro/01662__.js").runOnJS, callback1];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp29, tmp30, tmp31, tmp32] = items12;
+  [tmp31, tmp32, tmp33, tmp34] = items12;
   class BottomSheetRotationResyncNativeTsx6 {
     constructor(arg0, arg1) {
       value = null != arg1;
@@ -256,11 +276,11 @@ export function BottomSheetRotationResync(bottomSheetRef) {
       return;
     }
   }
-  const items13 = [tmp30, tmp31, tmp32];
+  const items13 = [tmp32, tmp33, tmp34];
   BottomSheetRotationResyncNativeTsx6.__closure = items13;
   BottomSheetRotationResyncNativeTsx6.__workletHash = 16028021278103;
-  BottomSheetRotationResyncNativeTsx6.__initData = tmp29;
-  const animatedReaction2 = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  BottomSheetRotationResyncNativeTsx6.__initData = tmp31;
+  const animatedReaction2 = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     BottomSheetRotationResyncNativeTsx5,
     BottomSheetRotationResyncNativeTsx6,
   );

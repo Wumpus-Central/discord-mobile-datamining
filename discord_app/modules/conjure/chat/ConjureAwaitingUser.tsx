@@ -18,10 +18,13 @@ export function activeAwaitingUser(message, isNewest) {
         awaitingUser = null;
         if (null != message.secretRequest) {
           awaitingUser = null;
-          if (obj.turnSettled(message)) {
-            awaitingUser = message.awaitingUser;
+          if (!message.setupRequestCanceled) {
+            awaitingUser = null;
+            if (obj.turnSettled(message)) {
+              awaitingUser = message.awaitingUser;
+            }
+            obj = conjureChatTurns;
           }
-          obj = conjureChatTurns;
         }
       }
     }

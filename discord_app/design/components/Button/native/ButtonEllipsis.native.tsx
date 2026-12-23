@@ -11,10 +11,10 @@ function EllipsisCircle(offset) {
   let obj = require("ButtonHooks");
   const tmp = sharedValue1;
   const tmp2 = closure_6(size, offset, require("ButtonHooks").useForegroundColor(variant));
-  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(0.4);
-  const obj2 = require("../../../../../_runtime/metro/01661__.js");
-  sharedValue1 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(0.75);
-  const obj3 = require("../../../../../_runtime/metro/01661__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(0.4);
+  const obj2 = require("../../../../../_runtime/metro/01662__.js");
+  sharedValue1 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(0.75);
+  const obj3 = require("../../../../../_runtime/metro/01662__.js");
   const mountLayoutEffect = require("useMountEffect").useMountLayoutEffect(() => {
     if (typeof withEllipsisAnimation === "function") {
       const result = c0 * (require / 3);
@@ -53,19 +53,19 @@ function EllipsisCircle(offset) {
   ButtonEllipsisNativeTsx2.__closure = items1;
   ButtonEllipsisNativeTsx2.__workletHash = 14645917185224;
   ButtonEllipsisNativeTsx2.__initData = tmp6;
-  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(ButtonEllipsisNativeTsx2);
+  const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ButtonEllipsisNativeTsx2);
   const obj6 = { style: null };
   const items2 = [tmp2.circle, animatedStyle];
   obj6.style = items2;
-  return closure_4(require("../../../../../_runtime/metro/01661__.js").View, obj6);
+  return closure_4(require("../../../../../_runtime/metro/01662__.js").View, obj6);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = { duration: 500, easing: null };
-const Easing = fn(1661).Easing;
-obj.easing = Easing.inOut(fn(1661).Easing.quad);
-const createStyles = fn(5299);
+const Easing = fn(1662).Easing;
+obj.easing = Easing.inOut(fn(1662).Easing.quad);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles((arg0, arg1, backgroundColor) => {
   if ("lg" === arg0) {
     let num = 4;
@@ -103,9 +103,9 @@ let items = [
     code: "(function withEllipsisAnimation_ButtonEllipsisNativeTsx1(offset,value){let[ELLIPSIS_APPEAR_DURATION,withDelay,withRepeat,withTiming,ELLIPSIS_APPEAR_TIMING]=this.__closure;const animationTimeMs=ELLIPSIS_APPEAR_DURATION;const animationStaggerTimeMs=animationTimeMs/3;return withDelay(offset*animationStaggerTimeMs,withRepeat(withTiming(value,ELLIPSIS_APPEAR_TIMING,'animate-always'),-1,true));})",
   },
   500,
-  fn(1661).withDelay,
-  fn(1661).withRepeat,
-  fn(5853).withTiming,
+  fn(1662).withDelay,
+  fn(1662).withRepeat,
+  fn(5949).withTiming,
   obj,
 ];
 let closure_129_0;

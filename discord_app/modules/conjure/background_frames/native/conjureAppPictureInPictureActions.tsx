@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import Sheet_showSimpleActionSheet from "../../../../design/components/Sheet/native/showSimpleActionSheet.native.tsx";
 import getConjureAppSoundButtonDefault from "../../app_channel/native/getConjureAppSoundButton.tsx";
 import closeFrameDefault from "../../../frames/closeFrame.tsx";
@@ -8,17 +8,17 @@ import conjureBackgroundFrames from "../conjureBackgroundFrames.tsx";
 import FramesStore from "../../../frames/FramesStore.tsx";
 
 require = fn;
-function getConjureAppPictureInPictureActions(id, c8, c9) {
+function getConjureAppPictureInPictureActions(id, c7, c8) {
   _require = id;
   const obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
-  obj.label = intl.formatToPlainString(_modDef4434.dPf03z, { appName });
+  obj.label = intl.formatToPlainString(_modDef4497.dPf03z, { appName });
   obj.IconComponent = require("WindowLaunchIcon").WindowLaunchIcon;
   obj.onPress = function onPress() {
     return conjureBackgroundFrames.returnToConjureFrameSurface(closure_0);
   };
   items = [obj];
-  if (c9) {
+  if (c8) {
     items.push(getConjureAppSoundButtonDefault(id.id, id.data.userMuted));
   }
   const obj3 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
@@ -31,7 +31,7 @@ function getConjureAppPictureInPictureActions(id, c8, c9) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5481).asLaunched;
+const asLaunched = fn(5578).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting(
@@ -40,7 +40,7 @@ let result = size.fileFinishedImporting(
 
 export const CONJURE_APP_PICTURE_IN_PICTURE_LOCATION = "ConjureAppPictureInPicture";
 export { getConjureAppPictureInPictureActions };
-export function showConjureAppPictureInPictureActions(c0, c8) {
+export function showConjureAppPictureInPictureActions(c0, c7) {
   const tmp = asLaunched(FramesStore.getFrame(c0));
   if (null != tmp) {
     const obj2 = { key: "ConjureAppPictureInPicture", header: null, options: null, hasIcons: true };

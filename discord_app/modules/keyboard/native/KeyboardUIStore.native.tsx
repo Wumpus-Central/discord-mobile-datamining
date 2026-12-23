@@ -9,7 +9,7 @@ import KeyboardTypes from "KeyboardTypes.tsx";
 import ChatInputFocused from "ChatInputFocused.tsx";
 import useSafeAreaInsets from "../../safe_area/useSafeAreaInsets.native.tsx";
 import NativeSafeAreaInsetsModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeSafeAreaInsetsModule.tsx";
-import KeyboardChatScrollView from "../../../../_runtime/01650_KeyboardChatScrollView.js";
+import KeyboardChatScrollView from "../../../../_runtime/01651_KeyboardChatScrollView.js";
 import KeyboardStateDebuggingDefault from "../KeyboardStateDebugging.tsx";
 import PlatformUtils_mod from "../../../utils/PlatformUtils.tsx";
 import 00560__ from "../../../../_runtime/metro/00560__.js";
@@ -238,7 +238,7 @@ KeyboardEvents.addListener(str, (height) => {
     tmp = APP_ENTRY_KEYS[Symbol.iterator]();
   }));
   const obj3 = obj2(1266);
-  obj2(2026).onKeyboardChanged(true);
+  obj2(2027).onKeyboardChanged(true);
   const item = set1.forEach((fn) => fn(false));
 });
 const KeyboardEvents2 = KeyboardChatScrollView.KeyboardEvents;

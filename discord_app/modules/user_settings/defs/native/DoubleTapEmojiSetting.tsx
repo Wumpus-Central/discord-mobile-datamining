@@ -40,19 +40,19 @@ function SettingsEmoji(emoji) {
   });
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1394).EmojiIntention;
+const EmojiIntention = fn(1395).EmojiIntention;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { textEmoji: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT } };
 let closure_7 = createStyles.createStyles(obj2);
-const SettingBuilders = fn(12191);
+const SettingBuilders = fn(12305);
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["96WKNB"]);
   },
-  parent: fn(8558).MobileUserSettings.CHAT,
+  parent: fn(8656).MobileUserSettings.CHAT,
   useTrailing: function useDoubleTapEmojiSettingTrailing() {
     const DoubleTapReactionEmoji = UserSettings.DoubleTapReactionEmoji;
     const setting = DoubleTapReactionEmoji.useSetting();

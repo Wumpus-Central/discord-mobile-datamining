@@ -44,15 +44,15 @@ export function useKeyboardTypePrevious() {
   return KeyboardUIStoreDefault((arg0) => arg0.byAppEntry[closure_0].keyboardTypePrevious);
 }
 export function useKeyboardTypeSharedValue() {
-  appEntryKey = appEntryKey(1505).useAppEntryKey();
-  const obj = appEntryKey(1505);
+  appEntryKey = appEntryKey(1506).useAppEntryKey();
+  const obj = appEntryKey(1506);
   let tmp = appEntryKey;
   let DEFAULT_APP_ENTRY_KEY = appEntryKey;
   if (appEntryKey === undefined) {
-    DEFAULT_APP_ENTRY_KEY = tmp(1505).DEFAULT_APP_ENTRY_KEY;
+    DEFAULT_APP_ENTRY_KEY = tmp(1506).DEFAULT_APP_ENTRY_KEY;
   }
-  const obj2 = appEntryKey(1661);
-  sharedValue = obj2.useSharedValue(sharedValue(1506).getState().byAppEntry[DEFAULT_APP_ENTRY_KEY].keyboardType);
+  const obj2 = appEntryKey(1662);
+  sharedValue = obj2.useSharedValue(sharedValue(1507).getState().byAppEntry[DEFAULT_APP_ENTRY_KEY].keyboardType);
   items = [appEntryKey, sharedValue];
   const effect = noop.useEffect(
     () =>
@@ -70,18 +70,18 @@ export function useKeyboardTypeSharedValue() {
   return sharedValue;
 }
 export function useKeyboardWillOpenSharedValue() {
-  appEntryKey = appEntryKey(1505).useAppEntryKey();
-  const obj = appEntryKey(1505);
+  appEntryKey = appEntryKey(1506).useAppEntryKey();
+  const obj = appEntryKey(1506);
   let tmp = appEntryKey;
   let DEFAULT_APP_ENTRY_KEY = appEntryKey;
   if (appEntryKey === undefined) {
-    DEFAULT_APP_ENTRY_KEY = tmp(1505).DEFAULT_APP_ENTRY_KEY;
+    DEFAULT_APP_ENTRY_KEY = tmp(1506).DEFAULT_APP_ENTRY_KEY;
   }
-  const obj2 = appEntryKey(1661);
+  const obj2 = appEntryKey(1662);
   sharedValue = obj2.useSharedValue(
     true ===
-      sharedValue(1506).getState().byAppEntry[DEFAULT_APP_ENTRY_KEY].keyboardContexts[
-        appEntryKey(undefined, 1634).KeyboardTypes.SYSTEM
+      sharedValue(1507).getState().byAppEntry[DEFAULT_APP_ENTRY_KEY].keyboardContexts[
+        appEntryKey(undefined, 1635).KeyboardTypes.SYSTEM
       ].keyboardWillOpen,
   );
   items = [appEntryKey, sharedValue];

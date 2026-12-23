@@ -8,7 +8,7 @@ import Loading from "rows/Loading.tsx";
 import ThemeStore from "../../../user_settings/ThemeStore.tsx";
 
 require = fn;
-const RowGeneratorConstants = fn(8489);
+const RowGeneratorConstants = fn(8587);
 ({ RowType: closure_4, SeparatorType: hasOwnProperty, LoadingType: closure_6 } = RowGeneratorConstants);
 let obj = {
   constrainedWidth: 0,
@@ -16,8 +16,10 @@ let obj = {
   forcedTheme: null,
   shouldObscureSpoiler: true,
   shouldDisableInteractiveComponents: true,
+  disableMediaInteractions: false,
+  disableAccessibilityActions: false,
 };
-let merged = Object.assign(fn(8490).DEFAULT_OPTIONS);
+let merged = Object.assign(fn(8588).DEFAULT_OPTIONS);
 class RowManager {
   constructor() {
     merged = Object.assign({ options: null });

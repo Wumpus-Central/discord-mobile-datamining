@@ -45,7 +45,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               );
             } else {
               [arr, tmp41] = result;
-              tmp4(5200)(arr);
+              tmp4(5297)(arr);
               if (Full !== tmp2.Basic) {
                 closure_34 = closure_34 + 1;
               }
@@ -512,7 +512,7 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5154);
+const ChannelRecord = fn(5251);
 ({
   createChannelRecordFromServer: closure_6,
   isPrivate: metroImportDefault,
@@ -522,7 +522,7 @@ const ChannelRecord = fn(5154);
   castChannelRecord: closure_11,
 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5157).ChannelFlags;
+const ChannelFlags = fn(5254).ChannelFlags;
 let closure_17 = new LoggerDefault("ChannelStore");
 let closure_18 = {};
 let dependencyMap2 = {};
@@ -572,7 +572,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_31;
-      return tmp(5198).tryLoadOrResetCacheGatewayAsync(
+      return tmp(5295).tryLoadOrResetCacheGatewayAsync(
         "loadChannels",
         asyncGeneratorStep(async () => {
           if (c7 === 2) {

@@ -1,10 +1,10 @@
 // discord_app/modules/main_tabs_v2/native/panels/useMainTabsChannelScreenStyles.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj2 = { elevation: null };
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
@@ -67,7 +67,7 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   useMainTabsChannelScreenStylesTsx1.__closure = items1;
   useMainTabsChannelScreenStylesTsx1.__workletHash = 206352079789;
   useMainTabsChannelScreenStylesTsx1.__initData = tmp2;
-  const animatedStyle = _mod1661.useAnimatedStyle(useMainTabsChannelScreenStylesTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(useMainTabsChannelScreenStylesTsx1);
   const items2 = [tmp, animatedStyle];
   return noop.useMemo(() => {
     items = [_undefined.elevation, animatedStyle];

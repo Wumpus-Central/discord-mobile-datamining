@@ -14,9 +14,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18965);
+  let obj = id(19083);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18965).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = id(19083).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: false,
   });
@@ -48,13 +48,13 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   ({ accessibilityActions, onAccessibilityAction } = memo);
   const obj2 = id(504);
   const items2 = [id];
-  const sharedValue = id(1661).useSharedValue("" + id);
+  const sharedValue = id(1662).useSharedValue("" + id);
   const memo1 = noop.useMemo(
     () => ({
       onPress() {
-        const result = id(5738).triggerHapticFeedback(id(5738).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj = id(5738);
-        const result1 = closure_1(6702).toggleGuildFolderExpand(closure_1_0);
+        const result = id(5834).triggerHapticFeedback(id(5834).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj = id(5834);
+        const result1 = closure_1(6798).toggleGuildFolderExpand(closure_1_0);
       },
     }),
     items2,
@@ -76,7 +76,7 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     externalChildren: "CIColorInvert",
     children: "CIColorMonochrome",
   };
-  const obj3 = id(1661);
+  const obj3 = id(1662);
   obj4.id = "" + id;
   obj4.accessibilityActions = accessibilityActions;
   obj4.onAccessibilityAction = onAccessibilityAction;
@@ -89,10 +89,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18964).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(19082).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(15347).HourglassIcon, {});
+  obj4.children = jsx(id(15463).HourglassIcon, {});
   return jsx(GuildsBarAnimatedItemWrapperDefault, {
     id: null,
     accessibilityActions: null,

@@ -5,7 +5,7 @@ import LimitedMapDefault from "../../lib/LimitedMap.tsx";
 
 let closure_0 = new LimitedMapDefault(196606);
 let closure_1 = 0;
-const tmp2 = new LimitedMapDefault(196606);
+let tmp2 = new LimitedMapDefault(196606);
 let closure_2 = new LimitedMapDefault(196606);
 const tmp3 = new LimitedMapDefault(196606);
 let closure_3 = new LimitedMapDefault(196606);
@@ -99,13 +99,17 @@ const localInteractionComponentStateStore = new LocalInteractionComponentStateSt
       return false;
     } else {
       value = closure_3.get(nonce);
-      if (null == value) {
-        return false;
-      } else {
-        closure_2.delete(value.messageId);
+      let tmp2 = null != value;
+      if (tmp2) {
         closure_3.delete(nonce);
-        closure_1 = closure_1 + 1;
+        const tmp4 = closure_2.get(value.messageId) === nonce;
+        if (tmp4) {
+          closure_2.delete(value.messageId);
+          closure_1 = +closure_1 + 1;
+        }
+        tmp2 = tmp4;
       }
+      return tmp2;
     }
   },
   INTERACTION_FAILURE: function handleInteractionFailure(nonce) {
@@ -114,21 +118,27 @@ const localInteractionComponentStateStore = new LocalInteractionComponentStateSt
       return false;
     } else {
       value = closure_3.get(nonce);
-      if (null == value) {
-        return false;
-      } else {
-        ({ componentId, messageId } = value);
-        const value2 = closure_0.get(messageId);
-        if (null != value2) {
-          if (value2.has(componentId)) {
-            value2.delete(componentId);
-            if (0 === value2.size) {
-              closure_0.delete(messageId);
+      let tmp7 = null != value;
+      if (tmp7) {
+        closure_3.delete(nonce);
+        const tmp2 = closure_2.get(value.messageId) === nonce;
+        if (tmp2) {
+          closure_2.delete(value.messageId);
+          ({ componentId, messageId } = value);
+          const value2 = closure_0.get(messageId);
+          if (null != value2) {
+            if (value2.has(componentId)) {
+              value2.delete(componentId);
+              if (0 === value2.size) {
+                closure_0.delete(messageId);
+              }
+              closure_1 = closure_1 + 1;
             }
-            closure_1 = closure_1 + 1;
           }
         }
+        tmp7 = tmp2;
       }
+      return tmp7;
     }
   },
   CLEAR_INTERACTION_MODAL_STATE: function handleClearInteractionModalState(customId) {

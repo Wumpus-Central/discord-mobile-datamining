@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   card: { gap: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 },
   header: null,
@@ -82,7 +82,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result = null;
   if (null != context) {
     let obj4 = { onPress: context.close };
-    tmp6Result = closure_6(tmp7(7777).ActionSheetCloseButton, obj4);
+    tmp6Result = closure_6(tmp7(7875).ActionSheetCloseButton, obj4);
   }
   items[2] = tmp6Result;
   obj2.children = items;
@@ -145,7 +145,7 @@ export default function ConjureProgressCard(arg0) {
       accessibilityRole: "alert",
       children: error,
     };
-    tmp6Result2 = closure_6(tmp7(5827).Text, obj6);
+    tmp6Result2 = closure_6(tmp7(5923).Text, obj6);
   }
   items2[2] = tmp6Result2;
   obj.children = items2;

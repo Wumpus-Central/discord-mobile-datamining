@@ -6,9 +6,9 @@ import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import openPremiumModalDefault from "../../../premium/native/openPremiumModal.tsx";
-import _modDef11566 from "../../../../../_runtime/metro/11566__.js";
-import _modDef11567 from "../../../../../_runtime/metro/11567__.js";
-import _modDef11568 from "../../../../../_runtime/metro/11568__.js";
+import _modDef11680 from "../../../../../_runtime/metro/11680__.js";
+import _modDef11681 from "../../../../../_runtime/metro/11681__.js";
+import _modDef11682 from "../../../../../_runtime/metro/11682__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import IAPStore from "../../../../stores/native/IAPStore.android.tsx";
 
@@ -39,7 +39,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsSections: closure_8, AnalyticsObjects: closure_9 } = Constants);
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({
   SubscriptionPlans: closure_10,
   NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_11,
@@ -49,7 +49,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [
   {
-    icon: _modDef11566,
+    icon: _modDef11680,
     description() {
       const intl = util.intl;
       return intl.string(util.t.uAfKTe);
@@ -59,7 +59,7 @@ let items = [
   ,
 ];
 let obj = {
-  icon: _modDef11566,
+  icon: _modDef11680,
   description() {
     const intl = util.intl;
     return intl.string(util.t.uAfKTe);
@@ -67,28 +67,28 @@ let obj = {
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE,
 };
 items[1] = {
-  icon: _modDef11567,
+  icon: _modDef11681,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 let obj2 = {
-  icon: _modDef11567,
+  icon: _modDef11681,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 items[2] = {
-  icon: _modDef11568,
+  icon: _modDef11682,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
   },
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_GREEN,
 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj5 = {
   alert: { paddingTop: 18 },
   shortHeightAlert: { height: 500 },
@@ -103,7 +103,7 @@ let obj5 = {
   imageHeader: null,
 };
 let obj3 = {
-  icon: _modDef11568,
+  icon: _modDef11682,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -153,12 +153,12 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const obj = analyticsLocations(dependencyMap[14]);
     }
   }, []);
-  const tmp5 = analyticsLocations(10210)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10324)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
   }
-  analyticsLocations = tmp3(7734)().analyticsLocations;
+  analyticsLocations = tmp3(7832)().analyticsLocations;
   let obj = {
     cancelText: null,
     confirmColor: null,
@@ -188,15 +188,15 @@ export default function StickersPremiumUpsellAlert(arg0) {
   obj.onCancel = onClose;
   items = [tmp.alert];
   let shortHeightAlert = null;
-  if (analyticsLocations(1502)().height <= 580) {
+  if (analyticsLocations(1503)().height <= 580) {
     shortHeightAlert = tmp.shortHeightAlert;
   }
   items[1] = shortHeightAlert;
   obj.style = items;
   let obj2 = { style: tmp.closeContainer, children: null };
   let obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: null };
-  const tmp3Result = analyticsLocations(5859);
-  obj3.children = closure_13(native.Icon, { source: analyticsLocations(7994) });
+  const tmp3Result = analyticsLocations(5955);
+  obj3.children = closure_13(native.Icon, { source: analyticsLocations(8092) });
   obj2.children = closure_13(Pressables.PressableOpacity, obj3);
   const items1 = [closure_13(closure_4, obj2)];
   const obj5 = {
@@ -207,10 +207,10 @@ export default function StickersPremiumUpsellAlert(arg0) {
     children: null,
   };
   const obj6 = { source: null, style: null };
-  const obj4 = { source: analyticsLocations(7994) };
-  obj6.source = analyticsLocations(11569);
+  const obj4 = { source: analyticsLocations(8092) };
+  obj6.source = analyticsLocations(11683);
   obj6.style = tmp.imageHeader;
-  const items2 = [closure_13(analyticsLocations(6023), obj6), ,];
+  const items2 = [closure_13(analyticsLocations(6119), obj6), ,];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };
   const intl3 = util.intl;
   if (priceString == null) {
@@ -219,7 +219,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   const obj8 = { children: null };
   obj7.children = intl3.format(util.t.TBsJfQ, { monthlyPrice: priceString });
   items2[1] = closure_13(Text_Text.Text, obj7);
-  const tmp3Result2 = analyticsLocations(6023);
+  const tmp3Result2 = analyticsLocations(6119);
   items2[2] = closure_13(closure_4, {
     style: tmp.perks,
     children: items.map((perk, index) =>

@@ -4,8 +4,8 @@ import SafetyHubActionCreators from "SafetyHubActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-const AGE_CHECK_POLL_DELAY_MS = fn(8113).AGE_CHECK_POLL_DELAY_MS;
-let closure_5 = fn(5963).AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
+const AGE_CHECK_POLL_DELAY_MS = fn(8211).AGE_CHECK_POLL_DELAY_MS;
+let closure_5 = fn(6059).AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/safety_hub/AutomatedUnderageAppealModalActionCreators.native.tsx");
@@ -43,7 +43,7 @@ export default {
               onClose = tmp4;
               dependencyMap = 1;
               v3 = 1;
-              const obj6 = { value: onClose(8137).shouldShowManualReviewFallback(onClose(5964).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
+              const obj6 = { value: onClose(8235).shouldShowManualReviewFallback(onClose(6060).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -55,11 +55,11 @@ export default {
             return obj7;
           } else {
             if (value) {
-              const result = closure_1(8107).showManualReviewFallbackModal(onClose(5964).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_0);
-              const obj3 = closure_1(8107);
+              const result = closure_1(8205).showManualReviewFallbackModal(onClose(6060).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_0);
+              const obj3 = closure_1(8205);
             } else {
               const obj8 = { onClose: closure_129_0 };
-              closure_1(5875).pushLazy(v3(async () => {
+              closure_1(5971).pushLazy(v3(async () => {
                 await tmp2(paths[11])(paths[10], paths.paths);
                 closure_128_0 = value.default;
                 return () => closure_3_6(closure_1_0, {
@@ -73,16 +73,16 @@ export default {
                   },
                   onComplete() {
                     closure_0 = closure_1_1;
-                    closure_2_0(12924).resetAgeCheckStatus();
-                    const obj = closure_2_0(12924);
+                    closure_2_0(13039).resetAgeCheckStatus();
+                    const obj = closure_2_0(13039);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                     const obj2 = closure_2_1(572);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                    const timerId = setTimeout(/* F149149 */ function() { ... }, closure_2_4);
+                    const timerId = setTimeout(/* F149727 */ function() { ... }, closure_2_4);
                   }
                 });
               }), obj8, closure_1_5);
-              let obj = closure_1(5875);
+              let obj = closure_1(5971);
             }
             v3 = 3;
           }

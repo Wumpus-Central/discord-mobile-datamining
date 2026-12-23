@@ -47,7 +47,14 @@ function EditableShareAttachmentTile(attachment) {
   ({ id: arr3[0], name: arr3[1] } = attachment);
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
-    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "round" };
+    const size = {
+      uri: uri.uri,
+      name: null,
+      mimeType: null,
+      width: null,
+      height: null,
+      originalSize: "backgroundColor",
+    };
     let name = uri.filename;
     if (name == null) {
       name = attachment.name;
@@ -196,7 +203,7 @@ function EditableShareAttachmentTile(attachment) {
   return disabled(attachment(onRemove[12]).UploadAttachmentTile, obj);
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles({ carousel: { marginBottom: 0 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/share/native/EditableShareAttachments.tsx");

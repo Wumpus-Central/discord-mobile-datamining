@@ -163,7 +163,7 @@ function getClipSpeakingEvents(editMetadata) {
   }
   return items;
 }
-const ClipsConstants = fn(6641);
+const ClipsConstants = fn(6737);
 ({
   CLIPS_MAX_PARTICIPANTS: closure_4,
   CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty,
@@ -172,7 +172,7 @@ const ClipsConstants = fn(6641);
   CLIP_RUNTIME: closure_8,
 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SpeakingFlags = fn(5503).SpeakingFlags;
+const SpeakingFlags = fn(5600).SpeakingFlags;
 const ServerClipGameEventType = {
   UNKNOWN: 0,
   [0]: "UNKNOWN",

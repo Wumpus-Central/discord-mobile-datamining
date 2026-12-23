@@ -1,13 +1,13 @@
 // discord_app/modules/animations/native/useEaseInEaseOutLayoutAnimations.tsx
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
 require = fn;
-const Easing = fn(1661).Easing;
-let closure_5 = Easing.inOut(fn(1661).Easing.ease);
+const Easing = fn(1662).Easing;
+let closure_5 = Easing.inOut(fn(1662).Easing.ease);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/animations/native/useEaseInEaseOutLayoutAnimations.tsx");
 
@@ -17,19 +17,19 @@ export default function useEaseInEaseOutLayoutAnimations() {
   const items1 = [stateFromStores];
   return noop.useMemo(() => {
     if (obj.isAndroid()) {
-      return { entering: "memo", exiting: "code", layout: "start" };
+      return { entering: "AnalyticEvents", exiting: "code", layout: "flexDirection" };
     } else {
-      const ReduceMotion = _mod1661.ReduceMotion;
+      const ReduceMotion = _mod1662.ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
       const obj2 = { entering: null, exiting: null, layout: null };
-      const FadeIn = _mod1661.FadeIn;
+      const FadeIn = _mod1662.FadeIn;
       const durationResult = FadeIn.duration(300);
       obj2.entering = FadeIn.duration(300).easing(closure_5).reduceMotion(tmp4);
-      const FadeOut = _mod1661.FadeOut;
+      const FadeOut = _mod1662.FadeOut;
       const easingResult = FadeIn.duration(300).easing(closure_5);
       const durationResult1 = FadeOut.duration(300);
       obj2.exiting = FadeOut.duration(300).easing(closure_5).reduceMotion(tmp4);
-      const LinearTransition = _mod1661.LinearTransition;
+      const LinearTransition = _mod1662.LinearTransition;
       const easingResult1 = FadeOut.duration(300).easing(closure_5);
       const durationResult2 = LinearTransition.duration(300);
       obj2.layout = LinearTransition.duration(300).easing(closure_5).reduceMotion(tmp4);
@@ -50,19 +50,19 @@ export function useTriggeredLayoutTransition() {
   if (tmp3) {
     layout = noop.useMemo(() => {
       if (obj.isAndroid()) {
-        return { entering: "memo", exiting: "code", layout: "start" };
+        return { entering: "AnalyticEvents", exiting: "code", layout: "flexDirection" };
       } else {
-        const ReduceMotion = _mod1661.ReduceMotion;
+        const ReduceMotion = _mod1662.ReduceMotion;
         const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
         const obj2 = { entering: null, exiting: null, layout: null };
-        const FadeIn = _mod1661.FadeIn;
+        const FadeIn = _mod1662.FadeIn;
         const durationResult = FadeIn.duration(300);
         obj2.entering = FadeIn.duration(300).easing(closure_5).reduceMotion(tmp4);
-        const FadeOut = _mod1661.FadeOut;
+        const FadeOut = _mod1662.FadeOut;
         const easingResult = FadeIn.duration(300).easing(closure_5);
         const durationResult1 = FadeOut.duration(300);
         obj2.exiting = FadeOut.duration(300).easing(closure_5).reduceMotion(tmp4);
-        const LinearTransition = _mod1661.LinearTransition;
+        const LinearTransition = _mod1662.LinearTransition;
         const easingResult1 = FadeOut.duration(300).easing(closure_5);
         const durationResult2 = LinearTransition.duration(300);
         obj2.layout = LinearTransition.duration(300).easing(closure_5).reduceMotion(tmp4);

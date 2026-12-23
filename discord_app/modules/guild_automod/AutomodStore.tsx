@@ -1,5 +1,5 @@
 // discord_app/modules/guild_automod/AutomodStore.tsx
-import _mod5215 from "../../../_runtime/metro/05215__.js";
+import _mod5312 from "../../../_runtime/metro/05312__.js";
 import SystemRulesUtils from "SystemRulesUtils.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
@@ -8,7 +8,7 @@ import noop from "../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const AutomodTriggerType = fn(12905).AutomodTriggerType;
+const AutomodTriggerType = fn(13020).AutomodTriggerType;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 let closure_7 = {};
 const identity = fn(1261);
@@ -19,6 +19,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     rules: {},
     fetching: false,
     error: null,
+    loadFailed: {},
     updateRule(guildId) {
       guildId = guildId.guildId;
       ({ id: closure_2, triggerType } = guildId);
@@ -94,7 +95,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     if (c7 === 2) {
       c7 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
+    } else if (tmp8 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
@@ -116,7 +117,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
             return obj5;
           } else {
             const error = tmp3;
-            closure_2 = tmp7;
+            closure_2 = tmp9;
             closure_130_0 = closure_0;
             closure_130_1 = undefined;
             let rules;
@@ -161,15 +162,21 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
             }
           }
         } else {
-          if (1 === tmp7) {
+          if (1 === tmp9) {
             c4 = 0;
             closure_130_4 = closure_5;
             const aPIError = new closure_0(convertToRulesByTriggerType[9]).APIError(closure_130_4);
             closure_130_3 = aPIError;
+            delete tmp6[tmp5];
             closure_0(convertToRulesByTriggerType[7]).batchUpdates(() => {
-              closure_0({ error });
+              const obj = { error, loadFailed: null };
+              const obj2 = {};
+              const merged = Object.assign(convertToRulesByTriggerType().loadFailed);
+              obj2[closure_1_0] = true;
+              obj.loadFailed = obj2;
+              closure_0(obj);
             });
-            const obj3 = closure_0(convertToRulesByTriggerType[7]);
+            let obj3 = closure_0(convertToRulesByTriggerType[7]);
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -177,11 +184,15 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
             closure_130_1 = convertToRulesByTriggerType(value);
             rules = closure_131_1().rules;
             closure_0(convertToRulesByTriggerType[7]).batchUpdates(() => {
-              const obj = { rules: null, error: null };
+              const obj = { rules: null, error: null, loadFailed: null };
               const obj2 = {};
               const merged = Object.assign(closure_1_2);
-              obj2[closure_1_0] = convertToRulesByTriggerType;
+              obj2[closure_1_0] = closure_1_1;
               obj.rules = obj2;
+              const obj3 = {};
+              const merged1 = Object.assign(convertToRulesByTriggerType().loadFailed);
+              obj3[closure_1_0] = false;
+              obj.loadFailed = obj3;
               closure_0(obj);
             });
             c4 = 0;
@@ -193,11 +204,11 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
           return obj7;
         }
         c7 = 3;
-      } catch (tmp32) {
-        closure_5 = tmp32;
+      } catch (tmp36) {
+        closure_5 = tmp36;
         if (tmp4 === c4) {
           c7 = tmp2;
-          throw tmp32;
+          throw tmp36;
         } else {
           c6 = tmp;
         }
@@ -240,7 +251,7 @@ export function useSyncAutomodRules(arg0) {
       items = [,];
       ({ syncRules: arr[0], fetching: arr[1] } = arg0);
       return items;
-    }, _mod5215.shallow),
+    }, _mod5312.shallow),
     2,
   );
   const first = tmp2[0];
@@ -326,7 +337,7 @@ export function useSyncAutomodRulesEffect(arg0) {
       items = [,];
       ({ syncRules: arr[0], fetching: arr[1] } = arg0);
       return items;
-    }, require("../../../_runtime/metro/05215__.js").shallow),
+    }, require("../../../_runtime/metro/05312__.js").shallow),
     2,
   );
   first = tmp2[0];
@@ -456,6 +467,16 @@ export function useSyncAutomodRulesEffect(arg0) {
   const items3 = [tmp5[0], tmp5[1]];
   return items3;
 }
+export function useAutomodRulesLoadFailed(arg0) {
+  closure_0 = arg0;
+  return withEqualityFn((arg0) => {
+    let tmp2 = true === arg0.loadFailed[closure_0];
+    if (tmp2) {
+      tmp2 = null == arg0.rules[tmp];
+    }
+    return tmp2;
+  });
+}
 export function useAutomodRulesList(arg0) {
   _require = arg0;
   return withEqualityFn((updateRule) => {
@@ -468,5 +489,5 @@ export function useAutomodRulesList(arg0) {
       obj = {};
     }
     return { rulesByTriggerType: obj, updateRule: updateRule.updateRule, removeRule: updateRule.removeRule };
-  }, require("../../../_runtime/metro/05215__.js").shallow);
+  }, require("../../../_runtime/metro/05312__.js").shallow);
 }

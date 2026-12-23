@@ -1,13 +1,13 @@
 // discord_app/modules/in_app_notifications/native/InAppNotificationUtils.tsx
 import apply from "../../../../_runtime/00012_apply.js";
 import DurationsDefault from "../../../utils/Durations.tsx";
-import v1 from "../../../../_runtime/01272_v1.js";
+import v1 from "../../../../_runtime/01273_v1.js";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
 import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const REACTION_MILESTONE_COUNTS = fn(11264).REACTION_MILESTONE_COUNTS;
+const REACTION_MILESTONE_COUNTS = fn(11378).REACTION_MILESTONE_COUNTS;
 const Constants = fn(1071);
 ({
   AnalyticEvents: hasOwnProperty,

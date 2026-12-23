@@ -16,11 +16,11 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const isMobileOverlaySupported = fn(14737).isMobileOverlaySupported;
-const guideURL = fn(14738).USER_SETTINGS_VOICE_GUILD_URL;
+const isMobileOverlaySupported = fn(14854).isMobileOverlaySupported;
+const guideURL = fn(14855).USER_SETTINGS_VOICE_GUILD_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles({ container: { paddingHorizontal: 16 }, tableRow: { marginTop: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/voice/native/UserSettingsVoice.tsx");

@@ -4,57 +4,57 @@ import AvatarUtilsDefault from "../../utils/AvatarUtils.tsx";
 import ImageLoaderUtils from "../image_upload/ImageLoaderUtils.tsx";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
 import EmojiUtilsDefault from "../../utils/EmojiUtils.tsx";
-import _modDef14576 from "../../../_runtime/metro/14576__.js";
-import _modDef14577 from "../../../_runtime/metro/14577__.js";
-import _modDef14578 from "../../../_runtime/metro/14578__.js";
-import _modDef14579 from "../../../_runtime/metro/14579__.js";
-import _modDef14580 from "../../../_runtime/metro/14580__.js";
-import _modDef14581 from "../../../_runtime/metro/14581__.js";
-import _modDef14582 from "../../../_runtime/metro/14582__.js";
-import _modDef14583 from "../../../_runtime/metro/14583__.js";
-import _modDef14584 from "../../../_runtime/metro/14584__.js";
-import _modDef14585 from "../../../_runtime/metro/14585__.js";
-import _modDef14586 from "../../../_runtime/metro/14586__.js";
-import _modDef14587 from "../../../_runtime/metro/14587__.js";
-import _modDef14588 from "../../../_runtime/metro/14588__.js";
-import _modDef14589 from "../../../_runtime/metro/14589__.js";
-import _modDef14590 from "../../../_runtime/metro/14590__.js";
-import _modDef14591 from "../../../_runtime/metro/14591__.js";
-import _modDef14592 from "../../../_runtime/metro/14592__.js";
-import _modDef14593 from "../../../_runtime/metro/14593__.js";
-import _modDef14594 from "../../../_runtime/metro/14594__.js";
-import _modDef14595 from "../../../_runtime/metro/14595__.js";
-import _modDef14596 from "../../../_runtime/metro/14596__.js";
-import _modDef14597 from "../../../_runtime/metro/14597__.js";
+import _modDef14693 from "../../../_runtime/metro/14693__.js";
+import _modDef14694 from "../../../_runtime/metro/14694__.js";
+import _modDef14695 from "../../../_runtime/metro/14695__.js";
+import _modDef14696 from "../../../_runtime/metro/14696__.js";
+import _modDef14697 from "../../../_runtime/metro/14697__.js";
+import _modDef14698 from "../../../_runtime/metro/14698__.js";
+import _modDef14699 from "../../../_runtime/metro/14699__.js";
+import _modDef14700 from "../../../_runtime/metro/14700__.js";
+import _modDef14701 from "../../../_runtime/metro/14701__.js";
+import _modDef14702 from "../../../_runtime/metro/14702__.js";
+import _modDef14703 from "../../../_runtime/metro/14703__.js";
+import _modDef14704 from "../../../_runtime/metro/14704__.js";
+import _modDef14705 from "../../../_runtime/metro/14705__.js";
+import _modDef14706 from "../../../_runtime/metro/14706__.js";
+import _modDef14707 from "../../../_runtime/metro/14707__.js";
+import _modDef14708 from "../../../_runtime/metro/14708__.js";
+import _modDef14709 from "../../../_runtime/metro/14709__.js";
+import _modDef14710 from "../../../_runtime/metro/14710__.js";
+import _modDef14711 from "../../../_runtime/metro/14711__.js";
+import _modDef14712 from "../../../_runtime/metro/14712__.js";
+import _modDef14713 from "../../../_runtime/metro/14713__.js";
+import _modDef14714 from "../../../_runtime/metro/14714__.js";
 import UserStore from "../../stores/UserStore.tsx";
 import apply from "../../../_runtime/00012_apply.js";
 
 require = fn;
-const VoiceChannelEffectsConstants = fn(14575);
+const VoiceChannelEffectsConstants = fn(14692);
 ({ EMOJI_SIZE: closure_4, VoiceChannelEffectAnimationType } = VoiceChannelEffectsConstants);
-const items = [_modDef14576];
+const items = [_modDef14693];
 const items1 = [
-  _modDef14577,
-  _modDef14578,
-  _modDef14579,
-  _modDef14580,
-  _modDef14581,
-  _modDef14582,
-  _modDef14583,
-  _modDef14584,
-  _modDef14585,
-  _modDef14586,
-  _modDef14587,
-  _modDef14588,
-  _modDef14589,
-  _modDef14590,
-  _modDef14591,
-  _modDef14592,
-  _modDef14593,
-  _modDef14594,
-  _modDef14595,
-  _modDef14596,
-  _modDef14597,
+  _modDef14694,
+  _modDef14695,
+  _modDef14696,
+  _modDef14697,
+  _modDef14698,
+  _modDef14699,
+  _modDef14700,
+  _modDef14701,
+  _modDef14702,
+  _modDef14703,
+  _modDef14704,
+  _modDef14705,
+  _modDef14706,
+  _modDef14707,
+  _modDef14708,
+  _modDef14709,
+  _modDef14710,
+  _modDef14711,
+  _modDef14712,
+  _modDef14713,
+  _modDef14714,
 ];
 const AnimationTypeToAnimations = {
   [VoiceChannelEffectAnimationType.BASIC]: items,

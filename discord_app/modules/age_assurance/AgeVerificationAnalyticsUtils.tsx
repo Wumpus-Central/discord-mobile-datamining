@@ -33,6 +33,10 @@ export const AgeVerificationModalEntryPoint = {
   FAMILY_CENTER_CONNECTION: "family_center_connection",
   PARENTAL_CONSENT_LOCKOUT: "parental_consent_lockout",
   AGE_NOTICE_POPOVER: "tiny_bronco_popover",
+  CHECKOUT_PURCHASE_BLOCKED: "checkout_purchase_blocked",
+  SUBSCRIPTION_RESUBSCRIBE: "subscription_resubscribe",
+  SUBSCRIPTION_REACTIVATION_OFFER: "subscription_reactivation_offer",
+  SUBSCRIPTION_UNCANCEL_WINBACK: "subscription_uncancel_winback",
 };
 export const AgeVerificationModalVersion = {
   PRIMARY: 1,
@@ -59,7 +63,7 @@ export const AgeVerificationDmCta = {
   CONNECT_TO_TEEN: "connect_to_teen",
   MANUAL_REVIEW: "manual_review",
 };
-export const NsfwSpaceWarningModalType = fn(5965).NsfwSpaceWarningModalType;
+export const NsfwSpaceWarningModalType = fn(6061).NsfwSpaceWarningModalType;
 export const NsfwSpaceWarningModalCta = {
   NSFW_CHANNEL_AGREE_CTA: "nsfw_channel_agree_cta",
   NSFW_CHANNEL_DISAGREE_CTA: "nsfw_channel_disagree_cta",

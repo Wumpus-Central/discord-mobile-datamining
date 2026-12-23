@@ -1,5 +1,5 @@
 // discord_app/modules/expression_picker/ExpressionPickerSession.tsx
-import v1 from "../../../_runtime/01272_v1.js";
+import v1 from "../../../_runtime/01273_v1.js";
 import AppAnalyticsUtilsDefault from "../app_analytics/AppAnalyticsUtils.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 

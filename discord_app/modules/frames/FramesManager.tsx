@@ -22,22 +22,22 @@ const prototype = function FramesManager() {
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16740).trackFrameSessionStart(applicationId, analyticsContext);
-        const obj = applyArgumentsResult(16740);
+        const result = applyArgumentsResult(16863).trackFrameSessionStart(applicationId, analyticsContext);
+        const obj = applyArgumentsResult(16863);
       }
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16740).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
-        const obj = applyArgumentsResult(16740);
+        const result = applyArgumentsResult(16863).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        const obj = applyArgumentsResult(16863);
       }
     },
     FRAME_STOP(arg0) {
       ({ applicationId, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        applyArgumentsResult(16740).trackFrameSessionEnd(applicationId);
-        const obj = applyArgumentsResult(16740);
+        applyArgumentsResult(16863).trackFrameSessionEnd(applicationId);
+        const obj = applyArgumentsResult(16863);
       }
     },
     VOICE_CHANNEL_SELECT(arg0) {
@@ -46,7 +46,7 @@ const prototype = function FramesManager() {
     CHANNEL_DELETE(channel) {
       const framesForChannel = FramesStore.getFramesForChannel(channel.channel.id);
       for (const item10010 of framesForChannel) {
-        let obj = applyArgumentsResult(7923);
+        let obj = applyArgumentsResult(8021);
         let leaveFrameResult = obj.leaveFrame(item10010.id);
         continue;
       }
@@ -56,15 +56,15 @@ const prototype = function FramesManager() {
       if (!("unavailable" in guild)) {
         const allFrames = FramesStore.getAllFrames();
         for (const item10014 of allFrames) {
-          let tmp8 = item10014.surface.type !== applyArgumentsResult(5482).EmbeddedSurfaceType.MAIN;
+          let tmp8 = item10014.surface.type !== applyArgumentsResult(5579).EmbeddedSurfaceType.MAIN;
           if (tmp8) {
-            tmp8 = item10014.surface.type !== applyArgumentsResult(5482).EmbeddedSurfaceType.OVERLAY;
+            tmp8 = item10014.surface.type !== applyArgumentsResult(5579).EmbeddedSurfaceType.OVERLAY;
           }
           if (tmp8) {
             tmp8 = item10014.surface.guildId === guild.id;
           }
           if (tmp8) {
-            let tmp6Result = applyArgumentsResult(7923);
+            let tmp6Result = applyArgumentsResult(8021);
             let leaveFrameResult = tmp6Result.leaveFrame(item10014.id);
           }
           continue;
@@ -76,12 +76,12 @@ const prototype = function FramesManager() {
         if (!isPrivate(item10008.type)) {
           let framesForChannel = FramesStore.getFramesForChannel(item10008.id);
           for (const item10022 of framesForChannel) {
-            let tmp12 = item10022.surface.type !== applyArgumentsResult(5482).EmbeddedSurfaceType.MAIN;
+            let tmp12 = item10022.surface.type !== applyArgumentsResult(5579).EmbeddedSurfaceType.MAIN;
             if (tmp12) {
               tmp12 = item10022.applicationId !== item10008.application_id;
             }
             if (tmp12) {
-              let tmp10Result = applyArgumentsResult(7923);
+              let tmp10Result = applyArgumentsResult(8021);
               let leaveFrameResult = tmp10Result.leaveFrame(item10022.id);
             }
             continue;
@@ -96,12 +96,12 @@ const prototype = function FramesManager() {
     if (null != currentVoiceChannelId) {
       if (currentVoiceChannelId !== currentVoiceChannelId.channelId) {
         const obj2 = {
-          type: applyArgumentsResult(5482).EmbeddedSurfaceType.VOICE_CHANNEL,
+          type: applyArgumentsResult(5579).EmbeddedSurfaceType.VOICE_CHANNEL,
           channelId: currentVoiceChannelId,
         };
         const framesForSurface = FramesStore.getFramesForSurface(obj2);
         for (const item10005 of framesForSurface) {
-          let obj = applyArgumentsResult(7923);
+          let obj = applyArgumentsResult(8021);
           let leaveFrameResult = obj.leaveFrame(item10005.id);
           continue;
         }

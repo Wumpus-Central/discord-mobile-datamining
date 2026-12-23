@@ -1,5 +1,5 @@
 // discord_app/modules/chat/native/ChatViewWrapperAnimatedKeyboard.tsx
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import useCustomKeyboardHeightDefault from "../../keyboard/native/useCustomKeyboardHeight.tsx";
 import LayerScope from "../../../design/components/Layers/native/LayerScope.native.tsx";
@@ -9,14 +9,14 @@ import useChatViewPointerEventsDefault from "useChatViewPointerEvents.android.ts
 import StickyWrapper from "../../../design/components/Sticky/native/StickyWrapper.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const Easing = fn(1661).Easing;
-let obj = { duration: fn(6763).timingStandardDuration, easing: Easing.bezier(0.2, 0, 0, 1) };
+const Easing = fn(1662).Easing;
+let obj = { duration: fn(6859).timingStandardDuration, easing: Easing.bezier(0.2, 0, 0, 1) };
 let closure_8 = {
   code: "(function ChatViewWrapperAnimatedKeyboardTsx1(){let[animatedHeight]=this.__closure;return animatedHeight.get();})",
 };
@@ -52,8 +52,8 @@ export default function ChatViewWrapperAnimatedKeyboard(arg0) {
   ({ children, stickyHeader } = arg0);
   obj = useChannelSafeAreaHeightSharedValueDefault();
   const tmp3 = useChatViewPointerEventsDefault(channelId);
-  const sharedValue = _mod1661.useSharedValue(obj.get());
-  const sharedValue1 = _mod1661.useSharedValue(-1);
+  const sharedValue = _mod1662.useSharedValue(obj.get());
+  const sharedValue1 = _mod1662.useSharedValue(-1);
   items = [closure_8, obj];
   c0 = undefined;
   [tmp7, tmp8] = items;
@@ -92,7 +92,7 @@ export default function ChatViewWrapperAnimatedKeyboard(arg0) {
   ChatViewWrapperAnimatedKeyboardTsx2.__closure = items3;
   ChatViewWrapperAnimatedKeyboardTsx2.__workletHash = 10320676760625;
   ChatViewWrapperAnimatedKeyboardTsx2.__initData = tmp9;
-  const animatedReaction = _mod1661.useAnimatedReaction(
+  const animatedReaction = _mod1662.useAnimatedReaction(
     ChatViewWrapperAnimatedKeyboardTsx1,
     ChatViewWrapperAnimatedKeyboardTsx2,
   );
@@ -153,13 +153,13 @@ export default function ChatViewWrapperAnimatedKeyboard(arg0) {
   ChatViewWrapperAnimatedKeyboardTsx4.__closure = items5;
   ChatViewWrapperAnimatedKeyboardTsx4.__workletHash = 8586064025936;
   ChatViewWrapperAnimatedKeyboardTsx4.__initData = tmp13;
-  const animatedStyle = _mod1661.useAnimatedStyle(ChatViewWrapperAnimatedKeyboardTsx4);
+  const animatedStyle = _mod1662.useAnimatedStyle(ChatViewWrapperAnimatedKeyboardTsx4);
   const obj5 = { children: null };
   const obj6 = { header: stickyHeader, style, pointerEvents: tmp3, children: null };
   const obj7 = { style: animatedStyle, children: null };
   const items6 = [hasOwnProperty(View, { style, children }), hasOwnProperty(closure_12, { channelId })];
   obj7.children = items6;
-  obj6.children = timestampProducer(_modDef1661.View, obj7);
+  obj6.children = timestampProducer(_modDef1662.View, obj7);
   obj5.children = hasOwnProperty(StickyWrapper.StickyWrapper, obj6);
   return hasOwnProperty(LayerScope.LayerScope, obj5);
 }

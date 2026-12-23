@@ -1,6 +1,6 @@
 // discord_common/js/packages/dynamic-links/generateDynamicLink.tsx
-import v1 from "../../../../_runtime/01272_v1.js";
-import formatDefault from "../../../../_runtime/01358_format.js";
+import v1 from "../../../../_runtime/01273_v1.js";
+import formatDefault from "../../../../_runtime/01359_format.js";
 import getDescriptionDefault from "getDescription.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";

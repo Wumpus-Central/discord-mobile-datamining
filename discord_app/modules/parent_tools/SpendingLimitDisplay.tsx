@@ -1,7 +1,7 @@
 // discord_app/modules/parent_tools/SpendingLimitDisplay.tsx
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../intl/index.native.tsx";
-import _modDef2870 from "FamilyCenter.messages.js";
+import _modDef2933 from "FamilyCenter.messages.js";
 import PriceUtils from "../../utils/PriceUtils.tsx";
 import utils_PriceUtils from "../../../discord_common/js/shared/utils/PriceUtils.tsx";
 import SpendingLimitUtils from "SpendingLimitUtils.tsx";
@@ -44,7 +44,7 @@ function getSpendingLimitDisplayState(currency, arg1) {
           obj5 = { maximumFractionDigits: 0 };
         }
         const obj6 = { amount: PriceUtils.formatPrice(diff, currency, obj5) };
-        obj4.remainingText = intl.formatToPlainString(_modDef2870["+Q+bU1"], obj6);
+        obj4.remainingText = intl.formatToPlainString(_modDef2933["+Q+bU1"], obj6);
         let obj7 = obj4;
         const tmp7Result4 = PriceUtils;
       } else {
@@ -55,7 +55,7 @@ function getSpendingLimitDisplayState(currency, arg1) {
     const tmp7Result3 = PriceUtils;
   }
 }
-const SubscriptionIntervalTypes = fn(1393).SubscriptionIntervalTypes;
+const SubscriptionIntervalTypes = fn(1394).SubscriptionIntervalTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitDisplay.tsx");
 

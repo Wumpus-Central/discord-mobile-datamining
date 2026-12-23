@@ -2,10 +2,10 @@
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
 import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment.tsx";
 import AttachmentImageLadder from "AttachmentImageLadder.tsx";
-import privDefault from "../../../_runtime/01459_priv.js";
+import privDefault from "../../../_runtime/01460_priv.js";
 import networkAwareRetryDefault from "../network/networkAwareRetry.tsx";
 import NetworkUtilsDefault from "../../utils/NetworkUtils.tsx";
-import _modDef1495 from "../../../_runtime/metro/01495__.js";
+import _modDef1496 from "../../../_runtime/metro/01496__.js";
 import MediaAnimationUtils from "../media/MediaAnimationUtils.tsx";
 import ImageUtils from "../../utils/ImageUtils.tsx";
 import getDevicePixelRatioDefault from "../../utils/getDevicePixelRatio.native.tsx";
@@ -168,10 +168,10 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       [tmp8, tmp9] = src.split("?");
       const tmp7 = _slicedToArray(src.split("?"), 2);
-      const parsed = _modDef1495.parse(tmp9);
+      const parsed = _modDef1496.parse(tmp9);
       delete tmp2[tmp];
       items = [tmp8, parsed];
-      const tmp4Result = _modDef1495;
+      const tmp4Result = _modDef1496;
       [tmp12, tmp13] = items;
       if (null != format) {
         tmp13.format = format;
@@ -236,7 +236,7 @@ function getSrcWithWidthAndHeight(quality) {
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
-        _modDef1495;
+        _modDef1496;
         text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;

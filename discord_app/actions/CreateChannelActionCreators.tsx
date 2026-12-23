@@ -87,7 +87,7 @@ export default {
       trackedActionData: null,
       rejectWithError: null,
     };
-    const tmpResult = permissionOverwrites(5674);
+    const tmpResult = permissionOverwrites(5770);
     request.trackedActionData = {
       event: guildId(1267).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {
@@ -134,8 +134,8 @@ export default {
         return TypeUtils.exact(obj2);
       },
     };
-    request.rejectWithError = guildId(1288).rejectWithMigratedError();
-    const obj6 = guildId(1288);
+    request.rejectWithError = guildId(1289).rejectWithMigratedError();
+    const obj6 = guildId(1289);
     return tmpResult.post(request).then(
       (body) => {
         if (UserGuildSettingsStore.isOptInEnabled(guildId)) {

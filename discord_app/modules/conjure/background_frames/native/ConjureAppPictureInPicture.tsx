@@ -2,10 +2,10 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _mod1714 from "../../../../../_runtime/metro/01714__.js";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _mod1715 from "../../../../../_runtime/metro/01715__.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import GuildIconDefault from "../../../guild/native/GuildIcon.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07091_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07187_LegacyBaseButton.js";
 import getGuildIdForEmbeddedSurfaceDefault from "../../../embedded_apps/utils/getGuildIdForEmbeddedSurface.tsx";
 import useAccessibilityPressDefault from "../../../a11y/native/useAccessibilityPress.tsx";
 import XSmallBoldIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallBoldIcon.tsx";
@@ -21,7 +21,7 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 
 const require = globalThis.__r;
 
-const _modDef1661 = tmp(1661);
+const _modDef1662 = tmp(1662);
 require = fn;
 function StaticCard(arg0) {
   ({ frame, appName } = arg0);
@@ -34,7 +34,7 @@ function StaticCard(arg0) {
   const obj2 = { style: tmp.card, children: null };
   let tmp9 = null;
   if (null != stateFromStores) {
-    const obj3 = { guild: stateFromStores, size: tmp5(6775).GuildIconSizes.NORMAL };
+    const obj3 = { guild: stateFromStores, size: tmp5(6871).GuildIconSizes.NORMAL };
     tmp9 = closure_10(GuildIconDefault, obj3);
     const tmp2Result = GuildIconDefault;
   }
@@ -48,7 +48,7 @@ function StaticCard(arg0) {
     }),
   ];
   obj2.children = items2;
-  return closure_11(View, obj2);
+  return height(View, obj2);
 }
 function BadgeButton(arg0) {
   ({ accessibilityLabel, onPress } = arg0);
@@ -57,8 +57,8 @@ function BadgeButton(arg0) {
   ({ style, children } = arg0);
   const tmp3 = useAccessibilityPressDefault(onPress, accessibilityLabel);
   const tmp4 = _require;
-  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  obj = require("../../../../../_runtime/metro/01661__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  obj = require("../../../../../_runtime/metro/01662__.js");
   items = [closure_19, require("timing/timing").withTiming, sharedValue, require("timingPresets").timingFast];
   _require = undefined;
   importDefault = undefined;
@@ -80,7 +80,7 @@ function BadgeButton(arg0) {
   ConjureAppPictureInPictureTsx1.__workletHash = 16989553803162;
   ConjureAppPictureInPictureTsx1.__initData = tmp6;
   let items2 = [onPress, sharedValue];
-  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(
     ConjureAppPictureInPictureTsx1,
   );
   const memo = noop.useMemo(() => {
@@ -134,11 +134,11 @@ function BadgeButton(arg0) {
   obj4.style = items3;
   const merged = Object.assign(tmp3);
   obj4.children = children;
-  obj3.children = closure_10(_modDef1661.View, obj4);
-  return closure_10(tmp4(7091).GestureDetector, obj3);
+  obj3.children = closure_10(_modDef1662.View, obj4);
+  return closure_10(tmp4(7187).GestureDetector, obj3);
 }
-function SoundBadge(canMute) {
-  ({ frame, interactive } = canMute);
+function SoundBadge(frame) {
+  frame = frame.frame;
   const tmp = closure_17();
   obj = initialize;
   items = [FramesStore];
@@ -149,19 +149,15 @@ function SoundBadge(canMute) {
       frame.data.userMuted,
       stateFromStores,
     );
-    const items1 = [, ,];
+    const items1 = [,];
     ({ badgeButton: arr2[0], soundButton: arr2[1] } = tmp);
-    ({ IconComponent, accessibilityLabel, onPress } = conjureAppSoundToggle);
-    if (interactive) {
-      interactive = tmp.interactiveSoundButton;
-    }
-    items1[2] = interactive;
     const obj3 = { style: tmp.badge, children: null };
     const obj4 = {};
+    ({ IconComponent, accessibilityLabel, onPress } = conjureAppSoundToggle);
     const merged = Object.assign(obj);
     obj3.children = refs(IconComponent, obj4);
     const tmp12 = refs(View, obj3);
-    if (canMute.canMute) {
+    if (frame.canMute) {
       const obj5 = { style: items1, accessibilityLabel, onPress, children: tmp12 };
       let tmp7Result = refs(BadgeButton, obj5);
     } else {
@@ -191,38 +187,34 @@ function CloseButton(onPress) {
 }
 const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(11998).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(12112).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let DeviceUtils = fn(5256);
+let DeviceUtils = fn(5353);
 DeviceUtils = DeviceUtils.getRamSize();
 if (DeviceUtils == null) {
   DeviceUtils = Infinity;
 }
-let closure_12 = tmp4;
+let closure_12 = DeviceUtils < 4;
 let closure_13 = { mass: 0.25, damping: 40, stiffness: 300, overshootClamping: true };
-const duration = { mass: 0.4, damping: 22, stiffness: 220 };
+let closure_14 = { mass: 0.4, damping: 22, stiffness: 220 };
 let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
-let closure_16 = {
+let presentation = {
   layoutMode: FrameLayoutModes.PIP,
-  portraitSafeAreasConfig: fn(20137).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
+  portraitSafeAreasConfig: fn(20256).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = {
   window: null,
   content: null,
   mask: null,
-  interactiveMask: null,
-  handle: null,
-  grip: null,
   card: null,
   badge: null,
   badgeButton: null,
   soundButton: null,
-  interactiveSoundButton: null,
   closeButton: null,
 };
 const rect = {
@@ -236,27 +228,6 @@ let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj3.window = rect;
 obj3.content = { flex: 1 };
 obj3.mask = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.lg };
-let obj5 = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.lg };
-obj3.interactiveMask = {
-  borderTopLeftRadius: nativeDefault.radii.none,
-  borderTopRightRadius: nativeDefault.radii.none,
-};
-let obj6 = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none };
-obj3.handle = {
-  height: fn(20281).INTERACTIVE_HANDLE_HEIGHT,
-  alignItems: "center",
-  justifyContent: "center",
-  borderTopLeftRadius: nativeDefault.radii.lg,
-  borderTopRightRadius: nativeDefault.radii.lg,
-  backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
-};
-let size = {
-  width: nativeDefault.space.PX_32,
-  height: nativeDefault.space.PX_4,
-  borderRadius: nativeDefault.radii.round,
-  backgroundColor: nativeDefault.colors.ICON_MUTED,
-};
-obj3.grip = size;
 const rect1 = {
   position: "absolute",
   top: 0,
@@ -270,20 +241,13 @@ const rect1 = {
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
 obj3.card = rect1;
-let obj7 = {
-  height: fn(20281).INTERACTIVE_HANDLE_HEIGHT,
-  alignItems: "center",
-  justifyContent: "center",
-  borderTopLeftRadius: nativeDefault.radii.lg,
-  borderTopRightRadius: nativeDefault.radii.lg,
-  backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
-};
+let obj5 = { flex: 1, overflow: "hidden", borderRadius: nativeDefault.radii.lg };
 obj3.badge = {
   padding: nativeDefault.space.PX_4,
   borderRadius: nativeDefault.radii.round,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST,
 };
-const size1 = {
+let size = {
   position: "absolute",
   top: nativeDefault.space.PX_0,
   width: sum,
@@ -292,16 +256,14 @@ const size1 = {
   justifyContent: "center",
   overflow: "hidden",
 };
-obj3.badgeButton = size1;
-let obj8 = {
+obj3.badgeButton = size;
+let obj6 = {
   padding: nativeDefault.space.PX_4,
   borderRadius: nativeDefault.radii.round,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST,
 };
 obj3.soundButton = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
-let obj9 = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
-obj3.interactiveSoundButton = { top: fn(20281).INTERACTIVE_HANDLE_HEIGHT };
-let obj10 = { top: fn(20281).INTERACTIVE_HANDLE_HEIGHT };
+let obj7 = { left: nativeDefault.space.PX_0, borderTopLeftRadius: nativeDefault.radii.lg };
 obj3.closeButton = { right: nativeDefault.space.PX_0, borderTopRightRadius: nativeDefault.radii.lg };
 let closure_17 = createStyles.createStyles(obj3);
 let closure_19 = {
@@ -314,7 +276,7 @@ let closure_21 = {
   code: "(function ConjureAppPictureInPictureTsx3(_event,success){let[pressed,onPress]=this.__closure;pressed.set(false);if(success)onPress();})",
 };
 let closure_25 = {
-  code: "(function ConjureAppPictureInPictureTsx4(specs){let[getPictureInPictureBounds,windowWidth,windowHeight,safeArea,windowSize]=this.__closure;return getPictureInPictureBounds({windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,size:windowSize,topAvoidance:specs.top,bottomAvoidance:specs.bottom});})",
+  code: "(function ConjureAppPictureInPictureTsx4(specs){let[getPictureInPictureBounds,windowWidth,windowHeight,safeArea,size]=this.__closure;return getPictureInPictureBounds({windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,size:size,topAvoidance:specs.top,bottomAvoidance:specs.bottom});})",
 };
 let closure_26 = {
   code: "(function ConjureAppPictureInPictureTsx5(){let[closing,scheduleOnRN,closeAfterShrink]=this.__closure;closing.set(true);scheduleOnRN(closeAfterShrink);})",
@@ -335,9 +297,9 @@ let closure_31 = {
   code: "(function ConjureAppPictureInPictureTsx10(_event,success){let[open]=this.__closure;if(success)open();})",
 };
 let closure_32 = {
-  code: "(function ConjureAppPictureInPictureTsx11(){let[dragging,overCloseTarget,closing,position,clampToBounds,getBounds,avoidance,DRAGGING_SCALE,closeTargetCenter,windowSize,OVER_CLOSE_TARGET_SCALE,FOLLOW_SPRING,SETTLE_SPRING,withTiming,CLOSE_ANIMATION_MS,withSpring]=this.__closure;const isDragging=dragging.get();const onCloseTarget=overCloseTarget.get()||closing.get();let{x:x,y:y}=isDragging?position.get():clampToBounds(position.get(),getBounds(avoidance.get()));let scale=isDragging?DRAGGING_SCALE:1;if(onCloseTarget){x=closeTargetCenter.x-windowSize.width/2;y=closeTargetCenter.y-windowSize.height/2;scale=closing.get()?0:OVER_CLOSE_TARGET_SCALE;}const spring=isDragging&&!onCloseTarget?FOLLOW_SPRING:SETTLE_SPRING;return{width:windowSize.width,height:windowSize.height,opacity:closing.get()?withTiming(0,{duration:CLOSE_ANIMATION_MS}):1,transform:[{translateX:withSpring(x,spring)},{translateY:withSpring(y,spring)},{scale:withSpring(scale,spring)}]};})",
+  code: "(function ConjureAppPictureInPictureTsx11(){let[dragging,overCloseTarget,closing,position,clampToBounds,getBounds,avoidance,DRAGGING_SCALE,closeTargetX,width,closeTargetY,height,OVER_CLOSE_TARGET_SCALE,FOLLOW_SPRING,SETTLE_SPRING,withTiming,CLOSE_ANIMATION_MS,withSpring]=this.__closure;const isDragging=dragging.get();const onCloseTarget=overCloseTarget.get()||closing.get();let{x:x,y:y}=isDragging?position.get():clampToBounds(position.get(),getBounds(avoidance.get()));let scale=isDragging?DRAGGING_SCALE:1;if(onCloseTarget){x=closeTargetX-width/2;y=closeTargetY-height/2;scale=closing.get()?0:OVER_CLOSE_TARGET_SCALE;}const spring=isDragging&&!onCloseTarget?FOLLOW_SPRING:SETTLE_SPRING;return{width:width,height:height,opacity:closing.get()?withTiming(0,{duration:CLOSE_ANIMATION_MS}):1,transform:[{translateX:withSpring(x,spring)},{translateY:withSpring(y,spring)},{scale:withSpring(scale,spring)}]};})",
 };
-let obj11 = { right: nativeDefault.space.PX_0, borderTopRightRadius: nativeDefault.radii.lg };
+let obj8 = { right: nativeDefault.space.PX_0, borderTopRightRadius: nativeDefault.radii.lg };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/ConjureAppPictureInPicture.tsx");
 
@@ -346,31 +308,28 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   _require = frameId;
   const stackOffset = frameId.stackOffset;
   importDefault = stackOffset;
-  size = frameId.size;
-  dependencyMap = size;
-  ({ windowWidth, windowHeight, safeArea, avoidance } = frameId);
-  safeArea = avoidance;
+  ({ size, windowWidth, windowHeight, safeArea, avoidance } = frameId);
+  dependencyMap = avoidance;
   const closeTargetCenter = frameId.closeTargetCenter;
-  c4 = closeTargetCenter;
+  safeArea = closeTargetCenter;
   const closeTargetShown = frameId.closeTargetShown;
-  c5 = closeTargetShown;
+  c4 = closeTargetShown;
   const closeTargetHovered = frameId.closeTargetHovered;
-  c6 = closeTargetHovered;
+  c5 = closeTargetHovered;
+  ThemeTypes = undefined;
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
-  c11 = undefined;
+  height = undefined;
   c12 = undefined;
   c13 = undefined;
   c14 = undefined;
   c15 = undefined;
-  let sharedValue4;
-  let callback1;
-  let callback2;
-  let callback4;
+  let presentation;
+  c17 = undefined;
   let callback5;
-  let memo2;
-  let tmp = callback1();
+  let memo1;
+  let tmp = c17();
   items = [c5];
   let items1 = [frameId];
   const stateFromStores = require("initialize").useStateFromStores(
@@ -378,7 +337,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     () => React5(FramesStore.getFrame(c0)),
     items1,
   );
-  ThemeTypes = stateFromStores;
+  c6 = stateFromStores;
   obj = require("initialize");
   let applicationId;
   if (stateFromStores != null) {
@@ -392,36 +351,28 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   if (str == null) {
     str = "";
   }
-  c8 = str;
+  ThemeTypes = str;
   let obj2 = require("useGetOrFetchApplications");
   const tmp7 =
     2 ===
     require("EmbeddedAppShimExperiment").useEmbeddedAppShimVersion(
       require("conjureAppPictureInPictureActions").CONJURE_APP_PICTURE_IN_PICTURE_LOCATION,
     );
-  c9 = tmp7;
-  const tmp2Result = require("EmbeddedAppShimExperiment");
-  let result = require("conjureAppPictureInPictureFrames").isConjureAppPictureInPictureInteractive(
-    stateFromStores,
-    c12,
-  );
-  c10 = result;
-  let items2 = [result, size];
-  const memo = safeArea.useMemo(() => conjureAppPictureInPictureLayout.getPictureInPictureWindowSize(c2, c10), items2);
-  let items3 = [
+  c8 = tmp7;
+  let items2 = [
     closure_25,
     require("conjureAppPictureInPictureLayout").getPictureInPictureBounds,
     windowWidth,
     windowHeight,
     safeArea,
-    memo,
+    size,
   ];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   safeArea = undefined;
   c4 = undefined;
-  [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items3;
+  [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13] = items2;
   class ConjureAppPictureInPictureTsx4 {
     constructor(arg0) {
       obj = {
@@ -435,67 +386,64 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       return closure_0(obj);
     }
   }
-  let items4 = [tmp12, tmp13, tmp14, tmp15, tmp16];
-  ConjureAppPictureInPictureTsx4.__closure = items4;
-  ConjureAppPictureInPictureTsx4.__workletHash = 5117941240630;
-  ConjureAppPictureInPictureTsx4.__initData = tmp11;
-  let items5 = [windowWidth, windowHeight, safeArea, memo];
-  const callback = safeArea.useCallback(ConjureAppPictureInPictureTsx4, items5);
-  c11 = callback;
-  const tmp2Result10 = require("conjureAppPictureInPictureFrames");
-  let tmp8 = c12;
-  const tmp2Result11 = require("../../../../../_runtime/metro/01661__.js");
-  const sharedValue = tmp2Result11.useSharedValue(
+  let items3 = [tmp9, tmp10, tmp11, tmp12, tmp13];
+  ConjureAppPictureInPictureTsx4.__closure = items3;
+  ConjureAppPictureInPictureTsx4.__workletHash = 6089027629686;
+  ConjureAppPictureInPictureTsx4.__initData = tmp8;
+  let items4 = [windowWidth, windowHeight, safeArea, size];
+  const callback = safeArea.useCallback(ConjureAppPictureInPictureTsx4, items4);
+  c9 = callback;
+  const tmp2Result = require("EmbeddedAppShimExperiment");
+  const tmp2Result9 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue = tmp2Result9.useSharedValue(
     require("conjureAppPictureInPictureLayout").getStackedPosition(stackOffset, callback(avoidance.get())),
   );
-  c12 = sharedValue;
-  const tmp2Result12 = require("conjureAppPictureInPictureLayout");
-  const sharedValue1 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(sharedValue.get());
-  c13 = sharedValue1;
-  const tmp2Result13 = require("../../../../../_runtime/metro/01661__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  c14 = sharedValue2;
-  let items6 = [avoidance, callback, stackOffset, sharedValue2, sharedValue];
-  const effect = obj5.useEffect(() => {
-    if (!duration.get()) {
-      const result = _undefined8.set(
-        conjureAppPictureInPictureLayout.getStackedPosition(c1, _undefined7(safeArea.get())),
+  c10 = sharedValue;
+  const tmp2Result10 = require("conjureAppPictureInPictureLayout");
+  const sharedValue1 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(sharedValue.get());
+  height = sharedValue1;
+  const tmp2Result11 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  c12 = sharedValue2;
+  let items5 = [avoidance, callback, stackOffset, sharedValue2, sharedValue];
+  const effect = obj4.useEffect(() => {
+    if (!_undefined6.get()) {
+      const result = _undefined5.set(
+        conjureAppPictureInPictureLayout.getStackedPosition(c1, width(windowHeight.get())),
       );
     }
-  }, items6);
-  const tmp2Result14 = require("../../../../../_runtime/metro/01661__.js");
-  const sharedValue3 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  c15 = sharedValue3;
-  const tmp2Result15 = require("../../../../../_runtime/metro/01661__.js");
-  sharedValue4 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  const tmp2Result16 = require("../../../../../_runtime/metro/01661__.js");
-  const sharedValue5 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  let items7 = [frameId];
-  callback1 = obj5.useCallback(() => {
+  }, items5);
+  const tmp2Result12 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue3 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  c13 = sharedValue3;
+  const tmp2Result13 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue4 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  c14 = sharedValue4;
+  const tmp2Result14 = require("../../../../../_runtime/metro/01662__.js");
+  const sharedValue5 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  let items6 = [frameId];
+  const callback1 = obj4.useCallback(() => {
     const tmp = React5(FramesStore.getFrame(c0));
     if (null != tmp) {
       const result = conjureBackgroundFrames.returnToConjureFrameSurface(tmp);
     }
-  }, items7);
-  let items8 = [frameId, str];
-  callback2 = obj5.useCallback(
-    () => conjureAppPictureInPictureActions2.showConjureAppPictureInPictureActions(c0, c8),
-    items8,
+  }, items6);
+  c15 = callback1;
+  let items7 = [frameId, str];
+  const callback2 = obj4.useCallback(
+    () => conjureAppPictureInPictureActions2.showConjureAppPictureInPictureActions(c0, c7),
+    items7,
   );
-  let items9 = [frameId];
-  const callback3 = obj5.useCallback(() => {
-    const timerId = setTimeout(() => c1(c2[31])(_undefined), 180);
-  }, items9);
-  const items10 = [
-    closure_26,
-    sharedValue5,
-    require("../../../../../_runtime/metro/01714__.js").scheduleOnRN,
-    callback3,
-  ];
+  presentation = callback2;
+  let items8 = [frameId];
+  const callback3 = obj4.useCallback(() => {
+    const timerId = setTimeout(() => c1(c2[30])(_undefined), 180);
+  }, items8);
+  let items9 = [closure_26, sharedValue5, require("../../../../../_runtime/metro/01715__.js").scheduleOnRN, callback3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp27, tmp28, tmp29, tmp30] = items10;
+  [tmp24, tmp25, tmp26, tmp27] = items9;
   class ConjureAppPictureInPictureTsx5 {
     constructor() {
       result = closure_0.set(true);
@@ -503,27 +451,26 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       return;
     }
   }
-  const items11 = [tmp28, tmp29, tmp30];
-  ConjureAppPictureInPictureTsx5.__closure = items11;
+  const items10 = [tmp25, tmp26, tmp27];
+  ConjureAppPictureInPictureTsx5.__closure = items10;
   ConjureAppPictureInPictureTsx5.__workletHash = 6488143319835;
-  ConjureAppPictureInPictureTsx5.__initData = tmp27;
-  const items12 = [sharedValue5, callback3];
-  callback4 = obj5.useCallback(ConjureAppPictureInPictureTsx5, items12);
-  callback5 = obj5.useCallback(
+  ConjureAppPictureInPictureTsx5.__initData = tmp24;
+  const items11 = [sharedValue5, callback3];
+  const callback4 = obj4.useCallback(ConjureAppPictureInPictureTsx5, items11);
+  callback5 = obj4.useCallback(
     () =>
-      _undefined(windowHeight[33]).triggerHapticFeedback(
-        _undefined(windowHeight[33]).HapticFeedbackTypes.IMPACT_MEDIUM,
+      _undefined(windowHeight[32]).triggerHapticFeedback(
+        _undefined(windowHeight[32]).HapticFeedbackTypes.IMPACT_MEDIUM,
       ),
     [],
   );
-  const items13 = [
+  const items12 = [
     avoidance,
     callback4,
     sharedValue1,
     sharedValue3,
     callback,
     callback5,
-    result,
     sharedValue2,
     callback1,
     sharedValue4,
@@ -533,11 +480,11 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     closeTargetHovered,
     closeTargetShown,
   ];
-  const memo1 = obj5.useMemo(() => {
+  const memo = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const maxPointersResult = Gesture.Pan().maxPointers(1);
-    items = [closure_27, c14, c13, conjureAppPictureInPictureLayout.clampToBounds, c12, c11, c3, c15, c5];
+    items = [closure_27, c12, c11, conjureAppPictureInPictureLayout.clampToBounds, c10, c9, c2, c13, c4];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -562,17 +509,17 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     ConjureAppPictureInPictureTsx6.__workletHash = 8281085916212;
     ConjureAppPictureInPictureTsx6.__initData = tmp9;
     const minDistanceResult = Gesture.Pan().maxPointers(1).minDistance(MIN_PAN_GESTURE_MOVE);
-    const tmp6 = c3;
-    const tmp8 = c5;
+    const tmp6 = c2;
+    const tmp8 = c4;
     const items2 = [
       closure_28,
-      c13,
-      c12,
+      c11,
+      c10,
       conjureAppPictureInPictureLayout.isOverCloseTarget,
-      c4,
-      sharedValue4,
-      c6,
-      _mod1714.scheduleOnRN,
+      c3,
+      c14,
+      c5,
+      _mod1715.scheduleOnRN,
       callback5,
     ];
     c0 = undefined;
@@ -613,16 +560,8 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       .maxPointers(1)
       .minDistance(MIN_PAN_GESTURE_MOVE)
       .onStart(ConjureAppPictureInPictureTsx6);
-    const tmp19 = c6;
-    const items4 = [
-      closure_29,
-      sharedValue4,
-      callback4,
-      c12,
-      conjureAppPictureInPictureLayout.getSnappedPosition,
-      c11,
-      tmp6,
-    ];
+    const tmp19 = c5;
+    const items4 = [closure_29, c14, c17, c10, conjureAppPictureInPictureLayout.getSnappedPosition, c9, tmp6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -658,7 +597,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       .minDistance(MIN_PAN_GESTURE_MOVE)
       .onStart(ConjureAppPictureInPictureTsx6)
       .onUpdate(ConjureAppPictureInPictureTsx7);
-    const items6 = [closure_30, c15, sharedValue4, tmp8, tmp19];
+    const items6 = [closure_30, c13, c14, tmp8, tmp19];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -677,6 +616,13 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     ConjureAppPictureInPictureTsx9.__closure = items7;
     ConjureAppPictureInPictureTsx9.__workletHash = 5804317807681;
     ConjureAppPictureInPictureTsx9.__initData = tmp36;
+    const onEndResult = Gesture.Pan()
+      .maxPointers(1)
+      .minDistance(MIN_PAN_GESTURE_MOVE)
+      .onStart(ConjureAppPictureInPictureTsx6)
+      .onUpdate(ConjureAppPictureInPictureTsx7)
+      .onEnd(ConjureAppPictureInPictureTsx8);
+    const Gesture2 = LegacyBaseButton.Gesture;
     const onFinalizeResult = Gesture.Pan()
       .maxPointers(1)
       .minDistance(MIN_PAN_GESTURE_MOVE)
@@ -684,20 +630,13 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       .onUpdate(ConjureAppPictureInPictureTsx7)
       .onEnd(ConjureAppPictureInPictureTsx8)
       .onFinalize(ConjureAppPictureInPictureTsx9);
-    const Gesture2 = LegacyBaseButton.Gesture;
-    const onEndResult = Gesture.Pan()
-      .maxPointers(1)
-      .minDistance(MIN_PAN_GESTURE_MOVE)
-      .onStart(ConjureAppPictureInPictureTsx6)
-      .onUpdate(ConjureAppPictureInPictureTsx7)
-      .onEnd(ConjureAppPictureInPictureTsx8);
     const LongPressResult = Gesture2.LongPress();
     const runOnJSResult = Gesture2.LongPress().runOnJS(true);
-    const onStartResult1 = Gesture2.LongPress().runOnJS(true).minDuration(400).onStart(callback2);
-    const Gesture3 = LegacyBaseButton.Gesture;
     const minDurationResult = Gesture2.LongPress().runOnJS(true).minDuration(400);
+    const Gesture3 = LegacyBaseButton.Gesture;
+    const onStartResult1 = Gesture2.LongPress().runOnJS(true).minDuration(400).onStart(c16);
     const TapResult = Gesture3.Tap();
-    const items8 = [closure_31, callback1];
+    const items8 = [closure_31, c15];
     c0 = undefined;
     [tmp43, tmp44] = items8;
     class ConjureAppPictureInPictureTsx10 {
@@ -713,24 +652,18 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     ConjureAppPictureInPictureTsx10.__closure = items9;
     ConjureAppPictureInPictureTsx10.__workletHash = 5483540211134;
     ConjureAppPictureInPictureTsx10.__initData = tmp43;
-    const onEndResult1 = Gesture3.Tap().runOnJS(true).onEnd(ConjureAppPictureInPictureTsx10);
-    obj = { windowGesture: null, handleGesture: null };
+    const runOnJSResult1 = Gesture3.Tap().runOnJS(true);
     const Gesture4 = LegacyBaseButton.Gesture;
-    if (c10) {
-      obj.windowGesture = Gesture4.Tap().enabled(false);
-      const Gesture5 = LegacyBaseButton.Gesture;
-      obj.handleGesture = Gesture5.Race(onFinalizeResult, onStartResult1, onEndResult1);
-      let tmp46 = obj;
-      const TapResult1 = Gesture4.Tap();
-    } else {
-      obj.windowGesture = Gesture4.Race(onFinalizeResult, onStartResult1, onEndResult1);
-      tmp46 = obj;
-    }
-    return tmp46;
-  }, items13);
-  ({ handleGesture, windowGesture } = memo1);
-  const tmp2Result17 = require("../../../../../_runtime/metro/01661__.js");
-  const items14 = [
+    return Gesture4.Race(
+      onFinalizeResult,
+      onStartResult1,
+      Gesture3.Tap().runOnJS(true).onEnd(ConjureAppPictureInPictureTsx10),
+    );
+  }, items12);
+  ({ width, height } = size);
+  ({ x, y } = closeTargetCenter);
+  const tmp2Result15 = require("../../../../../_runtime/metro/01662__.js");
+  const items13 = [
     closure_32,
     sharedValue3,
     sharedValue4,
@@ -740,8 +673,10 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     callback,
     avoidance,
     1.05,
-    closeTargetCenter,
-    memo,
+    x,
+    width,
+    y,
+    height,
     0.4,
     c13,
     c14,
@@ -760,12 +695,17 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
-  c11 = undefined;
+  height = undefined;
   c12 = undefined;
   c13 = undefined;
   c14 = undefined;
   c15 = undefined;
+  presentation = undefined;
+  c17 = undefined;
   [
+    tmp31,
+    tmp32,
+    tmp33,
     tmp34,
     tmp35,
     tmp36,
@@ -782,8 +722,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     tmp47,
     tmp48,
     tmp49,
-    tmp50,
-  ] = items14;
+  ] = items13;
   class ConjureAppPictureInPictureTsx11 {
     constructor() {
       value = closure_0.get();
@@ -813,12 +752,14 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
         tmp11 = closure_8;
         tmp12 = closure_9;
         num3 = 2;
-        tmp15 = closure_2;
-        diff = closure_8.x - closure_9.width / 2;
-        diff1 = closure_8.y - closure_9.height / 2;
+        tmp14 = closure_10;
+        tmp15 = closure_11;
+        tmp17 = closure_2;
+        diff = closure_8 - closure_9 / 2;
+        diff1 = closure_10 - closure_11 / 2;
         num4 = 0;
         if (!closure_2.get()) {
-          num4 = closure_10;
+          num4 = closure_12;
         }
         num2 = num4;
         y = diff1;
@@ -826,40 +767,45 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       }
       if (value) {
         if (!value1) {
-          tmp16 = closure_11;
+          tmp18 = closure_13;
         }
         size = { width: null, height: null, opacity: null, transform: null };
-        tmp17 = closure_9;
-        ({ width: obj.width, height: obj.height } = closure_9);
-        tmp18 = closure_2;
+        tmp19 = closure_9;
+        size.width = closure_9;
+        tmp20 = closure_11;
+        size.height = closure_11;
+        tmp21 = closure_2;
         if (closure_2.get()) {
-          tmp19 = closure_13;
+          tmp22 = closure_15;
           obj1 = { duration: null };
-          tmp20 = closure_14;
-          obj1.duration = closure_14;
+          tmp23 = closure_16;
+          obj1.duration = closure_16;
           num5 = 0;
-          num = closure_13(0, obj1);
+          num = closure_15(0, obj1);
         }
         size.opacity = num;
         obj6 = { translateX: null };
-        tmp21 = closure_15;
-        obj6.translateX = closure_15(x, tmp16);
+        tmp24 = closure_17;
+        obj6.translateX = closure_17(x, tmp18);
         items = [, ,];
         items[0] = obj6;
         obj7 = { translateY: null };
-        obj7.translateY = closure_15(y, tmp16);
+        obj7.translateY = closure_17(y, tmp18);
         items[1] = obj7;
         obj8 = { scale: null };
-        obj8.scale = closure_15(num2, tmp16);
+        obj8.scale = closure_17(num2, tmp18);
         items[2] = obj8;
         size.transform = items;
         return size;
       }
-      tmp16 = closure_12;
+      tmp18 = closure_14;
       return;
     }
   }
-  const items15 = [
+  const items14 = [
+    tmp32,
+    tmp33,
+    tmp34,
     tmp35,
     tmp36,
     tmp37,
@@ -875,21 +821,20 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     tmp47,
     tmp48,
     tmp49,
-    tmp50,
   ];
-  ConjureAppPictureInPictureTsx11.__closure = items15;
-  ConjureAppPictureInPictureTsx11.__workletHash = 14536841169314;
-  ConjureAppPictureInPictureTsx11.__initData = tmp34;
-  const items16 = [stateFromStores, str, tmp7];
-  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
+  ConjureAppPictureInPictureTsx11.__closure = items14;
+  ConjureAppPictureInPictureTsx11.__workletHash = 15844268533119;
+  ConjureAppPictureInPictureTsx11.__initData = tmp31;
+  const items15 = [stateFromStores, str, tmp7];
+  const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(
     ConjureAppPictureInPictureTsx11,
   );
-  memo2 = obj5.useMemo(() => {
-    if (null != c7) {
+  memo1 = obj4.useMemo(() => {
+    if (null != c6) {
       const conjureAppPictureInPictureActions = conjureAppPictureInPictureActions2.getConjureAppPictureInPictureActions(
         tmp,
+        c7,
         c8,
-        c9,
       );
       let mapped = conjureAppPictureInPictureActions.map((label, index) => {
         let str = "activate";
@@ -903,76 +848,58 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       mapped = [];
     }
     return mapped;
-  }, items16);
-  [][0] = memo2;
-  if (null == stateFromStores) {
-    return null;
-  } else {
-    let obj3 = {
+  }, items15);
+  [][0] = memo1;
+  let tmp53Result2 = null;
+  if (null != stateFromStores) {
+    let obj3 = { theme: ThemeTypes.DARK, children: null };
+    const obj5 = { style: null, children: null };
+    const items16 = [tmp.window, animatedStyle];
+    obj5.style = items16;
+    const obj6 = { gesture: memo, children: null };
+    const obj7 = {
+      style: tmp.content,
+      accessible: true,
       accessibilityRole: "button",
       accessibilityLabel: null,
+      accessibilityHint: null,
       accessibilityActions: null,
       onAccessibilityAction: null,
+      children: null,
     };
     const intl = tmp2(1114).intl;
-    let obj4 = { appName: str };
-    obj3.accessibilityLabel = intl.formatToPlainString(_modDef4434.dPf03z, obj4);
-    obj3.accessibilityActions = memo2.map((name) => ({ name: name.name, label: name.label }));
-    obj3.onAccessibilityAction = tmp52;
-    const obj6 = { theme: ThemeTypes.DARK, children: null };
-    const obj7 = { style: null, children: null };
-    const items17 = [tmp.window, animatedStyle];
-    obj7.style = items17;
-    let tmp69Result = null;
-    if (null != handleGesture) {
-      const obj8 = { gesture: handleGesture, children: null };
-      const obj9 = { style: tmp.handle, accessible: true };
-      const merged = Object.assign(obj3);
-      const obj10 = { style: tmp.grip };
-      obj9.children = tmp69(c4, obj10);
-      obj8.children = tmp69(c4, obj9);
-      tmp69Result = tmp69(tmp2(7091).GestureDetector, obj8);
+    const obj8 = { appName: str };
+    obj7.accessibilityLabel = intl.formatToPlainString(_modDef4497.dPf03z, obj8);
+    const intl2 = tmp2(1114).intl;
+    obj7.accessibilityHint = intl2.string(tmp2(1114).t.X2x0MF);
+    obj7.accessibilityActions = memo1.map((name) => ({ name: name.name, label: name.label }));
+    obj7.onAccessibilityAction = tmp51;
+    const obj9 = {
+      style: tmp.mask,
+      pointerEvents: "none",
+      accessibilityElementsHidden: true,
+      importantForAccessibility: "no-hide-descendants",
+      children: null,
+    };
+    const obj10 = { frameId, level: tmp2(12843).FrameStackLevel.AboveAppContent, presentation };
+    const items17 = [c10(FrameRenderTargetDefault, obj10)];
+    let tmp53Result = null;
+    if (c12) {
+      const obj11 = { frame: stateFromStores, appName: str };
+      tmp53Result = tmp53(callback5, obj11);
     }
-    const items18 = [tmp69Result, , ,];
-    const obj11 = { gesture: windowGesture, children: null };
-    const obj12 = { style: tmp.content, accessible: !result };
-    if (result) {
-      obj3 = {};
-    }
-    const merged1 = Object.assign(obj3);
-    const items19 = [tmp.mask];
-    let interactiveMask = result;
-    if (result) {
-      interactiveMask = tmp.interactiveMask;
-    }
-    const obj13 = { style: null, pointerEvents: null, children: null };
-    items19[1] = interactiveMask;
-    obj13.style = items19;
-    let str2 = "none";
-    if (result) {
-      str2 = "auto";
-    }
-    obj13.pointerEvents = str2;
-    const obj14 = { frameId, level: tmp2(12728).FrameStackLevel.AboveAppContent, presentation: sharedValue4 };
-    const items20 = [c10(FrameRenderTargetDefault, obj14)];
-    let tmp69Result2 = null;
-    if (tmp8) {
-      const obj15 = { frame: stateFromStores, appName: str };
-      tmp69Result2 = tmp69(callback2, obj15);
-    }
-    items20[1] = tmp69Result2;
-    obj13.children = items20;
-    obj12.children = c11(c4, obj13);
-    obj11.children = c10(c4, obj12);
-    items18[1] = c10(tmp2(7091).GestureDetector, obj11);
-    const obj16 = { frame: stateFromStores, canMute: tmp7, interactive: result };
-    items18[2] = c10(SoundBadge, obj16);
-    const obj17 = { onPress: callback4 };
-    items18[3] = c10(CloseButton, obj17);
-    obj7.children = items18;
-    obj6.children = c11(_modDef1661.View, obj7);
-    return c10(tmp2(5332).ThemeContextProvider, obj6);
+    items17[1] = tmp53Result;
+    obj9.children = items17;
+    obj7.children = height(c4, obj9);
+    obj6.children = c10(c4, obj7);
+    const items18 = [c10(tmp2(7187).GestureDetector, obj6), ,];
+    const obj12 = { frame: stateFromStores, canMute: tmp7 };
+    items18[1] = c10(SoundBadge, obj12);
+    const obj13 = { onPress: callback4 };
+    items18[2] = c10(CloseButton, obj13);
+    obj5.children = items18;
+    obj3.children = height(_modDef1662.View, obj5);
+    tmp53Result2 = tmp53(tmp2(5429).ThemeContextProvider, obj3);
   }
-  const tmp2Result18 = require("../../../../../_runtime/metro/01661__.js");
+  return tmp53Result2;
 });
-export const SHOWS_STATIC_CARD = DeviceUtils < 4;

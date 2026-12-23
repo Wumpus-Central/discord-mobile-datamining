@@ -14,7 +14,7 @@ const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   soundPresentation: {
     borderWidth: 2,
@@ -41,7 +41,7 @@ obj2.soundPresentationPlaying = { borderColor: nativeDefault.colors.REDESIGN_INP
 let size = { marginTop: nativeDefault.space.PX_16, width: 64, height: 64, alignSelf: "center" };
 obj2.emoji = size;
 obj2.emojiFastImage = { width: 128, height: 128 };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num;
 if (PlatformUtils.isIOS()) {
   num = 60;

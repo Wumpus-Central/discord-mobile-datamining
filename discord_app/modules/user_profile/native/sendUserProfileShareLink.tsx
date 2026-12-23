@@ -120,7 +120,7 @@ let closure_8 = async function _sendUserProfileShareLink() {
   });
   return closure_130_3;
 };
-const MessageSendLocation = fn(5304).MessageSendLocation;
+const MessageSendLocation = fn(5401).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/sendUserProfileShareLink.tsx");
 

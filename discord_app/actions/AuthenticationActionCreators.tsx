@@ -51,7 +51,7 @@ function handleLogout(source) {
   }
   const dispatchResult = DispatcherDefault.dispatch(obj2);
 }
-const setPromoEmailConsentState = fn(5977).setPromoEmailConsentState;
+const setPromoEmailConsentState = fn(6073).setPromoEmailConsentState;
 const Constants = fn(1071);
 ({
   Endpoints: closure_9,
@@ -60,7 +60,7 @@ const Constants = fn(1071);
   AbortCodes: closure_12,
   Routes: map1,
 } = Constants);
-const PushNotificationConstants = fn(5979);
+const PushNotificationConstants = fn(6075);
 ({ DEVICE_PUSH_VOIP_PROVIDER: closure_14, getDevicePushProvider: closure_15 } = PushNotificationConstants);
 const logger = new LoggerDefault("AuthenticationActionCreators");
 const PasswordResetResult = { MFA: "MFA", SUCCESS: "SUCCESS" };
@@ -220,7 +220,7 @@ export default {
     }
     obj2.login_instance_id = loginInstanceId;
     request.body = obj2;
-    let obj = self(5674);
+    let obj = self(5770);
     request.trackedActionData = { event: discord_common_AnalyticsUtils.NetworkActionNames.USER_LOGIN_MFA };
     const obj3 = { event: discord_common_AnalyticsUtils.NetworkActionNames.USER_LOGIN_MFA };
     const postResult = obj.post(request);
@@ -303,7 +303,7 @@ export default {
               const obj13 = tmp3(572);
               c4 = 2;
               c5 = 1;
-              const obj6 = { value: closure_0(5990).fetchWebAuthnPasswordlessChallenge(), done: false };
+              const obj6 = { value: closure_0(6086).fetchWebAuthnPasswordlessChallenge(), done: false };
               return obj6;
             }
           } else if (1 === tmp8) {
@@ -361,10 +361,10 @@ export default {
               if (obj3.isUnknownPasskeyError(closure_128_4)) {
                 c4 = 6;
                 c5 = 1;
-                const obj16 = { value: tmp3(5992).signalUnknownCredential(closure_128_3), done: false };
+                const obj16 = { value: tmp3(6088).signalUnknownCredential(closure_128_3), done: false };
                 return obj16;
               }
-              obj3 = closure_0(5991);
+              obj3 = closure_0(6087);
             } else if (5 === tmp8) {
               if (arg0 === 1) {
                 c5 = 3;
@@ -415,7 +415,7 @@ export default {
       trackedActionData: null,
       rejectWithError: true,
     };
-    let obj = self(5674);
+    let obj = self(5770);
     request.trackedActionData = { event: isMultiAccount(1267).NetworkActionNames.USER_LOGIN_PASSWORDLESS };
     let obj2 = { event: isMultiAccount(1267).NetworkActionNames.USER_LOGIN_PASSWORDLESS };
     const postResult = obj.post(request);
@@ -514,14 +514,14 @@ export default {
               request.trackedActionData = obj6;
               c4 = 2;
               c5 = 1;
-              const obj7 = { value: tmp3(5674).post(request), done: false };
+              const obj7 = { value: tmp3(5770).post(request), done: false };
               return obj7;
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;
             closure_128_1 = closure_2;
             const obj8 = { type: "LOGIN_FAILURE", error: null };
-            const v6OrEarlierAPIError = new ticket(5980).V6OrEarlierAPIError(closure_128_1);
+            const v6OrEarlierAPIError = new ticket(6076).V6OrEarlierAPIError(closure_128_1);
             obj8.error = v6OrEarlierAPIError;
             tmp3(572).dispatch(obj8);
             throw closure_128_1;
@@ -609,7 +609,7 @@ export default {
     const Storage2 = require("Storage").Storage;
     obj2.voip_token = Storage2.get(closure_11);
     request.body = obj2;
-    const obj = DEFAULT_LOGGED_OUT(5674);
+    const obj = DEFAULT_LOGGED_OUT(5770);
     const tmp3 = _require;
     request.trackedActionData = {
       event: require("discord_common/AnalyticsUtils").NetworkActionNames.USER_LOGOUT,
@@ -631,8 +631,8 @@ export default {
       event: require("discord_common/AnalyticsUtils").NetworkActionNames.USER_LOGOUT,
       properties: { logout_source },
     };
-    request.rejectWithError = tmp3(1288).rejectWithMigratedError();
-    const tmp3Result = tmp3(1288);
+    request.rejectWithError = tmp3(1289).rejectWithMigratedError();
+    const tmp3Result = tmp3(1289);
     return obj.post(request).finally(() => {
       let tmp2 = null != closure_2;
       if (tmp2) {
@@ -709,8 +709,8 @@ export default {
       {
         event: token(1267).NetworkActionNames.USER_VERIFY;
       }
-      request.rejectWithError = token(1288).rejectWithMigratedError();
-      await tmp2(5674).post(request);
+      request.rejectWithError = token(1289).rejectWithMigratedError();
+      await tmp2(5770).post(request);
       closure_128_0 = value;
       tmp2(572).dispatch({ type: "LOGIN_SUCCESS", token: closure_128_0.body.token });
       return closure_128_0.body.user_id;
@@ -890,7 +890,7 @@ export default {
         trackedActionData: { event: tmp4(1267).NetworkActionNames.USER_RESET_PASSWORD, properties: { mfa: true } },
         rejectWithError: true,
       };
-      await v1(5674).post(request);
+      await v1(5770).post(request);
       closure_128_0 = value;
       const body = closure_128_0.body;
       if (body != null) {
@@ -943,8 +943,8 @@ export default {
               request.body = obj5;
               const obj7 = { event: login(1267).NetworkActionNames.FORGOT_PASSWORD };
               request.trackedActionData = obj7;
-              const obj13 = tmp3(5674);
-              request.rejectWithError = login(1288).rejectWithMigratedError();
+              const obj13 = tmp3(5770);
+              request.rejectWithError = login(1289).rejectWithMigratedError();
               c4 = 2;
               c5 = 1;
               const obj8 = { value: obj13.post(request), done: false };
@@ -953,7 +953,7 @@ export default {
           } else if (1 === tmp7) {
             dependencyMap = 0;
             closure_128_2 = closure_2;
-            const v6OrEarlierAPIError = new login(5980).V6OrEarlierAPIError(closure_128_2);
+            const v6OrEarlierAPIError = new login(6076).V6OrEarlierAPIError(closure_128_2);
             closure_128_1 = v6OrEarlierAPIError;
             if (closure_128_1.code === constants2.PHONE_VERIFICATION_REQUIRED) {
               const obj9 = { type: "LOGIN_PASSWORD_RECOVERY_PHONE_VERIFICATION", credentials: null };

@@ -577,7 +577,7 @@ function ShareScreenContent(appEntryKey) {
         obj.children = closure_2_19(native.Avatar, {
           user: stateFromStores,
           size: native.AvatarSizes.XSMALL,
-          guildId: "backgroundColor",
+          guildId: "t",
         });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };
@@ -651,15 +651,15 @@ function ShareScreenContent(appEntryKey) {
   return closure_19(appEntryKey(onClose[37]).SafeAreaProviderCompat, obj10);
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5154);
+const ChannelRecord = fn(5251);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9104).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9217).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9218).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);

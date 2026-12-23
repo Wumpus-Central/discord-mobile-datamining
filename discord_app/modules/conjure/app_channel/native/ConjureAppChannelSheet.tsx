@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/app_channel/native/ConjureAppChannelSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -34,12 +34,12 @@ function CreatorByline(creator) {
   if (null == creator) {
     const obj = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: null };
     const intl = creator(1114).intl;
-    obj.children = intl.string(_modDef4434.BUJbp3);
-    return closure_11(creator(5827).Text, obj);
+    obj.children = intl.string(_modDef4497.BUJbp3);
+    return closure_11(creator(5923).Text, obj);
   } else {
     const intl2 = creator(1114).intl;
-    const obj2 = { name: creator(5499).getName(creator) };
-    const formatToPlainStringResult = intl2.formatToPlainString(_modDef4434.ThorDA, obj2);
+    const obj2 = { name: creator(5596).getName(creator) };
+    const formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.ThorDA, obj2);
     const obj4 = {
       style: tmp.text,
       hitSlop: null,
@@ -48,7 +48,7 @@ function CreatorByline(creator) {
       onPress: null,
       children: null,
     };
-    const obj3 = creator(5499);
+    const obj3 = creator(5596);
     obj4.hitSlop = nativeDefault.space.PX_12;
     obj4.accessibilityLabel = formatToPlainStringResult;
     obj4.onPress = function onPress() {
@@ -56,7 +56,7 @@ function CreatorByline(creator) {
       showUserProfileActionSheetDefault({ userId: creator.id });
     };
     const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: formatToPlainStringResult };
-    obj4.children = closure_11(creator(5827).Text, obj5);
+    obj4.children = closure_11(creator(5923).Text, obj5);
     return closure_11(AnimatedPressableOpacityDefault, obj4);
   }
 }
@@ -422,7 +422,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_8, InstantInviteSources: closure_9, Permissions: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   sheet: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
   content: null,
@@ -467,10 +467,10 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj5 = { spacing: stateFromStores(575).space.PX_24, children: null };
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_11(ConjureAppChannelSheetContent, obj6);
-    obj4.children = closure_11(tmp2(5826).Stack, obj5);
-    obj3.children = closure_11(tmp2(7692).SafeAreaPaddingView, obj4);
-    obj2.children = closure_11(tmp2(7063).BottomSheetScrollView, obj3);
-    tmp6 = closure_11(tmp2(7720).BottomSheet, obj2);
+    obj4.children = closure_11(tmp2(5922).Stack, obj5);
+    obj3.children = closure_11(tmp2(7788).SafeAreaPaddingView, obj4);
+    obj2.children = closure_11(tmp2(7159).BottomSheetScrollView, obj3);
+    tmp6 = closure_11(tmp2(7816).BottomSheet, obj2);
   }
   return tmp6;
 });

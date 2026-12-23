@@ -26,7 +26,7 @@ function UpsellCardLayout(arg0) {
   });
 }
 function PreviewNitroCard() {
-  navigation = navigation(1508).useNavigation();
+  navigation = navigation(1509).useNavigation();
   items = [navigation];
   const obj2 = { ctaText: null, description: null, onPress: null };
   const callback = noop.useCallback(() => {
@@ -41,7 +41,7 @@ function PreviewNitroCard() {
   return <UpsellCardLayout ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard() {
-  const nitroTrialCtaOverride = analyticsLocations(6119).useNitroTrialCtaOverride();
+  const nitroTrialCtaOverride = analyticsLocations(6215).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   let stringResult = nitroTrialCtaOverride;

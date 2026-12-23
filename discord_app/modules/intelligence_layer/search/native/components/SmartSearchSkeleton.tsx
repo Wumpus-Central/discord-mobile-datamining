@@ -1,25 +1,25 @@
 // discord_app/modules/intelligence_layer/search/native/components/SmartSearchSkeleton.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4658 from "../../SmartSearch.messages.js";
+import _modDef4721 from "../../SmartSearch.messages.js";
 import FormRowPlaceholderDefault from "../../../../search/native/components/tabs/pages/placeholders/FormRowPlaceholder.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const AILoaderConstants = fn(15807);
+const AILoaderConstants = fn(15924);
 ({ AI_LOADER_CYCLE_MS: hasOwnProperty, AI_LOADER_REDUCED_MOTION_CYCLE_MS: closure_6 } = AILoaderConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let items = [
-  _modDef4658.Sb2fo2,
-  _modDef4658.rXNe0Z,
-  _modDef4658["22g6Ju"],
-  _modDef4658.IogGZY,
-  _modDef4658.UEnMJF,
-  _modDef4658.kk7BVL,
-  _modDef4658.UVa49v,
+  _modDef4721.Sb2fo2,
+  _modDef4721.rXNe0Z,
+  _modDef4721["22g6Ju"],
+  _modDef4721.IogGZY,
+  _modDef4721.UEnMJF,
+  _modDef4721.kk7BVL,
+  _modDef4721.UVa49v,
 ];
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_10 = createStyles.createStyles((arg0) => {
   let num;
   if (arg0) {
@@ -61,10 +61,10 @@ export default noop.memo(function SmartSearchSkeleton(isCollapsed) {
   isCollapsed = isCollapsed.isCollapsed;
   let reducedMotion;
   const tmp = closure_10(isCollapsed);
-  reducedMotion = noop.useContext(reducedMotion(5313).AccessibilityPreferencesContext).reducedMotion;
+  reducedMotion = noop.useContext(reducedMotion(5410).AccessibilityPreferencesContext).reducedMotion;
   items = [reducedMotion.enabled];
   const memo = noop.useMemo(() => {
-    items = [_modDef4658.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
+    items = [_modDef4721.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
     return items.map((item) => {
       const intl = reducedMotion(dependencyMap[8]).intl;
       return intl.string(item);
@@ -82,8 +82,8 @@ export default noop.memo(function SmartSearchSkeleton(isCollapsed) {
   let obj = { style: tmp.block, children: null };
   let obj2 = { style: tmp.header, children: null };
   const items1 = [
-    closure_7(reducedMotion(15806).AILoader, { size: 12, color: "interactive-text-default" }),
-    closure_7(reducedMotion(15810).AIShimmer, {
+    closure_7(reducedMotion(15923).AILoader, { size: 12, color: "interactive-text-default" }),
+    closure_7(reducedMotion(15927).AIShimmer, {
       text: memo,
       variant: "body-sm/semibold",
       color: "interactive-text-default",

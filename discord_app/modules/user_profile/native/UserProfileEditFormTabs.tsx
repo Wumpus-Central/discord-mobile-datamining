@@ -25,11 +25,11 @@ function MainPage() {
   });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8863).UserProfileSections;
-const PROFILE_SIDE_PADDING = fn(7786).PROFILE_SIDE_PADDING;
+const UserProfileSections = fn(8977).UserProfileSections;
+const PROFILE_SIDE_PADDING = fn(7884).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   tabbedContainer: { marginHorizontal: -PROFILE_SIDE_PADDING },
   page: {
@@ -80,7 +80,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(15273)(userId);
+  arr = tmp2(15389)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);
@@ -97,8 +97,8 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   let obj = first;
   let obj2 = require("SuggestedGameHooks");
   let items2 = [num, num];
-  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(items2);
-  let obj3 = require("../../../../_runtime/metro/01661__.js");
+  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(items2);
+  let obj3 = require("../../../../_runtime/metro/01662__.js");
   const items3 = [closure_13, sharedValue, 1];
   _require = undefined;
   importDefault = undefined;
@@ -124,7 +124,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   UserProfileEditFormTabsTsx2.__closure = items6;
   UserProfileEditFormTabsTsx2.__workletHash = 6535287831650;
   UserProfileEditFormTabsTsx2.__initData = tmp15;
-  const animatedReaction = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     UserProfileEditFormTabsTsx1,
     UserProfileEditFormTabsTsx2,
   );

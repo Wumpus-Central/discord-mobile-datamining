@@ -4,8 +4,8 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import EmojiUtilsDefault from "../../../utils/EmojiUtils.tsx";
 import shared from "../../../design/shared.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef7701 from "../../../../_runtime/metro/07701__.js";
-import _modDef7702 from "../../../../_runtime/metro/07702__.js";
+import _modDef7797 from "../../../../_runtime/metro/07797__.js";
+import _modDef7798 from "../../../../_runtime/metro/07798__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
 
@@ -31,9 +31,9 @@ export default function Emoji(arg0) {
       if ("" !== uRL) {
         const obj4 = { resizeMode: "contain", style: fastImageStyle, placeholder: null, source: null, onError: null };
         if (tmpResult.isThemeDark(ThemeStore.theme)) {
-          let tmp9Result = _modDef7701;
+          let tmp9Result = _modDef7797;
         } else {
-          tmp9Result = _modDef7702;
+          tmp9Result = _modDef7798;
         }
         obj4.placeholder = tmp9Result;
         const obj5 = { uri: uRL };

@@ -48,7 +48,7 @@ function ReadyProfileSheetContent(arg0) {
   } else {
     const obj2 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: null };
     const obj3 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    const items1 = [closure_6(tmp3(12717), obj3)];
+    const items1 = [closure_6(tmp3(12832), obj3)];
     const obj4 = {
       application: shared.application,
       coverURL: null,
@@ -63,15 +63,15 @@ function ReadyProfileSheetContent(arg0) {
     const obj6 = { shared };
     const items2 = [closure_6(require("ConjureRecipientFrame").ConjureShareIncludes, obj6)];
     const obj7 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
-    items2[1] = closure_6(tmp3(12737), obj7);
+    items2[1] = closure_6(tmp3(12852), obj7);
     obj5.children = items2;
     obj4.actions = closure_7(require("Stack/Stack").Stack, obj5);
     const obj8 = { project: shared.project, guildId };
     obj4.footer = closure_6(Creator, obj8);
-    items1[1] = closure_6(tmp3(12713), obj4);
+    items1[1] = closure_6(tmp3(12828), obj4);
     obj2.children = items1;
     tmp10 = closure_7(View, obj2);
-    const tmp3Result = tmp3(12713);
+    const tmp3Result = tmp3(12828);
   }
   return tmp10;
 }
@@ -88,7 +88,7 @@ function Creator(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { state: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 }, notice: { flexShrink: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

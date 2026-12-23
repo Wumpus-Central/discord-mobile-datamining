@@ -3,8 +3,8 @@ import applyDefault from "../../_runtime/00012_apply.js";
 import Constants from "../Constants.tsx";
 import GlobalUtils from "GlobalUtils.tsx";
 import URLUtilsDefault from "URLUtils.tsx";
-import UrlAll from "../../_runtime/01385_Url.js";
-import ip from "../../_runtime/01384_ip.js";
+import UrlAll from "../../_runtime/01386_Url.js";
+import ip from "../../_runtime/01385_ip.js";
 import size from "../../_runtime/metro/00002__.js";
 
 function isDiscordDirectAssetUrl(shareURI) {

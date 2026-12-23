@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/agent_activity/native/ConjureNativeStatusStrip.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ConjurePublishTypes from "../../publish/ConjurePublishTypes.tsx";
 import useConjureRetryCountdownDefault from "../useConjureRetryCountdown.tsx";
@@ -137,10 +137,10 @@ function ThinkingIndicator(line) {
   return closure_9(ref2, obj3);
 }
 const View = fn(17).View;
-const AI_LOADER_CYCLE_MS = fn(15807).AI_LOADER_CYCLE_MS;
+const AI_LOADER_CYCLE_MS = fn(15924).AI_LOADER_CYCLE_MS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   row: {
     flexDirection: "row",
@@ -275,14 +275,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19482).thinkingLabel(obj3);
-  const tmp2Result = projectId(19482);
+  const thinkingLabelResult = projectId(19597).thinkingLabel(obj3);
+  const tmp2Result = projectId(19597);
   const tmp12 = useConjureRetryCountdownDefault(retry);
-  const thinkingLabelTextResult = projectId(19482).thinkingLabelText(thinkingLabelResult, retry, tmp12);
+  const thinkingLabelTextResult = projectId(19597).thinkingLabelText(thinkingLabelResult, retry, tmp12);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19482).runesUsedLabels(projectUsage);
-    const tmp2Result5 = tmp2(19482);
+    runesUsedLabelsResult = tmp2(19597).runesUsedLabels(projectUsage);
+    const tmp2Result5 = tmp2(19597);
   }
   let tmp15 = null != activity;
   if (tmp15) {
@@ -320,7 +320,7 @@ export default function ConjureNativeStatusStrip(projectId) {
           str3 = "text-feedback-critical";
         }
         const obj8 = { variant: "body-xs/medium", color: str3, children: connLabel };
-        tmp19Result3 = closure_8(tmp2(5827).Text, obj8);
+        tmp19Result3 = closure_8(tmp2(5923).Text, obj8);
       }
       items5[1] = tmp19Result3;
       let tmp17Result = null;
@@ -334,23 +334,23 @@ export default function ConjureNativeStatusStrip(projectId) {
           children: null,
         };
         const obj10 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
-        const items6 = [closure_8(tmp2(5827).Text, obj10)];
+        const items6 = [closure_8(tmp2(5923).Text, obj10)];
         const obj11 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        items6[1] = closure_8(tmp2(6040).CircleInformationIcon, obj11);
+        items6[1] = closure_8(tmp2(6136).CircleInformationIcon, obj11);
         obj9.children = items6;
-        tmp17Result = closure_9(tmp2(6933).PressableOpacity, obj9);
+        tmp17Result = closure_9(tmp2(7029).PressableOpacity, obj9);
       }
       items5[2] = tmp17Result;
       obj4.children = items5;
       return closure_9(View, obj4);
     }
   }
-  const tmp21 = thinkingLabelResult === projectId(19482).RECALLING_LINES[0];
+  const tmp21 = thinkingLabelResult === projectId(19597).RECALLING_LINES[0];
   let tmp22 = thinking;
   if (!thinking) {
     tmp22 = tmp21;
   }
-  const tmp23 = thinkingLabelResult === _modDef4434.rOmyii;
+  const tmp23 = thinkingLabelResult === _modDef4497.rOmyii;
   if (!tmp22) {
     tmp22 = tmp23;
   }
@@ -378,24 +378,24 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj12.accessibilityState = tmp24;
   if (tmp23) {
     if (null != retry) {
-      let retrySpokenLineResult = tmp2(19482).retrySpokenLine(retry);
-      const tmp2Result6 = tmp2(19482);
+      let retrySpokenLineResult = tmp2(19597).retrySpokenLine(retry);
+      const tmp2Result6 = tmp2(19597);
     }
     obj12.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
     if (thinking) {
       const intl = tmp2(1114).intl;
-      stringResult = intl.string(_modDef4434["0Kemnh"]);
+      stringResult = intl.string(_modDef4497["0Kemnh"]);
     }
     obj12.accessibilityHint = stringResult;
     obj12.disabled = !thinking;
     obj12.onPress = onToggleThinking;
     const obj14 = { line: thinkingLabelTextResult, rotating: tmp21, immediate: flag, retrying: tmp23 };
     obj12.children = closure_8(ThinkingIndicator, obj14);
-    tmp19Result4 = closure_8(tmp2(6933).PressableOpacity, obj12);
+    tmp19Result4 = closure_8(tmp2(7029).PressableOpacity, obj12);
   }
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;
   }
-  const tmp2Result4 = projectId(19482);
+  const tmp2Result4 = projectId(19597);
 }

@@ -8,9 +8,9 @@ import QuestUtils from "../../../quests/native/QuestUtils.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestHomeSection = fn(9810).QuestHomeSection;
+const QuestHomeSection = fn(9924).QuestHomeSection;
 const constants = fn(1073).CollectiblesMobileShopScreen;
-const PremiumTypes = fn(1393).PremiumTypes;
+const PremiumTypes = fn(1394).PremiumTypes;
 const context = noop.createContext({ analyticsPage: AnalyticsLocationDefault.ORB_WALLET });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletUtils.native.tsx");

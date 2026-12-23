@@ -25,7 +25,7 @@ function updateObserving() {
     _null = null;
   }
 }
-const isLaunched = fn(5481).isLaunched;
+const isLaunched = fn(5578).isLaunched;
 let c4 = null;
 class DeviceSilentModeManager extends tmp2 {
   constructor() {

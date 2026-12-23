@@ -281,8 +281,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(8977).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(8977);
+  const trackUserProfileAction = channel(9091).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(9091);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -315,9 +315,9 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(9403).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(9517).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(13011).MicrophoneIcon;
+      MicrophoneIcon = tmp2(13128).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;
@@ -325,11 +325,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7785).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7785).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7883).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7883).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7785), obj4);
-    const tmp6Result = trackUserProfileAction(7785);
+    closure_13(trackUserProfileAction(7883), obj4);
+    const tmp6Result = trackUserProfileAction(7883);
   }
   return tmp8;
 }
@@ -337,10 +337,10 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, VideoToggleState: closure_10 } = Constants);
 const Permissions = fn(1082).Permissions;
-const maxValue = fn(5503).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+const maxValue = fn(5600).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_15 = createStyles.createStyles({
   card: { paddingBottom: 0 },
   cardTitle: { marginBottom: 0 },

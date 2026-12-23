@@ -19,7 +19,7 @@ function setCampaignNitro(value) {
   }
   const result = OverridePremiumTypeActions.updateClientPremiumTypeOverride(value, UserStore.getCurrentUser());
 }
-const prop = fn(1393).PREMIUM_TYPE_OVERRIDE_OPTIONS;
+const prop = fn(1394).PREMIUM_TYPE_OVERRIDE_OPTIONS;
 let items = [
   { id: "actual", value: "actual", label: "Use actual Nitro status" },
   ...prop.map((id) => {
@@ -85,7 +85,7 @@ let closure_13 = module_560.create((arg0) => {
           if (2 === tmp9) {
             c3 = 1;
             if (closure_128_0 === sum) {
-              closure_129_0({ error: "Could not load campaigns. Staff access is required." });
+              closure_129_0({ error: "Could not load campaigns. Try again." });
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -169,8 +169,15 @@ export default function useCampaignDevTools() {
             closure_3 = tmp4;
             closure_130_0 = campaigns;
             closure_130_2 = undefined;
+            closure_130_3 = undefined;
             sum = sum + 1;
             closure_130_1 = sum;
+            const currentUser = authStore.getCurrentUser();
+            let id;
+            if (currentUser != null) {
+              id = currentUser.id;
+            }
+            closure_130_2 = id;
             dependencyMap(null);
             if (null == campaigns) {
               closure_1_13.setState({ componentsLoading: false });
@@ -220,40 +227,54 @@ export default function useCampaignDevTools() {
           const obj8 = { value, done: true };
           return obj8;
         } else {
-          closure_130_2 = value;
-          let flag = closure_130_1 === sum;
-          if (flag) {
-            const obj9 = { type: "CAMPAIGN_OVERRIDE_SET", promotionId: closure_130_0, endDate: null, components: null };
-            const found = closure_131_0.find((id) => id.id === closure_1_0);
-            end_date = undefined;
-            if (found != null) {
-              end_date = found.end_date;
+          closure_130_3 = value;
+          let tmp29 = closure_130_1 === sum;
+          if (tmp29) {
+            const currentUser1 = authStore.getCurrentUser();
+            let id1;
+            if (currentUser1 != null) {
+              id1 = currentUser1.id;
             }
-            endDate = end_date;
-            if (end_date == null) {
-              endDate = null;
+            let flag = id1 === closure_130_2;
+            if (flag) {
+              const obj9 = {
+                type: "CAMPAIGN_OVERRIDE_SET",
+                promotionId: closure_130_0,
+                endDate: null,
+                components: null,
+              };
+              const found = closure_131_0.find((id) => id.id === closure_1_0);
+              end_date = undefined;
+              if (found != null) {
+                end_date = found.end_date;
+              }
+              endDate = end_date;
+              if (end_date == null) {
+                endDate = null;
+              }
+              obj9.endDate = endDate;
+              obj9.components = closure_130_3.body;
+              endDate(tmp6[13]).dispatch(obj9);
+              closure_1_13.setState({ error: null });
+              flag = true;
+              const obj = endDate(tmp6[13]);
             }
-            obj9.endDate = endDate;
-            obj9.components = closure_130_2.body;
-            endDate(tmp6[13]).dispatch(obj9);
-            closure_1_13.setState({ error: null });
-            flag = true;
-            const obj = endDate(tmp6[13]);
+            tmp29 = flag;
           }
           c5 = 0;
           if (closure_130_1 === sum) {
             closure_1_13.setState({ componentsLoading: false });
           }
           c7 = 3;
-          const obj10 = { value: flag, done: true };
+          const obj10 = { value: tmp29, done: true };
           return obj10;
         }
-      } catch (tmp64) {
-        closure_4 = tmp64;
+      } catch (tmp74) {
+        closure_4 = tmp74;
         if (tmp5 === c5) {
           c7 = tmp3;
-          throw tmp64;
-        } else if (tmp2 === tmp66) {
+          throw tmp74;
+        } else if (tmp2 === tmp76) {
           c6 = tmp2;
         } else {
           c6 = tmp;
@@ -274,7 +295,7 @@ export default function useCampaignDevTools() {
   const items1 = [closure_7];
   const stateFromStoresArray = campaigns(504).useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
   let obj3 = campaigns(504);
-  const tmp8 = reload(18235)(stateFromStores, stateFromStoresArray);
+  const tmp8 = reload(18350)(stateFromStores, stateFromStoresArray);
   const items2 = [locale];
   stateFromStores1 = campaigns(504).useStateFromStores(items2, () => locale.locale);
   let end_date;
@@ -288,8 +309,8 @@ export default function useCampaignDevTools() {
   if (componentsLoading) {
     let items4 = [];
   } else {
-    items4 = tmp3(9762).campaignPreviewActions(tmp11, stateFromStoresArray, found);
-    const tmp3Result = tmp3(9762);
+    items4 = tmp3(9876).campaignPreviewActions(tmp11, stateFromStoresArray, found);
+    const tmp3Result = tmp3(9876);
   }
   let obj4 = campaigns(504);
   const items5 = [end_date];
@@ -348,8 +369,8 @@ export default function useCampaignDevTools() {
   obj5.previewActions = items4;
   if (!componentsLoading) {
     if (null != found) {
-      tmp3(9762).campaignDetails(found, stateFromStoresArray);
-      const tmp3Result4 = tmp3(9762);
+      tmp3(9876).campaignDetails(found, stateFromStoresArray);
+      const tmp3Result4 = tmp3(9876);
     }
     obj5.details = [];
     obj5.nitro = str;

@@ -1,13 +1,13 @@
 // discord_app/modules/people/web/SuggestionRow.messages.js
 import AssetJsonUtils from "../../asset_json/native/AssetJsonUtils.tsx";
-import _mod5051 from "../../../../_runtime/metro/05051__.js";
+import _mod5144 from "../../../../_runtime/metro/05144__.js";
 import module_1154_mod from "../../../../_runtime/metro/01154__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let module_1154 = module_1154_mod;
 const loader = module_1154.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod5051);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod5144);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

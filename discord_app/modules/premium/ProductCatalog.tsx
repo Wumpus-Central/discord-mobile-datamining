@@ -4,65 +4,65 @@ import PerksStateUtils from "perks_state/PerksStateUtils.tsx";
 import OverridePremiumTypeStore from "OverridePremiumTypeStore.tsx";
 
 require = fn;
-const PremiumTypes = fn(1393).PremiumTypes;
+const PremiumTypes = fn(1394).PremiumTypes;
 const logger = new LoggerDefault("ProductCatalog.tsx");
 const obj = {};
 const items = [
-  fn(1404).Perk.ANIMATED_EMOJIS,
-  fn(1404).Perk.EMOJIS_EVERYWHERE,
-  fn(1404).Perk.STICKERS_EVERYWHERE,
-  fn(1404).Perk.PROFILE_BADGES,
-  fn(1404).Perk.VIDEO_FILTER_ASSETS,
-  fn(1404).Perk.INCREASED_VIDEO_UPLOAD_QUALITY,
-  fn(1404).Perk.INCREASED_FILE_UPLOAD_SIZE,
-  fn(1404).Perk.APP_ICONS,
+  fn(1405).Perk.ANIMATED_EMOJIS,
+  fn(1405).Perk.EMOJIS_EVERYWHERE,
+  fn(1405).Perk.STICKERS_EVERYWHERE,
+  fn(1405).Perk.PROFILE_BADGES,
+  fn(1405).Perk.VIDEO_FILTER_ASSETS,
+  fn(1405).Perk.INCREASED_VIDEO_UPLOAD_QUALITY,
+  fn(1405).Perk.INCREASED_FILE_UPLOAD_SIZE,
+  fn(1405).Perk.APP_ICONS,
 ];
 const tmp2 = new LoggerDefault("ProductCatalog.tsx");
 obj[PremiumTypes.TIER_0] = new Set(items);
 const items1 = [
-  fn(1404).Perk.ANIMATED_EMOJIS,
-  fn(1404).Perk.EMOJIS_EVERYWHERE,
-  fn(1404).Perk.ANIMATED_AVATAR,
-  fn(1404).Perk.CUSTOM_DISCRIMINATOR,
-  fn(1404).Perk.PROFILE_BADGES,
-  fn(1404).Perk.BOOST_DISCOUNT,
-  fn(1404).Perk.STREAM_MID_QUALITY,
-  fn(1404).Perk.INCREASED_VIDEO_UPLOAD_QUALITY,
-  fn(1404).Perk.INCREASED_FILE_UPLOAD_SIZE,
-  fn(1404).Perk.APP_ICONS,
+  fn(1405).Perk.ANIMATED_EMOJIS,
+  fn(1405).Perk.EMOJIS_EVERYWHERE,
+  fn(1405).Perk.ANIMATED_AVATAR,
+  fn(1405).Perk.CUSTOM_DISCRIMINATOR,
+  fn(1405).Perk.PROFILE_BADGES,
+  fn(1405).Perk.BOOST_DISCOUNT,
+  fn(1405).Perk.STREAM_MID_QUALITY,
+  fn(1405).Perk.INCREASED_VIDEO_UPLOAD_QUALITY,
+  fn(1405).Perk.INCREASED_FILE_UPLOAD_SIZE,
+  fn(1405).Perk.APP_ICONS,
 ];
 const set = new Set(items);
 obj[PremiumTypes.TIER_1] = new Set(items1);
 const items2 = [
-  fn(1404).Perk.ANIMATED_EMOJIS,
-  fn(1404).Perk.EMOJIS_EVERYWHERE,
-  fn(1404).Perk.STICKERS_EVERYWHERE,
-  fn(1404).Perk.SOUNDBOARD_EVERYWHERE,
-  fn(1404).Perk.CUSTOM_CALL_SOUNDS,
-  fn(1404).Perk.ANIMATED_AVATAR,
-  fn(1404).Perk.CUSTOM_DISCRIMINATOR,
-  fn(1404).Perk.PREMIUM_GUILD_MEMBER_PROFILE,
-  fn(1404).Perk.PROFILE_BADGES,
-  fn(1404).Perk.PROFILE_PREMIUM_FEATURES,
-  fn(1404).Perk.CLIENT_THEMES,
-  fn(1404).Perk.BOOST_DISCOUNT,
-  fn(1404).Perk.FREE_BOOSTS,
-  fn(1404).Perk.STREAM_MID_QUALITY,
-  fn(1404).Perk.STREAM_HIGH_QUALITY,
-  fn(1404).Perk.INSTALL_PREMIUM_APPLICATIONS,
-  fn(1404).Perk.VIDEO_FILTER_ASSETS,
-  fn(1404).Perk.INCREASED_GUILD_LIMIT,
-  fn(1404).Perk.INCREASED_MESSAGE_LENGTH,
-  fn(1404).Perk.INCREASED_VIDEO_UPLOAD_QUALITY,
-  fn(1404).Perk.INCREASED_FILE_UPLOAD_SIZE,
-  fn(1404).Perk.APP_ICONS,
-  fn(1404).Perk.PREMIUM_COLLECTIBLES,
-  fn(1404).Perk.PREMIUM_TENURE_BADGE,
-  fn(1404).Perk.CUSTOM_TYPING_INDICATOR,
+  fn(1405).Perk.ANIMATED_EMOJIS,
+  fn(1405).Perk.EMOJIS_EVERYWHERE,
+  fn(1405).Perk.STICKERS_EVERYWHERE,
+  fn(1405).Perk.SOUNDBOARD_EVERYWHERE,
+  fn(1405).Perk.CUSTOM_CALL_SOUNDS,
+  fn(1405).Perk.ANIMATED_AVATAR,
+  fn(1405).Perk.CUSTOM_DISCRIMINATOR,
+  fn(1405).Perk.PREMIUM_GUILD_MEMBER_PROFILE,
+  fn(1405).Perk.PROFILE_BADGES,
+  fn(1405).Perk.PROFILE_PREMIUM_FEATURES,
+  fn(1405).Perk.CLIENT_THEMES,
+  fn(1405).Perk.BOOST_DISCOUNT,
+  fn(1405).Perk.FREE_BOOSTS,
+  fn(1405).Perk.STREAM_MID_QUALITY,
+  fn(1405).Perk.STREAM_HIGH_QUALITY,
+  fn(1405).Perk.INSTALL_PREMIUM_APPLICATIONS,
+  fn(1405).Perk.VIDEO_FILTER_ASSETS,
+  fn(1405).Perk.INCREASED_GUILD_LIMIT,
+  fn(1405).Perk.INCREASED_MESSAGE_LENGTH,
+  fn(1405).Perk.INCREASED_VIDEO_UPLOAD_QUALITY,
+  fn(1405).Perk.INCREASED_FILE_UPLOAD_SIZE,
+  fn(1405).Perk.APP_ICONS,
+  fn(1405).Perk.PREMIUM_COLLECTIBLES,
+  fn(1405).Perk.PREMIUM_TENURE_BADGE,
+  fn(1405).Perk.CUSTOM_TYPING_INDICATOR,
 ];
 const set1 = new Set(items1);
 obj[PremiumTypes.TIER_2] = new Set(items2);
-const items3 = [fn(1404).Perk.BOOST_DISCOUNT, fn(1404).Perk.FREE_BOOSTS, fn(1404).Perk.PREMIUM_TENURE_BADGE];
+const items3 = [fn(1405).Perk.BOOST_DISCOUNT, fn(1405).Perk.FREE_BOOSTS, fn(1405).Perk.PREMIUM_TENURE_BADGE];
 const set3 = new Set(items3);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/ProductCatalog.tsx");

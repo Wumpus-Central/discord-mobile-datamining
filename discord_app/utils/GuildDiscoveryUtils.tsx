@@ -1,7 +1,7 @@
 // discord_app/utils/GuildDiscoveryUtils.tsx
 import AnalyticsUtilsDefault from "AnalyticsUtils.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef1495 from "../../_runtime/metro/01495__.js";
+import _modDef1496 from "../../_runtime/metro/01496__.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import LurkingStore from "../modules/lurker_mode/LurkingStore.tsx";
 import GuildMemberCountStore from "../stores/GuildMemberCountStore.tsx";
@@ -247,7 +247,7 @@ let closure_13 = async function _getDiscoverableGuild() {
             const HTTP = HTTPUtils.HTTP;
             const request = { url: constants.GUILD_DISCOVERY, query: null, oldFormErrors: true, rejectWithError: true };
             const obj4 = { guild_ids };
-            request.query = _modDef1495.stringify(obj4);
+            request.query = _modDef1496.stringify(obj4);
             c5 = 2;
             c6 = 1;
             const obj5 = { value: HTTP.get(request), done: false };

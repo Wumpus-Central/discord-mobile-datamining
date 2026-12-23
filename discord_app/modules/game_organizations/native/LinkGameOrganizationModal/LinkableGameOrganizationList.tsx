@@ -1,7 +1,7 @@
 // discord_app/modules/game_organizations/native/LinkGameOrganizationModal/LinkableGameOrganizationList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2706 from "../../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2769 from "../../../game_organization_invites/GameOrganizationInvites.messages.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   card: {
     padding: 0,
@@ -181,7 +181,7 @@ let closure_8 = noop.memo(function LinkableGameOrganizationCard(gameOrganization
   } else {
     const intl = util.intl;
     const obj13 = { count: memberCount, max: maxMembers };
-    StringResult = intl.formatToPlainString(_modDef2706.VuENGl, obj13);
+    StringResult = intl.formatToPlainString(_modDef2769.VuENGl, obj13);
   }
 });
 const size = fn(2);

@@ -1,7 +1,7 @@
 // discord_app/modules/game_organizations/getSelectableChannelsForLobby.tsx
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
-const constants = fn(20991).GameOrganizationChannelLinkType;
+const constants = fn(21112).GameOrganizationChannelLinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/getSelectableChannelsForLobby.tsx");
 

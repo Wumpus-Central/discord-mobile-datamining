@@ -6,7 +6,7 @@ import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
 
 require = fn;
-const SoundboardStyleConstants = fn(19144);
+const SoundboardStyleConstants = fn(19262);
 ({ SOUNDS_PER_ROW: closure_6, SOUND_ROW_PADDING: metroImportDefault } = SoundboardStyleConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardHooks.tsx");
@@ -52,12 +52,12 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
               const obj5 = { value, done: true };
               return obj5;
             } else if (c0) {
-              const FrecencyUserSettingsActionCreators = shouldFetch(5132).FrecencyUserSettingsActionCreators;
-              shouldFetch(5391).ignoreErrors(FrecencyUserSettingsActionCreators.loadIfNecessary());
-              const obj2 = shouldFetch(5391);
+              const FrecencyUserSettingsActionCreators = shouldFetch(5229).FrecencyUserSettingsActionCreators;
+              shouldFetch(5488).ignoreErrors(FrecencyUserSettingsActionCreators.loadIfNecessary());
+              const obj2 = shouldFetch(5488);
               c1 = 1;
               c0 = 1;
-              const obj6 = { value: shouldFetch(12170).maybeFetchSoundboardSounds(), done: false };
+              const obj6 = { value: shouldFetch(12284).maybeFetchSoundboardSounds(), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {

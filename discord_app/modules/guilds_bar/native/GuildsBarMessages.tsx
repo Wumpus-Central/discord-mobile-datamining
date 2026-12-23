@@ -52,9 +52,9 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: "heading-xxl/semibold",
-    externalChildren: "text-overlay-light",
-    expandedChildren: 2,
+    label: "en-DK",
+    externalChildren: "en-150",
+    expandedChildren: "bot",
     children: null,
   };
   const tmp6 = useGuildsBarBottomRightBadgeDefault({ mentionCount: 0 });
@@ -72,9 +72,9 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: "heading-xxl/semibold",
-    externalChildren: "text-overlay-light",
-    expandedChildren: 2,
+    label: "en-DK",
+    externalChildren: "en-150",
+    expandedChildren: "bot",
     children: null,
   });
 });

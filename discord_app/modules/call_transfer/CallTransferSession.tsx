@@ -58,7 +58,7 @@ function getOtherDeviceCall(channelId) {
     return null;
   }
 }
-const GAME_CONSOLE_SESSIONS = fn(8009).GAME_CONSOLE_SESSIONS;
+const GAME_CONSOLE_SESSIONS = fn(8107).GAME_CONSOLE_SESSIONS;
 let items = [AuthenticationStore, ChannelStore, GameConsoleStore, RTCConnectionStore, SessionsStore, VoiceStateStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferSession.tsx");

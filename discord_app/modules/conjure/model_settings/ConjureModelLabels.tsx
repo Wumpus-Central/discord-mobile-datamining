@@ -1,30 +1,30 @@
 // discord_app/modules/conjure/model_settings/ConjureModelLabels.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureModelLabels.tsx");
 
 export function modelTierMessage(value) {
   if ("simple" === value) {
-    return _modDef4434["/tlOR5"];
+    return _modDef4497["/tlOR5"];
   } else if ("balanced" === value) {
-    return _modDef4434.wNhuGQ;
+    return _modDef4497.wNhuGQ;
   } else if ("complex" === value) {
-    return _modDef4434.FxoUwB;
+    return _modDef4497.FxoUwB;
   } else {
     return null;
   }
 }
 export function tierTooltip(title, arg1) {
   if ("simple" === arg1) {
-    let prop = _modDef4434["/tlOR5"];
+    let prop = _modDef4497["/tlOR5"];
   } else if ("balanced" === arg1) {
-    prop = _modDef4434.wNhuGQ;
+    prop = _modDef4497.wNhuGQ;
   } else {
     prop = null;
     if ("complex" === arg1) {
-      prop = _modDef4434.FxoUwB;
+      prop = _modDef4497.FxoUwB;
     }
   }
   if (null != prop) {

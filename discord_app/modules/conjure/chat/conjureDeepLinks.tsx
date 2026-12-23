@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/chat/conjureDeepLinks.tsx
-import _modDef2076 from "../../../../_runtime/metro/02076__.js";
+import _modDef2077 from "../../../../_runtime/metro/02077__.js";
 import ConjureLiveDestinationTypes from "../destinations/ConjureLiveDestinationTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -53,7 +53,7 @@ export function stripConjureDeepLinks(body) {
 export function createConjureDeepLinkRule(arg0) {
   closure_0 = arg0;
   return {
-    order: _modDef2076.defaultRules.autolink.order - 0.5,
+    order: _modDef2077.defaultRules.autolink.order - 0.5,
     requiredFirstCharacters: ["[", "<", "c"],
     match(arg0) {
       return regex.exec(arg0);
@@ -61,9 +61,9 @@ export function createConjureDeepLinkRule(arg0) {
     parse(arg0) {
       if (null != arg0[1]) {
         if (null != arg0[2]) {
-          const obj2 = { label: arg0[1], target: closure_0(11058).parseConjureDeepLink(arg0[2]) };
+          const obj2 = { label: arg0[1], target: closure_0(11172).parseConjureDeepLink(arg0[2]) };
           let obj = obj2;
-          const obj3 = closure_0(11058);
+          const obj3 = closure_0(11172);
         }
         return obj;
       }
@@ -74,12 +74,12 @@ export function createConjureDeepLinkRule(arg0) {
       if (str == null) {
         str = "";
       }
-      let str3 = str.slice(closure_0(11058).CONJURE_DEEP_LINK_SCHEME.length).split(/[/?#]/, 1)[0];
+      let str3 = str.slice(closure_0(11172).CONJURE_DEEP_LINK_SCHEME.length).split(/[/?#]/, 1)[0];
       if (str3 == null) {
         str3 = "";
       }
       obj = { label: null, target: null };
-      const str2 = str.slice(closure_0(11058).CONJURE_DEEP_LINK_SCHEME.length);
+      const str2 = str.slice(closure_0(11172).CONJURE_DEEP_LINK_SCHEME.length);
       obj.label = str3.replace(/[_-]+/g, " ").trim();
       const str4 = str3.replace(/[_-]+/g, " ");
     },

@@ -153,13 +153,13 @@ let closure_17 = async function _setActiveAudioDevice() {
   })();
 };
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
-const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5600).MediaEngineContextTypes;
 const nativeEventEmitter = new fn(17).NativeEventEmitter(NativeAudioManagerModuleDefault);
 let closure_8 = new LoggerDefault("AudioManagerStore");
 let global = [];
-let NativeAudioManagerModule = fn(9384);
+let NativeAudioManagerModule = fn(9498);
 global = NativeAudioManagerModule.getInvalidAndroidDevice();
-NativeAudioManagerModule = fn(9384);
+NativeAudioManagerModule = fn(9498);
 let device = NativeAudioManagerModule.getInvalidAndroidDevice();
 let c12 = false;
 const Store = initializeDefault.Store;

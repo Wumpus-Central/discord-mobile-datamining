@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ Image: closure_4, PixelRatio: hasOwnProperty } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7786).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7884).UserProfileThemeTypes;
 const map = new Map();
 const map1 = new Map();
 let size = fn(2);
@@ -17,15 +17,15 @@ export default function useProfileFrameLayerAsset(width) {
   dependencyMap = undefined;
   let ratio;
   ({ skuId, layer } = width);
-  let obj = collectiblesItemAssetUrl(2114);
+  let obj = collectiblesItemAssetUrl(2115);
   collectiblesItemAssetUrl = obj.getCollectiblesItemAssetUrl({
     skuId,
-    assetFormat: collectiblesItemAssetUrl(2114).CollectiblesItemAssetFormat.STATIC,
+    assetFormat: collectiblesItemAssetUrl(2115).CollectiblesItemAssetFormat.STATIC,
     assetId: layer.id,
   });
   const obj2 = {
     skuId,
-    assetFormat: collectiblesItemAssetUrl(2114).CollectiblesItemAssetFormat.STATIC,
+    assetFormat: collectiblesItemAssetUrl(2115).CollectiblesItemAssetFormat.STATIC,
     assetId: layer.id,
   };
   [tmp3, c1] = ratio(noop.useState(null), 2);

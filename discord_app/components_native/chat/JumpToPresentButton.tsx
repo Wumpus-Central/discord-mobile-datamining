@@ -8,11 +8,11 @@ import MessageStore from "../../stores/MessageStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let useChatBottomManagerUIStore = fn(10021);
+let useChatBottomManagerUIStore = fn(10135);
 ({ useChatInputContainerHeight: closure_4, useSmallSuggestionBarHeight: hasOwnProperty } = useChatBottomManagerUIStore);
 let useChatBottomManagerUIStore = useChatBottomManagerUIStore_mod;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: {
     borderRadius: nativeDefault.radii.round,
@@ -22,7 +22,7 @@ let obj2 = {
   containerIOS: { bottom: "100%", pointerEvents: "box-none" },
 };
 let closure_10 = createStyles.createStyles(obj2);
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let closure_11 = PlatformUtils.isIOS()
   ? (View) => {
       const obj = { marginBottom: null };
@@ -62,10 +62,10 @@ export default function JumpToPresentButton(channelId) {
     return tmp;
   });
   const obj = channelId(504);
-  const isVoicePanelMounted = channelId(11956).useIsVoicePanelMounted(channelId);
-  const obj2 = channelId(11956);
-  const isVoicePanelOpen = channelId(11956).useIsVoicePanelOpen(channelId);
-  const obj3 = channelId(11956);
+  const isVoicePanelMounted = channelId(12070).useIsVoicePanelMounted(channelId);
+  const obj2 = channelId(12070);
+  const isVoicePanelOpen = channelId(12070).useIsVoicePanelOpen(channelId);
+  const obj3 = channelId(12070);
   const items1 = [MessageStore];
   const stateFromStores = channelId(504).useStateFromStores(
     items1,
@@ -92,15 +92,15 @@ export default function JumpToPresentButton(channelId) {
   const items3 = [tmp.container, tmp10];
   obj5.style = items3;
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13604), onPress: channelId.onJumpToPresent };
-    let tmp12Result = jsx(screenIndex(13603), {
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13721), onPress: channelId.onJumpToPresent };
+    let tmp12Result = jsx(screenIndex(13720), {
       accessibilityLabel: stringResult,
-      icon: screenIndex(13604),
+      icon: screenIndex(13721),
       onPress: channelId.onJumpToPresent,
     });
-    const tmp16 = screenIndex(13603);
+    const tmp16 = screenIndex(13720);
   } else {
-    tmp12Result = jsx(tmp3(13605).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = jsx(tmp3(13722).MemoedVoicePanelDismissChatButton, {});
   }
   obj5.children = tmp12Result;
   return <View style={null}>{null}</View>;

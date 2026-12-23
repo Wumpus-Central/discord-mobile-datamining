@@ -14,7 +14,7 @@ import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
 import TableRowTrailingText from "../../../design/components/TableRow/native/TableRowTrailingText.native.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import Form from "../../../design/void/Form/native/index.tsx";
-import _modDef8768 from "../../../../_runtime/metro/08768__.js";
+import _modDef8872 from "../../../../_runtime/metro/08872__.js";
 import StickerDefault from "../../stickers/native/Sticker.tsx";
 import StickersHooks from "../../stickers/StickersHooks.tsx";
 import ChannelAutocompleteEmojiUpsellDefault from "../../channel_text_area/native/ChannelAutocompleteEmojiUpsell.tsx";
@@ -34,10 +34,10 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_8, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   row: {
-    height: fn(11410).AUTOCOMPLETE_ROW_HEIGHT,
+    height: fn(11524).AUTOCOMPLETE_ROW_HEIGHT,
     paddingVertical: 0,
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   },
@@ -56,7 +56,7 @@ let obj2 = {
   labelRow: null,
 };
 let obj3 = {
-  height: fn(11410).AUTOCOMPLETE_ROW_HEIGHT,
+  height: fn(11524).AUTOCOMPLETE_ROW_HEIGHT,
   paddingVertical: 0,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
@@ -133,8 +133,8 @@ export default {
       nick = stateFromStores;
     }
     if (nick == null) {
-      nick = guildId(5499).getName(user);
-      const obj3 = guildId(5499);
+      nick = guildId(5596).getName(user);
+      const obj3 = guildId(5596);
     }
     obj2.label = closure_9(AutocompleteLabel, { text: nick });
     const obj = user(504);
@@ -149,12 +149,12 @@ export default {
     const items1 = [,];
     ({ trailing: arr2[0], username: arr2[1] } = tmp);
     obj5.usernameStyle = items1;
-    obj2.trailing = closure_9(guildId(9377), obj5);
-    return closure_9(user(8320).FormRow, obj2);
+    obj2.trailing = closure_9(guildId(9491), obj5);
+    return closure_9(user(8418).FormRow, obj2);
   },
   Global(arg0) {
     ({ text, badge } = arg0);
-    ({ description, onPress } = arg0);
+    ({ description, showDescription, onPress } = arg0);
     const obj = { onPress, accessibilityRole: "menuitem", label: null, trailing: null };
     if (null != badge) {
       const obj2 = { style: tmp.labelRow, children: null };
@@ -167,7 +167,12 @@ export default {
       tmp2Result = React6(AutocompleteLabel, obj4);
     }
     obj.label = tmp2Result;
-    obj.trailing = React6(TableRowTrailingText.TableRowTrailingText, { text: description });
+    let tmp2Result2;
+    if (showDescription) {
+      const obj5 = { text: description };
+      tmp2Result2 = React6(TableRowTrailingText.TableRowTrailingText, obj5);
+    }
+    obj.trailing = tmp2Result2;
     return React6(TableRow.TableRow, obj);
   },
   Role(colorString) {
@@ -183,19 +188,21 @@ export default {
     const tmp = closure_11();
     items[1] = tmp5;
     obj.label = React6(Form.FormRow.Label, { style: items, text: "@" + name });
-    let str = "";
+    let tmp2Result;
     if (showDescription) {
+      const obj4 = { text: null };
       const intl = util.intl;
-      str = intl.string(util.t.HrUmDH);
+      obj4.text = intl.string(util.t.HrUmDH);
+      tmp2Result = React6(TableRowTrailingText.TableRowTrailingText, obj4);
     }
-    obj.trailing = React6(TableRowTrailingText.TableRowTrailingText, { text: str });
+    obj.trailing = tmp2Result;
     return React6(TableRow.TableRow, obj);
   },
   Channel(onPress) {
     ({ channel, category } = onPress);
     const tmp = closure_11();
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8768;
+      let channelIconWithGuild = _modDef8872;
     } else {
       channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, tmp2);
     }

@@ -218,16 +218,16 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5230).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5327).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
 
 export { conjureProductionBotUserId };
 export { conjurePreviewBotUserId };
-export function readConjureBotInGuild(project, c2) {
-  closure_0 = c2;
-  if (null == c2) {
+export function readConjureBotInGuild(project, guild_id) {
+  closure_0 = guild_id;
+  if (null == guild_id) {
     return null;
   } else {
     const application = ApplicationStore.getApplication(project.application_id);
@@ -355,7 +355,7 @@ export function readConjureAppServerPresence(project) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5454);
+              obj2 = application_id(5551);
             }
             str2 = tmp7;
           }

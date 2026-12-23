@@ -11,8 +11,8 @@ const MAX_TIMEOUT_MS = fn(1071).MAX_TIMEOUT_MS;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/hooks/useTrialOffer.tsx");
 
-export function useTrialOffer(React3) {
-  _require = React3;
+export function useTrialOffer(stateFromStores) {
+  _require = stateFromStores;
   items = [UserOfferStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => UserOfferStore.getUserTrialOffer(closure_0));
   let hasExpired;
@@ -21,7 +21,7 @@ export function useTrialOffer(React3) {
   }
   let tmp5 = null;
   if (true === hasExpired) {
-    tmp5 = React3;
+    tmp5 = stateFromStores;
   }
   const tmp6 = _slicedToArray(noop.useState(tmp5), 2);
   _slicedToArray = tmp6[1];
@@ -29,17 +29,17 @@ export function useTrialOffer(React3) {
   const obj = require("initialize");
   const obj3 = noop;
   const items1 = [UserStore];
-  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => React3(stateFromStores[6]).isPremium(currentUser.getCurrentUser()));
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => stateFromStores(stateFromStores[6]).isPremium(currentUser.getCurrentUser()));
   let result = !stateFromStores1;
   if (stateFromStores1) {
     result = UserOfferStore.canFractionalPremiumUserUseOffer();
   }
-  const items2 = [null != React3 && tmp6[0] === React3, stateFromStores];
+  const items2 = [null != stateFromStores && tmp6[0] === stateFromStores, stateFromStores];
   const effect = obj3.useEffect(() => {
     if (!closure_3) {
       if (null != stateFromStores) {
         if (stateFromStores.hasAcknowledged) {
-          const timeout = new React3(stateFromStores[7]).Timeout();
+          const timeout = new stateFromStores(stateFromStores[7]).Timeout();
           if (null != stateFromStores) {
             let num = 0;
             if (null != stateFromStores.expiresAt) {
@@ -88,7 +88,7 @@ export function useTrialOffer(React3) {
                             }
                             if (closure_1_0 != null) {
                               let _Math = Math;
-                              closure_1_0.start(Math.min(num, closure_3_6), /* F142757 */ function() { ... });
+                              closure_1_0.start(Math.min(num, closure_3_6), /* F143324 */ function() { ... });
                             }
                           }
                         });
@@ -105,7 +105,7 @@ export function useTrialOffer(React3) {
     }
   }, items2);
   let tmp11 = null;
-  if (!(null != React3 && tmp6[0] === React3)) {
+  if (!(null != stateFromStores && tmp6[0] === stateFromStores)) {
     tmp11 = null;
     if (result) {
       tmp11 = stateFromStores;

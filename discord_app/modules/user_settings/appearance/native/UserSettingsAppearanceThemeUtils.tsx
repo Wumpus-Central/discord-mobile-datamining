@@ -14,7 +14,7 @@ import ThemeStore from "../../ThemeStore.tsx";
 require = fn;
 const SystemThemeState = fn(1197).SystemThemeState;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const constants = fn(1393).AnalyticsPremiumFeatureNames;
+const constants = fn(1394).AnalyticsPremiumFeatureNames;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/appearance/native/UserSettingsAppearanceThemeUtils.tsx");
 

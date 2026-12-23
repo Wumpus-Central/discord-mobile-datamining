@@ -28,12 +28,12 @@ function handleSetActiveCommand() {
 }
 const obj = {
   show: false,
-  entrypoint: fn(11086).AppLauncherEntrypoint.NONE,
-  lastShownEntrypoint: fn(11086).AppLauncherEntrypoint.NONE,
+  entrypoint: fn(11200).AppLauncherEntrypoint.NONE,
+  lastShownEntrypoint: fn(11200).AppLauncherEntrypoint.NONE,
   activeViewType: null,
   activeChannelId: null,
-  closeReason: fn(11086).AppLauncherCloseReason.DISMISSED,
-  initialState: "round",
+  closeReason: fn(11200).AppLauncherCloseReason.DISMISSED,
+  initialState: "backgroundColor",
 };
 const Store = initializeDefault.Store;
 class AppLauncherStore extends Store {}

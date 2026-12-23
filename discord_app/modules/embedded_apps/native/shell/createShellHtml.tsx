@@ -1,6 +1,6 @@
 // discord_app/modules/embedded_apps/native/shell/createShellHtml.tsx
 import bridgeProtocol from "../../../../../discord_common/js/packages/embedded-app-shims/src/native-shell/bridgeProtocol.tsx";
-import _modDef14650 from "../../../../../_runtime/metro/14650__.js";
+import _modDef14767 from "../../../../../_runtime/metro/14767__.js";
 import EmbeddedAppConstants from "../../EmbeddedAppConstants.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -30,7 +30,7 @@ export function createShellHtml(shimVersion) {
       ");\n            }\n          });\n      </script>";
   }
   if (2 === shimVersion.shimVersion) {
-    const tmp8 = _modDef14650;
+    const tmp8 = _modDef14767;
     const _JSON2 = JSON;
     const _JSON3 = JSON;
     const json = JSON.stringify(shellBridgeSecret);

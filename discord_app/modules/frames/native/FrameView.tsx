@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import ConjureProjectStore from "../../conjure/projects/ConjureProjectStore.tsx";
 
 require = fn;
-const FrameLayoutModes = fn(5481).FrameLayoutModes;
+const FrameLayoutModes = fn(5578).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");

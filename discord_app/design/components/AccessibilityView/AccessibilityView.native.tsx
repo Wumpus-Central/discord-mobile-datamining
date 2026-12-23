@@ -1,7 +1,7 @@
 // discord_app/design/components/AccessibilityView/AccessibilityView.native.tsx
 import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
-import 01661__ from "../../../../_runtime/metro/01661__.js";
+import 01662__ from "../../../../_runtime/metro/01662__.js";
 
 class AccessibilityView {
   constructor(arg0) {
@@ -41,7 +41,7 @@ class AccessibilityView {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const animatedComponent = module_1661.createAnimatedComponent(AccessibilityView);
+const animatedComponent = module_1662.createAnimatedComponent(AccessibilityView);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/AccessibilityView/AccessibilityView.native.tsx");
 

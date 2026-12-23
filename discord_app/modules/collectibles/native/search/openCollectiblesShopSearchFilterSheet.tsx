@@ -1,5 +1,5 @@
 // discord_app/modules/collectibles/native/search/openCollectiblesShopSearchFilterSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
@@ -18,7 +18,7 @@ export function openCollectiblesShopSearchFilterSheet(arg0) {
   );
   const obj3 = ActionSheetActionCreatorsDefault;
   obj3.openLazy(
-    asyncRequireImpl(18425, dependencyMap.paths),
+    asyncRequireImpl(18540, dependencyMap.paths),
     CollectiblesShopSearchFilterSheetUtils.COLLECTIBLES_SHOP_SEARCH_FILTER_SHEET_KEY,
     { analyticsContext, onClose: obj.onClose },
   );

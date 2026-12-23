@@ -10,7 +10,7 @@ import utils_ChannelUtils from "../../../../../utils/native/ChannelUtils.tsx";
 import Pressables from "../../../../../design/void/Pressables/native/Pressables.tsx";
 import GroupDMAvatarDefault from "../../../../group_dm/native/GroupDMAvatar.tsx";
 import UsernameWithEffectsDefault from "../../../../display_name_styles/native/UsernameWithEffects.tsx";
-import _modDef12125 from "../../../../../../_runtime/metro/12125__.js";
+import _modDef12239 from "../../../../../../_runtime/metro/12239__.js";
 import GuildActionSheetMemberCount from "../../../../guild_action_sheet/native/components/GuildActionSheetMemberCount.tsx";
 import AppChannelIconDefault from "../../../../app_channels/native/AppChannelIcon.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
@@ -56,7 +56,7 @@ function TitleWrapper(headerAccessibilityLabel) {
 function ChannelTitleArrow() {
   const tmp = closure_11();
   return React5(native.Icon, {
-    source: _modDef12125,
+    source: _modDef12239,
     size: native.Icon.Sizes.REFRESH_SMALL_16,
     style: closure_11().arrowIcon,
   });
@@ -221,7 +221,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Platform } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_11 = createStyles.createStyles(() => {
   const obj = {
     wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 },

@@ -1106,11 +1106,11 @@ export default {
                 }
                 closure_19 = {};
                 { picks: null }.picks = tmp3.getPicks();
-                const discoverRequestGuard = _null(9068).discoverRequestGuard;
-                discoverRequestGuard.observeGate(_null(9069).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
-                const discoverRequestGuard2 = _null(9068).discoverRequestGuard;
+                const discoverRequestGuard = _null(9182).discoverRequestGuard;
+                discoverRequestGuard.observeGate(_null(9183).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+                const discoverRequestGuard2 = _null(9182).discoverRequestGuard;
                 discoverRequestGuard2.commitPicker();
-                const discoverRequestGuard3 = _null(9068).discoverRequestGuard;
+                const discoverRequestGuard3 = _null(9182).discoverRequestGuard;
                 authSessionIdHash = tmp48.getAuthSessionIdHash();
                 let _null2 = authSessionIdHash;
                 if (authSessionIdHash == null) {
@@ -1119,7 +1119,7 @@ export default {
                 const clearDiscoverSnapshot = tmp66.clearDiscoverSnapshot;
                 dependencyMap = clearDiscoverSnapshot;
                 const obj7 = { picks: null };
-                const obj8 = _null(9069);
+                const obj8 = _null(9183);
                 if (clearDiscoverSnapshot == null) {
                   dependencyMap = false;
                 }
@@ -1152,7 +1152,7 @@ export default {
                   currentUser = 1;
                   const _Date = Date;
                   closure_131_2 = Date.now();
-                  const HTTP = tmp38(1288).HTTP;
+                  const HTTP = tmp38(1289).HTTP;
                   const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: null, rejectWithError: false };
                   const obj12 = { refresh: obj.forceRefresh };
                   request.query = obj12;
@@ -1161,9 +1161,9 @@ export default {
                   const obj13 = { value: HTTP.get(request), done: false };
                   return obj13;
                 }
-                tmp38Result = tmp38(9069);
+                tmp38Result = tmp38(9183);
               }
-              obj9 = _null(9080);
+              obj9 = _null(9194);
             }
           } else {
             if (1 === tmp8) {

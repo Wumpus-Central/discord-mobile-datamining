@@ -1,7 +1,6 @@
 // discord_app/modules/conjure/server_widgets/native/turnOnConjureServerWidget.tsx
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import toastUtils from "../../../../design/mana/components/Toast/toastUtils.native.tsx";
 import ApplicationUtils from "../../../../utils/native/ApplicationUtils.tsx";
 import conjureServerWidgetConsent from "../conjureServerWidgetConsent.tsx";
 import ActionSheetStore from "../../../action_sheet/native/ActionSheetStore.tsx";
@@ -11,31 +10,29 @@ const ConjureServerWidgetConsentSheet = "ConjureServerWidgetConsentSheet";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/server_widgets/native/turnOnConjureServerWidget.tsx");
 
-export default function turnOnConjureServerWidget(clientId, onTurnedOn, arg2, fn) {
+export default function turnOnConjureServerWidget(clientId, arg1, arg2, fn) {
   try {
-    (function openConsentPrompt(clientId, onTurnedOn, arg2) {
-      const obj = conjureServerWidgetConsent;
-      const conjureServerWidgetConsentRequest = obj.getConjureServerWidgetConsentRequest(
+    (function openConsentPrompt(clientId, arg1, arg2) {
+      const conjureServerWidgetConsentRequest = conjureServerWidgetConsent.getConjureServerWidgetConsentRequest(
         clientId,
-        { onTurnedOn, showToast: toastUtils.showToast },
+        arg1,
         arg2,
       );
       if (null != conjureServerWidgetConsentRequest) {
         if (open.isOpen()) {
-          const obj4 = ActionSheetActionCreatorsDefault;
-          const tmp6 = asyncRequireImpl(7971, dependencyMap.paths);
-          const obj3 = {};
+          const obj3 = ActionSheetActionCreatorsDefault;
+          const tmp6 = asyncRequireImpl(dependencyMap[3], dependencyMap.paths);
+          const obj2 = {};
           const merged = Object.assign(conjureServerWidgetConsentRequest);
-          obj3.sheetKey = sheetKey;
-          obj3.disableHapticOnOpen = true;
-          obj4.openLazy(tmp6, sheetKey, obj3, "stack");
+          obj2.sheetKey = sheetKey;
+          obj2.disableHapticOnOpen = true;
+          obj3.openLazy(tmp6, sheetKey, obj2, "stack");
         } else {
           ApplicationUtils.openOAuth2Modal(conjureServerWidgetConsentRequest);
           const tmpResult = ApplicationUtils;
         }
       }
-      const obj2 = { onTurnedOn, showToast: toastUtils.showToast };
-    })(clientId, onTurnedOn, arg2);
+    })(clientId, arg1, arg2);
     if (fn != null) {
       fn();
     }

@@ -1,6 +1,6 @@
 // discord_app/modules/activities/ActivitySessionAnalytics.tsx
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../_runtime/01272_v1.js";
+import v1 from "../../../_runtime/01273_v1.js";
 import PlatformUtils from "../../utils/PlatformUtils.tsx";
 import ThermalUtilsDefault from "../device/ThermalUtils.native.tsx";
 import MonitoringAgentDefault from "../monitoring/MonitoringAgent.tsx";

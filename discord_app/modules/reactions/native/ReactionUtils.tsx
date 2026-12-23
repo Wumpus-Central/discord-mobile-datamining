@@ -1,5 +1,5 @@
 // discord_app/modules/reactions/native/ReactionUtils.tsx
-import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02128_asyncRequireImpl.js";
 import ReactionUtils from "../ReactionUtils.tsx";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
 import AlertActionCreatorsDefault from "../../../actions/AlertActionCreators.tsx";
@@ -7,8 +7,8 @@ import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSh
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../haptics/HapticFeedbackTypes.tsx";
 import ReactionActionCreators from "../ReactionActionCreators.tsx";
-import _modDef11886 from "../../../../_runtime/metro/11886__.js";
-import _modDef11887 from "../../../../_runtime/metro/11887__.js";
+import _modDef12000 from "../../../../_runtime/metro/12000__.js";
+import _modDef12001 from "../../../../_runtime/metro/12001__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import MessageStore from "../../../stores/MessageStore.tsx";
 import SelectedGuildStore from "../../../stores/SelectedGuildStore.tsx";
@@ -19,14 +19,14 @@ const require = globalThis.__r;
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsPages: closure_8, AnalyticsSections: closure_9 } = Constants);
-const EmojiIntention = fn(1394).EmojiIntention;
+const EmojiIntention = fn(1395).EmojiIntention;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(8530).ReactionTypes.NORMAL] = _modDef11886;
-obj[fn(8530).ReactionTypes.BURST] = _modDef11887;
+obj[fn(8628).ReactionTypes.NORMAL] = _modDef12000;
+obj[fn(8628).ReactionTypes.BURST] = _modDef12001;
 let obj2 = {};
-obj2[fn(8530).ReactionTypes.NORMAL] = fn(9605).ReactionIcon;
-obj2[fn(8530).ReactionTypes.BURST] = fn(10222).SuperReactionIcon;
+obj2[fn(8628).ReactionTypes.NORMAL] = fn(9719).ReactionIcon;
+obj2[fn(8628).ReactionTypes.BURST] = fn(10336).SuperReactionIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/native/ReactionUtils.tsx");
 
@@ -37,7 +37,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
       openLazyResult = ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(11848, dependencyMap.paths),
+        asyncRequireImpl(11962, dependencyMap.paths),
         "SuperReactionUpsellActionSheet",
         obj3,
       );
@@ -159,14 +159,14 @@ export function handleViewReactions(isPoll) {
     const obj4 = { messageId, channelId, emoji: isPoll.emoji };
     const obj6 = ActionSheetActionCreatorsDefault;
     const merged2 = Object.assign(merged);
-    obj6.openLazy(asyncRequireImpl(11868, dependencyMap.paths), "MessageReactions", obj4);
-    const tmp19 = asyncRequireImpl(11868, dependencyMap.paths);
+    obj6.openLazy(asyncRequireImpl(11982, dependencyMap.paths), "MessageReactions", obj4);
+    const tmp19 = asyncRequireImpl(11982, dependencyMap.paths);
   }
   FORUM_CHANNEL_POST = constants2.FORUM_CHANNEL_POST;
   tmp4 = isPrivateResult ? React5.DM_CHANNEL : React5.GUILD_CHANNEL;
 }
 export function handleViewPreviewReactions(id2, id, emoji) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11885, dependencyMap.paths), "MessagePreviewReactions", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11999, dependencyMap.paths), "MessagePreviewReactions", {
     messageId: id2,
     channelId: id,
     emoji,

@@ -1,9 +1,9 @@
 // discord_app/design/void/CutoutableAvatarImage/native/CutoutableAvatarImage.tsx
 import LoggerDefault from "../../../../modules/debug/Logger.tsx";
 import discord_common_shallowEqualDefault from "../../../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
-import v1 from "../../../../../_runtime/01272_v1.js";
+import v1 from "../../../../../_runtime/01273_v1.js";
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import ClipView from "../../../components/Icon/native/ClipView.tsx";
@@ -13,8 +13,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const ClipViewDefault = ClipView;
 
-const inlineStyles = Circle(8176);
-const inlineStylesDefault = tmp9(8176);
+const inlineStyles = Circle(8274);
+const inlineStylesDefault = tmp9(8274);
 require = fn;
 function StaticNativeCutoutAvatarImage(cutout) {
   cutout = cutout.cutout;
@@ -113,8 +113,8 @@ function AnimatedNativeCutoutAvatarImage(cutout) {
   CutoutableAvatarImageTsx1.__closure = items1;
   CutoutableAvatarImageTsx1.__workletHash = 3014506573987;
   CutoutableAvatarImageTsx1.__initData = tmp3;
-  const animatedProps = _mod1661.useAnimatedProps(CutoutableAvatarImageTsx1);
-  const tmpResult = _mod1661;
+  const animatedProps = _mod1662.useAnimatedProps(CutoutableAvatarImageTsx1);
+  const tmpResult = _mod1662;
   let obj = { style, animatedProps, children: null };
   obj2 = { style: null, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
   const items2 = [obj2.image, imageStyle];
@@ -242,7 +242,7 @@ function CutoutAvatarImage(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHANNEL_SPRING_CONFIG = fn(15868).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15985).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const shape = new LoggerDefault("UIKit - AvatarImage");

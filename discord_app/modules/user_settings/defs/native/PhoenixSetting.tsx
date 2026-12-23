@@ -2,7 +2,7 @@
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
 import Constants from "../../../../Constants.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4914 from "../../phoenix_launch/PhoenixSettings.messages.js";
+import _modDef4977 from "../../phoenix_launch/PhoenixSettings.messages.js";
 import Badge from "../../../../design/components/Badge/native/Badge.native.tsx";
 import NitroWheelIcon from "../../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
 import PhoenixEntrypoint from "../../phoenix_launch/native/PhoenixEntrypoint.tsx";
@@ -16,7 +16,7 @@ const jsx = jsxProd.jsx;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4914["3uRAgZ"]);
+    return intl.string(_modDef4977["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = util.intl;

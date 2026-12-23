@@ -99,6 +99,7 @@ const obj = {
   MessageSessionMetadataManager: null,
   HolidayEventsManager: null,
   IAPManager: null,
+  InteractionTimeoutManager: null,
   InteractionModalManager: null,
   IOSUserIdentifiersManager: null,
   DiskUsageManager: null,
@@ -568,6 +569,13 @@ obj.IAPManager = {
   actions: ["APP_STATE_UPDATE", "POST_CONNECTION_OPEN"],
   inlineRequire() {
     return require("IAPManager").default;
+  },
+};
+obj.InteractionTimeoutManager = {
+  actions: ["INTERACTION_QUEUE", "LOGOUT", "APP_STATE_UPDATE", "CONNECTION_RESUMED", "POST_CONNECTION_OPEN"],
+  hasStoreChangeListeners: true,
+  inlineRequire() {
+    return require("InteractionTimeoutManager").default;
   },
 };
 obj.InteractionModalManager = {

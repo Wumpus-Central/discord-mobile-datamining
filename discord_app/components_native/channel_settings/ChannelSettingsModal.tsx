@@ -21,9 +21,9 @@ const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_4, SearchTypes: hasOwnProperty, WebhookTypes: closure_6 } = Constants);
-const SearchTabs = fn(9188).SearchTabs;
+const SearchTabs = fn(9302).SearchTabs;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND },
   pinsScreen: null,
@@ -133,7 +133,7 @@ export function getChannelSettingsScreens(channelId, guildId, channelSettingsScr
   obj[constants.EDIT_WEBHOOK] = obj11;
   const obj12 = { title: null, render: null };
   const intl10 = require("util").intl;
-  obj12.title = intl10.string(require("util").t.OJknhi);
+  obj12.title = intl10.string(require("util").t["W+b0pu"]);
   obj12.render = function render(arg0) {
     const merged = Object.assign(arg0);
     return jsx(guildId(pinsScreen[19]), {});

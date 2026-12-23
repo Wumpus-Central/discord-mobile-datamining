@@ -1,5 +1,5 @@
 // discord_app/modules/media_uploads/native/showUploadPreviewActionSheet.tsx
-import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 
@@ -14,7 +14,7 @@ export default function showUploadPreviewActionSheet(type) {
     const type2 = type.type;
     const tmp10 = _objectWithoutProperties(type, closure_3);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(11796, dependencyMap.paths),
+      asyncRequireImpl(11910, dependencyMap.paths),
       "UploadPreviewActionSheet",
       tmp10,
     );
@@ -22,7 +22,7 @@ export default function showUploadPreviewActionSheet(type) {
     type = type.type;
     const tmp3 = _objectWithoutProperties(type, closure_4);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(11799, dependencyMap.paths),
+      asyncRequireImpl(11913, dependencyMap.paths),
       "UploadPreviewActionSheet",
       tmp3,
     );

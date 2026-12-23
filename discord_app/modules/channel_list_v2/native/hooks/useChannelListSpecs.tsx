@@ -3,21 +3,21 @@ import roundToNearestPixelDefault from "../../../voice_panel/native/utils/roundT
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const RedesignChannelListConstants = fn(5864);
+const RedesignChannelListConstants = fn(5960);
 ({ STICKY_BANNER_ASPECT_RATIO: closure_4, BANNER_MAX_HEIGHT_PERCENTAGE: hasOwnProperty } =
   RedesignChannelListConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/hooks/useChannelListSpecs.tsx");
 
 export default function useChannelListSpecs(banner) {
-  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18747).useRedesignGuildHeaderHeight(banner);
-  height = height(1502)({ ignoreKeyboard: true }).height;
-  const tmp2 = height(18636)();
+  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18862).useRedesignGuildHeaderHeight(banner);
+  height = height(1503)({ ignoreKeyboard: true }).height;
+  const tmp2 = height(18751)();
   dependencyMap = tmp2;
-  const obj = redesignGuildHeaderHeight(18747);
-  const fontScale = redesignGuildHeaderHeight(5848).useFontScale();
+  const obj = redesignGuildHeaderHeight(18862);
+  const fontScale = redesignGuildHeaderHeight(5944).useFontScale();
   closure_4 = tmp4;
-  const top = height(1636)().top;
+  const top = height(1637)().top;
   items = [null != banner.banner, tmp2, height, redesignGuildHeaderHeight, top, fontScale];
   return fontScale.useMemo(() => {
     let num = 0;

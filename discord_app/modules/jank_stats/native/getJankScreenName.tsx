@@ -220,7 +220,7 @@ export default function getJankScreenName() {
             screen,
             expectedScreenIds: "",
             focusedRoute: "t",
-            chatScreens: "InAppReportsFeedbackActionSheet",
+            chatScreens: "auto.function.react.error_boundary",
           };
           let obj10 = obj9;
         } else {

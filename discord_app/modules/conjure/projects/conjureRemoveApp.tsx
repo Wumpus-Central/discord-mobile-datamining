@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/projects/conjureRemoveApp.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "ConjureProjectTypes.tsx";
 import useChannelName from "../../channel/useChannelName.tsx";
 import GuildActionCreatorsDefault from "../../../actions/GuildActionCreators.tsx";
@@ -34,11 +34,11 @@ function readConjureRemoveTarget(project) {
   if (null != guild) {
     let tmp5 = guild.id === project.guild_id;
     if (tmp5) {
-      tmp5 = "in_server" === found(7924).readConjureAppServerPresence(project);
-      const obj = found(7924);
+      tmp5 = "in_server" === found(8022).readConjureAppServerPresence(project);
+      const obj = found(8022);
     }
     if (tmp5) {
-      const result = found(7924).findConjureAppChannels(guild.id, project.application_id);
+      const result = found(8022).findConjureAppChannels(guild.id, project.application_id);
       found = result.filter((item) => PermissionStore.can(constants.MANAGE_CHANNELS, item));
       const obj5 = {
         projectName: project.name,
@@ -81,14 +81,14 @@ function readConjureRemoveTarget(project) {
       obj5.channelNames = found.map(channelName);
       const found1 = result.filter((item) => !found.includes(item));
       obj5.keptChannelNames = found1.map(channelName);
-      const obj2 = found(7924);
-      const tmp6Result = found(7924);
-      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(7924).conjureProductionBotUserId(project));
+      const obj2 = found(8022);
+      const tmp6Result = found(8022);
+      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(8022).conjureProductionBotUserId(project));
       let canRemoveConjureBotResult = null == project.preview_application_id;
       if (!canRemoveConjureBotResult) {
-        const tmp6Result5 = tmp6(7924);
-        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(7924).conjurePreviewBotUserId(project));
-        const tmp6Result6 = tmp6(7924);
+        const tmp6Result5 = tmp6(8022);
+        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(8022).conjurePreviewBotUserId(project));
+        const tmp6Result6 = tmp6(8022);
       }
       obj5.canRemovePreviewBot = canRemoveConjureBotResult;
       return obj5;
@@ -99,7 +99,7 @@ function readConjureRemoveTarget(project) {
 function channelName(channel) {
   return useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
 }
-const isProjectOwner = fn(5453).isProjectOwner;
+const isProjectOwner = fn(5550).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 let items = [
   ConjureProjectStore,
@@ -228,7 +228,7 @@ export function conjureRemoveAppKeptChannels(target) {
     const listFormat = new Intl.ListFormat(util.intl.currentLocale, { type: "conjunction" });
     const intl = util.intl;
     const obj = { channels: listFormat.format(keptChannelNames.map((item) => "#" + item)) };
-    return intl.formatToPlainString(_modDef4434.pE4Cec, obj);
+    return intl.formatToPlainString(_modDef4497.pE4Cec, obj);
   }
 }
 export function conjureTitleWithAppTag(arg0) {
@@ -237,12 +237,12 @@ export function conjureTitleWithAppTag(arg0) {
 export function conjureDeleteProjectBody(target) {
   ({ appName, guildName } = target);
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4434["9CvVB9"], { app, server });
+  return intl.formatToPlainString(_modDef4497["9CvVB9"], { app, server });
 }
 export function conjureUnpublishAppBody(project) {
   if ("guild" === project.install_scope) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4434["6upWvS"]);
+    return intl2.string(_modDef4497["6upWvS"]);
   } else {
     const supported_surfaces = project.supported_surfaces;
     let hasItem;
@@ -251,9 +251,9 @@ export function conjureUnpublishAppBody(project) {
     }
     const intl = util.intl;
     if (true === hasItem) {
-      let wve4kB = _modDef4434["2v0NoQ"];
+      let wve4kB = _modDef4497["2v0NoQ"];
     } else {
-      wve4kB = _modDef4434.wve4kB;
+      wve4kB = _modDef4497.wve4kB;
     }
     return intl.string(wve4kB);
   }

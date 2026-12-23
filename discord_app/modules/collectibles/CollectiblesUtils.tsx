@@ -279,7 +279,7 @@ export function getBundleItemsPriceSum(bundledProducts, arg1) {
         return acc + num;
       }, 0);
     } else {
-      tmp(1382);
+      tmp(1383);
     }
     DEFAULT = constants2.DEFAULT;
     obj = require("PlatformUtils");
@@ -388,7 +388,7 @@ export function getProductDiscount(product, hasShopDiscount, DISCORD_ORB) {
           return acc + num;
         }, 0);
       } else {
-        tmp(1382);
+        tmp(1383);
       }
       DEFAULT = constants2.DEFAULT;
       obj = require("PlatformUtils");

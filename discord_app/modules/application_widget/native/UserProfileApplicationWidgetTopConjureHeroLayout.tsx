@@ -31,7 +31,7 @@ function getPlainText(surrogate) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   root: { gap: nativeDefault.space.PX_12 },
   heroRow: null,

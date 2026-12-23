@@ -1,5 +1,6 @@
 // discord_app/modules/jank_stats/native/JankSessionManager.android.tsx
 import LoggerDefault from "../../debug/Logger.tsx";
+import scienceBatches from "../../../../discord_common/js/packages/analytics-utils/scienceBatches.tsx";
 import clientLaunchId from "../../../../discord_common/js/packages/analytics-utils/clientLaunchId.tsx";
 import isJankScreenReportingEnabled from "isJankScreenReportingEnabled.tsx";
 import NativeJankSessionModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeJankSessionModule.tsx";
@@ -55,15 +56,16 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
   const self = this;
   if (!this._isDelivering) {
     tmp._isDelivering = true;
-    const pendingReports = self(18625).getPendingReports();
-    let obj = self(18625);
-    const nextPromise = pendingReports.then((arr) => {
-      closure_0 = arr;
-      if (0 !== arr.length) {
-        const result = AnalyticsTrackingStore.submitEventsImmediately(
-          arr.flatMap((screens) => {
+    const pendingReports = self(18740).getPendingReports();
+    let obj = self(18740);
+    const nextPromise = pendingReports.then((result) => {
+      if (0 !== result.length) {
+        return scienceBatches.submitScienceEventGroups(
+          result,
+          (screens) => {
+            closure_0 = screens;
             obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-            let merged = Object.assign(screens(9836).getDeviceMetadata());
+            let merged = Object.assign(closure_0(9950).getDeviceMetadata());
             ({
               schemaVersion: obj2.schema_version,
               sessionId: obj2.jank_session_id,
@@ -85,13 +87,13 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
             HermesBuiltin.arraySpread(
               screens.map((item) => {
                 obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-                const merged = Object.assign(screens(9836).getDeviceMetadata());
+                const merged = Object.assign(closure_2_0(9950).getDeviceMetadata());
                 ({
                   schemaVersion: obj2.schema_version,
                   sessionId: obj2.jank_session_id,
                   appVersionCode: obj2.captured_app_version_code,
                   sessionStartMs: obj2.session_start_ms,
-                } = screens);
+                } = closure_0);
                 ({
                   screen: obj2.screen,
                   transitionFrameCount: obj2.transition_frame_count,
@@ -109,22 +111,24 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
               }),
               1,
             );
-            return items;
-          }),
+            return closure_3.submitEventsImmediately(items, undefined, { requireSingleRequest: true });
+          },
+          (sessionId) => {
+            items = [sessionId.sessionId];
+            return obj.ackReports(items);
+          },
         );
-        return result.then(() => {
-          obj.ackReports(closure_0.map((sessionId) => sessionId.sessionId));
-        });
       }
     });
     pendingReports
-      .then((arr) => {
-        closure_0 = arr;
-        if (0 !== arr.length) {
-          const result = AnalyticsTrackingStore.submitEventsImmediately(
-            arr.flatMap((screens) => {
+      .then((result) => {
+        if (0 !== result.length) {
+          return scienceBatches.submitScienceEventGroups(
+            result,
+            (screens) => {
+              closure_0 = screens;
               obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-              let merged = Object.assign(screens(9836).getDeviceMetadata());
+              let merged = Object.assign(closure_0(9950).getDeviceMetadata());
               ({
                 schemaVersion: obj2.schema_version,
                 sessionId: obj2.jank_session_id,
@@ -146,13 +150,13 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
               HermesBuiltin.arraySpread(
                 screens.map((item) => {
                   obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-                  const merged = Object.assign(screens(9836).getDeviceMetadata());
+                  const merged = Object.assign(closure_2_0(9950).getDeviceMetadata());
                   ({
                     schemaVersion: obj2.schema_version,
                     sessionId: obj2.jank_session_id,
                     appVersionCode: obj2.captured_app_version_code,
                     sessionStartMs: obj2.session_start_ms,
-                  } = screens);
+                  } = closure_0);
                   ({
                     screen: obj2.screen,
                     transitionFrameCount: obj2.transition_frame_count,
@@ -170,12 +174,13 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
                 }),
                 1,
               );
-              return items;
-            }),
+              return closure_3.submitEventsImmediately(items, undefined, { requireSingleRequest: true });
+            },
+            (sessionId) => {
+              items = [sessionId.sessionId];
+              return obj.ackReports(items);
+            },
           );
-          return result.then(() => {
-            obj.ackReports(closure_0.map((sessionId) => sessionId.sessionId));
-          });
         }
       })
       .catch((error) => {
@@ -185,13 +190,14 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
         self._isDelivering = false;
       });
     const catchPromise = pendingReports
-      .then((arr) => {
-        closure_0 = arr;
-        if (0 !== arr.length) {
-          const result = AnalyticsTrackingStore.submitEventsImmediately(
-            arr.flatMap((screens) => {
+      .then((result) => {
+        if (0 !== result.length) {
+          return scienceBatches.submitScienceEventGroups(
+            result,
+            (screens) => {
+              closure_0 = screens;
               obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-              let merged = Object.assign(screens(9836).getDeviceMetadata());
+              let merged = Object.assign(closure_0(9950).getDeviceMetadata());
               ({
                 schemaVersion: obj2.schema_version,
                 sessionId: obj2.jank_session_id,
@@ -213,13 +219,13 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
               HermesBuiltin.arraySpread(
                 screens.map((item) => {
                   obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-                  const merged = Object.assign(screens(9836).getDeviceMetadata());
+                  const merged = Object.assign(closure_2_0(9950).getDeviceMetadata());
                   ({
                     schemaVersion: obj2.schema_version,
                     sessionId: obj2.jank_session_id,
                     appVersionCode: obj2.captured_app_version_code,
                     sessionStartMs: obj2.session_start_ms,
-                  } = screens);
+                  } = closure_0);
                   ({
                     screen: obj2.screen,
                     transitionFrameCount: obj2.transition_frame_count,
@@ -237,12 +243,13 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
                 }),
                 1,
               );
-              return items;
-            }),
+              return closure_3.submitEventsImmediately(items, undefined, { requireSingleRequest: true });
+            },
+            (sessionId) => {
+              items = [sessionId.sessionId];
+              return obj.ackReports(items);
+            },
           );
-          return result.then(() => {
-            obj.ackReports(closure_0.map((sessionId) => sessionId.sessionId));
-          });
         }
       })
       .catch((error) => {

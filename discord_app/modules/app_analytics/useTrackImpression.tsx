@@ -2,9 +2,9 @@
 import DispatcherDefault from "../../Dispatcher.tsx";
 import AnalyticsUtils2 from "../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import _modDef1347 from "../../../_runtime/metro/01347__.js";
+import _modDef1348 from "../../../_runtime/metro/01348__.js";
 import AppAnalyticsUtils from "AppAnalyticsUtils.tsx";
-import uniqueIdDefault from "../../../_runtime/05835_uniqueId.js";
+import uniqueIdDefault from "../../../_runtime/05931_uniqueId.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
@@ -95,7 +95,7 @@ export default function useTrackImpression(current, arg1) {
     ref3.current = undefined;
   }
   function trackImpressionEffect() {
-    const tmp7 = _modDef1347(ref.current, current);
+    const tmp7 = _modDef1348(ref.current, current);
     if (!tmp7) {
       ref.current = current;
     }
@@ -118,12 +118,12 @@ export default function useTrackImpression(current, arg1) {
         throw tmp20;
       }
     }
-    tmp10 = _modDef1347(ref2.current, current2);
+    tmp10 = _modDef1348(ref2.current, current2);
   }
   noop = noop.useRef(undefined);
   noop.useRef(undefined);
   noop.useRef(undefined);
-  obj(5836)(() => {
+  obj(5932)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

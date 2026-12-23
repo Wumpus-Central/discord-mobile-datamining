@@ -18,6 +18,6 @@ export function hasProfileWidget(supported_surfaces) {
   }
   return flag;
 }
-export function setConjureCopyWidgetOffered(applicationId, offered) {
-  DispatcherDefault.dispatch({ type: "CONJURE_COPY_WIDGET_OFFER_SET", applicationId, offered });
+export function setConjureCopyWidgetOffered(application_id, offered) {
+  DispatcherDefault.dispatch({ type: "CONJURE_COPY_WIDGET_OFFER_SET", applicationId: application_id, offered });
 }

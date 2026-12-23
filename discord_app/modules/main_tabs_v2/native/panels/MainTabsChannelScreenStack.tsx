@@ -1,12 +1,12 @@
 // discord_app/modules/main_tabs_v2/native/panels/MainTabsChannelScreenStack.tsx
 import DispatcherDefault from "../../../../Dispatcher.tsx";
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../../_runtime/metro/01714__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import useColorThemeBackgroundDefault from "../../../client_themes/native/useColorThemeBackground.tsx";
 import useChatLayout from "../../../chat/native/useChatLayout.tsx";
 import useBaseAppContainerDimensionsDefault from "../../../screen/native/useBaseAppContainerDimensions.tsx";
-import Suspender from "../../../../../_runtime/05778_Suspender.js";
+import Suspender from "../../../../../_runtime/05874_Suspender.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext.tsx";
 import ChatViewWidthContextDefault from "../../../chat/native/ChatViewWidthContext.tsx";
@@ -21,10 +21,10 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 const useChatLayoutDefault = useChatLayout;
 
-const useBackgroundConjureAppChannelIdsDefault = tmp(19933);
+const useBackgroundConjureAppChannelIdsDefault = tmp(20055);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -103,7 +103,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   MainTabsChannelScreenStackTsx1.__closure = items1;
   MainTabsChannelScreenStackTsx1.__workletHash = 1997617240646;
   MainTabsChannelScreenStackTsx1.__initData = tmp6;
-  const items2 = [closure_18, _mod1714.scheduleOnRN, tmp3];
+  const items2 = [closure_18, _mod1715.scheduleOnRN, tmp3];
   c0 = undefined;
   c1 = undefined;
   [tmp13, tmp14, tmp15] = items2;
@@ -121,7 +121,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   MainTabsChannelScreenStackTsx2.__closure = items3;
   MainTabsChannelScreenStackTsx2.__workletHash = 2538011711038;
   MainTabsChannelScreenStackTsx2.__initData = tmp13;
-  const animatedReaction = _mod1661.useAnimatedReaction(MainTabsChannelScreenStackTsx1, MainTabsChannelScreenStackTsx2);
+  const animatedReaction = _mod1662.useAnimatedReaction(MainTabsChannelScreenStackTsx1, MainTabsChannelScreenStackTsx2);
   return children.children(tmp2);
 }
 function ChannelScreenNavigationTTIVisibility(children) {
@@ -175,11 +175,11 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx4.__closure = items3;
   MainTabsChannelScreenStackTsx4.__workletHash = 15152975546238;
   MainTabsChannelScreenStackTsx4.__initData = tmp5;
-  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     MainTabsChannelScreenStackTsx3,
     MainTabsChannelScreenStackTsx4,
   );
-  const obj2 = require("../../../../../_runtime/metro/01661__.js");
+  const obj2 = require("../../../../../_runtime/metro/01662__.js");
   const unmountEffect = require("useMountEffect").useUnmountEffect(() => {
     items = [closure_23, c1, c0];
     c0 = undefined;
@@ -199,7 +199,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
     MainTabsChannelScreenStackTsx5.__closure = items1;
     MainTabsChannelScreenStackTsx5.__workletHash = 11869296074582;
     MainTabsChannelScreenStackTsx5.__initData = tmp;
-    _mod1714.scheduleOnUI(MainTabsChannelScreenStackTsx5);
+    _mod1715.scheduleOnUI(MainTabsChannelScreenStackTsx5);
   });
   const tmp2Result = require("useMountEffect");
   const items4 = [
@@ -227,22 +227,22 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx6.__closure = items5;
   MainTabsChannelScreenStackTsx6.__workletHash = 4301094108950;
   MainTabsChannelScreenStackTsx6.__initData = tmp10;
-  return require("../../../../../_runtime/metro/01661__.js").useDerivedValue(MainTabsChannelScreenStackTsx6);
+  return require("../../../../../_runtime/metro/01662__.js").useDerivedValue(MainTabsChannelScreenStackTsx6);
 }
 function getKey(index) {
   return String(index.index);
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19303).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9167).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(19421).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9281).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
-const StaticChannelRoute = fn(5157).StaticChannelRoute;
+const StaticChannelRoute = fn(5254).StaticChannelRoute;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_16 = createStyles.createStyles({
   onyxContainerStyles: { marginTop: -ONYX_BORDER_WIDTH, marginLeft: -ONYX_BORDER_WIDTH },
 });
@@ -360,7 +360,7 @@ let closure_26 = noop.memo(function FirstChannelScreen(index) {
   obj4.children = closure_14(ChannelScreenFrameContainerDefault, obj5);
   const items2 = [closure_14(Suspender.Freeze, obj4), focusChatPressableComponent];
   obj3.children = items2;
-  return closure_15(_modDef1661.View, obj3);
+  return closure_15(_modDef1662.View, obj3);
 });
 let closure_27 = {
   code: "(function MainTabsChannelScreenStackTsx7(){let[translateX,maxWidth]=this.__closure;return translateX.get()<maxWidth;})",
@@ -442,7 +442,7 @@ let closure_29 = noop.memo(function ChannelScreen(cleanup) {
   MainTabsChannelScreenStackTsx8.__closure = items4;
   MainTabsChannelScreenStackTsx8.__workletHash = 16536080514711;
   MainTabsChannelScreenStackTsx8.__initData = tmp14;
-  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     MainTabsChannelScreenStackTsx7,
     MainTabsChannelScreenStackTsx8,
   );
@@ -467,7 +467,7 @@ let closure_29 = noop.memo(function ChannelScreen(cleanup) {
     }
     movePanel(true, false, 0, false);
   }, items5);
-  const obj4 = require("../../../../../_runtime/metro/01661__.js");
+  const obj4 = require("../../../../../_runtime/metro/01662__.js");
   const mainTabsChannelScreenStyles = require("useMainTabsChannelScreenStyles").useMainTabsChannelScreenStyles(
     isDragging,
     translateX,
@@ -519,7 +519,7 @@ let closure_29 = noop.memo(function ChannelScreen(cleanup) {
     closure_14(require("ChannelScreenFrameContainer").ChannelScreenFrameTopBorder, {}),
   ];
   obj8.children = items7;
-  obj7.children = closure_15(_modDef1661.View, obj8);
+  obj7.children = closure_15(_modDef1662.View, obj8);
   obj6.children = closure_14(require("MainTabsNavigatorPanelContext").MainTabsChannelScreenStackContext.Provider, obj7);
   return closure_14(require("LegacyBaseButton").GestureDetector, obj6);
 });
@@ -607,7 +607,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   MainTabsChannelScreenStackTsx9.__closure = items1;
   MainTabsChannelScreenStackTsx9.__workletHash = 584252512390;
   MainTabsChannelScreenStackTsx9.__initData = tmp12;
-  const items2 = [closure_32, require("../../../../../_runtime/metro/01714__.js").scheduleOnRN, tmp11];
+  const items2 = [closure_32, require("../../../../../_runtime/metro/01715__.js").scheduleOnRN, tmp11];
   _require = undefined;
   importDefault = undefined;
   [tmp17, tmp18, tmp19] = items2;
@@ -625,7 +625,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   MainTabsChannelScreenStackTsx10.__closure = items3;
   MainTabsChannelScreenStackTsx10.__workletHash = 12465090429960;
   MainTabsChannelScreenStackTsx10.__initData = tmp17;
-  const animatedReaction = require("../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     MainTabsChannelScreenStackTsx9,
     MainTabsChannelScreenStackTsx10,
   );
@@ -663,7 +663,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   }, items6);
   const tmp25 = useBackgroundConjureAppChannelIdsDefault();
   closure_13 = tmp25;
-  const tmp6Result = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result = require("../../../../../_runtime/metro/01662__.js");
   let obj2 = { value, shouldUpdate: null };
   let tmp26 = !tmp7;
   if (tmp7) {
@@ -690,7 +690,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   if (shouldFreeze) {
     let tmp29 = null == value;
     if (!tmp29) {
-      tmp29 = value.type !== tmp6(18612).ChannelScreenType.DEFAULT;
+      tmp29 = value.type !== tmp6(18727).ChannelScreenType.DEFAULT;
     }
     shouldFreeze = tmp29;
   }
@@ -698,7 +698,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
     shouldFreeze = !screens.some((channelId) => closure_13.includes(channelId.channelId));
   }
   const tmp6Result4 = require("usePrevious");
-  sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(0);
   const items7 = [shouldFreeze, sharedValue];
   const effect3 = obj.useEffect(() => {
     const timeout = setTimeout(() => {
@@ -864,7 +864,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }, items9);
-  const tmp6Result5 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp6Result5 = require("../../../../../_runtime/metro/01662__.js");
   require("ScreenIndexFrozen").freezeScreenIndex(shouldFreeze, 0);
   if (shouldFreeze) {
     let showCreateThread;

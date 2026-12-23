@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/native/ConjureAddToServerProfile.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../../projects/ConjureProjectTypes.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
@@ -115,7 +115,7 @@ function ProfileImage(cover) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   coverColumn: { alignSelf: "center", width: "100%", maxWidth: 400 },
   cover: { width: "100%", aspectRatio: 1.7777777777777777, borderRadius: nativeDefault.radii.md },
@@ -160,13 +160,13 @@ obj2.profile = { gap: nativeDefault.space.PX_16 };
 let obj5 = { gap: nativeDefault.space.PX_16 };
 obj2.text = { gap: nativeDefault.space.PX_8 };
 let obj7 = {};
-const merged = Object.assign(fn(5827).TextStyleSheet["heading-lg/semibold"]);
+const merged = Object.assign(fn(5923).TextStyleSheet["heading-lg/semibold"]);
 obj7.color = nativeDefault.colors.TEXT_STRONG;
 obj7.alignSelf = "stretch";
 obj7.padding = 0;
 obj2.name = obj7;
 const obj8 = {};
-const merged1 = Object.assign(fn(5827).TextStyleSheet["body-sm/normal"]);
+const merged1 = Object.assign(fn(5923).TextStyleSheet["body-sm/normal"]);
 obj8.color = nativeDefault.colors.TEXT_SUBTLE;
 obj8.alignSelf = "stretch";
 obj8.padding = 0;
@@ -215,9 +215,9 @@ export default function ConjureAddToServerProfile(arg0) {
       editable: null,
     };
     const intl = util.intl;
-    obj6.accessibilityLabel = intl.string(_modDef4434.knevPu);
+    obj6.accessibilityLabel = intl.string(_modDef4497.knevPu);
     const intl2 = util.intl;
-    obj6.placeholder = intl2.string(_modDef4434["BC/eIO"]);
+    obj6.placeholder = intl2.string(_modDef4497["BC/eIO"]);
     ({ name: obj8.value, setName: obj8.onChangeText } = review);
     obj6.maxLength = ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH;
     obj6.editable = !saving;
@@ -246,9 +246,9 @@ export default function ConjureAddToServerProfile(arg0) {
       editable: null,
     };
     const intl3 = util.intl;
-    obj9.accessibilityLabel = intl3.string(_modDef4434.ynaGa1);
+    obj9.accessibilityLabel = intl3.string(_modDef4497.ynaGa1);
     const intl4 = util.intl;
-    obj9.placeholder = intl4.string(_modDef4434["I+3UTL"]);
+    obj9.placeholder = intl4.string(_modDef4497["I+3UTL"]);
     ({ description: obj10.value, setDescription: obj10.onChangeText } = identity);
     obj9.onSelectionChange = function onSelectionChange(nativeEvent) {
       let tmpResult;

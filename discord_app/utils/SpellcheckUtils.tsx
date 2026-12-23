@@ -408,8 +408,8 @@ let closure_12 = async function _replaceWithCorrection(arg0) {
     }
   }
 };
-fn(5880).addPostConnectionCallback;
-let PlatformUtils = fn(1382);
+fn(5976).addPostConnectionCallback;
+let PlatformUtils = fn(1383);
 PlatformUtils = PlatformUtils.isDesktop();
 if (PlatformUtils) {
   const importDefaultResult = DiscordNativeDefault;

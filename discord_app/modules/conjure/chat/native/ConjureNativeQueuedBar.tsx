@@ -2,7 +2,7 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import XSmallIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
@@ -24,9 +24,9 @@ function ConjureNativeQueuedMultiBar(arg0) {
   _slicedToArray = tmp2[1];
   const first = queued[0];
   const intl = util.intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef4434.FcsvKd, { count: queued.length });
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef4497.FcsvKd, { count: queued.length });
   const intl2 = util.intl;
-  const stringResult = intl2.string(_modDef4434["+iqa8J"]);
+  const stringResult = intl2.string(_modDef4497["+iqa8J"]);
   if (tmp2[0]) {
     const attachments = first.attachments;
     let num;
@@ -40,7 +40,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
       let content = first.content;
     } else {
       const intl3 = util.intl;
-      content = intl3.string(_modDef4434["07XimM"]);
+      content = intl3.string(_modDef4497["07XimM"]);
     }
     const obj2 = { style: tmp.bar, testID: "conjure-queued-bar", children: null };
     const obj3 = {
@@ -187,10 +187,10 @@ function ConjureNativeQueuedRow(isSingle) {
   const callback = noop.useCallback((nativeEvent) => _undefined2(nativeEvent.nativeEvent.lines.length > 1), []);
   if ("" === content) {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4434["07XimM"]);
+    stringResult = intl.string(_modDef4497["07XimM"]);
   }
   const intl2 = util.intl;
-  const stringResult1 = intl2.string(_modDef4434.CXtLD2);
+  const stringResult1 = intl2.string(_modDef4497.CXtLD2);
   const intl3 = util.intl;
   const tmp4 = _slicedToArray(noop.useState(false), 2);
   items = [tmp.row, ,];
@@ -239,7 +239,7 @@ function ConjureNativeQueuedRow(isSingle) {
     const obj4 = { children: null };
     const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: null };
     const intl4 = util.intl;
-    obj5.children = intl4.string(_modDef4434["8gvVyp"]);
+    obj5.children = intl4.string(_modDef4497["8gvVyp"]);
     const items2 = [
       React5(Text_Text.Text, obj5),
       React5(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, children: "\u00B7" }),
@@ -269,7 +269,7 @@ function ConjureNativeQueuedRow(isSingle) {
       children: null,
     };
     const intl5 = util.intl;
-    obj8.children = intl5.string(_modDef4434["07XimM"]);
+    obj8.children = intl5.string(_modDef4497["07XimM"]);
     let tmp16Result4 = React5(Text_Text.Text, obj8);
     let tmp27 = React5;
   } else {
@@ -320,7 +320,7 @@ function ConjureNativeQueuedRow(isSingle) {
       };
       const intl6 = util.intl;
       const obj18 = { action: stringResult1, message: stringResult };
-      obj17.accessibilityLabel = intl6.formatToPlainString(_modDef4434["/te74h"], obj18);
+      obj17.accessibilityLabel = intl6.formatToPlainString(_modDef4497["/te74h"], obj18);
       obj17.onPress = function onPress() {
         return onAction("steer");
       };
@@ -340,7 +340,7 @@ function ConjureNativeQueuedRow(isSingle) {
     };
     const intl7 = util.intl;
     const obj21 = { action: stringResult2, message: stringResult };
-    obj20.accessibilityLabel = intl7.formatToPlainString(_modDef4434["/te74h"], obj21);
+    obj20.accessibilityLabel = intl7.formatToPlainString(_modDef4497["/te74h"], obj21);
     obj20.onPress = function onPress() {
       return onAction("cancel");
     };
@@ -358,7 +358,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   bar: {
     borderBottomWidth: 1,

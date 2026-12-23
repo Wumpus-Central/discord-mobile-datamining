@@ -1,24 +1,24 @@
 // discord_app/modules/collectibles/avatar_decorations/native/EditAvatarDecorationSection.tsx
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
-import CutoutableAvatarDecorationDefault from "../../native/components/CutoutableAvatarDecoration.tsx";
 import useAvatarDecorationSections from "../useAvatarDecorationSections.tsx";
+import CutoutableAvatarDecorationDefault from "../../native/components/CutoutableAvatarDecoration.tsx";
 import useCollectibleListLayout from "../../native/useCollectibleListLayout.tsx";
 import CollectiblesEditUserProfileListItems from "../../native/CollectiblesEditUserProfileListItems.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const isAvatarDecorationRecord = fn(8427).isAvatarDecorationRecord;
-const AVATAR_DECORATION_SIZE = fn(1419).AVATAR_DECORATION_SIZE;
+const isAvatarDecorationRecord = fn(8525).isAvatarDecorationRecord;
+const AVATAR_DECORATION_SIZE = fn(1420).AVATAR_DECORATION_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   row: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    paddingHorizontal: fn(15171).GUTTER_SIZE,
+    paddingHorizontal: fn(15288).GUTTER_SIZE,
   },
   rowSpacer: null,
 };
@@ -26,9 +26,9 @@ let obj3 = {
   flexDirection: "row",
   alignItems: "center",
   justifyContent: "space-between",
-  paddingHorizontal: fn(15171).GUTTER_SIZE,
+  paddingHorizontal: fn(15288).GUTTER_SIZE,
 };
-obj.rowSpacer = { height: fn(15171).GUTTER_SIZE };
+obj.rowSpacer = { height: fn(15288).GUTTER_SIZE };
 let closure_10 = createStyles.createStyles(obj);
 const memoResult = noop.memo((size) => {
   ({ items, selectedSkuId: require, setSelectedAvatarDecoration } = size);

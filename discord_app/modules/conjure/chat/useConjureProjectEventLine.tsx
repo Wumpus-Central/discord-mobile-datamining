@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/chat/useConjureProjectEventLine.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import conjureMessageAuthors from "conjureMessageAuthors.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -193,18 +193,18 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
 export function getRemixedEventBullets(arg0) {
   const intl = util.intl;
   const format = intl.format;
-  const tmp4 = _modDef4434;
+  const tmp4 = _modDef4497;
   if (arg0) {
     items = [format(tmp4.YNr0YO, {}), ,];
     const intl3 = util.intl;
-    items[1] = intl3.format(_modDef4434["9BOi1s"], {});
+    items[1] = intl3.format(_modDef4497["9BOi1s"], {});
     const intl4 = util.intl;
-    items[2] = intl4.format(_modDef4434.BjYCsY, {});
+    items[2] = intl4.format(_modDef4497.BjYCsY, {});
     let items1 = items;
   } else {
     items1 = [format(tmp4.s8PIYh, {})];
     const intl2 = util.intl;
-    items1[1] = intl2.format(_modDef4434.TQN0MY, {});
+    items1[1] = intl2.format(_modDef4497.TQN0MY, {});
   }
   return items1;
 }

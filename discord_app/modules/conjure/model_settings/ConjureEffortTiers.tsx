@@ -1,13 +1,13 @@
 // discord_app/modules/conjure/model_settings/ConjureEffortTiers.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import ConjureModelLabels from "ConjureModelLabels.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 
 require = fn;
 let closure_2 = ["thinking"];
 let closure_3 = ["fast"];
-let obj = { simple: _modDef4434.Mqb8mc, balanced: _modDef4434.zCZfA6, complex: _modDef4434["8l2atm"] };
+let obj = { simple: _modDef4497.Mqb8mc, balanced: _modDef4497.zCZfA6, complex: _modDef4497["8l2atm"] };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 

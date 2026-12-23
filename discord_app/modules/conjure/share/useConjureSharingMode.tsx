@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/share/useConjureSharingMode.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 require = fn;
 function conjureSharingOptions(install_scope) {
   const intl = util.intl;
-  const tmp5 = _modDef4434;
+  const tmp5 = _modDef4497;
   if ("user" === install_scope) {
     let GLdC7b = tmp5.umob1Q;
     let tmp6 = importDefault;
@@ -21,24 +21,24 @@ function conjureSharingOptions(install_scope) {
   }
   const obj = { value: "collaborators", label: intl.string(GLdC7b), description: null };
   const intl2 = util.intl;
-  const tmp6Result = tmp6(4434);
+  const tmp6Result = tmp6(4497);
   obj.description = intl2.string("user" === install_scope ? tmp6Result.mU6fzr : tmp6Result.Nvva0C);
   items = [obj, ,];
   const obj2 = { value: "link", label: null, description: null };
   const intl3 = util.intl;
-  obj2.label = intl3.string(tmp6(4434)["ezD+PA"]);
+  obj2.label = intl3.string(tmp6(4497)["ezD+PA"]);
   const intl4 = util.intl;
-  obj2.description = intl4.string(tmp6(4434).EcB0kq);
+  obj2.description = intl4.string(tmp6(4497).EcB0kq);
   items[1] = obj2;
   const obj3 = { value: "public", label: null, description: null };
   const intl5 = util.intl;
-  obj3.label = intl5.string(tmp6(4434).f9AcX6);
+  obj3.label = intl5.string(tmp6(4497).f9AcX6);
   const intl6 = util.intl;
-  obj3.description = intl6.string(tmp6(4434).vA37l0);
+  obj3.description = intl6.string(tmp6(4497).vA37l0);
   items[2] = obj3;
   return items;
 }
-let isProjectOwner = fn(5453).isProjectOwner;
+let isProjectOwner = fn(5550).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
 

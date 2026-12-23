@@ -8,13 +8,14 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const QuestDockMode = fn(6173).QuestDockMode;
-const QuestDockConstants = fn(17550);
+const QuestDockMode = fn(6269).QuestDockMode;
+const QuestDockConstants = fn(17665);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6 } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
+const EXPANDED = QuestDockMode.EXPANDED;
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   title: { lineHeight: 16 },
   wrapper: {
@@ -49,12 +50,12 @@ obj.promotedLabel = { bottom: 0, justifyContent: "center", left: 0, position: "a
 obj.smokeArt = { position: "absolute", left: -QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, bottom: 0 };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj.smokeArtFade = {};
-let closure_9 = createStyles.createStyles(obj);
-let closure_10 = {
-  code: "(function QuestDockBountyHeaderTsx1(){let[withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})",
-};
+let closure_10 = createStyles.createStyles(obj);
 let closure_11 = {
-  code: "(function QuestDockBountyHeaderTsx2(){let[withSpring,activeQuestDockMode,QuestDockMode,PROMOTED_LABEL_OPACITY,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?PROMOTED_LABEL_OPACITY:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})",
+  code: "(function QuestDockBountyHeaderTsx1(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})",
+};
+let closure_12 = {
+  code: "(function QuestDockBountyHeaderTsx2(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,PROMOTED_LABEL_OPACITY,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?PROMOTED_LABEL_OPACITY:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})",
 };
 let obj3 = {
   alignItems: "center",
@@ -72,11 +73,11 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestDock/Quest
 
 export default noop.memo(function QuestDockBountyHeader() {
   const questDockBounty = width(bountyCreative[7]).useQuestDockBounty();
-  const tmp4 = closure_9();
+  const tmp4 = closure_10();
   const productName = questDockBounty.productName;
   const activeQuestDockMode = noop.useContext(width(bountyCreative[8]).QuestDockGestureContext).activeQuestDockMode;
   let obj = width(bountyCreative[7]);
-  items = [closure_10, width(bountyCreative[10]).withSpring, activeQuestDockMode, QuestDockMode, closure_6];
+  items = [closure_11, width(bountyCreative[10]).withSpring, activeQuestDockMode, EXPANDED, closure_6];
   width = undefined;
   let height;
   bountyCreative = undefined;
@@ -86,7 +87,7 @@ export default noop.memo(function QuestDockBountyHeader() {
     constructor() {
       tmp = width;
       num = 1;
-      if (height.get() === closure_2.EXPANDED) {
+      if (height.get() === closure_2) {
         num = 0;
       }
       obj = { opacity: tmp(num, closure_3) };
@@ -95,11 +96,11 @@ export default noop.memo(function QuestDockBountyHeader() {
   }
   const items1 = [tmp8, tmp9, tmp10, tmp11];
   QuestDockBountyHeaderTsx1.__closure = items1;
-  QuestDockBountyHeaderTsx1.__workletHash = 10424459914452;
+  QuestDockBountyHeaderTsx1.__workletHash = 4915103954045;
   QuestDockBountyHeaderTsx1.__initData = tmp7;
   const animatedStyle = width(bountyCreative[9]).useAnimatedStyle(QuestDockBountyHeaderTsx1);
   const obj3 = width(bountyCreative[9]);
-  const items2 = [closure_11, width(bountyCreative[10]).withSpring, activeQuestDockMode, QuestDockMode, 0.7, closure_6];
+  const items2 = [closure_12, width(bountyCreative[10]).withSpring, activeQuestDockMode, EXPANDED, 0.7, closure_6];
   width = undefined;
   height = undefined;
   bountyCreative = undefined;
@@ -110,7 +111,7 @@ export default noop.memo(function QuestDockBountyHeader() {
     constructor() {
       tmp = width;
       num = 0;
-      if (height.get() === closure_2.EXPANDED) {
+      if (height.get() === closure_2) {
         num = closure_3;
       }
       obj = { opacity: tmp(num, closure_4) };
@@ -119,7 +120,7 @@ export default noop.memo(function QuestDockBountyHeader() {
   }
   const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18];
   QuestDockBountyHeaderTsx2.__closure = items3;
-  QuestDockBountyHeaderTsx2.__workletHash = 15710355794986;
+  QuestDockBountyHeaderTsx2.__workletHash = 10626770064643;
   QuestDockBountyHeaderTsx2.__initData = tmp13;
   const animatedStyle1 = width(bountyCreative[9]).useAnimatedStyle(QuestDockBountyHeaderTsx2);
   const tmp21 = height(bountyCreative[11])(activeQuestDockMode) === QuestDockMode.EXPANDED;

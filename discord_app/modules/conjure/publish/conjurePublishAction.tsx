@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjurePublishAction.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import conjureBotPermissions from "conjureBotPermissions.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
 import conjurePreviewModes from "../preview/conjurePreviewModes.tsx";
@@ -56,7 +56,7 @@ function resolveConjurePublishAction(input) {
         str3 = "";
       }
       const obj5 = { server: str3 };
-      formatResult = intl.format(_modDef4434.N4NkyR, obj5);
+      formatResult = intl.format(_modDef4497.N4NkyR, obj5);
     }
   }
   const result = conjureBotPermissions.approvesConjureProjectPermissions(integrationStatus);
@@ -93,15 +93,15 @@ function resolveConjurePublishAction(input) {
   const intl2 = util.intl;
   const string = intl2.string;
   if (tmp26) {
-    let stringResult = string(_modDef4434["120EFN"]);
+    let stringResult = string(_modDef4497["120EFN"]);
     let tmp27 = importDefault;
   } else {
     if ("guild" === installScope) {
-      let HC4Z7C = _modDef4434.eayJhs;
+      let HC4Z7C = _modDef4497.eayJhs;
       tmp27 = importDefault;
     } else {
       tmp27 = importDefault;
-      HC4Z7C = _modDef4434.HC4Z7C;
+      HC4Z7C = _modDef4497.HC4Z7C;
     }
     stringResult = string(HC4Z7C);
   }
@@ -155,7 +155,7 @@ function resolveConjurePublishAction(input) {
             str7 = "";
           }
           const obj9 = { server: str7 };
-          formatResult1 = intl3.format(tmp27(4434).eHYXFg, obj9);
+          formatResult1 = intl3.format(tmp27(4497).eHYXFg, obj9);
         }
       }
     }
@@ -187,12 +187,12 @@ export function conjurePublishActionLabel(arg0, arg1) {
   const intl = util.intl;
   const string = intl.string;
   if (arg1) {
-    let stringResult = string(_modDef4434["120EFN"]);
+    let stringResult = string(_modDef4497["120EFN"]);
   } else {
     if ("guild" === arg0) {
-      let HC4Z7C = _modDef4434.eayJhs;
+      let HC4Z7C = _modDef4497.eayJhs;
     } else {
-      HC4Z7C = _modDef4434.HC4Z7C;
+      HC4Z7C = _modDef4497.HC4Z7C;
     }
     stringResult = string(HC4Z7C);
   }
@@ -207,29 +207,33 @@ export function conjurePublishButtonState(memo, canPublish) {
   if (canPublish.canPublish) {
     if (null != memo.installScope) {
       if (null != publishState) {
-        if ("nothing_built" !== publishState) {
-          if (canPublish.publishing) {
-            return "publishing";
-          } else {
-            let str2 = "action_needed";
-            if (tmp2.upToDate) {
+        if ("nothing_built" === publishState) {
+          let str6 = "hidden";
+          if (canPublish.awaitingApproval) {
+            str6 = "action_needed";
+          }
+          return str6;
+        } else if (canPublish.publishing) {
+          return "publishing";
+        } else {
+          let str2 = "action_needed";
+          if (tmp2.upToDate) {
+            str2 = "action_needed";
+            if (!tmp3) {
               str2 = "action_needed";
-              if (!tmp3) {
+              if (null == tmp4) {
                 str2 = "action_needed";
-                if (null == tmp4) {
-                  str2 = "action_needed";
-                  if (!canPublish.awaitingApproval) {
-                    let str3 = "up_to_date";
-                    if ("live_auto_synced" === publishState) {
-                      str3 = "auto_synced";
-                    }
-                    str2 = str3;
+                if (!canPublish.awaitingApproval) {
+                  let str3 = "up_to_date";
+                  if ("live_auto_synced" === publishState) {
+                    str3 = "auto_synced";
                   }
+                  str2 = str3;
                 }
               }
             }
-            return str2;
           }
+          return str2;
         }
       }
     }

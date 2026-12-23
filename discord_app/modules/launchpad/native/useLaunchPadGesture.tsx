@@ -1,14 +1,14 @@
 // discord_app/modules/launchpad/native/useLaunchPadGesture.tsx
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import _mod1714 from "../../../../_runtime/metro/01714__.js";
+import _mod1715 from "../../../../_runtime/metro/01715__.js";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/07091_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07187_LegacyBaseButton.js";
 import updateSharedValueIfChangedDefault from "../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import useWindowDimensionsSharedValue from "../../screen/useWindowDimensionsSharedValue.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const LaunchPadConstants = fn(12187);
+const LaunchPadConstants = fn(12301);
 ({
   LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE: closure_4,
   LAUNCH_PAD_END_TRANSLATION_THRESHOLD: hasOwnProperty,
@@ -246,7 +246,7 @@ export default function useLaunchPadGesture(launchPadType) {
         70,
         updaters,
         updateSharedValueIfChangedDefault,
-        _mod1714.scheduleOnRN,
+        _mod1715.scheduleOnRN,
         HapticUtils.triggerHapticFeedback,
         HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM,
       ];

@@ -104,13 +104,13 @@ function OverflowMenu(userId) {
     obj11.label = intl.string(tmp7(tmp2[19]).t.oeb1vg);
     closure_7 = context(function* () {
       trackUserProfileAction({ action: "SEND_MESSAGE", analyticsLocations });
-      yield tmp3(tmp22[21]).openPrivateChannel({ recipientIds: stateFromStores.id });
+      yield tmp3(tmp16[21]).openPrivateChannel({ recipientIds: stateFromStores.id });
       if (1 === tmp7) {
         c3 = 0;
-        closure_128_0 = tmp22;
-        const result = userId(tmp22[22]).presentPrivateChannelOpenFailed(closure_128_0);
+        closure_128_0 = tmp16;
+        const result = userId(tmp16[22]).presentPrivateChannelOpenFailed(closure_128_0);
         c5 = 3;
-        userId(tmp22[22]);
+        userId(tmp16[22]);
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -165,7 +165,7 @@ get_ActivityIndicator = fn(17);
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   wrapper: { gap: 12, padding: 16 },
   card: {
@@ -203,8 +203,8 @@ export default function VoicePanelUserSheet(userId) {
   const items2 = [UserStore];
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj4 = channelId(504);
-  const name = channelId(5923).useName(guildId, channelId, stateFromStores);
-  const live = userId(16171)(userId).live;
+  const name = channelId(6019).useName(guildId, channelId, stateFromStores);
+  const live = userId(16295)(userId).live;
   closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -217,8 +217,8 @@ export default function VoicePanelUserSheet(userId) {
       if (null != stateFromStores2) {
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const cachedSourceFromURI = channelId(8942).getCachedSourceFromURI(avatarURL);
-          const tmp2Result = channelId(8942);
+          const cachedSourceFromURI = channelId(9056).getCachedSourceFromURI(avatarURL);
+          const tmp2Result = channelId(9056);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: null };
@@ -229,13 +229,13 @@ export default function VoicePanelUserSheet(userId) {
           let tmp11Result = closure_11(channelId(1189).Avatar, obj8);
         } else {
           const size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 48, height: 48, style: tmp.avatar };
-          tmp11Result = closure_11(tmp7(6023), size);
-          const tmp7Result = tmp7(6023);
+          tmp11Result = closure_11(tmp7(6119), size);
+          const tmp7Result = tmp7(6119);
         }
         const obj9 = { children: null };
         const items4 = [tmp11Result];
         const obj10 = { variant: "body-md/semibold", style: tmp.username, lineClamp: 1, children: name };
-        items4[1] = closure_11(channelId(5827).Text, obj10);
+        items4[1] = closure_11(channelId(5923).Text, obj10);
         obj7.children = items4;
         const items5 = [closure_12(closure_5, obj7)];
         const obj11 = { userId: stateFromStores.id, currentUserId: stateFromStores2.id, channelId, guildId };
@@ -261,10 +261,10 @@ export default function VoicePanelUserSheet(userId) {
           currentUser: stateFromStores2,
           style: tmp.card,
         };
-        items6[2] = closure_11(tmp7(16174), obj12);
+        items6[2] = closure_11(tmp7(16298), obj12);
         obj2.children = items6;
         obj9.children = closure_12(closure_5, obj2);
-        return closure_11(channelId(7720).BottomSheet, obj9);
+        return closure_11(channelId(7816).BottomSheet, obj9);
       }
     }
   }

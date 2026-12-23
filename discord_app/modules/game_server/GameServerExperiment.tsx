@@ -15,11 +15,9 @@ const experiment = createExperiment.createExperiment(obj);
 const result = size.fileFinishedImporting("modules/game_server/GameServerExperiment.tsx");
 
 export const GameServerExperiment = experiment;
-export function getGameServerEnabled(guildId, maybeGetGameServerHostingGuildEligiblePopoutDCF) {
-  return experiment.getCurrentConfig(
-    { guildId, location: maybeGetGameServerHostingGuildEligiblePopoutDCF },
-    { autoTrackExposure: false },
-  ).enabled;
+export function getGameServerEnabled(guildId, GuildPowerupsBoostCount) {
+  return experiment.getCurrentConfig({ guildId, location: GuildPowerupsBoostCount }, { autoTrackExposure: false })
+    .enabled;
 }
 export function useGameServerEnabled(guildId, GuildPowerupsBoostCount) {
   return experiment.useExperiment({ guildId, location: GuildPowerupsBoostCount }, { autoTrackExposure: false }).enabled;

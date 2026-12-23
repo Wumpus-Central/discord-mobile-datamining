@@ -9,10 +9,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const EmojiIntention = fn(1394).EmojiIntention;
+const EmojiIntention = fn(1395).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({
   content: { flex: 1, flexDirection: "row", alignItems: "center" },
   stringOptionInput: { maxHeight: 100, flex: 1, padding: 0, paddingTop: 0 },
@@ -145,11 +145,13 @@ export default function AppLauncherTextInputOption(initialValue) {
   };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;
-  let maxLength;
+  let result;
   if (option.type === onChangeText(guildId[8]).ApplicationCommandOptionType.STRING) {
-    maxLength = option.maxLength;
+    if (null != option.maxLength) {
+      result = 2 * option.maxLength;
+    }
   }
-  obj6.maxLength = maxLength;
+  obj6.maxLength = result;
   obj6.onChangeText = onChangeText;
   obj6.onSelectionChange = function onSelectionChange(nativeEvent) {
     closure_7.current = nativeEvent.nativeEvent.selection;

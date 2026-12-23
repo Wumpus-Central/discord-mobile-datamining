@@ -289,3 +289,20 @@ export function announcePendingAvatarChange(remove) {
     AccessibilityAnnouncer.announce(intl.string(util.t["/b5nqj"]));
   }
 }
+export function announceAvatarDecorationChange(arg0, arg1) {
+  const intl = util.intl;
+  const string = intl.string;
+  const t = util.t;
+  if (arg0) {
+    let stringResult = string(t.ORd590);
+    let tmp6 = require;
+  } else if (arg1) {
+    stringResult = string(t.MmStmB);
+    tmp6 = require;
+  } else {
+    stringResult = string(t["85X13U"]);
+    tmp6 = require;
+  }
+  const AccessibilityAnnouncer = tmp6(5403).AccessibilityAnnouncer;
+  AccessibilityAnnouncer.announce(stringResult);
+}

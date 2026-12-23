@@ -7,13 +7,13 @@ import native from "../../../../discord_common/js/packages/design/native.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import useAnalyticsLocations from "../../app_analytics/useAnalyticsLocations.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
-import RecentAvatarUtils from "../../recent_avatars/RecentAvatarUtils.tsx";
 import DiceIcon from "../../../design/components/Icon/native/redesign/generated/DiceIcon.tsx";
 import useUserProfileColors from "../hooks/native/useUserProfileColors.tsx";
 import useDisplayProfileDefault from "../hooks/useDisplayProfile.tsx";
 import useProfileThemeDefault from "../hooks/useProfileTheme.tsx";
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles.tsx";
 import userSettingToActivity from "../../custom_status/utils/userSettingToActivity.tsx";
+import RecentAvatarUtils from "../../recent_avatars/RecentAvatarUtils.tsx";
 import useBadgesDefault from "../hooks/useBadges.tsx";
 import ThemeContextProvider_RootThemeContextProvider from "../../../design/components/ThemeContextProvider/native/RootThemeContextProvider.native.tsx";
 import UserProfileGradientContainerDefault from "UserProfileGradientContainer.tsx";
@@ -53,7 +53,7 @@ function EditableBanner(user) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
-let closure_6 = fn(7786).PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING;
+let closure_6 = fn(7884).PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);

@@ -100,7 +100,7 @@ let closure_5 = async function _submitUserInitiatedAgeSignal() {
           c4 = 4;
           c5 = 1;
           const obj13 = {
-            value: closure_129_0(closure_129_2[2]).getAppStoreAgeSignalAssertion(closure_128_2, false),
+            value: closure_129_0(closure_129_2[2]).getAppStoreAgeSignalAssertion(closure_128_2),
             done: false,
           };
           return obj13;
@@ -120,7 +120,7 @@ let closure_5 = async function _submitUserInitiatedAgeSignal() {
           c4 = 5;
           c5 = 1;
           const obj16 = {
-            value: obj5.submitAgeSignal(closure_128_2, closure_128_4, false, "user_initiated", closure_128_5),
+            value: obj5.submitAgeSignal(closure_128_2, closure_128_4, "user_initiated", closure_128_5),
             done: false,
           };
           return obj16;

@@ -2,6 +2,7 @@
 import LoggerDefault from "../debug/Logger.tsx";
 import ProfileReadStateUtils from "ProfileReadStateUtils.tsx";
 import ProfileReadStateSection from "../../../discord_common/js/shared/shared-constants/ProfileReadStateSection.tsx";
+import ProfileWidgetReadStateExperiment from "experiments/ProfileWidgetReadStateExperiment.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import WishlistStore from "../wishlists/WishlistStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
@@ -16,20 +17,18 @@ function canTrackProfile(arg0, arg1) {
   if (currentUser != null) {
     id = currentUser.id;
   }
-  if (arg0 === id) {
-    return tmp3;
-  } else {
-    let obj = require;
-    let profileReadStateConfigPeek = dependencyMap;
-    if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST === arg1) {
-      obj = obj(16256);
-      profileReadStateConfigPeek = obj.getProfileReadStateConfigPeek();
-      let tmp6 = null != profileReadStateConfigPeek;
-    } else if (obj(7934).ProfileReadStateSection.WIDGETS === arg1) {
-      tmp6 = null != obj(16257).getProfileWidgetReadStateConfigPeek();
-      const objResult = obj(16257);
+  let tmp3 = arg0 !== id;
+  if (tmp3) {
+    let flag = true;
+    if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST !== arg1) {
+      if (ProfileReadStateSection.ProfileReadStateSection.WIDGETS === arg1) {
+        flag = null != ProfileWidgetReadStateExperiment.getProfileWidgetReadStateConfigPeek();
+        const tmp5Result = ProfileWidgetReadStateExperiment;
+      }
     }
+    tmp3 = flag;
   }
+  return tmp3;
 }
 function ackProfileSection() {
   const self = this;
@@ -174,7 +173,7 @@ let closure_12 = async function _sendAck(arg0) {
         return { value: "JSON", done: null };
       } else {
         const obj8 = { type: "PROFILE_READ_STATE_ACK", ownerId: closure_132_0, ackedAt: null };
-        const result = closure_133_0(closure_133_2[8]).parseProfileReadState(closure_132_3.body);
+        const result = closure_133_0(closure_133_2[7]).parseProfileReadState(closure_132_3.body);
         let ackedAt = result;
         if (result == null) {
           ackedAt = {};
@@ -182,8 +181,8 @@ let closure_12 = async function _sendAck(arg0) {
         obj8.ackedAt = ackedAt;
         c8 = 3;
         c9 = 1;
-        closure_133_1(closure_133_2[11]);
-        return { value: closure_133_1(closure_133_2[11]).dispatch(obj8), done: false };
+        closure_133_1(closure_133_2[10]);
+        return { value: closure_133_1(closure_133_2[10]).dispatch(obj8), done: false };
       }
     }
   } else if (arg0 === 1) {

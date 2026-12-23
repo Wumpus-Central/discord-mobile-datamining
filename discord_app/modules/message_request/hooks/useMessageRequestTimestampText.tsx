@@ -1,6 +1,6 @@
 // discord_app/modules/message_request/hooks/useMessageRequestTimestampText.tsx
 import SnowflakeUtilsDefault from "../../../utils/SnowflakeUtils.tsx";
-import _modDef2177 from "../../../../_runtime/metro/02177__.js";
+import _modDef2178 from "../../../../_runtime/metro/02178__.js";
 import ReadStateStore from "../../../stores/ReadStateStore.tsx";
 
 const require = globalThis.__r;
@@ -24,8 +24,8 @@ export function useMessageRequestTimestampText(channel) {
     }
     let str = "";
     if (null != extractTimestampResult) {
-      str = _modDef2177(extractTimestampResult).calendar();
-      const obj6 = _modDef2177(extractTimestampResult);
+      str = _modDef2178(extractTimestampResult).calendar();
+      const obj6 = _modDef2178(extractTimestampResult);
     }
     return str;
   }
@@ -51,8 +51,8 @@ export function useMessageRequestRelativeTimestampText(channel) {
     }
     let str = "";
     if (null != extractTimestampResult) {
-      str = tmp(8386).getTimestampString(extractTimestampResult);
-      const tmpResult = tmp(8386);
+      str = tmp(8484).getTimestampString(extractTimestampResult);
+      const tmpResult = tmp(8484);
     }
     return str;
   }

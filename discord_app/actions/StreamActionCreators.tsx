@@ -136,7 +136,7 @@ let closure_20 = async function _fetchStreamPreview() {
               const obj7 = { type: "STREAM_PREVIEW_FETCH_START", streamKey: HTTPResult };
               DispatcherDefault.dispatch(obj7);
               c6 = 1;
-              HTTP = obj6(1288).HTTP;
+              HTTP = obj6(1289).HTTP;
               const request = {
                 url: closure_2_14.STREAM_PREVIEW(HTTPResult),
                 query: null,
@@ -147,7 +147,7 @@ let closure_20 = async function _fetchStreamPreview() {
               timestamp = Date.now();
               obj9.version = timestamp;
               request.query = obj9;
-              obj6 = obj6(1288);
+              obj6 = obj6(1289);
               result = obj6.rejectWithMigratedError();
               request.rejectWithError = result;
               value = HTTP.get(request);
@@ -217,7 +217,7 @@ let closure_21 = async function _notifyStreamStart(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_14, AppContext: closure_15, PopoutWindowKeys: closure_16 } = Constants);
-const StreamTypes = fn(5885).StreamTypes;
+const StreamTypes = fn(5981).StreamTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/StreamActionCreators.tsx");
 
@@ -390,15 +390,15 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12398)(closure_1_1);
+          closure_1(12512)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);
         closure_1(38)(null != channel, "Cannot join a null voice channel");
         const isInChannelResult = inChannel.isInChannel(channelId);
         if (!isInChannelResult) {
-          closure_0(5915).isChannelFull(channel, inChannel, GuildStore);
-          const obj = closure_0(5915);
+          closure_0(6011).isChannelFull(channel, inChannel, GuildStore);
+          const obj = closure_0(6011);
         }
       }
     };

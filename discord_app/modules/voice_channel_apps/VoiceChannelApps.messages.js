@@ -1,163 +1,163 @@
 // discord_app/modules/voice_channel_apps/VoiceChannelApps.messages.js
 import AssetJsonUtils from "../asset_json/native/AssetJsonUtils.tsx";
-import _mod4533 from "../../../_runtime/metro/04533__.js";
-import _mod4534 from "../../../_runtime/metro/04534__.js";
-import _mod4535 from "../../../_runtime/metro/04535__.js";
-import _mod4536 from "../../../_runtime/metro/04536__.js";
-import _mod4537 from "../../../_runtime/metro/04537__.js";
-import _mod4538 from "../../../_runtime/metro/04538__.js";
-import _mod4539 from "../../../_runtime/metro/04539__.js";
-import _mod4540 from "../../../_runtime/metro/04540__.js";
-import _mod4541 from "../../../_runtime/metro/04541__.js";
-import _mod4542 from "../../../_runtime/metro/04542__.js";
-import _mod4543 from "../../../_runtime/metro/04543__.js";
-import _mod4544 from "../../../_runtime/metro/04544__.js";
-import _mod4545 from "../../../_runtime/metro/04545__.js";
-import _mod4546 from "../../../_runtime/metro/04546__.js";
-import _mod4547 from "../../../_runtime/metro/04547__.js";
-import _mod4548 from "../../../_runtime/metro/04548__.js";
-import _mod4549 from "../../../_runtime/metro/04549__.js";
-import _mod4550 from "../../../_runtime/metro/04550__.js";
-import _mod4551 from "../../../_runtime/metro/04551__.js";
-import _mod4552 from "../../../_runtime/metro/04552__.js";
-import _mod4553 from "../../../_runtime/metro/04553__.js";
-import _mod4554 from "../../../_runtime/metro/04554__.js";
-import _mod4555 from "../../../_runtime/metro/04555__.js";
-import _mod4556 from "../../../_runtime/metro/04556__.js";
-import _mod4557 from "../../../_runtime/metro/04557__.js";
-import _mod4558 from "../../../_runtime/metro/04558__.js";
-import _mod4559 from "../../../_runtime/metro/04559__.js";
-import _mod4560 from "../../../_runtime/metro/04560__.js";
-import _mod4561 from "../../../_runtime/metro/04561__.js";
-import _mod4562 from "../../../_runtime/metro/04562__.js";
-import _mod4563 from "../../../_runtime/metro/04563__.js";
+import _mod4596 from "../../../_runtime/metro/04596__.js";
+import _mod4597 from "../../../_runtime/metro/04597__.js";
+import _mod4598 from "../../../_runtime/metro/04598__.js";
+import _mod4599 from "../../../_runtime/metro/04599__.js";
+import _mod4600 from "../../../_runtime/metro/04600__.js";
+import _mod4601 from "../../../_runtime/metro/04601__.js";
+import _mod4602 from "../../../_runtime/metro/04602__.js";
+import _mod4603 from "../../../_runtime/metro/04603__.js";
+import _mod4604 from "../../../_runtime/metro/04604__.js";
+import _mod4605 from "../../../_runtime/metro/04605__.js";
+import _mod4606 from "../../../_runtime/metro/04606__.js";
+import _mod4607 from "../../../_runtime/metro/04607__.js";
+import _mod4608 from "../../../_runtime/metro/04608__.js";
+import _mod4609 from "../../../_runtime/metro/04609__.js";
+import _mod4610 from "../../../_runtime/metro/04610__.js";
+import _mod4611 from "../../../_runtime/metro/04611__.js";
+import _mod4612 from "../../../_runtime/metro/04612__.js";
+import _mod4613 from "../../../_runtime/metro/04613__.js";
+import _mod4614 from "../../../_runtime/metro/04614__.js";
+import _mod4615 from "../../../_runtime/metro/04615__.js";
+import _mod4616 from "../../../_runtime/metro/04616__.js";
+import _mod4617 from "../../../_runtime/metro/04617__.js";
+import _mod4618 from "../../../_runtime/metro/04618__.js";
+import _mod4619 from "../../../_runtime/metro/04619__.js";
+import _mod4620 from "../../../_runtime/metro/04620__.js";
+import _mod4621 from "../../../_runtime/metro/04621__.js";
+import _mod4622 from "../../../_runtime/metro/04622__.js";
+import _mod4623 from "../../../_runtime/metro/04623__.js";
+import _mod4624 from "../../../_runtime/metro/04624__.js";
+import _mod4625 from "../../../_runtime/metro/04625__.js";
+import _mod4626 from "../../../_runtime/metro/04626__.js";
 import module_1154_mod from "../../../_runtime/metro/01154__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 let module_1154 = module_1154_mod;
 const loader = module_1154.createLoader({
   bg() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4533);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4596);
     return jsonAsset.then((result) => ({ default: result }));
   },
   cs() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4534);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4597);
     return jsonAsset.then((result) => ({ default: result }));
   },
   da() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4535);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4598);
     return jsonAsset.then((result) => ({ default: result }));
   },
   de() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4536);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4599);
     return jsonAsset.then((result) => ({ default: result }));
   },
   el() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4537);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4600);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4538);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4601);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4539);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4602);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4540);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4603);
     return jsonAsset.then((result) => ({ default: result }));
   },
   fi() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4541);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4604);
     return jsonAsset.then((result) => ({ default: result }));
   },
   fr() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4542);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4605);
     return jsonAsset.then((result) => ({ default: result }));
   },
   hi() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4543);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4606);
     return jsonAsset.then((result) => ({ default: result }));
   },
   hr() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4544);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4607);
     return jsonAsset.then((result) => ({ default: result }));
   },
   hu() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4545);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4608);
     return jsonAsset.then((result) => ({ default: result }));
   },
   it() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4546);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4609);
     return jsonAsset.then((result) => ({ default: result }));
   },
   ja() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4547);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4610);
     return jsonAsset.then((result) => ({ default: result }));
   },
   ko() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4548);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4611);
     return jsonAsset.then((result) => ({ default: result }));
   },
   lt() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4549);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4612);
     return jsonAsset.then((result) => ({ default: result }));
   },
   nl() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4550);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4613);
     return jsonAsset.then((result) => ({ default: result }));
   },
   no() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4551);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4614);
     return jsonAsset.then((result) => ({ default: result }));
   },
   pl() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4552);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4615);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4553);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4616);
     return jsonAsset.then((result) => ({ default: result }));
   },
   ro() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4554);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4617);
     return jsonAsset.then((result) => ({ default: result }));
   },
   ru() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4555);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4618);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4556);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4619);
     return jsonAsset.then((result) => ({ default: result }));
   },
   th() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4557);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4620);
     return jsonAsset.then((result) => ({ default: result }));
   },
   tr() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4558);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4621);
     return jsonAsset.then((result) => ({ default: result }));
   },
   uk() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4559);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4622);
     return jsonAsset.then((result) => ({ default: result }));
   },
   vi() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4560);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4623);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4561);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4624);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4562);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4625);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4563);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4626);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

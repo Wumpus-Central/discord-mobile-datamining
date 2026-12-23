@@ -1,18 +1,18 @@
 // discord_app/modules/forums/native/ForumPostPlaceholder.tsx
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { postPlaceholder: { height: 2 * nativeDefault.space.PX_64, marginBottom: nativeDefault.space.PX_12 } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = {
@@ -30,10 +30,10 @@ export default noop.memo(function ForumPostPlaceholder() {
     closure_8,
     stateFromStores,
     0.55,
-    _mod1661.withDelay,
+    _mod1662.withDelay,
     1000,
-    _mod1661.withRepeat,
-    _mod1661.withSequence,
+    _mod1662.withRepeat,
+    _mod1662.withSequence,
     timing_timing.withTiming,
     _slicedToArray(
       noop.useState(() => {
@@ -85,13 +85,13 @@ export default noop.memo(function ForumPostPlaceholder() {
   ForumPostPlaceholderTsx1.__closure = items2;
   ForumPostPlaceholderTsx1.__workletHash = 3389663500091;
   ForumPostPlaceholderTsx1.__initData = tmp5;
-  const animatedStyle = _mod1661.useAnimatedStyle(ForumPostPlaceholderTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(ForumPostPlaceholderTsx1);
   const obj3 = {
     style: animatedStyle,
     pointerEvents: "none",
     children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }),
   };
-  return jsx(_modDef1661.View, {
+  return jsx(_modDef1662.View, {
     style: animatedStyle,
     pointerEvents: "none",
     children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }),

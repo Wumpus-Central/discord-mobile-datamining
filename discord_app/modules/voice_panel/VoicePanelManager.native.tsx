@@ -8,7 +8,7 @@ import VoicePanelStore from "VoicePanelStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const queueSelfJoinMoment = fn(19113).queueSelfJoinMoment;
+const queueSelfJoinMoment = fn(19231).queueSelfJoinMoment;
 const prototype = function VoicePanelManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = {

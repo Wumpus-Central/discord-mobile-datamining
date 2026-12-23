@@ -50,8 +50,8 @@ export function createChildConnector(onMessage, arg1) {
   };
 }
 export function offerOverWindow(arg0, arg1, nonce, fn) {
-  const messageChannel = new port1(20594).Safe.Constructor.MessageChannel();
-  let Safe = port1(20594).Safe;
+  const messageChannel = new port1(20713).Safe.Constructor.MessageChannel();
+  let Safe = port1(20713).Safe;
   const MessageChannelResult = Safe.MessageChannel(messageChannel);
   port1 = MessageChannelResult.port1;
   fn({
@@ -72,7 +72,7 @@ export function offerOverWindow(arg0, arg1, nonce, fn) {
       Safe.MessagePort(port1).close();
     },
   });
-  const Safe2 = port1(20594).Safe;
+  const Safe2 = port1(20713).Safe;
   const WindowResult = Safe2.Window(arg0);
   const obj = {
     post(arg0) {
@@ -92,7 +92,7 @@ export function offerOverWindow(arg0, arg1, nonce, fn) {
       Safe.MessagePort(port1).close();
     },
   };
-  const Safe3 = port1(20594).Safe;
+  const Safe3 = port1(20713).Safe;
   items = [MessageChannelResult.port2];
   WindowResult.postMessage(
     { [closure_0(closure_1[0]).SHIM_MESSAGE_KEY]: "connection_open", nonce },

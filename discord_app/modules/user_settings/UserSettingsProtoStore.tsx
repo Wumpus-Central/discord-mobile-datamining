@@ -217,16 +217,16 @@ prototype["getGuildRecentsDismissedAt"] = function getGuildRecentsDismissedAt(_g
     return num;
   }
 };
-prototype["getDismissedGuildContent"] = function getDismissedGuildContent(guildId) {
+prototype["getDismissedGuildContent"] = function getDismissedGuildContent(arg0) {
   let tmp = null;
-  if (null != guildId) {
+  if (null != arg0) {
     const self = this;
     const guilds = this.settings.guilds;
     let prop;
     if (guilds != null) {
       const guilds2 = guilds.guilds;
       if (guilds2 != null) {
-        if (guilds2[guildId] != null) {
+        if (guilds2[arg0] != null) {
           prop = tmp3.dismissedGuildContent;
         }
       }

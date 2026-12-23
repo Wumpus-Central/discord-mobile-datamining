@@ -32,13 +32,13 @@ class ChatInputCover {
                 tmp = setFocused;
               }
               if (tmp) {
-                tmp = dependencyMap !== flag(1634).KeyboardTypes.SYSTEM;
+                tmp = dependencyMap !== flag(1635).KeyboardTypes.SYSTEM;
               }
               if (tmp) {
                 tmp = closure_1_3;
               }
               if (tmp) {
-                const obj = { type: flag(1634).KeyboardTypes.SYSTEM };
+                const obj = { type: flag(1635).KeyboardTypes.SYSTEM };
                 closure_1_2(obj);
               }
             },

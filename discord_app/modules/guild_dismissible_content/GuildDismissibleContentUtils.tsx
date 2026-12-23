@@ -7,16 +7,16 @@ const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const UserSettingsDelay = fn(1081).UserSettingsDelay;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_dismissible_content/GuildDismissibleContentUtils.tsx");
 
-export function isContentDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, guildId) {
-  const dismissedGuildContent = UserSettingsProtoStore.getDismissedGuildContent(guildId);
+export function isContentDismissed(GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, arg1) {
+  const dismissedGuildContent = UserSettingsProtoStore.getDismissedGuildContent(arg1);
   let hasBitResult = null != dismissedGuildContent;
   if (hasBitResult) {
-    hasBitResult = Uint8ArrayUtils.hasBit(dismissedGuildContent, GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK);
+    hasBitResult = Uint8ArrayUtils.hasBit(dismissedGuildContent, GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK);
   }
   return hasBitResult;
 }
@@ -33,9 +33,9 @@ export function useIsContentDismissed(arg0, arg1) {
     return hasBitResult;
   });
 }
-export function markContentAsDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, guildId, arg2, AUTO_DISMISS) {
+export function markContentAsDismissed(GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, guildId, arg2, AUTO_DISMISS) {
   _require = true;
-  importDefault = GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK;
+  importDefault = GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK;
   dependencyMap = guildId;
   const result = require("UserSettingsProtoActionCreators").updateUserGuildSettings(
     guildId,
@@ -58,7 +58,7 @@ export function markContentAsDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHM
   if (arg2) {
     let UNKNOWN = AUTO_DISMISS;
     const obj3 = {
-      type: tmp(5135).DismissibleGuildContent[GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK],
+      type: tmp(5232).DismissibleGuildContent[GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK],
       guild_id: guildId,
       action: null,
     };

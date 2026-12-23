@@ -34,12 +34,12 @@ export function pendingPlanRenderId(memo) {
     return null;
   }
 }
-export function takeArrivedPlan(current, projectId, stateFromStores1) {
-  if (0 === stateFromStores1.length) {
+export function takeArrivedPlan(current, projectId, stateFromStores2) {
+  if (0 === stateFromStores2.length) {
     return null;
   } else {
     let render_id = null;
-    if ("assistant" === stateFromStores1[stateFromStores1.length - 1].role) {
+    if ("assistant" === stateFromStores2[stateFromStores2.length - 1].role) {
       render_id = null;
       if (null != tmp7.proposal) {
         render_id = tmp7.render_id;

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/views/native/ConjureViewPlacementSection.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import TrashIcon from "../../../../design/components/Icon/native/redesign/generated/TrashIcon.tsx";
@@ -39,7 +39,7 @@ function StatusRow(row) {
   }
   const obj3 = { variant: "body-xs/medium", color: str2, children: null };
   const intl = util.intl;
-  const tmp8 = _modDef4434;
+  const tmp8 = _modDef4497;
   obj3.children = intl.string("cant_add" === row.status ? tmp8.TK2mQq : tmp8.IvElKv);
   items1[1] = hasOwnProperty(Text_Text.Text, obj3);
   obj.children = items1;
@@ -76,8 +76,8 @@ function ViewPicker(label) {
     str = "text-feedback-critical";
   }
   const items1 = [
-    label(label(5827).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
-    label(label(10131).ContextMenu, {
+    label(label(5923).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
+    label(label(10245).ContextMenu, {
       items: memo,
       title: label,
       enabled: !disabled,
@@ -127,7 +127,7 @@ function AppChannel(row) {
   const trimmed = row.name.trim();
   if ("" === trimmed) {
     const intl = util.intl;
-    let stringResult = intl.string(_modDef4434.xI4N6Q);
+    let stringResult = intl.string(_modDef4497.xI4N6Q);
   } else {
     const _HermesInternal = HermesInternal;
     stringResult = "#" + trimmed;
@@ -142,7 +142,7 @@ function AppChannel(row) {
   const obj = { style: tmp.channel, children: null };
   const obj2 = { label: null, value: null, onChange: null, maxLength: null, disabled: null, errorMessage: null };
   const intl2 = util.intl;
-  obj2.label = intl2.string(_modDef4434.RXXA5n);
+  obj2.label = intl2.string(_modDef4497.RXXA5n);
   obj2.value = row.name;
   obj2.onChange = function onChange(arg0) {
     return placement.renameAppChannel(row.key, arg0);
@@ -159,7 +159,7 @@ function AppChannel(row) {
   const obj4 = { style: tmp.channelPicker, children: null };
   const obj5 = { label: null, choices: null, value: null, missing: null, onChange: null, disabled: null };
   const intl3 = util.intl;
-  obj5.label = intl3.formatToPlainString(_modDef4434.oAyECS, { channel: stringResult });
+  obj5.label = intl3.formatToPlainString(_modDef4497.oAyECS, { channel: stringResult });
   obj5.choices = placement.channelChoices(row.view);
   obj5.value = row.view;
   obj5.missing = placement.isMissing(row.view);
@@ -190,7 +190,7 @@ function AppChannel(row) {
     onPress: null,
   };
   const intl4 = util.intl;
-  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef4434.B3mNv4, { channel: stringResult });
+  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef4497.B3mNv4, { channel: stringResult });
   obj13.onPress = function onPress() {
     return placement.removeAppChannel(row.key);
   };
@@ -203,7 +203,7 @@ function AppChannel(row) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   section: { gap: nativeDefault.space.PX_12 },
   heading: null,

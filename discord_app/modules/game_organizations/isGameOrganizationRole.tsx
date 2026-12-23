@@ -6,6 +6,8 @@ const result = size.fileFinishedImporting("modules/game_organizations/isGameOrga
 export function isGameOrganizationRole(role) {
   return null != role.tags.game_organization_id;
 }
-export function isRoleFromGameOrganization(role, id) {
-  return role.tags.game_organization_id === id.id && role.tags.game_organization_application_id === id.applicationId;
+export function isRoleFromGameOrganization(role, data) {
+  return (
+    role.tags.game_organization_id === data.id && role.tags.game_organization_application_id === data.applicationId
+  );
 }

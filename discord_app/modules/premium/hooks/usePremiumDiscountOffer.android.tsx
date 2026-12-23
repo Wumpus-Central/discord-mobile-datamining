@@ -1,45 +1,50 @@
 // discord_app/modules/premium/hooks/usePremiumDiscountOffer.android.tsx
 import useStateFromStores from "../../../../discord_common/js/packages/flux/useStateFromStores.tsx";
-import ProductIds from "../native/ProductIds.android.tsx";
-import useDiscountOfferDefault from "useDiscountOffer.tsx";
-import IAPStore from "../../../stores/native/IAPStore.android.tsx";
+import PremiumUtils from "../../../utils/PremiumUtils.tsx";
+import PaymentGatewayOfferNamesUtils from "../native/PaymentGatewayOfferNamesUtils.android.tsx";
+import GenericUserOffersAndroidExperimentDefault from "../experiments/GenericUserOffersAndroidExperiment.tsx";
+import usePlayStoreOfferIds from "../native/hooks/usePlayStoreOfferIds.android.tsx";
+import useAndroidAndLegacyIOSPremiumDiscountOffer from "useAndroidAndLegacyIOSPremiumDiscountOffer.native.tsx";
+import usePremiumDiscountOfferCandidates from "usePremiumDiscountOfferCandidates.tsx";
+import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-const PremiumConstants = fn(1393);
-({
-  PREMIUM_TIER_2_LIKELIHOOD_1_MONTH_40_PERCENT_DISCOUNT_ID: closure_4,
-  PREMIUM_TIER_2_REENGAGEMENT_1_MONTH_40_PERCENT_DISCOUNT_ID: hasOwnProperty,
-} = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumDiscountOffer.android.tsx");
 
 export function usePremiumDiscountOffer() {
-  items = [IAPStore];
-  const offerIds = useStateFromStores.useStateFromStoresObject(items, () => ({
-    isFetchingProducts: IAPStore.isFetchingProducts(),
-    offerIds: IAPStore.getOfferIds(),
-  })).offerIds;
-  const values = Object.values(ProductIds.DiscountIdToProductOfferId[React4]);
-  let tmp5 = null;
-  if (0 !== values.length) {
-    let tmp6 = null;
-    if (values.every((item) => offerIds.has(item))) {
-      tmp6 = tmp4;
-    }
-    tmp5 = tmp6;
-  }
-  tmp4 = useDiscountOfferDefault(React4);
-  const values2 = Object.values(ProductIds.DiscountIdToProductOfferId[hasOwnProperty]);
-  let tmp8 = null;
-  if (0 !== values2.length) {
+  const playStoreOfferIds = usePlayStoreOfferIds.usePlayStoreOfferIds();
+  let androidAndLegacyIOSPremiumDiscountOffer =
+    useAndroidAndLegacyIOSPremiumDiscountOffer.useAndroidAndLegacyIOSPremiumDiscountOffer();
+  items = [UserStore];
+  const stateFromStores = useStateFromStores.useStateFromStores(items, () =>
+    PremiumUtils.isPremium(currentUser.getCurrentUser()),
+  );
+  const premiumDiscountOfferCandidates = usePremiumDiscountOfferCandidates.usePremiumDiscountOfferCandidates(
+    undefined,
+    GenericUserOffersAndroidExperimentDefault,
+  );
+  let tmp8 = premiumDiscountOfferCandidates;
+  if (null != premiumDiscountOfferCandidates) {
     let tmp9 = null;
-    if (values2.every((item) => offerIds.has(item))) {
-      tmp9 = tmp7;
+    if (!stateFromStores) {
+      const tmpResult = PaymentGatewayOfferNamesUtils;
+      let tmp10 = null;
+      if (
+        tmpResult.hasPlayStoreOffers(
+          tmpResult2.getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates),
+          playStoreOfferIds,
+        )
+      ) {
+        tmp10 = premiumDiscountOfferCandidates;
+      }
+      tmp9 = tmp10;
+      tmpResult2 = PaymentGatewayOfferNamesUtils;
     }
     tmp8 = tmp9;
   }
-  if (tmp5 == null) {
-    tmp5 = tmp8;
+  if (tmp6Result.useConfig({ location: "usePremiumDiscountOffer.android" }).enabled) {
+    androidAndLegacyIOSPremiumDiscountOffer = tmp8;
   }
-  return tmp5;
+  return androidAndLegacyIOSPremiumDiscountOffer;
 }

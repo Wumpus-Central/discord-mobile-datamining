@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockUnenrolledHeader.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
@@ -14,12 +14,12 @@ import QuestDisclosureModalActionCreatorsDefault from "../QuestDisclosureModal/Q
 import QuestDockCreativeContext from "QuestDockCreativeContext.tsx";
 import QuestGameLogotypeDefault from "../QuestGameLogotype.tsx";
 import QuestDockBountyIllustrationDefault from "QuestDockBountyIllustration.tsx";
-import _modDef17664 from "../../../../../_runtime/metro/17664__.js";
-import _modDef17665 from "../../../../../_runtime/metro/17665__.js";
+import _modDef17779 from "../../../../../_runtime/metro/17779__.js";
+import _modDef17780 from "../../../../../_runtime/metro/17780__.js";
 import QuestDockBackgroundBlurHeaderDefault from "QuestDockBackgroundBlurHeader.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 function QuestDockAdvertiserAsset(uri) {
@@ -28,14 +28,14 @@ function QuestDockAdvertiserAsset(uri) {
     style: tmp.advertiserAsset,
     accessible: false,
     importantForAccessibility: "no-hide-descendants",
-    children: React5(FastImageDefault, {
+    children: metroImportDefault(FastImageDefault, {
       source: { uri: uri.assetUrl },
       style: tmp.advertiserAsset,
       resizeMode: "contain",
       accessible: false,
     }),
   };
-  return React5(View, obj);
+  return metroImportDefault(View, obj);
 }
 function QuestDockHeaderRewardTile() {
   const tmp = closure_13();
@@ -44,8 +44,8 @@ function QuestDockHeaderRewardTile() {
     closure_15,
     spring_spring.withSpring,
     noop.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode,
-    QuestDockMode,
-    timestampProducer,
+    EXPANDED,
+    hasOwnProperty,
   ];
   c0 = undefined;
   c1 = undefined;
@@ -56,7 +56,7 @@ function QuestDockHeaderRewardTile() {
     constructor() {
       tmp = closure_0;
       num = 1;
-      if (closure_1.get() === closure_2.EXPANDED) {
+      if (closure_1.get() === closure_2) {
         num = 0;
       }
       obj = { opacity: tmp(num, closure_3) };
@@ -65,7 +65,7 @@ function QuestDockHeaderRewardTile() {
   }
   const items1 = [tmp5, tmp6, tmp7, tmp8];
   QuestDockUnenrolledHeaderTsx1.__closure = items1;
-  QuestDockUnenrolledHeaderTsx1.__workletHash = 1590518219011;
+  QuestDockUnenrolledHeaderTsx1.__workletHash = 10602919919530;
   QuestDockUnenrolledHeaderTsx1.__initData = tmp4;
   const obj3 = {
     style: tmp.squareAsset,
@@ -73,24 +73,24 @@ function QuestDockHeaderRewardTile() {
     importantForAccessibility: "no-hide-descendants",
     children: null,
   };
-  const animatedStyle = _mod1661.useAnimatedStyle(QuestDockUnenrolledHeaderTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(QuestDockUnenrolledHeaderTsx1);
   const obj4 = { style: null, children: null };
   const items2 = [tmp.squareAssetOverlay, animatedStyle];
   obj4.style = items2;
   const size = { quest: questDockQuest, height: PX_40, width: PX_40, withAnimation: false };
-  obj4.children = React5(QuestRewardTileDefault, size);
-  obj3.children = React5(_modDef1661.View, obj4);
-  return React5(View, obj3);
+  obj4.children = metroImportDefault(QuestRewardTileDefault, size);
+  obj3.children = metroImportDefault(_modDef1662.View, obj4);
+  return metroImportDefault(View, obj3);
 }
 function QuestDockRewardLogotype(children) {
   items = [
     closure_17,
     noop.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode,
-    QuestDockMode,
+    EXPANDED,
     PX_10,
-    closure_12,
+    closure_11,
     spring_spring.withSpring,
-    timestampProducer,
+    hasOwnProperty,
   ];
   c0 = undefined;
   c1 = undefined;
@@ -102,7 +102,7 @@ function QuestDockRewardLogotype(children) {
   class QuestDockUnenrolledHeaderTsx2 {
     constructor() {
       num = 0;
-      if (closure_0.get() === closure_1.EXPANDED) {
+      if (closure_0.get() === closure_1) {
         tmp = closure_2;
         tmp2 = closure_3;
         num = closure_2 - closure_3;
@@ -117,10 +117,10 @@ function QuestDockRewardLogotype(children) {
   }
   const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8];
   QuestDockUnenrolledHeaderTsx2.__closure = items1;
-  QuestDockUnenrolledHeaderTsx2.__workletHash = 8253036165059;
+  QuestDockUnenrolledHeaderTsx2.__workletHash = 9459189346666;
   QuestDockUnenrolledHeaderTsx2.__initData = tmp2;
-  const style = _mod1661.useAnimatedStyle(QuestDockUnenrolledHeaderTsx2);
-  return React5(_modDef1661.View, { style, children: children.children });
+  const style = _mod1662.useAnimatedStyle(QuestDockUnenrolledHeaderTsx2);
+  return metroImportDefault(_modDef1662.View, { style, children: children.children });
 }
 function QuestDockOrbAmountCopy(orbCount) {
   const obj = {
@@ -132,20 +132,21 @@ function QuestDockOrbAmountCopy(orbCount) {
   };
   const intl = util.intl;
   obj.children = intl.format(util.t.QVBTlz, { orbCount: orbCount.orbCount });
-  return React5(Text_Text.Text, obj);
+  return metroImportDefault(Text_Text.Text, obj);
 }
 const View = fn(17).View;
-const QuestDockMode = fn(6173).QuestDockMode;
-const QuestDockConstants = fn(17550);
-({ QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6, QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT } = QuestDockConstants);
+const QuestDockConstants = fn(17665);
+({ QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: hasOwnProperty, QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT } =
+  QuestDockConstants);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
 const PX_8 = nativeDefault.space.PX_8;
 const PX_10 = nativeDefault.space.PX_10;
-let closure_12 = QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT + PX_40 + PX_8;
-const createStyles = fn(5299);
+let closure_11 = QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT + PX_40 + PX_8;
+const EXPANDED = fn(6269).QuestDockMode.EXPANDED;
+const createStyles = fn(5396);
 let obj = {
   advertiserAsset: null,
   squareAsset: null,
@@ -177,10 +178,10 @@ obj.getRewardLabel = { opacity: 0.7 };
 obj.advertiserNameText = { lineHeight: 16 };
 let closure_13 = createStyles.createStyles(obj);
 let closure_15 = {
-  code: "(function QuestDockUnenrolledHeaderTsx1(){let[withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})",
+  code: "(function QuestDockUnenrolledHeaderTsx1(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})",
 };
 let closure_17 = {
-  code: "(function QuestDockUnenrolledHeaderTsx2(){let[activeQuestDockMode,QuestDockMode,REWARD_LOGOTYPE_EXPANDED_INSET,REWARD_LOGOTYPE_COLLAPSED_LEFT,withSpring,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;let translateX=0;if(activeQuestDockMode.get()===QuestDockMode.EXPANDED){translateX=REWARD_LOGOTYPE_EXPANDED_INSET-REWARD_LOGOTYPE_COLLAPSED_LEFT;}return{transform:[{translateX:withSpring(translateX,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)}]};})",
+  code: "(function QuestDockUnenrolledHeaderTsx2(){let[activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,REWARD_LOGOTYPE_EXPANDED_INSET,REWARD_LOGOTYPE_COLLAPSED_LEFT,withSpring,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;let translateX=0;if(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED){translateX=REWARD_LOGOTYPE_EXPANDED_INSET-REWARD_LOGOTYPE_COLLAPSED_LEFT;}return{transform:[{translateX:withSpring(translateX,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)}]};})",
 };
 let obj3 = { flex: 1, flexShrink: 1, gap: nativeDefault.space.PX_8 };
 size = fn(2);
@@ -197,12 +198,12 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
   }
   const orbCount = squareAsset.orbCount;
   let questCreative;
-  const questDockQuest = questCreative(17584).useQuestDockQuest();
-  let obj = questCreative(17584);
-  questCreative = questCreative(17584).useQuestCreative(questDockQuest);
-  let obj2 = questCreative(17584);
+  const questDockQuest = questCreative(17699).useQuestDockQuest();
+  let obj = questCreative(17699);
+  questCreative = questCreative(17699).useQuestCreative(questDockQuest);
+  let obj2 = questCreative(17699);
   items = [questCreative];
-  const obj3 = questCreative(17547);
+  const obj3 = questCreative(17662);
   const callback = noop.useCallback(() => {
     const obj2 = { creative: questCreative, isTargetedDisclosure: true, trackingCtx: null };
     const obj = QuestDisclosureModalActionCreatorsDefault;
@@ -213,7 +214,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
     };
     obj.showModal(obj2);
   }, items);
-  const actionSheetPressHandler = questCreative(17547).useActionSheetPressHandler(questCreative);
+  const actionSheetPressHandler = questCreative(17662).useActionSheetPressHandler(questCreative);
   const tmp8 = useThemeDefault();
   if (obj4.isThemeDark(tmp8)) {
     let LIGHT = ThemeTypes.DARK;
@@ -223,20 +224,20 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
     tmp10 = ThemeTypes;
   }
   const tmp11 = closure_13();
-  obj4 = questCreative(5306);
-  const questGameLogotypeAssetUrl = questCreative(17544).useQuestGameLogotypeAssetUrl(questDockQuest);
+  obj4 = questCreative(5403);
+  const questGameLogotypeAssetUrl = questCreative(17659).useQuestGameLogotypeAssetUrl(questDockQuest);
   if ("bountyIllustration" === str2) {
-    let tmp16 = closure_8(QuestDockBountyIllustrationDefault, {});
-    let tmp15 = closure_8;
+    let tmp16 = closure_7(QuestDockBountyIllustrationDefault, {});
+    let tmp15 = closure_7;
   } else {
     if ("orbAmount" === str2) {
       if (null != orbCount) {
         const obj5 = { orbCount };
-        tmp16 = closure_8(QuestDockOrbAmountCopy, obj5);
-        tmp15 = closure_8;
+        tmp16 = closure_7(QuestDockOrbAmountCopy, obj5);
+        tmp15 = closure_7;
       }
     }
-    tmp15 = closure_8;
+    tmp15 = closure_7;
     const obj6 = {
       style: tmp11.getRewardLabel,
       variant: "body-sm/medium",
@@ -245,7 +246,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
     };
     const intl = tmp(1114).intl;
     obj6.children = intl.string(tmp(1114).t["3mgEQf"]);
-    tmp16 = closure_8(tmp(5827).Text, obj6);
+    tmp16 = closure_7(tmp(5923).Text, obj6);
   }
   const tmp15Result = tmp15(QuestGameLogotypeDefault, {
     assetUrl: questGameLogotypeAssetUrl,
@@ -254,7 +255,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
     style: tmp11.logo,
   });
   if ("advertiser" === str) {
-    const obj8 = { assetUrl: tmp(9928).getQuestAsset(questDockQuest, tmp(9928).QuestAssetType.GAME_TILE, LIGHT).url };
+    const obj8 = { assetUrl: tmp(10042).getQuestAsset(questDockQuest, tmp(10042).QuestAssetType.GAME_TILE, LIGHT).url };
     let tmp15Result3 = tmp15(QuestDockAdvertiserAsset, obj8);
     const obj9 = { style: tmp11.advertiserName, children: null };
     const obj10 = {
@@ -264,18 +265,18 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
       style: tmp11.advertiserNameText,
       children: questDockQuest.config.messages.gamePublisher,
     };
-    obj9.children = tmp15(tmp(5827).Text, obj10);
+    obj9.children = tmp15(tmp(5923).Text, obj10);
     let tmp15Result4 = tmp15(View, obj9);
-    const tmpResult2 = tmp(9928);
+    const tmpResult2 = tmp(10042);
   } else if ("reward" === str) {
     tmp15Result3 = tmp15(QuestDockHeaderRewardTile, {});
     const obj11 = { children: tmp15Result };
     tmp15Result4 = tmp15(QuestDockRewardLogotype, obj11);
   } else {
     if (LIGHT === tmp10.DARK) {
-      let tmp7Result3 = _modDef17664;
+      let tmp7Result3 = _modDef17779;
     } else {
-      tmp7Result3 = _modDef17665;
+      tmp7Result3 = _modDef17780;
     }
     const obj12 = { source: tmp7Result3, resizeMode: "contain", style: tmp11.wreathImage };
     tmp15Result3 = tmp15(FastImageDefault, obj12);
@@ -284,7 +285,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
   }
   const questBarHeroBlurhash = questDockQuest.config.assets.questBarHeroBlurhash;
   const obj7 = { assetUrl: questGameLogotypeAssetUrl, height: 36, maxWidth: 120, style: tmp11.logo };
-  const tmpResult = questCreative(17544);
+  const tmpResult = questCreative(17659);
   const obj13 = {
     blurHash: questBarHeroBlurhash,
     collapsedContent: tmp16,
@@ -297,7 +298,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
   };
   let prop;
   if ("bountyIllustration" === str2) {
-    prop = tmp(17661).QUEST_DOCK_BOUNTY_ILLUSTRATION_RESERVED_WIDTH;
+    prop = tmp(17776).QUEST_DOCK_BOUNTY_ILLUSTRATION_RESERVED_WIDTH;
   }
   obj13.secondaryContentWidth = prop;
   let str5 = "overlay";
@@ -317,6 +318,6 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
   const obj14 = { style: tmp34, children: null };
   const items2 = [tmp15Result3, tmp15Result4];
   obj14.children = items2;
-  obj13.children = closure_9(View, obj14);
+  obj13.children = closure_8(View, obj14);
   return tmp15(QuestDockBackgroundBlurHeaderDefault, obj13);
 });

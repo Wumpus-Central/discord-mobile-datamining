@@ -1,13 +1,13 @@
 // discord_app/modules/gesture_handlers/native/GestureConstants.tsx
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const obj = { duration: 200, easing: null };
-const Easing = _mod1661.Easing;
-const Easing2 = _mod1661.Easing;
+const Easing = _mod1662.Easing;
+const Easing2 = _mod1662.Easing;
 obj.easing = Easing.out(Easing2.poly(4));
 const obj2 = { duration: 200, easing: null };
-const Easing3 = _mod1661.Easing;
+const Easing3 = _mod1662.Easing;
 obj2.easing = Easing3.bezier(0, 0, 0.2, 1);
 const result = size.fileFinishedImporting("modules/gesture_handlers/native/GestureConstants.tsx");
 

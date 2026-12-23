@@ -1,11 +1,10 @@
 // discord_app/modules/react_asset/native/native_required_assets_misc.tsx
-import _modDef1421 from "../../../../_runtime/metro/01421__.js";
 import _modDef1422 from "../../../../_runtime/metro/01422__.js";
 import _modDef1423 from "../../../../_runtime/metro/01423__.js";
 import _modDef1424 from "../../../../_runtime/metro/01424__.js";
 import _modDef1425 from "../../../../_runtime/metro/01425__.js";
 import _modDef1426 from "../../../../_runtime/metro/01426__.js";
-import _modDef1439 from "../../../../_runtime/metro/01439__.js";
+import _modDef1427 from "../../../../_runtime/metro/01427__.js";
 import _modDef1440 from "../../../../_runtime/metro/01440__.js";
 import _modDef1441 from "../../../../_runtime/metro/01441__.js";
 import _modDef1442 from "../../../../_runtime/metro/01442__.js";
@@ -13,37 +12,38 @@ import _modDef1443 from "../../../../_runtime/metro/01443__.js";
 import _modDef1444 from "../../../../_runtime/metro/01444__.js";
 import _modDef1445 from "../../../../_runtime/metro/01445__.js";
 import _modDef1446 from "../../../../_runtime/metro/01446__.js";
-import _modDef21359 from "../../../../_runtime/metro/21359__.js";
-import _modDef21360 from "../../../../_runtime/metro/21360__.js";
-import _modDef21361 from "../../../../_runtime/metro/21361__.js";
-import _modDef21362 from "../../../../_runtime/metro/21362__.js";
-import _modDef21363 from "../../../../_runtime/metro/21363__.js";
-import _modDef21364 from "../../../../_runtime/metro/21364__.js";
-import _modDef21365 from "../../../../_runtime/metro/21365__.js";
+import _modDef1447 from "../../../../_runtime/metro/01447__.js";
+import _modDef21480 from "../../../../_runtime/metro/21480__.js";
+import _modDef21481 from "../../../../_runtime/metro/21481__.js";
+import _modDef21482 from "../../../../_runtime/metro/21482__.js";
+import _modDef21483 from "../../../../_runtime/metro/21483__.js";
+import _modDef21484 from "../../../../_runtime/metro/21484__.js";
+import _modDef21485 from "../../../../_runtime/metro/21485__.js";
+import _modDef21486 from "../../../../_runtime/metro/21486__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_misc.tsx");
 
 export const NATIVE_REQUIRED_ASSETS_MISC = {
-  DefaultAvatar0: _modDef1421,
-  DefaultAvatar1: _modDef1422,
-  DefaultAvatar2: _modDef1423,
-  DefaultAvatar3: _modDef1424,
-  DefaultAvatar4: _modDef1425,
-  DefaultAvatar5: _modDef1426,
-  DefaultGroup0: _modDef1439,
-  DefaultGroup1: _modDef1440,
-  DefaultGroup2: _modDef1441,
-  DefaultGroup3: _modDef1442,
-  DefaultGroup4: _modDef1443,
-  DefaultGroup5: _modDef1444,
-  DefaultGroup6: _modDef1445,
-  DefaultGroup7: _modDef1446,
-  PoopDark: _modDef21359,
-  PoopLight: _modDef21360,
-  RoleSubscriptionBadge: _modDef21361,
-  RoleSubscriptionLanyard: _modDef21362,
-  RoleSubscriptionPurchaseCard: _modDef21363,
-  SummaryIndicatorEnd: _modDef21364,
-  SummaryIndicatorStart: _modDef21365,
+  DefaultAvatar0: _modDef1422,
+  DefaultAvatar1: _modDef1423,
+  DefaultAvatar2: _modDef1424,
+  DefaultAvatar3: _modDef1425,
+  DefaultAvatar4: _modDef1426,
+  DefaultAvatar5: _modDef1427,
+  DefaultGroup0: _modDef1440,
+  DefaultGroup1: _modDef1441,
+  DefaultGroup2: _modDef1442,
+  DefaultGroup3: _modDef1443,
+  DefaultGroup4: _modDef1444,
+  DefaultGroup5: _modDef1445,
+  DefaultGroup6: _modDef1446,
+  DefaultGroup7: _modDef1447,
+  PoopDark: _modDef21480,
+  PoopLight: _modDef21481,
+  RoleSubscriptionBadge: _modDef21482,
+  RoleSubscriptionLanyard: _modDef21483,
+  RoleSubscriptionPurchaseCard: _modDef21484,
+  SummaryIndicatorEnd: _modDef21485,
+  SummaryIndicatorStart: _modDef21486,
 };

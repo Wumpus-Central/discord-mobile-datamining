@@ -1,6 +1,6 @@
 // discord_app/modules/saved_messages/native/ForLaterMessageCard.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef6044 from "../../../../_runtime/metro/06044__.js";
+import _modDef6140 from "../../../../_runtime/metro/06140__.js";
 import SavedMessageHelpers from "../SavedMessageHelpers.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -66,7 +66,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, ChannelTypes: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   card: { gap: 16, marginBottom: 16 },
   cardDivider: {
@@ -159,7 +159,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                       } else {
                         c1 = 1;
                         c2 = 1;
-                        const obj5 = { value: v3(11929).savedMessageJumpToMessage(tmp4, c1), done: false };
+                        const obj5 = { value: v3(12043).savedMessageJumpToMessage(tmp4, c1), done: false };
                         return obj5;
                       }
                     } else if (arg0 === 1) {
@@ -170,8 +170,8 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                       const obj6 = { value, done: true };
                       return obj6;
                     } else {
-                      v1(5875).pop();
-                      const arr = v1(5875);
+                      v1(5971).pop();
+                      const arr = v1(5971);
                       const obj8 = {
                         channel_id: tmp4.saveData.channelId,
                         message_id: tmp4.saveData.messageId,
@@ -186,15 +186,15 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                       }
                       obj8.message_author_id = id;
                       if (null != tmp4.saveData.dueAt) {
-                        let BOOKMARK = v3(11915).SavedMessageSortTypes.REMINDER;
+                        let BOOKMARK = v3(12029).SavedMessageSortTypes.REMINDER;
                       } else {
-                        BOOKMARK = v3(11915).SavedMessageSortTypes.BOOKMARK;
+                        BOOKMARK = v3(12029).SavedMessageSortTypes.BOOKMARK;
                       }
                       obj8.type = BOOKMARK;
                       let diffResult;
                       if (null != tmp4.saveData.dueAt) {
-                        diffResult = v1(2177)().diff(tmp4.saveData.dueAt);
-                        const obj = v1(2177)();
+                        diffResult = v1(2178)().diff(tmp4.saveData.dueAt);
+                        const obj = v1(2178)();
                       }
                       obj8.due_duration = diffResult;
                       v1(1259).track(constants.FOR_LATER_SAVED_MESSAGE_JUMP, obj8);

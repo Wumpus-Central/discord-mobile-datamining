@@ -70,7 +70,7 @@ let closure_11 = async function _submitReportForInappropriateConversationSafetyA
     return value;
   })();
 };
-let closure_8 = fn(8393).getVoiceCallMediaSessionId;
+let closure_8 = fn(8491).getVoiceCallMediaSessionId;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/ReportModals.tsx");
@@ -298,7 +298,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "fill", channel_id: "AnalyticEvents" });
+  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, {
     report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE,
     location: "isArray",

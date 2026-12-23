@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/action/useFa
 
 export default function useFavoritesGuildChannelActions(channelId) {
   _require = channelId;
-  const context = noop.useContext(waitForClose(7723));
+  const context = noop.useContext(waitForClose(7819));
   waitForClose = undefined;
   if (context != null) {
     waitForClose = context.waitForClose;

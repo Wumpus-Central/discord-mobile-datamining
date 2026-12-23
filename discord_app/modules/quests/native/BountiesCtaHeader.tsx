@@ -12,10 +12,10 @@ import AnalyticsTypes from "../lib/analytics/AnalyticsTypes.tsx";
 import AssetUtils from "../lib/AssetUtils.tsx";
 import BountiesModalActionCreatorsDefault from "BountiesModal/BountiesModalActionCreators.tsx";
 import BountiesModalTypes from "BountiesModal/BountiesModalTypes.tsx";
-import _modDef17469 from "../../../../discord_assets/assets/quests/bounties/starfield_bg.mp4.js";
+import _modDef17584 from "../../../../discord_assets/assets/quests/bounties/starfield_bg.mp4.js";
 import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet.tsx";
 import BountiesBannerBackgroundDefault from "BountiesBannerBackground.tsx";
-import _modDef17494 from "../../../../discord_assets/assets/quests/bounties/bounty_banner.mp4.js";
+import _modDef17609 from "../../../../discord_assets/assets/quests/bounties/bounty_banner.mp4.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -37,9 +37,9 @@ function StarfieldBackground(isInView) {
     paused: null,
     importantForAccessibility: "no-hide-descendants",
   };
-  obj2.source = { uri: _modDef17469 };
-  const obj3 = { uri: _modDef17469 };
-  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17469);
+  obj2.source = { uri: _modDef17584 };
+  const obj3 = { uri: _modDef17584 };
+  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17584);
   obj2.poster = result;
   obj2.style = timestampProducer.absoluteFillObject;
   if (!stateFromStores) {
@@ -161,7 +161,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, isInView: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef17494;
+  obj4.uri = _modDef17609;
   obj4.isInView = isInView;
   const items4 = [tmp.header, ,];
   let headerWithFooter = tmp7Result;
@@ -192,7 +192,7 @@ function BountiesCtaHeaderInner(bounties) {
   const obj8 = { variant: "body-lg/semibold", color: "text-strong", children: null };
   const intl = tmp3(1114).intl;
   obj8.children = intl.string(bounties(1114).t["4nwvXG"]);
-  const items7 = [closure_12(bounties(5827).Heading, obj8), closure_12(BountiesCtaDescription, {})];
+  const items7 = [closure_12(bounties(5923).Heading, obj8), closure_12(BountiesCtaDescription, {})];
   if (!tmp7Result) {
     const obj9 = { onPress: callback };
     tmp9Result2 = closure_12(StartEarningOrbsButton, obj9);
@@ -221,13 +221,13 @@ function BountiesCtaHeaderInner(bounties) {
 let closure_3 = ["bounties", "isEmptyOrCompleted"];
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const QuestConstants = fn(6173);
+const QuestConstants = fn(6269);
 ({ BountyCarouselEmptyStateReason: closure_10, DEFAULT_PLACEHOLDER_ENTRYPOINT_BOUNTY_ID: closure_11 } = QuestConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const sum = 26 + nativeDefault.space.PX_8 + nativeDefault.space.PX_16;
-const minHeight = 472 - (sum + fn(5846).MEDIUM_BUTTON_HEIGHT + nativeDefault.space.PX_20 + 170);
-const createStyles = fn(5299);
+const minHeight = 472 - (sum + fn(5942).MEDIUM_BUTTON_HEIGHT + nativeDefault.space.PX_20 + 170);
+const createStyles = fn(5396);
 let closure_15 = createStyles.createStyles(() => {
   const obj = {
     container: {

@@ -75,7 +75,7 @@ function handleSubscriptionStoreUpdate() {
 function handleReferralTrialStoreUpdate() {
   return false;
 }
-const PremiumConstants = fn(1393);
+const PremiumConstants = fn(1394);
 ({
   ANNUAL_DISCOUNT_IDS: closure_10,
   CHURN_DISCOUNT_IDS: closure_11,
@@ -185,8 +185,8 @@ prototype["getUserDiscountOffer"] = function getUserDiscountOffer(arg0) {
     return closure_19.userDiscountOffers[arg0];
   }
 };
-prototype["getAnyOfUserTrialOfferId"] = function getAnyOfUserTrialOfferId(arg0) {
-  const iter = arg0[Symbol.iterator]();
+prototype["getAnyOfUserTrialOfferId"] = function getAnyOfUserTrialOfferId(items) {
+  const iter = items[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
     if (null != closure_19.userTrialOffers[nextResult]) {
@@ -219,8 +219,8 @@ prototype["getGenericUserTrialOfferId"] = function getGenericUserTrialOfferId() 
   }
   return trialId;
 };
-prototype["getGenericUserDiscountOfferId"] = function getGenericUserDiscountOfferId(arg0) {
-  closure_0 = arg0;
+prototype["getGenericUserDiscountOfferId"] = function getGenericUserDiscountOfferId(PREMIUM_MONTH_TIER_2) {
+  closure_0 = PREMIUM_MONTH_TIER_2;
   const values = Object.values(closure_19.userDiscountOffers);
   const found = values.filter((isGeneric) => {
     let tmp = isGeneric.isGeneric && !isGeneric.hasExpired() && !isGeneric.isApplied();

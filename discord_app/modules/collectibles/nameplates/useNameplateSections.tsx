@@ -7,9 +7,10 @@ import CollectiblesPurchaseStore from "../CollectiblesPurchaseStore.tsx";
 
 require = fn;
 const useMemo = fn(19).useMemo;
+const CollectiblesShopConstants = fn(1073);
+const NONE_ITEM = CollectiblesShopConstants.NONE_ITEM;
+const SHOP_ITEM = CollectiblesShopConstants.SHOP_ITEM;
 const Section = { PURCHASE: "purchase", PREMIUM_PURCHASE: "premium_purchase", PREVIEW: "preview" };
-let obj2 = { skuId: "None" };
-let obj3 = { skuId: "Shop" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/nameplates/useNameplateSections.tsx");
 
@@ -29,8 +30,8 @@ export default function useNameplateSections() {
   const first = tmp2[0];
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
-  obj2 = stateFromStores(563);
-  return first(15166)(
+  let obj2 = stateFromStores(563);
+  return first(8893)(
     useMemo(() => {
       let obj = CollectiblesUtils;
       const nameplates = obj.getNameplates(stateFromStores, first);
@@ -39,11 +40,11 @@ export default function useNameplateSections() {
           value = closure_1_0.get(skuId.skuId);
           const value2 = closure_1_2.get(skuId.skuId);
           if (null != value) {
-            let result = stateFromStores(closure_2[5]).isPremiumCollectiblesPurchase(value);
-            obj2 = stateFromStores(closure_2[5]);
+            let result = stateFromStores(closure_2[6]).isPremiumCollectiblesPurchase(value);
+            const obj2 = stateFromStores(closure_2[6]);
           } else {
-            result = stateFromStores(closure_2[5]).isPremiumCollectiblesProduct(value2);
-            const obj = stateFromStores(closure_2[5]);
+            result = stateFromStores(closure_2[6]).isPremiumCollectiblesProduct(value2);
+            const obj = stateFromStores(closure_2[6]);
           }
           let flag;
           if (value2 != null) {
@@ -66,13 +67,13 @@ export default function useNameplateSections() {
         },
         { purchase: [], premium_purchase: [], preview: [] },
       );
-      obj2 = { section: obj.PURCHASE, items: null, height: 12, header: null };
-      items = [obj2, obj3, ...reduced.purchase];
+      let obj2 = { section: obj.PURCHASE, items: null, height: 12, header: null };
+      items = [NONE_ITEM, SHOP_ITEM, ...reduced.purchase];
       obj2.items = items;
       const intl = util.intl;
       obj2.header = intl.string(util.t.WfGV52);
       const items1 = [obj2, ,];
-      obj3 = { section: obj.PREMIUM_PURCHASE, items: reduced.premium_purchase, height: 12, header: null };
+      const obj3 = { section: obj.PREMIUM_PURCHASE, items: reduced.premium_purchase, height: 12, header: null };
       const intl2 = util.intl;
       obj3.header = intl2.string(util.t.TiLCgw);
       items1[1] = obj3;
@@ -86,5 +87,5 @@ export default function useNameplateSections() {
   );
 }
 export { Section };
-export const NONE_ITEM = obj2;
-export const SHOP_ITEM = obj3;
+export { NONE_ITEM };
+export { SHOP_ITEM };

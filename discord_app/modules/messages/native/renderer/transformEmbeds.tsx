@@ -39,7 +39,8 @@ export default function transformEmbeds(arg0) {
     authorIsBot: closure_10,
     showContentInventoryEntryFallbackEmbed: closure_11,
     shouldAgeVerify: closure_12,
-    transformComponents: closure_13,
+    disableMediaInteractions: closure_13,
+    transformComponents: closure_14,
   } = arg0);
   function renderEmbedMedia(image) {
     ({ proxyURL, width, height, srcIsAnimated } = image);
@@ -102,11 +103,11 @@ export default function transformEmbeds(arg0) {
                           obj2.height = sanitizeMediaDimension.sanitizeMediaDimension(height);
                           let imageSrc = proxyURL;
                           if (null != proxyURL) {
-                            const obj4Result = obj4(8749);
+                            const obj4Result = obj4(8853);
                             imageSrc = obj4Result.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
                           }
                           obj2.proxyURL = imageSrc;
-                          const obj4Result3 = obj4(8749);
+                          const obj4Result3 = obj4(8853);
                           if (proxyURL == null) {
                             proxyURL = thumbnail.url;
                           }
@@ -197,274 +198,290 @@ export default function transformEmbeds(arg0) {
                             tmp34 = obj7;
                           }
                         }
-                        let tmp53 = tmp31;
-                        if (tmp52) {
-                          const obj8 = {};
-                          const merged5 = Object.assign(tmp31);
-                          const intl = util.intl;
-                          obj8.role = intl.string(util.t.OBp3V3);
-                          const intl2 = util.intl;
-                          obj8.hint = intl2.string(util.t.IPzNKE);
-                          tmp53 = obj8;
-                        }
-                        embedBorderLeftColor = embedBorderLeftColor.embedBorderLeftColor;
-                        if (null != type.color) {
-                          embedBorderLeftColor = processColor(utils_ColorUtils.int2hsl(type.color));
-                          const tmp3Result21 = utils_ColorUtils;
-                        }
-                        if (null != type.url) {
-                          if ("" !== type.url) {
-                            let parseEmbedTitleMarkup = MarkupParsers.parseEmbedTitleMarkupWithoutLinks;
+                        if (!tmp52) {
+                          embedBorderLeftColor = embedBorderLeftColor.embedBorderLeftColor;
+                          if (null != type.color) {
+                            embedBorderLeftColor = processColor(utils_ColorUtils.int2hsl(type.color));
+                            const tmp3Result21 = utils_ColorUtils;
                           }
-                          if (type.type === MessageEmbedTypes.RICH) {
-                            if (null != type.rawTitle) {
-                              let rawTitle = parseEmbedTitleMarkup(type.rawTitle, channelId);
+                          if (null != type.url) {
+                            if ("" !== type.url) {
+                              let parseEmbedTitleMarkup = MarkupParsers.parseEmbedTitleMarkupWithoutLinks;
                             }
-                            type = type.type;
-                            if (MessageEmbedTypes.IMAGE !== type) {
-                              if (MessageEmbedTypes.VIDEO !== type) {
-                                if (MessageEmbedTypes.GIFV !== type) {
-                                  if (MessageEmbedTypes.RICH === type) {
-                                    if (null != type.rawDescription) {
-                                      const obj9 = {
-                                        description: type.rawDescription,
-                                        channelId,
-                                        isField: false,
-                                        ignoreCache,
-                                        showListsAndHeaders,
-                                        showMaskedLinks,
-                                      };
-                                      let rawDescription = MarkupParsers.parseEmbedDescriptionMarkup(obj9);
-                                      const tmp3Result22 = MarkupParsers;
+                            if (type.type === MessageEmbedTypes.RICH) {
+                              if (null != type.rawTitle) {
+                                let rawTitle = parseEmbedTitleMarkup(type.rawTitle, channelId);
+                              }
+                              type = type.type;
+                              if (MessageEmbedTypes.IMAGE !== type) {
+                                if (MessageEmbedTypes.VIDEO !== type) {
+                                  if (MessageEmbedTypes.GIFV !== type) {
+                                    if (MessageEmbedTypes.RICH === type) {
+                                      if (null != type.rawDescription) {
+                                        const obj8 = {
+                                          description: type.rawDescription,
+                                          channelId,
+                                          isField: false,
+                                          ignoreCache,
+                                          showListsAndHeaders,
+                                          showMaskedLinks,
+                                        };
+                                        let rawDescription = MarkupParsers.parseEmbedDescriptionMarkup(obj8);
+                                        const tmp3Result22 = MarkupParsers;
+                                      }
+                                    } else {
+                                      rawDescription = type.rawDescription;
                                     }
-                                  } else {
-                                    rawDescription = type.rawDescription;
                                   }
                                 }
                               }
-                            }
-                            let fields = type.fields;
-                            if (fields == null) {
-                              fields = [];
-                            }
-                            const mapped1 = fields.map((rawName) => {
-                              let result = null;
-                              if (null != rawName.rawName) {
-                                result = channelId(8640).parseEmbedTitleMarkup(rawName.rawName, channelId);
-                                const obj = channelId(8640);
+                              let fields = type.fields;
+                              if (fields == null) {
+                                fields = [];
                               }
-                              let result1 = null;
-                              if (null != rawName.rawValue) {
-                                const obj3 = {
-                                  description: rawName.rawValue,
-                                  channelId,
-                                  isField: true,
-                                  ignoreCache,
-                                  replaceMap: { "\t": "" },
-                                  showListsAndHeaders,
-                                  showMaskedLinks,
-                                };
-                                result1 = channelId(8640).parseEmbedDescriptionMarkup(obj3);
-                                const obj2 = channelId(8640);
-                              }
-                              const obj4 = {};
-                              const merged = Object.assign(rawName);
-                              obj4.name = result;
-                              obj4.value = result1;
-                              return obj4;
-                            });
-                            let calendarFormatResult = null;
-                            if (null != type.timestamp) {
-                              calendarFormatResult = DateUtils.calendarFormat(type.timestamp);
-                              const tmp3Result23 = DateUtils;
-                            }
-                            if (null != type.footer) {
-                              const text = type.footer.text;
-                              let combined = text;
-                              if (null != calendarFormatResult) {
-                                const _HermesInternal = HermesInternal;
-                                combined = "" + text + " | " + calendarFormatResult;
-                              }
-                              const obj10 = {};
-                              const merged6 = Object.assign(type.footer);
-                              obj10.content = combined;
-                              if (null != type.footer.iconProxyURL) {
-                                if ("" !== type.footer.iconProxyURL) {
-                                  let iconURL = type.footer.iconProxyURL;
+                              const mapped1 = fields.map((rawName) => {
+                                let result = null;
+                                if (null != rawName.rawName) {
+                                  result = channelId(8738).parseEmbedTitleMarkup(rawName.rawName, channelId);
+                                  const obj = channelId(8738);
                                 }
-                                let tmp66 = obj10;
-                                if (null != iconURL) {
-                                  const obj4Result4 = obj4(8749);
-                                  obj10.iconURL = obj4Result4.getImageSrc(iconURL, 16, 16, !closure_1_1);
-                                  tmp66 = obj10;
+                                let result1 = null;
+                                if (null != rawName.rawValue) {
+                                  const obj3 = {
+                                    description: rawName.rawValue,
+                                    channelId,
+                                    isField: true,
+                                    ignoreCache,
+                                    replaceMap: { "\t": "" },
+                                    showListsAndHeaders,
+                                    showMaskedLinks,
+                                  };
+                                  result1 = channelId(8738).parseEmbedDescriptionMarkup(obj3);
+                                  const obj2 = channelId(8738);
                                 }
+                                const obj4 = {};
+                                const merged = Object.assign(rawName);
+                                obj4.name = result;
+                                obj4.value = result1;
+                                return obj4;
+                              });
+                              let calendarFormatResult = null;
+                              if (null != type.timestamp) {
+                                calendarFormatResult = DateUtils.calendarFormat(type.timestamp);
+                                const tmp3Result23 = DateUtils;
                               }
-                              iconURL = type.footer.iconURL;
-                            } else if (null != calendarFormatResult) {
-                              const obj11 = { content: calendarFormatResult, text: "" };
-                              tmp66 = obj11;
-                            }
-                            if (null == type.author) {
-                              if (type.type !== MessageEmbedTypes.COMPONENTS) {
-                                const obj12 = {
-                                  type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed,
-                                  media: type,
-                                };
-                                let isMediaScanPendingResult = !closure_1_10;
-                                const mediaObscuredReasonFromBitmask =
-                                  ObscuredMediaUtils.getMediaObscuredReasonFromBitmask(obj12, closure_1_9);
-                                if (!closure_1_10) {
-                                  const obj13 = {
+                              if (null != type.footer) {
+                                const text = type.footer.text;
+                                let combined = text;
+                                if (null != calendarFormatResult) {
+                                  const _HermesInternal = HermesInternal;
+                                  combined = "" + text + " | " + calendarFormatResult;
+                                }
+                                const obj9 = {};
+                                const merged5 = Object.assign(type.footer);
+                                obj9.content = combined;
+                                if (null != type.footer.iconProxyURL) {
+                                  if ("" !== type.footer.iconProxyURL) {
+                                    let iconURL = type.footer.iconProxyURL;
+                                  }
+                                  let tmp69 = obj9;
+                                  if (null != iconURL) {
+                                    const obj4Result4 = obj4(8853);
+                                    obj9.iconURL = obj4Result4.getImageSrc(iconURL, 16, 16, !closure_1_1);
+                                    tmp69 = obj9;
+                                  }
+                                }
+                                iconURL = type.footer.iconURL;
+                              } else if (null != calendarFormatResult) {
+                                const obj10 = { content: calendarFormatResult, text: "" };
+                                tmp69 = obj10;
+                              }
+                              if (null == type.author) {
+                                if (type.type !== MessageEmbedTypes.COMPONENTS) {
+                                  const obj11 = {
                                     type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed,
                                     media: type,
                                   };
-                                  isMediaScanPendingResult = ObscuredMediaUtils.isMediaScanPending(obj13, closure_1_9);
-                                  const tmp3Result25 = ObscuredMediaUtils;
+                                  let isMediaScanPendingResult = !closure_1_10;
+                                  const mediaObscuredReasonFromBitmask =
+                                    ObscuredMediaUtils.getMediaObscuredReasonFromBitmask(obj11, closure_1_9);
+                                  if (!closure_1_10) {
+                                    const obj12 = {
+                                      type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed,
+                                      media: type,
+                                    };
+                                    isMediaScanPendingResult = ObscuredMediaUtils.isMediaScanPending(
+                                      obj12,
+                                      closure_1_9,
+                                    );
+                                    const tmp3Result25 = ObscuredMediaUtils;
+                                  }
+                                  let isVerifiedTeenResult = tmp91;
+                                  if (mediaObscuredReasonFromBitmask.length > 0) {
+                                    isVerifiedTeenResult = AgeVerificationUtils.isVerifiedTeen();
+                                    const tmp3Result26 = AgeVerificationUtils;
+                                  }
+                                  let tmp93 = type.type === MessageEmbedTypes.AUDIO;
+                                  if (tmp93) {
+                                    tmp93 = !NativeChatCapabilities.nativeChatSupportsAudioEmbeds();
+                                    const tmp3Result27 = NativeChatCapabilities;
+                                  }
+                                  let str9 = type.id;
+                                  if (str9 == null) {
+                                    str9 = "";
+                                  }
+                                  const obj13 = {
+                                    id: str9,
+                                    type: null,
+                                    spoiler: null,
+                                    obscure: null,
+                                    obscureAwaitingScan: null,
+                                    verifyAge: null,
+                                    obscureHideControls: null,
+                                    obscureIsOpaque: null,
+                                    provider: null,
+                                    author: null,
+                                    rawTitle: null,
+                                    title: null,
+                                    url: null,
+                                    rawDescription: null,
+                                    description: null,
+                                    thumbnail: null,
+                                    image: null,
+                                    images: null,
+                                    fields: null,
+                                    components: null,
+                                    footer: null,
+                                    video: null,
+                                    audio: null,
+                                    borderLeftColor: null,
+                                    providerColor: null,
+                                    headerTextColor: null,
+                                    bodyTextColor: null,
+                                    referenceId: null,
+                                    backgroundColor: null,
+                                    interactionDisabled: null,
+                                  };
+                                  if (tmp93) {
+                                    const RICH = MessageEmbedTypes.RICH;
+                                  }
+                                  obj13.type = RICH;
+                                  let str10 = "";
+                                  let str11 = "";
+                                  if (dependencyMap) {
+                                    const intl3 = util.intl;
+                                    str11 = intl3.string(util.t["F+x38C"]).toUpperCase();
+                                    const str12 = intl3.string(util.t["F+x38C"]);
+                                  }
+                                  obj13.spoiler = str11;
+                                  let stringResult = str10;
+                                  if (mediaObscuredReasonFromBitmask.length > 0) {
+                                    const intl4 = util.intl;
+                                    stringResult = intl4.string(util.t.SpxcUR);
+                                  }
+                                  obj13.obscure = stringResult;
+                                  if (isMediaScanPendingResult) {
+                                    const intl5 = util.intl;
+                                    str10 = intl5.string(util.t.MRdR7z);
+                                  }
+                                  obj13.obscureAwaitingScan = str10;
+                                  let tmp96 = tmp91;
+                                  if (mediaObscuredReasonFromBitmask.length > 0) {
+                                    tmp96 = closure_1_12;
+                                  }
+                                  obj13.verifyAge = tmp96;
+                                  obj13.obscureHideControls = isVerifiedTeenResult;
+                                  obj13.obscureIsOpaque = mediaObscuredReasonFromBitmask.length > 0;
+                                  const provider = type.provider;
+                                  obj13.provider = provider;
+                                  obj13.author = undefined;
+                                  obj13.rawTitle = type.rawTitle;
+                                  obj13.title = rawTitle;
+                                  const url4 = type.url;
+                                  obj13.url = url4;
+                                  obj13.rawDescription = type.rawDescription;
+                                  obj13.description = rawDescription;
+                                  obj13.thumbnail = tmp53;
+                                  obj13.image = tmp25;
+                                  obj13.images = mapped;
+                                  obj13.fields = mapped1;
+                                  obj13.components = tmp83;
+                                  obj13.footer = tmp69;
+                                  const video = type.video;
+                                  obj13.video = video;
+                                  let audio;
+                                  if (!tmp93) {
+                                    audio = type.audio;
+                                  }
+                                  obj13.audio = audio;
+                                  obj13.borderLeftColor = embedBorderLeftColor;
+                                  ({
+                                    embedProviderColor: obj32.providerColor,
+                                    embedHeaderTextColor: obj32.headerTextColor,
+                                    embedBodyTextColor: obj32.bodyTextColor,
+                                  } = tmp60);
+                                  const referenceId = type.referenceId;
+                                  obj13.referenceId = referenceId;
+                                  obj13.backgroundColor = backgroundColor;
+                                  let tmp99 = closure_1_13;
+                                  if (closure_1_13) {
+                                    tmp99 = type.type === MessageEmbedTypes.GIFV;
+                                  }
+                                  obj13.interactionDisabled = tmp99;
+                                  return obj13;
+                                } else {
+                                  const components = type.components;
+                                  if (dependencyMap) {
+                                    let mapped2 = components.map((item) => {
+                                      const obj = {};
+                                      const merged = Object.assign(item);
+                                      obj.spoiler = true;
+                                      return obj;
+                                    });
+                                  } else {
+                                    mapped2 = components;
+                                  }
+                                  closure_1_14(mapped2);
                                 }
-                                let isVerifiedTeenResult = tmp88;
-                                if (mediaObscuredReasonFromBitmask.length > 0) {
-                                  isVerifiedTeenResult = AgeVerificationUtils.isVerifiedTeen();
-                                  const tmp3Result26 = AgeVerificationUtils;
-                                }
-                                let tmp90 = type.type === MessageEmbedTypes.AUDIO;
-                                if (tmp90) {
-                                  tmp90 = !NativeChatCapabilities.nativeChatSupportsAudioEmbeds();
-                                  const tmp3Result27 = NativeChatCapabilities;
-                                }
-                                let str9 = type.id;
-                                if (str9 == null) {
-                                  str9 = "";
-                                }
-                                const obj14 = {
-                                  id: str9,
-                                  type: null,
-                                  spoiler: null,
-                                  obscure: null,
-                                  obscureAwaitingScan: null,
-                                  verifyAge: null,
-                                  obscureHideControls: null,
-                                  obscureIsOpaque: null,
-                                  provider: null,
-                                  author: null,
-                                  rawTitle: null,
-                                  title: null,
-                                  url: null,
-                                  rawDescription: null,
-                                  description: null,
-                                  thumbnail: null,
-                                  image: null,
-                                  images: null,
-                                  fields: null,
-                                  components: null,
-                                  footer: null,
-                                  video: null,
-                                  audio: null,
-                                  borderLeftColor: null,
-                                  providerColor: null,
-                                  headerTextColor: null,
-                                  bodyTextColor: null,
-                                  referenceId: null,
-                                  backgroundColor: null,
-                                };
-                                if (tmp90) {
-                                  const RICH = MessageEmbedTypes.RICH;
-                                }
-                                obj14.type = RICH;
-                                let str10 = "";
-                                let str11 = "";
-                                if (dependencyMap) {
-                                  const intl3 = util.intl;
-                                  str11 = intl3.string(util.t["F+x38C"]).toUpperCase();
-                                  const str12 = intl3.string(util.t["F+x38C"]);
-                                }
-                                obj14.spoiler = str11;
-                                let stringResult = str10;
-                                if (mediaObscuredReasonFromBitmask.length > 0) {
-                                  const intl4 = util.intl;
-                                  stringResult = intl4.string(util.t.SpxcUR);
-                                }
-                                obj14.obscure = stringResult;
-                                if (isMediaScanPendingResult) {
-                                  const intl5 = util.intl;
-                                  str10 = intl5.string(util.t.MRdR7z);
-                                }
-                                obj14.obscureAwaitingScan = str10;
-                                let tmp93 = tmp88;
-                                if (mediaObscuredReasonFromBitmask.length > 0) {
-                                  tmp93 = closure_1_12;
-                                }
-                                obj14.verifyAge = tmp93;
-                                obj14.obscureHideControls = isVerifiedTeenResult;
-                                obj14.obscureIsOpaque = mediaObscuredReasonFromBitmask.length > 0;
-                                const provider = type.provider;
-                                obj14.provider = provider;
-                                obj14.author = undefined;
-                                obj14.rawTitle = type.rawTitle;
-                                obj14.title = rawTitle;
-                                const url4 = type.url;
-                                obj14.url = url4;
-                                obj14.rawDescription = type.rawDescription;
-                                obj14.description = rawDescription;
-                                obj14.thumbnail = tmp53;
-                                obj14.image = tmp25;
-                                obj14.images = mapped;
-                                obj14.fields = mapped1;
-                                obj14.components = tmp80;
-                                obj14.footer = tmp66;
-                                const video = type.video;
-                                obj14.video = video;
-                                let audio;
-                                if (!tmp90) {
-                                  audio = type.audio;
-                                }
-                                obj14.audio = audio;
-                                obj14.borderLeftColor = embedBorderLeftColor;
-                                ({
-                                  embedProviderColor: obj32.providerColor,
-                                  embedHeaderTextColor: obj32.headerTextColor,
-                                  embedBodyTextColor: obj32.bodyTextColor,
-                                } = tmp57);
-                                const referenceId = type.referenceId;
-                                obj14.referenceId = referenceId;
-                                obj14.backgroundColor = backgroundColor;
-                                return obj14;
                               } else {
-                                const components = type.components;
-                                if (dependencyMap) {
-                                  let mapped2 = components.map((item) => {
-                                    const obj = {};
-                                    const merged = Object.assign(item);
-                                    obj.spoiler = true;
-                                    return obj;
-                                  });
-                                } else {
-                                  mapped2 = components;
+                                if (null != type.author.iconProxyURL) {
+                                  if ("" !== type.author.iconProxyURL) {
+                                    let iconURL2 = type.author.iconProxyURL;
+                                  }
+                                  if (null != iconURL2) {
+                                    const obj14 = {};
+                                    const merged6 = Object.assign(type.author);
+                                    obj4 = obj4(8853);
+                                    obj14.iconURL = obj4.getImageSrc(iconURL2, 16, 16, !closure_1_1);
+                                    let author = obj14;
+                                  } else {
+                                    author = type.author;
+                                  }
                                 }
-                                closure_1_13(mapped2);
+                                iconURL2 = type.author.iconURL;
                               }
-                            } else {
-                              if (null != type.author.iconProxyURL) {
-                                if ("" !== type.author.iconProxyURL) {
-                                  let iconURL2 = type.author.iconProxyURL;
-                                }
-                                if (null != iconURL2) {
-                                  const obj15 = {};
-                                  const merged7 = Object.assign(type.author);
-                                  obj4 = obj4(8749);
-                                  obj15.iconURL = obj4.getImageSrc(iconURL2, 16, 16, !closure_1_1);
-                                  let author = obj15;
-                                } else {
-                                  author = type.author;
-                                }
-                              }
-                              iconURL2 = type.author.iconURL;
                             }
+                            rawTitle = type.rawTitle;
                           }
-                          rawTitle = type.rawTitle;
+                          parseEmbedTitleMarkup = MarkupParsers.parseEmbedTitleMarkup;
+                          tmp60 = embedBorderLeftColor;
+                        } else {
+                          const obj15 = {};
+                          const merged7 = Object.assign(tmp31);
+                          const intl = util.intl;
+                          const string = intl.string;
+                          let t = util.t;
+                          if (closure_1_13) {
+                            t = string(t.I5gL2H);
+                            obj15.role = t;
+                          } else {
+                            obj15.role = string(t.OBp3V3);
+                            const intl2 = util.intl;
+                            obj15.hint = intl2.string(util.t.IPzNKE);
+                          }
                         }
-                        parseEmbedTitleMarkup = MarkupParsers.parseEmbedTitleMarkup;
                         tmp52 = null != tmp31 && type.type === MessageEmbedTypes.GIFV;
-                        tmp57 = embedBorderLeftColor;
+                        tmp53 = tmp31;
                       }
                       let tmp27 = null == tmp25;
                       if (!tmp27) {

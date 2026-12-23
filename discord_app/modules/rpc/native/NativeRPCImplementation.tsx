@@ -8,7 +8,6 @@ import screenCaptureDefault from "server/commands/screenCapture.tsx";
 import setRunsInBackgroundDefault from "server/commands/setRunsInBackground.tsx";
 import toastDefault from "server/commands/toast.tsx";
 import frameRelaunchDeepLinkDefault from "../server/commands/frameRelaunchDeepLink.tsx";
-import pictureInPictureInteractiveDefault from "../server/commands/pictureInPictureInteractive.tsx";
 import voiceSettingsDefault from "server/commands/voiceSettings.tsx";
 import userPopoutDefault from "server/commands/userPopout.tsx";
 import unsupportedDefault from "server/commands/unsupported.tsx";
@@ -21,7 +20,7 @@ import ThemeStore from "../../user_settings/ThemeStore.tsx";
 import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.tsx";
 import StreamerModeStore from "../../../stores/StreamerModeStore.tsx";
 
-const merged = Object.assign(fn(16736).crossPlatformCommands);
+const merged = Object.assign(fn(16859).crossPlatformCommands);
 const activities = Object.assign(commands_activitiesDefault);
 const audioSession = Object.assign(audioSessionDefault);
 const auth = Object.assign(authDefault);
@@ -29,17 +28,16 @@ const screenCapture = Object.assign(screenCaptureDefault);
 const setRunsInBackground = Object.assign(setRunsInBackgroundDefault);
 const toast = Object.assign(toastDefault);
 const frameRelaunchDeepLink = Object.assign(frameRelaunchDeepLinkDefault);
-const pictureInPictureInteractive = Object.assign(pictureInPictureInteractiveDefault);
 const voiceSettings = Object.assign(voiceSettingsDefault);
 const userPopout = Object.assign(userPopoutDefault);
 const unsupported = Object.assign(unsupportedDefault);
 Object.assign(crossPlatformRPCEventHandlersDefault);
-const discordEnvironmentEvents = fn(16818);
-const merged13 = Object.assign(
+const discordEnvironmentEvents = fn(16933);
+const merged12 = Object.assign(
   discordEnvironmentEvents.createDiscordEnvironmentEvents(true, getNativeDiscordCustomThemeDefault),
 );
-const merged14 = Object.assign(fn(16820).screenCaptureEvents);
-const merged15 = Object.assign(fn(16821).voiceSettingsEventHandlers);
+const merged13 = Object.assign(fn(16935).screenCaptureEvents);
+const merged14 = Object.assign(fn(16936).voiceSettingsEventHandlers);
 const obj4 = {
   server: NativeRPCServerDefault,
   commands: {},

@@ -128,7 +128,7 @@ let closure_15 = async function _validatePurchase(arg0) {
   }
 };
 let closure_3 = ["succeededOnlyFields"];
-const setGPlayAnalytics = fn(10213).setGPlayAnalytics;
+const setGPlayAnalytics = fn(10327).setGPlayAnalytics;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12 } = Constants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -202,7 +202,7 @@ export function useHandlePremiumPurchase() {
         }
         closure_132_17 = price1;
         const basePurchaseFlowAnalyticsFields = premiumSubscription(
-          premiumDiscountOffer[21],
+          premiumDiscountOffer[22],
         ).getBasePurchaseFlowAnalyticsFields({
           isGift: closure_132_6,
           analyticsLoadId: closure_132_2,
@@ -238,24 +238,25 @@ export function useHandlePremiumPurchase() {
         const merged2 = Object.assign(closure_132_22);
         obj11.succeededOnlyFields = succeededOnlyFields;
         prop(closure_132_0, obj11);
-        closure_132_23 = (function getOfferId(arg0, c3, price1, dependencyMap, offerIds) {
+        closure_132_23 = (function getOfferId(arg0, c3, price1, premiumDiscountOfferCandidates, offerIds) {
           offerIds = undefined;
           if (offerIds != null) {
             offerIds = offerIds.offerIds;
           }
           if (null != offerIds) {
             if (null != price1) {
-              const tmp13 = premiumSubscription(8693).TrialIdToProductOfferId[price1.trialId];
+              const trialPaymentGatewayOfferNames = premiumSubscription(8799).getTrialPaymentGatewayOfferNames(price1);
               let tmp14;
-              if (tmp13 != null) {
-                tmp14 = tmp13[arg0];
+              if (trialPaymentGatewayOfferNames != null) {
+                tmp14 = trialPaymentGatewayOfferNames[arg0];
               }
               return tmp14;
-            } else if (null != dependencyMap) {
-              const tmp9 = premiumSubscription(8693).DiscountIdToProductOfferId[dependencyMap.discountId];
+            } else if (null != premiumDiscountOfferCandidates) {
+              const discountPaymentGatewayOfferNames =
+                premiumSubscription(8799).getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates);
               let tmp10;
-              if (tmp9 != null) {
-                tmp10 = tmp9[arg0];
+              if (discountPaymentGatewayOfferNames != null) {
+                tmp10 = discountPaymentGatewayOfferNames[arg0];
               }
               return tmp10;
             }
@@ -263,8 +264,8 @@ export function useHandlePremiumPurchase() {
           let BOGO_OFFER_ID = null;
           if (c3) {
             BOGO_OFFER_ID = null;
-            if (arg0 === premiumSubscription(8693).ProductIds.PREMIUM_TIER_2_MONTHLY) {
-              BOGO_OFFER_ID = premiumSubscription(8693).BOGO_OFFER_ID;
+            if (arg0 === premiumSubscription(8791).ProductIds.PREMIUM_TIER_2_MONTHLY) {
+              BOGO_OFFER_ID = premiumSubscription(8791).BOGO_OFFER_ID;
             }
           }
           return BOGO_OFFER_ID;
@@ -290,13 +291,13 @@ export function useHandlePremiumPurchase() {
                 tmp119 = null != closure_5;
               }
               if (tmp119) {
-                let result = premiumSubscription(premiumDiscountOffer[25]).updatePendingDowngrade(
+                let result = premiumSubscription(premiumDiscountOffer[26]).updatePendingDowngrade(
                   closure_132_0,
                   closure_6,
                   c7,
                   closure_5,
                 );
-                premiumSubscription(premiumDiscountOffer[25]);
+                premiumSubscription(premiumDiscountOffer[26]);
               }
               c8 = 6;
               c9 = 1;
@@ -312,16 +313,16 @@ export function useHandlePremiumPurchase() {
           tmp145 = null != closure_132_10;
         }
         if (tmp145) {
-          let tmp150 = null != premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache;
+          let tmp150 = null != premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache;
           if (tmp150) {
-            tmp150 = null != premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache[closure_132_0];
+            tmp150 = null != premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache[closure_132_0];
           }
           if (tmp150) {
-            const giftInfoOptionsCache = premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache;
+            const giftInfoOptionsCache = premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache;
             delete tmp7[tmp6];
           }
           const merged3 = Object.assign(closure_132_10);
-          premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache[closure_132_0] = {};
+          premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache[closure_132_0] = {};
         }
         if (null != closure_132_11) {
           if (null == closure_132_16) {
@@ -334,12 +335,12 @@ export function useHandlePremiumPurchase() {
         closure_132_24 = null;
         if (null != product2) {
           if (null != closure_132_17) {
-            closure_132_24 = premiumSubscription(premiumDiscountOffer[23]).convertToMinorCurrencyUnits(
+            closure_132_24 = premiumSubscription(premiumDiscountOffer[24]).convertToMinorCurrencyUnits(
               closure_132_17 / 100,
               product2.currencyCode,
             );
             c7 = 1;
-            premiumSubscription(premiumDiscountOffer[23]);
+            premiumSubscription(premiumDiscountOffer[24]);
           }
         }
         const obj19 = {
@@ -370,23 +371,23 @@ export function useHandlePremiumPurchase() {
       const merged4 = Object.assign(closure_132_22);
       obj21.payment_gateway = constants2.GOOGLE;
       obj21.error_message = closure_132_26.message;
-      premiumTrialOffer(premiumDiscountOffer[26]).track(constants.PAYMENT_FLOW_FAILED, obj21);
+      premiumTrialOffer(premiumDiscountOffer[27]).track(constants.PAYMENT_FLOW_FAILED, obj21);
       if (closure_132_13 != null) {
         closure_132_13();
       }
-      premiumTrialOffer(premiumDiscountOffer[26]);
-      const result1 = premiumSubscription(premiumDiscountOffer[24]).captureBillingException(closure_132_26);
+      premiumTrialOffer(premiumDiscountOffer[27]);
+      const result1 = premiumSubscription(premiumDiscountOffer[25]).captureBillingException(closure_132_26);
       (function showPurchaseErrorModal(message) {
         let billingError = message;
-        if (!(message instanceof premiumSubscription(5980).BillingError)) {
-          billingError = new premiumSubscription(5980).BillingError(message);
+        if (!(message instanceof premiumSubscription(6076).BillingError)) {
+          billingError = new premiumSubscription(6076).BillingError(message);
         }
         if (tmpResult.isSpendingLimitError(billingError)) {
-          const result = premiumSubscription(10380).showSpendingLimitReachedAlert();
-          const tmpResult2 = premiumSubscription(10380);
+          const result = premiumSubscription(10495).showSpendingLimitReachedAlert();
+          const tmpResult2 = premiumSubscription(10495);
         } else {
           const intl = premiumSubscription(1114).intl;
-          let tmp8 = billingError.code !== premiumSubscription(5982).ErrorCodes.UNKNOWN;
+          let tmp8 = billingError.code !== premiumSubscription(6078).ErrorCodes.UNKNOWN;
           if (tmp8) {
             tmp8 = -1 !== billingError.code;
           }
@@ -402,20 +403,20 @@ export function useHandlePremiumPurchase() {
           const intl2 = premiumSubscription(1114).intl;
           obj.title = intl2.string(premiumSubscription(1114).t["U+H+kd"]);
           obj.body = message;
-          price1(5734).show(obj);
-          const obj2 = price1(5734);
+          price1(5830).show(obj);
+          const obj2 = price1(5830);
         }
-        tmpResult = premiumSubscription(10380);
+        tmpResult = premiumSubscription(10495);
       })(closure_132_26);
       if (closure_132_26 instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
         throw closure_132_26;
       }
-      premiumSubscription(premiumDiscountOffer[24]);
+      premiumSubscription(premiumDiscountOffer[25]);
     } else if (3 === tmp10) {
       c7 = 1;
       closure_132_25 = closure_6;
-      const result2 = premiumSubscription(premiumDiscountOffer[24]).captureBillingException(closure_132_25);
-      premiumSubscription(premiumDiscountOffer[24]);
+      const result2 = premiumSubscription(premiumDiscountOffer[25]).captureBillingException(closure_132_25);
+      premiumSubscription(premiumDiscountOffer[25]);
     } else if (4 === tmp10) {
       if (premiumSubscription === 1) {
         c9 = 3;
@@ -435,7 +436,7 @@ export function useHandlePremiumPurchase() {
         }
         c8 = 5;
         c9 = 1;
-        return { value: premiumSubscription(premiumDiscountOffer[25]).purchase(closure_132_0, id2, c3), done: false };
+        return { value: premiumSubscription(premiumDiscountOffer[26]).purchase(closure_132_0, id2, c3), done: false };
       }
     } else if (5 === tmp10) {
       if (premiumSubscription === 1) {
@@ -457,9 +458,9 @@ export function useHandlePremiumPurchase() {
       } else {
         c8 = 7;
         c9 = 1;
-        premiumSubscription(premiumDiscountOffer[25]);
+        premiumSubscription(premiumDiscountOffer[26]);
         return {
-          value: premiumSubscription(premiumDiscountOffer[25]).subscribe(
+          value: premiumSubscription(premiumDiscountOffer[26]).subscribe(
             closure_132_0,
             id2,
             closure_6,

@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const noop = fn(19);
 ({ useEffect: closure_4, useState: hasOwnProperty } = noop);
-const FetchState = fn(7676).FetchState;
+const FetchState = fn(7772).FetchState;
 const Consents = fn(1071).Consents;
 const size = fn(2);
 let result = size.fileFinishedImporting(
@@ -78,12 +78,12 @@ export default function useLaunchAccountLinkingCampaign(disableFetch) {
     }
   }, items2);
   let obj = require("initialize");
-  const tmp4Result = first(7740)(
+  const tmp4Result = first(7838)(
     stateFromStoresArray.map((applicationId) => applicationId.applicationId),
     disableFetch,
   );
-  const tmp4 = first(7740);
-  first(7740)(
+  const tmp4 = first(7838);
+  first(7838)(
     tmp4Result.map((linkedGames) => {
       let id;
       if (linkedGames != null) {
@@ -99,7 +99,7 @@ export default function useLaunchAccountLinkingCampaign(disableFetch) {
     }),
     disableFetch,
   );
-  const tmp5 = first(7740);
+  const tmp5 = first(7838);
   const flatMapResult = tmp4Result.flatMap((item) => {
     const authorizationApp = disableFetch(closure_2[12]).getAuthorizationApp(item);
     let prop;

@@ -1,9 +1,9 @@
 // discord_app/modules/action_sheet/native/PanGestureAnimations.tsx
 import native from "../../../design/void/native.tsx";
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../_runtime/07091_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07187_LegacyBaseButton.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let obj = { duration: 500, easing: native.STANDARD_EASING };
@@ -166,8 +166,8 @@ export default function usePanGesture(swipeVelocityThreshold) {
     vertical = true;
   }
   const isGestureInProgress = swipeVelocityThreshold.isGestureInProgress;
-  const sharedValue = _mod1661.useSharedValue(0);
-  const sharedValue1 = _mod1661.useSharedValue(0);
+  const sharedValue = _mod1662.useSharedValue(0);
+  const sharedValue1 = _mod1662.useSharedValue(0);
   const Gesture = LegacyBaseButton.Gesture;
   items = [_undefined6, sharedValue, translate, sharedValue1, isGestureInProgress, onStart];
   c0 = undefined;

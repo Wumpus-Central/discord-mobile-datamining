@@ -7,7 +7,7 @@ import noop from "../../../../../../../../_runtime/metro/00019__.js";
 import SearchQueryStore from "../../../../stores/SearchQueryStore.tsx";
 
 require = fn;
-const SearchConstants = fn(9188);
+const SearchConstants = fn(9302);
 ({
   SearchTabs: hasOwnProperty,
   SEARCH_FILTERS_BY_TAB: closure_6,
@@ -35,7 +35,7 @@ export default noop.memo(function MessagesScreen(searchContext) {
   const effect = searchMessages.useEffect(() => {
     if (tab === constants.MESSAGES) {
       SmartSearchAnalyticsManagerDefault.setIsTabActive(isFocused, SearchSessionAnalyticsManagerDefault);
-      return () => tab(12299).setIsTabActive(false, tab(12292));
+      return () => tab(12413).setIsTabActive(false, tab(12406));
     }
   }, items);
   searchMessages = searchContext(isFocused[6]).useSearchMessages(searchContext, tab);

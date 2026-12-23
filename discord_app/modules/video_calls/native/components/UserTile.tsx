@@ -3,11 +3,11 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import _modDef12866 from "../../../../../_runtime/metro/12866__.js";
-import _modDef14598 from "../../../../../_runtime/metro/14598__.js";
-import _modDef14599 from "../../../../../_runtime/metro/14599__.js";
-import _modDef14600 from "../../../../../_runtime/metro/14600__.js";
-import _modDef14601 from "../../../../../_runtime/metro/14601__.js";
+import _modDef12981 from "../../../../../_runtime/metro/12981__.js";
+import _modDef14715 from "../../../../../_runtime/metro/14715__.js";
+import _modDef14716 from "../../../../../_runtime/metro/14716__.js";
+import _modDef14717 from "../../../../../_runtime/metro/14717__.js";
+import _modDef14718 from "../../../../../_runtime/metro/14718__.js";
 import mediaEngineContextFromParticipantTypeDefault from "../../../calls/mediaEngineContextFromParticipantType.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -19,13 +19,13 @@ import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(14573).clearVoiceChannelEffectForUser;
+let closure_8 = fn(14690).clearVoiceChannelEffectForUser;
 const VideoToggleState = fn(1071).VideoToggleState;
-const ParticipantTypes = fn(5493).ParticipantTypes;
-const MediaEngineContextTypes = fn(5503).MediaEngineContextTypes;
+const ParticipantTypes = fn(5590).ParticipantTypes;
+const MediaEngineContextTypes = fn(5600).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   container: {
     flex: 1,
@@ -43,7 +43,7 @@ let obj = {
   labelText: null,
 };
 let obj4 = { backgroundColor: null, alignItems: "center", height: 24 };
-let ColorUtils = fn(5296);
+let ColorUtils = fn(5393);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj.autoDisabledVideo = obj4;
 let obj3 = {
@@ -73,7 +73,7 @@ let size = {
   justifyContent: "center",
   alignItems: "center",
 };
-ColorUtils = fn(5296);
+ColorUtils = fn(5393);
 size.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 size.borderRadius = nativeDefault.radii.md;
 obj.statusWrapper = size;
@@ -168,7 +168,7 @@ let closure_19 = noop.memo(function VideoContent(guildId) {
       items = [,];
       ({ autoDisabledVideo: arr[0], autoDisabledVideoTextWrapper: arr[1] } = closure_1);
       obj2.style = items;
-      const obj3 = { source: _modDef12866, size: native.Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef12981, size: native.Icon.Sizes.SMALL, disableColor: true };
       const items1 = [colors(native.Icon, obj3)];
       const obj4 = { variant: "body-sm/normal", color: "text-default", style: closure_1.labelText, children: null };
       const intl = util.intl;
@@ -209,11 +209,11 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
   );
   let tmp5 = tmp4[1];
   if (tmp4[0]) {
-    let tmp6 = _modDef14598;
+    let tmp6 = _modDef14715;
   } else if (deafened) {
-    tmp6 = _modDef14599;
+    tmp6 = _modDef14716;
   } else if (muted) {
-    tmp6 = _modDef14600;
+    tmp6 = _modDef14717;
   }
   if (tmp5) {
     tmp5 = !tmp4[2];
@@ -224,7 +224,7 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj2 = { style: null, children: null };
       const items2 = [tmp.statusWrapper, style];
       obj2.style = items2;
-      const obj3 = { source: _modDef14601, size: tmp2(1189).Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef14718, size: tmp2(1189).Icon.Sizes.SMALL, disableColor: true };
       obj2.children = closure_15(tmp2(1189).Icon, obj3);
       tmp14 = closure_15(View, obj2);
     }
@@ -243,7 +243,7 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
         source: tmp6,
         size: tmp2(1189).Icon.Sizes.SMALL,
         color: nativeDefault.unsafe_rawColors.WHITE,
-        disableColor: tmp6 === _modDef14598,
+        disableColor: tmp6 === _modDef14715,
       };
       obj5.children = closure_15(tmp2(1189).Icon, obj6);
       tmp19Result = closure_15(View, obj5);

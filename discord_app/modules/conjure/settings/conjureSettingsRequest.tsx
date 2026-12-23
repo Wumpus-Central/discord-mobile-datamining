@@ -341,8 +341,8 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
     return num3;
   }
 }
-export function conjureSettingsRequestKeys(request2, schema) {
-  let keys = request2.keys;
+export function conjureSettingsRequestKeys(items, schema) {
+  let keys = items.keys;
   if (keys == null) {
     keys = [];
   }

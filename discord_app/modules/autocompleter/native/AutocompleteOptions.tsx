@@ -15,18 +15,18 @@ import apply from "../../../../_runtime/00012_apply.js";
 require = fn;
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_10, MAX_AUTOCOMPLETE_RESULTS: closure_11 } = Constants);
-const ChannelAutocompleteConstants = fn(6798);
+const ChannelAutocompleteConstants = fn(6894);
 ({
   MENTION_SENTINEL: closure_12,
   EMOJI_SENTINEL: map1,
   CHANNEL_SENTINEL: closure_14,
   COMMAND_SENTINEL: closure_15,
 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11582).AutocompleteTypes;
-const EmojiConstants = fn(1394);
+const AutocompleteTypes = fn(11696).AutocompleteTypes;
+const EmojiConstants = fn(1395);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
-const executeCommand = apply.debounce(executeCommandDefault, fn(6797).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, {
+const executeCommand = apply.debounce(executeCommandDefault, fn(6893).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, {
   leading: true,
   trailing: true,
 });
@@ -316,7 +316,7 @@ export function getAutocompleteOptions(channel, arg1) {
                 const stickerPacks = StickersActionCreators.fetchStickerPacks();
               }
               const items2 = [query];
-              const items3 = [channel, (arg0, arg1) => arg1 === channel(11544).StickerSendability.SENDABLE];
+              const items3 = [channel, (arg0, arg1) => arg1 === channel(11658).StickerSendability.SENDABLE];
               items1 = AutocompleteUtilsDefault.queryStickers(items2, true, items3);
               const tmp2Result = AutocompleteUtilsDefault;
             }
@@ -331,8 +331,8 @@ export function getAutocompleteOptions(channel, arg1) {
                     const obj4 = { id: null, animated: null, size: null };
                     ({ id: obj3.id, animated: obj3.animated } = name);
                     obj4.size = size;
-                    let url = flag(1418).getEmojiURL(obj4);
-                    const obj2 = flag(1418);
+                    let url = flag(1419).getEmojiURL(obj4);
+                    const obj2 = flag(1419);
                   } else {
                     url = name.url;
                   }

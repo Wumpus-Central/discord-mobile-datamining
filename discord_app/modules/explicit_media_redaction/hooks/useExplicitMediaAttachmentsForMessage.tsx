@@ -24,19 +24,20 @@ export function useRedactableMediaAttachmentsForMessage(channelId, messageId, at
   if (null == stateFromStores) {
     return [];
   } else {
-    let found;
-    if (stateFromStores != null) {
-      const attachments = stateFromStores.attachments;
-      if (attachments != null) {
-        found = attachments.filter(tmp2);
-      }
-    }
-    if (found == null) {
-      found = [];
-    }
-    return found;
+    const attachments = stateFromStores.getContentMessage().attachments;
+    return attachments.filter(
+      undefined !== attachmentId
+        ? (url) => url.url === closure_2 || url.id === tmp
+        : (media) => {
+            const obj = ObscuredMediaUtils;
+            return obj.isMediaObscuredForHarmTypes(
+              { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Attachment, media },
+              closure_3,
+            );
+          },
+    );
   }
-  const obj2 = require("useContentHarmTypes");
+  const obj3 = require("useContentHarmTypes");
 }
 export function useRedactableMediaEmbedsForMessage(channelId, messageId, embedId) {
   _require = channelId;
@@ -89,7 +90,7 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
               closure_3,
             );
           };
-    const result = tmp(8739).findMessageComponentMedia(stateFromStores);
+    const result = tmp(8843).findMessageComponentMedia(stateFromStores.getContentMessage());
     return result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -98,7 +99,7 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
       return tmp;
     });
   }
-  const obj2 = require("useContentHarmTypes");
+  const obj3 = require("useContentHarmTypes");
 }
 export function useHasReportableMediaForMessage(arg0, arg1) {
   _require = arg0;
@@ -112,26 +113,18 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
   if (null == stateFromStores) {
     let items1 = [];
   } else {
-    items1 = undefined;
-    if (stateFromStores != null) {
-      const attachments = stateFromStores.attachments;
-      if (attachments != null) {
-        items1 = attachments.filter((media) => {
-          const obj = ObscuredMediaUtils;
-          return obj.isMediaObscuredForHarmTypes(
-            { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Attachment, media },
-            closure_3,
-          );
-        });
-      }
-    }
-    if (items1 == null) {
-      items1 = [];
-    }
+    const attachments = stateFromStores.getContentMessage().attachments;
+    items1 = attachments.filter((media) => {
+      const obj = ObscuredMediaUtils;
+      return obj.isMediaObscuredForHarmTypes(
+        { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Attachment, media },
+        closure_3,
+      );
+    });
   }
   closure_129_0 = arg0;
   closure_129_1 = arg1;
-  const obj2 = require("useContentHarmTypes");
+  const obj3 = require("useContentHarmTypes");
   const items2 = [MessageStore];
   const stateFromStores1 = require("useStateFromStores").useStateFromStores(items2, () =>
     MessageStore.getMessage(closure_0, closure_1),
@@ -177,7 +170,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
         closure_3,
       );
     };
-    const result = tmp(8739).findMessageComponentMedia(stateFromStores2);
+    const result = tmp(8843).findMessageComponentMedia(stateFromStores2.getContentMessage());
     items5 = result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -185,7 +178,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
       }
       return tmp;
     });
-    const tmpResult8 = tmp(8739);
+    const tmpResult8 = tmp(8843);
   }
   return items1.length > 0 || items3.length > 0 || items5.length > 0;
 }

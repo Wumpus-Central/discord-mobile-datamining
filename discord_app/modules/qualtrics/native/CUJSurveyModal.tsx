@@ -1,6 +1,6 @@
 // discord_app/modules/qualtrics/native/CUJSurveyModal.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef2375 from "../CUJSurveyCard.messages.js";
+import _modDef2438 from "../CUJSurveyCard.messages.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -102,7 +102,7 @@ function CUJSurveyScreen(saveRatingOnCloseRef) {
     obj8.endpointLabels = obj16;
     obj8.getScoreLabel = function getScoreLabel(number) {
       const intl = util.intl;
-      return intl.formatToPlainString(_modDef2375.F7VzXA, { number, label: choices[number - 1].label });
+      return intl.formatToPlainString(_modDef2438.F7VzXA, { number, label: choices[number - 1].label });
     };
     obj8.scoreRows = items;
     tmp8Result = jsx(tmp9(tmp3[11]), {
@@ -128,7 +128,7 @@ function CUJSurveyScreen(saveRatingOnCloseRef) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let items = [[1, 2, 3, 4, 5]];
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_8 = createStyles.createStyles({ action: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/qualtrics/native/CUJSurveyModal.tsx");

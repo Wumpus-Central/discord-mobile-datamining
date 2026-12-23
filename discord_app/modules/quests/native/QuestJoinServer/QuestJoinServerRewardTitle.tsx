@@ -83,7 +83,7 @@ function FittedRewardName(name) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = {
     title: { flexShrink: 1 },

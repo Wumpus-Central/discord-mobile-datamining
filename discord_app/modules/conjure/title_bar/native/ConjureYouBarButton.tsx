@@ -10,9 +10,9 @@ import YouBarButtonDefault from "../../../main_tabs_v2/native/you_bar/YouBarButt
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const YOU_BAR_BUTTON_ICON_SIZE = fn(17553).YOU_BAR_BUTTON_ICON_SIZE;
+const YOU_BAR_BUTTON_ICON_SIZE = fn(17668).YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE },
   badge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND },
@@ -29,7 +29,7 @@ export default noop.memo(function ConjureYouBarButton(hasNameplate) {
   const hasBadge = tmp4.hasBadge;
   ({ working, accessibilityLabel } = tmp4);
   items = [hasBadge];
-  const isFocused = hasBadge(1509).useIsFocused();
+  const isFocused = hasBadge(1510).useIsFocused();
   const items1 = [hasBadge];
   const callback = noop.useCallback(() => {
     const obj = { location: AnalyticsLocationDefault.YOU_BAR, button: "conjure", hasDotBadge: hasBadge };
@@ -55,7 +55,7 @@ export default noop.memo(function ConjureYouBarButton(hasNameplate) {
     onLongPress: null,
     accessibilityLabel: null,
   };
-  let obj = hasBadge(1509);
+  let obj = hasBadge(1510);
   const tmp5 = hasBadge;
   if (working) {
     const obj3 = { size: YOU_BAR_BUTTON_ICON_SIZE, paused: !isFocused };
@@ -67,7 +67,7 @@ export default noop.memo(function ConjureYouBarButton(hasNameplate) {
       str = "white";
     }
     obj4.color = str;
-    tmp9Result = jsx(tmp5(11027).MagicWandIcon, { size: "custom", style: tmp.icon, color: null });
+    tmp9Result = jsx(tmp5(11141).MagicWandIcon, { size: "custom", style: tmp.icon, color: null });
   }
   obj2.icon = tmp9Result;
   obj2.hasBadge = hasBadge;

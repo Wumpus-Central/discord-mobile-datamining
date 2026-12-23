@@ -7,7 +7,7 @@ import UserOfferStore from "../../../stores/billing/UserOfferStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const CHURN_DISCOUNT_IDS = fn(1393).CHURN_DISCOUNT_IDS;
+const CHURN_DISCOUNT_IDS = fn(1394).CHURN_DISCOUNT_IDS;
 const MAX_TIMEOUT_MS = fn(1071).MAX_TIMEOUT_MS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/hooks/useDiscountOffer.tsx");
@@ -111,7 +111,7 @@ export default function useDiscountOffer(arg0, arg1) {
                                 }
                                 if (closure_1_0 != null) {
                                   let _Math = Math;
-                                  closure_1_0.start(Math.min(num, closure_3_7), /* F143511 */ function() { ... });
+                                  closure_1_0.start(Math.min(num, closure_3_7), /* F144079 */ function() { ... });
                                 }
                               }
                             }

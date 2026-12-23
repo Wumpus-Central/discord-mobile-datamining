@@ -1,12 +1,12 @@
 // discord_app/modules/conjure/destinations/openConjureDestination.native.tsx
-import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import showUserProfileActionSheetDefault from "../../user_profile/native/showUserProfileActionSheet.tsx";
 import openConjureDestinationShared from "openConjureDestinationShared.tsx";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const UserProfileSections = fn(8863).UserProfileSections;
+const UserProfileSections = fn(8977).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
@@ -32,13 +32,13 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10923, dependencyMap.paths),
+    asyncRequireImpl(11036, dependencyMap.paths),
     "ConjurePublishNotesSheet",
     editorProps,
   );
 }
 export function openConjureAppSettings(projectId, guildId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10942, dependencyMap.paths), "ConjureSettingsSheet", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11056, dependencyMap.paths), "ConjureSettingsSheet", {
     projectId,
     guildId,
     initialTab: "app",

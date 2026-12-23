@@ -356,7 +356,7 @@ let closure_13 = async function _setBuildOverrideFromLink(arg0) {
     }
   }
 };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let str = "discord_ios";
 if (PlatformUtils.isAndroid()) {
   str = "discord_android";

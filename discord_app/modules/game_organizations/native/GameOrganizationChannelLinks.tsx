@@ -1,7 +1,6 @@
 // discord_app/modules/game_organizations/native/GameOrganizationChannelLinks.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2708 from "../GameOrganizations.messages.js";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import TextControllerIcon from "../../../design/components/Icon/native/redesign/generated/TextControllerIcon.tsx";
@@ -13,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_5 = createStyles.createStyles({ linkText: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationChannelLinks.tsx");
@@ -35,20 +34,20 @@ export default function GameOrganizationChannelLinks(links) {
           chatName,
           channelHook(children, arg1) {
             return closure_1_3(
-              closure_1_0(5827).Text,
+              closure_1_0(5923).Text,
               { variant: "body-sm/medium", color: "text-strong", children },
               arg1,
             );
           },
           chatHook(children, arg1) {
             return closure_1_3(
-              closure_1_0(5827).Text,
+              closure_1_0(5923).Text,
               { variant: "body-sm/medium", color: "text-strong", children },
               arg1,
             );
           },
         };
-        obj3.children = intl.format(_modDef2708["zw+ian"], obj4);
+        obj3.children = intl.format(util.t.enMskr, obj4);
         let obj5 = obj3;
       } else {
         obj5 = { variant: "body-sm/medium", color: "text-strong", style: closure_0.linkText, children: channelName };

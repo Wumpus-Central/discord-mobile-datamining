@@ -18,11 +18,11 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const RTC_PANEL_HEIGHT = fn(14671).RTC_PANEL_HEIGHT;
+const RTC_PANEL_HEIGHT = fn(14788).RTC_PANEL_HEIGHT;
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { bgNeutral: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, bg: null, container: null };
 const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.bg = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
@@ -107,12 +107,12 @@ export default function ConnectivityGlobalStatusContent() {
   const isThemeDarkResult = require("shared").isThemeDark(useThemeDefault());
   let isScreenLandscape = require("useIsScreenLandscape").useIsScreenLandscape();
   if (isScreenLandscape) {
-    isScreenLandscape = tmp5(5444).isModalOpen(ChannelCallModalDefault);
-    const tmp5Result5 = tmp5(5444);
+    isScreenLandscape = tmp5(5541).isModalOpen(ChannelCallModalDefault);
+    const tmp5Result5 = tmp5(5541);
   }
   if (isScreenLandscape) {
-    isScreenLandscape = tmp5(1382).isAndroid();
-    const tmp5Result6 = tmp5(1382);
+    isScreenLandscape = tmp5(1383).isAndroid();
+    const tmp5Result6 = tmp5(1383);
   }
   let num = 0;
   if (!isScreenLandscape) {

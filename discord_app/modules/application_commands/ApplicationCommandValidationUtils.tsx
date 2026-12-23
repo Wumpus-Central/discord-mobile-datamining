@@ -61,7 +61,7 @@ function validateOptionContent(allowEmptyValues) {
 const getValidationErrorText = ApplicationCommandConstants.getValidationErrorText;
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandValidationUtils.tsx");
 
-export function getValidationResults(activeCommand, optionValues, guild_id, id, allowEmptyValues) {
+export function getValidationResults(activeCommand, arg1, guild_id, id, allowEmptyValues) {
   const obj = {};
   const options = activeCommand.options;
   if (null == options) {

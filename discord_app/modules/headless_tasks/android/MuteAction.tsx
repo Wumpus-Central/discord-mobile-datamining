@@ -1,6 +1,6 @@
 // discord_app/modules/headless_tasks/android/MuteAction.tsx
 import UserSettingsConstants from "../../user_settings/UserSettingsConstants.tsx";
-import _modDef2177 from "../../../../_runtime/metro/02177__.js";
+import _modDef2178 from "../../../../_runtime/metro/02178__.js";
 import NotificationSettingsUtils from "../../../utils/NotificationSettingsUtils.tsx";
 import NotificationSettingsModalActionCreatorsDefault from "../../../actions/NotificationSettingsModalActionCreators.tsx";
 import HeadlessTaskUtilsDefault from "../HeadlessTaskUtils.tsx";
@@ -20,9 +20,9 @@ export default (arg0) => {
         if (HOURS_1 == null) {
           HOURS_1 = MuteUntilSeconds.HOURS_1;
         }
-        const obj = _modDef2177();
-        toISOStringResult = _modDef2177().add(HOURS_1, "second").toISOString();
-        const addResult = _modDef2177().add(HOURS_1, "second");
+        const obj = _modDef2178();
+        toISOStringResult = _modDef2178().add(HOURS_1, "second").toISOString();
+        const addResult = _modDef2178().add(HOURS_1, "second");
       }
       const obj2 = {
         guildId: closure_0.guildId,

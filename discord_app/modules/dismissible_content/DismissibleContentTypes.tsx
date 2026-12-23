@@ -87,7 +87,6 @@ const items2 = [
   dismissible_content.DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET,
   dismissible_content.DismissibleContent.GIFTING_PROMOTION_REMINDER,
   dismissible_content.DismissibleContent.GIFTED_NITRO_EXPIRATION_WINBACK_NAGBAR,
-  dismissible_content.DismissibleContent.GAME_SERVER_NEW_GAMES_COACHMARK,
   dismissible_content.DismissibleContent.PREMIUM_SHOP_NAGBAR_NOTICE,
   dismissible_content.DismissibleContent.SHOP_TAB_TOOLTIP,
   dismissible_content.DismissibleContent.GUILD_HEADER_COACHMARK,

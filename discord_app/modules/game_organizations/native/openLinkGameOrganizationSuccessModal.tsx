@@ -1,5 +1,5 @@
 // discord_app/modules/game_organizations/native/openLinkGameOrganizationSuccessModal.tsx
-import asyncRequireImpl from "../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02128_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import GameOrganizationsConstants from "../GameOrganizationsConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -8,5 +8,5 @@ let closure_3 = GameOrganizationsConstants.LINK_GAME_ORGANIZATION_SUCCESS_MODAL_
 const result = size.fileFinishedImporting("modules/game_organizations/native/openLinkGameOrganizationSuccessModal.tsx");
 
 export default function openLinkGameOrganizationSuccessModal(merged) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(21014, dependencyMap.paths), merged, closure_3);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(21135, dependencyMap.paths), merged, closure_3);
 }

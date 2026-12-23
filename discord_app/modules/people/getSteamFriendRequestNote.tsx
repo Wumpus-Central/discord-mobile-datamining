@@ -1,12 +1,12 @@
 // discord_app/modules/people/getSteamFriendRequestNote.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef5046 from "SteamFriendRequestNote.messages.js";
+import _modDef5139 from "SteamFriendRequestNote.messages.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
 const Constants = fn(1071);
 ({ PlatformTypes: closure_4, RelationshipTypes: hasOwnProperty } = Constants);
-const MAX_NOTE_LENGTH = fn(8095).MAX_NOTE_LENGTH;
+const MAX_NOTE_LENGTH = fn(8193).MAX_NOTE_LENGTH;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/people/getSteamFriendRequestNote.tsx");
 
@@ -25,7 +25,7 @@ export default function getSteamFriendRequestNote(arg0) {
                   const trimmed = first.name.replace(/\s+/g, " ").trim();
                   const intl = util.intl;
                   const obj = { name: trimmed };
-                  const formatToPlainStringResult = intl.formatToPlainString(_modDef5046.WP1h68, obj);
+                  const formatToPlainStringResult = intl.formatToPlainString(_modDef5139.WP1h68, obj);
                   let tmp3;
                   if (formatToPlainStringResult.length <= MAX_NOTE_LENGTH) {
                     tmp3 = formatToPlainStringResult;

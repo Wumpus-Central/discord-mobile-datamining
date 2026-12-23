@@ -7,7 +7,7 @@ import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
-import BottomSheetModal from "../../../../_runtime/07063_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07159_BottomSheetModal.js";
 import useKeyboardActionSheetHeightDefault from "../../action_sheet/native/useKeyboardActionSheetHeight.tsx";
 import useAppLauncherOnboardingContentDefault from "onboarding/hooks/useAppLauncherOnboardingContent.tsx";
 import completeAppLauncherOnboardingDefault from "onboarding/utils/completeAppLauncherOnboarding.tsx";
@@ -21,11 +21,11 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(13370).KEYBOARD_ANIMATION_CONFIG;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const KEYBOARD_ANIMATION_CONFIG = fn(13487).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   onboardingRoundingView: { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm },
   onboardingHeader: null,
@@ -95,9 +95,9 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   onboardingNavigatorContent = null != visibleContent;
   let obj3 = require("useIsScreenReaderEnabled");
   let obj4 = { channelId: context.channel.id };
-  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(-1);
-  let obj5 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(-1);
+  let obj5 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01662__.js").useSharedValue(0);
   const ref2 = transitionState.useRef(null);
   items = [ref2];
   const callback = transitionState.useCallback(() => {
@@ -121,7 +121,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   const effect = transitionState.useEffect(() => {
     callback1(sharedValue.get(), onboardingNavigatorContent);
   }, items1);
-  let obj6 = require("../../../../_runtime/metro/01661__.js");
+  let obj6 = require("../../../../_runtime/metro/01662__.js");
   const items2 = [ref2, sharedValue];
   _require = undefined;
   [tmp16, tmp17] = items2;
@@ -136,7 +136,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   AppLauncherKeyboardTsx1.__initData = tmp16;
   const items4 = [
     callback1,
-    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01715__.js").scheduleOnRN,
     callback1,
     onboardingNavigatorContent,
   ];
@@ -159,7 +159,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   AppLauncherKeyboardTsx2.__closure = items5;
   AppLauncherKeyboardTsx2.__workletHash = 335137472657;
   AppLauncherKeyboardTsx2.__initData = tmp18;
-  const animatedReaction = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     AppLauncherKeyboardTsx1,
     AppLauncherKeyboardTsx2,
   );
@@ -198,20 +198,20 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(12585).AppLauncherBottomSheetExpandReason.KEYBOARD;
-        } else if (arg2 === trackWithMetadata(7063).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(12585).AppLauncherBottomSheetExpandReason.GESTURE;
-        } else if (arg2 !== trackWithMetadata(7063).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(12585).AppLauncherBottomSheetExpandReason.OTHER;
+          let current = trackWithMetadata(12700).AppLauncherBottomSheetExpandReason.KEYBOARD;
+        } else if (arg2 === trackWithMetadata(7159).ANIMATION_SOURCE.GESTURE) {
+          current = trackWithMetadata(12700).AppLauncherBottomSheetExpandReason.GESTURE;
+        } else if (arg2 !== trackWithMetadata(7159).ANIMATION_SOURCE.USER) {
+          current = trackWithMetadata(12700).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }
-        trackWithMetadata = trackWithMetadata(5687).trackWithMetadata;
+        trackWithMetadata = trackWithMetadata(5783).trackWithMetadata;
         APP_LAUNCHER_EXPANDED = AnalyticEvents.APP_LAUNCHER_EXPANDED;
         const obj = { reason: current };
         trackWithMetadata(APP_LAUNCHER_EXPANDED, obj);
         ref1.current = undefined;
-        const trackWithMetadataResult = trackWithMetadata(5687);
+        const trackWithMetadataResult = trackWithMetadata(5783);
       }
     }
   }, items8);
@@ -268,10 +268,10 @@ export default noop.memo(function AppLauncherKeyboard(context) {
     width: null,
     children: null,
   };
-  let obj7 = require("../../../../_runtime/metro/01661__.js");
+  let obj7 = require("../../../../_runtime/metro/01662__.js");
   if (!isScreenReaderEnabled) {
-    isScreenReaderEnabled = tmp(1633).isMetaQuest();
-    const tmpResult = tmp(1633);
+    isScreenReaderEnabled = tmp(1634).isMetaQuest();
+    const tmpResult = tmp(1634);
   }
   obj8.forceMaxHeight = isScreenReaderEnabled;
   const tmp7Result = PortalKeyboardBottomSheetDefault;
@@ -282,7 +282,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   obj8.backdropComponent = callback2;
   let tmp29 = onboardingNavigatorContent;
   if (!onboardingNavigatorContent) {
-    tmp29 = entrypoint === tmp(11086).AppLauncherEntrypoint.VOICE;
+    tmp29 = entrypoint === tmp(11200).AppLauncherEntrypoint.VOICE;
   }
   obj8.disableHeaderRoundingAnimation = tmp29;
   let onboardingRoundingView = onboardingNavigatorContent;

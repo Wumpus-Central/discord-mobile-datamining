@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({ asLaunched: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureRecipientFrame.tsx");
@@ -127,7 +127,7 @@ export default function useConjureRecipientFrame(channelId) {
               const shareTicket = tmp3;
               closure_1 = tmp7;
               c4 = 1;
-              let launchFrame = guildId(9992).launchFrame;
+              let launchFrame = guildId(10106).launchFrame;
               const obj4 = { applicationId, surface, showErrorModal: false };
               if (closure_1_14) {
                 const obj5 = { shareTicket };
@@ -145,7 +145,7 @@ export default function useConjureRecipientFrame(channelId) {
               launchFrame = launchFrame(obj4);
               c5 = 2;
               applicationId = 1;
-              const tmp50 = guildId(9992);
+              const tmp50 = guildId(10106);
             }
           } else {
             if (1 === tmp7) {
@@ -156,7 +156,7 @@ export default function useConjureRecipientFrame(channelId) {
                 return { value: "JSON", done: null };
               } else {
                 if (!closure_1_14) {
-                  if (closure_129_0 instanceof guildId(1288).HTTPResponseError) {
+                  if (closure_129_0 instanceof guildId(1289).HTTPResponseError) {
                     tmp40(true);
                     applicationId = 3;
                     const obj8 = { value: undefined, done: true };

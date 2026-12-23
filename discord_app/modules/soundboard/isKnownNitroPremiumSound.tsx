@@ -3,7 +3,7 @@ import NitroPremiumSoundUtils from "NitroPremiumSoundUtils.tsx";
 import SoundboardStore from "SoundboardStore.tsx";
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6812).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6908).DEFAULT_SOUND_GUILD_ID;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/isKnownNitroPremiumSound.tsx");
 

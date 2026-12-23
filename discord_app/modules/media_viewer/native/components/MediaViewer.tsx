@@ -1,6 +1,6 @@
 // discord_app/modules/media_viewer/native/components/MediaViewer.tsx
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../../_runtime/metro/01714__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import useBackPressHandlerDefault from "../../../routing/native/useBackPressHandler.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import useAnalyticsLocations from "../../../app_analytics/useAnalyticsLocations.tsx";
@@ -17,7 +17,7 @@ import MediaViewerPagerDefault from "MediaViewerPager.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
 require = fn;
@@ -43,7 +43,7 @@ function MediaViewer(arg0) {
     windowHeight: height,
     windowWidth: width,
   });
-  const sharedValue = _mod1661.useSharedValue(0);
+  const sharedValue = _mod1662.useSharedValue(0);
   const isMediaViewerEntranceJankFixEnabled =
     MediaViewerEntranceJankExperiment.useIsMediaViewerEntranceJankFixEnabled();
   const orientationListener = DeviceOrientation.useOrientationListener(handleOrientationChange);
@@ -69,7 +69,7 @@ function MediaViewer(arg0) {
     isMediaViewerEntranceJankFixEnabled,
     closure_10,
     sharedValue,
-    _mod1661.interpolate,
+    _mod1662.interpolate,
     translatePos,
     tmp10,
   ];
@@ -103,7 +103,7 @@ function MediaViewer(arg0) {
   MediaViewerTsx1.__workletHash = 9666528360997;
   MediaViewerTsx1.__initData = tmp18;
   const obj8 = {};
-  const animatedStyle = _mod1661.useAnimatedStyle(MediaViewerTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(MediaViewerTsx1);
   let merged = Object.assign(StyleSheet.absoluteFillObject);
   obj8.backgroundColor = "transparent";
   const items4 = [
@@ -112,9 +112,9 @@ function MediaViewer(arg0) {
     overlayEnabled,
     isInteracting,
     timing_timing.withTiming,
-    _mod1661.Easing.linear,
+    _mod1662.Easing.linear,
     closure_13,
-    _mod1714.scheduleOnRN,
+    _mod1715.scheduleOnRN,
     tmp7,
   ];
   c0 = undefined;
@@ -184,9 +184,9 @@ function MediaViewer(arg0) {
   MediaViewerTsx3.__closure = items5;
   MediaViewerTsx3.__workletHash = 16746584985685;
   MediaViewerTsx3.__initData = tmp28;
-  const animatedStyle1 = _mod1661.useAnimatedStyle(MediaViewerTsx3);
-  const tmp8Result = _mod1661;
-  const items6 = [closure_15, overlayEnabled, isInteracting, _mod1714.scheduleOnRN, tmp7];
+  const animatedStyle1 = _mod1662.useAnimatedStyle(MediaViewerTsx3);
+  const tmp8Result = _mod1662;
+  const items6 = [closure_15, overlayEnabled, isInteracting, _mod1715.scheduleOnRN, tmp7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -212,8 +212,8 @@ function MediaViewer(arg0) {
   MediaViewerTsx4.__closure = items7;
   MediaViewerTsx4.__workletHash = 12989709664247;
   MediaViewerTsx4.__initData = tmp38;
-  const derivedValue = _mod1661.useDerivedValue(MediaViewerTsx4);
-  const tmp8Result3 = _mod1661;
+  const derivedValue = _mod1662.useDerivedValue(MediaViewerTsx4);
+  const tmp8Result3 = _mod1662;
   const items8 = [closure_16, isMediaViewerEntranceJankFixEnabled, closure_10, translatePos];
   c0 = undefined;
   c1 = undefined;
@@ -240,12 +240,12 @@ function MediaViewer(arg0) {
   MediaViewerTsx5.__workletHash = 9860653287522;
   MediaViewerTsx5.__initData = tmp44;
   const obj9 = { style: StyleSheet.absoluteFill, onAccessibilityEscape: dismiss, children: null };
-  const animatedStyle2 = _mod1661.useAnimatedStyle(MediaViewerTsx5);
+  const animatedStyle2 = _mod1662.useAnimatedStyle(MediaViewerTsx5);
   const items10 = [metroImportDefault(StatusBarDefault, { barStyle: "light-content", hidden: !tmp6 }), , , ,];
   const obj11 = { style: null };
   const items11 = [closure_10.backdrop, animatedStyle];
   obj11.style = items11;
-  items10[1] = metroImportDefault(_modDef1661.View, obj11);
+  items10[1] = metroImportDefault(_modDef1662.View, obj11);
   const obj12 = {
     style: null,
     children: metroImportDefault(MediaViewerPagerDefault, {
@@ -259,7 +259,7 @@ function MediaViewer(arg0) {
   };
   const items12 = [closure_10.pan, animatedStyle2];
   obj12.style = items12;
-  items10[2] = metroImportDefault(_modDef1661.View, obj12);
+  items10[2] = metroImportDefault(_modDef1662.View, obj12);
   const obj13 = { style: null, pointerEvents: null, children: null };
   const items13 = [_slicedToArray(noop.useState(obj8), 1)[0], animatedStyle1];
   obj13.style = items13;
@@ -269,7 +269,7 @@ function MediaViewer(arg0) {
   }
   obj13.pointerEvents = str;
   obj13.children = renderOverlay(dismiss, overlayEnabled, sharedValue);
-  items10[3] = metroImportDefault(_modDef1661.View, obj13);
+  items10[3] = metroImportDefault(_modDef1662.View, obj13);
   items10[4] = metroImportDefault(HomeIndicatorDefault, {});
   obj9.children = items10;
   const children = React5(hasOwnProperty, obj9);
@@ -282,7 +282,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let closure_9 = PlatformUtils.isAndroid();
 let obj = { backdrop: null, pan: null };
 let obj3 = {};

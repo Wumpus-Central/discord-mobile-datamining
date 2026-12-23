@@ -1,7 +1,7 @@
 // discord_app/modules/main_tabs_v2/native/shared_components/GroupAvatar.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
-import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
+import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import shared from "../../../../design/shared.tsx";
 import SemanticColorContext from "../../../../design/tokens/native/SemanticColorContext.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -64,28 +64,28 @@ function AnimatedContainer(scale) {
   if (animateOnMount) {
     num = 0;
   }
-  const sharedValue = require("../../../../../_runtime/metro/01661__.js").useSharedValue(num);
+  const sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(num);
   noop = sharedValue;
-  const obj2 = require("../../../../../_runtime/metro/01661__.js");
+  const obj2 = require("../../../../../_runtime/metro/01662__.js");
   let num2 = 0;
   if (!animateOnMount) {
     num2 = translateY;
   }
-  const sharedValue1 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(num2);
+  const sharedValue1 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(num2);
   c4 = sharedValue1;
-  const tmp2Result = require("../../../../../_runtime/metro/01661__.js");
+  const tmp2Result = require("../../../../../_runtime/metro/01662__.js");
   let num3 = 0;
   if (!animateOnMount) {
     num3 = translateX;
   }
-  const sharedValue2 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(num3);
+  const sharedValue2 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(num3);
   c5 = sharedValue2;
-  const tmp2Result4 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp2Result4 = require("../../../../../_runtime/metro/01662__.js");
   let result = scale;
   if (animateOnMount) {
     result = scale / 2;
   }
-  const sharedValue3 = require("../../../../../_runtime/metro/01661__.js").useSharedValue(result);
+  const sharedValue3 = require("../../../../../_runtime/metro/01662__.js").useSharedValue(result);
   items1 = [sharedValue, sharedValue3, sharedValue1, sharedValue2, scale, translateY, translateX];
   const effect = noop.useEffect(() => {
     const result = _undefined3.set(1);
@@ -93,7 +93,7 @@ function AnimatedContainer(scale) {
     const result2 = _undefined4.set(c2);
     const result3 = _undefined5.set(c1);
   }, items1);
-  const tmp2Result5 = require("../../../../../_runtime/metro/01661__.js");
+  const tmp2Result5 = require("../../../../../_runtime/metro/01662__.js");
   const items2 = [
     closure_19,
     require("timing/timing").withTiming,
@@ -159,11 +159,11 @@ function AnimatedContainer(scale) {
   GroupAvatarTsx1.__closure = items3;
   GroupAvatarTsx1.__workletHash = 10803845888973;
   GroupAvatarTsx1.__initData = tmp11;
-  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(GroupAvatarTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(GroupAvatarTsx1);
   const obj3 = { style: null, children };
   const items4 = [tmp.avatarContainer, style, animatedStyle];
   obj3.style = items4;
-  return c6(_modDef1661.View, obj3);
+  return c6(_modDef1662.View, obj3);
 }
 function GroupMemberCount(backgroundStyle) {
   ({ count, size } = backgroundStyle);
@@ -315,7 +315,7 @@ let c9 = 38;
 let c10 = "footnote/semibold";
 let closure_11 = { damping: 30, stiffness: 400 };
 let closure_12 = { damping: 30, stiffness: 400 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_13 = createStyles.createStyles(() => {
   const obj = {
     groupContainer: { position: "relative" },

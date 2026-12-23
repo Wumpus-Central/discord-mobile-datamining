@@ -10,7 +10,7 @@ import GuildTagConstants from "../../../guild_tag/GuildTagConstants.tsx";
 import getEmbedThemeColorsDefault from "row_data/embeds/getEmbedThemeColors.tsx";
 import MessageCountUtils from "../../../threads/MessageCountUtils.tsx";
 import renderer_EmbedUtils from "EmbedUtils.tsx";
-import _modDef8521 from "../../../../../_runtime/metro/08521__.js";
+import _modDef8619 from "../../../../../_runtime/metro/08619__.js";
 import transformMessageComponentsDefault from "transformMessageComponents.tsx";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
@@ -84,7 +84,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 };
                 const intl4 = util.intl;
                 obj3.messagePreviewString = intl4.string(util.t.ZTo4HS);
-                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8521);
+                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8619);
                 obj3.backgroundColor = backgroundColor;
                 obj4 = obj3;
                 const tmp15Result2 = renderer_EmbedUtils;
@@ -218,6 +218,8 @@ function createMessageContent(message) {
     renderSharedClientTheme,
     renderForumPostActions,
     ignoreEmbedDescriptionCache,
+    disableMediaInteractions,
+    disableAccessibilityActions,
     useAlternateEmbedColors,
   } = options);
   if (animateEmoji) {
@@ -391,6 +393,7 @@ function createMessageContent(message) {
           shouldAgeVerify: null,
           authorIsBot: null,
           showContentInventoryEntryFallbackEmbed: null,
+          disableMediaInteractions: null,
           transformComponents: null,
         };
         if (hasSpoilerEmbeds) {
@@ -407,6 +410,7 @@ function createMessageContent(message) {
         obj11.shouldAgeVerify = result1;
         obj11.authorIsBot = message.author.bot;
         obj11.showContentInventoryEntryFallbackEmbed = message.showContentInventoryEntryFallbackEmbed;
+        obj11.disableMediaInteractions = disableMediaInteractions;
         obj11.transformComponents = function transformComponents(arg0) {
           return transformMessageComponentsDefault(
             {
@@ -1439,8 +1443,15 @@ function createMessageContent(message) {
                         embedBackgroundColor = tmp6.embedBackgroundColor;
                       }
                       obj35.audioAttachmentBackgroundColor = embedBackgroundColor;
-                      const tmp14Result128 = tmp14(tmp5[95]);
-                      obj35.accessibilityActions = tmp14(tmp5[96]).createMessageAccessibilityActions(message, channel);
+                      let messageAccessibilityActions;
+                      if (!disableAccessibilityActions) {
+                        messageAccessibilityActions = tmp14(tmp5[96]).createMessageAccessibilityActions(
+                          message,
+                          channel,
+                        );
+                        const tmp14Result129 = tmp14(tmp5[96]);
+                      }
+                      obj35.accessibilityActions = messageAccessibilityActions;
                       obj35.clanTagGuildId = guildId;
                       obj35.clanTag = tag;
                       obj35.clanBadgeUrl = tmp127;
@@ -1453,7 +1464,7 @@ function createMessageContent(message) {
                         type = channel.type;
                       }
                       obj35.isAnnouncementChannel = type === constants4.GUILD_ANNOUNCEMENT;
-                      const tmp14Result129 = tmp14(tmp5[96]);
+                      const tmp14Result128 = tmp14(tmp5[95]);
                       obj35.displayNameStyles = tmp14(tmp5[97]).createDisplayNameStylesMobile(message.author, member);
                       obj35.voiceChannelBadge = voiceChannelBadge;
                       return obj35;
@@ -1484,11 +1495,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result76 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = {
-      content: "String",
-      hasSpoilerEmbeds: "arrow_upper_left",
-      hasBailedAst: "up_left_arrow",
-    };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "bread", hasBailedAst: "<string:2117368640>" };
     const tmp14Result70 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

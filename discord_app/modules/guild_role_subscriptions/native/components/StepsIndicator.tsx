@@ -1,12 +1,12 @@
 // discord_app/modules/guild_role_subscriptions/native/components/StepsIndicator.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 function StepNode(isCurrent) {
@@ -19,13 +19,13 @@ function StepNode(isCurrent) {
   if (isCurrent) {
     num = 1;
   }
-  const sharedValue = _mod1661.useSharedValue(num);
+  const sharedValue = _mod1662.useSharedValue(num);
   c1 = sharedValue;
   let num2 = 180;
   if (useReducedMotion) {
     num2 = 0;
   }
-  items = [closure_8, _mod1661.interpolate, sharedValue, timing_timing.withTiming, num2, _mod1661.Easing];
+  items = [closure_8, _mod1662.interpolate, sharedValue, timing_timing.withTiming, num2, _mod1662.Easing];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -54,7 +54,7 @@ function StepNode(isCurrent) {
   StepsIndicatorTsx1.__workletHash = 3353878627962;
   StepsIndicatorTsx1.__initData = tmp5;
   const items2 = [sharedValue, isCurrent];
-  const animatedStyle = _mod1661.useAnimatedStyle(StepsIndicatorTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(StepsIndicatorTsx1);
   const effect = noop.useEffect(() => {
     let num = 0;
     if (c0) {
@@ -78,14 +78,14 @@ function StepNode(isCurrent) {
       });
     }
     obj2.children = isCurrent;
-    return jsx(_modDef1661.View, { style: null, children: null });
+    return jsx(_modDef1662.View, { style: null, children: null });
   }
   filledNode = tmp.filledNode;
-  const tmp2Result = _mod1661;
+  const tmp2Result = _mod1662;
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: { flexDirection: "row", alignItems: "center", justifyContent: "center" },
   node: { width: 20, height: 20, borderRadius: 10, marginHorizontal: -2 },

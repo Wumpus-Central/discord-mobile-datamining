@@ -74,6 +74,7 @@ import Sheet_BottomSheetHandle from "components/Sheet/native/BottomSheetHandle.t
 import ActionSheetHeaderBar from "components/Sheet/native/ActionSheetHeaderBar.native.tsx";
 import LayerScope from "components/Layers/native/LayerScope.native.tsx";
 import LayerContext from "components/Layers/native/LayerContext.native.tsx";
+import Sheet_BottomSheetScrollView from "components/Sheet/native/BottomSheetScrollView.native.tsx";
 import Sheet_showSimpleActionSheet from "components/Sheet/native/showSimpleActionSheet.native.tsx";
 import SimpleActionSheet from "components/Sheet/native/SimpleActionSheet.native.tsx";
 import ActionSheet from "components/Sheet/native/ActionSheet.native.tsx";
@@ -292,6 +293,8 @@ export const ActionSheetIconHeader = ActionSheetIconHeader.ActionSheetIconHeader
 export const ActionSheetPresenter = ActionSheetPresenter.ActionSheetPresenter;
 export const ActionSheetHeaderBar = ActionSheetHeaderBar.ActionSheetHeaderBar;
 export const BottomSheetTextInput = BottomSheetTextInput.BottomSheetTextInput;
+export const BottomSheetScrollView = Sheet_BottomSheetScrollView.BottomSheetScrollView;
+export const BottomSheetScrollViewProps = Sheet_BottomSheetScrollView.BottomSheetScrollViewProps;
 export const SimpleActionSheet = SimpleActionSheet.SimpleActionSheet;
 export const ActionSheetOption = SimpleActionSheet.ActionSheetOption;
 export const SimpleActionSheetProps = SimpleActionSheet.SimpleActionSheetProps;

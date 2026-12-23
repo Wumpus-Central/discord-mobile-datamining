@@ -123,12 +123,12 @@ function showNotification(uri) {
                   };
                   return obj10;
                 }
-                obj2 = tmp2(1382);
+                obj2 = tmp2(1383);
               }
               closure_128_0 = tmp7;
               BUG_REPORTER = constants.BUG_REPORTER;
-              notificationDuration = tmp2(11263).getNotificationDuration(BUG_REPORTER);
-              const obj5 = tmp2(11263);
+              notificationDuration = tmp2(11377).getNotificationDuration(BUG_REPORTER);
+              const obj5 = tmp2(11377);
               const obj11 = {
                 type: BUG_REPORTER,
                 duration: notificationDuration,
@@ -138,8 +138,8 @@ function showNotification(uri) {
                 onDismiss: null,
                 inAppNotificationId: null,
               };
-              const obj6 = tmp3(11265);
-              obj11.key = tmp2(1272).v4();
+              const obj6 = tmp3(11379);
+              obj11.key = tmp2(1273).v4();
               obj11.image = closure_128_0;
               uri = undefined;
               if (closure_128_0 != null) {
@@ -149,8 +149,8 @@ function showNotification(uri) {
               obj11.onDismiss = function onDismiss() {
                 closure_1_1(dependencyMap[7]).clearNotification();
               };
-              const obj8 = tmp2(1272);
-              obj11.inAppNotificationId = tmp2(1272).v4();
+              const obj8 = tmp2(1273);
+              obj11.inAppNotificationId = tmp2(1273).v4();
               obj6.enqueueNotification(obj11);
               c3 = 3;
               return { value: "JSON", done: null };
@@ -178,7 +178,7 @@ function showNotification(uri) {
 get_ActivityIndicator = fn(17);
 const NativeModules = get_ActivityIndicator.NativeModules;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;
-const NativePermissionStatus = fn(6649).NativePermissionStatus;
+const NativePermissionStatus = fn(6745).NativePermissionStatus;
 const nativeEventEmitter = new get_ActivityIndicator.NativeEventEmitter(NativeModules.ScreenshotHelper);
 class BugReportManager extends tmp4 {}
 const prototype = BugReportManager.prototype;

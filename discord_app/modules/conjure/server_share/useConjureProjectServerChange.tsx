@@ -270,8 +270,8 @@ export default function useConjureProjectServerChange(id) {
     ),
   };
 }
-export function isConjureStaffOnlyServer(features) {
-  features = features.features;
+export function isConjureStaffOnlyServer(guild) {
+  const features = guild.features;
   return features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
 }
 export function useConjureProjectServerCandidates(arg0) {

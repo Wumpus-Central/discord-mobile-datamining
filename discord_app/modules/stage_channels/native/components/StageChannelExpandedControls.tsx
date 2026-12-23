@@ -6,14 +6,14 @@ import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingSt
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import GuildStore from "../../../../stores/GuildStore.tsx";
 
-const useChannelVideoLimitDefault = tmp2(9385);
+const useChannelVideoLimitDefault = tmp2(9499);
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = { container: null };
 let obj3 = { backgroundColor: null, borderRadius: null, overflow: "hidden" };
-const ColorUtils = fn(5296);
+const ColorUtils = fn(5393);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.24);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.container = obj3;
@@ -26,8 +26,8 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
   importDefault = undefined;
   const tmp = closure_8();
   const tmp4 = useCanSpeakInChannelDefault(channel.id);
-  const isConnectedToVoiceChannel = channel(10006).useIsConnectedToVoiceChannel(channel);
-  const obj = channel(10006);
+  const isConnectedToVoiceChannel = channel(10120).useIsConnectedToVoiceChannel(channel);
+  const obj = channel(10120);
   items = [GuildStore];
   const items1 = [channel.guild_id];
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id), items1);
@@ -50,9 +50,9 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
     num = 0;
   }
   const obj4 = channel(504);
-  const stageHasMedia = channel(6146).useStageHasMedia(channel.id);
+  const stageHasMedia = channel(6242).useStageHasMedia(channel.id);
   const items5 = [];
-  items5.push(jsx(channel(14801).StreamVolumeItem, {}));
+  items5.push(jsx(channel(14918).StreamVolumeItem, {}));
   if (tmp11) {
     const obj5 = { channel, disabled: null };
     let tmp12 = stateFromStoresArray.length > 0;
@@ -67,13 +67,13 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
       tmp12 = reachedLimit;
     }
     obj5.disabled = tmp12;
-    items5.push(jsx(tmp5(14801).ScreenshareButton, { channel, disabled: null }));
+    items5.push(jsx(tmp5(14918).ScreenshareButton, { channel, disabled: null }));
   }
-  items5.push(jsx(channel(14801).AudioRouteButton, { channelId: channel.id, isConnectedToVoiceChannel }));
-  items5.push(jsx(channel(14801).DeafenButton, { channel }));
+  items5.push(jsx(channel(14918).AudioRouteButton, { channelId: channel.id, isConnectedToVoiceChannel }));
+  items5.push(jsx(channel(14918).DeafenButton, { channel }));
   const obj6 = { channelId: channel.id, isConnectedToVoiceChannel };
   tmp11 = num > 0 && tmp4;
-  const tmp5Result = channel(6146);
+  const tmp5Result = channel(6242);
   return (
     <View style={tmp.container}>
       {items5.map((children, index) => (

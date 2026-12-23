@@ -124,8 +124,8 @@ let closure_7 = async function _registerAgeSignalAttestKey() {
   })();
 };
 let closure_8 = async function _submitAgeSignal(arg0) {
-  if (c9 === 2) {
-    c9 = 3;
+  if (c8 === 2) {
+    c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp4 === 3) {
     if (arg0 === 1) {
@@ -138,39 +138,38 @@ let closure_8 = async function _submitAgeSignal(arg0) {
     }
   } else {
     try {
-      c9 = 2;
-      if (0 === c8) {
+      c8 = 2;
+      if (0 === c7) {
         if (arg0 === 1) {
-          c9 = 3;
+          c8 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c9 = 3;
+          c8 = 3;
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          closure_7 = tmp5;
-          closure_6 = tmp2;
-          closure_134_3 = undefined;
-          closure_134_4 = undefined;
-          closure_134_0 = closure_0;
-          closure_134_1 = closure_1;
-          closure_134_2 = closure_2;
-          let str = closure_3;
-          if (closure_3 === undefined) {
+          closure_6 = tmp5;
+          closure_5 = tmp2;
+          closure_133_2 = undefined;
+          closure_133_3 = undefined;
+          closure_133_0 = closure_0;
+          closure_133_1 = closure_1;
+          let str = closure_2;
+          if (closure_2 === undefined) {
             str = "app_start";
           }
-          closure_134_3 = str;
-          closure_134_4 = closure_4;
+          closure_133_2 = str;
+          closure_133_3 = closure_3;
+          c7 = 1;
           c8 = 1;
-          c9 = 1;
           return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
-          c9 = 3;
+          c8 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c9 = 3;
+          c8 = 3;
           const obj4 = { value, done: true };
           return obj4;
         } else {
@@ -181,7 +180,7 @@ let closure_8 = async function _submitAgeSignal(arg0) {
             }
             if ("accepted" !== result) {
               if ("skipped" !== result) {
-                let obj = toSubmitOutcome;
+                let obj = closure_1_5;
               }
               return obj;
             }
@@ -195,60 +194,58 @@ let closure_8 = async function _submitAgeSignal(arg0) {
             }
             obj.reason = reason;
           }
-          const HTTP = closure_135_0(closure_135_1[2]).HTTP;
+          const HTTP = closure_134_0(closure_134_1[2]).HTTP;
           const request = {
-            url: closure_135_3.AGE_SIGNAL,
+            url: closure_134_3.AGE_SIGNAL,
             body: null,
             rejectWithError: true,
             failImmediatelyWhenRateLimited: true,
           };
           const obj5 = {
-            platform: closure_134_0.platform,
-            age_lower: closure_134_0.ageLower,
-            age_upper: closure_134_0.ageUpper,
-            google_age_signals_status: closure_134_0.googleAgeSignalsStatus,
-            google_age_range_source: closure_134_0.googleAgeRangeSource,
-            google_significant_change_status: closure_134_0.googleSignificantChangeStatus,
-            google_install_id: closure_134_0.googleInstallId,
-            apple_verified_method: closure_134_0.appleVerifiedMethod,
-            is_cold_launch: closure_134_2,
-            integrity_token: closure_134_1,
+            platform: closure_133_0.platform,
+            age_lower: closure_133_0.ageLower,
+            age_upper: closure_133_0.ageUpper,
+            google_age_signals_status: closure_133_0.googleAgeSignalsStatus,
+            google_age_range_source: closure_133_0.googleAgeRangeSource,
+            google_install_id: closure_133_0.googleInstallId,
+            apple_verified_method: closure_133_0.appleVerifiedMethod,
+            integrity_token: closure_133_1,
             attest_key_id: null,
             attest_assertion: null,
             source: null,
           };
           let keyId;
-          if (closure_134_4 != null) {
-            keyId = closure_134_4.keyId;
+          if (closure_133_3 != null) {
+            keyId = closure_133_3.keyId;
           }
           obj5.attest_key_id = keyId;
           let assertion;
-          if (closure_134_4 != null) {
-            assertion = closure_134_4.assertion;
+          if (closure_133_3 != null) {
+            assertion = closure_133_3.assertion;
           }
           obj5.attest_assertion = assertion;
-          obj5.source = closure_134_3;
+          obj5.source = closure_133_2;
           request.body = obj5;
-          c8 = 2;
-          c9 = 1;
+          c7 = 2;
+          c8 = 1;
           const obj6 = { value: HTTP.post(request), done: false };
           return obj6;
         }
       } else if (arg0 === 1) {
-        c9 = 3;
+        c8 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c9 = 3;
+        c8 = 3;
         const obj7 = { value, done: true };
         return obj7;
       } else {
-        c9 = 3;
+        c8 = 3;
         let obj = { value: toSubmitOutcome(value.body), done: true };
         return obj;
       }
-    } catch (tmp16) {
-      c9 = tmp;
-      throw tmp16;
+    } catch (tmp15) {
+      c8 = tmp;
+      throw tmp15;
     }
   }
 };

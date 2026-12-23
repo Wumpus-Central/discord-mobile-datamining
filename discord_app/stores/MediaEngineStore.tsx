@@ -32,7 +32,7 @@ import VideoHookDX12Experiment2 from "../modules/media_engine/VideoHookDX12Exper
 import UpscaleSmallCapturedFramesExperiment2 from "../modules/media_engine/UpscaleSmallCapturedFramesExperiment.tsx";
 import GlobalFramePoolLockExperiment from "../modules/media_engine/GlobalFramePoolLockExperiment.tsx";
 import AudioFidelityExperiment from "../modules/media_engine/AudioFidelityExperiment.tsx";
-import _modDef16360 from "../../_runtime/metro/16360__.js";
+import _modDef16483 from "../../_runtime/metro/16483__.js";
 import AudioEffectsExperimentDefault from "../modules/media_engine/AudioEffectsExperiment.tsx";
 import queryAudioEffectsDefault from "../modules/noise_cancellation/queryAudioEffects.tsx";
 import IOSAudioInterruptExperiment from "../modules/media_engine/IOSAudioInterruptExperiment.tsx";
@@ -451,7 +451,7 @@ function updateVideo() {
               if (tmp41 != null) {
                 release = tmp41.os.release;
               }
-              isWindowsResult = _modDef16360.satisfies(release, closure_1_30);
+              isWindowsResult = _modDef16483.satisfies(release, closure_1_30);
             }
             if (!isWindowsResult) {
               let isWindowsResult1 = PlatformUtils.isWindows();
@@ -510,7 +510,7 @@ function updateVideo() {
                 if (tmp59 != null) {
                   release1 = tmp59.os.release;
                 }
-                isMacResult = _modDef16360.satisfies(release1, closure_1_25);
+                isMacResult = _modDef16483.satisfies(release1, closure_1_25);
               }
               const obj9 = { desktopDescription: null, quality: null };
               obj7.allowScreenCaptureKit = isMacResult;
@@ -536,7 +536,7 @@ function updateVideo() {
                 if (tmp47 != null) {
                   release2 = tmp47.os.release;
                 }
-                isWindowsResult2 = _modDef16360.satisfies(release2, closure_1_28);
+                isWindowsResult2 = _modDef16483.satisfies(release2, closure_1_28);
               }
               const tmp68Result8 = PlatformUtils;
             }
@@ -712,12 +712,12 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   obj2 = { enabled: tmp7 };
   const tmp12 = defaultConfig.agc2Enabled ? closure_58 : { useAGC2: false };
   const tmp5 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId) || tmp2.noiseSuppression;
-  const tmp11ResultResult = tmp11(14764)(noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
+  const tmp11ResultResult = tmp11(14881)(noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   if (tmp11ResultResult !== noiseCancellation) {
     CertifiedDeviceStore.info("Falling back to system noise suppression.");
   }
   setEchoCancellation.setNoiseCancellation(tmp11ResultResult);
-  const tmp11Result3 = tmp11(16352);
+  const tmp11Result3 = tmp11(16475);
   if (tmp11ResultResult) {
     let defaultConfig2 = tmp11Result3.getConfig({ location: "setNoiseCancellation" });
   } else {
@@ -728,18 +728,18 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   );
   const tmpResult = getSettings();
   const inputDeviceId2 = tmpResult.inputDeviceId;
-  const tmp11Result = tmp11(14764);
+  const tmp11Result = tmp11(14881);
   const tmp22 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp23 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp11Result4 = tmp11(14764);
-  const tmp11Result2Result = tmp11(14764)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
+  const tmp11Result4 = tmp11(14881);
+  const tmp11Result2Result = tmp11(14881)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const voiceFidelityCaps = AudioFidelityExperiment.getVoiceFidelityCaps(
     { location: "updateVoiceFidelityCaps" },
     { krispEnabled: tmp11Result2Result, noiseSuppressionEnabled: tmp23, echoCancellationEnabled: tmp22 },
   );
   const result2 = result.setVoiceSampleRateCap(voiceFidelityCaps.maxSampleRateHz);
   const result3 = result.setVoiceChannelCountCap(voiceFidelityCaps.maxChannelCount);
-  if (tmp11(16359)()) {
+  if (tmp11(16482)()) {
     if (setEchoCancellation.context === MediaEngineContextTypes.DEFAULT) {
       const tmp32 = inputDevices[mediaEngineStore.getInputDeviceId(mediaEngineStore)];
       let windowsDeviceService;
@@ -1114,7 +1114,7 @@ function maybeTryHookProcess(pidFromDesktopSource, sound) {
     }
     ({ soundshareId, soundshareSession } = obj5);
     if (null != soundshareId) {
-      let isWindowsResult = soundshareId(1382).isWindows();
+      let isWindowsResult = soundshareId(1383).isWindows();
       if (isWindowsResult) {
         isWindowsResult = soundshareId > 1;
       }
@@ -1254,8 +1254,8 @@ function setLoopback() {
   };
   const tmp16 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp17 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp10Result = tmp10(14764);
-  const tmp10ResultResult = tmp10(14764)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
+  const tmp10Result = tmp10(14881);
+  const tmp10ResultResult = tmp10(14881)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const voiceFidelityCaps = AudioFidelityExperiment.getVoiceFidelityCaps(
     { location: "updateVoiceFidelityCaps" },
     { krispEnabled: tmp10ResultResult, noiseSuppressionEnabled: tmp17, echoCancellationEnabled: tmp16 },
@@ -1857,12 +1857,12 @@ function processQueueMetricsForAnalytics(taskMetrics) {
   }
   return null;
 }
-const injectMediaEngine = fn(2140);
-const getSystemAnalyticsInfo = fn(5518).getSystemAnalyticsInfo;
+const injectMediaEngine = fn(2141);
+const getSystemAnalyticsInfo = fn(5615).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_19, AppStates: closure_20, InputModes } = Constants);
 ({ RTCConnectionStates: closure_22, UserSettingsSections: closure_23, VideoToggleState: closure_24 } = Constants);
-Constants = fn(5885);
+Constants = fn(5981);
 ({
   DARWIN_SCKIT_VERSION: closure_25,
   DARWIN_SCKIT_AUDIO_VERSION: closure_26,
@@ -1873,12 +1873,12 @@ Constants = fn(5885);
   WINDOWS_SOUNDSHARE_HOOK_VERSION: closure_31,
   WINDOWS_SOUNDSHARE_NONHOOK_VERSION: closure_32,
 } = Constants);
-const NativePermissionConstants = fn(6649);
+const NativePermissionConstants = fn(6745);
 ({ NativePermissionStates: items, NativePermissionTypes } = NativePermissionConstants);
 const UserSettingsConstants = fn(1081);
 ({ ProtoAudioSettingsContextTypes: closure_35, UserSettingsTypes: closure_36 } = UserSettingsConstants);
-const InputProfile = fn(16350).InputProfile;
-Constants = fn(5503);
+const InputProfile = fn(16473).InputProfile;
+Constants = fn(5600);
 ({
   AudioSubsystems: closure_38,
   DARWIN_H265_VERSION: closure_39,
@@ -1938,8 +1938,8 @@ let closure_69 = {
   },
 };
 let closure_70 = { modeOptions: { vadUseKrisp: false }, noiseCancellation: false, noiseSuppression: true };
-fn(5524);
-const BaseConnectionEvent = fn(5524);
+fn(5621);
+const BaseConnectionEvent = fn(5621);
 let result = BaseConnectionEvent.initializeMediaEngine(BaseConnectionEvent.determineMediaEngine());
 modeOptions.enableNativeLogger(true);
 const settingsByContext = {};
@@ -1972,8 +1972,8 @@ const outputDevices = {
     name: "No Output Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "Boolean",
-    containerId: "getGuild",
+    hardwareId: "TypeError",
+    containerId: "getId",
   },
 };
 let dependencyMap = {
@@ -1984,11 +1984,11 @@ let dependencyMap = {
     name: "No Video Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "width",
+    hardwareId: "y",
     containerId: "AnalyticEvents",
   },
 };
-const timeout = new fn(5147).Timeout();
+const timeout = new fn(5244).Timeout();
 let c89 = false;
 let mute = false;
 let closure_91 = false;
@@ -1998,7 +1998,7 @@ let closure_94 = DISABLED_DEVICE_ID;
 let videoDeviceId = DISABLED_DEVICE_ID;
 let c96 = false;
 let c97 = false;
-const timeout1 = new fn(5147).Timeout();
+const timeout1 = new fn(5244).Timeout();
 let c99 = false;
 let c100 = false;
 let c101 = false;
@@ -2068,7 +2068,7 @@ prototype["initialize"] = function initialize() {
     logger.error("Device enumeration timed out");
     closure_1(1259).track(constants.DEVICE_ENUMERATION_TIMEOUT, {});
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.Connection, (setAttenuation) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.Connection, (setAttenuation) => {
     pollMetrics = setAttenuation;
     closure_160();
     closure_141(setAttenuation);
@@ -2082,20 +2082,20 @@ prototype["initialize"] = function initialize() {
         if (tmp9Result17.isMac()) {
           setAttenuation.setExperimentFlag(closure_46.H265_HARDWARE_DECODE_AVAILABLE, true);
         }
-        tmp9Result17 = tmp9(1382);
+        tmp9Result17 = tmp9(1383);
       }
-      tmp9Result = tmp9(1382);
-      const tmp9Result18 = tmp9(1382);
+      tmp9Result = tmp9(1383);
+      const tmp9Result18 = tmp9(1383);
       if (tmp14) {
         setAttenuation.setExperimentFlag(closure_46.USE_LIBOPENH264_DECODER, true);
       }
-      tmp14 = tmp9(1382).isLinux() && tmp6.openH264Enabled;
+      tmp14 = tmp9(1383).isLinux() && tmp6.openH264Enabled;
       if (tmp9Result19.getLowLatencyRateControlExperimentConfig({ location: "setupMediaEngine" }).enabled) {
         setAttenuation.setExperimentFlag(closure_46.LOW_LATENCY_RATE_CONTROL, true);
       }
       setAttenuation.setExperimentFlag(closure_46.RESET_DECODER_ON_ERRORS, true);
       setAttenuation.setExperimentFlag(closure_46.SOFTWARE_FALLBACK_ON_CONSECUTIVE_ERRORS, true);
-      tmp9Result19 = tmp9(16405);
+      tmp9Result19 = tmp9(16528);
       if (obj6.getConfig({ location: "MediaEngineStore" }).swallowVolumeOnlySpeakingEvents) {
         setAttenuation.setExperimentFlag(closure_46.SWALLOW_VOLUME_ONLY_SPEAKING_EVENTS, true);
       }
@@ -2103,7 +2103,7 @@ prototype["initialize"] = function initialize() {
       if (setAttenuation.context === constants4.STREAM) {
         const result1 = setAttenuation.setSoundshareDiscardRearChannels(closure_155(closure_86));
       }
-      obj6 = closure_1(5621);
+      obj6 = closure_1(5718);
       if (tmp9Result20.isWindows()) {
         setAttenuation.setExperimentFlag(closure_46.SIGNAL_AV1_ENCODE, true);
         setAttenuation.setExperimentFlag(closure_46.SIGNAL_AV1_DECODE, true);
@@ -2126,8 +2126,8 @@ prototype["initialize"] = function initialize() {
                 release = DiscordNative2.os.release;
               }
             }
-            satisfiesResult = closure_1(16360).satisfies(release, closure_39);
-            const tmp22Result = closure_1(16360);
+            satisfiesResult = closure_1(16483).satisfies(release, closure_39);
+            const tmp22Result = closure_1(16483);
           }
           setAttenuation.setExperimentFlag(closure_46.H265_DISABLE_ENCODE, !satisfiesResult);
         } else {
@@ -2135,24 +2135,24 @@ prototype["initialize"] = function initialize() {
             setAttenuation.setExperimentFlag(closure_46.SIGNAL_AV1_ENCODE, true);
             setAttenuation.setExperimentFlag(closure_46.SIGNAL_AV1_DECODE, true);
           } else {
-            let isIOSResult = tmp9(1382).isIOS();
+            let isIOSResult = tmp9(1383).isIOS();
             if (!isIOSResult) {
-              isIOSResult = tmp9(1382).isAndroid();
-              const tmp9Result24 = tmp9(1382);
+              isIOSResult = tmp9(1383).isAndroid();
+              const tmp9Result24 = tmp9(1383);
             }
             if (isIOSResult) {
               setAttenuation.setExperimentFlag(closure_46.SIGNAL_AV1_DECODE, true);
               setAttenuation.setExperimentFlag(closure_46.SIGNAL_AV1_HARDWARE_DECODE, true);
               setAttenuation.setExperimentFlag(closure_46.H265_HARDWARE_DECODE_AVAILABLE, true);
             }
-            const tmp9Result23 = tmp9(1382);
+            const tmp9Result23 = tmp9(1383);
           }
-          tmp9Result22 = tmp9(1382);
+          tmp9Result22 = tmp9(1383);
         }
-        tmp9Result21 = tmp9(1382);
+        tmp9Result21 = tmp9(1383);
       }
-      tmp9Result20 = tmp9(1382);
-      enabled = tmp9(1382).isWindows();
+      tmp9Result20 = tmp9(1383);
+      enabled = tmp9(1383).isWindows();
       if (enabled) {
         let startsWithResult;
         if (closure_128 != null) {
@@ -2161,14 +2161,14 @@ prototype["initialize"] = function initialize() {
         enabled = startsWithResult;
       }
       if (enabled) {
-        enabled = tmp9(16406).getWmfGpuEncode("MediaEngineStore").enabled;
-        const tmp9Result26 = tmp9(16406);
+        enabled = tmp9(16529).getWmfGpuEncode("MediaEngineStore").enabled;
+        const tmp9Result26 = tmp9(16529);
       }
       if (enabled) {
         setAttenuation.setExperimentFlag(closure_46.WMF_GPU_ENCODE, true);
       }
-      const tmp9Result25 = tmp9(1382);
-      let enabled2 = tmp9(1382).isWindows();
+      const tmp9Result25 = tmp9(1383);
+      let enabled2 = tmp9(1383).isWindows();
       if (enabled2) {
         let startsWithResult1;
         if (closure_128 != null) {
@@ -2183,15 +2183,15 @@ prototype["initialize"] = function initialize() {
         enabled2 = 1 === closure_130;
       }
       if (enabled2) {
-        enabled2 = tmp9(16407).getWmfGpuEncodeIntel("MediaEngineStore").enabled;
-        const tmp9Result28 = tmp9(16407);
+        enabled2 = tmp9(16530).getWmfGpuEncodeIntel("MediaEngineStore").enabled;
+        const tmp9Result28 = tmp9(16530);
       }
       if (enabled2) {
         setAttenuation.setExperimentFlag(closure_46.WMF_GPU_ENCODE, true);
         setAttenuation.setExperimentFlag(closure_46.INTEL_GPU_DISABLE, true);
       }
-      const tmp9Result27 = tmp9(1382);
-      let enabled3 = tmp9(1382).isWindows();
+      const tmp9Result27 = tmp9(1383);
+      let enabled3 = tmp9(1383).isWindows();
       if (enabled3) {
         let startsWithResult2;
         if (closure_128 != null) {
@@ -2206,14 +2206,14 @@ prototype["initialize"] = function initialize() {
         enabled3 = 1 === closure_130;
       }
       if (enabled3) {
-        enabled3 = tmp9(16408).getWmfCpuEncodeIntel("MediaEngineStore").enabled;
-        const tmp9Result30 = tmp9(16408);
+        enabled3 = tmp9(16531).getWmfCpuEncodeIntel("MediaEngineStore").enabled;
+        const tmp9Result30 = tmp9(16531);
       }
       if (enabled3) {
         setAttenuation.setExperimentFlag(closure_46.INTEL_GPU_DISABLE, true);
       }
-      const tmp9Result29 = tmp9(1382);
-      let enabled4 = tmp9(1382).isWindows();
+      const tmp9Result29 = tmp9(1383);
+      let enabled4 = tmp9(1383).isWindows();
       if (enabled4) {
         let startsWithResult3;
         if (closure_128 != null) {
@@ -2222,13 +2222,13 @@ prototype["initialize"] = function initialize() {
         enabled4 = startsWithResult3;
       }
       if (enabled4) {
-        enabled4 = tmp9(16406).getWmfGpuEncode("MediaEngineStore").enabled;
-        const tmp9Result32 = tmp9(16406);
+        enabled4 = tmp9(16529).getWmfGpuEncode("MediaEngineStore").enabled;
+        const tmp9Result32 = tmp9(16529);
       }
       if (enabled4) {
         setAttenuation.setExperimentFlag(closure_46.WMF_GPU_ENCODE, true);
       }
-      const result2 = closure_71.setHasFullbandPerformance(closure_1(16409)());
+      const result2 = closure_71.setHasFullbandPerformance(closure_1(16532)());
       const result3 = setAttenuation.setRemoteAudioHistory(1000);
       const tmp5Result = closure_140(setAttenuation.context);
       const result4 = setAttenuation.setPostponeDecodeLevel(100);
@@ -2261,12 +2261,12 @@ prototype["initialize"] = function initialize() {
         let result5 = arg0.setLocalVideoDisabled(item10326, tmp5Result.disabledLocalVideos[item10326]);
         continue;
       }
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.Speaking, (userId, speakingFlags, arg2, voiceDb) => {
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.Speaking, (userId, speakingFlags, arg2, voiceDb) => {
         closure_1(572).dispatch({ type: "SPEAKING", context: setAttenuation.context, userId, speakingFlags, voiceDb });
       });
       if (setAttenuation.context === constants4.DEFAULT) {
         c97 = false;
-        setAttenuation.on(tmp92(5524).BaseConnectionEvent.SpeakingWhileMuted, () => {
+        setAttenuation.on(tmp92(5621).BaseConnectionEvent.SpeakingWhileMuted, () => {
           c97 = true;
           if (!c97) {
             closure_1_68.emitChange();
@@ -2277,7 +2277,7 @@ prototype["initialize"] = function initialize() {
           });
         });
       }
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.DesktopSourceEnd, (endReason, errorCode) => {
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.DesktopSourceEnd, (endReason, errorCode) => {
         obj2 = {
           type: "MEDIA_ENGINE_SET_GO_LIVE_SOURCE",
           settings: { context: setAttenuation.context },
@@ -2286,11 +2286,11 @@ prototype["initialize"] = function initialize() {
         };
         closure_1(572).dispatch(obj2);
       });
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.InteractionRequired, (required) => {
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.InteractionRequired, (required) => {
         closure_1_1(572).dispatch({ type: "MEDIA_ENGINE_INTERACTION_REQUIRED", required });
       });
       setAttenuation.on(
-        pollMetrics(5524).BaseConnectionEvent.VideoHookInitialize,
+        pollMetrics(5621).BaseConnectionEvent.VideoHookInitialize,
         (backend, format, framebuffer_format, sample_count, success, reinitialization) => {
           desktopSource = undefined;
           if (closure_1_73 != null) {
@@ -2303,18 +2303,18 @@ prototype["initialize"] = function initialize() {
             if (closure_1_73 != null) {
               desktopSource1 = closure_1_73.desktopSource;
             }
-            const merged = Object.assign(closure_1_1(15871)(desktopSource1));
+            const merged = Object.assign(closure_1_1(15988)(desktopSource1));
             obj.track(constants.VIDEOHOOK_INITIALIZED, obj2);
-            const tmp15 = closure_1_1(15871);
+            const tmp15 = closure_1_1(15988);
           }
         },
       );
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.NoiseCancellationError, closure_146);
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.VoiceActivityDetectorError, closure_146);
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.SdpError, (operation, error, type, sdp) => {
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.NoiseCancellationError, closure_146);
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.VoiceActivityDetectorError, closure_146);
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.SdpError, (operation, error, type, sdp) => {
         closure_1_1(1259).track(constants.SDP_ERROR, { operation, error, type, sdp });
       });
-      setAttenuation.on(pollMetrics(5524).BaseConnectionEvent.VideoState, (videoState) => {
+      setAttenuation.on(pollMetrics(5621).BaseConnectionEvent.VideoState, (videoState) => {
         closure_1(572).dispatch({
           type: "MEDIA_ENGINE_VIDEO_STATE_CHANGED",
           videoState,
@@ -2323,41 +2323,41 @@ prototype["initialize"] = function initialize() {
       });
       setAttenuation.setBitRate(bitrate.bitrate);
       const result6 = setAttenuation.applyVideoQualityMode(mode.mode);
-      const tmp9Result31 = tmp9(1382);
-      let isWindowsResult = pollMetrics(1382).isWindows();
+      const tmp9Result31 = tmp9(1383);
+      let isWindowsResult = pollMetrics(1383).isWindows();
       if (isWindowsResult) {
         isWindowsResult = closure_71.supports(constants3.ASYNC_VIDEO_INPUT_DEVICE_INIT);
       }
       if (isWindowsResult) {
         const result7 = closure_71.setAsyncVideoInputDeviceInit(true);
       }
-      const tmp92Result = pollMetrics(1382);
+      const tmp92Result = pollMetrics(1383);
     }
-    obj = pollMetrics(1382);
+    obj = pollMetrics(1383);
     closure_139().then((result) => {
       setAttenuation.setExperimentFlag(closure_2_46.H265_HARDWARE_DECODE_AVAILABLE, result);
     });
     const promise = closure_139();
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.DeviceChange, (inputDevices, outputDevices, videoDevices) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.DeviceChange, (inputDevices, outputDevices, videoDevices) => {
     timeout.stop();
     closure_1(572).dispatch({ type: "MEDIA_ENGINE_DEVICES", inputDevices, outputDevices, videoDevices });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VolumeChange, (inputVolume, outputVolume) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VolumeChange, (inputVolume, outputVolume) => {
     closure_1(572).dispatch({ type: "AUDIO_VOLUME_CHANGE", inputVolume, outputVolume });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.DesktopSourceEnd, (endReason, errorCode) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.DesktopSourceEnd, (endReason, errorCode) => {
     closure_1(572).dispatch({ type: "MEDIA_ENGINE_SET_GO_LIVE_SOURCE", settings: null, endReason, errorCode });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.AudioPermission, (granted) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.AudioPermission, (granted) => {
     c122 = true;
     closure_1(572).dispatch({ type: "MEDIA_ENGINE_PERMISSION", kind: "audio", granted });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VideoPermission, (granted) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VideoPermission, (granted) => {
     closure_1(572).dispatch({ type: "MEDIA_ENGINE_PERMISSION", kind: "video", granted });
   });
   closure_71.on(
-    pollMetrics(5524).MediaEngineEvent.WatchdogTimeout,
+    pollMetrics(5621).MediaEngineEvent.WatchdogTimeout,
     asyncGeneratorStep(async () => {
       if (c6 === 2) {
         c6 = 3;
@@ -2393,7 +2393,7 @@ prototype["initialize"] = function initialize() {
                 const obj4 = { message: { message: "Voice Watchdog Timeout" } };
                 c5 = 2;
                 c6 = 1;
-                const obj6 = { value: closure_1(5305).submitLiveCrashReport(obj4), done: false };
+                const obj6 = { value: closure_1(5402).submitLiveCrashReport(obj4), done: false };
                 return obj6;
               }
             }
@@ -2489,7 +2489,7 @@ prototype["initialize"] = function initialize() {
       }
     }),
   );
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VideoInputInitialized, (description) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VideoInputInitialized, (description) => {
     obj3 = {
       device_name: description.description.name,
       time_to_first_frame_ms: null,
@@ -2510,7 +2510,7 @@ prototype["initialize"] = function initialize() {
     closure_1(1259).track(constants.VIDEO_INPUT_INITIALIZED, obj3);
     const obj = closure_1(1259);
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.AudioInputInitialized, (description) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.AudioInputInitialized, (description) => {
     obj2 = {
       device_name: description.description.name,
       device_hardware_id: null,
@@ -2536,16 +2536,16 @@ prototype["initialize"] = function initialize() {
       }
       tmp4 = hardwareId;
     }
-    obj2.device_hardware_id = closure_1(5661)(tmp4);
+    obj2.device_hardware_id = closure_1(5757)(tmp4);
     obj2.time_to_initialized_ms = Math.round(description.timeToInitialized * closure_1(1088).Millis.SECOND);
     obj2.rtc_connection_id = RTCConnectionStore.getRTCConnectionId();
     obj.track(constants.AUDIO_INPUT_INITIALIZED, obj2);
-    const tmp3 = closure_1(5661);
+    const tmp3 = closure_1(5757);
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ClipsRecordingRestartNeeded, () => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ClipsRecordingRestartNeeded, () => {
     closure_1(572).dispatch({ type: "CLIPS_RESTART" });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ClipsInitFailure, (errMsg, applicationName) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ClipsInitFailure, (errMsg, applicationName) => {
     c81 = c81 + 1;
     closure_1(572).dispatch({ type: "CLIPS_INIT_FAILURE", errMsg, applicationName });
     if (c81 < 3) {
@@ -2562,24 +2562,24 @@ prototype["initialize"] = function initialize() {
     const obj = closure_1(572);
     obj2 = { type: "CLIPS_INIT_FAILURE", errMsg, applicationName };
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ClipsRecordingHealthy, () => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ClipsRecordingHealthy, () => {
     if (0 !== c81) {
       const _HermesInternal = HermesInternal;
       logger.info("Clips bridge reported healthy; resetting restart budget (was " + c81 + ").");
       c81 = 0;
     }
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ClipsRecordingReadyChanged, (arg0) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ClipsRecordingReadyChanged, (arg0) => {
     if (closure_82 !== arg0) {
       const _HermesInternal = HermesInternal;
       logger.info("Clips recorder ready changed: " + arg0);
       closure_82 = arg0;
     }
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ClipsBridgeIdleShutdown, () => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ClipsBridgeIdleShutdown, () => {
     logger.info("Clips bridge idle shutdown");
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ClipsRecordingEnded, (arg0, soundshareId) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ClipsRecordingEnded, (arg0, soundshareId) => {
     let id;
     if (_null != null) {
       desktopSource = _null.desktopSource;
@@ -2605,17 +2605,17 @@ prototype["initialize"] = function initialize() {
       _null = null;
     }
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.NativeScreenSharePickerUpdate, (existing, content) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.NativeScreenSharePickerUpdate, (existing, content) => {
     closure_1(572).dispatch({ type: "NATIVE_SCREEN_SHARE_PICKER_UPDATE", existing, content });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.NativeScreenSharePickerCancel, (existing) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.NativeScreenSharePickerCancel, (existing) => {
     closure_1(572).dispatch({ type: "NATIVE_SCREEN_SHARE_PICKER_CANCEL", existing });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.NativeScreenSharePickerError, (error) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.NativeScreenSharePickerError, (error) => {
     closure_1(572).dispatch({ type: "NATIVE_SCREEN_SHARE_PICKER_ERROR", error });
   });
   closure_71.on(
-    pollMetrics(5524).MediaEngineEvent.AudioDeviceModuleError,
+    pollMetrics(5621).MediaEngineEvent.AudioDeviceModuleError,
     (audio_device_module, code, device_name, device_flow) => {
       closure_1(1259).track(constants.AUDIO_DEVICE_MODULE_ERROR, {
         audio_device_module,
@@ -2625,16 +2625,16 @@ prototype["initialize"] = function initialize() {
       });
     },
   );
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VideoCodecError, (mode) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VideoCodecError, (mode) => {
     if ("encode" === mode.mode) {
-      let VIDEO_DECODE_ERROR = pollMetrics(5713).AVError.VIDEO_ENCODE_ERROR;
+      let VIDEO_DECODE_ERROR = pollMetrics(5809).AVError.VIDEO_ENCODE_ERROR;
       let tmp3 = pollMetrics;
     } else {
-      VIDEO_DECODE_ERROR = pollMetrics(5713).AVError.VIDEO_DECODE_ERROR;
+      VIDEO_DECODE_ERROR = pollMetrics(5809).AVError.VIDEO_DECODE_ERROR;
       tmp3 = pollMetrics;
     }
     const obj = { videoCodec: mode.codecStandard, errorMessage: mode.message };
-    if (VIDEO_DECODE_ERROR === tmp3(5713).AVError.VIDEO_ENCODE_ERROR) {
+    if (VIDEO_DECODE_ERROR === tmp3(5809).AVError.VIDEO_ENCODE_ERROR) {
       obj2 = { type: VIDEO_DECODE_ERROR };
       const merged = Object.assign(obj);
       obj2.videoEncoder = mode.implName;
@@ -2644,10 +2644,10 @@ prototype["initialize"] = function initialize() {
       const merged1 = Object.assign(obj);
       obj3.videoDecoder = mode.implName;
     }
-    tmp3(5713).reportAVError(obj3);
-    const tmp3Result = tmp3(5713);
+    tmp3(5809).reportAVError(obj3);
+    const tmp3Result = tmp3(5809);
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.ConnectionStats, (arr) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.ConnectionStats, (arr) => {
     let obj = closure_1(572);
     obj.dispatch({
       type: "MEDIA_ENGINE_CONNECTION_STATS",
@@ -2665,9 +2665,9 @@ prototype["initialize"] = function initialize() {
       }),
     });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VoiceProcessingError, handleVoiceProcessingError);
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VideoFilterError, handleVideoFilterError);
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.VoiceQueueMetrics, (taskMetrics) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VoiceProcessingError, handleVoiceProcessingError);
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VideoFilterError, handleVideoFilterError);
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.VoiceQueueMetrics, (taskMetrics) => {
     const tmp = processQueueMetricsForAnalytics(taskMetrics);
     if (null !== tmp) {
       closure_1(1259).track(constants.VOICE_QUEUE_METRICS, tmp);
@@ -2703,10 +2703,10 @@ prototype["initialize"] = function initialize() {
       }
     }
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.DeviceHardwareMutedChange, (deviceGuid, hardwareMuted) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.DeviceHardwareMutedChange, (deviceGuid, hardwareMuted) => {
     closure_1(572).dispatch({ type: "AUDIO_INPUT_DEVICE_HARDWARE_MUTED_CHANGED", deviceGuid, hardwareMuted });
   });
-  closure_71.on(pollMetrics(5524).MediaEngineEvent.SystemMicrophoneModeChange, (arg0) => {
+  closure_71.on(pollMetrics(5621).MediaEngineEvent.SystemMicrophoneModeChange, (arg0) => {
     closure_126 = arg0;
     closure_1_71.eachConnection(updateConnectionVoiceProcessing);
     mediaEngineStore.emitChange();
@@ -2774,7 +2774,7 @@ prototype["initialize"] = function initialize() {
     const obj = closure_1(12);
     obj2.modeOptions = {
       threshold: -60,
-      autoThreshold: pollMetrics(1382).isPlatformEmbedded || false,
+      autoThreshold: pollMetrics(1383).isPlatformEmbedded || false,
       vadUseKrisp: true,
       vadKrispActivationThreshold: 0.5,
       vadLeading: 5,
@@ -2796,8 +2796,8 @@ prototype["initialize"] = function initialize() {
     obj2.videoHook = closure_1_71.supports(constants3.VIDEO_HOOK);
     obj.defaultsDeep(modeOptions, obj2);
     if (tmp6) {
-      modeOptions.modeOptions.shortcut = pollMetrics(16410).toCombo(modeOptions.modeOptions.shortcut);
-      const tmp2Result = pollMetrics(16410);
+      modeOptions.modeOptions.shortcut = pollMetrics(16533).toCombo(modeOptions.modeOptions.shortcut);
+      const tmp2Result = pollMetrics(16533);
     }
     let tmp7 = null != modeOptions.modeOptions;
     if (tmp7) {
@@ -2830,7 +2830,7 @@ prototype["initialize"] = function initialize() {
       modeOptions.sidechainCompressionSettingVersion = 1;
       modeOptions.sidechainCompression = true;
     }
-    const tmp3 = pollMetrics(1382).isPlatformEmbedded || false;
+    const tmp3 = pollMetrics(1383).isPlatformEmbedded || false;
     tmp6 = null != modeOptions.modeOptions && typeof modeOptions.modeOptions.shortcut === "string";
     if (tmp2Result2.isWeb()) {
       if (1 !== modeOptions.ncUseKrispjsSettingVersion) {
@@ -2843,17 +2843,17 @@ prototype["initialize"] = function initialize() {
       modeOptions.noiseSuppression = false;
       modeOptions.noiseCancellation = true;
     }
-    tmp2Result2 = pollMetrics(1382);
+    tmp2Result2 = pollMetrics(1383);
   });
   applySettings();
-  let isWindowsResult = pollMetrics(1382).isWindows();
+  let isWindowsResult = pollMetrics(1383).isWindows();
   if (!isWindowsResult) {
-    isWindowsResult = tmp10(1382).isLinux();
-    const tmp10Result8 = tmp10(1382);
+    isWindowsResult = tmp10(1383).isLinux();
+    const tmp10Result8 = tmp10(1383);
   }
   if (!isWindowsResult) {
-    isWindowsResult = tmp10(1382).isMac();
-    const tmp10Result9 = tmp10(1382);
+    isWindowsResult = tmp10(1383).isMac();
+    const tmp10Result9 = tmp10(1383);
   }
   if (isWindowsResult) {
     if (!c107) {
@@ -2883,9 +2883,9 @@ prototype["initialize"] = function initialize() {
         })();
       }
       resetProbingState();
-      tmp10Result10 = tmp10(1382);
+      tmp10Result10 = tmp10(1383);
       if (tmp10Result11.isDesktop()) {
-        if (tmp10(1382).isPlatformEmbedded) {
+        if (tmp10(1383).isPlatformEmbedded) {
           if (!c136) {
             pollMetrics = function pollMetrics() {
               const self = this;
@@ -2968,8 +2968,8 @@ prototype["initialize"] = function initialize() {
           }
         }
       }
-      tmp10Result11 = tmp10(1382);
-      const tmp10Result12 = tmp10(1382);
+      tmp10Result11 = tmp10(1383);
+      const tmp10Result12 = tmp10(1383);
       if (tmp75) {
         if (null === c84) {
           const codecSurvey = closure_71.getCodecSurvey();
@@ -3060,17 +3060,17 @@ prototype["initialize"] = function initialize() {
         UserStore,
         VideoQualityModeStore,
       );
-      tmp75 = tmp10(1382).isWindows() && tmp10(1382).isPlatformEmbedded;
+      tmp75 = tmp10(1383).isWindows() && tmp10(1383).isPlatformEmbedded;
     }
   }
-  const tmp10Result = pollMetrics(1382);
+  const tmp10Result = pollMetrics(1383);
   if (tmp10Result13.isWeb()) {
     if (closure_71.supports(Features.NOISE_CANCELLATION)) {
       c108 = true;
       mediaEngineStore.emitChange();
     }
   }
-  tmp10Result13 = pollMetrics(1382);
+  tmp10Result13 = pollMetrics(1383);
   if (tmp10Result14.isWeb()) {
     let DEFAULT = MediaEngineContextTypes.DEFAULT;
     if (DEFAULT === undefined) {
@@ -3123,7 +3123,7 @@ prototype["initialize"] = function initialize() {
       };
       let obj6 = {
         threshold: -60,
-        autoThreshold: tmp10(1382).isPlatformEmbedded || false,
+        autoThreshold: tmp10(1383).isPlatformEmbedded || false,
         vadUseKrisp: true,
         vadKrispActivationThreshold: 0.5,
         vadLeading: 5,
@@ -3146,14 +3146,14 @@ prototype["initialize"] = function initialize() {
       obj5.videoHook = closure_71.supports(Features.VIDEO_HOOK);
       value2[DEFAULT] = obj5;
       tmp56 = obj5;
-      const tmp57 = tmp10(1382).isPlatformEmbedded || false;
+      const tmp57 = tmp10(1383).isPlatformEmbedded || false;
     }
     let _Object = Object;
     let merged = Object.assign(tmp56, { noiseCancellation: false });
     const Storage5 = tmp10(510).Storage;
     let result2 = Storage5.set(MediaEngineStore, value2);
   }
-  tmp10Result14 = pollMetrics(1382);
+  tmp10Result14 = pollMetrics(1383);
 };
 prototype["supports"] = function supports(arg0) {
   let tmp = arg0 === Features.VIDEO;
@@ -3752,7 +3752,7 @@ prototype["supportsExperimentalSoundshare"] = function supportsExperimentalSound
     if (tmp4 != null) {
       release = tmp4.os.release;
     }
-    supportsResult = _modDef16360.satisfies(release, closure_1_32);
+    supportsResult = _modDef16483.satisfies(release, closure_1_32);
   }
   return supportsResult;
 };
@@ -3767,7 +3767,7 @@ prototype["supportsHookSoundshare"] = function supportsHookSoundshare() {
     if (tmp6 != null) {
       release = tmp6.os.release;
     }
-    isWindowsResult = _modDef16360.satisfies(release, state2);
+    isWindowsResult = _modDef16483.satisfies(release, state2);
   }
   return isWindowsResult;
 };
@@ -3855,7 +3855,7 @@ prototype["supportsScreenSoundshare"] = function supportsScreenSoundshare() {
       if (tmp12 != null) {
         release = tmp12.os.release;
       }
-      supportsResult = _modDef16360.satisfies(release, closure_1_26);
+      supportsResult = _modDef16483.satisfies(release, closure_1_26);
     }
     if (supportsResult) {
       let satisfiesResult = PlatformUtils.isMac() && result.supports(Features.SCREEN_CAPTURE_KIT);
@@ -3865,7 +3865,7 @@ prototype["supportsScreenSoundshare"] = function supportsScreenSoundshare() {
         if (tmp18 != null) {
           release1 = tmp18.os.release;
         }
-        satisfiesResult = _modDef16360.satisfies(release1, closure_1_25);
+        satisfiesResult = _modDef16483.satisfies(release1, closure_1_25);
       }
       supportsResult = satisfiesResult;
       const tmpResult = PlatformUtils;
@@ -4292,7 +4292,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           };
           modeOptions = {
             threshold: -60,
-            autoThreshold: DEFAULT2(1382).isPlatformEmbedded || false,
+            autoThreshold: DEFAULT2(1383).isPlatformEmbedded || false,
             vadUseKrisp: true,
             vadKrispActivationThreshold: 0.5,
             vadLeading: 5,
@@ -4315,7 +4315,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           obj3.videoHook = closure_71.supports(Features.VIDEO_HOOK);
           settingsByContext[DEFAULT] = obj3;
           tmp3 = obj3;
-          const tmp5 = DEFAULT2(1382).isPlatformEmbedded || false;
+          const tmp5 = DEFAULT2(1383).isPlatformEmbedded || false;
         }
         const _Object = Object;
         const merged = Object.assign(tmp3, obj2);
@@ -6156,7 +6156,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
       };
       const obj3 = {
         threshold: -60,
-        autoThreshold: obj2(1382).isPlatformEmbedded || false,
+        autoThreshold: obj2(1383).isPlatformEmbedded || false,
         vadUseKrisp: true,
         vadKrispActivationThreshold: 0.5,
         vadLeading: 5,
@@ -6179,7 +6179,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
       obj2.videoHook = closure_71.supports(Features.VIDEO_HOOK);
       settingsByContext[DEFAULT] = obj2;
       tmp = obj2;
-      const tmp2 = obj2(1382).isPlatformEmbedded || false;
+      const tmp2 = obj2(1383).isPlatformEmbedded || false;
     }
     let merged = Object.assign(tmp, { automaticGainControl: automaticGainControl.enabled });
     const Storage = obj2(510).Storage;
@@ -6252,7 +6252,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
       };
       const obj3 = {
         threshold: -60,
-        autoThreshold: obj2(1382).isPlatformEmbedded || false,
+        autoThreshold: obj2(1383).isPlatformEmbedded || false,
         vadUseKrisp: true,
         vadKrispActivationThreshold: 0.5,
         vadLeading: 5,
@@ -6275,7 +6275,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
       obj2.videoHook = closure_71.supports(Features.VIDEO_HOOK);
       settingsByContext[DEFAULT] = obj2;
       tmp = obj2;
-      const tmp2 = obj2(1382).isPlatformEmbedded || false;
+      const tmp2 = obj2(1383).isPlatformEmbedded || false;
     }
     const merged = Object.assign(tmp, { noiseCancellation: enabled.enabled });
     const Storage = obj2(510).Storage;
@@ -7428,7 +7428,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           }
           tmp45 = disabled;
         }
-        let tmp49 = "Firefox" === tmp9(5609).name;
+        let tmp49 = "Firefox" === tmp9(5706).name;
         if (tmp49) {
           tmp49 = "" === closure_94;
         }
@@ -8465,8 +8465,8 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         if (tmpResult6 != null) {
           release = tmpResult6.os.release;
         }
-        isWindowsResult = _modDef16360.satisfies(release, closure_1_30);
-        const tmpResult5 = _modDef16360;
+        isWindowsResult = _modDef16483.satisfies(release, closure_1_30);
+        const tmpResult5 = _modDef16483;
       }
       obj8.useGraphicsCapture = isWindowsResult;
       obj8.useLoopback = mediaEngineStore.getExperimentalSoundshare();
@@ -8481,8 +8481,8 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         if (tmpResult8 != null) {
           release1 = tmpResult8.os.release;
         }
-        isMacResult = _modDef16360.satisfies(release1, closure_1_25);
-        const tmpResult7 = _modDef16360;
+        isMacResult = _modDef16483.satisfies(release1, closure_1_25);
+        const tmpResult7 = _modDef16483;
       }
       const obj9 = {
         desktopDescription: null,
@@ -8556,7 +8556,7 @@ export function supportsWindowsGraphicsCapture() {
     if (tmp4 != null) {
       release = tmp4.os.release;
     }
-    isWindowsResult = _modDef16360.satisfies(release, closure_1_30);
+    isWindowsResult = _modDef16483.satisfies(release, closure_1_30);
   }
   return isWindowsResult;
 }

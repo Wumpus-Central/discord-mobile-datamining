@@ -166,20 +166,17 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                 if ("guild" !== tmp2.install_scope) {
                   c2 = 2;
                   c3 = 1;
-                  const obj4 = {
-                    value: tmp2(16226).addOwnConjureWidgetToProfile(application_id, showToast.showToast),
-                    done: false,
-                  };
+                  const obj4 = { value: tmp2(16350).addOwnConjureWidgetToProfile(application_id), done: false };
                   return obj4;
                 } else {
-                  const promise = new Promise((arg0) => c2.turnOnServerWidget(closure_1_0, closure_1, id.id, arg0));
+                  const promise = new Promise((arg0) => c2(closure_1_0, closure_1, id.id, arg0));
                   c2 = 1;
                   c3 = 1;
                   const obj6 = { value: promise, done: false };
                   return obj6;
                 }
               }
-              obj9 = tmp2(16226);
+              obj9 = tmp2(16350);
             }
           } else {
             if (1 === tmp5) {
@@ -196,9 +193,9 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
               throw value;
             } else if (arg0 !== 2) {
               if (value) {
-                const result = tmp2(10921).setConjureCopyWidgetOffered(closure_128_0, false);
+                const result = tmp2(11034).setConjureCopyWidgetOffered(closure_128_0, false);
                 closure_129_1();
-                const obj = tmp2(10921);
+                const obj = tmp2(11034);
               }
             }
             c3 = 3;
@@ -206,9 +203,9 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
             return obj8;
           }
           c3 = 3;
-        } catch (tmp22) {
+        } catch (tmp21) {
           c3 = tmp;
-          throw tmp22;
+          throw tmp21;
         }
       }
     }),

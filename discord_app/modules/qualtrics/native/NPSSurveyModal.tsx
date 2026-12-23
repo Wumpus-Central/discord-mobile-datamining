@@ -1,6 +1,6 @@
 // discord_app/modules/qualtrics/native/NPSSurveyModal.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _modDef2209 from "../SentimentSurveyCard.messages.js";
+import _modDef2242 from "../SentimentSurveyCard.messages.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import SurveyModalScreenDefault from "SurveyModalScreen.tsx";
@@ -25,7 +25,7 @@ function SurveyScreen(arg0) {
   }
   const obj = { question: num, thanksBody: null, onClose: null, footer: null, children: null };
   let intl = reason(1114).intl;
-  obj.thanksBody = intl.string(_modDef2209["4xWajj"]);
+  obj.thanksBody = intl.string(_modDef2242["4xWajj"]);
   obj.onClose = onClose;
   const obj2 = { style: tmp.action, children: null };
   const intl2 = reason(1114).intl;
@@ -35,7 +35,7 @@ function SurveyScreen(arg0) {
     onNext = () => importDefault(reason);
   }
   obj3.onPress = onNext;
-  obj2.children = jsx(reason(5841).Button, {
+  obj2.children = jsx(reason(5937).Button, {
     text: intl2.string("score" === step ? t.PDTjLN : t.geKm7t),
     disabled: null == score,
     onPress: null,
@@ -44,12 +44,12 @@ function SurveyScreen(arg0) {
   if ("score" === step) {
     const obj4 = { value: score, onChange: onScoreChange, label: null, scaleDescription: null, getScoreLabel: null };
     const intl5 = reason(1114).intl;
-    obj4.label = intl5.string(_modDef2209.hgrowF);
+    obj4.label = intl5.string(_modDef2242.hgrowF);
     const intl6 = reason(1114).intl;
-    obj4.scaleDescription = intl6.string(_modDef2209["8h0pcW"]);
+    obj4.scaleDescription = intl6.string(_modDef2242["8h0pcW"]);
     obj4.getScoreLabel = function getScoreLabel(score) {
       const intl = reason(1114).intl;
-      return intl.formatToPlainString(_modDef2209.BcGrrr, { score });
+      return intl.formatToPlainString(_modDef2242.BcGrrr, { score });
     };
     let tmp2Result = jsx(NumericRatingSelectorDefault, {
       value: score,
@@ -62,12 +62,12 @@ function SurveyScreen(arg0) {
   } else {
     const obj5 = { label: null, description: null, value: null, onChange: null, maxLength: 500, autoFocus: true };
     const intl3 = reason(1114).intl;
-    obj5.label = intl3.string(_modDef2209.nUuUpI);
+    obj5.label = intl3.string(_modDef2242.nUuUpI);
     const intl4 = reason(1114).intl;
-    obj5.description = intl4.string(_modDef2209.oQE6BC);
+    obj5.description = intl4.string(_modDef2242.oQE6BC);
     obj5.value = reason;
     obj5.onChange = onReasonChange;
-    tmp2Result = jsx(reason(7522).TextArea, {
+    tmp2Result = jsx(reason(7618).TextArea, {
       label: null,
       description: null,
       value: null,
@@ -88,7 +88,7 @@ function SurveyScreen(arg0) {
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_9 = createStyles.createStyles({ action: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/qualtrics/native/NPSSurveyModal.tsx");
@@ -191,8 +191,8 @@ export default function NPSSurveyModal(surveyId) {
       headerTitle() {
         const obj = { title: null };
         const intl = surveyId(1114).intl;
-        obj.title = intl.string(surveyKey(2209)["8I9sPr"]);
-        return onReasonChange(surveyId(19081).SurveyModalHeader, obj);
+        obj.title = intl.string(surveyKey(2242)["8I9sPr"]);
+        return onReasonChange(surveyId(19199).SurveyModalHeader, obj);
       },
       render() {
         return onReasonChange(closure_10, {

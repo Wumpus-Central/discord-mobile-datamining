@@ -1,8 +1,8 @@
 // discord_app/modules/color_picker/native/HuePicker.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1661 from "../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../_runtime/metro/01714__.js";
-import LinearGradientDefault from "../../../../_runtime/05854_LinearGradient.js";
+import _modDef1662 from "../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../_runtime/metro/01715__.js";
+import LinearGradientDefault from "../../../../_runtime/05950_LinearGradient.js";
 import ColorPickerUtils from "ColorPickerUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = [0, 60, 120, 180, 240, 300, 360];
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: { justifyContent: "center", alignItems: "center" },
   containerFullWidth: { alignSelf: "stretch", overflow: "visible" },
@@ -83,23 +83,23 @@ export default function HuePicker(hue) {
     flag = false;
   }
   let tmp = closure_9();
-  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(0);
   c5 = sharedValue;
-  let obj = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(tmp.slider.height);
-  let obj2 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01661__.js").useSharedValue(tmp.colorBarInner.height);
-  let obj3 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01661__.js").useSharedValue(0);
+  let obj = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01662__.js").useSharedValue(tmp.slider.height);
+  let obj2 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01662__.js").useSharedValue(tmp.colorBarInner.height);
+  let obj3 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01662__.js").useSharedValue(0);
   c6 = sharedValue3;
-  let obj4 = require("../../../../_runtime/metro/01661__.js");
+  let obj4 = require("../../../../_runtime/metro/01662__.js");
   items = [
     closure_10,
     hue,
     require("ColorPickerUtils").normalizeValue,
     sharedValue3,
     onPanUpdate,
-    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01715__.js").scheduleOnRN,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -129,7 +129,7 @@ export default function HuePicker(hue) {
     require("ColorPickerUtils").normalizeValue,
     sharedValue3,
     onPanUpdate,
-    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01715__.js").scheduleOnRN,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -152,7 +152,7 @@ export default function HuePicker(hue) {
   HuePickerTsx2.__workletHash = 1340523300494;
   HuePickerTsx2.__initData = tmp14;
   obj6.onUpdate = HuePickerTsx2;
-  const items4 = [closure_12, onPanFinalize, require("../../../../_runtime/metro/01714__.js").scheduleOnRN];
+  const items4 = [closure_12, onPanFinalize, require("../../../../_runtime/metro/01715__.js").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   [tmp20, tmp21, tmp22] = items4;
@@ -225,7 +225,7 @@ export default function HuePicker(hue) {
   HuePickerTsx4.__workletHash = 9466436421270;
   HuePickerTsx4.__initData = tmp25;
   const items9 = [sharedValue];
-  const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(HuePickerTsx4);
+  const animatedStyle = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(HuePickerTsx4);
   const items10 = [sharedValue3];
   const callback = obj7.useCallback((nativeEvent) => {
     const result = _undefined4.set(nativeEvent.nativeEvent.layout.width);
@@ -256,7 +256,7 @@ export default function HuePicker(hue) {
       num = num2;
     }
     if (null != num) {
-      items = [closure_14, c0, ColorPickerUtils.normalizeValue, num, c1, _mod1714.scheduleOnRN, c2];
+      items = [closure_14, c0, ColorPickerUtils.normalizeValue, num, c1, _mod1715.scheduleOnRN, c2];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -282,10 +282,10 @@ export default function HuePicker(hue) {
       HuePickerTsx5.__closure = items1;
       HuePickerTsx5.__workletHash = 9734408359925;
       HuePickerTsx5.__initData = tmp;
-      _mod1714.scheduleOnUI(HuePickerTsx5);
+      _mod1715.scheduleOnUI(HuePickerTsx5);
     }
   }, items11);
-  const tmp2Result = require("../../../../_runtime/metro/01661__.js");
+  const tmp2Result = require("../../../../_runtime/metro/01662__.js");
   const items12 = [closure_15, sharedValue1, sharedValue2, flag, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -316,7 +316,7 @@ export default function HuePicker(hue) {
   HuePickerTsx6.__closure = items13;
   HuePickerTsx6.__workletHash = 10850743188842;
   HuePickerTsx6.__initData = tmp38;
-  const animatedStyle1 = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(HuePickerTsx6);
+  const animatedStyle1 = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(HuePickerTsx6);
   const items14 = [tmp.container, , ,];
   let containerFullWidth = flag;
   if (flag) {
@@ -330,7 +330,7 @@ export default function HuePicker(hue) {
   const obj10 = { colors: memo, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 }, style: null, children: null };
   const items15 = [tmp.colorBar];
   let colorBarFullWidth = flag;
-  const tmp2Result2 = require("../../../../_runtime/metro/01661__.js");
+  const tmp2Result2 = require("../../../../_runtime/metro/01662__.js");
   if (flag) {
     colorBarFullWidth = tmp.colorBarFullWidth;
   }
@@ -365,7 +365,7 @@ export default function HuePicker(hue) {
   const obj12 = { onLayout: callback, pointerEvents: "box-none", style: null };
   const items18 = [tmp.slider, sliderStyle, animatedStyle];
   obj12.style = items18;
-  items17[1] = c6(_modDef1661.View, obj12);
+  items17[1] = c6(_modDef1662.View, obj12);
   obj8.children = items17;
-  return closure_7(_modDef1661.View, obj8);
+  return closure_7(_modDef1662.View, obj8);
 }

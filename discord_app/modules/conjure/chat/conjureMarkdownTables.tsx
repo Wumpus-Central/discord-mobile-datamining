@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/chat/conjureMarkdownTables.tsx
-import _modDef2076 from "../../../../_runtime/metro/02076__.js";
+import _modDef2077 from "../../../../_runtime/metro/02077__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 function splitMarkdownTableRow(substr, arg1) {
@@ -560,7 +560,7 @@ export const CONJURE_TEXT_REGEXP =
 export function createConjureTableRule(arg0) {
   importDefault = arg0;
   return {
-    order: _modDef2076.defaultRules.table.order,
+    order: _modDef2077.defaultRules.table.order,
     match(str, formatInline) {
       if (true !== formatInline.formatInline) {
         if (true !== formatInline.inTable) {

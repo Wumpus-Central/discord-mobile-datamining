@@ -36,11 +36,11 @@ export function fetchConsents() {
     id = currentUser.id;
   }
   const sessionVersion = ConsentStore.sessionVersion;
-  const HTTP = id(1288).HTTP;
+  const HTTP = id(1289).HTTP;
   const obj = {
     url: Endpoints.SETTINGS_CONSENT,
     oldFormErrors: true,
-    rejectWithError: id(1288).rejectWithMigratedError(),
+    rejectWithError: id(1289).rejectWithMigratedError(),
   };
   value = HTTP.get(obj);
   return value.then(
@@ -82,14 +82,14 @@ export function setConsents(items, items2) {
     id = currentUser.id;
   }
   const sessionVersion = ConsentStore.sessionVersion;
-  const HTTP = id(1288).HTTP;
+  const HTTP = id(1289).HTTP;
   const request = {
     url: Endpoints.SETTINGS_CONSENT,
     body: { grant: items, revoke: items2 },
     oldFormErrors: true,
-    rejectWithError: id(1288).rejectWithMigratedError(),
+    rejectWithError: id(1289).rejectWithMigratedError(),
   };
-  let obj2 = id(1288);
+  let obj2 = id(1289);
   return HTTP.post(request).then((body) => {
     let tmp = null != body && null != body.body;
     if (tmp) {

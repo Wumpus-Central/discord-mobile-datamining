@@ -2,7 +2,7 @@
 import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import util from "../../../intl/index.native.tsx";
 import PremiumTypeUtils from "../../../utils/PremiumTypeUtils.tsx";
-import _modDef3006 from "../../premium/file_upload/Heron.messages.js";
+import _modDef3069 from "../../premium/file_upload/Heron.messages.js";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import AlertActionCreatorsDefault from "../../../actions/AlertActionCreators.tsx";
 import FileSizeUtils from "../../../utils/FileSizeUtils.tsx";
@@ -22,8 +22,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5304).FileUploadErrorTypes;
-const PremiumConstants = fn(1393);
+const FileUploadErrorTypes = fn(5401).FileUploadErrorTypes;
+const PremiumConstants = fn(1394);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_uploads/native/showUploadFileSizeError.tsx");
@@ -140,7 +140,7 @@ export default function showUploadFileSizeError(arg0) {
       const intl4 = util.intl;
       const stringResult2 = intl4.string(util.t["/tGlcj"]);
       if (tmp2Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        let fxEKdS = _modDef3006["pWVgH/"];
+        let fxEKdS = _modDef3069["pWVgH/"];
       } else {
         fxEKdS = util.t.fxEKdS;
       }

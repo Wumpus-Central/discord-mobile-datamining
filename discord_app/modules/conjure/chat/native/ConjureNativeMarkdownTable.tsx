@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/chat/native/ConjureNativeMarkdownTable.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
@@ -114,7 +114,7 @@ function ExpandedTableSheet(table) {
   const obj = { header: null, children: null };
   const obj2 = { title: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4434.l4EE7R);
+  obj2.title = intl.string(_modDef4497.l4EE7R);
   obj.header = metroImportDefault(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
   const obj3 = { style: tmp.sheetContent, children: null };
   const obj4 = {
@@ -137,7 +137,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { allowList: false, allowHeading: false, allowLinks: true };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: {
     position: "relative",
@@ -243,15 +243,15 @@ export default function ConjureNativeMarkdownTable(table) {
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: null };
       const obj4 = {
-        icon: closure_7(table(11172).MaximizeIcon, { size: "xs" }),
+        icon: closure_7(table(11286).MaximizeIcon, { size: "xs" }),
         size: "sm",
         variant: "secondary-overlay",
         onPress: callback2,
         accessibilityLabel: null,
       };
       const intl = table(1114).intl;
-      obj4.accessibilityLabel = intl.string(_modDef4434.y0gNwM);
-      obj3.children = closure_7(table(8173).IconButton, obj4);
+      obj4.accessibilityLabel = intl.string(_modDef4497.y0gNwM);
+      obj3.children = closure_7(table(8271).IconButton, obj4);
       tmp11Result = closure_7(closure_6, obj3);
     }
   }

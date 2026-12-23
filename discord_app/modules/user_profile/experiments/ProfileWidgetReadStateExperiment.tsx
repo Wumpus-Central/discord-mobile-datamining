@@ -34,7 +34,7 @@ function getProfileWidgetReadStateConfigPeek() {
 }
 const obj = { enabled: false };
 const obj2 = { 0: obj, 1: { enabled: true } };
-const ApexExperiment = fn(1455);
+const ApexExperiment = fn(1456);
 const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-12-profile-widget-read-state",
   kind: "user",

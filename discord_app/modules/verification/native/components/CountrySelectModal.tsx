@@ -20,10 +20,10 @@ export default function CountrySelectModal() {
     obj2.render = function render() {
       return closure_1_4(closure_1_1(dependencyMap[5]), {
         onClose() {
-          return closure_1_1(5875).pop();
+          return closure_1_1(5971).pop();
         },
         onCountrySelected(countryCode) {
-          return closure_1_1(7483).setCountryCode(countryCode);
+          return closure_1_1(7579).setCountryCode(countryCode);
         },
       });
     };
@@ -32,7 +32,7 @@ export default function CountrySelectModal() {
   }, []);
   const effect = noop.useEffect(
     () => () => {
-      closure_1_1(7475).runAfterInteractions(closure_1_1(7513).setCountrySelectorClosed, 400);
+      closure_1_1(7571).runAfterInteractions(closure_1_1(7609).setCountrySelectorClosed, 400);
     },
     [],
   );

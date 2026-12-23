@@ -98,7 +98,7 @@ export function usePurchasedSkuIdsSort(arg0, arg1) {
       }
       if (null != product) {
         getSkuPurchaseStatus = closure_1_2;
-        if (product.type !== getSkuPurchaseStatus(2120).CollectiblesItemType.BUNDLE) {
+        if (product.type !== getSkuPurchaseStatus(2121).CollectiblesItemType.BUNDLE) {
           if (tmp4Result.getIsVariantProduct(product)) {
             const variants = product.variants;
             variants.every((skuId) => closure_0.includes(skuId.skuId)) ? constants.PURCHASED : constants.NOT_PURCHASED;
@@ -107,7 +107,7 @@ export function usePurchasedSkuIdsSort(arg0, arg1) {
               ? constants.PURCHASED
               : constants.NOT_PURCHASED;
           }
-          tmp4Result = tmp4(8433);
+          tmp4Result = tmp4(8531);
         } else {
           items = product.items;
         }

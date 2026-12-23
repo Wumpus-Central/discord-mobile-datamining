@@ -19,13 +19,9 @@ export default function useProfileWishlistReadState(ownerId) {
   }
   let stateFromStores1;
   closure_4 = undefined;
-  const profileReadStateConfigPeek = ownerId(wishlistId[4]).useProfileReadStateConfigPeek();
-  let obj = ownerId(wishlistId[4]);
-  let tmp = ownerId;
-  const tmp2 = wishlistId;
   items = [UserProfileStore];
   const items1 = [ownerId];
-  const stateFromStores = ownerId(wishlistId[5]).useStateFromStores(
+  const stateFromStores = ownerId(wishlistId[4]).useStateFromStores(
     items,
     () => {
       let profileReadStateSectionAckedAt = null;
@@ -39,37 +35,32 @@ export default function useProfileWishlistReadState(ownerId) {
     },
     items1,
   );
-  const obj2 = ownerId(wishlistId[5]);
-  const obj3 = stateFromStores1;
-  [tmp7, tmp8] = flag(stateFromStores1.useState(undefined), 2);
-  let tmp9 = flag;
+  let obj = ownerId(wishlistId[4]);
+  const obj2 = stateFromStores1;
+  let tmp = ownerId;
+  const tmp2 = wishlistId;
+  [tmp6, tmp7] = flag(stateFromStores1.useState(undefined), 2);
+  let tmp8 = flag;
   if (!flag) {
-    tmp9 = undefined === tmp7;
+    tmp8 = undefined === tmp6;
   }
-  if (!tmp9) {
-    tmp8(undefined);
+  if (!tmp8) {
+    tmp7(undefined);
   }
-  let tmp11 = flag;
+  let tmp10 = flag;
   if (flag) {
-    tmp11 = null != ownerId;
+    tmp10 = null != ownerId;
   }
-  if (tmp11) {
-    tmp11 = null != profileReadStateConfigPeek;
+  if (tmp10) {
+    tmp10 = undefined === tmp6;
   }
-  if (tmp11) {
-    tmp11 = undefined === tmp7;
+  if (tmp10) {
+    tmp7(stateFromStores);
   }
-  if (tmp11) {
-    let tmp14 = null;
-    if (profileReadStateConfigPeek.enabled) {
-      tmp14 = stateFromStores;
-    }
-    tmp8(tmp14);
-  }
-  const tmp6 = flag(stateFromStores1.useState(undefined), 2);
+  const tmp5 = flag(stateFromStores1.useState(undefined), 2);
   const items2 = [closure_4, UserProfileStore];
   const items3 = [ownerId, wishlistId];
-  stateFromStores1 = tmp(tmp2[5]).useStateFromStores(
+  stateFromStores1 = tmp(tmp2[4]).useStateFromStores(
     items2,
     () => {
       let result = null != ownerId;
@@ -80,9 +71,9 @@ export default function useProfileWishlistReadState(ownerId) {
     },
     items3,
   );
-  closure_4 = tmp17;
-  const items4 = [flag, undefined !== tmp7, stateFromStores1, ownerId];
-  const effect = obj3.useEffect(() => {
+  closure_4 = tmp14;
+  const items4 = [flag, undefined !== tmp6, stateFromStores1, ownerId];
+  const effect = obj2.useEffect(() => {
     let tmp = flag;
     if (flag) {
       tmp = closure_4;
@@ -97,5 +88,5 @@ export default function useProfileWishlistReadState(ownerId) {
       ProfileReadStateActionCreators.ackProfileWishlist(ownerId);
     }
   }, items4);
-  return tmp7;
+  return tmp6;
 }

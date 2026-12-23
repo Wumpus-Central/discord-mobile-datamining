@@ -11,7 +11,7 @@ import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.t
 import DismissibleContentUnsafeUtils from "../../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import PremiumFeaturesCardsDefault from "PremiumFeaturesCards.tsx";
 import MarketingPageBannerTileDefault from "../../../premium/promotions/native/MarketingPageBannerTile.tsx";
-import _modDef13612 from "../../../../../_runtime/metro/13612__.js";
+import _modDef13729 from "../../../../../_runtime/metro/13729__.js";
 import NitroMobileRefreshExperiment from "../../../premium/experiments/NitroMobileRefreshExperiment.tsx";
 import PremiumMarketingFloatingSubscribeExperimentDefault from "PremiumMarketingFloatingSubscribeExperiment.tsx";
 import usePremiumMarketingSectionImpressionDefault from "../../../premium/marketing/usePremiumMarketingSectionImpression.tsx";
@@ -32,10 +32,10 @@ function NitroMobileRefreshGate(children) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5146).ContentDismissActionType;
+const ContentDismissActionType = fn(5243).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ Fragment: closure_10, jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: { display: "flex" },
   scrollContainer: { flexDirection: "column", alignItems: "center", marginTop: 16 },
@@ -60,9 +60,9 @@ obj2.sectionWidth = { maxWidth: 464 };
 obj2.accountCreditContainer = { width: "100%" };
 obj2.accountCreditContainerWithSpacing = { marginTop: 24, marginBottom: 20 };
 let obj5 = { paddingHorizontal: nativeDefault.space.PX_16 };
-obj2.themedBackground = { backgroundColor: fn(6170).DARK_PRIMARY_700_LIGHT_WHITE_500 };
-let obj6 = { backgroundColor: fn(6170).DARK_PRIMARY_700_LIGHT_WHITE_500 };
-obj2.backButtonBackground = { backgroundColor: fn(6170).TIER_0_MARKETING_PAGE_BACK_BUTTON_BG };
+obj2.themedBackground = { backgroundColor: fn(6266).DARK_PRIMARY_700_LIGHT_WHITE_500 };
+let obj6 = { backgroundColor: fn(6266).DARK_PRIMARY_700_LIGHT_WHITE_500 };
+obj2.backButtonBackground = { backgroundColor: fn(6266).TIER_0_MARKETING_PAGE_BACK_BUTTON_BG };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumMarketingPage.tsx");
@@ -102,24 +102,24 @@ export default function PremiumMarketingPage(userHasSubscription) {
   c33 = undefined;
   let flag;
   let surface;
-  const commonTriggerPoint = userHasSubscription(14370).useCommonTriggerPoint(
-    userHasSubscription(14371).OpenNitroTriggerPoint,
+  const commonTriggerPoint = userHasSubscription(14487).useCommonTriggerPoint(
+    userHasSubscription(14488).OpenNitroTriggerPoint,
   );
   const tmp4 = bottom();
   closure_8 = tmp4;
-  let obj = userHasSubscription(14370);
-  const navigation = userHasSubscription(1508).useNavigation();
+  let obj = userHasSubscription(14487);
+  const navigation = userHasSubscription(1509).useNavigation();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj2 = userHasSubscription(1508);
+  let obj2 = userHasSubscription(1509);
   [c11, c12] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
-  let top = userHasSubscription(14380).useYouBarSettingsCustomHeaderPaddingTop();
+  let top = userHasSubscription(14497).useYouBarSettingsCustomHeaderPaddingTop();
   const rect = useSafeAreaInsetsDefault();
   bottom = rect.bottom;
   if (isFullScreenPresentation) {
     top = rect.top;
   }
-  let obj4 = userHasSubscription(14380);
+  let obj4 = userHasSubscription(14497);
   const config = PremiumMarketingFloatingSubscribeExperimentDefault.useConfig({ location: "PremiumMarketingPage" });
   enabled = config.enabled;
   showAfterLastCard = config.showAfterLastCard;
@@ -162,7 +162,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
     closure_24(tmp5);
   }, items);
   const tmp6Result5 = usePremiumMarketingSectionImpressionDefault;
-  sharedValue = userHasSubscription(1661).useSharedValue(false);
+  sharedValue = userHasSubscription(1662).useSharedValue(false);
   let items1 = [callback];
   onLayout = noop.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
@@ -191,9 +191,9 @@ export default function PremiumMarketingPage(userHasSubscription) {
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({ headerShown: userHasSubscription });
   }, items4);
-  const tmpResult = userHasSubscription(1661);
-  promotionMarketingSurface = userHasSubscription(10500).usePromotionMarketingSurface(
-    tmp(9715).MarketingSurfaceType.PREMIUM_TAB,
+  const tmpResult = userHasSubscription(1662);
+  promotionMarketingSurface = userHasSubscription(10614).usePromotionMarketingSurface(
+    tmp(9829).MarketingSurfaceType.PREMIUM_TAB,
   );
   let items5 = [promotionMarketingSurface];
   const effect = noop.useEffect(() => {
@@ -224,13 +224,13 @@ export default function PremiumMarketingPage(userHasSubscription) {
     obj5.style = items6;
     const intl = tmp(1114).intl;
     obj5.accessibilityLabel = intl.string(tmp(1114).t["13/7kX"]);
-    obj5.source = _modDef13612;
-    obj5.size = tmp(14390).CircularIconButton.Sizes.MEDIUM_32;
+    obj5.source = _modDef13729;
+    obj5.size = tmp(14507).CircularIconButton.Sizes.MEDIUM_32;
     obj5.iconStyle = tmp4.arrowIcon;
     obj5.onPress = function onPress() {
       return onClose();
     };
-    tmp20 = c11(tmp(14390).CircularIconButton, obj5);
+    tmp20 = c11(tmp(14507).CircularIconButton, obj5);
   }
   closure_32 = tmp20;
   let hasAccountCreditResult = null != entitlements;
@@ -239,7 +239,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
     const tmp6Result6 = PremiumUtilsDefault;
   }
   c33 = hasAccountCreditResult;
-  const tmpResult6 = userHasSubscription(10500);
+  const tmpResult6 = userHasSubscription(10614);
   let items7 = [UserStore];
   const stateFromStores = userHasSubscription(504).useStateFromStores(items7, () => onPaymentDismiss.getCurrentUser());
   flag = undefined;
@@ -250,16 +250,16 @@ export default function PremiumMarketingPage(userHasSubscription) {
     flag = false;
   }
   const tmpResult7 = userHasSubscription(504);
-  surface = userHasSubscription(10500).usePromotionMarketingSurface(
-    tmp(9715).MarketingSurfaceType.MARKETING_PAGE_BANNER,
+  surface = userHasSubscription(10614).usePromotionMarketingSurface(
+    tmp(9829).MarketingSurfaceType.MARKETING_PAGE_BANNER,
   );
-  const tmpResult8 = userHasSubscription(10500);
-  const premiumTrialOffer = userHasSubscription(6120).usePremiumTrialOffer();
-  const tmpResult9 = userHasSubscription(6120);
+  const tmpResult8 = userHasSubscription(10614);
+  const premiumTrialOffer = userHasSubscription(6216).usePremiumTrialOffer();
+  const tmpResult9 = userHasSubscription(6216);
   let items8 = [, ,];
   ({ container: arr9[0], themedBackground: arr9[1] } = tmp4);
   let num = 0;
-  const premiumDiscountOffer = userHasSubscription(8700).usePremiumDiscountOffer();
+  const premiumDiscountOffer = userHasSubscription(8798).usePremiumDiscountOffer();
   if (!userHasSubscription) {
     num = top;
   }
@@ -351,14 +351,14 @@ export default function PremiumMarketingPage(userHasSubscription) {
         const items4 = [,];
         ({ sectionWithTopMargin: arr7[0], sectionWidth: arr7[1] } = tmp32);
         obj7.style = items4;
-        items[7] = tmp40(tmp42(14400), obj7);
+        items[7] = tmp40(tmp42(14517), obj7);
         const obj8 = { style: null, isFractionalOnly: null, onLayout: null };
         const items5 = [, ,];
         ({ sectionWithTopMargin: arr8[0], sectionWithPadding: arr8[1], sectionWidth: arr8[2] } = tmp32);
         obj8.style = items5;
         obj8.isFractionalOnly = flag;
         obj8.onLayout = onLayout2;
-        items[8] = tmp40(tmp42(14413), obj8);
+        items[8] = tmp40(tmp42(14530), obj8);
         const items6 = [, , ,];
         ({ sectionWithTopMargin: arr9[0], sectionWithPadding: arr9[1], sectionWidth: arr9[2] } = tmp32);
         let tmp55 = null;
@@ -377,7 +377,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
         }
         const obj11 = { children: null };
         obj10.showSubscribeButton = tmp59;
-        items[9] = tmp40(tmp42(14430), obj10);
+        items[9] = tmp40(tmp42(14547), obj10);
         obj11.children = items;
         return application_id(refs, obj11);
       } else {
@@ -460,5 +460,5 @@ export default function PremiumMarketingPage(userHasSubscription) {
   }
   renderScrollContentResult = renderScrollContent(false);
   tmp25 = c12;
-  const tmpResult10 = userHasSubscription(8700);
+  const tmpResult10 = userHasSubscription(8798);
 }

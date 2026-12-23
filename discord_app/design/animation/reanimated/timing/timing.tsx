@@ -1,5 +1,5 @@
 // discord_app/design/animation/reanimated/timing/timing.tsx
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import ReanimatedConstants from "../ReanimatedConstants.tsx";
 import reanimated_AccessibilityPreferencesSharedValue from "../AccessibilityPreferencesSharedValue.native.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
@@ -10,8 +10,8 @@ const items = [
   },
   reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue,
   ReanimatedConstants.CONFIG_NEVER_ANIMATE_TIMING,
-  _mod1661.ReduceMotion.Never,
-  _mod1661.withTiming,
+  _mod1662.ReduceMotion.Never,
+  _mod1662.withTiming,
 ];
 let c0;
 let c1;

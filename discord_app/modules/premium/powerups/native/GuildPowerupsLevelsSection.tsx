@@ -10,12 +10,12 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const PlatformUtils = fn(1362);
+const PlatformUtils = fn(1363);
 let num = 325;
 if (PlatformUtils.isIOS()) {
   num = 300;
 }
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 const obj3 = {
   cardContainer: { width: 250, marginEnd: PX_16, flex: 1 },
   scroller: { height: num, paddingBottom: nativeDefault.space.PX_8 },
@@ -44,11 +44,11 @@ export default function GuildPowerupsLevelsSection(arg0) {
   }, []);
   const obj2 = { title: null, description: null };
   const intl = util.intl;
-  obj2.title = intl.string(listings(2902)["TXY/b0"]);
+  obj2.title = intl.string(listings(2965)["TXY/b0"]);
   const intl2 = util.intl;
-  obj2.description = intl2.string(listings(2902).aJv4PB);
-  const items1 = [closure_5(listings(13872), obj2)];
-  const tmp3 = listings(13872);
+  obj2.description = intl2.string(listings(2965).aJv4PB);
+  const items1 = [closure_5(listings(13989), obj2)];
+  const tmp3 = listings(13989);
   items1[1] = closure_5(MarketingCardsScroller.MarketingCardsScroller, {
     cardMarginRight: PX_16,
     cardWidth: 250,

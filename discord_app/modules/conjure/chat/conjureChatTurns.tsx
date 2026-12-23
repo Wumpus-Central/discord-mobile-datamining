@@ -146,6 +146,15 @@ export function isStrandedSegment(arr, diff) {
   }
   return false;
 }
+export function setupRequestId(turn_id) {
+  if (null == turn_id.turn_id) {
+    let id = turn_id.id;
+  } else {
+    const _HermesInternal = HermesInternal;
+    id = "" + conjureChatHistory.TURN_ENTRY_PREFIX + turn_id.turn_id;
+  }
+  return id;
+}
 export function isSegmentOfTurn(value, turnId) {
   let tmp = value.turn_id === turnId;
   if (!tmp) {

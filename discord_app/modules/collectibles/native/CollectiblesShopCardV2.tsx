@@ -1,7 +1,7 @@
 // discord_app/modules/collectibles/native/CollectiblesShopCardV2.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import v1 from "../../../../_runtime/01272_v1.js";
+import v1 from "../../../../_runtime/01273_v1.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ToastActionCreatorsDefault from "../../toast/native/ToastActionCreators.tsx";
 import openProductDetailsActionSheet from "openProductDetailsActionSheet.tsx";
@@ -366,7 +366,7 @@ let num = 170;
 if (PixelRatio.getFontScale() >= 1.78) {
   num = 302;
 }
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   card: null,
   topRowOverlay: null,

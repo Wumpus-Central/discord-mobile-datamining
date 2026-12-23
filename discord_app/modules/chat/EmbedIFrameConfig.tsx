@@ -3,7 +3,7 @@ import Constants from "../../Constants.tsx";
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
-const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch" };
+const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch", SOUNDCLOUD: "SoundCloud" };
 let obj2 = {};
 const obj3 = {
   params: { autoplay: "1", auto_play: "1", pageType: Constants.YOUTUBE_EMBED_PAGE_TYPE },
@@ -17,6 +17,7 @@ const obj3 = {
 };
 obj2[obj.YOUTUBE] = obj3;
 obj2[obj.TIKTOK] = { params: { utm_source: "discord.gg" } };
+obj2[obj.SOUNDCLOUD] = { params: { auto_play: "true" } };
 obj2[obj.TWITCH] = {
   stripParams: ["parent"],
   appendParams: {

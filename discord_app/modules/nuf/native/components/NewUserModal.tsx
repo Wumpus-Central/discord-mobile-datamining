@@ -12,9 +12,9 @@ const NativeModules = fn(17).NativeModules;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = new LoggerDefault("SteamContactSync");
-const NativeStackNavigator = fn(10774);
+const NativeStackNavigator = fn(10887);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = { header: null };
 const tmp3 = new LoggerDefault("SteamContactSync");
 obj3.header = {
@@ -115,14 +115,14 @@ export default function NewUserModal(arg0) {
     closure_5(Navigator.Screen, {
       name: "enable-notification",
       getComponent() {
-        return closure_0(15591).RedesignNotificationScreen;
+        return closure_0(15708).RedesignNotificationScreen;
       },
       initialParams: { onComplete },
     }),
     closure_5(Navigator.Screen, {
       name: "choose-avatar",
       getComponent() {
-        return closure_0(15596).default;
+        return closure_0(15713).default;
       },
       options() {
         return {
@@ -132,7 +132,7 @@ export default function NewUserModal(arg0) {
             obj.onPress = function onPress() {
               closure_0 = closure_1_4;
               const lazyResult = React.lazy(() => closure_0(paths[8])(paths[7], paths.paths));
-              closure_2_0(5749).openAlert(
+              closure_2_0(5845).openAlert(
                 "skip-avatar-upload",
                 closure_2_5(lazyResult, {
                   onConfirm() {
@@ -141,7 +141,7 @@ export default function NewUserModal(arg0) {
                 }),
               );
             };
-            return closure_2_5(closure_1(14020), obj);
+            return closure_2_5(closure_1(14137), obj);
           },
         };
       },
@@ -151,7 +151,7 @@ export default function NewUserModal(arg0) {
       name: "contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(14008).ContactSyncOnboardingModal;
+        return closure_0(14125).ContactSyncOnboardingModal;
       },
       initialParams: { onComplete },
     }),
@@ -159,7 +159,7 @@ export default function NewUserModal(arg0) {
       name: "steam-contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15611).default;
+        return closure_0(15728).default;
       },
       initialParams: { onComplete },
     }),
@@ -167,7 +167,7 @@ export default function NewUserModal(arg0) {
       name: "interest-picker",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15616).default;
+        return closure_0(15733).default;
       },
       initialParams: { onComplete },
     }),
@@ -175,14 +175,14 @@ export default function NewUserModal(arg0) {
       name: "discoverability",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15649).default;
+        return closure_0(15766).default;
       },
       initialParams: { onComplete },
     }),
     closure_5(Navigator.Screen, {
       name: "connect-guardian",
       getComponent() {
-        return closure_0(15655).default;
+        return closure_0(15772).default;
       },
       initialParams: { onComplete },
     }),

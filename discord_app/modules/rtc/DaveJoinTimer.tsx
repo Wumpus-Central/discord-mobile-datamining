@@ -38,8 +38,8 @@ prototype["clientDisconnected"] = function clientDisconnected(size) {
     }
   }
 };
-prototype["proposalsReceived"] = function proposalsReceived(size) {
-  if (size > 1) {
+prototype["proposalsReceived"] = function proposalsReceived(arg0) {
+  if (arg0 > 1) {
     const self = this;
     this.closeAlonePeriod();
   }

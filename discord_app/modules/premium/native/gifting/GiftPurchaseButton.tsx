@@ -6,7 +6,7 @@ import IAPStore from "../../../../stores/native/IAPStore.android.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const PRICE_PLACEHOLDER = fn(1393).PRICE_PLACEHOLDER;
+const PRICE_PLACEHOLDER = fn(1394).PRICE_PLACEHOLDER;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/gifting/GiftPurchaseButton.tsx");
@@ -63,10 +63,10 @@ export default function GiftPurchaseButton(style) {
     productIdForGift(function* () {
       yield createOrReuseGiftOrder({ planId, recipientUserId, productId: productIdForGift });
       closure_128_0 = value;
-      const premiumTypeFromPlanId = planId(2182).getPremiumTypeFromPlanId(closure_129_0);
+      const premiumTypeFromPlanId = planId(2183).getPremiumTypeFromPlanId(closure_129_0);
       const premiumType = premiumTypeFromPlanId.premiumType;
       const planInterval = premiumTypeFromPlanId.planInterval;
-      planId(10558).openGiftModal({
+      planId(10672).openGiftModal({
         recipientUserId: closure_129_2,
         premiumType,
         planInterval,
@@ -80,7 +80,7 @@ export default function GiftPurchaseButton(style) {
       obj7.title = intl.string(planId(1114).t.R0RpRX);
       const intl2 = planId(1114).intl;
       obj7.body = intl2.string(planId(1114).t.CKsXk3);
-      tmp3(5735).show(obj7);
+      tmp3(5831).show(obj7);
     }),
     items3,
   );

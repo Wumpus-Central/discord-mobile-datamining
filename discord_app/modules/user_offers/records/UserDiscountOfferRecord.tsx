@@ -7,7 +7,7 @@ require = fn;
 let UserDiscountOfferRecord;
 class UserDiscountOfferRecord extends tmp2 {
   constructor(arg0) {
-    tmp = new UserDiscountOfferRecord(new.target, new.target, global);
+    tmp = new UserDiscountOfferRecord(new.target, new.target, global, UserDiscountOfferRecord);
     ({ id: tmp.id, discountId: tmp.discountId, discount: tmp.discount, userId: tmp.userId, appliedAt } = global);
     if (appliedAt == null) {
       appliedAt = null;
@@ -28,6 +28,11 @@ class UserDiscountOfferRecord extends tmp2 {
       isGeneric = false;
     }
     tmp.isGeneric = isGeneric;
+    prop = global.paymentGatewayOfferNames;
+    if (prop == null) {
+      prop = {};
+    }
+    tmp.paymentGatewayOfferNames = prop;
     return tmp;
   }
 }
@@ -53,17 +58,19 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
   }
   const obj = OfferDateUtils;
   const result = obj.parseOptionalOfferDate(discount.acknowledged_at);
-  const obj2 = OfferDateUtils;
+  const result1 = OfferDateUtils.parseOptionalOfferDate(discount.offer_expires_at);
   let flag = discount.is_generic;
-  const result1 = obj2.parseOptionalOfferDate(discount.offer_expires_at);
   if (flag == null) {
     flag = false;
+  }
+  let prop = discount.payment_gateway_offer_names;
+  if (prop == null) {
+    prop = {};
   }
   if (typeof UserDiscountOfferRecord === "function") {
     const tmp21 = new UserDiscountOfferRecord(
       tmp5,
       obj,
-      obj2,
       UserDiscountOfferRecord,
       new.target,
       id,
@@ -74,6 +81,8 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
       date1,
       date2,
       result,
+      result1,
+      flag,
     );
     tmp21.id = id;
     tmp21.discountId = discount_id;
@@ -97,6 +106,10 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
       flag = false;
     }
     tmp21.isGeneric = flag;
+    if (prop == null) {
+      prop = {};
+    }
+    tmp21.paymentGatewayOfferNames = prop;
     return tmp21;
   } else {
     throw new TypeError("Trying to call a non-function");

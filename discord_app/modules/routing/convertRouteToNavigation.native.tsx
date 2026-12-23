@@ -127,7 +127,7 @@ export function convertRouteToNavigation(pathname) {
                     messageId,
                     subRouteId: tmp15,
                     conjureListFromChannels: null,
-                    replaceChannelAndFixRoot: "round",
+                    replaceChannelAndFixRoot: "backgroundColor",
                   };
                   let tmp20 = channelId === StaticChannelRoute.CONJURE_PROJECT;
                   if (tmp20) {

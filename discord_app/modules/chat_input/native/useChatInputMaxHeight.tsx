@@ -26,15 +26,15 @@ function getChatInputMaxHeight() {
     ),
   );
 }
-const CHAT_INPUT_PILL_CONTENT_SIZE = fn(13331).CHAT_INPUT_PILL_CONTENT_SIZE;
-const linear = fn(1661).Easing.linear;
+const CHAT_INPUT_PILL_CONTENT_SIZE = fn(13448).CHAT_INPUT_PILL_CONTENT_SIZE;
+const linear = fn(1662).Easing.linear;
 let items = [
   {
     code: "(function getChatInputMaxHeightWorklet_useChatInputMaxHeightTsx1(){let[getKeyboardStateWorklet,KEYBOARD_TYPE_SYSTEM,getWindowDimensionsWorklet,MAX_HEIGHT,MIN_HEIGHT]=this.__closure;const{keyboardHeight:keyboardHeightSystem,customKeyboardHeight:customKeyboardHeight,keyboardType:keyboardType}=getKeyboardStateWorklet();const keyboardHeight=keyboardType!==KEYBOARD_TYPE_SYSTEM?customKeyboardHeight:keyboardHeightSystem;const window=getWindowDimensionsWorklet({ignoreKeyboard:true});const windowHeightNoKeyboard=window.height-keyboardHeight;return Math.min(MAX_HEIGHT,Math.max(MIN_HEIGHT*2,windowHeightNoKeyboard-MAX_HEIGHT));})",
   },
-  fn(13366).getKeyboardStateWorklet,
-  fn(1634).KeyboardTypes.SYSTEM,
-  fn(13367).getWindowDimensionsWorklet,
+  fn(13483).getKeyboardStateWorklet,
+  fn(1635).KeyboardTypes.SYSTEM,
+  fn(13484).getWindowDimensionsWorklet,
   200,
   CHAT_INPUT_PILL_CONTENT_SIZE,
 ];
@@ -64,8 +64,8 @@ const items2 = [
     code: "(function getChatInputHeightAnimationTimingWorklet_useChatInputMaxHeightTsx2(contentSize,minHeight){let[getChatInputMaxHeightWorklet,withTiming,timingFastDuration,EASING_LINEAR]=this.__closure;const value=Math.min(Math.max(contentSize,minHeight),getChatInputMaxHeightWorklet());return withTiming(value,{duration:timingFastDuration,easing:EASING_LINEAR});})",
   },
   getChatInputMaxHeightWorklet,
-  fn(5853).withTiming,
-  fn(6763).timingFastDuration,
+  fn(5949).withTiming,
+  fn(6859).timingFastDuration,
   linear,
 ];
 let closure_130_0;
@@ -92,21 +92,21 @@ export default function useChatInputMaxHeight(arg0) {
   const effect = noop.useEffect(() => {
     function maybeUpdateMaxHeight() {
       closure_1((arg0) => {
-        let systemKeyboardHeight = closure_0(2029).getSystemKeyboardHeight();
-        const obj = closure_0(2029);
-        const customKeyboardHeight = closure_0(6771).getCustomKeyboardHeight();
-        const obj2 = closure_0(6771);
-        const keyboardType = closure_0(5895).getKeyboardType();
-        if (keyboardType !== closure_0(1634).KeyboardTypes.SYSTEM) {
+        let systemKeyboardHeight = closure_0(2030).getSystemKeyboardHeight();
+        const obj = closure_0(2030);
+        const customKeyboardHeight = closure_0(6867).getCustomKeyboardHeight();
+        const obj2 = closure_0(6867);
+        const keyboardType = closure_0(5991).getKeyboardType();
+        if (keyboardType !== closure_0(1635).KeyboardTypes.SYSTEM) {
           systemKeyboardHeight = customKeyboardHeight;
         }
         let tmp6 = arg0;
-        const obj3 = closure_0(5895);
+        const obj3 = closure_0(5991);
         const bound = Math.min(
           200,
           Math.max(
             2 * closure_2_6,
-            closure_0(1502).getWindowDimensions({ ignoreKeyboard: true }).height - systemKeyboardHeight - 200,
+            closure_0(1503).getWindowDimensions({ ignoreKeyboard: true }).height - systemKeyboardHeight - 200,
           ),
         );
         if (arg0 !== bound) {

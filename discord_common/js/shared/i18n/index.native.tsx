@@ -6,85 +6,85 @@ const require = globalThis.__r;
 const require = fn;
 let closure_2 = {
   bg() {
-    return require("../../../../_runtime/metro/02079__.js");
-  },
-  cs() {
     return require("../../../../_runtime/metro/02080__.js");
   },
-  da() {
+  cs() {
     return require("../../../../_runtime/metro/02081__.js");
   },
-  de() {
+  da() {
     return require("../../../../_runtime/metro/02082__.js");
   },
-  el() {
+  de() {
     return require("../../../../_runtime/metro/02083__.js");
   },
-  () => require("../../../../_runtime/metro/02084__.js"),
+  el() {
+    return require("../../../../_runtime/metro/02084__.js");
+  },
   () => require("../../../../_runtime/metro/02085__.js"),
   () => require("../../../../_runtime/metro/02086__.js"),
   () => require("../../../../_runtime/metro/02087__.js"),
+  () => require("../../../../_runtime/metro/02088__.js"),
   fi() {
-    return require("../../../../_runtime/metro/02088__.js");
-  },
-  fr() {
     return require("../../../../_runtime/metro/02089__.js");
   },
-  hi() {
+  fr() {
     return require("../../../../_runtime/metro/02090__.js");
   },
-  hr() {
+  hi() {
     return require("../../../../_runtime/metro/02091__.js");
   },
-  hu() {
+  hr() {
     return require("../../../../_runtime/metro/02092__.js");
   },
-  id() {
+  hu() {
     return require("../../../../_runtime/metro/02093__.js");
   },
-  it() {
+  id() {
     return require("../../../../_runtime/metro/02094__.js");
   },
-  ja() {
+  it() {
     return require("../../../../_runtime/metro/02095__.js");
   },
-  ko() {
+  ja() {
     return require("../../../../_runtime/metro/02096__.js");
   },
-  lt() {
+  ko() {
     return require("../../../../_runtime/metro/02097__.js");
   },
-  nl() {
+  lt() {
     return require("../../../../_runtime/metro/02098__.js");
   },
-  no() {
+  nl() {
     return require("../../../../_runtime/metro/02099__.js");
   },
-  pl() {
+  no() {
     return require("../../../../_runtime/metro/02100__.js");
   },
-  () => require("../../../../_runtime/metro/02101__.js"),
-  ro() {
-    return require("../../../../_runtime/metro/02102__.js");
+  pl() {
+    return require("../../../../_runtime/metro/02101__.js");
   },
-  ru() {
+  () => require("../../../../_runtime/metro/02102__.js"),
+  ro() {
     return require("../../../../_runtime/metro/02103__.js");
   },
-  () => require("../../../../_runtime/metro/02104__.js"),
-  th() {
-    return require("../../../../_runtime/metro/02105__.js");
+  ru() {
+    return require("../../../../_runtime/metro/02104__.js");
   },
-  tr() {
+  () => require("../../../../_runtime/metro/02105__.js"),
+  th() {
     return require("../../../../_runtime/metro/02106__.js");
   },
-  uk() {
+  tr() {
     return require("../../../../_runtime/metro/02107__.js");
   },
-  vi() {
+  uk() {
     return require("../../../../_runtime/metro/02108__.js");
   },
-  () => require("../../../../_runtime/metro/02109__.js"),
-  () => require("../../../../_runtime/metro/02110__.js")
+  vi() {
+    return require("../../../../_runtime/metro/02109__.js");
+  },
+  () => require("../../../../_runtime/metro/02110__.js"),
+  () => require("../../../../_runtime/metro/02111__.js")
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("../discord_common/js/shared/i18n/index.native.tsx");
@@ -101,6 +101,6 @@ export default new i18nDefault({
     }
   },
   getLanguages() {
-    return require("../../../../_runtime/metro/02111__.js");
+    return require("../../../../_runtime/metro/02112__.js");
   }
 });

@@ -7,7 +7,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { linkDots: { flexDirection: "row", gap: nativeDefault.space.PX_8 }, linkDot: null };
 let size = {
   width: 7,

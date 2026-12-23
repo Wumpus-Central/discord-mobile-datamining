@@ -8,39 +8,22 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8598);
+const GuildPowerupsConstants = fn(8696);
 ({ GuildPowerupNewPerkMarketingVersion: hasOwnProperty, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: closure_6 } =
   GuildPowerupsConstants);
-const Constants = fn(1071);
-({ GuildFeatures: metroImportDefault, Permissions: closure_8 } = Constants);
+const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupNewPerkMarketingVersion.tsx");
 
-export default function useGuildPowerupNewPerkMarketingVersion(guildId, stateFromStores) {
-  _require = guildId;
+export default function useGuildPowerupNewPerkMarketingVersion(arg0, stateFromStores) {
+  _require = arg0;
   dependencyMap = stateFromStores;
-  const gameServerEnabled = require("GameServerExperiment").useGameServerEnabled(
-    guildId,
-    "useGuildPowerupNewPerkMarketingVersion",
+  items = [PermissionStore, GuildStore];
+  stateFromStores = require("initialize").useStateFromStores(items, () =>
+    PermissionStore.can(Permissions.MANAGE_GUILD, GuildStore.getGuild(closure_0)),
   );
-  let obj = require("GameServerExperiment");
-  items = [stateFromStores];
-  stateFromStores = require("initialize").useStateFromStores(items, () => {
-    const guild = GuildStore.getGuild(closure_0);
-    let hasItem;
-    if (guild != null) {
-      const features = guild.features;
-      hasItem = features.has(constants.GAME_SERVERS);
-    }
-    return hasItem;
-  });
-  const obj2 = require("initialize");
-  const items1 = [stateFromStores1, stateFromStores];
-  stateFromStores1 = require("initialize").useStateFromStores(items1, () =>
-    PermissionStore.can(constants2.MANAGE_GUILD, GuildStore.getGuild(closure_0)),
-  );
-  const items2 = [stateFromStores, gameServerEnabled, stateFromStores, guildId, stateFromStores1];
-  return gameServerEnabled.useMemo(() => {
+  const items1 = [stateFromStores, arg0, stateFromStores];
+  return stateFromStores.useMemo(() => {
     let tmp2;
     if (stateFromStores != null) {
       const allPowerups = stateFromStores.allPowerups;
@@ -56,7 +39,7 @@ export default function useGuildPowerupNewPerkMarketingVersion(guildId, stateFro
     }
     if (tmp5) {
       if (null == tmp6) {
-        if (stateFromStores1) {
+        if (stateFromStores) {
           if (obj.canUseMobileServerTagSettings(closure_0)) {
             return hasOwnProperty.GUILD_TAG;
           }
@@ -84,7 +67,7 @@ export default function useGuildPowerupNewPerkMarketingVersion(guildId, stateFro
     }
     let someResult = globalThis;
     if (
-      !arr.some((item) => {
+      arr.some((item) => {
         let tmp;
         if (stateFromStores != null) {
           const unlockedPowerups = stateFromStores.unlockedPowerups;
@@ -95,32 +78,28 @@ export default function useGuildPowerupNewPerkMarketingVersion(guildId, stateFro
         return null != tmp;
       })
     ) {
-      const GUILD_TAG_BADGE_PACKS_WAVE_TWO = hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_TWO;
-    }
-    if (gameServerEnabled) {
-      if (!stateFromStores) {
-        let GAME_SERVER_HOSTING = hasOwnProperty.GAME_SERVER_HOSTING;
+      const _Array = someResult.Array;
+      someResult = _Array.from(timestampProducer[hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_ONE]).some((item) => {
+        let tmp;
+        if (stateFromStores != null) {
+          const unlockedPowerups = stateFromStores.unlockedPowerups;
+          if (unlockedPowerups != null) {
+            tmp = unlockedPowerups[item];
+          }
+        }
+        return null != tmp;
+      });
+      let num = 0;
+      if (!someResult) {
+        num = hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_ONE;
       }
+      let GUILD_TAG_BADGE_PACKS_WAVE_TWO = num;
+      const fromResult = _Array.from(timestampProducer[hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_ONE]);
+    } else {
+      GUILD_TAG_BADGE_PACKS_WAVE_TWO = hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_TWO;
     }
-    const _Array = someResult.Array;
     arr = Array.from(timestampProducer[hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_TWO]);
     tmp17 = null != tmp14;
     tmp5 = null != tmp2;
-    someResult = _Array.from(timestampProducer[hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_ONE]).some((item) => {
-      let tmp;
-      if (stateFromStores != null) {
-        const unlockedPowerups = stateFromStores.unlockedPowerups;
-        if (unlockedPowerups != null) {
-          tmp = unlockedPowerups[item];
-        }
-      }
-      return null != tmp;
-    });
-    let num = 0;
-    if (!someResult) {
-      num = hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_ONE;
-    }
-    GAME_SERVER_HOSTING = num;
-    const fromResult = _Array.from(timestampProducer[hasOwnProperty.GUILD_TAG_BADGE_PACKS_WAVE_ONE]);
-  }, items2);
+  }, items1);
 }

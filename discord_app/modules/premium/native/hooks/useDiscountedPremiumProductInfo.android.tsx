@@ -1,6 +1,6 @@
 // discord_app/modules/premium/native/hooks/useDiscountedPremiumProductInfo.android.tsx
 import PriceUtils from "../../../../utils/PriceUtils.tsx";
-import ProductIds from "../ProductIds.android.tsx";
+import PaymentGatewayOfferNamesUtils from "../PaymentGatewayOfferNamesUtils.android.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -25,10 +25,11 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
     discountedPriceString: noop.useMemo(() => {
       if (null != closure_0) {
         if (null != discountedProduct) {
-          const tmp8 = ProductIds.DiscountIdToProductOfferId[tmp.discountId];
+          const discountPaymentGatewayOfferNames =
+            PaymentGatewayOfferNamesUtils.getDiscountPaymentGatewayOfferNames(tmp);
           let tmp2;
-          if (tmp8 != null) {
-            tmp2 = tmp8[discountedProduct.identifier];
+          if (discountPaymentGatewayOfferNames != null) {
+            tmp2 = discountPaymentGatewayOfferNames[discountedProduct.identifier];
           }
           closure_0 = tmp2;
           if (null == tmp2) {

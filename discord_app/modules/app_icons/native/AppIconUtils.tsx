@@ -193,7 +193,7 @@ let closure_15 = async function _setAppIcon(arg0) {
     }
   }
 };
-const AppIconConstants = fn(10179);
+const AppIconConstants = fn(10293);
 ({
   getDefaultIcon: closure_6,
   getIconById: metroImportDefault,
@@ -201,7 +201,7 @@ const AppIconConstants = fn(10179);
   getOfficialAlternateIcons: closure_9,
 } = AppIconConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const PremiumTypes = fn(1393).PremiumTypes;
+const PremiumTypes = fn(1394).PremiumTypes;
 let closure_12 = new LoggerDefault("AppIconUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_icons/native/AppIconUtils.tsx");

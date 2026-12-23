@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/debug/ConjureDebugAnalytics.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import ConjureDebugLabels from "ConjureDebugLabels.tsx";
 import ConjureDebugFormat from "ConjureDebugFormat.tsx";
 import debug_ConjureDebugPrimitives from "ConjureDebugPrimitives.native.tsx";
@@ -17,9 +17,9 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
   if ("ok" !== analytics.status) {
     const obj2 = { label: null, value: null, hint: null };
     const intl4 = util.intl;
-    obj2.label = intl4.string(_modDef4434.SXP7pD);
+    obj2.label = intl4.string(_modDef4497.SXP7pD);
     const intl5 = util.intl;
-    obj2.value = intl5.string(_modDef4434.E5hKVi);
+    obj2.value = intl5.string(_modDef4497.E5hKVi);
     obj2.hint = ConjureDebugLabels.analyticsUnavailableReason(analytics);
     return React3(debug_ConjureDebugPrimitives.DebugStatRow, obj2);
   } else {
@@ -31,22 +31,22 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
     if (null == found) {
       const obj3 = { label: null, value: "\u2014", hint: null };
       const intl2 = util.intl;
-      obj3.label = intl2.string(_modDef4434.SXP7pD);
+      obj3.label = intl2.string(_modDef4497.SXP7pD);
       const intl3 = util.intl;
-      obj3.hint = intl3.string(_modDef4434.AGvoMJ);
+      obj3.hint = intl3.string(_modDef4497.AGvoMJ);
       return React3(debug_ConjureDebugPrimitives.DebugStatRow, obj3);
     } else {
       const analyticsMemoryValueResult = ConjureDebugLabels.analyticsMemoryValue(found);
       const obj4 = { label: null, value: null };
       const intl6 = util.intl;
-      obj4.label = intl6.string(_modDef4434["H/X+FI"]);
+      obj4.label = intl6.string(_modDef4497["H/X+FI"]);
       obj4.value = ConjureDebugFormat.formatMs(found.cpu_ms);
       items = [React3(debug_ConjureDebugPrimitives.DebugStatRow, obj4)];
       let tmp17Result = null;
       if (null != analyticsMemoryValueResult) {
         const obj = { label: null, value: null };
         const intl = util.intl;
-        obj.label = intl.string(_modDef4434.lmFmMO);
+        obj.label = intl.string(_modDef4497.lmFmMO);
         obj.value = analyticsMemoryValueResult;
         tmp17Result = React3(debug_ConjureDebugPrimitives.DebugStatRow, obj);
       }
@@ -60,7 +60,7 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
 export function ConjureDebugWorkerAnalyticsSection(analytics) {
   analytics = analytics.analytics;
   let intl = util.intl;
-  const stringResult = intl.string(_modDef4434.LoZwWn);
+  const stringResult = intl.string(_modDef4497.LoZwWn);
   if ("ok" !== analytics.status) {
     let obj2 = { title: stringResult, children: null };
     let obj3 = { children: ConjureDebugLabels.analyticsUnavailableReason(analytics) };
@@ -80,7 +80,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
     if (0 === found.length) {
       let obj4 = { children: null };
       const intl2 = util.intl;
-      obj4.children = intl2.string(_modDef4434.AGvoMJ);
+      obj4.children = intl2.string(_modDef4497.AGvoMJ);
       let mapped1 = React3(debug_ConjureDebugPrimitives.DebugNote, obj4);
     } else {
       mapped1 = found.map((label) => {
@@ -88,7 +88,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
         const obj = { label: label.label, value: null, hint: null };
         const intl = util.intl;
         const obj2 = { cpu: ConjureDebugFormat.formatMs(object.cpu_ms) };
-        obj.value = intl.formatToPlainString(_modDef4434["w/2voO"], obj2);
+        obj.value = intl.formatToPlainString(_modDef4497["w/2voO"], obj2);
         obj.hint = ConjureDebugLabels.analyticsMemoryValue(object);
         return closure_1_3(debug_ConjureDebugPrimitives.DebugStatRow, obj, object.role);
       });

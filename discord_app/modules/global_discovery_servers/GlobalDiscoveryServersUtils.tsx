@@ -1,7 +1,7 @@
 // discord_app/modules/global_discovery_servers/GlobalDiscoveryServersUtils.tsx
 import util from "../../intl/index.native.tsx";
 import GlobalUtils from "../../utils/GlobalUtils.tsx";
-import v1 from "../../../_runtime/01272_v1.js";
+import v1 from "../../../_runtime/01273_v1.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import LocaleStore from "../user_settings/LocaleStore.tsx";
 
@@ -31,7 +31,7 @@ let closure_13 = async function _navigateToGuild() {
   } = closure_0);
   return "formatToPlainString";
 };
-const GlobalDiscoveryServersConstants = fn(9330);
+const GlobalDiscoveryServersConstants = fn(9444);
 ({
   GlobalDiscoveryServerTab: closure_6,
   FEATURED_GUILDS_CACHE_DURATION: metroImportDefault,
@@ -217,8 +217,8 @@ export function fromDiscoverableGuildSearchResult(id) {
     memberCount: null,
     premiumSubscriptionCount: "isArray",
     preferredLocale: "color",
-    discoverySplash: "deactivateAndFlush",
-    emojis: "GuildEventSimpleLocation",
+    discoverySplash: "paddingHorizontal",
+    emojis: "getGuild",
   };
   ({
     approximate_presence_count: obj.presenceCount,

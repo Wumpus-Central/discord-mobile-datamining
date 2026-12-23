@@ -1,7 +1,7 @@
 // discord_app/modules/collectibles/native/CollectiblesShopSearch.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../../_runtime/01272_v1.js";
+import v1 from "../../../../_runtime/01273_v1.js";
 import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
 import useInitialValueDefault from "../../../hooks/useInitialValue.tsx";
 import CollectiblesAnalyticsContext from "../CollectiblesAnalyticsContext.tsx";
@@ -55,7 +55,7 @@ const CollectiblesShopConstants = fn(1073);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_12 = createStyles.createStyles((paddingTop) => {
   const obj = {
     container: { flex: 1 },

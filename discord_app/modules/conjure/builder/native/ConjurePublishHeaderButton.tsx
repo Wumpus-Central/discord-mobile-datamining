@@ -9,7 +9,7 @@ import ActionSheetStore from "../../../action_sheet/native/ActionSheetStore.tsx"
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_6 = createStyles.createStyles((minWidth) => {
   const obj = { adding: { minWidth }, spinner: null };
   let tmp2;
@@ -31,21 +31,21 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const publishReviewStatus = project(19427).usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj = project(19427);
-  const conjurePublishChanges = project(19442).useConjurePublishChanges(project.id);
-  const obj2 = project(19442);
+  const publishReviewStatus = project(19542).usePublishReviewStatus((arg0) => arg0[project.id]);
+  const obj = project(19542);
+  const conjurePublishChanges = project(19557).useConjurePublishChanges(project.id);
+  const obj2 = project(19557);
   items = [ActionSheetStore];
   const stateFromStores = project(504).useStateFromStores(items, () => {
     key = key.getKey();
     return key === project(dependencyMap[8]).CONJURE_PUBLISH_CHANGES_SHEET_KEY;
   });
   const obj3 = project(504);
-  let preparingPublish = project(10955).usePreparingPublish(project.id);
+  let preparingPublish = project(11069).usePreparingPublish(project.id);
   const tmp8 = useMeasuredLayoutDefault();
   const tmp9 = closure_6(tmp8.width);
-  const obj4 = project(10955);
-  project(5847);
+  const obj4 = project(11069);
+  project(5943);
   if (null == publish) {
     return null;
   } else {
@@ -60,8 +60,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      listed = tmp3(19427).hasReviewableChanges(conjurePublishChanges);
-      const tmp3Result = tmp3(19427);
+      listed = tmp3(19542).hasReviewableChanges(conjurePublishChanges);
+      const tmp3Result = tmp3(19542);
     }
     let tmp14 = "primary" === variant || listed;
     if ("guild" !== project.install_scope) {
@@ -79,8 +79,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp16 = conjurePublishChanges.listed && publish.isUpdate;
     if (tmp16) {
-      tmp16 = !tmp3(10955).approvalPending(project.id);
-      const tmp3Result4 = tmp3(10955);
+      tmp16 = !tmp3(11069).approvalPending(project.id);
+      const tmp3Result4 = tmp3(11069);
     }
     if (tmp16) {
       tmp16 = !tmp15;
@@ -95,13 +95,13 @@ export default function ConjurePublishHeaderButton(project) {
     if ("up_to_date" === state) {
       if (!tmp17) {
         const intl = tmp3(1114).intl;
-        const stringResult = intl.string(tmp(4434).JLHlRK);
+        const stringResult = intl.string(tmp(4497).JLHlRK);
       }
     }
     let tmp19 = "guild" === project.install_scope;
     if (tmp19) {
-      tmp19 = "first_publish" === tmp3(12731).conjurePublishReviewReason(project, publish.status, null);
-      const tmp3Result5 = tmp3(12731);
+      tmp19 = "first_publish" === tmp3(12846).conjurePublishReviewReason(project, publish.status, null);
+      const tmp3Result5 = tmp3(12846);
     }
     let tmp20 = tmp19;
     if (tmp19) {
@@ -112,7 +112,7 @@ export default function ConjurePublishHeaderButton(project) {
     }
     if (tmp20) {
       const intl2 = tmp3(1114).intl;
-      text = intl2.string(tmp(4434).ygxMYI);
+      text = intl2.string(tmp(4497).ygxMYI);
     }
     if (tmp20) {
       let str7 = "primary";
@@ -142,12 +142,12 @@ export default function ConjurePublishHeaderButton(project) {
       const obj7 = { size: str8, color: obj5.useButtonTextColorStyles("primary").color, style: null };
       const items1 = [tmp11, tmp9.spinner];
       obj7.style = items1;
-      tmp21Result = jsx(tmp3(6769).ActivityIndicator, {
+      tmp21Result = jsx(tmp3(6865).ActivityIndicator, {
         size: str8,
         color: obj5.useButtonTextColorStyles("primary").color,
         style: null,
       });
-      tmp3Result6 = tmp3(1382);
+      tmp3Result6 = tmp3(1383);
     }
     obj6.icon = tmp21Result;
     let onLayout;
@@ -189,7 +189,7 @@ export default function ConjurePublishHeaderButton(project) {
       hint = stringResult;
     }
     obj6.accessibilityHint = hint;
-    const tmp21Result3 = jsx(tmp3(5841).Button, {
+    const tmp21Result3 = jsx(tmp3(5937).Button, {
       size: "sm",
       variant: str7,
       text,
@@ -229,5 +229,5 @@ export default function ConjurePublishHeaderButton(project) {
     }
     return tmp21Result4;
   }
-  obj5 = project(5847);
+  obj5 = project(5943);
 }

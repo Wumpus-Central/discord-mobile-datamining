@@ -27,8 +27,8 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "code",
-  source: false,
-  incrementableActions: false,
+  source: "EMBEDDED_RELEASED",
+  incrementableActions: "ThemeAwareNitroWishlistingWumpusRive",
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

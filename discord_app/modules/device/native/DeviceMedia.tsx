@@ -90,9 +90,9 @@ export default {
                     lastAssetIndex(page[2]).track(constants.MEDIA_PICKER_INFINITE_SCROLL_PAGED, { page, has_reached_end: tmp12 });
                   }
           };
-          lastAssetIndex(11811)(obj2);
+          lastAssetIndex(11925)(obj2);
         }
-        obj = assets(1382);
+        obj = assets(1383);
       }
     }
   },

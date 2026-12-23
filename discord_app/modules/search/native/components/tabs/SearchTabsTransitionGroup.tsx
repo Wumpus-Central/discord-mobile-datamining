@@ -1,5 +1,5 @@
 // discord_app/modules/search/native/components/tabs/SearchTabsTransitionGroup.tsx
-import _modDef1661 from "../../../../../../_runtime/metro/01661__.js";
+import _modDef1662 from "../../../../../../_runtime/metro/01662__.js";
 import native from "../../../../../../discord_common/js/packages/design/native.tsx";
 import Tabs_Tabs from "../../../../../design/components/Tabs/native/Tabs.native.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -18,8 +18,8 @@ function AnimatedTabs(cleanUp) {
   if (transitionState === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("../../../../../../_runtime/metro/01661__.js").useSharedValue(num);
-  let obj = require("../../../../../../_runtime/metro/01661__.js");
+  const sharedValue = require("../../../../../../_runtime/metro/01662__.js").useSharedValue(num);
+  let obj = require("../../../../../../_runtime/metro/01662__.js");
   items = [
     c7,
     require("spring/spring").withSpring,
@@ -28,7 +28,7 @@ function AnimatedTabs(cleanUp) {
     c6,
     transitionState,
     require("native").TransitionStates.YEETED,
-    require("../../../../../../_runtime/metro/01714__.js").scheduleOnRN,
+    require("../../../../../../_runtime/metro/01715__.js").scheduleOnRN,
     cleanUp.cleanUp,
   ];
   _require = undefined;
@@ -96,7 +96,7 @@ function AnimatedTabs(cleanUp) {
   SearchTabsTransitionGroupTsx2.__workletHash = 9536393874898;
   SearchTabsTransitionGroupTsx2.__initData = tmp4;
   const items2 = [sharedValue, transitionState];
-  const animatedStyle = require("../../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../../_runtime/metro/01662__.js").useAnimatedStyle(
     SearchTabsTransitionGroupTsx2,
   );
   const effect = noop.useEffect(() => {
@@ -107,7 +107,7 @@ function AnimatedTabs(cleanUp) {
     const result = _undefined2.set(num);
   }, items2);
   const obj3 = noop;
-  const tmpResult = require("../../../../../../_runtime/metro/01661__.js");
+  const tmpResult = require("../../../../../../_runtime/metro/01662__.js");
   const setting = require("UserSettings").SearchResultExactCountEnabled.useSetting();
   closure_129_0 = setting;
   const items3 = [setting];
@@ -121,7 +121,7 @@ function AnimatedTabs(cleanUp) {
     }
     combined = "(" + Tabs_Tabs.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = noop.useContext(tmp(13739).SwipeForMemberListContext);
+  const context = noop.useContext(tmp(13856).SwipeForMemberListContext);
   let disallowGesture;
   if (context != null) {
     disallowGesture = context.disallowGesture;
@@ -177,7 +177,7 @@ function AnimatedTabs(cleanUp) {
   SearchTabsTransitionGroupTsx5.__closure = items10;
   SearchTabsTransitionGroupTsx5.__workletHash = 11363431494552;
   SearchTabsTransitionGroupTsx5.__initData = tmp24;
-  const animatedReaction = require("../../../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     SearchTabsTransitionGroupTsx4,
     SearchTabsTransitionGroupTsx5,
   );
@@ -194,7 +194,7 @@ function AnimatedTabs(cleanUp) {
   }
   obj4.onEndDrag = tmp29;
   obj2.children = jsx(require("Tabs/Tabs").Tabs, obj4);
-  return jsx(_modDef1661.View, obj2);
+  return jsx(_modDef1662.View, obj2);
 }
 function renderItem(key, state, transitionState, cleanUp) {
   return <AnimatedTabs key={key} state={state} transitionState={transitionState} cleanUp={cleanUp} />;

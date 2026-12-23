@@ -1,7 +1,7 @@
 // discord_app/modules/custom_typing_indicator/native/FloatingApplyButton.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1661 from "../../../../_runtime/metro/01661__.js";
+import _modDef1662 from "../../../../_runtime/metro/01662__.js";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -9,7 +9,7 @@ import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(1632).MEDIA_PICKER_SEND_BUTTON_SPRING;
+let closure_5 = fn(1633).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_8 = {
@@ -44,8 +44,8 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx1.__closure = items2;
   FloatingApplyButtonTsx1.__workletHash = 4329148887087;
   FloatingApplyButtonTsx1.__initData = tmp5;
-  const animatedProps = require("../../../../_runtime/metro/01661__.js").useAnimatedProps(FloatingApplyButtonTsx1);
-  const obj2 = require("../../../../_runtime/metro/01661__.js");
+  const animatedProps = require("../../../../_runtime/metro/01662__.js").useAnimatedProps(FloatingApplyButtonTsx1);
+  const obj2 = require("../../../../_runtime/metro/01662__.js");
   const items3 = [closure_9, visible, PX_16, stateFromStores, require("spring/spring").withSpring, closure_5];
   _require = undefined;
   importDefault = undefined;
@@ -111,7 +111,7 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx2.__workletHash = 4703084261585;
   FloatingApplyButtonTsx2.__initData = tmp8;
   const items5 = [onPress];
-  const animatedStyle = require("../../../../_runtime/metro/01661__.js").useAnimatedStyle(FloatingApplyButtonTsx2);
+  const animatedStyle = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(FloatingApplyButtonTsx2);
   const callback = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     _undefined();
@@ -125,7 +125,7 @@ export default function FloatingApplyButton(renderButton) {
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading };
-    renderButtonResult = jsx(tmp(5841).Button, {
+    renderButtonResult = jsx(tmp(5937).Button, {
       variant: "primary",
       size: "lg",
       disabled,
@@ -135,10 +135,10 @@ export default function FloatingApplyButton(renderButton) {
     });
   }
   obj4.children = renderButtonResult;
-  obj3.children = jsx(_modDef1661.View, {
+  obj3.children = jsx(_modDef1662.View, {
     style: { marginBottom: useSafeAreaInsetsDefault().bottom },
     animatedProps,
     children: null,
   });
-  return jsx(_modDef1661.View, { style: animatedStyle, children: null });
+  return jsx(_modDef1662.View, { style: animatedStyle, children: null });
 }

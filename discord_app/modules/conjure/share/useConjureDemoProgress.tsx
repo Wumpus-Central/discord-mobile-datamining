@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/share/useConjureDemoProgress.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -37,7 +37,7 @@ export default function useConjureDemoProgress(active) {
   }, items);
   const obj4 = { progress: Math.round(8 + 86 * (1 - Math.exp(-tmp4 / 18000))), label: null, showSlowHint: null };
   const intl = util.intl;
-  obj4.label = intl.string(_modDef4434.n5k0XM);
+  obj4.label = intl.string(_modDef4497.n5k0XM);
   obj4.showSlowHint = tmp4 >= 6000;
   return obj4;
 }

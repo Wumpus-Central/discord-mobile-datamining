@@ -208,7 +208,7 @@ const storefrontProductStore = new StorefrontProductStore(DispatcherDefault, {
       pricingKey = "";
     }
     const fetchedAt = Date.now();
-    closure_2 = products.reduce((acc, skuIds) => {
+    const reduced = products.reduce((acc, skuIds) => {
       closure_1 = skuIds;
       skuIds = skuIds.skuIds;
       const item = skuIds.forEach((item) => {
@@ -221,15 +221,29 @@ const storefrontProductStore = new StorefrontProductStore(DispatcherDefault, {
       });
       return acc;
     }, {});
-    let item = skuIds.forEach((item) => {
-      if (null != closure_2[item]) {
-        const obj = { state: "success", products: tmp3[item], fetchedAt, pricingKey };
-        closure_3[item] = obj;
-      } else {
+    set = new Set(skuIds);
+    const entries = Object.entries(reduced);
+    let item = entries.forEach((item) => {
+      [tmp, tmp2] = item;
+      state = undefined;
+      if (set[tmp] != null) {
+        state = tmp3.state;
+      }
+      let tmp5 = set.has(tmp) || null == state;
+      if (!tmp5) {
+        tmp5 = "error" === state;
+      }
+      if (tmp5) {
+        const obj = { state: "success", products: tmp2, fetchedAt, pricingKey };
+        set[tmp] = obj;
+      }
+    });
+    const item1 = skuIds.forEach((item) => {
+      if (null == reduced[item]) {
         delete tmp[tmp2];
       }
     });
-    const item1 = products.forEach((product) => {
+    const item2 = products.forEach((product) => {
       closure_2[product.id] = { state: "success", product, fetchedAt, includePricing: true };
     });
   },

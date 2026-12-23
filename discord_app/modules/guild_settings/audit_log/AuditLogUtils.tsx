@@ -5,8 +5,8 @@ import IntegerDefault from "../../../../_runtime/00014_Integer.js";
 import BigFlagUtilsAll from "../../../../discord_common/js/shared/utils/BigFlagUtils.tsx";
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2177 from "../../../../_runtime/metro/02177__.js";
-import _modDef5042 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
+import _modDef2178 from "../../../../_runtime/metro/02178__.js";
+import _modDef5105 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
 import DateUtils from "../../../utils/DateUtils.tsx";
 import UserUtilsDefault from "../../../utils/UserUtils.tsx";
 import TimeUtils from "../../../../discord_common/js/packages/time-utils/TimeUtils.tsx";
@@ -241,7 +241,7 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(20819).AuditLogChange;
+const AuditLogChange = fn(20939).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;
@@ -260,17 +260,17 @@ const AuditLogTargetTypes = Constants.AuditLogTargetTypes;
   SystemChannelFlags: closure_28,
   AuditLogActionTypes: closure_29,
 } = Constants);
-const ChannelFlags = fn(5157).ChannelFlags;
-const AutomodTriggerType = fn(12905).AutomodTriggerType;
-const GuildOnboardingMode = fn(7537).GuildOnboardingMode;
-const GuildScheduledEventsConstants = fn(5156);
+const ChannelFlags = fn(5254).ChannelFlags;
+const AutomodTriggerType = fn(13020).AutomodTriggerType;
+const GuildOnboardingMode = fn(7633).GuildOnboardingMode;
+const GuildScheduledEventsConstants = fn(5253);
 ({
   GuildScheduledEventEntityTypes: items,
   GuildScheduledEventStatus: closure_34,
   GuildScheduledEventPrivacyLevel: closure_35,
 } = GuildScheduledEventsConstants);
 let closure_36 = new LoggerDefault("AuditLogUtils");
-items = [fn(5507).TimeUnits.DAYS, fn(5507).TimeUnits.HOURS, fn(5507).TimeUnits.MINUTES, fn(5507).TimeUnits.SECONDS];
+items = [fn(5604).TimeUnits.DAYS, fn(5604).TimeUnits.HOURS, fn(5604).TimeUnits.MINUTES, fn(5604).TimeUnits.SECONDS];
 let closure_38 = {
   [AuditLogTargetTypes.CHANNEL]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.PERMISSION_OVERWRITES]: true },
   [AuditLogTargetTypes.CHANNEL_OVERWRITE]: {
@@ -654,19 +654,19 @@ class ACTION_FILTER_ITEMS {
   }
 }
 let obj = {
-  [fn(5507).TimeUnits.SECONDS]: (seconds) => {
+  [fn(5604).TimeUnits.SECONDS]: (seconds) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.geSp4K, { seconds });
   },
-  [fn(5507).TimeUnits.MINUTES]: (minutes) => {
+  [fn(5604).TimeUnits.MINUTES]: (minutes) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.iXLF9W, { minutes });
   },
-  [fn(5507).TimeUnits.HOURS]: (hours) => {
+  [fn(5604).TimeUnits.HOURS]: (hours) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.xCjYxK, { hours });
   },
-  [fn(5507).TimeUnits.DAYS]: (days) => {
+  [fn(5604).TimeUnits.DAYS]: (days) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t["k2UNz+"], { days });
   },
@@ -927,7 +927,7 @@ export function getChangeStrings(targetType) {
           __3TkD = __3TkD(1114).t.MWp6H7;
           obj20[AuditLogChangeKeys.TEMPORARY] = (newValue) => (newValue.newValue ? __3TkD : _5kDYS3);
           const obj23 = {};
-          obj23[__3TkD(8076).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1114).t.XYZMbL;
+          obj23[__3TkD(8174).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1114).t.XYZMbL;
           __3TkD = obj23;
           obj20[AuditLogChangeKeys.FLAGS] = (arg0) => __3TkD[arg0.newValue];
           obj20[AuditLogChangeKeys.ROLE_IDS] = () => __3TkD(1114).t.gb1Owj;
@@ -2513,7 +2513,7 @@ export function transformLogs(arr, arg1) {
                                       let name = name_localized.name_localized;
                                     }
                                     let combined = name;
-                                    if (name_localized.type === result3(2125).ApplicationCommandType.CHAT) {
+                                    if (name_localized.type === result3(2126).ApplicationCommandType.CHAT) {
                                       const _HermesInternal = HermesInternal;
                                       combined = "/\u2060" + name;
                                     }
@@ -2679,7 +2679,7 @@ export function transformLogs(arr, arg1) {
                             let tmp10 = null;
                             if (tmp9) {
                               tmp10 = ((channel) =>
-                                result3(5924).computeChannelName(channel, user, closure_1_12, true))(tmp7);
+                                result3(6020).computeChannelName(channel, user, closure_1_12, true))(tmp7);
                             }
                             let tmp11 = tmp10;
                             if (null == tmp10) {
@@ -2765,7 +2765,7 @@ export function transformLogs(arr, arg1) {
           const tmp205 = ((targetId16) => closure_1_10.getChannel(targetId16))(targetId16);
           let tmp208 = null;
           if (tmp207) {
-            tmp208 = ((channel) => result3(5924).computeChannelName(channel, user, closure_1_12, true))(tmp205);
+            tmp208 = ((channel) => result3(6020).computeChannelName(channel, user, closure_1_12, true))(tmp205);
           }
           let tmp209 = tmp208;
           if (null == tmp208) {
@@ -2813,8 +2813,8 @@ export function transformLogs(arr, arg1) {
             user = authStore.getUser(id);
           }
           if (tmp225) {
-            id = items(5499).getUserTag(user);
-            let obj4 = items(5499);
+            id = items(5596).getUserTag(user);
+            let obj4 = items(5596);
           }
           obj.subtarget = id;
           tmp225 = null != user && true;
@@ -2888,8 +2888,8 @@ export function transformLogs(arr, arg1) {
               (event_exception_id) => event_exception_id.event_exception_id === result3.options.event_exception_id,
             );
           }
-          let obj5 = closure_0(5124);
-          const tmp245 = items(2177);
+          let obj5 = closure_0(5221);
+          const tmp245 = items(2178);
           let str5;
           if (found20 != null) {
             str5 = found20.event_exception_id;
@@ -3128,18 +3128,18 @@ export function transformLogs(arr, arg1) {
                                   if (typeof newValue === "number") {
                                     num2 = newValue;
                                   }
-                                  obj = items2(1409);
-                                  const removeFlagResult = items2(1409).removeFlag(num2, num);
+                                  obj = items2(1410);
+                                  const removeFlagResult = items2(1410).removeFlag(num2, num);
                                   const added = [];
                                   const removed = [];
-                                  const obj2 = items2(1409);
+                                  const obj2 = items2(1410);
                                   const values = Object.values(closure_1_30);
                                   for (const item10028 of values) {
-                                    obj3 = items2(1409);
+                                    obj3 = items2(1410);
                                     if (obj3.hasFlag(removeFlagResult, item10028)) {
                                       let arr = added.push(item10028);
                                     }
-                                    let tmp6Result = items2(1409);
+                                    let tmp6Result = items2(1410);
                                     if (tmp6Result.hasFlag(removeFlagResult1, item10028)) {
                                       let arr2 = removed.push(item10028);
                                     }
@@ -3166,18 +3166,18 @@ export function transformLogs(arr, arg1) {
                                   if (typeof newValue === "number") {
                                     num2 = newValue;
                                   }
-                                  obj = items2(1409);
-                                  const removeFlagResult = items2(1409).removeFlag(num2, num);
+                                  obj = items2(1410);
+                                  const removeFlagResult = items2(1410).removeFlag(num2, num);
                                   const added = [];
                                   const removed = [];
-                                  const obj2 = items2(1409);
+                                  const obj2 = items2(1410);
                                   const values = Object.values(closure_1_30);
                                   for (const item10028 of values) {
-                                    obj3 = items2(1409);
+                                    obj3 = items2(1410);
                                     if (obj3.hasFlag(removeFlagResult, item10028)) {
                                       let arr = added.push(item10028);
                                     }
-                                    let tmp6Result = items2(1409);
+                                    let tmp6Result = items2(1410);
                                     if (tmp6Result.hasFlag(removeFlagResult1, item10028)) {
                                       let arr2 = removed.push(item10028);
                                     }
@@ -3412,7 +3412,7 @@ export function transformLogs(arr, arg1) {
                                                   const mapped6 = newValue22.map(ChannelStore.getChannel);
                                                   const found2 = mapped6.filter((item) => null != item);
                                                   const mapped7 = found2.map((item) =>
-                                                    newValue(5924).computeChannelName(item, user, closure_1_12, true),
+                                                    newValue(6020).computeChannelName(item, user, closure_1_12, true),
                                                   );
                                                   if (null == mapped7) {
                                                     newValue5 = mapped7;
@@ -3429,7 +3429,7 @@ export function transformLogs(arr, arg1) {
                                                   const mapped8 = oldValue22.map(ChannelStore.getChannel);
                                                   const found3 = mapped8.filter((item) => null != item);
                                                   const mapped9 = found3.map((item) =>
-                                                    newValue(5924).computeChannelName(item, user, closure_1_12, true),
+                                                    newValue(6020).computeChannelName(item, user, closure_1_12, true),
                                                   );
                                                   if (null == mapped9) {
                                                     oldValue5 = mapped9;
@@ -3537,14 +3537,14 @@ export function transformLogs(arr, arg1) {
                                                 const _Date = Date;
                                                 obj = DateUtils;
                                                 const date = new Date(newValue2);
-                                                newValue = obj.dateFormat(_modDef2177(date), "LLLL");
+                                                newValue = obj.dateFormat(_modDef2178(date), "LLLL");
                                               }
                                               if (null != newValue.oldValue) {
                                                 const oldValue2 = newValue.oldValue;
                                                 const _Date2 = Date;
                                                 let obj2 = DateUtils;
                                                 const date1 = new Date(oldValue2);
-                                                oldValue = obj2.dateFormat(_modDef2177(date1), "LLLL");
+                                                oldValue = obj2.dateFormat(_modDef2178(date1), "LLLL");
                                               }
                                               if (!oldValue) {
                                                 oldValue = newValue.oldValue;

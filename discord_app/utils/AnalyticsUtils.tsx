@@ -3,7 +3,7 @@ import LogAggregatorAll from "../modules/debug/LogAggregator.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import util from "../intl/index.native.tsx";
 import SentryUtilsDefault from "SentryUtils.native.tsx";
-import v1 from "../../_runtime/01272_v1.js";
+import v1 from "../../_runtime/01273_v1.js";
 import CommonSentryInitUtils from "../modules/errors/CommonSentryInitUtils.tsx";
 import ProcessUtilsDefault from "ProcessUtils.native.tsx";
 import utils_AnalyticsSchemaAll from "AnalyticsSchema.tsx";
@@ -114,20 +114,20 @@ const ImpressionStore = fn(1260);
 ({ setDebugTrackedData: metroImportDefault, getLocation: closure_8 } = ImpressionStore);
 const Constants = fn(1071);
 ({ AnalyticEvents, AnalyticsObjectTypes: closure_10, AnalyticsSections: closure_11 } = Constants);
-const AccessibilityFeatureFlags = fn(1366).AccessibilityFeatureFlags;
-const ApplicationTypes = fn(1367).ApplicationTypes;
+const AccessibilityFeatureFlags = fn(1367).AccessibilityFeatureFlags;
+const ApplicationTypes = fn(1368).ApplicationTypes;
 let global = {};
 let c15 = 1000;
 let c16 = 60000;
 let c17 = 900000;
 const context = noop.createContext({ location: {} });
 let closure_18 = performance.now();
-const shim = fn(1368);
+const shim = fn(1369);
 let launchSignature = null;
 if (shim.isLibdiscoreInitialized()) {
-  let obj3 = fn(1368);
-  launchSignature = obj3.generateLaunchSignature(fn(1374).getGlobalObject());
-  let obj4 = fn(1374);
+  let obj3 = fn(1369);
+  launchSignature = obj3.generateLaunchSignature(fn(1375).getGlobalObject());
+  let obj4 = fn(1375);
 }
 function addBreadcrumb(message) {
   const IGNORE_ANALYTICS_BREADCRUMB_EVENTS = CommonSentryInitUtils.IGNORE_ANALYTICS_BREADCRUMB_EVENTS;

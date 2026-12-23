@@ -3,7 +3,7 @@ import initialize from "../../../../../../discord_common/js/packages/flux/index.
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import native from "../../../../../design/void/native.tsx";
-import asyncRequireImpl from "../../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02128_asyncRequireImpl.js";
 import utils_StringUtils from "../../../../../../discord_common/js/shared/utils/StringUtils.tsx";
 import UserUtils from "../../../../../utils/UserUtils.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
@@ -195,12 +195,12 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9218).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
-const PlatformUtils = fn(1362);
+const PlatformUtils = fn(1363);
 if (PlatformUtils.isIOS()) {
   let obj = { lineHeight: "isArray" };
 }
@@ -214,7 +214,7 @@ let closure_20 = {
   IGNORE_SUGGESTION: "ignore-suggestion",
   TOGGLE: "toggle",
 };
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 let closure_21 = createStyles.createStyles({
   avatar: { flexShrink: 0, flexGrow: 0 },
   actions: { flexDirection: "row" },
@@ -225,7 +225,7 @@ let closure_21 = createStyles.createStyles({
   usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 },
   usernameLabel: { display: "flex", flexShrink: 1 },
 });
-createStyles = fn(5299);
+createStyles = fn(5396);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -427,11 +427,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(6017).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(6017);
+                const result = type(6113).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(6113);
               } else {
-                const result1 = type(6017).presentFriendRequestAcceptedToast();
-                obj = type(6017);
+                const result1 = type(6113).presentFriendRequestAcceptedToast();
+                obj = type(6113);
               }
             },
           });
@@ -589,11 +589,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
           if (null != closure_0) {
-            const result = type(6017).presentGameFriendRequestAcceptedToast();
-            const obj2 = type(6017);
+            const result = type(6113).presentGameFriendRequestAcceptedToast();
+            const obj2 = type(6113);
           } else {
-            const result1 = type(6017).presentFriendRequestAcceptedToast();
-            obj = type(6017);
+            const result1 = type(6113).presentFriendRequestAcceptedToast();
+            obj = type(6113);
           }
         },
       };
@@ -625,10 +625,10 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5879, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5975, dependencyMap.paths).then((result) =>
         result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5879, dependencyMap.paths);
+      const promise = asyncRequireImpl(5975, dependencyMap.paths);
     } else {
       tmp(user);
     }

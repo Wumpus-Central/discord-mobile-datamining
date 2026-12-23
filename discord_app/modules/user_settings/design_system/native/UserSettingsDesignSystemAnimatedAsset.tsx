@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemAnimatedAsset.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRadioGroup from "../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(18364, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(18479, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -315,11 +315,10 @@ let closure_13 = {
 };
 let closure_14 = {
   "Asset's own": "color",
-  "1/1": 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000465369078347764,
-  "16/9": 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004218099214569391,
-  "4/3": 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000618708922834839,
-  "9/16":
-    -5012447046248797000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+  "1/1": "<string:1107985674>",
+  "16/9": -1896022014,
+  "4/3": 944832514,
+  "9/16": -1689190013,
 };
 let items = [
   "Asset default",
@@ -335,13 +334,13 @@ let items = [
 ];
 let obj = {
   "Asset default": "color",
-  Transparent: 423757394,
-  "Opaque #5865f2": -754974294,
-  "Translucent #5865f280": 16777563,
-  "Translucent red #ff000080": 301482833,
+  Transparent: false,
+  "Opaque #5865f2": false,
+  "Translucent #5865f280": false,
+  "Translucent red #ff000080": false,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj3 = {
   container: { padding: nativeDefault.space.PX_16 },
   stage: null,
@@ -364,7 +363,7 @@ const rect = {
 };
 obj3.boxEdge = rect;
 let closure_17 = createStyles.createStyles(obj3);
-const PlatformUtils = fn(1362);
+const PlatformUtils = fn(1363);
 let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";

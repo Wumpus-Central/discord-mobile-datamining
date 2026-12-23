@@ -1,10 +1,10 @@
 // discord_app/modules/conjure/linked_apps/conjureLinkedAppData.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
-let obj = { live: _modDef4434["PeX+1n"], preview: _modDef4434["Gtd/KL"] };
-let obj2 = { gets: _modDef4434.aiHmSc, sends: _modDef4434.i1D8eM, both: _modDef4434.QEIP5j };
+let obj = { live: _modDef4497["PeX+1n"], preview: _modDef4497["Gtd/KL"] };
+let obj2 = { gets: _modDef4497.aiHmSc, sends: _modDef4497.i1D8eM, both: _modDef4497.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
 export function linkedAppCallerSides(caller, callerHasPreview) {
@@ -45,7 +45,7 @@ export function linkedAppSettings(sides, build) {
     if ("preview" === build) {
       obj2 = { testDataToggle: null, legacyLiveUsesPreview: true, fixLiveBuild: str2, note: null };
       const intl5 = util.intl;
-      obj2.note = intl5.formatToPlainString(_modDef4434["U+jxta"], obj);
+      obj2.note = intl5.formatToPlainString(_modDef4497["U+jxta"], obj);
       let tmp6 = obj2;
     } else {
       const obj3 = { testDataToggle: null, legacyLiveUsesPreview: false, fixLiveBuild: null, note: null };
@@ -54,10 +54,10 @@ export function linkedAppSettings(sides, build) {
         if (sides.callerHasPreview) {
           const obj4 = { label: null, description: null, checked: null, buildFor: null };
           const intl2 = util.intl;
-          obj4.label = intl2.string(_modDef4434["5mm4Eu"]);
+          obj4.label = intl2.string(_modDef4497["5mm4Eu"]);
           const intl3 = util.intl;
           const obj5 = { target: sides.target };
-          obj4.description = intl3.formatToPlainString(_modDef4434["7PCPT1"], obj5);
+          obj4.description = intl3.formatToPlainString(_modDef4497["7PCPT1"], obj5);
           let str4 = "preview";
           if ("published" === build) {
             str4 = "live";
@@ -78,7 +78,7 @@ export function linkedAppSettings(sides, build) {
         if (!sides.callerHasPreview) {
           const intl4 = util.intl;
           const obj6 = { target: sides.target };
-          formatToPlainStringResult = intl4.formatToPlainString(_modDef4434.QhPlAe, obj6);
+          formatToPlainStringResult = intl4.formatToPlainString(_modDef4497.QhPlAe, obj6);
         }
         obj3.note = formatToPlainStringResult;
         tmp6 = obj3;
@@ -86,7 +86,7 @@ export function linkedAppSettings(sides, build) {
         obj3.fixLiveBuild = str2;
         const intl = util.intl;
         const obj7 = { target: sides.target };
-        obj3.note = intl.formatToPlainString(_modDef4434.LDcVj4, obj7);
+        obj3.note = intl.formatToPlainString(_modDef4497.LDcVj4, obj7);
         tmp6 = obj3;
       }
     }
@@ -99,7 +99,7 @@ export function linkedAppDataSummary(sides, build) {
   if (sides.targetHasPreview) {
     const intl = util.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const tmp6 = _modDef4434;
+    const tmp6 = _modDef4497;
     if (sides.callerHasPreview) {
       let str5 = "preview";
       if ("published" === build) {
@@ -149,7 +149,7 @@ export function linkedAppPurpose(link_purpose) {
 export function linkedAppHeaderAria(caller, flow) {
   const intl = util.intl;
   if (null == flow) {
-    let tkCyiM = _modDef4434.tkCyiM;
+    let tkCyiM = _modDef4497.tkCyiM;
   } else {
     tkCyiM = obj2[flow];
   }

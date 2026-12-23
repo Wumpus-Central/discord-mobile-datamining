@@ -1,16 +1,16 @@
 // discord_app/modules/waterwheels/interest/native/InterestScrollHeader.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1661 from "../../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../../_runtime/metro/01714__.js";
+import _mod1662 from "../../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_5 = createStyles.createStyles({
   title: { flex: 1, alignItems: "center", justifyContent: "center", minWidth: 0 },
   normal: { maxWidth: "100%" },
@@ -41,8 +41,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestScrollHeader.tsx");
 
 export function useInterestScrollHeader(onScroll, sharedValue) {
-  sharedValue = _mod1661.useSharedValue(0);
-  items = [closure_6, sharedValue, sharedValue, onScroll, _mod1714.scheduleOnRN];
+  sharedValue = _mod1662.useSharedValue(0);
+  items = [closure_6, sharedValue, sharedValue, onScroll, _mod1715.scheduleOnRN];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -75,7 +75,7 @@ export function useInterestScrollHeader(onScroll, sharedValue) {
   InterestScrollHeaderTsx1.__closure = items1;
   InterestScrollHeaderTsx1.__workletHash = 7989151804106;
   InterestScrollHeaderTsx1.__initData = tmp2;
-  return { scrollY: sharedValue, onScroll: _mod1661.useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
+  return { scrollY: sharedValue, onScroll: _mod1662.useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
 }
 export { interestHeaderElevation };
 export function InterestCompactTitle(collapseOffset) {
@@ -102,7 +102,7 @@ export function InterestCompactTitle(collapseOffset) {
   InterestScrollHeaderTsx3.__workletHash = 14684811456024;
   InterestScrollHeaderTsx3.__initData = tmp4;
   const obj2 = { style: tmp.title, collapsable: false, children: null };
-  const animatedStyle = _mod1661.useAnimatedStyle(InterestScrollHeaderTsx3);
+  const animatedStyle = _mod1662.useAnimatedStyle(InterestScrollHeaderTsx3);
   const obj3 = {
     pointerEvents: "none",
     accessibilityElementsHidden: true,
@@ -112,7 +112,7 @@ export function InterestCompactTitle(collapseOffset) {
   };
   const items2 = [tmp.normal, animatedStyle];
   obj3.style = items2;
-  obj2.children = jsx(_modDef1661.View, {
+  obj2.children = jsx(_modDef1662.View, {
     pointerEvents: "none",
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",

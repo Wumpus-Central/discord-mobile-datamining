@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17553);
+const YouBarConstants = fn(17668);
 ({
   YOU_BAR_SPRING_CONFIG: closure_6,
   YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault,
@@ -18,7 +18,7 @@ const YouBarConstants = fn(17553);
 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE },
   iconContainer: { display: "flex", flexDirection: "row", alignItems: "center" },
@@ -76,10 +76,10 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   YouBarNotificationsButtonTsx1.__closure = items1;
   YouBarNotificationsButtonTsx1.__workletHash = 6482947619822;
   YouBarNotificationsButtonTsx1.__initData = tmp5;
-  const animatedStyle = require("../../../../../_runtime/metro/01661__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(
     YouBarNotificationsButtonTsx1,
   );
-  let obj = require("../../../../../_runtime/metro/01661__.js");
+  let obj = require("../../../../../_runtime/metro/01662__.js");
   const tmp2 = importDefault;
   const items2 = [SavedMessagesStore];
   const stateFromStores = require("initialize").useStateFromStores(items2, () =>

@@ -1,6 +1,6 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationInviteActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2706 from "../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2769 from "../GameOrganizationInvites.messages.js";
 import useTrackImpressionDefault from "../../app_analytics/useTrackImpression.tsx";
 import UserPlaceholderRowDefault from "../../main_tabs_v2/native/shared_components/user_list/UserPlaceholderRow.tsx";
 import useLinkedGameOrganizationDisplayNounDefault from "../../game_organizations/useLinkedGameOrganizationDisplayNoun.tsx";
@@ -23,10 +23,10 @@ function Loading() {
   return timestampProducer(View, { children });
 }
 const View = fn(17).View;
-const days = fn(11895).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(12009).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { header: { paddingTop: nativeDefault.space.PX_16 }, centeredText: { textAlign: "center" } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -72,16 +72,16 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15761).useLinkedGameOrganization(guildId).data;
+  const data = guildId(15878).useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;
     const obj4 = { orgName: data.name, displayNoun: tmp12 };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef2706.VGOQ4v, obj4);
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef2769.VGOQ4v, obj4);
   } else {
     const intl = tmp6(1114).intl;
     const obj5 = { displayNoun: tmp12 };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef2706.BBk7Qw, obj5);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef2769.BBk7Qw, obj5);
   }
   const obj6 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: null, header: null, children: null };
   const intl3 = tmp6(1114).intl;
@@ -90,10 +90,10 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   const obj8 = { spacing: nativeDefault.space.PX_4, children: null };
   const obj9 = { variant: "heading-md/semibold", color: "text-strong", style: tmp.centeredText, children: null };
   const intl4 = tmp6(1114).intl;
-  obj9.children = intl4.formatToPlainString(_modDef2706.EnTIIr, { displayNoun: tmp12 });
+  obj9.children = intl4.formatToPlainString(_modDef2769.EnTIIr, { displayNoun: tmp12 });
   const items1 = [
-    closure_6(guildId(5827).Heading, obj9),
-    closure_6(guildId(5827).Text, {
+    closure_6(guildId(5923).Heading, obj9),
+    closure_6(guildId(5923).Text, {
       variant: "body-sm/normal",
       color: "text-subtle",
       style: tmp.centeredText,
@@ -101,12 +101,12 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     }),
   ];
   obj8.children = items1;
-  const items2 = [closure_7(guildId(5826).Stack, obj8)];
+  const items2 = [closure_7(guildId(5922).Stack, obj8)];
   const obj11 = { spacing: nativeDefault.space.PX_8, children: null };
   const obj12 = { size: "md", round: true, onChange: search, placeholder: null };
   const intl5 = tmp6(1114).intl;
-  obj12.placeholder = intl5.formatToPlainString(_modDef2706.cRK6SQ, { displayNoun: tmp12 });
-  const items3 = [closure_6(guildId(7488).SearchBar, obj12)];
+  obj12.placeholder = intl5.formatToPlainString(_modDef2769.cRK6SQ, { displayNoun: tmp12 });
+  const items3 = [closure_6(guildId(7584).SearchBar, obj12)];
   let tmp14Result = null;
   if (!isLoading) {
     tmp14Result = null;
@@ -114,15 +114,15 @@ export default function GameOrganizationInviteActionSheet(guildId) {
       const obj13 = { variant: "body-sm/normal", color: "text-subtle", children: null };
       const intl6 = tmp6(1114).intl;
       const obj14 = { days };
-      obj13.children = intl6.formatToPlainString(_modDef2706.yKyx41, obj14);
-      tmp14Result = closure_6(tmp6(5827).Text, obj13);
+      obj13.children = intl6.formatToPlainString(_modDef2769.yKyx41, obj14);
+      tmp14Result = closure_6(tmp6(5923).Text, obj13);
     }
   }
   items3[1] = tmp14Result;
   obj11.children = items3;
-  items2[1] = closure_7(guildId(5826).Stack, obj11);
+  items2[1] = closure_7(guildId(5922).Stack, obj11);
   obj7.children = items2;
-  obj6.header = closure_7(guildId(5826).Stack, obj7);
+  obj6.header = closure_7(guildId(5922).Stack, obj7);
   if (isLoading) {
     let tmp14Result2 = closure_6(Loading, {});
   } else if (hasNoFriends) {
@@ -133,5 +133,5 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     tmp14Result2 = closure_6(GameOrganizationInviteListDefault, obj16);
   }
   obj6.children = tmp14Result2;
-  return closure_6(guildId(7776).ActionSheet, obj6);
+  return closure_6(guildId(7874).ActionSheet, obj6);
 }

@@ -10,10 +10,53 @@ import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 
 require = fn;
+function markInteractionByNonceCompleted(nonce) {
+  if (null == nonce) {
+    return false;
+  } else if (null == dependencyMap[nonce]) {
+    return false;
+  } else {
+    let tmp4 = tmp19.data.interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT;
+    if (tmp4) {
+      tmp4 = tmp19.state === interactions_InteractionTypes.InteractionState.FAILED;
+    }
+    if (tmp4) {
+      return false;
+    }
+    const onSuccess = tmp19.onSuccess;
+    if (onSuccess != null) {
+      onSuccess();
+    }
+    if (null == dependencyMap4[nonce]) {
+      delete tmp[tmp2];
+      let tmp12 = null != tmp11;
+      if (tmp12) {
+        tmp12 = dependencyMap2[tmp11] === nonce;
+      }
+      if (tmp12) {
+        delete tmp[tmp3];
+      }
+      delete tmp[tmp2];
+      obj = { insertedAt: null, nonce: null, messageId: null, interaction: null };
+      const _Date = Date;
+      obj.insertedAt = Date.now();
+      obj.nonce = nonce;
+      obj.messageId = dependencyMap3[nonce];
+      obj.interaction = dependencyMap[nonce];
+      dependencyMap4[nonce] = obj;
+    } else {
+      delete tmp[tmp2];
+    }
+  }
+}
 function deleteNonce(nonce) {
   if (null == dependencyMap4[nonce]) {
     delete tmp[tmp2];
-    if (null != dependencyMap3[nonce]) {
+    let tmp9 = null != tmp8;
+    if (tmp9) {
+      tmp9 = dependencyMap2[tmp8] === nonce;
+    }
+    if (tmp9) {
       delete tmp[tmp3];
     }
     delete tmp[tmp2];
@@ -61,6 +104,21 @@ prototype["getMessageInteractionStates"] = function getMessageInteractionStates(
     continue;
   }
   return obj;
+};
+prototype["getPendingMessageComponentInteraction"] = function getPendingMessageComponentInteraction(nonce) {
+  let interactionType;
+  if (dependencyMap[nonce] != null) {
+    interactionType = tmp.data.interactionType;
+  }
+  if (interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT) {
+    if (tmp.state !== interactions_InteractionTypes.InteractionState.FAILED) {
+      if (null != tmp2) {
+        if (dependencyMap2[tmp2] === nonce) {
+          return tmp;
+        }
+      }
+    }
+  }
 };
 prototype["canQueueInteraction"] = function canQueueInteraction(arg0, arg1) {
   let tmp2 = null != tmp;
@@ -144,100 +202,60 @@ obj = {
     }
   },
   INTERACTION_SUCCESS: function handleInteractionSuccess(nonce) {
-    nonce = nonce.nonce;
-    if (null != nonce) {
-      if (null != dependencyMap[nonce]) {
-        const onSuccess = tmp16.onSuccess;
-        if (onSuccess != null) {
-          onSuccess();
-        }
-        if (null == dependencyMap4[nonce]) {
-          delete tmp[tmp2];
-          if (null != dependencyMap3[nonce]) {
-            delete tmp[tmp3];
-          }
-          delete tmp[tmp2];
-          obj = { insertedAt: null, nonce: null, messageId: null, interaction: null };
-          const _Date = Date;
-          obj.insertedAt = Date.now();
-          obj.nonce = nonce;
-          obj.messageId = dependencyMap3[nonce];
-          obj.interaction = dependencyMap[nonce];
-          dependencyMap4[nonce] = obj;
-        } else {
-          delete tmp[tmp2];
-        }
-      }
-    }
+    markInteractionByNonceCompleted(nonce.nonce);
   },
   INTERACTION_FAILURE: function handleInteractionFailure(arg0) {
     ({ nonce, errorCode, errorMessage, status, reasonCode } = arg0);
     if (null == nonce) {
       return false;
-    } else if (null == dependencyMap[nonce]) {
-      return false;
     } else {
-      const onFailure = tmp27.onFailure;
-      if (onFailure != null) {
-        onFailure(errorCode, errorMessage, status, reasonCode);
-      }
-      if (tmp27.data.interactionType === InteractionTypes.InteractionTypes.APPLICATION_COMMAND) {
-        if (null == dependencyMap4[nonce]) {
-          delete tmp[tmp2];
-          if (null != dependencyMap3[nonce]) {
-            delete tmp[tmp3];
-          }
-          delete tmp[tmp2];
-          const obj2 = { insertedAt: null, nonce: null, messageId: null, interaction: null };
-          const _Date = Date;
-          obj2.insertedAt = Date.now();
-          obj2.nonce = nonce;
-          obj2.messageId = dependencyMap3[nonce];
-          obj2.interaction = dependencyMap[nonce];
-          dependencyMap4[nonce] = obj2;
-        } else {
-          delete tmp[tmp2];
+      if (null != dependencyMap[nonce]) {
+        let tmp4 = tmp28.data.interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT;
+        if (tmp4) {
+          tmp4 = tmp28.state === interactions_InteractionTypes.InteractionState.FAILED;
         }
-      } else {
-        obj = {};
-        const merged = Object.assign(tmp27);
-        obj.state = interactions_InteractionTypes.InteractionState.FAILED;
-        obj.errorCode = errorCode;
-        obj.errorMessage = errorMessage;
-        obj.reasonCode = reasonCode;
-        dependencyMap[nonce] = obj;
+        if (!tmp4) {
+          const onFailure = tmp28.onFailure;
+          if (onFailure != null) {
+            onFailure(errorCode, errorMessage, status, reasonCode);
+          }
+          if (tmp28.data.interactionType === InteractionTypes.InteractionTypes.APPLICATION_COMMAND) {
+            if (null == dependencyMap4[nonce]) {
+              delete tmp[tmp2];
+              let tmp21 = null != tmp20;
+              if (tmp21) {
+                tmp21 = dependencyMap2[tmp20] === nonce;
+              }
+              if (tmp21) {
+                delete tmp[tmp3];
+              }
+              delete tmp[tmp2];
+              const obj2 = { insertedAt: null, nonce: null, messageId: null, interaction: null };
+              const _Date = Date;
+              obj2.insertedAt = Date.now();
+              obj2.nonce = nonce;
+              obj2.messageId = dependencyMap3[nonce];
+              obj2.interaction = dependencyMap[nonce];
+              dependencyMap4[nonce] = obj2;
+            } else {
+              delete tmp[tmp2];
+            }
+          } else {
+            obj = {};
+            const merged = Object.assign(tmp28);
+            obj.state = interactions_InteractionTypes.InteractionState.FAILED;
+            obj.errorCode = errorCode;
+            obj.errorMessage = errorMessage;
+            obj.reasonCode = reasonCode;
+            dependencyMap[nonce] = obj;
+          }
+        }
       }
+      return false;
     }
   },
   MESSAGE_CREATE: function handleMessageCreate(message) {
-    message = message.message;
-    if (null == message.nonce) {
-      return false;
-    } else if (null == dependencyMap[message.nonce]) {
-      return false;
-    } else {
-      const onSuccess = tmp16.onSuccess;
-      if (onSuccess != null) {
-        onSuccess();
-      }
-      const nonce = message.nonce;
-      if (null == dependencyMap4[nonce]) {
-        delete tmp[tmp2];
-        if (null != dependencyMap3[nonce]) {
-          delete tmp[tmp3];
-        }
-        delete tmp[tmp2];
-        obj = { insertedAt: null, nonce: null, messageId: null, interaction: null };
-        const _Date = Date;
-        obj.insertedAt = Date.now();
-        obj.nonce = nonce;
-        obj.messageId = dependencyMap3[nonce];
-        obj.interaction = dependencyMap[nonce];
-        dependencyMap4[nonce] = obj;
-      } else {
-        delete tmp[tmp2];
-      }
-    }
+    return markInteractionByNonceCompleted(message.message.nonce);
   },
   CHANNEL_SELECT: function handleChannelSelect(channelId) {
     if (null == ChannelStore.getChannel(channelId.channelId)) {
@@ -256,39 +274,8 @@ obj = {
       }
     }
   },
-  INTERACTION_IFRAME_MODAL_CREATE: function handleIFrameModalCreate(applicationId) {
-    const nonce = applicationId.nonce;
-    obj = {
-      applicationId: applicationId.application.id,
-      interactionId: applicationId.id,
-      customId: applicationId.customId,
-      channelId: applicationId.channelId,
-      modalKey: "getGuild",
-    };
-    if (null != nonce) {
-      if (null != dependencyMap[nonce]) {
-        const onSuccess = tmp16.onSuccess;
-        if (onSuccess != null) {
-          onSuccess();
-        }
-        if (null == dependencyMap4[nonce]) {
-          delete tmp[tmp2];
-          if (null != dependencyMap3[nonce]) {
-            delete tmp[tmp3];
-          }
-          delete tmp[tmp2];
-          obj = { insertedAt: null, nonce: null, messageId: null, interaction: null };
-          const _Date = Date;
-          obj.insertedAt = Date.now();
-          obj.nonce = nonce;
-          obj.messageId = dependencyMap3[nonce];
-          obj.interaction = dependencyMap[nonce];
-          dependencyMap4[nonce] = obj;
-        } else {
-          delete tmp[tmp2];
-        }
-      }
-    }
+  INTERACTION_IFRAME_MODAL_CREATE: function handleIFrameModalCreate(application) {
+    markInteractionByNonceCompleted(application.nonce);
   },
   INTERACTION_IFRAME_MODAL_CLOSE: function handleIFrameModalClose() {},
   INTERACTION_IFRAME_MODAL_KEY_CREATE: function handleIFrameModalKeyCreate(arg0) {
@@ -302,31 +289,7 @@ obj = {
     return false;
   },
   INTERACTION_MODAL_CREATE: function handleInteractionModalCreate(nonce) {
-    nonce = nonce.nonce;
-    if (null != nonce) {
-      if (null != dependencyMap[nonce]) {
-        const onSuccess = tmp16.onSuccess;
-        if (onSuccess != null) {
-          onSuccess();
-        }
-        if (null == dependencyMap4[nonce]) {
-          delete tmp[tmp2];
-          if (null != dependencyMap3[nonce]) {
-            delete tmp[tmp3];
-          }
-          delete tmp[tmp2];
-          obj = { insertedAt: null, nonce: null, messageId: null, interaction: null };
-          const _Date = Date;
-          obj.insertedAt = Date.now();
-          obj.nonce = nonce;
-          obj.messageId = dependencyMap3[nonce];
-          obj.interaction = dependencyMap[nonce];
-          dependencyMap4[nonce] = obj;
-        } else {
-          delete tmp[tmp2];
-        }
-      }
-    }
+    markInteractionByNonceCompleted(nonce.nonce);
   },
   EMBEDDED_ACTIVITY_UPDATE_V2: function handleEmbeddedActivityUpdateV2(instance) {
     const participants = instance.instance.participants;
@@ -345,13 +308,17 @@ obj = {
           messageId = dependencyMap3[found.nonce];
           interaction = dependencyMap[found.nonce];
         } else {
-          ({ messageId, interaction } = tmp23);
+          ({ messageId, interaction } = tmp25);
         }
         if (tmp7) {
           const nonce = found.nonce;
           if (null == dependencyMap4[nonce]) {
             delete tmp[tmp2];
-            if (null != dependencyMap3[nonce]) {
+            let tmp14 = null != tmp13;
+            if (tmp14) {
+              tmp14 = dependencyMap2[tmp13] === nonce;
+            }
+            if (tmp14) {
               delete tmp[tmp3];
             }
             delete tmp[tmp2];
@@ -365,11 +332,11 @@ obj = {
           } else {
             delete tmp[tmp2];
           }
-          let tmp18 = null != messageId;
-          if (tmp18) {
-            tmp18 = "channelId" in interaction.data;
+          let tmp20 = null != messageId;
+          if (tmp20) {
+            tmp20 = "channelId" in interaction.data;
           }
-          if (tmp18) {
+          if (tmp20) {
             MessageActionCreatorsDefault.deleteMessage(interaction.data.channelId, messageId, true);
           }
         }

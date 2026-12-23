@@ -2,8 +2,8 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../_runtime/metro/01714__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../_runtime/metro/01715__.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
@@ -14,7 +14,7 @@ import timingPresets from "../../../design/animation/reanimated/timing/timingPre
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import EyeSlashIcon2 from "../../../design/components/Icon/native/redesign/generated/EyeSlashIcon.tsx";
 import EyeIcon from "../../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import LegacyBaseButton from "../../../../_runtime/07091_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07187_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import UserProfileAnalyticsUtils from "../../user_profile/UserProfileAnalyticsUtils.tsx";
 import BadgeDirectoryActionCreators from "../BadgeDirectoryActionCreators.tsx";
@@ -128,11 +128,11 @@ const Constants = fn(1071);
   AnalyticsPages: closure_10,
   AnalyticsSections: closure_11,
 } = Constants);
-let closure_12 = fn(7721).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
-const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
+let closure_12 = fn(7817).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+const PremiumUpsellTypes = fn(1394).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-let createStyles = fn(5299);
+let createStyles = fn(5396);
 let obj = {
   gridInset: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 },
   grid: null,
@@ -164,7 +164,7 @@ obj.message = {
 };
 obj.messageText = { textAlign: "center" };
 let closure_16 = createStyles.createStyles(obj);
-createStyles = fn(5299);
+createStyles = fn(5396);
 let obj10 = {
   position: { position: "absolute" },
   fill: { flex: 1 },
@@ -206,8 +206,8 @@ let items = [
   {
     code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})",
   },
-  fn(16961).BADGE_GRID_COLUMNS,
-  fn(16961).BADGE_GRID_GAP,
+  fn(17076).BADGE_GRID_COLUMNS,
+  fn(17076).BADGE_GRID_GAP,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -380,21 +380,21 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
   closure_13 = useStableCallbackDefault(() => {
     _undefined10(c0);
   });
-  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  let obj = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(null);
+  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  let obj = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01662__.js").useSharedValue(null);
   if (typeof sharedValue5 === "function") {
     let point = { x: (index % _require) * (tileSize + importDefault), y: null };
     const _Math = Math;
     point.y = Math.floor(index / _require) * (tileSize + importDefault);
-    sharedValue2 = tmp2(1661).useSharedValue(point.x);
-    let tmp2Result = tmp2(1661);
-    sharedValue3 = tmp2(1661).useSharedValue(point.y);
-    const tmp2Result7 = tmp2(1661);
-    sharedValue4 = tmp2(1661).useSharedValue(point);
-    const tmp2Result8 = tmp2(1661);
-    sharedValue5 = tmp2(1661).useSharedValue(1);
-    const tmp2Result9 = tmp2(1661);
+    sharedValue2 = tmp2(1662).useSharedValue(point.x);
+    let tmp2Result = tmp2(1662);
+    sharedValue3 = tmp2(1662).useSharedValue(point.y);
+    const tmp2Result7 = tmp2(1662);
+    sharedValue4 = tmp2(1662).useSharedValue(point);
+    const tmp2Result8 = tmp2(1662);
+    sharedValue5 = tmp2(1662).useSharedValue(1);
+    const tmp2Result9 = tmp2(1662);
     items = [closure_22, orderShared, badge_id, tmp5, slotOffset, tileSize];
     _require = undefined;
     importDefault = undefined;
@@ -424,8 +424,8 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
       closure_23,
       sharedValue,
       sharedValue2,
-      tmp2(5853).withTiming,
-      tmp2(6763).timingStandard,
+      tmp2(5949).withTiming,
+      tmp2(6859).timingStandard,
       sharedValue3,
     ];
     _require = undefined;
@@ -471,22 +471,22 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__closure = items3;
     CustomizeBadgesSheetTsx3.__workletHash = 7747025592280;
     CustomizeBadgesSheetTsx3.__initData = tmp23;
-    const animatedReaction = tmp2(1661).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
-    const DRAG_AND_DROP_MOVE = tmp2(5738).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
+    const animatedReaction = tmp2(1662).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
+    const DRAG_AND_DROP_MOVE = tmp2(5834).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
     let items4 = [
       items15,
       orderShared,
       tileSize,
-      tmp2(16961).BADGE_GRID_GAP,
-      tmp2(1661).clamp,
+      tmp2(17076).BADGE_GRID_GAP,
+      tmp2(1662).clamp,
       sharedValue2,
-      tmp2(16961).BADGE_GRID_COLUMNS,
+      tmp2(17076).BADGE_GRID_COLUMNS,
       sharedValue3,
       slotOffset,
-      tmp2(16262).moveBadgeInDisplayOrder,
+      tmp2(16385).moveBadgeInDisplayOrder,
       badge_id,
-      tmp2(1714).scheduleOnRN,
-      tmp2(5738).triggerHapticFeedback,
+      tmp2(1715).scheduleOnRN,
+      tmp2(5834).triggerHapticFeedback,
       DRAG_AND_DROP_MOVE,
     ];
     _require = undefined;
@@ -531,7 +531,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx4.__initData = tmp32;
     let items6 = [badge_id, orderShared, slotOffset, tileSize, sharedValue2, sharedValue3, DRAG_AND_DROP_MOVE];
     callback = noop.useCallback(CustomizeBadgesSheetTsx4, items6);
-    const tmp2Result10 = tmp2(1661);
+    const tmp2Result10 = tmp2(1662);
     let items7 = [closure_25, scrollOffset];
     _require = undefined;
     [tmp49, tmp50] = items7;
@@ -570,7 +570,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx6.__closure = items10;
     CustomizeBadgesSheetTsx6.__workletHash = 1713421095914;
     CustomizeBadgesSheetTsx6.__initData = tmp53;
-    const animatedReaction1 = tmp2(1661).useAnimatedReaction(CustomizeBadgesSheetTsx5, CustomizeBadgesSheetTsx6);
+    const animatedReaction1 = tmp2(1662).useAnimatedReaction(CustomizeBadgesSheetTsx5, CustomizeBadgesSheetTsx6);
     let items11 = [
       callback,
       scrollRef,
@@ -593,12 +593,12 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
         closure_27,
         c6,
         sharedValue,
-        _mod1714.scheduleOnRN,
+        _mod1715.scheduleOnRN,
         ContextMenuState.hideContextMenu,
         sharedValue4,
         sharedValue2,
         sharedValue3,
-        _mod1661.measure,
+        _mod1662.measure,
         c7,
         sharedValue1,
         sharedValue5,
@@ -713,7 +713,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
         sharedValue3,
         sharedValue5,
         c6,
-        _mod1714.scheduleOnRN,
+        _mod1715.scheduleOnRN,
         HapticUtils.triggerHapticFeedback,
         HapticUtils.HapticFeedbackTypes.DRAG_AND_DROP_END,
         c9,
@@ -846,7 +846,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
         .onChange(CustomizeBadgesSheetTsx11)
         .onFinalize(CustomizeBadgesSheetTsx12);
     }, items11);
-    const tmp2Result11 = tmp2(1661);
+    const tmp2Result11 = tmp2(1662);
     const items12 = [closure_33, sharedValue, sharedValue4, sharedValue2, sharedValue3, sharedValue5];
     _require = undefined;
     importDefault = undefined;
@@ -907,7 +907,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx13.__closure = items13;
     CustomizeBadgesSheetTsx13.__workletHash = 12364432991215;
     CustomizeBadgesSheetTsx13.__initData = tmp60;
-    closure_22 = tmp2(1661).useAnimatedStyle(CustomizeBadgesSheetTsx13);
+    closure_22 = tmp2(1662).useAnimatedStyle(CustomizeBadgesSheetTsx13);
     const items14 = [badge_id, orderShared, onCommitOrder, slotOffset];
     closure_23 = obj8.useCallback((nativeEvent) => {
       const actionName = nativeEvent.nativeEvent.actionName;
@@ -918,7 +918,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1661.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1662.clamp(index + num2, 0, value.length - 1);
         const result = PendingBadgeSettings.moveBadgeInDisplayOrder(value, index, clampResult);
         if (result !== value) {
           const result1 = _undefined6.set(result);
@@ -1028,7 +1028,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
   } else {
     throw new TypeError("Trying to call a non-function");
   }
-  let obj2 = require("../../../../_runtime/metro/01661__.js");
+  let obj2 = require("../../../../_runtime/metro/01662__.js");
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/badges/native/CustomizeBadgesSheet.tsx");

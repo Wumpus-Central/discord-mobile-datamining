@@ -54,8 +54,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6733).closeContextMenu();
-      const tmp23Result = tmp23(6733);
+      obj = tmp23(6829).closeContextMenu();
+      const tmp23Result = tmp23(6829);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {
@@ -139,9 +139,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_9, AbortCodes: closure_10, RelationshipTypes: closure_11 } = Constants);
-const SafetyToastType = fn(8084).SafetyToastType;
+const SafetyToastType = fn(8182).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8095).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8193).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -218,7 +218,7 @@ let obj2 = {
             }
             closure_128_0 = NONE;
             dependencyMap = 1;
-            HTTP = closure_0(1288).HTTP;
+            HTTP = closure_0(1289).HTTP;
             const request = {
               url: closure_1_9.USER_RELATIONSHIPS(),
               body: null,
@@ -234,11 +234,11 @@ let obj2 = {
             request.body = obj6;
             request.context = context;
             const tmp41 = v2(_require.split("#"), 2);
-            request.rejectWithError = closure_0(1288).rejectWithMigratedError();
+            request.rejectWithError = closure_0(1289).rejectWithMigratedError();
             HTTP.post(request);
             v2 = 2;
             c5 = 1;
-            const obj5 = closure_0(1288);
+            const obj5 = closure_0(1289);
           }
         } catch (tmp30) {
           closure_2 = tmp30;
@@ -274,7 +274,7 @@ let obj2 = {
       accounts: ConnectedAccountsStore.getAccounts(),
     };
     const tmp4Result = getSteamFriendRequestNoteDefault(obj);
-    const HTTP = type(1288).HTTP;
+    const HTTP = type(1289).HTTP;
     const request = {
       url: closure_9.USER_RELATIONSHIP(userId),
       body: null,
@@ -296,8 +296,8 @@ let obj2 = {
     };
     request.context = context;
     obj2 = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
-    request.rejectWithError = type(1288).rejectWithMigratedError();
-    const tmp7Result = type(1288);
+    request.rejectWithError = type(1289).rejectWithMigratedError();
+    const tmp7Result = type(1289);
     const putResult = HTTP.put(request);
     return HTTP.put(request)
       .then(() => {
@@ -402,8 +402,10 @@ let obj2 = {
         const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
         const intl = util.intl;
         AccessibilityAnnouncer.announce(intl.string(util.t.n6Jo3E));
-        if (closure_1 != null) {
+        if (null != closure_1) {
           closure_1();
+        } else {
+          SafetyToastsActionCreatorsDefault.showFailedToast();
         }
       });
   },
@@ -491,8 +493,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8089).showFailedToast();
-        const AccessibilityAnnouncer = userId(5306).AccessibilityAnnouncer;
+        channelId(8187).showFailedToast();
+        const AccessibilityAnnouncer = userId(5403).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });
@@ -519,8 +521,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8089).showFailedToast();
-        const AccessibilityAnnouncer = userId(5306).AccessibilityAnnouncer;
+        channelId(8187).showFailedToast();
+        const AccessibilityAnnouncer = userId(5403).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
       });

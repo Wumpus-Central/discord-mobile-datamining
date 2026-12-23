@@ -1,15 +1,15 @@
 // discord_app/modules/user_profile/native/UserProfileAnimatedFloatingUpsell.tsx
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 require = fn;
 const jsx = fn(21).jsx;
 let closure_4 = { mass: 1, damping: 25, stiffness: 400, overshootClamping: false };
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_5 = createStyles.createStyles((bottom) => {
   const obj = { container: { position: "absolute", bottom, start: 0, end: 0 } };
   return obj;
@@ -64,7 +64,7 @@ export default function UserProfileAnimatedFloatingUpsell(children) {
   UserProfileAnimatedFloatingUpsellTsx1.__closure = items1;
   UserProfileAnimatedFloatingUpsellTsx1.__workletHash = 8540666465118;
   UserProfileAnimatedFloatingUpsellTsx1.__initData = tmp5;
-  const animatedStyle = _mod1661.useAnimatedStyle(UserProfileAnimatedFloatingUpsellTsx1);
+  const animatedStyle = _mod1662.useAnimatedStyle(UserProfileAnimatedFloatingUpsellTsx1);
   const items2 = [closure_7, isVisible];
   c0 = undefined;
   [tmp12, tmp13] = items2;
@@ -88,9 +88,9 @@ export default function UserProfileAnimatedFloatingUpsell(children) {
   UserProfileAnimatedFloatingUpsellTsx2.__closure = items3;
   UserProfileAnimatedFloatingUpsellTsx2.__workletHash = 13053509545668;
   UserProfileAnimatedFloatingUpsellTsx2.__initData = tmp12;
-  const animatedProps = _mod1661.useAnimatedProps(UserProfileAnimatedFloatingUpsellTsx2);
+  const animatedProps = _mod1662.useAnimatedProps(UserProfileAnimatedFloatingUpsellTsx2);
   let obj2 = { animatedProps, style: null, children: children.children };
   const items4 = [tmp3.container, animatedStyle];
   obj2.style = items4;
-  return jsx(_modDef1661.View, { animatedProps, style: null, children: children.children });
+  return jsx(_modDef1662.View, { animatedProps, style: null, children: children.children });
 }

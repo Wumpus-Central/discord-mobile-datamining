@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/server_share/useConjureMoveProgress.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProgressSteps from "../shared/ConjureProgressSteps.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -37,32 +37,32 @@ function waitMs(arg0, aborted) {
 function moveCopy(name, name2, to) {
   const obj = { title: null, subtitle: null, labels: null };
   const intl = util.intl;
-  obj.title = intl.formatToPlainString(_modDef4434.bdJUQg, { projectName: name });
+  obj.title = intl.formatToPlainString(_modDef4497.bdJUQg, { projectName: name });
   if (null != name2) {
     if (null != to) {
       const intl5 = util.intl;
       const obj3 = { from: name2, to };
-      let formatToPlainStringResult = intl5.formatToPlainString(_modDef4434.YMqOtm, obj3);
+      let formatToPlainStringResult = intl5.formatToPlainString(_modDef4497.YMqOtm, obj3);
     }
     obj.subtitle = formatToPlainStringResult;
     const intl6 = util.intl;
-    items = [intl6.string(_modDef4434.gYsog5), ,];
+    items = [intl6.string(_modDef4497.gYsog5), ,];
     if (null != name2) {
       const intl8 = util.intl;
       const obj4 = { from: name2 };
-      let formatToPlainStringResult1 = intl8.formatToPlainString(_modDef4434["68xwBV"], obj4);
+      let formatToPlainStringResult1 = intl8.formatToPlainString(_modDef4497["68xwBV"], obj4);
     } else {
       const intl7 = util.intl;
-      formatToPlainStringResult1 = intl7.string(_modDef4434.b17WhD);
+      formatToPlainStringResult1 = intl7.string(_modDef4497.b17WhD);
     }
     items[1] = formatToPlainStringResult1;
     if (null != to) {
       const intl10 = util.intl;
       const obj5 = { to };
-      let formatToPlainStringResult2 = intl10.formatToPlainString(_modDef4434.GaxR37, obj5);
+      let formatToPlainStringResult2 = intl10.formatToPlainString(_modDef4497.GaxR37, obj5);
     } else {
       const intl9 = util.intl;
-      formatToPlainStringResult2 = intl9.string(_modDef4434.HmKH0M);
+      formatToPlainStringResult2 = intl9.string(_modDef4497.HmKH0M);
     }
     items[2] = formatToPlainStringResult2;
     obj.labels = items;
@@ -71,14 +71,14 @@ function moveCopy(name, name2, to) {
   if (null != name2) {
     const intl4 = util.intl;
     const obj6 = { from: name2 };
-    formatToPlainStringResult = intl4.formatToPlainString(_modDef4434.QJoTEL, obj6);
+    formatToPlainStringResult = intl4.formatToPlainString(_modDef4497.QJoTEL, obj6);
   } else if (null != to) {
     const intl3 = util.intl;
     const obj7 = { to };
-    formatToPlainStringResult = intl3.formatToPlainString(_modDef4434.phqFMV, obj7);
+    formatToPlainStringResult = intl3.formatToPlainString(_modDef4497.phqFMV, obj7);
   } else {
     const intl2 = util.intl;
-    formatToPlainStringResult = intl2.string(_modDef4434["+1Em5x"]);
+    formatToPlainStringResult = intl2.string(_modDef4497["+1Em5x"]);
   }
   const obj2 = { projectName: name };
 }

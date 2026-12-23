@@ -1,11 +1,11 @@
 // discord_app/modules/user_profile/native/useReorderableItem.tsx
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../_runtime/metro/01714__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../_runtime/metro/01715__.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/07091_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07187_LegacyBaseButton.js";
 import ReorderUtils from "ReorderUtils.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -77,25 +77,25 @@ export default function useReorderableItem(id) {
   const getOffsetForSlot = id.getOffsetForSlot;
   ({ getSlotForPosition, getMovedAnnouncement: c8, onCommitOrder } = id);
   const onMove = id.onMove;
-  const sharedValue = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  const obj = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01661__.js").useSharedValue(false);
-  let obj2 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01661__.js").useSharedValue(null);
+  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  const obj = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01662__.js").useSharedValue(false);
+  let obj2 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01662__.js").useSharedValue(null);
   closure_14 = noop.useRef(undefined);
-  let obj3 = require("../../../../_runtime/metro/01661__.js");
+  let obj3 = require("../../../../_runtime/metro/01662__.js");
   const obj4 = noop;
-  const sharedValue3 = require("../../../../_runtime/metro/01661__.js").useSharedValue(null);
-  const obj5 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue4 = require("../../../../_runtime/metro/01661__.js").useSharedValue(index);
-  const obj6 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue5 = require("../../../../_runtime/metro/01661__.js").useSharedValue(initialOffset.x);
-  const obj7 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue6 = require("../../../../_runtime/metro/01661__.js").useSharedValue(initialOffset.y);
-  const obj8 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue7 = require("../../../../_runtime/metro/01661__.js").useSharedValue(initialOffset);
-  const obj9 = require("../../../../_runtime/metro/01661__.js");
-  const sharedValue8 = require("../../../../_runtime/metro/01661__.js").useSharedValue(1);
+  const sharedValue3 = require("../../../../_runtime/metro/01662__.js").useSharedValue(null);
+  const obj5 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue4 = require("../../../../_runtime/metro/01662__.js").useSharedValue(index);
+  const obj6 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue5 = require("../../../../_runtime/metro/01662__.js").useSharedValue(initialOffset.x);
+  const obj7 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue6 = require("../../../../_runtime/metro/01662__.js").useSharedValue(initialOffset.y);
+  const obj8 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue7 = require("../../../../_runtime/metro/01662__.js").useSharedValue(initialOffset);
+  const obj9 = require("../../../../_runtime/metro/01662__.js");
+  const sharedValue8 = require("../../../../_runtime/metro/01662__.js").useSharedValue(1);
   items = [
     c4,
     orderShared,
@@ -104,7 +104,7 @@ export default function useReorderableItem(id) {
     getSlotForPosition,
     sharedValue5,
     sharedValue6,
-    require("../../../../_runtime/metro/01714__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01715__.js").scheduleOnRN,
     require("HapticUtils").triggerHapticFeedback,
     require("HapticUtils").HapticFeedbackTypes,
   ];
@@ -133,7 +133,7 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx1.__initData = tmp12;
   let items2 = [id, orderShared, getSlotForPosition, sharedValue5, sharedValue6];
   const callback = noop.useCallback(useReorderableItemTsx1, items2);
-  const obj10 = require("../../../../_runtime/metro/01661__.js");
+  const obj10 = require("../../../../_runtime/metro/01662__.js");
   let items3 = [c5, id.scrollOffset];
   [tmp23, tmp24] = items3;
   function useReorderableItemTsx2() {
@@ -160,11 +160,11 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx3.__closure = items6;
   useReorderableItemTsx3.__workletHash = 7441261886422;
   useReorderableItemTsx3.__initData = tmp25;
-  const animatedReaction = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     useReorderableItemTsx2,
     useReorderableItemTsx3,
   );
-  const tmpResult = require("../../../../_runtime/metro/01661__.js");
+  const tmpResult = require("../../../../_runtime/metro/01662__.js");
   let items7 = [c7, sharedValue1, sharedValue, orderShared, id, getOffsetForSlot, axes, sharedValue5, sharedValue6];
   dependencyMap = undefined;
   noop = undefined;
@@ -212,7 +212,7 @@ export default function useReorderableItem(id) {
   useReorderableItemTsx5.__closure = items10;
   useReorderableItemTsx5.__workletHash = 16996935127499;
   useReorderableItemTsx5.__initData = tmp39;
-  const animatedReaction1 = require("../../../../_runtime/metro/01661__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     useReorderableItemTsx4,
     useReorderableItemTsx5,
   );
@@ -250,14 +250,14 @@ export default function useReorderableItem(id) {
       sharedValue7,
       sharedValue5,
       sharedValue6,
-      _mod1661.measure,
+      _mod1662.measure,
       c5,
       sharedValue3,
       c2,
       sharedValue8,
       timing_timing.withTiming,
       timingPresets.timingStandard,
-      _mod1714.scheduleOnRN,
+      _mod1715.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
     ];
@@ -385,7 +385,7 @@ export default function useReorderableItem(id) {
       sharedValue8,
       sharedValue,
       c4,
-      _mod1714.scheduleOnRN,
+      _mod1715.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       onCommitOrder,
@@ -666,7 +666,7 @@ export default function useReorderableItem(id) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1661.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1662.clamp(index + num2, 0, value.length - 1);
         if (index >= 0) {
           if (index !== clampResult) {
             const tmp4Result = ReorderUtils;

@@ -145,6 +145,9 @@ function newMessageFromHistory(ts) {
   if (tmp13) {
     tmp.secretRequest = ts.secret_request;
   }
+  if (ts.setup_request_canceled) {
+    tmp.setupRequestCanceled = true;
+  }
   if (null != ts.settings_request) {
     tmp.settingsRequest = ts.settings_request;
   }

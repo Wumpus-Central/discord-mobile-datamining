@@ -1,5 +1,5 @@
 // discord_app/modules/game_organizations/native/LinkGameOrganizationModal/openLinkGameOrganizationChannelActionSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GameOrganizationsConstants from "../../GameOrganizationsConstants.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting(
 );
 
 export default function openLinkGameOrganizationChannelActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21006, dependencyMap.paths), closure_3, arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21127, dependencyMap.paths), closure_3, arg0);
 }

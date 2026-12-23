@@ -1,8 +1,7 @@
 // discord_app/modules/conjure/share/native/handleTapConjureProjectEmbed.tsx
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ConjureMobileExperiment from "../../experiments/ConjureMobileExperiment.tsx";
 import conjureProjectLinkExpansion from "conjureProjectLinkExpansion.tsx";
-import openConjureMakeYourOwnDefault from "../../create/native/openConjureMakeYourOwn.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
 import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
@@ -42,7 +41,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
           closure_133_3 = undefined;
           closure_133_4 = undefined;
           if ("description" !== closure_4) {
-            status = status.getStatus(closure_0, tmp55);
+            status = status.getStatus(closure_0, tmp52);
             let type;
             if (status != null) {
               type = status.type;
@@ -53,20 +52,16 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
             }
             closure_133_3 = project;
             if (null != project) {
-              if ("preview" !== closure_4) {
+              if ("preview" !== tmp55) {
                 if (obj5.isConjureMobileEnabled("handleTapConjureProjectEmbed")) {
-                  if ("make_your_own" !== closure_4) {
-                    let type1;
-                    if (status != null) {
-                      type1 = status.type;
-                    }
-                    c7 = 1;
-                    c8 = 1;
-                    const obj6 = { value: asyncRequireImpl(dependencyMap[10], dependencyMap.paths), done: false };
-                    return obj6;
-                  } else {
-                    openConjureMakeYourOwnDefault(tmp56.guildId);
+                  let type1;
+                  if (status != null) {
+                    type1 = status.type;
                   }
+                  c7 = 1;
+                  c8 = 1;
+                  const obj6 = { value: asyncRequireImpl(dependencyMap[9], dependencyMap.paths), done: false };
+                  return obj6;
                 }
                 obj5 = ConjureMobileExperiment;
               } else {
@@ -91,7 +86,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
               }
             }
           } else {
-            const result = conjureProjectLinkExpansion.toggleConjureProjectLinkDescription(tmp57, closure_0);
+            const result = conjureProjectLinkExpansion.toggleConjureProjectLinkDescription(tmp54, closure_0);
           }
           c8 = 3;
         }
@@ -116,13 +111,13 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
       c8 = 3;
       const obj8 = { value, done: true };
       return obj8;
-    } catch (tmp49) {
+    } catch (tmp46) {
       c8 = tmp;
-      throw tmp49;
+      throw tmp46;
     }
   }
 };
-const canRemixProject = fn(5453).canRemixProject;
+const canRemixProject = fn(5550).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

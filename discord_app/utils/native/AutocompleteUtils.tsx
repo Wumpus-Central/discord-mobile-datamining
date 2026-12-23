@@ -13,13 +13,25 @@ const result = size.fileFinishedImporting("utils/native/AutocompleteUtils.tsx");
 
 export default {
   MENTION_EVERYONE() {
-    const obj = { type: AutoCompleteResultTypes.GLOBAL, test: "everyone", text: "@everyone", description: null };
+    const obj = {
+      type: AutoCompleteResultTypes.GLOBAL,
+      test: "everyone",
+      text: "@everyone",
+      notifiesChannel: true,
+      description: null,
+    };
     const intl = util.intl;
     obj.description = intl.string(util.t["5atMLZ"]);
     return obj;
   },
   MENTION_HERE() {
-    const obj = { type: AutoCompleteResultTypes.GLOBAL, test: "here", text: "@here", description: null };
+    const obj = {
+      type: AutoCompleteResultTypes.GLOBAL,
+      test: "here",
+      text: "@here",
+      notifiesChannel: true,
+      description: null,
+    };
     const intl = util.intl;
     obj.description = intl.string(util.t.iX9SFD);
     return obj;

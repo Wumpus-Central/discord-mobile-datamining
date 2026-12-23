@@ -168,9 +168,9 @@ let closure_15 = async function _launchFrame(arg0) {
                             closure_2 = tmp5;
                             closure_129_0 = closure_0;
                             closure_129_1 = undefined;
-                            const proxyTicketChannelId = closure_0(5488).getProxyTicketChannelId(tmp2);
-                            if (tmp2.type === closure_0(5482).EmbeddedSurfaceType.DEMO) {
-                              const obj6 = closure_0(7916);
+                            const proxyTicketChannelId = closure_0(5585).getProxyTicketChannelId(tmp2);
+                            if (tmp2.type === closure_0(5579).EmbeddedSurfaceType.DEMO) {
+                              const obj6 = closure_0(8014);
                               c3 = 2;
                               c4 = 1;
                               const obj5 = {
@@ -179,7 +179,7 @@ let closure_15 = async function _launchFrame(arg0) {
                               };
                               return obj5;
                             } else {
-                              const obj4 = closure_0(7916);
+                              const obj4 = closure_0(8014);
                               c3 = 1;
                               c4 = 1;
                               const obj7 = {
@@ -188,7 +188,7 @@ let closure_15 = async function _launchFrame(arg0) {
                               };
                               return obj7;
                             }
-                            const obj10 = closure_0(5488);
+                            const obj10 = closure_0(5585);
                           }
                         } else {
                           if (1 === tmp5) {
@@ -210,7 +210,7 @@ let closure_15 = async function _launchFrame(arg0) {
                           }
                           closure_129_1 = value;
                           if (closure_129_1.prefetched) {
-                            closure_129_0.setStatus(closure_0(7915).StepStatus.PREFETCHED);
+                            closure_129_0.setStatus(closure_0(8013).StepStatus.PREFETCHED);
                           }
                           c4 = 3;
                           const obj9 = { value: closure_129_1.ticket, done: true };
@@ -385,7 +385,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7923);
+    obj2 = obj2(8021);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -724,7 +724,7 @@ function isLatestProxyTicketRequest(arg0, arg1) {
   }
   return tmp2;
 }
-const FramesConstants = fn(5481);
+const FramesConstants = fn(5578);
 ({
   FrameIntent: closure_6,
   FrameLayoutModes: metroImportDefault,
@@ -732,7 +732,7 @@ const FramesConstants = fn(5481);
   isLaunched: closure_9,
   makeFrameId: closure_10,
 } = FramesConstants);
-const ActivityPanelModes = fn(5483).ActivityPanelModes;
+const ActivityPanelModes = fn(5580).ActivityPanelModes;
 let c12 = 0;
 let c13 = 0;
 const map = new Map();
@@ -756,8 +756,8 @@ export { updateFrameLayoutMode };
 export function setFrameRunsInBackground(id, enabled) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_RUNS_IN_BACKGROUND", frameId: id, enabled });
 }
-export function setFramePictureInPictureInteractive(id, enabled) {
-  DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId: id, enabled });
+export function setFramePictureInPictureInteractive(frameId, enabled) {
+  DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled });
 }
 export function resetFrameGuestClaims(frameId) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled: false });

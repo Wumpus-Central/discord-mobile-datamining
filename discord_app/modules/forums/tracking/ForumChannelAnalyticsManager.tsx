@@ -44,8 +44,8 @@ const obj2 = Object.create(
       let tmp5Result;
       if (null != channel) {
         const layouts = obj.layouts;
-        tmp5Result = obj2(8359)(channel, layouts.get(id));
-        const tmp5 = obj2(8359);
+        tmp5Result = obj2(8457)(channel, layouts.get(id));
+        const tmp5 = obj2(8457);
       }
       return tmp5Result;
     };
@@ -104,8 +104,8 @@ obj2.getLayoutAnalytics = function getLayoutAnalytics(id) {
   let tmp5Result;
   if (null != channel) {
     const layouts = obj.layouts;
-    tmp5Result = obj2(8359)(channel, layouts.get(id));
-    const tmp5 = obj2(8359);
+    tmp5Result = obj2(8457)(channel, layouts.get(id));
+    const tmp5 = obj2(8457);
   }
   return tmp5Result;
 };

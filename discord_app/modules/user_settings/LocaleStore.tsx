@@ -99,7 +99,7 @@ function handleUpdate() {
   }
   return flag;
 }
-const setAppLocale = fn(2199).setAppLocale;
+const setAppLocale = fn(2200).setAppLocale;
 let locale = fn(1114).intl.currentLocale;
 let global = fn(1114).systemLocale;
 (function getSystemLocale() {

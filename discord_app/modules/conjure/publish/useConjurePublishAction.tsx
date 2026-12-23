@@ -428,7 +428,7 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
             c7 = 2;
             c8 = 3;
             c9 = 1;
-            const obj4 = { value: require("conjurePublishConnection").requestPublishOptions(id), done: false };
+            let obj4 = { value: require("conjurePublishConnection").requestPublishOptions(id), done: false };
             return obj4;
           }
         } else if (1 === tmp8) {
@@ -438,18 +438,12 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
         } else if (2 === tmp8) {
           c7 = 1;
           closure_132_12 = closure_6;
-          let showError = closure_132_5.showError;
-          let _Error = Error;
-          if (closure_132_12 instanceof Error) {
-            let message = closure_132_12.message;
-          } else {
-            const intl2 = closure_133_0(closure_133_2[22]).intl;
-            message = intl2.string(closure_133_1(closure_133_2[23]).gMWZeG);
-          }
-          showError(message);
+          let result = closure_133_0(closure_133_2[22]).showConjurePublishFailure(closure_132_5, closure_132_12);
           c7 = 0;
-          showError = closure_133_29(closure_132_7, false);
+          closure_133_29(closure_132_7, false);
           c9 = 3;
+          const obj6 = { value: undefined, done: true };
+          return obj6;
         } else {
           if (3 === tmp8) {
             if (arg0 === 1) {
@@ -459,18 +453,18 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
               c7 = 0;
               closure_133_29(closure_132_7, false);
               c9 = 3;
-              const obj6 = { value, done: true };
-              return obj6;
+              const obj7 = { value, done: true };
+              return obj7;
             } else {
               closure_132_8 = value;
               if (1 === closure_132_8.destinations.length) {
-                const obj7 = { destinationId: closure_132_8.selected_destination_id };
-                let tmp9 = obj7;
+                const obj9 = { destinationId: closure_132_8.selected_destination_id };
+                let tmp9 = obj9;
               } else {
                 c8 = 4;
                 c9 = 1;
-                const obj8 = { value: closure_132_5.promptPublishDestination(closure_132_8), done: false };
-                return obj8;
+                const obj10 = { value: closure_132_5.promptPublishDestination(closure_132_8), done: false };
+                return obj10;
               }
             }
           } else if (arg0 === 1) {
@@ -496,10 +490,10 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
             if (null == closure_132_3.externalAppName) {
               let tmp27 = closure_132_2;
             } else {
-              const obj9 = {};
+              const obj11 = {};
               const merged = Object.assign(closure_132_2);
-              obj9.externalAppName = closure_132_3.externalAppName;
-              tmp27 = obj9;
+              obj11.externalAppName = closure_132_3.externalAppName;
+              tmp27 = obj11;
             }
             closure_132_10 = tmp27;
             if (!closure_133_17.isProjectPublishing(closure_132_7)) {
@@ -529,42 +523,43 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
                   closure_133_25(closure_132_7, true);
                 }
                 const obj5 = closure_133_0(closure_133_2[21]);
-                const obj10 = { adds: closure_132_1.adds };
-                const publishProjectResult = obj5.publishProject(closure_132_7, destinationId, closure_132_10, obj10);
+                const obj12 = { adds: closure_132_1.adds };
+                const publishProjectResult = obj5.publishProject(closure_132_7, destinationId, closure_132_10, obj12);
                 obj5
-                  .publishProject(closure_132_7, destinationId, closure_132_10, obj10)
+                  .publishProject(closure_132_7, destinationId, closure_132_10, obj12)
                   .then((ok) => {
                     if (true === ok.ok) {
                       return ok;
                     } else {
-                      if (ok.code === closure_0(10957).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                        project = closure_0(7884).getProject(projectId);
+                      if (ok.code === closure_0(11071).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                        project = closure_0(7982).getProject(projectId);
                         project.catch(() => {});
-                        const tmp9Result = closure_0(7884);
+                        const tmp8Result = closure_0(7982);
                       }
-                      const _Error = Error;
-                      const error = new Error(closure_1(10957)(ok));
-                      throw error;
+                      const conjurePublishWorkerError = new closure_0(11045).ConjurePublishWorkerError(
+                        closure_1(11071)(ok),
+                      );
+                      throw conjurePublishWorkerError;
                     }
                   })
                   .then(
                     (result) => {
                       const channel_skipped = result;
                       const intl = project(1114).intl;
-                      const tmp4 = closure_1_1(4434);
+                      const tmp4 = closure_1_1(4497);
                       closure_5.showConfirmation(intl.string(closure_1.adds ? tmp4.HskzlW : tmp4.S6Px3n));
-                      const conjurePublishEval = project(10958).requestConjurePublishEval(projectId);
+                      const conjurePublishEval = project(11072).requestConjurePublishEval(projectId);
                       if (null != channel_skipped.guildId) {
-                        const tmp2Result4 = project(7935);
-                        const profile = tmp2Result4.fetchProfile(project(7924).conjureProductionBotUserId(closure_4), {
+                        const tmp2Result4 = project(8033);
+                        const profile = tmp2Result4.fetchProfile(project(8022).conjureProductionBotUserId(closure_4), {
                           withMutualGuilds: true,
                         });
                         profile.catch(() => {});
-                        const tmp2Result5 = project(7924);
+                        const tmp2Result5 = project(8022);
                       }
-                      const tmp2Result = project(10958);
-                      result = project(10936).refreshPublishedProject(projectId, { isPreview: false });
-                      const tmp2Result6 = project(10936);
+                      const tmp2Result = project(11072);
+                      result = project(11051).refreshPublishedProject(projectId, { isPreview: false });
+                      const tmp2Result6 = project(11051);
                       const catchPromise1 = result.catch(() => {});
                       const nextPromise = result
                         .catch(() => {})
@@ -625,43 +620,45 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
                         message = message.message;
                       } else {
                         const intl = closure_0(1114).intl;
-                        message = intl.string(closure_1(4434).gMWZeG);
+                        message = intl.string(closure_1(4497).gMWZeG);
                       }
                       const obj = closure_1(572);
                       const obj2 = { type: "CONJURE_PROJECT_APP_CHANNEL_PENDING", projectId, pending: false };
                       closure_1(572).dispatch({ type: "CONJURE_PROJECT_PUBLISH_FAILED", projectId, message });
-                      closure_1_5.showError(message);
                       const tmp2Result = closure_1(572);
+                      const result = closure_0(11045).showConjurePublishFailure(closure_1_5, message);
+                      const obj4 = closure_0(11045);
                     },
                   );
                 let nextPromise = obj5
-                  .publishProject(closure_132_7, destinationId, closure_132_10, obj10)
+                  .publishProject(closure_132_7, destinationId, closure_132_10, obj12)
                   .then((ok) => {
                     if (true === ok.ok) {
                       return ok;
                     } else {
-                      if (ok.code === closure_0(10957).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                        project = closure_0(7884).getProject(projectId);
+                      if (ok.code === closure_0(11071).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                        project = closure_0(7982).getProject(projectId);
                         project.catch(() => {});
-                        const tmp9Result = closure_0(7884);
+                        const tmp8Result = closure_0(7982);
                       }
-                      const _Error = Error;
-                      const error = new Error(closure_1(10957)(ok));
-                      throw error;
+                      const conjurePublishWorkerError = new closure_0(11045).ConjurePublishWorkerError(
+                        closure_1(11071)(ok),
+                      );
+                      throw conjurePublishWorkerError;
                     }
                   });
               }
             }
           }
-          let intl = closure_133_0(closure_133_2[22]).intl;
-          closure_132_5.showError(intl.string(closure_133_1(closure_133_2[23])["TD/ze/"]));
+          let intl = closure_133_0(closure_133_2[23]).intl;
+          closure_132_5.showError(intl.string(closure_133_1(closure_133_2[24])["TD/ze/"]));
         }
-      } catch (tmp100) {
-        closure_6 = tmp100;
+      } catch (tmp98) {
+        closure_6 = tmp98;
         if (tmp5 === c7) {
           c9 = tmp3;
-          throw tmp100;
-        } else if (tmp2 === tmp102) {
+          throw tmp98;
+        } else if (tmp2 === tmp100) {
           c8 = tmp2;
         } else {
           c8 = tmp;
@@ -897,8 +894,8 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
           throw closure_8;
         } else if (3 === tmp8) {
           c9 = 1;
-          const intl = closure_135_0(closure_135_2[22]).intl;
-          platform.showError(intl.string(closure_135_1(closure_135_2[23]).gMWZeG));
+          const intl = closure_135_0(closure_135_2[23]).intl;
+          platform.showError(intl.string(closure_135_1(closure_135_2[24]).gMWZeG));
           c9 = 0;
           closure_135_29(closure_134_0, false);
           c11 = 3;
@@ -940,23 +937,23 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
         }
         if (null != closure_134_6) {
           if (null != closure_134_7) {
+            let publishApprovalUrl = null;
+            if (closure_135_20(closure_134_0)) {
+              publishApprovalUrl = closure_135_17.getPublishApprovalUrl(closure_134_0);
+            }
+            closure_134_8 = publishApprovalUrl;
+            if (null != closure_134_8) {
+              if (closure_135_14(closure_134_6.project)) {
+                c10 = 5;
+                c11 = 1;
+                const obj12 = {
+                  value: closure_135_0(closure_135_2[32])(closure_135_2[31], closure_135_2.paths),
+                  done: false,
+                };
+                return obj12;
+              }
+            }
             if ("nothing_built" !== closure_134_7) {
-              let publishApprovalUrl = null;
-              if (closure_135_20(closure_134_0)) {
-                publishApprovalUrl = closure_135_17.getPublishApprovalUrl(closure_134_0);
-              }
-              closure_134_8 = publishApprovalUrl;
-              if (null != closure_134_8) {
-                if (closure_135_14(closure_134_6.project)) {
-                  c10 = 5;
-                  c11 = 1;
-                  const obj12 = {
-                    value: closure_135_0(closure_135_2[31])(closure_135_2[30], closure_135_2.paths),
-                    done: false,
-                  };
-                  return obj12;
-                }
-              }
               if (!closure_135_17.isProjectPublishing(closure_134_0)) {
                 const status3 = closure_134_6.input.status;
                 let publishing;
@@ -964,8 +961,8 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
                   publishing = status3.publishing;
                 }
                 if (true !== publishing) {
-                  closure_134_9 = closure_135_0(closure_135_2[32]).resolveConjurePublishAction(closure_134_6.input);
-                  const obj17 = closure_135_0(closure_135_2[32]);
+                  closure_134_9 = closure_135_0(closure_135_2[33]).resolveConjurePublishAction(closure_134_6.input);
+                  const obj17 = closure_135_0(closure_135_2[33]);
                   const obj13 = {
                     entryPoint: closure_134_1,
                     publishState: closure_134_7,
@@ -982,7 +979,7 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
                   }
                   obj13.surface = surface;
                   obj13.installScope = closure_134_6.project.install_scope;
-                  const result1 = closure_135_0(closure_135_2[33]).trackConjurePublishActionClicked(
+                  const result1 = closure_135_0(closure_135_2[34]).trackConjurePublishActionClicked(
                     closure_134_0,
                     obj13,
                   );
@@ -999,7 +996,7 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
                     } else {
                       const obj15 = { body: closure_134_9.confirmReason };
                       platform.showPublishBlocked(
-                        closure_135_0(closure_135_2[34]).ConjurePublishBlockedReason.MISSING_MANAGE_CHANNELS,
+                        closure_135_0(closure_135_2[35]).ConjurePublishBlockedReason.MISSING_MANAGE_CHANNELS,
                         obj15,
                         () => {
                           closure_2_32(closure_1_0, closure_1_9, closure_1_2, closure_1_3).catch(() => {});
@@ -1010,23 +1007,23 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
                   } else {
                     const obj16 = { body: closure_134_9.disabledReason };
                     platform.showPublishBlocked(
-                      closure_135_0(closure_135_2[34]).ConjurePublishBlockedReason.MISSING_MANAGE_SERVER,
+                      closure_135_0(closure_135_2[35]).ConjurePublishBlockedReason.MISSING_MANAGE_SERVER,
                       obj16,
                     );
                   }
-                  const obj18 = closure_135_0(closure_135_2[33]);
+                  const obj18 = closure_135_0(closure_135_2[34]);
                 }
               }
             }
           }
         }
       }
-    } catch (tmp136) {
-      closure_8 = tmp136;
+    } catch (tmp134) {
+      closure_8 = tmp134;
       if (tmp5 === c9) {
         c11 = tmp3;
-        throw tmp136;
-      } else if (tmp2 === tmp138) {
+        throw tmp134;
+      } else if (tmp2 === tmp136) {
         c10 = tmp;
       } else {
         c10 = tmp3;
@@ -1092,15 +1089,15 @@ let closure_33 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f144160 = requestConsent;
+                f144729 = requestConsent;
                 if (requestConsent == null) {
-                  f144160 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f144729 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 setPreparingPublish(closure_0, true);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f144160(closure_0), done: false };
+                const obj4 = { value: f144729(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_21(closure_133_0, closure_133_4);
@@ -1135,8 +1132,8 @@ let closure_33 = async function _continuePublish(arg0, arg1, arg2, arg3) {
           c8 = 0;
           closure_134_29(closure_133_0, false);
           if ("failed" === closure_133_6) {
-            const intl = closure_134_0(closure_134_2[22]).intl;
-            closure_133_5.showError(intl.string(closure_134_1(closure_134_2[23]).gMWZeG));
+            const intl = closure_134_0(closure_134_2[23]).intl;
+            closure_133_5.showError(intl.string(closure_134_1(closure_134_2[24]).gMWZeG));
             c10 = 3;
             const obj6 = { value: undefined, done: true };
             return obj6;
@@ -1182,7 +1179,7 @@ let closure_33 = async function _continuePublish(arg0, arg1, arg2, arg3) {
     }
   })();
 };
-let ConjureProjectStore = fn(5453);
+let ConjureProjectStore = fn(5550);
 ({ canPublishProject: map1, isProjectOwner: closure_14 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const Permissions = fn(1071).Permissions;
@@ -1644,8 +1641,8 @@ export default function useConjurePublishAction(arg0, arg1) {
   }
   let isConjureLiveResult = null != publishState;
   if (isConjureLiveResult) {
-    isConjureLiveResult = tmp3(tmp20Result[36]).isConjureLive(publishState);
-    const tmp3Result = tmp3(tmp20Result[36]);
+    isConjureLiveResult = tmp3(tmp20Result[37]).isConjureLive(publishState);
+    const tmp3Result = tmp3(tmp20Result[37]);
   }
   c24 = isConjureLiveResult;
   const items4 = [application_id, isConjureLiveResult];
@@ -1675,13 +1672,13 @@ export default function useConjurePublishAction(arg0, arg1) {
   if (publishing) {
     tmp22 = arg0;
   }
-  const tmp21Result = flag(tmp20Result[37])(tmp22);
+  const tmp21Result = flag(tmp20Result[38])(tmp22);
   const items6 = [arg0, context];
   if (null != context) {
     if (null != memo) {
       if (null != memo1) {
         let obj3 = { canPublish: viewerCanPublish, publishing, awaitingApproval: null != approvalUrl };
-        const result = tmp3(tmp20Result[32]).conjurePublishButtonState(memo, obj3);
+        const result = tmp3(tmp20Result[33]).conjurePublishButtonState(memo, obj3);
         if ("hidden" === result) {
           return null;
         } else {
@@ -1691,13 +1688,13 @@ export default function useConjurePublishAction(arg0, arg1) {
             safetyHold = status4.safetyHold;
           }
           if (true === safetyHold) {
-            const intl2 = tmp3(tmp20Result[22]).intl;
-            let label = intl2.string(tmp20(tmp20Result[23])["nmwy0/"]);
+            const intl2 = tmp3(tmp20Result[23]).intl;
+            let label = intl2.string(tmp20(tmp20Result[24])["nmwy0/"]);
           } else if (null == approvalUrl) {
             label = memo1.label;
           } else {
-            const intl = tmp3(tmp20Result[22]).intl;
-            label = intl.string(tmp20(tmp20Result[23]).qru9M5);
+            const intl = tmp3(tmp20Result[23]).intl;
+            label = intl.string(tmp20(tmp20Result[24]).qru9M5);
           }
           const obj4 = {};
           const merged = Object.assign(memo1);
@@ -1711,17 +1708,18 @@ export default function useConjurePublishAction(arg0, arg1) {
           }
           obj4.failure = tmp29;
           obj4.showsProgress = null != tmp21Result;
+          obj4.awaitingApproval = null != approvalUrl;
           if (publishing) {
             if (tmp21Result != null) {
               label = tmp21Result;
             } else {
               if (publishAdds == null) {
                 if (!memo1.adds) {
-                  let ygxMYI = tmp20(tmp20Result[23]).Rhx0rn;
+                  let ygxMYI = tmp20(tmp20Result[24]).Rhx0rn;
                 }
                 tmp30(ygxMYI);
               }
-              tmp20Result = tmp20(tmp20Result[23]);
+              tmp20Result = tmp20(tmp20Result[24]);
               ygxMYI = tmp20Result.ygxMYI;
             }
           }
@@ -1736,7 +1734,7 @@ export default function useConjurePublishAction(arg0, arg1) {
           obj4.run = tmp24;
           return obj4;
         }
-        const tmp3Result2 = tmp3(tmp20Result[32]);
+        const tmp3Result2 = tmp3(tmp20Result[33]);
       }
     }
   }

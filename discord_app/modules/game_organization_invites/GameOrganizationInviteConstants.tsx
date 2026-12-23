@@ -20,6 +20,7 @@ export const GameOrganizationInviteSources = {
   DM_CONTEXT_MENU: "dm_context_menu",
   USER_PROFILE: "user_profile",
 };
+export const GameOrganizationInviteSendFailureSteps = { DM_CHANNEL: "dm_channel", MESSAGE: "message" };
 export const GameOrganizationInviteJoinImpressionSteps = {
   LINK_ACCOUNT: "link_account",
   LINK_UNAVAILABLE: "link_unavailable",

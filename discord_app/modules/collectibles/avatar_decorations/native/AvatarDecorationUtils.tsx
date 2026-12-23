@@ -1,7 +1,7 @@
 // discord_app/modules/collectibles/avatar_decorations/native/AvatarDecorationUtils.tsx
 import native from "../../../../design/void/native.tsx";
 import AvatarDecorationConstants from "../AvatarDecorationConstants.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -43,14 +43,29 @@ export function getDecorationCutoutForAvatarCutout(cutout, arg1) {
   }
   return tmp;
 }
-export function openAvatarDecorationActionSheet(arg0) {
-  ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
+export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
+  ({ user, guildId, isTryItOut, analyticsLocations, isUserProfileEditingRefresh } = currentAvatarDecoration);
+  if (isUserProfileEditingRefresh === undefined) {
+    isUserProfileEditingRefresh = false;
+  }
   ActionSheetActionCreatorsDefault.hideActionSheet();
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8787, dependencyMap.paths), "Edit Avatar Decoration", {
+  if (isUserProfileEditingRefresh) {
+    if (!isTryItOut) {
+      const obj2 = { user, guildId, analyticsLocations };
+      ActionSheetActionCreatorsDefault.openLazy(
+        asyncRequireImpl(8891, dependencyMap.paths),
+        "Edit Avatar Decoration",
+        obj2,
+      );
+      const tmpResult = ActionSheetActionCreatorsDefault;
+    }
+  }
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15285, dependencyMap.paths), "Edit Avatar Decoration", {
     user,
     guildId,
-    currentAvatarDecoration,
+    currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration,
     isTryItOut,
     analyticsLocations,
   });
+  const tmpResult2 = ActionSheetActionCreatorsDefault;
 }

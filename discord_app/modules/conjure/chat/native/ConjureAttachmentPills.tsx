@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/chat/native/ConjureAttachmentPills.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import conjureAttachmentRequests from "../conjureAttachmentRequests.tsx";
 import useConjureAttachmentImage from "../useConjureAttachmentImage.tsx";
@@ -36,7 +36,7 @@ function InlineNativeImage(image) {
     };
     const intl = util.intl;
     const obj3 = { name: image.name };
-    obj2.accessibilityLabel = intl.formatToPlainString(_modDef4434.GtNukg, obj3);
+    obj2.accessibilityLabel = intl.formatToPlainString(_modDef4497.GtNukg, obj3);
     if (null == src) {
       const obj4 = { style: tmp.placeholder, children: null };
       tmp = hasOwnProperty;
@@ -58,7 +58,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, Pressable: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   container: { gap: nativeDefault.space.PX_8 },
   imageGrid: null,

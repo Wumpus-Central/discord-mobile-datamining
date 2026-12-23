@@ -4,12 +4,11 @@ import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import UserSettingsProtoStore from "../user_settings/UserSettingsProtoStore.tsx";
-import UserStore from "../../stores/UserStore.tsx";
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_7 = async function _resetCampaignDismissibleContent(arg0) {
+let closure_6 = async function _resetCampaignDismissibleContent(arg0) {
   if (c3 === 2) {
     c3 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -31,46 +30,33 @@ let closure_7 = async function _resetCampaignDismissibleContent(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c3 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
+          const obj4 = { value, done: true };
+          return obj4;
         } else {
           closure_1 = tmp4;
-          currentUser = currentUser.getCurrentUser();
-          let isStaffResult;
-          if (currentUser != null) {
-            isStaffResult = currentUser.isStaff();
-          }
-          if (isStaffResult) {
-            if (obj3.isSnowflakeBoundDismissibleContent(closure_0)) {
-              c2 = 1;
-              c3 = 1;
-              const obj6 = {
-                value: require("UserSettingsProtoActionCreators").removeDismissedRecurringContent(closure_0),
-                done: false,
-              };
-              return obj6;
-            }
-            obj3 = require("DismissibleContentTypes");
-          }
-          const _Error = Error;
-          const error = new Error("Staff access is required to reset campaign dismissals.");
-          throw error;
+          c2 = 1;
+          c3 = 1;
+          const obj5 = {
+            value: require("UserSettingsProtoActionCreators").removeDismissedRecurringContent(closure_0),
+            done: false,
+          };
+          return obj5;
         }
       } else if (arg0 === 1) {
         c3 = 3;
         throw value;
       } else if (arg0 === 2) {
         c3 = 3;
-        const obj7 = { value, done: true };
-        return obj7;
+        const obj6 = { value, done: true };
+        return obj6;
       } else {
-        const result = closure_129_0(closure_129_1[7]).overrideDCFLastDCDismissed(null);
+        const result = closure_129_0(closure_129_1[5]).overrideDCFLastDCDismissed(null);
         c3 = 3;
         return { value: "JSON", done: null };
       }
-    } catch (tmp20) {
+    } catch (tmp13) {
       c3 = tmp;
-      throw tmp20;
+      throw tmp13;
     }
   }
 };
@@ -165,7 +151,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         const obj5 = {
                           value: (function resetCampaignDismissibleContent() {
                             const self = this;
-                            const apply = closure_1_7.apply;
+                            const apply = closure_1_6.apply;
                             if (typeof apply === "unknown") {
                               let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                             } else {
@@ -337,12 +323,12 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       }
     })();
   };
-  items = [UserSettingsProtoStore];
-  dependencyMap = require("initialize").useStateFromStores(items, () => flatMapResult.settings.userContent);
-  const tmp = _slicedToArray(noop.useState(false), 2);
-  _slicedToArray = tmp[1];
-  const tmp2 = _slicedToArray(noop.useState(null), 2);
-  closure_3 = tmp2[1];
+  items = [items2];
+  dependencyMap = require("initialize").useStateFromStores(items, () => items2.settings.userContent);
+  const tmp3 = _slicedToArray(noop.useState(false), 2);
+  _slicedToArray = tmp3[1];
+  const tmp4 = _slicedToArray(noop.useState(null), 2);
+  closure_3 = tmp4[1];
   noop = noop.useRef(0);
   const items1 = [arg0];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -352,35 +338,32 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       ref.current = ref.current + 1;
     };
   }, items1);
-  let obj = require("initialize");
-  const result = require("CampaignDevToolsUtils").campaignDismissibleContents(arg1);
-  const flatMapResult = result.flatMap((content) => {
-    content = content.content;
-    if (null != closure_0) {
-      if (obj.isSnowflakeBoundDismissibleContent(content)) {
-        const obj2 = { content, label: tmp, status: null };
-        let tmp6;
-        if (closure_1 != null) {
-          tmp6 = closure_1.recurringDismissibleContentStates[content];
-        }
-        obj2.status = CampaignDevToolsUtils.campaignPromotionDismissalStatus(tmp2, tmp6);
-        items = [obj2];
-        const tmp3Result = CampaignDevToolsUtils;
+  if (null == arg0) {
+    items2 = [];
+  } else {
+    const result = require("CampaignDevToolsUtils").campaignDismissibleContents(arg1);
+    items2 = result.map((content) => {
+      content = content.content;
+      const obj = { content, label: content.label, status: null };
+      let tmp2;
+      if (closure_1 != null) {
+        tmp2 = closure_1.recurringDismissibleContentStates[content];
       }
-      return [];
-    }
-  });
-  UserSettingsProtoStore = flatMapResult;
+      obj.status = CampaignDevToolsUtils.campaignPromotionDismissalStatus(closure_0, tmp2);
+      return obj;
+    });
+    const tmpResult = require("CampaignDevToolsUtils");
+  }
   return {
-    contents: flatMapResult,
-    resetting: tmp[0],
-    error: tmp2[0],
+    contents: items2,
+    resetting: tmp3[0],
+    error: tmp4[0],
     resetOne(content) {
       items = [content];
       return reset(items);
     },
     resetAll() {
-      return reset(flatMapResult.map((content) => content.content));
+      return reset(items2.map((content) => content.content));
     },
   };
 }

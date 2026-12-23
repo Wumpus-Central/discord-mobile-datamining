@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import DisplayNameStylesUtils from "../../../display_name_styles/DisplayNameStylesUtils.tsx";
 import CollectiblesUtils from "../../../collectibles/CollectiblesUtils.tsx";
-import UserProfileActionCreators from "../../../user_profile/UserProfileActionCreators.tsx";
 import maybeFetchUserProfileDefault from "../../../user_profile/maybeFetchUserProfile.tsx";
+import UserProfileActionCreators from "../../../user_profile/UserProfileActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../stores/UserStore.tsx";
 
@@ -13,10 +13,10 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsPages: closure_8 } = Constants);
-const EFFECT_ORDER = fn(1400).EFFECT_ORDER;
-const PremiumUpsellTypes = fn(1393).PremiumUpsellTypes;
+const EFFECT_ORDER = fn(1401).EFFECT_ORDER;
+const PremiumUpsellTypes = fn(1394).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: null, activityIndicator: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.container = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };

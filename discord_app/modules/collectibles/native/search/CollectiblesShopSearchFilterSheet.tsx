@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import CollectibleSearchSortType from "../../../../../discord_common/js/shared/shared-constants/CollectibleSearchSortType.tsx";
 import CollectibleSearchSortDirection from "../../../../../discord_common/js/shared/shared-constants/CollectibleSearchSortDirection.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2606 from "CollectiblesShopSearchFilterSheet.messages.js";
+import _modDef2669 from "CollectiblesShopSearchFilterSheet.messages.js";
 import shared from "../../../../design/shared.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
@@ -57,7 +57,7 @@ obj3[fn(1075).CollectibleSearchItemType.PROFILE_EFFECT] = fn(1114).t["1cNjtx"];
 obj3[fn(1075).CollectibleSearchItemType.NAMEPLATE] = fn(1114).t.V68Fqz;
 obj3[fn(1075).CollectibleSearchItemType.PROFILE_FRAME] = fn(1114).t.ecTJkR;
 obj3[fn(1075).CollectibleSearchItemType.BUNDLE] = fn(1114).t.FYFpps;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let closure_14 = createStyles.createStyles((paddingBottom, paddingBottom2) => {
   obj = {
     scrollContent: { paddingBottom },
@@ -74,7 +74,7 @@ function SortSection(analyticsContext) {
   analyticsContext = analyticsContext.analyticsContext;
   onSetSort = undefined;
   let POPULARITY;
-  obj = analyticsContext(18421);
+  obj = analyticsContext(18536);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();
@@ -148,7 +148,7 @@ function SortSection(analyticsContext) {
     obj.value = value;
     return closure_1_8(analyticsContext(_undefined[14]).TableRadioRow, obj, value);
   });
-  return closure_8(analyticsContext(7013).TableRadioGroup, obj2);
+  return closure_8(analyticsContext(7109).TableRadioGroup, obj2);
 }
 function ItemTypeRow(itemType) {
   itemType = itemType.itemType;
@@ -239,7 +239,7 @@ export default function _default(analyticsContext) {
     filterState(useFilterState.getState().searchQuery);
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     const intl = util.intl;
-    AccessibilityAnnouncer.announce(intl.string(_modDef2606.x4qjXg));
+    AccessibilityAnnouncer.announce(intl.string(_modDef2669.x4qjXg));
   }, items1);
   let intl = tmp(tmp2[5]).intl;
   const stringResult = intl.string(analyticsContext(filterState[5]).t.UdhTtk);

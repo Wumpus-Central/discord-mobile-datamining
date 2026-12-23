@@ -57,7 +57,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
                 dependencyMap = 1;
                 c3 = 3;
                 c4 = 1;
-                const obj4 = { value: closure_0(7884).installConjureProjectForCollaborator(closure_0), done: false };
+                const obj4 = { value: closure_0(7982).installConjureProjectForCollaborator(closure_0), done: false };
                 return obj4;
               }
             } else if (1 === tmp7) {
@@ -89,10 +89,10 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
               return obj7;
             } else {
               dependencyMap = 0;
-              closure_0 = tmp3(15344);
+              closure_0 = tmp3(15460);
               c3 = 2;
               c4 = 1;
-              const obj8 = { value: closure_0(15343).refreshApplicationWidget(closure_129_1), done: false };
+              const obj8 = { value: closure_0(15459).refreshApplicationWidget(closure_129_1), done: false };
               return obj8;
             }
             c4 = 3;

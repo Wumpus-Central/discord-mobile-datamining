@@ -19,8 +19,11 @@ const obj = {
   [6]: "LIBDISCORE",
   CLIPS: 7,
   [7]: "CLIPS",
+  LABS: 8,
+  [8]: "LABS",
 };
 const obj2 = {
+  labs_feedback_bypass_timing_and_limits: { label: "Bypass Labs feedback timing and limits", category: obj.LABS },
   clips_ignore_platform_requirement: { label: "Ignore Clips platform requirement", category: obj.CLIPS },
   visual_effect_view_overrides: { label: "Blur view overrides for designers to test with", category: obj.OVERLAYS },
   obscure_blur_effect_explicit_content_enabled: {
@@ -168,5 +171,6 @@ export const CATEGORY_LABELS = {
   [obj.SHOP]: "Shop Toggles",
   [obj.LIBDISCORE]: "Libdiscore Toggles",
   [obj.CLIPS]: "Clips Toggles",
+  [obj.LABS]: "Labs Toggles",
 };
 export const toggles = obj2;

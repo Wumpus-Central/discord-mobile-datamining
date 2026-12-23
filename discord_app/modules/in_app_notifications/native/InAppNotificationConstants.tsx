@@ -1,10 +1,10 @@
 // discord_app/modules/in_app_notifications/native/InAppNotificationConstants.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1661 from "../../../../_runtime/metro/01661__.js";
+import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const obj = { duration: 220, easing: null };
-const Easing = _mod1661.Easing;
+const Easing = _mod1662.Easing;
 obj.easing = Easing.bezier(0.16, 1, 0.3, 1);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/InAppNotificationConstants.tsx");
 

@@ -40,10 +40,10 @@ function ConjureContentItem(widgetName) {
   c7 = undefined;
   const tmp = closure_8();
   let obj = dependencyMap;
-  closure_4 = fields(15327).useEmojiOverflowStyle("body-sm/normal");
-  let obj2 = fields(15327);
-  closure_5 = fields(15327).useEmojiOverflowStyle("body-xs/normal");
-  items = [fields(10970).ResolvedValueType.STRING];
+  closure_4 = fields(15443).useEmojiOverflowStyle("body-sm/normal");
+  let obj2 = fields(15443);
+  closure_5 = fields(15443).useEmojiOverflowStyle("body-xs/normal");
+  items = [fields(11084).ResolvedValueType.STRING];
   let iter = resolveFieldValue(fields.url, items);
   value = undefined;
   if (iter != null) {
@@ -52,18 +52,18 @@ function ConjureContentItem(widgetName) {
   c6 = value;
   let isSafeConjureItemUrlResult = !disableInteraction;
   if (!disableInteraction) {
-    isSafeConjureItemUrlResult = tmp2(10970).isSafeConjureItemUrl(value);
-    const tmp2Result = tmp2(10970);
+    isSafeConjureItemUrlResult = tmp2(11084).isSafeConjureItemUrl(value);
+    const tmp2Result = tmp2(11084);
   }
   c7 = isSafeConjureItemUrlResult;
   let fieldValue = null;
   if (slots.has("thumbnail")) {
-    const items1 = [tmp2(10970).ResolvedValueType.MEDIA];
+    const items1 = [tmp2(11084).ResolvedValueType.MEDIA];
     fieldValue = resolveFieldValue(fields.thumbnail, items1);
   }
-  const items2 = [fields(10970).ResolvedValueType.NUMBER];
+  const items2 = [fields(11084).ResolvedValueType.NUMBER];
   const iter2 = resolveFieldValue(fields.current, items2);
-  const items3 = [fields(10970).ResolvedValueType.NUMBER];
+  const items3 = [fields(11084).ResolvedValueType.NUMBER];
   const iter3 = resolveFieldValue(fields.max, items3);
   let isFiniteResult = null != iter2;
   if (isFiniteResult) {
@@ -79,14 +79,14 @@ function ConjureContentItem(widgetName) {
       if (Number.isFinite(iter3.value)) {
         num = 0;
         if (iter3.value > 0) {
-          num = tmp2(10970).resolveProgressPercentage(iter2, iter3);
-          const tmp2Result2 = tmp2(10970);
+          num = tmp2(11084).resolveProgressPercentage(iter2, iter3);
+          const tmp2Result2 = tmp2(11084);
         }
       }
     }
   }
-  const tmp9 = layout === fields(10973).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
-  const tmp10 = layout === fields(10973).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
+  const tmp9 = layout === fields(11087).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
+  const tmp10 = layout === fields(11087).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
   if (tmp10) {
     let singleThumbnail = tmp.gridThumbnail;
   } else if (tmp9) {
@@ -353,18 +353,18 @@ function ConjureContentItem(widgetName) {
     obj15.uri = fieldValue;
     obj.source = obj15;
     obj.style = singleThumbnail;
-    let tmp12 = closure_5(resolveFieldValue(6023), obj);
-    const tmp15 = resolveFieldValue(6023);
+    let tmp12 = closure_5(resolveFieldValue(6119), obj);
+    const tmp15 = resolveFieldValue(6119);
   } else {
     const obj16 = { style: singleThumbnail };
-    tmp12 = closure_5(tmp2(15328).ImageSkeleton, obj16);
+    tmp12 = closure_5(tmp2(15444).ImageSkeleton, obj16);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   list: { gap: nativeDefault.space.PX_16 },
   grid: null,

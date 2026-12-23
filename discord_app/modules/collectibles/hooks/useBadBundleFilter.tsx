@@ -21,18 +21,18 @@ export function useBadBundleFilter() {
       found = arr;
       if (0 !== arr.length) {
         found = arr.filter((product) => {
-          const obj = canUseShopDiscountsResult(8944);
+          const obj = canUseShopDiscountsResult(9058);
           if (obj2.isBundleProduct(product)) {
             if (!tmpResult.isFreeCollectiblesProduct(product)) {
               if (!obj.getProductPurchaseState(CollectiblesPurchaseStore, product).isPurchased) {
                 if (tmpResult5.isOrbsExclusiveProduct(product)) {
                   const obj3 = { product, hasShopDiscount };
-                  return null != canUseShopDiscountsResult(8433).getProductOrbPrice(obj3);
+                  return null != canUseShopDiscountsResult(8531).getProductOrbPrice(obj3);
                 } else {
                   const defaultPriceSetAssignmentPurchaseType =
-                    canUseShopDiscountsResult(8434).getDefaultPriceSetAssignmentPurchaseType(hasShopDiscount);
-                  const tmpResult7 = canUseShopDiscountsResult(8434);
-                  let result = canUseShopDiscountsResult(8434).extractPriceByPurchaseTypes(
+                    canUseShopDiscountsResult(8532).getDefaultPriceSetAssignmentPurchaseType(hasShopDiscount);
+                  const tmpResult7 = canUseShopDiscountsResult(8532);
+                  let result = canUseShopDiscountsResult(8532).extractPriceByPurchaseTypes(
                     product,
                     defaultPriceSetAssignmentPurchaseType,
                   );
@@ -61,10 +61,10 @@ export function useBadBundleFilter() {
                   }
                   return true;
                 }
-                tmpResult5 = canUseShopDiscountsResult(8433);
+                tmpResult5 = canUseShopDiscountsResult(8531);
               }
             }
-            tmpResult = canUseShopDiscountsResult(8434);
+            tmpResult = canUseShopDiscountsResult(8532);
           }
           return true;
         });

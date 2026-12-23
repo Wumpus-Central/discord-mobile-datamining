@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/controls/utils/useControlsHiddenPresentation.tsx
-import _mod1661 from "../../../../../../_runtime/metro/01661__.js";
-import _mod1714 from "../../../../../../_runtime/metro/01714__.js";
+import _mod1662 from "../../../../../../_runtime/metro/01662__.js";
+import _mod1715 from "../../../../../../_runtime/metro/01715__.js";
 import native from "../../../../../../discord_common/js/packages/design/native.tsx";
 import spring_spring from "../../../../../design/animation/reanimated/spring/spring.tsx";
 import VoicePanelConstants from "../../../VoicePanelConstants.tsx";
@@ -43,8 +43,8 @@ export default function useControlsHiddenPresentation(arg0, arg1) {
   useControlsHiddenPresentationTsx1.__closure = items1;
   useControlsHiddenPresentationTsx1.__workletHash = 4942752942914;
   useControlsHiddenPresentationTsx1.__initData = tmp4;
-  const animatedProps = _mod1661.useAnimatedProps(useControlsHiddenPresentationTsx1);
-  const items2 = [closure_5, spring_spring.withSpring, tmp3, arg1, obj, cleanUp, _mod1714.scheduleOnRN];
+  const animatedProps = _mod1662.useAnimatedProps(useControlsHiddenPresentationTsx1);
+  const items2 = [closure_5, spring_spring.withSpring, tmp3, arg1, obj, cleanUp, _mod1715.scheduleOnRN];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -76,6 +76,6 @@ export default function useControlsHiddenPresentation(arg0, arg1) {
   useControlsHiddenPresentationTsx2.__closure = items3;
   useControlsHiddenPresentationTsx2.__workletHash = 14159877281811;
   useControlsHiddenPresentationTsx2.__initData = tmp10;
-  const tmpResult = _mod1661;
-  return { hiddenProps: animatedProps, hiddenStyles: _mod1661.useAnimatedStyle(useControlsHiddenPresentationTsx2) };
+  const tmpResult = _mod1662;
+  return { hiddenProps: animatedProps, hiddenStyles: _mod1662.useAnimatedStyle(useControlsHiddenPresentationTsx2) };
 }

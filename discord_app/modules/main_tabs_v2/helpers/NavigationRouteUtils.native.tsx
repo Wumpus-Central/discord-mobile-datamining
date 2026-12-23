@@ -1,6 +1,6 @@
 // discord_app/modules/main_tabs_v2/helpers/NavigationRouteUtils.native.tsx
-import v1 from "../../../../_runtime/01272_v1.js";
-import Link from "../../../../_runtime/01509_Link.js";
+import v1 from "../../../../_runtime/01273_v1.js";
+import Link from "../../../../_runtime/01510_Link.js";
 import RootNavigationRef from "../RootNavigationRef.native.tsx";
 import Types from "../Types.tsx";
 import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
@@ -270,7 +270,7 @@ export function navigateToChannel(openChannel) {
   return false;
 }
 export function navigateToRootTab(drawerOpen) {
-  const rootNavigationRef = icymiScreen(5445).getRootNavigationRef();
+  const rootNavigationRef = icymiScreen(5542).getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -289,24 +289,24 @@ export function navigateToRootTab(drawerOpen) {
             const obj2 = { screen, params: null };
             const obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             obj2.params = obj3;
-            const rootNavigationRef1 = tmp(5445).getRootNavigationRef();
+            const rootNavigationRef1 = tmp(5542).getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp3) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: null, params: null };
-                  const tmpResult3 = tmp(5446);
+                  const tmpResult3 = tmp(5543);
                   const _HermesInternal = HermesInternal;
-                  obj4.key = "tabs-" + tmp(1272).v4();
+                  obj4.key = "tabs-" + tmp(1273).v4();
                   obj4.params = obj2;
                   items = [obj4];
                   const items1 = [];
-                  const tmpResult4 = tmp(1272);
+                  const tmpResult4 = tmp(1273);
                   HermesBuiltin.arraySpread(
                     modalRoutesAboveMain(rootState.routes),
                     HermesBuiltin.arraySpread(tmpResult3.wrapRouteForRootNavigator(items), 0),
                   );
-                  const CommonActions2 = tmp(1509).CommonActions;
+                  const CommonActions2 = tmp(1510).CommonActions;
                   const obj5 = {};
                   const merged = Object.assign(rootState);
                   obj5.routes = items1;
@@ -318,9 +318,9 @@ export function navigateToRootTab(drawerOpen) {
                 }
               }
             }
-            const tmpResult = tmp(5445);
+            const tmpResult = tmp(5542);
           } else {
-            let CommonActions = tmp(1509).CommonActions;
+            let CommonActions = tmp(1510).CommonActions;
             const obj6 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             rootNavigationRef.dispatch(CommonActions.setParams(obj6));
           }
@@ -746,7 +746,7 @@ export function getOpenModalKey() {
 export function useOpenModalKey() {
   let tmp = _slicedToArray(
     closure_5(() => {
-      const rootNavigationRef = closure_0(5445).getRootNavigationRef();
+      const rootNavigationRef = closure_0(5542).getRootNavigationRef();
       let tmp;
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -781,7 +781,7 @@ export function useOpenModalKey() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5445).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5542).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -808,7 +808,7 @@ export function useOpenModalKey() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5445);
+        const obj = closure_0(5542);
       });
     }
   }, []);
@@ -830,7 +830,7 @@ export function getCurrentNavigationRouteName() {
 export function useCurrentNavigationRouteName() {
   let tmp = _slicedToArray(
     closure_5(() => {
-      const rootNavigationRef = closure_0(5445).getRootNavigationRef();
+      const rootNavigationRef = closure_0(5542).getRootNavigationRef();
       let tmp;
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -851,7 +851,7 @@ export function useCurrentNavigationRouteName() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5445).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5542).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -864,7 +864,7 @@ export function useCurrentNavigationRouteName() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5445);
+        const obj = closure_0(5542);
       });
     }
   }, []);

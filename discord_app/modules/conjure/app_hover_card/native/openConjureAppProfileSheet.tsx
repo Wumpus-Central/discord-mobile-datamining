@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/app_hover_card/native/openConjureAppProfileSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02127_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import utils_FunctionUtils from "../../../../../discord_common/js/shared/utils/FunctionUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -10,7 +10,7 @@ import ConjureSharedProjectStore from "../../share/ConjureSharedProjectStore.tsx
 
 require = fn;
 function openSheet(applicationId, guildId, ticket, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12710, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12825, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,
@@ -122,7 +122,7 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
       }
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12710, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12825, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,

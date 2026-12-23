@@ -1,6 +1,6 @@
 // discord_app/modules/premium/gifting/PremiumGiftingConstants.tsx
 import PremiumConstants from "../PremiumConstants.tsx";
-import _modDef2934 from "PremiumGifting.messages.js";
+import _modDef2997 from "PremiumGifting.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 ({
@@ -20,16 +20,16 @@ import size from "../../../../_runtime/metro/00002__.js";
 const result = size.fileFinishedImporting("modules/premium/gifting/PremiumGiftingConstants.tsx");
 
 export const GIFT_STYLE_DESCRIPTIONS = {
-  [SNOWGLOBE]: _modDef2934.M6cPwB,
-  [BOX]: _modDef2934.B9XqQk,
-  [CUP]: _modDef2934["6dCq/u"],
-  [STANDARD_BOX]: _modDef2934.GzPel1,
-  [CAKE]: _modDef2934.AJ4iir,
-  [CHEST]: _modDef2934.P5keo3,
-  [COFFEE]: _modDef2934.w84vET,
-  [SEASONAL_STANDARD_BOX]: _modDef2934["vd1fu/"],
-  [SEASONAL_CAKE]: _modDef2934.aubYGR,
-  [SEASONAL_CHEST]: _modDef2934.vjxYqU,
-  [SEASONAL_COFFEE]: _modDef2934.bHuJLa,
-  [NITROWEEN_STANDARD]: _modDef2934["+HMF8k"],
+  [SNOWGLOBE]: _modDef2997.M6cPwB,
+  [BOX]: _modDef2997.B9XqQk,
+  [CUP]: _modDef2997["6dCq/u"],
+  [STANDARD_BOX]: _modDef2997.GzPel1,
+  [CAKE]: _modDef2997.AJ4iir,
+  [CHEST]: _modDef2997.P5keo3,
+  [COFFEE]: _modDef2997.w84vET,
+  [SEASONAL_STANDARD_BOX]: _modDef2997["vd1fu/"],
+  [SEASONAL_CAKE]: _modDef2997.aubYGR,
+  [SEASONAL_CHEST]: _modDef2997.vjxYqU,
+  [SEASONAL_COFFEE]: _modDef2997.bHuJLa,
+  [NITROWEEN_STANDARD]: _modDef2997["+HMF8k"],
 };

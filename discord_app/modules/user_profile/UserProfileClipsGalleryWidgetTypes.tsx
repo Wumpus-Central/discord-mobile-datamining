@@ -1,5 +1,5 @@
 // discord_app/modules/user_profile/UserProfileClipsGalleryWidgetTypes.tsx
-import _modDef1347 from "../../../_runtime/metro/01347__.js";
+import _modDef1348 from "../../../_runtime/metro/01348__.js";
 import WidgetType from "../../../discord_common/js/shared/shared-constants/WidgetType.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -63,7 +63,7 @@ prototype["isEqual"] = function isEqual(getUploadedClips) {
   if (tmp) {
     const self = this;
     const uploadedClips = this.getUploadedClips();
-    tmp = _modDef1347(uploadedClips, getUploadedClips.getUploadedClips());
+    tmp = _modDef1348(uploadedClips, getUploadedClips.getUploadedClips());
   }
   return tmp;
 };

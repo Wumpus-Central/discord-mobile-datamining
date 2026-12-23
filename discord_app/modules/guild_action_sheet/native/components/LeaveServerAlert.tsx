@@ -33,12 +33,12 @@ export default function LeaveServerAlert(guild) {
   };
   const intl3 = tmp2(1114).intl;
   obj4.text = intl3.string(guild(1114).t.p89ACt);
-  items = [closure_4(guild(5753).AlertActionButton, obj4, "confirm")];
+  items = [closure_4(guild(5849).AlertActionButton, obj4, "confirm")];
   const obj5 = { variant: "secondary", text: null };
   const intl4 = tmp2(1114).intl;
   obj5.text = intl4.string(guild(1114).t.gm1Vej);
-  items[1] = closure_4(guild(5753).AlertActionButton, obj5, "cancel");
+  items[1] = closure_4(guild(5849).AlertActionButton, obj5, "cancel");
   obj3.children = items;
-  obj.actions = closure_5(guild(5753).AlertActions, obj3);
-  return closure_4(guild(5753).AlertModal, obj);
+  obj.actions = closure_5(guild(5849).AlertActions, obj3);
+  return closure_4(guild(5849).AlertModal, obj);
 }

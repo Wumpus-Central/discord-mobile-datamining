@@ -155,12 +155,12 @@ prototype["finish"] = function finish() {
     return self.summary;
   }
 };
-prototype["isPresent"] = function isPresent(item) {
+prototype["isPresent"] = function isPresent(arg0) {
   const voiceStateUsers = this.voiceStateUsers;
-  let hasItem = voiceStateUsers.has(item);
+  let hasItem = voiceStateUsers.has(arg0);
   if (!hasItem) {
     const connectedUsers = this.connectedUsers;
-    hasItem = connectedUsers.has(item);
+    hasItem = connectedUsers.has(arg0);
   }
   return hasItem;
 };

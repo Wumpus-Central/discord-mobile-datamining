@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/chat/conjureChatConnection.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import conjureAgentReaction from "conjureAgentReaction.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
 import conjureProjectSockets from "../connection/conjureProjectSockets.tsx";
@@ -64,6 +64,13 @@ let obj = {
       ({ id: obj2.id, active_turn_id: obj2.activeTurnId, disposition: obj2.disposition } = disposition);
       DispatcherDefault.dispatch(obj3);
     }
+  },
+  setup_request_canceled(id, projectId) {
+    DispatcherDefault.dispatch({
+      type: "CONJURE_CHAT_SETUP_REQUEST_CANCELED",
+      projectId: projectId.projectId,
+      id: id.id,
+    });
   },
   message_cancelled(id, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_CHAT_MESSAGE_CANCELLED", projectId: projectId.projectId, id: id.id });
@@ -145,7 +152,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4434["913RMa"]);
+      const stringResult = intl.string(_modDef4497["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -268,7 +275,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4434["0+RUWx"]);
+      const stringResult = intl.string(_modDef4497["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;

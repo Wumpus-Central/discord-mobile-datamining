@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/identity/requestConjureAppCover.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4434 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
 import ConjureConnectionStore from "../connection/ConjureConnectionStore.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -9,5 +9,5 @@ const result = size.fileFinishedImporting("modules/conjure/identity/requestConju
 
 export default function requestConjureAppCover(arg0) {
   const intl = util.intl;
-  return sendUserMessage(arg0, intl.string(_modDef4434.tMXUiV));
+  return sendUserMessage(arg0, intl.string(_modDef4497.tMXUiV));
 }

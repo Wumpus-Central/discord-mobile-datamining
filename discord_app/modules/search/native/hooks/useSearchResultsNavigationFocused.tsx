@@ -1,5 +1,5 @@
 // discord_app/modules/search/native/hooks/useSearchResultsNavigationFocused.tsx
-import Link from "../../../../../_runtime/01509_Link.js";
+import Link from "../../../../../_runtime/01510_Link.js";
 import NavigationRouteUtils from "../../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import useChatLayoutDefault from "../../../chat/native/useChatLayout.tsx";
 import SwipeForMemberListContext from "../../../main_tabs_v2/native/channel/SwipeForMemberListContext.tsx";

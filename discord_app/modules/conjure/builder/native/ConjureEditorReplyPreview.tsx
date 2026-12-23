@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/builder/native/ConjureEditorReplyPreview.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1661 from "../../../../../_runtime/metro/01661__.js";
-import _modDef4434 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
+import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
 import shared from "../../../../design/shared.tsx";
 import conjureMentions from "../../chat/conjureMentions.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -13,12 +13,12 @@ function ReplyBubble(onPress) {
   const summary = onPress.summary;
   const tmp = closure_7();
   items = [summary.text];
-  const conjureMentionNames = summary(19465).useConjureMentionNames(summary.text);
+  const conjureMentionNames = summary(19580).useConjureMentionNames(summary.text);
   const effect = noop.useEffect(() => {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(conjureMentions.withConjureMentionNames(summary.text), "polite");
   }, items);
-  const obj2 = { entering: summary(1661).FadeIn, exiting: summary(1661).FadeOut, style: tmp.bubble, children: null };
+  const obj2 = { entering: summary(1662).FadeIn, exiting: summary(1662).FadeOut, style: tmp.bubble, children: null };
   const obj3 = {
     variant: "surface-highest",
     border: "subtle",
@@ -30,14 +30,14 @@ function ReplyBubble(onPress) {
     children: null,
   };
   const intl = summary(1114).intl;
-  obj3.accessibilityHint = intl.string(_modDef4434.Xgqbtc);
-  obj3.children = jsx(summary(5827).Text, {
+  obj3.accessibilityHint = intl.string(_modDef4497.Xgqbtc);
+  obj3.children = jsx(summary(5923).Text, {
     variant: "body-md/normal",
     color: "text-default",
     lineClamp: 2,
     children: conjureMentionNames,
   });
-  obj2.children = jsx(summary(6926).Card, {
+  obj2.children = jsx(summary(7022).Card, {
     variant: "surface-highest",
     border: "subtle",
     radius: 12,
@@ -47,15 +47,15 @@ function ReplyBubble(onPress) {
     accessibilityHint: null,
     children: null,
   });
-  return jsx(_modDef1661.View, {
-    entering: summary(1661).FadeIn,
-    exiting: summary(1661).FadeOut,
+  return jsx(_modDef1662.View, {
+    entering: summary(1662).FadeIn,
+    exiting: summary(1662).FadeOut,
     style: tmp.bubble,
     children: null,
   });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { bubble: null, card: null };
 const rect = {
   position: "absolute",

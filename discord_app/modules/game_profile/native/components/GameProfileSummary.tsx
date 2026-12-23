@@ -11,9 +11,9 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = { container: { flexDirection: "column", overflow: "hidden" }, descriptionText: null, measurement: null };
-const PlatformUtils = fn(1382);
+const PlatformUtils = fn(1383);
 let num = 0;
 if (PlatformUtils.isIOS()) {
   num = nativeDefault.space.PX_4;

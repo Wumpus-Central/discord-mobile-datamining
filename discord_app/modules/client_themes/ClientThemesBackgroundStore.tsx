@@ -177,7 +177,7 @@ function handleUserSettingsProtoStoreUpdate() {
   }
 }
 const dependencyMap = fn(1243).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5324).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5421).HexagonCampaignPerk;
 const SystemThemeState = fn(1197).SystemThemeState;
 let closure_13 = true;
 let c14 = false;

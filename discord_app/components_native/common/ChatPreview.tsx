@@ -40,11 +40,11 @@ const NativeChatUtilsDefault = NativeChatUtils;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const RowGeneratorConstants = fn(8489);
+const RowGeneratorConstants = fn(8587);
 ({ Changeset: closure_10, RowType: closure_11, SeparatorType: closure_12 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj2 = {
   chat: { flex: 1, overflow: "hidden" },
   containerInner: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
@@ -285,9 +285,9 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: "GuildBasicChannels",
-          scrollPosition: null,
-          focusTargetId: null,
+          animated: "flex",
+          scrollPosition: "column",
+          focusTargetId: 12,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -322,12 +322,12 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12362).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(12476).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(12362);
-          applyArgumentsResult(5867).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
+          const obj = applyArgumentsResult(12476);
+          applyArgumentsResult(5963).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
     };
@@ -360,14 +360,14 @@ class ChatPreviewBase extends PureComponent {
           channel = channel.getChannel(arg1);
           if (null != channel) {
             const obj2 = { source, navigationReplace: true };
-            applyArgumentsResult(5867).transitionToThread(channel, obj2);
-            const obj = applyArgumentsResult(5867);
+            applyArgumentsResult(5963).transitionToThread(channel, obj2);
+            const obj = applyArgumentsResult(5963);
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
         messageChannel: "&Agrave;",
-        selectedChannelId: "absolute",
-        tapLinkData: null,
+        selectedChannelId: "bun typecheck && bun lint",
+        tapLinkData: "bun run build",
       };
       channel = applyArgumentsResult.props.channel;
       obj2.messageChannel = channel;
@@ -645,18 +645,18 @@ prototype["render"] = function render() {
   tmp14 = tmp6Result;
   tmp6Result2 = state(common_SafeAreaView.SafeAreaPaddingView, obj9);
 };
-ChatPreviewBase.contextType = fn(5332).ThemeContext;
+ChatPreviewBase.contextType = fn(5429).ThemeContext;
 ChatPreviewBase.defaultProps = { withSafeArea: true };
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/ChatPreview.tsx");
 
 export function ChatPreview(channelId) {
   channelId = channelId.channelId;
-  const InlineAttachmentMedia = channelId(5127).InlineAttachmentMedia;
+  const InlineAttachmentMedia = channelId(5224).InlineAttachmentMedia;
   const setting = InlineAttachmentMedia.useSetting();
-  const InlineEmbedMedia = channelId(5127).InlineEmbedMedia;
+  const InlineEmbedMedia = channelId(5224).InlineEmbedMedia;
   const setting1 = InlineEmbedMedia.useSetting();
-  const RenderEmbeds = channelId(5127).RenderEmbeds;
+  const RenderEmbeds = channelId(5224).RenderEmbeds;
   const setting2 = RenderEmbeds.useSetting();
   items = [AccessibilityStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => roleStyle.roleStyle);
@@ -664,10 +664,10 @@ export function ChatPreview(channelId) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
-  const isChannelSpoilerGated = channelId(5998).useIsChannelSpoilerGated(stateFromStores1);
-  const obj3 = channelId(5998);
-  const isChannelContentGated = channelId(5970).useIsChannelContentGated(stateFromStores1);
-  const obj4 = channelId(5970);
+  const isChannelSpoilerGated = channelId(6094).useIsChannelSpoilerGated(stateFromStores1);
+  const obj3 = channelId(6094);
+  const isChannelContentGated = channelId(6066).useIsChannelContentGated(stateFromStores1);
+  const obj4 = channelId(6066);
   const items2 = [ActionSheetStore];
   const obj6 = {};
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => null != content.getContent());

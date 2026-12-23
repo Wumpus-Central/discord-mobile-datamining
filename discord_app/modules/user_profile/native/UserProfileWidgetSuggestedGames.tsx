@@ -7,17 +7,17 @@ import GameCoverImageDefault from "GameCoverImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
-const AccessibilityAnnouncer2 = trackUserProfileEditAction(5308);
-const UserProfileAnalyticsUtils = trackUserProfileEditAction(8978);
-const WidgetUtils = trackUserProfileEditAction(10914);
+const AccessibilityAnnouncer2 = trackUserProfileEditAction(5405);
+const UserProfileAnalyticsUtils = trackUserProfileEditAction(9092);
+const WidgetUtils = trackUserProfileEditAction(11027);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_7 = fn(8863).TrackUserProfileEditActions;
+let closure_7 = fn(8977).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5299);
+const createStyles = fn(5396);
 let obj = {
   container: {
     marginTop: nativeDefault.space.PX_16,
