@@ -1,8 +1,8 @@
-// === Module 16319: GameRelationshipStoreHooks ===
+// === Module 16321: GameRelationshipStoreHooks ===
 
-// Module 16319 (GameRelationshipStoreHooks)
+// Module 16321 (GameRelationshipStoreHooks)
 import _slicedToArray from "module_32" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10015 */;
 
 const require = globalThis.__r;
 

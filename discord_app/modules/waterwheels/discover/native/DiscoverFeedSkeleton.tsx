@@ -1,14 +1,14 @@
-// === Module 19053: DiscoverFeedSkeleton ===
+// === Module 19055: DiscoverFeedSkeleton ===
 
-// Module 19053 (DiscoverFeedSkeleton)
+// Module 19055 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import _modDef7088 from "module_7088" /* 7088 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import _modDef7090 from "module_7090" /* 7090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const require = globalThis.__r;
 
@@ -16,8 +16,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = nativeDefault.space.PX_192 - fn(19025).DISCOVER_SHORT_WINDOW_ART_DELTA;
-const createStyles = fn(5396);
+const diff = nativeDefault.space.PX_192 - fn(19027).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const createStyles = fn(5398);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, shortArt: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };
 obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
@@ -192,11 +192,11 @@ export default function DiscoverFeedSkeleton() {
     obj13.start = { x: 0, y: 0 };
     obj13.end = { x: 1, y: 0 };
     obj13.style = tmp.gradient;
-    obj11.children = closure_7(tmp4(5950), obj13);
+    obj11.children = closure_7(tmp4(5952), obj13);
     tmp19Result = closure_7(tmp4(1662).View, obj11);
   }
   obj10.children = tmp19Result;
   obj9.children = closure_7(closure_5, obj10);
-  obj8.children = closure_7(_modDef7088, obj9);
+  obj8.children = closure_7(_modDef7090, obj9);
   return closure_7(closure_5, obj8);
 };

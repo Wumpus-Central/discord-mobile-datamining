@@ -1,8 +1,8 @@
-// === Module 9343: PermissionsConstants ===
+// === Module 9345: PermissionsConstants ===
 
-// Module 9343 (PermissionsConstants)
+// Module 9345 (PermissionsConstants)
 import Constants from "Constants" /* 1071 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5255 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import "BigFlagUtils";
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

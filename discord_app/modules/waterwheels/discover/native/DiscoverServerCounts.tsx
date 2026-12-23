@@ -1,17 +1,17 @@
-// === Module 19026: DiscoverServerCounts ===
+// === Module 19028: DiscoverServerCounts ===
 
-// Module 19026 (DiscoverServerCounts)
+// Module 19028 (DiscoverServerCounts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import Text_Text from "Text/Text" /* 5923 */;
+import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { counts: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, count: null, countText: null, dot: null, onlineDot: null, memberDot: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.count = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, flexShrink: 1, minWidth: 0 };

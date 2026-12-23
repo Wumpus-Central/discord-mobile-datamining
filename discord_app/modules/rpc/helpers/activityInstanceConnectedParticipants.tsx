@@ -1,18 +1,18 @@
-// === Module 16852: activityInstanceConnectedParticipants ===
+// === Module 16854: activityInstanceConnectedParticipants ===
 
-// Module 16852 (activityInstanceConnectedParticipants)
-import transformUserDefault from "transformUser" /* 7957 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+// Module 16854 (activityInstanceConnectedParticipants)
+import transformUserDefault from "transformUser" /* 7959 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const Constants = fn(6081);
+const Constants = fn(6083);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 let obj = { [RPC_SCOPE_CONFIG.ANY]: items };
 items = [RPC_AUTHENTICATED_SCOPE];
-const CONTEXT_MENU_ICON_NAMES = fn(16853);
+const CONTEXT_MENU_ICON_NAMES = fn(16855);
 const rPCEvent = CONTEXT_MENU_ICON_NAMES.createRPCEvent(fn(1071).RPCEvents.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE, {
   scope: obj,
   handler() {
@@ -25,12 +25,12 @@ const rPCEvent = CONTEXT_MENU_ICON_NAMES.createRPCEvent(fn(1071).RPCEvents.ACTIV
         const obj = { participants: [] };
         let obj2 = obj;
       } else {
-        embeddedActivityLocationGuildId = embeddedActivityLocationGuildId(5318).getEmbeddedActivityLocationGuildId(currentEmbeddedActivity.location);
-        const obj4 = embeddedActivityLocationGuildId(5318);
-        embeddedActivityLocationChannelId = embeddedActivityLocationGuildId(5318).getEmbeddedActivityLocationChannelId(currentEmbeddedActivity.location);
+        embeddedActivityLocationGuildId = embeddedActivityLocationGuildId(5320).getEmbeddedActivityLocationGuildId(currentEmbeddedActivity.location);
+        const obj4 = embeddedActivityLocationGuildId(5320);
+        embeddedActivityLocationChannelId = embeddedActivityLocationGuildId(5320).getEmbeddedActivityLocationChannelId(currentEmbeddedActivity.location);
         obj2 = { participants: null };
         const _Array = Array;
-        const obj5 = embeddedActivityLocationGuildId(5318);
+        const obj5 = embeddedActivityLocationGuildId(5320);
         obj2.participants = Array.from(currentEmbeddedActivity.userIds, (arg0) => {
           user = user.getUser(arg0);
           if (null != user) {

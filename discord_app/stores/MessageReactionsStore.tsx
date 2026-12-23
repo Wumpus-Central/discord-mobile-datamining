@@ -1,12 +1,12 @@
-// === Module 8626: MessageReactionsStore ===
+// === Module 8628: MessageReactionsStore ===
 
-// Module 8626 (MessageReactionsStore)
+// Module 8628 (MessageReactionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8627 */;
-import LurkingStore from "LurkingStore" /* 5329 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8629 */;
+import LurkingStore from "LurkingStore" /* 5331 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 
 function handleReaction(userId) {

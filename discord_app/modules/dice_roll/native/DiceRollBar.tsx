@@ -1,21 +1,21 @@
-// === Module 13795: DiceRollBar ===
+// === Module 13797: DiceRollBar ===
 
-// Module 13795 (DiceRollBar)
+// Module 13797 (DiceRollBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
+import timing_timing from "timing/timing" /* 5951 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(13445).useDiceRollState;
+const useDiceRollState = fn(13447).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { animatedContainer: { overflow: "hidden" }, container: { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: 8, gap: 12, borderTopWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function DiceRollBarTsx1(){let[useReducedMotion,height,opacity,withTiming,ANIMATION_DURATION_MS,DECELERATED_EASING]=this.__closure;if(useReducedMotion){return{height:height.get(),opacity:opacity.get()};}return{height:withTiming(height.get(),{duration:ANIMATION_DURATION_MS,easing:DECELERATED_EASING}),opacity:withTiming(opacity.get(),{duration:ANIMATION_DURATION_MS,easing:DECELERATED_EASING})};})" };
@@ -135,15 +135,15 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13796).getBarText(flag, tmp2.results);
+    const barText = tmp3(13798).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;
     const obj6 = { style: tmp.container, children: null };
-    const obj7 = { style: tmp23, children: closure_7(tmp3(8952).DiceIcon, { size: "md" }) };
+    const obj7 = { style: tmp23, children: closure_7(tmp3(8954).DiceIcon, { size: "md" }) };
     const items8 = [closure_7(_modDef1662.View, obj7), ];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: barText };
-    items8[1] = closure_7(tmp3(5923).Text, obj8);
+    items8[1] = closure_7(tmp3(5925).Text, obj8);
     obj6.children = items8;
     obj5.children = closure_8(c4, obj6);
     return closure_7(_modDef1662.View, obj5);

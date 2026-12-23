@@ -1,15 +1,15 @@
-// === Module 11285: ConjureNativeMarkdownTable ===
+// === Module 11287: ConjureNativeMarkdownTable ===
 
-// Module 11285 (ConjureNativeMarkdownTable)
+// Module 11287 (ConjureNativeMarkdownTable)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
-import ActionSheet from "ActionSheet" /* 7874 */;
-import conjureMarkup from "conjureMarkup" /* 11170 */;
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11284 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
+import ActionSheet from "ActionSheet" /* 7876 */;
+import conjureMarkup from "conjureMarkup" /* 11172 */;
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11286 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -99,7 +99,7 @@ function ExpandedTableSheet(table) {
   const obj = { header: null, children: null };
   const obj2 = { title: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4497.l4EE7R);
+  obj2.title = intl.string(_modDef4499.l4EE7R);
   obj.header = metroImportDefault(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
   const obj3 = { style: tmp.sheetContent, children: null };
   const obj4 = { style: tmp.container, children: metroImportDefault(hasOwnProperty, { horizontal: true, nestedScrollEnabled: true, showsHorizontalScrollIndicator: true, persistentScrollbar: true, contentContainerStyle: tmp.scrollContent, children: metroImportDefault(NativeTableGrid, { table: table.table, expanded: true }) }) };
@@ -112,7 +112,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { allowList: false, allowHeading: false, allowLinks: true };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { position: "relative", borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, overflow: "hidden" }, scrollContent: { minWidth: "100%" }, table: { minWidth: "100%" }, headerRow: null, bodyRow: null, bodyRowLast: null, cell: null, expandedCell: null, expandAction: null, sheetContent: null, alignLeft: null, alignCenter: null, alignRight: null };
 let obj3 = { position: "relative", borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, overflow: "hidden" };
 obj2.headerRow = { flexDirection: "row", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED };
@@ -162,10 +162,10 @@ export default function ConjureNativeMarkdownTable(table) {
     tmp11Result = null;
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: null };
-      const obj4 = { icon: closure_7(table(11286).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: null };
+      const obj4 = { icon: closure_7(table(11288).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: null };
       const intl = table(1114).intl;
-      obj4.accessibilityLabel = intl.string(_modDef4497.y0gNwM);
-      obj3.children = closure_7(table(8271).IconButton, obj4);
+      obj4.accessibilityLabel = intl.string(_modDef4499.y0gNwM);
+      obj3.children = closure_7(table(8273).IconButton, obj4);
       tmp11Result = closure_7(closure_6, obj3);
     }
   }

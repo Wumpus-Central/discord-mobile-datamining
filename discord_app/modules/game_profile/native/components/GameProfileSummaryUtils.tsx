@@ -1,6 +1,6 @@
-// === Module 9696: GameProfileSummaryUtils ===
+// === Module 9698: GameProfileSummaryUtils ===
 
-// Module 9696 (GameProfileSummaryUtils)
+// Module 9698 (GameProfileSummaryUtils)
 import size from "module_2" /* 2 */;
 
 const re0 = /[\n\r]+$/;

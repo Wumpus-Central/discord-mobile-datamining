@@ -1,21 +1,21 @@
-// === Module 5248: ChannelStore ===
+// === Module 5250: ChannelStore ===
 
-// Module 5248 (ChannelStore)
+// Module 5250 (ChannelStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
-import ChannelReaderDefault from "ChannelReader" /* 5296 */;
-import deserializeChannels from "deserializeChannels" /* 5297 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5298 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
+import ChannelReaderDefault from "ChannelReader" /* 5298 */;
+import deserializeChannels from "deserializeChannels" /* 5299 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5300 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5249 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const deserializeChannelsDefault = deserializeChannels;
@@ -41,7 +41,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               closure_17.log("load returned null; early returning (guild: " + guild_id + ", database: " + databaseResult + ")");
             } else {
               [arr, tmp41] = result;
-              tmp4(5297)(arr);
+              tmp4(5299)(arr);
               if (Full !== tmp2.Basic) {
                 closure_34 = closure_34 + 1;
               }
@@ -500,10 +500,10 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5251);
+const ChannelRecord = fn(5253);
 ({ createChannelRecordFromServer: closure_6, isPrivate: metroImportDefault, GUILD_CHANNEL_TYPES: closure_8, THREAD_CHANNEL_TYPES: closure_9, ALL_CHANNEL_TYPES: closure_10, castChannelRecord: closure_11 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5254).ChannelFlags;
+const ChannelFlags = fn(5256).ChannelFlags;
 let closure_17 = new LoggerDefault("ChannelStore");
 let closure_18 = {};
 let dependencyMap2 = {};
@@ -553,7 +553,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_31;
-      return tmp(5295).tryLoadOrResetCacheGatewayAsync("loadChannels", asyncGeneratorStep(async () => {
+      return tmp(5297).tryLoadOrResetCacheGatewayAsync("loadChannels", asyncGeneratorStep(async () => {
         if (c7 === 2) {
           c7 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");

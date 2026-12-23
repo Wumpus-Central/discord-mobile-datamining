@@ -1,9 +1,9 @@
-// === Module 14396: useShowBadgeProgress ===
+// === Module 14398: useShowBadgeProgress ===
 
-// Module 14396 (useShowBadgeProgress)
+// Module 14398 (useShowBadgeProgress)
 import initialize from "initialize" /* 504 */;
-import BadgeUtils from "BadgeUtils" /* 14390 */;
-import ConsentStore from "ConsentStore" /* 6074 */;
+import BadgeUtils from "BadgeUtils" /* 14392 */;
+import ConsentStore from "ConsentStore" /* 6076 */;
 
 require = fn;
 const Consents = fn(1071).Consents;

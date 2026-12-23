@@ -1,6 +1,6 @@
-// === Module 5835: haptics/HapticFeedbackTypes ===
+// === Module 5837: haptics/HapticFeedbackTypes ===
 
-// Module 5835 (haptics/HapticFeedbackTypes)
+// Module 5837 (haptics/HapticFeedbackTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/haptics/HapticFeedbackTypes.tsx");

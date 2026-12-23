@@ -1,22 +1,22 @@
-// === Module 13920: GameServerActionCreators ===
+// === Module 13922: GameServerActionCreators ===
 
-// Module 13920 (GameServerActionCreators)
+// Module 13922 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import StoreUtils from "StoreUtils" /* 6153 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8694 */;
-import GameServerMocks from "GameServerMocks" /* 13922 */;
-import GameServerStatus from "GameServerStatus" /* 13923 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13925 */;
+import StoreUtils from "StoreUtils" /* 6155 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8696 */;
+import GameServerMocks from "GameServerMocks" /* 13924 */;
+import GameServerStatus from "GameServerStatus" /* 13925 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13927 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13921 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13923 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GAME_SERVER_COLLECTION_ID = fn(8697).GAME_SERVER_COLLECTION_ID;
+const GAME_SERVER_COLLECTION_ID = fn(8699).GAME_SERVER_COLLECTION_ID;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);
@@ -228,7 +228,7 @@ export function optimisticallyMarkGameServerResizing(arg0) {
   const gameServers = OwnedGameServersStore.getGameServers();
   const found = gameServers.find((subscription_id) => subscription_id.subscription_id === closure_0);
   if (null != found) {
-    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "body-sm/normal" };
+    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "row" };
     const obj3 = {};
     const merged = Object.assign(found);
     obj3.status = GameServerStatus.GameServerStatus.STARTING;
@@ -243,7 +243,7 @@ export function updateMyGameServerName(arg0, name) {
   if (null == found) {
     let resolved = Promise.resolve();
   } else {
-    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "body-sm/normal" };
+    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "row" };
     const obj3 = {};
     const merged = Object.assign(found);
     obj3.name = name;
@@ -304,7 +304,7 @@ export function wakeMyGameServer(arg0) {
   const gameServers = OwnedGameServersStore.getGameServers();
   const found = gameServers.find((id) => id.id === closure_0);
   if (null != found) {
-    let obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "body-sm/normal" };
+    let obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "row" };
     let obj3 = {};
     let merged = Object.assign(found);
     obj3.status = require("GameServerStatus").GameServerStatus.STARTING;
@@ -317,10 +317,10 @@ export function wakeMyGameServer(arg0) {
   return HTTP.post({ url: constants.GAME_SERVER_ME_WAKE(arg0), rejectWithError: true }).then((body) => {
     body = body.body;
     let tmp3 = body;
-    if (body.status === closure_0(13923).GameServerStatus.SLEEPING) {
+    if (body.status === closure_0(13925).GameServerStatus.SLEEPING) {
       const obj2 = {};
       const merged = Object.assign(body);
-      obj2.status = closure_0(13923).GameServerStatus.STARTING;
+      obj2.status = closure_0(13925).GameServerStatus.STARTING;
       tmp3 = obj2;
     }
     const obj3 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: tmp3 };

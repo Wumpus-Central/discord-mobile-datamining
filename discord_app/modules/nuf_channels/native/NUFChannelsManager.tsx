@@ -1,22 +1,22 @@
-// === Module 9323: NUFChannelsManager ===
+// === Module 9325: NUFChannelsManager ===
 
-// Module 9323 (NUFChannelsManager)
+// Module 9325 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
-import RootNavigationRef from "RootNavigationRef" /* 5542 */;
-import UserUtils from "UserUtils" /* 5596 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
+import RootNavigationRef from "RootNavigationRef" /* 5544 */;
+import UserUtils from "UserUtils" /* 5598 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5315).GuildMemberFlags;
+const GuildMemberFlags = fn(5317).GuildMemberFlags;
 const WATERWHEELS = fn(1072).WATERWHEELS;
 let c10 = "2020_02_nuf_channels";
 let c11 = "2020_02_nuf_voice_channels";
@@ -86,7 +86,7 @@ class NUFChannelsManager extends tmp2 {
               const tmpResult4 = UserUtils;
             }
             if (isNewUserResult) {
-              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9324, dependencyMap.paths), "NUFChannelsActionSheet");
+              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9326, dependencyMap.paths), "NUFChannelsActionSheet");
               const Storage2 = Storage3.Storage;
               const result = Storage2.set(c10, true);
             }
@@ -101,8 +101,8 @@ class NUFChannelsManager extends tmp2 {
       value = Storage.get(closure_1_11);
       let isNewUserResult = !value;
       if (!value) {
-        isNewUserResult = applyArgumentsResult(5596).isNewUser(currentUser.getCurrentUser());
-        const tmpResult = applyArgumentsResult(5596);
+        isNewUserResult = applyArgumentsResult(5598).isNewUser(currentUser.getCurrentUser());
+        const tmpResult = applyArgumentsResult(5598);
       }
       return isNewUserResult;
     };

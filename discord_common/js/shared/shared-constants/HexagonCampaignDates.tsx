@@ -1,6 +1,6 @@
-// === Module 5423: HexagonCampaignDates ===
+// === Module 5425: HexagonCampaignDates ===
 
-// Module 5423 (HexagonCampaignDates)
+// Module 5425 (HexagonCampaignDates)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/HexagonCampaignDates.tsx");

@@ -1,25 +1,25 @@
-// === Module 15696: NewUserUtils ===
+// === Module 15698: NewUserUtils ===
 
-// Module 15696 (NewUserUtils)
+// Module 15698 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Link from "Link" /* 1510 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6759 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9183 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14123 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14233 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15695 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15698 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15700 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15702 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9185 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10923 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14125 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14235 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15697 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15700 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15702 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15704 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15697 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15699 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
-import NewUserStore from "NewUserStore" /* 5977 */;
+import NewUserStore from "NewUserStore" /* 5979 */;
 
 const require = globalThis.__r;
 
@@ -249,13 +249,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(14146).NewUserTypes;
-const NotificationPermissionConstants = fn(13831);
+const NewUserTypes = fn(14148).NewUserTypes;
+const NotificationPermissionConstants = fn(13833);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(14118).ContactPermissions;
-let closure_14 = fn(6745).NotificationAuthorizationStatus;
+const ContactPermissions = fn(14120).ContactPermissions;
+let closure_14 = fn(6747).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -489,7 +489,7 @@ let items = [
       return tmp;
     }
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15701).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15703).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -546,10 +546,10 @@ let obj4 = {
     return tmp2;
   }
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15701).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15703).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
-  shouldShowStep: fn(10921).hasDeferredInvite,
+  shouldShowStep: fn(10923).hasDeferredInvite,
   transitionStep() {
     DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
   }

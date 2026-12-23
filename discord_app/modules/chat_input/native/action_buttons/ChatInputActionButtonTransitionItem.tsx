@@ -1,11 +1,11 @@
-// === Module 13694: ChatInputActionButtonTransitionItem ===
+// === Module 13696: ChatInputActionButtonTransitionItem ===
 
-// Module 13694 (ChatInputActionButtonTransitionItem)
+// Module 13696 (ChatInputActionButtonTransitionItem)
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import native from "native" /* 5429 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13695 */;
+import native from "native" /* 5431 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13697 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -103,7 +103,7 @@ function BounceTransitionItem(state) {
   return jsx(_modDef1662.View, { style: null });
 }
 const StyleSheet = fn(17).StyleSheet;
-const CHAT_INPUT_TIMING_CONFIG = fn(13448).CHAT_INPUT_TIMING_CONFIG;
+const CHAT_INPUT_TIMING_CONFIG = fn(13450).CHAT_INPUT_TIMING_CONFIG;
 const jsx = fn(21).jsx;
 const styles = StyleSheet.create({ transitionItem: { position: "absolute" }, transitionItemCentered: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0, alignItems: "center", justifyContent: "center" } });
 let closure_7 = { code: "(function ChatInputActionButtonTransitionItemTsx1(finished){let[scheduleOnRN,cleanup]=this.__closure;if(finished===true){scheduleOnRN(cleanup);}})" };

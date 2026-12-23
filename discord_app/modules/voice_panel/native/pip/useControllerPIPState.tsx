@@ -1,25 +1,25 @@
-// === Module 20457: useControllerPIPState ===
+// === Module 20460: useControllerPIPState ===
 
-// Module 20457 (useControllerPIPState)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5318 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11231 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19289 */;
-import useSelfHasVideoDefault from "useSelfHasVideo" /* 20459 */;
-import calculatePIPStateDefault from "calculatePIPState" /* 20460 */;
+// Module 20460 (useControllerPIPState)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11233 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19291 */;
+import useSelfHasVideoDefault from "useSelfHasVideo" /* 20462 */;
+import calculatePIPStateDefault from "calculatePIPState" /* 20463 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16169 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16171 */;
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20461);
+const useExternalPipSelectedTileDefault = tmp6(20464);
 require = fn;
-const VoicePanelModes = fn(12111).VoicePanelModes;
-const ActivityPanelModes = fn(5580).ActivityPanelModes;
-const asLaunched = fn(5578).asLaunched;
+const VoicePanelModes = fn(12113).VoicePanelModes;
+const ActivityPanelModes = fn(5582).ActivityPanelModes;
+const asLaunched = fn(5580).asLaunched;
 let closure_12 = { code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})" };
 let closure_13 = { code: "(function useControllerPIPStateTsx2(current){let[clampPIPScale,workletPipStateWidth,workletPipStateContainerHeight,workletPipStateShowSecondaryPIP,scale]=this.__closure;const newScale=clampPIPScale({scale:current.scale,width:workletPipStateWidth,containerHeight:workletPipStateContainerHeight,showSecondaryPIP:workletPipStateShowSecondaryPIP,windowDimensions:current.windowDimensions,safeArea:current.safeArea,pipAvoidanceSpecs:current.pipAvoidanceSpecs});if(current.scale!==newScale){scale.set(newScale);}})" };
 const size = fn(2);

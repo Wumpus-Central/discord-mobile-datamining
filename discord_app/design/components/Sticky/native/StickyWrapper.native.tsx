@@ -1,6 +1,6 @@
-// === Module 12151: StickyWrapper ===
+// === Module 12153: StickyWrapper ===
 
-// Module 12151 (StickyWrapper)
+// Module 12153 (StickyWrapper)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import noop from "module_19" /* 19 */;
 

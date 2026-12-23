@@ -1,12 +1,12 @@
-// === Module 16118: ActiveChannelsStore ===
+// === Module 16120: ActiveChannelsStore ===
 
-// Module 16118 (ActiveChannelsStore)
+// Module 16120 (ActiveChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 function truncateOldMessageData(channelId) {
   if (null != dependencyMap2[channelId]) {
@@ -33,7 +33,7 @@ function handleChannelDelete(channel) {
   delete tmp4[tmp3];
   delete tmp2[tmp];
 }
-const isGuildHomeChannel = fn(5254).isGuildHomeChannel;
+const isGuildHomeChannel = fn(5256).isGuildHomeChannel;
 let c5 = 900000;
 let dependencyMap = {};
 const dependencyMap2 = {};

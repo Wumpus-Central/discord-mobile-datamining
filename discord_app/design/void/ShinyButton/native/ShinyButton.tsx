@@ -1,18 +1,18 @@
-// === Module 16554: ShinyButton/ShinyButton ===
+// === Module 16556: ShinyButton/ShinyButton ===
 
-// Module 16554 (ShinyButton/ShinyButton)
+// Module 16556 (ShinyButton/ShinyButton)
 import Button_ButtonDefault from "Button/Button" /* 1192 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let AppState = fn(17).AppState;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { shinyButton: { overflow: "hidden" }, shineContainer: { width: "100%", height: "100%", position: "absolute", overflow: "hidden" }, shine: null, shineInner: { width: 16, height: "100%", backgroundColor: "rgba(255,255,255,0.1)" } };
 let size = { width: 56, height: "500%", transform: null, backgroundColor: "rgba(255,255,255,0.1)", top: "-100%", alignItems: "center" };
 let items = [{ rotate: "30deg" }];

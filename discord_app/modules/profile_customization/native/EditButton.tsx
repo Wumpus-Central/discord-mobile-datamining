@@ -1,8 +1,8 @@
-// === Module 17010: EditButton ===
+// === Module 17012: EditButton ===
 
-// Module 17010 (EditButton)
-import IconButton from "IconButton" /* 8271 */;
-import _modDef8648 from "module_8648" /* 8648 */;
+// Module 17012 (EditButton)
+import IconButton from "IconButton" /* 8273 */;
+import _modDef8650 from "module_8650" /* 8650 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,6 +17,6 @@ export default function EditButton(disabled) {
   if (str === undefined) {
     str = "primary-overlay";
   }
-  const obj = { style, children: jsx(IconButton.IconButton, { icon: _modDef8648, variant: str, size: "sm", onPress, accessibilityLabel, disabled: disabled.disabled }) };
-  return <View style={style}>{jsx(IconButton.IconButton, { icon: _modDef8648, variant: str, size: "sm", onPress, accessibilityLabel, disabled: disabled.disabled })}</View>;
+  const obj = { style, children: jsx(IconButton.IconButton, { icon: _modDef8650, variant: str, size: "sm", onPress, accessibilityLabel, disabled: disabled.disabled }) };
+  return <View style={style}>{jsx(IconButton.IconButton, { icon: _modDef8650, variant: str, size: "sm", onPress, accessibilityLabel, disabled: disabled.disabled })}</View>;
 };

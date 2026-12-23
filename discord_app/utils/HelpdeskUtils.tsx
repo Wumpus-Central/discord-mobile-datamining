@@ -2,7 +2,7 @@
 
 // Module 2198 (HelpdeskUtils)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import getLocalizedLinkDefault from "getLocalizedLink" /* 5211 */;
+import getLocalizedLinkDefault from "getLocalizedLink" /* 5213 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 
 require = fn;

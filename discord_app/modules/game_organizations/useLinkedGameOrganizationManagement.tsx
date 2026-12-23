@@ -1,12 +1,12 @@
-// === Module 21146: useLinkedGameOrganizationManagement ===
+// === Module 21149: useLinkedGameOrganizationManagement ===
 
-// Module 21146 (useLinkedGameOrganizationManagement)
+// Module 21149 (useLinkedGameOrganizationManagement)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

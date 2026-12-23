@@ -1,19 +1,19 @@
-// === Module 18753: messages/Messages ===
+// === Module 18755: messages/Messages ===
 
-// Module 18753 (messages/Messages)
+// Module 18755 (messages/Messages)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9950 */;
-import useMessagesSpecsDefault from "useMessagesSpecs" /* 18758 */;
-import MessagesHeaderDefault from "MessagesHeader" /* 18759 */;
-import useMessagesDataDefault from "useMessagesData" /* 18776 */;
-import useMessagesScrollToTopDefault from "useMessagesScrollToTop" /* 18779 */;
-import useMessagesReconnectToCallsEffectDefault from "useMessagesReconnectToCallsEffect" /* 18780 */;
-import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18782 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9952 */;
+import useMessagesSpecsDefault from "useMessagesSpecs" /* 18760 */;
+import MessagesHeaderDefault from "MessagesHeader" /* 18761 */;
+import useMessagesDataDefault from "useMessagesData" /* 18778 */;
+import useMessagesScrollToTopDefault from "useMessagesScrollToTop" /* 18781 */;
+import useMessagesReconnectToCallsEffectDefault from "useMessagesReconnectToCallsEffect" /* 18782 */;
+import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18784 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 
 const require = globalThis.__r;
 
@@ -51,7 +51,7 @@ export default noop.memo(function Messages(style) {
   useMessagesScrollToTopDefault({ listRef: ref, listRefHappeningNow: ref1 });
   useMessagesReconnectToCallsEffectDefault();
   obj6 = require("PlatformUtils");
-  const commonTriggerPoint = require("useCommonTriggerPoint").useCommonTriggerPoint(tmp4(18781).DmGdmListRenderTriggerPoint);
+  const commonTriggerPoint = require("useCommonTriggerPoint").useCommonTriggerPoint(tmp4(18783).DmGdmListRenderTriggerPoint);
   const layoutEffect = noop.useLayoutEffect(() => {
     TTIAnalyticsUtils.trackAppUIViewed();
     const reduced = _undefined.reduce((acc, item) => acc + item, 0);
@@ -97,12 +97,12 @@ export default noop.memo(function Messages(style) {
   const obj10 = { backgroundColor: nativeDefault.colors.PANEL_BG, children: null };
   const items2 = [closure_5(MessagesHeaderDefault, { height: headerSize, scrollPosition: sharedValue }), , ];
   if (tmp10.showFullscreenEmptyState) {
-    let tmp24Result = closure_5(tmp(18784), {});
+    let tmp24Result = closure_5(tmp(18786), {});
   } else {
     if ("legend" === list) {
-      let tmp27 = 18789;
+      let tmp27 = 18791;
     } else {
-      tmp27 = "flash" === list ? 18833 : 18834;
+      tmp27 = "flash" === list ? 18835 : 18836;
     }
     const obj11 = { ref };
     const merged = Object.assign(obj7);
@@ -112,7 +112,7 @@ export default noop.memo(function Messages(style) {
   items2[1] = tmp24Result;
   let tmp24Result2 = null;
   if (!doesLandOnHomeDrawer) {
-    tmp24Result2 = closure_5(tmp4(12694).TTIFirstContentfulPaint, { label: "messages_tabs" });
+    tmp24Result2 = closure_5(tmp4(12696).TTIFirstContentfulPaint, { label: "messages_tabs" });
   }
   items2[2] = tmp24Result2;
   obj10.children = items2;

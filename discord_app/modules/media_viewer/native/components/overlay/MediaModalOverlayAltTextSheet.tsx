@@ -1,17 +1,17 @@
-// === Module 12363: MediaModalOverlayAltTextSheet ===
+// === Module 12365: MediaModalOverlayAltTextSheet ===
 
-// Module 12363 (MediaModalOverlayAltTextSheet)
+// Module 12365 (MediaModalOverlayAltTextSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12364 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12366 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj2 = { container: { padding: nativeDefault.space.PX_16 } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

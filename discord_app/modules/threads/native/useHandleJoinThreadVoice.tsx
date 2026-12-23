@@ -1,8 +1,8 @@
-// === Module 9319: useHandleJoinThreadVoice ===
+// === Module 9321: useHandleJoinThreadVoice ===
 
-// Module 9319 (useHandleJoinThreadVoice)
+// Module 9321 (useHandleJoinThreadVoice)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 
 const require = fn;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 5780: VideoFilterImageError ===
+// === Module 5782: VideoFilterImageError ===
 
-// Module 5780 (VideoFilterImageError)
+// Module 5782 (VideoFilterImageError)
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;

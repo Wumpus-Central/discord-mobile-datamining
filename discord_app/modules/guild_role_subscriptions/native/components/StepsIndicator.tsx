@@ -1,12 +1,12 @@
-// === Module 21328: components/StepsIndicator ===
+// === Module 21331: components/StepsIndicator ===
 
-// Module 21328 (components/StepsIndicator)
+// Module 21331 (components/StepsIndicator)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import timing_timing from "timing/timing" /* 5949 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import timing_timing from "timing/timing" /* 5951 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const _modDef1662 = _mod1662;
 
@@ -83,7 +83,7 @@ function StepNode(isCurrent) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", justifyContent: "center" }, node: { width: 20, height: 20, borderRadius: 10, marginHorizontal: -2 }, filledNode: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, alignItems: "center", justifyContent: "center" }, emptyNode: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, alignItems: "center", justifyContent: "center" };
 obj2.emptyNode = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };

@@ -1,40 +1,40 @@
-// === Module 17075: CustomizeBadgesSheet ===
+// === Module 17077: CustomizeBadgesSheet ===
 
-// Module 17075 (CustomizeBadgesSheet)
+// Module 17077 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
-import timingPresets from "timingPresets" /* 6859 */;
-import Card from "Card" /* 7022 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 7147 */;
-import EyeIcon from "EyeIcon" /* 7149 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import useStableCallbackDefault from "useStableCallback" /* 7508 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9092 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9098 */;
-import native from "native" /* 9359 */;
-import ContextMenu from "ContextMenu" /* 10245 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10246 */;
-import ContextMenuState from "ContextMenuState" /* 10247 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14388 */;
-import BadgeUtils from "BadgeUtils" /* 14390 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15422 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16385 */;
-import BadgeGrid from "BadgeGrid" /* 17076 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import timingPresets from "timingPresets" /* 6861 */;
+import Card from "Card" /* 7024 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 7149 */;
+import EyeIcon from "EyeIcon" /* 7151 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import useStableCallbackDefault from "useStableCallback" /* 7510 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
+import native from "native" /* 9361 */;
+import ContextMenu from "ContextMenu" /* 10247 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10248 */;
+import ContextMenuState from "ContextMenuState" /* 10249 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10324 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14390 */;
+import BadgeUtils from "BadgeUtils" /* 14392 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15424 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16387 */;
+import BadgeGrid from "BadgeGrid" /* 17078 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 
 require = fn;
 function BadgeVisibilityMenu(badge) {
@@ -118,11 +118,11 @@ get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_4 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AnalyticsObjects: closure_9, AnalyticsPages: closure_10, AnalyticsSections: closure_11 } = Constants);
-let closure_12 = fn(7817).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = fn(7819).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const PremiumUpsellTypes = fn(1394).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj = { gridInset: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, grid: null, upsell: null, upsellCard: null, upsellContent: null, upsellCta: null, upsellText: null, message: null, messageText: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj.grid = { position: "relative", width: "100%", marginTop: nativeDefault.space.PX_8 };
@@ -139,7 +139,7 @@ let obj8 = { marginTop: nativeDefault.space.PX_12, borderRadius: nativeDefault.r
 obj.message = { alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_32 };
 obj.messageText = { textAlign: "center" };
 let closure_16 = createStyles.createStyles(obj);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj10 = { position: { position: "absolute" }, fill: { flex: 1 }, card: { flex: 1, alignItems: "center", justifyContent: "center", padding: 0 }, icon: null, name: null, indicator: null, iconHidden: null };
 let obj9 = { alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_32 };
 obj10.icon = { marginBottom: nativeDefault.space.PX_12 };
@@ -149,7 +149,7 @@ let size = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDef
 obj10.indicator = size;
 obj10.iconHidden = { opacity: 0.3 };
 let closure_18 = createStyles.createStyles(obj10);
-let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17076).BADGE_GRID_COLUMNS, fn(17076).BADGE_GRID_GAP];
+let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17078).BADGE_GRID_COLUMNS, fn(17078).BADGE_GRID_GAP];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -331,7 +331,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx2.__closure = items1;
     CustomizeBadgesSheetTsx2.__workletHash = 10350129315381;
     CustomizeBadgesSheetTsx2.__initData = tmp15;
-    let items2 = [closure_23, sharedValue, sharedValue2, tmp2(5949).withTiming, tmp2(6859).timingStandard, sharedValue3];
+    let items2 = [closure_23, sharedValue, sharedValue2, tmp2(5951).withTiming, tmp2(6861).timingStandard, sharedValue3];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -376,8 +376,8 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__workletHash = 7747025592280;
     CustomizeBadgesSheetTsx3.__initData = tmp23;
     const animatedReaction = tmp2(1662).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
-    const DRAG_AND_DROP_MOVE = tmp2(5834).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
-    let items4 = [items15, orderShared, tileSize, tmp2(17076).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17076).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16385).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5834).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
+    const DRAG_AND_DROP_MOVE = tmp2(5836).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
+    let items4 = [items15, orderShared, tileSize, tmp2(17078).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17078).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16387).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5836).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;

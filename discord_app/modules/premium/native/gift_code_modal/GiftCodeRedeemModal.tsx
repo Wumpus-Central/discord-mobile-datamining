@@ -1,19 +1,19 @@
-// === Module 12274: GiftCodeRedeemModal ===
+// === Module 12276: GiftCodeRedeemModal ===
 
-// Module 12274 (GiftCodeRedeemModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import GiftCodeRedeemStartDefault from "GiftCodeRedeemStart" /* 12275 */;
-import useGiftCodeErrorMessageDefault from "useGiftCodeErrorMessage" /* 12277 */;
-import GiftCodeRedeemSuccessDefault from "GiftCodeRedeemSuccess" /* 12295 */;
-import GiftCodeRedeemErrorDefault from "GiftCodeRedeemError" /* 12296 */;
+// Module 12276 (GiftCodeRedeemModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import GiftCodeRedeemStartDefault from "GiftCodeRedeemStart" /* 12277 */;
+import useGiftCodeErrorMessageDefault from "useGiftCodeErrorMessage" /* 12279 */;
+import GiftCodeRedeemSuccessDefault from "GiftCodeRedeemSuccess" /* 12297 */;
+import GiftCodeRedeemErrorDefault from "GiftCodeRedeemError" /* 12298 */;
 import noop from "module_19" /* 19 */;
-import GiftCodeStore from "GiftCodeStore" /* 12270 */;
+import GiftCodeStore from "GiftCodeStore" /* 12272 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
 const GiftCodeModalScreens = { START: "giftcode-start", SUCCESS: "giftcode-success", ERROR: "giftcode-error" };
-const NavigatorHeader = fn(7048);
+const NavigatorHeader = fn(7050);
 const headerTitle = NavigatorHeader.getHeaderNoTitle();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/gift_code_modal/GiftCodeRedeemModal.tsx");
@@ -38,7 +38,7 @@ export default function GiftCodeRedeemModal(code) {
     let items2 = obj;
     const obj3 = {
       headerTitle,
-      headerLeft: tmp2(7048).getHeaderCloseButton(() => ModalActionCreatorsDefault.pop()),
+      headerLeft: tmp2(7050).getHeaderCloseButton(() => ModalActionCreatorsDefault.pop()),
       render(arg0) {
           const obj = {};
           const merged = Object.assign(arg0);
@@ -48,8 +48,8 @@ export default function GiftCodeRedeemModal(code) {
     };
     obj2[obj.START] = obj3;
     const obj4 = { headerTitle, headerLeft: null, render: null };
-    const tmp2Result4 = tmp2(7048);
-    obj4.headerLeft = tmp2(7048).getHeaderCloseButton(() => ModalActionCreatorsDefault.pop());
+    const tmp2Result4 = tmp2(7050);
+    obj4.headerLeft = tmp2(7050).getHeaderCloseButton(() => ModalActionCreatorsDefault.pop());
     obj4.render = function render(arg0) {
       const obj = {};
       const merged = Object.assign(arg0);
@@ -58,8 +58,8 @@ export default function GiftCodeRedeemModal(code) {
     };
     obj2[obj.SUCCESS] = obj4;
     const obj5 = { headerTitle, headerLeft: null, render: null };
-    const tmp2Result5 = tmp2(7048);
-    obj5.headerLeft = tmp2(7048).getHeaderCloseButton(() => ModalActionCreatorsDefault.pop());
+    const tmp2Result5 = tmp2(7050);
+    obj5.headerLeft = tmp2(7050).getHeaderCloseButton(() => ModalActionCreatorsDefault.pop());
     obj5.render = function render(arg0) {
       const merged = Object.assign(arg0);
       return jsx(GiftCodeRedeemErrorDefault, {});
@@ -84,9 +84,9 @@ export default function GiftCodeRedeemModal(code) {
         items3 = [obj9];
       }
       obj6.initialRouteStack = items3;
-      jsx(tmp2(7532).Navigator, { screens: obj2, initialRouteStack: null });
+      jsx(tmp2(7534).Navigator, { screens: obj2, initialRouteStack: null });
     }
-    const tmp2Result6 = tmp2(7048);
+    const tmp2Result6 = tmp2(7050);
   }
   const tmp2Result = code(504);
 };

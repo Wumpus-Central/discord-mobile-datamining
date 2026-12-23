@@ -1,32 +1,32 @@
-// === Module 17409: FamilyCenterActivityPurchaseRowUtils ===
+// === Module 17411: FamilyCenterActivityPurchaseRowUtils ===
 
-// Module 17409 (FamilyCenterActivityPurchaseRowUtils)
+// Module 17411 (FamilyCenterActivityPurchaseRowUtils)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8525 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8526 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8527 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8528 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 function getCollectibleTypeName(type) {
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
     const intl5 = util.intl;
-    return intl5.string(_modDef2933.obi47v);
+    return intl5.string(_modDef2935.obi47v);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
     const intl4 = util.intl;
-    return intl4.string(_modDef2933.RX8BMR);
+    return intl4.string(_modDef2935.RX8BMR);
   } else if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
     const intl3 = util.intl;
-    return intl3.string(_modDef2933.nNGEHk);
+    return intl3.string(_modDef2935.nNGEHk);
   } else if (CollectiblesItemType.CollectiblesItemType.BUNDLE === type) {
     const intl2 = util.intl;
-    return intl2.string(_modDef2933.VS1fKo);
+    return intl2.string(_modDef2935.VS1fKo);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_FRAME === type) {
     const intl = util.intl;
-    return intl.string(_modDef2933.JiIY1l);
+    return intl.string(_modDef2935.JiIY1l);
   } else {
     return "";
   }

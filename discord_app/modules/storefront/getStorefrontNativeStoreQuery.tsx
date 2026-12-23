@@ -1,9 +1,9 @@
-// === Module 9772: getStorefrontNativeStoreQuery ===
+// === Module 9774: getStorefrontNativeStoreQuery ===
 
-// Module 9772 (getStorefrontNativeStoreQuery)
+// Module 9774 (getStorefrontNativeStoreQuery)
 import initialize from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9770 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9772 */;
 
 require = fn;
 const PaymentGateways = fn(1071).PaymentGateways;

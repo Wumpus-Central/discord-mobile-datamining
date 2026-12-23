@@ -1,6 +1,6 @@
-// === Module 5584: EmbeddedAppTypes ===
+// === Module 5586: EmbeddedAppTypes ===
 
-// Module 5584 (EmbeddedAppTypes)
+// Module 5586 (EmbeddedAppTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/EmbeddedAppTypes.tsx");

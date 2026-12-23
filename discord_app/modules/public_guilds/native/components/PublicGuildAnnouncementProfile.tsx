@@ -1,21 +1,21 @@
-// === Module 12705: PublicGuildAnnouncementProfile ===
+// === Module 12707: PublicGuildAnnouncementProfile ===
 
-// Module 12705 (PublicGuildAnnouncementProfile)
+// Module 12707 (PublicGuildAnnouncementProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8729 */;
-import _modDef12706 from "module_12706" /* 12706 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8731 */;
+import _modDef12708 from "module_12708" /* 12708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { padding: 16 }, avatar: null, nameWrapper: null, headerText: null, description: null };
 let size = { borderRadius: nativeDefault.radii.lg, height: 80, width: 80, marginVertical: 16 };
 obj2.avatar = size;
@@ -35,7 +35,7 @@ export default function PublicGuildAnnouncementProfile() {
   obj3.source = PublicGuildsUtils.getPublicSystemMessageAvatar();
   items = [React4(tmp2, obj3), , , ];
   const obj5 = { style: tmp.nameWrapper, children: null };
-  const items1 = [React4(native.Icon, { source: _modDef12706, disableColor: true }), ];
+  const items1 = [React4(native.Icon, { source: _modDef12708, disableColor: true }), ];
   const obj7 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
   obj7.children = intl.string(util.t.xfAlNx);

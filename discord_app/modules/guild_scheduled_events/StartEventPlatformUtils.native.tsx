@@ -1,14 +1,14 @@
-// === Module 15079: StartEventPlatformUtils ===
+// === Module 15081: StartEventPlatformUtils ===
 
-// Module 15079 (StartEventPlatformUtils)
+// Module 15081 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import router_utils from "router_utils" /* 1100 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8175 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8177 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 require = fn;
 let closure_10 = async function _navigateToEvent(arg0) {
@@ -120,7 +120,7 @@ let closure_10 = async function _navigateToEvent(arg0) {
     }
   }
 };
-let closure_8 = fn(5253).GuildScheduledEventEntityTypes;
+let closure_8 = fn(5255).GuildScheduledEventEntityTypes;
 const Routes = fn(1071).Routes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/StartEventPlatformUtils.native.tsx");

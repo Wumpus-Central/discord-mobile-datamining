@@ -1,11 +1,11 @@
-// === Module 20083: ContactSuggestionRow ===
+// === Module 20085: ContactSuggestionRow ===
 
-// Module 20083 (ContactSuggestionRow)
+// Module 20085 (ContactSuggestionRow)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18775 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18777 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const Constants = fn(1071);

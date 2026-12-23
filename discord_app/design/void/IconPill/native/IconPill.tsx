@@ -1,15 +1,15 @@
-// === Module 16561: IconPill ===
+// === Module 16563: IconPill ===
 
-// Module 16561 (IconPill)
+// Module 16563 (IconPill)
 import nativeDefault from "native" /* 575 */;
-import IconDefault from "Icon" /* 5939 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8435 */;
+import IconDefault from "Icon" /* 5941 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8437 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { pillContainer: { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md, height: 20, paddingHorizontal: 8 }, pillIcon: null, pillText: null };
 let obj3 = { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md, height: 20, paddingHorizontal: 8 };
 obj2.pillIcon = { tintColor: nativeDefault.colors.TEXT_SUBTLE, marginRight: 4 };

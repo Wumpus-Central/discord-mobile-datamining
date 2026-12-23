@@ -1,18 +1,18 @@
-// === Module 13604: BioMarkupUtils ===
+// === Module 13606: BioMarkupUtils ===
 
-// Module 13604 (BioMarkupUtils)
+// Module 13606 (BioMarkupUtils)
 import privDefault from "priv" /* 1460 */;
 import _modDef2077 from "module_2077" /* 2077 */;
-import MarkupReactRulesDefault from "MarkupReactRules" /* 5958 */;
-import MarkupRulesDefault from "MarkupRules" /* 6892 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6891 */;
-import MarkupParser from "markup/MarkupParser" /* 7014 */;
-import MarkupUtils_mod from "MarkupUtils" /* 6887 */;
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5960 */;
+import MarkupRulesDefault from "MarkupRules" /* 6894 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6893 */;
+import MarkupParser from "markup/MarkupParser" /* 7016 */;
+import MarkupUtils_mod from "MarkupUtils" /* 6889 */;
 import apply from "apply" /* 12 */;
 
 let combineMarkupRules = combineMarkupRules_mod;
 const items = [MarkupRulesDefault.PROFILE_BIO_RULES, MarkupReactRulesDefault({ enableBuildOverrides: false, mustConfirmExternalLink: true }), ];
-const MarkupReactRules = fn(5958);
+const MarkupReactRules = fn(5960);
 items[2] = MarkupReactRules.createFetchingGameMentionRule();
 const importDefaultResultResult = combineMarkupRules(items);
 let c2 = importDefaultResultResult;

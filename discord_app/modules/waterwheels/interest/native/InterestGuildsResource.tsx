@@ -1,6 +1,6 @@
-// === Module 15738: InterestGuildsResource ===
+// === Module 15740: InterestGuildsResource ===
 
-// Module 15738 (InterestGuildsResource)
+// Module 15740 (InterestGuildsResource)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function availableInterestGuilds(guilds) {
@@ -20,7 +20,7 @@ function availableInterestGuilds(guilds) {
   });
   return found.slice(0, 15);
 }
-const MAX_SELECTIONS = fn(15739).MAX_SELECTIONS;
+const MAX_SELECTIONS = fn(15741).MAX_SELECTIONS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGuildsResource.tsx");
 class InterestGuildsResource {

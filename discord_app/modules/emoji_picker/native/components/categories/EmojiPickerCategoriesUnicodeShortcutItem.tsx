@@ -1,12 +1,12 @@
-// === Module 11627: EmojiPickerCategoriesUnicodeShortcutItem ===
+// === Module 11629: EmojiPickerCategoriesUnicodeShortcutItem ===
 
-// Module 11627 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11629 (EmojiPickerCategoriesUnicodeShortcutItem)
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Pressables from "Pressables" /* 7029 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10145 */;
-import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11612 */;
+import Pressables from "Pressables" /* 7031 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10147 */;
+import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11614 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ EXPRESSION_FOOTER_HEIGHT: closure_6, NODE_SIZE } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { itemInner: null, fadedItemOpacity: { opacity: 0.5 } };
 let size = { justifyContent: "center", alignItems: "center", height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2 };
 obj2.itemInner = size;

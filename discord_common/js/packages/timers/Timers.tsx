@@ -1,6 +1,6 @@
-// === Module 5244: Timers ===
+// === Module 5246: Timers ===
 
-// Module 5244 (Timers)
+// Module 5246 (Timers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 class Timeout {

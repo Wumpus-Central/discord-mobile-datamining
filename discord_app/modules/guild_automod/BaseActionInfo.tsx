@@ -1,16 +1,16 @@
-// === Module 20911: BaseActionInfo ===
+// === Module 20914: BaseActionInfo ===
 
-// Module 20911 (BaseActionInfo)
+// Module 20914 (BaseActionInfo)
 import util from "util" /* 1114 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const Constants = fn(13020);
+const Constants = fn(13022);
 ({ AutomodActionType: hasOwnProperty, AutomodTriggerType: closure_6 } = Constants);
-const getFriendlyDurationString = fn(5311).getFriendlyDurationString;
+const getFriendlyDurationString = fn(5313).getFriendlyDurationString;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_automod/BaseActionInfo.tsx");
 

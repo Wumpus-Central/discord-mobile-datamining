@@ -1,19 +1,19 @@
-// === Module 20801: NotificationsManager ===
+// === Module 20804: NotificationsManager ===
 
-// Module 20801 (NotificationsManager)
+// Module 20804 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6759 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13833 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13835 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13826 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13828 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
 function haveNotSeenPromptSince(arg0, arg1) {
@@ -89,7 +89,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(20802, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20805, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {
@@ -164,11 +164,11 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
     }
   }
 };
-const PermissionPromptType = fn(13826).PermissionPromptType;
+const PermissionPromptType = fn(13828).PermissionPromptType;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_10, GuildFeatures: closure_11, AnalyticEvents: closure_12 } = Constants);
-let closure_13 = fn(6745).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13831);
+let closure_13 = fn(6747).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13833);
 ({ NOTIFICATION_REACTIVATION_ACTIONSHEET_KEY: closure_14, EventActionLocation: closure_15 } = NotificationPermissionConstants);
 const items = [, ];
 ({ FRIEND_REQUEST_SENT: arr[0], INVITE_ACCEPTED: arr[1] } = PermissionPromptType);
@@ -678,7 +678,7 @@ class NotificationsManager extends tmp4 {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(6759).getNotificationAuthorizationStatus(), done: false };
+              const obj5 = { value: tmp5(6761).getNotificationAuthorizationStatus(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -690,7 +690,7 @@ class NotificationsManager extends tmp4 {
             return obj6;
           } else {
             closure_128_0 = value;
-            const result = tmp2(13833).updateNotificationAuthorizationStatus(closure_128_0);
+            const result = tmp2(13835).updateNotificationAuthorizationStatus(closure_128_0);
             c3 = 3;
             return { value: "JSON", done: null };
           }

@@ -1,23 +1,23 @@
-// === Module 13929: useGuildPowerupsNotifications ===
+// === Module 13931: useGuildPowerupsNotifications ===
 
-// Module 13929 (useGuildPowerupsNotifications)
-import dismissible_content from "dismissible_content" /* 5232 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8685 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8691 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13926 */;
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13931 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13932 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13933 */;
-import useGuildPowerupRollbackNotificationConfigDefault from "useGuildPowerupRollbackNotificationConfig" /* 13934 */;
-import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13939 */;
-import useBoostToUnlockFeaturedPowerupDefault from "useBoostToUnlockFeaturedPowerup" /* 13940 */;
-import useCanPurchaseBoostsDefault from "useCanPurchaseBoosts" /* 13941 */;
+// Module 13931 (useGuildPowerupsNotifications)
+import dismissible_content from "dismissible_content" /* 5234 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8687 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8693 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13928 */;
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13933 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13934 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13935 */;
+import useGuildPowerupRollbackNotificationConfigDefault from "useGuildPowerupRollbackNotificationConfig" /* 13936 */;
+import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13941 */;
+import useBoostToUnlockFeaturedPowerupDefault from "useBoostToUnlockFeaturedPowerup" /* 13942 */;
+import useCanPurchaseBoostsDefault from "useCanPurchaseBoosts" /* 13943 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8692 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildPowerupsNotificationStore from "GuildPowerupsNotificationStore" /* 13930 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8695 */;
+import GameServerStore from "GameServerStore" /* 8694 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildPowerupsNotificationStore from "GuildPowerupsNotificationStore" /* 13932 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
 
 const require = globalThis.__r;
 
@@ -73,9 +73,9 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
   }).filter(require("GlobalUtils").isNotNullish);
   if (0 !== found.length) {
     if (1 === found.length) {
-      if (!tmp4Result.isContentDismissed(tmp4(5232).DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, arg0)) {
+      if (!tmp4Result.isContentDismissed(tmp4(5234).DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, arg0)) {
         let obj = {
-          type: tmp4(13933).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13935).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
                   const result = GuildDismissibleContentUtils.markContentAsDismissed(dismissible_content.DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, closure_0, true, AUTO_DISMISS);
@@ -86,9 +86,9 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
     }
     let tmp6;
     if (found.length > 1) {
-      if (!tmp4Result2.isContentDismissed(tmp4(5232).DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, arg0)) {
+      if (!tmp4Result2.isContentDismissed(tmp4(5234).DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, arg0)) {
         const obj2 = {
-          type: tmp4(13933).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13935).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
                   const result = GuildDismissibleContentUtils.markContentAsDismissed(dismissible_content.DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, closure_0, true, AUTO_DISMISS);
@@ -96,7 +96,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         };
         tmp6 = obj2;
       }
-      tmp4Result2 = tmp4(13932);
+      tmp4Result2 = tmp4(13934);
     }
     obj = tmp6;
   }
@@ -369,10 +369,10 @@ function useGuildPowerupsChannelListPopout(id, stateFromStores1) {
     }
   }, items1);
 }
-const GuildPowerupsConstants = fn(8696);
+const GuildPowerupsConstants = fn(8698);
 ({ BOOSTING_TIER_TO_LEVEL_SKU_ID: closure_9, BOOSTING_TIER_TO_LEVEL_UNLOCKED_DC: closure_10, GUILD_POWERUP_MIGRATION_USER_ID: closure_11, GUILD_POWERUP_NEW_PERK_GROUPS: closure_12, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: map1, POWERUPS_INCLUDED_IN_LEVEL: closure_14 } = GuildPowerupsConstants);
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupsNotifications.tsx");
 
@@ -418,7 +418,7 @@ export function maybeGetLevelUnlockedPopoutDCF(arg0, arg1) {
         }
         if (null != tmp6) {
           const obj = {
-            type: tmp(13933).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
+            type: tmp(13935).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
             powerup: tmp6,
             markAsDismissed(AUTO_DISMISS) {
                       const result = closure_0(closure_2[10]).markContentAsDismissed(closure_2, closure_0, true, AUTO_DISMISS);
@@ -427,7 +427,7 @@ export function maybeGetLevelUnlockedPopoutDCF(arg0, arg1) {
           return obj;
         }
       }
-      tmpResult = tmp(13932);
+      tmpResult = tmp(13934);
     }
   }
 }

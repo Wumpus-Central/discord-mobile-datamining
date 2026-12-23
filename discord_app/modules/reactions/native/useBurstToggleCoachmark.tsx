@@ -1,9 +1,9 @@
-// === Module 11978: useBurstToggleCoachmark ===
+// === Module 11980: useBurstToggleCoachmark ===
 
-// Module 11978 (useBurstToggleCoachmark)
+// Module 11980 (useBurstToggleCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10336 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10338 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -14,10 +14,10 @@ function EducationCoachmarkImg() {
   return <View style={closure_10().upsellImageContainer}>{jsx(SuperReactionIcon.SuperReactionIcon, { color: nativeDefault.colors.WHITE, size: "md" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let closure_9 = fn(5232).DismissibleContent.SUPER_REACTION_TOGGLE_EDUCATION_MOBILE;
-const createStyles = fn(5396);
+let closure_9 = fn(5234).DismissibleContent.SUPER_REACTION_TOGGLE_EDUCATION_MOBILE;
+const createStyles = fn(5398);
 let obj2 = { upsellImageContainer: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, height: 40, width: 40, display: "flex", alignItems: "center", justifyContent: "center" };
 obj2.upsellImageContainer = size;
@@ -36,7 +36,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     items2 = [];
   }
   obj2 = first(2183);
-  const tmp5 = _slicedToArray(first(9911).useSelectedDismissibleContent(items2), 2);
+  const tmp5 = _slicedToArray(first(9913).useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   closure_1 = tmp7;
   const items3 = [first, tmp5[1]];
@@ -55,7 +55,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     obj.visible = first === closure_9;
     return obj;
   }, items3);
-  const tmpResult = first(9911);
-  const coachmark = first(11979).useCoachmark(targetRef, memo);
+  const tmpResult = first(9913);
+  const coachmark = first(11981).useCoachmark(targetRef, memo);
   return tmp5[1];
 };

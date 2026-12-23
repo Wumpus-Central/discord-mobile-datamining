@@ -1,12 +1,12 @@
-// === Module 16990: ThemedStatusBar ===
+// === Module 16992: ThemedStatusBar ===
 
-// Module 16990 (ThemedStatusBar)
+// Module 16992 (ThemedStatusBar)
 import initialize from "initialize" /* 504 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
-import shared from "shared" /* 5403 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
-import StatusBarDefault from "StatusBar" /* 10131 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14787 */;
+import shared from "shared" /* 5405 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
+import StatusBarDefault from "StatusBar" /* 10133 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14789 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

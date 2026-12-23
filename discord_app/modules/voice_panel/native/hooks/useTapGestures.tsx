@@ -1,11 +1,11 @@
-// === Module 20501: useTapGestures ===
+// === Module 20504: useTapGestures ===
 
-// Module 20501 (useTapGestures)
+// Module 20504 (useTapGestures)
 import _mod1715 from "module_1715" /* 1715 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useTap
 
 export default function useTapGestures(onSingleTap) {
   let current = onSingleTap;
-  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(12110)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(12112)).isFocusedVideoZoomed;
   dependencyMap = noop.useRef(onSingleTap);
   noop = tmp;
   closure_4 = tmp2;

@@ -1,11 +1,11 @@
-// === Module 16324: BadgeDirectoryNuxCoachmark ===
+// === Module 16326: BadgeDirectoryNuxCoachmark ===
 
-// Module 16324 (BadgeDirectoryNuxCoachmark)
+// Module 16326 (BadgeDirectoryNuxCoachmark)
 import nativeDefault from "native" /* 575 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14389 */;
-import _modDef16325 from "module_16325" /* 16325 */;
-import _modDef16326 from "module_16326" /* 16326 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14391 */;
 import _modDef16327 from "module_16327" /* 16327 */;
+import _modDef16328 from "module_16328" /* 16328 */;
+import _modDef16329 from "module_16329" /* 16329 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,13 +16,13 @@ function NoProgressGraphic() {
   obj.style = items;
   const obj2 = { url: null, height: 44 };
   const tmp = closure_9();
-  obj2.url = _modDef16325;
+  obj2.url = _modDef16327;
   const items1 = [timestampProducer(BadgeArtImageDefault, obj2), , ];
   const obj3 = { url: null, height: 72 };
-  obj3.url = _modDef16326;
+  obj3.url = _modDef16328;
   items1[1] = timestampProducer(BadgeArtImageDefault, obj3);
   const obj4 = { url: null, height: 44 };
-  obj4.url = _modDef16327;
+  obj4.url = _modDef16329;
   items1[2] = timestampProducer(BadgeArtImageDefault, obj4);
   obj.children = items1;
   return metroImportDefault(View, obj);
@@ -33,7 +33,7 @@ function ProgressGraphic(badgeIconUrls) {
   const badgeDirectoryNuxGraphicLayout = require("BadgeDirectoryNuxGraphicUtils").getBadgeDirectoryNuxGraphicLayout(badgeIconUrls.badgeIconUrls);
   if ("fallback" === badgeDirectoryNuxGraphicLayout.type) {
     const obj2 = { style: tmp.graphicRow, children: null };
-    items = [closure_6(tmp2(16328).GameDiversityTier9LargeBadge, { width: 42, height: 42 }), closure_6(tmp2(16332).GameDiversityTier10LargeBadge, { width: 60, height: 60 }), closure_6(tmp2(16336).GameDiversityTier8LargeBadge, { width: 42, height: 42 })];
+    items = [closure_6(tmp2(16330).GameDiversityTier9LargeBadge, { width: 42, height: 42 }), closure_6(tmp2(16334).GameDiversityTier10LargeBadge, { width: 60, height: 60 }), closure_6(tmp2(16338).GameDiversityTier8LargeBadge, { width: 42, height: 42 })];
     obj2.children = items;
     return closure_7(View, obj2);
   } else {
@@ -49,11 +49,11 @@ function ProgressGraphic(badgeIconUrls) {
   const obj = require("BadgeDirectoryNuxGraphicUtils");
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = { single: [80], pair: [80, 80], trio: [44, 72, 44] };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { graphicRow: { flexDirection: "row", alignItems: "center", justifyContent: "center", height: 60, gap: nativeDefault.space.PX_8 }, badgeGraphicRow: null };
 let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "center", height: 60, gap: nativeDefault.space.PX_8 };
 obj2.badgeGraphicRow = { height: "auto", gap: nativeDefault.space.PX_0 };

@@ -1,10 +1,10 @@
-// === Module 20811: FamilyKeysSpotIllustration ===
+// === Module 20814: FamilyKeysSpotIllustration ===
 
-// Module 20811 (FamilyKeysSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef20812 from "module_20812" /* 20812 */;
-import _modDef20813 from "module_20813" /* 20813 */;
-import _modDef20814 from "module_20814" /* 20814 */;
+// Module 20814 (FamilyKeysSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7122 */;
+import _modDef20815 from "module_20815" /* 20815 */;
+import _modDef20816 from "module_20816" /* 20816 */;
+import _modDef20817 from "module_20817" /* 20817 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class FamilyKeysSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20812 }, 3: null };
-let obj2 = { uri: _modDef20812 };
-obj[2] = { uri: _modDef20813 };
-const obj3 = { uri: _modDef20813 };
-obj[3] = { uri: _modDef20814 };
+let obj = { 1: null, 2: { uri: _modDef20815 }, 3: null };
+let obj2 = { uri: _modDef20815 };
+obj[2] = { uri: _modDef20816 };
+const obj3 = { uri: _modDef20816 };
+obj[3] = { uri: _modDef20817 };
 FamilyKeysSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FamilyKeysSpotIllustration.native.tsx");

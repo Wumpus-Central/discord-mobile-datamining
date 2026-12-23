@@ -1,9 +1,9 @@
-// === Module 8861: LocalInteractionComponentStateStore ===
+// === Module 8863: LocalInteractionComponentStateStore ===
 
-// Module 8861 (LocalInteractionComponentStateStore)
+// Module 8863 (LocalInteractionComponentStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LimitedMapDefault from "LimitedMap" /* 8862 */;
+import LimitedMapDefault from "LimitedMap" /* 8864 */;
 
 let closure_0 = new LimitedMapDefault(196606);
 let closure_1 = 0;

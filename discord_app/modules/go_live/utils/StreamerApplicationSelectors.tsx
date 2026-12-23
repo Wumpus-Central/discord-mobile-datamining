@@ -1,10 +1,10 @@
-// === Module 9564: StreamerApplicationSelectors ===
+// === Module 9566: StreamerApplicationSelectors ===
 
-// Module 9564 (StreamerApplicationSelectors)
+// Module 9566 (StreamerApplicationSelectors)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import ActivityTypes from "ActivityTypes" /* 5785 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9565 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
+import ActivityTypes from "ActivityTypes" /* 5787 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9567 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
 
 const require = globalThis.__r;
 

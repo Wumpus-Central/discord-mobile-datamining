@@ -1,11 +1,11 @@
-// === Module 9508: VoiceStateIconUtils ===
+// === Module 9510: VoiceStateIconUtils ===
 
-// Module 9508 (VoiceStateIconUtils)
+// Module 9510 (VoiceStateIconUtils)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import util from "util" /* 1114 */;
-import useLocalSelfMuteDeaf from "useLocalSelfMuteDeaf" /* 9509 */;
+import useLocalSelfMuteDeaf from "useLocalSelfMuteDeaf" /* 9511 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 
 const require = globalThis.__r;
 

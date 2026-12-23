@@ -1,19 +1,19 @@
-// === Module 8916: EditCollectiblesCTAButton ===
+// === Module 8918: EditCollectiblesCTAButton ===
 
-// Module 8916 (EditCollectiblesCTAButton)
+// Module 8918 (EditCollectiblesCTAButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8919 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8920 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8921 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8922 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 function useEditCollectiblesCTA(user) {
@@ -119,7 +119,7 @@ const View = fn(17).View;
 let closure_6 = fn(1073).CollectiblesMobileShopScreen;
 let closure_7 = fn(1633).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsx = fn(21).jsx;
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 12;
   if (arg0) {
@@ -139,7 +139,7 @@ let closure_9 = createStyles.createStyles((arg0) => {
   obj.buttonContainer = rect;
   return obj;
 });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { footer: { borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, paddingBottom: Math.max(arg0, nativeDefault.space.PX_12) } };
   return obj;

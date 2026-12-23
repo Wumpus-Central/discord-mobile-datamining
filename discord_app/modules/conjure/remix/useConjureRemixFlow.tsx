@@ -1,48 +1,48 @@
-// === Module 11315: useConjureRemixFlow ===
+// === Module 11317: useConjureRemixFlow ===
 
-// Module 11315 (useConjureRemixFlow)
+// Module 11317 (useConjureRemixFlow)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 8047 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 8049 */;
 
 require = fn;
 function progressSubtitle(arg0, server) {
   if ("customize" === arg0) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4497.nPHAZU);
+    let stringResult = intl3.string(_modDef4499.nPHAZU);
   } else if (null != server) {
     const intl2 = util.intl;
     const obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4497["4PdfX/"], obj);
+    stringResult = intl2.formatToPlainString(_modDef4499["4PdfX/"], obj);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4497.JdEug0);
+    stringResult = intl.string(_modDef4499.JdEug0);
   }
   return stringResult;
 }
 function stepLabels(arg0, server, arg2) {
   if ("customize" === arg0) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4497.f18FQe);
+    let stringResult = intl3.string(_modDef4499.f18FQe);
     let tmp7 = importDefault;
     let tmp9 = require;
   } else if (null != server) {
     const intl2 = util.intl;
     const obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4497.kixDyu, obj);
+    stringResult = intl2.formatToPlainString(_modDef4499.kixDyu, obj);
     tmp7 = importDefault;
     tmp9 = require;
   } else {
     const intl = util.intl;
-    const tmp5 = _modDef4497;
+    const tmp5 = _modDef4499;
     if (arg2) {
       let FUZyEf = tmp5.FUZyEf;
       tmp7 = importDefault;
@@ -54,9 +54,9 @@ function stepLabels(arg0, server, arg2) {
     tmp9 = require;
   }
   const intl4 = tmp9(1114).intl;
-  items = [intl4.string(tmp7(4497).hnnqud), , ];
+  items = [intl4.string(tmp7(4499).hnnqud), , ];
   const intl5 = tmp9(1114).intl;
-  items[1] = intl5.string(tmp7(4497).b4zSWD);
+  items[1] = intl5.string(tmp7(4499).b4zSWD);
   items[2] = stringResult;
   return items;
 }
@@ -588,7 +588,7 @@ export default function useConjureRemixFlow(remix) {
                                             if (arg0 <= 0) {
                                               let resolved = Promise.resolve();
                                             } else {
-                                              resolved = new Promise(/* F149725 */ function() { ... });
+                                              resolved = new Promise(/* F149763 */ function() { ... });
                                             }
                                             return resolved;
                                           })(num7),

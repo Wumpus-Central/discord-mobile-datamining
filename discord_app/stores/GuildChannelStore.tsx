@@ -1,19 +1,19 @@
-// === Module 5327: GuildChannelStore ===
+// === Module 5329: GuildChannelStore ===
 
-// Module 5327 (GuildChannelStore)
+// Module 5329 (GuildChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import GatedChannelStore from "GatedChannelStore" /* 5301 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -39,7 +39,7 @@ function rebuildGuildChannels(guildId) {
   closure_21[guildId] = obj;
   dependencyMap[guildId] = [];
   const id = obj.id;
-  const reservedPseudoGuild = obj(5268).getReservedPseudoGuild(id);
+  const reservedPseudoGuild = obj(5270).getReservedPseudoGuild(id);
   if (null != reservedPseudoGuild) {
     let tmp8 = (function getChannelsForPseudoGuild(reservedPseudoGuild) {
       obj = {};
@@ -71,7 +71,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  let obj2 = obj(5268);
+  let obj2 = obj(5270);
   const item = id(12).forEach(tmp8, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -193,7 +193,7 @@ function handlePseudoGuildsUpdate() {
   }
   tmp2 = pseudoGuilds[Symbol.iterator]();
 }
-const ChannelRecord = fn(5251);
+const ChannelRecord = fn(5253);
 ({ isGuildSelectableChannelType: hasOwnProperty, GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_6, isGuildVocalChannelType: metroImportDefault, createChannelRecord } = ChannelRecord);
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;

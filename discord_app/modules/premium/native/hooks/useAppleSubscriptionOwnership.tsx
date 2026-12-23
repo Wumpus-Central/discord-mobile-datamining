@@ -1,11 +1,11 @@
-// === Module 10539: useAppleSubscriptionOwnership ===
+// === Module 10541: useAppleSubscriptionOwnership ===
 
-// Module 10539 (useAppleSubscriptionOwnership)
+// Module 10541 (useAppleSubscriptionOwnership)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplePurchasesStore from "ApplePurchasesStore" /* 10540 */;
+import ApplePurchasesStore from "ApplePurchasesStore" /* 10542 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 
 const require = fn;
 const AppStates = fn(1071).AppStates;

@@ -1,12 +1,12 @@
-// === Module 9824: PromotionsHooks ===
+// === Module 9826: PromotionsHooks ===
 
-// Module 9824 (PromotionsHooks)
+// Module 9826 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
-import PromotionUtils from "PromotionUtils" /* 9888 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9889 */;
+import PromotionUtils from "PromotionUtils" /* 9890 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9891 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import PromotionsStore from "PromotionsStore" /* 9825 */;
+import PromotionsStore from "PromotionsStore" /* 9827 */;
 
 const PromotionsActionCreatorsDefault = PromotionsActionCreators;
 
@@ -137,16 +137,16 @@ export function useOutboundPromotions() {
       let result = !hasItem;
       if (!hasItem) {
         const obj2 = { promotionType: promotion.promotionType };
-        result = false === flag(9888).isRecurringPromotion(obj2);
-        const obj = flag(9888);
+        result = false === flag(9890).isRecurringPromotion(obj2);
+        const obj = flag(9890);
       }
       if (result) {
-        result = !flag(9888).isDedicatedSurfacePromotion(promotion);
-        const obj3 = flag(9888);
+        result = !flag(9890).isDedicatedSurfacePromotion(promotion);
+        const obj3 = flag(9890);
       }
       if (result) {
-        result = flag(9888).shouldShowOutboundPromotionOnPlatform(promotion);
-        const obj4 = flag(9888);
+        result = flag(9890).shouldShowOutboundPromotionOnPlatform(promotion);
+        const obj4 = flag(9890);
       }
       return result;
     });

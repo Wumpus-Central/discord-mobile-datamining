@@ -1,21 +1,21 @@
-// === Module 19416: NotificationNudgeBottomSheet ===
+// === Module 19418: NotificationNudgeBottomSheet ===
 
-// Module 19416 (NotificationNudgeBottomSheet)
+// Module 19418 (NotificationNudgeBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13832 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13834 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const NotificationPermissionConstants = fn(13831);
+const NotificationPermissionConstants = fn(13833);
 ({ EventActionType: hasOwnProperty, NotificationNudgeAnalyticsAction: closure_6 } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { illustration: { marginTop: nativeDefault.space.PX_24 }, buttons: { paddingTop: 0 } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);

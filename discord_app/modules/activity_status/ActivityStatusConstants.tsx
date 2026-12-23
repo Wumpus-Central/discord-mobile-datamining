@@ -1,6 +1,6 @@
-// === Module 10825: ActivityStatusConstants ===
+// === Module 10827: ActivityStatusConstants ===
 
-// Module 10825 (ActivityStatusConstants)
+// Module 10827 (ActivityStatusConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activity_status/ActivityStatusConstants.tsx");

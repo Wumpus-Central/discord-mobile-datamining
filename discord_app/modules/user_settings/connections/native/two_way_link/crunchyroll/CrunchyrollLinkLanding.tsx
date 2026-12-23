@@ -1,16 +1,16 @@
-// === Module 8137: CrunchyrollLinkLanding ===
+// === Module 8139: CrunchyrollLinkLanding ===
 
-// Module 8137 (CrunchyrollLinkLanding)
+// Module 8139 (CrunchyrollLinkLanding)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import _modDef8140 from "module_8140" /* 8140 */;
+import _modDef8142 from "module_8142" /* 8142 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(8136).CrunchyrollLinkModalScenes;
+let closure_4 = fn(8138).CrunchyrollLinkModalScenes;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ image: { width: 234, height: 147 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/crunchyroll/CrunchyrollLinkLanding.tsx");
@@ -23,14 +23,14 @@ export default function CrunchyrollLinkLanding() {
     const obj = { label: null, icon: null };
     const intl = navigation(1114).intl;
     obj.label = intl.string(navigation(1114).t["2TXHQd"]);
-    obj.icon = navigation(8138).PlayIcon;
+    obj.icon = navigation(8140).PlayIcon;
     items = [obj];
     return items;
   }, []);
   const callback = noop.useCallback(() => {
     navigation.push(constants.PRE_CONNECT);
   }, items);
-  const obj2 = { platformType: constants2.CRUNCHYROLL, img: _modDef8140, imgStyle: tmp.image, headerConnect: null, body: null, learnMoreLink: null, onNext: null, valueProps: null };
+  const obj2 = { platformType: constants2.CRUNCHYROLL, img: _modDef8142, imgStyle: tmp.image, headerConnect: null, body: null, learnMoreLink: null, onNext: null, valueProps: null };
   let intl = navigation(1114).intl;
   obj2.headerConnect = intl.string(navigation(1114).t["Da+3NJ"]);
   const intl2 = navigation(1114).intl;
@@ -39,5 +39,5 @@ export default function CrunchyrollLinkLanding() {
   obj2.learnMoreLink = HelpdeskUtilsDefault.getArticleURL(constants.CRUNCHYROLL_CONNECTION);
   obj2.onNext = callback;
   obj2.valueProps = memo;
-  return jsx(navigation(8099).TwoWayLinkLanding, { platformType: constants2.CRUNCHYROLL, img: _modDef8140, imgStyle: tmp.image, headerConnect: null, body: null, learnMoreLink: null, onNext: null, valueProps: null });
+  return jsx(navigation(8101).TwoWayLinkLanding, { platformType: constants2.CRUNCHYROLL, img: _modDef8142, imgStyle: tmp.image, headerConnect: null, body: null, learnMoreLink: null, onNext: null, valueProps: null });
 };

@@ -1,11 +1,11 @@
-// === Module 9503: showAudioOutputSelector ===
+// === Module 9505: showAudioOutputSelector ===
 
-// Module 9503 (showAudioOutputSelector)
+// Module 9505 (showAudioOutputSelector)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9504 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9506 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/voice_calls/native/audio_outp
 export function showAudioOutputSelector(channelId, isConnectedToVoiceChannel) {
   if (obj.isAndroid()) {
     const obj3 = { channelId, isConnectedToVoiceChannel };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9505, dependencyMap.paths), closure_4, obj3);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9507, dependencyMap.paths), closure_4, obj3);
   } else {
     const AudioRoutePicker = NativeModules.AudioRoutePicker;
     if (AudioRoutePicker != null) {

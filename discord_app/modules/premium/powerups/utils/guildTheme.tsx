@@ -1,6 +1,6 @@
-// === Module 13936: guildTheme ===
+// === Module 13938: guildTheme ===
 
-// Module 13936 (guildTheme)
+// Module 13938 (guildTheme)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/guildTheme.tsx");

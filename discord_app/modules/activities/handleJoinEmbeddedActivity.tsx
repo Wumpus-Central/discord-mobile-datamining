@@ -1,12 +1,12 @@
-// === Module 11217: handleJoinEmbeddedActivity ===
+// === Module 11219: handleJoinEmbeddedActivity ===
 
-// Module 11217 (handleJoinEmbeddedActivity)
+// Module 11219 (handleJoinEmbeddedActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 const require = globalThis.__r;
 

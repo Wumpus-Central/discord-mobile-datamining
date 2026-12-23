@@ -1,11 +1,11 @@
-// === Module 5782: VideoBackgroundUtils ===
+// === Module 5784: VideoBackgroundUtils ===
 
-// Module 5782 (VideoBackgroundUtils)
+// Module 5784 (VideoBackgroundUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 
 require = fn;
 function isAnimatedBackgroundOption(type) {
@@ -92,7 +92,7 @@ function getEffectDetailAnalyticsName(lastUsedVideoBackgroundOption) {
   }
   return str;
 }
-const VideoBackgroundConstants = fn(5778);
+const VideoBackgroundConstants = fn(5780);
 ({ DefaultVideoBackground: hasOwnProperty, VideoFilterType: closure_6, ANIMATED_DEFAULT_VIDEO_BACKGROUNDS: metroImportDefault } = VideoBackgroundConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

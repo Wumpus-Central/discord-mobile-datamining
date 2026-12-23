@@ -1,19 +1,19 @@
-// === Module 17422: FamilyCenterRequestsPage ===
+// === Module 17424: FamilyCenterRequestsPage ===
 
-// Module 17422 (FamilyCenterRequestsPage)
+// Module 17424 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
-import useUserLinks from "useUserLinks" /* 8513 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 12198 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13076 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13077 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17377 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17380 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17428 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17436 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import useUserLinks from "useUserLinks" /* 8515 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 12200 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13078 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13079 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17379 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17382 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17430 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17438 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ function FamilyCenterMaxConnectionsBlurb() {
   const hasMaxConnections = useUserLinks.useHasMaxConnections();
   useAgeSpecificText;
   const intl = util.intl;
-  intl.formatToPlainString(_modDef2933["1/PzIj"], { maxConnections: useIsParentExperienceDefault() ? hasOwnProperty : timestampProducer });
+  intl.formatToPlainString(_modDef2935["1/PzIj"], { maxConnections: useIsParentExperienceDefault() ? hasOwnProperty : timestampProducer });
   const intl2 = util.intl;
   let tmp10 = null;
   if (hasMaxConnections) {
@@ -39,13 +39,13 @@ function FamilyCenterHelpLineInfo() {
   const shouldShowThroughlineLink = useHelpLineVisibility.useShouldShowThroughlineLink();
   if (shouldShowHelplineLink) {
     const intl2 = util.intl;
-    let formatResult = intl2.format(_modDef2933["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
+    let formatResult = intl2.format(_modDef2935["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
   } else {
     formatResult = null;
     if (shouldShowThroughlineLink) {
       const intl = util.intl;
       const obj3 = { helpLink: THROUGHLINE_URL };
-      formatResult = intl.format(_modDef2933["6tsC8u"], obj3);
+      formatResult = intl.format(_modDef2935["6tsC8u"], obj3);
     }
   }
   let tmp10 = null;
@@ -55,7 +55,7 @@ function FamilyCenterHelpLineInfo() {
       const obj4 = { style: tmp.container, children: null };
       const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: null };
       const intl3 = util.intl;
-      obj5.children = intl3.string(_modDef2933["7/tVhv"]);
+      obj5.children = intl3.string(_modDef2935["7/tVhv"]);
       items = [React5(Text_Text.Text, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };
       items[1] = React5(Text_Text.Text, obj6);
@@ -67,22 +67,22 @@ function FamilyCenterHelpLineInfo() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
-const FamilyCenterConstants = fn(8515);
+const FamilyCenterConstants = fn(8517);
 ({ MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: hasOwnProperty, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: closure_6 } = FamilyCenterConstants);
-const THROUGHLINE_URL = fn(12154).THROUGHLINE_URL;
+const THROUGHLINE_URL = fn(12156).THROUGHLINE_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj2 = { container: { display: "flex", paddingTop: nativeDefault.space.PX_12, marginTop: nativeDefault.space.PX_12, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, borderTopWidth: 1 } };
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj5 = { container: null, supportHeader: null };
 let obj3 = { display: "flex", paddingTop: nativeDefault.space.PX_12, marginTop: nativeDefault.space.PX_12, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, borderTopWidth: 1 };
 obj5.container = { display: "flex", marginTop: nativeDefault.space.PX_16 };
 let obj6 = { display: "flex", marginTop: nativeDefault.space.PX_16 };
 obj5.supportHeader = { marginBottom: nativeDefault.space.PX_4 };
 let closure_12 = createStyles.createStyles(obj5);
-createStyles = fn(5396);
+createStyles = fn(5398);
 const obj9 = { scrollView: { flex: 1 }, container: null };
 const obj7 = { marginBottom: nativeDefault.space.PX_4 };
 obj9.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
@@ -96,7 +96,7 @@ export default function FamilyCenterRequestsPage() {
   const obj2 = { style: tmp.container, children: null };
   items = [React5(FamilyCenterParentalConsentNoticeDefault, {}), , , , , ];
   const obj3 = { bottom: true, children: null };
-  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 17378 : 17423), {});
+  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 17380 : 17425), {});
   items[2] = React5(FamilyCenterAcceptedLinksDefault, {});
   items[3] = React5(FamilyCenterPendingLinksDefault, {});
   items[4] = React5(FamilyCenterMaxConnectionsBlurb, {});

@@ -1,6 +1,6 @@
-// === Module 5274: FluxApi ===
+// === Module 5276: FluxApi ===
 
-// Module 5274 (FluxApi)
+// Module 5276 (FluxApi)
 import shim_mod from "js_shim/shim" /* 1369 */;
 import size from "module_2" /* 2 */;
 

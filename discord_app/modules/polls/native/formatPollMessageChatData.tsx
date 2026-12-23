@@ -1,8 +1,8 @@
-// === Module 15298: formatPollMessageChatData ===
+// === Module 15300: formatPollMessageChatData ===
 
-// Module 15298 (formatPollMessageChatData)
-import MarkupParsers from "MarkupParsers" /* 8738 */;
-import chat_formatPollMessageChatDataDefault from "chat/formatPollMessageChatData" /* 12575 */;
+// Module 15300 (formatPollMessageChatData)
+import MarkupParsers from "MarkupParsers" /* 8740 */;
+import chat_formatPollMessageChatDataDefault from "chat/formatPollMessageChatData" /* 12577 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/native/formatPollMessageChatData.tsx");

@@ -1,7 +1,7 @@
-// === Module 9697: HTMLText ===
+// === Module 9699: HTMLText ===
 
-// Module 9697 (HTMLText)
-import html_parser_HTMLText from "html_parser/HTMLText" /* 9698 */;
+// Module 9699 (HTMLText)
+import html_parser_HTMLText from "html_parser/HTMLText" /* 9700 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/html_parser/native/index.tsx");

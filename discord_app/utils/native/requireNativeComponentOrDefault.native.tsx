@@ -1,6 +1,6 @@
-// === Module 5912: requireNativeComponentOrDefault ===
+// === Module 5914: requireNativeComponentOrDefault ===
 
-// Module 5912 (requireNativeComponentOrDefault)
+// Module 5914 (requireNativeComponentOrDefault)
 import LoggerDefault from "Logger" /* 3 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;

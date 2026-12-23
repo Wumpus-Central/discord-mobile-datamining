@@ -1,11 +1,11 @@
-// === Module 7901: isAccessibleChannelOrThreadPath ===
+// === Module 7903: isAccessibleChannelOrThreadPath ===
 
-// Module 7901 (isAccessibleChannelOrThreadPath)
+// Module 7903 (isAccessibleChannelOrThreadPath)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5571 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5573 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 const require = fn;
 let closure_12 = async function _isAccessibleChannelOrThreadPath(arg0) {
@@ -237,7 +237,7 @@ let closure_12 = async function _isAccessibleChannelOrThreadPath(arg0) {
 };
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, ME: closure_9 } = Constants);
-const ChannelConstants = fn(5254);
+const ChannelConstants = fn(5256);
 ({ isStaticChannelRoute: closure_10, StaticChannelRoute: closure_11 } = ChannelConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/isAccessibleChannelOrThreadPath.tsx");

@@ -1,10 +1,10 @@
-// === Module 15768: LanternSpotIllustration ===
+// === Module 15770: LanternSpotIllustration ===
 
-// Module 15768 (LanternSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef15769 from "module_15769" /* 15769 */;
-import _modDef15770 from "module_15770" /* 15770 */;
+// Module 15770 (LanternSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7122 */;
 import _modDef15771 from "module_15771" /* 15771 */;
+import _modDef15772 from "module_15772" /* 15772 */;
+import _modDef15773 from "module_15773" /* 15773 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class LanternSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15769 }, 3: null };
-let obj2 = { uri: _modDef15769 };
-obj[2] = { uri: _modDef15770 };
-const obj3 = { uri: _modDef15770 };
-obj[3] = { uri: _modDef15771 };
+let obj = { 1: null, 2: { uri: _modDef15771 }, 3: null };
+let obj2 = { uri: _modDef15771 };
+obj[2] = { uri: _modDef15772 };
+const obj3 = { uri: _modDef15772 };
+obj[3] = { uri: _modDef15773 };
 LanternSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LanternSpotIllustration.native.tsx");

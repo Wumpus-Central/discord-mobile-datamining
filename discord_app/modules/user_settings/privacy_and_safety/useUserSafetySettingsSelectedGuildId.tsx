@@ -1,10 +1,10 @@
-// === Module 18590: useUserSafetySettingsSelectedGuildId ===
+// === Module 18592: useUserSafetySettingsSelectedGuildId ===
 
-// Module 18590 (useUserSafetySettingsSelectedGuildId)
-import GuildStore from "GuildStore" /* 5260 */;
+// Module 18592 (useUserSafetySettingsSelectedGuildId)
+import GuildStore from "GuildStore" /* 5262 */;
 
 const require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18586);
+const UserSettingsSafetySelectedGuildStore = fn(18588);
 ({ GUILD_SELECT_ALL_SERVERS_OPTION_ID: c3, useUserSafetySettingsSelectedGuildStore: closure_4 } = UserSettingsSafetySelectedGuildStore);
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);

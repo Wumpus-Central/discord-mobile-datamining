@@ -1,6 +1,6 @@
-// === Module 14907: ConsoleCommands ===
+// === Module 14909: ConsoleCommands ===
 
-// Module 14907 (ConsoleCommands)
+// Module 14909 (ConsoleCommands)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["connect_voice"]) };

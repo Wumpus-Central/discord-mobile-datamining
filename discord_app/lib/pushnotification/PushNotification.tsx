@@ -1,12 +1,12 @@
-// === Module 13827: PushNotification ===
+// === Module 13829: PushNotification ===
 
-// Module 13827 (PushNotification)
+// Module 13829 (PushNotification)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10029 */;
-import NativePushNotificationMonitorModule from "NativePushNotificationMonitorModule" /* 11450 */;
-import RNCPushNotificationIOSDefault from "RNCPushNotificationIOS" /* 13828 */;
-import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13829 */;
-import openNotificationSettingsDefault from "openNotificationSettings" /* 13830 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10031 */;
+import NativePushNotificationMonitorModule from "NativePushNotificationMonitorModule" /* 11452 */;
+import RNCPushNotificationIOSDefault from "RNCPushNotificationIOS" /* 13830 */;
+import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13831 */;
+import openNotificationSettingsDefault from "openNotificationSettings" /* 13832 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

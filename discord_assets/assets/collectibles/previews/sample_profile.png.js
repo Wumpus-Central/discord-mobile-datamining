@@ -1,6 +1,6 @@
-// === Module 9017: ? ===
+// === Module 9019: ? ===
 
-// Module 9017
+// Module 9019
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/collectibles/previews/sample_profile.png.js");

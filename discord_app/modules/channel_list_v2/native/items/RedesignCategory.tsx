@@ -1,22 +1,22 @@
-// === Module 18838: RedesignCategory ===
+// === Module 18840: RedesignCategory ===
 
-// Module 18838 (RedesignCategory)
+// Module 18840 (RedesignCategory)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useChannelNameDefault from "useChannelName" /* 6020 */;
-import CircleXIcon from "CircleXIcon" /* 7143 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7778 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7872 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10875 */;
-import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 12447 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14279 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18839 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18840 */;
+import useChannelNameDefault from "useChannelName" /* 6022 */;
+import CircleXIcon from "CircleXIcon" /* 7145 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7780 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10877 */;
+import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 12449 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14281 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18841 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18842 */;
 import noop from "module_19" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9991 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9993 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 
 require = fn;
 function renderCategoryItem(muted) {
@@ -46,7 +46,7 @@ function renderCategoryItem(muted) {
       str = "text-muted";
     }
     const obj2 = { experimental_useNativeText: true, variant: "body-sm/semibold", color: str, lineClamp: 1, style: styles.categoryText, children: name };
-    tmp35Result = closure_12(trailingAction(5923).Text, obj2);
+    tmp35Result = closure_12(trailingAction(5925).Text, obj2);
   }
   let tmp5 = null;
   if (null != icon) {
@@ -58,7 +58,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(14240).PlusMediumIcon;
+    Icon = trailingAction(14242).PlusMediumIcon;
   }
   if (null == trailingAction) {
     const items1 = [tmp35Result, , ];
@@ -132,7 +132,7 @@ function renderCategoryItem(muted) {
       }
       obj11.style = items;
       obj11.children = tmp16Result;
-      tmp30Result = closure_12(trailingAction(7029).PressableHighlight, obj11);
+      tmp30Result = closure_12(trailingAction(7031).PressableHighlight, obj11);
     } else {
       const obj12 = { style: "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper, children: note };
       closure_12(View, obj12);
@@ -147,18 +147,18 @@ function renderCategoryItem(muted) {
     const obj27 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
     colors = closure_12(Icon, obj27);
     obj14.children = colors;
-    obj14 = closure_12(trailingAction(7029).PressableOpacity, obj14);
+    obj14 = closure_12(trailingAction(7031).PressableOpacity, obj14);
     obj13.children = obj14;
     closure_12(View, obj13);
   }
   tmp = longPressAction;
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5960);
+const RedesignChannelListConstants = fn(5962);
 ({ CATEGORY_MARGIN_BOTTOM: closure_8, CATEGORY_MARGIN_TOP: closure_9, CATEGORY_NAME_LINE_HEIGHT: closure_10, CATEGORY_VERTICAL_PADDING: closure_11 } = RedesignChannelListConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const styles = createStyles.createStyles(() => {
   const obj = { categoryWrapper: { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical, paddingRight: nativeDefault.space.PX_16 }, categoryText: null, noteWrapper: null, iconWrapperStyles: null, endAlignedWrapper: null, categoryRow: null, categoryMain: null };
   const obj2 = { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical, paddingRight: nativeDefault.space.PX_16 };
@@ -250,7 +250,7 @@ export function CategoryChannel(channel) {
   if (null != tmp10) {
     obj4 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: null, children: null };
     ({ tooltip: obj3.accessibilityLabel, label: obj3.children } = tmp10);
-    tmp13 = closure_12(tmp2(5923).Text, obj4);
+    tmp13 = closure_12(tmp2(5925).Text, obj4);
   }
   obj2.note = tmp13;
   obj2.trailingAction = useFavoritesGuildCategoryAddActionDefault(channel);
@@ -260,7 +260,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(13418).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
+  obj7.icon = closure_12(channel(13420).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
   obj7.accessibilityState = { expanded: !collapsed2 };
   return renderCategoryItem(obj7);
 }
@@ -284,7 +284,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(13418).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
+  obj3.icon = closure_12(tmp2(13420).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
   obj3.accessibilityState = { expanded: !collapsed };
   return renderCategoryItem(obj3);
 }

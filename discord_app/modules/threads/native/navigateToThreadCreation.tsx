@@ -1,9 +1,9 @@
-// === Module 11941: navigateToThreadCreation ===
+// === Module 11943: navigateToThreadCreation ===
 
-// Module 11941 (navigateToThreadCreation)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
-import transitionToChannel from "transitionToChannel" /* 5963 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8444 */;
+// Module 11943 (navigateToThreadCreation)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
+import transitionToChannel from "transitionToChannel" /* 5965 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/threads/native/navigateToThreadCreation.tsx");

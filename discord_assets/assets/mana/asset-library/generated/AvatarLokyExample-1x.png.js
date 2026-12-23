@@ -1,6 +1,6 @@
-// === Module 21245: ? ===
+// === Module 21248: ? ===
 
-// Module 21245
+// Module 21248
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarLokyExample-1x.png.js");

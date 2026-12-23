@@ -1,6 +1,6 @@
-// === Module 5278: Classic ===
+// === Module 5280: Classic ===
 
-// Module 5278 (Classic)
+// Module 5280 (Classic)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

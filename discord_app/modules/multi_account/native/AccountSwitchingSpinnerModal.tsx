@@ -1,10 +1,10 @@
-// === Module 20793: AccountSwitchingSpinnerModal ===
+// === Module 20796: AccountSwitchingSpinnerModal ===
 
-// Module 20793 (AccountSwitchingSpinnerModal)
+// Module 20796 (AccountSwitchingSpinnerModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import useAppFrameDefault from "useAppFrame" /* 12483 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import useAppFrameDefault from "useAppFrame" /* 12485 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ class AccountSwitchingSpinnerModal {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const hasOwnProperty = createStyles.createStyles((arg0) => {
   let prop;
   if (arg0) {

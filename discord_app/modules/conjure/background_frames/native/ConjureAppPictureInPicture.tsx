@@ -1,25 +1,25 @@
-// === Module 20402: ConjureAppPictureInPicture ===
+// === Module 20405: ConjureAppPictureInPicture ===
 
-// Module 20402 (ConjureAppPictureInPicture)
+// Module 20405 (ConjureAppPictureInPicture)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import GuildIconDefault from "GuildIcon" /* 6871 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7963 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 9433 */;
-import XSmallBoldIcon from "XSmallBoldIcon" /* 12259 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12839 */;
-import getConjureAppSoundButton from "getConjureAppSoundButton" /* 14271 */;
-import conjureFrameSound from "conjureFrameSound" /* 15112 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19899 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20400 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20403 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import GuildIconDefault from "GuildIcon" /* 6873 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7965 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 9435 */;
+import XSmallBoldIcon from "XSmallBoldIcon" /* 12261 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12841 */;
+import getConjureAppSoundButton from "getConjureAppSoundButton" /* 14273 */;
+import conjureFrameSound from "conjureFrameSound" /* 15114 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19901 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20403 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20406 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;
 
@@ -36,7 +36,7 @@ function StaticCard(arg0) {
   const obj2 = { style: tmp.card, children: null };
   let tmp9 = null;
   if (null != stateFromStores) {
-    const obj3 = { guild: stateFromStores, size: tmp5(6871).GuildIconSizes.NORMAL };
+    const obj3 = { guild: stateFromStores, size: tmp5(6873).GuildIconSizes.NORMAL };
     tmp9 = closure_10(GuildIconDefault, obj3);
     const tmp2Result = GuildIconDefault;
   }
@@ -122,7 +122,7 @@ function BadgeButton(arg0) {
   const merged = Object.assign(tmp3);
   obj4.children = children;
   obj3.children = closure_10(_modDef1662.View, obj4);
-  return closure_10(tmp4(7187).GestureDetector, obj3);
+  return closure_10(tmp4(7189).GestureDetector, obj3);
 }
 function SoundBadge(frame) {
   frame = frame.frame;
@@ -170,12 +170,12 @@ function CloseButton(onPress) {
 }
 const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(12112).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(12114).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let DeviceUtils = fn(5353);
+let DeviceUtils = fn(5355);
 DeviceUtils = DeviceUtils.getRamSize();
 if (DeviceUtils == null) {
   DeviceUtils = Infinity;
@@ -185,8 +185,8 @@ let closure_13 = { mass: 0.25, damping: 40, stiffness: 300, overshootClamping: t
 let closure_14 = { mass: 0.4, damping: 22, stiffness: 220 };
 let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
-let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20256).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
-const createStyles = fn(5396);
+let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20259).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
+const createStyles = fn(5398);
 let obj3 = { window: null, content: null, mask: null, card: null, badge: null, badgeButton: null, soundButton: null, closeButton: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
@@ -629,13 +629,13 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     const obj7 = { style: tmp.content, accessible: true, accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, accessibilityActions: null, onAccessibilityAction: null, children: null };
     const intl = tmp2(1114).intl;
     const obj8 = { appName: str };
-    obj7.accessibilityLabel = intl.formatToPlainString(_modDef4497.dPf03z, obj8);
+    obj7.accessibilityLabel = intl.formatToPlainString(_modDef4499.dPf03z, obj8);
     const intl2 = tmp2(1114).intl;
     obj7.accessibilityHint = intl2.string(tmp2(1114).t.X2x0MF);
     obj7.accessibilityActions = memo1.map((name) => ({ name: name.name, label: name.label }));
     obj7.onAccessibilityAction = tmp51;
     const obj9 = { style: tmp.mask, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-    const obj10 = { frameId, level: tmp2(12843).FrameStackLevel.AboveAppContent, presentation };
+    const obj10 = { frameId, level: tmp2(12845).FrameStackLevel.AboveAppContent, presentation };
     const items17 = [c10(FrameRenderTargetDefault, obj10), ];
     let tmp53Result = null;
     if (c12) {
@@ -646,14 +646,14 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     obj9.children = items17;
     obj7.children = height(c4, obj9);
     obj6.children = c10(c4, obj7);
-    const items18 = [c10(tmp2(7187).GestureDetector, obj6), , ];
+    const items18 = [c10(tmp2(7189).GestureDetector, obj6), , ];
     const obj12 = { frame: stateFromStores, canMute: tmp7 };
     items18[1] = c10(SoundBadge, obj12);
     const obj13 = { onPress: callback4 };
     items18[2] = c10(CloseButton, obj13);
     obj5.children = items18;
     obj3.children = height(_modDef1662.View, obj5);
-    tmp53Result2 = tmp53(tmp2(5429).ThemeContextProvider, obj3);
+    tmp53Result2 = tmp53(tmp2(5431).ThemeContextProvider, obj3);
   }
   return tmp53Result2;
 });

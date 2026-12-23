@@ -1,9 +1,9 @@
-// === Module 14272: DoorExitIcon ===
+// === Module 14274: DoorExitIcon ===
 
-// Module 14272 (DoorExitIcon)
+// Module 14274 (DoorExitIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod14273 from "module_14273" /* 14273 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod14275 from "module_14275" /* 14275 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DoorExitIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14273, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14275, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

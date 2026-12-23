@@ -1,20 +1,20 @@
-// === Module 17173: SettingsAccountScreen ===
+// === Module 17175: SettingsAccountScreen ===
 
-// Module 17173 (SettingsAccountScreen)
+// Module 17175 (SettingsAccountScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useMountEffectDefault from "useMountEffect" /* 5932 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6086 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import TableRowGroup from "TableRowGroup" /* 7111 */;
-import MFAUtils from "MFAUtils" /* 7495 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13039 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17177 */;
-import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 17178 */;
-import SettingLayoutDefault from "SettingLayout" /* 17181 */;
+import useMountEffectDefault from "useMountEffect" /* 5934 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6088 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import TableRowGroup from "TableRowGroup" /* 7113 */;
+import MFAUtils from "MFAUtils" /* 7497 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13041 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17179 */;
+import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 17180 */;
+import SettingLayoutDefault from "SettingLayout" /* 17183 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 17174 */;
+import WebAuthnStore from "WebAuthnStore" /* 17176 */;
 
 require = fn;
 function PasswordlessUpsell() {
@@ -26,7 +26,7 @@ function PasswordlessUpsell() {
   const obj5 = { style: { width: 70, height: 70 }, children: null };
   const obj6 = { source: null, resizeMode: "contain", style: null };
   const obj = require("useNavigation");
-  obj6.source = require("module_17175");
+  obj6.source = require("module_17177");
   obj6.style = tmp.upsellImagePasswordless;
   obj5.children = closure_10(FastImageDefault, obj6);
   items = [closure_10(View, obj5), ];
@@ -67,7 +67,7 @@ function AccountTwoFALabel() {
   first = tmp3[0];
   closure_1 = tmp5;
   let obj = first(504);
-  const isUserVerified = first(17176).useIsUserVerified();
+  const isUserVerified = first(17178).useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = noop.useMemo(() => {
     let tmp = MFAUtils.hasWebAuthn && isUserVerified && closure_1;
@@ -91,7 +91,7 @@ function AccountTwoFALabel() {
   const obj4 = { title: null };
   const intl = tmp(1114).intl;
   obj4.title = intl.string(first(1114).t.fuTmEJ);
-  items3[1] = closure_10(first(7111).TableRowGroupTitle, obj4);
+  items3[1] = closure_10(first(7113).TableRowGroupTitle, obj4);
   obj3.children = items3;
   return closure_11(closure_12, obj3);
 }
@@ -135,11 +135,11 @@ function AccountSecurityPage() {
   return refs(SettingLayoutDefault, { node });
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8656).MobileUserSettings;
+const MobileUserSettings = fn(8658).MobileUserSettings;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { upsellPasswordless: { marginBottom: 16, borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED, borderWidth: 1, borderRadius: nativeDefault.radii.lg }, upsellImagePasswordless: { height: "100%", width: "100%" } };
 let closure_13 = createStyles.createStyles(obj);
 let obj3 = { marginBottom: 16, borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED, borderWidth: 1, borderRadius: nativeDefault.radii.lg };

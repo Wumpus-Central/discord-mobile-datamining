@@ -1,24 +1,24 @@
-// === Module 17485: FriendRequestsMutualGuildsSetting ===
+// === Module 17487: FriendRequestsMutualGuildsSetting ===
 
-// Module 17485 (FriendRequestsMutualGuildsSetting)
+// Module 17487 (FriendRequestsMutualGuildsSetting)
 import util from "util" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17320 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17322 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.mozb8f);
   },
-  parent: fn(8656).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8658).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useFriendRequestsMutualGuildsSettingValue() {
-    const FriendSourceFlagsSetting = setting(5224).FriendSourceFlagsSetting;
+    const FriendSourceFlagsSetting = setting(5226).FriendSourceFlagsSetting;
     setting = FriendSourceFlagsSetting.useSetting();
     items = [setting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(setting), items).mutualGuilds;

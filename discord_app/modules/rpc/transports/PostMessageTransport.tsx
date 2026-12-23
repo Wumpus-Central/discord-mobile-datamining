@@ -1,24 +1,24 @@
-// === Module 14740: PostMessageTransport ===
+// === Module 14742: PostMessageTransport ===
 
-// Module 14740 (PostMessageTransport)
+// Module 14742 (PostMessageTransport)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8002 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8013 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14741 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8004 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8015 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14743 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
-let Constants = fn(6081);
+let Constants = fn(6083);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, RPCCloseCodes: closure_11, RPCErrors: closure_12, RPCCommands: map1 } = Constants);
-const asLaunched = fn(5578).asLaunched;
+const asLaunched = fn(5580).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -65,9 +65,9 @@ class PostMessageTransport extends EventEmitter {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
           const obj = closure_1_1(1259);
-          obj2.channel_id = closure_1_0(5318).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(5318);
-          obj2.guild_id = closure_1_0(5318).getEmbeddedActivityLocationGuildId(tmp2.location);
+          obj2.channel_id = closure_1_0(5320).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(5320);
+          obj2.guild_id = closure_1_0(5320).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });

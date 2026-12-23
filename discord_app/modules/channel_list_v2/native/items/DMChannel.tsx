@@ -1,23 +1,23 @@
-// === Module 18975: DMChannel ===
+// === Module 18977: DMChannel ===
 
-// Module 18975 (DMChannel)
+// Module 18977 (DMChannel)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5963 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9453 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10875 */;
-import useCallA11yStateDefault from "useCallA11yState" /* 18764 */;
-import ChannelItemDefault from "ChannelItem" /* 18848 */;
+import transitionToChannel from "transitionToChannel" /* 5965 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9455 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10877 */;
+import useCallA11yStateDefault from "useCallA11yState" /* 18766 */;
+import ChannelItemDefault from "ChannelItem" /* 18850 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 
 require = fn;
-const UnreadSetting = fn(6264).UnreadSetting;
+const UnreadSetting = fn(6266).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
-let obj = { container: { marginVertical: fn(5960).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
+const createStyles = fn(5398);
+let obj = { container: { marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_8 = createStyles.createStyles(obj);
-let obj3 = { marginVertical: fn(5960).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
+let obj3 = { marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel_list_v2/native/items/DMChannel.tsx");
 

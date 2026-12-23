@@ -1,10 +1,10 @@
-// === Module 5571: GuildOnboardingStore ===
+// === Module 5573: GuildOnboardingStore ===
 
-// Module 5571 (GuildOnboardingStore)
+// Module 5573 (GuildOnboardingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;

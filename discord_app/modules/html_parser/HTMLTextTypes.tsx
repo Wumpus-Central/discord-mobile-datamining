@@ -1,6 +1,6 @@
-// === Module 9699: HTMLTextTypes ===
+// === Module 9701: HTMLTextTypes ===
 
-// Module 9699 (HTMLTextTypes)
+// Module 9701 (HTMLTextTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/html_parser/HTMLTextTypes.tsx");

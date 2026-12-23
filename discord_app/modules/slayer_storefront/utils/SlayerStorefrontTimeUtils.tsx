@@ -1,11 +1,11 @@
-// === Module 10704: SlayerStorefrontTimeUtils ===
+// === Module 10706: SlayerStorefrontTimeUtils ===
 
-// Module 10704 (SlayerStorefrontTimeUtils)
+// Module 10706 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import _modDef4367 from "module_4367" /* 4367 */;
-import useIntervalDefault from "useInterval" /* 6214 */;
+import _modDef4369 from "module_4369" /* 4369 */;
+import useIntervalDefault from "useInterval" /* 6216 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,13 +45,13 @@ function formatLimitedOfferTimeLeft(stateFromStores) {
     } else if (hours > 0) {
       const intl2 = util.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4367.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4369.PPaJSw, obj3);
     } else {
       const intl = util.intl;
       const obj = { minutes: null };
       const _Math = Math;
       obj.minutes = Math.max(tmp12, 1);
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4367["7Z+aIf"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4369["7Z+aIf"], obj);
     }
     return formatToPlainStringResult;
   }

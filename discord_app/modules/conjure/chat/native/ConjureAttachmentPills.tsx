@@ -1,13 +1,13 @@
-// === Module 19669: ConjureAttachmentPills ===
+// === Module 19671: ConjureAttachmentPills ===
 
-// Module 19669 (ConjureAttachmentPills)
+// Module 19671 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11181 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11185 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11186 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11183 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11187 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11188 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,7 +32,7 @@ function InlineNativeImage(image) {
     const obj2 = { style: single ? tmp.singleImageWrap : tmp.gridImageWrap, onPress: onOpen, accessibilityRole: "imagebutton", accessibilityLabel: null, children: null };
     const intl = util.intl;
     const obj3 = { name: image.name };
-    obj2.accessibilityLabel = intl.formatToPlainString(_modDef4497.GtNukg, obj3);
+    obj2.accessibilityLabel = intl.formatToPlainString(_modDef4499.GtNukg, obj3);
     if (null == src) {
       const obj4 = { style: tmp.placeholder, children: null };
       tmp = hasOwnProperty;
@@ -54,7 +54,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, Pressable: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 }, imageGrid: null, singleImageWrap: null, gridImageWrap: null, image: null, placeholder: null, attachmentPills: null, attachmentPill: null };
 let obj3 = { gap: nativeDefault.space.PX_8 };
 obj2.imageGrid = { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 };

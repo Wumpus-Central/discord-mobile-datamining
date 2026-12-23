@@ -1,8 +1,8 @@
-// === Module 10135: useChatBottomManagerUIStore ===
+// === Module 10137: useChatBottomManagerUIStore ===
 
-// Module 10135 (useChatBottomManagerUIStore)
+// Module 10137 (useChatBottomManagerUIStore)
 import Storage3 from "Storage" /* 510 */;
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

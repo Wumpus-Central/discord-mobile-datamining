@@ -1,19 +1,19 @@
-// === Module 13739: NewBadge ===
+// === Module 13741: NewBadge ===
 
-// Module 13739 (NewBadge)
+// Module 13741 (NewBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import shared from "shared" /* 5403 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9297 */;
+import shared from "shared" /* 5405 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9299 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_5 = createStyles.createStyles((arg0, arg1) => {
   let num = 0;
   if (obj.isIOS()) {

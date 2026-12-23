@@ -1,10 +1,10 @@
-// === Module 21147: useCanUnlinkGameOrganization ===
+// === Module 21150: useCanUnlinkGameOrganization ===
 
-// Module 21147 (useCanUnlinkGameOrganization)
-import isGameOrganizationRole from "isGameOrganizationRole" /* 21083 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+// Module 21150 (useCanUnlinkGameOrganization)
+import isGameOrganizationRole from "isGameOrganizationRole" /* 21086 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;

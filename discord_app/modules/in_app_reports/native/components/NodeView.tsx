@@ -1,20 +1,20 @@
-// === Module 8499: NodeView ===
+// === Module 8501: NodeView ===
 
-// Module 8499 (NodeView)
+// Module 8501 (NodeView)
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5393 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import CustomMarkupAll from "CustomMarkup" /* 5956 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
-import MenuTypes from "MenuTypes" /* 8492 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8501 */;
-import ArrowDefault from "Arrow" /* 8502 */;
+import ColorUtils from "ColorUtils" /* 5395 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import CustomMarkupAll from "CustomMarkup" /* 5958 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import MenuTypes from "MenuTypes" /* 8494 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8503 */;
+import ArrowDefault from "Arrow" /* 8504 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5926 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 require = fn;
 function HeaderView(node) {
@@ -93,7 +93,7 @@ function ChildItem(child) {
   }
   if (stateFromStores) {
     const obj3 = { style: tmp.debugText, variant: "body-xs/normal", color: "text-muted", children: report_type };
-    stateFromStores = closure_16(tmp5(5923).Text, obj3);
+    stateFromStores = closure_16(tmp5(5925).Text, obj3);
   }
   obj2.children = stateFromStores;
   return closure_16(InAppReportsOptionRowDefault, obj2);
@@ -122,14 +122,14 @@ function NullComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const REMEDIATION_ELEMENT_TYPES = fn(8500).REMEDIATION_ELEMENT_TYPES;
-const IN_APP_REPORTS_NODE = fn(8498).IN_APP_REPORTS_NODE;
+const REMEDIATION_ELEMENT_TYPES = fn(8502).REMEDIATION_ELEMENT_TYPES;
+const IN_APP_REPORTS_NODE = fn(8500).IN_APP_REPORTS_NODE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, ChannelTypes: closure_14 } = Constants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flex: 1, alignSelf: "stretch", justifyContent: "flex-start", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, marginTop: 30 }, scrollView: { flex: 1, alignSelf: "stretch", marginTop: 24 }, childrenContainer: null, headerContainer: null, header: null, subheader: null, description: null, infoBox: null, infoBoxText: null, debugText: null };
 let obj3 = { flex: 1, alignSelf: "stretch", justifyContent: "flex-start", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, marginTop: 30 };
 obj2.childrenContainer = { flex: 1, alignSelf: "stretch", paddingHorizontal: 16, gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 };

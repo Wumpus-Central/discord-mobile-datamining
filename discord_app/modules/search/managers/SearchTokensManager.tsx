@@ -1,9 +1,9 @@
-// === Module 20836: SearchTokensManager ===
+// === Module 20839: SearchTokensManager ===
 
-// Module 20836 (SearchTokensManager)
+// Module 20839 (SearchTokensManager)
 import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
-import SearchUtils from "SearchUtils" /* 12391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import SearchUtils from "SearchUtils" /* 12393 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = IntlLoaderStore.subscribeToIntlLoadingSuccess;

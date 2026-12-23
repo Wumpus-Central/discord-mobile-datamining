@@ -1,6 +1,6 @@
-// === Module 8030: parseUserProfileCollectibles ===
+// === Module 8032: parseUserProfileCollectibles ===
 
-// Module 8030 (parseUserProfileCollectibles)
+// Module 8032 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import size from "module_2" /* 2 */;
 
@@ -14,7 +14,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "AnalyticEvents", profileEffect: "code", profileFrame: "flexDirection" };
+    return { collectibles: "floor", profileEffect: "match", profileFrame: "AnalyticEvents" };
   } else {
     items = [];
     collectibles = collectibles.collectibles;

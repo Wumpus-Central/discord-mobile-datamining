@@ -1,15 +1,15 @@
-// === Module 10764: SlayerStorefrontDisclaimerUtils ===
+// === Module 10766: SlayerStorefrontDisclaimerUtils ===
 
-// Module 10764 (SlayerStorefrontDisclaimerUtils)
+// Module 10766 (SlayerStorefrontDisclaimerUtils)
 import util from "util" /* 1114 */;
-import _modDef4367 from "module_4367" /* 4367 */;
+import _modDef4369 from "module_4369" /* 4369 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7918 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7920 */;
 
 require = fn;
 const MarketingURLs = fn(1071).MarketingURLs;
-let closure_6 = { [fn(10765).StorefrontPlatform.DESKTOP]: "PC", [fn(10765).StorefrontPlatform.XBOX]: "Xbox", [fn(10765).StorefrontPlatform.PLAYSTATION]: "PlayStation", [fn(10765).StorefrontPlatform.SWITCH]: "Switch", [fn(10765).StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade", [fn(10765).StorefrontPlatform.NETFLIX]: "Netflix", [fn(10765).StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+" };
-let items = [fn(10765).StorefrontPlatform.PLAYSTATION];
+let closure_6 = { [fn(10767).StorefrontPlatform.DESKTOP]: "PC", [fn(10767).StorefrontPlatform.XBOX]: "Xbox", [fn(10767).StorefrontPlatform.PLAYSTATION]: "PlayStation", [fn(10767).StorefrontPlatform.SWITCH]: "Switch", [fn(10767).StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade", [fn(10767).StorefrontPlatform.NETFLIX]: "Netflix", [fn(10767).StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+" };
+let items = [fn(10767).StorefrontPlatform.PLAYSTATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/utils/SlayerStorefrontDisclaimerUtils.tsx");
 
@@ -28,7 +28,7 @@ export function getNotSupportedSentence(id) {
     const listFormat = new Intl.ListFormat(LocaleStore.locale);
     obj.platforms = listFormat.format(arr.map((item) => closure_1_6[item]));
     obj.count = arr.length;
-    str = intl.formatToPlainString(_modDef4367["5h8p5P"], obj);
+    str = intl.formatToPlainString(_modDef4369["5h8p5P"], obj);
   }
   return str;
 }
@@ -52,9 +52,9 @@ export function getCheckoutDisclaimerMessageForApplication(id) {
     const listFormat = new Intl.ListFormat(LocaleStore.locale);
     obj.platforms = listFormat.format(arr.map((item) => closure_1_6[item]));
     obj.count = arr.length;
-    platforms_info = intl2.formatToPlainString(_modDef4367["5h8p5P"], obj);
+    platforms_info = intl2.formatToPlainString(_modDef4369["5h8p5P"], obj);
   }
-  return intl.format(_modDef4367.Q0dHYO, { platforms_info });
+  return intl.format(_modDef4369.Q0dHYO, { platforms_info });
 }
 export function getFinePrintMessageForApplication(name, shouldAppendDisclaimer) {
   let str;
@@ -87,11 +87,11 @@ export function getFinePrintMessageForApplication(name, shouldAppendDisclaimer) 
       const listFormat = new Intl.ListFormat(LocaleStore.locale);
       obj3.platforms = listFormat.format(arr.map((item) => closure_1_6[item]));
       obj3.count = arr.length;
-      str2 = intl3.formatToPlainString(_modDef4367["5h8p5P"], obj3);
+      str2 = intl3.formatToPlainString(_modDef4369["5h8p5P"], obj3);
     }
     const obj4 = { platforms_info: str2 };
-    obj2.platforms_info = intl2.format(_modDef4367.Q0dHYO, obj4);
-    let formatResult = format(_modDef4367["3ah/a2"], obj2);
+    obj2.platforms_info = intl2.format(_modDef4369.Q0dHYO, obj4);
+    let formatResult = format(_modDef4369["3ah/a2"], obj2);
   } else {
     const obj = { applicationName: str };
     formatResult = format(util.t.CVITgq, obj);
@@ -109,7 +109,7 @@ export function getMobileFinePrintMessageForApplication(getOrFetchApplication, s
   const obj = { buyButtonLabel: stringResult, paidServiceTermURL: MarketingURLs.PAID_TERMS, applicationName: str };
   const intl = util.intl;
   const format = intl.format;
-  const tmp4 = _modDef4367;
+  const tmp4 = _modDef4369;
   if (shouldAppendDisclaimer.shouldAppendDisclaimer) {
     let id;
     if (getOrFetchApplication != null) {
@@ -129,12 +129,12 @@ export function getMobileFinePrintMessageForApplication(getOrFetchApplication, s
       const listFormat = new Intl.ListFormat(LocaleStore.locale);
       obj2.platforms = listFormat.format(arr2.map((item) => closure_1_6[item]));
       obj2.count = arr2.length;
-      str2 = intl3.formatToPlainString(_modDef4367["5h8p5P"], obj2);
+      str2 = intl3.formatToPlainString(_modDef4369["5h8p5P"], obj2);
     }
     const obj3 = { platforms_info: str2 };
     items = [format(tmp4.Q0dHYO, obj3), ];
     const intl2 = util.intl;
-    items[1] = intl2.format(_modDef4367.Ufm9XX, obj);
+    items[1] = intl2.format(_modDef4369.Ufm9XX, obj);
     let items1 = items;
   } else {
     items1 = [format(tmp4.Ufm9XX, obj)];
@@ -159,13 +159,13 @@ export function getRedeemPurchaseDescriptionForApplication(applicationName) {
     const listFormat = new Intl.ListFormat(LocaleStore.locale);
     obj2.platforms = listFormat.format(arr.map((item) => closure_1_6[item]));
     obj2.count = arr.length;
-    str = intl2.formatToPlainString(_modDef4367["5h8p5P"], obj2);
+    str = intl2.formatToPlainString(_modDef4369["5h8p5P"], obj2);
   }
   obj.platforms_info = str;
-  return intl.format(_modDef4367.fO4b1C, obj);
+  return intl.format(_modDef4369.fO4b1C, obj);
 }
 export function getGiftLinkAccountDescriptionForApplication(applicationName, hasAlreadyLinked) {
-  const tmp3 = _modDef4367;
+  const tmp3 = _modDef4369;
   if (hasAlreadyLinked.hasAlreadyLinked) {
     let vyAtfo = tmp3.yqAKVO;
     let tmp4 = importDefault;
@@ -190,7 +190,7 @@ export function getGiftLinkAccountDescriptionForApplication(applicationName, has
     const listFormat = new Intl.ListFormat(LocaleStore.locale);
     obj2.platforms = listFormat.format(arr.map((item) => closure_1_6[item]));
     obj2.count = arr.length;
-    str = intl2.formatToPlainString(tmp4(4367)["5h8p5P"], obj2);
+    str = intl2.formatToPlainString(tmp4(4369)["5h8p5P"], obj2);
   }
   obj.platforms_info = str;
   return intl.format(vyAtfo, obj);

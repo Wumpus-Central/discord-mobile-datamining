@@ -1,14 +1,14 @@
-// === Module 18339: OrbWalletEntryRow ===
+// === Module 18341: OrbWalletEntryRow ===
 
-// Module 18339 (OrbWalletEntryRow)
+// Module 18341 (OrbWalletEntryRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import Card from "Card" /* 7022 */;
-import Badge from "Badge" /* 7036 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7885 */;
-import OrbsIcon from "OrbsIcon" /* 8955 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import Card from "Card" /* 7024 */;
+import Badge from "Badge" /* 7038 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7887 */;
+import OrbsIcon from "OrbsIcon" /* 8957 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,10 +28,10 @@ function OrbWalletEntryBadge(notificationType) {
   }
 }
 const View = fn(17).View;
-const constants = fn(16166).ClientUnreadNotificationType;
+const constants = fn(16168).ClientUnreadNotificationType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { row: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_24 }, balance: null, balanceText: null, trailing: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_24 };
 obj2.balance = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

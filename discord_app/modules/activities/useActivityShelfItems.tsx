@@ -1,8 +1,8 @@
-// === Module 13490: useActivityShelfItems ===
+// === Module 13492: useActivityShelfItems ===
 
-// Module 13490 (useActivityShelfItems)
+// Module 13492 (useActivityShelfItems)
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5583 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5585 */;
 
 const require = fn;
 const size = fn(2);
@@ -16,11 +16,11 @@ export default function useActivityShelfItems(enableFilter) {
   items = [DeveloperActivityShelfStore];
   const filter = flag(504).useStateFromStoresObject(items, () => ({ filter: filter.getFilter() })).filter;
   const obj = flag(504);
-  const activityShelfData = flag(13491).useActivityShelfData(enableFilter.guildId);
-  const tmp2 = filter(13492)(activityShelfData);
+  const activityShelfData = flag(13493).useActivityShelfData(enableFilter.guildId);
+  const tmp2 = filter(13494)(activityShelfData);
   dependencyMap = tmp2;
-  const obj2 = flag(13491);
-  const developerActivityShelfItems = flag(13493).useDeveloperActivityShelfItems();
+  const obj2 = flag(13493);
+  const developerActivityShelfItems = flag(13495).useDeveloperActivityShelfItems();
   const items1 = [developerActivityShelfItems, flag, filter, tmp2];
   return developerActivityShelfItems.useMemo(() => {
     function shouldKeepShelfItem(application) {

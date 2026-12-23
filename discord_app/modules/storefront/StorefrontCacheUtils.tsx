@@ -1,6 +1,6 @@
-// === Module 9775: StorefrontCacheUtils ===
+// === Module 9777: StorefrontCacheUtils ===
 
-// Module 9775 (StorefrontCacheUtils)
+// Module 9777 (StorefrontCacheUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 12 * DurationsDefault.Millis.HOUR;

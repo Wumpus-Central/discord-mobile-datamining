@@ -1,13 +1,13 @@
-// === Module 8905: ProfileCustomizationUtils ===
+// === Module 8907: ProfileCustomizationUtils ===
 
-// Module 8905 (ProfileCustomizationUtils)
+// Module 8907 (ProfileCustomizationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import shared from "shared" /* 5403 */;
+import shared from "shared" /* 5405 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 const require = globalThis.__r;
 
@@ -283,6 +283,6 @@ export function announceAvatarDecorationChange(arg0, arg1) {
     stringResult = string(t["85X13U"]);
     tmp6 = require;
   }
-  const AccessibilityAnnouncer = tmp6(5403).AccessibilityAnnouncer;
+  const AccessibilityAnnouncer = tmp6(5405).AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(stringResult);
 }

@@ -1,19 +1,19 @@
-// === Module 12572: PollsActionCreators ===
+// === Module 12574: PollsActionCreators ===
 
-// Module 12572 (PollsActionCreators)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6802 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12573 */;
+// Module 12574 (PollsActionCreators)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6804 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5329 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8609 */;
+import LurkingStore from "LurkingStore" /* 5331 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8611 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6239 */;
-import MessageStore from "MessageStore" /* 6331 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6241 */;
+import MessageStore from "MessageStore" /* 6333 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
 
 require = fn;
 function getPollVoteEventProperties(answers, set) {
@@ -172,7 +172,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
           let obj3 = { id, name: id };
           obj2.emoji = obj3;
           obj2.userId = userId;
-          obj2.reactionType = channelId(8628).ReactionTypes.VOTE;
+          obj2.reactionType = channelId(8630).ReactionTypes.VOTE;
           dispatchResult = obj.dispatch(obj2);
           continue;
         }
@@ -707,7 +707,7 @@ let closure_28 = async function _createPoll(arg0) {
               tmp2 = items;
             }
             const obj2 = { attachment_ids: tmp2 };
-            if (closure_1_5 === guildId(12578).PollLayoutTypes.DEFAULT) {
+            if (closure_1_5 === guildId(12580).PollLayoutTypes.DEFAULT) {
               let trimmed;
               if (text.text != null) {
                 trimmed = str2.trim();
@@ -743,7 +743,7 @@ let closure_28 = async function _createPoll(arg0) {
             attachmentsToUpload: uploads,
             scheduledTimestamp: closure_129_7,
             onAttachmentUploadError(file, code, reason) {
-                      const obj = guildId(10182);
+                      const obj = guildId(10184);
                       const result = obj.handleUploadMessageAttachmentsErrors({ file, guildId: guildId.getGuildId(), analyticsLocations: [], code, reason });
                     }
           };
@@ -831,8 +831,8 @@ let closure_29 = async function _endPollEarly(arg0) {
   ({ channelId: closure_129_0, messageId: closure_129_1 } = closure_0);
   return "formatToPlainString";
 };
-const DraftType = fn(8447).DraftType;
-const PollsInteractionStore = fn(12266);
+const DraftType = fn(8449).DraftType;
+const PollsInteractionStore = fn(12268);
 ({ getPollState: map1, updatePollState: closure_14 } = PollsInteractionStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, JoinGuildSources: closure_16 } = Constants);

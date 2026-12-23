@@ -1,26 +1,26 @@
-// === Module 18613: ParentalControlsFriendRequestsEveryoneSetting ===
+// === Module 18615: ParentalControlsFriendRequestsEveryoneSetting ===
 
-// Module 18613 (ParentalControlsFriendRequestsEveryoneSetting)
+// Module 18615 (ParentalControlsFriendRequestsEveryoneSetting)
 import util from "util" /* 1114 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17321 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17325 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17323 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17327 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AllFriendSourceFlags: closure_4, FriendSourceFlags: hasOwnProperty } = Constants);
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.mGr3CX);
   },
-  parent: fn(8656).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8658).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsEveryoneSettingValue() {
-    const selectedTeenId = controlledSetting(8580).useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17321).ParentalControlledFriendSourceFlags;
+    const selectedTeenId = controlledSetting(8582).useSelectedTeenId();
+    const ParentalControlledFriendSourceFlags = controlledSetting(17323).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(controlledSetting), items).all;

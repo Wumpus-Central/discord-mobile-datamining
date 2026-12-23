@@ -1,32 +1,32 @@
-// === Module 12315: UserProfileEmbedCard ===
+// === Module 12317: UserProfileEmbedCard ===
 
-// Module 12315 (UserProfileEmbedCard)
+// Module 12317 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2115 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import UserUtilsDefault from "UserUtils" /* 5596 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8645 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8856 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8982 */;
-import useDisplayProfile from "useDisplayProfile" /* 8996 */;
-import ProfileFrameLayerType from "ProfileFrameLayerType" /* 9046 */;
-import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 9047 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12316 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12317 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 12318 */;
-import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 12319 */;
-import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 12320 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12321 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import UserUtilsDefault from "UserUtils" /* 5598 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8858 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8984 */;
+import useDisplayProfile from "useDisplayProfile" /* 8998 */;
+import ProfileFrameLayerType from "ProfileFrameLayerType" /* 9048 */;
+import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 9049 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12318 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12319 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 12320 */;
+import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 12321 */;
+import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 12322 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12323 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
 
 require = fn;
 function getFrame(profileFrame) {
@@ -268,7 +268,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
     return obj7;
   }
 }
-const GuildRecord = fn(5266);
+const GuildRecord = fn(5268);
 ({ getGuildAcronym: hasOwnProperty, getGuildIconSource: closure_6 } = GuildRecord);
 let closure_12 = { type: "loading" };
 let closure_13 = { type: "hidden" };

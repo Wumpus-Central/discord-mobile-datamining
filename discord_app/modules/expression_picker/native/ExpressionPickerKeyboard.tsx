@@ -1,21 +1,21 @@
-// === Module 19578: ExpressionPickerKeyboard ===
+// === Module 19580: ExpressionPickerKeyboard ===
 
-// Module 19578 (ExpressionPickerKeyboard)
+// Module 19580 (ExpressionPickerKeyboard)
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import native from "native" /* 5429 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 11537 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12145 */;
-import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13532 */;
-import getEmojiTextDefault from "getEmojiText" /* 13850 */;
+import native from "native" /* 5431 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 11539 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12147 */;
+import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13534 */;
+import getEmojiTextDefault from "getEmojiText" /* 13852 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const KEYBOARD_ANIMATION_CONFIG = fn(13487).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13489).KEYBOARD_ANIMATION_CONFIG;
 let jsx = fn(21).jsx;
 let closure_7 = { code: "(function ExpressionPickerKeyboardTsx1(){let[bottomSheetIndex]=this.__closure;return Math.max(bottomSheetIndex.get(),0)>0;})" };
 let closure_8 = { code: "(function ExpressionPickerKeyboardTsx2(){let[bottomSheetExpandingOrExpanded,maximum,minimum]=this.__closure;return{height:bottomSheetExpandingOrExpanded.get()?maximum:minimum};})" };

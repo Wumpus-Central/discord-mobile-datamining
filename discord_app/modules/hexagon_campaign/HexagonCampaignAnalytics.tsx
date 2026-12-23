@@ -1,11 +1,11 @@
-// === Module 17026: HexagonCampaignAnalytics ===
+// === Module 17028: HexagonCampaignAnalytics ===
 
-// Module 17026 (HexagonCampaignAnalytics)
+// Module 17028 (HexagonCampaignAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AdCreativeType from "AdCreativeType" /* 6276 */;
-import AnalyticsActions from "AnalyticsActions" /* 9932 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9949 */;
+import AdCreativeType from "AdCreativeType" /* 6278 */;
+import AnalyticsActions from "AnalyticsActions" /* 9934 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9951 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -37,7 +37,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
   iter.next();
   return iter;
 };
-const HexagonCampaignConstants = fn(5421);
+const HexagonCampaignConstants = fn(5423);
 ({ HEXAGON_CAMPAIGN_AD_CONTENT_ID: hasOwnProperty, HEXAGON_CAMPAIGN_PERK_ANALYTICS_ACTION: closure_6 } = HexagonCampaignConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

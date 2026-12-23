@@ -1,17 +1,17 @@
-// === Module 5572: PrivateChannelSortStore ===
+// === Module 5574: PrivateChannelSortStore ===
 
-// Module 5572 (PrivateChannelSortStore)
+// Module 5574 (PrivateChannelSortStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8630 */;
-import MessageRequestStore from "MessageRequestStore" /* 5573 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5574 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8632 */;
+import MessageRequestStore from "MessageRequestStore" /* 5575 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5576 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -61,10 +61,10 @@ function handleCacheLoaded() {
     continue;
   }
 }
-const isPrivate = fn(5251).isPrivate;
-const ChannelFlags = fn(5254).ChannelFlags;
+const isPrivate = fn(5253).isPrivate;
+const ChannelFlags = fn(5256).ChannelFlags;
 const constants = { DEFAULT: "DEFAULT", FAVORITE: "FAVORITE" };
-const secondaryIndexMap = new fn(5324).SecondaryIndexMap(function indexBy(value) {
+const secondaryIndexMap = new fn(5326).SecondaryIndexMap(function indexBy(value) {
   if (value.isRequest) {
     items = [];
   } else {
@@ -77,7 +77,7 @@ const secondaryIndexMap = new fn(5324).SecondaryIndexMap(function indexBy(value)
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f35780 = () => {
+const f35785 = () => {
 
 };
 const Store = initializeDefault.Store;
@@ -90,7 +90,7 @@ prototype["initialize"] = function initialize() {
   this.syncWith(items, handleConnectionOpen);
 };
 prototype["getPrivateChannelIds"] = function getPrivateChannelIds() {
-  if (typeof f35780 === "function") {
+  if (typeof f35785 === "function") {
     values = secondaryIndexMap.values(constants.FAVORITE);
     values2 = secondaryIndexMap.values(constants.DEFAULT);
     let tmp4 = values === values;

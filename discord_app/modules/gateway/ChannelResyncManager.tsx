@@ -1,17 +1,17 @@
-// === Module 20686: ChannelResyncManager ===
+// === Module 20689: ChannelResyncManager ===
 
-// Module 20686 (ChannelResyncManager)
+// Module 20689 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10007 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10009 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 const require = fn;
 function handleGuildCreate(guild) {
@@ -298,7 +298,7 @@ let closure_25 = async function _getResyncGuilds() {
   }, { eligible: [], ineligible: [] });
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ChannelFlags = fn(5254).ChannelFlags;
+const ChannelFlags = fn(5256).ChannelFlags;
 let closure_11 = new LoggerDefault("ChannelResyncManager");
 let closure_12 = 2 * DurationsDefault.Millis.SECOND;
 let closure_13 = 30 * DurationsDefault.Millis.SECOND;

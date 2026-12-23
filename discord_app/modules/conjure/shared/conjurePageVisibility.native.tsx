@@ -1,6 +1,6 @@
-// === Module 11290: conjurePageVisibility ===
+// === Module 11292: conjurePageVisibility ===
 
-// Module 11290 (conjurePageVisibility)
+// Module 11292 (conjurePageVisibility)
 import AppStateStore from "AppStateStore" /* 2127 */;
 
 const AppStates = fn(1071).AppStates;

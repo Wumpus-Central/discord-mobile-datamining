@@ -1,13 +1,13 @@
-// === Module 20711: EmbeddedAppShimManager ===
+// === Module 20714: EmbeddedAppShimManager ===
 
-// Module 20711 (EmbeddedAppShimManager)
+// Module 20714 (EmbeddedAppShimManager)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 14736 */;
-import protocol from "protocol" /* 20712 */;
-import embeddedAppShimKeybindsDefault from "embeddedAppShimKeybinds" /* 20715 */;
-import parseLaunchTimingsDefault from "parseLaunchTimings" /* 20716 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 14738 */;
+import protocol from "protocol" /* 20715 */;
+import embeddedAppShimKeybindsDefault from "embeddedAppShimKeybinds" /* 20718 */;
+import parseLaunchTimingsDefault from "parseLaunchTimings" /* 20719 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
 function sendParentState(iframeId) {
@@ -94,7 +94,7 @@ function handleShimPipeOpen(iframeId) {
           }
         }
     };
-    obj2.host = obj2(20717).createEmbeddedAppShimHost(obj3);
+    obj2.host = obj2(20720).createEmbeddedAppShimHost(obj3);
     let muted = FramesStore.getFrameByIframeId(iframeId);
     if (null != muted) {
       let obj5 = { muted: null };
@@ -110,7 +110,7 @@ function handleShimPipeOpen(iframeId) {
     map = new Map();
     obj2.launchTimingsRequests = map;
     let result = obj.set(iframeId, obj2);
-    let obj4 = obj2(20717);
+    let obj4 = obj2(20720);
   }
 }
 function handleIFrameUnmount(id) {

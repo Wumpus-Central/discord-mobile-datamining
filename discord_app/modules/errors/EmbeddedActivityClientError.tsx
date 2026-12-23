@@ -1,6 +1,6 @@
-// === Module 8012: EmbeddedActivityClientError ===
+// === Module 8014: EmbeddedActivityClientError ===
 
-// Module 8012 (EmbeddedActivityClientError)
+// Module 8014 (EmbeddedActivityClientError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/EmbeddedActivityClientError.tsx");

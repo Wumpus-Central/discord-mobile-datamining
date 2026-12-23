@@ -1,12 +1,12 @@
-// === Module 15180: MediaViewerOverlayButtonFavoriteGIF ===
+// === Module 15182: MediaViewerOverlayButtonFavoriteGIF ===
 
-// Module 15180 (MediaViewerOverlayButtonFavoriteGIF)
+// Module 15182 (MediaViewerOverlayButtonFavoriteGIF)
 import util from "util" /* 1114 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11633 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11635 */;
-import GifIcon from "GifIcon" /* 11650 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11635 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11637 */;
+import GifIcon from "GifIcon" /* 11652 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

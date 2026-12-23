@@ -1,18 +1,18 @@
-// === Module 17217: DismissiblePremiumNewBadge ===
+// === Module 17219: DismissiblePremiumNewBadge ===
 
-// Module 17217 (DismissiblePremiumNewBadge)
+// Module 17219 (DismissiblePremiumNewBadge)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11901 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11903 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const Gradients = fn(6205).Gradients;
+const Gradients = fn(6207).Gradients;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { newTag: { backgroundColor: "transparent" }, newTagContainer: { borderRadius: nativeDefault.radii.sm, marginLeft: nativeDefault.space.PX_4 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

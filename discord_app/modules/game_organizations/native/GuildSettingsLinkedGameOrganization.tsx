@@ -1,21 +1,21 @@
-// === Module 21111: GuildSettingsLinkedGameOrganization ===
+// === Module 21114: GuildSettingsLinkedGameOrganization ===
 
-// Module 21111 (GuildSettingsLinkedGameOrganization)
+// Module 21114 (GuildSettingsLinkedGameOrganization)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12775 */;
-import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12796 */;
-import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 21143 */;
-import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 21144 */;
-import LinkedGameOrganizationManagementDefault from "LinkedGameOrganizationManagement" /* 21145 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12777 */;
+import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12798 */;
+import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 21146 */;
+import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 21147 */;
+import LinkedGameOrganizationManagementDefault from "LinkedGameOrganizationManagement" /* 21148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -236,11 +236,11 @@ function LinkGameOrganizationOptions(displayNoun) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const GameOrganizationsConstants = fn(21112);
+const GameOrganizationsConstants = fn(21115);
 ({ GAME_IDS_FOR_SETTINGS_PAGE: closure_11, GAME_ORGANIZATION_LINK_ACCOUNT_ACTION_SHEET_KEY: closure_12, STAFF_GAME_IDS_FOR_SETTINGS_PAGE: map1 } = GameOrganizationsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { padding: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 }, gameName: { flex: 1 }, divider: null };
 let obj3 = { padding: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 };
 obj2.divider = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -322,12 +322,12 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
     }
     items5[1] = tmp18Result;
     obj4.children = items5;
-    obj3.children = closure_15(tmp2(5922).Stack, obj4);
+    obj3.children = closure_15(tmp2(5924).Stack, obj4);
     return closure_14(closure_6, obj3);
   }
   const obj8 = { accessibilityLabel: null };
   const intl2 = tmp2(1114).intl;
   obj8.accessibilityLabel = intl2.string(require("util").t.ZTNur7);
-  tmp18Result = closure_14(tmp2(6865).ActivityIndicator, obj8);
+  tmp18Result = closure_14(tmp2(6867).ActivityIndicator, obj8);
   const tmp2Result2 = require("useLinkedGameOrganization");
 };

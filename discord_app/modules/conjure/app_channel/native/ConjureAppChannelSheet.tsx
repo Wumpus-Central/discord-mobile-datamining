@@ -1,25 +1,25 @@
-// === Module 15148: ConjureAppChannelSheet ===
+// === Module 15150: ConjureAppChannelSheet ===
 
-// Module 15148 (ConjureAppChannelSheet)
+// Module 15150 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
-import useChannelNameDefault from "useChannelName" /* 6020 */;
-import TableRowGroup from "TableRowGroup" /* 7111 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8442 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11016 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11264 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12241 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15146 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15149 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import useChannelNameDefault from "useChannelName" /* 6022 */;
+import TableRowGroup from "TableRowGroup" /* 7113 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10923 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11018 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12243 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15148 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15151 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15144 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15146 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
 
@@ -33,14 +33,14 @@ function CreatorByline(creator) {
   if (null == creator) {
     const obj = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: null };
     const intl = creator(1114).intl;
-    obj.children = intl.string(_modDef4497.BUJbp3);
-    return closure_11(creator(5923).Text, obj);
+    obj.children = intl.string(_modDef4499.BUJbp3);
+    return closure_11(creator(5925).Text, obj);
   } else {
     const intl2 = creator(1114).intl;
-    const obj2 = { name: creator(5596).getName(creator) };
-    const formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.ThorDA, obj2);
+    const obj2 = { name: creator(5598).getName(creator) };
+    const formatToPlainStringResult = intl2.formatToPlainString(_modDef4499.ThorDA, obj2);
     const obj4 = { style: tmp.text, hitSlop: null, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
-    const obj3 = creator(5596);
+    const obj3 = creator(5598);
     obj4.hitSlop = nativeDefault.space.PX_12;
     obj4.accessibilityLabel = formatToPlainStringResult;
     obj4.onPress = function onPress() {
@@ -48,7 +48,7 @@ function CreatorByline(creator) {
       showUserProfileActionSheetDefault({ userId: creator.id });
     };
     const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: formatToPlainStringResult };
-    obj4.children = closure_11(creator(5923).Text, obj5);
+    obj4.children = closure_11(creator(5925).Text, obj5);
     return closure_11(AnimatedPressableOpacityDefault, obj4);
   }
 }
@@ -376,7 +376,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_8, InstantInviteSources: closure_9, Permissions: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { sheet: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, content: null, group: null, text: null, dot: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.content = { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24 };
@@ -410,10 +410,10 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj5 = { spacing: stateFromStores(575).space.PX_24, children: null };
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_11(ConjureAppChannelSheetContent, obj6);
-    obj4.children = closure_11(tmp2(5922).Stack, obj5);
-    obj3.children = closure_11(tmp2(7788).SafeAreaPaddingView, obj4);
-    obj2.children = closure_11(tmp2(7159).BottomSheetScrollView, obj3);
-    tmp6 = closure_11(tmp2(7816).BottomSheet, obj2);
+    obj4.children = closure_11(tmp2(5924).Stack, obj5);
+    obj3.children = closure_11(tmp2(7790).SafeAreaPaddingView, obj4);
+    obj2.children = closure_11(tmp2(7161).BottomSheetScrollView, obj3);
+    tmp6 = closure_11(tmp2(7818).BottomSheet, obj2);
   }
   return tmp6;
 });

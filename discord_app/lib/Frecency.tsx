@@ -1,6 +1,6 @@
-// === Module 5612: Frecency ===
+// === Module 5614: Frecency ===
 
-// Module 5612 (Frecency)
+// Module 5614 (Frecency)
 import applyDefault from "apply" /* 12 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 7002: AgeRestrictionSource ===
+// === Module 7004: AgeRestrictionSource ===
 
-// Module 7002 (AgeRestrictionSource)
+// Module 7004 (AgeRestrictionSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AgeRestrictionSource.tsx");

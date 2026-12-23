@@ -1,8 +1,8 @@
-// === Module 20900: AutomodStore ===
+// === Module 20903: AutomodStore ===
 
-// Module 20900 (AutomodStore)
-import _mod5312 from "module_5312" /* 5312 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20901 */;
+// Module 20903 (AutomodStore)
+import _mod5314 from "module_5314" /* 5314 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20904 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const AutomodTriggerType = fn(13020).AutomodTriggerType;
+const AutomodTriggerType = fn(13022).AutomodTriggerType;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 let closure_7 = {};
 const identity = fn(1261);
@@ -239,7 +239,7 @@ export function useSyncAutomodRules(arg0) {
     items = [, ];
     ({ syncRules: arr[0], fetching: arr[1] } = arg0);
     return items;
-  }, _mod5312.shallow), 2);
+  }, _mod5314.shallow), 2);
   const first = tmp2[0];
   closure_3 = tmp4;
   items = [tmp[0], ];
@@ -319,7 +319,7 @@ export function useSyncAutomodRulesEffect(arg0) {
     items = [, ];
     ({ syncRules: arr[0], fetching: arr[1] } = arg0);
     return items;
-  }, require("module_5312").shallow), 2);
+  }, require("module_5314").shallow), 2);
   first = tmp2[0];
   asyncGeneratorStep = tmp4;
   items = [tmp[0], ];
@@ -466,5 +466,5 @@ export function useAutomodRulesList(arg0) {
       obj = {};
     }
     return { rulesByTriggerType: obj, updateRule: updateRule.updateRule, removeRule: updateRule.removeRule };
-  }, require("module_5312").shallow);
+  }, require("module_5314").shallow);
 }

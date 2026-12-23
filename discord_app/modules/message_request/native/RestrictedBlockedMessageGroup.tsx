@@ -1,10 +1,10 @@
-// === Module 20236: RestrictedBlockedMessageGroup ===
+// === Module 20238: RestrictedBlockedMessageGroup ===
 
-// Module 20236 (RestrictedBlockedMessageGroup)
+// Module 20238 (RestrictedBlockedMessageGroup)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import Pressables from "Pressables" /* 7029 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import Pressables from "Pressables" /* 7031 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,8 +14,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
-let obj2 = { toggle: { marginLeft: fn(20234).RESTRICTED_CONTENT_INSET, marginVertical: nativeDefault.space.PX_8 } };
+const createStyles = fn(5398);
+let obj2 = { toggle: { marginLeft: fn(20236).RESTRICTED_CONTENT_INSET, marginVertical: nativeDefault.space.PX_8 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/message_request/native/RestrictedBlockedMessageGroup.tsx");

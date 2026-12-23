@@ -1,14 +1,14 @@
-// === Module 19650: ConjureShimmer ===
+// === Module 19652: ConjureShimmer ===
 
-// Module 19650 (ConjureShimmer)
+// Module 19652 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import _modDef7088 from "module_7088" /* 7088 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import _modDef7090 from "module_7090" /* 7090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;
@@ -21,7 +21,7 @@ const jsxProd = fn(21);
 const locations = [0, 0.4, 0.5, 0.6, 1];
 const start = { x: 0, y: 0.5 };
 const end = { x: 1, y: 0.5 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ root: { position: "relative" }, band: { position: "absolute", top: 0, bottom: 0 }, fill: { flex: 1 } });
 let closure_14 = { code: "(function ConjureShimmerTsx1(){let[bandWidth,progress,width]=this.__closure;return{transform:[{translateX:-bandWidth+progress.get()*(bandWidth+width)}]};})" };
 const size = fn(2);
@@ -130,7 +130,7 @@ export default function ConjureShimmer(epoch) {
     const obj10 = { style: tmp.fill, start, end, colors: memo, locations };
     obj8.children = closure_8(LinearGradientDefault, obj10);
     obj6.children = closure_8(_modDef1662.View, obj8);
-    obj5.children = closure_8(_modDef7088, obj6);
+    obj5.children = closure_8(_modDef7090, obj6);
     tmp18 = closure_8(closure_6, obj5);
   }
   items5[1] = tmp18;

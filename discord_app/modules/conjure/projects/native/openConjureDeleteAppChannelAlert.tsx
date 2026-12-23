@@ -1,7 +1,7 @@
-// === Module 20137: openConjureDeleteAppChannelAlert ===
+// === Module 20139: openConjureDeleteAppChannelAlert ===
 
-// Module 20137 (openConjureDeleteAppChannelAlert)
-import useAlertStore from "useAlertStore" /* 5845 */;
+// Module 20139 (openConjureDeleteAppChannelAlert)
+import useAlertStore from "useAlertStore" /* 5847 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -44,7 +44,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
                 noop(null);
                 dependencyMap = 1;
                 c3 = 1;
-                const obj4 = { value: tmp2(20138)(conjureServerApp), done: false };
+                const obj4 = { value: tmp2(20140)(conjureServerApp), done: false };
                 return obj4;
               }
             }
@@ -59,7 +59,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
             closure_129_1();
           } else {
             const intl = tmp3(1114).intl;
-            closure_128_0 = intl.string(tmp2(4497).PJ2Fkn);
+            closure_128_0 = intl.string(tmp2(4499).PJ2Fkn);
             closure_129_5(closure_128_0);
             const _Error = Error;
             const error = new Error(closure_128_0);
@@ -94,7 +94,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
   let intl = require("util").intl;
   obj2.title = intl.string(require("util").t["8D8Rsb"]);
   const tmp6 = checked(noop.useState(null), 2);
-  obj2.content = require("ConjureRemovedItems").formatWithAppTag(require("module_4497")["HmNT/r"], conjureServerApp.targetAppName);
+  obj2.content = require("ConjureRemovedItems").formatWithAppTag(require("module_4499")["HmNT/r"], conjureServerApp.targetAppName);
   if (items.length > 0) {
     let tmp8Result = null;
     if (items.length > 0) {

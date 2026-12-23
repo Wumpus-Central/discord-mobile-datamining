@@ -1,30 +1,30 @@
-// === Module 11907: ImageCarousel ===
+// === Module 11909: ImageCarousel ===
 
-// Module 11907 (ImageCarousel)
+// Module 11909 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import Upload from "Upload" /* 6732 */;
-import UploadPlatform from "UploadPlatform" /* 6733 */;
-import Pressables from "Pressables" /* 7029 */;
-import EyeIcon from "EyeIcon" /* 7149 */;
-import _modDef7484 from "module_7484" /* 7484 */;
-import PlayIcon from "PlayIcon" /* 8138 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10179 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10970 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11469 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11909 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11914 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11915 */;
-import _modDef11953 from "module_11953" /* 11953 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import Upload from "Upload" /* 6734 */;
+import UploadPlatform from "UploadPlatform" /* 6735 */;
+import Pressables from "Pressables" /* 7031 */;
+import EyeIcon from "EyeIcon" /* 7151 */;
+import _modDef7486 from "module_7486" /* 7486 */;
+import PlayIcon from "PlayIcon" /* 8140 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10181 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10972 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11471 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11911 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11916 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11917 */;
+import _modDef11955 from "module_11955" /* 11955 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -408,14 +408,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8447).DraftType;
-const ImageCarouselConstants = fn(11908);
+const DraftType = fn(8449).DraftType;
+const ImageCarouselConstants = fn(11910);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { container: { width: "100%" }, pressableContainer: { marginHorizontal: 4 }, tileContainer: { position: "relative", minWidth: 60, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden", borderRadius: nativeDefault.radii.md - 1 }, decorationsContainer: null, highlightedTileContainer: null, closeButton: null, scrollview: null, closeContainer: null, closeButtonIcon: null, altTagText: null, iconContainer: null, spoilerOverlay: null, footerRightContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

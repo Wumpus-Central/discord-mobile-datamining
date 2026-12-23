@@ -1,9 +1,9 @@
-// === Module 16302: SoundboardSlashIcon ===
+// === Module 16304: SoundboardSlashIcon ===
 
-// Module 16302 (SoundboardSlashIcon)
+// Module 16304 (SoundboardSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod16303 from "module_16303" /* 16303 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod16305 from "module_16305" /* 16305 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SoundboardSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16303, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod16305, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 7825: LayerContext ===
+// === Module 7827: LayerContext ===
 
-// Module 7825 (LayerContext)
+// Module 7827 (LayerContext)
 import noop from "module_19" /* 19 */;
 
 class LayerContextManager {

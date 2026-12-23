@@ -1,11 +1,11 @@
-// === Module 21034: IntegrationPermissionActionCreators ===
+// === Module 21037: IntegrationPermissionActionCreators ===
 
-// Module 21034 (IntegrationPermissionActionCreators)
+// Module 21037 (IntegrationPermissionActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8481 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8482 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8484 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

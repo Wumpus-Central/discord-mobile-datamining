@@ -1,25 +1,25 @@
-// === Module 19583: ConjureEditorChatSheet ===
+// === Module 19585: ConjureEditorChatSheet ===
 
-// Module 19583 (ConjureEditorChatSheet)
+// Module 19585 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import springPresets from "springPresets" /* 5940 */;
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7157 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7821 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9297 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
-import ConjureActiveUsersFacepileDefault from "ConjureActiveUsersFacepile" /* 19584 */;
-import ConjureInviteButtonDefault from "ConjureInviteButton" /* 19586 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import springPresets from "springPresets" /* 5942 */;
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9299 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10816 */;
+import ConjureActiveUsersFacepileDefault from "ConjureActiveUsersFacepile" /* 19586 */;
+import ConjureInviteButtonDefault from "ConjureInviteButton" /* 19588 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -39,7 +39,7 @@ const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let closure_11 = { mass: 0.1, damping: 13, stiffness: 270, overshootClamping: true };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { backdrop: null, sheet: null, chrome: null, overlay: null, headerZone: null, headerLayer: null, header: null, divider: null, title: null, body: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -620,7 +620,7 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
     const obj15 = { style: tmp.header, children: null };
     const obj16 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", style: tmp.title, children: null };
     const intl = util.intl;
-    obj16.children = intl.string(_modDef4497.ottGOH);
+    obj16.children = intl.string(_modDef4499.ottGOH);
     const items42 = [React5(Text_Text.Text, obj16), , ];
     const obj17 = { projectId, guildId };
     items42[1] = React5(ConjureActiveUsersFacepileDefault, obj17);

@@ -1,12 +1,12 @@
-// === Module 10680: handlePremiumPurchase ===
+// === Module 10682: handlePremiumPurchase ===
 
-// Module 10680 (handlePremiumPurchase)
+// Module 10682 (handlePremiumPurchase)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 
 const require = globalThis.__r;
 
@@ -116,7 +116,7 @@ let closure_15 = async function _validatePurchase(arg0) {
   }
 };
 let closure_3 = ["succeededOnlyFields"];
-const setGPlayAnalytics = fn(10327).setGPlayAnalytics;
+const setGPlayAnalytics = fn(10329).setGPlayAnalytics;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12 } = Constants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -224,14 +224,14 @@ export function useHandlePremiumPurchase() {
           }
           if (null != offerIds) {
             if (null != price1) {
-              const trialPaymentGatewayOfferNames = premiumSubscription(8799).getTrialPaymentGatewayOfferNames(price1);
+              const trialPaymentGatewayOfferNames = premiumSubscription(8801).getTrialPaymentGatewayOfferNames(price1);
               let tmp14;
               if (trialPaymentGatewayOfferNames != null) {
                 tmp14 = trialPaymentGatewayOfferNames[arg0];
               }
               return tmp14;
             } else if (null != premiumDiscountOfferCandidates) {
-              const discountPaymentGatewayOfferNames = premiumSubscription(8799).getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates);
+              const discountPaymentGatewayOfferNames = premiumSubscription(8801).getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates);
               let tmp10;
               if (discountPaymentGatewayOfferNames != null) {
                 tmp10 = discountPaymentGatewayOfferNames[arg0];
@@ -242,8 +242,8 @@ export function useHandlePremiumPurchase() {
           let BOGO_OFFER_ID = null;
           if (c3) {
             BOGO_OFFER_ID = null;
-            if (arg0 === premiumSubscription(8791).ProductIds.PREMIUM_TIER_2_MONTHLY) {
-              BOGO_OFFER_ID = premiumSubscription(8791).BOGO_OFFER_ID;
+            if (arg0 === premiumSubscription(8793).ProductIds.PREMIUM_TIER_2_MONTHLY) {
+              BOGO_OFFER_ID = premiumSubscription(8793).BOGO_OFFER_ID;
             }
           }
           return BOGO_OFFER_ID;
@@ -339,15 +339,15 @@ export function useHandlePremiumPurchase() {
       const result1 = premiumSubscription(premiumDiscountOffer[25]).captureBillingException(closure_132_26);
       (function showPurchaseErrorModal(message) {
         let billingError = message;
-        if (!(message instanceof premiumSubscription(6076).BillingError)) {
-          billingError = new premiumSubscription(6076).BillingError(message);
+        if (!(message instanceof premiumSubscription(6078).BillingError)) {
+          billingError = new premiumSubscription(6078).BillingError(message);
         }
         if (tmpResult.isSpendingLimitError(billingError)) {
-          const result = premiumSubscription(10495).showSpendingLimitReachedAlert();
-          const tmpResult2 = premiumSubscription(10495);
+          const result = premiumSubscription(10497).showSpendingLimitReachedAlert();
+          const tmpResult2 = premiumSubscription(10497);
         } else {
           const intl = premiumSubscription(1114).intl;
-          let tmp8 = billingError.code !== premiumSubscription(6078).ErrorCodes.UNKNOWN;
+          let tmp8 = billingError.code !== premiumSubscription(6080).ErrorCodes.UNKNOWN;
           if (tmp8) {
             tmp8 = -1 !== billingError.code;
           }
@@ -363,10 +363,10 @@ export function useHandlePremiumPurchase() {
           const intl2 = premiumSubscription(1114).intl;
           obj.title = intl2.string(premiumSubscription(1114).t["U+H+kd"]);
           obj.body = message;
-          price1(5830).show(obj);
-          const obj2 = price1(5830);
+          price1(5832).show(obj);
+          const obj2 = price1(5832);
         }
-        tmpResult = premiumSubscription(10495);
+        tmpResult = premiumSubscription(10497);
       })(closure_132_26);
       if (closure_132_26 instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
         throw closure_132_26;

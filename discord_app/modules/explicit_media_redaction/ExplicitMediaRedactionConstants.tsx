@@ -1,6 +1,6 @@
-// === Module 6726: ExplicitMediaRedactionConstants ===
+// === Module 6728: ExplicitMediaRedactionConstants ===
 
-// Module 6726 (ExplicitMediaRedactionConstants)
+// Module 6728 (ExplicitMediaRedactionConstants)
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import size from "module_2" /* 2 */;
 

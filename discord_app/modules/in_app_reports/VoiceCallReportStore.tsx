@@ -1,9 +1,9 @@
-// === Module 8491: VoiceCallReportStore ===
+// === Module 8493: VoiceCallReportStore ===
 
-// Module 8491 (VoiceCallReportStore)
+// Module 8493 (VoiceCallReportStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 
 function isFresh(reportedAt) {
   return Date.now() - reportedAt.reportedAt < 86400000;

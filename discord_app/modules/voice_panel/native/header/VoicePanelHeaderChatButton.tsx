@@ -1,20 +1,20 @@
-// === Module 20491: VoicePanelHeaderChatButton ===
+// === Module 20494: VoicePanelHeaderChatButton ===
 
-// Module 20491 (VoicePanelHeaderChatButton)
+// Module 20494 (VoicePanelHeaderChatButton)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import ChatIcon from "ChatIcon" /* 6959 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20430 */;
-import useChatBadgeDefault from "useChatBadge" /* 20492 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import ChatIcon from "ChatIcon" /* 6961 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20433 */;
+import useChatBadgeDefault from "useChatBadge" /* 20495 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj2 = { badgeContainer: { position: "absolute", top: -2, right: -2 }, badge: null, notificationBadge: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.round };
 obj2.badge = size;

@@ -1,6 +1,6 @@
-// === Module 5485: ManaContext ===
+// === Module 5487: ManaContext ===
 
-// Module 5485 (ManaContext)
+// Module 5487 (ManaContext)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

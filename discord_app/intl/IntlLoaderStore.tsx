@@ -2,8 +2,8 @@
 
 // Module 2200 (IntlLoaderStore)
 import util from "util" /* 1114 */;
-import formatjs from "formatjs" /* 5149 */;
-import moment from "moment" /* 5180 */;
+import formatjs from "formatjs" /* 5151 */;
+import moment from "moment" /* 5182 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import module_2035 from "module_2035" /* 2035 */;
 
@@ -320,11 +320,11 @@ const identity = fn(1261);
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
-  let obj = {
+  return {
     isLoading: false,
     inProgressLocale: "y",
-    error: "JSON",
-    localeData: "backgroundColor",
+    error: "assign",
+    localeData: "_oneway",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },
@@ -343,7 +343,6 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       closure_0({ localeData });
     }
   };
-  return obj;
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("intl/IntlLoaderStore.tsx");

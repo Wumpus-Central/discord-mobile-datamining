@@ -1,9 +1,9 @@
-// === Module 8156: isChangelogChannel ===
+// === Module 8158: isChangelogChannel ===
 
-// Module 8156 (isChangelogChannel)
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 8158 (isChangelogChannel)
+import ChannelStore from "ChannelStore" /* 5250 */;
 
-const SYSTEM_UPDATES_USER_ID = fn(5299).SYSTEM_UPDATES_USER_ID;
+const SYSTEM_UPDATES_USER_ID = fn(5301).SYSTEM_UPDATES_USER_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/changelog/utils/isChangelogChannel.tsx");
 

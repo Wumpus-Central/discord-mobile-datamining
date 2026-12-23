@@ -1,9 +1,9 @@
-// === Module 19370: ScienceIcon ===
+// === Module 19372: ScienceIcon ===
 
-// Module 19370 (ScienceIcon)
+// Module 19372 (ScienceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod12877 from "module_12877" /* 12877 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod12879 from "module_12879" /* 12879 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ScienceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12877, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12879, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

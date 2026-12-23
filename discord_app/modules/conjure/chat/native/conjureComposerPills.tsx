@@ -1,14 +1,14 @@
-// === Module 19812: conjureComposerPills ===
+// === Module 19814: conjureComposerPills ===
 
-// Module 19812 (conjureComposerPills)
+// Module 19814 (conjureComposerPills)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import UserUtils from "UserUtils" /* 5596 */;
-import _modDef11184 from "module_11184" /* 11184 */;
-import ChatInputParser from "ChatInputParser" /* 12922 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import UserUtils from "UserUtils" /* 5598 */;
+import _modDef11186 from "module_11186" /* 11186 */;
+import ChatInputParser from "ChatInputParser" /* 12924 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11180 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11182 */;
 
 require = fn;
 const Image = fn(17).Image;
@@ -16,7 +16,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/native/conjureComposerPills.tsx");
 
 export function conjureFilePillIcon() {
-  return Image.resolveAssetSource(_modDef11184).uri;
+  return Image.resolveAssetSource(_modDef11186).uri;
 }
 export function conjurePillText(current, name, combined) {
   combined = "\u2060" + name;
@@ -60,7 +60,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   const map = new Map();
   return {
-    text: draft.replace(map(19580).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19582).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       if (null != arg1) {
         const user = UserStore.getUser(arg1);
         let name = arg1;
@@ -77,7 +77,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = util.intl;
-          combined = intl.string(_modDef4497.ff9Q4C);
+          combined = intl.string(_modDef4499.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;
@@ -111,7 +111,7 @@ export function decodeConjurePills(draft) {
       const obj3 = { raw, icon: null };
       let uri = null;
       if (null == arg1) {
-        uri = Image.resolveAssetSource(_modDef11184).uri;
+        uri = Image.resolveAssetSource(_modDef11186).uri;
       }
       obj3.icon = uri;
       const result = map.set(tmp16, obj3);

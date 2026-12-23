@@ -1,7 +1,7 @@
-// === Module 11089: resolvedValues ===
+// === Module 11090: resolvedValues ===
 
-// Module 11089 (resolvedValues)
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11090 */;
+// Module 11090 (resolvedValues)
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11089 */;
 import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11091 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// === Module 17450: AuthorizedAppsSetting ===
+// === Module 17452: AuthorizedAppsSetting ===
 
-// Module 17450 (AuthorizedAppsSetting)
+// Module 17452 (AuthorizedAppsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import KeyIcon from "KeyIcon" /* 7502 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import KeyIcon from "KeyIcon" /* 7504 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

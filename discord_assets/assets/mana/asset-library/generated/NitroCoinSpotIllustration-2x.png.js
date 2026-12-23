@@ -1,6 +1,6 @@
-// === Module 9736: ? ===
+// === Module 9738: ? ===
 
-// Module 9736
+// Module 9738
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/NitroCoinSpotIllustration-2x.png.js");

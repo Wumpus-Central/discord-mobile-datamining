@@ -1,13 +1,13 @@
-// === Module 20893: AssetChooser ===
+// === Module 20896: AssetChooser ===
 
-// Module 20893 (AssetChooser)
+// Module 20896 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import Pressables from "Pressables" /* 7029 */;
-import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20894 */;
-import _modDef20897 from "module_20897" /* 20897 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import Pressables from "Pressables" /* 7031 */;
+import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20897 */;
+import _modDef20900 from "module_20900" /* 20900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { assetWrapper: { width: "100%", alignItems: "center" }, asset: null, assetImage: null, uploadIconWrapper: null, uploadIcon: null, remove: null };
 let size = { width: "100%", height: 192, borderRadius: nativeDefault.radii.xs, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.asset = size;
@@ -146,7 +146,7 @@ prototype["render"] = function render() {
   let tmp5Result3 = null;
   if (!disabled) {
     const obj5 = { style: tmp.uploadIconWrapper, children: null };
-    const obj6 = { style: tmp.uploadIcon, source: _modDef20897 };
+    const obj6 = { style: tmp.uploadIcon, source: _modDef20900 };
     obj5.children = metroImportDefault(FastImageDefault, obj6);
     tmp5Result3 = metroImportDefault(React4, obj5);
   }
@@ -169,7 +169,7 @@ prototype["render"] = function render() {
   children[1] = tmp5Result4;
   return React5(React6, { children });
 };
-AssetChooser.contextType = fn(5429).ThemeContext;
+AssetChooser.contextType = fn(5431).ThemeContext;
 size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/native/AssetChooser.tsx");
 

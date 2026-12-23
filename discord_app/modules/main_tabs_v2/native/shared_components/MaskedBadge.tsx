@@ -1,15 +1,15 @@
-// === Module 9292: MaskedBadge ===
+// === Module 9294: MaskedBadge ===
 
-// Module 9292 (MaskedBadge)
+// Module 9294 (MaskedBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import shared_components_BadgeDefault from "shared_components/Badge" /* 9293 */;
+import shared_components_BadgeDefault from "shared_components/Badge" /* 9295 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
-let obj2 = { maskStyle: { position: "relative", right: "JSON" }, unreadDot: { width: 0, height: 0 }, badgeStyle: { flexGrow: 1, flexShrink: 0 }, unreadBadge: { position: "relative", bottom: -3 }, lowPriorityBadge: { backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_400 } };
+const createStyles = fn(5398);
+let obj2 = { maskStyle: { position: "relative", right: "d" }, unreadDot: { width: 0, height: 0 }, badgeStyle: { flexGrow: 1, flexShrink: 0 }, unreadBadge: { position: "relative", bottom: -3 }, lowPriorityBadge: { backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_400 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/MaskedBadge.tsx");

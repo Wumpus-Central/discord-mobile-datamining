@@ -1,11 +1,11 @@
-// === Module 5429: native ===
+// === Module 5431: native ===
 
-// Module 5429 (native)
-import ManaContext from "ManaContext" /* 5485 */;
-import GraphicTypes from "GraphicTypes" /* 5527 */;
-import _mod5528 from "module_5528" /* 5528 */;
+// Module 5431 (native)
+import ManaContext from "ManaContext" /* 5487 */;
+import GraphicTypes from "GraphicTypes" /* 5529 */;
+import _mod5530 from "module_5530" /* 5530 */;
 import size from "module_2" /* 2 */;
-import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5411 */;
+import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5413 */;
 
 const require = globalThis.__r;
 
@@ -62,8 +62,8 @@ for (const key10067 in require("ThemeContextFlags")) {
   arg5[key10067] = require("ThemeContextFlags")[key10067];
   continue;
 }
-for (const key10071 in require("module_5435")) {
-  arg5[key10071] = require("module_5435")[key10071];
+for (const key10071 in require("module_5437")) {
+  arg5[key10071] = require("module_5437")[key10071];
   continue;
 }
 for (const key10075 in require("shared/Colors")) {
@@ -78,5 +78,5 @@ export const getGraphicOwnAspectRatio = GraphicTypes.getGraphicOwnAspectRatio;
 export const isAnimatedAsset = GraphicTypes.isAnimatedAsset;
 export const isIllustration = GraphicTypes.isIllustration;
 export const isImage = GraphicTypes.isImage;
-export const DEFAULT_ILLOCON_GRAPHIC_SIZE = _mod5528.DEFAULT_ILLOCON_GRAPHIC_SIZE;
-export const isIlloconComponent = _mod5528.isIlloconComponent;
+export const DEFAULT_ILLOCON_GRAPHIC_SIZE = _mod5530.DEFAULT_ILLOCON_GRAPHIC_SIZE;
+export const isIlloconComponent = _mod5530.isIlloconComponent;

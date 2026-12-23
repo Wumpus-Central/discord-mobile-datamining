@@ -1,11 +1,11 @@
-// === Module 17341: ModerationUtils ===
+// === Module 17343: ModerationUtils ===
 
-// Module 17341 (ModerationUtils)
+// Module 17343 (ModerationUtils)
 import shims from "shims" /* 574 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5226 */;
-import HighlightedSettingsTypes from "HighlightedSettingsTypes" /* 17342 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5228 */;
+import HighlightedSettingsTypes from "HighlightedSettingsTypes" /* 17344 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

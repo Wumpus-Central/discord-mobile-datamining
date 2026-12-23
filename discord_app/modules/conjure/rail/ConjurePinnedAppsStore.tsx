@@ -1,6 +1,6 @@
-// === Module 16084: ConjurePinnedAppsStore ===
+// === Module 16086: ConjurePinnedAppsStore ===
 
-// Module 16084 (ConjurePinnedAppsStore)
+// Module 16086 (ConjurePinnedAppsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;

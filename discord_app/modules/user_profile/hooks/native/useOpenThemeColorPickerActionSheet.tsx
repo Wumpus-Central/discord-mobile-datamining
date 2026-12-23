@@ -1,7 +1,7 @@
-// === Module 17116: useOpenThemeColorPickerActionSheet ===
+// === Module 17118: useOpenThemeColorPickerActionSheet ===
 
-// Module 17116 (useOpenThemeColorPickerActionSheet)
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12971 */;
+// Module 17118 (useOpenThemeColorPickerActionSheet)
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12973 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

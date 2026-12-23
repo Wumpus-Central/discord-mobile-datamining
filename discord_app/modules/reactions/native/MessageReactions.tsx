@@ -1,10 +1,10 @@
-// === Module 11982: MessageReactions ===
+// === Module 11984: MessageReactions ===
 
-// Module 11982 (MessageReactions)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+// Module 11984 (MessageReactions)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import noop from "module_19" /* 19 */;
-import MessageStore from "MessageStore" /* 6331 */;
+import MessageStore from "MessageStore" /* 6333 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -68,10 +68,10 @@ export default function MessageReactions(emoji) {
   if (items3.length > 0) {
     let obj3 = { channelId, messageId, emoji: emoji.emoji, reactions: items3, isSelectedBurst };
     let merged1 = Object.assign(merged);
-    let tmp9Result = jsx(tmp4(11983).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: items3, isSelectedBurst });
+    let tmp9Result = jsx(tmp4(11985).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: items3, isSelectedBurst });
   } else {
-    tmp9Result = jsx(tmp4(11983).MessageReactionsEmpty, {});
+    tmp9Result = jsx(tmp4(11985).MessageReactionsEmpty, {});
   }
   obj2.children = tmp9Result;
-  return jsx(items3(7832).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.MESSAGE_REACTIONS).analyticsLocations, children: null });
+  return jsx(items3(7834).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.MESSAGE_REACTIONS).analyticsLocations, children: null });
 };

@@ -1,6 +1,6 @@
-// === Module 10771: UnifiedGiftModalTypes ===
+// === Module 10773: UnifiedGiftModalTypes ===
 
-// Module 10771 (UnifiedGiftModalTypes)
+// Module 10773 (UnifiedGiftModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkout/native/gifting/UnifiedGiftModalTypes.tsx");

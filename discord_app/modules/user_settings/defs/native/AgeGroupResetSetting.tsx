@@ -1,26 +1,26 @@
-// === Module 17227: AgeGroupResetSetting ===
+// === Module 17229: AgeGroupResetSetting ===
 
-// Module 17227 (AgeGroupResetSetting)
+// Module 17229 (AgeGroupResetSetting)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
-import _modDef3717 from "module_3717" /* 3717 */;
-import useAlertStore from "useAlertStore" /* 5845 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17224 */;
-import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 17228 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import _modDef3719 from "module_3719" /* 3719 */;
+import useAlertStore from "useAlertStore" /* 5847 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17226 */;
+import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 17230 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3717["bD//cU"]);
+    return intl.string(_modDef3719["bD//cU"]);
   },
   parent: SettingsConstants.MobileUserSettings.ACCOUNT_AGE_GROUP_ASSIGNED_ADULT,
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3717.Gn0SAj);
+    return intl.string(_modDef3719.Gn0SAj);
   },
   onPress() {
     useAlertStore.openAlert(SettingsAgeGroupResetAlert.SETTINGS_AGE_GROUP_RESET_ALERT_ID, jsx(SettingsAgeGroupResetAlert.default, {}));

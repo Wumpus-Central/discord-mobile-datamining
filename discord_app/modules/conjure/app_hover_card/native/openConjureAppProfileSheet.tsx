@@ -1,18 +1,18 @@
-// === Module 12824: openConjureAppProfileSheet ===
+// === Module 12826: openConjureAppProfileSheet ===
 
-// Module 12824 (openConjureAppProfileSheet)
+// Module 12826 (openConjureAppProfileSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12352 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
 
 require = fn;
 function openSheet(applicationId, guildId, ticket, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12825, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12827, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
 }
 let closure_10 = async function _openLiveOrSheet(arg0) {
   if (c10 === 2) {
@@ -117,7 +117,7 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
       }
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12825, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12827, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
   const obj3 = { applicationId, guildId, channelId, ticket };
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

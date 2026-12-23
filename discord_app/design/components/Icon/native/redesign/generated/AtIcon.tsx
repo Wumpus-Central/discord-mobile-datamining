@@ -1,9 +1,9 @@
-// === Module 6978: AtIcon ===
+// === Module 6980: AtIcon ===
 
-// Module 6978 (AtIcon)
+// Module 6980 (AtIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod6925 from "module_6925" /* 6925 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod6927 from "module_6927" /* 6927 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AtIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6925, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6927, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

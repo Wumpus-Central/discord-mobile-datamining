@@ -1,9 +1,9 @@
-// === Module 19484: useOtherGuildJoinRequestsForUser ===
+// === Module 19486: useOtherGuildJoinRequestsForUser ===
 
-// Module 19484 (useOtherGuildJoinRequestsForUser)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6818 */;
+// Module 19486 (useOtherGuildJoinRequestsForUser)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6820 */;
 import noop from "module_19" /* 19 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6228 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6230 */;
 
 const require = fn;
 const size = fn(2);

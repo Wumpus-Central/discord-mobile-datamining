@@ -1,11 +1,11 @@
-// === Module 19529: showConjureMoveProjectSheet ===
+// === Module 19531: showConjureMoveProjectSheet ===
 
-// Module 19529 (showConjureMoveProjectSheet)
+// Module 19531 (showConjureMoveProjectSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import TableRowIcon from "TableRowIcon" /* 7032 */;
-import UserIcon from "UserIcon" /* 11256 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11327 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import TableRowIcon from "TableRowIcon" /* 7034 */;
+import UserIcon from "UserIcon" /* 11258 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11329 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -61,13 +61,13 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         } else {
           closure_128_0 = value;
           if (null != closure_128_0) {
-            tmp5(5832).hideActionSheet(title);
-            const obj = tmp5(5832);
+            tmp5(5834).hideActionSheet(title);
+            const obj = tmp5(5834);
             const obj7 = { text: closure_128_0.message, variant: "success" };
-            tmp5(6114).open(title, obj7);
+            tmp5(6116).open(title, obj7);
             const _setTimeout = setTimeout;
             const timerId = setTimeout(() => closure_1_0.open(), 300);
-            const obj2 = tmp5(6114);
+            const obj2 = tmp5(6116);
           }
           c3 = 3;
           return { value: "JSON", done: null };
@@ -87,10 +87,10 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   ({ hint, pending } = tmp4);
   ({ error, pickDestination: c6 } = tmp4);
   const intl = onMakeCopy(fromServer[8]).intl;
-  const stringResult = intl.string(require("module_4497").wcTYHC);
+  const stringResult = intl.string(require("module_4499").wcTYHC);
   c7 = stringResult;
   const intl2 = onMakeCopy(fromServer[8]).intl;
-  let stringResult1 = intl2.string(require("module_4497")["4GZfkV"]);
+  let stringResult1 = intl2.string(require("module_4499")["4GZfkV"]);
   const tmp9 = destination === onMakeCopy(fromServer[6]).CONJURE_MOVE_PERSONAL;
   selected = tmp9;
   let found = guilds.find((id) => id.id === destination);
@@ -213,7 +213,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   items[2] = tmp15Result;
   const obj13 = { variant: "primary", text: null, loading: null, disabled: null, onPress: null };
   const intl7 = tmp6(tmp3[8]).intl;
-  obj13.text = intl7.string(require("module_4497").EGt8GG);
+  obj13.text = intl7.string(require("module_4499").EGt8GG);
   obj13.loading = pending;
   obj13.disabled = null == destination;
   obj13.onPress = function confirm() {
@@ -244,7 +244,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjureMoveProjectSheet = "ConjureMoveProjectSheet";
 const ConjureMoveProjectDestinationSheet = "ConjureMoveProjectDestinationSheet";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, progress: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.progress = { paddingBottom: nativeDefault.space.PX_16 };

@@ -1,25 +1,25 @@
-// === Module 14925: GestureContainer ===
+// === Module 14927: GestureContainer ===
 
-// Module 14925 (GestureContainer)
+// Module 14927 (GestureContainer)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
-const useChannelCallStore = fn(10116).useChannelCallStore;
-const Constants = fn(10123);
+const useChannelCallStore = fn(10118).useChannelCallStore;
+const Constants = fn(10125);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { background: { flex: 1, backgroundColor: nativeDefault.colors.BLACK } };
 let closure_8 = createStyles.createStyles(obj2);
 let closure_9 = { code: "(function GestureContainerTsx1({translationY:translationY}){let[THRESHOLD_TRANSLATE,position]=this.__closure;const boundedGestureY=Math.max(Math.min(translationY,THRESHOLD_TRANSLATE),0)/THRESHOLD_TRANSLATE;const easeOutCubic=1-Math.pow(1-boundedGestureY,3);position.set(easeOutCubic);})" };

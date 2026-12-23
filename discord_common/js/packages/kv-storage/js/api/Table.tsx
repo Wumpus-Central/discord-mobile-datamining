@@ -1,8 +1,8 @@
-// === Module 5280: Table ===
+// === Module 5282: Table ===
 
-// Module 5280 (Table)
-import Key from "Key" /* 5281 */;
-import TableId from "TableId" /* 5282 */;
+// Module 5282 (Table)
+import Key from "Key" /* 5283 */;
+import TableId from "TableId" /* 5284 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -137,7 +137,7 @@ prototype["put"] = function put(key) {
 prototype["putAll"] = function putAll(arr) {
   let Replace = arg1;
   if (arg1 === undefined) {
-    Replace = prefix(5282).ConflictOptions.Replace;
+    Replace = prefix(5284).ConflictOptions.Replace;
   }
   const transaction = this.transaction;
   const obj = { type: "kv.put_many", table: this.tableId, cells: null, overwrite: null };
@@ -155,7 +155,7 @@ prototype["putAll"] = function putAll(arr) {
     });
   }
   obj.cells = mapped;
-  obj.overwrite = Replace === prefix(5282).ConflictOptions.Replace;
+  obj.overwrite = Replace === prefix(5284).ConflictOptions.Replace;
   transaction.add(obj);
 };
 prototype["delete"] = function delete() {
@@ -319,7 +319,7 @@ prototype2["put"] = function put(key) {
 prototype2["putAll"] = function putAll(arr) {
   let Replace = arg1;
   if (arg1 === undefined) {
-    Replace = prefix(5282).ConflictOptions.Replace;
+    Replace = prefix(5284).ConflictOptions.Replace;
   }
   const database = this.database;
   let obj = { type: "kv.put_many", table: this.tableId, cells: null, overwrite: null };
@@ -337,7 +337,7 @@ prototype2["putAll"] = function putAll(arr) {
     });
   }
   obj.cells = mapped;
-  obj.overwrite = Replace === prefix(5282).ConflictOptions.Replace;
+  obj.overwrite = Replace === prefix(5284).ConflictOptions.Replace;
   return database.execute(obj, this.defaultDebugTag);
 };
 prototype2["replaceAll"] = function replaceAll(arg0) {

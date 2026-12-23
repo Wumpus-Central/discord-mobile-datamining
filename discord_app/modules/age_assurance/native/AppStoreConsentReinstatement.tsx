@@ -1,10 +1,10 @@
-// === Module 20807: AppStoreConsentReinstatement ===
+// === Module 20810: AppStoreConsentReinstatement ===
 
-// Module 20807 (AppStoreConsentReinstatement)
+// Module 20810 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8392 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8394 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 6051 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 6053 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -386,10 +386,10 @@ export function beginAppStoreConsentReinstatement() {
                                           if (obj9.isAppStoreAgeSignalColdLaunch()) {
                                             c2 = 1;
                                             c3 = 1;
-                                            const obj4 = { value: closure_2_0(8404).getAppStoreConsentReinstatementProof(), done: false };
+                                            const obj4 = { value: closure_2_0(8406).getAppStoreConsentReinstatementProof(), done: false };
                                             return obj4;
                                           }
-                                          obj9 = closure_2_0(8392);
+                                          obj9 = closure_2_0(8394);
                                         }
                                       }
                                     } else if (1 === tmp5) {
@@ -406,7 +406,7 @@ export function beginAppStoreConsentReinstatement() {
                                           if (closure_2_7(c2)) {
                                             c2 = 2;
                                             c3 = 1;
-                                            const obj7 = { value: closure_2_0(8405).reinstateAppStoreConsent(closure_128_0), done: false };
+                                            const obj7 = { value: closure_2_0(8407).reinstateAppStoreConsent(closure_128_0), done: false };
                                             return obj7;
                                           }
                                         } else {

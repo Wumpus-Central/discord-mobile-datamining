@@ -1,33 +1,33 @@
-// === Module 12099: ChatView ===
+// === Module 12101: ChatView ===
 
-// Module 12099 (ChatView)
+// Module 12101 (ChatView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11011 */;
-import SummaryActionCreators from "SummaryActionCreators" /* 12125 */;
-import ChatViewWrapperDefault from "ChatViewWrapper" /* 12130 */;
-import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 12153 */;
-import MessagesDefault from "Messages" /* 12260 */;
-import ChatInputDefault from "ChatInput" /* 13444 */;
-import JumpToPresentButtonDefault from "JumpToPresentButton" /* 13719 */;
-import ChatBeginningRowDefault from "ChatBeginningRow" /* 13902 */;
-import PortalKeyboardInlineComponentDefault from "PortalKeyboardInlineComponent" /* 14081 */;
-import ChatPlaceholderDefault from "ChatPlaceholder" /* 14082 */;
-import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 14086 */;
-import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 14089 */;
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11013 */;
+import SummaryActionCreators from "SummaryActionCreators" /* 12127 */;
+import ChatViewWrapperDefault from "ChatViewWrapper" /* 12132 */;
+import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 12155 */;
+import MessagesDefault from "Messages" /* 12262 */;
+import ChatInputDefault from "ChatInput" /* 13446 */;
+import JumpToPresentButtonDefault from "JumpToPresentButton" /* 13721 */;
+import ChatBeginningRowDefault from "ChatBeginningRow" /* 13904 */;
+import PortalKeyboardInlineComponentDefault from "PortalKeyboardInlineComponent" /* 14083 */;
+import ChatPlaceholderDefault from "ChatPlaceholder" /* 14084 */;
+import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 14088 */;
+import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 14091 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import MessageStore from "MessageStore" /* 6331 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import MessageStore from "MessageStore" /* 6333 */;
 
 require = fn;
-const createChannelRecord = fn(5251).createChannelRecord;
+const createChannelRecord = fn(5253).createChannelRecord;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { empty: { flex: 1, borderTopWidth: fn(17).StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, messages: { flex: 1, overflow: "hidden" }, chat: null };
 let obj3 = { flex: 1, borderTopWidth: fn(17).StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj.chat = { backgroundColor: nativeDefault.colors.CHANNEL_BACKGROUND_DEFAULT, justifyContent: "flex-start", overflow: "hidden", flex: 1 };
@@ -84,14 +84,14 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   if (stateFromStores == null) {
     stateFromStores = null;
   }
-  const channelContentGate = flag(12100).useChannelContentGate(guildId, stateFromStores);
+  const channelContentGate = flag(12102).useChannelContentGate(guildId, stateFromStores);
   closure_11 = chatInputRef.useRef(channelId);
   chatInputRef.useRef(null);
   ref = chatInputRef.useRef(null);
-  channelId(6882)(() => new channelId(isActive[15])());
-  const tmp10 = channelId(12123)(channelId);
+  channelId(6884)(() => new channelId(isActive[15])());
+  const tmp10 = channelId(12125)(channelId);
   isResourceChannel = tmp10;
-  let obj3 = flag(12100);
+  let obj3 = flag(12102);
   const items3 = [MessageStore];
   const items4 = [channelId, tmp10];
   const stateFromStoresObject = flag(504).useStateFromStoresObject(items3, () => {
@@ -154,17 +154,17 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   let obj4 = { profile: null, children: null };
   const tmp16 = channel;
   const tmp3Result = flag(504);
-  obj4.profile = flag(12360).Profiles.ChatView;
+  obj4.profile = flag(12362).Profiles.ChatView;
   let setInterstitial = stateFromStores;
-  const items10 = [stateFromStores(channelId(14094), { channelId, guildId }), , ];
+  const items10 = [stateFromStores(channelId(14096), { channelId, guildId }), , ];
   let setInterstitialResult = null;
   if (!flag2) {
-    setInterstitialResult = setInterstitial(tmp9(10814), { absolute: true });
+    setInterstitialResult = setInterstitial(tmp9(10816), { absolute: true });
   }
   items10[1] = setInterstitialResult;
   if (null != channelContentGate) {
-    let result = tmp3(12100).renderChannelContentGate(channelContentGate);
-    const tmp3Result2 = tmp3(12100);
+    let result = tmp3(12102).renderChannelContentGate(channelContentGate);
+    const tmp3Result2 = tmp3(12102);
     tmp9(9).setInterstitial(channelContentGate.kind);
     const tmp9Result = tmp9(9);
   } else {
@@ -224,12 +224,12 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       setInterstitial("EmptyState");
     } else if (channel.isDirectory()) {
       let obj6 = { channel, guildId };
-      setInterstitialResult2 = setInterstitial(tmp9(14108), obj6);
+      setInterstitialResult2 = setInterstitial(tmp9(14110), obj6);
       tmp9(9).setInterstitial("GuildDirectory");
       const tmp9Result3 = tmp9(9);
     } else if (channel.isForumLikeChannel()) {
       let obj7 = { channel };
-      setInterstitialResult2 = setInterstitial(tmp9(14248), obj7);
+      setInterstitialResult2 = setInterstitial(tmp9(14250), obj7);
       tmp9(9).setInterstitial("ForumChannel");
       const tmp9Result4 = tmp9(9);
     } else {
@@ -238,5 +238,5 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   }
   items10[2] = result;
   obj4.children = items10;
-  return tmp16(channelId(12360), obj4);
+  return tmp16(channelId(12362), obj4);
 });

@@ -1,12 +1,12 @@
-// === Module 20195: ChannelSecondaryViewChatNavigator ===
+// === Module 20197: ChannelSecondaryViewChatNavigator ===
 
-// Module 20195 (ChannelSecondaryViewChatNavigator)
+// Module 20197 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import HeaderShared from "HeaderShared" /* 9280 */;
-import ChannelContainer from "ChannelContainer" /* 11356 */;
-import ChatViewDefault from "ChatView" /* 12099 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19570 */;
+import HeaderShared from "HeaderShared" /* 9282 */;
+import ChannelContainer from "ChannelContainer" /* 11358 */;
+import ChatViewDefault from "ChatView" /* 12101 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19572 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,9 +28,9 @@ function ChannelSecondaryViewChatScreen(arg0) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const NativeStackNavigator = fn(10887);
+const NativeStackNavigator = fn(10889);
 let closure_6 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj3 = { actions: { marginRight: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -41,8 +41,8 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
   const params = navigation.route.params;
   const tmp = closure_7();
   dependencyMap = tmp;
-  const tmp2 = params(5537)();
-  const accessibilityNativeStackOptions = navigation(7532).useAccessibilityNativeStackOptions();
+  const tmp2 = params(5539)();
+  const accessibilityNativeStackOptions = navigation(7534).useAccessibilityNativeStackOptions();
   const channelId = params.channelId;
   items = [channelId, tmp, navigation, accessibilityNativeStackOptions];
   const memo = accessibilityNativeStackOptions.useMemo(() => {
@@ -70,5 +70,5 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
     })
   };
   obj2.children = channelId(closure_6.Navigator, obj3);
-  return channelId(navigation(5429).ThemeContextProvider, obj2);
+  return channelId(navigation(5431).ThemeContextProvider, obj2);
 };

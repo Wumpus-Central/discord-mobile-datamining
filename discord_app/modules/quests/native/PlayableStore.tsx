@@ -1,14 +1,14 @@
-// === Module 17660: PlayableStore ===
+// === Module 17662: PlayableStore ===
 
-// Module 17660 (PlayableStore)
+// Module 17662 (PlayableStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AdCreativeType from "AdCreativeType" /* 6276 */;
-import PlayableTypes from "PlayableTypes" /* 10056 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 10058 */;
-import PlayableAnalytics from "PlayableAnalytics" /* 17661 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import AdCreativeType from "AdCreativeType" /* 6278 */;
+import PlayableTypes from "PlayableTypes" /* 10058 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10060 */;
+import PlayableAnalytics from "PlayableAnalytics" /* 17663 */;
+import FramesStore from "FramesStore" /* 5579 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function markPageLoaded(pauseReasons) {
   }
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched: closure_10, makeFrameId: closure_11, MAIN_SURFACE: closure_12 } = FramesConstants);
 let c13 = 30000;
 let c3 = null;
@@ -92,6 +92,17 @@ prototype["isPendingLaunch"] = function isPendingLaunch(id) {
     launchId = _null.launchId;
   }
   return launchId === id;
+};
+prototype["isAwaitingEngagement"] = function isAwaitingEngagement(frameId) {
+  frameId = undefined;
+  if (obj != null) {
+    frameId = obj.frameId;
+  }
+  let tmp2 = frameId === frameId;
+  if (tmp2) {
+    tmp2 = !obj.hasEngaged;
+  }
+  return tmp2;
 };
 prototype["getPlayableForFrame"] = function getPlayableForFrame(frameId) {
   frameId = undefined;
@@ -237,7 +248,7 @@ obj = {
               frameId = obj.frameId;
             }
             if (frameId !== id) {
-              const obj2 = { playable, impressionId: tmp11, frameId: id, iframeId, hasLoaded: false, playedMsBeforeRun: 0, pauseReasons: null, rewardReached: false, completionReached: false, startedAt: null };
+              const obj2 = { playable, impressionId: tmp11, frameId: id, iframeId, hasLoaded: false, hasEngaged: false, playedMsBeforeRun: 0, pauseReasons: null, rewardReached: false, completionReached: false, startedAt: null };
               const _Set = Set;
               items = [PlayableTypes.PlayableTimerPauseReason.LOADING];
               set = new Set(items);
@@ -354,7 +365,7 @@ obj = {
             frameId5 = obj.frameId;
           }
           if (frameId5 !== frameId) {
-            const obj7 = { playable: playable2, impressionId: impressionId2, frameId, iframeId, hasLoaded: false, playedMsBeforeRun: 0, pauseReasons: null, rewardReached: false, completionReached: false, startedAt: null };
+            const obj7 = { playable: playable2, impressionId: impressionId2, frameId, iframeId, hasLoaded: false, hasEngaged: false, playedMsBeforeRun: 0, pauseReasons: null, rewardReached: false, completionReached: false, startedAt: null };
             const _Set2 = Set;
             items = [PlayableTypes.PlayableTimerPauseReason.LOADING];
             const set1 = new Set(items);
@@ -499,6 +510,27 @@ obj = {
           const bound = Math.min(1, playableStore.getPlayedMs(playableId) / c13);
           const obj3 = { event: AnalyticEvents.AD_PLAYABLE_PROGRESSED, properties: null };
           const obj4 = { progress: bound, threshold_met: obj.rewardReached, reward_timer_seconds: obj.playable.rewardTimerSeconds };
+          obj3.properties = obj4;
+          PlayableAnalytics.trackPlayableEvent(obj.playable.id, obj.impressionId, obj3);
+        }
+      }
+    }
+    return false;
+  },
+  PLAYABLE_ENGAGED: function handlePlayableEngaged(frameId) {
+    frameId = undefined;
+    if (obj != null) {
+      frameId = obj.frameId;
+    }
+    if (frameId === frameId.frameId) {
+      if (null != obj.startedAt) {
+        if (!obj.hasEngaged) {
+          obj = {};
+          const merged = Object.assign(obj);
+          obj.hasEngaged = true;
+          const playedMs = playableStore.getPlayedMs(obj.playable.id);
+          const obj3 = { event: AnalyticEvents.AD_PLAYABLE_ENGAGED, properties: null };
+          const obj4 = { elapsed_ms: playedMs };
           obj3.properties = obj4;
           PlayableAnalytics.trackPlayableEvent(obj.playable.id, obj.impressionId, obj3);
         }

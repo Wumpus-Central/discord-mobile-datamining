@@ -1,8 +1,8 @@
-// === Module 5513: ExpressiveButtonRive ===
+// === Module 5515: ExpressiveButtonRive ===
 
-// Module 5513 (ExpressiveButtonRive)
-import BaseRive from "BaseRive" /* 5437 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5490 */;
+// Module 5515 (ExpressiveButtonRive)
+import BaseRive from "BaseRive" /* 5439 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5492 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

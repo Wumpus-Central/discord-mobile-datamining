@@ -1,15 +1,15 @@
-// === Module 12962: useCommandContext ===
+// === Module 12964: useCommandContext ===
 
-// Module 12962 (useCommandContext)
+// Module 12964 (useCommandContext)
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useCommandContext.tsx");
 
 export function getCommandContext(type) {
   if ("contextless" === type.type) {
-    let obj = { channel: "t", guild: "formatToPlainString" };
+    let obj = { channel: "includes", guild: "clearTimeout" };
   } else {
     obj = { channel: type.channel, guild: GuildStore.getGuild(type.channel.guild_id) };
   }
@@ -20,7 +20,7 @@ export function useCommandContext(context) {
   items = [context];
   return noop.useMemo(() => {
     if ("contextless" === type.type) {
-      let obj = { channel: "t", guild: "formatToPlainString" };
+      let obj = { channel: "includes", guild: "clearTimeout" };
     } else {
       obj = { channel: type.channel, guild: GuildStore.getGuild(type.channel.guild_id) };
     }

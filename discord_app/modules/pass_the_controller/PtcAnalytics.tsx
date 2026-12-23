@@ -1,10 +1,10 @@
-// === Module 16006: PtcAnalytics ===
+// === Module 16008: PtcAnalytics ===
 
-// Module 16006 (PtcAnalytics)
+// Module 16008 (PtcAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5980 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

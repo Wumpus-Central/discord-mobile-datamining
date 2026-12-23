@@ -1,19 +1,19 @@
-// === Module 19918: SearchScreenSearchBar ===
+// === Module 19920: SearchScreenSearchBar ===
 
-// Module 19918 (SearchScreenSearchBar)
+// Module 19920 (SearchScreenSearchBar)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import mergeProps from "mergeProps" /* 5532 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7157 */;
-import layout_SearchBarDefault from "layout/SearchBar" /* 19919 */;
-import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 19921 */;
-import SearchFilterButtonDefault from "SearchFilterButton" /* 19926 */;
+import mergeProps from "mergeProps" /* 5534 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
+import layout_SearchBarDefault from "layout/SearchBar" /* 19921 */;
+import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 19923 */;
+import SearchFilterButtonDefault from "SearchFilterButton" /* 19928 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({ header: { flexDirection: "row", alignItems: "center", paddingLeft: 16, zIndex: 10 }, headerWithBackButton: { paddingLeft: 0 }, headerSearch: { flex: 1, flexGrow: 1 }, headerControlsRight: { paddingRight: 16, paddingLeft: 12 }, suggestionsAnchor: { height: 0 }, suggestions: { position: "absolute", left: 0, right: -50, top: 8 }, suggestionsWithBackButton: { left: -28 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/layout/SearchScreenSearchBar.tsx");

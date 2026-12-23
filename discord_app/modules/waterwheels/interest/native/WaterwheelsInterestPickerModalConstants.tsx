@@ -1,6 +1,6 @@
-// === Module 19048: WaterwheelsInterestPickerModalConstants ===
+// === Module 19050: WaterwheelsInterestPickerModalConstants ===
 
-// Module 19048 (WaterwheelsInterestPickerModalConstants)
+// Module 19050 (WaterwheelsInterestPickerModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/WaterwheelsInterestPickerModalConstants.tsx");

@@ -1,23 +1,23 @@
-// === Module 14082: ChatPlaceholder ===
+// === Module 14084: ChatPlaceholder ===
 
-// Module 14082 (ChatPlaceholder)
+// Module 14084 (ChatPlaceholder)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6868 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
-import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 14083 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 14084 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 14085 */;
+import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6870 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 14085 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 14086 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 14087 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(10135).useChatInputContainerHeight;
+let closure_4 = fn(10137).useChatInputContainerHeight;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { placeholder: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);

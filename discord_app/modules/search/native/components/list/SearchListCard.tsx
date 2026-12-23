@@ -1,16 +1,16 @@
-// === Module 19967: SearchListCard ===
+// === Module 19969: SearchListCard ===
 
-// Module 19967 (SearchListCard)
+// Module 19969 (SearchListCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5596 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useChannelNameDefault from "useChannelName" /* 6020 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
-import ForumIcon from "ForumIcon" /* 6976 */;
-import Card from "Card" /* 7022 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10251 */;
+import UserUtilsDefault from "UserUtils" /* 5598 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useChannelNameDefault from "useChannelName" /* 6022 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
+import ForumIcon from "ForumIcon" /* 6978 */;
+import Card from "Card" /* 7024 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10253 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -78,7 +78,7 @@ class SearchListGuildChannel {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { channelName: { flexShrink: 1, marginStart: 4 }, channelIcon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, avatar: { marginRight: 2 }, channel: { flexDirection: "row", alignItems: "center" }, author: { flexDirection: "row", alignItems: "center" }, authorName: { flexShrink: 1, marginStart: 2 }, container: null, content: null, footer: null, thumbnail: null, privateChannelIcon: null, icon: null, gdmIcon: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.container = { flex: 1, padding: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };

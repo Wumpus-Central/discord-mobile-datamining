@@ -1,6 +1,6 @@
-// === Module 5795: ? ===
+// === Module 5797: ? ===
 
-// Module 5795
+// Module 5797
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/video-backgrounds/backgrounds/tropical.png.js");

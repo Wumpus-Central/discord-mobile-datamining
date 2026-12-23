@@ -1,8 +1,8 @@
-// === Module 18889: GuildThemeNuxUtils ===
+// === Module 18891: GuildThemeNuxUtils ===
 
-// Module 18889 (GuildThemeNuxUtils)
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
-import Client from "Client" /* 6722 */;
+// Module 18891 (GuildThemeNuxUtils)
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
+import Client from "Client" /* 6724 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 

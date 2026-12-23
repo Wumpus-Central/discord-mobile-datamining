@@ -1,11 +1,11 @@
-// === Module 7995: ConjurePublishStatusStore ===
+// === Module 7997: ConjurePublishStatusStore ===
 
-// Module 7995 (ConjurePublishStatusStore)
+// Module 7997 (ConjurePublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7996 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7998 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
 const map = new Map();

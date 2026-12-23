@@ -1,11 +1,11 @@
-// === Module 18151: AppIconsSetting ===
+// === Module 18153: AppIconsSetting ===
 
-// Module 18151 (AppIconsSetting)
+// Module 18153 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import AppIconUtils from "AppIconUtils" /* 14485 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18152 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import AppIconUtils from "AppIconUtils" /* 14487 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18154 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

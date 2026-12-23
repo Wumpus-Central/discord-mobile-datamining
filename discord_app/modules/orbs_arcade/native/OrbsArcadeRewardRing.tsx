@@ -1,6 +1,6 @@
-// === Module 17630: OrbsArcadeRewardRing ===
+// === Module 17632: OrbsArcadeRewardRing ===
 
-// Module 17630 (OrbsArcadeRewardRing)
+// Module 17632 (OrbsArcadeRewardRing)
 import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
@@ -33,7 +33,7 @@ function RingArc(arcLength) {
 }
 const StyleSheet = fn(17).StyleSheet;
 const jsx = fn(21).jsx;
-let closure_4 = module_1662.createAnimatedComponent(fn(8274).Path);
+let closure_4 = module_1662.createAnimatedComponent(fn(8276).Path);
 let closure_5 = { code: "(function OrbsArcadeRewardRingTsx1(){let[arcLength,progress]=this.__closure;return{strokeDashoffset:arcLength*(1-progress.get()),strokeOpacity:progress.get()>0?1:0};})" };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeRewardRing.tsx");

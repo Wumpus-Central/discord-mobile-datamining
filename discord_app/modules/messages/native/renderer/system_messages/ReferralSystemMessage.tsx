@@ -1,17 +1,17 @@
-// === Module 8789: ReferralSystemMessage ===
+// === Module 8791: ReferralSystemMessage ===
 
-// Module 8789 (ReferralSystemMessage)
+// Module 8791 (ReferralSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8646 */;
-import _modDef8788 from "module_8788" /* 8788 */;
-import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8790 */;
-import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8809 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6221 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8648 */;
+import _modDef8790 from "module_8790" /* 8790 */;
+import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8792 */;
+import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8811 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_5 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_STRONG, iconDividerColor: nativeDefault.colors.ICON_STRONG });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ReferralSystemMessage.tsx");
@@ -38,7 +38,7 @@ export function createReferralSystemMessage(message) {
         const merged = Object.assign(createCommonMessageDefault(message));
         obj2.referralTrialOfferInfo = referralTrialEmbedRedeemable;
         const tmp17 = closure_5(theme);
-        obj2.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8788);
+        obj2.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8790);
         ({ iconTintColor: obj4.iconTintColor, iconDividerColor: obj4.iconDividerColor } = tmp17);
         return obj2;
       }
@@ -52,7 +52,7 @@ export function createReferralSystemMessage(message) {
         const merged1 = Object.assign(createCommonMessageDefault(message));
         obj.referralTrialOfferInfoRedesign = referralTrialEmbedRedesign;
         const tmp4 = closure_5(theme);
-        obj.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8788);
+        obj.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8790);
         ({ iconTintColor: obj.iconTintColor, iconDividerColor: obj.iconDividerColor } = tmp4);
         obj.timestamp = undefined;
         return obj;

@@ -1,15 +1,15 @@
-// === Module 6244: SpeakingStore ===
+// === Module 6246: SpeakingStore ===
 
-// Module 6244 (SpeakingStore)
+// Module 6246 (SpeakingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
-import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5718 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
+import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5720 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 function anyoneHasFlagInContext(DEFAULT, VOICE, arg2) {
   let flag = arg2;
@@ -43,7 +43,7 @@ function handleConnectionOpen(user) {
   c14 = null;
 }
 const Permissions = fn(1071).Permissions;
-const Constants = fn(5600);
+const Constants = fn(5602);
 ({ SpeakingFlags: closure_9, MediaEngineContextTypes: closure_10 } = Constants);
 let map = new Map();
 let id = null;

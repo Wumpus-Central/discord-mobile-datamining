@@ -1,6 +1,6 @@
-// === Module 8934: CollectiblesPromotionCountdownUnit ===
+// === Module 8936: CollectiblesPromotionCountdownUnit ===
 
-// Module 8934 (CollectiblesPromotionCountdownUnit)
+// Module 8936 (CollectiblesPromotionCountdownUnit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionCountdownUnit.tsx");

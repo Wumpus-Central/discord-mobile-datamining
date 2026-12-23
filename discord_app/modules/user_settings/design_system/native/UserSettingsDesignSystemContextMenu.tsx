@@ -1,19 +1,19 @@
-// === Module 18432: UserSettingsDesignSystemContextMenu ===
+// === Module 18434: UserSettingsDesignSystemContextMenu ===
 
-// Module 18432 (UserSettingsDesignSystemContextMenu)
+// Module 18434 (UserSettingsDesignSystemContextMenu)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import _modDef6142 from "module_6142" /* 6142 */;
-import Card from "Card" /* 7022 */;
-import _modDef7627 from "module_7627" /* 7627 */;
-import _modDef8648 from "module_8648" /* 8648 */;
-import _modDef12453 from "module_12453" /* 12453 */;
-import _modDef12458 from "module_12458" /* 12458 */;
-import _modDef14260 from "module_14260" /* 14260 */;
-import _modDef18433 from "module_18433" /* 18433 */;
-import _modDef18434 from "module_18434" /* 18434 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import _modDef6144 from "module_6144" /* 6144 */;
+import Card from "Card" /* 7024 */;
+import _modDef7629 from "module_7629" /* 7629 */;
+import _modDef8650 from "module_8650" /* 8650 */;
+import _modDef12455 from "module_12455" /* 12455 */;
+import _modDef12460 from "module_12460" /* 12460 */;
+import _modDef14262 from "module_14262" /* 14262 */;
+import _modDef18435 from "module_18435" /* 18435 */;
+import _modDef18436 from "module_18436" /* 18436 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -103,9 +103,9 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef14260, _modDef7627, _modDef8648, _modDef12458, _modDef6142, _modDef18433, _modDef18434, _modDef12453];
+let items = [_modDef14262, _modDef7629, _modDef8650, _modDef12460, _modDef6144, _modDef18435, _modDef18436, _modDef12455];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

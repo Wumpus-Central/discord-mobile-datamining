@@ -1,11 +1,11 @@
-// === Module 16927: frameRelaunchDeepLink ===
+// === Module 16929: frameRelaunchDeepLink ===
 
-// Module 16927 (frameRelaunchDeepLink)
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16846 */;
-import Constants_mod from "Constants" /* 6081 */;
+// Module 16929 (frameRelaunchDeepLink)
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16848 */;
+import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16855 */;
 import size from "module_2" /* 2 */;
 
 let Constants = Constants_mod;
@@ -32,20 +32,20 @@ let obj2 = {
       } else {
         substr = hash1;
       }
-      const frameDeepLinkChannelId = socket(6182).getFrameDeepLinkChannelId(frame);
+      const frameDeepLinkChannelId = socket(6184).getFrameDeepLinkChannelId(frame);
       const subscriptions = socket.server.subscriptions;
       let tmp8 = null != frameDeepLinkChannelId;
-      const obj = socket(6182);
+      const obj = socket(6184);
       if (tmp8) {
-        tmp8 = !tmp4(7998).isConjurePreviewSurface(frame.surface);
-        const tmp4Result = tmp4(7998);
+        tmp8 = !tmp4(8000).isConjurePreviewSurface(frame.surface);
+        const tmp4Result = tmp4(8000);
       }
       if (tmp8) {
         tmp8 = someResult;
       }
       if (tmp8) {
-        const result = tmp4(6182).setFrameRelaunchDeepLink(frameDeepLinkChannelId, frame.applicationId, substr);
-        const tmp4Result2 = tmp4(6182);
+        const result = tmp4(6184).setFrameRelaunchDeepLink(frameDeepLinkChannelId, frame.applicationId, substr);
+        const tmp4Result2 = tmp4(6184);
       }
       const obj3 = { hash: substr };
       return obj3;

@@ -1,12 +1,12 @@
-// === Module 10900: IconUploader ===
+// === Module 10902: IconUploader ===
 
-// Module 10900 (IconUploader)
+// Module 10902 (IconUploader)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import GuildIcon from "GuildIcon" /* 6871 */;
-import Pressables from "Pressables" /* 7029 */;
-import _modDef10901 from "module_10901" /* 10901 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import GuildIcon from "GuildIcon" /* 6873 */;
+import Pressables from "Pressables" /* 7031 */;
+import _modDef10903 from "module_10903" /* 10903 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles({ uploadIcon: { position: "absolute", right: -7, top: -7 }, avatar: { height: 64, width: 64, borderRadius: 32 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/common/IconUploader.tsx");
@@ -124,7 +124,7 @@ export default function IconUploader(disabled) {
   const items1 = [tmp8, ];
   let tmp17 = null;
   if (!flag) {
-    let obj5 = { style: tmp.uploadIcon, source: _modDef10901 };
+    let obj5 = { style: tmp.uploadIcon, source: _modDef10903 };
     tmp17 = closure_7(FastImageDefault, obj5);
   }
   items1[1] = tmp17;

@@ -1,6 +1,6 @@
-// === Module 9023: useClock ===
+// === Module 9025: useClock ===
 
-// Module 9023 (useClock)
+// Module 9025 (useClock)
 import _modDef38 from "module_38" /* 38 */;
 import noop from "module_19" /* 19 */;
 

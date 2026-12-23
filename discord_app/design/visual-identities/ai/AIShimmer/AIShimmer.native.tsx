@@ -1,13 +1,13 @@
-// === Module 15927: AIShimmer ===
+// === Module 15929: AIShimmer ===
 
-// Module 15927 (AIShimmer)
+// Module 15929 (AIShimmer)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import AIGlyphText from "AIGlyphText" /* 15925 */;
-import AIShimmerTypes from "AIShimmerTypes" /* 15928 */;
-import waveTransition2 from "waveTransition" /* 15929 */;
-import createWaveTransition from "createWaveTransition" /* 15931 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import AIGlyphText from "AIGlyphText" /* 15927 */;
+import AIShimmerTypes from "AIShimmerTypes" /* 15930 */;
+import waveTransition2 from "waveTransition" /* 15931 */;
+import createWaveTransition from "createWaveTransition" /* 15933 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -457,7 +457,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((height, height2) => {
   const obj = { container: { alignSelf: "flex-start", height }, sizer: { opacity: 0 }, layer: { position: "absolute", top: 0, left: 0, height }, glyphLayer: null, window: { position: "absolute", top: 0, left: 0, height, overflow: "hidden" } };
   const rect = { position: "absolute", top: (height - height2) / 2, left: 0, height: height2 };

@@ -1,8 +1,8 @@
-// === Module 19682: useConjurePublishedServerName ===
+// === Module 19684: useConjurePublishedServerName ===
 
-// Module 19682 (useConjurePublishedServerName)
-import GuildStore from "GuildStore" /* 5260 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+// Module 19684 (useConjurePublishedServerName)
+import GuildStore from "GuildStore" /* 5262 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 

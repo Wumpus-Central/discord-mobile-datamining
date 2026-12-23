@@ -1,6 +1,6 @@
-// === Module 5740: device/DeviceState ===
+// === Module 5742: device/DeviceState ===
 
-// Module 5740 (device/DeviceState)
+// Module 5742 (device/DeviceState)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

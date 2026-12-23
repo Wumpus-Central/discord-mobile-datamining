@@ -1,13 +1,13 @@
-// === Module 15282: CollectiblesSelectionBottomSheet ===
+// === Module 15284: CollectiblesSelectionBottomSheet ===
 
-// Module 15282 (CollectiblesSelectionBottomSheet)
+// Module 15284 (CollectiblesSelectionBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import IconButton from "IconButton" /* 8271 */;
-import ShopIcon from "ShopIcon" /* 13594 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import IconButton from "IconButton" /* 8273 */;
+import ShopIcon from "ShopIcon" /* 13596 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const sum = PX_16 + 24;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { title: { paddingHorizontal: sum + 8, textAlign: "center" }, shopButton: { position: "absolute", top: 0, bottom: 0, right: PX_16 - 8, justifyContent: "center" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

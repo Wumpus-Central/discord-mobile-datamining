@@ -1,6 +1,6 @@
-// === Module 20282: GooglePlayPriceChangeStore ===
+// === Module 20285: GooglePlayPriceChangeStore ===
 
-// Module 20282 (GooglePlayPriceChangeStore)
+// Module 20285 (GooglePlayPriceChangeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

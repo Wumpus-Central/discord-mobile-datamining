@@ -1,16 +1,16 @@
-// === Module 18303: WebAuthnScreen ===
+// === Module 18305: WebAuthnScreen ===
 
-// Module 18303 (WebAuthnScreen)
+// Module 18305 (WebAuthnScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 6090 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7493 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 18304 */;
+import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 6092 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7495 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 18306 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const buttonDefault = tmp15(18307);
+const buttonDefault = tmp15(18309);
 require = fn;
 function AndroidAuthRadioGroup(setAuthenticator) {
   setAuthenticator = setAuthenticator.setAuthenticator;
@@ -36,7 +36,7 @@ function AndroidAuthRadioGroup(setAuthenticator) {
   });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { radioItem: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md } };
 let closure_6 = createStyles.createStyles(obj2);
 let obj4 = { AUTHENTICATE: 0, [0]: "AUTHENTICATE", ANDROID_PASSKEY: 1, [1]: "ANDROID_PASSKEY" };
@@ -74,9 +74,9 @@ export default function WebAuthnScreen(arg0) {
         const intl = finish(1114).intl;
         dependencyMap(intl.string(finish(1114).t.xSCvBf));
       } else {
-        const result = finish(7495).captureWebAuthnException(error, {});
+        const result = finish(7497).captureWebAuthnException(error, {});
         dependencyMap(error.message);
-        const tmpResult = finish(7495);
+        const tmpResult = finish(7497);
       }
     }).finally(() => _undefined(false));
   }, items1);
@@ -86,7 +86,7 @@ export default function WebAuthnScreen(arg0) {
   obj3.headerText = intl.string(finish(1114).t.saHocI);
   const intl2 = finish(1114).intl;
   obj3.subtitle = intl2.string(finish(1114).t.YpMrqM);
-  obj3.headerImage = challenge(finish(17284).KeyImage, {});
+  obj3.headerImage = challenge(finish(17286).KeyImage, {});
   let shouldDisplayAndroidFidoSelector = NativeCeremoniesDefault.shouldDisplayAndroidFidoSelector;
   if (shouldDisplayAndroidFidoSelector) {
     obj4 = { authenticatorSelection, setAuthenticator: tmpResult[1], inProgress: null };

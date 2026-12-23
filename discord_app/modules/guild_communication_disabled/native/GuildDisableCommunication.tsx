@@ -1,17 +1,17 @@
-// === Module 12993: GuildDisableCommunication ===
+// === Module 12995: GuildDisableCommunication ===
 
-// Module 12993 (GuildDisableCommunication)
+// Module 12995 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useMountEffectDefault from "useMountEffect" /* 5932 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import TableRadioGroup from "TableRadioGroup" /* 7109 */;
-import TableRadioRow from "TableRadioRow" /* 7112 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
-import TextArea from "TextArea" /* 7618 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11951 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useMountEffectDefault from "useMountEffect" /* 5934 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import TableRadioGroup from "TableRadioGroup" /* 7111 */;
+import TableRadioRow from "TableRadioRow" /* 7114 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import TextArea from "TextArea" /* 7620 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11953 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(5311);
+const GuildDisableCommunicationConstants = fn(5313);
 ({ DisableCommunicationDuration, GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8, SET_COMMUNICATION_DISABLED_MODAL_NAME: closure_9 } = GuildDisableCommunicationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -68,7 +68,7 @@ let items = [
     }
   }
 ];
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, reasonTextArea: null, buttonContainer: null };
 let obj = {
   value: DisableCommunicationDuration.DURATION_60_SEC,
@@ -121,7 +121,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           } else {
             timestampProducer(true);
             c3 = 1;
-            const obj7 = tmp3(12994);
+            const obj7 = tmp3(12996);
             dependencyMap = 2;
             c4 = 1;
             const obj5 = { value: obj7.setCommunicationDisabledDuration(guild_id, id.id, items[asyncGeneratorStep].value, ref.current), done: false };
@@ -132,7 +132,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           const obj6 = { text: null, variant: "critical" };
           const intl = user(1114).intl;
           obj6.text = intl.string(user(1114).t.fEptJP);
-          tmp3(6114).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
+          tmp3(6116).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
           closure_129_6(false);
           c4 = 3;
           const obj8 = { value: undefined, done: true };
@@ -143,8 +143,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
         } else if (arg0 !== 2) {
           c3 = 0;
           const intl2 = user(1114).intl;
-          const obj11 = tmp3(6114);
-          const name = tmp3(6019).getName(closure_129_1, null, closure_129_0);
+          const obj11 = tmp3(6116);
+          const name = tmp3(6021).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";
@@ -154,7 +154,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           obj.text = intl2.formatToPlainString(user(1114).t.O9C3Nt, obj9);
           obj11.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
           closure_129_2();
-          const obj12 = tmp3(6019);
+          const obj12 = tmp3(6021);
         }
         c3 = 0;
         c4 = 3;

@@ -1,9 +1,9 @@
-// === Module 14086: ChannelSafeAreaBottom ===
+// === Module 14088: ChannelSafeAreaBottom ===
 
-// Module 14086 (ChannelSafeAreaBottom)
-import ChannelSafeAreaBottomNoopDefault from "ChannelSafeAreaBottomNoop" /* 14087 */;
-import ChannelSafeAreaBottomAnimatedDefault from "ChannelSafeAreaBottomAnimated" /* 14088 */;
-import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 12131 */;
+// Module 14088 (ChannelSafeAreaBottom)
+import ChannelSafeAreaBottomNoopDefault from "ChannelSafeAreaBottomNoop" /* 14089 */;
+import ChannelSafeAreaBottomAnimatedDefault from "ChannelSafeAreaBottomAnimated" /* 14090 */;
+import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 12133 */;
 import size from "module_2" /* 2 */;
 
 if (AnimatedKeyboardExperiment.isAnimatedAndroidKeyboard()) {

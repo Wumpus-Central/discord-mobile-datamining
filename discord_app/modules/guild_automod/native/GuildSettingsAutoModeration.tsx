@@ -1,24 +1,24 @@
-// === Module 20899: GuildSettingsAutoModeration ===
+// === Module 20902: GuildSettingsAutoModeration ===
 
-// Module 20899 (GuildSettingsAutoModeration)
+// Module 20902 (GuildSettingsAutoModeration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import TableRowGroup from "TableRowGroup" /* 7111 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20904 */;
+import TableRowGroup from "TableRowGroup" /* 7113 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20907 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const AutomodStore = fn(20900);
+const AutomodStore = fn(20903);
 ({ useAutomodRulesList: closure_4, useAutomodRulesLoadFailed: hasOwnProperty, useSyncAutomodRulesEffect: closure_6 } = AutomodStore);
-let closure_7 = fn(20902).useAutomodEditingRuleState;
+let closure_7 = fn(20905).useAutomodEditingRuleState;
 const Constants = fn(1071);
 ({ GuildSettingsSections: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { stack: { marginTop: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING }, loading: null };
 let obj3 = { marginTop: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
 obj2.loading = { paddingVertical: nativeDefault.space.PX_24 };

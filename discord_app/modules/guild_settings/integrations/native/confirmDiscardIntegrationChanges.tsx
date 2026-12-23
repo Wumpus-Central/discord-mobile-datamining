@@ -1,8 +1,8 @@
-// === Module 21035: confirmDiscardIntegrationChanges ===
+// === Module 21038: confirmDiscardIntegrationChanges ===
 
-// Module 21035 (confirmDiscardIntegrationChanges)
+// Module 21038 (confirmDiscardIntegrationChanges)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5849 */;
+import AlertModal from "AlertModal" /* 5851 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/confirmDiscardIntegrationChanges.tsx");

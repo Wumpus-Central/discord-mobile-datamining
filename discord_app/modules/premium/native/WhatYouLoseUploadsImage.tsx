@@ -1,19 +1,19 @@
-// === Module 10529: WhatYouLoseUploadsImage ===
+// === Module 10531: WhatYouLoseUploadsImage ===
 
-// Module 10529 (WhatYouLoseUploadsImage)
-import FastImageDefault from "FastImage" /* 6119 */;
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef10530 from "module_10530" /* 10530 */;
-import _modDef10531 from "module_10531" /* 10531 */;
+// Module 10531 (WhatYouLoseUploadsImage)
+import FastImageDefault from "FastImage" /* 6121 */;
+import assetHelpers from "assetHelpers" /* 7122 */;
+import _modDef10532 from "module_10532" /* 10532 */;
+import _modDef10533 from "module_10533" /* 10533 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10530 }, 3: null };
-const obj2 = { uri: _modDef10530 };
-obj[2] = { uri: _modDef10530 };
-const obj3 = { uri: _modDef10530 };
-obj[3] = { uri: _modDef10531 };
+let obj = { 1: null, 2: { uri: _modDef10532 }, 3: null };
+const obj2 = { uri: _modDef10532 };
+obj[2] = { uri: _modDef10532 };
+const obj3 = { uri: _modDef10532 };
+obj[3] = { uri: _modDef10533 };
 let closure_5 = { width: 134.5, height: 82 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseUploadsImage.tsx");

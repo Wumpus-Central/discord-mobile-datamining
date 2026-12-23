@@ -1,7 +1,7 @@
-// === Module 16208: ApplicationPresenceUtils ===
+// === Module 16210: ApplicationPresenceUtils ===
 
-// Module 16208 (ApplicationPresenceUtils)
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 16210 (ApplicationPresenceUtils)
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/applications/ApplicationPresenceUtils.tsx");

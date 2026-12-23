@@ -1,9 +1,9 @@
-// === Module 11366: ChannelVisibilityUtils ===
+// === Module 11368: ChannelVisibilityUtils ===
 
-// Module 11366 (ChannelVisibilityUtils)
-import ChannelSectionStore from "ChannelSectionStore" /* 8476 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+// Module 11368 (ChannelVisibilityUtils)
+import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/ChannelVisibilityUtils.tsx");

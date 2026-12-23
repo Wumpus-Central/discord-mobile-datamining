@@ -1,9 +1,9 @@
-// === Module 21114: LinkGameOrganizationModal ===
+// === Module 21117: LinkGameOrganizationModal ===
 
-// Module 21114 (LinkGameOrganizationModal)
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21116 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21119 */;
+// Module 21117 (LinkGameOrganizationModal)
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21119 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 function NoLinkableGameOrganizationsModal(game) {
   game = game.game;
   items = [game];
-  const navigatorScreens = game(7532).useNavigatorScreens(() => {
+  const navigatorScreens = game(7534).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(metroImportDefault),
@@ -25,7 +25,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj[constants.NO_ORGANIZATIONS] = obj2;
     return obj;
   }, items);
-  return jsx(game(12621).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
+  return jsx(game(12623).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   game = game.game;
@@ -105,8 +105,8 @@ function LinkGameOrganizationStepModal(game) {
   obj3.headerBackTitle = intl.string(game(gameOrganizations[16]).t["13/7kX"]);
   return callback(game(gameOrganizations[14]).StepModal, obj3);
 }
-const LinkGameOrganizationStep = fn(21112).LinkGameOrganizationStep;
-const LinkGameOrganizationModalConstants = fn(21115);
+const LinkGameOrganizationStep = fn(21115).LinkGameOrganizationStep;
+const LinkGameOrganizationModalConstants = fn(21118);
 ({ LinkGameOrganizationScenes: closure_6, closeLinkGameOrganizationModal: metroImportDefault } = LinkGameOrganizationModalConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

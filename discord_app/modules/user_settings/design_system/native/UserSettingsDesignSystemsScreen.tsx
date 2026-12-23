@@ -1,12 +1,12 @@
-// === Module 18244: UserSettingsDesignSystemsScreen ===
+// === Module 18246: UserSettingsDesignSystemsScreen ===
 
-// Module 18244 (UserSettingsDesignSystemsScreen)
-import SettingBuilders from "SettingBuilders" /* 12305 */;
-import SettingLayoutDefault from "SettingLayout" /* 17181 */;
+// Module 18246 (UserSettingsDesignSystemsScreen)
+import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingLayoutDefault from "SettingLayout" /* 17183 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8656).MobileUserSettings;
+const MobileUserSettings = fn(8658).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemsScreen.tsx");

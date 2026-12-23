@@ -1,20 +1,20 @@
-// === Module 12575: chat/formatPollMessageChatData ===
+// === Module 12577: chat/formatPollMessageChatData ===
 
-// Module 12575 (chat/formatPollMessageChatData)
+// Module 12577 (chat/formatPollMessageChatData)
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5316 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5334 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5346 */;
-import _mod6176 from "module_6176" /* 6176 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9715 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12578 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import EmojiStore from "EmojiStore" /* 6281 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import MessageStore from "MessageStore" /* 6331 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
+import _mod6178 from "module_6178" /* 6178 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9717 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12580 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import EmojiStore from "EmojiStore" /* 6283 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import MessageStore from "MessageStore" /* 6333 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -165,7 +165,7 @@ function computeBasicPollChatData(message, arg1, arg2) {
     return obj6;
   }
 }
-const getPollState = fn(12266).getPollState;
+const getPollState = fn(12268).getPollState;
 const Constants = fn(1071);
 ({ MessageStates: closure_10, EMPTY_STRING_SNOWFLAKE_ID } = Constants);
 const ThemeTypes = fn(1082).ThemeTypes;
@@ -282,7 +282,7 @@ export default function formatPollMessageChatData(poll, arg1) {
             tmp6 = flag;
           }
           let tmp7 = isExpired;
-          const match = _mod6176.match({ didSelfVote: tmp6, hasVoted, isExpired, isSelected: hasItem, isLeader: num >= closure_14 && 0 !== num, showResults });
+          const match = _mod6178.match({ didSelfVote: tmp6, hasVoted, isExpired, isSelected: hasItem, isLeader: num >= closure_14 && 0 !== num, showResults });
           obj = { didSelfVote: tmp6, hasVoted, isExpired, isSelected: hasItem, isLeader: num >= closure_14 && 0 !== num, showResults };
           const withResult = match.with({ isExpired: true, isLeader: true, didSelfVote: true }, () => "victorSelected");
           const withResult1 = match.with({ isExpired: true, isLeader: true, didSelfVote: true }, () => "victorSelected").with({ isExpired: true, isLeader: true, didSelfVote: false }, () => "victorNotSelected");
@@ -323,7 +323,7 @@ export default function formatPollMessageChatData(poll, arg1) {
             obj2.shouldAnimateTransition = tmp20;
             const _Math = Math;
             obj2.votesPercentage = Math.round(100 * num2);
-            const match1 = _mod6176.match(layout_type);
+            const match1 = _mod6178.match(layout_type);
             obj2.votes = match1.with(PollLayoutTypes.PollLayoutTypes.IMAGE_ONLY_ANSWERS, () => "(" + num.toLocaleString() + ")").otherwise(() => {
               const intl = flag(layout_type[17]).intl;
               return intl.formatToPlainString(flag(layout_type[17]).t.XRkuof, { count: num });

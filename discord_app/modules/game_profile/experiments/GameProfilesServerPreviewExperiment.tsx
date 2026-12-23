@@ -1,6 +1,6 @@
-// === Module 15903: GameProfilesServerPreviewExperiment ===
+// === Module 15905: GameProfilesServerPreviewExperiment ===
 
-// Module 15903 (GameProfilesServerPreviewExperiment)
+// Module 15905 (GameProfilesServerPreviewExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

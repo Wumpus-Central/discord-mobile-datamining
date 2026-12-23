@@ -1,18 +1,18 @@
-// === Module 8445: ArchivedThreadsStore ===
+// === Module 8447: ArchivedThreadsStore ===
 
-// Module 8445 (ArchivedThreadsStore)
+// Module 8447 (ArchivedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5258 */;
-import Tracking from "Tracking" /* 8446 */;
-import ForumUtils from "ForumUtils" /* 8460 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5260 */;
+import Tracking from "Tracking" /* 8448 */;
+import ForumUtils from "ForumUtils" /* 8462 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 
 require = fn;
 function listKey(channelId, sortOrder, tagFilter, tagSetting) {
@@ -106,14 +106,14 @@ function resortListState(value) {
     const tmp7Result = applyDefault(ChannelStore.getAllThreadsForParent(value.channelId));
     value.threads = mapped.reverse().value();
     let iter = mapped.reverse();
-  } else if (sortOrder === sortOrder(5256).ThreadSortOrder.LATEST_ACTIVITY) {
+  } else if (sortOrder === sortOrder(5258).ThreadSortOrder.LATEST_ACTIVITY) {
     id = id.id;
     let id2 = ReadStateStore.lastMessageId(id);
   } else {
     id2 = id.id;
   }
 }
-const ALL_CHANNEL_TYPES = fn(5251).ALL_CHANNEL_TYPES;
+const ALL_CHANNEL_TYPES = fn(5253).ALL_CHANNEL_TYPES;
 const map = new Map();
 let closure_12 = [];
 const Store = initializeDefault.Store;

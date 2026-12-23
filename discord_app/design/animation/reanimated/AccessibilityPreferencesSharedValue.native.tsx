@@ -1,6 +1,6 @@
-// === Module 5936: reanimated/AccessibilityPreferencesSharedValue ===
+// === Module 5938: reanimated/AccessibilityPreferencesSharedValue ===
 
-// Module 5936 (reanimated/AccessibilityPreferencesSharedValue)
+// Module 5938 (reanimated/AccessibilityPreferencesSharedValue)
 import module_1662 from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;
 

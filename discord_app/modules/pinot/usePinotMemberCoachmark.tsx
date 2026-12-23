@@ -1,9 +1,9 @@
-// === Module 12226: usePinotMemberCoachmark ===
+// === Module 12228: usePinotMemberCoachmark ===
 
-// Module 12226 (usePinotMemberCoachmark)
-import dismissible_content from "dismissible_content" /* 5232 */;
-import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12227 */;
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12230 */;
+// Module 12228 (usePinotMemberCoachmark)
+import dismissible_content from "dismissible_content" /* 5234 */;
+import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12229 */;
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12232 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,17 +12,17 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotMemberCoachmark.tsx");
 
 export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
-  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12227).useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
-  let obj = pinotPromotableChannelId(12227);
-  pinotPromotableChannelId = pinotPromotableChannelId(12222).usePinotPromotableChannelId(channel, mobile_member_coachmark);
-  const obj2 = pinotPromotableChannelId(12222);
+  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12229).useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
+  let obj = pinotPromotableChannelId(12229);
+  pinotPromotableChannelId = pinotPromotableChannelId(12224).usePinotPromotableChannelId(channel, mobile_member_coachmark);
+  const obj2 = pinotPromotableChannelId(12224);
   if (isPinotMemberCoachmarkEligible) {
-    items = [tmp(5232).DismissibleContent.PINOT_MEMBER_COACHMARK];
+    items = [tmp(5234).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;
   } else {
     items1 = [];
   }
-  const tmp5 = _slicedToArray(pinotPromotableChannelId(9911).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }), 2);
+  const tmp5 = _slicedToArray(pinotPromotableChannelId(9913).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp6;
   const items2 = [tmp5[1], pinotPromotableChannelId];
   const obj4 = { visible: null, markAsDismissed: null };
@@ -32,7 +32,7 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
       PinotMemberNoticeActionCreators.ackPinotMemberNotice(tmp2);
     }
   }, items2);
-  obj4.visible = tmp5[0] === pinotPromotableChannelId(5232).DismissibleContent.PINOT_MEMBER_COACHMARK;
+  obj4.visible = tmp5[0] === pinotPromotableChannelId(5234).DismissibleContent.PINOT_MEMBER_COACHMARK;
   obj4.markAsDismissed = callback;
   return obj4;
 }

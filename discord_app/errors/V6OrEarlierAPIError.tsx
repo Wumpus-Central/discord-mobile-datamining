@@ -1,6 +1,6 @@
-// === Module 5220: errors/V6OrEarlierAPIError ===
+// === Module 5222: errors/V6OrEarlierAPIError ===
 
-// Module 5220 (errors/V6OrEarlierAPIError)
+// Module 5222 (errors/V6OrEarlierAPIError)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

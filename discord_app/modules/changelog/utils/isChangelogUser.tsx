@@ -1,7 +1,7 @@
-// === Module 5298: isChangelogUser ===
+// === Module 5300: isChangelogUser ===
 
-// Module 5298 (isChangelogUser)
-import ChangelogConstants from "ChangelogConstants" /* 5299 */;
+// Module 5300 (isChangelogUser)
+import ChangelogConstants from "ChangelogConstants" /* 5301 */;
 import size from "module_2" /* 2 */;
 
 const SYSTEM_UPDATES_USER_ID = ChangelogConstants.SYSTEM_UPDATES_USER_ID;

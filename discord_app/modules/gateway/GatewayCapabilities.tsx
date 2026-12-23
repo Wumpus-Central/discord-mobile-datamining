@@ -1,6 +1,6 @@
-// === Module 16045: GatewayCapabilities ===
+// === Module 16047: GatewayCapabilities ===
 
-// Module 16045 (GatewayCapabilities)
+// Module 16047 (GatewayCapabilities)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewayCapabilities.tsx");

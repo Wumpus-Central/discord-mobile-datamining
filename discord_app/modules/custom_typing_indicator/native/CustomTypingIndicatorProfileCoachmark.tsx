@@ -1,13 +1,13 @@
-// === Module 20110: CustomTypingIndicatorProfileCoachmark ===
+// === Module 20112: CustomTypingIndicatorProfileCoachmark ===
 
-// Module 20110 (CustomTypingIndicatorProfileCoachmark)
+// Module 20112 (CustomTypingIndicatorProfileCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import user from "user" /* 1405 */;
-import _modDef4499 from "module_4499" /* 4499 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13456 */;
-import _modDef13459 from "module_13459" /* 13459 */;
-import _modDef13460 from "module_13460" /* 13460 */;
+import _modDef4501 from "module_4501" /* 4501 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13458 */;
+import _modDef13461 from "module_13461" /* 13461 */;
+import _modDef13462 from "module_13462" /* 13462 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,19 +16,19 @@ function CoachmarkPreview() {
   const obj = { style: tmp.coachmarkImageContainer, children: null };
   const obj2 = { name: null, suggestion: null, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: null, emojiSource: null };
   const intl = util.intl;
-  obj2.name = intl.string(_modDef4499.B2ps3O);
+  obj2.name = intl.string(_modDef4501.B2ps3O);
   obj2.suggestion = user.TypingSuggestion.YAPPING;
   obj2.textStyle = tmp.typingText;
-  items = [_modDef13459, _modDef13460, _modDef13459];
+  items = [_modDef13461, _modDef13462, _modDef13461];
   obj2.emojiSource = items;
   obj.children = jsx(CustomTypingIndicatorDynamicAssetDefault, { name: null, suggestion: null, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: null, emojiSource: null });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { coachmarkImageContainer: { alignItems: "center", justifyContent: "center", paddingTop: nativeDefault.space.PX_10 }, typingText: { maxWidth: 100 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -64,7 +64,7 @@ export default function CustomTypingIndicatorProfileCoachmark(visible) {
       return closure_1_7(closure_1_9, {});
     };
     const intl = util.intl;
-    obj.buttonLabel = intl.string(_modDef4499["6NP6ic"]);
+    obj.buttonLabel = intl.string(_modDef4501["6NP6ic"]);
     obj.onButtonPress = function onButtonPress() {
       const obj2 = { screen: analyticsLocations.TYPING_INDICATOR, params: { analyticsLocations } };
       visible(str[11]).openUserSettings(obj2, () => {

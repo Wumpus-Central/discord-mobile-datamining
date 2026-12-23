@@ -1,20 +1,20 @@
-// === Module 18544: CollectiblesShopSearchResultTile ===
+// === Module 18546: CollectiblesShopSearchResultTile ===
 
-// Module 18544 (CollectiblesShopSearchResultTile)
+// Module 18546 (CollectiblesShopSearchResultTile)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1273 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import useInitialValueDefault from "useInitialValue" /* 6882 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8920 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8938 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9726 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import useInitialValueDefault from "useInitialValue" /* 6884 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8922 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9728 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const ShopCtaEnum = fn(1073).ShopCtaEnum;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles((width) => {
   const obj = { tile: null, preview: null };
   const size = { width, height: width, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };

@@ -1,12 +1,12 @@
-// === Module 9788: useGameProfilePlatforms ===
+// === Module 9790: useGameProfilePlatforms ===
 
-// Module 9788 (useGameProfilePlatforms)
+// Module 9790 (useGameProfilePlatforms)
 import util from "util" /* 1114 */;
-import PlatformType from "PlatformType" /* 9002 */;
+import PlatformType from "PlatformType" /* 9004 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let items = [fn(9002).PlatformType.DESKTOP, "mobile", fn(9002).PlatformType.XBOX, fn(9002).PlatformType.PLAYSTATION, fn(9002).PlatformType.NINTENDO, fn(9002).PlatformType.ROBLOX];
+let items = [fn(9004).PlatformType.DESKTOP, "mobile", fn(9004).PlatformType.XBOX, fn(9004).PlatformType.PLAYSTATION, fn(9004).PlatformType.NINTENDO, fn(9004).PlatformType.ROBLOX];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfilePlatforms.tsx");
 

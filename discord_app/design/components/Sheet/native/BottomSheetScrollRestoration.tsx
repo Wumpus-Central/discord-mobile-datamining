@@ -1,6 +1,6 @@
-// === Module 7827: BottomSheetScrollRestoration ===
+// === Module 7829: BottomSheetScrollRestoration ===
 
-// Module 7827 (BottomSheetScrollRestoration)
+// Module 7829 (BottomSheetScrollRestoration)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Sheet/native/BottomSheetScrollRestoration.tsx");

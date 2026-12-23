@@ -1,17 +1,17 @@
-// === Module 12165: LikelyAtoWarningBanner ===
+// === Module 12167: LikelyAtoWarningBanner ===
 
-// Module 12165 (LikelyAtoWarningBanner)
+// Module 12167 (LikelyAtoWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import LinkingDefault from "Linking" /* 6111 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8187 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 11426 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12167 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12168 */;
-import LikelyAtoMoreTipsModalActionItemsDefault from "LikelyAtoMoreTipsModalActionItems" /* 12182 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import LinkingDefault from "Linking" /* 6113 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8189 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 11428 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12169 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12170 */;
+import LikelyAtoMoreTipsModalActionItemsDefault from "LikelyAtoMoreTipsModalActionItems" /* 12184 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -73,10 +73,10 @@ class LikelyAtoWarningBanner {
       let obj = ModalActionCreatorsDefault;
       const intl = util.intl;
       obj2.description = intl.string(util.t["/uid3p"]);
-      const tmp = asyncRequireImpl(12172, dependencyMap.paths);
+      const tmp = asyncRequireImpl(12174, dependencyMap.paths);
       obj2.safetyTips = hasOwnProperty().map((children, index) => {
         const obj = { children: null };
-        items = [closure_1_10(channelId(5923).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: children.title }, index), closure_1_10(channelId(5923).Text, { variant: "body-xs/medium", color: "text-subtle", children: children.description }, index)];
+        items = [closure_1_10(channelId(5925).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: children.title }, index), closure_1_10(channelId(5925).Text, { variant: "body-xs/medium", color: "text-subtle", children: children.description }, index)];
         obj.children = items;
         return closure_1_12(closure_1_11, obj);
       });
@@ -115,14 +115,14 @@ class LikelyAtoWarningBanner {
     return jsx(tmp3, obj);
   }
 }
-const SafetyWarningTypes = fn(10877).SafetyWarningTypes;
-const Constants = fn(12166);
+const SafetyWarningTypes = fn(10879).SafetyWarningTypes;
+const Constants = fn(12168);
 ({ getLikelyAtoMoreTips: hasOwnProperty, LIKELY_ATO_MORE_TIPS_MODAL_KEY: closure_6, LEARN_MORE_HC_ARTICLE: metroImportDefault } = Constants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const MuteUntilSeconds = fn(1081).MuteUntilSeconds;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { moreTipsHeader: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, shadowColor: "transparent" } };
 const state = createStyles.createStyles(obj2);
 const size = fn(2);

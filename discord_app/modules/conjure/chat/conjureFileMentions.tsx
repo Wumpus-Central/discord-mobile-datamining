@@ -1,6 +1,6 @@
-// === Module 11174: conjureFileMentions ===
+// === Module 11176: conjureFileMentions ===
 
-// Module 11174 (conjureFileMentions)
+// Module 11176 (conjureFileMentions)
 import _modDef2077 from "module_2077" /* 2077 */;
 import noop from "module_19" /* 19 */;
 

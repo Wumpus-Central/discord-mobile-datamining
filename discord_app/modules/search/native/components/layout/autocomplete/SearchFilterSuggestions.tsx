@@ -1,11 +1,11 @@
-// === Module 19921: SearchFilterSuggestions ===
+// === Module 19923: SearchFilterSuggestions ===
 
-// Module 19921 (SearchFilterSuggestions)
+// Module 19923 (SearchFilterSuggestions)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import native from "native" /* 5429 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12383 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19922 */;
+import native from "native" /* 5431 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12385 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19924 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -126,9 +126,9 @@ function AnimatedEnterExitContainer(state) {
   return jsx(_modDef1662.View, { style, children });
 }
 const View = fn(17).View;
-const SearchFilterAddLocations = fn(9301).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9303).SearchFilterAddLocations;
 let jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { card: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.card = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderRadius: nativeDefault.radii.lg, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1 };

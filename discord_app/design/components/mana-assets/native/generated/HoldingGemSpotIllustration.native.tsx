@@ -1,10 +1,10 @@
-// === Module 15624: HoldingGemSpotIllustration ===
+// === Module 15626: HoldingGemSpotIllustration ===
 
-// Module 15624 (HoldingGemSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef15625 from "module_15625" /* 15625 */;
-import _modDef15626 from "module_15626" /* 15626 */;
+// Module 15626 (HoldingGemSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7122 */;
 import _modDef15627 from "module_15627" /* 15627 */;
+import _modDef15628 from "module_15628" /* 15628 */;
+import _modDef15629 from "module_15629" /* 15629 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class HoldingGemSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15625 }, 3: null };
-let obj2 = { uri: _modDef15625 };
-obj[2] = { uri: _modDef15626 };
-const obj3 = { uri: _modDef15626 };
-obj[3] = { uri: _modDef15627 };
+let obj = { 1: null, 2: { uri: _modDef15627 }, 3: null };
+let obj2 = { uri: _modDef15627 };
+obj[2] = { uri: _modDef15628 };
+const obj3 = { uri: _modDef15628 };
+obj[3] = { uri: _modDef15629 };
 HoldingGemSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HoldingGemSpotIllustration.native.tsx");

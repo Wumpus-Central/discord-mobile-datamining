@@ -1,17 +1,17 @@
-// === Module 11292: useConjurePublishSchedule ===
+// === Module 11294: useConjurePublishSchedule ===
 
-// Module 11292 (useConjurePublishSchedule)
+// Module 11294 (useConjurePublishSchedule)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
+import _modDef4499 from "module_4499" /* 4499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ensureConnection = fn(8034).ensureConnection;
+const ensureConnection = fn(8036).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishSchedule.tsx");
 
@@ -60,7 +60,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         }).catch(() => {
           if (ref.current.value === sum) {
             const intl = util.intl;
-            closure_2_8(intl.string(_modDef4497.n25haz));
+            closure_2_8(intl.string(_modDef4499.n25haz));
             closure_4(false);
           }
         });

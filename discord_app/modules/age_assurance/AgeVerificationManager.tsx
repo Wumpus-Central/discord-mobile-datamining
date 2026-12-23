@@ -1,23 +1,23 @@
-// === Module 20664: AgeVerificationManager ===
+// === Module 20667: AgeVerificationManager ===
 
-// Module 20664 (AgeVerificationManager)
+// Module 20667 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6720 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8413 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8508 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13064 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6722 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8415 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8510 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13066 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8476 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import MessageStore from "MessageStore" /* 6331 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import MessageStore from "MessageStore" /* 6333 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
 function handleMessageCreate(channelId) {
@@ -122,7 +122,7 @@ const prototype = function AgeVerificationManager() {
           })();
         }
         obj3 = RegionalFeatureConfigUtils;
-        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6720).clear(channelId.channelId));
+        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6722).clear(channelId.channelId));
         const channelId = SelectedChannelStore.getChannelId();
         if (null != channelId) {
           handleLoadChannelMessages(tmp22);
@@ -141,8 +141,8 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(12020).preloadForumThreads(channel);
-              const obj = closure_1_0(12020);
+              closure_1_0(12022).preloadForumThreads(channel);
+              const obj = closure_1_0(12022);
             }
           })(tmp22);
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);

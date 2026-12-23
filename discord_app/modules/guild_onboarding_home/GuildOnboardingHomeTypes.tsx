@@ -1,9 +1,9 @@
-// === Module 7934: GuildOnboardingHomeTypes ===
+// === Module 7936: GuildOnboardingHomeTypes ===
 
-// Module 7934 (GuildOnboardingHomeTypes)
+// Module 7936 (GuildOnboardingHomeTypes)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;
 function newMemberActionFromServer(channelId) {

@@ -1,6 +1,6 @@
-// === Module 15689: SteamContactSyncConnection ===
+// === Module 15691: SteamContactSyncConnection ===
 
-// Module 15689 (SteamContactSyncConnection)
+// Module 15691 (SteamContactSyncConnection)
 import Storage7 from "Storage" /* 510 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

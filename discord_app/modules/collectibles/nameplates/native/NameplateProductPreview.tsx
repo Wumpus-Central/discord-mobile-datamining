@@ -1,16 +1,16 @@
-// === Module 15246: NameplateProductPreview ===
+// === Module 15248: NameplateProductPreview ===
 
-// Module 15246 (NameplateProductPreview)
+// Module 15248 (NameplateProductPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import utils from "utils" /* 2118 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import TableRow from "TableRow" /* 7020 */;
-import useShopProductItems from "useShopProductItems" /* 8904 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import TableRow from "TableRow" /* 7022 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 function NameplateUser(arg0) {
@@ -62,7 +62,7 @@ function PlaceholderUser(end) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { position: "relative", flex: 1, justifyContent: "center", overflow: "hidden" }, memberListContainer: { paddingHorizontal: nativeDefault.space.PX_16 }, memberListTitle: null, memberListGradient: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.memberListTitle = { paddingVertical: nativeDefault.space.PX_8 };

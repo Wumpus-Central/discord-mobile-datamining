@@ -1,6 +1,6 @@
-// === Module 12281: PauseDuration ===
+// === Module 12283: PauseDuration ===
 
-// Module 12281 (PauseDuration)
+// Module 12283 (PauseDuration)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PauseDuration.tsx");

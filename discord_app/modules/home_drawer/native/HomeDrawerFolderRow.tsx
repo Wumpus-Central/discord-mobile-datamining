@@ -1,15 +1,15 @@
-// === Module 19094: HomeDrawerFolderRow ===
+// === Module 19096: HomeDrawerFolderRow ===
 
-// Module 19094 (HomeDrawerFolderRow)
+// Module 19096 (HomeDrawerFolderRow)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11347 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11349 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import SortedGuildStore from "SortedGuildStore" /* 6260 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 
 require = fn;
 function Wrapper(folder) {
@@ -206,7 +206,7 @@ const View = fn(17).View;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ title: { flexDirection: "row", alignItems: "center", gap: 4 }, titleText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerFolderRow.tsx");
@@ -221,7 +221,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16449).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16451).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

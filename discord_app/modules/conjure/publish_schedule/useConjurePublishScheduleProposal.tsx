@@ -1,16 +1,16 @@
-// === Module 19790: useConjurePublishScheduleProposal ===
+// === Module 19792: useConjurePublishScheduleProposal ===
 
-// Module 19790 (useConjurePublishScheduleProposal)
-import _modDef4497 from "module_4497" /* 4497 */;
+// Module 19792 (useConjurePublishScheduleProposal)
+import _modDef4499 from "module_4499" /* 4499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const canPublishProject = fn(5550).canPublishProject;
+const canPublishProject = fn(5552).canPublishProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx");
 
@@ -103,9 +103,9 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   let formatToPlainStringResult = null;
   if (trigger.next_run_at > _slicedToArray(noop.useState(() => Date.now()), 1)[0]) {
     let intl = tmp(1114).intl;
-    const obj2 = { time: tmp(11295).formatPublishScheduleTime(trigger.next_run_at) };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4497.orZDqY, obj2);
-    const tmpResult = tmp(11295);
+    const obj2 = { time: tmp(11297).formatPublishScheduleTime(trigger.next_run_at) };
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4499.orZDqY, obj2);
+    const tmpResult = tmp(11297);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };
   const tmp4 = _slicedToArray(noop.useState("idle"), 2);

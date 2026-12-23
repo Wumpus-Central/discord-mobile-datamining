@@ -1,8 +1,8 @@
-// === Module 8903: useAvatarDecorationIfNotExpired ===
+// === Module 8905: useAvatarDecorationIfNotExpired ===
 
-// Module 8903 (useAvatarDecorationIfNotExpired)
+// Module 8905 (useAvatarDecorationIfNotExpired)
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2113 */;
-import Timers from "Timers" /* 5244 */;
+import Timers from "Timers" /* 5246 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

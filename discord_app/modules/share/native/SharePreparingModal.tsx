@@ -1,14 +1,14 @@
-// === Module 9210: SharePreparingModal ===
+// === Module 9212: SharePreparingModal ===
 
-// Module 9210 (SharePreparingModal)
+// Module 9212 (SharePreparingModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Backdrop from "Backdrop" /* 5907 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import XSmallIcon from "XSmallIcon" /* 7104 */;
-import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 9211 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9212 */;
+import Backdrop from "Backdrop" /* 5909 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import XSmallIcon from "XSmallIcon" /* 7106 */;
+import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 9213 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9214 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_12 }, topBar: null, topBarEnd: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

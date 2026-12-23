@@ -1,8 +1,8 @@
-// === Module 15838: GuildBadgeMoon ===
+// === Module 15840: GuildBadgeMoon ===
 
-// Module 15838 (GuildBadgeMoon)
-import inlineStyles from "inlineStyles" /* 8274 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
+// Module 15840 (GuildBadgeMoon)
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15835 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

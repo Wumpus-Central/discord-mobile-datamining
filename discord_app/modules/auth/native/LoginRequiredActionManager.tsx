@@ -1,10 +1,10 @@
-// === Module 20782: LoginRequiredActionManager ===
+// === Module 20785: LoginRequiredActionManager ===
 
-// Module 20782 (LoginRequiredActionManager)
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6072 */;
+// Module 20785 (LoginRequiredActionManager)
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
 import UserStore from "UserStore" /* 1392 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5241 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5243 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -34,8 +34,8 @@ LoginRequiredActionManager.prototype["handleConnectionOpen"] = function handleCo
                   }
                 }
         };
-        currentUser(8439).openUserSettings(obj3);
-        const obj2 = currentUser(8439);
+        currentUser(8441).openUserSettings(obj3);
+        const obj2 = currentUser(8441);
       }
     }
     if (result1) {

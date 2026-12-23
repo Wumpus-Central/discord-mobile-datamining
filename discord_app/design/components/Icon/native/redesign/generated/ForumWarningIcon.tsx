@@ -1,9 +1,9 @@
-// === Module 6970: ForumWarningIcon ===
+// === Module 6972: ForumWarningIcon ===
 
-// Module 6970 (ForumWarningIcon)
+// Module 6972 (ForumWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod6940 from "module_6940" /* 6940 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod6942 from "module_6942" /* 6942 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ForumWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6940, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6942, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

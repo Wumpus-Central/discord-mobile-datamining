@@ -1,9 +1,9 @@
-// === Module 7026: DragIcon ===
+// === Module 7028: DragIcon ===
 
-// Module 7026 (DragIcon)
+// Module 7028 (DragIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod7027 from "module_7027" /* 7027 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod7029 from "module_7029" /* 7029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DragIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7027, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7029, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

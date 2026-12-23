@@ -1,15 +1,15 @@
-// === Module 20585: VoicePanelScreenshareButton ===
+// === Module 20588: VoicePanelScreenshareButton ===
 
-// Module 20585 (VoicePanelScreenshareButton)
+// Module 20588 (VoicePanelScreenshareButton)
 import util from "util" /* 1114 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19212 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20570 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20571 */;
-import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20586 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19214 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20573 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20574 */;
+import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20589 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;
 function ScreenshareButtonInner(arg0) {
@@ -59,11 +59,11 @@ function ScreenshareButtonInner(arg0) {
 const jsx = fn(21).jsx;
 const MetaQuestUtils = fn(1634);
 if (MetaQuestUtils.isMetaQuest()) {
-  let MobilePhoneShareIcon = fn(13966).ScreenArrowIcon;
+  let MobilePhoneShareIcon = fn(13968).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(19218).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(19220).MobilePhoneShareIcon;
 }
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelScreenshareButton.tsx");

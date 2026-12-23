@@ -1,19 +1,19 @@
-// === Module 15441: UserProfileApplicationWidgetCard ===
+// === Module 15443: UserProfileApplicationWidgetCard ===
 
-// Module 15441 (UserProfileApplicationWidgetCard)
+// Module 15443 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11084 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11087 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15442 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15448 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15449 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11086 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11092 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15444 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15450 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15451 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 function renderTopLayout(arg0) {
-  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction } = arg0);
+  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction, showSkeletons } = arg0);
   if (null == topConfig) {
     return null;
   } else if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
@@ -23,20 +23,21 @@ function renderTopLayout(arg0) {
     const obj3 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
     return metroImportDefault(UserProfileApplicationWidgetTopContainedLayoutDefault, obj3);
   } else if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO === layoutName) {
-    let tmp2 = null;
+    let tmp3 = null;
     if (!compact) {
-      const obj = { header, topConfig, resolveFieldValue, numberFormat, disableInteraction, widgetName: tmp };
-      tmp2 = metroImportDefault(UserProfileApplicationWidgetTopConjureHeroLayoutDefault, obj);
+      const obj = { header, topConfig, resolveFieldValue, numberFormat, disableInteraction, showSkeletons: tmp, widgetName: tmp2 };
+      tmp3 = metroImportDefault(UserProfileApplicationWidgetTopConjureHeroLayoutDefault, obj);
     }
-    return tmp2;
+    return tmp3;
   } else {
     return null;
   }
+  tmp = undefined !== showSkeletons && showSkeletons;
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { editingHeader: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 }, refresh: null, divider: null, conjureHeader: null, conjureHeaderTitle: null, conjureDivider: null, previewCard: null, previewBody: null, ownerState: null, authorization: null, authorizationCopy: null, authorizationButton: null, stillSyncing: null, syncingCopy: null };
   const obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 };
@@ -117,7 +118,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   if (rendererProps == null) {
     tmp12 = tmp8(tmp2[22])(userId, widget.applicationId);
   }
-  ({ surfaceConfigs, isLoading, hasIdentity, resolutionContext } = tmp12);
+  ({ surfaceConfigs, isLoading, hasIdentity, resolutionContext, showPlaceholders } = tmp12);
   const tmp13 = widget(tmp2[23])(getOrFetchApplication);
   ({ fetched, canStartAuthorization, hasAlreadyLinked } = tmp13);
   ({ startAuthorization: c4, token } = tmp13);
@@ -125,13 +126,13 @@ export default function UserProfileApplicationWidgetCard(userId) {
   analyticsLocations = widget(tmp2[24])(tmp8(tmp2[25]).USER_PROFILE_APPLICATION_WIDGET).analyticsLocations;
   const tmp8Result = widget(tmp2[24]);
   trackUserProfileAction = userId(tmp2[26]).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmpResult4 = userId(tmp2[26]);
+  const tmpResult7 = userId(tmp2[26]);
   const tmp15 = widget(tmp2[27])(widget.applicationId, stateFromStores1);
   ({ pending, refresh } = widget(tmp2[28])(widget.applicationId));
-  const tmp17 = surfaceConfigs[userId(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_TOP];
-  const tmp18 = surfaceConfigs[userId(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
-  let tmp21 = null != token;
   const tmp16 = widget(tmp2[28])(widget.applicationId);
+  const tmp17 = surfaceConfigs[userId(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_TOP];
+  let tmp21 = null != token;
+  const tmp18 = surfaceConfigs[userId(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
   if (tmp21) {
     const _Array = Array;
     let someResult = Array.from(tmp(tmp2[31]).OAuth2ScopesSets.APPLICATION_IDENTITIES_SCOPES).some((item) => {
@@ -188,37 +189,53 @@ export default function UserProfileApplicationWidgetCard(userId) {
     obj6.children = items3;
     tmp27 = closure_8(c4, obj6);
   }
-  const tmpResult5 = userId(tmp2[17]);
+  const tmpResult8 = userId(tmp2[17]);
   const hasConjureLayoutResult = userId(tmp2[17]).hasConjureLayout(surfaceConfigs);
+  let tmp32 = hasConjureLayoutResult;
+  if (hasConjureLayoutResult) {
+    let result1 = true === showPlaceholders;
+    if (!result1) {
+      result1 = tmp(tmp2[17]).shouldShowConjureSkeletons(surfaceConfigs, result, hasIdentity);
+      const tmpResult10 = tmp(tmp2[17]);
+    }
+    tmp32 = result1;
+  }
+  if (hasConjureLayoutResult) {
+    tmp(tmp2[17]);
+  }
+  if (hasConjureLayoutResult) {
+    tmp(tmp2[17]);
+  }
   let layout1;
-  if (tmp17 != null) {
-    layout1 = tmp17.layout;
+  if (tmp34 != null) {
+    layout1 = tmp34.layout;
   }
-  const obj8 = { layoutName: layout1, header: null, topConfig: null, resolveFieldValue: null, numberFormat: null, disableInteraction: null, widgetName: null };
-  let tmp34 = null;
+  const obj8 = { layoutName: layout1, header: null, topConfig: null, resolveFieldValue: null, numberFormat: null, disableInteraction: null, showSkeletons: null, widgetName: null };
+  let tmp38 = null;
   if (!hasConjureLayoutResult) {
-    tmp34 = tmp27;
+    tmp38 = tmp27;
   }
-  obj8.header = tmp34;
-  obj8.topConfig = tmp17;
+  obj8.header = tmp38;
+  obj8.topConfig = tmp34;
   obj8.resolveFieldValue = result;
   obj8.numberFormat = memo;
   obj8.disableInteraction = null != previewHeader;
+  obj8.showSkeletons = tmp32;
   obj8.widgetName = str;
-  const tmp32Result = renderTopLayout(obj8);
-  if (tmp18 != null) {
-    const layout = tmp18.layout;
+  const tmp36Result = renderTopLayout(obj8);
+  if (tmp35 != null) {
+    const layout = tmp35.layout;
   }
   let tmp19Result5 = null;
-  if (null != tmp18) {
+  if (null != tmp35) {
     if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_STATS === layout) {
-      const obj9 = { bottomConfig: tmp18, resolveFieldValue: result, numberFormat: memo };
+      const obj9 = { bottomConfig: tmp35, resolveFieldValue: result, numberFormat: memo };
       tmp19Result5 = tmp19(tmp8(tmp2[11]), obj9);
     } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_PROGRESS === layout) {
-      const obj10 = { bottomConfig: tmp18, resolveFieldValue: result };
+      const obj10 = { bottomConfig: tmp35, resolveFieldValue: result };
       tmp19Result5 = tmp19(tmp8(tmp2[12]), obj10);
     } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_COLLECTION === layout) {
-      const obj11 = { bottomConfig: tmp18, resolveFieldValue: result };
+      const obj11 = { bottomConfig: tmp35, resolveFieldValue: result };
       tmp19Result5 = tmp19(tmp8(tmp2[13]), obj11);
     } else {
       if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID !== layout) {
@@ -226,28 +243,28 @@ export default function UserProfileApplicationWidgetCard(userId) {
           tmp19Result5 = null;
         }
       }
-      const obj12 = { bottomConfig: tmp18, resolveFieldValue: result, numberFormat: memo, disableInteraction: tmp30, widgetName: str };
+      const obj12 = { bottomConfig: tmp35, resolveFieldValue: result, numberFormat: memo, disableInteraction: tmp30, showSkeletons: tmp40, widgetName: str };
       tmp19Result5 = tmp19(tmp8(tmp2[14]), obj12);
     }
   }
-  let tmp37 = null == tmp32Result;
+  let tmp42 = null == tmp36Result;
   if (hasConjureLayoutResult) {
-    if (tmp37) {
-      tmp37 = null == tmp19Result5;
+    if (tmp42) {
+      tmp42 = null == tmp19Result5;
     }
-    let tmp38 = tmp37;
+    let tmp43 = tmp42;
   } else {
-    tmp38 = tmp37;
-    if (!tmp37) {
-      tmp38 = null == tmp19Result5;
+    tmp43 = tmp42;
+    if (!tmp42) {
+      tmp43 = null == tmp19Result5;
     }
   }
-  if (tmp38) {
+  if (tmp43) {
     return null;
   } else {
-    let tmp39Result = null;
+    let tmp44Result = null;
     if (hasConjureLayoutResult) {
-      tmp39Result = null;
+      tmp44Result = null;
       if ("" !== str) {
         const obj13 = { style: tmp3.conjureHeader, children: null };
         const obj14 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp3.conjureHeaderTitle, children: str };
@@ -262,39 +279,39 @@ export default function UserProfileApplicationWidgetCard(userId) {
         }
         items4[1] = tmp19Result6;
         obj13.children = items4;
-        tmp39Result = closure_8(c4, obj13);
+        tmp44Result = closure_8(c4, obj13);
       }
     }
-    const items5 = [tmp39Result, tmp32Result, , ];
-    let tmp43 = null;
-    if (null != tmp32Result) {
-      tmp43 = null;
+    const items5 = [tmp44Result, tmp36Result, , ];
+    let tmp48 = null;
+    if (null != tmp36Result) {
+      tmp48 = null;
       if (null != tmp19Result5) {
         const obj16 = { style: hasConjureLayoutResult ? tmp3.conjureDivider : tmp3.divider };
         tmp19(c4, obj16);
       }
     }
     const obj17 = { children: null };
-    items5[2] = tmp43;
+    items5[2] = tmp48;
     items5[3] = tmp19Result5;
     obj17.children = items5;
-    const tmp39Result5 = closure_8(closure_9, obj17);
-    let tmp47 = cardStyle;
+    const tmp44Result5 = closure_8(closure_9, obj17);
+    let tmp52 = cardStyle;
     if (tmp30) {
       const items6 = [cardStyle, tmp3.previewCard];
-      tmp47 = items6;
+      tmp52 = items6;
     }
-    const obj18 = { style: tmp47, children: null };
+    const obj18 = { style: tmp52, children: null };
     const items7 = [previewHeader, , , , ];
-    let tmp19Result8 = tmp39Result5;
+    let tmp19Result8 = tmp44Result5;
     if (tmp30) {
-      const obj19 = { style: tmp3.previewBody, pointerEvents: "none", children: tmp39Result5 };
+      const obj19 = { style: tmp3.previewBody, pointerEvents: "none", children: tmp44Result5 };
       tmp19Result8 = tmp19(c4, obj19);
     }
     items7[1] = tmp19Result8;
-    let tmp50 = null;
+    let tmp55 = null;
     if (stateFromStores1) {
-      tmp50 = null;
+      tmp55 = null;
       if (null == rendererProps) {
         if (isEditing) {
           const obj20 = { style: tmp3.authorization, children: null };
@@ -328,7 +345,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
           };
           t3 = tmp19(tmp(tmp2[37]).Button, obj25);
           obj24.children = t3;
-          obj24 = tmp19(tmp55, obj24);
+          obj24 = tmp19(tmp60, obj24);
           items9[1] = obj24;
           obj20.children = items9;
           closure_8(c4, obj20);
@@ -357,10 +374,10 @@ export default function UserProfileApplicationWidgetCard(userId) {
         }
       }
     }
-    items7[2] = tmp50;
-    let tmp39Result8 = null;
+    items7[2] = tmp55;
+    let tmp44Result8 = null;
     if (true === tmp15) {
-      tmp39Result8 = null;
+      tmp44Result8 = null;
       if (null == rendererProps) {
         const obj29 = { accessibilityRole: "button", accessibilityLabel: null, hitSlop: 8, disabled: null, onPress: null, style: null, children: null };
         const intl5 = tmp(tmp2[36]).intl;
@@ -375,14 +392,15 @@ export default function UserProfileApplicationWidgetCard(userId) {
         obj31.children = intl6.string(tmp(tmp2[36]).t.wzzjk9);
         items12[1] = tmp19(tmp(tmp2[34]).Text, obj31);
         obj29.children = items12;
-        tmp39Result8 = closure_8(tmp(tmp2[39]).PressableOpacity, obj29);
+        tmp44Result8 = closure_8(tmp(tmp2[39]).PressableOpacity, obj29);
       }
     }
-    items7[3] = tmp39Result8;
+    items7[3] = tmp44Result8;
     items7[4] = userId.footer;
     obj18.children = items7;
     return closure_8(tmp8(tmp2[35]), obj18);
   }
-  const tmpResult6 = userId(tmp2[17]);
+  tmp40 = undefined !== tmp32 && tmp32;
+  const tmpResult9 = userId(tmp2[17]);
 };
 export { renderTopLayout };

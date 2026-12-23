@@ -1,6 +1,6 @@
-// === Module 5257: ForumLayout ===
+// === Module 5259: ForumLayout ===
 
-// Module 5257 (ForumLayout)
+// Module 5259 (ForumLayout)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([0, 1, 2]) };

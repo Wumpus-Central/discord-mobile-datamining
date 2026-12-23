@@ -1,14 +1,14 @@
-// === Module 11346: markUnread ===
+// === Module 11348: markUnread ===
 
-// Module 11346 (markUnread)
+// Module 11348 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8444 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import MessageStore from "MessageStore" /* 6331 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import MessageStore from "MessageStore" /* 6333 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -125,7 +125,7 @@ function manualAck(arg0, arg1, mention_count) {
   const request = { url: Endpoints.MESSAGE_ACK(arg0, arg1), body: { manual: true, mention_count }, oldFormErrors: true, rejectWithError: true };
   return HTTP.post(request);
 }
-const shouldBadgeMessage = fn(5575).shouldBadgeMessage;
+const shouldBadgeMessage = fn(5577).shouldBadgeMessage;
 const Endpoints = fn(1071).Endpoints;
 let closure_10 = new LoggerDefault("markUnread");
 const size = fn(2);

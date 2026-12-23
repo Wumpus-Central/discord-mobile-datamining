@@ -1,15 +1,15 @@
-// === Module 19042: useWaterwheelsDiscoverAnalytics ===
+// === Module 19044: useWaterwheelsDiscoverAnalytics ===
 
-// Module 19042 (useWaterwheelsDiscoverAnalytics)
+// Module 19044 (useWaterwheelsDiscoverAnalytics)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9189 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19034 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 19040 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 19044 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9191 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19036 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 19042 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 19046 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 const require = globalThis.__r;
 

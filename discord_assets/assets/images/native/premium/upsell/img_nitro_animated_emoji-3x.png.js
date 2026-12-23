@@ -1,6 +1,6 @@
-// === Module 10195: ? ===
+// === Module 10197: ? ===
 
-// Module 10195
+// Module 10197
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_nitro_animated_emoji-3x.png.js");

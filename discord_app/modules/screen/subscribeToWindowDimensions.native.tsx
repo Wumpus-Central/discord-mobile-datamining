@@ -1,6 +1,6 @@
-// === Module 13485: subscribeToWindowDimensions ===
+// === Module 13487: subscribeToWindowDimensions ===
 
-// Module 13485 (subscribeToWindowDimensions)
+// Module 13487 (subscribeToWindowDimensions)
 import DimensionsStore from "DimensionsStore" /* 1504 */;
 
 const size = fn(2);

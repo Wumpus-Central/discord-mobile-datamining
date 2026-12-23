@@ -1,6 +1,6 @@
-// === Module 11581: useModalDismissGuardRefreshControl ===
+// === Module 11583: useModalDismissGuardRefreshControl ===
 
-// Module 11581 (useModalDismissGuardRefreshControl)
+// Module 11583 (useModalDismissGuardRefreshControl)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import noop_mod from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/keyboard/native/useModalDismissGuardRefreshControl.tsx");
 
 export function useModalDismissGuardRefreshControl() {
-  isPortalKeyboardInModal = isPortalKeyboardInModal(11582).useIsPortalKeyboardInModal();
+  isPortalKeyboardInModal = isPortalKeyboardInModal(11584).useIsPortalKeyboardInModal();
   items = [isPortalKeyboardInModal];
   return noop.useMemo(() => {
     let tmp;

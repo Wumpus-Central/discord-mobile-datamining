@@ -1,7 +1,7 @@
-// === Module 17332: useSensitiveMediaSettingDisabled ===
+// === Module 17334: useSensitiveMediaSettingDisabled ===
 
-// Module 17332 (useSensitiveMediaSettingDisabled)
-import useParentalControlSettings from "useParentalControlSettings" /* 17320 */;
+// Module 17334 (useSensitiveMediaSettingDisabled)
+import useParentalControlSettings from "useParentalControlSettings" /* 17322 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/hooks/useSensitiveMediaSettingDisabled.tsx");

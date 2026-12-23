@@ -1,13 +1,13 @@
-// === Module 10172: application_commands/ApplicationCommandBuiltIns ===
+// === Module 10174: application_commands/ApplicationCommandBuiltIns ===
 
-// Module 10172 (application_commands/ApplicationCommandBuiltIns)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+// Module 10174 (application_commands/ApplicationCommandBuiltIns)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
-let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2126).ApplicationCommandType.CHAT, inputType: fn(8483).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6893).BuiltInSectionId.BUILT_IN };
+let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2126).ApplicationCommandType.CHAT, inputType: fn(8485).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6895).BuiltInSectionId.BUILT_IN };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
     const intl = require("util").intl;
@@ -29,10 +29,10 @@ obj.predicate = function predicate(channel) {
 obj.execute = function execute(arg0, channel) {
   channel = channel.channel;
   if (null != channel) {
-    const channelName = channel(6020).computeChannelName(channel, UserStore, RelationshipStore);
+    const channelName = channel(6022).computeChannelName(channel, UserStore, RelationshipStore);
     const intl5 = channel(1114).intl;
     let obj2 = { name: channelName };
-    const obj5 = channel(6020);
+    const obj5 = channel(6022);
     const intl6 = channel(1114).intl;
     const obj3 = { name: channelName };
     const formatToPlainStringResult = intl5.formatToPlainString(channel(1114).t.hJ5Ap4, obj2);
@@ -60,8 +60,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(10173).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(10173);
+    const result = channel(10175).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(10175);
   }
 };
 const items = [obj];

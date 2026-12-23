@@ -1,13 +1,13 @@
-// === Module 14302: useConjureChannelProject ===
+// === Module 14304: useConjureChannelProject ===
 
-// Module 14302 (useConjureChannelProject)
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+// Module 14304 (useConjureChannelProject)
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 let require = fn;
-const isProjectOwner = fn(5550).isProjectOwner;
+const isProjectOwner = fn(5552).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");

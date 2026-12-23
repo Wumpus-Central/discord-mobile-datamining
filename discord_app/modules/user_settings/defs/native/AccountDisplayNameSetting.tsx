@@ -1,18 +1,18 @@
-// === Module 17205: AccountDisplayNameSetting ===
+// === Module 17207: AccountDisplayNameSetting ===
 
-// Module 17205 (AccountDisplayNameSetting)
+// Module 17207 (AccountDisplayNameSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["9AjdkD"]);
   },
-  parent: fn(8656).MobileUserSettings.ACCOUNT,
+  parent: fn(8658).MobileUserSettings.ACCOUNT,
   useTrailing: function useAccountDisplayNameSettingTrailing() {
     items = [UserStore];
     return initialize.useStateFromStores(items, () => {

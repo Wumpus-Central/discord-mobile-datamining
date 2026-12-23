@@ -1,14 +1,14 @@
-// === Module 6239: GuildVerificationStore ===
+// === Module 6241: GuildVerificationStore ===
 
-// Module 6239 (GuildVerificationStore)
+// Module 6241 (GuildVerificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 5266 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5315 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildRecord from "GuildRecord" /* 5268 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

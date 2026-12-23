@@ -1,11 +1,11 @@
-// === Module 20681: ChangelogManager ===
+// === Module 20684: ChangelogManager ===
 
-// Module 20681 (ChangelogManager)
+// Module 20684 (ChangelogManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import ChangelogStore from "ChangelogStore" /* 8190 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import ChangelogStore from "ChangelogStore" /* 8192 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 let require = fn;
 const prototype = function ChangelogManager() {

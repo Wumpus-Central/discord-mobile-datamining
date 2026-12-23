@@ -1,25 +1,25 @@
-// === Module 20279: GiftingPromotionCoachmark ===
+// === Module 20282: GiftingPromotionCoachmark ===
 
-// Module 20279 (GiftingPromotionCoachmark)
+// Module 20282 (GiftingPromotionCoachmark)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import usePreviousDefault from "usePrevious" /* 6064 */;
-import LinkingDefault from "Linking" /* 6111 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10672 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import usePreviousDefault from "usePrevious" /* 6066 */;
+import LinkingDefault from "Linking" /* 6113 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10674 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import PromotionsStore from "PromotionsStore" /* 9825 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import PromotionsStore from "PromotionsStore" /* 9827 */;
 
 require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsSections: metroImportDefault, AnalyticsObjects: closure_8, AnalyticsPages: closure_9 } = Constants);
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { alignItems: "center", padding: nativeDefault.space.PX_16 }, textContainer: null, text: null, countdownBadge: null, imageShared: null };
 let obj3 = { alignItems: "center", padding: nativeDefault.space.PX_16 };
 obj2.textContainer = { gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_24 };
@@ -48,10 +48,10 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (coachmarkComponent != null) {
     asset = coachmarkComponent.asset;
   }
-  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10703).useThemeAndReducedMotionAwareAssetUrl(asset);
-  const GiftPromotionReminderExperiment = markAsDismissed(10693).GiftPromotionReminderExperiment;
+  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10705).useThemeAndReducedMotionAwareAssetUrl(asset);
+  const GiftPromotionReminderExperiment = markAsDismissed(10695).GiftPromotionReminderExperiment;
   let enabled = GiftPromotionReminderExperiment.useConfig({ location: "GiftingPromotionCoachmarkActionSheet" }).enabled;
-  let obj2 = markAsDismissed(10703);
+  let obj2 = markAsDismissed(10705);
   const items1 = [url];
   const stateFromStores1 = markAsDismissed(504).useStateFromStores(items1, () => url.getGiftPromotion());
   const tmp2Result = markAsDismissed(504);
@@ -59,7 +59,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (stateFromStores1 != null) {
     endDate = stateFromStores1.endDate;
   }
-  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10704).useTickingFormattedLimitedOfferTimeLeft(endDate);
+  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10706).useTickingFormattedLimitedOfferTimeLeft(endDate);
   importDefault = tmp10;
   const tmp12 = usePreviousDefault(null != stateFromStores1);
   dependencyMap = tmp12;
@@ -82,7 +82,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       markAsDismissed(ContentDismissActionType.AUTO_DISMISS);
     }
   }, items2);
-  const tmp2Result3 = markAsDismissed(10704);
+  const tmp2Result3 = markAsDismissed(10706);
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.GIFTING_PROMOTION_COACHMARK).analyticsLocations;
   const items3 = [analyticsLocations, markAsDismissed];
   const callback = noop.useCallback(() => {
@@ -97,7 +97,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       helpArticle = coachmarkComponent.helpArticle;
     }
   }
-  const helpArticleLinkProps = markAsDismissed(14428).getHelpArticleLinkProps(helpArticle, "");
+  const helpArticleLinkProps = markAsDismissed(14430).getHelpArticleLinkProps(helpArticle, "");
   url = undefined;
   if (helpArticleLinkProps != null) {
     url = helpArticleLinkProps.url;
@@ -120,7 +120,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       obj5.source = obj6;
       obj5.style = tmp.imageShared;
       obj5.enableAnimation = !stateFromStores;
-      tmp23Result = closure_11(tmp11(6119), obj5);
+      tmp23Result = closure_11(tmp11(6121), obj5);
     }
     const items4 = [tmp23Result, , , ];
     if (enabled) {
@@ -128,37 +128,37 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     }
     if (enabled) {
       const obj7 = { text: tickingFormattedLimitedOfferTimeLeft, style: tmp.countdownBadge };
-      enabled = closure_11(tmp11(10706), obj7);
+      enabled = closure_11(tmp11(10708), obj7);
     }
     items4[1] = enabled;
     const obj8 = { style: tmp.textContainer, children: null };
     const obj9 = { style: tmp.text, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: coachmarkComponent.header };
-    const items5 = [closure_11(markAsDismissed(5923).Heading, obj9), ];
+    const items5 = [closure_11(markAsDismissed(5925).Heading, obj9), ];
     const obj10 = { style: tmp.text, variant: "body-md/normal", color: "text-default", children: null };
     const items6 = [coachmarkComponent.body, ];
     let tmp24Result = null != helpArticleLinkProps;
     if (tmp24Result) {
       const obj11 = { children: null };
       const obj12 = { color: "text-link", variant: "body-md/normal", accessibilityRole: "link", onPress: tmp21, children: helpArticleLinkProps.linkText };
-      const items7 = [" ", closure_11(markAsDismissed(5923).Text, obj12)];
+      const items7 = [" ", closure_11(markAsDismissed(5925).Text, obj12)];
       obj11.children = items7;
       tmp24Result = closure_13(closure_12, obj11);
     }
     items6[1] = tmp24Result;
     obj10.children = items6;
-    items5[1] = closure_13(markAsDismissed(5923).Text, obj10);
+    items5[1] = closure_13(markAsDismissed(5925).Text, obj10);
     obj8.children = items5;
     items4[2] = closure_13(closure_4, obj8);
     const obj13 = { grow: true, icon: null, text: null, onPress: null };
     const obj14 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj13.icon = closure_11(markAsDismissed(13080).GiftIcon, obj14);
+    obj13.icon = closure_11(markAsDismissed(13082).GiftIcon, obj14);
     const intl = markAsDismissed(1114).intl;
     obj13.text = intl.string(markAsDismissed(1114).t.Ve9Ge6);
     obj13.onPress = callback;
-    items4[3] = closure_11(markAsDismissed(5937).Button, obj13);
+    items4[3] = closure_11(markAsDismissed(5939).Button, obj13);
     obj4.children = items4;
     obj3.children = closure_13(closure_4, obj4);
-    tmp23Result2 = closure_11(markAsDismissed(7816).BottomSheet, obj3);
+    tmp23Result2 = closure_11(markAsDismissed(7818).BottomSheet, obj3);
   }
   return tmp23Result2;
 };

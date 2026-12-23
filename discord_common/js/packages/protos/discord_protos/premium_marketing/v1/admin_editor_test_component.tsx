@@ -1,13 +1,13 @@
-// === Module 9855: admin_editor_test_component ===
+// === Module 9857: admin_editor_test_component ===
 
-// Module 9855 (admin_editor_test_component)
+// Module 9857 (admin_editor_test_component)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9832 */;
-import help_article from "help_article" /* 9833 */;
-import cta_button from "cta_button" /* 9834 */;
-import theme_aware_asset from "theme_aware_asset" /* 9836 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9837 */;
-import gradient from "gradient" /* 9842 */;
+import localized_string from "localized_string" /* 9834 */;
+import help_article from "help_article" /* 9835 */;
+import cta_button from "cta_button" /* 9836 */;
+import theme_aware_asset from "theme_aware_asset" /* 9838 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9839 */;
+import gradient from "gradient" /* 9844 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

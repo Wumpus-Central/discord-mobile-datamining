@@ -1,31 +1,31 @@
-// === Module 14747: RPCHelpers ===
+// === Module 14749: RPCHelpers ===
 
-// Module 14747 (RPCHelpers)
+// Module 14749 (RPCHelpers)
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import UrlDefault from "Url" /* 1386 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5581 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
-import transformUserDefault from "transformUser" /* 7957 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7958 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import transformMessage from "transformMessage" /* 14748 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14750 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5583 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import transformUserDefault from "transformUser" /* 7959 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7960 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import transformMessage from "transformMessage" /* 14750 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14752 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import MessageStore from "MessageStore" /* 6331 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
+import MessageStore from "MessageStore" /* 6333 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import URLUtils from "URLUtils" /* 1384 */;
 import "RegexUtils";
-import RegexUtils from "RegexUtils" /* 5970 */;
+import RegexUtils from "RegexUtils" /* 5972 */;
 
 require = fn;
 function validateOrigin(arg0) {
@@ -244,8 +244,8 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
     }
   }
 };
-const GUILD_VOCAL_CHANNEL_TYPES = fn(5251).GUILD_VOCAL_CHANNEL_TYPES;
-let Constants = fn(6081);
+const GUILD_VOCAL_CHANNEL_TYPES = fn(5253).GUILD_VOCAL_CHANNEL_TYPES;
+let Constants = fn(6083);
 ({ RPC_LOCAL_SCOPE: map1, TransportTypes: closure_14 } = Constants);
 Constants = fn(1071);
 ({ ActivityActionTypes: closure_15, ChannelTypes: closure_16, Endpoints: closure_17, MAX_MESSAGES_PER_CHANNEL: closure_18, RPCCloseCodes: closure_19, RPCErrors: closure_20, RTCConnectionStates: closure_21 } = Constants);
@@ -417,10 +417,10 @@ export function transformChannel(channel, result, arg2) {
           const error = new Error("Invalid user id: " + userId);
           throw error;
         } else {
-          const obj = { nick: closure_1(6019).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
+          const obj = { nick: closure_1(6021).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
           const obj3 = { mute, deaf, self_mute: selfMute, self_deaf: selfDeaf, suppress };
           obj.voice_state = obj3;
-          obj.user = closure_1(7957)(user);
+          obj.user = closure_1(7959)(user);
           return obj;
         }
       });

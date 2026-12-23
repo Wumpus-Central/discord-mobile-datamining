@@ -1,20 +1,20 @@
-// === Module 19072: GuildsBar ===
+// === Module 19074: GuildsBar ===
 
-// Module 19072 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 6874 */;
-import FastListDefault from "FastList" /* 7606 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12360 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18907 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19073 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19081 */;
-import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19149 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19150 */;
+// Module 19074 (GuildsBar)
+import NativeViewDefault from "NativeView" /* 6876 */;
+import FastListDefault from "FastList" /* 7608 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12362 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18909 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19075 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19083 */;
+import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19151 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19152 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBar.tsx");
@@ -36,7 +36,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   useRecomputeBlocksOnChunkBaseChangeDefault(listProps.chunkBase, fastListRef);
   const obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(12360).Profiles.Guilds;
+  obj.profile = fastListRef(12362).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp9 = StartupProfilerDefault;
@@ -63,6 +63,6 @@ export default noop.memo(function GuildsBar(enableHome) {
   const items1 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items1;
   obj2.children = closure_5(tmp11, obj3);
-  obj.children = closure_4(fastListRef(7187).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(7189).GestureDetector, obj2);
   return closure_4(tmp9, obj);
 });

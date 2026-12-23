@@ -1,10 +1,10 @@
-// === Module 19045: DiscoverAnnouncementCard ===
+// === Module 19047: DiscoverAnnouncementCard ===
 
-// Module 19045 (DiscoverAnnouncementCard)
+// Module 19047 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18768 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18770 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const diff = nativeDefault.radii.md - nativeDefault.space.PX_4 / 2;
 let result = nativeDefault.space.PX_4 / 2;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { row: { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE }, header: { flexDirection: "row", alignItems: "stretch" }, identity: null, action: null, icon: null, copy: null, title: null, name: null, badgeContainer: null, badge: null, subtitle: null, body: null, bodyText: null };
 let obj3 = { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.identity = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_16, paddingEnd: nativeDefault.space.PX_12 };
@@ -102,7 +102,7 @@ export default function DiscoverAnnouncementCard(announcement) {
       const obj6 = { uri: announcement.iconUrl };
       obj5.source = obj6;
       obj5.style = tmp.icon;
-      let tmp20 = closure_7(tmp18(6119), obj5);
+      let tmp20 = closure_7(tmp18(6121), obj5);
       let tmp19 = closure_7;
     } else {
       tmp19 = closure_7;
@@ -113,12 +113,12 @@ export default function DiscoverAnnouncementCard(announcement) {
     const obj8 = { style: tmp.copy, children: null };
     const obj9 = { style: tmp.title, children: null };
     const obj10 = { variant: "heading-sm/semibold", color: "text-strong", lineClamp: 1, style: tmp.name, children: title };
-    const items3 = [tmp19(announcement(5923).Heading, obj10), ];
+    const items3 = [tmp19(announcement(5925).Heading, obj10), ];
     let tmp19Result = null;
     if (null != memo) {
       const obj11 = { accessible: false, style: tmp.badgeContainer, children: null };
       const obj12 = { guild: memo, style: tmp.badge };
-      obj11.children = tmp19(tmp18(9585), obj12);
+      obj11.children = tmp19(tmp18(9587), obj12);
       tmp19Result = tmp19(closure_5, obj11);
     }
     items3[1] = tmp19Result;
@@ -128,9 +128,9 @@ export default function DiscoverAnnouncementCard(announcement) {
     if (null != channelName) {
       const obj13 = { style: tmp.subtitle, children: null };
       const obj14 = { size: "xxs", color: tmp18(575).colors.ICON_MUTED, accessible: false };
-      const items5 = [tmp19(tmp16(6982).AnnouncementsIcon, obj14), , ];
+      const items5 = [tmp19(tmp16(6984).AnnouncementsIcon, obj14), , ];
       const obj15 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, style: tmp.name, children: channelName };
-      items5[1] = tmp19(tmp16(5923).Text, obj15);
+      items5[1] = tmp19(tmp16(5925).Text, obj15);
       let tmp19Result2 = null;
       if (null != timestamp) {
         const obj16 = { timestamp };
@@ -151,7 +151,7 @@ export default function DiscoverAnnouncementCard(announcement) {
     const items7 = [closure_8(closure_5, obj2), ];
     const obj18 = { style: tmp.body, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", onPress: onProfileOpen, children: null };
     const obj19 = { variant: "body-md/normal", color: "text-subtle", lineClamp: 3, style: tmp.bodyText, children: body };
-    obj18.children = tmp19(announcement(5923).Text, obj19);
+    obj18.children = tmp19(announcement(5925).Text, obj19);
     items7[1] = tmp19(closure_4, obj18);
     obj.children = items7;
     return closure_8(closure_5, obj);

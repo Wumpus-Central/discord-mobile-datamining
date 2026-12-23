@@ -1,11 +1,11 @@
-// === Module 15818: MobileNativeUpdateUtils ===
+// === Module 15820: MobileNativeUpdateUtils ===
 
-// Module 15818 (MobileNativeUpdateUtils)
+// Module 15820 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Linking from "Linking" /* 6111 */;
+import Linking from "Linking" /* 6113 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -104,7 +104,7 @@ function openBuildInstallerUrl(install) {
   } catch (err) {
   }
 }
-const UPDATE_CONFIG = fn(6148).UPDATE_CONFIG;
+const UPDATE_CONFIG = fn(6150).UPDATE_CONFIG;
 const logger = new LoggerDefault("MobileNativeUpdateUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/mobile_native_updater/MobileNativeUpdateUtils.tsx");

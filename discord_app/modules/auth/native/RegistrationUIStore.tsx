@@ -1,13 +1,13 @@
-// === Module 18671: RegistrationUIStore ===
+// === Module 18673: RegistrationUIStore ===
 
-// Module 18671 (RegistrationUIStore)
+// Module 18673 (RegistrationUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-const useRegistrationUIStore = module_560.create(() => ({ errors: {}, registrationOptions: {}, submitting: false, registrationVariant: "backgroundColor" }));
+const useRegistrationUIStore = module_560.create(() => ({ errors: {}, registrationOptions: {}, submitting: false, registrationVariant: "fileBytes" }));
 const result = size.fileFinishedImporting("modules/auth/native/RegistrationUIStore.tsx");
 
 export { useRegistrationUIStore };

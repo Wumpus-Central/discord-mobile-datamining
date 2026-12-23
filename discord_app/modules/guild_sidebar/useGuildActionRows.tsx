@@ -1,19 +1,19 @@
-// === Module 19000: useGuildActionRows ===
+// === Module 19002: useGuildActionRows ===
 
-// Module 19000 (useGuildActionRows)
-import useIsNewMemberDefault from "useIsNewMember" /* 7935 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12438 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13783 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13945 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18954 */;
-import useShowConjureChannelDefault from "useShowConjureChannel" /* 19001 */;
+// Module 19002 (useGuildActionRows)
+import useIsNewMemberDefault from "useIsNewMember" /* 7937 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12440 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13785 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13947 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18956 */;
+import useShowConjureChannelDefault from "useShowConjureChannel" /* 19003 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7933 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7935 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelListGuildActionRow = fn(9994).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9996).ChannelListGuildActionRow;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/useGuildActionRows.tsx");
@@ -65,7 +65,7 @@ export default function useGuildActionRows(id) {
   if (gameServerEnabled) {
     if (isGameServerTabAlwaysOnEnabled) {
       if (!hasItem3) {
-        let items2 = [tmp3(5232).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        let items2 = [tmp3(5234).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       if (hasItem) {

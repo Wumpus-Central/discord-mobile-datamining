@@ -1,11 +1,11 @@
-// === Module 12550: canForwardMessage ===
+// === Module 12552: canForwardMessage ===
 
-// Module 12550 (canForwardMessage)
+// Module 12552 (canForwardMessage)
 import FlagUtils from "FlagUtils" /* 1410 */;
-import GatedChannelStore from "GatedChannelStore" /* 5301 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import GatedChannelStore from "GatedChannelStore" /* 5303 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 const require = globalThis.__r;
 

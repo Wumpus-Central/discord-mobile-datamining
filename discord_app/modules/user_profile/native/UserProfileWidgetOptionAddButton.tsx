@@ -1,13 +1,13 @@
-// === Module 16355: UserProfileWidgetOptionAddButton ===
+// === Module 16357: UserProfileWidgetOptionAddButton ===
 
-// Module 16355 (UserProfileWidgetOptionAddButton)
+// Module 16357 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12424 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15403 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16356 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16358 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12426 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15405 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16358 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16360 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,7 +68,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const NUMBER_OF_COLUMNS_BY_VARIANT = { default: 4, compact: 3 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj3 = { button: { backgroundColor: nativeDefault.colors.CARD_MUTED_BG, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.md, overflow: "hidden", alignSelf: "stretch" }, coverRow: { flexDirection: "row", justifyContent: "space-between" }, cover: null, coverImage: null, detailsCard: null, textColumn: null, textBar: null, overlay: null };
 let obj4 = { backgroundColor: nativeDefault.colors.CARD_MUTED_BG, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.md, overflow: "hidden", alignSelf: "stretch" };
 obj3.cover = { aspectRatio: 0.75, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, overflow: "hidden" };

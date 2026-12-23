@@ -1,9 +1,9 @@
-// === Module 10336: SuperReactionIcon ===
+// === Module 10338: SuperReactionIcon ===
 
-// Module 10336 (SuperReactionIcon)
+// Module 10338 (SuperReactionIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod10337 from "module_10337" /* 10337 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod10339 from "module_10339" /* 10339 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SuperReactionIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10337, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10339, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

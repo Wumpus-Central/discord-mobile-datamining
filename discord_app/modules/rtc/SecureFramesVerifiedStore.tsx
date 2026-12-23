@@ -1,15 +1,15 @@
-// === Module 9522: SecureFramesVerifiedStore ===
+// === Module 9524: SecureFramesVerifiedStore ===
 
-// Module 9522 (SecureFramesVerifiedStore)
+// Module 9524 (SecureFramesVerifiedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5621 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9540 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9542 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5980 */;
-import TransientKeyStore from "TransientKeyStore" /* 9523 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9524 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import TransientKeyStore from "TransientKeyStore" /* 9525 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9526 */;
 
 require = fn;
 function computeCallVerification() {

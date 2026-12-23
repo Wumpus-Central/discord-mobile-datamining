@@ -1,11 +1,11 @@
-// === Module 12241: AppChannelIcon ===
+// === Module 12243: AppChannelIcon ===
 
-// Module 12241 (AppChannelIcon)
+// Module 12243 (AppChannelIcon)
 import nativeDefault from "native" /* 575 */;
-import AppsIcon from "AppsIcon" /* 6994 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 11298 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11299 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12242 */;
+import AppsIcon from "AppsIcon" /* 6996 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 11300 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11301 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12244 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles((borderRadius) => {
   const obj = { border: null, badge: null };
   const obj2 = {};

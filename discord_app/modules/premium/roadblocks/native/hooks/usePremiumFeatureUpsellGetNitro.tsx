@@ -1,15 +1,15 @@
-// === Module 10269: usePremiumFeatureUpsellGetNitro ===
+// === Module 10271: usePremiumFeatureUpsellGetNitro ===
 
-// Module 10269 (usePremiumFeatureUpsellGetNitro)
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6154 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6185 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8806 */;
+// Module 10271 (usePremiumFeatureUpsellGetNitro)
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6156 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8808 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import UserOfferStore from "UserOfferStore" /* 6219 */;
+import UserOfferStore from "UserOfferStore" /* 6221 */;
 
 require = fn;
 const PremiumTypes = fn(1394).PremiumTypes;
@@ -78,14 +78,14 @@ export default function usePremiumFeatureUpsellGetNitro(arg0, arg1, page, arg3) 
           onPress();
         }).catch(() => {
           const intl = closure_1_0(1114).intl;
-          page(6113).presentFailedToast(intl.string(closure_1_0(1114).t.R0RpRX));
+          page(6115).presentFailedToast(intl.string(closure_1_0(1114).t.R0RpRX));
         }).finally(() => closure_1_4(false));
         const catchPromise = Promise.all(items).then(() => {
           ref.current = ref.current + 1;
           onPress();
         }).catch(() => {
           const intl = closure_1_0(1114).intl;
-          page(6113).presentFailedToast(intl.string(closure_1_0(1114).t.R0RpRX));
+          page(6115).presentFailedToast(intl.string(closure_1_0(1114).t.R0RpRX));
         });
       }
     }

@@ -1,12 +1,12 @@
-// === Module 19819: conjureHomeCategoryIcons ===
+// === Module 19821: conjureHomeCategoryIcons ===
 
-// Module 19819 (conjureHomeCategoryIcons)
-import AppsIcon from "AppsIcon" /* 6994 */;
-import GameControllerIcon from "GameControllerIcon" /* 8096 */;
-import ScreenIcon from "ScreenIcon" /* 9781 */;
-import ShieldIcon from "ShieldIcon" /* 11330 */;
-import RobotIcon from "RobotIcon" /* 12601 */;
-import WidgetsIcon from "WidgetsIcon" /* 19820 */;
+// Module 19821 (conjureHomeCategoryIcons)
+import AppsIcon from "AppsIcon" /* 6996 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import ScreenIcon from "ScreenIcon" /* 9783 */;
+import ShieldIcon from "ShieldIcon" /* 11332 */;
+import RobotIcon from "RobotIcon" /* 12603 */;
+import WidgetsIcon from "WidgetsIcon" /* 19822 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/home/native/conjureHomeCategoryIcons.tsx");

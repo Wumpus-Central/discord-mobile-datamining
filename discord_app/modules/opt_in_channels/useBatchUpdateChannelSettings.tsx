@@ -1,11 +1,11 @@
-// === Module 12446: useBatchUpdateChannelSettings ===
+// === Module 12448: useBatchUpdateChannelSettings ===
 
-// Module 12446 (useBatchUpdateChannelSettings)
+// Module 12448 (useBatchUpdateChannelSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7778 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7780 */;
 import noop from "module_19" /* 19 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 
 const require = globalThis.__r;
 
@@ -43,8 +43,8 @@ export default function useBatchUpdateChannelSettings(guildId) {
         isCollapsedResult = null != channel;
       }
       if (isCollapsedResult) {
-        guildId(12447).categoryExpand(channel);
-        const obj = guildId(12447);
+        guildId(12449).categoryExpand(channel);
+        const obj = guildId(12449);
       }
       if (obj2.hasNotSetUpChannelOptIn(guildId)) {
         if (channelId === channel) {
@@ -53,23 +53,23 @@ export default function useBatchUpdateChannelSettings(guildId) {
           items = [channelId];
           set = new Set(items);
           obj3.include = set;
-          const result = guildId(12444).optIntoAllChannelsForExistingMember(guildId, obj3);
-          const tmp8Result = guildId(12444);
+          const result = guildId(12446).optIntoAllChannelsForExistingMember(guildId, obj3);
+          const tmp8Result = guildId(12446);
         } else {
           const obj4 = { exclude: null };
           const _Set = Set;
           const items1 = [channelId];
           const set1 = new Set(items1);
           obj4.exclude = set1;
-          const result1 = guildId(12444).optIntoAllChannelsForExistingMember(guildId, obj4);
-          const tmp8Result3 = guildId(12444);
+          const result1 = guildId(12446).optIntoAllChannelsForExistingMember(guildId, obj4);
+          const tmp8Result3 = guildId(12446);
         }
       } else {
-        const tmp8Result4 = guildId(7778);
+        const tmp8Result4 = guildId(7780);
         const obj5 = { section: constants.CHANNEL_BROWSER };
         const result2 = tmp8Result4.updateOptInChannelsImmediate(guildId, channelId, !isChannelOptedInResult, obj5);
       }
-      obj2 = guildId(12444);
+      obj2 = guildId(12446);
     }, [])
   };
 };

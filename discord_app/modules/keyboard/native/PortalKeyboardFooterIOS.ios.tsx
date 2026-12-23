@@ -1,6 +1,6 @@
-// === Module 11536: PortalKeyboardFooterIOS ===
+// === Module 11538: PortalKeyboardFooterIOS ===
 
-// Module 11536 (PortalKeyboardFooterIOS)
+// Module 11538 (PortalKeyboardFooterIOS)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -8,16 +8,16 @@ import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1651 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import useKeyboardType from "useKeyboardType" /* 5991 */;
-import Portal from "Portal" /* 5996 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import useKeyboardType from "useKeyboardType" /* 5993 */;
+import Portal from "Portal" /* 5998 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { keyboardStickyFooter: null };
 const rect = { position: "absolute", bottom: 0, left: 0, right: 0, zIndex: 1, flex: 1, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj2.keyboardStickyFooter = rect;

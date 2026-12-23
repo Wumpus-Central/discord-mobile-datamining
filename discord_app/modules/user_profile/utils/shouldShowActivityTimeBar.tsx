@@ -1,7 +1,7 @@
-// === Module 16263: shouldShowActivityTimeBar ===
+// === Module 16265: shouldShowActivityTimeBar ===
 
-// Module 16263 (shouldShowActivityTimeBar)
-import ActivityTypes from "ActivityTypes" /* 5785 */;
+// Module 16265 (shouldShowActivityTimeBar)
+import ActivityTypes from "ActivityTypes" /* 5787 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/shouldShowActivityTimeBar.tsx");

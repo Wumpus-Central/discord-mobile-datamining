@@ -1,11 +1,11 @@
-// === Module 6033: InviteTypeUtils ===
+// === Module 6035: InviteTypeUtils ===
 
-// Module 6033 (InviteTypeUtils)
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
-import Constants from "Constants" /* 6035 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 6036 */;
-import GuildProfileUtils from "GuildProfileUtils" /* 6037 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
+// Module 6035 (InviteTypeUtils)
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import Constants from "Constants" /* 6037 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
+import GuildProfileUtils from "GuildProfileUtils" /* 6039 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
 import size from "module_2" /* 2 */;
 
 const isEventUpcoming = GuildScheduledEventStore.isEventUpcoming;

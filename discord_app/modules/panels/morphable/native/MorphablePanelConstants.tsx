@@ -1,6 +1,6 @@
-// === Module 12112: MorphablePanelConstants ===
+// === Module 12114: MorphablePanelConstants ===
 
-// Module 12112 (MorphablePanelConstants)
+// Module 12114 (MorphablePanelConstants)
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

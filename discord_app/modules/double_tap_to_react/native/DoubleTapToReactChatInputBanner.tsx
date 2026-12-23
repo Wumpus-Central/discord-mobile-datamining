@@ -1,25 +1,25 @@
-// === Module 13733: DoubleTapToReactChatInputBanner ===
+// === Module 13735: DoubleTapToReactChatInputBanner ===
 
-// Module 13733 (DoubleTapToReactChatInputBanner)
+// Module 13735 (DoubleTapToReactChatInputBanner)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
-import usePreviousDefault from "usePrevious" /* 6064 */;
-import Pressables from "Pressables" /* 7029 */;
-import XSmallIcon from "XSmallIcon" /* 7104 */;
-import EmojiDefault from "Emoji" /* 7796 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8653 */;
-import renderChannelBadge from "renderChannelBadge" /* 13734 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
+import usePreviousDefault from "usePrevious" /* 6066 */;
+import Pressables from "Pressables" /* 7031 */;
+import XSmallIcon from "XSmallIcon" /* 7106 */;
+import EmojiDefault from "Emoji" /* 7798 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8655 */;
+import renderChannelBadge from "renderChannelBadge" /* 13736 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 function DoubleTapToReactChatInputBannerInner(emoji) {
@@ -152,7 +152,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   }, []);
   const items5 = [markAsDismissed];
   const callback1 = obj.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13793, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13795, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
     _undefined2(ContentDismissActionType.TAKE_ACTION);
   }, items4);
   const callback2 = obj.useCallback(() => {
@@ -190,12 +190,12 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   return closure_10(closure_11, obj6);
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const EMOJI_URL_BASE_SIZE = fn(1395).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const androidRippleConfig = { cornerRadius: 0 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { animatedContainer: { borderTopWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, measurement: { opacity: 0, position: "absolute" }, container: { display: "flex", flexDirection: "row", alignItems: "center", padding: 12 }, highlight: null, text: null, emojiContainer: null, emoji: null, textEmoji: null, header: null, closeButton: null };
 let obj3 = { borderTopWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.highlight = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };

@@ -1,11 +1,11 @@
-// === Module 19500: conjurePreviewTargets ===
+// === Module 19502: conjurePreviewTargets ===
 
-// Module 19500 (conjurePreviewTargets)
+// Module 19502 (conjurePreviewTargets)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 11081 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19501 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 11083 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19503 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {
@@ -18,18 +18,18 @@ function getPreviewTargetLabel(mode) {
     } else {
       const intl4 = util.intl;
       const obj = { surface: ConjurePreviewMode.getPreviewFrameSurfaceLabel(mode.surface), channel: mode.appChannel };
-      name = intl4.formatToPlainString(_modDef4497["6xVl+N"], obj);
+      name = intl4.formatToPlainString(_modDef4499["6xVl+N"], obj);
     }
     return name;
   } else if ("widget" === mode) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4497.y5GiL1);
+    return intl3.string(_modDef4499.y5GiL1);
   } else if ("overlay" === mode) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4497["2940LX"]);
+    return intl2.string(_modDef4499["2940LX"]);
   } else if ("bot" === mode) {
     const intl = util.intl;
-    return intl.string(_modDef4497.tjpaGN);
+    return intl.string(_modDef4499.tjpaGN);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
@@ -109,7 +109,7 @@ export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, item) {
   if ("bot" === mode.mode) {
     const intl = util.intl;
-    return intl.string(_modDef4497.gThNz6);
+    return intl.string(_modDef4499.gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {

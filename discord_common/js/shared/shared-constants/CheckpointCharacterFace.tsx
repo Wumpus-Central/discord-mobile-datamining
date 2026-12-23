@@ -1,6 +1,6 @@
-// === Module 6585: CheckpointCharacterFace ===
+// === Module 6587: CheckpointCharacterFace ===
 
-// Module 6585 (CheckpointCharacterFace)
+// Module 6587 (CheckpointCharacterFace)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterFace.tsx");

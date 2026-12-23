@@ -1,7 +1,7 @@
-// === Module 5904: useAccessibilityViewIsModalToggle ===
+// === Module 5906: useAccessibilityViewIsModalToggle ===
 
-// Module 5904 (useAccessibilityViewIsModalToggle)
-import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5905 */;
+// Module 5906 (useAccessibilityViewIsModalToggle)
+import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5907 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

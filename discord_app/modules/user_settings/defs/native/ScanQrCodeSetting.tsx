@@ -1,15 +1,15 @@
-// === Module 17486: ScanQrCodeSetting ===
+// === Module 17488: ScanQrCodeSetting ===
 
-// Module 17486 (ScanQrCodeSetting)
+// Module 17488 (ScanQrCodeSetting)
 import util from "util" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6752 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6754 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const NativePermissionTypes = fn(6745).NativePermissionTypes;
+const NativePermissionTypes = fn(6747).NativePermissionTypes;
 const apply = fn(12);
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const debounceResult = apply.debounce(asyncGeneratorStep(async () => {
   if (c3 === 2) {
     c3 = 3;
@@ -84,7 +84,7 @@ const pressable = SettingBuilders.createPressable({
     return intl.string(util.t.RC0kJz);
   },
   parent: null,
-  IconComponent: fn(17391).QrCodeIcon,
+  IconComponent: fn(17393).QrCodeIcon,
   onPress: apply.debounce(asyncGeneratorStep(async () => {
     if (c3 === 2) {
       c3 = 3;

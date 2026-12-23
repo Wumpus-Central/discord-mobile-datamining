@@ -1,7 +1,7 @@
-// === Module 19605: conjurePublishCard ===
+// === Module 19607: conjurePublishCard ===
 
-// Module 19605 (conjurePublishCard)
-import _modDef4497 from "module_4497" /* 4497 */;
+// Module 19607 (conjurePublishCard)
+import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;
 
 const weakMap = new WeakMap();
@@ -83,7 +83,7 @@ export function publishNoticeMessage(notice, name, automod) {
   if (true === notice.commands_failed) {
   } else if (true === notice.channel_skipped) {
   } else {
-    const tmp4 = _modDef4497;
+    const tmp4 = _modDef4499;
     if (!notice.update) {
       if (automod) {
         let KORRGl = tmp4.KORRGl;

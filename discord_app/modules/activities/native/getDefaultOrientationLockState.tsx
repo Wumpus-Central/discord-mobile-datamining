@@ -1,9 +1,9 @@
-// === Module 14724: getDefaultOrientationLockState ===
+// === Module 14726: getDefaultOrientationLockState ===
 
-// Module 14724 (getDefaultOrientationLockState)
+// Module 14726 (getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5546 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/native/getDefaultOrientationLockState.tsx");

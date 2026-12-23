@@ -1,11 +1,11 @@
-// === Module 16199: ConjureBotProfileFooter ===
+// === Module 16201: ConjureBotProfileFooter ===
 
-// Module 16199 (ConjureBotProfileFooter)
+// Module 16201 (ConjureBotProfileFooter)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11322 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12867 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11324 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12869 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ function closeProfile() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles((arg0, backgroundColor, fontScale) => {
   const obj = { footer: { backgroundColor, borderTopColor: "transparent", borderTopWidth: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: arg0 + nativeDefault.space.PX_4 }, inline: null, creator: null, inlineCreator: null };
   const obj2 = { backgroundColor, borderTopColor: "transparent", borderTopWidth: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: arg0 + nativeDefault.space.PX_4 };

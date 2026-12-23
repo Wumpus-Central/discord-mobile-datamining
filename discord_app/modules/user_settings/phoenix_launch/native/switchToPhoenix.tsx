@@ -1,9 +1,9 @@
-// === Module 18385: switchToPhoenix ===
+// === Module 18387: switchToPhoenix ===
 
-// Module 18385 (switchToPhoenix)
+// Module 18387 (switchToPhoenix)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14423 */;
-import LaunchClient from "LaunchClient" /* 14425 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14425 */;
+import LaunchClient from "LaunchClient" /* 14427 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

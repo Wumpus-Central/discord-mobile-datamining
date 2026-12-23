@@ -1,16 +1,16 @@
-// === Module 14598: PremiumSubscriptionPricingUpsell ===
+// === Module 14600: PremiumSubscriptionPricingUpsell ===
 
-// Module 14598 (PremiumSubscriptionPricingUpsell)
+// Module 14600 (PremiumSubscriptionPricingUpsell)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10558 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10560 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 
 require = fn;
 function PricingSubheadingCopy() {
@@ -196,7 +196,7 @@ const PremiumConstants = fn(1394);
 ({ SubscriptionPlans: closure_12, SubscriptionPlanInfo: map1, PremiumTypes: closure_14, SubscriptionIntervalTypes: closure_15, NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_16, GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_17 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_21 = createStyles.createStyles({ title: { marginTop: 16 }, pricingSection: { alignItems: "center" }, originalPrice: { textDecorationLine: "line-through" }, cardText: { lineHeight: 20, marginTop: 8, textAlign: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_boosting/native/PremiumSubscriptionPricingUpsell.tsx");

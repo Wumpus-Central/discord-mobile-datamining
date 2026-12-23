@@ -1,6 +1,6 @@
-// === Module 13667: PollTypes ===
+// === Module 13669: PollTypes ===
 
-// Module 13667 (PollTypes)
+// Module 13669 (PollTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/PollTypes.tsx");

@@ -1,6 +1,6 @@
-// === Module 11983: MessageReactionsContent ===
+// === Module 11985: MessageReactionsContent ===
 
-// Module 11983 (MessageReactionsContent)
+// Module 11985 (MessageReactionsContent)
 import applyDefault from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,31 +9,31 @@ import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import ColorUtils from "ColorUtils" /* 5393 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
-import BottomSheetModal from "BottomSheetModal" /* 7159 */;
-import FastListDefault from "FastList" /* 7606 */;
-import EmojiDefault from "Emoji" /* 7796 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8627 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8628 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11985 */;
-import generated_NoResults from "generated/NoResults" /* 11989 */;
-import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11993 */;
-import SwipeableFastListDefault from "SwipeableFastList" /* 11995 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import ColorUtils from "ColorUtils" /* 5395 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import FastListDefault from "FastList" /* 7608 */;
+import EmojiDefault from "Emoji" /* 7798 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 11987 */;
+import generated_NoResults from "generated/NoResults" /* 11991 */;
+import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11995 */;
+import SwipeableFastListDefault from "SwipeableFastList" /* 11997 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8626 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8628 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 const ReactionActionCreatorsAll = ReactionActionCreators;
 
@@ -204,13 +204,13 @@ function EmojiOptionsButton(channelId) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp3 = messageId(11986)(stateFromStores);
+  const tmp3 = messageId(11988)(stateFromStores);
   const canRemoveReactions = tmp3;
   dependencyMap = tmp4;
   const items2 = [channelId, messageId, reactions[reactionSelectedIndex], tmp3];
   const obj2 = {
     onPress: noop.useCallback(() => {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11987, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", { channelId, messageId, reaction, canRemoveReactions }, "replaceTopSheet");
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11989, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", { channelId, messageId, reaction, canRemoveReactions }, "replaceTopSheet");
     }, items2),
     style: tmp.emojiOptionsButton,
     children: null
@@ -218,9 +218,9 @@ function EmojiOptionsButton(channelId) {
   const obj3 = { variant: "body-xs/semibold", color: "text-subtle", children: null };
   const intl = channelId(1114).intl;
   obj3.children = intl.string(channelId(1114).t.pCaYID);
-  const items3 = [closure_17(channelId(5923).Text, obj3), ];
+  const items3 = [closure_17(channelId(5925).Text, obj3), ];
   const obj = channelId(504);
-  items3[1] = closure_17(channelId(7885).ChevronSmallRightIcon, { color: messageId(575).colors.ICON_SUBTLE, size: "xs" });
+  items3[1] = closure_17(channelId(7887).ChevronSmallRightIcon, { color: messageId(575).colors.ICON_SUBTLE, size: "xs" });
   obj2.children = items3;
   return closure_18(closure_7, obj2);
 }
@@ -251,12 +251,12 @@ function ReactionTabs(setReactionSelectedIndex) {
     }
   };
   ({ tab: obj2.tabStyle, tabActive: obj2.tabStyleActive, tabSelected: obj2.tabStyleSelected } = tmp);
-  items = [closure_17(setReactionSelectedIndex(11988), obj3), closure_17(setReactionSelectedIndex(8424), { outer: true }), ];
+  items = [closure_17(setReactionSelectedIndex(11990), obj3), closure_17(setReactionSelectedIndex(8426), { outer: true }), ];
   const obj4 = { style: tmp.removeButtonContainer, children: null };
   const obj6 = { style: tmp.emojiTextIdentifier, variant: "body-sm/medium", color: "text-default", children: null };
-  const tmp2 = setReactionSelectedIndex(11988);
-  obj6.children = reactionSelectedIndex(5340).getReactionEmojiName(reactions[reactionSelectedIndex].emoji);
-  const items1 = [closure_17(reactionSelectedIndex(5923).Text, obj6), ];
+  const tmp2 = setReactionSelectedIndex(11990);
+  obj6.children = reactionSelectedIndex(5342).getReactionEmojiName(reactions[reactionSelectedIndex].emoji);
+  const items1 = [closure_17(reactionSelectedIndex(5925).Text, obj6), ];
   const merged = Object.assign(setReactionSelectedIndex);
   items1[1] = closure_17(EmojiOptionsButton, {});
   obj4.children = items1;
@@ -270,7 +270,7 @@ const Constants = fn(1071);
 ({ DEFAULT_NUM_REACTION_USERS: closure_15, Permissions: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flex: 1 }, containerEmpty: { padding: 32, borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm }, listRow: null, tabContainer: null, tabContainerSelected: null, tab: null, tabSelected: null, tabActive: null, reactionTab: null, removeButtonContainer: null, emojiOptionsButton: null, reactionCountText: null, reactionCountTextSelected: null, emoji: null, emojiText: null, emojiImage: null, emojiTextIdentifier: null, avatar: null, buttonRow: null, loadingSpinner: null };
 let obj3 = { padding: 32, borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
 obj2.listRow = { height: 48, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
@@ -371,15 +371,15 @@ export function MessageReactionsContent(channelId) {
   }), 2);
   const bound = Math.min(tmp3[0], reactions.length - 1);
   if (null != reactions[bound].me_vote) {
-    let NORMAL = channelId(8628).ReactionTypes.VOTE;
+    let NORMAL = channelId(8630).ReactionTypes.VOTE;
     let tmp8 = channelId;
     let tmp10 = channelId;
   } else if (tmp5.burst_count > 0) {
-    NORMAL = channelId(8628).ReactionTypes.BURST;
+    NORMAL = channelId(8630).ReactionTypes.BURST;
     tmp8 = channelId;
     tmp10 = channelId;
   } else {
-    NORMAL = channelId(8628).ReactionTypes.NORMAL;
+    NORMAL = channelId(8630).ReactionTypes.NORMAL;
     tmp8 = channelId;
     tmp10 = channelId;
   }
@@ -390,9 +390,9 @@ export function MessageReactionsContent(channelId) {
   const items1 = [channelId];
   const stateFromStores = tmp10(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp10Result = tmp10(504);
-  const isActiveChannelOrUnarchivableThread = tmp10(7943).useIsActiveChannelOrUnarchivableThread(stateFromStores);
+  const isActiveChannelOrUnarchivableThread = tmp10(7945).useIsActiveChannelOrUnarchivableThread(stateFromStores);
   closure_130_0 = channelId;
-  const tmp10Result3 = tmp10(7943);
+  const tmp10Result3 = tmp10(7945);
   const tmp20 = useSafeAreaInsetsDefault();
   const items2 = [PermissionStore];
   const items3 = [channelId];
@@ -544,9 +544,9 @@ export function MessageReactionsContent(channelId) {
   }, []);
   const tmp8Result = tmp8(504);
   const tmp10Result4 = tmp10(1383);
-  let obj3 = { scrollable: true, backdropOpacity: tmp10(5354).BACKDROP_OPACITY, backdropChildren: null, header: null, children: null };
+  let obj3 = { scrollable: true, backdropOpacity: tmp10(5356).BACKDROP_OPACITY, backdropChildren: null, header: null, children: null };
   let tmp27Result = null;
-  if (NORMAL === tmp8(8628).ReactionTypes.BURST) {
+  if (NORMAL === tmp8(8630).ReactionTypes.BURST) {
     let obj4 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: null };
     let obj5 = { emoji: tmp5.emoji, reactionType: NORMAL, messageId, channelId };
     obj4.children = closure_17(BurstReactionAnimationPreviewDefault, obj5);
@@ -571,5 +571,5 @@ export function MessageReactionsContent(channelId) {
     const tmp19Result2 = FastListDefault;
   }
   obj3.children = tmp27Result4;
-  return closure_17(tmp10(7816).BottomSheet, obj3);
+  return closure_17(tmp10(7818).BottomSheet, obj3);
 }

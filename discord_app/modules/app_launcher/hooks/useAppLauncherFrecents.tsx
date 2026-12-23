@@ -1,12 +1,12 @@
-// === Module 13573: useAppLauncherFrecents ===
+// === Module 13575: useAppLauncherFrecents ===
 
-// Module 13573 (useAppLauncherFrecents)
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7840 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11209 */;
+// Module 13575 (useAppLauncherFrecents)
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11211 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7772 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
 import UserStore from "UserStore" /* 1392 */;
-import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13574 */;
+import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13576 */;
 
 const require = fn;
 function useFrecentApps(onlyActivityApps) {
@@ -97,9 +97,9 @@ function useFrecentApps(onlyActivityApps) {
     return found2;
   }, items5);
 }
-const FetchState = fn(7772).FetchState;
+const FetchState = fn(7774).FetchState;
 const WATCH_YOUTUBE_PROD_APP_ID = fn(2153).WATCH_YOUTUBE_PROD_APP_ID;
-const ApplicationCommandConstants = fn(6893);
+const ApplicationCommandConstants = fn(6895);
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
 let filters = { commandTypes: null };
 let items = [fn(2126).ApplicationCommandType.CHAT, fn(2126).ApplicationCommandType.PRIMARY_ENTRY_POINT];

@@ -1,7 +1,7 @@
-// === Module 5527: GraphicTypes ===
+// === Module 5529: GraphicTypes ===
 
-// Module 5527 (GraphicTypes)
-import _mod5528 from "module_5528" /* 5528 */;
+// Module 5529 (GraphicTypes)
+import _mod5530 from "module_5530" /* 5530 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.native.tsx");
@@ -20,9 +20,9 @@ export function isIllustration(graphic) {
 }
 export function getGraphicOwnAspectRatio(graphic) {
   if ("animated-asset" === graphic.type) {
-    let animatedAssetAspectRatio = _mod5528.getAnimatedAssetAspectRatio(graphic.animation);
+    let animatedAssetAspectRatio = _mod5530.getAnimatedAssetAspectRatio(graphic.animation);
   } else if ("illustration" === graphic.type) {
-    animatedAssetAspectRatio = _mod5528.getIllustrationAspectRatio(graphic.illustration);
+    animatedAssetAspectRatio = _mod5530.getIllustrationAspectRatio(graphic.illustration);
   }
   return animatedAssetAspectRatio;
 }

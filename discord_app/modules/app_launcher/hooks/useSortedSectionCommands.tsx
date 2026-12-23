@@ -1,12 +1,12 @@
-// === Module 13590: useSortedSectionCommands ===
+// === Module 13592: useSortedSectionCommands ===
 
-// Module 13590 (useSortedSectionCommands)
+// Module 13592 (useSortedSectionCommands)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13524 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13526 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const CommandListSortOrder = fn(13591).CommandListSortOrder;
+const CommandListSortOrder = fn(13593).CommandListSortOrder;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useSortedSectionCommands.tsx");
 

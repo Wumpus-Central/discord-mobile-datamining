@@ -1,14 +1,14 @@
-// === Module 17058: UserProfileEditableTileBannerColorButton ===
+// === Module 17060: UserProfileEditableTileBannerColorButton ===
 
-// Module 17058 (UserProfileEditableTileBannerColorButton)
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12971 */;
+// Module 17060 (UserProfileEditableTileBannerColorButton)
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12973 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { preview: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.preview = {};

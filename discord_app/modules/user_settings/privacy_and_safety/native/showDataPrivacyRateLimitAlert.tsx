@@ -1,8 +1,8 @@
-// === Module 17359: showDataPrivacyRateLimitAlert ===
+// === Module 17361: showDataPrivacyRateLimitAlert ===
 
-// Module 17359 (showDataPrivacyRateLimitAlert)
+// Module 17361 (showDataPrivacyRateLimitAlert)
 import util from "util" /* 1114 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/privacy_and_safety/native/showDataPrivacyRateLimitAlert.tsx");

@@ -1,6 +1,6 @@
-// === Module 5591: SoundboardStore ===
+// === Module 5593: SoundboardStore ===
 
-// Module 5591 (SoundboardStore)
+// Module 5593 (SoundboardStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -8,14 +8,14 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import FrecencyDefault from "Frecency" /* 5612 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5760 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import FrecencyDefault from "Frecency" /* 5614 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16443 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16445 */;
 import apply_mod from "apply" /* 12 */;
 
 require = fn;
@@ -75,7 +75,7 @@ function syncLocalSoundboardMutesFromUserSettings(proto) {
   }
   tmp2 = entries[Symbol.iterator]();
 }
-const SoundboardConstants = fn(6908);
+const SoundboardConstants = fn(6910);
 ({ DEFAULT_SOUND_GUILD_ID: closure_8, EMPTY_SOUND_ID_LIST: closure_9, EMPTY_SOUND_LIST } = SoundboardConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;

@@ -1,6 +1,6 @@
-// === Module 5759: AudioSettingsDefaultVolumes ===
+// === Module 5761: AudioSettingsDefaultVolumes ===
 
-// Module 5759 (AudioSettingsDefaultVolumes)
+// Module 5761 (AudioSettingsDefaultVolumes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx");

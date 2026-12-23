@@ -1,6 +1,6 @@
-// === Module 5919: NativeKeyCommandsModule ===
+// === Module 5921: NativeKeyCommandsModule ===
 
-// Module 5919 (NativeKeyCommandsModule)
+// Module 5921 (NativeKeyCommandsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

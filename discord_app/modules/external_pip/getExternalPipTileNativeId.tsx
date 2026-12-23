@@ -1,6 +1,6 @@
-// === Module 5710: getExternalPipTileNativeId ===
+// === Module 5712: getExternalPipTileNativeId ===
 
-// Module 5710 (getExternalPipTileNativeId)
+// Module 5712 (getExternalPipTileNativeId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/external_pip/getExternalPipTileNativeId.tsx");

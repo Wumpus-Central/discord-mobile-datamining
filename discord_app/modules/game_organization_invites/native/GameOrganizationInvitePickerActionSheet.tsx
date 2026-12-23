@@ -1,17 +1,17 @@
-// === Module 12665: GameOrganizationInvitePickerActionSheet ===
+// === Module 12667: GameOrganizationInvitePickerActionSheet ===
 
-// Module 12665 (GameOrganizationInvitePickerActionSheet)
+// Module 12667 (GameOrganizationInvitePickerActionSheet)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import TableRowGroup from "TableRowGroup" /* 7111 */;
-import _modDef7846 from "module_7846" /* 7846 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12666 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12667 */;
-import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12668 */;
-import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12679 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import TableRowGroup from "TableRowGroup" /* 7113 */;
+import _modDef7848 from "module_7848" /* 7848 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12668 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12669 */;
+import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12670 */;
+import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12681 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function GameSection(arg0) {
     const obj4 = { uri: gameOrganizationGameIconURL };
     let tmp2Result = obj4;
   } else {
-    tmp2Result = _modDef7846;
+    tmp2Result = _modDef7848;
   }
   items = [closure_5(FastImageDefault, { source: tmp2Result, style: tmp.gameIcon }), ];
   const obj6 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-muted", children: null };
@@ -47,10 +47,10 @@ function GameSection(arg0) {
   return closure_6(Stack_Stack.Stack, obj2);
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const days = fn(12009).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(12011).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { header: { paddingTop: nativeDefault.space.PX_8 }, centeredText: { textAlign: "center" }, gameIcon: null, sections: null, status: null };
 let size = { width: nativeDefault.space.PX_16, height: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs };
 obj2.gameIcon = size;
@@ -82,7 +82,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       obj2.style = items;
       const intl2 = tmp6(1114).intl;
       obj2.children = intl2.string(tmp6(1114).t.fEptJP);
-      let tmp13 = closure_5(tmp6(5923).Text, obj2);
+      let tmp13 = closure_5(tmp6(5925).Text, obj2);
     } else {
       const obj3 = { style: tmp.status };
       tmp13 = closure_5(ActivityIndicator, obj3);
@@ -95,12 +95,12 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       obj4.style = items1;
       const intl = tmp6(1114).intl;
       obj4.children = intl.string(tmp2(2769).v7A3HG);
-      let tmp9 = closure_5(tmp6(5923).Text, obj4);
+      let tmp9 = closure_5(tmp6(5925).Text, obj4);
       let tmp8 = closure_5;
     } else {
       tmp8 = closure_5;
       const obj5 = { spacing: tmp2(575).space.PX_24, style: tmp.sections, children: groups.map((group) => hasOwnProperty(GameSection, { group, userId, onInvite }, group.application.id)) };
-      tmp9 = closure_5(tmp6(5922).Stack, obj5);
+      tmp9 = closure_5(tmp6(5924).Stack, obj5);
     }
     const obj6 = { scrollable: true, dismissAccessibilityLabel: null, header: null, children: null };
     const intl3 = tmp6(1114).intl;
@@ -109,19 +109,19 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     const obj8 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: null };
     const intl4 = tmp6(1114).intl;
     obj8.children = intl4.string(tmp2(2769)["v5/qxX"]);
-    const items2 = [tmp8(tmp6(5923).Heading, obj8), ];
+    const items2 = [tmp8(tmp6(5925).Heading, obj8), ];
     const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: null };
     const intl5 = tmp6(1114).intl;
-    let str = tmp2(5596).getName(user);
+    let str = tmp2(5598).getName(user);
     if (str == null) {
       str = "";
     }
     const obj10 = { username: str, days };
     obj9.children = intl5.formatToPlainString(tmp2(2769).txHfjn, obj10);
-    items2[1] = tmp8(tmp6(5923).Text, obj9);
+    items2[1] = tmp8(tmp6(5925).Text, obj9);
     obj7.children = items2;
-    obj6.header = closure_6(tmp6(5922).Stack, obj7);
+    obj6.header = closure_6(tmp6(5924).Stack, obj7);
     obj6.children = tmp9;
-    return tmp8(tmp6(7874).ActionSheet, obj6);
+    return tmp8(tmp6(7876).ActionSheet, obj6);
   }
 };

@@ -1,10 +1,10 @@
-// === Module 16921: auth ===
+// === Module 16923: auth ===
 
-// Module 16921 (auth)
+// Module 16923 (auth)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16922 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16924 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;

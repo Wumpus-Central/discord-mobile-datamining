@@ -1,23 +1,23 @@
-// === Module 17593: QuestHomeBounties ===
+// === Module 17595: QuestHomeBounties ===
 
-// Module 17593 (QuestHomeBounties)
+// Module 17595 (QuestHomeBounties)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17594 */;
-import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 17607 */;
-import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 17612 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17596 */;
+import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 17609 */;
+import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 17614 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 9928 */;
+import BountyStore from "BountyStore" /* 9930 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles(() => {
   const obj = { container: { marginBottom: nativeDefault.space.PX_48 } };
   return obj;
@@ -31,19 +31,19 @@ export default noop.memo(function QuestHomeBounties(arg0) {
     showOrbShopPlaceholderCarousel = false;
   }
   let questHomeBounties;
-  questHomeBounties = questHomeBounties(9926).useQuestHomeBounties().questHomeBounties;
+  questHomeBounties = questHomeBounties(9928).useQuestHomeBounties().questHomeBounties;
   const tmp3 = closure_9();
   closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
   if (questHomeBounties.length > 0) {
-    items = [tmp(5232).DismissibleContent.BOUNTIES_NUX_PROMO_SHEET];
+    items = [tmp(5234).DismissibleContent.BOUNTIES_NUX_PROMO_SHEET];
     let items1 = items;
   } else {
     items1 = [];
   }
-  const obj = questHomeBounties(9926);
-  const tmp4 = _slicedToArray(questHomeBounties(9911).useSelectedDismissibleContent(items1), 2);
+  const obj = questHomeBounties(9928);
+  const tmp4 = _slicedToArray(questHomeBounties(9913).useSelectedDismissibleContent(items1), 2);
   const first = tmp4[0];
   closure_129_0 = first;
   closure_129_1 = tmp6;
@@ -73,15 +73,15 @@ export default noop.memo(function QuestHomeBounties(arg0) {
       };
     }
   }, items3);
-  const tmpResult = questHomeBounties(9911);
+  const tmpResult = questHomeBounties(9913);
   const items4 = [BountyStore];
   const items5 = [questHomeBounties];
   if (0 !== questHomeBounties.length) {
     if (!tmpResult2.useStateFromStores(items4, () => questHomeBounties.length > 0 && questHomeBounties.every((id) => bountyCompleted.isBountyCompleted(id.id)), items5)) {
       let tmp9 = obtainableOrbRewards > 0;
       if (tmp9) {
-        tmp9 = orbShopProducts.length >= tmp(17600).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
-        const tmp10 = orbShopProducts.length >= tmp(17600).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+        tmp9 = orbShopProducts.length >= tmp(17602).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+        const tmp10 = orbShopProducts.length >= tmp(17602).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
       }
       let tmp11 = null;
       if (tmp9) {

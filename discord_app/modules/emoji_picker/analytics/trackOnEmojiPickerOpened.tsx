@@ -1,15 +1,15 @@
-// === Module 11541: trackOnEmojiPickerOpened ===
+// === Module 11543: trackOnEmojiPickerOpened ===
 
-// Module 11541 (trackOnEmojiPickerOpened)
-import EmojiUtilsDefault from "EmojiUtils" /* 5346 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11542 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11543 */;
-import useEmojiHotrail from "useEmojiHotrail" /* 11544 */;
+// Module 11543 (trackOnEmojiPickerOpened)
+import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11544 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11545 */;
+import useEmojiHotrail from "useEmojiHotrail" /* 11546 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6281 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import EmojiStore from "EmojiStore" /* 6283 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;
 function trackOnEmojiPickerOpened(current) {

@@ -1,10 +1,10 @@
-// === Module 6742: uploader/UploadUtils ===
+// === Module 6744: uploader/UploadUtils ===
 
-// Module 6742 (uploader/UploadUtils)
+// Module 6744 (uploader/UploadUtils)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import js_shim_shim from "js_shim/shim" /* 1369 */;
-import UploadPlatform from "UploadPlatform" /* 6733 */;
-import AttachmentFile from "AttachmentFile" /* 6743 */;
+import UploadPlatform from "UploadPlatform" /* 6735 */;
+import AttachmentFile from "AttachmentFile" /* 6745 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/uploader/UploadUtils.tsx");

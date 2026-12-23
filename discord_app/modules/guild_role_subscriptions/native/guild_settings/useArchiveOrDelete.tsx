@@ -1,9 +1,9 @@
-// === Module 21295: useArchiveOrDelete ===
+// === Module 21298: useArchiveOrDelete ===
 
-// Module 21295 (useArchiveOrDelete)
+// Module 21298 (useArchiveOrDelete)
 import util from "util" /* 1114 */;
-import ToastUtilsAll from "ToastUtils" /* 6113 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
+import ToastUtilsAll from "ToastUtils" /* 6115 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17835 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -48,7 +48,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
             const obj4 = { title, body, confirmText, confirmColor: tmp2(1189).ButtonColors.RED };
             v2 = 1;
             c2 = 1;
-            const obj5 = { value: v2(5831).confirm(obj4), done: false };
+            const obj5 = { value: v2(5833).confirm(obj4), done: false };
             return obj5;
           }
         } else {

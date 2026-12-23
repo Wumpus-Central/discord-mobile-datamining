@@ -1,12 +1,12 @@
-// === Module 17222: AccountAgeGroupAdultSetting ===
+// === Module 17224: AccountAgeGroupAdultSetting ===
 
-// Module 17222 (AccountAgeGroupAdultSetting)
+// Module 17224 (AccountAgeGroupAdultSetting)
 import util from "util" /* 1114 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17177 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17179 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

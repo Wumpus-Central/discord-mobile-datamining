@@ -1,11 +1,11 @@
-// === Module 11049: ConjurePublishBlockedSheet ===
+// === Module 11051: ConjurePublishBlockedSheet ===
 
-// Module 11049 (ConjurePublishBlockedSheet)
+// Module 11051 (ConjurePublishBlockedSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11046 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11048 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5833 */;
+import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 
@@ -15,12 +15,12 @@ function ConjurePublishBlockedSheet(onConfirm) {
   ({ reason, override } = onConfirm);
   const tmp = closure_8();
   const tmp2 = onConfirm;
-  const conjurePublishBlockedCopy = onConfirm(11046).getConjurePublishBlockedCopy(reason, override);
-  const obj2 = { header: closure_5(onConfirm(7815).BottomSheetTitleHeader, { title: conjurePublishBlockedCopy.title }), children: null };
+  const conjurePublishBlockedCopy = onConfirm(11048).getConjurePublishBlockedCopy(reason, override);
+  const obj2 = { header: closure_5(onConfirm(7817).BottomSheetTitleHeader, { title: conjurePublishBlockedCopy.title }), children: null };
   const obj4 = { style: tmp.content, children: null };
   items = [
-    closure_5(onConfirm(5923).Text, { variant: "body-md/normal", color: "text-muted", children: conjurePublishBlockedCopy.body }),
-    closure_5(onConfirm(5937).Button, {
+    closure_5(onConfirm(5925).Text, { variant: "body-md/normal", color: "text-muted", children: conjurePublishBlockedCopy.body }),
+    closure_5(onConfirm(5939).Button, {
       variant: "primary",
       text: conjurePublishBlockedCopy.action,
       onPress() {
@@ -38,18 +38,18 @@ function ConjurePublishBlockedSheet(onConfirm) {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjurePublishBlockedSheet);
     }
     const obj7 = { variant: "secondary", text: conjurePublishBlockedCopy.cancel, onPress: close };
-    tmp5Result = closure_5(tmp2(5937).Button, obj7);
+    tmp5Result = closure_5(tmp2(5939).Button, obj7);
   }
   items[2] = tmp5Result;
   obj4.children = items;
   obj2.children = closure_6(View, obj4);
-  return closure_5(onConfirm(7874).ActionSheet, obj2);
+  return closure_5(onConfirm(7876).ActionSheet, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjurePublishBlockedSheet = "ConjurePublishBlockedSheet";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,17 +1,17 @@
-// === Module 20056: MainTabsEmptyChatPanel ===
+// === Module 20058: MainTabsEmptyChatPanel ===
 
-// Module 20056 (MainTabsEmptyChatPanel)
+// Module 20058 (MainTabsEmptyChatPanel)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useDrawerWidth from "useDrawerWidth" /* 12342 */;
-import FavoritesEmptyStateDefault from "FavoritesEmptyState" /* 20057 */;
+import useDrawerWidth from "useDrawerWidth" /* 12344 */;
+import FavoritesEmptyStateDefault from "FavoritesEmptyState" /* 20059 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles((left, marginTop) => {
   const obj = { container: null };
   const obj2 = {};

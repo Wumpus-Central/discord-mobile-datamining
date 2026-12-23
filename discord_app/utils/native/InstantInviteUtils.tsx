@@ -1,16 +1,16 @@
-// === Module 10924: utils/InstantInviteUtils ===
+// === Module 10926: utils/InstantInviteUtils ===
 
-// Module 10924 (utils/InstantInviteUtils)
+// Module 10926 (utils/InstantInviteUtils)
 import util from "util" /* 1114 */;
-import canViewInviteModal from "canViewInviteModal" /* 9457 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5327 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import canViewInviteModal from "canViewInviteModal" /* 9459 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let GuildChannelStore = fn(5327);
+let GuildChannelStore = fn(5329);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Permissions = fn(1071).Permissions;

@@ -1,10 +1,10 @@
-// === Module 19581: ConjureEditorTabs ===
+// === Module 19583: ConjureEditorTabs ===
 
-// Module 19581 (ConjureEditorTabs)
+// Module 19583 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19500 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19502 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { scroll: { flexGrow: 0 }, strip: { flexGrow: 1, justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_8 }, tab: null };
 let obj3 = { flexGrow: 1, justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_8 };
 obj2.tab = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 };
@@ -34,7 +34,7 @@ export default function ConjureEditorTabs(arg0) {
   c3 = previewTargetKeyResult;
   let obj2 = { horizontal: true, showsHorizontalScrollIndicator: false, alwaysBounceHorizontal: false, style: tmp.scroll, contentContainerStyle: tmp.strip, accessibilityRole: "tablist", accessibilityLabel: null, children: null };
   const intl = util.intl;
-  obj2.accessibilityLabel = intl.string(_modDef4497.I2ucou);
+  obj2.accessibilityLabel = intl.string(_modDef4499.I2ucou);
   obj2.children = targets.map((item) => {
     closure_0 = item;
     const previewTargetKeyResult = require("conjurePreviewTargets").previewTargetKey(item);

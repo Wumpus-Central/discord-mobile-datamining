@@ -1,29 +1,29 @@
-// === Module 9929: QuestActionCreators ===
+// === Module 9931: QuestActionCreators ===
 
-// Module 9929 (QuestActionCreators)
+// Module 9931 (QuestActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6235 */;
-import QuestTypes from "QuestTypes" /* 6272 */;
-import AdCreativeType from "AdCreativeType" /* 6276 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9910 */;
-import captureAdUserAction from "captureAdUserAction" /* 9931 */;
-import QuestDataUtils from "QuestDataUtils" /* 9937 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10033 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 10034 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 10059 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 10060 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6237 */;
+import QuestTypes from "QuestTypes" /* 6274 */;
+import AdCreativeType from "AdCreativeType" /* 6278 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9912 */;
+import captureAdUserAction from "captureAdUserAction" /* 9933 */;
+import QuestDataUtils from "QuestDataUtils" /* 9939 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10035 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 10036 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 10061 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 10062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9927 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6261 */;
-import NetworkStore from "NetworkStore" /* 5737 */;
-import SortedGuildStore from "SortedGuildStore" /* 6260 */;
-import QuestStore from "QuestStore" /* 9893 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9895 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9929 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6263 */;
+import NetworkStore from "NetworkStore" /* 5739 */;
+import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import QuestStore from "QuestStore" /* 9895 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9897 */;
 
 require = fn;
 let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
@@ -343,8 +343,8 @@ let closure_23 = async function _fetchCurrentQuests() {
         } else if (arg0 !== 2) {
           closure_129_1 = value;
           quests2 = closure_129_1.body.quests;
-          const found = quests2.filter((item) => closure_1_0(9902).isQuestWithKnownConfigVersion(item));
-          closure_129_3 = found.map((item) => closure_1_0(9902).questWithUserStatusFromServer(item));
+          const found = quests2.filter((item) => closure_1_0(9904).isQuestWithKnownConfigVersion(item));
+          closure_129_3 = found.map((item) => closure_1_0(9904).questWithUserStatusFromServer(item));
           closure_129_4 = closure_129_1.body.quest_enrollment_blocked_until;
           closure_129_5 = closure_129_1.body.quest_access_suspended_until;
           closure_129_6 = closure_129_3.filter((userStatus) => {
@@ -370,7 +370,7 @@ let closure_23 = async function _fetchCurrentQuests() {
           obj10.data = obj11;
           closure_130_1(closure_130_2[17]).addBreadcrumb(obj10);
           const excluded_quests = closure_129_1.body.excluded_quests;
-          closure_129_13 = excluded_quests.map((item) => closure_1_0(9902).excludedQuestFromServer(item));
+          closure_129_13 = excluded_quests.map((item) => closure_1_0(9904).excludedQuestFromServer(item));
           const obj9 = closure_130_1(closure_130_2[17]);
           const obj13 = { type: "QUESTS_FETCH_CURRENT_QUESTS_SUCCESS", quests: closure_129_6, excludedQuests: closure_129_13, questEnrollmentBlockedUntil: closure_129_4, questAccessSuspendedUntil: closure_129_5 };
           closure_130_1(closure_130_2[13]).dispatch(obj13);
@@ -1751,7 +1751,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (content != null) {
                   value = content.get(item);
                 }
-                return !closure_0(9937).earnedDecisionIsValid(value);
+                return !closure_0(9939).earnedDecisionIsValid(value);
               });
               closure_132_2 = found;
               if (0 !== found.length) {
@@ -1824,7 +1824,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (obj.isQuestWithKnownConfigVersion(tmp)) {
                   tmp2 = tmp;
                 }
-                obj = closure_0(9902);
+                obj = closure_0(9904);
               }
               items[1] = tmp2;
               return items;
@@ -2823,14 +2823,14 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
     }
   })();
 };
-const getVisibleGuildIdsMethod = fn(9930).getVisibleGuildIdsMethod;
-const FetchStatus = fn(9895).FetchStatus;
-const QuestConstants = fn(6269);
+const getVisibleGuildIdsMethod = fn(9932).getVisibleGuildIdsMethod;
+const FetchStatus = fn(9897).FetchStatus;
+const QuestConstants = fn(6271);
 ({ EMPTY_AD_DECISION_DATA: closure_12, ORBS_INTRO_QUEST_ID: map1, QuestsExperimentLocations: closure_14 } = QuestConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, Endpoints: closure_16 } = Constants);
 let closure_17 = new LoggerDefault("QuestActionCreators");
-let items = [fn(6272).QuestContent.QUEST_BAR, fn(6272).QuestContent.QUEST_BAR_V2, fn(6272).QuestContent.QUEST_BAR_MOBILE];
+let items = [fn(6274).QuestContent.QUEST_BAR, fn(6274).QuestContent.QUEST_BAR_V2, fn(6274).QuestContent.QUEST_BAR_MOBILE];
 const set = new Set(items);
 const QuestEnrollmentResultType = { SUCCESS: "success", UNKNOWN_ERROR: "unknown_error", PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request" };
 let map = new Map();
@@ -3001,7 +3001,7 @@ export function fetchQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export const clearQuestAdDecision = fn(10063).clearQuestAdDecision;
+export const clearQuestAdDecision = fn(10065).clearQuestAdDecision;
 export function fetchEarnedQuestToDeliver() {
   const self = this;
   const apply = closure_40.apply;

@@ -1,13 +1,13 @@
-// === Module 11345: markChannelUnread ===
+// === Module 11347: markChannelUnread ===
 
-// Module 11345 (markChannelUnread)
-import markUnreadDefault from "markUnread" /* 11346 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
+// Module 11347 (markChannelUnread)
+import markUnreadDefault from "markUnread" /* 11348 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ReadState = fn(5575).ReadState;
+const ReadState = fn(5577).ReadState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/markChannelUnread.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 5353: DeviceUtils ===
+// === Module 5355: DeviceUtils ===
 
-// Module 5353 (DeviceUtils)
+// Module 5355 (DeviceUtils)
 import Storage3 from "Storage" /* 510 */;
 import NativeDeviceModule from "NativeDeviceModule" /* 1355 */;
 

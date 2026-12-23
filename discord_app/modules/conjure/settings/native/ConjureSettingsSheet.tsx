@@ -1,20 +1,20 @@
-// === Module 11056: ConjureSettingsSheet ===
+// === Module 11058: ConjureSettingsSheet ===
 
-// Module 11056 (ConjureSettingsSheet)
+// Module 11058 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11261 */;
-import openConjureProject from "openConjureProject" /* 11263 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11264 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 11265 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11263 */;
+import openConjureProject from "openConjureProject" /* 11265 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11267 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8044 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5550 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8046 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 
@@ -205,7 +205,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(11265, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, { projectId, initialTab: "database" });
+      obj2.openLazy(asyncRequireImpl(11267, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, { projectId, initialTab: "database" });
     }, items8);
     tmp29 = closure_4(obj.useState(null), 2);
     tmp30 = tmp29[1];
@@ -661,14 +661,14 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5550);
+let ConjureProjectStore = fn(5552);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
-let obj = { project: _modDef4497.W0eQfN, app: _modDef4497.lFaJYF, secrets: _modDef4497.vDpCPU, permissions: _modDef4497.mfJiDj, model: _modDef4497.Rs3qc9, linked: _modDef4497.fBEHdq, database: _modDef4497["8sBs86"], experimental: _modDef4497["0Pe9uw"] };
-const createStyles = fn(5396);
+let obj = { project: _modDef4499.W0eQfN, app: _modDef4499.lFaJYF, secrets: _modDef4499.vDpCPU, permissions: _modDef4499.mfJiDj, model: _modDef4499.Rs3qc9, linked: _modDef4499.fBEHdq, database: _modDef4499["8sBs86"], experimental: _modDef4499["0Pe9uw"] };
+const createStyles = fn(5398);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

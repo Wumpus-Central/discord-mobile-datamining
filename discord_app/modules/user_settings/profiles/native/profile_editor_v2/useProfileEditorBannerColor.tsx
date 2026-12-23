@@ -1,7 +1,7 @@
-// === Module 17056: useProfileEditorBannerColor ===
+// === Module 17058: useProfileEditorBannerColor ===
 
-// Module 17056 (useProfileEditorBannerColor)
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+// Module 17058 (useProfileEditorBannerColor)
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 
 const require = globalThis.__r;
 
@@ -33,7 +33,7 @@ export default function useProfileEditorBannerColor(id, displayProfile, arg2) {
   const userProfileBannerBackgroundColor = require("profile_customization/ProfileCustomizationUtils").useUserProfileBannerBackgroundColor(obj5);
   const obj6 = { bannerColor: null, automaticColor: null, pendingAvatarSrc: null };
   const obj4 = require("profile_customization/ProfileCustomizationUtils");
-  obj6.bannerColor = tmp(9080).getUserProfileBannerColor({ displayProfile, pendingAccentColor, pendingThemeColors, automaticColor: userProfileBannerBackgroundColor });
+  obj6.bannerColor = tmp(9082).getUserProfileBannerColor({ displayProfile, pendingAccentColor, pendingThemeColors, automaticColor: userProfileBannerBackgroundColor });
   obj6.automaticColor = userProfileBannerBackgroundColor;
   obj6.pendingAvatarSrc = pendingAvatarSrc;
   return obj6;

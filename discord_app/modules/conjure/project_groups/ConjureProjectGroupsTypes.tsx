@@ -1,6 +1,6 @@
-// === Module 15042: ConjureProjectGroupsTypes ===
+// === Module 15044: ConjureProjectGroupsTypes ===
 
-// Module 15042 (ConjureProjectGroupsTypes)
+// Module 15044 (ConjureProjectGroupsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/project_groups/ConjureProjectGroupsTypes.tsx");

@@ -1,7 +1,7 @@
-// === Module 18345: DevToolsGuildPowerupsConstants ===
+// === Module 18347: DevToolsGuildPowerupsConstants ===
 
-// Module 18345 (DevToolsGuildPowerupsConstants)
-import dismissible_content from "dismissible_content" /* 5232 */;
+// Module 18347 (DevToolsGuildPowerupsConstants)
+import dismissible_content from "dismissible_content" /* 5234 */;
 import size from "module_2" /* 2 */;
 
 const items = [dismissible_content.DismissibleContent.GUILD_POWERUP_PERKS_COACHMARK, dismissible_content.DismissibleContent.GUILD_POWERUPS_OVERVIEW_SIDEBAR_COACHMARK, dismissible_content.DismissibleContent.GUILD_POWERUP_NOTIFICATION, dismissible_content.DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_COACHMARK, dismissible_content.DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE];

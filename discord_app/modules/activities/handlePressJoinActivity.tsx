@@ -1,18 +1,18 @@
-// === Module 14725: handlePressJoinActivity ===
+// === Module 14727: handlePressJoinActivity ===
 
-// Module 14725 (handlePressJoinActivity)
+// Module 14727 (handlePressJoinActivity)
 import util from "util" /* 1114 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14661 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14722 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14663 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14724 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;
 function handlePressJoinActivity(arg0) {

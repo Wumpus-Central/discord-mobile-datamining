@@ -1,12 +1,12 @@
-// === Module 11328: ConjureProgressCard ===
+// === Module 11330: ConjureProgressCard ===
 
-// Module 11328 (ConjureProgressCard)
+// Module 11330 (ConjureProgressCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import CircleXIcon from "CircleXIcon" /* 7143 */;
-import ActionSheetContextDefault from "ActionSheetContext" /* 7819 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7848 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11298 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import CircleXIcon from "CircleXIcon" /* 7145 */;
+import ActionSheetContextDefault from "ActionSheetContext" /* 7821 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11300 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { card: { gap: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 }, header: null, heading: null, steps: null, stepRow: null, stepIcon: null, pendingDot: null, stepText: null };
 let obj3 = { gap: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 };
 obj2.header = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 };
@@ -51,7 +51,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result = null;
   if (null != context) {
     let obj4 = { onPress: context.close };
-    tmp6Result = closure_6(tmp7(7875).ActionSheetCloseButton, obj4);
+    tmp6Result = closure_6(tmp7(7877).ActionSheetCloseButton, obj4);
   }
   items[2] = tmp6Result;
   obj2.children = items;
@@ -110,7 +110,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp6Result2 = closure_6(tmp7(5923).Text, obj6);
+    tmp6Result2 = closure_6(tmp7(5925).Text, obj6);
   }
   items2[2] = tmp6Result2;
   obj.children = items2;

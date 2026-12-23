@@ -1,8 +1,8 @@
-// === Module 5736: NetworkQuality ===
+// === Module 5738: NetworkQuality ===
 
-// Module 5736 (NetworkQuality)
-import TimeUtils from "TimeUtils" /* 5604 */;
-import NetworkStore from "NetworkStore" /* 5737 */;
+// Module 5738 (NetworkQuality)
+import TimeUtils from "TimeUtils" /* 5606 */;
+import NetworkStore from "NetworkStore" /* 5739 */;
 
 require = fn;
 const Constants = fn(1071);

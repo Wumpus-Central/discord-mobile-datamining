@@ -1,6 +1,6 @@
-// === Module 6914: MarkupHeadingRule ===
+// === Module 6916: MarkupHeadingRule ===
 
-// Module 6914 (MarkupHeadingRule)
+// Module 6916 (MarkupHeadingRule)
 import _mod2077 from "module_2077" /* 2077 */;
 
 const _modDef2077 = _mod2077;

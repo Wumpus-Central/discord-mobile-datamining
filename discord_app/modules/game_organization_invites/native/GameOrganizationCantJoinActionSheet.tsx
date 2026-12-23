@@ -1,20 +1,20 @@
-// === Module 12773: GameOrganizationCantJoinActionSheet ===
+// === Module 12775: GameOrganizationCantJoinActionSheet ===
 
-// Module 12773 (GameOrganizationCantJoinActionSheet)
+// Module 12775 (GameOrganizationCantJoinActionSheet)
 import _modDef2769 from "module_2769" /* 2769 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import transitionToGuild from "transitionToGuild" /* 9202 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12774 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12775 */;
-import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12776 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12776 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12777 */;
+import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12778 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 require = fn;
 function hideSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(hasOwnProperty);
 }
-const GameOrganizationInviteConstants = fn(12009);
+const GameOrganizationInviteConstants = fn(12011);
 ({ GAME_ORGANIZATION_CANT_JOIN_ACTION_SHEET_KEY: hasOwnProperty, GameOrganizationCantJoinReasons: closure_6, GameOrganizationInviteJoinImpressionSteps: metroImportDefault } = GameOrganizationInviteConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -61,7 +61,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     } else {
       lXyJMS = _modDef2769["IIR/NZ"];
     }
-    const obj3 = { header: jsx(tmp12(7815).BottomSheetTitleHeader, { title: null }), title: null, description: null, actions: null };
+    const obj3 = { header: jsx(tmp12(7817).BottomSheetTitleHeader, { title: null }), title: null, description: null, actions: null };
     const intl = tmp12(1114).intl;
     const obj4 = { displayNoun };
     obj3.title = intl.formatToPlainString(_modDef2769.DinVUQ, obj4);
@@ -80,8 +80,8 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
       obj7.text = intl3.string(tmp12(1114).t.cpT0Cq);
       obj7.onPress = hideSheet;
     }
-    obj3.actions = jsx(tmp12(5937).Button, obj7);
-    return jsx(tmp12(11002).PromoSheet, { header: jsx(tmp12(7815).BottomSheetTitleHeader, { title: null }), title: null, description: null, actions: null });
+    obj3.actions = jsx(tmp12(5939).Button, obj7);
+    return jsx(tmp12(11004).PromoSheet, { header: jsx(tmp12(7817).BottomSheetTitleHeader, { title: null }), title: null, description: null, actions: null });
   }
   let obj2 = guildId(504);
 };

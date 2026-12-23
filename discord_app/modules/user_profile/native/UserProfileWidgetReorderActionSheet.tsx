@@ -1,18 +1,18 @@
-// === Module 17082: UserProfileWidgetReorderActionSheet ===
+// === Module 17084: UserProfileWidgetReorderActionSheet ===
 
-// Module 17082 (UserProfileWidgetReorderActionSheet)
+// Module 17084 (UserProfileWidgetReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7886 */;
-import WidgetUtils from "WidgetUtils" /* 11027 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11084 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15395 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15404 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15415 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15423 */;
-import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 15454 */;
-import UserProfileApplicationWidgetIconDefault from "UserProfileApplicationWidgetIcon" /* 15462 */;
-import BoardWidgetUtils from "BoardWidgetUtils" /* 15467 */;
+import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7888 */;
+import WidgetUtils from "WidgetUtils" /* 11029 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11086 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15397 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15406 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15417 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15425 */;
+import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 15456 */;
+import UserProfileApplicationWidgetIconDefault from "UserProfileApplicationWidgetIcon" /* 15464 */;
+import BoardWidgetUtils from "BoardWidgetUtils" /* 15469 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -27,14 +27,14 @@ function CompactGameWidgetContent(userId) {
   let memo = noop.useMemo(() => WidgetUtils.getUniqueWidgetGames(widget), items);
   if (0 === memo.length) {
     const obj2 = { widgetType: widget.type };
-    let tmp10 = closure_7(widget(15433), obj2);
+    let tmp10 = closure_7(widget(15435), obj2);
   } else {
     tmp10 = null;
     if (userId.isMeasured) {
       let tmp3 = widget;
       let obj = dependencyMap;
       if (widgetShowsGameDetails(widget.type)) {
-        tmp3 = tmp3(15402);
+        tmp3 = tmp3(15404);
         obj = { userId, game: null, coverWidth: null, compact: true, disableInteraction: true };
         memo = memo[0];
         obj.game = memo;
@@ -50,8 +50,8 @@ function CompactGameWidgetContent(userId) {
                 },
           disableInteraction: true
         };
-        tmp2Result = closure_7(tmp3(15436), obj3);
-        const tmp3Result = tmp3(15436);
+        tmp2Result = closure_7(tmp3(15438), obj3);
+        const tmp3Result = tmp3(15438);
       }
     }
   }
@@ -73,7 +73,7 @@ function CompactGameWidget(userId) {
 function CompactApplicationWidget(widget) {
   widget = widget.widget;
   let locale;
-  const getOrFetchApplication = locale(7838).useGetOrFetchApplication(widget.applicationId);
+  const getOrFetchApplication = locale(7840).useGetOrFetchApplication(widget.applicationId);
   const tmp5 = useApplicationWidgetLayoutRendererPropsDefault(widget.userId, widget.applicationId);
   locale = tmp5.locale;
   [][0] = locale;
@@ -85,15 +85,15 @@ function CompactApplicationWidget(widget) {
     const obj3 = { application: getOrFetchApplication };
     obj2.leadingIcon = closure_7(UserProfileApplicationWidgetIconDefault, obj3);
     const tmp11 = closure_7(UserProfileCardTitleDefault, obj2);
-    const tmp12 = surfaceConfigs[tmp(undefined, 11083).ApplicationWidgetConfigSurface.WIDGET_TOP];
+    const tmp12 = surfaceConfigs[tmp(undefined, 11085).ApplicationWidgetConfigSurface.WIDGET_TOP];
     const tmp4Result = UserProfileCardTitleDefault;
     let layout;
     if (tmp12 != null) {
       layout = tmp12.layout;
     }
     const obj4 = { layoutName: layout, header: tmp11, topConfig: tmp12, resolveFieldValue: null, numberFormat: null, compact: true, disableInteraction: true };
-    const tmpResult = tmp(15441);
-    obj4.resolveFieldValue = tmp(11084).bindResolveFieldValue(resolutionContext);
+    const tmpResult = tmp(15443);
+    obj4.resolveFieldValue = tmp(11086).bindResolveFieldValue(resolutionContext);
     obj4.numberFormat = tmp6;
     let renderTopLayoutResult = tmpResult.renderTopLayout(obj4);
     if (renderTopLayoutResult == null) {
@@ -101,7 +101,7 @@ function CompactApplicationWidget(widget) {
     }
     return renderTopLayoutResult;
   }
-  const obj = locale(7838);
+  const obj = locale(7840);
 }
 function getWidgetMovedAnnouncement(from, to) {
   const intl = util.intl;
@@ -199,10 +199,10 @@ function ManaDragAndDropWidgetReorderActionSheet(currentUserId) {
   return closure_8(tmp3, obj);
 }
 const View = fn(17).View;
-const widgetShowsGameDetails = fn(8026).widgetShowsGameDetails;
+const widgetShowsGameDetails = fn(8028).widgetShowsGameDetails;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { gameWidget: { gap: nativeDefault.space.PX_12 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_13 = noop.memo(function CompactWidgetRenderer(arg0) {
@@ -224,9 +224,9 @@ export default function UserProfileWidgetReorderActionSheet(returnFocusRef) {
   items = [AuthenticationStore];
   const currentUserId = widgets(504).useStateFromStores(items, () => id.getId());
   const obj = widgets(504);
-  widgets = widgets(15466).useBoardWidgets(currentUserId);
+  widgets = widgets(15468).useBoardWidgets(currentUserId);
   const items1 = [widgets];
   const widgetKeys = noop.useMemo(() => widgets.map((getUniqueKey) => getUniqueKey.getUniqueKey()), items1);
-  const obj2 = widgets(15466);
-  return closure_7(widgets(15429).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet") ? ManaDragAndDropWidgetReorderActionSheet : CustomDragAndDropWidgetReorderActionSheet, { currentUserId, widgets, widgetKeys, returnFocusRef: returnFocusRef.returnFocusRef });
+  const obj2 = widgets(15468);
+  return closure_7(widgets(15431).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet") ? ManaDragAndDropWidgetReorderActionSheet : CustomDragAndDropWidgetReorderActionSheet, { currentUserId, widgets, widgetKeys, returnFocusRef: returnFocusRef.returnFocusRef });
 };

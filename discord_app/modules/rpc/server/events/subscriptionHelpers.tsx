@@ -1,21 +1,21 @@
-// === Module 16904: subscriptionHelpers ===
+// === Module 16906: subscriptionHelpers ===
 
-// Module 16904 (subscriptionHelpers)
-import getSocketFrameDefault from "getSocketFrame" /* 7952 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9940 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10157 */;
-import useThermalState from "useThermalState" /* 16850 */;
-import ThermalStates from "ThermalStates" /* 16851 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16852 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15539 */;
-import QuestStore from "QuestStore" /* 9893 */;
+// Module 16906 (subscriptionHelpers)
+import getSocketFrameDefault from "getSocketFrame" /* 7954 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9942 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10159 */;
+import useThermalState from "useThermalState" /* 16852 */;
+import ThermalStates from "ThermalStates" /* 16853 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16854 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15541 */;
+import QuestStore from "QuestStore" /* 9895 */;
 
 require = fn;
 const RPCEvents = fn(1071).RPCEvents;
 const ActivityScreenOrientation = fn(2153).ActivityScreenOrientation;
-const FrameLayoutModes = fn(5578).FrameLayoutModes;
-const ActivityLayoutMode = fn(11192).ActivityLayoutMode;
+const FrameLayoutModes = fn(5580).FrameLayoutModes;
+const ActivityLayoutMode = fn(11194).ActivityLayoutMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/server/events/subscriptionHelpers.tsx");
 

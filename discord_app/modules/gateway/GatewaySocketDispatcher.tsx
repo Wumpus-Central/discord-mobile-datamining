@@ -1,16 +1,16 @@
-// === Module 16016: GatewaySocketDispatcher ===
+// === Module 16018: GatewaySocketDispatcher ===
 
-// Module 16016 (GatewaySocketDispatcher)
+// Module 16018 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
-import TimeUtils from "TimeUtils" /* 5604 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 16020 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16021 */;
-import ConnectionStateDefault from "ConnectionState" /* 16022 */;
-import ActionBatcherDefault from "ActionBatcher" /* 16023 */;
+import TimeUtils from "TimeUtils" /* 5606 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 16022 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16023 */;
+import ConnectionStateDefault from "ConnectionState" /* 16024 */;
+import ActionBatcherDefault from "ActionBatcher" /* 16025 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-let closure_4 = fn(16017).DISPATCHER_IDEAL_TIME_LIMIT_MS;
+let closure_4 = fn(16019).DISPATCHER_IDEAL_TIME_LIMIT_MS;
 let closure_5 = new LoggerDefault("GatewaySocket");
 const set = new Set(["INITIAL_GUILD", "READY"]);
 const set1 = new Set(["READY", "INITIAL_GUILD", "VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
@@ -294,7 +294,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
       }
       if (closure_5.length > 0) {
         let telemetry = self.scheduler.telemetry;
-        telemetry.measure(tmp21(16020).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
+        telemetry.measure(tmp21(16022).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
         const queue = self.queue;
         const unshift = queue.unshift;
         items = [];

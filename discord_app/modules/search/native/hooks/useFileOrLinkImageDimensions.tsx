@@ -1,9 +1,9 @@
-// === Module 20021: useFileOrLinkImageDimensions ===
+// === Module 20023: useFileOrLinkImageDimensions ===
 
-// Module 20021 (useFileOrLinkImageDimensions)
+// Module 20023 (useFileOrLinkImageDimensions)
 import noop from "module_19" /* 19 */;
 
-const SearchConstants = fn(9302);
+const SearchConstants = fn(9304);
 ({ FILES_OR_LINKS_GAP_WIDTH: closure_1, FILES_OR_LINKS_NUM_COLUMNS: c2, FILE_OR_LINK_IMAGE_RATIO: c3, SEARCH_LIST_HORIZONTAL_PADDING: closure_4 } = SearchConstants);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useFileOrLinkImageDimensions.tsx");

@@ -1,20 +1,20 @@
-// === Module 20437: FramePanelFocusedView ===
+// === Module 20440: FramePanelFocusedView ===
 
-// Module 20437 (FramePanelFocusedView)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12839 */;
-import FrameStackLevel from "FrameStackLevel" /* 12843 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19906 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20418 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20434 */;
-import FramePanelHeaderDefault from "FramePanelHeader" /* 20438 */;
+// Module 20440 (FramePanelFocusedView)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12841 */;
+import FrameStackLevel from "FrameStackLevel" /* 12845 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19908 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20421 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20437 */;
+import FramePanelHeaderDefault from "FramePanelHeader" /* 20441 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelConstants = fn(5580);
+const ActivityPanelConstants = fn(5582);
 ({ ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: metroImportDefault, ActivityPanelModes: closure_8, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: closure_9 } = ActivityPanelConstants);
 const jsx = fn(21).jsx;
 let size = fn(2);

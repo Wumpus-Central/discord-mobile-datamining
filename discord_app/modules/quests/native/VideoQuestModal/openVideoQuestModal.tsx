@@ -1,9 +1,9 @@
-// === Module 17702: openVideoQuestModal ===
+// === Module 17704: openVideoQuestModal ===
 
-// Module 17702 (openVideoQuestModal)
+// Module 17704 (openVideoQuestModal)
 import v1All from "v1" /* 1273 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10097 */;
-import QuestStore from "QuestStore" /* 9893 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10099 */;
+import QuestStore from "QuestStore" /* 9895 */;
 
 require = fn;
 const size = fn(2);
@@ -23,12 +23,12 @@ export default function openVideoQuestModal(questId) {
       }
     }
     if (null == completedAt) {
-      sourceQuestContent(17693)();
+      sourceQuestContent(17695)();
     }
   }
   const v4Result = v1All.v4();
   importAll = v4Result;
-  const obj3 = sourceQuestContent(5971);
+  const obj3 = sourceQuestContent(5973);
   const obj4 = {
     questId,
     questContentPosition,
@@ -39,6 +39,6 @@ export default function openVideoQuestModal(questId) {
     },
     sourceQuestContent
   };
-  const tmp8 = questId(2128)(17703, dependencyMap.paths);
-  return obj3.pushLazy(tmp8, obj4, questId(10097).getVideoQuestModalKey(questId));
+  const tmp8 = questId(2128)(17705, dependencyMap.paths);
+  return obj3.pushLazy(tmp8, obj4, questId(10099).getVideoQuestModalKey(questId));
 };

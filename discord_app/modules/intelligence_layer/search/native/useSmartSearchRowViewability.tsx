@@ -1,8 +1,8 @@
-// === Module 19982: useSmartSearchRowViewability ===
+// === Module 19984: useSmartSearchRowViewability ===
 
-// Module 19982 (useSmartSearchRowViewability)
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12406 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12413 */;
+// Module 19984 (useSmartSearchRowViewability)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12408 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12415 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 
@@ -13,7 +13,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx");
 
 export function useSmartSearchRowViewability() {
-  const tmp = stateFromStores(19929)();
+  const tmp = stateFromStores(19931)();
   _require = tmp;
   items = [tmp];
   const effect = noop.useEffect(() => {
@@ -29,6 +29,6 @@ export function useSmartSearchRowViewability() {
     SmartSearchAnalyticsManagerDefault.setIsAppActive(stateFromStores, SearchSessionAnalyticsManagerDefault);
   }, items2);
   const effect2 = noop.useEffect(() => () => {
-    stateFromStores(12413).setIsRowViewable(false, stateFromStores(12406));
+    stateFromStores(12415).setIsRowViewable(false, stateFromStores(12408));
   }, []);
 }

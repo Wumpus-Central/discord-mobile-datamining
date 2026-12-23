@@ -1,6 +1,6 @@
-// === Module 18981: ? ===
+// === Module 18983: ? ===
 
-// Module 18981
+// Module 18983
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_role_subscriptions/premium_role_unavailable-2x.png.js");

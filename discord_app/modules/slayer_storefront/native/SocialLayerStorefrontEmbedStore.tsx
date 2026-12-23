@@ -1,15 +1,15 @@
-// === Module 12346: SocialLayerStorefrontEmbedStore ===
+// === Module 12348: SocialLayerStorefrontEmbedStore ===
 
-// Module 12346 (SocialLayerStorefrontEmbedStore)
+// Module 12348 (SocialLayerStorefrontEmbedStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12347 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12349 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
-import WishlistStore from "WishlistStore" /* 8984 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
+import WishlistStore from "WishlistStore" /* 8986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6792 */;
+import SKUStore from "SKUStore" /* 6794 */;
 
 require = fn;
 function computePrice(arg0) {

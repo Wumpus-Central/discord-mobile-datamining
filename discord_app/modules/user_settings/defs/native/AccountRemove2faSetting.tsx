@@ -1,10 +1,10 @@
-// === Module 17263: AccountRemove2faSetting ===
+// === Module 17265: AccountRemove2faSetting ===
 
-// Module 17263 (AccountRemove2faSetting)
+// Module 17265 (AccountRemove2faSetting)
 import util from "util" /* 1114 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import account_MFAUtils from "account/MFAUtils" /* 17264 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 17265 */;
+import account_MFAUtils from "account/MFAUtils" /* 17266 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 17267 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -172,13 +172,13 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let obj3 = module_560.create(() => ({ isCheckingLastFactor: false }));
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["D+aE7g"]);
   },
-  parent: fn(8656).MobileUserSettings.ACCOUNT,
+  parent: fn(8658).MobileUserSettings.ACCOUNT,
   onPress: function remove2FA() {
     const self = this;
     const apply = closure_7.apply;
@@ -200,8 +200,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(17264).use2FARemoveDisableReason,
-  usePredicate: fn(17176).useIsTOTPEnabled
+  useDescription: fn(17266).use2FARemoveDisableReason,
+  usePredicate: fn(17178).useIsTOTPEnabled
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

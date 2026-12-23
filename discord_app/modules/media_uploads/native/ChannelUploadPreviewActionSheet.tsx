@@ -1,14 +1,14 @@
-// === Module 11910: ChannelUploadPreviewActionSheet ===
+// === Module 11912: ChannelUploadPreviewActionSheet ===
 
-// Module 11910 (ChannelUploadPreviewActionSheet)
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10179 */;
-import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11948 */;
+// Module 11912 (ChannelUploadPreviewActionSheet)
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10181 */;
+import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11950 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
 
 require = fn;
-const DraftType = fn(8447).DraftType;
+const DraftType = fn(8449).DraftType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_uploads/native/ChannelUploadPreviewActionSheet.tsx");

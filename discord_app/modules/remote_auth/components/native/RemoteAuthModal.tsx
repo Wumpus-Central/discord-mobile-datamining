@@ -1,6 +1,6 @@
-// === Module 15675: RemoteAuthModal ===
+// === Module 15677: RemoteAuthModal ===
 
-// Module 15675 (RemoteAuthModal)
+// Module 15677 (RemoteAuthModal)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,17 +8,17 @@ import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import ButtonGroup from "ButtonGroup" /* 6255 */;
-import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6857 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14198 */;
-import _modDef15674 from "module_15674" /* 15674 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15676 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15680 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import ButtonGroup from "ButtonGroup" /* 6257 */;
+import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6859 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14200 */;
+import _modDef15676 from "module_15676" /* 15676 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15678 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15682 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -183,7 +183,7 @@ const View = fn(17).View;
 const Endpoints = fn(1071).Endpoints;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { background: { width: "100%", height: "100%" }, container: { flex: 1, alignItems: "stretch", alignContent: "center" }, logo: { position: "absolute", top: 16, alignSelf: "center", width: 32, height: 32 }, mainImage: { marginTop: 16, marginBottom: 32 }, warningCaption: { fontSize: 16, lineHeight: 20, color: nativeDefault.unsafe_rawColors.RED_400, textAlign: "center", marginTop: 8, marginBottom: 32 }, caption: { lineHeight: 20, textAlign: "center", marginTop: 8, marginBottom: 32 }, mainCard: null, step: null, buttonGroup: null, loadingContainer: null };
 let obj3 = { fontSize: 16, lineHeight: 20, color: nativeDefault.unsafe_rawColors.RED_400, textAlign: "center", marginTop: 8, marginBottom: 32 };
 obj2.mainCard = { display: "flex", flexDirection: "column", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: "auto", marginBottom: "auto", marginLeft: 16, marginRight: 16, borderRadius: nativeDefault.radii.sm, padding: 16, shadowColor: nativeDefault.colors.BLACK, shadowOpacity: 0.16, shadowRadius: 2, shadowOffset: { height: 2, width: 0 } };
@@ -202,7 +202,7 @@ export default function RemoteAuth(arg0) {
   const obj2 = { style: null, source: null };
   const items1 = [tmp.logo, { marginTop: useSafeAreaInsetsDefault().top }];
   obj2.style = items1;
-  obj2.source = _modDef15674;
+  obj2.source = _modDef15676;
   items[1] = metroImportDefault(FastImageDefault, obj2);
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { skipEntering: true, children: null };

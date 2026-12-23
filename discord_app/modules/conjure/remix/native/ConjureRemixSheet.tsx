@@ -1,16 +1,16 @@
-// === Module 11016: ConjureRemixSheet ===
+// === Module 11018: ConjureRemixSheet ===
 
-// Module 11016 (ConjureRemixSheet)
+// Module 11018 (ConjureRemixSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import AppsIcon from "AppsIcon" /* 6994 */;
-import TableRowIcon from "TableRowIcon" /* 7032 */;
-import ConjureRemix from "ConjureRemix" /* 11018 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11021 */;
-import openConjureDestination from "openConjureDestination" /* 11024 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11327 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import AppsIcon from "AppsIcon" /* 6996 */;
+import TableRowIcon from "TableRowIcon" /* 7034 */;
+import ConjureRemix from "ConjureRemix" /* 11020 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11023 */;
+import openConjureDestination from "openConjureDestination" /* 11026 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11329 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const ConjureRemixSheet = "ConjureRemixSheet";
 const ConjureRemixServerSheet = "ConjureRemixServerSheet";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = { list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerBody: null, permissions: null, permissionsScreen: null, progressScreen: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
@@ -129,12 +129,12 @@ export default function ConjureRemixSheet(project) {
   closure_14 = tmp25;
   phase = tmp25.phase;
   const intl = tmp12(tmp2[16]).intl;
-  const stringResult = intl.string(require("module_4497")["maL0+X"]);
+  const stringResult = intl.string(require("module_4499")["maL0+X"]);
   c16 = stringResult;
   const intl2 = tmp12(tmp2[16]).intl;
   stringResult1 = intl2.string(tmp(tmp2[17])["0Vceid"]);
   const intl3 = tmp12(tmp2[16]).intl;
-  const stringResult2 = intl3.string(require("module_4497")["pgbZu+"]);
+  const stringResult2 = intl3.string(require("module_4499")["pgbZu+"]);
   id = undefined;
   if (destinationGuild != null) {
     id = destinationGuild.id;

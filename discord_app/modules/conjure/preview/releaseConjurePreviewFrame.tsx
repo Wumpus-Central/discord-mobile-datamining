@@ -1,9 +1,9 @@
-// === Module 8019: releaseConjurePreviewFrame ===
+// === Module 8021: releaseConjurePreviewFrame ===
 
-// Module 8019 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8020 */;
-import leaveFrame from "leaveFrame" /* 8021 */;
+// Module 8021 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8000 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8022 */;
+import leaveFrame from "leaveFrame" /* 8023 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
 require = fn;

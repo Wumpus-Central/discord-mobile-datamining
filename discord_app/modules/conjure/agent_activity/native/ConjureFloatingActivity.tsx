@@ -1,10 +1,10 @@
-// === Module 19801: ConjureFloatingActivity ===
+// === Module 19803: ConjureFloatingActivity ===
 
-// Module 19801 (ConjureFloatingActivity)
+// Module 19803 (ConjureFloatingActivity)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import timing_timing from "timing/timing" /* 5949 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import timing_timing from "timing/timing" /* 5951 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj2 = { root: null, pill: null, pillMain: null, checklistButton: null, panel: null, label: null };
 const rect = { position: "absolute", left: nativeDefault.space.PX_16, right: nativeDefault.space.PX_16, alignItems: "center" };
 obj2.root = rect;
@@ -76,7 +76,7 @@ export default function ConjureFloatingActivity(agents) {
     if (null != todos) {
       const obj5 = { style: tmp.panel, children: null };
       const obj6 = { todos, agents: agents.agents, live: todosLive, announceProgress: false };
-      obj5.children = closure_6(tmp13(19736), obj6);
+      obj5.children = closure_6(tmp13(19738), obj6);
       tmp14 = closure_6(View, obj5);
     }
   }
@@ -87,7 +87,7 @@ export default function ConjureFloatingActivity(agents) {
   if (spokenLine == null) {
     spokenLine = line;
   }
-  obj8.accessibilityLabel = intl.formatToPlainString(_modDef4497.xuQfOT, { activity: spokenLine });
+  obj8.accessibilityLabel = intl.formatToPlainString(_modDef4499.xuQfOT, { activity: spokenLine });
   obj8.onPress = onJumpToActivity;
   const tmp9 = _slicedToArray(noop.useState(false), 2);
   const items5 = [closure_6(require("MagicWandIcon").MagicWandIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
@@ -98,11 +98,11 @@ export default function ConjureFloatingActivity(agents) {
   let tmp18Result = null;
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: null };
-    const obj12 = { variant: "default", size: "sm", icon: tmp13(6816), pressed: tmp10, accessibilityLabel: null, onPress: null };
+    const obj12 = { variant: "default", size: "sm", icon: tmp13(6818), pressed: tmp10, accessibilityLabel: null, onPress: null };
     const intl2 = tmp2(1114).intl;
-    obj12.accessibilityLabel = intl2.string(tmp13(4497).Qp2isI);
+    obj12.accessibilityLabel = intl2.string(tmp13(4499).Qp2isI);
     obj12.onPress = callback;
-    obj11.children = closure_6(tmp2(15965).ToggleIconButton, obj12);
+    obj11.children = closure_6(tmp2(15967).ToggleIconButton, obj12);
     tmp18Result = closure_6(View, obj11);
   }
   items6[1] = tmp18Result;

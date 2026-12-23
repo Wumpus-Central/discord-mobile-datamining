@@ -1,17 +1,17 @@
-// === Module 19446: GuildRoleSubscriptionPurchaseCard ===
+// === Module 19448: GuildRoleSubscriptionPurchaseCard ===
 
-// Module 19446 (GuildRoleSubscriptionPurchaseCard)
+// Module 19448 (GuildRoleSubscriptionPurchaseCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import BottomSheetModal from "BottomSheetModal" /* 7159 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17843 */;
-import Elements from "Elements" /* 19441 */;
-import SubscribeButtonDefault from "SubscribeButton" /* 19447 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17835 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17845 */;
+import Elements from "Elements" /* 19443 */;
+import SubscribeButtonDefault from "SubscribeButton" /* 19449 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, flex: 1 }, header: { padding: 16, paddingBottom: 24 }, content: null, headerText: null, headerDot: null, seperator: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, flex: 1 };
 obj2.content = { padding: 16, paddingTop: 24, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };

@@ -1,6 +1,6 @@
-// === Module 12017: isGameOrganizationFull ===
+// === Module 12019: isGameOrganizationFull ===
 
-// Module 12017 (isGameOrganizationFull)
+// Module 12019 (isGameOrganizationFull)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/isGameOrganizationFull.tsx");

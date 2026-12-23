@@ -1,14 +1,14 @@
-// === Module 16293: GroupAvatar ===
+// === Module 16295: GroupAvatar ===
 
-// Module 16293 (GroupAvatar)
+// Module 16295 (GroupAvatar)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import shared from "shared" /* 5403 */;
-import SemanticColorContext from "SemanticColorContext" /* 5529 */;
-import Text_Text from "Text/Text" /* 5923 */;
+import shared from "shared" /* 5405 */;
+import SemanticColorContext from "SemanticColorContext" /* 5531 */;
+import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const require = globalThis.__r;
 
@@ -290,7 +290,7 @@ let c9 = 38;
 let c10 = "footnote/semibold";
 let closure_11 = { damping: 30, stiffness: 400 };
 let closure_12 = { damping: 30, stiffness: 400 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles(() => {
   const obj = { groupContainer: { position: "relative" }, tileLayoutDirection: { direction: "ltr" }, shadowContainer: { borderRadius: nativeDefault.radii.sm }, shadowContainerBackground: {}, shadowContainerBackgroundLight: { opacity: 0.4 }, shadowContainerBackgroundDark: { opacity: 0.15 }, gradientContainer: null, gradientDimOverlay: null, gradientImageBorder: null, avatarContainer: null, avatar: null, avatarWrapper: null, overflowCount: null, tileBackgroundLight: null, tileBorder: null, tileSize: null, avatarRing: null, avatarRingDark: null, avatarRingLight: null, countBackgroundDark: null, countBackgroundLight: null, countAboveAvatars: null };
   const size = { width: nativeDefault.modules.mobile.GROUP_AVATAR_SIZE, height: nativeDefault.modules.mobile.GROUP_AVATAR_SIZE, overflow: "hidden", borderRadius: nativeDefault.radii.sm };

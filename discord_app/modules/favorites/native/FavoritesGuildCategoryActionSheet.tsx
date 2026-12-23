@@ -1,66 +1,66 @@
-// === Module 18842: FavoritesGuildCategoryActionSheet ===
+// === Module 18844: FavoritesGuildCategoryActionSheet ===
 
-// Module 18842 (FavoritesGuildCategoryActionSheet)
-import ToastUtils from "ToastUtils" /* 6113 */;
-import ClipboardUtils from "ClipboardUtils" /* 7866 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18843 */;
+// Module 18844 (FavoritesGuildCategoryActionSheet)
+import ToastUtils from "ToastUtils" /* 6115 */;
+import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18845 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5594 */;
+import FavoriteStore from "FavoriteStore" /* 5596 */;
 
 require = fn;
 function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
-  const tmp3 = onClose(14279)(category);
+  const tmp3 = onClose(14281)(category);
   dependencyMap = tmp3;
-  const DeveloperMode = category(5224).DeveloperMode;
+  const DeveloperMode = category(5226).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = { header: closure_5(category(7815).BottomSheetTitleHeader, { title: onClose(6020)(category, true) }), children: null };
+  let obj = { header: closure_5(category(7817).BottomSheetTitleHeader, { title: onClose(6022)(category, true) }), children: null };
   let tmp7Result = null;
   if (null != tmp3) {
     const obj2 = { hasIcons: true, children: null };
     const obj3 = { label: tmp3.label, icon: null, onPress: null };
-    const obj4 = { IconComponent: tmp4(10267).PlusLargeIcon };
-    obj3.icon = closure_5(tmp4(7876).ActionSheetRow.Icon, obj4);
+    const obj4 = { IconComponent: tmp4(10269).PlusLargeIcon };
+    obj3.icon = closure_5(tmp4(7878).ActionSheetRow.Icon, obj4);
     obj3.onPress = function onPress() {
       closure_2.perform();
       onClose();
     };
-    obj2.children = closure_5(tmp4(7876).ActionSheetRow, obj3);
-    tmp7Result = closure_5(tmp4(7876).ActionSheetRow.Group, obj2);
+    obj2.children = closure_5(tmp4(7878).ActionSheetRow, obj3);
+    tmp7Result = closure_5(tmp4(7878).ActionSheetRow.Group, obj2);
   }
   items = [tmp7Result, , ];
   const obj5 = { hasIcons: true, children: null };
   const obj6 = { label: null, icon: null, onPress: null };
   const intl = tmp4(1114).intl;
   obj6.label = intl.string(category(1114).t.zdPFs9);
-  const tmp2 = onClose(6020)(category, true);
-  obj6.icon = closure_5(category(7876).ActionSheetRow.Icon, { IconComponent: category(10943).SettingsIcon });
+  const tmp2 = onClose(6022)(category, true);
+  obj6.icon = closure_5(category(7878).ActionSheetRow.Icon, { IconComponent: category(10945).SettingsIcon });
   obj6.onPress = function onPress() {
     openFavoritesGuildCategorySettingsModalDefault(category.id);
     onClose();
   };
-  obj5.children = closure_5(category(7876).ActionSheetRow, obj6);
-  items[1] = closure_5(category(7876).ActionSheetRow.Group, obj5);
+  obj5.children = closure_5(category(7878).ActionSheetRow, obj6);
+  items[1] = closure_5(category(7878).ActionSheetRow.Group, obj5);
   let tmp7Result2 = null;
   if (setting) {
     const obj8 = { hasIcons: true, children: null };
     const obj9 = { label: null, icon: null, onPress: null };
     const intl2 = tmp4(1114).intl;
     obj9.label = intl2.string(tmp4(1114).t["2visC6"]);
-    const obj10 = { IconComponent: tmp4(11905).IdIcon };
-    obj9.icon = closure_5(tmp4(7876).ActionSheetRow.Icon, obj10);
+    const obj10 = { IconComponent: tmp4(11907).IdIcon };
+    obj9.icon = closure_5(tmp4(7878).ActionSheetRow.Icon, obj10);
     obj9.onPress = function onPress() {
       ClipboardUtils.copy(category.id);
       ToastUtils.presentIdCopied();
       onClose();
     };
-    obj8.children = closure_5(tmp4(7876).ActionSheetRow, obj9);
-    tmp7Result2 = closure_5(tmp4(7876).ActionSheetRow.Group, obj8);
+    obj8.children = closure_5(tmp4(7878).ActionSheetRow, obj9);
+    tmp7Result2 = closure_5(tmp4(7878).ActionSheetRow.Group, obj8);
   }
   items[2] = tmp7Result2;
   obj.children = items;
-  return closure_6(category(7874).ActionSheet, obj);
+  return closure_6(category(7876).ActionSheet, obj);
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);

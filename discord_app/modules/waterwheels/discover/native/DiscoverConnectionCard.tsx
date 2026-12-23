@@ -1,21 +1,21 @@
-// === Module 19029: DiscoverConnectionCard ===
+// === Module 19031: DiscoverConnectionCard ===
 
-// Module 19029 (DiscoverConnectionCard)
+// Module 19031 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import LinkIcon from "LinkIcon" /* 6128 */;
-import PlatformsDefault from "Platforms" /* 7641 */;
-import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9705 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19030 */;
-import _mod19031 from "module_19031" /* 19031 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import LinkIcon from "LinkIcon" /* 6130 */;
+import PlatformsDefault from "Platforms" /* 7643 */;
+import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9707 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19032 */;
+import _mod19033 from "module_19033" /* 19033 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio, Platform, StyleSheet, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { shadow: null, section: null, card: null, art: null, gradient: null, gradientBackground: null, platforms: null, platform: null, playstation: null, steam: null, platformIcon: null, steamIcon: null, content: null, copy: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj2.shadow = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -130,7 +130,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod19031;
+  obj20.source = _mod19033;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);

@@ -1,18 +1,18 @@
-// === Module 11037: useConjurePatchNotesComposer ===
+// === Module 11039: useConjurePatchNotesComposer ===
 
-// Module 11037 (useConjurePatchNotesComposer)
-import ConjureUtils from "ConjureUtils" /* 7902 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 11038 */;
+// Module 11039 (useConjurePatchNotesComposer)
+import ConjureUtils from "ConjureUtils" /* 7904 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 11040 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_7 = fn(5327).GUILD_SELECTABLE_CHANNELS_KEY;
-const MessageSendLocation = fn(5401).MessageSendLocation;
+let closure_7 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
+const MessageSendLocation = fn(5403).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePatchNotesComposer.tsx");
 

@@ -1,7 +1,7 @@
-// === Module 9727: useDefaultVariantIndex ===
+// === Module 9729: useDefaultVariantIndex ===
 
-// Module 9727 (useDefaultVariantIndex)
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
+// Module 9729 (useDefaultVariantIndex)
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
 
 const require = globalThis.__r;
 

@@ -1,12 +1,12 @@
-// === Module 19608: ConjureClarification ===
+// === Module 19610: ConjureClarification ===
 
-// Module 19608 (ConjureClarification)
+// Module 19610 (ConjureClarification)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import conjureChatTurns from "conjureChatTurns" /* 7976 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import conjureChatTurns from "conjureChatTurns" /* 7978 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -49,15 +49,15 @@ const ChannelTypes = fn(1071).ChannelTypes;
 let closure_7 = { [ChannelTypes.GUILD_TEXT]: "text", [ChannelTypes.GUILD_VOICE]: "voice", [ChannelTypes.GUILD_CATEGORY]: "category", [ChannelTypes.GUILD_ANNOUNCEMENT]: "announcement", [ChannelTypes.GUILD_STAGE_VOICE]: "stage", [ChannelTypes.GUILD_FORUM]: "forum", [ChannelTypes.GUILD_MEDIA]: "media" };
 let closure_8 = { channel: "#", role: "@", user: "@", project: "", server: "" };
 let obj = { channel: null, role: null, user: null, project: null, server: null };
-let items = [_modDef4497["9+dfPT"], _modDef4497.pGSJqE];
+let items = [_modDef4499["9+dfPT"], _modDef4499.pGSJqE];
 obj.channel = items;
-let items1 = [_modDef4497["2VkCoD"], _modDef4497.c8YlX8];
+let items1 = [_modDef4499["2VkCoD"], _modDef4499.c8YlX8];
 obj.role = items1;
-let items2 = [_modDef4497.GZIAxl, _modDef4497["4bptbQ"]];
+let items2 = [_modDef4499.GZIAxl, _modDef4499["4bptbQ"]];
 obj.user = items2;
-const items3 = [_modDef4497.twlOb6, _modDef4497.twlOb6];
+const items3 = [_modDef4499.twlOb6, _modDef4499.twlOb6];
 obj.project = items3;
-const items4 = [_modDef4497.ZWXDeI, _modDef4497.ZWXDeI];
+const items4 = [_modDef4499.ZWXDeI, _modDef4499.ZWXDeI];
 obj.server = items4;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/clarification/ConjureClarification.tsx");
@@ -130,7 +130,7 @@ export function clarificationDraftPlaceholder(options) {
   if (tmp2) {
     tmp2 = null == options.input;
   }
-  const tmp4 = _modDef4497;
+  const tmp4 = _modDef4499;
   return intl.string(tmp2 ? tmp4.yLN1x6 : tmp4["tOC+tn"]);
 }
 export function isClarificationComplete(questions, arg1) {
@@ -332,7 +332,7 @@ export function uploadNoteAnswer(upload, multi, str) {
               if (tmp != str.attachment) {
                 const obj2 = { kind: "image", attachment: str.attachment, text: null };
                 const intl = util.intl;
-                obj2.text = intl.string(_modDef4497.wTsP5l);
+                obj2.text = intl.string(_modDef4499.wTsP5l);
                 tmp2 = obj2;
               } else {
                 const options = upload.options;
@@ -551,7 +551,7 @@ export function clarificationPickerPlaceholder(input, arg1, channel_filter) {
   if ("channel" === input) {
     if ("category" === channel_filter) {
       const intl2 = util.intl;
-      const tmp5 = _modDef4497;
+      const tmp5 = _modDef4499;
       intl2.string(arg1 ? tmp5.PGwenO : tmp5["8sgO6Y"]);
     }
   }

@@ -1,12 +1,12 @@
-// === Module 19587: useConjureInviteGuildId ===
+// === Module 19589: useConjureInviteGuildId ===
 
-// Module 19587 (useConjureInviteGuildId)
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+// Module 19589 (useConjureInviteGuildId)
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isProjectOwner = fn(5550).isProjectOwner;
+const isProjectOwner = fn(5552).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/collaborators/useConjureInviteGuildId.tsx");
 

@@ -1,15 +1,15 @@
-// === Module 18524: FeedBlock ===
+// === Module 18526: FeedBlock ===
 
-// Module 18524 (FeedBlock)
+// Module 18526 (FeedBlock)
 import initializeDefault from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9743 */;
-import uniqByDefault from "uniqBy" /* 16125 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9745 */;
+import uniqByDefault from "uniqBy" /* 16127 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
@@ -20,7 +20,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = [];
 let closure_12 = [];
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { feedContainer: { display: "flex", flexDirection: "column", height: "100%", gap: nativeDefault.space.PX_16 }, feedHeader: null, feedTitle: null, feedFooter: null, feedFooterImage: null, feedFooterOrbImage: null };
 let obj3 = { display: "flex", flexDirection: "column", height: "100%", gap: nativeDefault.space.PX_16 };
 obj2.feedHeader = { display: "flex", flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16 };
@@ -49,17 +49,17 @@ export default function _default(screen) {
   items = [memo];
   const stateFromStores = screen(504).useStateFromStores(items, () => screen(closure_2[10]).isThemeDark(memo.theme));
   let obj2 = screen(504);
-  const isInImprovedMobileShopLoading = screen(9759).useIsInImprovedMobileShopLoading();
-  const tmp5 = isInImprovedMobileShopLoading(18515)();
+  const isInImprovedMobileShopLoading = screen(9761).useIsInImprovedMobileShopLoading();
+  const tmp5 = isInImprovedMobileShopLoading(18517)();
   dependencyMap = tmp5;
-  let tmp6 = isInImprovedMobileShopLoading(18496)(feedBlock);
+  let tmp6 = isInImprovedMobileShopLoading(18498)(feedBlock);
   const shownSkuIds = tmp6.shownSkuIds;
   ({ resolvedSkuIds, isPersonalized } = tmp6);
   if (!isInImprovedMobileShopLoading) {
     resolvedSkuIds = closure_11;
   }
-  let obj3 = screen(9759);
-  collectiblesShopProducts = screen(9769).useCollectiblesShopProducts(resolvedSkuIds);
+  let obj3 = screen(9761);
+  collectiblesShopProducts = screen(9771).useCollectiblesShopProducts(resolvedSkuIds);
   const items1 = [isInImprovedMobileShopLoading, tmp5, shownSkuIds, resolvedSkuIds, collectiblesShopProducts];
   memo = shownSkuIds.useMemo(() => {
     if (isInImprovedMobileShopLoading) {
@@ -92,8 +92,8 @@ export default function _default(screen) {
     }
     return googleSkuIds;
   }, items3);
-  const tmpResult = screen(9769);
-  loadedGoogleSkuIds = isInImprovedMobileShopLoading(10325).useLoadedGoogleSkuIds(memo1);
+  const tmpResult = screen(9771);
+  loadedGoogleSkuIds = isInImprovedMobileShopLoading(10327).useLoadedGoogleSkuIds(memo1);
   const items4 = [isInImprovedMobileShopLoading, memo, loadedGoogleSkuIds];
   const memo2 = shownSkuIds.useMemo(() => {
     if (isInImprovedMobileShopLoading) {
@@ -107,16 +107,16 @@ export default function _default(screen) {
     }
     return found;
   }, items4);
-  const tmp4Result = isInImprovedMobileShopLoading(10325);
-  const tmpResult4 = screen(17603);
-  const filteredAndSortedProducts = tmpResult4.useFilteredAndSortedProducts({ products: memo2, maxProducts: screen(18496).MAX_FEED_PRODUCTS, screen });
-  let obj4 = { products: memo2, maxProducts: screen(18496).MAX_FEED_PRODUCTS, screen };
+  const tmp4Result = isInImprovedMobileShopLoading(10327);
+  const tmpResult4 = screen(17605);
+  const filteredAndSortedProducts = tmpResult4.useFilteredAndSortedProducts({ products: memo2, maxProducts: screen(18498).MAX_FEED_PRODUCTS, screen });
+  let obj4 = { products: memo2, maxProducts: screen(18498).MAX_FEED_PRODUCTS, screen };
   const items5 = [collectiblesShopProducts];
   const stateFromStores1 = screen(504).useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
   const tmpResult5 = screen(504);
-  analyticsLocations = isInImprovedMobileShopLoading(7832)(tmp4(7859).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
-  const tmp4Result3 = isInImprovedMobileShopLoading(7832);
-  closure_9 = screen(8938).useCollectiblesAnalyticsContext();
+  analyticsLocations = isInImprovedMobileShopLoading(7834)(tmp4(7861).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
+  const tmp4Result3 = isInImprovedMobileShopLoading(7834);
+  closure_9 = screen(8940).useCollectiblesAnalyticsContext();
   const intl = tmp(1114).intl;
   const string = intl.string;
   const t = tmp(1114).t;
@@ -129,7 +129,7 @@ export default function _default(screen) {
   const obj6 = { style: feedFooterOrbImage.feedContainer, children: null };
   const obj7 = { style: feedFooterOrbImage.feedHeader, children: null };
   const obj8 = { style: feedFooterOrbImage.feedTitle, children: null };
-  const items6 = [closure_9(screen(5923).Heading, { variant: "heading-lg/semibold", children: stringResult }), ];
+  const items6 = [closure_9(screen(5925).Heading, { variant: "heading-lg/semibold", children: stringResult }), ];
   if (isPersonalized) {
     const obj9 = {
       onPress() {
@@ -141,8 +141,8 @@ export default function _default(screen) {
     };
     const intl2 = tmp(1114).intl;
     obj9["aria-label"] = intl2.string(tmp(1114).t.hvVgAZ);
-    obj9.children = tmp17(tmp(6136).CircleInformationIcon, { size: "xs" });
-    isPersonalized = tmp17(tmp(7029).PressableOpacity, obj9);
+    obj9.children = tmp17(tmp(6138).CircleInformationIcon, { size: "xs" });
+    isPersonalized = tmp17(tmp(7031).PressableOpacity, obj9);
   }
   items6[1] = isPersonalized;
   obj8.children = items6;
@@ -181,23 +181,23 @@ export default function _default(screen) {
     };
     const intl3 = tmp(1114).intl;
     obj10.text = intl3.string(tmp(1114).t.xFcotU);
-    tmp17Result = tmp17(tmp(5937).Button, obj10);
+    tmp17Result = tmp17(tmp(5939).Button, obj10);
   }
   items7[1] = tmp17Result;
   obj7.children = items7;
   const items8 = [closure_10(resolvedSkuIds, obj7), , ];
   const obj11 = { products: filteredAndSortedProducts, loadingCardsNum: null, preferVCPrice: null, accessibilityLabel: null, disableBundleStaticBackground: null };
-  const tmpResult6 = screen(8938);
-  obj11.loadingCardsNum = screen(18496).MAX_FEED_PRODUCTS;
+  const tmpResult6 = screen(8940);
+  obj11.loadingCardsNum = screen(18498).MAX_FEED_PRODUCTS;
   obj11.preferVCPrice = preferVCPrice;
   obj11.accessibilityLabel = stringResult;
   obj11.disableBundleStaticBackground = disableBundleStaticBackground;
-  items8[1] = closure_9(isInImprovedMobileShopLoading(18519), obj11);
+  items8[1] = closure_9(isInImprovedMobileShopLoading(18521), obj11);
   const obj12 = { style: feedFooterOrbImage.feedFooter, children: null };
   const obj13 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: null };
   const intl4 = tmp(1114).intl;
   obj13.children = intl4.string(screen(1114).t.Yr70c4);
-  const items9 = [closure_9(screen(5923).Text, obj13), , ];
+  const items9 = [closure_9(screen(5925).Text, obj13), , ];
   const obj14 = {
     onPress: function handleFooterShopAllPress() {
       let sessionId;
@@ -230,23 +230,23 @@ export default function _default(screen) {
   };
   const intl5 = tmp(1114).intl;
   obj14.text = intl5.string(screen(1114).t.AfrvRD);
-  items9[1] = closure_9(screen(5937).Button, obj14);
+  items9[1] = closure_9(screen(5939).Button, obj14);
   if (screen === loadedGoogleSkuIds.ORBS) {
     obj = { source: null, enableAnimation: null, resizeMode: "contain", style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-    const obj15 = { uri: tmp4(stateFromStores1 ? 18526 : 18527) };
+    const obj15 = { uri: tmp4(stateFromStores1 ? 18528 : 18529) };
     obj.source = obj15;
     obj.enableAnimation = !stateFromStores1;
     feedFooterOrbImage = feedFooterOrbImage.feedFooterOrbImage;
     obj.style = feedFooterOrbImage;
-    const tmp25 = stateFromStores1 ? 18526 : 18527;
+    const tmp25 = stateFromStores1 ? 18528 : 18529;
   } else {
     const obj16 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
     if (stateFromStores) {
-      obj16.source = tmp(18528);
+      obj16.source = tmp(18530);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       let tmp24 = obj16;
     } else {
-      obj16.source = tmp(18529);
+      obj16.source = tmp(18531);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       tmp24 = obj16;
     }
@@ -255,7 +255,7 @@ export default function _default(screen) {
     items8[2] = closure_10(tmp19, obj12);
     obj6.children = items8;
     obj5.children = closure_10(tmp19, obj6);
-    return tmp17(tmp(7832).AnalyticsLocationProvider, obj5);
+    return tmp17(tmp(7834).AnalyticsLocationProvider, obj5);
   }
-  const tmp4Result4 = isInImprovedMobileShopLoading(18519);
+  const tmp4Result4 = isInImprovedMobileShopLoading(18521);
 };

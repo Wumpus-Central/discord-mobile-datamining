@@ -1,7 +1,7 @@
-// === Module 5746: FrontierTuningExperiment ===
+// === Module 5748: FrontierTuningExperiment ===
 
-// Module 5746 (FrontierTuningExperiment)
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
+// Module 5748 (FrontierTuningExperiment)
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5697 */;
 import ApexExperiment from "apex/ApexExperiment" /* 1457 */;
 import size from "module_2" /* 2 */;
 

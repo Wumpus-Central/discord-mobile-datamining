@@ -1,6 +1,6 @@
-// === Module 11172: ConjureLiveDestinationTypes ===
+// === Module 11174: ConjureLiveDestinationTypes ===
 
-// Module 11172 (ConjureLiveDestinationTypes)
+// Module 11174 (ConjureLiveDestinationTypes)
 import size from "module_2" /* 2 */;
 
 let c0 = "conjure://";

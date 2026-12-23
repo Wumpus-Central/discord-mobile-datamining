@@ -1,18 +1,18 @@
-// === Module 16138: MentionBadgeColorStore ===
+// === Module 16140: MentionBadgeColorStore ===
 
-// Module 16138 (MentionBadgeColorStore)
+// Module 16140 (MentionBadgeColorStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import MentionBadgeColorsExperiment from "MentionBadgeColorsExperiment" /* 16142 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9284 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
-import MessageStore from "MessageStore" /* 6331 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import MentionBadgeColorsExperiment from "MentionBadgeColorsExperiment" /* 16144 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9286 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import MessageStore from "MessageStore" /* 6333 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -192,9 +192,9 @@ function rebuild() {
   }
   return tmp;
 }
-const shouldBadgeMessage = fn(5575).shouldBadgeMessage;
-const mentionBadgeIndex = new fn(16139).MentionBadgeIndex();
-const mentionBadgeCache = new fn(16141).MentionBadgeCache();
+const shouldBadgeMessage = fn(5577).shouldBadgeMessage;
+const mentionBadgeIndex = new fn(16141).MentionBadgeIndex();
+const mentionBadgeCache = new fn(16143).MentionBadgeCache();
 let c15 = false;
 let c16 = null;
 let c17 = null;

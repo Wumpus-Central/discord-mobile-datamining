@@ -1,14 +1,14 @@
-// === Module 17338: DirectMessageSafetyAlertsSetting ===
+// === Module 17340: DirectMessageSafetyAlertsSetting ===
 
-// Module 17338 (DirectMessageSafetyAlertsSetting)
+// Module 17340 (DirectMessageSafetyAlertsSetting)
 import util from "util" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12161 */;
-import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12162 */;
-import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 12163 */;
-import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 13034 */;
-import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 17339 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12163 */;
+import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12164 */;
+import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 12165 */;
+import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 13036 */;
+import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 17341 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

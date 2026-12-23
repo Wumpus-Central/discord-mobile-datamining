@@ -1,6 +1,6 @@
-// === Module 11125: types ===
+// === Module 11127: types ===
 
-// Module 11125 (types)
+// Module 11127 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/types.tsx");

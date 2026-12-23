@@ -1,14 +1,14 @@
-// === Module 19798: useConjureDiscordAccessCard ===
+// === Module 19800: useConjureDiscordAccessCard ===
 
-// Module 19798 (useConjureDiscordAccessCard)
+// Module 19800 (useConjureDiscordAccessCard)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import shared from "shared" /* 5403 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import shared from "shared" /* 5405 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7975 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
     const intl = util.intl;
     const intl2 = util.intl;
     let flag = false;
-    const stringResult = intl.string(_modDef4497.Mt9ElY);
+    const stringResult = intl.string(_modDef4499.Mt9ElY);
     const substr = messages.slice(findIndexResult + 1);
     const iter = substr[Symbol.iterator]();
     const nextResult = iter.next();
@@ -54,10 +54,10 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
       }
       continue;
     }
-    stringResult1 = intl2.string(_modDef4497.peWVwI);
+    stringResult1 = intl2.string(_modDef4499.peWVwI);
   }
 }
-const isProjectOwner = fn(5550).isProjectOwner;
+const isProjectOwner = fn(5552).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/discord_access/useConjureDiscordAccessCard.tsx");
 
@@ -141,7 +141,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
                 dependencyMap = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj5 = { value: closure_0(7982).grantConjureDiscordAccess(closure_0), done: false };
+                const obj5 = { value: closure_0(7984).grantConjureDiscordAccess(closure_0), done: false };
                 return obj5;
               }
             }
@@ -152,9 +152,9 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           closure_129_5.current = false;
           closure_129_6(false);
           const intl = closure_0(1114).intl;
-          closure_128_0 = intl.string(tmp3(4497)["xSbZZ/"]);
+          closure_128_0 = intl.string(tmp3(4499)["xSbZZ/"]);
           closure_129_7(closure_128_0);
-          const AccessibilityAnnouncer = closure_0(5403).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = closure_0(5405).AccessibilityAnnouncer;
           AccessibilityAnnouncer.announce(closure_128_0, "assertive");
           c4 = 3;
           const obj6 = { value: undefined, done: true };
@@ -166,11 +166,11 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           dependencyMap = 0;
           closure_129_6(false);
           closure_129_4("allowed");
-          const AccessibilityAnnouncer2 = closure_0(5403).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer2 = closure_0(5405).AccessibilityAnnouncer;
           const intl2 = closure_0(1114).intl;
-          AccessibilityAnnouncer2.announce(intl2.string(tmp3(4497)["3uwqln"]), "polite");
+          AccessibilityAnnouncer2.announce(intl2.string(tmp3(4499)["3uwqln"]), "polite");
           const intl3 = closure_0(1114).intl;
-          closure_129_2(intl3.string(tmp3(4497).Mt9ElY));
+          closure_129_2(intl3.string(tmp3(4499).Mt9ElY));
         }
         dependencyMap = 0;
         c4 = 3;

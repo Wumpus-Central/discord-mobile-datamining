@@ -1,6 +1,6 @@
-// === Module 13256: ? ===
+// === Module 13258: ? ===
 
-// Module 13256
+// Module 13258
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_07_goth_siren.webp.js");

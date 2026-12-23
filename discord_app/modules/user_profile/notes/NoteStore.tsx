@@ -1,9 +1,9 @@
-// === Module 16164: NoteStore ===
+// === Module 16166: NoteStore ===
 
-// Module 16164 (NoteStore)
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5264 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5272 */;
-import PlainRecord from "PlainRecord" /* 5261 */;
+// Module 16166 (NoteStore)
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5266 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5274 */;
+import PlainRecord from "PlainRecord" /* 5263 */;
 import size from "module_2" /* 2 */;
 
 ({ TypeTag, constructInPlace: closure_0 } = PlainRecord);

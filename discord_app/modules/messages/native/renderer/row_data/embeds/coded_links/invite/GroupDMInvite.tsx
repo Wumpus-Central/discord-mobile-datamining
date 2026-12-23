@@ -1,15 +1,15 @@
-// === Module 15328: GroupDMInvite ===
+// === Module 15330: GroupDMInvite ===
 
-// Module 15328 (GroupDMInvite)
+// Module 15330 (GroupDMInvite)
 import util from "util" /* 1114 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8616 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15326 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15328 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const InviteTypes = fn(6035).InviteTypes;
+const InviteTypes = fn(6037).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/invite/GroupDMInvite.tsx");
 
@@ -53,8 +53,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    channelIconSource = tmp8(15329).getChannelIconSource(channel);
-    const tmp8Result = tmp8(15329);
+    channelIconSource = tmp8(15331).getChannelIconSource(channel);
+    const tmp8Result = tmp8(15331);
   }
   let uri = null;
   if (null != channelIconSource) {
@@ -65,8 +65,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName = null;
     if (null != channel) {
-      channelName = tmp8(6020).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result5 = tmp8(6020);
+      channelName = tmp8(6022).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result5 = tmp8(6022);
     }
   }
   if (!channelName) {
@@ -125,8 +125,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      channelName1 = tmp8(6020).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result6 = tmp8(6020);
+      channelName1 = tmp8(6022).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result6 = tmp8(6022);
     }
   }
   obj2.channelName = channelName1;

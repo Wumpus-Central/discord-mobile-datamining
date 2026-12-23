@@ -1,6 +1,6 @@
-// === Module 13030: VoiceMessageAnalytics ===
+// === Module 13032: VoiceMessageAnalytics ===
 
-// Module 13030 (VoiceMessageAnalytics)
+// Module 13032 (VoiceMessageAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

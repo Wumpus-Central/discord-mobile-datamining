@@ -1,16 +1,16 @@
-// === Module 5634: BaseConnection ===
+// === Module 5636: BaseConnection ===
 
-// Module 5634 (BaseConnection)
-import VideoQualityManager from "VideoQualityManager" /* 5635 */;
-import ConnectionEventFramerateReducer from "ConnectionEventFramerateReducer" /* 5637 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5638 */;
-import _modDef5639 from "module_5639" /* 5639 */;
-import flatRestDefault from "flatRest" /* 5668 */;
+// Module 5636 (BaseConnection)
+import VideoQualityManager from "VideoQualityManager" /* 5637 */;
+import ConnectionEventFramerateReducer from "ConnectionEventFramerateReducer" /* 5639 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5640 */;
+import _modDef5641 from "module_5641" /* 5641 */;
+import flatRestDefault from "flatRest" /* 5670 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5626 */;
 
 require = fn;
-const Constants = fn(5600);
+const Constants = fn(5602);
 ({ ConnectionStates: closure_4, DEFAULT_VOICE_BITRATE: hasOwnProperty, MediaTypes: closure_6, ResolutionTypes: metroImportDefault, MediaEngineContextTypes: closure_8, VIDEO_QUALITY_FRAMERATE: closure_9, SIMULCAST_HQ_QUALITY: closure_10 } = Constants);
 let closure_11 = 0;
 class BaseConnection extends tmp3 {
@@ -140,7 +140,7 @@ prototype["presentDesktopSourcePicker"] = function presentDesktopSourcePicker(ar
 
 };
 prototype["getStreamParameters"] = function getStreamParameters() {
-  return _modDef5639(this.videoStreamParameters);
+  return _modDef5641(this.videoStreamParameters);
 };
 prototype["setExperimentFlag"] = function setExperimentFlag(arg0, arg1) {
   const experimentFlags = this.experimentFlags;
@@ -165,7 +165,7 @@ prototype["updateVideoQuality"] = function updateVideoQuality(React6) {
   }
   const result = self.applyQualityConstraints({}, self.videoStreamParameters[num].ssrc);
   ({ quality, constraints } = result);
-  const tmp2 = _modDef5639(self.videoStreamParameters);
+  const tmp2 = _modDef5641(self.videoStreamParameters);
   if (null != quality) {
     ({ bitrateMax: tmp2[num].maxBitrate, bitrateMin: tmp2[num].minBitrate, bitrateTarget } = quality);
     if (bitrateTarget == null) {
@@ -215,7 +215,7 @@ prototype["updateVideoQuality"] = function updateVideoQuality(React6) {
       tmp6 = tmp11;
     } while (num2 < self.videoStreamParameters.length);
   }
-  tmp5.streamParameters = _modDef5639(self.videoStreamParameters);
+  tmp5.streamParameters = _modDef5641(self.videoStreamParameters);
   const prop = self.videoStreamParameters;
   items = [
     ...prop.map((maxPixelCount) => {
@@ -403,4 +403,4 @@ let size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/BaseConnection.tsx");
 
 export default BaseConnection;
-export const BaseConnectionEvent = fn(5638).BaseConnectionEvent;
+export const BaseConnectionEvent = fn(5640).BaseConnectionEvent;

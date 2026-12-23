@@ -1,11 +1,11 @@
-// === Module 14299: getChannelMoveBlocker ===
+// === Module 14301: getChannelMoveBlocker ===
 
-// Module 14299 (getChannelMoveBlocker)
-import FavoritesUtils from "FavoritesUtils" /* 5599 */;
-import isOptInEnabled from "isOptInEnabled" /* 9289 */;
-import canManageChannelList from "canManageChannelList" /* 14300 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+// Module 14301 (getChannelMoveBlocker)
+import FavoritesUtils from "FavoritesUtils" /* 5601 */;
+import isOptInEnabled from "isOptInEnabled" /* 9291 */;
+import canManageChannelList from "canManageChannelList" /* 14302 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 
 const canManageChannelListDefault = canManageChannelList;
 

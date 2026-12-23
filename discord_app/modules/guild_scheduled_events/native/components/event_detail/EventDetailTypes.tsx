@@ -1,6 +1,6 @@
-// === Module 9494: EventDetailTypes ===
+// === Module 9496: EventDetailTypes ===
 
-// Module 9494 (EventDetailTypes)
+// Module 9496 (EventDetailTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/event_detail/EventDetailTypes.tsx");

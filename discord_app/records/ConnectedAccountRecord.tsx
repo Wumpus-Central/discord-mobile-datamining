@@ -1,6 +1,6 @@
-// === Module 7640: ConnectedAccountRecord ===
+// === Module 7642: ConnectedAccountRecord ===
 
-// Module 7640 (ConnectedAccountRecord)
+// Module 7642 (ConnectedAccountRecord)
 import Record from "Record" /* 1412 */;
 
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 18733: ChannelScreenAnimatedFrame ===
+// === Module 18735: ChannelScreenAnimatedFrame ===
 
-// Module 18733 (ChannelScreenAnimatedFrame)
+// Module 18735 (ChannelScreenAnimatedFrame)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9296 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9298 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -12,7 +12,7 @@ const _modDef1662 = _mod1662;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { position: "absolute", zIndex: 1, top: 0, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, splitDivider: null };
 let obj4 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);

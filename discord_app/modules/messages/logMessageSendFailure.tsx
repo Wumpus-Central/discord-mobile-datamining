@@ -1,8 +1,8 @@
-// === Module 10184: logMessageSendFailure ===
+// === Module 10186: logMessageSendFailure ===
 
-// Module 10184 (logMessageSendFailure)
+// Module 10186 (logMessageSendFailure)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,6 +1,6 @@
-// === Module 8108: ActivityGamePlatforms ===
+// === Module 8110: ActivityGamePlatforms ===
 
-// Module 8108 (ActivityGamePlatforms)
+// Module 8110 (ActivityGamePlatforms)
 import size from "module_2" /* 2 */;
 
 const obj = { CONNECT: new Set(["android", "desktop", "embedded", "ios", "meta_quest", "ps4", "ps5", "xbox"]), PLAYSTATION: null };

@@ -1,6 +1,6 @@
-// === Module 6786: ImageAttachmentMezzanineV2Experiment ===
+// === Module 6788: ImageAttachmentMezzanineV2Experiment ===
 
-// Module 6786 (ImageAttachmentMezzanineV2Experiment)
+// Module 6788 (ImageAttachmentMezzanineV2Experiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

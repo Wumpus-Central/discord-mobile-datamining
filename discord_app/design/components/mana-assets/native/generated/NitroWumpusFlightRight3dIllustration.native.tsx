@@ -1,10 +1,10 @@
-// === Module 18327: NitroWumpusFlightRight3dIllustration ===
+// === Module 18329: NitroWumpusFlightRight3dIllustration ===
 
-// Module 18327 (NitroWumpusFlightRight3dIllustration)
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef18328 from "module_18328" /* 18328 */;
-import _modDef18329 from "module_18329" /* 18329 */;
+// Module 18329 (NitroWumpusFlightRight3dIllustration)
+import assetHelpers from "assetHelpers" /* 7122 */;
 import _modDef18330 from "module_18330" /* 18330 */;
+import _modDef18331 from "module_18331" /* 18331 */;
+import _modDef18332 from "module_18332" /* 18332 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class NitroWumpusFlightRight3dIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18328 }, 3: null };
-let obj2 = { uri: _modDef18328 };
-obj[2] = { uri: _modDef18329 };
-const obj3 = { uri: _modDef18329 };
-obj[3] = { uri: _modDef18330 };
+let obj = { 1: null, 2: { uri: _modDef18330 }, 3: null };
+let obj2 = { uri: _modDef18330 };
+obj[2] = { uri: _modDef18331 };
+const obj3 = { uri: _modDef18331 };
+obj[3] = { uri: _modDef18332 };
 NitroWumpusFlightRight3dIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroWumpusFlightRight3dIllustration.native.tsx");

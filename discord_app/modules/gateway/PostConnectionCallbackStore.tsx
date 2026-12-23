@@ -1,8 +1,8 @@
-// === Module 5976: PostConnectionCallbackStore ===
+// === Module 5978: PostConnectionCallbackStore ===
 
-// Module 5976 (PostConnectionCallbackStore)
-import NewUserStore from "NewUserStore" /* 5977 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+// Module 5978 (PostConnectionCallbackStore)
+import NewUserStore from "NewUserStore" /* 5979 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
 function processCallbacks() {

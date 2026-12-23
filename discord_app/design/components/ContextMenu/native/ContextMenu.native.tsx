@@ -1,18 +1,18 @@
-// === Module 10245: ContextMenu ===
+// === Module 10247: ContextMenu ===
 
-// Module 10245 (ContextMenu)
+// Module 10247 (ContextMenu)
 import util from "util" /* 1114 */;
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import shared from "shared" /* 5403 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5916 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10246 */;
-import ContextMenuState from "ContextMenuState" /* 10247 */;
-import UID from "UID" /* 10248 */;
+import shared from "shared" /* 5405 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10248 */;
+import ContextMenuState from "ContextMenuState" /* 10249 */;
+import UID from "UID" /* 10250 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -125,7 +125,7 @@ export function ContextMenu(triggerOnLongPress) {
   let dividerIndexes = memo.dividerIndexes;
   c13 = dividerIndexes;
   let tmpResult = require("module_1662");
-  const scaledTextLineHeight = require("useScaledTextLineHeight").useScaledTextLineHeight(tmp(10246).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT);
+  const scaledTextLineHeight = require("useScaledTextLineHeight").useScaledTextLineHeight(tmp(10248).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT);
   c14 = scaledTextLineHeight;
   let items4 = [items3, scaledTextLineHeight];
   const memo1 = noop.useMemo(() => {
@@ -185,9 +185,9 @@ export function ContextMenu(triggerOnLongPress) {
   const tmpResult10 = require("useFontScale");
   const isContextMenuActive = require("ContextMenuState").useIsContextMenuActive(contextMenuState);
   const tmpResult11 = require("ContextMenuState");
-  let result = (tmp(10246).CONTEXT_MENU_ITEM_BASE_HEIGHT - 2 * tmp(10246).CONTEXT_MENU_ITEM_PADDING) * fontScale;
-  let result1 = 2 * tmp(10246).CONTEXT_MENU_ITEM_PADDING;
-  const sharedValue1 = require("module_1662").useSharedValue(Math.max(result + result1, tmp(10246).CONTEXT_MENU_ITEM_BASE_HEIGHT));
+  let result = (tmp(10248).CONTEXT_MENU_ITEM_BASE_HEIGHT - 2 * tmp(10248).CONTEXT_MENU_ITEM_PADDING) * fontScale;
+  let result1 = 2 * tmp(10248).CONTEXT_MENU_ITEM_PADDING;
+  const sharedValue1 = require("module_1662").useSharedValue(Math.max(result + result1, tmp(10248).CONTEXT_MENU_ITEM_BASE_HEIGHT));
   obj3.useRef(items3);
   let items5 = [isContextMenuActive, contextMenuState];
   const layoutEffect = obj3.useLayoutEffect(() => {
@@ -680,7 +680,7 @@ export function ContextMenu(triggerOnLongPress) {
     let tmp51Result = tmp51(c4, obj5);
   } else {
     const obj6 = { gesture: memo2, children: children(obj4) };
-    tmp51Result = tmp51(tmp(7187).GestureDetector, obj6);
+    tmp51Result = tmp51(tmp(7189).GestureDetector, obj6);
   }
   return tmp51Result;
 }

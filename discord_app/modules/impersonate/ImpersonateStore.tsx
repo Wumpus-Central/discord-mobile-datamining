@@ -1,14 +1,14 @@
-// === Module 5302: ImpersonateStore ===
+// === Module 5304: ImpersonateStore ===
 
-// Module 5302 (ImpersonateStore)
+// Module 5304 (ImpersonateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import FunctionUtils from "FunctionUtils" /* 2170 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5308 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5310 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 require = fn;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
@@ -191,7 +191,7 @@ const impersonateStore = new ImpersonateStore(DispatcherDefault, {
     if (null != guildId) {
       if (null != dependencyMap[guildId]) {
         if (null != dependencyMap[guildId]) {
-          if (tmp6.type === overrides(5308).ImpersonateType.NEW_MEMBER) {
+          if (tmp6.type === overrides(5310).ImpersonateType.NEW_MEMBER) {
             optInChannels = tmp6.optInChannels;
             if (optInChannels == null) {
               const _Set = Set;
@@ -271,7 +271,7 @@ const impersonateStore = new ImpersonateStore(DispatcherDefault, {
         }
         let tmp3 = null != flags;
         if (tmp3) {
-          tmp3 = tmp2.type === guildId(5308).ImpersonateType.NEW_MEMBER;
+          tmp3 = tmp2.type === guildId(5310).ImpersonateType.NEW_MEMBER;
         }
         flag = true;
         if (tmp3) {

@@ -1,8 +1,8 @@
-// === Module 8416: useStageBlockedUsersCount ===
+// === Module 8418: useStageBlockedUsersCount ===
 
-// Module 8416 (useStageBlockedUsersCount)
-import StageChannelParticipants from "StageChannelParticipants" /* 6247 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
+// Module 8418 (useStageBlockedUsersCount)
+import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
 
 const require = globalThis.__r;
 

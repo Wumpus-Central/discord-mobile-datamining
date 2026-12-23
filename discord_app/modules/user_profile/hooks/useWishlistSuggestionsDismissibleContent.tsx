@@ -1,13 +1,13 @@
-// === Module 16414: useWishlistSuggestionsDismissibleContent ===
+// === Module 16416: useWishlistSuggestionsDismissibleContent ===
 
-// Module 16414 (useWishlistSuggestionsDismissibleContent)
+// Module 16416 (useWishlistSuggestionsDismissibleContent)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
 
 const require = fn;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const cooldownDurationMs = 90 * DurationsDefault.Millis.DAY;
 let closure_7 = 90 * DurationsDefault.Millis.DAY;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 10899: useAnnounceAsyncCompletion ===
+// === Module 10901: useAnnounceAsyncCompletion ===
 
-// Module 10899 (useAnnounceAsyncCompletion)
+// Module 10901 (useAnnounceAsyncCompletion)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -22,7 +22,7 @@ export default function useAnnounceAsyncCompletion() {
     if (polite === undefined) {
       str = "assertive";
     }
-    const AccessibilityAnnouncer = ref(5403).AccessibilityAnnouncer;
+    const AccessibilityAnnouncer = ref(5405).AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(intl, str);
     if (obj.isIOS()) {
       if (tmpResult.getIsScreenReaderEnabled()) {

@@ -1,24 +1,24 @@
-// === Module 6744: utils/UploadUtils ===
+// === Module 6746: utils/UploadUtils ===
 
-// Module 6744 (utils/UploadUtils)
+// Module 6746 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1150 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1448 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import UploadPlatform from "UploadPlatform" /* 6733 */;
-import UploadUtils from "UploadUtils" /* 6734 */;
-import FileUtils from "FileUtils" /* 6740 */;
-import ImagePickerDefault from "ImagePicker" /* 6746 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6752 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6766 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6768 */;
-import UploadLimits from "UploadLimits" /* 6769 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6776 */;
+import UploadPlatform from "UploadPlatform" /* 6735 */;
+import UploadUtils from "UploadUtils" /* 6736 */;
+import FileUtils from "FileUtils" /* 6742 */;
+import ImagePickerDefault from "ImagePicker" /* 6748 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6754 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6768 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6770 */;
+import UploadLimits from "UploadLimits" /* 6771 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6778 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5737 */;
+import NetworkStore from "NetworkStore" /* 5739 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -384,8 +384,8 @@ let closure_26 = async function _openImagePicker(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c6 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
+          const obj3 = { value, done: true };
+          return obj3;
         } else {
           closure_2 = tmp3;
           closure_1 = tmp7;
@@ -393,8 +393,8 @@ let closure_26 = async function _openImagePicker(arg0) {
           c4 = 1;
           c5 = 2;
           c6 = 1;
-          const obj6 = { value: openImagePickerUnhandled(closure_0), done: false };
-          return obj6;
+          const obj4 = { value: openImagePickerUnhandled(closure_0), done: false };
+          return obj4;
         }
       } else if (1 === tmp7) {
         c4 = 0;
@@ -404,13 +404,13 @@ let closure_26 = async function _openImagePicker(arg0) {
             if (closure_129_1.message === closure_130_23) {
               const obj7 = { errorStr: closure_130_23 };
             } else if ("E_CROPPER_IMAGE_NOT_FOUND" === closure_129_1.code) {
-              const intl = closure_130_0(closure_130_2[15]).intl;
-              closure_130_0(closure_130_2[14]).presentFailedToast(intl.string(closure_130_0(closure_130_2[15]).t.TTzyzW));
-              const obj4 = closure_130_0(closure_130_2[14]);
+              const intl2 = closure_130_0(closure_130_2[15]).intl;
+              closure_130_0(closure_130_2[14]).presentFailedToast(intl2.string(closure_130_0(closure_130_2[15]).t.TTzyzW));
+              const obj6 = closure_130_0(closure_130_2[14]);
             } else {
               closure_130_0(closure_130_2[14]).presentFailedToast(closure_129_1.message);
               { errorStr: null }[0] = closure_129_1.message;
-              const obj3 = closure_130_0(closure_130_2[14]);
+              const obj5 = closure_130_0(closure_130_2[14]);
             }
           }
           c6 = 3;
@@ -427,21 +427,21 @@ let closure_26 = async function _openImagePicker(arg0) {
       } else {
         closure_129_0 = value;
         if (null != closure_129_0.errorStr) {
-          const intl2 = closure_130_0(closure_130_2[15]).intl;
-          const obj12 = { reason: closure_129_0.errorStr };
-          closure_130_0(closure_130_2[14]).presentFailedToast(intl2.formatToPlainString(closure_130_0(closure_130_2[15]).t.Ex162J, obj12));
-          const obj11 = closure_130_0(closure_130_2[14]);
+          const intl = closure_130_0(closure_130_2[15]).intl;
+          const obj11 = { reason: closure_129_0.errorStr };
+          closure_130_0(closure_130_2[14]).presentFailedToast(intl.formatToPlainString(closure_130_0(closure_130_2[15]).t.Ex162J, obj11));
+          const obj = closure_130_0(closure_130_2[14]);
         }
         c4 = 0;
         c6 = 3;
-        const obj = { value: closure_129_0, done: true };
-        return obj;
+        const obj12 = { value: closure_129_0, done: true };
+        return obj12;
       }
-    } catch (tmp36) {
-      closure_3 = tmp36;
+    } catch (tmp46) {
+      closure_3 = tmp46;
       if (tmp4 === c4) {
         c6 = tmp2;
-        throw tmp36;
+        throw tmp46;
       } else {
         c5 = tmp;
       }
@@ -1269,7 +1269,7 @@ function convertVideo(videoMetadata) {
                   } else {
                     isVideo2 = null != uri.match(/^assets-library:\/\/.+&ext=mp4$/i);
                     if (isVideo2) {
-                      obj8 = { uri, overrideType: "isArray" };
+                      obj8 = { uri, overrideType: "t" };
                       isVideo2 = UploadUtils.getFile(obj8).isVideo;
                       const tmp12Result10 = UploadUtils;
                     }
@@ -1288,7 +1288,7 @@ function convertVideo(videoMetadata) {
               } else {
                 isVideo = null != uri.match(/^assets-library:\/\/.+&ext=(mov|qt)$/i);
                 if (isVideo) {
-                  const obj9 = { uri, overrideType: "isArray" };
+                  const obj9 = { uri, overrideType: "t" };
                   isVideo = UploadUtils.getFile(obj9).isVideo;
                   const tmp12Result12 = UploadUtils;
                 }
@@ -1947,7 +1947,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
                       } else {
                         tmp7 = null != str.match(/^assets-library:\/\/.+&ext=gif$/i);
                       }
-                      tmpResult = closure_1_0(6766);
+                      tmpResult = closure_1_0(6768);
                     }
                     const obj = closure_1_0(1383);
                   })(closure_130_0, closure_130_1)) {
@@ -2596,7 +2596,7 @@ let UnsyncedUserSettingsStore = UnsyncedUserSettingsStore_mod;
 const Constants = fn(1071);
 ({ Base64PNGPrefix: closure_12, Base64GIFPrefix } = Constants);
 ({ NetworkConnectionTypes: closure_14, CompressionQuality: closure_15, Base64WEBPPrefix: closure_16, Base64AVIFPrefix: closure_17, Base64JPEGPrefix } = Constants);
-const NativePermissionTypes = fn(6745).NativePermissionTypes;
+const NativePermissionTypes = fn(6747).NativePermissionTypes;
 let closure_19 = new LoggerDefault("UploadUtils.tsx");
 const regExp = new RegExp("^" + Base64JPEGPrefix, "i");
 const regExp1 = new RegExp("^" + Base64GIFPrefix, "i");
@@ -2665,8 +2665,8 @@ export function getFileSize(uri) {
 }
 export { getAppDir };
 export { getFileInfo };
-export const shouldConvertToJPG = fn(6766).shouldConvertToJPG;
-export const shouldForceConvertToJPG = fn(6766).shouldForceConvertToJPG;
+export const shouldConvertToJPG = fn(6768).shouldConvertToJPG;
+export const shouldForceConvertToJPG = fn(6768).shouldForceConvertToJPG;
 export function shouldResolveToMediaFilePath(str) {
   let isAndroidResult = PlatformUtils.isAndroid();
   if (isAndroidResult) {

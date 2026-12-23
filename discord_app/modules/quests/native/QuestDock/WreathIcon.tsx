@@ -1,9 +1,9 @@
-// === Module 17675: WreathIcon ===
+// === Module 17677: WreathIcon ===
 
-// Module 17675 (WreathIcon)
+// Module 17677 (WreathIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod17676 from "module_17676" /* 17676 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod17678 from "module_17678" /* 17678 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export default function WreathIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17676, color: INTERACTIVE_TEXT_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17678, color: INTERACTIVE_TEXT_DEFAULT, style: color.style });
 };

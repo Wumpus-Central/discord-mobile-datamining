@@ -1,6 +1,6 @@
-// === Module 10571: ? ===
+// === Module 10573: ? ===
 
-// Module 10571
+// Module 10573
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/custom_icons-3x.png.js");

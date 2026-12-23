@@ -1,9 +1,9 @@
-// === Module 19508: useConjurePublishButton ===
+// === Module 19510: useConjurePublishButton ===
 
-// Module 19508 (useConjurePublishButton)
+// Module 19510 (useConjurePublishButton)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 11069 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11071 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,7 +45,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   if (tmp6) {
     if (!tmp5) {
       const intl = util.intl;
-      let stringResult = intl.string(_modDef4497.kAfbEN);
+      let stringResult = intl.string(_modDef4499.kAfbEN);
     }
     obj.text = stringResult;
     let failure;
@@ -71,13 +71,13 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
       return obj;
     } else if (tmp5) {
       const intl4 = util.intl;
-      ebqlWe = _modDef4497.ebqlWe;
+      ebqlWe = _modDef4499.ebqlWe;
       let stringResult1 = intl4.string(ebqlWe);
     } else {
       stringResult1 = null;
       if ("auto_synced" === str) {
         const intl3 = util.intl;
-        stringResult1 = intl3.string(_modDef4497.W4LzCY);
+        stringResult1 = intl3.string(_modDef4499.W4LzCY);
       }
     }
   }
@@ -87,7 +87,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   }
   if (label == null) {
     const intl2 = util.intl;
-    label = intl2.string(_modDef4497["120EFN"]);
+    label = intl2.string(_modDef4499["120EFN"]);
   }
   stringResult = label;
 };

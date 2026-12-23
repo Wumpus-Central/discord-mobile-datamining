@@ -1,28 +1,28 @@
-// === Module 8189: ChannelActionCreators ===
+// === Module 8191: ChannelActionCreators ===
 
-// Module 8189 (ChannelActionCreators)
+// Module 8191 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import shared from "shared" /* 5403 */;
-import RootNavigationRef from "RootNavigationRef" /* 5542 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5762 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5775 */;
-import transitionToChannel from "transitionToChannel" /* 5963 */;
-import preloadChannelDefault from "preloadChannel" /* 5966 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8156 */;
+import shared from "shared" /* 5405 */;
+import RootNavigationRef from "RootNavigationRef" /* 5544 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5764 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
+import transitionToChannel from "transitionToChannel" /* 5965 */;
+import preloadChannelDefault from "preloadChannel" /* 5968 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8190 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
+import ChangelogStore from "ChangelogStore" /* 8192 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5251).createChannelRecordFromServer;
+let closure_6 = fn(5253).createChannelRecordFromServer;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AbortCodes: closure_10, Endpoints: closure_11, Routes: closure_12, ChannelTypes: map1 } = Constants);
 const size = fn(2);
@@ -305,8 +305,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(5762).fireSurveyAction(tmp2(5775).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(5762);
+        tmp5(5764).fireSurveyAction(tmp2(5777).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(5764);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -435,14 +435,14 @@ export default {
     if (flag3 == null) {
       flag3 = false;
     }
-    DispatcherDefault.dispatch({ type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "defineProperty" }, silent: flag2 });
+    DispatcherDefault.dispatch({ type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 });
     if (flag) {
       flag3(1100).transitionTo(constants2.FRIENDS);
       const obj6 = flag3(1100);
     }
     const HTTP = flag3(1289).HTTP;
     const request = { url: closure_11.CHANNEL(id), query: { silent: flag2 }, oldFormErrors: true, rejectWithError: null };
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "defineProperty" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     request.rejectWithError = flag3(1289).rejectWithMigratedError();
     const obj8 = flag3(1289);
@@ -559,8 +559,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(8201).checkGuildTemplateDirty(closure_128_2);
-        name(8201);
+        const result = name(8203).checkGuildTemplateDirty(closure_128_2);
+        name(8203);
       }
       return closure_128_1;
     })();

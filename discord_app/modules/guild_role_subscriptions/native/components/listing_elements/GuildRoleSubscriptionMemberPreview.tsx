@@ -1,18 +1,18 @@
-// === Module 17845: GuildRoleSubscriptionMemberPreview ===
+// === Module 17847: GuildRoleSubscriptionMemberPreview ===
 
-// Module 17845 (GuildRoleSubscriptionMemberPreview)
+// Module 17847 (GuildRoleSubscriptionMemberPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import RoleIconUtils from "RoleIconUtils" /* 7865 */;
-import RoleIconDefault from "RoleIcon" /* 7882 */;
-import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17846 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import RoleIconUtils from "RoleIconUtils" /* 7867 */;
+import RoleIconDefault from "RoleIcon" /* 7884 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17848 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -20,7 +20,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flexDirection: "row", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, avatar: { width: 40, height: 40, borderRadius: 20 }, content: null, contextRow: null };
 let obj3 = { flexDirection: "row", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { marginStart: nativeDefault.space.PX_16 };

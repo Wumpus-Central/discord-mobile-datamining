@@ -1,9 +1,9 @@
-// === Module 19677: conjureSetupAskCard ===
+// === Module 19679: conjureSetupAskCard ===
 
-// Module 19677 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19613 */;
+// Module 19679 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19615 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8048 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
 
 const require = globalThis.__r;
 
@@ -49,18 +49,18 @@ export function useConjureSetupAskCard(projectId, merged) {
     obj4.ask = obj5;
     ({ cardId, awaiting } = merged);
     const intl = tmp2(1114).intl;
-    obj4.body = intl.string(askId1(4497).MPGSHL);
+    obj4.body = intl.string(askId1(4499).MPGSHL);
     const fields = request.fields;
     obj4.keys = fields.map((name) => name.name);
     const fields1 = request.fields;
     obj4.tags = fields1.map((id) => ({ id: id.name, label: id.label }));
     const fields2 = request.fields;
-    obj4.summary = tmp2(19615).conjureSavedKeysSummary(fields2.map((label) => label.label));
+    obj4.summary = tmp2(19617).conjureSavedKeysSummary(fields2.map((label) => label.label));
     obj4.awaiting = null != awaiting;
     obj4.transitionId = cardId;
     let tmp9 = askId1;
     let obj6 = obj4;
-    const tmp2Result = tmp2(19615);
+    const tmp2Result = tmp2(19617);
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;
@@ -69,7 +69,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     ({ saved: obj13.saved, canceled: obj13.canceled, superseded: obj13.superseded } = conjureSettingsAskSource);
     obj6.ask = obj7;
     const intl7 = tmp2(1114).intl;
-    obj6.body = intl7.string(askId1(4497).XuOf5s);
+    obj6.body = intl7.string(askId1(4499).XuOf5s);
     obj6.keys = request2.keys;
     obj6.tags = [];
     obj6.summary = summary.join(" \u00B7 ");
@@ -113,20 +113,20 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(11247).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(11249).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj8 = { state: conjureSetupAskStateResult, copy: null, awaiting: null, note: null, tags: null, summary: null, editForm: null, entering: null, transitionId: null, markSaved: null };
   const obj9 = { title: null, open: null, saved: null, canceled: null, superseded: null };
   const intl2 = tmp2(1114).intl;
-  obj9.title = intl2.string(tmp9(4497)["jZjP+I"]);
+  obj9.title = intl2.string(tmp9(4499)["jZjP+I"]);
   const intl3 = tmp2(1114).intl;
-  obj9.open = intl3.string(tmp9(4497).d49riY);
+  obj9.open = intl3.string(tmp9(4499).d49riY);
   const intl4 = tmp2(1114).intl;
-  obj9.saved = intl4.string(tmp9(4497).AxBLLy);
+  obj9.saved = intl4.string(tmp9(4499).AxBLLy);
   const intl5 = tmp2(1114).intl;
-  obj9.canceled = intl5.string(tmp9(4497)["XXvWV+"]);
+  obj9.canceled = intl5.string(tmp9(4499)["XXvWV+"]);
   const intl6 = tmp2(1114).intl;
-  obj9.superseded = intl6.string(tmp9(4497)["+uXDk+"]);
+  obj9.superseded = intl6.string(tmp9(4499)["+uXDk+"]);
   obj8.copy = obj9;
   obj8.awaiting = obj6.awaiting;
   if (note == null) {

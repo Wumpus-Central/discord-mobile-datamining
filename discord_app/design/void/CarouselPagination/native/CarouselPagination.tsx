@@ -1,10 +1,10 @@
-// === Module 16593: CarouselPagination ===
+// === Module 16595: CarouselPagination ===
 
-// Module 16593 (CarouselPagination)
+// Module 16595 (CarouselPagination)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import Easing_Easing from "Easing/Easing" /* 15916 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import Easing_Easing from "Easing/Easing" /* 15918 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -12,7 +12,7 @@ const _modDef1662 = _mod1662;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { container: { position: "relative", top: -16, marginBottom: -16, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_32 }, dot: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.xs, marginHorizontal: 4, backgroundColor: nativeDefault.colors.ICON_STRONG };
 obj.dot = size;

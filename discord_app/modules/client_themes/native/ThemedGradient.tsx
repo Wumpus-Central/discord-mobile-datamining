@@ -1,22 +1,22 @@
-// === Module 10814: ThemedGradient ===
+// === Module 10816: ThemedGradient ===
 
-// Module 10814 (ThemedGradient)
+// Module 10816 (ThemedGradient)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import ColorUtils from "ColorUtils" /* 5393 */;
-import utils_ColorDefault from "utils/Color" /* 5394 */;
-import shared from "shared" /* 5403 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5535 */;
-import GuildThemePresets from "GuildThemePresets" /* 5538 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5540 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10815 */;
+import ColorUtils from "ColorUtils" /* 5395 */;
+import utils_ColorDefault from "utils/Color" /* 5396 */;
+import shared from "shared" /* 5405 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;
+import GuildThemePresets from "GuildThemePresets" /* 5540 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5542 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10817 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 
 require = fn;
 function getMixedGradientColor(mixColorOverride) {
@@ -349,8 +349,8 @@ function CustomThemesGradient(arg0) {
     items2[3] = absolute;
     items2[4] = componentStyles;
     obj.style = items2;
-    tmp10Result = closure_6(reduced(5950), obj);
-    const tmp2Result = reduced(5950);
+    tmp10Result = closure_6(reduced(5952), obj);
+    const tmp2Result = reduced(5952);
   }
   return tmp10Result;
 }
@@ -387,7 +387,7 @@ function ActiveGuildThemeGradient(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ softenGradient: { flex: 1 }, linearGradient: { flex: 1 }, absolute: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0 } });
 let angleCenter = { x: 0.5, y: 0.5 };
 let c10 = 0.5;

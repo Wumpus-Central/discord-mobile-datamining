@@ -1,12 +1,12 @@
-// === Module 12038: ForLaterMessageCard ===
+// === Module 12040: ForLaterMessageCard ===
 
-// Module 12038 (ForLaterMessageCard)
+// Module 12040 (ForLaterMessageCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef6140 from "module_6140" /* 6140 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 12039 */;
+import _modDef6142 from "module_6142" /* 6142 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 12041 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 require = fn;
 class ForLaterDeletedMessageCard {
@@ -63,7 +63,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, ChannelTypes: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { card: { gap: 16, marginBottom: 16 }, cardDivider: { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, deletedCard: { flexDirection: "row", alignItems: "center", gap: 8 }, deletedText: { flex: 1 }, deletedActionButton: { marginLeft: "auto" } };
 const application_id = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
@@ -139,7 +139,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     } else {
                       c1 = 1;
                       c2 = 1;
-                      const obj5 = { value: v3(12043).savedMessageJumpToMessage(tmp4, c1), done: false };
+                      const obj5 = { value: v3(12045).savedMessageJumpToMessage(tmp4, c1), done: false };
                       return obj5;
                     }
                   } else if (arg0 === 1) {
@@ -150,8 +150,8 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     const obj6 = { value, done: true };
                     return obj6;
                   } else {
-                    v1(5971).pop();
-                    const arr = v1(5971);
+                    v1(5973).pop();
+                    const arr = v1(5973);
                     const obj8 = { channel_id: tmp4.saveData.channelId, message_id: tmp4.saveData.messageId, message_author_id: null, type: null, due_duration: null };
                     const message = tmp4.message;
                     let id;
@@ -160,9 +160,9 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     }
                     obj8.message_author_id = id;
                     if (null != tmp4.saveData.dueAt) {
-                      let BOOKMARK = v3(12029).SavedMessageSortTypes.REMINDER;
+                      let BOOKMARK = v3(12031).SavedMessageSortTypes.REMINDER;
                     } else {
-                      BOOKMARK = v3(12029).SavedMessageSortTypes.BOOKMARK;
+                      BOOKMARK = v3(12031).SavedMessageSortTypes.BOOKMARK;
                     }
                     obj8.type = BOOKMARK;
                     let diffResult;

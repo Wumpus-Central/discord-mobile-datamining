@@ -1,6 +1,6 @@
-// === Module 10227: EntitlementFeatureNames ===
+// === Module 10229: EntitlementFeatureNames ===
 
-// Module 10227 (EntitlementFeatureNames)
+// Module 10229 (EntitlementFeatureNames)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EntitlementFeatureNames.tsx");

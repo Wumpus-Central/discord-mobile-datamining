@@ -1,7 +1,7 @@
-// === Module 9804: SimpleLoadingModal ===
+// === Module 9806: SimpleLoadingModal ===
 
-// Module 9804 (SimpleLoadingModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+// Module 9806 (SimpleLoadingModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,5 +21,5 @@ export function showSimpleLoadingModal(c3, arg1) {
       onDismissed();
     }
   };
-  obj.pushLazy(require("asyncRequireImpl")(9805, dependencyMap.paths), obj2, c3, { animation: "none" });
+  obj.pushLazy(require("asyncRequireImpl")(9807, dependencyMap.paths), obj2, c3, { animation: "none" });
 }

@@ -1,8 +1,8 @@
-// === Module 8630: FakePlaceholderPrivateChannel ===
+// === Module 8632: FakePlaceholderPrivateChannel ===
 
-// Module 8630 (FakePlaceholderPrivateChannel)
+// Module 8632 (FakePlaceholderPrivateChannel)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
 import size from "module_2" /* 2 */;
 
 const channelRecord = ChannelRecord.createChannelRecord({ id: "131", type: Constants.ChannelTypes.DM, name: "Placeholder Channel" });

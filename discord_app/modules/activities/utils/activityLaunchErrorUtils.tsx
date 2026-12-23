@@ -1,18 +1,18 @@
-// === Module 10109: activityLaunchErrorUtils ===
+// === Module 10111: activityLaunchErrorUtils ===
 
-// Module 10109 (activityLaunchErrorUtils)
+// Module 10111 (activityLaunchErrorUtils)
 import util from "util" /* 1114 */;
-import _modDef5105 from "module_5105" /* 5105 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6339 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6846 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8012 */;
-import InteractionUtils from "InteractionUtils" /* 8863 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10111 */;
+import _modDef5107 from "module_5107" /* 5107 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6341 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6848 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8014 */;
+import InteractionUtils from "InteractionUtils" /* 8865 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10113 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10110 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5583 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10112 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5585 */;
 
 require = fn;
 let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
@@ -50,7 +50,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
           closure_131_5 = undefined;
           let articleURL;
           const intl9 = util.intl;
-          closure_131_5 = intl9.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t["IOy+I5"], _modDef5105.KxWFP3));
+          closure_131_5 = intl9.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t["IOy+I5"], _modDef5107.KxWFP3));
           if (_require instanceof EmbeddedActivityClientErrorDefault) {
             ClientError2 = ClientError.ClientError;
             reason2 = _require.reason;
@@ -164,7 +164,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
     }
   }
 };
-const DevShelfFetchState = fn(5583).DevShelfFetchState;
+const DevShelfFetchState = fn(5585).DevShelfFetchState;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const ActivityLaunchFailErrorType = { ClientError: 0, [0]: "ClientError", CallbackError: 1, [1]: "CallbackError", ApiError: 2, [2]: "ApiError" };

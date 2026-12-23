@@ -1,6 +1,6 @@
-// === Module 6198: OrderActionCreators ===
+// === Module 6200: OrderActionCreators ===
 
-// Module 6198 (OrderActionCreators)
+// Module 6200 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -1364,7 +1364,7 @@ let closure_19 = async function _cancelOrderSigning() {
     }
   })();
 };
-const OrderStatus = fn(6149).OrderStatus;
+const OrderStatus = fn(6151).OrderStatus;
 const Endpoints = fn(1071).Endpoints;
 const tmp2 = new LoggerDefault("OrderActionCreators");
 let closure_6 = tmp2;

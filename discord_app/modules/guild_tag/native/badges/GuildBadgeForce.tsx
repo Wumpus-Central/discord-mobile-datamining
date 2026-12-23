@@ -1,9 +1,9 @@
-// === Module 15846: GuildBadgeForce ===
+// === Module 15848: GuildBadgeForce ===
 
-// Module 15846 (GuildBadgeForce)
+// Module 15848 (GuildBadgeForce)
 import v1 from "v1" /* 1273 */;
-import inlineStyles from "inlineStyles" /* 8274 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15835 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

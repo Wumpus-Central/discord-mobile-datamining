@@ -1,9 +1,9 @@
-// === Module 18561: CollectiblesProgressiveImage ===
+// === Module 18563: CollectiblesProgressiveImage ===
 
-// Module 18561 (CollectiblesProgressiveImage)
+// Module 18563 (CollectiblesProgressiveImage)
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import FastImageDefault from "FastImage" /* 6119 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import FastImageDefault from "FastImage" /* 6121 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

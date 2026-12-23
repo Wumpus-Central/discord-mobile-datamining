@@ -1,21 +1,21 @@
-// === Module 6900: MarkupChannelMentionRule ===
+// === Module 6902: MarkupChannelMentionRule ===
 
-// Module 6900 (MarkupChannelMentionRule)
+// Module 6902 (MarkupChannelMentionRule)
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2077 from "module_2077" /* 2077 */;
 import StringUtils from "StringUtils" /* 2162 */;
-import LinkUtils from "LinkUtils" /* 5968 */;
-import ChannelUtils from "ChannelUtils" /* 6011 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6899 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6901 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6902 */;
-import GatedChannelStore from "GatedChannelStore" /* 5301 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import LinkUtils from "LinkUtils" /* 5970 */;
+import ChannelUtils from "ChannelUtils" /* 6013 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6901 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6903 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6904 */;
+import GatedChannelStore from "GatedChannelStore" /* 5303 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -125,7 +125,7 @@ function parseChannel(channel, messageId, guildIdFromChannelId, url) {
           obj4.content = items3;
           let obj11 = obj4;
         } else if (null != url) {
-          const obj9 = { type: "link", content: null, target: null, title: "code" };
+          const obj9 = { type: "link", content: null, target: null, title: "clearTimeout" };
           const obj10 = { type: "text", content: url };
           const items4 = [obj10];
           obj9.content = items4;
@@ -351,7 +351,7 @@ obj.channelOrMessageUrl = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: null, target: null, title: "code" };
+      const obj = { type: "link", content: null, target: null, title: "clearTimeout" };
       const obj2 = { type: "text", content: tmp };
       items = [obj2];
       obj.content = items;
@@ -411,7 +411,7 @@ let obj3 = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: null, target: null, title: "code" };
+      const obj = { type: "link", content: null, target: null, title: "clearTimeout" };
       const obj2 = { type: "text", content: tmp };
       items = [obj2];
       obj.content = items;
@@ -485,7 +485,7 @@ obj.mediaPostLink = {
         }
       }
     }
-    const obj = { type: "link", content: null, target: tmp, title: "code" };
+    const obj = { type: "link", content: null, target: tmp, title: "clearTimeout" };
     items = [{ type: "text", content: tmp }];
     obj.content = items;
     return obj;

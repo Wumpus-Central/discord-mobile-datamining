@@ -1,11 +1,11 @@
-// === Module 18881: FavoritesGuildHeaderActions ===
+// === Module 18883: FavoritesGuildHeaderActions ===
 
-// Module 18881 (FavoritesGuildHeaderActions)
+// Module 18883 (FavoritesGuildHeaderActions)
 import util from "util" /* 1114 */;
-import _modDef4075 from "module_4075" /* 4075 */;
-import IconButton from "IconButton" /* 8271 */;
-import _modDef13660 from "module_13660" /* 13660 */;
-import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18882 */;
+import _modDef4077 from "module_4077" /* 4077 */;
+import IconButton from "IconButton" /* 8273 */;
+import _modDef13662 from "module_13662" /* 13662 */;
+import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18884 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,8 +14,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuildHeaderActions.tsx");
 
 export function FavoritesGuildHeaderActionButton() {
-  const obj = { variant: "secondary", size: "sm", icon: _modDef13660, onPress: FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet, accessibilityLabel: null, maxFontSizeMultiplier: 1 };
+  const obj = { variant: "secondary", size: "sm", icon: _modDef13662, onPress: FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet, accessibilityLabel: null, maxFontSizeMultiplier: 1 };
   const intl = util.intl;
-  obj.accessibilityLabel = intl.string(_modDef4075.G9fGlP);
-  return jsx(IconButton.IconButton, { variant: "secondary", size: "sm", icon: _modDef13660, onPress: FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet, accessibilityLabel: null, maxFontSizeMultiplier: 1 });
+  obj.accessibilityLabel = intl.string(_modDef4077.G9fGlP);
+  return jsx(IconButton.IconButton, { variant: "secondary", size: "sm", icon: _modDef13662, onPress: FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet, accessibilityLabel: null, maxFontSizeMultiplier: 1 });
 }

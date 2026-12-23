@@ -1,31 +1,31 @@
-// === Module 18189: ViewDebugLogsSetting ===
+// === Module 18191: ViewDebugLogsSetting ===
 
-// Module 18189 (ViewDebugLogsSetting)
+// Module 18191 (ViewDebugLogsSetting)
 import _mod17 from "module_17" /* 17 */;
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1114 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import ClockIcon from "ClockIcon" /* 6141 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
-import ActionSheet from "ActionSheet" /* 7874 */;
-import ActionSheetRow from "ActionSheetRow" /* 7876 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10886 */;
-import ChannelNotificationIcon from "ChannelNotificationIcon" /* 11349 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16437 */;
-import WrenchIcon from "WrenchIcon" /* 18190 */;
-import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 18192 */;
-import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 18195 */;
-import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 18196 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ClockIcon from "ClockIcon" /* 6143 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
+import ActionSheet from "ActionSheet" /* 7876 */;
+import ActionSheetRow from "ActionSheetRow" /* 7878 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10888 */;
+import ChannelNotificationIcon from "ChannelNotificationIcon" /* 11351 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16439 */;
+import WrenchIcon from "WrenchIcon" /* 18192 */;
+import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 18194 */;
+import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 18197 */;
+import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 18198 */;
 import jsxProd from "jsxProd" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 function ViewDebugLogsActionSheetRow(icon) {
   const title = icon.title;
   ({ screenKey: importDefault, render: dependencyMap } = icon);
-  return closure_5(title(7876).ActionSheetRow, {
+  return closure_5(title(7878).ActionSheetRow, {
     icon: icon.icon,
     label: title,
     onPress() {

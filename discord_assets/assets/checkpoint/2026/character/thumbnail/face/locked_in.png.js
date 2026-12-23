@@ -1,6 +1,6 @@
-// === Module 6593: ? ===
+// === Module 6595: ? ===
 
-// Module 6593
+// Module 6595
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/locked_in.png.js");

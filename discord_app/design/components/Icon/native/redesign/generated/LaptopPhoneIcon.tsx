@@ -1,9 +1,9 @@
-// === Module 17470: LaptopPhoneIcon ===
+// === Module 17472: LaptopPhoneIcon ===
 
-// Module 17470 (LaptopPhoneIcon)
+// Module 17472 (LaptopPhoneIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod17471 from "module_17471" /* 17471 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod17473 from "module_17473" /* 17473 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LaptopPhoneIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17471, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17473, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,10 +1,10 @@
-// === Module 17411: FamilyCenterActivityGiftRowUtils ===
+// === Module 17413: FamilyCenterActivityGiftRowUtils ===
 
-// Module 17411 (FamilyCenterActivityGiftRowUtils)
+// Module 17413 (FamilyCenterActivityGiftRowUtils)
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import PriceUtils from "PriceUtils" /* 6191 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import PriceUtils from "PriceUtils" /* 6193 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityGiftRowUtils.tsx");
@@ -26,12 +26,12 @@ export function getGiftSubtext(claimed) {
     if (null != gifterName) {
       const intl = util.intl;
       const obj2 = { price: formatPriceResult, username: gifterName };
-      let formatToPlainStringResult = intl.formatToPlainString(_modDef2933["o44n/1"], obj2);
+      let formatToPlainStringResult = intl.formatToPlainString(_modDef2935["o44n/1"], obj2);
     }
     items = [formatToPlainStringResult, ];
     const intl2 = util.intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const tmp11 = _modDef2933;
+    const tmp11 = _modDef2935;
     if (claimed.claimed) {
       if (claimedAt == null) {
         claimedAt = offeredAt;

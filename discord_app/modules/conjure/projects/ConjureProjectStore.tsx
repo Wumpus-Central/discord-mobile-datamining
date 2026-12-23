@@ -1,9 +1,9 @@
-// === Module 5550: ConjureProjectStore ===
+// === Module 5552: ConjureProjectStore ===
 
-// Module 5550 (ConjureProjectStore)
+// Module 5552 (ConjureProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
 

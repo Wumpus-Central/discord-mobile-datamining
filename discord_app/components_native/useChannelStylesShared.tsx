@@ -1,8 +1,8 @@
-// === Module 12076: useChannelStylesShared ===
+// === Module 12078: useChannelStylesShared ===
 
-// Module 12076 (useChannelStylesShared)
+// Module 12078 (useChannelStylesShared)
 import nativeDefault from "native" /* 575 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let createStyles = createStyles_mod;

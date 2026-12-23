@@ -1,15 +1,15 @@
-// === Module 6895: MarkupLinkRule ===
+// === Module 6897: MarkupLinkRule ===
 
-// Module 6895 (MarkupLinkRule)
+// Module 6897 (MarkupLinkRule)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import privDefault from "priv" /* 1460 */;
 import _modDef2077 from "module_2077" /* 2077 */;
-import MarkupTypes from "MarkupTypes" /* 5957 */;
-import findCodedLinks from "findCodedLinks" /* 6021 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 6047 */;
-import errorDefault from "error" /* 6896 */;
+import MarkupTypes from "MarkupTypes" /* 5959 */;
+import findCodedLinks from "findCodedLinks" /* 6023 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 6049 */;
+import errorDefault from "error" /* 6898 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const findCodedLinksDefault = findCodedLinks;
@@ -186,11 +186,11 @@ function punycodeLink(url) {
 }
 let closure_4 = new privDefault({ max: 50 });
 let items = ["http:", "https:", "discord:", "tel:", "sms:", "mailto:"];
-let items1 = [fn(5957).AST_KEY.TEXT, fn(5957).AST_KEY.UNDERLINE, fn(5957).AST_KEY.STRONG, fn(5957).AST_KEY.ITALICS, fn(5957).AST_KEY.STRIKETHROUGH, fn(5957).AST_KEY.INLINE_CODE, fn(5957).AST_KEY.SPOILER, fn(5957).AST_KEY.LINE_BREAK, fn(5957).AST_KEY.TIMESTAMP];
-let items2 = [...items1, fn(5957).AST_KEY.EMOJI, fn(5957).AST_KEY.CUSTOM_EMOJI];
-let items3 = [fn(5957).AST_KEY.LIST, fn(5957).AST_KEY.HEADING, fn(5957).AST_KEY.BLOCK_QUOTE, fn(5957).AST_KEY.SUBTEXT];
-const items4 = [fn(5957).AST_KEY.TEXT];
-const items5 = [fn(5957).AST_KEY.UNDERLINE, fn(5957).AST_KEY.STRONG, fn(5957).AST_KEY.ITALICS, fn(5957).AST_KEY.STRIKETHROUGH, fn(5957).AST_KEY.INLINE_CODE, fn(5957).AST_KEY.SPOILER, fn(5957).AST_KEY.LINE_BREAK, fn(5957).AST_KEY.TIMESTAMP, fn(5957).AST_KEY.EMOJI, fn(5957).AST_KEY.CUSTOM_EMOJI, fn(5957).AST_KEY.LIST, fn(5957).AST_KEY.HEADING, fn(5957).AST_KEY.BLOCK_QUOTE, fn(5957).AST_KEY.SUBTEXT];
+let items1 = [fn(5959).AST_KEY.TEXT, fn(5959).AST_KEY.UNDERLINE, fn(5959).AST_KEY.STRONG, fn(5959).AST_KEY.ITALICS, fn(5959).AST_KEY.STRIKETHROUGH, fn(5959).AST_KEY.INLINE_CODE, fn(5959).AST_KEY.SPOILER, fn(5959).AST_KEY.LINE_BREAK, fn(5959).AST_KEY.TIMESTAMP];
+let items2 = [...items1, fn(5959).AST_KEY.EMOJI, fn(5959).AST_KEY.CUSTOM_EMOJI];
+let items3 = [fn(5959).AST_KEY.LIST, fn(5959).AST_KEY.HEADING, fn(5959).AST_KEY.BLOCK_QUOTE, fn(5959).AST_KEY.SUBTEXT];
+const items4 = [fn(5959).AST_KEY.TEXT];
+const items5 = [fn(5959).AST_KEY.UNDERLINE, fn(5959).AST_KEY.STRONG, fn(5959).AST_KEY.ITALICS, fn(5959).AST_KEY.STRIKETHROUGH, fn(5959).AST_KEY.INLINE_CODE, fn(5959).AST_KEY.SPOILER, fn(5959).AST_KEY.LINE_BREAK, fn(5959).AST_KEY.TIMESTAMP, fn(5959).AST_KEY.EMOJI, fn(5959).AST_KEY.CUSTOM_EMOJI, fn(5959).AST_KEY.LIST, fn(5959).AST_KEY.HEADING, fn(5959).AST_KEY.BLOCK_QUOTE, fn(5959).AST_KEY.SUBTEXT];
 let obj = {};
 let merged = Object.assign(_modDef2077.defaultRules.link);
 obj.match = function match(arr, allowLinks, arg2) {

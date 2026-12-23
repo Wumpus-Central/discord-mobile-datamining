@@ -1,15 +1,15 @@
-// === Module 19979: GenericTextRow ===
+// === Module 19981: GenericTextRow ===
 
-// Module 19979 (GenericTextRow)
-import Text_Text from "Text/Text" /* 5923 */;
-import SearchListRow from "SearchListRow" /* 19947 */;
+// Module 19981 (GenericTextRow)
+import Text_Text from "Text/Text" /* 5925 */;
+import SearchListRow from "SearchListRow" /* 19949 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles({ title: { flexDirection: "row" }, container: { padding: 10 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/rows/GenericTextRow.tsx");

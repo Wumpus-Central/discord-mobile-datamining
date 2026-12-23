@@ -1,18 +1,18 @@
-// === Module 8822: PremiumGiftingIntentStore ===
+// === Module 8824: PremiumGiftingIntentStore ===
 
-// Module 8822 (PremiumGiftingIntentStore)
+// Module 8824 (PremiumGiftingIntentStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 8823 */;
-import FriendAnniversaryGate from "FriendAnniversaryGate" /* 8824 */;
-import ExperimentStore from "ExperimentStore" /* 5821 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 8825 */;
+import FriendAnniversaryGate from "FriendAnniversaryGate" /* 8826 */;
+import ExperimentStore from "ExperimentStore" /* 5823 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ConsentStore from "ConsentStore" /* 6074 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import ConsentStore from "ConsentStore" /* 6076 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 require = fn;
 function getCurrentTime() {
@@ -101,7 +101,7 @@ function generateFriendAnniversaries(c15) {
   highAffinity = dependencyMap;
   set1 = new Set();
   if (obj2.getFriendAnniversaryGateConfig({ location: "PremiumGiftingIntentStore generateFriendAnniversaries" }).enabled) {
-    const EnableFriendAnniversaryNotifications = highestAffinity(5224).EnableFriendAnniversaryNotifications;
+    const EnableFriendAnniversaryNotifications = highestAffinity(5226).EnableFriendAnniversaryNotifications;
     if (EnableFriendAnniversaryNotifications.getSetting()) {
       closure_15 = c15;
       const friendIDs = RelationshipStore.getFriendIDs();
@@ -122,7 +122,7 @@ function generateFriendAnniversaries(c15) {
             }
           });
           const sorted = closure_11.sort((arg0, arg1) => UserAffinitiesV2Store.compareByDmProbability(arg0, arg1));
-          const result = highestAffinity(8823).categorizeFriendAnniversariesByAffinity(closure_11, (userId) => {
+          const result = highestAffinity(8825).categorizeFriendAnniversariesByAffinity(closure_11, (userId) => {
             const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
             let dmProbability;
             if (userAffinity != null) {
@@ -131,14 +131,14 @@ function generateFriendAnniversaries(c15) {
             return dmProbability;
           }, true);
           ({ highestAffinity, highAffinity } = result);
-          const highestAffinityResult = highestAffinity(8823);
+          const highestAffinityResult = highestAffinity(8825);
         }
         sampleSizeResult = _null;
       }
       sampleSizeResult = applyDefault.sampleSize(found, c15);
     }
   }
-  obj2 = set2(8824);
+  obj2 = set2(8826);
 }
 const Consents = fn(1071).Consents;
 let closure_10 = { messageGiftIntentLastShownMap: {}, lastShownFriendsListGiftIntents: [], friendsTabBadgeLastDismissedTime: null, lastKnownGiftIntentDismissedAtMs: 0 };

@@ -1,6 +1,6 @@
-// === Module 7818: BottomSheetSnapPoints ===
+// === Module 7820: BottomSheetSnapPoints ===
 
-// Module 7818 (BottomSheetSnapPoints)
+// Module 7820 (BottomSheetSnapPoints)
 import size from "module_2" /* 2 */;
 
 let items = [{ code: "(function shouldRecordRotationRestingIndex_BottomSheetSnapPointsTsx1({snapPointCount:snapPointCount,hasRestingIndex:hasRestingIndex}){return snapPointCount>1||!hasRestingIndex;})" }];

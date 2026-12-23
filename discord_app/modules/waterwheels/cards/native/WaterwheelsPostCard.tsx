@@ -1,25 +1,25 @@
-// === Module 19032: WaterwheelsPostCard ===
+// === Module 19034: WaterwheelsPostCard ===
 
-// Module 19032 (WaterwheelsPostCard)
+// Module 19034 (WaterwheelsPostCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import themes from "themes" /* 5418 */;
-import native from "native" /* 5429 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import LinkIcon from "LinkIcon" /* 6128 */;
-import PlatformsDefault from "Platforms" /* 7641 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9189 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19030 */;
+import themes from "themes" /* 5420 */;
+import native from "native" /* 5431 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import LinkIcon from "LinkIcon" /* 6130 */;
+import PlatformsDefault from "Platforms" /* 7643 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9191 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { gap: nativeDefault.space.PX_12 }, standardContent: null, header: null, copy: null, icon: null, sectionIcon: null, connectionCard: null, connectionArt: null, connectionArtImage: null, connectionProviderArt: null, connectionCopy: null, connectionText: null, fallback: null, media: null, postAction: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.standardContent = { gap: nativeDefault.space.PX_8 };

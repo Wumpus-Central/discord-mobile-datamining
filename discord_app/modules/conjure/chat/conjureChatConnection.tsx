@@ -1,13 +1,13 @@
-// === Module 8051: conjureChatConnection ===
+// === Module 8053: conjureChatConnection ===
 
-// Module 8051 (conjureChatConnection)
+// Module 8053 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7979 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7991 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8052 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7981 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8054 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -108,7 +108,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4497["913RMa"]);
+      const stringResult = intl.string(_modDef4499["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -223,7 +223,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4497["0+RUWx"]);
+      const stringResult = intl.string(_modDef4499["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;

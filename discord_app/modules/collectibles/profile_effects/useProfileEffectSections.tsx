@@ -1,11 +1,11 @@
-// === Module 17061: useProfileEffectSections ===
+// === Module 17063: useProfileEffectSections ===
 
-// Module 17061 (useProfileEffectSections)
+// Module 17063 (useProfileEffectSections)
 import util from "util" /* 1114 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
 
 require = fn;
 const useMemo = fn(19).useMemo;
@@ -30,7 +30,7 @@ export default function useProfileEffectSections() {
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
   let obj2 = stateFromStores(563);
-  return first(8893)(useMemo(() => {
+  return first(8895)(useMemo(() => {
     let obj = CollectiblesUtils;
     const profileEffects = obj.getProfileEffects(stateFromStores, first);
     const reduced = profileEffects.reduce((premium_purchase, skuId) => {

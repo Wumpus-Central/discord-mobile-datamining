@@ -1,9 +1,9 @@
-// === Module 9618: BattlenetNeutralIcon ===
+// === Module 9620: BattlenetNeutralIcon ===
 
-// Module 9618 (BattlenetNeutralIcon)
+// Module 9620 (BattlenetNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod9619 from "module_9619" /* 9619 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod9621 from "module_9621" /* 9621 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BattlenetNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9619, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9621, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

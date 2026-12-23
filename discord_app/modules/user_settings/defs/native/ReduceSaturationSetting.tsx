@@ -1,23 +1,23 @@
-// === Module 18032: ReduceSaturationSetting ===
+// === Module 18034: ReduceSaturationSetting ===
 
-// Module 18032 (ReduceSaturationSetting)
+// Module 18034 (ReduceSaturationSetting)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12424 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16819 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17927 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12426 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16821 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17929 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["5PWWCY"]);
   },
-  parent: fn(8656).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8658).MobileUserSettings.ACCESSIBILITY,
   useTrailing() {
     return jsx(native.BetaTag, { size: native.BetaSizes.SMALL });
   },

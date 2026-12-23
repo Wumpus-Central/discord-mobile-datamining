@@ -1,12 +1,12 @@
-// === Module 19589: useConjureCollaboratorSettings ===
+// === Module 19591: useConjureCollaboratorSettings ===
 
-// Module 19589 (useConjureCollaboratorSettings)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+// Module 19591 (useConjureCollaboratorSettings)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
@@ -361,13 +361,13 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
                 if (closure_0) {
                   c2 = 3;
                   c5 = 1;
-                  const obj5 = { value: closure_2_0(11052).queueConjureProjectSave(closure_0, () => (function saveRoleChange() { ... })(closure_0, closure_1, closure_1_1)), done: false };
+                  const obj5 = { value: closure_2_0(11054).queueConjureProjectSave(closure_0, () => (function saveRoleChange() { ... })(closure_0, closure_1, closure_1_1)), done: false };
                   return obj5;
                 } else {
                   if (tmp9) {
                     const intl2 = closure_2_0(1114).intl;
-                    const obj6 = { max: closure_2_0(5551).MAX_PROJECT_COLLABORATOR_ROLES };
-                    closure_1_20(intl2.formatToPlainString(obj4(4497)["dH7+/Z"], obj6));
+                    const obj6 = { max: closure_2_0(5553).MAX_PROJECT_COLLABORATOR_ROLES };
+                    closure_1_20(intl2.formatToPlainString(obj4(4499)["dH7+/Z"], obj6));
                   }
                   c4 = 1;
                   c4 = 0;
@@ -380,7 +380,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
               if (2 === tmp8) {
                 c4 = 1;
                 const intl = closure_2_0(1114).intl;
-                closure_1_20(intl.string(obj4(4497)["9JPr8h"]));
+                closure_1_20(intl.string(obj4(4499)["9JPr8h"]));
               } else if (arg0 === 1) {
                 c5 = 3;
                 throw value;

@@ -1,11 +1,11 @@
-// === Module 19762: permissions/PermissionUtils ===
+// === Module 19764: permissions/PermissionUtils ===
 
-// Module 19762 (permissions/PermissionUtils)
+// Module 19764 (permissions/PermissionUtils)
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import _modDef5105 from "module_5105" /* 5105 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6846 */;
+import _modDef5107 from "module_5107" /* 5107 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6848 */;
 import size from "module_2" /* 2 */;
 
 function getGuildPermissionSpec(permissionOptions) {
@@ -90,7 +90,7 @@ function getGuildPermissionSpec(permissionOptions) {
   const str63 = Permissions.CREATE_INSTANT_INVITE.toString();
   const intl12 = util.intl;
   const str64 = Permissions.CHANGE_NICKNAME.toString();
-  obj13.title = intl12.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dilOF6, _modDef5105.XAa37W));
+  obj13.title = intl12.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dilOF6, _modDef5107.XAa37W));
   obj13.description = util.t["b8B++j"];
   obj13.flag = Permissions.CHANGE_NICKNAME;
   obj[str64] = obj13;

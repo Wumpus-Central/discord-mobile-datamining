@@ -1,13 +1,13 @@
-// === Module 18662: VEVOOPropTintColor ===
+// === Module 18664: VEVOOPropTintColor ===
 
-// Module 18662 (VEVOOPropTintColor)
+// Module 18664 (VEVOOPropTintColor)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5393 */;
-import FormSwitch from "FormSwitch" /* 7878 */;
-import Form from "Form" /* 8418 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12971 */;
-import VEVOO from "VEVOO" /* 18659 */;
+import ColorUtils from "ColorUtils" /* 5395 */;
+import FormSwitch from "FormSwitch" /* 7880 */;
+import Form from "Form" /* 8420 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12973 */;
+import VEVOO from "VEVOO" /* 18661 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,11 +15,11 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const VEVOOStore = fn(5910);
+const VEVOOStore = fn(5912);
 ({ getVisualEffectViewOverrides: closure_6, setVisualEffectViewOverides: metroImportDefault } = VEVOOStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { tintColor: null };
 let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_700, borderRadius: nativeDefault.radii.sm };
 obj.tintColor = size;
@@ -120,7 +120,7 @@ export default noop.memo(function VEVOOPropTintColor() {
     }
   };
   const ref = noop.useRef(first1);
-  obj7.subLabel = closure_8(backgroundColor(18661), {
+  obj7.subLabel = closure_8(backgroundColor(18663), {
     disabled: !tmp7,
     initialValue: noop.useRef(first1),
     onValueChange(arg0) {

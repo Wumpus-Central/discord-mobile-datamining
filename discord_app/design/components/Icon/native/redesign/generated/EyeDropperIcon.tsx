@@ -1,9 +1,9 @@
-// === Module 17966: EyeDropperIcon ===
+// === Module 17968: EyeDropperIcon ===
 
-// Module 17966 (EyeDropperIcon)
+// Module 17968 (EyeDropperIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod17967 from "module_17967" /* 17967 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod17969 from "module_17969" /* 17969 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EyeDropperIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17967, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17969, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

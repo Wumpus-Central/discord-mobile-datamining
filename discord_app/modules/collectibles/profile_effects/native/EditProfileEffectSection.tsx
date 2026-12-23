@@ -1,27 +1,27 @@
-// === Module 17062: EditProfileEffectSection ===
+// === Module 17064: EditProfileEffectSection ===
 
-// Module 17062 (EditProfileEffectSection)
-import FastImageDefault from "FastImage" /* 6119 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import ProfileEffectDefault from "ProfileEffect" /* 9018 */;
-import useProfileEffectDefault from "useProfileEffect" /* 9025 */;
-import _modDef9053 from "module_9053" /* 9053 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 15288 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15289 */;
-import useProfileEffectSections from "useProfileEffectSections" /* 17061 */;
+// Module 17064 (EditProfileEffectSection)
+import FastImageDefault from "FastImage" /* 6121 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import ProfileEffectDefault from "ProfileEffect" /* 9020 */;
+import useProfileEffectDefault from "useProfileEffect" /* 9027 */;
+import _modDef9055 from "module_9055" /* 9055 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15290 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15291 */;
+import useProfileEffectSections from "useProfileEffectSections" /* 17063 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isProfileEffectRecord = fn(8526).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8528).isProfileEffectRecord;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
-let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15288).GUTTER_SIZE }, rowSpacer: null, profileEffect: null, sampleProfile: null };
-let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15288).GUTTER_SIZE };
-obj.rowSpacer = { height: fn(15288).GUTTER_SIZE };
+const createStyles = fn(5398);
+let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15290).GUTTER_SIZE }, rowSpacer: null, profileEffect: null, sampleProfile: null };
+let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(15290).GUTTER_SIZE };
+obj.rowSpacer = { height: fn(15290).GUTTER_SIZE };
 obj.profileEffect = { overflow: "hidden", width: "100%", height: "100%" };
-obj.sampleProfile = { aspectRatio: fn(9015).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
+obj.sampleProfile = { aspectRatio: fn(9017).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
 let closure_9 = createStyles.createStyles(obj);
 const memoResult = noop.memo((size) => {
   ({ items, selectedSkuId: require, setSelectedProfileEffect } = size);
@@ -109,7 +109,7 @@ const memoResult1 = noop.memo((isSelected) => {
   const items2 = [tmp.profileEffect, { borderRadius: 6 }];
   obj2.style = items2;
   const obj3 = { source: null, style: null, resizeMode: "cover" };
-  const obj4 = { uri: _modDef9053 };
+  const obj4 = { uri: _modDef9055 };
   obj3.source = obj4;
   obj3.style = tmp.sampleProfile;
   const items3 = [timestampProducer(FastImageDefault, obj3), timestampProducer(ProfileEffectDefault, { skuId: item.skuId, bannerAdjustment: 0, useThumbnail: true, thumbnailUrlOverride: memo })];

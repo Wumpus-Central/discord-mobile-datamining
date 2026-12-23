@@ -1,11 +1,11 @@
-// === Module 16050: StreamDrawingChannel ===
+// === Module 16052: StreamDrawingChannel ===
 
-// Module 16050 (StreamDrawingChannel)
-import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
-import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 16051 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+// Module 16052 (StreamDrawingChannel)
+import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
+import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 16053 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 
 require = fn;
 function supportsStreamDrawing(channel, guild) {

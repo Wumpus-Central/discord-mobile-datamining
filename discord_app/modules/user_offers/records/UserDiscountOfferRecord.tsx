@@ -1,9 +1,9 @@
-// === Module 8807: UserDiscountOfferRecord ===
+// === Module 8809: UserDiscountOfferRecord ===
 
-// Module 8807 (UserDiscountOfferRecord)
-import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+// Module 8809 (UserDiscountOfferRecord)
+import OfferDateUtils from "OfferDateUtils" /* 6227 */;
 import Record from "Record" /* 1412 */;
-import DiscountRecord from "DiscountRecord" /* 6220 */;
+import DiscountRecord from "DiscountRecord" /* 6222 */;
 
 require = fn;
 let UserDiscountOfferRecord;

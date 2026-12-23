@@ -1,15 +1,15 @@
-// === Module 17819: GuildRoleSubscriptionsHooks ===
+// === Module 17821: GuildRoleSubscriptionsHooks ===
 
-// Module 17819 (GuildRoleSubscriptionsHooks)
+// Module 17821 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7909 */;
-import useRequestDefault from "useRequest" /* 13664 */;
-import subscriptionUtils from "subscriptionUtils" /* 17821 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7911 */;
+import useRequestDefault from "useRequest" /* 13666 */;
+import subscriptionUtils from "subscriptionUtils" /* 17823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5322 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5324 */;
 
 const require = globalThis.__r;
 
@@ -68,7 +68,7 @@ function useFetchListingsForGuild(guildId) {
   }
   return { listingsLoaded };
 }
-const FetchState = fn(5322).FetchState;
+const FetchState = fn(5324).FetchState;
 let closure_10 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/GuildRoleSubscriptionsHooks.tsx");

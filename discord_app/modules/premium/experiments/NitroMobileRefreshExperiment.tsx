@@ -1,6 +1,6 @@
-// === Module 14504: NitroMobileRefreshExperiment ===
+// === Module 14506: NitroMobileRefreshExperiment ===
 
-// Module 14504 (NitroMobileRefreshExperiment)
+// Module 14506 (NitroMobileRefreshExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

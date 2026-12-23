@@ -1,6 +1,6 @@
-// === Module 15994: ScreenShareDtxExperiment ===
+// === Module 15996: ScreenShareDtxExperiment ===
 
-// Module 15994 (ScreenShareDtxExperiment)
+// Module 15996 (ScreenShareDtxExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

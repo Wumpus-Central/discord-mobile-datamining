@@ -1,13 +1,13 @@
-// === Module 13409: RarityBadge ===
+// === Module 13411: RarityBadge ===
 
-// Module 13409 (RarityBadge)
+// Module 13411 (RarityBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6337 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6704 */;
-import inlineStyles from "inlineStyles" /* 8274 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8914 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6339 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,11 +15,11 @@ const inlineStylesDefault = inlineStyles;
 
 require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6336);
+const CheckpointConstants = fn(6338);
 ({ CHECKPOINT_RARITY_TO_COLOR: closure_6, CHECKPOINT_RARITY_TO_LABEL_MESSAGE: metroImportDefault } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj2 = { badge: { alignSelf: "flex-start", paddingVertical: nativeDefault.space.PX_4 / 2, paddingHorizontal: nativeDefault.space.PX_8, justifyContent: "center" }, badgeShape: { position: "absolute", top: 0, left: 0 }, badgeContent: null, badgeLabel: null, badgeHidden: null };
 let obj3 = { alignSelf: "flex-start", paddingVertical: nativeDefault.space.PX_4 / 2, paddingHorizontal: nativeDefault.space.PX_8, justifyContent: "center" };
 obj2.badgeContent = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

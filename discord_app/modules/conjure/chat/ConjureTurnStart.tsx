@@ -1,6 +1,6 @@
-// === Module 15024: ConjureTurnStart ===
+// === Module 15026: ConjureTurnStart ===
 
-// Module 15024 (ConjureTurnStart)
+// Module 15026 (ConjureTurnStart)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

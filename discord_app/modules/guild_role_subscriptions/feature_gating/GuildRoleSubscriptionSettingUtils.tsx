@@ -1,9 +1,9 @@
-// === Module 7914: GuildRoleSubscriptionSettingUtils ===
+// === Module 7916: GuildRoleSubscriptionSettingUtils ===
 
-// Module 7914 (GuildRoleSubscriptionSettingUtils)
-import GuildRecord from "GuildRecord" /* 5266 */;
-import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7915 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+// Module 7916 (GuildRoleSubscriptionSettingUtils)
+import GuildRecord from "GuildRecord" /* 5268 */;
+import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7917 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

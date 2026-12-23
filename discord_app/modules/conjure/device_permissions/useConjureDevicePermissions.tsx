@@ -1,10 +1,10 @@
-// === Module 15117: useConjureDevicePermissions ===
+// === Module 15119: useConjureDevicePermissions ===
 
-// Module 15117 (useConjureDevicePermissions)
-import conjureDevicePermissions from "conjureDevicePermissions" /* 11042 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11041 */;
+// Module 15119 (useConjureDevicePermissions)
+import conjureDevicePermissions from "conjureDevicePermissions" /* 11044 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11043 */;
 
 const require = globalThis.__r;
 

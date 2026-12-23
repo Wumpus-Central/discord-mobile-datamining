@@ -1,7 +1,7 @@
-// === Module 11567: getEmojiPickerDataRowItemSlimEmoji ===
+// === Module 11569: getEmojiPickerDataRowItemSlimEmoji ===
 
-// Module 11567 (getEmojiPickerDataRowItemSlimEmoji)
-import EmojiTypes from "EmojiTypes" /* 5345 */;
+// Module 11569 (getEmojiPickerDataRowItemSlimEmoji)
+import EmojiTypes from "EmojiTypes" /* 5347 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// === Module 14822: useStageChannelGridParticipants ===
+// === Module 14824: useStageChannelGridParticipants ===
 
-// Module 14822 (useStageChannelGridParticipants)
+// Module 14824 (useStageChannelGridParticipants)
 import apply from "apply" /* 12 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6247 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6253 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6255 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
 
 const require = globalThis.__r;
 
@@ -232,7 +232,7 @@ export function useThrottledStageAudience(id) {
   const stateFromStores = stageParticipantsCount(504).useStateFromStores(items, () => {
     items = [stageParticipantsCount, StageChannelParticipantStore.getParticipantsVersion(stageParticipantsCount)];
     return items;
-  }, items1, stageParticipantsCount(6254).isVersionEqual);
+  }, items1, stageParticipantsCount(6256).isVersionEqual);
   const items2 = [stateFromStores];
   const memo = noop.useMemo(() => {
     items = [...StageChannelParticipantStore.getMutableParticipants(closure_1[0], StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE)];
@@ -240,8 +240,8 @@ export function useThrottledStageAudience(id) {
   }, items2);
   const obj = stageParticipantsCount(504);
   stageParticipantsCount = undefined;
-  const obj2 = stageParticipantsCount(14823);
-  stageParticipantsCount = stageParticipantsCount(6253).useStageParticipantsCount(id, stageParticipantsCount(6247).StageChannelParticipantNamedIndex.AUDIENCE);
+  const obj2 = stageParticipantsCount(14825);
+  stageParticipantsCount = stageParticipantsCount(6255).useStageParticipantsCount(id, stageParticipantsCount(6249).StageChannelParticipantNamedIndex.AUDIENCE);
   const tmp4 = _slicedToArray(noop.useState(false), 2);
   dependencyMap = tmp4[1];
   const items3 = [stageParticipantsCount];

@@ -1,6 +1,6 @@
-// === Module 11044: ConjurePublishTypes ===
+// === Module 11046: ConjurePublishTypes ===
 
-// Module 11044 (ConjurePublishTypes)
+// Module 11046 (ConjurePublishTypes)
 import size from "module_2" /* 2 */;
 
 function inferConjurePublishStatus(supported_surfaces, preview_ready) {

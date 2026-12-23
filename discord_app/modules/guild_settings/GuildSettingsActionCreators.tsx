@@ -1,19 +1,19 @@
-// === Module 9442: GuildSettingsActionCreators ===
+// === Module 9444: GuildSettingsActionCreators ===
 
-// Module 9442 (GuildSettingsActionCreators)
+// Module 9444 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8201 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8203 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5302 */;
-import LurkingStore from "LurkingStore" /* 5329 */;
+import ImpersonateStore from "ImpersonateStore" /* 5304 */;
+import LurkingStore from "LurkingStore" /* 5331 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -88,7 +88,7 @@ let body = {
   saveRouteStack(state) {
     DispatcherDefault.dispatch({ type: "GUILD_SETTINGS_SAVE_ROUTE_STACK", state });
   },
-  setSection(arg0, arg1) {
+  setSection(arg0, arg1, options) {
     const guildId = GuildSettingsStore.getGuildId();
     if (null != guildId) {
       const guild = GuildStore.getGuild(guildId);
@@ -113,9 +113,12 @@ let body = {
         tmp5 = SAFETY_DM_AND_SPAM_PROTECTION;
         tmp6 = SAFETY;
       }
-      const obj2 = { type: "GUILD_SETTINGS_SET_SECTION", section: tmp6, subsection: tmp5 };
+      const obj2 = { type: "GUILD_SETTINGS_SET_SECTION", section: tmp6, subsection: tmp5, options };
       DispatcherDefault.dispatch(obj2);
     }
+  },
+  clearReturnTo() {
+    DispatcherDefault.dispatch({ type: "GUILD_SETTINGS_CLEAR_RETURN_TO" });
   },
   setSearchQuery(searchQuery) {
     DispatcherDefault.dispatch({ type: "GUILD_SETTINGS_SET_SEARCH_QUERY", searchQuery });
@@ -206,7 +209,7 @@ let body = {
     obj(572).dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
     const obj5 = obj(572);
-    const obj6 = obj(6777);
+    const obj6 = obj(6779);
     const headersForMd5 = obj6.buildHeadersForMd5({ [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash });
     const HTTP = require("HTTPUtils").HTTP;
     const request = { url: closure_10.GUILD(id), query: { for_discovery: obj.isForDiscovery }, body: obj2, headers: headersForMd5, oldFormErrors: true, rejectWithError: null };
@@ -322,7 +325,7 @@ let body = {
               c3 = 1;
               const obj6 = {
                 value: HTTP.del(request).then(() => {
-                          const AccessibilityAnnouncer = closure_1_0(5404).AccessibilityAnnouncer;
+                          const AccessibilityAnnouncer = closure_1_0(5406).AccessibilityAnnouncer;
                           const intl = closure_1_0(1114).intl;
                           AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t["7iPyVW"]));
                         }),

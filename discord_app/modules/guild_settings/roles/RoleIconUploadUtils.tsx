@@ -1,6 +1,6 @@
-// === Module 21091: RoleIconUploadUtils ===
+// === Module 21094: RoleIconUploadUtils ===
 
-// Module 21091 (RoleIconUploadUtils)
+// Module 21094 (RoleIconUploadUtils)
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

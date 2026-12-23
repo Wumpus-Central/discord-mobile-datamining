@@ -1,13 +1,13 @@
-// === Module 16596: RefreshEmptyState ===
+// === Module 16598: RefreshEmptyState ===
 
-// Module 16596 (RefreshEmptyState)
+// Module 16598 (RefreshEmptyState)
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5403 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8435 */;
+import shared from "shared" /* 5405 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8437 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 6008 */;
+import TextStyles_mod from "TextStyles" /* 6010 */;
 
 require = fn;
 class EmptyState {
@@ -78,7 +78,7 @@ const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { alignItems: "center", justifyContent: "center", padding: 16 }, title: null, body: null, image: null, cta: null };
 let obj3 = {};
 let TextStyles = TextStyles_mod;

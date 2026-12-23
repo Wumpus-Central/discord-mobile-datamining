@@ -1,8 +1,8 @@
-// === Module 7038: TableRowBadge ===
+// === Module 7040: TableRowBadge ===
 
-// Module 7038 (TableRowBadge)
-import native from "native" /* 5530 */;
-import Badge from "Badge" /* 7036 */;
+// Module 7040 (TableRowBadge)
+import native from "native" /* 5532 */;
+import Badge from "Badge" /* 7038 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRowBadge.native.tsx");

@@ -1,18 +1,18 @@
-// === Module 7020: TableRow ===
+// === Module 7022: TableRow ===
 
-// Module 7020 (TableRow)
+// Module 7022 (TableRow)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useFontScale from "useFontScale" /* 5944 */;
-import TableRowDivider from "TableRowDivider" /* 7017 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 7021 */;
-import Card from "Card" /* 7022 */;
-import TableRowArrow from "TableRowArrow" /* 7033 */;
-import TableRowTrailingText from "TableRowTrailingText" /* 7035 */;
-import Badge from "Badge" /* 7036 */;
-import TableRowBadge from "TableRowBadge" /* 7038 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useFontScale from "useFontScale" /* 5946 */;
+import TableRowDivider from "TableRowDivider" /* 7019 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 7023 */;
+import Card from "Card" /* 7024 */;
+import TableRowArrow from "TableRowArrow" /* 7035 */;
+import TableRowTrailingText from "TableRowTrailingText" /* 7037 */;
+import Badge from "Badge" /* 7038 */;
+import TableRowBadge from "TableRowBadge" /* 7040 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -255,7 +255,7 @@ class TableRowInner {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const React5 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   const obj = { padding: nativeDefault.modules.mobile.TABLE_ROW_PADDING, paddingStart: null, minHeight: null, flexDirection: "row", alignItems: "center", opacity: null, borderRadius: null };
   let num;
@@ -321,9 +321,9 @@ const React5 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   obj2.trailingText = { flexShrink: 1, marginStart: num5 };
   return obj2;
 });
-TableRow.Icon = fn(7032).TableRowIcon;
-TableRow.Arrow = fn(7033).TableRowArrow;
-TableRow.TrailingText = fn(7035).TableRowTrailingText;
+TableRow.Icon = fn(7034).TableRowIcon;
+TableRow.Arrow = fn(7035).TableRowArrow;
+TableRow.TrailingText = fn(7037).TableRowTrailingText;
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRow.native.tsx");
 

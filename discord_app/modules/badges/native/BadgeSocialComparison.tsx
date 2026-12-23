@@ -1,19 +1,19 @@
-// === Module 14415: BadgeSocialComparison ===
+// === Module 14417: BadgeSocialComparison ===
 
-// Module 14415 (BadgeSocialComparison)
+// Module 14417 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import StringUtils from "StringUtils" /* 2162 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import BadgeId from "BadgeId" /* 8978 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14389 */;
-import BadgeUtils from "BadgeUtils" /* 14390 */;
-import BadgeUnit from "BadgeUnit" /* 14416 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import BadgeId from "BadgeId" /* 8980 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14391 */;
+import BadgeUtils from "BadgeUtils" /* 14392 */;
+import BadgeUnit from "BadgeUnit" /* 14418 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 
 require = fn;
 function getActivityStatCount(badge) {
@@ -135,7 +135,7 @@ function EligibleBadgeSocialComparison(arg0) {
           tmp13Result = null;
         }
       }
-      tmp11 = badge_id === tmp2(8978).BadgeId.GAME_VARIETY || badge_id === tmp2(8978).BadgeId.STREAMING || badge_id === tmp2(8978).BadgeId.GAME_TIME;
+      tmp11 = badge_id === tmp2(8980).BadgeId.GAME_VARIETY || badge_id === tmp2(8980).BadgeId.STREAMING || badge_id === tmp2(8980).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -143,7 +143,7 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { wrapper: { marginBottom: -nativeDefault.space.PX_12 }, comparison: null, card: null, label: null, metric: null, user: null, username: null, avatar: null };
 let obj3 = { marginBottom: -nativeDefault.space.PX_12 };
 obj.comparison = { flexDirection: "row", gap: nativeDefault.space.PX_12 };

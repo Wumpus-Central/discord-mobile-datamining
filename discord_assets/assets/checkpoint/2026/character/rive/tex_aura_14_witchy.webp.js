@@ -1,6 +1,6 @@
-// === Module 13173: ? ===
+// === Module 13175: ? ===
 
-// Module 13173
+// Module 13175
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_14_witchy.webp.js");

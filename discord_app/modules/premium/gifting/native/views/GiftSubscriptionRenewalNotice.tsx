@@ -1,9 +1,9 @@
-// === Module 12286: GiftSubscriptionRenewalNotice ===
+// === Module 12288: GiftSubscriptionRenewalNotice ===
 
-// Module 12286 (GiftSubscriptionRenewalNotice)
+// Module 12288 (GiftSubscriptionRenewalNotice)
 import util from "util" /* 1114 */;
-import _modDef2997 from "module_2997" /* 2997 */;
-import Text_Text from "Text/Text" /* 5923 */;
+import _modDef2999 from "module_2999" /* 2999 */;
+import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,9 +18,9 @@ export function GiftSubscriptionRenewalNotice(renews) {
   } else {
     const intl = util.intl;
     if (tmp === SubscriptionIntervalTypes.MONTH) {
-      let RdrnRc = _modDef2997.p3wUY4;
+      let RdrnRc = _modDef2999.p3wUY4;
     } else {
-      RdrnRc = _modDef2997.RdrnRc;
+      RdrnRc = _modDef2999.RdrnRc;
     }
     const obj = { variant: "body-md/medium", style: tmp2, children: intl.string(RdrnRc) };
     return jsx(Text_Text.Text, { variant: "body-md/medium", style: tmp2, children: intl.string(RdrnRc) });

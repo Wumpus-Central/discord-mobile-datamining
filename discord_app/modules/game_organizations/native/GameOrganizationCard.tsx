@@ -1,24 +1,24 @@
-// === Module 21139: GameOrganizationCard ===
+// === Module 21142: GameOrganizationCard ===
 
-// Module 21139 (GameOrganizationCard)
+// Module 21142 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import GroupIcon from "GroupIcon" /* 6977 */;
-import Card from "Card" /* 7022 */;
-import _modDef7846 from "module_7846" /* 7846 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12667 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12670 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import GroupIcon from "GroupIcon" /* 6979 */;
+import Card from "Card" /* 7024 */;
+import _modDef7848 from "module_7848" /* 7848 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12669 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12672 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { details: { flex: 1 }, gameIcon: null };
 let size = { width: PX_16, height: PX_16, borderRadius: nativeDefault.radii.xs };
 obj2.gameIcon = size;
@@ -88,7 +88,7 @@ export default function GameOrganizationCard(trailing) {
       const obj12 = { uri: gameOrganizationGameIconURL };
       let tmp10Result2 = obj12;
     } else {
-      tmp10Result2 = _modDef7846;
+      tmp10Result2 = _modDef7848;
     }
     const obj13 = { source: tmp10Result2, style: Text.gameIcon };
     const items3 = [React3(tmp8Result, obj13), ];

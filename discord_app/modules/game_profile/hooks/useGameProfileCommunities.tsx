@@ -1,11 +1,11 @@
-// === Module 9812: useGameProfileCommunities ===
+// === Module 9814: useGameProfileCommunities ===
 
-// Module 9812 (useGameProfileCommunities)
+// Module 9814 (useGameProfileCommunities)
 import DurationsDefault from "Durations" /* 1088 */;
-import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9814 */;
+import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9816 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameStore from "GameStore" /* 2149 */;
-import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9813 */;
+import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9815 */;
 
 require = fn;
 function getCommunityGuildIds(arg0) {

@@ -1,7 +1,7 @@
-// === Module 8142: CrunchyrollConnectionConstants ===
+// === Module 8144: CrunchyrollConnectionConstants ===
 
-// Module 8142 (CrunchyrollConnectionConstants)
-import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
+// Module 8144 (CrunchyrollConnectionConstants)
+import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import size from "module_2" /* 2 */;
 
 const items = [OAuth2Scopes.OAuth2Scopes.ACTIVITIES_WRITE, OAuth2Scopes.OAuth2Scopes.EMAIL, OAuth2Scopes.OAuth2Scopes.IDENTIFY];

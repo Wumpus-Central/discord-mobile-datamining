@@ -1,19 +1,19 @@
-// === Module 14732: createWebViewController ===
+// === Module 14734: createWebViewController ===
 
-// Module 14732 (createWebViewController)
+// Module 14734 (createWebViewController)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import bridgeProtocol from "bridgeProtocol" /* 14737 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14738 */;
+import bridgeProtocol from "bridgeProtocol" /* 14739 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14740 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmbeddedAppConstants = fn(14733);
+const EmbeddedAppConstants = fn(14735);
 ({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: closure_4, EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty } = EmbeddedAppConstants);
 const ComponentActions = fn(1071).ComponentActions;
-const Constants = fn(6081);
+const Constants = fn(6083);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, TransportTypes: closure_8 } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/embedded_apps/native/webview/createWebViewController.tsx");
@@ -33,7 +33,7 @@ export default function createWebViewController(id, contextSource) {
   }
   closure_7 = async function _postMessageToWebView(arg0) {
     closure_3 = tmp3;
-    await webViewProxy.injectJavaScript(closure_1(14734)(closure_0, closure_1));
+    await webViewProxy.injectJavaScript(closure_1(14736)(closure_0, closure_1));
     if (1 === tmp7) {
       c5 = 0;
       closure_130_0 = closure_4;

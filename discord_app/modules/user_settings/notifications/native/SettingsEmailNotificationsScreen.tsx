@@ -1,18 +1,18 @@
-// === Module 18114: SettingsEmailNotificationsScreen ===
+// === Module 18116: SettingsEmailNotificationsScreen ===
 
-// Module 18114 (SettingsEmailNotificationsScreen)
+// Module 18116 (SettingsEmailNotificationsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef3393 from "module_3393" /* 3393 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18116 */;
+import _modDef3395 from "module_3395" /* 3395 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18118 */;
 import noop from "module_19" /* 19 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16165 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16167 */;
 
 require = fn;
-const MobileUserSettings = fn(8656).MobileUserSettings;
+const MobileUserSettings = fn(8658).MobileUserSettings;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { notice: { padding: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj);
 let obj4 = { categories: null, unsubscribeFromAllMarketing: MobileUserSettings.EMAIL_UNSUBSCRIBE_FROM_ALL_MARKETING };
@@ -51,7 +51,7 @@ export default noop.memo(function SettingsEmailNotificationsScreen() {
     let stringResult;
     if (isDeclarativeSettingsUIAvailable) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3393.dpeWco);
+      stringResult = intl.string(_modDef3395.dpeWco);
     }
     const obj2 = { label: stringResult, settings: tmp2.categories, subLabel: null };
     if (!enabled) {
@@ -67,7 +67,7 @@ export default noop.memo(function SettingsEmailNotificationsScreen() {
     } else {
       const intl2 = util.intl;
       if (isDeclarativeSettingsUIAvailable) {
-        tmp4 = _modDef3393;
+        tmp4 = _modDef3395;
         let WViBDk = tmp4.aPtRHt;
       } else {
         WViBDk = util.t.WViBDk;

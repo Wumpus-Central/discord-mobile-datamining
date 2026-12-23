@@ -1,12 +1,12 @@
-// === Module 20544: VoicePanelDockPIPWatchPromptStore ===
+// === Module 20547: VoicePanelDockPIPWatchPromptStore ===
 
-// Module 20544 (VoicePanelDockPIPWatchPromptStore)
+// Module 20547 (VoicePanelDockPIPWatchPromptStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;
 function markWatched(ownerId) {

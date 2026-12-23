@@ -1,13 +1,13 @@
-// === Module 20553: VoicePanelPIPPushToTalkOverlay ===
+// === Module 20556: VoicePanelPIPPushToTalkOverlay ===
 
-// Module 20553 (VoicePanelPIPPushToTalkOverlay)
+// Module 20556 (VoicePanelPIPPushToTalkOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12098 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
-import usePushToTalkAccessibilityActionsDefault from "usePushToTalkAccessibilityActions" /* 20554 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12100 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
+import usePushToTalkAccessibilityActionsDefault from "usePushToTalkAccessibilityActions" /* 20557 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -15,9 +15,9 @@ import module_1662_mod from "module_1662" /* 1662 */;
 
 const require = globalThis.__r;
 
-const _modDef20555 = tmp4(20555);
+const _modDef20558 = tmp4(20558);
 require = fn;
-const PUSH_TO_TALK_PIP_PHYSICS = fn(12111).PUSH_TO_TALK_PIP_PHYSICS;
+const PUSH_TO_TALK_PIP_PHYSICS = fn(12113).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 let module_1662 = module_1662_mod;
@@ -25,7 +25,7 @@ const NativeView = module_1662.createAnimatedComponent(NativeViewDefault);
 let module_1662 = module_1662_mod;
 let closure_11 = module_1662.createAnimatedComponent(fn(1189).Icon);
 const hitSlop = { top: 6, bottom: 6, left: 6, right: 6 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { iconContainer: null, overlay: null };
 let size = { position: "absolute", width: 32, height: 32, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round };
 obj.iconContainer = size;
@@ -263,7 +263,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   obj8.onAccessibilityAction = callback2;
   obj8.onAccessibilityTap = callback1;
   const tmpResult2 = require("module_1662");
-  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef20555, disableColor: true });
+  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef20558, disableColor: true });
   obj7.children = closure_7(NativeView, obj8);
   items14[1] = closure_7(require("LegacyBaseButton").GestureDetector, obj7);
   obj5.children = items14;

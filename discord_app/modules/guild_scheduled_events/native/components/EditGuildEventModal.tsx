@@ -1,15 +1,15 @@
-// === Module 9384: EditGuildEventModal ===
+// === Module 9386: EditGuildEventModal ===
 
-// Module 9384 (EditGuildEventModal)
+// Module 9386 (EditGuildEventModal)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9349 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9350 */;
-import EntityUtils from "EntityUtils" /* 9351 */;
-import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9385 */;
-import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9386 */;
-import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9450 */;
-import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9451 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9351 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9352 */;
+import EntityUtils from "EntityUtils" /* 9353 */;
+import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9387 */;
+import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9388 */;
+import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9452 */;
+import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9453 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -18,9 +18,9 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(5253).GuildScheduledEventEntityTypes;
+let closure_8 = fn(5255).GuildScheduledEventEntityTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, cardStyle: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.cardStyle = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -78,7 +78,7 @@ export default noop.memo(function EditGuildEventModal(guild) {
           return { value: "JSON", done: null };
         } else {
           if (!closure_128_5) {
-            const AccessibilityAnnouncer = tmp4(5405).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = tmp4(5407).AccessibilityAnnouncer;
             const intl = tmp4(1114).intl;
             AccessibilityAnnouncer.announce(intl.string(tmp4(1114).t["5HzXO5"]));
             closure_128_1();
@@ -88,7 +88,7 @@ export default noop.memo(function EditGuildEventModal(guild) {
               id = closure_128_2.id;
             }
           }
-          const AccessibilityAnnouncer2 = tmp4(5405).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer2 = tmp4(5407).AccessibilityAnnouncer;
           const intl2 = tmp4(1114).intl;
           AccessibilityAnnouncer2.announce(intl2.string(tmp4(1114).t["F9On+q"]));
         }

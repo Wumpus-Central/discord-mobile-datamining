@@ -1,9 +1,9 @@
-// === Module 19001: useShowConjureChannel ===
+// === Module 19003: useShowConjureChannel ===
 
-// Module 19001 (useShowConjureChannel)
-import ConjureUtils from "ConjureUtils" /* 7902 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+// Module 19003 (useShowConjureChannel)
+import ConjureUtils from "ConjureUtils" /* 7904 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 

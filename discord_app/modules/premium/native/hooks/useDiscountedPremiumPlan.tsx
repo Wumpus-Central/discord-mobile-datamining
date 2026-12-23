@@ -1,8 +1,8 @@
-// === Module 10344: useDiscountedPremiumPlan ===
+// === Module 10346: useDiscountedPremiumPlan ===
 
-// Module 10344 (useDiscountedPremiumPlan)
+// Module 10346 (useDiscountedPremiumPlan)
 import noop from "module_19" /* 19 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 
 const require = globalThis.__r;
 

@@ -1,9 +1,9 @@
-// === Module 13353: ArrowSmallLeftIcon ===
+// === Module 13355: ArrowSmallLeftIcon ===
 
-// Module 13353 (ArrowSmallLeftIcon)
+// Module 13355 (ArrowSmallLeftIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod13354 from "module_13354" /* 13354 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod13356 from "module_13356" /* 13356 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ArrowSmallLeftIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13354, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13356, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

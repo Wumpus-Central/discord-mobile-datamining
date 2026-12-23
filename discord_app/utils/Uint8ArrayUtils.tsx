@@ -1,6 +1,6 @@
-// === Module 5231: Uint8ArrayUtils ===
+// === Module 5233: Uint8ArrayUtils ===
 
-// Module 5231 (Uint8ArrayUtils)
+// Module 5233 (Uint8ArrayUtils)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/Uint8ArrayUtils.tsx");

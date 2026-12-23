@@ -1,19 +1,19 @@
-// === Module 17732: VideoQuestTranscriptActionSheet ===
+// === Module 17734: VideoQuestTranscriptActionSheet ===
 
-// Module 17732 (VideoQuestTranscriptActionSheet)
+// Module 17734 (VideoQuestTranscriptActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import QuestActionCreators from "QuestActionCreators" /* 9929 */;
-import AssetUtils from "AssetUtils" /* 10042 */;
+import QuestActionCreators from "QuestActionCreators" /* 9931 */;
+import AssetUtils from "AssetUtils" /* 10044 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-const VideoQuestUIStore = fn(9895);
+const VideoQuestUIStore = fn(9897);
 ({ FetchStatus: hasOwnProperty, useVideoQuestUIStore: closure_6 } = VideoQuestUIStore);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { paddingBottom: nativeDefault.space.PX_8 }, loadingSpinner: { height: 100 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -70,7 +70,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   const obj2 = { title: null };
   const intl = quest(1114).intl;
   obj2.title = intl.string(quest(1114).t["1YS80z"]);
-  obj.header = closure_7(quest(7815).BottomSheetTitleHeader, obj2);
+  obj.header = closure_7(quest(7817).BottomSheetTitleHeader, obj2);
   const obj3 = { contentContainerStyle: { paddingBottom: useSafeAreaInsetsDefault().bottom }, children: null };
   const obj4 = { spacing: 16, style: tmp.content, children: null };
   let fetchStatus;
@@ -84,7 +84,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   }
   const items2 = [tmp7Result, memo.length > 0 && memo.map((children, index) => closure_1_7(quest(dependencyMap[14]).Text, { variant: "heading-sm/medium", color: "text-muted", children }, index))];
   obj4.children = items2;
-  obj3.children = closure_8(quest(5922).Stack, obj4);
-  obj.children = closure_7(quest(7159).BottomSheetScrollView, obj3);
-  return closure_7(quest(7874).ActionSheet, obj);
+  obj3.children = closure_8(quest(5924).Stack, obj4);
+  obj.children = closure_7(quest(7161).BottomSheetScrollView, obj3);
+  return closure_7(quest(7876).ActionSheet, obj);
 };

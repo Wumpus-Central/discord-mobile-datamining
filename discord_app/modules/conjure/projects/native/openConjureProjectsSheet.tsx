@@ -1,11 +1,11 @@
-// === Module 15030: openConjureProjectsSheet ===
+// === Module 15032: openConjureProjectsSheet ===
 
-// Module 15030 (openConjureProjectsSheet)
+// Module 15032 (openConjureProjectsSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11264 */;
-import useConjureProjectGroups from "useConjureProjectGroups" /* 15031 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
+import useConjureProjectGroups from "useConjureProjectGroups" /* 15033 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
 const size = fn(2);
@@ -18,5 +18,5 @@ export default function openConjureProjectsSheet() {
     }
     obj = useConjureProjectGroups;
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15034, dependencyMap.paths), "ConjureProjectsSheet");
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15036, dependencyMap.paths), "ConjureProjectsSheet");
 };

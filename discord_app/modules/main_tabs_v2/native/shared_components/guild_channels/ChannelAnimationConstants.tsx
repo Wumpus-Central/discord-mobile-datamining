@@ -1,7 +1,7 @@
-// === Module 15985: ChannelAnimationConstants ===
+// === Module 15987: ChannelAnimationConstants ===
 
-// Module 15985 (ChannelAnimationConstants)
-import spring_spring from "spring/spring" /* 5934 */;
+// Module 15987 (ChannelAnimationConstants)
+import spring_spring from "spring/spring" /* 5936 */;
 import size from "module_2" /* 2 */;
 
 let obj = { damping: 35, stiffness: 275, mass: 1, overshootClamping: true };

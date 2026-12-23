@@ -1,8 +1,8 @@
-// === Module 20694: ConjureBackgroundFramesManager ===
+// === Module 20697: ConjureBackgroundFramesManager ===
 
-// Module 20694 (ConjureBackgroundFramesManager)
+// Module 20697 (ConjureBackgroundFramesManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 const require = fn;
 function handleFrameLaunchStart() {

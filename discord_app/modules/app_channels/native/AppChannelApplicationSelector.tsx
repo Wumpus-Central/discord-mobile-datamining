@@ -1,9 +1,9 @@
-// === Module 9404: AppChannelApplicationSelector ===
+// === Module 9406: AppChannelApplicationSelector ===
 
-// Module 9404 (AppChannelApplicationSelector)
+// Module 9406 (AppChannelApplicationSelector)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9408 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -80,7 +80,7 @@ export default function AppChannelApplicationSelector(description) {
       obj2.channelId = channelId;
       obj2.selectedApplicationId = selectedApplicationId;
       obj2.onChange = onChange;
-      obj.openLazy(asyncRequireImpl(9408, dependencyMap.paths), AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY, obj2);
+      obj.openLazy(asyncRequireImpl(9410, dependencyMap.paths), AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY, obj2);
     };
   }
   obj3.onPress = handlePress;

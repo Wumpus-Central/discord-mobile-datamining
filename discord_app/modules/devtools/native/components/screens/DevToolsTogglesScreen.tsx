@@ -1,14 +1,14 @@
-// === Module 18356: DevToolsTogglesScreen ===
+// === Module 18358: DevToolsTogglesScreen ===
 
-// Module 18356 (DevToolsTogglesScreen)
+// Module 18358 (DevToolsTogglesScreen)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 7051 */;
-import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 7053 */;
+import DevSettingsStore from "DevSettingsStore" /* 5928 */;
 
 const require = fn;
 function fuzzySearchToggle(str, str2, str3) {
@@ -29,7 +29,7 @@ function ToggleTableRow(toggleName) {
   toggleName = toggleName.toggleName;
   const description = toggleName.description;
   ({ value, onValueChange } = toggleName);
-  return closure_9(toggleName(7020).TableRow, {
+  return closure_9(toggleName(7022).TableRow, {
     label: description,
     labelLineClamp: 1,
     subLabel: toggleName,
@@ -37,7 +37,7 @@ function ToggleTableRow(toggleName) {
     onPress() {
       ToastActionCreatorsDefault.open(toggleName, { text: description });
     },
-    trailing: closure_9(toggleName(7878).FormSwitch, { value, onValueChange })
+    trailing: closure_9(toggleName(7880).FormSwitch, { value, onValueChange })
   }, toggleName);
 }
 function DevTogglesForCategory(title) {
@@ -65,15 +65,15 @@ function DevTogglesForCategory(title) {
           }, tmp);
         })
     };
-    tmp3 = closure_9(category(7111).TableRowGroup, obj2);
+    tmp3 = closure_9(category(7113).TableRowGroup, obj2);
   }
   return tmp3;
 }
 const ScrollView = fn(17).ScrollView;
-const CATEGORY_LABELS = fn(5926).CATEGORY_LABELS;
+const CATEGORY_LABELS = fn(5928).CATEGORY_LABELS;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 }, container: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.container = { paddingVertical: nativeDefault.space.PX_16 };
@@ -85,8 +85,8 @@ export default function DevToolsTogglesScreen() {
   let tmp = closure_12();
   const tmp3 = _slicedToArray(noop.useState(""), 2);
   const query = tmp3[0];
-  const manaTextMigrationHighlightRestartNotice = query(15970).useManaTextMigrationHighlightRestartNotice();
-  let obj = query(15970);
+  const manaTextMigrationHighlightRestartNotice = query(15972).useManaTextMigrationHighlightRestartNotice();
+  let obj = query(15972);
   const tmp5 = query;
   items = [DesignTogglesStore];
   const items1 = [query];
@@ -112,13 +112,13 @@ export default function DevToolsTogglesScreen() {
   obj3.contentContainerStyle = items2;
   const obj5 = { title: "Actions", hasIcons: false, children: null };
   const items3 = [
-    closure_9(query(7020).TableRow, {
+    closure_9(query(7022).TableRow, {
       label: "Clear All",
       variant: "danger",
       onPress() {
-        first(18357).clearAll();
-        const obj = first(18357);
-        first(18332).clearAll();
+        first(18359).clearAll();
+        const obj = first(18359);
+        first(18334).clearAll();
       },
       arrow: true
     }),
@@ -129,15 +129,15 @@ export default function DevToolsTogglesScreen() {
     label: "Clear All",
     variant: "danger",
     onPress() {
-      first(18357).clearAll();
-      const obj = first(18357);
-      first(18332).clearAll();
+      first(18359).clearAll();
+      const obj = first(18359);
+      first(18334).clearAll();
     },
     arrow: true
   };
-  items3[1] = closure_9(query(7020).TableRow, { label: closure_9(query(7584).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }) });
+  items3[1] = closure_9(query(7022).TableRow, { label: closure_9(query(7586).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }) });
   obj5.children = items3;
-  const items4 = [closure_10(query(7111).TableRowGroup, obj5), , ];
+  const items4 = [closure_10(query(7113).TableRowGroup, obj5), , ];
   let tmp7Result = null;
   if (stateFromStores.length > 0) {
     const obj8 = {
@@ -150,12 +150,12 @@ export default function DevToolsTogglesScreen() {
             description: tmp3,
             value: tmp2,
             onValueChange(arg0) {
-              return first(18357).toggle(query, arg0);
+              return first(18359).toggle(query, arg0);
             }
           }, tmp);
         })
     };
-    tmp7Result = closure_9(tmp5(7111).TableRowGroup, obj8);
+    tmp7Result = closure_9(tmp5(7113).TableRowGroup, obj8);
   }
   const obj9 = { spacing: 16, children: null };
   items4[1] = tmp7Result;
@@ -165,6 +165,6 @@ export default function DevToolsTogglesScreen() {
     return React6(DevTogglesForCategory, { category: parseInt(tmp), title: tmp2, query }, tmp);
   });
   obj9.children = items4;
-  obj3.children = closure_10(query(5922).Stack, obj9);
+  obj3.children = closure_10(query(5924).Stack, obj9);
   return closure_9(ScrollView, obj3);
 };

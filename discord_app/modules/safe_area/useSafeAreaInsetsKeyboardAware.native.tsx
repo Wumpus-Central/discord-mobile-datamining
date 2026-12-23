@@ -1,11 +1,11 @@
-// === Module 7516: useSafeAreaInsetsKeyboardAware ===
+// === Module 7518: useSafeAreaInsetsKeyboardAware ===
 
-// Module 7516 (useSafeAreaInsetsKeyboardAware)
+// Module 7518 (useSafeAreaInsetsKeyboardAware)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2030 */;
-import useKeyboardType from "useKeyboardType" /* 5991 */;
-import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6867 */;
+import useKeyboardType from "useKeyboardType" /* 5993 */;
+import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6869 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1505 */;

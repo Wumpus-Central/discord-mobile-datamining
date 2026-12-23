@@ -1,23 +1,23 @@
-// === Module 12238: ChannelHeaderShared ===
+// === Module 12240: ChannelHeaderShared ===
 
-// Module 12238 (ChannelHeaderShared)
+// Module 12240 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
-import Pressables from "Pressables" /* 7029 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10251 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10664 */;
-import _modDef12239 from "module_12239" /* 12239 */;
-import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12240 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12241 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
+import Pressables from "Pressables" /* 7031 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10253 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10666 */;
+import _modDef12241 from "module_12241" /* 12241 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12242 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12243 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const GuildActionSheetMemberCountDefault = GuildActionSheetMemberCount;
@@ -48,7 +48,7 @@ function TitleWrapper(headerAccessibilityLabel) {
 }
 function ChannelTitleArrow() {
   const tmp = closure_11();
-  return React5(native.Icon, { source: _modDef12239, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
+  return React5(native.Icon, { source: _modDef12241, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
 }
 function ChannelTitle(guildId) {
   ({ title, accessibleTitle, subtitle, disableArrow } = guildId);
@@ -175,7 +175,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Platform } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_11 = createStyles.createStyles(() => {
   const obj = { wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 }, channelContent: { flex: 1, flexShrink: 1, justifyContent: "center", marginTop: 4 }, nameWithArrow: { flexDirection: "row", alignItems: "center", flexShrink: 1 }, channelNameContainer: { flexShrink: 1 }, channelName: { flexShrink: 1 }, arrowIcon: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 }, channelIcon: { marginRight: 12, flexShrink: 0 }, channelIconWrapper: { width: 32, height: 32, justifyContent: "center", alignItems: "center" }, guildChannelIcon: null, subTitleContainer: null, appTitle: null, appNameWithArrow: null, appSubtitle: null, parentChannelName: null };
   const obj2 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 };

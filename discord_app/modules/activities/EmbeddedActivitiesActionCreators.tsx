@@ -1,26 +1,26 @@
-// === Module 10161: EmbeddedActivitiesActionCreators ===
+// === Module 10163: EmbeddedActivitiesActionCreators ===
 
-// Module 10161 (EmbeddedActivitiesActionCreators)
+// Module 10163 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5233 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5318 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5967 */;
-import createProxyTicket from "createProxyTicket" /* 8014 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10126 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
+import createProxyTicket from "createProxyTicket" /* 8016 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10128 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12510 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12512 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;
 let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0) {
@@ -302,9 +302,9 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 }
                 let tmp2 = type === constants.GUILD_VOICE;
                 application = application.getApplication(arg0);
-                const result = closure_1_0(2160).supportsEmbeddedSurface(application, closure_1_0(5579).EmbeddedSurfaceType.MAIN);
+                const result = closure_1_0(2160).supportsEmbeddedSurface(application, closure_1_0(5581).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2160);
-                const result1 = closure_1_0(11231).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(11233).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -604,26 +604,26 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                               const obj3 = { status: error_status, body: null };
                               const obj4 = { message: error_message, code: error_code };
                               obj3.body = obj4;
-                              const tmp21 = new nonce(6077)(obj3);
+                              const tmp21 = new nonce(6079)(obj3);
                               closure_1_1(tmp21);
                             }
                           }
                         }
                         if (null != error_reason_code) {
-                          if (error_reason_code in nonce(6339).ReasonCodes) {
-                            const tmp14 = new nonce(6339)(error_reason_code);
+                          if (error_reason_code in nonce(6341).ReasonCodes) {
+                            const tmp14 = new nonce(6341)(error_reason_code);
                             closure_1_1(tmp14);
                           }
                         }
                         const obj = nonce(1259);
-                        const tmp3Result = nonce(6339);
-                        closure_1_1(new nonce(6339)(nonce(6339).ReasonCodes.UNKNOWN));
-                        const tmp3Result1 = new nonce(6339)(nonce(6339).ReasonCodes.UNKNOWN);
+                        const tmp3Result = nonce(6341);
+                        closure_1_1(new nonce(6341)(nonce(6341).ReasonCodes.UNKNOWN));
+                        const tmp3Result1 = new nonce(6341)(nonce(6341).ReasonCodes.UNKNOWN);
                       }
                     };
                   }
                 };
-                nonce(11202)(obj);
+                nonce(11204)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -1320,12 +1320,12 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(10162).getOrFetchApplicationCommandIndexForTarget;
+let closure_5 = fn(10164).getOrFetchApplicationCommandIndexForTarget;
 let closure_16 = fn(2153).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);
 const INSTALL_LESS_APP_IDS = fn(1368).INSTALL_LESS_APP_IDS;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 let closure_25 = { NO_PRIMARY_APP_COMMAND: 1, [1]: "NO_PRIMARY_APP_COMMAND", UNAUTHORIZED: 2, [2]: "UNAUTHORIZED", NO_CHANNEL: 3, [3]: "NO_CHANNEL", FAILED_ACTIVITY_LAUNCH_CHECKS: 4, [4]: "FAILED_ACTIVITY_LAUNCH_CHECKS" };
 let closure_27 = { OTHER: 0, [0]: "OTHER", NO_APPLICATION_ID: 1, [1]: "NO_APPLICATION_ID", UNKNOWN_USER_OR_APPLICATION: 2, [2]: "UNKNOWN_USER_OR_APPLICATION", INVALID_CHANNEL: 3, [3]: "INVALID_CHANNEL", LAUNCHABILITY_CHECK_FAILED_OTHER: 4, [4]: "LAUNCHABILITY_CHECK_FAILED_OTHER", NO_USE_EMBEDDED_ACTIVITIES_PERMISSION: 5, [5]: "NO_USE_EMBEDDED_ACTIVITIES_PERMISSION", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS: 6, [6]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS", FAILED_ACTIVITY_LAUNCH_CHECKS: 7, [7]: "FAILED_ACTIVITY_LAUNCH_CHECKS", NOT_CONNECTED_TO_VOICE_CHANNEL: 8, [8]: "NOT_CONNECTED_TO_VOICE_CHANNEL", AIT_NOT_ENABLED_FOR_USER: 9, [9]: "AIT_NOT_ENABLED_FOR_USER", CHANNEL_CONTENT_GATED: 10, [10]: "CHANNEL_CONTENT_GATED" };
 const size = fn(2);

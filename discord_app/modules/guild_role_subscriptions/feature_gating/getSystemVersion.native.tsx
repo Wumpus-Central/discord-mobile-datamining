@@ -1,7 +1,7 @@
-// === Module 6320: getSystemVersion ===
+// === Module 6322: getSystemVersion ===
 
-// Module 6320 (getSystemVersion)
-import DeviceUtils from "DeviceUtils" /* 5353 */;
+// Module 6322 (getSystemVersion)
+import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/feature_gating/getSystemVersion.native.tsx");

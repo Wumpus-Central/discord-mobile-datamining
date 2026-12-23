@@ -1,22 +1,22 @@
-// === Module 15226: UserProfileCustomStatusActionSheet ===
+// === Module 15228: UserProfileCustomStatusActionSheet ===
 
-// Module 15226 (UserProfileCustomStatusActionSheet)
+// Module 15228 (UserProfileCustomStatusActionSheet)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import HeaderAvatarDefault from "HeaderAvatar" /* 9089 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14046 */;
-import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 15215 */;
-import useCustomStatusActivityForUserDefault from "useCustomStatusActivityForUser" /* 15227 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import HeaderAvatarDefault from "HeaderAvatar" /* 9091 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14048 */;
+import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 15217 */;
+import useCustomStatusActivityForUserDefault from "useCustomStatusActivityForUser" /* 15229 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
 const View = fn(17).View;
-const Constants = fn(7884);
+const Constants = fn(7886);
 ({ AVATAR_CONTAINER_SIZE, AVATAR_CUSTOM_STATUS_GAP } = Constants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { statusPreviewContainer: { flexDirection: "row", columnGap: AVATAR_CUSTOM_STATUS_GAP, marginHorizontal: nativeDefault.space.PX_16 }, avatarContainer: { height: AVATAR_CONTAINER_SIZE, width: AVATAR_CONTAINER_SIZE, alignItems: "center", justifyContent: "center" }, avatarStatus: null, customStatusBubble: null };
 let obj3 = { flexDirection: "row", columnGap: AVATAR_CUSTOM_STATUS_GAP, marginHorizontal: nativeDefault.space.PX_16 };
 obj2.avatarStatus = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };

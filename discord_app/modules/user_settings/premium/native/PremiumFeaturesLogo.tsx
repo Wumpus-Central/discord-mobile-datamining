@@ -1,9 +1,9 @@
-// === Module 10347: PremiumFeaturesLogo ===
+// === Module 10349: PremiumFeaturesLogo ===
 
-// Module 10347 (PremiumFeaturesLogo)
+// Module 10349 (PremiumFeaturesLogo)
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import _modDef6210 from "module_6210" /* 6210 */;
-import _modDef10348 from "module_10348" /* 10348 */;
+import _modDef6212 from "module_6212" /* 6212 */;
+import _modDef10350 from "module_10350" /* 10350 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,14 +15,14 @@ const result = size.fileFinishedImporting("modules/user_settings/premium/native/
 export default function PremiumFeaturesLogo(premiumType) {
   premiumType = premiumType.premiumType;
   if (premiumType === PremiumTypes.TIER_0) {
-    let tmp3 = _modDef10348;
+    let tmp3 = _modDef10350;
     let tmp = importDefault;
   } else {
     tmp = importDefault;
-    tmp3 = _modDef6210;
+    tmp3 = _modDef6212;
   }
   const obj = { accessible: true, accessibilityLabel: null, accessibilityRole: "header", style: null, resizeMode: "contain", source: null };
-  const tmpResult = tmp(6119);
+  const tmpResult = tmp(6121);
   obj.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   obj.style = premiumType.style;
   obj.source = tmp3;

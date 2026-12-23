@@ -1,18 +1,18 @@
-// === Module 15151: SafetyToolsButton ===
+// === Module 15153: SafetyToolsButton ===
 
-// Module 15151 (SafetyToolsButton)
+// Module 15153 (SafetyToolsButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12167 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12168 */;
-import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12196 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12169 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12170 */;
+import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12198 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { safetyToolsButton: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

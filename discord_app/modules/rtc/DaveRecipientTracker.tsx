@@ -1,7 +1,7 @@
-// === Module 5701: DaveRecipientTracker ===
+// === Module 5703: DaveRecipientTracker ===
 
-// Module 5701 (DaveRecipientTracker)
-import TimeUtils from "TimeUtils" /* 5604 */;
+// Module 5703 (DaveRecipientTracker)
+import TimeUtils from "TimeUtils" /* 5606 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/rtc/DaveRecipientTracker.tsx");
@@ -14,7 +14,7 @@ class DaveRecipientTracker {
       TimeStampProducer = closure_0(closure_1[0]).TimeStampProducer;
     }
     merged = Object.assign({ mode: "none", modeSince: 0, summary: null, hasGroup: false, recipients: null, newestRoster: null, resetSinceInstall: false, voiceStateUsers: null, connectedUsers: null, everPresent: null, openLingers: null, prepared: null, prepareSeq: 0, submitted: null, earlyExecutes: null });
-    merged[2] = { encryptedDuration: 0, mirrorUncertainCount: 0, lingerCount: 0, lingerTotalDuration: 0, lingerMaxDuration: 0, lingerMaxCause: "backgroundColor" };
+    merged[2] = { encryptedDuration: 0, mirrorUncertainCount: 0, lingerCount: 0, lingerTotalDuration: 0, lingerMaxDuration: 0, lingerMaxCause: "apply" };
     set = new Set();
     merged[4] = set;
     set1 = new Set();

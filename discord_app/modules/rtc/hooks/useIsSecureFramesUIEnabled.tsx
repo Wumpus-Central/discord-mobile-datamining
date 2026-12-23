@@ -1,11 +1,11 @@
-// === Module 9558: useIsSecureFramesUIEnabled ===
+// === Module 9560: useIsSecureFramesUIEnabled ===
 
-// Module 9558 (useIsSecureFramesUIEnabled)
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+// Module 9560 (useIsSecureFramesUIEnabled)
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 
 const require = fn;
-let closure_4 = fn(9541).END_TO_END_ENCRYPTION_DISABLED;
+let closure_4 = fn(9543).END_TO_END_ENCRYPTION_DISABLED;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/hooks/useIsSecureFramesUIEnabled.tsx");
 

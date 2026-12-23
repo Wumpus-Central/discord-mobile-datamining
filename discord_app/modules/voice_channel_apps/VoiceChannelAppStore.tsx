@@ -1,6 +1,6 @@
-// === Module 19901: VoiceChannelAppStore ===
+// === Module 19903: VoiceChannelAppStore ===
 
-// Module 19901 (VoiceChannelAppStore)
+// Module 19903 (VoiceChannelAppStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

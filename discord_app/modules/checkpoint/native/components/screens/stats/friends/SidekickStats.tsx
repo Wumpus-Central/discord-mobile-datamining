@@ -1,17 +1,17 @@
-// === Module 13396: SidekickStats ===
+// === Module 13398: SidekickStats ===
 
-// Module 13396 (SidekickStats)
+// Module 13398 (SidekickStats)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef3713 from "module_3713" /* 3713 */;
-import CheckpointConstants from "CheckpointConstants" /* 6336 */;
-import ChatIcon from "ChatIcon" /* 6959 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13128 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13337 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13367 */;
+import _modDef3715 from "module_3715" /* 3715 */;
+import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import ChatIcon from "ChatIcon" /* 6961 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13130 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13339 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13369 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;
@@ -33,10 +33,10 @@ export default function SidekickStats(sidekick) {
   const intl = util.intl;
   const obj3 = { duration: null };
   const intl2 = util.intl;
-  obj3.duration = intl2.formatToPlainString(_modDef3713.x7PkHm, { minutes: rounded1 });
+  obj3.duration = intl2.formatToPlainString(_modDef3715.x7PkHm, { minutes: rounded1 });
   const obj4 = { style: tmp.stats, children: null };
   const obj5 = { accessible: true, accessibilityLabel: null, style: null, children: null };
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef3713.lw35aH, obj3);
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef3715.lw35aH, obj3);
   obj5.accessibilityLabel = CheckpointNumberUtils.formatCheckpointStatAccessibilityLabel("messages", rounded);
   obj5.style = tmp.stat;
   items = [hasOwnProperty(ChatIcon.ChatIcon, { size: "md", color: CHECKPOINT_PRIMARY }), hasOwnProperty(CheckpointStatNumberDefault, { value: result })];

@@ -1,6 +1,6 @@
-// === Module 6774: IosJpegliExperiment ===
+// === Module 6776: IosJpegliExperiment ===
 
-// Module 6774 (IosJpegliExperiment)
+// Module 6776 (IosJpegliExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

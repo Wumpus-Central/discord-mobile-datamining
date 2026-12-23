@@ -1,8 +1,8 @@
-// === Module 7976: conjureChatTurns ===
+// === Module 7978: conjureChatTurns ===
 
-// Module 7976 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7977 */;
-import conjureChatHistory from "conjureChatHistory" /* 7978 */;
+// Module 7978 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7979 */;
+import conjureChatHistory from "conjureChatHistory" /* 7980 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {

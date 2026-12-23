@@ -1,10 +1,10 @@
-// === Module 15102: OngoingCallStatusLabel ===
+// === Module 15104: OngoingCallStatusLabel ===
 
-// Module 15102 (OngoingCallStatusLabel)
+// Module 15104 (OngoingCallStatusLabel)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8200 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import CallStore from "CallStore" /* 8202 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

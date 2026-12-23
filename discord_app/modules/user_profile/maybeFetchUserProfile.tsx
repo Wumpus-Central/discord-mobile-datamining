@@ -1,16 +1,16 @@
-// === Module 8993: maybeFetchUserProfile ===
+// === Module 8995: maybeFetchUserProfile ===
 
-// Module 8993 (maybeFetchUserProfile)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7856 */;
-import UserActionCreators from "UserActionCreators" /* 8033 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
-import useAvatarColor from "useAvatarColor" /* 8879 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8994 */;
+// Module 8995 (maybeFetchUserProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
+import UserActionCreators from "UserActionCreators" /* 8035 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import useAvatarColor from "useAvatarColor" /* 8881 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
 
 require = fn;
 let closure_7 = async function _waitForProfileFetch() {

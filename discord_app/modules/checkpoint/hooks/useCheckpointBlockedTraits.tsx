@@ -1,10 +1,10 @@
-// === Module 13150: useCheckpointBlockedTraits ===
+// === Module 13152: useCheckpointBlockedTraits ===
 
-// Module 13150 (useCheckpointBlockedTraits)
+// Module 13152 (useCheckpointBlockedTraits)
 import initialize from "initialize" /* 504 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6381 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
 import UserStore from "UserStore" /* 1392 */;
-import CheckpointStore from "CheckpointStore" /* 13103 */;
+import CheckpointStore from "CheckpointStore" /* 13105 */;
 
 require = fn;
 const size = fn(2);
@@ -15,7 +15,7 @@ export default function useCheckpointBlockedTraits() {
   return initialize.useStateFromStoresArray(items, () => {
     ({ selectedCharacterTraits: closure_0, stats: closure_1, character: closure_2 } = hasNitro);
     hasNitro = closure_0(2117).isPremium(currentUser.getCurrentUser());
-    const values = Object.values(closure_0(6382).CheckpointTrait);
+    const values = Object.values(closure_0(6384).CheckpointTrait);
     return values.filter((item) => {
       let result = null != tmp;
       if (result) {

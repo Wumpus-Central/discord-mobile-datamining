@@ -1,17 +1,17 @@
-// === Module 17402: FamilyCenterActivityTotal ===
+// === Module 17404: FamilyCenterActivityTotal ===
 
-// Module 17402 (FamilyCenterActivityTotal)
+// Module 17404 (FamilyCenterActivityTotal)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8581 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17401 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17403 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LEDGE);
 obj2.container = { display: "flex", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, padding: 12, justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.md };

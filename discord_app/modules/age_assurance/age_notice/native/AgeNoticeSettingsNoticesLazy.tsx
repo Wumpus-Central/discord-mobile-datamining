@@ -1,7 +1,7 @@
-// === Module 17317: AgeNoticeSettingsNoticesLazy ===
+// === Module 17319: AgeNoticeSettingsNoticesLazy ===
 
-// Module 17317 (AgeNoticeSettingsNoticesLazy)
-import AgeNoticeSettingsNotices from "AgeNoticeSettingsNotices" /* 17318 */;
+// Module 17319 (AgeNoticeSettingsNoticesLazy)
+import AgeNoticeSettingsNotices from "AgeNoticeSettingsNotices" /* 17320 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeSettingsNoticesLazy.tsx");

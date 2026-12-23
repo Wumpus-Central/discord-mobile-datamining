@@ -1,8 +1,8 @@
-// === Module 7931: canReviewGuildMemberApplications ===
+// === Module 7933: canReviewGuildMemberApplications ===
 
-// Module 7931 (canReviewGuildMemberApplications)
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+// Module 7933 (canReviewGuildMemberApplications)
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 
 const require = globalThis.__r;
 

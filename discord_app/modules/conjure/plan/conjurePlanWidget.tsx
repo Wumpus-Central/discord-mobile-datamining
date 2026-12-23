@@ -1,13 +1,13 @@
-// === Module 19750: conjurePlanWidget ===
+// === Module 19752: conjurePlanWidget ===
 
-// Module 19750 (conjurePlanWidget)
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11084 */;
-import ApplicationAssetType from "ApplicationAssetType" /* 19751 */;
-import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19752 */;
+// Module 19752 (conjurePlanWidget)
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11086 */;
+import ApplicationAssetType from "ApplicationAssetType" /* 19753 */;
+import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19754 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
@@ -170,7 +170,7 @@ export function useConjurePlanWidget(projectId, proposal) {
     }
     return prop;
   });
-  const images = widget_preview.images;
+  let images = widget_preview.images;
   closure_129_0 = projectId;
   closure_129_1 = images;
   closure_129_2 = undefined;
@@ -211,7 +211,7 @@ export function useConjurePlanWidget(projectId, proposal) {
     let tmp2 = null;
     if (null != widget_config) {
       tmp2 = (function buildConjurePlanWidgetRendererProps(widget_config, widget_preview, arg2, stateFromStores) {
-        closure_0 = arg2;
+        dependencyMap = arg2;
         const obj = {};
         const entries = Object.entries(widget_config.surfaces);
         while (tmp2 !== undefined) {
@@ -226,15 +226,29 @@ export function useConjurePlanWidget(projectId, proposal) {
         const safeParseResult = applicationWidgetSurfaceConfigsSchema.safeParse(obj);
         if (safeParseResult.success) {
           const data = safeParseResult.data;
-          let tmp15 = null;
           if (tmp12Result.hasApplicationWidgetCard(data)) {
-            const obj2 = { locale: stateFromStores, surfaceConfigs: data, isLoading: false, hasIdentity: true, resolutionContext: null };
+            let sample_data = widget_preview.sample_data;
+            if (sample_data == null) {
+              sample_data = {};
+            }
+            const tmp16 = Object.keys(sample_data).length > 0;
+            let images = widget_preview.images;
+            if (images == null) {
+              images = {};
+            }
+            const keys = Object.keys(images);
+            const obj2 = { locale: stateFromStores, surfaceConfigs: data, isLoading: false, hasIdentity: true, showPlaceholders: null, resolutionContext: null };
+            let someResult = !tmp16;
+            if (tmp16) {
+              someResult = keys.some((item) => null == dependencyMap[item]);
+            }
+            obj2.showPlaceholders = someResult;
             const obj3 = { data: closure_1_12(widget_config, widget_preview, arg2), applicationAssets: null, getApplicationAssetUrl: null, localizedStrings: null };
             const _Object = Object;
-            const keys = Object.keys(arg2);
-            obj3.applicationAssets = keys.map(closure_1_13);
+            const keys1 = Object.keys(arg2);
+            obj3.applicationAssets = keys1.map(closure_1_13);
             obj3.getApplicationAssetUrl = function getApplicationAssetUrl(arg0) {
-              let str = closure_0[arg0.key];
+              let str = dependencyMap[arg0.key];
               if (str == null) {
                 str = "";
               }
@@ -242,9 +256,11 @@ export function useConjurePlanWidget(projectId, proposal) {
             };
             obj3.localizedStrings = localizedStrings;
             obj2.resolutionContext = obj3;
-            tmp15 = obj2;
+            return obj2;
+          } else {
+            return null;
           }
-          return tmp15;
+          tmp12Result = projectId(widget_config[7]);
         } else {
           return null;
         }

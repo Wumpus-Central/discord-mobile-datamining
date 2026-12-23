@@ -1,7 +1,7 @@
-// === Module 20114: DisplayNameStylesFlywheelProfileCoachmark ===
+// === Module 20116: DisplayNameStylesFlywheelProfileCoachmark ===
 
-// Module 20114 (DisplayNameStylesFlywheelProfileCoachmark)
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 20115 */;
+// Module 20116 (DisplayNameStylesFlywheelProfileCoachmark)
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 20117 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -10,9 +10,9 @@ function CoachmarkImage() {
   return <View style={closure_8().coachmarkImageContainer}>{jsx(DisplayNameLockeAbstractUI.DisplayNameLockeAbstractUI, { width: 160, height: 68, resizeMode: "contain" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ coachmarkImageContainer: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/native/DisplayNameStylesFlywheelProfileCoachmark.tsx");
@@ -30,7 +30,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   const result = markAsDismissed(2183).canUsePremiumProfileCustomization(stateFromStores);
   const intl = visible(1114).intl;
   const string = intl.string;
-  const tmp6 = markAsDismissed(3489);
+  const tmp6 = markAsDismissed(3491);
   if (result) {
     let stringResult = string(tmp6.h6sykk);
   } else {
@@ -39,7 +39,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   dependencyMap = stringResult;
   const intl2 = tmp(1114).intl;
   const string2 = intl2.string;
-  const tmp4Result = tmp4(3489);
+  const tmp4Result = tmp4(3491);
   if (result) {
     let string2Result = string2(tmp4Result.TyUdka);
   } else {
@@ -62,6 +62,6 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
     }
   }), items2);
   const obj2 = markAsDismissed(2183);
-  const coachmark = visible(11979).useCoachmark(visible.targetRef, memo);
+  const coachmark = visible(11981).useCoachmark(visible.targetRef, memo);
   return null;
 };

@@ -1,14 +1,14 @@
-// === Module 18123: AndroidNotificationSoundsSetting ===
+// === Module 18125: AndroidNotificationSoundsSetting ===
 
-// Module 18123 (AndroidNotificationSoundsSetting)
+// Module 18125 (AndroidNotificationSoundsSetting)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import _modDef3393 from "module_3393" /* 3393 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18103 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18107 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18101 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12305 */;
+import _modDef3395 from "module_3395" /* 3395 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18105 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18109 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18103 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 ({ useAndroidNotificationSoundsEnabled: c3, setAndroidNotificationSoundsEnabled } = AndroidNotificationSettingsStore);
@@ -52,7 +52,7 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3393["8klfHo"]);
+  return intl.string(_modDef3395["8klfHo"]);
 };
 obj3.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj3.usePredicate = function usePredicate() {

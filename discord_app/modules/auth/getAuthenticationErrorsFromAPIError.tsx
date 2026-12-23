@@ -1,6 +1,6 @@
-// === Module 7492: getAuthenticationErrorsFromAPIError ===
+// === Module 7494: getAuthenticationErrorsFromAPIError ===
 
-// Module 7492 (getAuthenticationErrorsFromAPIError)
+// Module 7494 (getAuthenticationErrorsFromAPIError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/getAuthenticationErrorsFromAPIError.tsx");

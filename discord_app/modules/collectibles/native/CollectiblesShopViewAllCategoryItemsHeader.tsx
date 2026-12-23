@@ -1,19 +1,19 @@
-// === Module 18560: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 18562: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 18560 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18562 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import HeaderShared from "HeaderShared" /* 9280 */;
-import _modDef9291 from "module_9291" /* 9291 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14497 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import HeaderShared from "HeaderShared" /* 9282 */;
+import _modDef9293 from "module_9293" /* 9293 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14499 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles({ headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: 12, paddingLeft: 8 }, backButton: { flex: 1 }, logo: { flex: 2 }, logoImage: { height: 36 }, dummyRightButton: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopViewAllCategoryItemsHeader.tsx");
@@ -29,7 +29,7 @@ export default function CollectiblesShopViewAllCategoryItemsHeader(arg0) {
   obj4.paddingTop = youBarSettingsCustomHeaderPaddingTop;
   obj3.style = obj4;
   const obj5 = { style: tmp.backButton, children: null };
-  const obj6 = { source: _modDef9291, color: buttonColor, accessibilityLabel: null, onPress: null };
+  const obj6 = { source: _modDef9293, color: buttonColor, accessibilityLabel: null, onPress: null };
   const intl = util.intl;
   obj6.accessibilityLabel = intl.string(util.t["13/7kX"]);
   obj6.onPress = function onPress() {

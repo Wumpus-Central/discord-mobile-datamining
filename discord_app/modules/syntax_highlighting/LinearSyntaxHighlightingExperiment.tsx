@@ -1,8 +1,8 @@
-// === Module 8748: LinearSyntaxHighlightingExperiment ===
+// === Module 8750: LinearSyntaxHighlightingExperiment ===
 
-// Module 8748 (LinearSyntaxHighlightingExperiment)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
-import MetricEvents from "MetricEvents" /* 6164 */;
+// Module 8750 (LinearSyntaxHighlightingExperiment)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
+import MetricEvents from "MetricEvents" /* 6166 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

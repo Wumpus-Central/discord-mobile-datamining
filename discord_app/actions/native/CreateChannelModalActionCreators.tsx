@@ -1,10 +1,10 @@
-// === Module 9399: CreateChannelModalActionCreators ===
+// === Module 9401: CreateChannelModalActionCreators ===
 
-// Module 9399 (CreateChannelModalActionCreators)
-import ChannelRecord from "ChannelRecord" /* 5251 */;
-import transitionToChannel from "transitionToChannel" /* 5963 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 9401 (CreateChannelModalActionCreators)
+import ChannelRecord from "ChannelRecord" /* 5253 */;
+import transitionToChannel from "transitionToChannel" /* 5965 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 const isGuildReadableType = ChannelRecord.isGuildReadableType;
@@ -35,8 +35,8 @@ export default {
             }
           }
       };
-      obj2.pushLazy(self(2128)(9391, dependencyMap.paths), obj, CREATE_CHANNEL_MODAL_KEY);
-      const tmp9 = self(2128)(9391, dependencyMap.paths);
+      obj2.pushLazy(self(2128)(9393, dependencyMap.paths), obj, CREATE_CHANNEL_MODAL_KEY);
+      const tmp9 = self(2128)(9393, dependencyMap.paths);
     }
   },
   close() {

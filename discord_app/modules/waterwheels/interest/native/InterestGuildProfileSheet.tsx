@@ -1,17 +1,17 @@
-// === Module 15743: InterestGuildProfileSheet ===
+// === Module 15745: InterestGuildProfileSheet ===
 
-// Module 15743 (InterestGuildProfileSheet)
+// Module 15745 (InterestGuildProfileSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import BottomSheetModal from "BottomSheetModal" /* 7159 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7821 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9575 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15746 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9577 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15748 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((paddingBottom, paddingBottom2) => {
   const obj = { body: { paddingBottom: nativeDefault.space.PX_8 }, footer: { paddingBottom }, footerContent: null, footerStack: null, scrollView: null, scrollContent: null };
   const obj2 = { paddingBottom: nativeDefault.space.PX_8 };
@@ -47,15 +47,15 @@ export default function InterestGuildProfileSheet(guildId) {
   let onLayout2;
   colors = undefined;
   const tmp3 = useThemeDefault();
-  const backgroundColor = guildId(5914).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp3);
-  let obj = guildId(5914);
-  const token = guildId(5914).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  let obj2 = guildId(5914);
-  const bottomSheetRef1 = guildId(8907).useBottomSheetRef();
+  const backgroundColor = guildId(5916).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp3);
+  let obj = guildId(5916);
+  const token = guildId(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  let obj2 = guildId(5916);
+  const bottomSheetRef1 = guildId(8909).useBottomSheetRef();
   const bottomSheetRef = bottomSheetRef1.bottomSheetRef;
   const bottomSheetClose = bottomSheetRef1.bottomSheetClose;
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const obj3 = guildId(8907);
+  const obj3 = guildId(8909);
   [tmp7, c9] = noop.useState(0);
   const tmp6 = _slicedToArray(noop.useState(0), 2);
   [tmp9, c10] = noop.useState(0);
@@ -66,7 +66,7 @@ export default function InterestGuildProfileSheet(guildId) {
   }
   obj6.footerHeight = sum;
   obj6.safeAreaBottom = bottom;
-  interestGuildProfileSheetLayout = guildId(15744).getInterestGuildProfileSheetLayout(obj6);
+  interestGuildProfileSheetLayout = guildId(15746).getInterestGuildProfileSheetLayout(obj6);
   closure_12 = c9(bottom, interestGuildProfileSheetLayout.reservedBottom);
   onLayout = noop.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.layout.height);

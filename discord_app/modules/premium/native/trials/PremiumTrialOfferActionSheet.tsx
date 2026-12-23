@@ -1,15 +1,15 @@
-// === Module 18325: PremiumTrialOfferActionSheet ===
+// === Module 18327: PremiumTrialOfferActionSheet ===
 
-// Module 18325 (PremiumTrialOfferActionSheet)
+// Module 18327 (PremiumTrialOfferActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
-import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10506 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
+import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10508 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const PremiumTypes = fn(1394).PremiumTypes;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/native/trials/PremiumTrialOfferActionSheet.tsx");

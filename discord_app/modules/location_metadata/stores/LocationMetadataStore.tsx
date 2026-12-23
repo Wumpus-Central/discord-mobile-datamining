@@ -1,9 +1,9 @@
-// === Module 10110: LocationMetadataStore ===
+// === Module 10112: LocationMetadataStore ===
 
-// Module 10110 (LocationMetadataStore)
+// Module 10112 (LocationMetadataStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 6052 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 6054 */;
 import size from "module_2" /* 2 */;
 
 ({ getDefaultCountryCode: closure_0, getCountryCodeByAlpha2: closure_1 } = CountryCodeUtils);

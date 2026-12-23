@@ -1,6 +1,6 @@
-// === Module 14335: ? ===
+// === Module 14337: ? ===
 
-// Module 14335
+// Module 14337
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/gifting/gift_box.png.js");

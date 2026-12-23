@@ -1,13 +1,13 @@
-// === Module 17672: useConnectionBannerHeight ===
+// === Module 17674: useConnectionBannerHeight ===
 
-// Module 17672 (useConnectionBannerHeight)
+// Module 17674 (useConnectionBannerHeight)
 import initialize from "initialize" /* 504 */;
-import ConnectionIndicatorExperimentDefault from "ConnectionIndicatorExperiment" /* 16087 */;
-import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 16086 */;
+import ConnectionIndicatorExperimentDefault from "ConnectionIndicatorExperiment" /* 16089 */;
+import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 16088 */;
 
 require = fn;
-const constants = fn(16086).ConnectivityIndicatorState;
-const CONNECTION_BANNER_HEIGHT = fn(17668).CONNECTION_BANNER_HEIGHT;
+const constants = fn(16088).ConnectivityIndicatorState;
+const CONNECTION_BANNER_HEIGHT = fn(17670).CONNECTION_BANNER_HEIGHT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useConnectionBannerHeight.tsx");
 

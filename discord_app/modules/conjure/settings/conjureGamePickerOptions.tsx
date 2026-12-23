@@ -1,10 +1,10 @@
-// === Module 11190: conjureGamePickerOptions ===
+// === Module 11192: conjureGamePickerOptions ===
 
-// Module 11190 (conjureGamePickerOptions)
+// Module 11192 (conjureGamePickerOptions)
 import initialize from "initialize" /* 504 */;
-import _mod9877 from "module_9877" /* 9877 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11159 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11191 */;
+import _mod9879 from "module_9879" /* 9879 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11161 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11193 */;
 import noop from "module_19" /* 19 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
@@ -76,8 +76,8 @@ export function conjureGamePickerOptions(allOptions, query, runningIds, first1) 
     items = [];
     HermesBuiltin.arraySpread(allOptions, 0);
     const obj2 = { keys };
-    found = _mod9877.matchSorter(items, query, obj2).slice(0, 50);
-    const matchSorterResult = _mod9877.matchSorter(items, query, obj2);
+    found = _mod9879.matchSorter(items, query, obj2).slice(0, 50);
+    const matchSorterResult = _mod9879.matchSorter(items, query, obj2);
   }
   new Set(found.map((value) => value.value));
   const found1 = first1.filter((item) => !set1.has(item));

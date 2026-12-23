@@ -1,18 +1,18 @@
-// === Module 19553: ConjureAddToServerIncludes ===
+// === Module 19555: ConjureAddToServerIncludes ===
 
-// Module 19553 (ConjureAddToServerIncludes)
+// Module 19555 (ConjureAddToServerIncludes)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useChannelNameDefault from "useChannelName" /* 6020 */;
-import AppsIcon2 from "AppsIcon" /* 6994 */;
-import TableRow from "TableRow" /* 7020 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7997 */;
-import BottomSheetTextInput from "BottomSheetTextInput" /* 9430 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useChannelNameDefault from "useChannelName" /* 6022 */;
+import AppsIcon2 from "AppsIcon" /* 6996 */;
+import TableRow from "TableRow" /* 7022 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7999 */;
+import BottomSheetTextInput from "BottomSheetTextInput" /* 9432 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;
 function ChannelName(placement) {
@@ -23,7 +23,7 @@ function ChannelName(placement) {
   const tmp = closure_10();
   [tmp3, c2] = noop.useState(null);
   const intl = util.intl;
-  const stringResult = intl.string(_modDef4497.RXXA5n);
+  const stringResult = intl.string(_modDef4499.RXXA5n);
   const channelErrorResult = placement.channelError(channel.key);
   if ("" !== channel.name) {
     name = channel.name;
@@ -111,21 +111,21 @@ function MountedChannelRow(id) {
   return closure_7(IncludeRow, { label });
 }
 const View = fn(17).View;
-const TABLE_DIVIDER_WIDTH = fn(7018).TABLE_DIVIDER_WIDTH;
+const TABLE_DIVIDER_WIDTH = fn(7020).TABLE_DIVIDER_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_24 = nativeDefault.space.PX_24;
 const PX_8 = nativeDefault.space.PX_8;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { section: { gap: nativeDefault.space.PX_8 }, content: { flexDirection: "row", alignItems: "center", gap: PX_8 }, divider: null, iconSlot: null, icon: null, label: null, name: null };
 let obj3 = { gap: nativeDefault.space.PX_8 };
-obj2.divider = { marginStart: fn(7018).TABLE_ROW_PADDING + PX_24 + PX_8, marginTop: -TABLE_DIVIDER_WIDTH, height: TABLE_DIVIDER_WIDTH, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
+obj2.divider = { marginStart: fn(7020).TABLE_ROW_PADDING + PX_24 + PX_8, marginTop: -TABLE_DIVIDER_WIDTH, height: TABLE_DIVIDER_WIDTH, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.iconSlot = { width: PX_24, height: PX_24, alignItems: "center", justifyContent: "center" };
 let size = { width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20 };
 obj2.icon = size;
 obj2.label = { flex: 1 };
 let obj5 = {};
-const merged = Object.assign(fn(5923).TextStyleSheet["body-md/medium"]);
+const merged = Object.assign(fn(5925).TextStyleSheet["body-md/medium"]);
 obj5.color = nativeDefault.colors.TEXT_STRONG;
 obj5.alignSelf = "stretch";
 obj5.padding = 0;
@@ -150,8 +150,8 @@ export default function ConjureAddToServerIncludes(review) {
     let obj = { style: tmp.section, children: null };
     let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
     let intl = review(1114).intl;
-    obj2.children = intl.string(placement(4497).qXebuS);
-    items = [closure_7(review(5923).Text, obj2), , , ];
+    obj2.children = intl.string(placement(4499).qXebuS);
+    items = [closure_7(review(5925).Text, obj2), , , ];
     let mapped;
     if (placement != null) {
       const rows = placement.rows;
@@ -239,7 +239,7 @@ export default function ConjureAddToServerIncludes(review) {
     let tmp5Result = null;
     if (null != prop) {
       let obj4 = { variant: "body-sm/normal", color: "text-feedback-warning", children: placement.appChannelsLimitCaption };
-      tmp5Result = closure_7(tmp6(5923).Text, obj4);
+      tmp5Result = closure_7(tmp6(5925).Text, obj4);
     }
     items[2] = tmp5Result;
     let missingNotice;
@@ -255,8 +255,8 @@ export default function ConjureAddToServerIncludes(review) {
       let found = rows1.filter((missing) => missing.missing);
       const mapped1 = found.map((name) => name.name);
       obj6.views = mapped1.join(", ");
-      obj5.children = intl2.formatToPlainString(tmp8(4497).Z36A4Q, obj6);
-      tmp5Result2 = closure_7(tmp6(5923).Text, obj5);
+      obj5.children = intl2.formatToPlainString(tmp8(4499).Z36A4Q, obj6);
+      tmp5Result2 = closure_7(tmp6(5925).Text, obj5);
     }
     items[3] = tmp5Result2;
     obj.children = items;

@@ -1,14 +1,14 @@
-// === Module 18752: NativeFreezeScreens ===
+// === Module 18754: NativeFreezeScreens ===
 
-// Module 18752 (NativeFreezeScreens)
-import enableScreens from "enableScreens" /* 5851 */;
+// Module 18754 (NativeFreezeScreens)
+import enableScreens from "enableScreens" /* 5853 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({ screens: { flex: 1, overflow: "hidden" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/freeze/native/NativeFreezeScreens.tsx");

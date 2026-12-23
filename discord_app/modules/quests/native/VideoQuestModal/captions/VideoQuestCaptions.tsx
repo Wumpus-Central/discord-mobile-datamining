@@ -1,15 +1,15 @@
-// === Module 17721: VideoQuestCaptions ===
+// === Module 17723: VideoQuestCaptions ===
 
-// Module 17721 (VideoQuestCaptions)
+// Module 17723 (VideoQuestCaptions)
 import nativeDefault from "native" /* 575 */;
-import VideoQuestCaptionsUtils from "VideoQuestCaptionsUtils" /* 17724 */;
+import VideoQuestCaptionsUtils from "VideoQuestCaptionsUtils" /* 17726 */;
 import noop from "module_19" /* 19 */;
 import n from "module_671" /* 671 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: null, captionBox: null, captionText: null };
 const rect = { position: "absolute", bottom: nativeDefault.space.PX_32, left: nativeDefault.space.PX_16, right: nativeDefault.space.PX_16, alignItems: "center", justifyContent: "flex-end" };
 obj2.container = rect;

@@ -1,6 +1,6 @@
-// === Module 14680: VideoStreamReadyActionCreators ===
+// === Module 14682: VideoStreamReadyActionCreators ===
 
-// Module 14680 (VideoStreamReadyActionCreators)
+// Module 14682 (VideoStreamReadyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

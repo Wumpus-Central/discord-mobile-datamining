@@ -1,20 +1,20 @@
-// === Module 9505: VoicePanelAudioOutputActionSheet ===
+// === Module 9507: VoicePanelAudioOutputActionSheet ===
 
-// Module 9505 (VoicePanelAudioOutputActionSheet)
+// Module 9507 (VoicePanelAudioOutputActionSheet)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7928 */;
-import useOnConnectToConsole from "useOnConnectToConsole" /* 15070 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
+import useOnConnectToConsole from "useOnConnectToConsole" /* 15072 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5586 */;
-import AudioManagerStore from "AudioManagerStore" /* 9497 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SessionsStore from "SessionsStore" /* 5587 */;
+import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import AudioManagerStore from "AudioManagerStore" /* 9499 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SessionsStore from "SessionsStore" /* 5589 */;
 
 require = fn;
 function VoicePanelAudioPhoneOutputSection() {
@@ -23,9 +23,9 @@ function VoicePanelAudioPhoneOutputSection() {
   const stateFromStoresObject = availableDevices(563).useStateFromStoresObject(items, () => ({ activeDevice: AudioManagerStore.getActiveAudioDevice(), availableDevices: AudioManagerStore.getAudioDevices() }));
   availableDevices = stateFromStoresObject.availableDevices;
   closure_1 = noop.useCallback((arg0) => {
-    availableDevices(9506).setAudioOutputDevice(arg0);
-    const obj = availableDevices(9506);
-    closure_1(5832).hideActionSheet(closure_1_9);
+    availableDevices(9508).setAudioOutputDevice(arg0);
+    const obj = availableDevices(9508);
+    closure_1(5834).hideActionSheet(closure_1_9);
   }, []);
   let tmp5 = null;
   if (availableDevices.length > 0) {
@@ -43,9 +43,9 @@ function VoicePanelAudioPhoneOutputSection() {
         },
       hasIcons: true,
       children: availableDevices.map((deviceId) => {
-          const obj = { value: deviceId.deviceId, icon: closure_1_11(availableDevices(7032).TableRowIcon, { source: availableDevices(9496).audioDeviceToIconMap[deviceId.simpleDeviceType] }), label: null, subLabel: null };
-          const obj2 = { source: availableDevices(9496).audioDeviceToIconMap[deviceId.simpleDeviceType] };
-          obj.label = availableDevices(9496).getAudioDeviceToDisplayText(deviceId);
+          const obj = { value: deviceId.deviceId, icon: closure_1_11(availableDevices(7034).TableRowIcon, { source: availableDevices(9498).audioDeviceToIconMap[deviceId.simpleDeviceType] }), label: null, subLabel: null };
+          const obj2 = { source: availableDevices(9498).audioDeviceToIconMap[deviceId.simpleDeviceType] };
+          obj.label = availableDevices(9498).getAudioDeviceToDisplayText(deviceId);
           const deviceName = deviceId.deviceName;
           let length;
           if (deviceName != null) {
@@ -56,11 +56,11 @@ function VoicePanelAudioPhoneOutputSection() {
             deviceName1 = deviceId.deviceName;
           }
           obj.subLabel = deviceName1;
-          return closure_1_11(availableDevices(7112).TableRadioRow, obj, deviceId.deviceId);
+          return closure_1_11(availableDevices(7114).TableRadioRow, obj, deviceId.deviceId);
         })
     };
-    obj2.children = closure_11(tmp2(7109).TableRadioGroup, obj3);
-    tmp5 = closure_11(tmp2(9507).VoicePanelFormSection, obj2);
+    obj2.children = closure_11(tmp2(7111).TableRadioGroup, obj3);
+    tmp5 = closure_11(tmp2(9509).VoicePanelFormSection, obj2);
   }
   return tmp5;
 }
@@ -68,8 +68,8 @@ function VoicePanelAudioConsoleSection(channel) {
   channel = channel.channel;
   let arr;
   let awaitingRemoteSessionInfo;
-  arr = arr(14896)();
-  dependencyMap = arr(14789)();
+  arr = arr(14898)();
+  dependencyMap = arr(14791)();
   let tmp = closure_13();
   items = [awaitingRemoteSessionInfo];
   const stateFromStores = channel(563).useStateFromStores(items, () => awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());
@@ -118,7 +118,7 @@ function VoicePanelAudioConsoleSection(channel) {
     }
   }, items3);
   let obj2 = channel(563);
-  const tmp8 = !channel(7928).useIsDismissibleContentDismissed_UNSAFE(channel(5232).DismissibleContent.DONUT_MOBILE_NUX);
+  const tmp8 = !channel(7930).useIsDismissibleContentDismissed_UNSAFE(channel(5234).DismissibleContent.DONUT_MOBILE_NUX);
   awaitingRemoteSessionInfo = tmp8;
   const items4 = [arr, tmp8];
   const effect = stateFromStores.useEffect(() => {
@@ -165,17 +165,17 @@ function VoicePanelAudioConsoleSection(channel) {
       return tmp5;
     });
     obj5.children = mapped.filter((item) => Boolean(item));
-    obj4.children = closure_11(tmp3(7109).TableRadioGroup, obj5);
-    tmp10 = closure_11(tmp3(9507).VoicePanelFormSection, obj4);
+    obj4.children = closure_11(tmp3(7111).TableRadioGroup, obj5);
+    tmp10 = closure_11(tmp3(9509).VoicePanelFormSection, obj4);
   }
   return tmp10;
 }
 const ScrollView = fn(17).ScrollView;
-let closure_9 = fn(9504).VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
+let closure_9 = fn(9506).VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ sectionContainer: { marginTop: 0, marginBottom: 24 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/header/VoicePanelAudioOutputActionSheet.tsx");

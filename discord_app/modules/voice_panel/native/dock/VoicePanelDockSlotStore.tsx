@@ -1,8 +1,8 @@
-// === Module 13861: VoicePanelDockSlotStore ===
+// === Module 13863: VoicePanelDockSlotStore ===
 
-// Module 13861 (VoicePanelDockSlotStore)
+// Module 13863 (VoicePanelDockSlotStore)
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 
 const require = globalThis.__r;
 

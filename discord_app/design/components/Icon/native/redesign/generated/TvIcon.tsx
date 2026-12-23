@@ -1,9 +1,9 @@
-// === Module 10831: TvIcon ===
+// === Module 10833: TvIcon ===
 
-// Module 10831 (TvIcon)
+// Module 10833 (TvIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod10832 from "module_10832" /* 10832 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod10834 from "module_10834" /* 10834 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TvIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10832, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10834, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

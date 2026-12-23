@@ -1,6 +1,6 @@
-// === Module 19898: useIsFrameRenderingElsewhere ===
+// === Module 19900: useIsFrameRenderingElsewhere ===
 
-// Module 19898 (useIsFrameRenderingElsewhere)
+// Module 19900 (useIsFrameRenderingElsewhere)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/useIsFrameRenderingElsewhere.native.tsx");

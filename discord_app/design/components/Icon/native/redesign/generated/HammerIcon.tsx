@@ -1,9 +1,9 @@
-// === Module 13013: HammerIcon ===
+// === Module 13015: HammerIcon ===
 
-// Module 13013 (HammerIcon)
+// Module 13015 (HammerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod13014 from "module_13014" /* 13014 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod13016 from "module_13016" /* 13016 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HammerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13014, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13016, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

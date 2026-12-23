@@ -1,7 +1,7 @@
-// === Module 11370: getChannelDetailsFromRoute ===
+// === Module 11372: getChannelDetailsFromRoute ===
 
-// Module 11370 (getChannelDetailsFromRoute)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+// Module 11372 (getChannelDetailsFromRoute)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/navigation/native/getChannelDetailsFromRoute.tsx");

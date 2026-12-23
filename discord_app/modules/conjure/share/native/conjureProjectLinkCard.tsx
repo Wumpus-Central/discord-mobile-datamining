@@ -1,19 +1,19 @@
-// === Module 12353: conjureProjectLinkCard ===
+// === Module 12355: conjureProjectLinkCard ===
 
-// Module 12353 (conjureProjectLinkCard)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8643 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8645 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9921 */;
-import conjureShareApplicationDefault from "conjureShareApplication" /* 12354 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12355 */;
+// Module 12355 (conjureProjectLinkCard)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9923 */;
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12356 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12357 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12352 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
 
 require = fn;
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {
@@ -104,7 +104,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   return null;
 }
 let closure_3 = ["application"];
-const canRemixProject = fn(5550).canRemixProject;
+const canRemixProject = fn(5552).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 

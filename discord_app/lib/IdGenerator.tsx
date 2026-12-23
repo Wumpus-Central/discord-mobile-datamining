@@ -1,6 +1,6 @@
-// === Module 20625: IdGenerator ===
+// === Module 20628: IdGenerator ===
 
-// Module 20625 (IdGenerator)
+// Module 20628 (IdGenerator)
 import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1269 */;
 import size from "module_2" /* 2 */;
 

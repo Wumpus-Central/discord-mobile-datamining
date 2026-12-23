@@ -1,12 +1,12 @@
-// === Module 19105: isHomeDrawerChannelMuted ===
+// === Module 19107: isHomeDrawerChannelMuted ===
 
-// Module 19105 (isHomeDrawerChannelMuted)
+// Module 19107 (isHomeDrawerChannelMuted)
 import initialize from "initialize" /* 504 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 
 require = fn;
-const isThread = fn(5251).isThread;
+const isThread = fn(5253).isThread;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/home_drawer/native/isHomeDrawerChannelMuted.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 15749: InterestScrollHeader ===
+// === Module 15751: InterestScrollHeader ===
 
-// Module 15749 (InterestScrollHeader)
+// Module 15751 (InterestScrollHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Text_Text from "Text/Text" /* 5923 */;
+import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -12,7 +12,7 @@ const _modDef1662 = _mod1662;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_5 = createStyles.createStyles({ title: { flex: 1, alignItems: "center", justifyContent: "center", minWidth: 0 }, normal: { maxWidth: "100%" } });
 let closure_6 = { code: "(function InterestScrollHeaderTsx1(event){let[scrollY,viewportScrollGeneration,onViewportScroll,scheduleOnRN]=this.__closure;var _viewportScrollGenera,_viewportScrollGenera2;const offset=event.contentOffset.y;scrollY.set(offset);const generation=(_viewportScrollGenera=(_viewportScrollGenera2=viewportScrollGeneration)===null||_viewportScrollGenera2===void 0?void 0:_viewportScrollGenera2.get())!==null&&_viewportScrollGenera!==void 0?_viewportScrollGenera:0;if(onViewportScroll!=null){scheduleOnRN(onViewportScroll,offset,event.layoutMeasurement.height,generation);}})" };
 let items = [{ code: "(function interestHeaderElevation_InterestScrollHeaderTsx2(scrollOffset,collapseOffset){let[tokens]=this.__closure;const progress=Math.max(0,Math.min(1,(scrollOffset-collapseOffset-tokens.space.PX_16)/tokens.space.PX_48));return progress*progress*(3-2*progress);})" }, nativeDefault];

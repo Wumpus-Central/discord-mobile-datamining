@@ -1,12 +1,12 @@
-// === Module 19602: useConjureWorkChatNotice ===
+// === Module 19604: useConjureWorkChatNotice ===
 
-// Module 19602 (useConjureWorkChatNotice)
-import _modDef4497 from "module_4497" /* 4497 */;
-import useConjureProjectServerChange from "useConjureProjectServerChange" /* 18945 */;
+// Module 19604 (useConjureWorkChatNotice)
+import _modDef4499 from "module_4499" /* 4499 */;
+import useConjureProjectServerChange from "useConjureProjectServerChange" /* 18947 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
@@ -49,7 +49,7 @@ export default function useConjureWorkChatNotice(arg0) {
     if (!tmp4[0]) {
       const obj2 = { message: null, onDismiss: null };
       const intl = require("util").intl;
-      obj2.message = intl.string(_modDef4497.A1sdmJ);
+      obj2.message = intl.string(_modDef4499.A1sdmJ);
       obj2.onDismiss = tmp6;
       tmp7 = obj2;
     }

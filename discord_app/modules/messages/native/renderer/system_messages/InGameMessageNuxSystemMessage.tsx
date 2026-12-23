@@ -1,12 +1,12 @@
-// === Module 8781: InGameMessageNuxSystemMessage ===
+// === Module 8783: InGameMessageNuxSystemMessage ===
 
-// Module 8781 (InGameMessageNuxSystemMessage)
+// Module 8783 (InGameMessageNuxSystemMessage)
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8635 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8646 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8637 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8648 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;

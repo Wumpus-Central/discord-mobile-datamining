@@ -1,9 +1,9 @@
-// === Module 21382: WebAuthnSignalManager ===
+// === Module 21385: WebAuthnSignalManager ===
 
-// Module 21382 (WebAuthnSignalManager)
+// Module 21385 (WebAuthnSignalManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 class WebAuthnSignalManager extends tmp2 {
   constructor() {

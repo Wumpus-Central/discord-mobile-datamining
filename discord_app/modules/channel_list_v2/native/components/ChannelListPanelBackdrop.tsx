@@ -1,10 +1,10 @@
-// === Module 18782: ChannelListPanelBackdrop ===
+// === Module 18784: ChannelListPanelBackdrop ===
 
-// Module 18782 (ChannelListPanelBackdrop)
+// Module 18784 (ChannelListPanelBackdrop)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import QuestHooks from "QuestHooks" /* 17659 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18754 */;
+import QuestHooks from "QuestHooks" /* 17661 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18756 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const DM_WIDTH = fn(1071).DM_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flex: 1, position: "relative", overflow: "hidden" }, panelTint: null, listWrapper: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

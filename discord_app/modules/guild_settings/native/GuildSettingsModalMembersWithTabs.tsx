@@ -1,25 +1,25 @@
-// === Module 19470: GuildSettingsModalMembersWithTabs ===
+// === Module 19472: GuildSettingsModalMembersWithTabs ===
 
-// Module 19470 (GuildSettingsModalMembersWithTabs)
+// Module 19472 (GuildSettingsModalMembersWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7937 */;
-import ContextMenu from "ContextMenu" /* 10245 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19471 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19472 */;
-import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 19474 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19479 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7939 */;
+import ContextMenu from "ContextMenu" /* 10247 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19473 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19474 */;
+import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 19476 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19481 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, content: { flex: 1 }, tabContainer: { marginTop: 12, minHeight: 32 } };
 let closure_10 = createStyles.createStyles(obj);
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -117,12 +117,12 @@ export default noop.memo(function GuildSettingsModalMembersWithTabs(guildId) {
       items: membersManagementActions,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-        const obj = { source: num2(9485), accessibilityLabel: null, ref: null };
+        const obj = { source: num2(9487), accessibilityLabel: null, ref: null };
         const intl = guildId(1114).intl;
         obj.accessibilityLabel = intl.string(guildId(1114).t.ogxXGq);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(guildId(8091).HeaderActionButton, obj);
+        return closure_1_8(guildId(8093).HeaderActionButton, obj);
       }
     });
   }, items5);

@@ -1,9 +1,9 @@
-// === Module 15208: MediaViewerItemPresenter ===
+// === Module 15210: MediaViewerItemPresenter ===
 
-// Module 15208 (MediaViewerItemPresenter)
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15188 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15205 */;
-import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 15210 */;
+// Module 15210 (MediaViewerItemPresenter)
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15190 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15207 */;
+import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 15212 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = tmp5(1662);
@@ -180,7 +180,7 @@ let closure_7 = { platformStyles: { position: "absolute", width: "100%", height:
 const PlatformUtils = fn(1383);
 if (PlatformUtils.isAndroid()) {
   const _parseInt = parseInt;
-  obj2 = fn(5353);
+  obj2 = fn(5355);
 }
 let closure_9 = { code: "(function MediaViewerItemPresenterTsx1(){let[entranceAnimationDriver,interpolate,workletExtrapolationClamp,startHeight,sourceHeight,startWidth,sourceWidth,startTranslateY,startTranslateX,BORDER_RADIUS_END,startScale]=this.__closure;const entranceValue=entranceAnimationDriver.get();function interpolateProxy(from,to){return interpolate(entranceValue,from,to,workletExtrapolationClamp);}return{height:interpolateProxy([0,1],[startHeight,sourceHeight]),width:interpolateProxy([0,1],[startWidth,sourceWidth]),top:interpolateProxy([0,1],[startTranslateY,0]),left:interpolateProxy([0,1],[startTranslateX,0]),borderRadius:interpolateProxy([0,0.25],[16,BORDER_RADIUS_END]),transform:[{scale:interpolateProxy([0,1],[startScale,1])}]};})" };
 let size = fn(2);

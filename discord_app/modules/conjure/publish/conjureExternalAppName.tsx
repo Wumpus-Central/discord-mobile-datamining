@@ -1,9 +1,9 @@
-// === Module 19507: conjureExternalAppName ===
+// === Module 19509: conjureExternalAppName ===
 
-// Module 19507 (conjureExternalAppName)
+// Module 19509 (conjureExternalAppName)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 
 const re3 = /^[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?$/;
@@ -87,15 +87,15 @@ export function parseConjureVibeyardLinkInput(str) {
 export function conjureVibeyardLinkErrorMessage(reason) {
   if ("invalid_url" === reason) {
     const intl4 = util.intl;
-    return intl4.string(_modDef4497["8ANI4O"]);
+    return intl4.string(_modDef4499["8ANI4O"]);
   } else if ("invalid_app_name" === reason) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4497.bEbFoO);
+    return intl3.string(_modDef4499.bEbFoO);
   } else if ("conjuring_app" === reason) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4497["+QrtrK"]);
+    return intl2.string(_modDef4499["+QrtrK"]);
   } else if ("invalid_path" === reason) {
     const intl = util.intl;
-    return intl.string(_modDef4497["74yo/H"]);
+    return intl.string(_modDef4499["74yo/H"]);
   }
 }

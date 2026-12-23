@@ -1,6 +1,6 @@
-// === Module 8745: syntaxHighlighter ===
+// === Module 8747: syntaxHighlighter ===
 
-// Module 8745 (syntaxHighlighter)
+// Module 8747 (syntaxHighlighter)
 import global_types from "global_types" /* 1371 */;
 import size from "module_2" /* 2 */;
 

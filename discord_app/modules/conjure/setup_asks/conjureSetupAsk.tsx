@@ -1,13 +1,13 @@
-// === Module 19612: conjureSetupAsk ===
+// === Module 19614: conjureSetupAsk ===
 
-// Module 19612 (conjureSetupAsk)
-import conjureChatTurns from "conjureChatTurns" /* 7976 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11160 */;
-import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19611 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19613 */;
+// Module 19614 (conjureSetupAsk)
+import conjureChatTurns from "conjureChatTurns" /* 7978 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11162 */;
+import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19613 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19615 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8048 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
 
 const require = globalThis.__r;
 
@@ -200,7 +200,7 @@ export function useConjureSetupAskBar(projectId, memo) {
               obj5.query = obj7;
               c3 = 2;
               c4 = 1;
-              const obj9 = { value: projectId(11165).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5), done: false };
+              const obj9 = { value: projectId(11167).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5), done: false };
               return obj9;
             }
           }
@@ -209,9 +209,9 @@ export function useConjureSetupAskBar(projectId, memo) {
             dependencyMap = 0;
             const obj10 = { text: null, variant: "critical" };
             const intl2 = projectId(1114).intl;
-            obj10.text = intl2.string(tmp3(4497).FFdCVj);
-            tmp3(8066).showToast(obj10);
-            const obj6 = tmp3(8066);
+            obj10.text = intl2.string(tmp3(4499).FFdCVj);
+            tmp3(8068).showToast(obj10);
+            const obj6 = tmp3(8068);
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -223,10 +223,10 @@ export function useConjureSetupAskBar(projectId, memo) {
               const obj = tmp3(572);
               const obj12 = { text: null, variant: "success" };
               const intl = projectId(1114).intl;
-              obj12.text = intl.string(tmp3(4497)["XXvWV+"]);
-              tmp3(8066).showToast(obj12);
+              obj12.text = intl.string(tmp3(4499)["XXvWV+"]);
+              tmp3(8068).showToast(obj12);
               dependencyMap = 0;
-              const obj3 = tmp3(8066);
+              const obj3 = tmp3(8068);
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;

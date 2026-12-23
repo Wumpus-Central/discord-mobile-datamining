@@ -1,10 +1,10 @@
-// === Module 10877: ChannelSafetyWarningsStore ===
+// === Module 10879: ChannelSafetyWarningsStore ===
 
-// Module 10877 (ChannelSafetyWarningsStore)
+// Module 10879 (ChannelSafetyWarningsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 function handleConnectionOpen() {
   closure_4 = {};

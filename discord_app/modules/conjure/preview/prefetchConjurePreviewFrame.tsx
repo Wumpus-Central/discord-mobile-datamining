@@ -1,17 +1,17 @@
-// === Module 7994: prefetchConjurePreviewFrame ===
+// === Module 7996: prefetchConjurePreviewFrame ===
 
-// Module 7994 (prefetchConjurePreviewFrame)
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7998 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7999 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 8000 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8013 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7981 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7987 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
+// Module 7996 (prefetchConjurePreviewFrame)
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 8000 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8001 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 8002 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8015 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7983 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7989 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
 
 require = fn;
-const isLaunched = fn(5578).isLaunched;
+const isLaunched = fn(5580).isLaunched;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/prefetchConjurePreviewFrame.tsx");
 

@@ -1,23 +1,23 @@
-// === Module 11395: MessagePreviewText ===
+// === Module 11397: MessagePreviewText ===
 
-// Module 11395 (MessagePreviewText)
+// Module 11397 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import useMessageAuthor from "useMessageAuthor" /* 6709 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6791 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9303 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11377 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11396 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11397 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11416 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 11419 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11420 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import useMessageAuthor from "useMessageAuthor" /* 6711 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9305 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11379 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11398 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11399 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11418 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 11421 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11422 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;
 function NativeMessagePreviewContent(arg0) {
@@ -133,16 +133,16 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(11378);
+const InAppNotificationConstants = fn(11380);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 const PlatformUtils = fn(1363);
 let obj3 = { italic: { fontStyle: "italic", fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC } };
 const refs = createStyles.createStyles(obj3);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj6 = { embedContainer: null, embedAccentBar: null, embedTextContainer: null, embedMediaContainer: null, embedMedia: null };
 let obj4 = { fontStyle: "italic", fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC };
 obj6.embedContainer = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_8, paddingRight: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, flexDirection: "row", overflow: "hidden" };

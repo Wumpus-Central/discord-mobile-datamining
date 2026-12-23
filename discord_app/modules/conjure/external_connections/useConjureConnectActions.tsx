@@ -1,7 +1,7 @@
-// === Module 19514: useConjureConnectActions ===
+// === Module 19516: useConjureConnectActions ===
 
-// Module 19514 (useConjureConnectActions)
-import conjureExternalConnections from "conjureExternalConnections" /* 19515 */;
+// Module 19516 (useConjureConnectActions)
+import conjureExternalConnections from "conjureExternalConnections" /* 19517 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -54,7 +54,7 @@ export function useConjureConnectActions(projectId, presentError) {
                 closure_128_0 = undefined;
                 c2 = 1;
                 c3 = 1;
-                const obj6 = { value: type(19516).requestExternalAuthorizeUrl(closure_0, type.type), done: false };
+                const obj6 = { value: type(19518).requestExternalAuthorizeUrl(closure_0, type.type), done: false };
                 return obj6;
               }
             } else if (arg0 === 1) {
@@ -69,19 +69,19 @@ export function useConjureConnectActions(projectId, presentError) {
               callback(closure_129_0.type);
               if ("url" === closure_128_0.type) {
                 const obj8 = { href: closure_128_0.url, trusted: false };
-                type(8152).handleClick(obj8);
+                type(8154).handleClick(obj8);
                 c3 = 3;
-                const obj = type(8152);
+                const obj = type(8154);
               }
               if ("setup" === obj3.externalAuthErrorCopy(closure_128_0.error)) {
                 const intl2 = type(1114).intl;
-                let stringResult = intl2.string(presentError(4497)["jCQ/1B"]);
+                let stringResult = intl2.string(presentError(4499)["jCQ/1B"]);
               } else {
                 const intl = type(1114).intl;
-                stringResult = intl.string(presentError(4497).POxkSh);
+                stringResult = intl.string(presentError(4499).POxkSh);
               }
               closure_1(stringResult);
-              obj3 = type(19515);
+              obj3 = type(19517);
             }
           } catch (tmp34) {
             c3 = tmp;
@@ -90,7 +90,7 @@ export function useConjureConnectActions(projectId, presentError) {
         }
       };
       if (null != projectId) {
-        const result = projectId(19515).beginExternalAuthorization(ref.current, type.type);
+        const result = projectId(19517).beginExternalAuthorization(ref.current, type.type);
         if (null != result) {
           ref.current = result;
           dependencyMap(result);
@@ -115,7 +115,7 @@ export function useConjureConnectActions(projectId, presentError) {
             return applyArgumentsResult;
           })();
         }
-        let obj = projectId(19515);
+        let obj = projectId(19517);
       }
     }, items)
   };

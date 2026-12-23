@@ -1,23 +1,23 @@
-// === Module 14249: ThreadBrowserHooks ===
+// === Module 14251: ThreadBrowserHooks ===
 
-// Module 14249 (ThreadBrowserHooks)
+// Module 14251 (ThreadBrowserHooks)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8444 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9314 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9316 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6328 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8445 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8447 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(14250).useShouldShowResolvedFlagsForChannel;
+let closure_5 = fn(14252).useShouldShowResolvedFlagsForChannel;
 const Permissions = fn(1082).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadBrowserHooks.tsx");

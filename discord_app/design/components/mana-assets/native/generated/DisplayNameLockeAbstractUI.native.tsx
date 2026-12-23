@@ -1,10 +1,10 @@
-// === Module 20115: DisplayNameLockeAbstractUI ===
+// === Module 20117: DisplayNameLockeAbstractUI ===
 
-// Module 20115 (DisplayNameLockeAbstractUI)
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef20116 from "module_20116" /* 20116 */;
-import _modDef20117 from "module_20117" /* 20117 */;
+// Module 20117 (DisplayNameLockeAbstractUI)
+import assetHelpers from "assetHelpers" /* 7122 */;
 import _modDef20118 from "module_20118" /* 20118 */;
+import _modDef20119 from "module_20119" /* 20119 */;
+import _modDef20120 from "module_20120" /* 20120 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class DisplayNameLockeAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20116 }, 3: null };
-let obj2 = { uri: _modDef20116 };
-obj[2] = { uri: _modDef20117 };
-const obj3 = { uri: _modDef20117 };
-obj[3] = { uri: _modDef20118 };
+let obj = { 1: null, 2: { uri: _modDef20118 }, 3: null };
+let obj2 = { uri: _modDef20118 };
+obj[2] = { uri: _modDef20119 };
+const obj3 = { uri: _modDef20119 };
+obj[3] = { uri: _modDef20120 };
 DisplayNameLockeAbstractUI.asset = { kind: "illustration", width: 288, height: 123 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameLockeAbstractUI.native.tsx");

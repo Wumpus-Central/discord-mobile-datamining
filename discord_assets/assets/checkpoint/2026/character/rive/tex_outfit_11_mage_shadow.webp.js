@@ -1,6 +1,6 @@
-// === Module 13275: ? ===
+// === Module 13277: ? ===
 
-// Module 13275
+// Module 13277
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_11_mage_shadow.webp.js");

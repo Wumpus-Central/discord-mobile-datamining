@@ -1,18 +1,18 @@
-// === Module 12871: ConjureAppProfileCreator ===
+// === Module 12873: ConjureAppProfileCreator ===
 
-// Module 12871 (ConjureAppProfileCreator)
+// Module 12873 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { footer: { marginTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, creator: null, text: null };
 let obj3 = { marginTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.creator = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 };
@@ -56,20 +56,20 @@ export default function ConjureAppProfileCreator(creator) {
   }
   const obj2 = creator(504);
   const obj3 = { userId: creator.id, guildId };
-  const tmp8 = guildId(6710)({ userId: creator.id, guildId });
-  const displayNameStylesFont = creator(9562).useDisplayNameStylesFont({ displayNameStyles: tmp8 });
-  const tmpResult = creator(9562);
-  const processColorStringsArray = creator(8643).useProcessColorStringsArray(colorStrings);
-  const tmpResult4 = creator(8643);
-  const isRoleStyleAndRoleColorsEligibleForERC = creator(8643).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  const tmp8 = guildId(6712)({ userId: creator.id, guildId });
+  const displayNameStylesFont = creator(9564).useDisplayNameStylesFont({ displayNameStyles: tmp8 });
+  const tmpResult = creator(9564);
+  const processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
+  const tmpResult4 = creator(8645);
+  const isRoleStyleAndRoleColorsEligibleForERC = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const tmp12 = closure_10();
   let nick;
   if (stateFromStores1 != null) {
     nick = stateFromStores1.nick;
   }
   if (nick == null) {
-    nick = tmp(5596).getName(creator);
-    const tmpResult6 = tmp(5596);
+    nick = tmp(5598).getName(creator);
+    const tmpResult6 = tmp(5598);
   }
   let footer;
   if (showDivider) {
@@ -78,7 +78,7 @@ export default function ConjureAppProfileCreator(creator) {
   const obj4 = { style: footer, children: null };
   const obj5 = { style: tmp12.creator, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
   const intl = tmp(1114).intl;
-  obj5.accessibilityLabel = intl.formatToPlainString(guildId(4497).ThorDA, { name: nick });
+  obj5.accessibilityLabel = intl.formatToPlainString(guildId(4499).ThorDA, { name: nick });
   obj5.onPress = function onPress() {
     dependencyMap();
     showUserProfileActionSheetDefault({ userId: creator.id });
@@ -120,11 +120,11 @@ export default function ConjureAppProfileCreator(creator) {
   const obj13 = { children: null };
   obj11.gradientColors = tmp23;
   obj11.children = nick;
-  items4[1] = closure_8(creator(5923).Text, obj11);
+  items4[1] = closure_8(creator(5925).Text, obj11);
   obj13.children = items4;
   obj12.name = closure_9(noop.Fragment, obj13, "name");
-  obj7.children = intl2.format(guildId(4497).ThorDA, obj12);
-  items3[1] = closure_8(creator(5923).Text, obj7);
+  obj7.children = intl2.format(guildId(4499).ThorDA, obj12);
+  items3[1] = closure_8(creator(5925).Text, obj7);
   obj5.children = items3;
   obj4.children = closure_9(closure_4, obj5);
   return closure_8(closure_5, obj4);

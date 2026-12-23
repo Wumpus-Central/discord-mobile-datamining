@@ -1,19 +1,19 @@
-// === Module 8979: SKUPreview ===
+// === Module 8981: SKUPreview ===
 
-// Module 8979 (SKUPreview)
+// Module 8981 (SKUPreview)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import ThemeAwareNitroWishlistingWumpusRive from "ThemeAwareNitroWishlistingWumpusRive" /* 5525 */;
-import useToken from "useToken" /* 5914 */;
-import useShopProductItems from "useShopProductItems" /* 8904 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 8980 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 9014 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9016 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9026 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9038 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9054 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9055 */;
+import ThemeAwareNitroWishlistingWumpusRive from "ThemeAwareNitroWishlistingWumpusRive" /* 5527 */;
+import useToken from "useToken" /* 5916 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 8982 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 9016 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9018 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9028 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9040 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9056 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9057 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -129,7 +129,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(8980).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(8982).DEFAULT_ITEM_SIZE;
   }
   items = [sku];
   const memo = noop.useMemo(() => closure_5(sku), items);
@@ -185,10 +185,10 @@ class PremiumSKUPreview {
   }
 }
 const View = fn(17).View;
-let closure_5 = fn(8524).transformSKUToCollectiblesItem;
+let closure_5 = fn(8526).transformSKUToCollectiblesItem;
 const SKUProductLines = fn(1071).SKUProductLines;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const React5 = createStyles.createStyles((width, height) => {
   const obj = { container: { width: "100%", height: "100%", display: "flex", justifyContent: "center", alignItems: "center" }, scaler: null, bundleContainer: null, socialLayerStorefrontContainer: null, profileFrameContainer: null, premiumRiveContainer: null };
   size = { width: WishlistItemCardBase.DEFAULT_ITEM_SIZE, height: WishlistItemCardBase.DEFAULT_ITEM_SIZE, justifyContent: "center", alignItems: "center", transform: null };
@@ -204,7 +204,7 @@ const React5 = createStyles.createStyles((width, height) => {
   obj.premiumRiveContainer = { width, height };
   return obj;
 });
-let size = { width: fn(8980).DEFAULT_ITEM_SIZE, height: fn(8980).DEFAULT_ITEM_SIZE };
+let size = { width: fn(8982).DEFAULT_ITEM_SIZE, height: fn(8982).DEFAULT_ITEM_SIZE };
 size = fn(2);
 const result = size.fileFinishedImporting("modules/skus/native/SKUPreview.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 10037: SessionForegroundUtils ===
+// === Module 10039: SessionForegroundUtils ===
 
-// Module 10037 (SessionForegroundUtils)
+// Module 10039 (SessionForegroundUtils)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

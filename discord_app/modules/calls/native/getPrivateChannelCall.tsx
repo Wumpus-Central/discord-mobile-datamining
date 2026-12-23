@@ -1,8 +1,8 @@
-// === Module 10818: getPrivateChannelCall ===
+// === Module 10820: getPrivateChannelCall ===
 
-// Module 10818 (getPrivateChannelCall)
-import CallsUtils from "CallsUtils" /* 9496 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+// Module 10820 (getPrivateChannelCall)
+import CallsUtils from "CallsUtils" /* 9498 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 
 const require = globalThis.__r;
 

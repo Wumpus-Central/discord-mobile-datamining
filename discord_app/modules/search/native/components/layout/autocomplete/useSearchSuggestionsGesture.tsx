@@ -1,9 +1,9 @@
-// === Module 19916: useSearchSuggestionsGesture ===
+// === Module 19918: useSearchSuggestionsGesture ===
 
-// Module 19916 (useSearchSuggestionsGesture)
+// Module 19918 (useSearchSuggestionsGesture)
 import _mod1662 from "module_1662" /* 1662 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12383 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12385 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

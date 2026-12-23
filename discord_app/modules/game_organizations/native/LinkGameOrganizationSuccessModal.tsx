@@ -1,23 +1,23 @@
-// === Module 21135: LinkGameOrganizationSuccessModal ===
+// === Module 21138: LinkGameOrganizationSuccessModal ===
 
-// Module 21135 (LinkGameOrganizationSuccessModal)
+// Module 21138 (LinkGameOrganizationSuccessModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import GuildIcon from "GuildIcon" /* 6871 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import GameIcon from "GameIcon" /* 7842 */;
-import ModalScreen from "ModalScreen" /* 8213 */;
-import ModalContent from "ModalContent" /* 8215 */;
-import ModalFooter from "ModalFooter" /* 12783 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12817 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21117 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import GuildIcon from "GuildIcon" /* 6873 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import GameIcon from "GameIcon" /* 7844 */;
+import ModalScreen from "ModalScreen" /* 8215 */;
+import ModalContent from "ModalContent" /* 8217 */;
+import ModalFooter from "ModalFooter" /* 12785 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12819 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21120 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;
 const GuildIconDefault = GuildIcon;
@@ -69,7 +69,7 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   obj6.children = items2;
   return closure_6(ModalScreen.ModalScreen, obj6);
 }
-let closure_4 = fn(21112).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
+let closure_4 = fn(21115).LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { SUCCESS: "SUCCESS" };

@@ -1,20 +1,20 @@
-// === Module 19186: ConjureYouBarButton ===
+// === Module 19188: ConjureYouBarButton ===
 
-// Module 19186 (ConjureYouBarButton)
+// Module 19188 (ConjureYouBarButton)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 15019 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15028 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15030 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15035 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
-import YouBarButtonDefault from "YouBarButton" /* 19187 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15021 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15030 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15032 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15037 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19100 */;
+import YouBarButtonDefault from "YouBarButton" /* 19189 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const YOU_BAR_BUTTON_ICON_SIZE = fn(17668).YOU_BAR_BUTTON_ICON_SIZE;
+const YOU_BAR_BUTTON_ICON_SIZE = fn(17670).YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };
 let closure_6 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -53,7 +53,7 @@ export default noop.memo(function ConjureYouBarButton(hasNameplate) {
       str = "white";
     }
     obj4.color = str;
-    tmp9Result = jsx(tmp5(11141).MagicWandIcon, { size: "custom", style: tmp.icon, color: null });
+    tmp9Result = jsx(tmp5(11143).MagicWandIcon, { size: "custom", style: tmp.icon, color: null });
   }
   obj2.icon = tmp9Result;
   obj2.hasBadge = hasBadge;

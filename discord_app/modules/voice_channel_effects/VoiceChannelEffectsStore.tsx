@@ -1,12 +1,12 @@
-// === Module 14690: VoiceChannelEffectsStore ===
+// === Module 14692: VoiceChannelEffectsStore ===
 
-// Module 14690 (VoiceChannelEffectsStore)
+// Module 14692 (VoiceChannelEffectsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import shared from "shared" /* 5403 */;
-import CallConstants from "CallConstants" /* 5590 */;
-import VoiceChannelEffectsUtils from "VoiceChannelEffectsUtils" /* 14691 */;
+import shared from "shared" /* 5405 */;
+import CallConstants from "CallConstants" /* 5592 */;
+import VoiceChannelEffectsUtils from "VoiceChannelEffectsUtils" /* 14693 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

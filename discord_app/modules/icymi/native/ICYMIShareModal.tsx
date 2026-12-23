@@ -1,18 +1,18 @@
-// === Module 19394: ICYMIShareModal ===
+// === Module 19396: ICYMIShareModal ===
 
-// Module 19394 (ICYMIShareModal)
+// Module 19396 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
-import ShareEventUtils from "ShareEventUtils" /* 9458 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 15157 */;
-import ShareChatInputDefault from "ShareChatInput" /* 15169 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import ShareEventUtils from "ShareEventUtils" /* 9460 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 15159 */;
+import ShareChatInputDefault from "ShareChatInput" /* 15171 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;
 
@@ -242,11 +242,11 @@ class ICYMIShareModal {
 }
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
-const UserRowModes = fn(9218).UserRowModes;
-const MessageSendLocation = fn(5401).MessageSendLocation;
+const UserRowModes = fn(9220).UserRowModes;
+const MessageSendLocation = fn(5403).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { footer: { display: "flex", flexDirection: "row", alignItems: "flex-end", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(19395).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(19397).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {

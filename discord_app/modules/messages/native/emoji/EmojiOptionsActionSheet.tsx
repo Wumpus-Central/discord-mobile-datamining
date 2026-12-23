@@ -1,9 +1,9 @@
-// === Module 11604: EmojiOptionsActionSheet ===
+// === Module 11606: EmojiOptionsActionSheet ===
 
-// Module 11604 (EmojiOptionsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ToastUtils from "ToastUtils" /* 6113 */;
-import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+// Module 11606 (EmojiOptionsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ToastUtils from "ToastUtils" /* 6115 */;
+import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,11 +21,11 @@ export default function EmojiOptionsActionSheet(emojiSrc) {
   }, items);
   let obj = { children: null };
   let obj2 = { hasIcons: true, children: null };
-  const obj3 = { icon: jsx(emojiSrc(6128).LinkIcon, {}), label: null, onPress: null };
+  const obj3 = { icon: jsx(emojiSrc(6130).LinkIcon, {}), label: null, onPress: null };
   const intl = emojiSrc(1114).intl;
   obj3.label = intl.string(emojiSrc(1114).t.cIoudn);
   obj3.onPress = callback;
-  obj2.children = jsx(emojiSrc(7020).TableRow, { icon: jsx(emojiSrc(6128).LinkIcon, {}), label: null, onPress: null });
-  obj.children = jsx(emojiSrc(7111).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(emojiSrc(7874).ActionSheet, { children: null });
+  obj2.children = jsx(emojiSrc(7022).TableRow, { icon: jsx(emojiSrc(6130).LinkIcon, {}), label: null, onPress: null });
+  obj.children = jsx(emojiSrc(7113).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(emojiSrc(7876).ActionSheet, { children: null });
 };

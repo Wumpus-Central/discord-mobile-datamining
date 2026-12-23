@@ -1,7 +1,7 @@
-// === Module 5487: RiveTypes ===
+// === Module 5489: RiveTypes ===
 
-// Module 5487 (RiveTypes)
-import DataBindByName from "DataBindByName" /* 5438 */;
+// Module 5489 (RiveTypes)
+import DataBindByName from "DataBindByName" /* 5440 */;
 import size from "module_2" /* 2 */;
 
 const obj = { fill: DataBindByName.Fit.Fill, contain: DataBindByName.Fit.Contain, cover: DataBindByName.Fit.Cover, "fit-width": DataBindByName.Fit.FitWidth, "fit-height": DataBindByName.Fit.FitHeight, none: DataBindByName.Fit.None, "scale-down": DataBindByName.Fit.ScaleDown, layout: DataBindByName.Fit.Layout };

@@ -1,18 +1,18 @@
-// === Module 21140: GameOrganizationSection ===
+// === Module 21143: GameOrganizationSection ===
 
-// Module 21140 (GameOrganizationSection)
+// Module 21143 (GameOrganizationSection)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import Pressables from "Pressables" /* 7029 */;
-import ChevronLargeRightIcon from "ChevronLargeRightIcon" /* 12422 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import Pressables from "Pressables" /* 7031 */;
+import ChevronLargeRightIcon from "ChevronLargeRightIcon" /* 12424 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { headerText: { flex: 1 }, chevron: null };
 let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, alignItems: "center", justifyContent: "center", flexShrink: 0 };
 obj2.chevron = size;

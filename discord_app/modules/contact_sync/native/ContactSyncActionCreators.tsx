@@ -1,8 +1,8 @@
-// === Module 14124: ContactSyncActionCreators ===
+// === Module 14126: ContactSyncActionCreators ===
 
-// Module 14124 (ContactSyncActionCreators)
+// Module 14126 (ContactSyncActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 
 const require = globalThis.__r;
 
@@ -41,7 +41,7 @@ let closure_8 = async function _updateDiscoverability(arg0) {
           closure_131_0 = phone;
           const email = closure_0.email;
           closure_131_1 = email;
-          const FriendDiscoverySettings2 = React(5224).FriendDiscoverySettings;
+          const FriendDiscoverySettings2 = React(5226).FriendDiscoverySettings;
           const setting = FriendDiscoverySettings2.getSetting();
           closure_131_2 = setting;
           localAccount = localAccount.getLocalAccount(constants2.CONTACTS);
@@ -60,7 +60,7 @@ let closure_8 = async function _updateDiscoverability(arg0) {
             setFlagResult1 = React(1410).setFlag(setFlagResult, constants.FIND_BY_EMAIL, email);
             const obj6 = React(1410);
           }
-          const FriendDiscoverySettings = React(5224).FriendDiscoverySettings;
+          const FriendDiscoverySettings = React(5226).FriendDiscoverySettings;
           c5 = 1;
           c6 = 1;
           const obj8 = { value: FriendDiscoverySettings.updateSetting(setFlagResult1), done: false };

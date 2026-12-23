@@ -1,6 +1,6 @@
-// === Module 19478: PruneGuildModalActionCreators ===
+// === Module 19480: PruneGuildModalActionCreators ===
 
-// Module 19478 (PruneGuildModalActionCreators)
+// Module 19480 (PruneGuildModalActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

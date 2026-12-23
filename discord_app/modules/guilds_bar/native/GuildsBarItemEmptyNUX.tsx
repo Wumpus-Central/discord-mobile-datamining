@@ -1,15 +1,15 @@
-// === Module 19138: GuildsBarItemEmptyNUX ===
+// === Module 19140: GuildsBarItemEmptyNUX ===
 
-// Module 19138 (GuildsBarItemEmptyNUX)
+// Module 19140 (GuildsBarItemEmptyNUX)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import transitionToGuild from "transitionToGuild" /* 9202 */;
-import _modDef9643 from "module_9643" /* 9643 */;
-import usePressabilityDefault from "usePressability" /* 19084 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import _modDef9645 from "module_9645" /* 9645 */;
+import usePressabilityDefault from "usePressability" /* 19086 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 const require = globalThis.__r;
 
@@ -19,13 +19,13 @@ function handlePress() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildsBarConstants = fn(19071);
+const GuildsBarConstants = fn(19073);
 ({ GUILD_ITEM_HIT_SLOP: metroImportDefault, useGuildWrapperSize: closure_8 } = GuildsBarConstants);
 const EMPTY_NUX_SERVER = fn(1071).EMPTY_NUX_SERVER;
-const MODE_CHANGE_PHYSICS = fn(10631).MODE_CHANGE_PHYSICS;
+const MODE_CHANGE_PHYSICS = fn(10633).MODE_CHANGE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles((width, arg1) => {
   const diff = width - 10;
   const obj = { root: { alignSelf: "stretch", paddingLeft: hitSlop.left, marginTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_PADDING }, container: { position: "relative", flexDirection: "row", alignItems: "center", height: 55, width }, guildIndicator: null, icon: null, backdrop: null, expandedChildren: null };
@@ -96,7 +96,7 @@ export default noop.memo(function GuildsBarEmptyNUX() {
   const obj11 = { style: tmp5.icon, source: null, resizeMode: "contain" };
   const obj7 = require("module_1662");
   const obj8 = { onPress: handlePress };
-  obj11.source = _modDef9643;
+  obj11.source = _modDef9645;
   items6[1] = closure_11(FastImageDefault, obj11);
   const obj12 = { style: tmp5.guildIndicator, children: closure_11(require("GuildsBarAnimatedItemWrapper").UnreadIndicator, { selected: true === stateFromStores }) };
   items6[2] = closure_11(closure_5, obj12);
@@ -116,10 +116,10 @@ export default noop.memo(function GuildsBarEmptyNUX() {
     const obj17 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: null };
     const intl2 = tmp(1114).intl;
     obj17.children = intl2.string(tmp(1114).t["3S2xmm"]);
-    obj16.title = closure_11(tmp(5923).Text, obj17);
-    obj15.children = closure_11(tmp(19095).HomeDrawerSharedItem, obj16);
-    tmp21Result = closure_11(tmp3(6874), obj15);
-    const tmp3Result4 = tmp3(6874);
+    obj16.title = closure_11(tmp(5925).Text, obj17);
+    obj15.children = closure_11(tmp(19097).HomeDrawerSharedItem, obj16);
+    tmp21Result = closure_11(tmp3(6876), obj15);
+    const tmp3Result4 = tmp3(6876);
   }
   items7[1] = tmp21Result;
   obj14.children = items7;

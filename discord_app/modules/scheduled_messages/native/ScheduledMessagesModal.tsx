@@ -1,23 +1,23 @@
-// === Module 10239: ScheduledMessagesModal ===
+// === Module 10241: ScheduledMessagesModal ===
 
-// Module 10239 (ScheduledMessagesModal)
+// Module 10241 (ScheduledMessagesModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import springPresets from "springPresets" /* 5940 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import HeaderShared from "HeaderShared" /* 9280 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10188 */;
-import ScheduledMessageActionCreators from "ScheduledMessageActionCreators" /* 10241 */;
-import ScheduledMessageCardDefault from "ScheduledMessageCard" /* 10242 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10269 */;
-import NitroLimitUpsellBarDefault from "NitroLimitUpsellBar" /* 10270 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import springPresets from "springPresets" /* 5942 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import HeaderShared from "HeaderShared" /* 9282 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10190 */;
+import ScheduledMessageActionCreators from "ScheduledMessageActionCreators" /* 10243 */;
+import ScheduledMessageCardDefault from "ScheduledMessageCard" /* 10244 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10271 */;
+import NitroLimitUpsellBarDefault from "NitroLimitUpsellBar" /* 10272 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ScheduledMessageStore from "ScheduledMessageStore" /* 10240 */;
+import ScheduledMessageStore from "ScheduledMessageStore" /* 10242 */;
 
 const require = globalThis.__r;
 
@@ -122,11 +122,11 @@ function ScheduledMessageNitroUpsellBar(isAtLimit) {
 const View = fn(17).View;
 const AnalyticsPages = fn(1071).AnalyticsPages;
 const PremiumTypes = fn(1394).PremiumTypes;
-const premiumMax = fn(10226).MAX_SCHEDULED_MESSAGES_PER_USER;
+const premiumMax = fn(10228).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let items = [AnalyticsLocationDefault.SCHEDULED_MESSAGES_LIST];
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { modal: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderBottomWidth: 0, shadowColor: "transparent", height: "100%" }, headerLeftContainer: null, headerRightContainer: null, headerBorder: null, cardContainer: null, listContainer: null, loading: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderBottomWidth: 0, shadowColor: "transparent", height: "100%" };
 obj2.headerLeftContainer = { paddingLeft: nativeDefault.space.PX_16 };
@@ -190,9 +190,9 @@ export default function ScheduledMessagesModal() {
   }
   obj5.headerStatusBarHeight = num + sharedValue(575).space.PX_8;
   tmp4Result = require("PlatformUtils");
-  obj5.headerLeft = require("NavigatorHeader").getHeaderCloseButton(sharedValue(5971).pop);
+  obj5.headerLeft = require("NavigatorHeader").getHeaderCloseButton(sharedValue(5973).pop);
   ({ headerLeftContainer: obj4.headerLeftContainerStyle, headerRightContainer: obj4.headerRightContainerStyle } = tmp);
-  const items3 = [closure_10(require("module_7055").Header, obj5), , ];
+  const items3 = [closure_10(require("module_7057").Header, obj5), , ];
   const obj6 = { style: null };
   const items4 = [tmp.headerBorder, animatedStyle];
   obj6.style = items4;

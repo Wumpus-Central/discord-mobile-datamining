@@ -1,6 +1,6 @@
-// === Module 5817: NativeDeviceThermalStateModule ===
+// === Module 5819: NativeDeviceThermalStateModule ===
 
-// Module 5817 (NativeDeviceThermalStateModule)
+// Module 5819 (NativeDeviceThermalStateModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

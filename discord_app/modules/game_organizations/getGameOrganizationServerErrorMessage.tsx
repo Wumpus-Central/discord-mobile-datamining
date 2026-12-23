@@ -1,7 +1,7 @@
-// === Module 21138: getGameOrganizationServerErrorMessage ===
+// === Module 21141: getGameOrganizationServerErrorMessage ===
 
-// Module 21138 (getGameOrganizationServerErrorMessage)
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
+// Module 21141 (getGameOrganizationServerErrorMessage)
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationServerErrorMessage.tsx");

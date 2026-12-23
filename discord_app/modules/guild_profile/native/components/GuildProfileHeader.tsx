@@ -1,24 +1,24 @@
-// === Module 9581: GuildProfileHeader ===
+// === Module 9583: GuildProfileHeader ===
 
-// Module 9581 (GuildProfileHeader)
+// Module 9583 (GuildProfileHeader)
 import nativeDefault from "native" /* 575 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import transitionToGuild from "transitionToGuild" /* 9202 */;
-import GuildTraits from "GuildTraits" /* 9583 */;
-import BadgeCategory from "BadgeCategory" /* 9584 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import GuildTraits from "GuildTraits" /* 9585 */;
+import BadgeCategory from "BadgeCategory" /* 9586 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 require = fn;
 const View = fn(17).View;
-const getBadgeTooltip = fn(9582).getBadgeTooltip;
+const getBadgeTooltip = fn(9584).getBadgeTooltip;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { header: { paddingHorizontal: 16, marginTop: -32, display: "flex", flexDirection: "column", gap: 0 }, avatarBackground: null, members: null, memberCount: null, dot: null, dotOnline: null, established: null, nameRow: null, guildName: null, guildIcon: null };
 let size = { width: 86, height: 86, borderRadius: 28.666666666666668, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", justifyContent: "center", alignItems: "center", overflow: "hidden" };
 obj2.avatarBackground = size;

@@ -1,6 +1,6 @@
-// === Module 6772: MobileLosslessImageUploadV2Experiment ===
+// === Module 6774: MobileLosslessImageUploadV2Experiment ===
 
-// Module 6772 (MobileLosslessImageUploadV2Experiment)
+// Module 6774 (MobileLosslessImageUploadV2Experiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

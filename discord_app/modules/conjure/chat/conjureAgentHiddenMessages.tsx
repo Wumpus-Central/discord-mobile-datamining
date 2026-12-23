@@ -1,6 +1,6 @@
-// === Module 7980: conjureAgentHiddenMessages ===
+// === Module 7982: conjureAgentHiddenMessages ===
 
-// Module 7980 (conjureAgentHiddenMessages)
+// Module 7982 (conjureAgentHiddenMessages)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureAgentHiddenMessages.tsx");

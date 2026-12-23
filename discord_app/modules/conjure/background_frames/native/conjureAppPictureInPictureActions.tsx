@@ -1,20 +1,20 @@
-// === Module 20403: conjureAppPictureInPictureActions ===
+// === Module 20406: conjureAppPictureInPictureActions ===
 
-// Module 20403 (conjureAppPictureInPictureActions)
-import _modDef4497 from "module_4497" /* 4497 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7872 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 14271 */;
-import closeFrameDefault from "closeFrame" /* 14274 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14305 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19899 */;
-import FramesStore from "FramesStore" /* 5577 */;
+// Module 20406 (conjureAppPictureInPictureActions)
+import _modDef4499 from "module_4499" /* 4499 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 14273 */;
+import closeFrameDefault from "closeFrame" /* 14276 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14307 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19901 */;
+import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
 function getConjureAppPictureInPictureActions(id, c7, c8) {
   _require = id;
   const obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
-  obj.label = intl.formatToPlainString(_modDef4497.dPf03z, { appName });
+  obj.label = intl.formatToPlainString(_modDef4499.dPf03z, { appName });
   obj.IconComponent = require("WindowLaunchIcon").WindowLaunchIcon;
   obj.onPress = function onPress() {
     return conjureBackgroundFrames.returnToConjureFrameSurface(closure_0);
@@ -33,7 +33,7 @@ function getConjureAppPictureInPictureActions(id, c7, c8) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5578).asLaunched;
+const asLaunched = fn(5580).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx");

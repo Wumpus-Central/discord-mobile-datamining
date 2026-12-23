@@ -1,6 +1,6 @@
-// === Module 6347: getTimestampString ===
+// === Module 6349: getTimestampString ===
 
-// Module 6347 (getTimestampString)
+// Module 6349 (getTimestampString)
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;

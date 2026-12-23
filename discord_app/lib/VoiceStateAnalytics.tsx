@@ -1,12 +1,12 @@
-// === Module 16441: VoiceStateAnalytics ===
+// === Module 16443: VoiceStateAnalytics ===
 
-// Module 16441 (VoiceStateAnalytics)
+// Module 16443 (VoiceStateAnalytics)
 import apply from "apply" /* 12 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
 
 require = fn;
-const SpeakingFlags = fn(5600).SpeakingFlags;
+const SpeakingFlags = fn(5602).SpeakingFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("lib/VoiceStateAnalytics.tsx");
 class VoiceStateAnalytics {

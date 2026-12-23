@@ -1,6 +1,6 @@
-// === Module 12229: PinotMemberSettingStore ===
+// === Module 12231: PinotMemberSettingStore ===
 
-// Module 12229 (PinotMemberSettingStore)
+// Module 12231 (PinotMemberSettingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,20 +1,20 @@
-// === Module 16264: Badges ===
+// === Module 16266: Badges ===
 
-// Module 16264 (Badges)
+// Module 16266 (Badges)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import GameControllerIcon from "GameControllerIcon" /* 8096 */;
-import utils from "utils" /* 8882 */;
-import TrophyIcon from "TrophyIcon" /* 9642 */;
-import RetryIcon from "RetryIcon" /* 11439 */;
-import TimerIcon from "TimerIcon" /* 12655 */;
-import FireIcon from "FireIcon" /* 15053 */;
-import NewUserIcon from "NewUserIcon" /* 16265 */;
-import FlashIcon from "FlashIcon" /* 16267 */;
-import TrendingType from "TrendingType" /* 16269 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import utils from "utils" /* 8884 */;
+import TrophyIcon from "TrophyIcon" /* 9644 */;
+import RetryIcon from "RetryIcon" /* 11441 */;
+import TimerIcon from "TimerIcon" /* 12657 */;
+import FireIcon from "FireIcon" /* 15055 */;
+import NewUserIcon from "NewUserIcon" /* 16267 */;
+import FlashIcon from "FlashIcon" /* 16269 */;
+import TrendingType from "TrendingType" /* 16271 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 
@@ -62,7 +62,7 @@ const jsxProd = fn(21);
 let obj = { overlay: { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY }, "user-profile": null };
 let obj2 = { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY };
 obj["user-profile"] = { text: "text-subtle", icon: nativeDefault.colors.TEXT_SUBTLE };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((arg0) => {
   obj = { icon: { width: 16, height: 16 }, badgeContainer: null };
   let tmp = null;

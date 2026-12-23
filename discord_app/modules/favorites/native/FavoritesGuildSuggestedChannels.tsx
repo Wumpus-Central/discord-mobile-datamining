@@ -1,34 +1,34 @@
-// === Module 18928: FavoritesGuildSuggestedChannels ===
+// === Module 18930: FavoritesGuildSuggestedChannels ===
 
-// Module 18928 (FavoritesGuildSuggestedChannels)
+// Module 18930 (FavoritesGuildSuggestedChannels)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4075 from "module_4075" /* 4075 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import XSmallIcon from "XSmallIcon" /* 7104 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7583 */;
-import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 18930 */;
-import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 18931 */;
+import _modDef4077 from "module_4077" /* 4077 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import XSmallIcon from "XSmallIcon" /* 7106 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7585 */;
+import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 18932 */;
+import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 18933 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const FavoritesGuildSuggestionsStore = fn(18929);
+const FavoritesGuildSuggestionsStore = fn(18931);
 ({ useFavoritesGuildSuggestions: hasOwnProperty, useFavoritesGuildSuggestionsDismissal: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
-let closure_8 = fn(5960).getScaledCategoryRowHeight;
+let closure_8 = fn(5962).getScaledCategoryRowHeight;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ container: { marginTop: PX_4 }, rows: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: PX_8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuildSuggestedChannels.tsx");
 
 export default function FavoritesGuildSuggestedChannels() {
   let tmp = closure_13();
-  const categoryStyles = arr(18838).useCategoryStyles();
+  const categoryStyles = arr(18840).useCategoryStyles();
   arr = closure_5();
   const tmp5 = closure_6();
   importDefault = tmp5;
@@ -36,7 +36,7 @@ export default function FavoritesGuildSuggestedChannels() {
   const memo = noop.useMemo(() => {
     const obj = { label: null, perform: null, Icon: null };
     const intl = util.intl;
-    obj.label = intl.string(_modDef4075.F3dWTe);
+    obj.label = intl.string(_modDef4077.F3dWTe);
     obj.perform = perform;
     obj.Icon = XSmallIcon.XSmallIcon;
     return obj;
@@ -50,10 +50,10 @@ export default function FavoritesGuildSuggestedChannels() {
     let obj2 = { style: tmp.container, children: null };
     let obj3 = { name: null, withMarginTop: false, styles: null, trailingAction: null };
     let intl = tmp2(1114).intl;
-    obj3.name = intl.string(_modDef4075.oHWnLy);
+    obj3.name = intl.string(_modDef4077.oHWnLy);
     obj3.styles = categoryStyles;
     obj3.trailingAction = memo;
-    const items2 = [tmp2(18838).renderCategoryItem(obj3), ];
+    const items2 = [tmp2(18840).renderCategoryItem(obj3), ];
     const obj4 = {
       style: tmp.rows,
       children: arr.map((item, index) => {
@@ -64,8 +64,8 @@ export default function FavoritesGuildSuggestedChannels() {
           const intl = util.intl;
           obj3.text = intl.string(util.t.OYkgVk);
           obj3.onPress = function onPress() {
-            const tmp = closure_1(18931);
-            return tmp(arr(9219).getDestinationIdFromResult(closure_0));
+            const tmp = closure_1(18933);
+            return tmp(arr(9221).getDestinationIdFromResult(closure_0));
           };
           obj2.trailing = React6(components_Button_Button.Button, obj3);
           obj.children = React6(SearchableDestinationListRowDefault, obj2);
@@ -75,7 +75,7 @@ export default function FavoritesGuildSuggestedChannels() {
     items2[1] = closure_9(View, obj4);
     obj2.children = items2;
     tmp9 = closure_10(View, obj2);
-    const tmp2Result = tmp2(18838);
+    const tmp2Result = tmp2(18840);
   }
   return tmp9;
 };

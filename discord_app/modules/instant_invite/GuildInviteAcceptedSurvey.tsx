@@ -1,8 +1,8 @@
-// === Module 15501: GuildInviteAcceptedSurvey ===
+// === Module 15503: GuildInviteAcceptedSurvey ===
 
-// Module 15501 (GuildInviteAcceptedSurvey)
+// Module 15503 (GuildInviteAcceptedSurvey)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;

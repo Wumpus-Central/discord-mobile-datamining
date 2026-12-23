@@ -1,19 +1,19 @@
-// === Module 13451: CustomTypingIndicatorUtils ===
+// === Module 13453: CustomTypingIndicatorUtils ===
 
-// Module 13451 (CustomTypingIndicatorUtils)
+// Module 13453 (CustomTypingIndicatorUtils)
 import initialize from "initialize" /* 504 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
 import user2 from "user" /* 1405 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1414 */;
-import _modDef4499 from "module_4499" /* 4499 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
-import DevSettingsStore from "DevSettingsStore" /* 5926 */;
-import EmojiStore from "EmojiStore" /* 6281 */;
-import EmojiPackStore from "EmojiPackStore" /* 5347 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import _modDef4501 from "module_4501" /* 4501 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
+import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiPackStore from "EmojiPackStore" /* 5349 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -22,33 +22,33 @@ require = fn;
 const Permissions = fn(1071).Permissions;
 const EmojiIntention = fn(1395).EmojiIntention;
 let obj = {};
-obj[fn(1405).TypingSuggestion.UNSPECIFIED] = _modDef4499["6Cdy4a"];
-obj[fn(1405).TypingSuggestion.YAPPING] = _modDef4499.E5VRaj;
-obj[fn(1405).TypingSuggestion.VENTING] = _modDef4499.xmxdPC;
-obj[fn(1405).TypingSuggestion.OVERSHARING] = _modDef4499["qGaH/9"];
-obj[fn(1405).TypingSuggestion.BARKING] = _modDef4499.M282uk;
-obj[fn(1405).TypingSuggestion.BABBLING] = _modDef4499.myNZDT;
-obj[fn(1405).TypingSuggestion.DAYDREAMING] = _modDef4499.F7RLTP;
-obj[fn(1405).TypingSuggestion.MEOWING] = _modDef4499.EfxyQI;
-obj[fn(1405).TypingSuggestion.PURRING] = _modDef4499.PXYYXj;
-obj[fn(1405).TypingSuggestion.CHIRPING] = _modDef4499.mnCAqf;
-obj[fn(1405).TypingSuggestion.KEYSMASHING] = _modDef4499["123+VB"];
-obj[fn(1405).TypingSuggestion.THINKING] = _modDef4499["/wXIQV"];
-obj[fn(1405).TypingSuggestion.SQUEAKING] = _modDef4499.khnYc8;
+obj[fn(1405).TypingSuggestion.UNSPECIFIED] = _modDef4501["6Cdy4a"];
+obj[fn(1405).TypingSuggestion.YAPPING] = _modDef4501.E5VRaj;
+obj[fn(1405).TypingSuggestion.VENTING] = _modDef4501.xmxdPC;
+obj[fn(1405).TypingSuggestion.OVERSHARING] = _modDef4501["qGaH/9"];
+obj[fn(1405).TypingSuggestion.BARKING] = _modDef4501.M282uk;
+obj[fn(1405).TypingSuggestion.BABBLING] = _modDef4501.myNZDT;
+obj[fn(1405).TypingSuggestion.DAYDREAMING] = _modDef4501.F7RLTP;
+obj[fn(1405).TypingSuggestion.MEOWING] = _modDef4501.EfxyQI;
+obj[fn(1405).TypingSuggestion.PURRING] = _modDef4501.PXYYXj;
+obj[fn(1405).TypingSuggestion.CHIRPING] = _modDef4501.mnCAqf;
+obj[fn(1405).TypingSuggestion.KEYSMASHING] = _modDef4501["123+VB"];
+obj[fn(1405).TypingSuggestion.THINKING] = _modDef4501["/wXIQV"];
+obj[fn(1405).TypingSuggestion.SQUEAKING] = _modDef4501.khnYc8;
 let obj2 = {};
-obj2[fn(1405).TypingSuggestion.UNSPECIFIED] = _modDef4499.kh4K4F;
-obj2[fn(1405).TypingSuggestion.YAPPING] = _modDef4499.m9AeqG;
-obj2[fn(1405).TypingSuggestion.VENTING] = _modDef4499["SZ0/Qu"];
-obj2[fn(1405).TypingSuggestion.OVERSHARING] = _modDef4499.N8cWE8;
-obj2[fn(1405).TypingSuggestion.BARKING] = _modDef4499.L5aWEN;
-obj2[fn(1405).TypingSuggestion.BABBLING] = _modDef4499.AoBaEw;
-obj2[fn(1405).TypingSuggestion.DAYDREAMING] = _modDef4499["3hOLod"];
-obj2[fn(1405).TypingSuggestion.MEOWING] = _modDef4499["0Z9/o9"];
-obj2[fn(1405).TypingSuggestion.PURRING] = _modDef4499.oK1MLW;
-obj2[fn(1405).TypingSuggestion.CHIRPING] = _modDef4499.JPVvqj;
-obj2[fn(1405).TypingSuggestion.KEYSMASHING] = _modDef4499.JfieQ4;
-obj2[fn(1405).TypingSuggestion.THINKING] = _modDef4499.kz3mf0;
-obj2[fn(1405).TypingSuggestion.SQUEAKING] = _modDef4499.HyvucT;
+obj2[fn(1405).TypingSuggestion.UNSPECIFIED] = _modDef4501.kh4K4F;
+obj2[fn(1405).TypingSuggestion.YAPPING] = _modDef4501.m9AeqG;
+obj2[fn(1405).TypingSuggestion.VENTING] = _modDef4501["SZ0/Qu"];
+obj2[fn(1405).TypingSuggestion.OVERSHARING] = _modDef4501.N8cWE8;
+obj2[fn(1405).TypingSuggestion.BARKING] = _modDef4501.L5aWEN;
+obj2[fn(1405).TypingSuggestion.BABBLING] = _modDef4501.AoBaEw;
+obj2[fn(1405).TypingSuggestion.DAYDREAMING] = _modDef4501["3hOLod"];
+obj2[fn(1405).TypingSuggestion.MEOWING] = _modDef4501["0Z9/o9"];
+obj2[fn(1405).TypingSuggestion.PURRING] = _modDef4501.oK1MLW;
+obj2[fn(1405).TypingSuggestion.CHIRPING] = _modDef4501.JPVvqj;
+obj2[fn(1405).TypingSuggestion.KEYSMASHING] = _modDef4501.JfieQ4;
+obj2[fn(1405).TypingSuggestion.THINKING] = _modDef4501.kz3mf0;
+obj2[fn(1405).TypingSuggestion.SQUEAKING] = _modDef4501.HyvucT;
 let items = [fn(1405).TypingSuggestion.UNSPECIFIED, fn(1405).TypingSuggestion.YAPPING, fn(1405).TypingSuggestion.VENTING, fn(1405).TypingSuggestion.OVERSHARING, fn(1405).TypingSuggestion.BARKING, fn(1405).TypingSuggestion.BABBLING, fn(1405).TypingSuggestion.DAYDREAMING, fn(1405).TypingSuggestion.MEOWING];
 let items1 = [fn(1405).TypingSuggestion.PURRING, fn(1405).TypingSuggestion.CHIRPING, fn(1405).TypingSuggestion.KEYSMASHING, fn(1405).TypingSuggestion.THINKING, fn(1405).TypingSuggestion.SQUEAKING];
 const items2 = [...items1];
@@ -105,13 +105,13 @@ export function getRandomCustomTypingIndicatorAnimation() {
 export function getCustomTypingIndicatorAnimationLabel(first3) {
   if (user2.TypingIndicatorAnimation.PULSE === first3) {
     const intl4 = util.intl;
-    return intl4.string(_modDef4499["gyL/ce"]);
+    return intl4.string(_modDef4501["gyL/ce"]);
   } else if (user2.TypingIndicatorAnimation.RING === first3) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4499.EgekTm);
+    return intl3.string(_modDef4501.EgekTm);
   } else if (user2.TypingIndicatorAnimation.WAVE === first3) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4499["8t5EiI"]);
+    return intl2.string(_modDef4501["8t5EiI"]);
   } else if (user2.TypingIndicatorAnimation.UNSPECIFIED === first3) {
     const intl = util.intl;
     return intl.string(util.t.PoWNfe);

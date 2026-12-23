@@ -1,10 +1,10 @@
-// === Module 18972: InlineCustomEmojiLayout ===
+// === Module 18974: InlineCustomEmojiLayout ===
 
-// Module 18972 (InlineCustomEmojiLayout)
+// Module 18974 (InlineCustomEmojiLayout)
 import _mod17 from "module_17" /* 17 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useFontScale from "useFontScale" /* 5944 */;
-import NativeFontModuleDefault from "NativeFontModule" /* 5962 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useFontScale from "useFontScale" /* 5946 */;
+import NativeFontModuleDefault from "NativeFontModule" /* 5964 */;
 import DimensionsStore from "DimensionsStore" /* 1504 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ export function useInlineCustomEmojiLayout(textVariant) {
     ({ fontFamily, fontSize, lineHeight } = Text_Text.TextStyleSheet[textVariant]);
     viewHeight = importDefault;
     if (typeof NativeFontModuleDefault.getInlineEmojiMetrics === "function") {
-      const inlineEmojiMetrics = viewHeight(5962).getInlineEmojiMetrics(fontFamily, fontSize, lineHeight);
+      const inlineEmojiMetrics = viewHeight(5964).getInlineEmojiMetrics(fontFamily, fontSize, lineHeight);
       fontSize = result2.Math;
       fontFamily = inlineEmojiMetrics.lineAscent;
       const obj3 = { customEmojiSize: null, customEmojiWidth: null, customEmojiScale: null, customEmojiOffsetX: null, customEmojiOffsetY: null };
@@ -39,20 +39,20 @@ export function useInlineCustomEmojiLayout(textVariant) {
       ({ heldHeight, viewHeight } = inlineEmojiMetrics);
       obj3.customEmojiOffsetY = heldHeight - viewHeight / 2 - (inlineEmojiMetrics.lineAscent - inlineEmojiMetrics.lineDescent) / 2;
       let obj5 = obj3;
-      const viewHeightResult = viewHeight(5962);
+      const viewHeightResult = viewHeight(5964);
     } else {
       const value2 = PixelRatio.get();
       const _Math = Math;
       const _Math2 = Math;
       const result = Math.ceil(Math.round(fontSize * value2) + 0.01 * value2) / value2;
       const _Math3 = Math;
-      const result1 = Math.floor(viewHeight(5962).getScaledHeightForText(result) * value2) / value2;
+      const result1 = Math.floor(viewHeight(5964).getScaledHeightForText(result) * value2) / value2;
       const _Math4 = Math;
       const diff = result1 - 1 / value2;
-      const viewHeightResult1 = viewHeight(5962);
-      const bound = Math.min(diff, viewHeight(5962).getScaledHeightForText(lineHeight) / 2);
+      const viewHeightResult1 = viewHeight(5964);
+      const bound = Math.min(diff, viewHeight(5964).getScaledHeightForText(lineHeight) / 2);
       obj5 = { customEmojiSize: fontSize, customEmojiWidth: fontSize, customEmojiScale: bound / result, customEmojiOffsetX: (result1 - result) / 2, customEmojiOffsetY: result1 - result / 2 - bound / 2 };
-      const viewHeightResult2 = viewHeight(5962);
+      const viewHeightResult2 = viewHeight(5964);
     }
     result2 = map.set(combined, obj5);
   }

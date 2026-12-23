@@ -1,21 +1,21 @@
-// === Module 19579: ConjureEditorReplyPreview ===
+// === Module 19581: ConjureEditorReplyPreview ===
 
-// Module 19579 (ConjureEditorReplyPreview)
+// Module 19581 (ConjureEditorReplyPreview)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import shared from "shared" /* 5403 */;
-import conjureMentions from "conjureMentions" /* 19580 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import shared from "shared" /* 5405 */;
+import conjureMentions from "conjureMentions" /* 19582 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7975 */;
+import ConjureChatStore from "ConjureChatStore" /* 7977 */;
 
 require = fn;
 function ReplyBubble(onPress) {
   const summary = onPress.summary;
   const tmp = closure_7();
   items = [summary.text];
-  const conjureMentionNames = summary(19580).useConjureMentionNames(summary.text);
+  const conjureMentionNames = summary(19582).useConjureMentionNames(summary.text);
   const effect = noop.useEffect(() => {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(conjureMentions.withConjureMentionNames(summary.text), "polite");
@@ -23,13 +23,13 @@ function ReplyBubble(onPress) {
   const obj2 = { entering: summary(1662).FadeIn, exiting: summary(1662).FadeOut, style: tmp.bubble, children: null };
   const obj3 = { variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onPress.onOpenChat, accessibilityHint: null, children: null };
   const intl = summary(1114).intl;
-  obj3.accessibilityHint = intl.string(_modDef4497.Xgqbtc);
-  obj3.children = jsx(summary(5923).Text, { variant: "body-md/normal", color: "text-default", lineClamp: 2, children: conjureMentionNames });
-  obj2.children = jsx(summary(7022).Card, { variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onPress.onOpenChat, accessibilityHint: null, children: null });
+  obj3.accessibilityHint = intl.string(_modDef4499.Xgqbtc);
+  obj3.children = jsx(summary(5925).Text, { variant: "body-md/normal", color: "text-default", lineClamp: 2, children: conjureMentionNames });
+  obj2.children = jsx(summary(7024).Card, { variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onPress.onOpenChat, accessibilityHint: null, children: null });
   return jsx(_modDef1662.View, { entering: summary(1662).FadeIn, exiting: summary(1662).FadeOut, style: tmp.bubble, children: null });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { bubble: null, card: null };
 const rect = { position: "absolute", left: nativeDefault.space.PX_32, right: nativeDefault.space.PX_32, bottom: nativeDefault.space.PX_20 };
 obj2.bubble = rect;

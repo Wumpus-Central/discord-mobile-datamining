@@ -1,20 +1,20 @@
-// === Module 6333: MessageRecordUtils ===
+// === Module 6335: MessageRecordUtils ===
 
-// Module 6333 (MessageRecordUtils)
+// Module 6335 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import findCodedLinksDefault from "findCodedLinks" /* 6021 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6151 */;
-import useMessageAuthor from "useMessageAuthor" /* 6709 */;
-import isMessageMentioned from "isMessageMentioned" /* 6714 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6715 */;
-import EmbedUtils from "EmbedUtils" /* 6716 */;
-import StickersUtils from "StickersUtils" /* 6718 */;
-import InteractionRecord from "InteractionRecord" /* 6334 */;
-import MessageRecord_mod from "MessageRecord" /* 5339 */;
+import findCodedLinksDefault from "findCodedLinks" /* 6023 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6153 */;
+import useMessageAuthor from "useMessageAuthor" /* 6711 */;
+import isMessageMentioned from "isMessageMentioned" /* 6716 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6717 */;
+import EmbedUtils from "EmbedUtils" /* 6718 */;
+import StickersUtils from "StickersUtils" /* 6720 */;
+import InteractionRecord from "InteractionRecord" /* 6336 */;
+import MessageRecord_mod from "MessageRecord" /* 5341 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -324,7 +324,7 @@ function isCurrentReactionType(count_details) {
   }
   return tmp;
 }
-let MessageRecord = fn(5339);
+let MessageRecord = fn(5341);
 ({ MessageSnapshotRecord: closure_4, MinimalMessageRecord: hasOwnProperty } = MessageRecord);
 let MessageRecord = MessageRecord_mod;
 const Constants = fn(1071);

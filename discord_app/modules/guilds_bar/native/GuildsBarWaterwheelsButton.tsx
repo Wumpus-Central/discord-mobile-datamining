@@ -1,21 +1,21 @@
-// === Module 19139: GuildsBarWaterwheelsButton ===
+// === Module 19141: GuildsBarWaterwheelsButton ===
 
-// Module 19139 (GuildsBarWaterwheelsButton)
+// Module 19141 (GuildsBarWaterwheelsButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15702 */;
-import CompassIcon from "CompassIcon" /* 18223 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19095 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19132 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15704 */;
+import CompassIcon from "CompassIcon" /* 18225 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19085 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19097 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19100 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19134 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -37,7 +37,7 @@ const View = fn(17).View;
 const WATERWHEELS = fn(1071).WATERWHEELS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((marginBottom) => {
   const obj = { stretch: { alignSelf: "stretch", marginBottom: -marginBottom } };
   return obj;

@@ -1,6 +1,6 @@
-// === Module 12016: canGoToGameOrganizationGuild ===
+// === Module 12018: canGoToGameOrganizationGuild ===
 
-// Module 12016 (canGoToGameOrganizationGuild)
+// Module 12018 (canGoToGameOrganizationGuild)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/canGoToGameOrganizationGuild.tsx");

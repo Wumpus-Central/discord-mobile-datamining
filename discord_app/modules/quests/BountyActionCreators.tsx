@@ -1,18 +1,18 @@
-// === Module 14994: BountyActionCreators ===
+// === Module 14996: BountyActionCreators ===
 
-// Module 14994 (BountyActionCreators)
+// Module 14996 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6235 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9935 */;
-import QuestDataUtils from "QuestDataUtils" /* 9937 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6237 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9937 */;
+import QuestDataUtils from "QuestDataUtils" /* 9939 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9927 */;
-import NetworkStore from "NetworkStore" /* 5737 */;
-import BountyStore from "BountyStore" /* 9928 */;
-import QuestStore from "QuestStore" /* 9893 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9929 */;
+import NetworkStore from "NetworkStore" /* 5739 */;
+import BountyStore from "BountyStore" /* 9930 */;
+import QuestStore from "QuestStore" /* 9895 */;
 
 require = fn;
 function fetchBountiesAndDispatch() {
@@ -196,9 +196,9 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
         c5 = 1;
         return {
           value: closure_131_13({ placement: closure_130_0, sharedAdRefresh: closure_130_1 }, closure_131_3(async () => {
-                  await tmp2(6235).getSession();
+                  await tmp2(6237).getSession();
                   closure_128_0 = value;
-                  const orRefreshAdSession = tmp2(9935).getOrRefreshAdSession();
+                  const orRefreshAdSession = tmp2(9937).getOrRefreshAdSession();
                   const HTTP = tmp2(1289).HTTP;
                   const request = { url: constants.QUESTS_GET_DECISIONS, query: null, rejectWithError: false, context: null };
                   const obj7 = { placement: closure_129_0, client_ad_session_id: orRefreshAdSession.uuid, client_heartbeat_session_id: null, num_decisions_requested: 5 };
@@ -942,7 +942,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
     }
   })();
 };
-const QuestConstants = fn(6269);
+const QuestConstants = fn(6271);
 ({ EMPTY_AD_DECISION_DATA: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = 15 * DurationsDefault.Millis.SECOND;

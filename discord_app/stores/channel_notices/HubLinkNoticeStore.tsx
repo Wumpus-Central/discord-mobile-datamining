@@ -1,10 +1,10 @@
-// === Module 16187: HubLinkNoticeStore ===
+// === Module 16189: HubLinkNoticeStore ===
 
-// Module 16187 (HubLinkNoticeStore)
+// Module 16189 (HubLinkNoticeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7890 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7892 */;
+import GuildStore from "GuildStore" /* 5262 */;
 
 function checkGuildIsHub(id) {
   const guild = GuildStore.getGuild(id);

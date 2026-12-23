@@ -1,9 +1,9 @@
-// === Module 15971: Toast ===
+// === Module 15973: Toast ===
 
-// Module 15971 (Toast)
+// Module 15973 (Toast)
 import nativeDefault from "native" /* 575 */;
-import _mod15972 from "module_15972" /* 15972 */;
-import ToastEntity from "ToastEntity" /* 15973 */;
+import _mod15974 from "module_15974" /* 15974 */;
+import ToastEntity from "ToastEntity" /* 15975 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,11 +11,11 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let wrapper = { success: { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7848).CircleCheckIcon }, critical: null };
-let obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7848).CircleCheckIcon };
-wrapper.critical = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: fn(7137).CircleErrorIcon };
+let wrapper = { success: { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7850).CircleCheckIcon }, critical: null };
+let obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7850).CircleCheckIcon };
+wrapper.critical = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: fn(7139).CircleErrorIcon };
 const NOOP = fn(1082).NOOP;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((arg0) => {
   wrapper = { flexDirection: "row", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.md, justifyContent: "center", alignItems: "center", maxWidth: nativeDefault.modules.toast.MAX_WIDTH, backgroundColor: null };
   if ("default" === arg0) {
@@ -60,7 +60,7 @@ export function Toast(variant) {
   obj2.style = items1;
   const memo = secondaryIconColor.useMemo(() => {
     if (null == obj[str]) {
-      obj = _mod15972;
+      obj = _mod15974;
       if (obj.isToastEntity(icon)) {
         const obj3 = { entity: tmp4 };
         return timestampProducer(ToastEntity.ToastEntity, obj3);
@@ -77,7 +77,7 @@ export function Toast(variant) {
         tmp9 = tmp8;
       }
       icon = tmp9;
-      obj2 = _mod15972;
+      obj2 = _mod15974;
       tmp8 = icon;
     }
     if (null == icon) {

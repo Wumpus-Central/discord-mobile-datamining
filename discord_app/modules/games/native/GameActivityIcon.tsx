@@ -1,18 +1,18 @@
-// === Module 9572: GameActivityIcon ===
+// === Module 9574: GameActivityIcon ===
 
-// Module 9572 (GameActivityIcon)
+// Module 9574 (GameActivityIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import shared from "shared" /* 5403 */;
-import native from "native" /* 5429 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8388 */;
+import shared from "shared" /* 5405 */;
+import native from "native" /* 5431 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8390 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { icon: { borderRadius: nativeDefault.radii.xs } };
 let closure_6 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.radii.xs };

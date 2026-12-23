@@ -1,6 +1,6 @@
-// === Module 9392: MediaChannelExperimentUtils ===
+// === Module 9394: MediaChannelExperimentUtils ===
 
-// Module 9392 (MediaChannelExperimentUtils)
+// Module 9394 (MediaChannelExperimentUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

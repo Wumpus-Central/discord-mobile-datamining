@@ -1,11 +1,11 @@
-// === Module 8237: SafetyHubStore ===
+// === Module 8239: SafetyHubStore ===
 
-// Module 8237 (SafetyHubStore)
+// Module 8239 (SafetyHubStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubModels from "SafetyHubModels" /* 8212 */;
-import _modDef8238 from "module_8238" /* 8238 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8211 */;
+import SafetyHubModels from "SafetyHubModels" /* 8214 */;
+import _modDef8240 from "module_8240" /* 8240 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
 import size from "module_2" /* 2 */;
 
 function handleSafetyHubRequestAgeVerificationResetModalAction(arg0) {
@@ -143,7 +143,7 @@ const safetyHubStore = new SafetyHubStore(DispatcherDefault, {
   },
   SAFETY_HUB_FETCH_SUCCESS: function handleFetchSuccess(arg0) {
     ({ classifications, accountStanding, isDsaEligible, isAppealEligible, username, appealEligibility, showExpressiveModalSubtitleAlt, manualReviewFallbackEnabled, manualReviewDecidedUnderage } = arg0);
-    closure_6 = _modDef8238(classifications, "id");
+    closure_6 = _modDef8240(classifications, "id");
     c9 = false;
     c10 = true;
     error = null;
@@ -229,12 +229,12 @@ const safetyHubStore = new SafetyHubStore(DispatcherDefault, {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
       NONE = AgeCheckStatus.LOADING;
-      for (const key10002 in closure_6) {
-        if (!dependencyMap[key10002].is_coppa) {
+      for (const key10007 in closure_6) {
+        if (!dependencyMap[key10007].is_coppa) {
           continue;
         } else {
           let obj = { status: SafetyHubModels.AppealStatusType.REVIEW_PENDING };
-          dependencyMap[key10002].appeal_status = obj;
+          dependencyMap[key10007].appeal_status = obj;
           continue;
         }
         continue;

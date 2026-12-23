@@ -1,10 +1,10 @@
-// === Module 17491: PremiumSettingScreen ===
+// === Module 17493: PremiumSettingScreen ===
 
-// Module 17491 (PremiumSettingScreen)
+// Module 17493 (PremiumSettingScreen)
 import useNavigation from "useNavigation" /* 1509 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7524 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7527 */;
-import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10448 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7529 */;
+import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10450 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

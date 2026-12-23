@@ -1,25 +1,25 @@
-// === Module 19487: ConjureStandaloneScreen ===
+// === Module 19489: ConjureStandaloneScreen ===
 
-// Module 19487 (ConjureStandaloneScreen)
+// Module 19489 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureActivity from "ConjureActivity" /* 5553 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9282 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19488 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19497 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19817 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 19843 */;
-import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19854 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19855 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureActivity from "ConjureActivity" /* 5555 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9284 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19490 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19499 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19819 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 19845 */;
+import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19856 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19857 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
 function ServerBackButton(onPress) {
@@ -42,7 +42,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19488), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19490), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -82,10 +82,10 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj2 = { serverBack: { marginLeft: -nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_15 = createStyles.createStyles((height) => {
   const obj = { serverHeader: { height }, framedHeaderRight: { marginEnd: 0 } };
   return obj;
@@ -225,7 +225,7 @@ export default function ConjureStandaloneScreen(guildId) {
     if (closure_5) {
       const obj = { title: null };
       const intl = util.intl;
-      obj.title = intl.string(_modDef4497.uk6jhJ);
+      obj.title = intl.string(_modDef4499.uk6jhJ);
       tmp = closure_2_11(NavigatorHeader.NavigatorHeader, obj);
     }
     return tmp;

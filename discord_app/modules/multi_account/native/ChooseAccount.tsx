@@ -1,10 +1,10 @@
-// === Module 18676: ChooseAccount ===
+// === Module 18678: ChooseAccount ===
 
-// Module 18676 (ChooseAccount)
+// Module 18678 (ChooseAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,14 +12,14 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13834).MultiAccountTokenStatus;
-let Constants = fn(13835);
+const MultiAccountTokenStatus = fn(13836).MultiAccountTokenStatus;
+let Constants = fn(13837);
 ({ MAX_ACCOUNTS: metroImportDefault, MultiAccountSwitchLocation: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AuthStates: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.PX_16, margin: nativeDefault.space.PX_16 }, mainCard: null, addAccountLabel: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.PX_16, margin: nativeDefault.space.PX_16 };
 obj2.mainCard = { marginVertical: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.sm, flexDirection: "column", alignItems: "stretch", alignSelf: "stretch", display: "flex" };
@@ -78,10 +78,10 @@ export default function ChooseAccount() {
             intl2 = closure_0(1114).intl;
             string = intl2.string;
             obj5.cancelText = string(closure_0(1114).t["ETE/oC"]);
-            obj5 = tmp2(5831).confirm(obj5);
+            obj5 = tmp2(5833).confirm(obj5);
             dependencyMap = 1;
             c4 = 1;
-            const obj8 = tmp2(5831);
+            const obj8 = tmp2(5833);
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -92,10 +92,10 @@ export default function ChooseAccount() {
           return obj7;
         } else {
           if (value) {
-            tmp2(5832).hideActionSheet();
-            const obj = tmp2(5832);
-            tmp5(13838).removeAccount(closure_129_0.id);
-            const obj2 = tmp5(13838);
+            tmp2(5834).hideActionSheet();
+            const obj = tmp2(5834);
+            tmp5(13840).removeAccount(closure_129_0.id);
+            const obj2 = tmp5(13840);
           }
           c4 = 3;
           return { value: "JSON", done: null };
@@ -118,7 +118,7 @@ export default function ChooseAccount() {
   let intl2 = require("util").intl;
   obj4.children = intl2.string(require("util").t["0M5fN7"]);
   obj3.subHeader = closure_11(require("Text/Text").Text, obj4);
-  obj3.background = closure_11(multiAccountUsers(6857), {});
+  obj3.background = closure_11(multiAccountUsers(6859), {});
   obj3.contentStyle = tmp.container;
   let obj5 = { style: tmp.mainCard, children: null };
   items = [
@@ -131,8 +131,8 @@ export default function ChooseAccount() {
             multiAccountUsers(1259).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
             const obj2 = multiAccountUsers(1259);
           } else {
-            closure_1_2(13838).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
-            const obj = closure_1_2(13838);
+            closure_1_2(13840).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
+            const obj = closure_1_2(13840);
           }
           return tmp4;
         },
@@ -141,8 +141,8 @@ export default function ChooseAccount() {
       let obj2 = {
         accessibilityRole: "button",
         onPress() {
-          multiAccountUsers(5832).hideActionSheet();
-          let obj = multiAccountUsers(5832);
+          multiAccountUsers(5834).hideActionSheet();
+          let obj = multiAccountUsers(5834);
           const obj3 = { key: "RemoveAccount", options: null, hasIcons: false };
           const obj4 = { label: null, onPress: null };
           const intl = user(1114).intl;
@@ -153,8 +153,8 @@ export default function ChooseAccount() {
               closure_1_1(1259).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
               const obj2 = closure_1_1(1259);
             } else {
-              closure_1_2(13838).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
-              const obj = closure_1_2(13838);
+              closure_1_2(13840).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
+              const obj = closure_1_2(13840);
             }
             return tmp4;
           };
@@ -176,20 +176,20 @@ export default function ChooseAccount() {
           };
           items[1] = obj5;
           obj3.options = items;
-          const result = user(7871).showSimpleActionSheet(obj3);
+          const result = user(7873).showSimpleActionSheet(obj3);
         },
         children: null
       };
-      const tmp = multiAccountUsers(15816);
-      obj2.children = closure_1_11(user(1189).Icon, { size: user(1189).Icon.Sizes.SMALL_20, source: multiAccountUsers(9485), disableColor: true });
-      obj.trailing = closure_1_11(user(7029).PressableOpacity, obj2);
+      const tmp = multiAccountUsers(15818);
+      obj2.children = closure_1_11(user(1189).Icon, { size: user(1189).Icon.Sizes.SMALL_20, source: multiAccountUsers(9487), disableColor: true });
+      obj.trailing = closure_1_11(user(7031).PressableOpacity, obj2);
       return closure_1_11(tmp, obj, user.id);
     }),
 
   ];
   let obj6 = { leading: null, label: null, labelStyle: null, onPress: null };
-  const tmp2 = multiAccountUsers(7510);
-  obj6.leading = closure_11(require("Form").FormRow.Icon, { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18677) });
+  const tmp2 = multiAccountUsers(7512);
+  obj6.leading = closure_11(require("Form").FormRow.Icon, { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18679) });
   let intl3 = require("util").intl;
   obj6.label = intl3.string(require("util").t.bPP34Q);
   obj6.labelStyle = tmp.addAccountLabel;

@@ -1,9 +1,9 @@
-// === Module 21019: getGuildTagBadgeLabel ===
+// === Module 21022: getGuildTagBadgeLabel ===
 
-// Module 21019 (getGuildTagBadgeLabel)
+// Module 21022 (getGuildTagBadgeLabel)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildTagConstants from "GuildTagConstants" /* 8614 */;
+import GuildTagConstants from "GuildTagConstants" /* 8616 */;
 import size from "module_2" /* 2 */;
 
 const GuildTagBadgeKind = GuildTagConstants.GuildTagBadgeKind;

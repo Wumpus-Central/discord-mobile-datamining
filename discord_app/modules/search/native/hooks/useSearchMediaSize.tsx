@@ -1,7 +1,7 @@
-// === Module 19940: useSearchMediaSize ===
+// === Module 19942: useSearchMediaSize ===
 
-// Module 19940 (useSearchMediaSize)
-import SearchConstants from "SearchConstants" /* 9302 */;
+// Module 19942 (useSearchMediaSize)
+import SearchConstants from "SearchConstants" /* 9304 */;
 import size from "module_2" /* 2 */;
 
 ({ SEARCH_LIST_HORIZONTAL_PADDING: closure_0, MEDIA_NUM_COLUMNS: closure_1, MEDIA_ITEM_GAP_WIDTH: c2 } = SearchConstants);

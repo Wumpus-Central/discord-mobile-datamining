@@ -1,23 +1,23 @@
-// === Module 9284: RecentMentionsStore ===
+// === Module 9286: RecentMentionsStore ===
 
-// Module 9284 (RecentMentionsStore)
+// Module 9286 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5604 */;
-import AgeGateUtils from "AgeGateUtils" /* 6066 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6333 */;
-import isMessageMentioned from "isMessageMentioned" /* 6714 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6790 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9285 */;
-import MessageRecord from "MessageRecord" /* 5339 */;
+import TimeUtils from "TimeUtils" /* 5606 */;
+import AgeGateUtils from "AgeGateUtils" /* 6068 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
+import isMessageMentioned from "isMessageMentioned" /* 6716 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9287 */;
+import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import MessageStore from "MessageStore" /* 6331 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import MessageStore from "MessageStore" /* 6333 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const isMessageMentionedDefault = isMessageMentioned;
@@ -546,8 +546,8 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
     message = message.message;
     const currentUser = UserStore.getCurrentUser();
     if (null != currentUser) {
-      const obj2 = { rawMessage: message, userId: currentUser.id, suppressRoles: false, suppressEveryone: false };
-      if (obj.isRawMessageMentioned(obj2)) {
+      const obj3 = { rawMessage: message, userId: currentUser.id, suppressRoles: false, suppressEveryone: false };
+      if (obj2.isRawMessageMentioned(obj3)) {
         const tmp3 = parseMessage(message, message.channelId);
         if (null == tmp3) {
           return false;
@@ -555,10 +555,10 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
           substr = substr.slice();
           substr.unshift(tmp3);
           closure_20[tmp3.id] = true;
-          const obj3 = { addedMessages: null };
+          const obj = { addedMessages: null };
           items = [tmp3];
-          obj3.addedMessages = items;
-          ({ addedMessages, deletedMessages } = obj3);
+          obj.addedMessages = items;
+          ({ addedMessages, deletedMessages } = obj);
           if (null != addedMessages) {
             const item = addedMessages.forEach((getChannelId) => {
               if (null == dependencyMap[getChannelId.getChannelId(getChannelId)]) {
@@ -579,7 +579,7 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
           }
         }
       }
-      obj = isMessageMentioned;
+      obj2 = isMessageMentioned;
     }
     return false;
   },

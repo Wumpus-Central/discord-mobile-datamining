@@ -1,17 +1,17 @@
-// === Module 19100: GuildsBarFavorites ===
+// === Module 19102: GuildsBarFavorites ===
 
-// Module 19100 (GuildsBarFavorites)
+// Module 19102 (GuildsBarFavorites)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import StarIcon from "StarIcon" /* 10082 */;
-import FavoritesHooks from "FavoritesHooks" /* 10997 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 19086 */;
-import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 19101 */;
-import HomeDrawerFavoritesRow from "HomeDrawerFavoritesRow" /* 19102 */;
+import StarIcon from "StarIcon" /* 10084 */;
+import FavoritesHooks from "FavoritesHooks" /* 10999 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19085 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 19088 */;
+import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 19103 */;
+import HomeDrawerFavoritesRow from "HomeDrawerFavoritesRow" /* 19104 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5594 */;
+import FavoriteStore from "FavoriteStore" /* 5596 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -32,10 +32,10 @@ export default noop.memo(function GuildsBarFavorites() {
   ({ badge: badge2, cutouts } = useGuildsBarBottomRightBadgeDefault({ mentionCount: badge }));
   const memo = noop.useMemo(() => ({
     onPress() {
-      closure_1_1(15703)(closure_1_5);
+      closure_1_1(15705)(closure_1_5);
     },
     onLongPress() {
-      closure_1_1(18865)();
+      closure_1_1(18867)();
     }
   }), []);
   const memo1 = noop.useMemo(() => {
@@ -53,7 +53,7 @@ export default noop.memo(function GuildsBarFavorites() {
     return obj;
   }, []);
   ({ accessibilityActions, onAccessibilityAction } = memo1);
-  const obj4 = { selected: isFavoritesGuildSelected, circle: false, unread, styles: guildsBarAnimatedWrapperStyles, cutouts, overState: "DARK", config: memo, accessibilityActions, onAccessibilityAction, label: true, externalChildren: "/assets/design/components/Icon/native/redesign/generated/images", expandedChildren: 24, children: 24 };
+  const obj4 = { selected: isFavoritesGuildSelected, circle: false, unread, styles: guildsBarAnimatedWrapperStyles, cutouts, overState: "DARK", config: memo, accessibilityActions, onAccessibilityAction, label: 26, externalChildren: "0 -12px 36px 0 hsl(none 0% 0% / 0.12)", expandedChildren: "drop-shadow(0 -12px 36px hsl(none 0% 0% / 0.12))", children: null };
   const tmp5 = useGuildsBarBottomRightBadgeDefault({ mentionCount: badge });
   let intl = util.intl;
   obj4.label = intl.string(util.t.wMWyci);
@@ -61,5 +61,5 @@ export default noop.memo(function GuildsBarFavorites() {
   obj4.expandedChildren = jsx(HomeDrawerFavoritesRow.HomeDrawerFavoritesRowExpandedChildren, {});
   colors = nativeDefault.colors;
   obj4.children = jsx(StarIcon.StarIcon, { color: isFavoritesGuildSelected ? colors.WHITE : colors.MOBILE_GUILDBAR_ICON_DEFAULT });
-  return jsx(GuildsBarAnimatedItemWrapperDefault, { selected: isFavoritesGuildSelected, circle: false, unread, styles: guildsBarAnimatedWrapperStyles, cutouts, overState: "DARK", config: memo, accessibilityActions, onAccessibilityAction, label: true, externalChildren: "/assets/design/components/Icon/native/redesign/generated/images", expandedChildren: 24, children: 24 });
+  return jsx(GuildsBarAnimatedItemWrapperDefault, { selected: isFavoritesGuildSelected, circle: false, unread, styles: guildsBarAnimatedWrapperStyles, cutouts, overState: "DARK", config: memo, accessibilityActions, onAccessibilityAction, label: 26, externalChildren: "0 -12px 36px 0 hsl(none 0% 0% / 0.12)", expandedChildren: "drop-shadow(0 -12px 36px hsl(none 0% 0% / 0.12))", children: null });
 });

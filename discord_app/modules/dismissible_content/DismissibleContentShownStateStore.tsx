@@ -1,15 +1,15 @@
-// === Module 5240: DismissibleContentShownStateStore ===
+// === Module 5242: DismissibleContentShownStateStore ===
 
-// Module 5240 (DismissibleContentShownStateStore)
+// Module 5242 (DismissibleContentShownStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import isActionRequiredDefault from "isActionRequired" /* 5245 */;
+import isActionRequiredDefault from "isActionRequired" /* 5247 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5241 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5242 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5235 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5243 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5237 */;
 
 function withContent(currentlyShown, content) {
   let tmp = found;
@@ -178,7 +178,7 @@ function withUpdateWinner(candidates, content) {
   if (0 !== candidates.candidates.size) {
     items = [];
     HermesBuiltin.arraySpread(candidates.currentlyShown, 0);
-    if (!items.some(closure_0(5236).isExclusiveBypassFatigue)) {
+    if (!items.some(closure_0(5238).isExclusiveBypassFatigue)) {
       const _Date = Date;
       const date = new Date();
       let hasItem = null != candidates.prevFatigableCandidate;
@@ -343,7 +343,7 @@ function isInCooldown() {
   }
   return flag;
 }
-let closure_8 = fn(5243).DismissibleContentGroupName;
+let closure_8 = fn(5245).DismissibleContentGroupName;
 const Constants = fn(1071);
 ({ Endpoints: closure_9, NOOP: closure_10 } = Constants);
 let closure_11 = new BackoffDefault(1000, 60000);
@@ -607,7 +607,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5244).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5246).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {
@@ -694,9 +694,9 @@ export function isStateInCooldown(shownFatigableCandidate) {
 }
 export function addCandidateContent(content) {
   closure_0 = content;
-  closure_1 = closure_0(5236).bypassesFatigue(content.content);
+  closure_1 = closure_0(5238).bypassesFatigue(content.content);
   dependencyMap = null;
-  let obj = closure_0(5236);
+  let obj = closure_0(5238);
   closure_0(1266).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};

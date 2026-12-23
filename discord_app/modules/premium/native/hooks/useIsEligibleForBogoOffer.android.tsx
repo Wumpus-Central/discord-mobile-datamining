@@ -1,9 +1,9 @@
-// === Module 10682: useIsEligibleForBogoOffer ===
+// === Module 10684: useIsEligibleForBogoOffer ===
 
-// Module 10682 (useIsEligibleForBogoOffer)
+// Module 10684 (useIsEligibleForBogoOffer)
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import PromotionsStore from "PromotionsStore" /* 9825 */;
+import PromotionsStore from "PromotionsStore" /* 9827 */;
 
 const require = fn;
 const PremiumTypes = fn(1394).PremiumTypes;
@@ -17,13 +17,13 @@ export function useIsEligibleForBogoOffer() {
   const items1 = [SubscriptionStore];
   const stateFromStores1 = forceUpdate(504).useStateFromStores(items1, () => premiumTypeSubscription.getPremiumTypeSubscription());
   const obj2 = forceUpdate(504);
-  const premiumTrialOffer = forceUpdate(6216).usePremiumTrialOffer();
-  const obj4 = forceUpdate(6216);
-  const premiumDiscountOffer = forceUpdate(10449).usePremiumDiscountOffer();
-  const obj5 = forceUpdate(10449);
-  const isPaymentsBlocked = forceUpdate(10453).useIsPaymentsBlocked();
-  const obj6 = forceUpdate(10453);
-  forceUpdate = forceUpdate(10683).useForceUpdate();
+  const premiumTrialOffer = forceUpdate(6218).usePremiumTrialOffer();
+  const obj4 = forceUpdate(6218);
+  const premiumDiscountOffer = forceUpdate(10451).usePremiumDiscountOffer();
+  const obj5 = forceUpdate(10451);
+  const isPaymentsBlocked = forceUpdate(10455).useIsPaymentsBlocked();
+  const obj6 = forceUpdate(10455);
+  forceUpdate = forceUpdate(10685).useForceUpdate();
   let valueOfResult = null;
   if (null != stateFromStores) {
     const endDate = stateFromStores.endDate;

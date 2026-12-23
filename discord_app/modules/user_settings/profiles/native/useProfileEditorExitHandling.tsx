@@ -1,20 +1,20 @@
-// === Module 17032: useProfileEditorExitHandling ===
+// === Module 17034: useProfileEditorExitHandling ===
 
-// Module 17032 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7519 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11030 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15224 */;
+// Module 17034 (useProfileEditorExitHandling)
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7521 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11032 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15226 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10640 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10642 */;
 
 require = fn;
 function discardPendingChanges() {
   UserSettingsAccountActionCreators.resetAllPending();
   WidgetActionCreatorsDefault.clearPendingWidgets();
 }
-const RootNavigatorScreen = fn(10631).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10633).RootNavigatorScreen;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
@@ -29,10 +29,10 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   first = tmp2[0];
   closure_6 = tmp2[1];
   const effect = first.useEffect(() => () => {
-    const result = hasUnsavedChanges(7519).resetAndCloseUserProfileForm();
+    const result = hasUnsavedChanges(7521).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
-    const obj = hasUnsavedChanges(7519);
-    shouldBlockExit(11030).clearPendingWidgets();
+    const obj = hasUnsavedChanges(7521);
+    shouldBlockExit(11032).clearPendingWidgets();
   }, []);
   items = [onSave];
   onSave = first.useCallback(onSave(function*() {
@@ -40,8 +40,8 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
     yield onSave();
     closure_128_0 = value;
     if (true === closure_128_0) {
-      tmp2(5762).fireSurveyAction(tmp2(5775).SurveyActionTypes.PROFILE_SAVED);
-      tmp2(5762);
+      tmp2(5764).fireSurveyAction(tmp2(5777).SurveyActionTypes.PROFILE_SAVED);
+      tmp2(5764);
     }
     return closure_128_0;
   }), items);

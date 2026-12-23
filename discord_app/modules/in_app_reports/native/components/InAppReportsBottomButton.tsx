@@ -1,19 +1,19 @@
-// === Module 15491: InAppReportsBottomButton ===
+// === Module 15493: InAppReportsBottomButton ===
 
-// Module 15491 (InAppReportsBottomButton)
+// Module 15493 (InAppReportsBottomButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import _modDef3199 from "module_3199" /* 3199 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
+import _modDef3201 from "module_3201" /* 3201 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { flex: 0, alignSelf: "stretch", paddingBottom: 12 }, paddingHorizontal: { paddingHorizontal: 16 }, divider: { height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 16 }, descriptionText: { lineHeight: 16, textAlign: "center", marginBottom: 12 }, errorText: null };
 let obj3 = { height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 16 };
 obj2.errorText = { color: nativeDefault.unsafe_rawColors.RED_400, fontSize: 12, lineHeight: 16, fontFamily: fn(1082).Fonts.PRIMARY_SEMIBOLD, textAlign: "center", marginTop: 12 };
@@ -34,7 +34,7 @@ export default function InAppReportsBottomButton(button) {
       const intl2 = util.intl;
       const string = intl2.string;
       if (isModeratorReport) {
-        let stringResult = string(_modDef3199.ZUyreS);
+        let stringResult = string(_modDef3201.ZUyreS);
         let formatResult = description;
       } else {
         const intl3 = util.intl;
@@ -59,7 +59,7 @@ export default function InAppReportsBottomButton(button) {
       const intl4 = util.intl;
       const string2 = intl4.string;
       if (isModeratorReport) {
-        let string2Result = string2(_modDef3199.psKFdJ);
+        let string2Result = string2(_modDef3201.psKFdJ);
       } else {
         string2Result = string2(util.t.h6D8Vy);
       }

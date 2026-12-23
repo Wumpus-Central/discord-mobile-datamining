@@ -1,8 +1,8 @@
-// === Module 10040: BountyTypes ===
+// === Module 10042: BountyTypes ===
 
-// Module 10040 (BountyTypes)
-import BountyAspectRatio from "BountyAspectRatio" /* 10041 */;
-import AssetUtils from "AssetUtils" /* 10042 */;
+// Module 10042 (BountyTypes)
+import BountyAspectRatio from "BountyAspectRatio" /* 10043 */;
+import AssetUtils from "AssetUtils" /* 10044 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

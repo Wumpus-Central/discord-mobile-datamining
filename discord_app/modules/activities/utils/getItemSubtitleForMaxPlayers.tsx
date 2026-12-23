@@ -1,6 +1,6 @@
-// === Module 13605: getItemSubtitleForMaxPlayers ===
+// === Module 13607: getItemSubtitleForMaxPlayers ===
 
-// Module 13605 (getItemSubtitleForMaxPlayers)
+// Module 13607 (getItemSubtitleForMaxPlayers)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

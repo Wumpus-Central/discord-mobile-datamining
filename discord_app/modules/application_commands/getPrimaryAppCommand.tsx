@@ -1,14 +1,14 @@
-// === Module 13576: getPrimaryAppCommand ===
+// === Module 13578: getPrimaryAppCommand ===
 
-// Module 13576 (getPrimaryAppCommand)
+// Module 13578 (getPrimaryAppCommand)
 import Server from "Server" /* 2126 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8068 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10166 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10168 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8070 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10168 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10170 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10162 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10164 */;
 
 const require = globalThis.__r;
 
@@ -98,7 +98,7 @@ function queryForPrimaryAppCommand(withAffinitySuggestions, id) {
   obj.commandTypes = items;
   return ApplicationCommandIndexStore.query(withAffinitySuggestions, obj, { placeholderCount: 1, scoreMethod: ApplicationCommandQueryTypes.ScoreMethod.COMMAND_ONLY, applicationId: id, allowFetch: false, allowApplicationState: true }).commands[0];
 }
-let ApplicationCommandIndexStore = fn(10162);
+let ApplicationCommandIndexStore = fn(10164);
 ({ getOrFetchApplicationCommandIndexForTarget: hasOwnProperty, useQueryState: closure_6 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 let c8 = "no primary app command for application";

@@ -1,12 +1,12 @@
-// === Module 19425: useMainTabsChannelScreenStyles ===
+// === Module 19427: useMainTabsChannelScreenStyles ===
 
-// Module 19425 (useMainTabsChannelScreenStyles)
+// Module 19427 (useMainTabsChannelScreenStyles)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj2 = { elevation: null };
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);

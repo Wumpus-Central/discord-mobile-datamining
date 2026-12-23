@@ -1,6 +1,6 @@
-// === Module 6721: EnsureReceivedMessagesAddedInOrderExperiment ===
+// === Module 6723: EnsureReceivedMessagesAddedInOrderExperiment ===
 
-// Module 6721 (EnsureReceivedMessagesAddedInOrderExperiment)
+// Module 6723 (EnsureReceivedMessagesAddedInOrderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

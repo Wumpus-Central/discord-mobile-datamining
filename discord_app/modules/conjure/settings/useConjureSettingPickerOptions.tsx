@@ -1,23 +1,23 @@
-// === Module 11159: useConjureSettingPickerOptions ===
+// === Module 11161: useConjureSettingPickerOptions ===
 
-// Module 11159 (useConjureSettingPickerOptions)
+// Module 11161 (useConjureSettingPickerOptions)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
-import ConjureUtils from "ConjureUtils" /* 7902 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import ConjureUtils from "ConjureUtils" /* 7904 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import StreamerModeStore from "StreamerModeStore" /* 5597 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import StreamerModeStore from "StreamerModeStore" /* 5599 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 const require = globalThis.__r;
@@ -229,12 +229,12 @@ export function conjureChannelBotAccessWarningText(str) {
     if ("" !== trimmed) {
       const intl2 = util.intl;
       const obj = { botName: trimmed };
-      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4497["6u+3yl"], obj);
+      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["6u+3yl"], obj);
     }
     return formatToPlainStringResult;
   }
   const intl = util.intl;
-  formatToPlainStringResult = intl.string(_modDef4497.BudgU2);
+  formatToPlainStringResult = intl.string(_modDef4499.BudgU2);
 }
 export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, memo) {
   _require = projectId;
@@ -386,10 +386,10 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
     }
     if (null == trimmed) {
       const intl2 = intl(1114).intl;
-      let stringResult = intl2.string(_modDef4497.BudgU2);
+      let stringResult = intl2.string(_modDef4499.BudgU2);
     }
     intl = intl(1114).intl;
     obj = { botName: trimmed };
-    stringResult = intl.formatToPlainString(_modDef4497["6u+3yl"], obj);
+    stringResult = intl.formatToPlainString(_modDef4499["6u+3yl"], obj);
   }
 }

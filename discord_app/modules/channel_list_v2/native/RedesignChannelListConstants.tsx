@@ -1,8 +1,8 @@
-// === Module 5960: RedesignChannelListConstants ===
+// === Module 5962: RedesignChannelListConstants ===
 
-// Module 5960 (RedesignChannelListConstants)
+// Module 5962 (RedesignChannelListConstants)
 import _mod17 from "module_17" /* 17 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
 import PlatformUtils_mod from "utils/PlatformUtils" /* 1363 */;
 import size from "module_2" /* 2 */;
 

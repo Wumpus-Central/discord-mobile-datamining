@@ -1,10 +1,10 @@
-// === Module 8634: GuildLeaderboardSystemMessageCopy ===
+// === Module 8636: GuildLeaderboardSystemMessageCopy ===
 
-// Module 8634 (GuildLeaderboardSystemMessageCopy)
+// Module 8636 (GuildLeaderboardSystemMessageCopy)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2805 from "module_2805" /* 2805 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5317 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
 
 require = fn;
 function getLeaderboardSystemMessageValues(secondaryValue, arg1) {
@@ -29,36 +29,36 @@ function getLeaderboardSystemMessageValues(secondaryValue, arg1) {
 }
 let obj = {};
 let obj2 = {};
-obj2[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.unVTUQ;
-obj2[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805["/JyaTi"];
-obj2[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805["5D7LjH"];
-obj[fn(5317).GuildSpaceLeaderboardEvent.COMPETITION_ENDED] = obj2;
+obj2[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.unVTUQ;
+obj2[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805["/JyaTi"];
+obj2[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805["5D7LjH"];
+obj[fn(5319).GuildSpaceLeaderboardEvent.COMPETITION_ENDED] = obj2;
 const obj3 = {};
-obj3[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.ptD18B;
-obj3[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805["2IbyWO"];
-obj3[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.Y6K3qc;
-obj[fn(5317).GuildSpaceLeaderboardEvent.COMPETITION_STARTED] = obj3;
+obj3[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.ptD18B;
+obj3[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805["2IbyWO"];
+obj3[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.Y6K3qc;
+obj[fn(5319).GuildSpaceLeaderboardEvent.COMPETITION_STARTED] = obj3;
 const obj4 = {};
-obj4[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805["8MO3bp"];
-obj4[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805["+aHNgn"];
-obj4[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.CHYFwK;
-obj[fn(5317).GuildSpaceLeaderboardEvent.LEADER_CHANGED] = obj4;
+obj4[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805["8MO3bp"];
+obj4[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805["+aHNgn"];
+obj4[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.CHYFwK;
+obj[fn(5319).GuildSpaceLeaderboardEvent.LEADER_CHANGED] = obj4;
 const obj5 = {};
 const obj6 = {};
-obj6[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.Wwu6IA;
-obj6[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805.f6TxHV;
-obj6[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.mhO0Bz;
-obj5[fn(5317).GuildSpaceLeaderboardEvent.COMPETITION_ENDED] = obj6;
+obj6[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.Wwu6IA;
+obj6[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805.f6TxHV;
+obj6[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.mhO0Bz;
+obj5[fn(5319).GuildSpaceLeaderboardEvent.COMPETITION_ENDED] = obj6;
 const obj7 = {};
-obj7[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.T7CcFq;
-obj7[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805.jUJ7IO;
-obj7[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.PLdF3A;
-obj5[fn(5317).GuildSpaceLeaderboardEvent.COMPETITION_STARTED] = obj7;
+obj7[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.T7CcFq;
+obj7[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805.jUJ7IO;
+obj7[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.PLdF3A;
+obj5[fn(5319).GuildSpaceLeaderboardEvent.COMPETITION_STARTED] = obj7;
 const obj8 = {};
-obj8[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.fVm1Zn;
-obj8[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805.exTWBN;
-obj8[fn(5317).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.dX9B32;
-obj5[fn(5317).GuildSpaceLeaderboardEvent.LEADER_CHANGED] = obj8;
+obj8[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED] = _modDef2805.fVm1Zn;
+obj8[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED] = _modDef2805.exTWBN;
+obj8[fn(5319).GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED] = _modDef2805.dX9B32;
+obj5[fn(5319).GuildSpaceLeaderboardEvent.LEADER_CHANGED] = obj8;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/GuildLeaderboardSystemMessageCopy.tsx");
 

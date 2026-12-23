@@ -1,7 +1,7 @@
-// === Module 9982: isSpam ===
+// === Module 9984: isSpam ===
 
-// Module 9982 (isSpam)
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8594 */;
+// Module 9984 (isSpam)
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8596 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

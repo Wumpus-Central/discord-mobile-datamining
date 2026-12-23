@@ -1,17 +1,17 @@
-// === Module 20104: ConsoleConnectionActionSheet ===
+// === Module 20106: ConsoleConnectionActionSheet ===
 
-// Module 20104 (ConsoleConnectionActionSheet)
+// Module 20106 (ConsoleConnectionActionSheet)
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import TableRow from "TableRow" /* 7020 */;
-import TableRowGroup from "TableRowGroup" /* 7111 */;
-import PlatformsDefault from "Platforms" /* 7641 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
-import ActionSheet from "ActionSheet" /* 7874 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8088 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8123 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9626 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9783 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import TableRow from "TableRow" /* 7022 */;
+import TableRowGroup from "TableRowGroup" /* 7113 */;
+import PlatformsDefault from "Platforms" /* 7643 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
+import ActionSheet from "ActionSheet" /* 7876 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8090 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8125 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9628 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9785 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ function connectXbox() {
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(20105).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
+let items = [fn(20107).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/native/ConsoleConnectionActionSheet.tsx");
 

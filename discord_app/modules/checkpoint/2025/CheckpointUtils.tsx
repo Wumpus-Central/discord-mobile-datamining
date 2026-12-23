@@ -1,11 +1,9 @@
-// === Module 6346: CheckpointUtils ===
+// === Module 6348: CheckpointUtils ===
 
-// Module 6346 (CheckpointUtils)
+// Module 6348 (CheckpointUtils)
 import util from "util" /* 1114 */;
-import TimeUtils from "TimeUtils" /* 5604 */;
-import getTimestampString from "getTimestampString" /* 6347 */;
-import _modDef6348 from "module_6348" /* 6348 */;
-import _modDef6349 from "module_6349" /* 6349 */;
+import TimeUtils from "TimeUtils" /* 5606 */;
+import getTimestampString from "getTimestampString" /* 6349 */;
 import _modDef6350 from "module_6350" /* 6350 */;
 import _modDef6351 from "module_6351" /* 6351 */;
 import _modDef6352 from "module_6352" /* 6352 */;
@@ -14,6 +12,8 @@ import _modDef6354 from "module_6354" /* 6354 */;
 import _modDef6355 from "module_6355" /* 6355 */;
 import _modDef6356 from "module_6356" /* 6356 */;
 import _modDef6357 from "module_6357" /* 6357 */;
+import _modDef6358 from "module_6358" /* 6358 */;
+import _modDef6359 from "module_6359" /* 6359 */;
 import size from "module_2" /* 2 */;
 
 const items = [TimeUtils.TimeUnits.HOURS, TimeUtils.TimeUnits.MINUTES];
@@ -61,25 +61,25 @@ export function getAccessibleVoiceDurationString(rounded) {
 }
 export function getCardAssetUrl(cardId) {
   if (0 === cardId) {
-    return _modDef6348;
-  } else if (1 === cardId) {
-    return _modDef6349;
-  } else if (2 === cardId) {
     return _modDef6350;
-  } else if (3 === cardId) {
+  } else if (1 === cardId) {
     return _modDef6351;
-  } else if (4 === cardId) {
+  } else if (2 === cardId) {
     return _modDef6352;
-  } else if (5 === cardId) {
+  } else if (3 === cardId) {
     return _modDef6353;
-  } else if (6 === cardId) {
+  } else if (4 === cardId) {
     return _modDef6354;
-  } else if (7 === cardId) {
+  } else if (5 === cardId) {
     return _modDef6355;
-  } else if (8 === cardId) {
+  } else if (6 === cardId) {
     return _modDef6356;
-  } else {
+  } else if (7 === cardId) {
     return _modDef6357;
+  } else if (8 === cardId) {
+    return _modDef6358;
+  } else {
+    return _modDef6359;
   }
 }
 export function getCheckpointPowerBarUnits(checkpointData) {

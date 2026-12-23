@@ -1,13 +1,13 @@
-// === Module 8806: UserOfferActionCreators ===
+// === Module 8808: UserOfferActionCreators ===
 
-// Module 8806 (UserOfferActionCreators)
+// Module 8808 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8807 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6223 */;
-import UserOfferStore from "UserOfferStore" /* 6219 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6225 */;
+import UserOfferStore from "UserOfferStore" /* 6221 */;
 
 const require = globalThis.__r;
 

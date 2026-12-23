@@ -1,11 +1,11 @@
-// === Module 12924: ChatInputContentLength ===
+// === Module 12926: ChatInputContentLength ===
 
-// Module 12924 (ChatInputContentLength)
-import TimestampUtils from "TimestampUtils" /* 6913 */;
-import MessageParserDefault from "MessageParser" /* 8826 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12921 */;
-import ChatInputParser from "ChatInputParser" /* 12922 */;
-import CharacterLimit from "CharacterLimit" /* 12925 */;
+// Module 12926 (ChatInputContentLength)
+import TimestampUtils from "TimestampUtils" /* 6915 */;
+import MessageParserDefault from "MessageParser" /* 8828 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12923 */;
+import ChatInputParser from "ChatInputParser" /* 12924 */;
+import CharacterLimit from "CharacterLimit" /* 12927 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

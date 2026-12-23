@@ -1,6 +1,6 @@
-// === Module 14027: ? ===
+// === Module 14029: ? ===
 
-// Module 14027
+// Module 14029
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BoostGemIllocon-2x.png.js");

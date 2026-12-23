@@ -1,15 +1,15 @@
-// === Module 18543: CollectiblesShopSearchResults ===
+// === Module 18545: CollectiblesShopSearchResults ===
 
-// Module 18543 (CollectiblesShopSearchResults)
+// Module 18545 (CollectiblesShopSearchResults)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9767 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18544 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9769 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18546 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import "apply";
@@ -30,8 +30,8 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-const data = apply.chunk(apply.range(fn(18541).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
-const createStyles = fn(5396);
+const data = apply.chunk(apply.range(fn(18543).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
+const createStyles = fn(5398);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1 }, gridContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_24, paddingBottom }, row: { flexDirection: "row", gap: PX_12, marginBottom: PX_12 }, skeletonTile: null, footer: null, status: null, statusImage: null, statusText: null };
   const obj2 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_24, paddingBottom };

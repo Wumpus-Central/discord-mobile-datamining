@@ -1,14 +1,14 @@
-// === Module 6236: IdleStore ===
+// === Module 6238: IdleStore ===
 
-// Module 6236 (IdleStore)
+// Module 6238 (IdleStore)
 import initializeDefault from "initialize" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import DiscordNativeDefault from "DiscordNative" /* 5210 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import DiscordNativeDefault from "DiscordNative" /* 5212 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -64,7 +64,7 @@ function checkIdleAFK() {
 }
 const Constants = fn(1071);
 ({ IDLE_DURATION: hasOwnProperty, AppStates: closure_6 } = Constants);
-const SpeakingFlags = fn(5600).SpeakingFlags;
+const SpeakingFlags = fn(5602).SpeakingFlags;
 const idleSince = Date.now();
 let idle = false;
 let afk = false;

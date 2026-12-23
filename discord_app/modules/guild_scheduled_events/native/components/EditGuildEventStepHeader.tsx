@@ -1,14 +1,14 @@
-// === Module 9440: EditGuildEventStepHeader ===
+// === Module 9442: EditGuildEventStepHeader ===
 
-// Module 9440 (EditGuildEventStepHeader)
-import Text_Text from "Text/Text" /* 5923 */;
+// Module 9442 (EditGuildEventStepHeader)
+import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_5 = createStyles.createStyles({ header: { alignItems: "center", paddingBottom: 24 }, headerTitle: { marginTop: 8, marginBottom: 8 }, headerSubtitle: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/EditGuildEventStepHeader.tsx");

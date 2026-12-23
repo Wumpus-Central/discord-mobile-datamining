@@ -1,6 +1,6 @@
-// === Module 7820: Sheet/BottomSheetHandle ===
+// === Module 7822: Sheet/BottomSheetHandle ===
 
-// Module 7820 (Sheet/BottomSheetHandle)
+// Module 7822 (Sheet/BottomSheetHandle)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

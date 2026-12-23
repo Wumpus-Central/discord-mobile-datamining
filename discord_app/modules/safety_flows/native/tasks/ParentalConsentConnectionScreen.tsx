@@ -1,25 +1,25 @@
-// === Module 21433: ParentalConsentConnectionScreen ===
+// === Module 21436: ParentalConsentConnectionScreen ===
 
-// Module 21433 (ParentalConsentConnectionScreen)
+// Module 21436 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import _modDef3361 from "module_3361" /* 3361 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15776 */;
+import _modDef3363 from "module_3363" /* 3363 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15778 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_9 = fn(8515).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
+let closure_9 = fn(8517).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "https://support.discord.com/hc/articles/14155060633623";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { body: { marginTop: nativeDefault.space.PX_24 }, cardSection: { alignItems: "center" }, cardTitle: null };
 let obj3 = { marginTop: nativeDefault.space.PX_24 };
 obj2.cardTitle = { marginTop: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_24, textAlign: "center" };
@@ -191,10 +191,10 @@ export default function ParentalConsentConnectionScreen() {
     const obj2 = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: null, body: null };
     const obj = ActionSheetActionCreatorsDefault;
     const intl = util.intl;
-    obj2.title = intl.string(_modDef3361.dMMSA0);
+    obj2.title = intl.string(_modDef3363.dMMSA0);
     const intl2 = util.intl;
-    obj2.body = intl2.format(_modDef3361["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(17389, dependencyMap.paths), closure_9, obj2);
+    obj2.body = intl2.format(_modDef3363["6GaRTu"], { link });
+    obj.openLazy(asyncRequireImpl(17391, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

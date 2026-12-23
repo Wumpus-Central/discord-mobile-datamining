@@ -4,6 +4,7 @@
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import Server from "Server" /* 2126 */;
 import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2159 */;
 import Record from "Record" /* 1412 */;
 import CompanyRecord from "CompanyRecord" /* 2152 */;
@@ -361,6 +362,20 @@ prototype2["getCanonicalGameId"] = function getCanonicalGameId() {
   }
   return castResult;
 };
+Object.defineProperty(prototype2, "hasOfficialGameLink", {
+  get: function hasOfficialGameLink() {
+    const linkedGames = this.linkedGames;
+    let flag;
+    if (linkedGames != null) {
+      flag = linkedGames.some((type) => type.type === Server.GameLinkTypes.OFFICIAL);
+    }
+    if (flag == null) {
+      flag = false;
+    }
+    return flag;
+  },
+  set: undefined
+});
 prototype2["mergeFromApplicationUpdate"] = function mergeFromApplicationUpdate(id) {
   const self = this;
   id = id.id;

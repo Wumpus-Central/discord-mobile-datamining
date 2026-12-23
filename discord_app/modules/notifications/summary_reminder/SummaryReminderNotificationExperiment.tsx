@@ -1,6 +1,6 @@
-// === Module 18149: SummaryReminderNotificationExperiment ===
+// === Module 18151: SummaryReminderNotificationExperiment ===
 
-// Module 18149 (SummaryReminderNotificationExperiment)
+// Module 18151 (SummaryReminderNotificationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

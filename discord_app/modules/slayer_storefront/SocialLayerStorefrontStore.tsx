@@ -1,6 +1,6 @@
-// === Module 7918: SocialLayerStorefrontStore ===
+// === Module 7920: SocialLayerStorefrontStore ===
 
-// Module 7918 (SocialLayerStorefrontStore)
+// Module 7920 (SocialLayerStorefrontStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

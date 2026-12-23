@@ -1,9 +1,9 @@
-// === Module 10936: InviteSuggestionsActionCreators ===
+// === Module 10938: InviteSuggestionsActionCreators ===
 
-// Module 10936 (InviteSuggestionsActionCreators)
+// Module 10938 (InviteSuggestionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10806 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10934 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10808 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10936 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("actions/InviteSuggestionsActionCreators.tsx");

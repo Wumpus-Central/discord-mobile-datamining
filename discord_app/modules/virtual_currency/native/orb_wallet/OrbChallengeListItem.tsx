@@ -1,15 +1,15 @@
-// === Module 17512: OrbChallengeListItem ===
+// === Module 17514: OrbChallengeListItem ===
 
-// Module 17512 (OrbChallengeListItem)
+// Module 17514 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7885 */;
-import OrbsIcon from "OrbsIcon" /* 8955 */;
-import _modDef10054 from "module_10054" /* 10054 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14998 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16167 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7887 */;
+import OrbsIcon from "OrbsIcon" /* 8957 */;
+import _modDef10056 from "module_10056" /* 10056 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15000 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16169 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ function OrbChallengeAsset(achievementStatus) {
   const tmp = closure_12();
   if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.COMPLETED) {
     if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.CLAIMED) {
-      const size = { assetUrl: _modDef10054, isAnimatedAsset, height: 40, width: 40 };
+      const size = { assetUrl: _modDef10056, isAnimatedAsset, height: 40, width: 40 };
       let tmp8 = React5(QuestDockRewardTileDefault, size);
     }
     return tmp8;
@@ -28,7 +28,7 @@ function OrbChallengeAsset(achievementStatus) {
   const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: null, children: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(_modDef2503.k6h2J3);
-  const size1 = { assetUrl: _modDef10054, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
+  const size1 = { assetUrl: _modDef10056, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   obj.children = React5(QuestDockRewardTileDefault, size1);
   tmp8 = React5(metroImportDefault, obj);
 }
@@ -37,7 +37,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = false;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { item: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, pressableItem: null, pressedItem: null, content: null, completedRing: null, completedTile: null, inlineOrbIcon: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.pressableItem = { marginHorizontal: -nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_8, marginVertical: -nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.sm };

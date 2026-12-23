@@ -1,23 +1,23 @@
-// === Module 19913: SwipeForMemberListWrapper ===
+// === Module 19915: SwipeForMemberListWrapper ===
 
-// Module 19913 (SwipeForMemberListWrapper)
+// Module 19915 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
-import RootNavigationRef from "RootNavigationRef" /* 5542 */;
-import useChatLayout from "useChatLayout" /* 5545 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5917 */;
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
-import useChatWidthDefault from "useChatWidth" /* 12340 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14245 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18730 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18741 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19915 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
+import RootNavigationRef from "RootNavigationRef" /* 5544 */;
+import useChatLayout from "useChatLayout" /* 5547 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10816 */;
+import useChatWidthDefault from "useChatWidth" /* 12342 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14247 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18732 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18743 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 19917 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -28,15 +28,15 @@ require = fn;
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
-const ChannelDetailsStore = fn(9300);
+const ChannelDetailsStore = fn(9302);
 ({ getIsChannelDetailsSearchActive: metroImportDefault, setIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
-const ONYX_BORDER_WIDTH = fn(9281).ONYX_BORDER_WIDTH;
+const ONYX_BORDER_WIDTH = fn(9283).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, ComponentActions: closure_11, ThemeTypes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let closure_15 = new LoggerDefault("SwipeForMemberListWrapper");
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { memberListPreview: null, content: null, memberListContainer: null, onyxBorder: null, onyxRightOverflow: null };
 const tmp6 = new LoggerDefault("SwipeForMemberListWrapper");
 obj2.memberListPreview = { flex: 1, justifyContent: "center", alignItems: "flex-start", overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -307,12 +307,12 @@ export default function _default(channelId) {
   gesture3 = undefined;
   disallowGesture2 = undefined;
   disallowGesture3 = undefined;
-  const context = obj.useContext(tmp2(12141));
+  const context = obj.useContext(tmp2(12143));
   const gesture2 = context.gesture;
   importDefault = gesture2;
   const disallowGesture = context.disallowGesture;
   dependencyMap = disallowGesture;
-  let context1 = obj.useContext(tmp12(12141).MainTabsChannelScreenStackContext);
+  let context1 = obj.useContext(tmp12(12143).MainTabsChannelScreenStackContext);
   if (context1 == null) {
     context1 = {};
   }
@@ -470,9 +470,9 @@ export default function _default(channelId) {
   const tmp12Result15 = require("module_1662");
   let tmp63 = null;
   if (tmp12Result16.isJankScreenReportingEnabled()) {
-    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18736).getBaseScreenName, resolveClosedName: tmp12(18736).getBaseScreenName, onCoveringChange: callback2 };
-    tmp63 = navigation(tmp2(18739), obj4);
-    const tmp2Result = tmp2(18739);
+    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18738).getBaseScreenName, resolveClosedName: tmp12(18738).getBaseScreenName, onCoveringChange: callback2 };
+    tmp63 = navigation(tmp2(18741), obj4);
+    const tmp2Result = tmp2(18741);
   }
   const items30 = [tmp63, ];
   let obj5 = { gesture: memo2, children: null };

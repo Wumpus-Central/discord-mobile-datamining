@@ -1,8 +1,8 @@
-// === Module 10107: leaveCurrentEmbeddedActivity ===
+// === Module 10109: leaveCurrentEmbeddedActivity ===
 
-// Module 10107 (leaveCurrentEmbeddedActivity)
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10108 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+// Module 10109 (leaveCurrentEmbeddedActivity)
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10110 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;
 const size = fn(2);

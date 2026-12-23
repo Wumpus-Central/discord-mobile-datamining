@@ -1,6 +1,6 @@
-// === Module 8117: ? ===
+// === Module 8119: ? ===
 
-// Module 8117
+// Module 8119
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/console_setup_confirmation.png.js");

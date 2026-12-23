@@ -1,9 +1,9 @@
-// === Module 16307: ThreadMinusIcon ===
+// === Module 16309: ThreadMinusIcon ===
 
-// Module 16307 (ThreadMinusIcon)
+// Module 16309 (ThreadMinusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod16308 from "module_16308" /* 16308 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod16310 from "module_16310" /* 16310 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThreadMinusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16308, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod16310, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

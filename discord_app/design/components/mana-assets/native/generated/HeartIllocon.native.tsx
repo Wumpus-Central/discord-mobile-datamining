@@ -1,11 +1,11 @@
-// === Module 14160: HeartIllocon ===
+// === Module 14162: HeartIllocon ===
 
-// Module 14160 (HeartIllocon)
-import FastImageDefault from "FastImage" /* 6119 */;
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef14161 from "module_14161" /* 14161 */;
-import _modDef14162 from "module_14162" /* 14162 */;
+// Module 14162 (HeartIllocon)
+import FastImageDefault from "FastImage" /* 6121 */;
+import assetHelpers from "assetHelpers" /* 7122 */;
 import _modDef14163 from "module_14163" /* 14163 */;
+import _modDef14164 from "module_14164" /* 14164 */;
+import _modDef14165 from "module_14165" /* 14165 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class HeartIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14161 }, 3: null };
-const obj2 = { uri: _modDef14161 };
-obj[2] = { uri: _modDef14162 };
-const obj3 = { uri: _modDef14162 };
-obj[3] = { uri: _modDef14163 };
+let obj = { 1: null, 2: { uri: _modDef14163 }, 3: null };
+const obj2 = { uri: _modDef14163 };
+obj[2] = { uri: _modDef14164 };
+const obj3 = { uri: _modDef14164 };
+obj[3] = { uri: _modDef14165 };
 HeartIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HeartIllocon.native.tsx");

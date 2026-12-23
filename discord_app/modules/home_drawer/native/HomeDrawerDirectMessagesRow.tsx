@@ -1,15 +1,15 @@
-// === Module 19099: HomeDrawerDirectMessagesRow ===
+// === Module 19101: HomeDrawerDirectMessagesRow ===
 
-// Module 19099 (HomeDrawerDirectMessagesRow)
+// Module 19101 (HomeDrawerDirectMessagesRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16449 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19095 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16451 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19097 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 require = fn;
 function HomeDrawerDMsRow() {
@@ -44,7 +44,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { subtitle: { flexDirection: "row", alignItems: "center", gap: 4 }, onlineDot: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.TEXT_STATUS_ONLINE };
 obj2.onlineDot = size;

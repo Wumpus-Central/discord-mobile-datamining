@@ -1,6 +1,6 @@
-// === Module 5589: VoiceStateRecord ===
+// === Module 5591: VoiceStateRecord ===
 
-// Module 5589 (VoiceStateRecord)
+// Module 5591 (VoiceStateRecord)
 import Record from "Record" /* 1412 */;
 
 const size = fn(2);

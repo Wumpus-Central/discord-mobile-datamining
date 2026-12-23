@@ -1,15 +1,15 @@
-// === Module 6263: UserGuildSettingsStore ===
+// === Module 6265: UserGuildSettingsStore ===
 
-// Module 6263 (UserGuildSettingsStore)
+// Module 6265 (UserGuildSettingsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
-import MuteTimers from "MuteTimers" /* 5331 */;
-import ImpersonateStore from "ImpersonateStore" /* 5302 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import MuteTimers from "MuteTimers" /* 5333 */;
+import ImpersonateStore from "ImpersonateStore" /* 5304 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const MuteTimersDefault = MuteTimers;
@@ -206,12 +206,12 @@ function updateUserGuildChannelSettingsBulk(guildId, channel_overrides) {
 function handleGuildUpdate() {
   return true;
 }
-const ChannelRecord = fn(5251);
+const ChannelRecord = fn(5253);
 ({ THREAD_CHANNEL_TYPES: closure_6, isPrivate: metroImportDefault } = ChannelRecord);
 const Constants = fn(1071);
 const UserNotificationSettings = Constants.UserNotificationSettings;
-const AccountNotificationFlags = fn(5341).AccountNotificationFlags;
-const UnreadSetting = fn(6264).UnreadSetting;
+const AccountNotificationFlags = fn(5343).AccountNotificationFlags;
+const UnreadSetting = fn(6266).UnreadSetting;
 const UserSettingsConstants = fn(1081);
 ({ ChannelNotificationSettingsFlags: closure_14, GuildNotificationSettingsFlags: closure_15 } = UserSettingsConstants);
 let userGuildSettings = {};

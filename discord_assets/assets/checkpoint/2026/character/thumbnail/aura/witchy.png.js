@@ -1,6 +1,6 @@
-// === Module 6702: ? ===
+// === Module 6704: ? ===
 
-// Module 6702
+// Module 6704
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/witchy.png.js");

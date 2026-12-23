@@ -1,22 +1,22 @@
-// === Module 19190: YouBarNotificationsButton ===
+// === Module 19192: YouBarNotificationsButton ===
 
-// Module 19190 (YouBarNotificationsButton)
+// Module 19192 (YouBarNotificationsButton)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5542 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
+import RootNavigationRef from "RootNavigationRef" /* 5544 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19100 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12035 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17668);
+const YouBarConstants = fn(17670);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, iconContainer: { display: "flex", flexDirection: "row", alignItems: "center" }, overdueReminderDot: { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION } };
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = { code: "(function YouBarNotificationsButtonTsx1(){let[withSpring,badgeCount,YOU_BAR_SPRING_CONFIG,workletTokensSpacePx4]=this.__closure;return{transform:[{scaleX:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)}],marginLeft:withSpring(badgeCount>0?workletTokensSpacePx4:0,YOU_BAR_SPRING_CONFIG),opacity:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)};})" };

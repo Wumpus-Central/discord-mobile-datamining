@@ -1,7 +1,7 @@
-// === Module 16845: isShareSurface ===
+// === Module 16847: isShareSurface ===
 
-// Module 16845 (isShareSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+// Module 16847 (isShareSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/isShareSurface.tsx");

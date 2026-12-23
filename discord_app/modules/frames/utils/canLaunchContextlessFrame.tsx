@@ -1,8 +1,8 @@
-// === Module 13598: canLaunchContextlessFrame ===
+// === Module 13600: canLaunchContextlessFrame ===
 
-// Module 13598 (canLaunchContextlessFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11197 */;
+// Module 13600 (canLaunchContextlessFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11199 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/canLaunchContextlessFrame.tsx");

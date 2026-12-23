@@ -1,10 +1,10 @@
-// === Module 5945: Button/BaseButton ===
+// === Module 5947: Button/BaseButton ===
 
-// Module 5945 (Button/BaseButton)
+// Module 5947 (Button/BaseButton)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import native from "native" /* 5429 */;
-import ButtonHooks from "ButtonHooks" /* 5943 */;
+import native from "native" /* 5431 */;
+import ButtonHooks from "ButtonHooks" /* 5945 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import module_1662_mod from "module_1662" /* 1662 */;
@@ -14,9 +14,9 @@ let closure_2 = ["style"];
 get_ActivityIndicator = fn(17);
 ({ Pressable, TouchableOpacity } = get_ActivityIndicator);
 const ThemeTypes = fn(1071).ThemeTypes;
-const IOS_POINTER_STYLE = fn(5946).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5948).IOS_POINTER_STYLE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ disabled: { opacity: 0.5 } });
 let module_1662 = module_1662_mod;
 let closure_9 = module_1662.createAnimatedComponent(Pressable);

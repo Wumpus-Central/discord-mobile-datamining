@@ -1,6 +1,6 @@
-// === Module 13666: PollAttachmentUtils ===
+// === Module 13668: PollAttachmentUtils ===
 
-// Module 13666 (PollAttachmentUtils)
+// Module 13668 (PollAttachmentUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_2 = async function _downloadPollGif() {
@@ -22,7 +22,7 @@ let closure_2 = async function _downloadPollGif() {
   await closure_130_0.blob();
   return convertBlobToBase64(value);
 };
-const POLL_ATTACHMENT_FOLDER = fn(8629).POLL_ATTACHMENT_FOLDER;
+const POLL_ATTACHMENT_FOLDER = fn(8631).POLL_ATTACHMENT_FOLDER;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/PollAttachmentUtils.tsx");
 

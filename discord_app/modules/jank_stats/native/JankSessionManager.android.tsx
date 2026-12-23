@@ -1,16 +1,16 @@
-// === Module 20774: JankSessionManager ===
+// === Module 20777: JankSessionManager ===
 
-// Module 20774 (JankSessionManager)
+// Module 20777 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
 import scienceBatches from "scienceBatches" /* 1272 */;
 import clientLaunchId from "clientLaunchId" /* 1358 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18734 */;
-import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18740 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18741 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 20775 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20776 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6234 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18736 */;
+import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18742 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18743 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20778 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20779 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -58,14 +58,14 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
   const self = this;
   if (!this._isDelivering) {
     tmp._isDelivering = true;
-    const pendingReports = self(18740).getPendingReports();
-    let obj = self(18740);
+    const pendingReports = self(18742).getPendingReports();
+    let obj = self(18742);
     const nextPromise = pendingReports.then((result) => {
       if (0 !== result.length) {
         return scienceBatches.submitScienceEventGroups(result, (screens) => {
           closure_0 = screens;
           obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-          let merged = Object.assign(closure_0(9950).getDeviceMetadata());
+          let merged = Object.assign(closure_0(9952).getDeviceMetadata());
           ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, releaseChannel: obj2.captured_release_channel, sessionStartMs: obj2.session_start_ms, totalFrameCount: obj2.total_frame_count, jankFrameCount: obj2.jank_frame_count, totalFrameTimeMs: obj2.total_frame_time_ms, jankFrameTimeMs: obj2.jank_frame_time_ms, screensOverCap: obj2.screens_over_cap } = screens);
           obj.properties = {};
           items = [obj];
@@ -75,7 +75,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
           }
           HermesBuiltin.arraySpread(screens.map((item) => {
             obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-            const merged = Object.assign(closure_2_0(9950).getDeviceMetadata());
+            const merged = Object.assign(closure_2_0(9952).getDeviceMetadata());
             ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, sessionStartMs: obj2.session_start_ms } = closure_0);
             ({ screen: obj2.screen, transitionFrameCount: obj2.transition_frame_count, transitionJankFrameCount: obj2.transition_jank_frame_count, transitionJankFrameTimeMs: obj2.transition_jank_frame_time_ms, transitionTotalFrameTimeMs: obj2.transition_total_frame_time_ms, transitionTimeoutCount: obj2.transition_timeout_count, steadyFrameCount: obj2.steady_frame_count, steadyJankFrameCount: obj2.steady_jank_frame_count, steadyJankFrameTimeMs: obj2.steady_jank_frame_time_ms, steadyTotalFrameTimeMs: obj2.steady_total_frame_time_ms } = item);
             obj.properties = {};
@@ -93,7 +93,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
         return scienceBatches.submitScienceEventGroups(result, (screens) => {
           closure_0 = screens;
           obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-          let merged = Object.assign(closure_0(9950).getDeviceMetadata());
+          let merged = Object.assign(closure_0(9952).getDeviceMetadata());
           ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, releaseChannel: obj2.captured_release_channel, sessionStartMs: obj2.session_start_ms, totalFrameCount: obj2.total_frame_count, jankFrameCount: obj2.jank_frame_count, totalFrameTimeMs: obj2.total_frame_time_ms, jankFrameTimeMs: obj2.jank_frame_time_ms, screensOverCap: obj2.screens_over_cap } = screens);
           obj.properties = {};
           items = [obj];
@@ -103,7 +103,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
           }
           HermesBuiltin.arraySpread(screens.map((item) => {
             obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-            const merged = Object.assign(closure_2_0(9950).getDeviceMetadata());
+            const merged = Object.assign(closure_2_0(9952).getDeviceMetadata());
             ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, sessionStartMs: obj2.session_start_ms } = closure_0);
             ({ screen: obj2.screen, transitionFrameCount: obj2.transition_frame_count, transitionJankFrameCount: obj2.transition_jank_frame_count, transitionJankFrameTimeMs: obj2.transition_jank_frame_time_ms, transitionTotalFrameTimeMs: obj2.transition_total_frame_time_ms, transitionTimeoutCount: obj2.transition_timeout_count, steadyFrameCount: obj2.steady_frame_count, steadyJankFrameCount: obj2.steady_jank_frame_count, steadyJankFrameTimeMs: obj2.steady_jank_frame_time_ms, steadyTotalFrameTimeMs: obj2.steady_total_frame_time_ms } = item);
             obj.properties = {};
@@ -125,7 +125,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
         return scienceBatches.submitScienceEventGroups(result, (screens) => {
           closure_0 = screens;
           obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-          let merged = Object.assign(closure_0(9950).getDeviceMetadata());
+          let merged = Object.assign(closure_0(9952).getDeviceMetadata());
           ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, releaseChannel: obj2.captured_release_channel, sessionStartMs: obj2.session_start_ms, totalFrameCount: obj2.total_frame_count, jankFrameCount: obj2.jank_frame_count, totalFrameTimeMs: obj2.total_frame_time_ms, jankFrameTimeMs: obj2.jank_frame_time_ms, screensOverCap: obj2.screens_over_cap } = screens);
           obj.properties = {};
           items = [obj];
@@ -135,7 +135,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
           }
           HermesBuiltin.arraySpread(screens.map((item) => {
             obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-            const merged = Object.assign(closure_2_0(9950).getDeviceMetadata());
+            const merged = Object.assign(closure_2_0(9952).getDeviceMetadata());
             ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, sessionStartMs: obj2.session_start_ms } = closure_0);
             ({ screen: obj2.screen, transitionFrameCount: obj2.transition_frame_count, transitionJankFrameCount: obj2.transition_jank_frame_count, transitionJankFrameTimeMs: obj2.transition_jank_frame_time_ms, transitionTotalFrameTimeMs: obj2.transition_total_frame_time_ms, transitionTimeoutCount: obj2.transition_timeout_count, steadyFrameCount: obj2.steady_frame_count, steadyJankFrameCount: obj2.steady_jank_frame_count, steadyJankFrameTimeMs: obj2.steady_jank_frame_time_ms, steadyTotalFrameTimeMs: obj2.steady_total_frame_time_ms } = item);
             obj.properties = {};

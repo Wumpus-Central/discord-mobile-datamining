@@ -1,10 +1,10 @@
-// === Module 9998: NUFStore ===
+// === Module 10000: NUFStore ===
 
-// Module 9998 (NUFStore)
+// Module 10000 (NUFStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 function handleCacheOrSocketLoaded() {
   let flag = false;

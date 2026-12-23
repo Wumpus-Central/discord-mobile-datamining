@@ -1,8 +1,8 @@
-// === Module 14262: NavigationPathUtils ===
+// === Module 14264: NavigationPathUtils ===
 
-// Module 14262 (NavigationPathUtils)
+// Module 14264 (NavigationPathUtils)
 import Constants from "Constants" /* 1071 */;
-import _mod5561 from "module_5561" /* 5561 */;
+import _mod5563 from "module_5563" /* 5563 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -16,7 +16,7 @@ export function getSelectedSpecialNavigationPath(pathname) {
   }
 }
 export function useSelectedSpecialNavigationPath() {
-  const obj = _mod5561;
+  const obj = _mod5563;
   let FRIENDS;
   if (obj.useLocation().pathname === Routes.FRIENDS) {
     FRIENDS = obj.FRIENDS;

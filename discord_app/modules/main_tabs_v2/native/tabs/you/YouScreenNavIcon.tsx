@@ -1,25 +1,25 @@
-// === Module 15025: YouScreenNavIcon ===
+// === Module 15027: YouScreenNavIcon ===
 
-// Module 15025 (YouScreenNavIcon)
+// Module 15027 (YouScreenNavIcon)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import mergeProps from "mergeProps" /* 5532 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ClipViewDefault from "ClipView" /* 9029 */;
-import native from "native" /* 9359 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 15027 */;
+import mergeProps from "mergeProps" /* 5534 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ClipViewDefault from "ClipView" /* 9031 */;
+import native from "native" /* 9361 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 15029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const md = fn(15026).ICON_SIZE.md;
+const md = fn(15028).ICON_SIZE.md;
 const padding = (nativeDefault.space.PX_32 - md) / 2;
 const TEXT_DEFAULT = nativeDefault.colors.TEXT_DEFAULT;
-const point = { shape: fn(9029).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };
+const point = { shape: fn(9031).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };
 let items = [point];
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS, width, minWidth: nativeDefault.space.PX_48, maxWidth: nativeDefault.space.PX_80, flexShrink: null, flexDirection: "column", alignItems: "center", padding: null };
   let num = 1;

@@ -1,9 +1,9 @@
-// === Module 17049: UserProfileEditableTileAvatarButton ===
+// === Module 17051: UserProfileEditableTileAvatarButton ===
 
-// Module 17049 (UserProfileEditableTileAvatarButton)
+// Module 17051 (UserProfileEditableTileAvatarButton)
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/user_settings/profiles/native
 
 export default function UserProfileEditableTileAvatarButton(disabled) {
   ({ user, guildId } = disabled);
-  const tmp = guildId(7832);
+  const tmp = guildId(7834);
   items = [UserProfileSettingsStore, GuildMemberStore];
   const items1 = [guildId, user];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => {
@@ -32,7 +32,7 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
   }, items1);
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
   let obj = user(504);
-  const accessibilityValue = user(17047).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(17050)({ user, guildId, analyticsLocations: tmp(guildId(7859).EDIT_AVATAR).analyticsLocations, isTryItOut: false, isUserProfileEditingRefresh: true });
-  return jsx(guildId(17051), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
+  const accessibilityValue = user(17049).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(17052)({ user, guildId, analyticsLocations: tmp(guildId(7861).EDIT_AVATAR).analyticsLocations, isTryItOut: false, isUserProfileEditingRefresh: true });
+  return jsx(guildId(17053), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
 };

@@ -1,10 +1,10 @@
-// === Module 19847: useConjureServerProjects ===
+// === Module 19849: useConjureServerProjects ===
 
-// Module 19847 (useConjureServerProjects)
+// Module 19849 (useConjureServerProjects)
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureServerProject from "conjureServerProject" /* 5552 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureServerProject from "conjureServerProject" /* 5554 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
@@ -35,17 +35,17 @@ export default function useConjureServerProjects(arg0) {
 export function conjureHomeYourProjectsTitle(guildId, name) {
   if (null == guildId) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4497.w9wAEy);
+    let stringResult = intl3.string(_modDef4499.w9wAEy);
   } else {
     if (null != name) {
       if ("" !== name) {
         const intl2 = util.intl;
         const obj = { server: name };
-        stringResult = intl2.formatToPlainString(_modDef4497["VwhCK/"], obj);
+        stringResult = intl2.formatToPlainString(_modDef4499["VwhCK/"], obj);
       }
     }
     const intl = util.intl;
-    stringResult = intl.string(_modDef4497.edgGBJ);
+    stringResult = intl.string(_modDef4499.edgGBJ);
   }
   return stringResult;
 }

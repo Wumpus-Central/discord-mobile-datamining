@@ -1,6 +1,6 @@
-// === Module 10331: RedeemedDiscountFromApiExperiment ===
+// === Module 10333: RedeemedDiscountFromApiExperiment ===
 
-// Module 10331 (RedeemedDiscountFromApiExperiment)
+// Module 10333 (RedeemedDiscountFromApiExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

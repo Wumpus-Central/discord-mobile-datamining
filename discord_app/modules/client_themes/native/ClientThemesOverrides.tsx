@@ -1,12 +1,12 @@
-// === Module 9296: ClientThemesOverrides ===
+// === Module 9298: ClientThemesOverrides ===
 
-// Module 9296 (ClientThemesOverrides)
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5535 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9297 */;
+// Module 9298 (ClientThemesOverrides)
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9299 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_4 = createStyles.createStyles({ none: { backgroundColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/client_themes/native/ClientThemesOverrides.tsx");

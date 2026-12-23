@@ -1,15 +1,15 @@
-// === Module 19140: GuildsBarCreateJoinButton ===
+// === Module 19142: GuildsBarCreateJoinButton ===
 
-// Module 19140 (GuildsBarCreateJoinButton)
+// Module 19142 (GuildsBarCreateJoinButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12424 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
-import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19141 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12426 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19085 */;
+import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19143 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -100,7 +100,7 @@ const Constants = fn(1071);
 ({ AnalyticsPages: metroImportDefault, MOBILE_GUILD_UPSELL_LIST: closure_8, TooltipNames: closure_9, UpsellTypes: closure_10 } = Constants);
 const PremiumUpsellTypes = fn(1394).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ stretch: { alignSelf: "stretch" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx");
@@ -113,9 +113,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
   const obj3 = { style: tmp.stretch, children: null };
   const memo = noop.useMemo(() => ({
     onPress() {
-      const obj = { location: closure_1_1(7859).GUILDS_LIST, button: "add_server" };
-      closure_1_1(19098)(obj);
-      const tmp3 = closure_1_1(19098);
+      const obj = { location: closure_1_1(7861).GUILDS_LIST, button: "add_server" };
+      closure_1_1(19100)(obj);
+      const tmp3 = closure_1_1(19100);
       if (obj2.isAtGuildCapAndNonPremium()) {
         (function handleCreateJoinGuildPress() {
           const self = this;
@@ -128,9 +128,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
           return applyArgumentsResult;
         })();
       } else {
-        closure_1_1(15703)(closure_1_8);
+        closure_1_1(15705)(closure_1_8);
       }
-      obj2 = closure_1_0(7888);
+      obj2 = closure_1_0(7890);
     }
   }), []);
   const obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: null, expandedChildren: false, children: null };

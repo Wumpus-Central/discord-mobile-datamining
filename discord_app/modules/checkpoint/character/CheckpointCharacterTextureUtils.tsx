@@ -1,8 +1,8 @@
-// === Module 13158: CheckpointCharacterTextureUtils ===
+// === Module 13160: CheckpointCharacterTextureUtils ===
 
-// Module 13158 (CheckpointCharacterTextureUtils)
+// Module 13160 (CheckpointCharacterTextureUtils)
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2031 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 13159 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 13161 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointCharacterTextureType = { SLOT: "slot", TRAIT: "trait", LAYOUT: "layout", ALWAYS: "always" };

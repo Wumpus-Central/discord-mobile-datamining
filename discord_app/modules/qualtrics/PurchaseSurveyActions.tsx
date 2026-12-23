@@ -1,8 +1,8 @@
-// === Module 10328: PurchaseSurveyActions ===
+// === Module 10330: PurchaseSurveyActions ===
 
-// Module 10328 (PurchaseSurveyActions)
-import QualtricsActionCreators from "QualtricsActionCreators" /* 5762 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5775 */;
+// Module 10330 (PurchaseSurveyActions)
+import QualtricsActionCreators from "QualtricsActionCreators" /* 5764 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

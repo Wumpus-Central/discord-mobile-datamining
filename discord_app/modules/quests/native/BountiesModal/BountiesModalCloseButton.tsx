@@ -1,15 +1,15 @@
-// === Module 17586: BountiesModalCloseButton ===
+// === Module 17588: BountiesModalCloseButton ===
 
-// Module 17586 (BountiesModalCloseButton)
+// Module 17588 (BountiesModalCloseButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Pressables from "Pressables" /* 7029 */;
-import XSmallIcon from "XSmallIcon" /* 7104 */;
+import Pressables from "Pressables" /* 7031 */;
+import XSmallIcon from "XSmallIcon" /* 7106 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_4 = createStyles.createStyles(() => {
   const obj = { closeButton: null };
   const size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round, width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32 };

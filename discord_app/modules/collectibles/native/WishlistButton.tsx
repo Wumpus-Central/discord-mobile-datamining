@@ -1,12 +1,12 @@
-// === Module 8970: WishlistButton ===
+// === Module 8972: WishlistButton ===
 
-// Module 8970 (WishlistButton)
+// Module 8972 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import native from "native" /* 5429 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 9060 */;
+import native from "native" /* 5431 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 9062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -148,8 +148,8 @@ class WishlistButtonBase {
           WishlistButtonTsx1.__closure = items1;
           WishlistButtonTsx1.__workletHash = 12515096529687;
           WishlistButtonTsx1.__initData = tmp3;
-          const result = sharedValue.set(c0(5949).withTiming(1, obj, "animate-always", WishlistButtonTsx1));
-          obj = c0(5949);
+          const result = sharedValue.set(c0(5951).withTiming(1, obj, "animate-always", WishlistButtonTsx1));
+          obj = c0(5951);
         });
         return () => cancelAnimationFrame(closure_0);
       }
@@ -454,9 +454,9 @@ const jsxProd = fn(21);
 let obj = { duration: 400, easing: null };
 const Easing = fn(1662).Easing;
 obj.easing = Easing.bezier(0.67, 0, 0.26, 1);
-let obj2 = { sm: fn(5942).SMALL_BUTTON_HEIGHT, md: fn(5942).MEDIUM_BUTTON_HEIGHT };
+let obj2 = { sm: fn(5944).SMALL_BUTTON_HEIGHT, md: fn(5944).MEDIUM_BUTTON_HEIGHT };
 let value = { sm: "sm", md: "md" };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_17 = createStyles.createStyles((arg0) => {
   obj = { button: null, light: null, lightPressed: null, dark: null, darkPressed: null, midnight: null, disabled: null, iconContainer: null, animationFill: null };
   const size = { width: obj2[arg0], height: obj2[arg0], display: "flex", alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT };

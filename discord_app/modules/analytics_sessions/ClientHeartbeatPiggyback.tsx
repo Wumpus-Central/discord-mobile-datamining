@@ -1,6 +1,6 @@
-// === Module 15632: ClientHeartbeatPiggyback ===
+// === Module 15634: ClientHeartbeatPiggyback ===
 
-// Module 15632 (ClientHeartbeatPiggyback)
+// Module 15634 (ClientHeartbeatPiggyback)
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 
 const size = fn(2);

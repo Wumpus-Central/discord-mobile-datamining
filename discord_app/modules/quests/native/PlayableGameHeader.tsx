@@ -1,21 +1,21 @@
-// === Module 20246: PlayableGameHeader ===
+// === Module 20248: PlayableGameHeader ===
 
-// Module 20246 (PlayableGameHeader)
+// Module 20248 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import XSmallIcon from "XSmallIcon" /* 7104 */;
-import IconButton from "IconButton" /* 8271 */;
-import _mod9747 from "module_9747" /* 9747 */;
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10643 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17575 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20247 */;
+import XSmallIcon from "XSmallIcon" /* 7106 */;
+import IconButton from "IconButton" /* 8273 */;
+import _mod9749 from "module_9749" /* 9749 */;
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10645 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17577 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20249 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { header: { height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 }, info: null };
 let obj3 = { height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 };
 obj2.info = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, flex: 1, minWidth: 0 };
@@ -32,7 +32,7 @@ export default function PlayableGameHeader(playable) {
   const obj2 = { style: tmp.header, children: null };
   const obj3 = { style: tmp.info, children: null };
   const obj4 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: React4(BountiesModalTimerDefault, { isCompleted: isClaimed, totalSeconds: playable.rewardTimerSeconds, remainingSeconds }) };
-  items = [React4(View, obj4), React4(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance: _mod9747.useFetchVirtualCurrencyBalance().balance })];
+  items = [React4(View, obj4), React4(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance: _mod9749.useFetchVirtualCurrencyBalance().balance })];
   obj3.children = items;
   const items1 = [hasOwnProperty(View, obj3), ];
   const obj6 = { size: "sm", variant: "secondary-overlay", icon: null, accessibilityLabel: null, onPress: null };

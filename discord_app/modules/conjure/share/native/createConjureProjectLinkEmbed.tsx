@@ -1,25 +1,25 @@
-// === Module 15350: createConjureProjectLinkEmbed ===
+// === Module 15352: createConjureProjectLinkEmbed ===
 
-// Module 15350 (createConjureProjectLinkEmbed)
+// Module 15352 (createConjureProjectLinkEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5788 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11303 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12353 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12355 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12359 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13426 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11305 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12355 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12357 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12361 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13428 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
 let closure_3 = ["creatorColor"];
 const processColor = fn(17).processColor;
 const ThemeTypes = fn(1071).ThemeTypes;
-const CodedLinkExtendedType = fn(13424).CodedLinkExtendedType;
-let createStyles = fn(5396);
+const CodedLinkExtendedType = fn(13426).CodedLinkExtendedType;
+let createStyles = fn(5398);
 let closure_8 = createStyles.createNativeStyleProperties({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BORDER_SUBTLE, titleColor: nativeDefault.colors.TEXT_STRONG, creatorColor: nativeDefault.colors.TEXT_DEFAULT, bodyTextColor: nativeDefault.colors.TEXT_SUBTLE, headerColor: nativeDefault.colors.TEXT_MUTED, coverBackgroundColor: nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER, tagBackgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, tagCoverBackgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, tagTextColor: nativeDefault.colors.TEXT_DEFAULT });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BORDER_SUBTLE, titleColor: nativeDefault.colors.TEXT_STRONG, creatorColor: nativeDefault.colors.TEXT_DEFAULT, bodyTextColor: nativeDefault.colors.TEXT_SUBTLE, headerColor: nativeDefault.colors.TEXT_MUTED, coverBackgroundColor: nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER, tagBackgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, tagCoverBackgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, tagTextColor: nativeDefault.colors.TEXT_DEFAULT };
 let closure_9 = createStyles.createNativeStyleProperties({ overlayTagBackgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, overlayTagTextColor: nativeDefault.colors.TEXT_SUBTLE });
 const size = fn(2);
@@ -49,9 +49,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       if (tmp9) {
         const intl6 = util.intl;
         if ("expired" === conjureProjectLinkCard.type) {
-          let mQma36 = _modDef4497.wahvH2;
+          let mQma36 = _modDef4499.wahvH2;
         } else {
-          mQma36 = _modDef4497.mQma36;
+          mQma36 = _modDef4499.mQma36;
         }
         const stringResult = intl6.string(mQma36);
         const obj3 = {};
@@ -106,7 +106,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         if (true === isPersonal) {
           const obj5 = { type: "personal", label: null };
           const intl = util.intl;
-          obj5.label = intl.string(_modDef4497.KxFFKT);
+          obj5.label = intl.string(_modDef4499.KxFFKT);
           items.push(obj5);
         }
         const obj6 = {};
@@ -131,7 +131,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult1 = null;
         if (null != creator) {
           const intl2 = util.intl;
-          stringResult1 = intl2.string(_modDef4497.RfW4Z7);
+          stringResult1 = intl2.string(_modDef4499.RfW4Z7);
         }
         obj6.creatorLabel = stringResult1;
         let creator1;
@@ -150,7 +150,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
           }
           obj8.linkColor = titleColor;
           obj7.nameOnClick = obj8;
-          formatToPartsResult = intl3.formatToParts(_modDef4497.dMdop9, obj7);
+          formatToPartsResult = intl3.formatToParts(_modDef4499.dMdop9, obj7);
         }
         obj6.creatorContent = formatToPartsResult;
         let creator2;
@@ -188,7 +188,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult2 = null;
         if (null == tmp25) {
           const intl4 = util.intl;
-          stringResult2 = intl4.string(_modDef4497["2DSRxV"]);
+          stringResult2 = intl4.string(_modDef4499["2DSRxV"]);
         }
         obj6.noticeText = stringResult2;
         obj6.iconUrl = iconURL;
@@ -226,7 +226,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult3 = null;
         if (true === canRemix) {
           const intl5 = util.intl;
-          stringResult3 = intl5.string(_modDef4497.XWgAfc);
+          stringResult3 = intl5.string(_modDef4499.XWgAfc);
         }
         obj6.installLabel = stringResult3;
         obj6.accessibilityLabel = application.name;

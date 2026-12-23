@@ -1,8 +1,8 @@
-// === Module 9861: premium_home_perk_card ===
+// === Module 9863: premium_home_perk_card ===
 
-// Module 9861 (premium_home_perk_card)
+// Module 9863 (premium_home_perk_card)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9836 */;
+import theme_aware_asset from "theme_aware_asset" /* 9838 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

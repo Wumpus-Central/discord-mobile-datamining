@@ -1,13 +1,13 @@
-// === Module 8210: SafetyHubUtils ===
+// === Module 8212: SafetyHubUtils ===
 
-// Module 8210 (SafetyHubUtils)
+// Module 8212 (SafetyHubUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
-import SafetyHubModels from "SafetyHubModels" /* 8212 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
+import SafetyHubModels from "SafetyHubModels" /* 8214 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -45,7 +45,7 @@ function parseMessageEmbedForProps(fields) {
     return obj;
   }
 }
-const SafetyHubConstants = fn(8211);
+const SafetyHubConstants = fn(8213);
 ({ AppealIngestionSignal: closure_4, SafetySystemNotificationCtaType: hasOwnProperty, SafetySystemNotificationEmbedKeys: closure_6 } = SafetyHubConstants);
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, MessageAttachmentFlags: closure_8 } = Constants);

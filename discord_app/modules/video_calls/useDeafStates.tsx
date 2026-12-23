@@ -1,9 +1,9 @@
-// === Module 14922: useDeafStates ===
+// === Module 14924: useDeafStates ===
 
-// Module 14922 (useDeafStates)
+// Module 14924 (useDeafStates)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 
 const require = globalThis.__r;
 

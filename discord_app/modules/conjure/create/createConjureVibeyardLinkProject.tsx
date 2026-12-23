@@ -1,10 +1,10 @@
-// === Module 19851: createConjureVibeyardLinkProject ===
+// === Module 19853: createConjureVibeyardLinkProject ===
 
-// Module 19851 (createConjureVibeyardLinkProject)
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11051 */;
+// Module 19853 (createConjureVibeyardLinkProject)
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11053 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
 
 require = fn;
 let closure_7 = async function _finishLinkedChannelRefresh(arg0) {
@@ -258,7 +258,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
                                     closure_3_4.removeChangeListener(onChange);
                                     const _Error = Error;
                                     const intl = closure_3_0(1114).intl;
-                                    const error = new Error(intl.string(closure_3_1(4497).dHvDZJ));
+                                    const error = new Error(intl.string(closure_3_1(4499).dHvDZJ));
                                     closure_1(error);
                                   }
                                 }
@@ -267,7 +267,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
                                 clearTimeout(closure_2);
                                 closure_3_4.removeChangeListener(onChange);
                                 const intl = closure_3_0(1114).intl;
-                                const error = new Error(intl.string(closure_3_1(4497).dHvDZJ));
+                                const error = new Error(intl.string(closure_3_1(4499).dHvDZJ));
                                 closure_1(error);
                               }, 15000);
                               closure_1_4.addChangeListener(onChange);
@@ -276,7 +276,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
                         }
                         let _Error = Error;
                         let intl = closure_0(1114).intl;
-                        let error = new Error(intl.string(closure_1(4497).dHvDZJ));
+                        let error = new Error(intl.string(closure_1(4499).dHvDZJ));
                         resolved = Promise.reject(error);
                       }
                       return resolved;
@@ -389,7 +389,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
     }
   }
 };
-const ensureConnection = fn(8034).ensureConnection;
+const ensureConnection = fn(8036).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/create/createConjureVibeyardLinkProject.tsx");
 

@@ -1,12 +1,12 @@
-// === Module 16295: useUserProfileActivity ===
+// === Module 16297: useUserProfileActivity ===
 
-// Module 16295 (useUserProfileActivity)
+// Module 16297 (useUserProfileActivity)
 import _mod19 from "module_19" /* 19 */;
-import Constants from "Constants" /* 5600 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16296 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8999 */;
+import Constants from "Constants" /* 5602 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16298 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9001 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,8 +57,8 @@ export default function useUserProfileActivity(arg0) {
               tmp6 = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(9000).isMatchingListeningActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(9000);
+                  result = userProfileLiveActivities(9002).isMatchingListeningActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(9002);
                 }
                 return result;
               });
@@ -69,8 +69,8 @@ export default function useUserProfileActivity(arg0) {
               result = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(9000).isMatchingWatchActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(9000);
+                  result = userProfileLiveActivities(9002).isMatchingWatchActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(9002);
                 }
                 return result;
               });

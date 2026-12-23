@@ -1,12 +1,12 @@
-// === Module 9026: AvatarDecorationSampleV2 ===
+// === Module 9028: AvatarDecorationSampleV2 ===
 
-// Module 9026 (AvatarDecorationSampleV2)
+// Module 9028 (AvatarDecorationSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import _modDef9027 from "module_9027" /* 9027 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9028 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import _modDef9029 from "module_9029" /* 9029 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9030 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = 0.8333333333333334;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles((arg0) => {
   const obj = { avatar: null, solidAvatar: null, avatarDecoration: null };
   const size = { position: "absolute", height: arg0 * c7, width: arg0 * c7, borderRadius: arg0 * c7 / 2, opacity: 0.8, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -42,7 +42,7 @@ export default function AvatarDecorationSampleV2(arg0) {
   const obj = { style: items, resizeMode: "contain", source: null, accessible: false };
   items[1] = solidAvatar;
   if (null == avatarSource) {
-    avatarSource = _modDef9027;
+    avatarSource = _modDef9029;
   }
   const obj2 = { children: null };
   obj.source = avatarSource;

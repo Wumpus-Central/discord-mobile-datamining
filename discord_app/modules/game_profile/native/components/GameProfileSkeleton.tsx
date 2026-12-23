@@ -1,9 +1,9 @@
-// === Module 9703: GameProfileSkeleton ===
+// === Module 9705: GameProfileSkeleton ===
 
-// Module 9703 (GameProfileSkeleton)
+// Module 9705 (GameProfileSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9704 */;
+import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9706 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ class GameProfileSkeletonPlaceholder {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { placeholder: { backgroundColor: nativeDefault.colors.ICON_MUTED }, button: null, buttonSm: null, buttonMd: null };
 const obj3 = { backgroundColor: nativeDefault.colors.ICON_MUTED };
 obj2.button = { borderRadius: nativeDefault.radii.sm };

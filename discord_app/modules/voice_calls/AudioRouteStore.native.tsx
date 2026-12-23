@@ -1,12 +1,12 @@
-// === Module 5616: AudioRouteStore ===
+// === Module 5618: AudioRouteStore ===
 
-// Module 5616 (AudioRouteStore)
+// Module 5618 (AudioRouteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import VoiceCallTypes from "VoiceCallTypes" /* 5617 */;
-import NativeAudioRouteEmitterModuleDefault from "NativeAudioRouteEmitterModule" /* 5618 */;
+import VoiceCallTypes from "VoiceCallTypes" /* 5619 */;
+import NativeAudioRouteEmitterModuleDefault from "NativeAudioRouteEmitterModule" /* 5620 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import size from "module_2" /* 2 */;
 
 function handleAudioRouteChanged(arr) {

@@ -1,9 +1,9 @@
-// === Module 10544: UndoPendingPlanChangeButton ===
+// === Module 10546: UndoPendingPlanChangeButton ===
 
-// Module 10544 (UndoPendingPlanChangeButton)
+// Module 10546 (UndoPendingPlanChangeButton)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1273 */;
-import BillingActionCreators from "BillingActionCreators" /* 10455 */;
+import BillingActionCreators from "BillingActionCreators" /* 10457 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -62,7 +62,7 @@ let closure_10 = async function _undoPendingPlanChange(arg0) {
 const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { container: { alignSelf: "flex-start", marginTop: nativeDefault.space.PX_8 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -149,7 +149,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
   const tmp = closure_9();
   [tmp3, c1] = noop.useState(false);
   const tmp2 = _slicedToArray(noop.useState(false), 2);
-  const appleSubscriptionOwnership = subscription(10539).useAppleSubscriptionOwnership(subscription);
+  const appleSubscriptionOwnership = subscription(10541).useAppleSubscriptionOwnership(subscription);
   if (subscription.isACOM) {
     if (null != subscription.renewalMutations) {
       if (subscription.isOnPlatformMatchingExternalPaymentGateway) {
@@ -177,7 +177,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
             obj3.text = intl.string(tmp4(1114).t.KyUKhT);
             obj3.disabled = tmp3;
             obj3.loading = tmp3;
-            obj2.children = jsx(tmp4(5937).Button, {
+            obj2.children = jsx(tmp4(5939).Button, {
               onPress: function handleUndo() {
                           const self = this;
                           const apply = closure_2.apply;

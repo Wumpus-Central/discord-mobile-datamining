@@ -1,19 +1,19 @@
-// === Module 10225: PremiumUpsellActionSheet ===
+// === Module 10227: PremiumUpsellActionSheet ===
 
-// Module 10225 (PremiumUpsellActionSheet)
+// Module 10227 (PremiumUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 10224 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 10226 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -66,11 +66,11 @@ const PremiumConstants = fn(1394);
 ({ PremiumSubscriptionSKUs: closure_10, PremiumTypes: closure_11, PremiumUpsellTypes: closure_12 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ThemeTypes: closure_15 } = Constants);
-const ApplicationStreamFPS = fn(5695).ApplicationStreamFPS;
-const premiumMax = fn(10226).MAX_SCHEDULED_MESSAGES_PER_USER;
+const ApplicationStreamFPS = fn(5697).ApplicationStreamFPS;
+const premiumMax = fn(10228).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { hero: { alignSelf: "center", marginTop: nativeDefault.space.PX_16 }, image: { width: 240, height: 144 }, text: { alignSelf: "center", textAlign: "center" }, betaTag: { marginLeft: 0 }, description: null, textContainer: null, buttonContainer: null, imageGradientBackgroundContainer: null, imageGradientBackground: null, imageInGradientBackground: null };
 let obj3 = { alignSelf: "center", marginTop: nativeDefault.space.PX_16 };
 obj2.description = { marginHorizontal: nativeDefault.space.PX_16 };

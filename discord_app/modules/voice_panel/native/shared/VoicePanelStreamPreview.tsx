@@ -1,12 +1,12 @@
-// === Module 16292: VoicePanelStreamPreview ===
+// === Module 16294: VoicePanelStreamPreview ===
 
-// Module 16292 (VoicePanelStreamPreview)
+// Module 16294 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14965 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14967 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import module_1662_mod from "module_1662" /* 1662 */;
 
@@ -20,9 +20,9 @@ const jsxProd = fn(21);
 let module_1662 = module_1662_mod;
 let closure_11 = module_1662.createAnimatedComponent(Pressable);
 let module_1662 = module_1662_mod;
-let closure_12 = module_1662.createAnimatedComponent(fn(5937).Button);
+let closure_12 = module_1662.createAnimatedComponent(fn(5939).Button);
 let closure_13 = { duration: 200 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { roundedCard: null, streamPreviewImage: null, ownStreamTextContainer: null, ownStreamText: null };
 let size = { position: "absolute", alignItems: "center", justifyContent: "center", width: "100%", height: "100%", backgroundColor: nativeDefault.colors.VOICE_VIDEO_VIDEO_TILE_BACKGROUND };
 obj.roundedCard = size;
@@ -124,7 +124,7 @@ export function VoicePanelStreamPreview(stream) {
       if (!tmp4Result.isLoading) {
         tmp22 = null;
         if (!stateFromStores) {
-          const obj5 = { style: closure_5.absoluteFill, children: closure_9(tmp12(14958).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
+          const obj5 = { style: closure_5.absoluteFill, children: closure_9(tmp12(14960).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
           tmp22 = closure_9(closure_6, obj5);
         }
       }
@@ -142,7 +142,7 @@ export function VoicePanelStreamPreview(stream) {
       obj7.source = obj8;
       obj7.style = closure_5.absoluteFill;
       obj7.onError = callback;
-      obj6.children = closure_9(tmp2(6119), obj7);
+      obj6.children = closure_9(tmp2(6121), obj7);
       tmp26 = closure_9(tmp2(1662).View, obj6);
     } else {
       tmp26 = null;
@@ -156,7 +156,7 @@ export function VoicePanelStreamPreview(stream) {
     const obj12 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: null };
     const intl2 = tmp12(1114).intl;
     obj12.children = intl2.string(tmp12(1114).t["ro/HN8"]);
-    obj11.children = closure_9(tmp12(5923).Text, obj12);
+    obj11.children = closure_9(tmp12(5925).Text, obj12);
     let tmp29Result = closure_9(closure_6, obj11);
   } else {
     const obj13 = { layout, disabled, text: null, size: "sm", variant: "primary-overlay", onPress: null };

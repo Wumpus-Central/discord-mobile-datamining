@@ -1,6 +1,6 @@
-// === Module 20341: useNativeThemeUpdater ===
+// === Module 20344: useNativeThemeUpdater ===
 
-// Module 20341 (useNativeThemeUpdater)
+// Module 20344 (useNativeThemeUpdater)
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -11,18 +11,18 @@ const result = size.fileFinishedImporting("modules/themes/native/useNativeThemeU
 export default function useNativeThemeUpdater() {
   closure_0 = noop.useRef(ThemeStore.theme);
   const layoutEffect = noop.useLayoutEffect(() => {
-    closure_0(20342).updateVisualRefresh(true);
+    closure_0(20345).updateVisualRefresh(true);
   }, []);
   const layoutEffect1 = noop.useLayoutEffect(() => {
     function handleThemeUpdate() {
       const theme = ThemeStore.theme;
       if (theme !== handleThemeUpdate.current) {
         handleThemeUpdate.current = theme;
-        handleThemeUpdate(20343).updateTheme(theme);
-        const obj = handleThemeUpdate(20343);
+        handleThemeUpdate(20346).updateTheme(theme);
+        const obj = handleThemeUpdate(20346);
       }
     }
-    handleThemeUpdate(20343).updateTheme(ThemeStore.theme);
+    handleThemeUpdate(20346).updateTheme(ThemeStore.theme);
     ThemeStore.addChangeListener(handleThemeUpdate);
     return () => {
       ThemeStore.removeChangeListener(handleThemeUpdate);

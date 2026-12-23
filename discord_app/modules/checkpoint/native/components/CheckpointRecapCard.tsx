@@ -1,14 +1,14 @@
-// === Module 13398: CheckpointRecapCard ===
+// === Module 13400: CheckpointRecapCard ===
 
-// Module 13398 (CheckpointRecapCard)
+// Module 13400 (CheckpointRecapCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6703 */;
-import CheckpointCardFrameDefault from "CheckpointCardFrame" /* 13117 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 13122 */;
-import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 13124 */;
-import CheckpointShareCardYearDefault from "CheckpointShareCardYear" /* 13125 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 13156 */;
+import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6705 */;
+import CheckpointCardFrameDefault from "CheckpointCardFrame" /* 13119 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 13124 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 13126 */;
+import CheckpointShareCardYearDefault from "CheckpointShareCardYear" /* 13127 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 13158 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -37,8 +37,8 @@ export default function CheckpointRecapCard(character) {
     bound = Math.min(Math.max(maxHeight / 268, 0.75), maxScale);
   }
   const tmp4 = useCheckpointCompositeRevealStyleDefault(tmp3);
-  const characterCardColorPalette = character(6361).getCharacterCardColorPalette(character);
-  const obj2 = character(6361);
+  const characterCardColorPalette = character(6363).getCharacterCardColorPalette(character);
+  const obj2 = character(6363);
   items = [character];
   const memo = noop.useMemo(() => {
     let checkpointCharacterAccessibilityLabel = null;
@@ -49,11 +49,11 @@ export default function CheckpointRecapCard(character) {
   }, items);
   const obj4 = { style: tmp4, children: null };
   const obj5 = { images: tmp3, cardColorPalette: characterCardColorPalette, canvasWidth: 200, canvasHeight: 268, scale: bound, clydeSize: 28, characterLayout: rect, children: null };
-  const obj3 = character(6361);
+  const obj3 = character(6363);
   const obj6 = { path: null, x: null, color: null };
   const tmpResult = CheckpointCardFrameDefault;
-  obj6.path = character(13125).YEAR_PATH;
-  obj6.x = 200 - character(13125).YEAR_WIDTH;
+  obj6.path = character(13127).YEAR_PATH;
+  obj6.x = 200 - character(13127).YEAR_WIDTH;
   obj6.color = obj3.getCardColors(characterCardColorPalette).primaryBackgroundColor;
   obj5.children = jsx(CheckpointShareCardYearDefault, { path: null, x: null, color: null });
   obj4.children = <tmpResult images={tmp3} cardColorPalette={characterCardColorPalette} canvasWidth={200} canvasHeight={268} scale={bound} clydeSize={28} characterLayout={rect}>{null}</tmpResult>;

@@ -1,6 +1,6 @@
-// === Module 5800: VirtualBackgroundsIosExperiment ===
+// === Module 5802: VirtualBackgroundsIosExperiment ===
 
-// Module 5800 (VirtualBackgroundsIosExperiment)
+// Module 5802 (VirtualBackgroundsIosExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// === Module 19965: SearchMediaImage ===
+// === Module 19967: SearchMediaImage ===
 
-// Module 19965 (SearchMediaImage)
-import ImageWarningIcon from "ImageWarningIcon" /* 6969 */;
-import ObscureMediaModels from "ObscureMediaModels" /* 8847 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9107 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9646 */;
-import AttachmentPreview from "AttachmentPreview" /* 11469 */;
-import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11944 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12940 */;
+// Module 19967 (SearchMediaImage)
+import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
+import ObscureMediaModels from "ObscureMediaModels" /* 8849 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9648 */;
+import AttachmentPreview from "AttachmentPreview" /* 11471 */;
+import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11946 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12942 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SearchMessageStore from "SearchMessageStore" /* 8477 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SearchMessageStore from "SearchMessageStore" /* 8479 */;
 
 require = fn;
 function SearchMediaObscurityIcon(obscureReason) {
@@ -68,7 +68,7 @@ get_ActivityIndicator = fn(17);
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ container: { justifyContent: "center", alignItems: "center" }, sound: { justifyContent: "center", alignItems: "center" } });
 let closure_15 = noop.memo(function SearchMediaImage(containerWidth) {
   ({ channelId: require, mediaUrl, mediaHeight, mediaWidth, containerStyle, renderFallback, obscureReason, containerHeight } = containerWidth);
@@ -160,23 +160,23 @@ export function SearchAttachmentMediaImage(attachment) {
   const channelId = attachment.channelId;
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
-  const enabledHarmTypesBitmaskForChannelAndAuthorId = attachment(11436).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, attachment.authorId);
-  const obj = attachment(11436);
+  const enabledHarmTypesBitmaskForChannelAndAuthorId = attachment(11438).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, attachment.authorId);
+  const obj = attachment(11438);
   let num = attachment.flags;
   if (num == null) {
     num = 0;
   }
   let hasFlagResult = attachment(1410).hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
   if (!hasFlagResult) {
-    hasFlagResult = tmp2(6094).isChannelSpoilerGated(ChannelStore.getChannel(channelId));
-    const tmp2Result = tmp2(6094);
+    hasFlagResult = tmp2(6096).isChannelSpoilerGated(ChannelStore.getChannel(channelId));
+    const tmp2Result = tmp2(6096);
   }
   dependencyMap = hasFlagResult;
   items = [attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, hasFlagResult];
   const memo = noop.useMemo(() => MessageAttachmentUtils.getObscureReasonForAttachment(attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, c2), items);
   const obj2 = attachment(1410);
   const obj3 = {};
-  const attachmentUrl = attachment(9107).getAttachmentUrl(attachment);
+  const attachmentUrl = attachment(9109).getAttachmentUrl(attachment);
   const merged1 = Object.assign(merged);
   obj3.channelId = channelId;
   obj3.obscureReason = memo;
@@ -188,11 +188,11 @@ export function SearchEmbedMediaImage(embed) {
   embed = embed.embed;
   ({ sources: importDefault, messageId: dependencyMap, channelId } = embed);
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
-  closure_3 = embed(11436).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
-  const obj = embed(11436);
+  closure_3 = embed(11438).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
+  const obj = embed(11438);
   const tmp2 = embed;
-  closure_4 = embed(6094).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
-  const obj2 = embed(6094);
+  closure_4 = embed(6096).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
+  const obj2 = embed(6096);
   items = [SearchMessageStore];
   let video = embed.thumbnail;
   const stateFromStores = embed(504).useStateFromStores(items, () => {
@@ -224,9 +224,9 @@ export function SearchEmbedMediaImage(embed) {
   let embedUrl = null;
   if (null != video) {
     ({ proxyURL: obj5.proxyURL, url: obj5.url } = video);
-    embedUrl = tmp2(9107).getEmbedUrl({ proxyURL: null, url: null });
+    embedUrl = tmp2(9109).getEmbedUrl({ proxyURL: null, url: null });
     const obj4 = { proxyURL: null, url: null };
-    let tmp2Result = tmp2(9107);
+    let tmp2Result = tmp2(9109);
   }
   let height;
   if (video != null) {

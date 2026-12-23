@@ -1,29 +1,29 @@
-// === Module 19930: SearchTabsLayout ===
+// === Module 19932: SearchTabsLayout ===
 
-// Module 19930 (SearchTabsLayout)
+// Module 19932 (SearchTabsLayout)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12383 */;
-import SearchUtils from "SearchUtils" /* 12391 */;
-import TrackingDefault from "Tracking" /* 12405 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12406 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12413 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12427 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12428 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19932 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12385 */;
+import SearchUtils from "SearchUtils" /* 12393 */;
+import TrackingDefault from "Tracking" /* 12407 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12408 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12415 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12429 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12430 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19934 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8477 */;
-import SearchQueryStore from "SearchQueryStore" /* 12398 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12415 */;
+import SearchMessageStore from "SearchMessageStore" /* 8479 */;
+import SearchQueryStore from "SearchQueryStore" /* 12400 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12417 */;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9302);
+const SearchConstants = fn(9304);
 ({ MESSAGE_SEARCH_RESULT_TABS_SET: closure_8, SEARCH_MESSAGE_TAB_SENTINEL: closure_9, SearchTabs: closure_10 } = SearchConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_15 = createStyles.createStyles({ controls: { flex: 0, minHeight: 32 }, pages: { flex: 1 } });
 const apply = fn(12);
 let closure_16 = apply.debounce((searchContext) => TrackingDefault.trackSearchTabSelected({ searchContext }), 500);
@@ -272,12 +272,12 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(20039).useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj3 = searchContext(20039);
-  const autoSearchMembersTab = searchContext(20040).useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj4 = searchContext(20040);
-  const autoSearchPeopleTab = searchContext(20041).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(20041);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(20042).useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
+  const autoSearchGuildChannelTab = searchContext(20041).useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
+  const obj3 = searchContext(20041);
+  const autoSearchMembersTab = searchContext(20042).useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
+  const obj4 = searchContext(20042);
+  const autoSearchPeopleTab = searchContext(20043).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(20043);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(20044).useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
   return closure_12(closure_20, { searchContext, contextualProperties, visibleTabs, visibleTabCounts, width: width.width });
 };

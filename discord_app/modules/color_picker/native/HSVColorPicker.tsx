@@ -1,16 +1,16 @@
-// === Module 12975: HSVColorPicker ===
+// === Module 12977: HSVColorPicker ===
 
-// Module 12975 (HSVColorPicker)
+// Module 12977 (HSVColorPicker)
 import _mod1662 from "module_1662" /* 1662 */;
-import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 12976 */;
-import HuePickerDefault from "HuePicker" /* 12977 */;
+import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 12978 */;
+import HuePickerDefault from "HuePicker" /* 12979 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles({ hsvColorPicker: { alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/color_picker/native/HSVColorPicker.tsx");

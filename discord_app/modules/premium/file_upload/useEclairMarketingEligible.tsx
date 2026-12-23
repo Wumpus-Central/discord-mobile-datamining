@@ -1,9 +1,9 @@
-// === Module 20337: useEclairMarketingEligible ===
+// === Module 20340: useEclairMarketingEligible ===
 
-// Module 20337 (useEclairMarketingEligible)
+// Module 20340 (useEclairMarketingEligible)
 import initialize from "initialize" /* 504 */;
-import EclairExperiment2 from "EclairExperiment" /* 10190 */;
-import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20308 */;
+import EclairExperiment2 from "EclairExperiment" /* 10192 */;
+import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20311 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

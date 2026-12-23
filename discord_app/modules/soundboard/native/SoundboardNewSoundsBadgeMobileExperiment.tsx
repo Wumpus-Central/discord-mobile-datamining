@@ -1,7 +1,7 @@
-// === Module 19268: SoundboardNewSoundsBadgeMobileExperiment ===
+// === Module 19270: SoundboardNewSoundsBadgeMobileExperiment ===
 
-// Module 19268 (SoundboardNewSoundsBadgeMobileExperiment)
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 19270 (SoundboardNewSoundsBadgeMobileExperiment)
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;
 

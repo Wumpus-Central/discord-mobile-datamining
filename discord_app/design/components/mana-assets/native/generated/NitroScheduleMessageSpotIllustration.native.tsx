@@ -1,10 +1,10 @@
-// === Module 10277: NitroScheduleMessageSpotIllustration ===
+// === Module 10279: NitroScheduleMessageSpotIllustration ===
 
-// Module 10277 (NitroScheduleMessageSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7120 */;
-import _modDef10278 from "module_10278" /* 10278 */;
-import _modDef10279 from "module_10279" /* 10279 */;
+// Module 10279 (NitroScheduleMessageSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7122 */;
 import _modDef10280 from "module_10280" /* 10280 */;
+import _modDef10281 from "module_10281" /* 10281 */;
+import _modDef10282 from "module_10282" /* 10282 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class NitroScheduleMessageSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10278 }, 3: null };
-let obj2 = { uri: _modDef10278 };
-obj[2] = { uri: _modDef10279 };
-const obj3 = { uri: _modDef10279 };
-obj[3] = { uri: _modDef10280 };
+let obj = { 1: null, 2: { uri: _modDef10280 }, 3: null };
+let obj2 = { uri: _modDef10280 };
+obj[2] = { uri: _modDef10281 };
+const obj3 = { uri: _modDef10281 };
+obj[3] = { uri: _modDef10282 };
 NitroScheduleMessageSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroScheduleMessageSpotIllustration.native.tsx");

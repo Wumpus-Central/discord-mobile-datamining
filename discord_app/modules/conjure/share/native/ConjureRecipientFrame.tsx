@@ -1,21 +1,21 @@
-// === Module 12832: ConjureRecipientFrame ===
+// === Module 12834: ConjureRecipientFrame ===
 
-// Module 12832 (ConjureRecipientFrame)
+// Module 12834 (ConjureRecipientFrame)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12821 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12833 */;
-import useConjureDemoProgressDefault from "useConjureDemoProgress" /* 12834 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12835 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 12845 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12847 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12823 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12835 */;
+import useConjureDemoProgressDefault from "useConjureDemoProgress" /* 12836 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12837 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 12847 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12849 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 const require = globalThis.__r;
 
@@ -51,11 +51,11 @@ function RevealVeil() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const FrameLayoutModes = fn(5578).FrameLayoutModes;
+const FrameLayoutModes = fn(5580).FrameLayoutModes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { noticeBar: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, marginHorizontal: -nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_6, borderBottomWidth: 1 }, previewNoticeBar: null, liveNoticeBar: null, noticeMeta: null, noticeText: null, stage: null, spinner: null, revealVeil: null, notice: null, loadingCard: null, progressTrack: null, progressFill: null, hint: null, rows: null, row: null, name: null };
 let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, marginHorizontal: -nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_6, borderBottomWidth: 1 };
 obj2.previewNoticeBar = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO };
@@ -104,9 +104,9 @@ export default function ConjureRecipientFrame(onClose) {
   const tmp10 = useConjureSharedProjectFrameDefault(shared.project, shared.application, obj2);
   importDefault = tmp10;
   const obj = onClose(504);
-  const sharedFrameDestinationLabel = onClose(12821).useSharedFrameDestinationLabel(shared.project, shared.application, obj2);
+  const sharedFrameDestinationLabel = onClose(12823).useSharedFrameDestinationLabel(shared.project, shared.application, obj2);
   let id = null;
-  const obj3 = onClose(12821);
+  const obj3 = onClose(12823);
   if (!demo) {
     id = null;
     if ("ready" === state) {
@@ -119,30 +119,30 @@ export default function ConjureRecipientFrame(onClose) {
   items1[1] = demo ? tmp4.previewNoticeBar : tmp4.liveNoticeBar;
   const obj5 = { style: tmp4.noticeMeta, children: null };
   colors = tmp2(575).colors;
-  const items2 = [closure_7(onClose(6136).CircleInformationIcon, { size: "xs", color: demo ? colors.ICON_FEEDBACK_INFO : colors.ICON_FEEDBACK_POSITIVE }), , ];
+  const items2 = [closure_7(onClose(6138).CircleInformationIcon, { size: "xs", color: demo ? colors.ICON_FEEDBACK_INFO : colors.ICON_FEEDBACK_POSITIVE }), , ];
   let str2 = "text-feedback-positive";
   if (demo) {
     str2 = "text-feedback-info";
   }
   const obj7 = { variant: "body-xs/semibold", color: str2, children: null };
   const intl = tmp8(1114).intl;
-  const tmp2Result = _modDef4497;
+  const tmp2Result = _modDef4499;
   obj7.children = intl.string(demo ? tmp2Result["SPpJ9/"] : tmp2Result.JIiqbR);
-  items2[1] = closure_7(onClose(5923).Text, obj7);
+  items2[1] = closure_7(onClose(5925).Text, obj7);
   const obj8 = { variant: "body-xs/normal", color: "text-default", style: tmp4.noticeText, lineClamp: 1, children: null };
   const intl2 = tmp8(1114).intl;
-  const tmp2Result5 = _modDef4497;
+  const tmp2Result5 = _modDef4499;
   obj8.children = intl2.string(demo ? tmp2Result5.LNvYZ9 : tmp2Result5.JY8K8F);
-  items2[2] = closure_7(onClose(5923).Text, obj8);
+  items2[2] = closure_7(onClose(5925).Text, obj8);
   obj5.children = items2;
   const items3 = [closure_8(closure_4, obj5), ];
   if (demo) {
     if ("ready" === state) {
-      const obj9 = { variant: "tertiary", size: "sm", icon: closure_7(tmp8(12837).RefreshIcon, { size: "xs" }), accessibilityLabel: null, onPress: null };
+      const obj9 = { variant: "tertiary", size: "sm", icon: closure_7(tmp8(12839).RefreshIcon, { size: "xs" }), accessibilityLabel: null, onPress: null };
       const intl4 = tmp8(1114).intl;
-      obj9.accessibilityLabel = intl4.string(tmp2(4497)["jq/Gas"]);
+      obj9.accessibilityLabel = intl4.string(tmp2(4499)["jq/Gas"]);
       obj9.onPress = reset;
-      let tmp17Result = closure_7(tmp8(8271).IconButton, obj9);
+      let tmp17Result = closure_7(tmp8(8273).IconButton, obj9);
     }
     items3[1] = tmp17Result;
     obj4.children = items3;
@@ -153,10 +153,10 @@ export default function ConjureRecipientFrame(onClose) {
     items5[1] = obj11;
     obj10.style = items5;
     if ("ready" === state) {
-      const obj12 = { frameId, level: tmp8(12843).FrameStackLevel.AboveAppContent, presentation: null };
+      const obj12 = { frameId, level: tmp8(12845).FrameStackLevel.AboveAppContent, presentation: null };
       const obj13 = { layoutMode: FrameLayoutModes.FOCUSED };
       obj12.presentation = obj13;
-      const items6 = [closure_7(tmp2(12839), obj12), ];
+      const items6 = [closure_7(tmp2(12841), obj12), ];
       let tmp17Result3 = null;
       if (!stateFromStores) {
         const _HermesInternal2 = HermesInternal;
@@ -166,18 +166,18 @@ export default function ConjureRecipientFrame(onClose) {
       items6[1] = tmp17Result3;
       obj14.children = items6;
       let tmp17Result4 = closure_8(closure_9, obj14);
-      const tmp2Result6 = tmp2(12839);
+      const tmp2Result6 = tmp2(12841);
     } else if ("loading" === state) {
-      const obj15 = { style: tmp4.spinner, children: closure_7(tmp8(6865).ActivityIndicator, {}) };
+      const obj15 = { style: tmp4.spinner, children: closure_7(tmp8(6867).ActivityIndicator, {}) };
       tmp17Result4 = closure_7(closure_4, obj15);
     } else {
       const obj16 = { spacing: tmp2(575).space.PX_12, align: "center", style: null, children: null };
       if (tmp6) {
         obj16.style = tmp4.loadingCard;
         const obj17 = { application: shared.application, size: PX_48, radius: tmp2(575).radii.sm };
-        const items7 = [closure_7(tmp2(12242), obj17), , , ];
+        const items7 = [closure_7(tmp2(12244), obj17), , , ];
         const obj18 = { variant: "body-md/medium", color: "text-strong", accessibilityLiveRegion: "polite", children: tmp7.label };
-        items7[1] = closure_7(tmp8(5923).Text, obj18);
+        items7[1] = closure_7(tmp8(5925).Text, obj18);
         const obj19 = { style: tmp4.progressTrack, accessible: true, accessibilityRole: "progressbar", accessibilityLabel: tmp7.label, accessibilityValue: null, children: null };
         const range = { min: 0, max: 100, now: tmp7.progress };
         obj19.accessibilityValue = range;
@@ -194,28 +194,28 @@ export default function ConjureRecipientFrame(onClose) {
         if (tmp7.showSlowHint) {
           const obj22 = { variant: "body-xs/normal", color: "text-muted", style: tmp4.hint, children: null };
           const intl7 = tmp8(1114).intl;
-          obj22.children = intl7.string(tmp2(4497).N6PmyL);
-          tmp17Result5 = closure_7(tmp8(5923).Text, obj22);
+          obj22.children = intl7.string(tmp2(4499).N6PmyL);
+          tmp17Result5 = closure_7(tmp8(5925).Text, obj22);
         }
         items7[3] = tmp17Result5;
         obj16.children = items7;
         let tmp23 = obj16;
-        const tmp2Result7 = tmp2(12242);
+        const tmp2Result7 = tmp2(12244);
       } else {
         obj16.style = tmp4.notice;
         const intl5 = tmp8(1114).intl;
-        const tmp2Result8 = tmp2(4497);
+        const tmp2Result8 = tmp2(4499);
         const obj23 = { variant: "body-md/normal", color: "text-default", accessibilityRole: "alert", children: intl5.string(demo ? tmp2Result8.X0c9Bw : tmp2Result8.yP8QfR) };
-        const items9 = [closure_7(tmp8(5923).Text, obj23), ];
+        const items9 = [closure_7(tmp8(5925).Text, obj23), ];
         const obj24 = { variant: "secondary", size: "sm", text: null, onPress: null };
         const intl6 = tmp8(1114).intl;
         obj24.text = intl6.string(tmp8(1114).t["5911Lb"]);
         obj24.onPress = retry;
-        items9[1] = closure_7(tmp8(5937).Button, obj24);
+        items9[1] = closure_7(tmp8(5939).Button, obj24);
         obj16.children = items9;
         tmp23 = obj16;
       }
-      tmp17Result4 = closure_8(tmp8(5922).Stack, tmp23);
+      tmp17Result4 = closure_8(tmp8(5924).Stack, tmp23);
     }
     const obj25 = { children: null };
     obj10.children = tmp17Result4;
@@ -243,7 +243,7 @@ export default function ConjureRecipientFrame(onClose) {
               closure_1();
             }
       };
-      tmp17Result = closure_7(tmp8(5937).Button, obj26);
+      tmp17Result = closure_7(tmp8(5939).Button, obj26);
     }
   }
   const obj6 = { size: "xs", color: demo ? colors.ICON_FEEDBACK_INFO : colors.ICON_FEEDBACK_POSITIVE };
@@ -258,7 +258,7 @@ export function ConjureShareIncludes(shared) {
     let obj = { spacing: nativeDefault.space.PX_8, children: null };
     const obj2 = { variant: "body-sm/medium", color: "text-subtle", children: null };
     const intl = require("util").intl;
-    obj2.children = intl.string(_modDef4497.BqNMms);
+    obj2.children = intl.string(_modDef4499.BqNMms);
     items = [closure_7(require("Text/Text").Text, obj2), ];
     const obj3 = {
       style: tmp.rows,

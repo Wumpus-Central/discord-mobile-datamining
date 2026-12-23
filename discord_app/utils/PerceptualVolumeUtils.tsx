@@ -1,7 +1,7 @@
-// === Module 5760: PerceptualVolumeUtils ===
+// === Module 5762: PerceptualVolumeUtils ===
 
-// Module 5760 (PerceptualVolumeUtils)
-import perceptual_volume_PerceptualVolumeUtils from "perceptual_volume/PerceptualVolumeUtils" /* 5761 */;
+// Module 5762 (PerceptualVolumeUtils)
+import perceptual_volume_PerceptualVolumeUtils from "perceptual_volume/PerceptualVolumeUtils" /* 5763 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/PerceptualVolumeUtils.tsx");

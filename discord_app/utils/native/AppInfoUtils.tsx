@@ -1,6 +1,6 @@
-// === Module 20683: AppInfoUtils ===
+// === Module 20686: AppInfoUtils ===
 
-// Module 20683 (AppInfoUtils)
+// Module 20686 (AppInfoUtils)
 import ClientInfoUtils from "ClientInfoUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

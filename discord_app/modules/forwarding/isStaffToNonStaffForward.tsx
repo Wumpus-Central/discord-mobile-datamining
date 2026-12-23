@@ -1,8 +1,8 @@
-// === Module 9239: isStaffToNonStaffForward ===
+// === Module 9241: isStaffToNonStaffForward ===
 
-// Module 9239 (isStaffToNonStaffForward)
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
+// Module 9241 (isStaffToNonStaffForward)
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const GuildFeatures = fn(1071).GuildFeatures;

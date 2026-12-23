@@ -1,9 +1,9 @@
-// === Module 11905: IdIcon ===
+// === Module 11907: IdIcon ===
 
-// Module 11905 (IdIcon)
+// Module 11907 (IdIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6118 */;
-import _mod11906 from "module_11906" /* 11906 */;
+import BaseIconImage from "BaseIconImage" /* 6120 */;
+import _mod11908 from "module_11908" /* 11908 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function IdIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11906, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11908, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

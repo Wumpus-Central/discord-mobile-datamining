@@ -1,6 +1,6 @@
-// === Module 6847: CopyRefreshV2Locale ===
+// === Module 6849: CopyRefreshV2Locale ===
 
-// Module 6847 (CopyRefreshV2Locale)
+// Module 6849 (CopyRefreshV2Locale)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/copy_experiments/copy_refresh_v2/CopyRefreshV2Locale.tsx");

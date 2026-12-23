@@ -1,6 +1,6 @@
-// === Module 6643: ? ===
+// === Module 6645: ? ===
 
-// Module 6643
+// Module 6645
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/hat/crown.png.js");

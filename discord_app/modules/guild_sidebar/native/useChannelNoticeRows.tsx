@@ -1,21 +1,21 @@
-// === Module 19003: useChannelNoticeRows ===
+// === Module 19005: useChannelNoticeRows ===
 
-// Module 19003 (useChannelNoticeRows)
-import dismissible_content from "dismissible_content" /* 5232 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7928 */;
+// Module 19005 (useChannelNoticeRows)
+import dismissible_content from "dismissible_content" /* 5234 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildProgressStore from "GuildProgressStore" /* 13910 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildProgressStore from "GuildProgressStore" /* 13912 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_9 = fn(9994).ChannelListChannelNoticeRow;
+let closure_9 = fn(9996).ChannelListChannelNoticeRow;
 const MFALevels = fn(1071).MFALevels;
-const DismissibleContentConstants = fn(5243);
+const DismissibleContentConstants = fn(5245);
 ({ ContentDismissActionType: closure_11, DismissibleContentGroupName: closure_12 } = DismissibleContentConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/native/useChannelNoticeRows.tsx");

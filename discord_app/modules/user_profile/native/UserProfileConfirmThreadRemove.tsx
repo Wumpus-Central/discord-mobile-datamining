@@ -1,9 +1,9 @@
-// === Module 14068: UserProfileConfirmThreadRemove ===
+// === Module 14070: UserProfileConfirmThreadRemove ===
 
-// Module 14068 (UserProfileConfirmThreadRemove)
+// Module 14070 (UserProfileConfirmThreadRemove)
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5596 */;
-import AlertModal from "AlertModal" /* 5849 */;
+import UserUtilsDefault from "UserUtils" /* 5598 */;
+import AlertModal from "AlertModal" /* 5851 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

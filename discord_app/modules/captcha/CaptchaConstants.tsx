@@ -1,6 +1,6 @@
-// === Module 6165: CaptchaConstants ===
+// === Module 6167: CaptchaConstants ===
 
-// Module 6165 (CaptchaConstants)
+// Module 6167 (CaptchaConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/captcha/CaptchaConstants.tsx");

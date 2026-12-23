@@ -1,7 +1,7 @@
-// === Module 20095: getPendingRelationshipIds ===
+// === Module 20097: getPendingRelationshipIds ===
 
-// Module 20095 (getPendingRelationshipIds)
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+// Module 20097 (getPendingRelationshipIds)
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 function filterFromPending(arg0) {
   return RelationshipStore.isSpam(arg0) || RelationshipStore.isIgnored(arg0);

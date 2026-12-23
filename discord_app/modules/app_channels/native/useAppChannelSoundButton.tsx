@@ -1,15 +1,15 @@
-// === Module 15110: useAppChannelSoundButton ===
+// === Module 15112: useAppChannelSoundButton ===
 
-// Module 15110 (useAppChannelSoundButton)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import useFrameBySurfaceDefault from "useFrameBySurface" /* 15111 */;
+// Module 15112 (useAppChannelSoundButton)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 15113 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import FramesStore from "FramesStore" /* 5579 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isLaunched = fn(5578).isLaunched;
+const isLaunched = fn(5580).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/native/useAppChannelSoundButton.tsx");
 
@@ -34,11 +34,11 @@ export default function useAppChannelSoundButton(application_id, arg1) {
     tmp9 = null;
     if (tmp7Result.showsFrameSoundToggle(tmp3Result)) {
       const obj2 = { iconSize: "md" };
-      const merged = Object.assign(tmp7(14271).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores));
+      const merged = Object.assign(tmp7(14273).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores));
       tmp9 = obj2;
-      const tmp7Result2 = tmp7(14271);
+      const tmp7Result2 = tmp7(14273);
     }
-    tmp7Result = tmp7(15112);
+    tmp7Result = tmp7(15114);
   }
   return tmp9;
 };

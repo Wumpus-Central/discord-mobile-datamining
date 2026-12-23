@@ -1,6 +1,6 @@
-// === Module 6891: combineMarkupRules ===
+// === Module 6893: combineMarkupRules ===
 
-// Module 6891 (combineMarkupRules)
+// Module 6893 (combineMarkupRules)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/combineMarkupRules.tsx");

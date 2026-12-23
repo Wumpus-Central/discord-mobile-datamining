@@ -1,10 +1,10 @@
-// === Module 8411: ManualReviewPendingAlertModal ===
+// === Module 8413: ManualReviewPendingAlertModal ===
 
-// Module 8411 (ManualReviewPendingAlertModal)
+// Module 8413 (ManualReviewPendingAlertModal)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import _modDef3813 from "module_3813" /* 3813 */;
-import AlertModal from "AlertModal" /* 5849 */;
+import _modDef3815 from "module_3815" /* 3815 */;
+import AlertModal from "AlertModal" /* 5851 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,9 +15,9 @@ const result = size.fileFinishedImporting("modules/age_assurance/native/ManualRe
 export default function ManualReviewPendingAlertModal() {
   const obj = { title: null, content: null, actions: null, trackingProps: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef3813.CNm4w6);
+  obj.title = intl.string(_modDef3815.CNm4w6);
   const intl2 = util.intl;
-  obj.content = intl2.string(_modDef3813["14Fje3"]);
+  obj.content = intl2.string(_modDef3815["14Fje3"]);
   const obj2 = { children: null };
   const obj3 = { text: null };
   const intl3 = util.intl;

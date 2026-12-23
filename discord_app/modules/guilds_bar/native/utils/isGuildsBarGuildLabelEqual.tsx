@@ -1,6 +1,6 @@
-// === Module 19093: isGuildsBarGuildLabelEqual ===
+// === Module 19095: isGuildsBarGuildLabelEqual ===
 
-// Module 19093 (isGuildsBarGuildLabelEqual)
+// Module 19095 (isGuildsBarGuildLabelEqual)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/utils/isGuildsBarGuildLabelEqual.tsx");

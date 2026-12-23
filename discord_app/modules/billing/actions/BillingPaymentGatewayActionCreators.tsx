@@ -1,13 +1,13 @@
-// === Module 6166: BillingPaymentGatewayActionCreators ===
+// === Module 6168: BillingPaymentGatewayActionCreators ===
 
-// Module 6166 (BillingPaymentGatewayActionCreators)
+// Module 6168 (BillingPaymentGatewayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6155 */;
-import _mod6167 from "module_6167" /* 6167 */;
-import StripeUtilsAll from "StripeUtils" /* 6169 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6157 */;
+import _mod6169 from "module_6169" /* 6169 */;
+import StripeUtilsAll from "StripeUtils" /* 6171 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -64,7 +64,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
             let error;
             if (null != closure_0) {
               if (null != element) {
-                element = element.getElement(_mod6167.CardNumberElement);
+                element = element.getElement(_mod6169.CardNumberElement);
                 if (null == element) {
                   throw BillingSharedActionCreators.failBillingConfirmation("payment_method_confirmation", "Unable to load card elements from Stripe");
                 } else {
@@ -642,7 +642,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                 if (closure_135_25.has(closure_134_3)) {
                   current = closure_134_4.current;
                   if (null != current) {
-                    const obj8 = { setupIntent: current, error: "isArray" };
+                    const obj8 = { setupIntent: current, error: "t" };
                     closure_134_10 = obj8;
                     error = closure_134_10.error;
                     if (!(function shouldRecreateSetupIntentForPaymentElement(code) {
@@ -669,7 +669,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                         }
                         const intl = closure_0(1114).intl;
                         const defaultErrorMessage = intl.string(closure_0(1114).t.khEaRI);
-                        return closure_0(6155).failBillingConfirmation("payment_method_confirmation", message, { captureException: true, defaultErrorMessage, selectedElementType, tags: { flow: "payment_elements" } });
+                        return closure_0(6157).failBillingConfirmation("payment_method_confirmation", message, { captureException: true, defaultErrorMessage, selectedElementType, tags: { flow: "payment_elements" } });
                       }).setupIntent;
                       closure_134_4.current = setupIntent;
                       payment_method = setupIntent.payment_method;

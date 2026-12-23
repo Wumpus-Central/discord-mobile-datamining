@@ -1,24 +1,24 @@
-// === Module 14189: GuildInvite ===
+// === Module 14191: GuildInvite ===
 
-// Module 14189 (GuildInvite)
+// Module 14191 (GuildInvite)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5916 */;
-import GroupIcon from "GroupIcon" /* 6977 */;
-import TableRow from "TableRow" /* 7020 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import _mod7790 from "module_7790" /* 7790 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10936 */;
-import InstantInviteRowDefault from "InstantInviteRow" /* 10984 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14149 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
+import GroupIcon from "GroupIcon" /* 6979 */;
+import TableRow from "TableRow" /* 7022 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import _mod7792 from "module_7792" /* 7792 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10923 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10938 */;
+import InstantInviteRowDefault from "InstantInviteRow" /* 10986 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14151 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10922 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10934 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10924 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10936 */;
 
 require = fn;
 function SeeMoreFooter(openInviteSheet) {
@@ -65,22 +65,22 @@ function GuildInviteSuggestionRows(openInviteSheet) {
     obj3.getItemType = function getItemType(type) {
       return type.type;
     };
-    obj2.children = closure_17(_mod7790.FlashList, obj3);
+    obj2.children = closure_17(_mod7792.FlashList, obj3);
     tmp6Result2 = closure_17(closure_5, obj2);
   }
   return tmp6Result2;
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(10985).useInstantInviteSendStates;
-const CreateGuildModalStates = fn(7515).CreateGuildModalStates;
+let closure_6 = fn(10987).useInstantInviteSendStates;
+const CreateGuildModalStates = fn(7517).CreateGuildModalStates;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14, Permissions: closure_15, SearchTypes: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5396);
-let obj2 = { container: { marginTop: fn(7106).NAV_BAR_HEIGHT, flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center" }, header: { marginBottom: 8 }, description: { lineHeight: 18, marginBottom: 8, paddingHorizontal: 16, textAlign: "center" }, headerIllustration: { alignItems: "center", marginTop: 8, marginBottom: -32 }, linkContainer: { paddingHorizontal: 16, width: "100%", zIndex: 1 }, linkButton: null, linkButtonIcon: null, inviteDetail: null, shareButton: null, suggestionsContainer: null, friendIcon: null, suggestionRowsContainer: null, separator: null };
-let obj3 = { marginTop: fn(7106).NAV_BAR_HEIGHT, flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center" };
+const createStyles = fn(5398);
+let obj2 = { container: { marginTop: fn(7108).NAV_BAR_HEIGHT, flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center" }, header: { marginBottom: 8 }, description: { lineHeight: 18, marginBottom: 8, paddingHorizontal: 16, textAlign: "center" }, headerIllustration: { alignItems: "center", marginTop: 8, marginBottom: -32 }, linkContainer: { paddingHorizontal: 16, width: "100%", zIndex: 1 }, linkButton: null, linkButtonIcon: null, inviteDetail: null, shareButton: null, suggestionsContainer: null, friendIcon: null, suggestionRowsContainer: null, separator: null };
+let obj3 = { marginTop: fn(7108).NAV_BAR_HEIGHT, flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center" };
 obj2.linkButton = { marginTop: 16, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs, padding: 12, justifyContent: "space-between" };
 let obj4 = { marginTop: 16, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs, padding: 12, justifyContent: "space-between" };
 obj2.linkButtonIcon = { flexShrink: 0, marginLeft: 8, tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };

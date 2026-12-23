@@ -1,6 +1,6 @@
-// === Module 6220: DiscountRecord ===
+// === Module 6222: DiscountRecord ===
 
-// Module 6220 (DiscountRecord)
+// Module 6222 (DiscountRecord)
 import Record from "Record" /* 1412 */;
 
 const PremiumConstants = fn(1394);

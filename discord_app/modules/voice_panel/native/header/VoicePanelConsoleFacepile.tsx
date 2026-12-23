@@ -1,13 +1,13 @@
-// === Module 20486: VoicePanelConsoleFacepile ===
+// === Module 20489: VoicePanelConsoleFacepile ===
 
-// Module 20486 (VoicePanelConsoleFacepile)
+// Module 20489 (VoicePanelConsoleFacepile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14896 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 15071 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14898 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 15073 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ function getConsoleInfo(type) {
 }
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { consoleIconContainer: { borderRadius: nativeDefault.radii.round, padding: 8, margin: -3, borderWidth: 3, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, consoleIcon: null };
 const obj3 = { borderRadius: nativeDefault.radii.round, padding: 8, margin: -3, borderWidth: 3, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.consoleIcon = { tintColor: nativeDefault.colors.WHITE };

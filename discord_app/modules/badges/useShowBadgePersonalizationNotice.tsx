@@ -1,9 +1,9 @@
-// === Module 14397: useShowBadgePersonalizationNotice ===
+// === Module 14399: useShowBadgePersonalizationNotice ===
 
-// Module 14397 (useShowBadgePersonalizationNotice)
+// Module 14399 (useShowBadgePersonalizationNotice)
 import initialize from "initialize" /* 504 */;
-import BadgeUtils from "BadgeUtils" /* 14390 */;
-import ConsentStore from "ConsentStore" /* 6074 */;
+import BadgeUtils from "BadgeUtils" /* 14392 */;
+import ConsentStore from "ConsentStore" /* 6076 */;
 
 require = fn;
 const Consents = fn(1071).Consents;

@@ -1,19 +1,19 @@
-// === Module 13004: ConjureRemovedItems ===
+// === Module 13006: ConjureRemovedItems ===
 
-// Module 13004 (ConjureRemovedItems)
+// Module 13006 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5430 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FolderIcon from "FolderIcon" /* 6962 */;
-import AppsIcon from "AppsIcon" /* 6994 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7019 */;
-import FormCheckbox from "FormCheckbox" /* 7039 */;
-import TableRowGroup from "TableRowGroup" /* 7111 */;
-import BotTagDefault from "BotTag" /* 9492 */;
-import RobotIcon from "RobotIcon" /* 12601 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FolderIcon from "FolderIcon" /* 6964 */;
+import AppsIcon from "AppsIcon" /* 6996 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
+import FormCheckbox from "FormCheckbox" /* 7041 */;
+import TableRowGroup from "TableRowGroup" /* 7113 */;
+import BotTagDefault from "BotTag" /* 9494 */;
+import RobotIcon from "RobotIcon" /* 12603 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -78,7 +78,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { box: { padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, boxDimmed: { opacity: 0.5 }, optionalLabel: { flex: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -92,7 +92,7 @@ export default function ConjureRemovedItems(items) {
   const obj = { spacing: 8, children: null };
   const obj2 = { variant: "body-md/semibold", color: "text-strong", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4497["+E2PqP"]);
+  obj2.children = intl.string(_modDef4499["+E2PqP"]);
   items = [timestampProducer(Text_Text.Text, obj2), ];
   items[1] = timestampProducer(ItemsBox, {
     items: items.items,
@@ -120,7 +120,7 @@ export function ConjureRemoveEverythingField(checked) {
   const obj2 = { hasIcons: false, children: null };
   const obj3 = { label: null, checked: null, onPress: null };
   const intl = util.intl;
-  obj3.label = intl.string(_modDef4497.gKA9tU);
+  obj3.label = intl.string(_modDef4499.gKA9tU);
   obj3.checked = checked;
   obj3.onPress = onChange;
   obj2.children = timestampProducer(TableCheckboxRow.TableCheckboxRow, obj3);

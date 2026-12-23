@@ -1,15 +1,15 @@
-// === Module 20278: MainViewTooltipActionSheetsV2 ===
+// === Module 20281: MainViewTooltipActionSheetsV2 ===
 
-// Module 20278 (MainViewTooltipActionSheetsV2)
+// Module 20281 (MainViewTooltipActionSheetsV2)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5236 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5239 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5238 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5241 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import "module_19";
-import ActionSheetStore from "ActionSheetStore" /* 5833 */;
+import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 require = fn;
@@ -66,19 +66,19 @@ function TrackedDismissibleActionSheet(actionSheetConfig) {
     }
   }, items);
   const merged1 = Object.assign(merged);
-  return jsx(actionSheetConfig(11902).DismissibleActionSheet, {});
+  return jsx(actionSheetConfig(11904).DismissibleActionSheet, {});
 }
 let noop = fn(19);
 ({ useEffect: closure_6, useMemo: metroImportDefault, useRef: closure_8 } = noop);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const constants = fn(5243).DismissibleContentGroupName;
+const constants = fn(5245).DismissibleContentGroupName;
 const jsx = fn(21).jsx;
 const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";
 let items = [
   {
-    id: fn(5232).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
+    id: fn(5234).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
     importer: function HexagonCampaignExpiredPromoSheetImporter() {
-      return asyncRequireImpl(20323, dependencyMap.paths);
+      return asyncRequireImpl(20326, dependencyMap.paths);
     }
   },
 ,
@@ -86,199 +86,199 @@ let items = [
 
 ];
 let obj = {
-  id: fn(5232).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
+  id: fn(5234).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
   importer: function HexagonCampaignExpiredPromoSheetImporter() {
-    return asyncRequireImpl(20323, dependencyMap.paths);
+    return asyncRequireImpl(20326, dependencyMap.paths);
   }
 };
 items[1] = {
-  id: fn(5232).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequireImpl(20281, dependencyMap.paths);
+    return asyncRequireImpl(20284, dependencyMap.paths);
   }
 };
 let obj2 = {
-  id: fn(5232).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequireImpl(20281, dependencyMap.paths);
+    return asyncRequireImpl(20284, dependencyMap.paths);
   }
 };
 items[2] = {
-  id: fn(5232).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequireImpl(20283, dependencyMap.paths);
+    return asyncRequireImpl(20286, dependencyMap.paths);
   }
 };
 let obj3 = {
-  id: fn(5232).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequireImpl(20283, dependencyMap.paths);
+    return asyncRequireImpl(20286, dependencyMap.paths);
   }
 };
 items[3] = {
-  id: fn(5232).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequireImpl(18325, dependencyMap.paths);
+    return asyncRequireImpl(18327, dependencyMap.paths);
   }
 };
 let items1 = [...items];
 let obj4 = {
-  id: fn(5232).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequireImpl(18325, dependencyMap.paths);
+    return asyncRequireImpl(18327, dependencyMap.paths);
   }
 };
 items1[tmp3] = {
-  id: fn(5232).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
+  id: fn(5234).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequireImpl(20331, dependencyMap.paths);
+    return asyncRequireImpl(20334, dependencyMap.paths);
   }
 };
 const sum = tmp3 + 1;
 let obj5 = {
-  id: fn(5232).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
+  id: fn(5234).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequireImpl(20331, dependencyMap.paths);
+    return asyncRequireImpl(20334, dependencyMap.paths);
   }
 };
-items1[sum] = { id: fn(5232).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
+items1[sum] = { id: fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
 const sum1 = sum + 1;
-let obj6 = { id: fn(5232).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
-items1[sum1] = { id: fn(5232).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
+let obj6 = { id: fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
+items1[sum1] = { id: fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
 const sum2 = sum1 + 1;
-let obj7 = { id: fn(5232).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
+let obj7 = { id: fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL, importer: PremiumMarketingMomentActionSheetImporter };
 items1[sum2] = {
-  id: fn(5232).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequireImpl(20310, dependencyMap.paths);
+    return asyncRequireImpl(20313, dependencyMap.paths);
   }
 };
 const sum3 = sum2 + 1;
 let obj8 = {
-  id: fn(5232).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
+  id: fn(5234).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequireImpl(20310, dependencyMap.paths);
+    return asyncRequireImpl(20313, dependencyMap.paths);
   }
 };
-items1[sum3] = { id: fn(5232).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET, importer: GiftingPromotionCoachmarkImporter };
+items1[sum3] = { id: fn(5234).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET, importer: GiftingPromotionCoachmarkImporter };
 const sum4 = sum3 + 1;
-let obj9 = { id: fn(5232).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET, importer: GiftingPromotionCoachmarkImporter };
-items1[sum4] = { id: fn(5232).DismissibleContent.GIFTING_PROMOTION_REMINDER, importer: GiftingPromotionCoachmarkImporter };
+let obj9 = { id: fn(5234).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET, importer: GiftingPromotionCoachmarkImporter };
+items1[sum4] = { id: fn(5234).DismissibleContent.GIFTING_PROMOTION_REMINDER, importer: GiftingPromotionCoachmarkImporter };
 const sum5 = sum4 + 1;
-let obj10 = { id: fn(5232).DismissibleContent.GIFTING_PROMOTION_REMINDER, importer: GiftingPromotionCoachmarkImporter };
+let obj10 = { id: fn(5234).DismissibleContent.GIFTING_PROMOTION_REMINDER, importer: GiftingPromotionCoachmarkImporter };
 items1[sum5] = {
-  id: fn(5232).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
+  id: fn(5234).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
   importer: function GiftingBadgesCoachmarkImporter() {
-    return asyncRequireImpl(20291, dependencyMap.paths);
+    return asyncRequireImpl(20294, dependencyMap.paths);
   }
 };
 const sum6 = sum5 + 1;
 const obj11 = {
-  id: fn(5232).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
+  id: fn(5234).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
   importer: function GiftingBadgesCoachmarkImporter() {
-    return asyncRequireImpl(20291, dependencyMap.paths);
+    return asyncRequireImpl(20294, dependencyMap.paths);
   }
 };
 items1[sum6] = {
-  id: fn(5232).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
+  id: fn(5234).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
   importer: function RobloxConnectionCoachmarkImporter() {
-    return asyncRequireImpl(20280, dependencyMap.paths);
+    return asyncRequireImpl(20283, dependencyMap.paths);
   }
 };
 const sum7 = sum6 + 1;
 const obj12 = {
-  id: fn(5232).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
+  id: fn(5234).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
   importer: function RobloxConnectionCoachmarkImporter() {
-    return asyncRequireImpl(20280, dependencyMap.paths);
+    return asyncRequireImpl(20283, dependencyMap.paths);
   }
 };
 items1[sum7] = {
-  id: fn(5232).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
+  id: fn(5234).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
   importer: function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-    return asyncRequireImpl(20285, dependencyMap.paths);
+    return asyncRequireImpl(20288, dependencyMap.paths);
   }
 };
 const sum8 = sum7 + 1;
 const obj13 = {
-  id: fn(5232).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
+  id: fn(5234).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
   importer: function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-    return asyncRequireImpl(20285, dependencyMap.paths);
+    return asyncRequireImpl(20288, dependencyMap.paths);
   }
 };
 items1[sum8] = {
-  id: fn(5232).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
+  id: fn(5234).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
   importer: function CollectiblesMobileAnnouncementActionSheetImporter() {
-    return asyncRequireImpl(20293, dependencyMap.paths);
+    return asyncRequireImpl(20296, dependencyMap.paths);
   }
 };
 const sum9 = sum8 + 1;
 const obj14 = {
-  id: fn(5232).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
+  id: fn(5234).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
   importer: function CollectiblesMobileAnnouncementActionSheetImporter() {
-    return asyncRequireImpl(20293, dependencyMap.paths);
+    return asyncRequireImpl(20296, dependencyMap.paths);
   }
 };
 items1[sum9] = {
-  id: fn(5232).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
+  id: fn(5234).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
   importer: function NitroFileUploadAnnouncementPromoSheetImporter() {
-    return asyncRequireImpl(20300, dependencyMap.paths);
+    return asyncRequireImpl(20303, dependencyMap.paths);
   }
 };
 const sum10 = sum9 + 1;
 const obj15 = {
-  id: fn(5232).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
+  id: fn(5234).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
   importer: function NitroFileUploadAnnouncementPromoSheetImporter() {
-    return asyncRequireImpl(20300, dependencyMap.paths);
+    return asyncRequireImpl(20303, dependencyMap.paths);
   }
 };
 items1[sum10] = {
-  id: fn(5232).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
+  id: fn(5234).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
   importer: function NitroFileUploadUpsellPromoSheetImporter() {
-    return asyncRequireImpl(20305, dependencyMap.paths);
+    return asyncRequireImpl(20308, dependencyMap.paths);
   }
 };
 const sum11 = sum10 + 1;
 const obj16 = {
-  id: fn(5232).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
+  id: fn(5234).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
   importer: function NitroFileUploadUpsellPromoSheetImporter() {
-    return asyncRequireImpl(20305, dependencyMap.paths);
+    return asyncRequireImpl(20308, dependencyMap.paths);
   }
 };
 items1[sum11] = {
-  id: fn(5232).DismissibleContent.ECLAIR_ANNOUNCEMENT,
+  id: fn(5234).DismissibleContent.ECLAIR_ANNOUNCEMENT,
   importer: function EclairAnnouncementPromoSheetImporter() {
-    return asyncRequireImpl(20306, dependencyMap.paths);
+    return asyncRequireImpl(20309, dependencyMap.paths);
   }
 };
 const sum12 = sum11 + 1;
 const obj17 = {
-  id: fn(5232).DismissibleContent.ECLAIR_ANNOUNCEMENT,
+  id: fn(5234).DismissibleContent.ECLAIR_ANNOUNCEMENT,
   importer: function EclairAnnouncementPromoSheetImporter() {
-    return asyncRequireImpl(20306, dependencyMap.paths);
+    return asyncRequireImpl(20309, dependencyMap.paths);
   }
 };
 items1[sum12] = {
-  id: fn(5232).DismissibleContent.ECLAIR_UPSELL,
+  id: fn(5234).DismissibleContent.ECLAIR_UPSELL,
   importer: function EclairUpsellPromoSheetImporter() {
-    return asyncRequireImpl(20309, dependencyMap.paths);
+    return asyncRequireImpl(20312, dependencyMap.paths);
   }
 };
 const sum13 = sum12 + 1;
 const obj18 = {
-  id: fn(5232).DismissibleContent.ECLAIR_UPSELL,
+  id: fn(5234).DismissibleContent.ECLAIR_UPSELL,
   importer: function EclairUpsellPromoSheetImporter() {
-    return asyncRequireImpl(20309, dependencyMap.paths);
+    return asyncRequireImpl(20312, dependencyMap.paths);
   }
 };
-items1[sum13] = { id: fn(5232).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
+items1[sum13] = { id: fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
 const sum14 = sum13 + 1;
-const obj19 = { id: fn(5232).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
-items1[sum14] = { id: fn(5232).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
-const obj20 = { id: fn(5232).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
+const obj19 = { id: fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
+items1[sum14] = { id: fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
+const obj20 = { id: fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET, importer: CustomTypingIndicatorAnnounceActionSheetImporter };
 items1[sum14 + 1] = {
-  id: fn(5232).DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL,
+  id: fn(5234).DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL,
   importer: function BloonsTDBattlesAccountLinkUpsellImporter() {
-    return asyncRequireImpl(20317, dependencyMap.paths);
+    return asyncRequireImpl(20320, dependencyMap.paths);
   }
 };
 const size = fn(2);

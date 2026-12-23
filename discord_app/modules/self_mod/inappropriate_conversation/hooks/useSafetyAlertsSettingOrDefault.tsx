@@ -1,8 +1,8 @@
-// === Module 12162: useSafetyAlertsSettingOrDefault ===
+// === Module 12164: useSafetyAlertsSettingOrDefault ===
 
-// Module 12162 (useSafetyAlertsSettingOrDefault)
+// Module 12164 (useSafetyAlertsSettingOrDefault)
 import initialize from "initialize" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8512 */;
+import useUserIsTeen from "useUserIsTeen" /* 8514 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1392 */;
 

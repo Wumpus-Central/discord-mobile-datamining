@@ -1,13 +1,13 @@
-// === Module 13944: useGuildPowerupRollbackModalConfig ===
+// === Module 13946: useGuildPowerupRollbackModalConfig ===
 
-// Module 13944 (useGuildPowerupRollbackModalConfig)
+// Module 13946 (useGuildPowerupRollbackModalConfig)
 import util from "util" /* 1114 */;
-import _modDef2965 from "module_2965" /* 2965 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13935 */;
+import _modDef2967 from "module_2967" /* 2967 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13937 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8695 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
 
 const require = globalThis.__r;
 
@@ -23,11 +23,11 @@ function getGuildThemeRollbackModalConfig(storeRemovalDate) {
       const intl = util.intl;
       const obj2 = { dateString: tmp3 };
       const _HermesInternal = HermesInternal;
-      obj.header = "" + storeRemovalDate.title + " " + intl.formatToPlainString(_modDef2965["6e2ry1"], obj2);
+      obj.header = "" + storeRemovalDate.title + " " + intl.formatToPlainString(_modDef2967["6e2ry1"], obj2);
       const intl2 = util.intl;
       const obj5 = { startDate: tmp3, endDate: tmp3, perkName: null, boostCount: null };
       ({ title: obj3.perkName, cost: obj3.boostCount } = storeRemovalDate);
-      items = [intl2.formatToPlainString(_modDef2965.jd8fki, obj5)];
+      items = [intl2.formatToPlainString(_modDef2967.jd8fki, obj5)];
       obj.bodies = items;
       return obj;
     }

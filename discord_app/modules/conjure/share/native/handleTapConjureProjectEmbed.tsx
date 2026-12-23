@@ -1,13 +1,13 @@
-// === Module 12820: handleTapConjureProjectEmbed ===
+// === Module 12822: handleTapConjureProjectEmbed ===
 
-// Module 12820 (handleTapConjureProjectEmbed)
+// Module 12822 (handleTapConjureProjectEmbed)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9921 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12359 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9923 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12361 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12352 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
 
 require = fn;
 let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -114,7 +114,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(5550).canRemixProject;
+const canRemixProject = fn(5552).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

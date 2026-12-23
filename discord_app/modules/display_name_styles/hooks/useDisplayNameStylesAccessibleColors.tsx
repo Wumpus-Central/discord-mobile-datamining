@@ -1,9 +1,9 @@
-// === Module 10666: useDisplayNameStylesAccessibleColors ===
+// === Module 10668: useDisplayNameStylesAccessibleColors ===
 
-// Module 10666 (useDisplayNameStylesAccessibleColors)
+// Module 10668 (useDisplayNameStylesAccessibleColors)
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const size = fn(2);
