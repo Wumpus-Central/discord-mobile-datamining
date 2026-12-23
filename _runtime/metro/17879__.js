@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "581f8c52f7fbe4b74bb81eae47db1969",
-  name: "EmojiFaceWithMonocleIcon",
+  hash: "86d4e70a86169368d49d086c67a043a3",
+  name: "ThemeLightIcon",
   type: "png",
 });

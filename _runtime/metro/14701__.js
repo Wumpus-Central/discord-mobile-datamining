@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "c00f2cf86b7ac758e128c274c6adc688",
-  name: "MicrophoneArrowRightIcon",
-  type: "png",
+  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  scales: [1],
+  hash: "d8addf2cf3b9de39530496e7ab672bd7",
+  name: "FrameEffect02_3",
+  type: "lottiejson",
 });

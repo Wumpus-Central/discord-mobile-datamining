@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/billing/native/images",
-  width: 223,
-  height: 128.5,
-  scales: [2, 3],
-  hash: "f5aa8d22ffc464d3c9704d96fbbd1afa",
-  name: "blocked-purchases-dark",
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
+  width: 108,
+  height: 15,
+  scales: [1],
+  hash: "662f578f0aae088ba6105f160ad31ee7",
+  name: "img_plan_activated_light",
   type: "png",
 });

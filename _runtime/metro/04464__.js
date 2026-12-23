@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jdXN0b21fdHlwaW5nX2luZGljYXRvci9pbnRs",
+  httpServerLocation: "/assets/modules/game_invite_channels",
   scales: [1],
-  hash: "66ec41a21ce9670627f8e5e652f4f6a8",
-  name: "vi.messages.66ec41a21ce9670627f8e5e652f4f6a8.compiled.messages",
+  hash: "c1e906ede68ac0827c631bc815be5287",
+  name: "GameInviteChannels.compiled.messages",
   type: "jsona",
 });

@@ -1,13 +1,16 @@
 // _runtime/metro/09258__.js
-import registerAsset from "01120__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 16,
-  height: 16,
-  scales: [2, 3],
-  hash: "446a4ab02defc70651eca2ecc999b6b2",
-  name: "ic_voice_channel_16px",
-  type: "png",
-});
+export function createAbortError(signal) {
+  let aborted;
+  if (signal != null) {
+    aborted = signal.aborted;
+  }
+  if (aborted) {
+    if (undefined !== signal.reason) {
+      return signal.reason;
+    }
+  }
+  const error = new Error("The operation was aborted.");
+  error.name = "AbortError";
+  return error;
+}

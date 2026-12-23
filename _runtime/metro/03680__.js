@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/call_transfer",
   scales: [1],
-  hash: "26e3c002fac4a1fcd62156af0130cf88",
-  name: "tr.messages.26e3c002fac4a1fcd62156af0130cf88.compiled.messages",
+  hash: "cd5d1c89395f4a8df4721effe4b56423",
+  name: "CallTransfer.compiled.messages",
   type: "jsona",
 });

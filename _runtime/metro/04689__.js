@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/intelligence_layer/search",
+  httpServerLocation: "/assets/modules/game_mode",
   scales: [1],
-  hash: "60af52011985d9b9d318df776245f864",
-  name: "SmartSearch.compiled.messages",
+  hash: "c4e3dfd7f0b80ac2817ce46a69d17e96",
+  name: "GameMode.compiled.messages",
   type: "jsona",
 });

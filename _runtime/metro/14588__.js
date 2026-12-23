@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/premium",
-  scales: [1],
-  hash: "471974a2f3dd9725ab96f677f1d905a2",
-  name: "FrameEffect07_2",
-  type: "lottiejson",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/perks",
+  width: 20,
+  height: 20,
+  scales: [2, 3],
+  hash: "fb3286cfe401333b68936fe15653c8b9",
+  name: "role",
+  type: "png",
 });

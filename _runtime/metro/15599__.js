@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/avatar/images",
-  width: 1024,
-  height: 1024,
+  httpServerLocation: "/assets/modules/guild_boosting/animations",
   scales: [1],
-  hash: "b225c92c2deab096557ce9aefaa47ba0",
-  name: "defaultAvatar2",
-  type: "png",
+  hash: "06c210727ee53bf20ed9bb4041fe203c",
+  name: "animated_guild_icon",
+  type: "lottiejson",
 });

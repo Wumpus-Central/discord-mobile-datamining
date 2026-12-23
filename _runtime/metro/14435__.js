@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/backgrounds",
-  width: 351,
-  height: 100,
-  scales: [2, 3],
-  hash: "7e6a8bbab7f30fd349a76227a78736a2",
-  name: "img_subheader_error_mobile_v2_light",
-  type: "png",
+  httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
+  width: 57,
+  height: 56.666666666666664,
+  scales: [3],
+  hash: "7e4be2270db873116542e37e78120107",
+  name: "asset_bronze_badge_small",
+  type: "webp",
 });

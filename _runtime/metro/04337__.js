@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/conversations",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zbGF5ZXJfc3RvcmVmcm9udC9pbnRs",
   scales: [1],
-  hash: "1732da50c30cf06c766eada7a03dcc1d",
-  name: "Conversations.compiled.messages",
+  hash: "58b785310a41cc2ffef283dee185c2ab",
+  name: "cs.messages.58b785310a41cc2ffef283dee185c2ab.compiled.messages",
   type: "jsona",
 });

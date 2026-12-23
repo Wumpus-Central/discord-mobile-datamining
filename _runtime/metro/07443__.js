@@ -1,19 +1,36 @@
 // _runtime/metro/07443__.js
-import LegacyBaseButton from "../07091_LegacyBaseButton.js";
-import GestureHandlerRefContext from "../07444_GestureHandlerRefContext.js";
-import noop from "00019__.js";
-
-require = fn;
-const jsx = fn(21).jsx;
-
-export function PanGestureHandler(arg0) {
-  const ref = noop.useRef(null);
-  const obj = { value: ref, children: null };
-  const obj2 = {};
-  const merged = Object.assign(arg0);
-  obj2.ref = ref;
-  obj.children = jsx(LegacyBaseButton.PanGestureHandler, {});
-  return jsx(GestureHandlerRefContext.GestureHandlerRefContext.Provider, { value: ref, children: null });
+function asyncGeneratorStep(arg0, fn, fn2, arg3, arg4, arg5, arg6) {
+  try {
+    const iter = arg0[arg5](arg6);
+    value = iter.value;
+    if (iter.done) {
+      fn(value);
+    } else {
+      const resolved = Promise.resolve(value);
+      resolved.then(arg3, arg4);
+    }
+  } catch (tmp13) {
+    fn2(tmp13);
+  }
 }
-export const GestureHandlerRootView = fn(7091).GestureHandlerRootView;
-export const GestureState = fn(7091).State;
+
+export default function _asyncToGenerator(arg0) {
+  closure_0 = arg0;
+  return function () {
+    const self = this;
+    closure_1 = arguments;
+    return new Promise((arg0, arg1) => {
+      _self = arg0;
+      closure_1 = arg1;
+      function _next(arg0) {
+        self(applyResult, closure_0, closure_1, _next, _throw, "next", arg0);
+      }
+      function _throw(arg0) {
+        self(applyResult, closure_0, closure_1, _next, _throw, "throw", arg0);
+      }
+      const applyResult = _self.apply(self, closure_1);
+      closure_2 = applyResult;
+      asyncGeneratorStep(applyResult, arg0, arg1, _next, _throw, "next", undefined);
+    });
+  };
+}

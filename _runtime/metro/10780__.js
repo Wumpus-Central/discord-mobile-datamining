@@ -1,16 +1,11 @@
 // _runtime/metro/10780__.js
-import noop from "00019__.js";
+import registerAsset from "01120__.js";
 
-let context = noop.createContext(undefined);
-
-export const AnimatedHeaderHeightContext = context;
-export function useAnimatedHeaderHeight() {
-  context = noop.useContext(context);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a native stack navigator?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/cake",
+  scales: [1],
+  hash: "3d92deece48f713748cdac87fabc3f16",
+  name: "cake-loop",
+  type: "lottiejson",
+});

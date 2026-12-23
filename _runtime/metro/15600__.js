@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/avatar/images",
-  width: 1024,
-  height: 1024,
+  httpServerLocation: "/assets/modules/guild_boosting/native/images",
+  width: 424,
+  height: 254,
   scales: [1],
-  hash: "c27445f9c06d864fa415e9097c696c6c",
-  name: "defaultAvatar3",
+  hash: "d45f6c73df41aea543c0111f918386fc",
+  name: "top_perk_vanity_url",
   type: "png",
 });

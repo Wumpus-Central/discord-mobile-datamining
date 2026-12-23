@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/BeanieIcon",
-  width: 60,
-  height: 60,
-  scales: [2, 3],
-  hash: "5ed4f057d69445a6e4a7fd8ca936d32a",
-  name: "BeanieIcon",
+  httpServerLocation: "/assets/modules/premium/roadblocks/native/images",
+  width: 83,
+  height: 65,
+  scales: [1],
+  hash: "90990ae5d3d0db50ba972f2756fb60e4",
+  name: "img_profile_upsell_placeholder",
   type: "png",
 });

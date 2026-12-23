@@ -1,13 +1,19 @@
 // _runtime/metro/10476__.js
-import registerAsset from "01120__.js";
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks",
-  width: 96,
-  height: 56,
-  scales: [1],
-  hash: "183557890ffa9adb1817f92b80b1a611",
-  name: "grey_server_boosts",
-  type: "png",
-});
+for (const key10013 in require("RNIapAmazonModule")) {
+  arg5[key10013] = require("RNIapAmazonModule")[key10013];
+  continue;
+}
+for (const key10017 in require("10469__.js")) {
+  arg5[key10017] = require("10469__.js")[key10017];
+  continue;
+}
+for (const key10021 in require("10470__.js")) {
+  arg5[key10021] = require("10470__.js")[key10021];
+  continue;
+}
+for (const key10025 in require("10477__.js")) {
+  arg5[key10025] = require("10477__.js")[key10025];
+  continue;
+}

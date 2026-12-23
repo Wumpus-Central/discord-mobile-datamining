@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "409fe2e37775c47f20538750422d7e2c",
-  name: "img_account_sync_instagram_light_and_dark",
+  hash: "344ee148b183cbe058428a0b2e53672e",
+  name: "img_account_sync_youtube_light_and_dark",
   type: "png",
 });

@@ -1,6 +1,18 @@
 // _runtime/metro/07269__.js
-import BottomSheetFooter from "../07270_BottomSheetFooter.js";
-import BottomSheetFooterContainer from "../07272_BottomSheetFooterContainer.js";
+import noop from "00019__.js";
 
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+const use = noop.use;
+const context = noop.createContext(null);
+
+export const InterceptingDetectorMode = {
+  DEFAULT: 0,
+  [0]: "DEFAULT",
+  ANIMATED: 1,
+  [1]: "ANIMATED",
+  REANIMATED: 2,
+  [2]: "REANIMATED",
+};
+export const InterceptingDetectorContext = context;
+export function useInterceptingDetectorContext() {
+  return use(context);
+}

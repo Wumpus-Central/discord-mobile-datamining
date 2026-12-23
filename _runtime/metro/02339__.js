@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/cap_capture",
   scales: [1],
-  hash: "0196c1c0f9400c4d09fcea51f16b08db",
-  name: "zh-TW.messages.0196c1c0f9400c4d09fcea51f16b08db.compiled.messages",
+  hash: "2ffac8aa9923b5db427cd6bf15697857",
+  name: "CapCapture.compiled.messages",
   type: "jsona",
 });

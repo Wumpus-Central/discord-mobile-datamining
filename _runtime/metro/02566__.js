@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9naWZ0X2NhcmRzL21lc3NhZ2Vz",
+  httpServerLocation: "/assets/modules/orb_void",
   scales: [1],
-  hash: "779cf08f85c1d312ddacaa52721beb4f",
-  name: "tr.messages.779cf08f85c1d312ddacaa52721beb4f.compiled.messages",
+  hash: "f378b7a7186f4069e9a99846d6fe619d",
+  name: "OrbVoid.compiled.messages",
   type: "jsona",
 });

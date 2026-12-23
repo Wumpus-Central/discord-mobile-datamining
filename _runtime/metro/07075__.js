@@ -1,8 +1,10 @@
 // _runtime/metro/07075__.js
-import _mod19 from "00019__.js";
 
-const createContext = _mod19.createContext;
-const context = createContext(null);
-
-export const BottomSheetGestureHandlersContext = context;
-export const BottomSheetDraggableContext = createContext(null);
+export (width) => {
+  width = width.width;
+  let num = 360;
+  if (width - 56 <= 360) {
+    num = width - 56;
+  }
+  return num;
+}

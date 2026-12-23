@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_role_subscriptions/native/images",
-  width: 84.5,
-  height: 90.5,
-  scales: [2, 3],
-  hash: "e0ca5aec7f428c808429bc2700a4d1c2",
-  name: "money_birb_placeholder_dark",
+  httpServerLocation: "/assets/images/native/icons",
+  width: 40,
+  height: 23,
+  scales: [1, 2],
+  hash: "f508ffa8fec7b43f0c7e1765658cd955",
+  name: "ic_message",
   type: "png",
 });

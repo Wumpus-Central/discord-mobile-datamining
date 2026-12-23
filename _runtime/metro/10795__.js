@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "1cda1329ef5dd669ec53160c74e5d945",
-  name: "ArrowSmallRightIcon",
-  type: "png",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/chest",
+  scales: [1],
+  hash: "231e9e5b3e6a70136f8faefb166f6f38",
+  name: "chest-loop",
+  type: "lottiejson",
 });

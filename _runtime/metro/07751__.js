@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "80a1b67e775ddb8de80fde27e63a5302",
-  name: "CircleCheckIcon-secondary",
-  type: "png",
+  httpServerLocation: "/assets/images/platforms",
+  width: 500,
+  height: 500,
+  scales: [1],
+  hash: "616273d32c59119d9bbc8a05ccfb9362",
+  name: "img_account_sync_letterboxd_white",
+  type: "svg",
 });

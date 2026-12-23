@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/community",
-  width: 56,
-  height: 65,
+  httpServerLocation: "/assets/modules/create_guild/native/images",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "c2a0866cb5ae6ccaffdbd79214caa017",
-  name: "rejected-alert",
+  hash: "fcd5f78c5aaa2fef71964631510c3784",
+  name: "img_artists_creators",
   type: "png",
 });

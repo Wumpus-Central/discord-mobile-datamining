@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/premium",
-  scales: [1],
-  hash: "d296bb47ded3d98f0f0fde4924bccee1",
-  name: "FrameEffect07_1",
-  type: "lottiejson",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "2e0d6978350694e35552111153599c69",
+  name: "BoostTier3Icon",
+  type: "png",
 });

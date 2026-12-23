@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/gifting",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Bvd2VydXBz",
   scales: [1],
-  hash: "567fc188c37481444191c0dbf1996c76",
-  name: "GiftingBadgeTier.compiled.messages",
+  hash: "bac553cb553b9be30ed783eb0beee2d3",
+  name: "de.messages.bac553cb553b9be30ed783eb0beee2d3.compiled.messages",
   type: "jsona",
 });

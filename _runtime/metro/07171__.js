@@ -1,12 +1,8 @@
 // _runtime/metro/07171__.js
-import RNGestureHandlerModuleDefault from "../07120_RNGestureHandlerModule.js";
+import _mod19 from "00019__.js";
 
-importDefault = arg2;
-const dependencyMap = arg6;
+const createContext = _mod19.createContext;
+const context = createContext(null);
 
-export function getModuleId() {
-  if (moduleId == null) {
-    moduleId = RNGestureHandlerModuleDefault.getModuleId();
-  }
-  return moduleId;
-}
+export const BottomSheetGestureHandlersContext = context;
+export const BottomSheetDraggableContext = createContext(null);

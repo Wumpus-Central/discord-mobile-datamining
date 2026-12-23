@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 40,
-  height: 40,
-  scales: [2, 3],
-  hash: "4f313d20a75ee31cdb9d86573689a7a6",
-  name: "ic_upload_image_40px",
-  type: "png",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box",
+  scales: [1],
+  hash: "5c8dd2e6769444a5128a893206221dae",
+  name: "box-idle",
+  type: "lottiejson",
 });

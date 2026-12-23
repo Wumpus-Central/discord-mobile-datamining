@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/nuf/native",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9kaXNjb3JkX2xhYnMvd2Vi",
   scales: [1],
-  hash: "336a24e213a1a1d53d0a6d67cf9097d5",
-  name: "SteamContactSync.compiled.messages",
+  hash: "291eb7a95570682478650d3e48eabd68",
+  name: "en-GB.messages.291eb7a95570682478650d3e48eabd68.compiled.messages",
   type: "jsona",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 30,
-  height: 30,
-  scales: [2, 3],
-  hash: "b845947570ae5a0cc8ded11809e80b37",
-  name: "ic_loading_emoji_light",
+  httpServerLocation: "/assets/images/platforms",
+  width: 255,
+  height: 255,
+  scales: [1],
+  hash: "108517ec1c0ebdbb7171adf1b1ef15b7",
+  name: "img_account_sync_xbox_custom",
   type: "png",
 });

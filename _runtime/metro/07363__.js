@@ -1,7 +1,4 @@
 // _runtime/metro/07363__.js
-import _mod17 from "00017__.js";
-import FlashList from "../07302_FlashList.js";
+import _modDef7364 from "07364__.js";
 
-const Animated = _mod17.Animated;
-
-export default Animated.createAnimatedComponent(FlashList.FlashList);
+export default _modDef7364;

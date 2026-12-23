@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 58,
-  height: 6,
-  scales: [1],
-  hash: "2850c99b6232cd1cff030fb99eb6192a",
-  name: "img_logo_nitro_classic_horizontal",
+  httpServerLocation: "/assets/images/native/custom_app_icons/MatteDarkIcon",
+  width: 60,
+  height: 60,
+  scales: [2, 3],
+  hash: "5e2f785032385a803c0dd3d91ffe95da",
+  name: "MatteDarkIcon",
   type: "png",
 });

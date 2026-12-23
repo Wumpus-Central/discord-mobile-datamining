@@ -1,3 +1,3 @@
 // _runtime/metro/01326__.js
 
-export default Math.min;
+export default Math.max;

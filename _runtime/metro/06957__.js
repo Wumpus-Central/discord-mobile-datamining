@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "24def842b7fc85d108b018aef0f23eb6",
-  name: "ArrowLargeLeftIcon",
+  hash: "fd096310d044f29ce2db7e98b6b0b4d7",
+  name: "AppsLockIcon",
   type: "png",
 });

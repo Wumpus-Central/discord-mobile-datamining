@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/safety_hub/images",
-  width: 350,
-  height: 350,
-  scales: [1],
-  hash: "a080e4d8b2144ffcd7f6deb9a08b3b89",
-  name: "video_dark",
+  httpServerLocation: "/assets/images/native",
+  width: 36,
+  height: 36,
+  scales: [2, 3],
+  hash: "bde7994716d98a3897a327489b8b2f6d",
+  name: "gif",
   type: "png",
 });

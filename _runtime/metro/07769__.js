@@ -1,7 +1,13 @@
 // _runtime/metro/07769__.js
-import _mod7771 from "07771__.js";
+import registerAsset from "01120__.js";
 
-const require = globalThis.__r;
-
-export const useClipboard = require("07770__.js").useClipboard;
-export default _mod7771.Clipboard;
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/platforms",
+  width: 1505,
+  height: 1505,
+  scales: [1],
+  hash: "dad08de0f63cac4aff0fb523b64af317",
+  name: "img_meta_quest",
+  type: "svg",
+});

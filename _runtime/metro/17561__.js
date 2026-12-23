@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/quests/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "29e90efbc42f0240e161802e6d96e53c",
-  name: "ic_wreath",
+  hash: "d4b8535e8fda48cfe70d5688d1051d12",
+  name: "ClosedCaptionsOutlineIcon",
   type: "png",
 });

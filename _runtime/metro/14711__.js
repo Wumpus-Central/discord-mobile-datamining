@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "e778e08fcba08e6a699ae345506bd7dd",
-  name: "ic_move_to_speaker",
-  type: "png",
+  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  scales: [1],
+  hash: "adaf23021620dd1ac4e6bc0535bc6201",
+  name: "FrameEffect09_2",
+  type: "lottiejson",
 });

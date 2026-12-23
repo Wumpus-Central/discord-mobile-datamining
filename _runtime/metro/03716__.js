@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hZ2VfYXNzdXJhbmNlL2FnZV9ub3RpY2U=",
+  httpServerLocation: "/assets/modules/checkpoint/testing",
   scales: [1],
-  hash: "d5297982613c163b178ae705b7997e8a",
-  name: "zh-TW.messages.d5297982613c163b178ae705b7997e8a.compiled.messages",
+  hash: "d7387c0ba0ce4784aa9a08d9e2298c9b",
+  name: "CheckpointTesting.compiled.messages",
   type: "jsona",
 });

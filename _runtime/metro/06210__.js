@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/emoji_terms",
-  scales: [1],
-  hash: "e1b0b6236d2e19b0a4803147bd2002ce",
-  name: "emoji-terms-nl",
-  type: "jsona",
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 81,
+  height: 20,
+  scales: [2, 3],
+  hash: "18e5c4ae4dc618d5509942d43522b6eb",
+  name: "img_logo_nitro_tier_2_horizontal_dark",
+  type: "png",
 });

@@ -1,19 +1,13 @@
 // _runtime/metro/10361__.js
-const require = globalThis.__r;
+import registerAsset from "01120__.js";
 
-for (const key10013 in require("RNIapAmazonModule")) {
-  arg5[key10013] = require("RNIapAmazonModule")[key10013];
-  continue;
-}
-for (const key10017 in require("10354__.js")) {
-  arg5[key10017] = require("10354__.js")[key10017];
-  continue;
-}
-for (const key10021 in require("10355__.js")) {
-  arg5[key10021] = require("10355__.js")[key10021];
-  continue;
-}
-for (const key10025 in require("10362__.js")) {
-  arg5[key10025] = require("10362__.js")[key10025];
-  continue;
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
+  width: 138,
+  height: 45,
+  scales: [1],
+  hash: "f04c5d6f0fc4c7a8a21c5db105467aa0",
+  name: "img_boost_subheader_mobile",
+  type: "png",
+});

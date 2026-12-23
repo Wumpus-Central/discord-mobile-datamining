@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/core/web/SystemTray",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdGFnZV9jaGFubmVscw==",
   scales: [1],
-  hash: "56c62ade97d018db4c6a6bd05919f68d",
-  name: "SystemTray.compiled.messages",
+  hash: "11b117855b1895311f5925f051d9d165",
+  name: "zh-TW.messages.11b117855b1895311f5925f051d9d165.compiled.messages",
   type: "jsona",
 });

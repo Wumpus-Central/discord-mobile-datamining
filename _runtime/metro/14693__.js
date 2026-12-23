@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "44d2aa5379438547523c3d419e9ade52",
-  name: "MusicSlashIcon",
-  type: "png",
+  httpServerLocation: "/assets/images/vc_effects/min/basic",
+  scales: [1],
+  hash: "281fe6dd23d2ea4f7accfc2e1b9a7a0b",
+  name: "FrameEffect10_1",
+  type: "lottiejson",
 });

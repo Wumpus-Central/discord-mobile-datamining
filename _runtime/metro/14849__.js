@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
-  width: 18,
-  height: 18,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "ade8732f10573e5215aa029a138cb853",
-  name: "watch",
+  hash: "d4f4755771f1aa26b8052a2182e0ce5d",
+  name: "ic_stop_stream_24px",
   type: "png",
 });

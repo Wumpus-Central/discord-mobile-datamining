@@ -1,7 +1,13 @@
 // _runtime/metro/08140__.js
-import baseAssignValue from "../00667_baseAssignValue.js";
-import _mod8141 from "08141__.js";
+import registerAsset from "01120__.js";
 
-export default _mod8141((arg0, arg1, arg2) => {
-  baseAssignValue(arg0, arg2, arg1);
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/user_settings",
+  width: 234,
+  height: 147.5,
+  scales: [2, 3],
+  hash: "251353afd104effe8e007def09df8df2",
+  name: "crunchyroll_link_intro",
+  type: "png",
 });

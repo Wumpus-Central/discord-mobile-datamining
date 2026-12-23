@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "e2f2314b317d679f7a97eb76ebf6b124",
-  name: "UnsendIcon",
+  hash: "f8bf13e5289aa31d46196df3283f80c3",
+  name: "FullscreenEnterIcon",
   type: "png",
 });

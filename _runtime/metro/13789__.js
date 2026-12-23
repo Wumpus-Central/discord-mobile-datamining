@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/icons",
-  width: 16,
-  height: 16,
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "de6bb74b78332a933e174456e46a03a0",
-  name: "header_arrow_right",
+  hash: "fd49fb07fb819ce61e9240fd55fe1f4f",
+  name: "ic_mute_channel_24px",
   type: "png",
 });

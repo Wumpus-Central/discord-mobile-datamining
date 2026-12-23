@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_mode",
+  httpServerLocation: "/assets/modules/voice_channel_apps",
   scales: [1],
-  hash: "c4e3dfd7f0b80ac2817ce46a69d17e96",
-  name: "GameMode.compiled.messages",
+  hash: "ea39eed55bb5f8db4b04b9a7862cc5c7",
+  name: "VoiceChannelApps.compiled.messages",
   type: "jsona",
 });

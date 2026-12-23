@@ -1,3 +1,13 @@
 // _runtime/metro/10847__.js
+import registerAsset from "01120__.js";
 
-export default { L: 1, M: 0, Q: 3, H: 2 };
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "4588b9ce3776c8bf8c8aad48652638ac",
+  name: "XLargeIcon",
+  type: "png",
+});

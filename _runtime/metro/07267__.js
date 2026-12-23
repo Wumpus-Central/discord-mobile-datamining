@@ -1,4 +1,12 @@
 // _runtime/metro/07267__.js
-import _modDef7268 from "07268__.js";
+import RNGestureHandlerModuleDefault from "../07216_RNGestureHandlerModule.js";
 
-export default _modDef7268;
+importDefault = arg2;
+const dependencyMap = arg6;
+
+export function getModuleId() {
+  if (moduleId == null) {
+    moduleId = RNGestureHandlerModuleDefault.getModuleId();
+  }
+  return moduleId;
+}

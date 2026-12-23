@@ -1,9 +1,14 @@
 // _runtime/metro/07304__.js
-import _mod7305 from "07305__.js";
-import _mod7306 from "07306__.js";
-import _mod7307 from "07307__.js";
-import _mod7309 from "07309__.js";
+import ComposedGestureName from "../07249_ComposedGestureName.js";
+import _mod7303 from "07303__.js";
 
-export default function _slicedToArray(arg0, arg1) {
-  return _mod7305(arg0) || _mod7306(arg0, arg1) || _mod7307(arg0, arg1) || _mod7309();
+require = arg1;
+const dependencyMap = arg6;
+
+export function useExclusiveGestures() {
+  items = [...arguments];
+  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
+  const applyResult = _mod7303.useComposedGesture.apply(items1);
+  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
+  return applyResult;
 }

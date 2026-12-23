@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/platforms",
-  width: 256,
-  height: 256,
+  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
   scales: [1],
-  hash: "8fce658b14b12e381e1ecc554a57f171",
-  name: "img_roblox_white",
-  type: "png",
+  hash: "a2c13af4842f96250b032b9ee6a721c3",
+  name: "landing",
+  type: "lottiejson",
 });

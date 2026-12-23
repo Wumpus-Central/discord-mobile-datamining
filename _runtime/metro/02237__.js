@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=",
+  httpServerLocation: "/assets/modules/discord_labs/web",
   scales: [1],
-  hash: "5c8d7d4af8cb8a6dab8bc6aeccb7024b",
-  name: "vi.messages.5c8d7d4af8cb8a6dab8bc6aeccb7024b.compiled.messages",
+  hash: "3be296c06d9f5197958b4938cc548b71",
+  name: "LabsNitroTabCoachmark.compiled.messages",
   type: "jsona",
 });

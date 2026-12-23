@@ -1,6 +1,8 @@
 // _runtime/metro/01331__.js
-import bind from "../01312_bind.js";
+if (!isNaN) {
+  isNaN = function isNaN(arg0) {
+    return arg0 != arg0;
+  };
+}
 
-const call2 = bind.call;
-
-export default typeof call2 === "unknown" ? bind(hasOwnProperty) : call2(call, hasOwnProperty);
+export default isNaN;

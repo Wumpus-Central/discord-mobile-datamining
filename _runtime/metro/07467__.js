@@ -1,13 +1,19 @@
 // _runtime/metro/07467__.js
-import _mod17 from "00017__.js";
+import _mod19 from "00019__.js";
+import _mod7419 from "07419__.js";
 
-const Platform = _mod17.Platform;
+_mod19.useCallback;
 
-export function getShadowStyle(color) {
-  let shadowColor = color.color;
-  ({ offset, radius, opacity } = color);
-  if (shadowColor === undefined) {
-    shadowColor = "#000";
-  }
-  return { shadowOffset, shadowRadius, shadowColor, shadowOpacity };
+export () => {
+  const recyclerViewContext = _mod7419.useRecyclerViewContext();
+  const obj2 = { getMappingKey: null };
+  items = [recyclerViewContext];
+  obj2.getMappingKey = useCallback((arg0, arg1) => {
+    let tmp = arg0;
+    if (recyclerViewContext) {
+      tmp = arg1;
+    }
+    return tmp;
+  }, items);
+  return obj2;
 }

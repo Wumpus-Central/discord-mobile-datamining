@@ -1,0 +1,55 @@
+// _runtime/01652_nativeEventEmitter.js
+import KeyboardController from "01653_KeyboardController.js";
+import _mod1654 from "metro/01654__.js";
+import _mod1655 from "metro/01655__.js";
+import _mod1656 from "metro/01656__.js";
+import _mod1657 from "metro/01657__.js";
+import _mod1658 from "metro/01658__.js";
+import _mod1659 from "metro/01659__.js";
+import get_ActivityIndicator from "metro/00017__.js";
+
+({ NativeEventEmitter, Platform } = get_ActivityIndicator);
+if (KeyboardController.default) {
+  let _default = KeyboardController.default;
+} else {
+  const _Proxy = Proxy;
+  const obj = {
+    get() {
+        const error = new Error("The package 'react-native-keyboard-controller' doesn't seem to be linked. Make sure: \n\n- You rebuilt the app after installing the package\n- You are not using Expo Go\n");
+        throw error;
+      }
+  };
+  _default = new Proxy({}, obj);
+}
+let c0 = "KeyboardController::";
+const nativeEventEmitter = new NativeEventEmitter(_default);
+if (Platform.Version >= 30) {
+  let fn = _mod1654.default;
+} else {
+  fn = (children) => children.children;
+}
+
+export const KeyboardControllerNative = _default;
+export const KeyboardEvents = {
+  addListener(arg0, arg1) {
+    return nativeEventEmitter.addListener(c0 + arg0, arg1);
+  }
+};
+export const FocusedInputEvents = {
+  addListener(arg0, arg1) {
+    return nativeEventEmitter.addListener(c0 + arg0, arg1);
+  }
+};
+export const WindowDimensionsEvents = {
+  addListener(arg0, arg1) {
+    return nativeEventEmitter.addListener(c0 + arg0, arg1);
+  }
+};
+export const KeyboardControllerView = _mod1655.default;
+export const KeyboardControllerViewCommands = _mod1655.Commands;
+export const KeyboardGestureArea = fn;
+export const RCTOverKeyboardView = _mod1656.default;
+export const KeyboardBackgroundView = _mod1657.default;
+export (children) => children.children
+export const ClippingScrollView = _mod1658.default;
+export const RCTKeyboardToolbarGroupView = _mod1659.default;

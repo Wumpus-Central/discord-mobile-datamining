@@ -1,0 +1,55 @@
+// _runtime/02000_useScrollState.js
+import _mod1662 from "metro/01662__.js";
+import _mod1978 from "metro/01978__.js";
+import noop from "metro/00019__.js";
+
+({ useCallback: c2, useEffect: c3 } = noop);
+let closure_4 = ["onScroll", "onScrollBeginDrag", "onScrollEndDrag", "onMomentumScrollBegin", "onMomentumScrollEnd"];
+let closure_5 = {
+  code: "(function pnpm_useScrollStateTs1(event){let[offset,layout,size]=this.__closure;offset.value=event.contentOffset.y;layout.value=event.layoutMeasurement;size.value=event.contentSize;})",
+};
+
+export default function _default(arg0) {
+  const sharedValue = _mod1662.useSharedValue(0);
+  const sharedValue1 = _mod1662.useSharedValue({ width: 0, height: 0 });
+  const sharedValue2 = _mod1662.useSharedValue({ width: 0, height: 0 });
+  _mod1978.useEventHandlerRegistration(arg0);
+  items = [closure_5, sharedValue, sharedValue1, sharedValue2];
+  c0 = undefined;
+  c1 = undefined;
+  c2 = undefined;
+  [tmp4, tmp5, tmp6, tmp7] = items;
+  function pnpm_useScrollStateTs1(contentOffset) {
+    c0.value = contentOffset.contentOffset.y;
+    c1.value = contentOffset.layoutMeasurement;
+    c2.value = contentOffset.contentSize;
+  }
+  const items1 = [tmp5, tmp6, tmp7];
+  pnpm_useScrollStateTs1.__closure = items1;
+  pnpm_useScrollStateTs1.__workletHash = 3992989127478;
+  pnpm_useScrollStateTs1.__initData = tmp4;
+  closure_3 = _mod1662.useEvent(pnpm_useScrollStateTs1, closure_4);
+  React3(() => {
+    closure_0 = _undefined(closure_3);
+    return () => {
+      closure_0();
+    };
+  }, []);
+  const items2 = [sharedValue1];
+  const items3 = [sharedValue2];
+  const tmp9 = React2((nativeEvent) => {
+    c0.value = { width: nativeEvent.nativeEvent.layout.width, height: nativeEvent.nativeEvent.layout.height };
+  }, items2);
+  return {
+    offset: sharedValue,
+    layout: sharedValue1,
+    size: sharedValue2,
+    onLayout: React2((nativeEvent) => {
+      c0.value = { width: nativeEvent.nativeEvent.layout.width, height: nativeEvent.nativeEvent.layout.height };
+    }, items2),
+    onContentSizeChange: React2((width, height) => {
+      const size = { width, height };
+      c1.value = size;
+    }, items3),
+  };
+}

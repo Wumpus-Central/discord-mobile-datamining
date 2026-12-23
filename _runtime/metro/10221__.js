@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/premium/upsell",
+  width: 120,
+  height: 80,
   scales: [2, 3],
-  hash: "67f86c057cc3cdebb258af63ee3c92db",
-  name: "UploadIcon",
+  hash: "ff5825c454c175379e6be98cbe46511a",
+  name: "img_nitro_badge",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/HexagonIcon",
-  width: 102,
-  height: 102,
-  scales: [2, 3],
-  hash: "6fc713ff4969740a35633ad9d71eaf93",
-  name: "HexagonIcon",
+  httpServerLocation: "/assets/modules/premium/roadblocks/native/images",
+  width: 90,
+  height: 57,
+  scales: [1],
+  hash: "cd556c0a1705559daea1905c7f864949",
+  name: "img_guild_cap_upsell_light_placeholder",
   type: "png",
 });

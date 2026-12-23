@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "fbee7c9b6ebaa77bbc9a6cc9164a2ec7",
-  name: "EmojiFaceWithSpiralEyesIcon",
+  hash: "45bf3d60b04cc6fd9a97d07a70a73cd6",
+  name: "ThemeMidnightIcon",
   type: "png",
 });

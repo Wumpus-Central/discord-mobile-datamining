@@ -1,11 +1,22 @@
 // _runtime/metro/10686__.js
-import registerAsset from "01120__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/coffee",
-  scales: [1],
-  hash: "5b69d4e1b95f83fceb39f22d82a9ba05",
-  name: "coffee-action",
-  type: "lottiejson",
-});
+export default function areHookInputsEqual(arg0, arg1) {
+  if (arg0.length !== arg1.length) {
+    return false;
+  } else {
+    if (0 < arg1.length) {
+      let num3 = 0;
+      if (0 < arg0.length) {
+        const _Object = Object;
+        while (Object.is(arg0[num3], arg1[num3])) {
+          let sum = num3 + 1;
+          if (sum < arg1.length) {
+            num3 = sum;
+          }
+        }
+        return false;
+      }
+    }
+    return true;
+  }
+}

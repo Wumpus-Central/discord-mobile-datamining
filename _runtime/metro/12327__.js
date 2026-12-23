@@ -1,13 +1,24 @@
 // _runtime/metro/12327__.js
-import registerAsset from "01120__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/community",
-  width: 120,
-  height: 80,
-  scales: [2, 3],
-  hash: "4ca23515516a1452487c5deb66a2aa5c",
-  name: "customize_empty_light",
-  type: "png",
-});
+export default (promise, arg1) => {
+  let fn = arg1;
+  if (!arg1) {
+    fn = () => {};
+  }
+  return promise.then(
+    (result) => {
+      closure_0 = result;
+      return new Promise((fn) => {
+        fn(closure_0());
+      }).then(() => closure_0);
+    },
+    (arg0) => {
+      closure_0 = arg0;
+      return new Promise((fn) => {
+        fn(closure_0());
+      }).then(() => {
+        throw closure_0;
+      });
+    },
+  );
+};

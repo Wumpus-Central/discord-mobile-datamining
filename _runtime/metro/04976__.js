@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL3NlbmRfZmVlZGJhY2s=",
+  httpServerLocation: "/assets/modules/quests/native",
   scales: [1],
-  hash: "4280fe0f768bb7c73875425e85f15dc2",
-  name: "zh-TW.messages.4280fe0f768bb7c73875425e85f15dc2.compiled.messages",
+  hash: "30965a280a4cc3acd107cb58aea12d92",
+  name: "PlayableReward.compiled.messages",
   type: "jsona",
 });

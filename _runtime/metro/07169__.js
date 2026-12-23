@@ -1,31 +1,14 @@
 // _runtime/metro/07169__.js
-import traverseAndConfigureRelations from "../07168_traverseAndConfigureRelations.js";
-import noop from "00019__.js";
+import _mod19 from "00019__.js";
+import BottomSheetContext from "../07170_BottomSheetContext.js";
 
-({ useEffect: c2, useMemo: c3 } = noop);
+const useContext = _mod19.useContext;
 
-export function useGestureRelationsUpdater(gesture) {
-  closure_0 = gesture;
-  items = [gesture];
-  const tmp = closure_3(() => {
-    let configureRelationsResult = null;
-    if (closure_0) {
-      configureRelationsResult = traverseAndConfigureRelations.configureRelations(tmp);
-    }
-    return configureRelationsResult;
-  }, items);
-  closure_1 = tmp;
-  const items1 = [tmp];
-  closure_2(() => {
-    if (closure_1) {
-      const _requestAnimationFrame = requestAnimationFrame;
-      closure_0 = requestAnimationFrame(() => {
-        const item = closure_1_1.forEach((item, index) => {
-          const NativeProxy = closure_1_0(closure_1_1[2]).NativeProxy;
-          NativeProxy.configureRelations(index, item);
-        });
-      });
-      return () => cancelAnimationFrame(closure_0);
-    }
-  }, items1);
+export () => {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
+  if (null === tmp) {
+    throw "'BottomSheetModalContext' cannot be null!";
+  } else {
+    return tmp;
+  }
 }

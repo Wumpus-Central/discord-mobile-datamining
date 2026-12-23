@@ -1,48 +1,49 @@
 // _runtime/metro/07298__.js
-import _objectWithoutProperties from "00109__objectWithoutProperties.js";
-import noop_mod from "00019__.js";
+import asyncGeneratorStep from "../00005_asyncGeneratorStep.js";
+import _slicedToArray from "00032__.js";
 
-let closure_2 = ["focusHook", "scrollEventsHandlersHook", "enableFooterMarginAdjustment"];
-let noop = fn(19);
-const forwardRef = noop.forwardRef;
-({ useMemo: closure_6, memo } = noop);
-let noop = noop_mod;
-const jsx = fn(21).jsx;
-try {
-  const FlashList = fn(7299);
-  const memoResult = memo(
-    forwardRef((focusHook, ref) => {
-      focusHook = focusHook.focusHook;
-      const scrollEventsHandlersHook = focusHook.scrollEventsHandlersHook;
-      const enableFooterMarginAdjustment = focusHook.enableFooterMarginAdjustment;
-      closure_6(() => {
-        if (!FlashList) {
-          throw "You need to install FlashList first, `yarn install @shopify/flash-list`";
-        }
-      }, []);
-      items = [focusHook, scrollEventsHandlersHook, enableFooterMarginAdjustment];
-      const tmp = _objectWithoutProperties(focusHook, enableFooterMarginAdjustment);
-      let merged = Object.assign(tmp);
-      return (
-        <FlashList.FlashList
-          ref={ref}
-          renderScrollComponent={closure_6(
-            () =>
-              forwardRef((arg0, ref) => {
-                const merged = Object.assign(arg0, Object.assign({ data: 0 }));
-                const obj = { ref };
-                const merged1 = Object.assign(merged);
-                obj.focusHook = focusHook;
-                obj.scrollEventsHandlersHook = scrollEventsHandlersHook;
-                obj.enableFooterMarginAdjustment = enableFooterMarginAdjustment;
-                return jsx(focusHook(scrollEventsHandlersHook[4]), { ref });
-              }),
-            items,
-          )}
-        />
-      );
-    }),
-  );
-  exports.default = memoResult;
-  exports.BottomSheetFlashList = memoResult;
-} catch (err) {}
+const noop = fn(19);
+({ useEffect: c2, useState: c3 } = noop);
+const AccessibilityInfo = fn(17).AccessibilityInfo;
+
+export function useIsScreenReaderEnabled() {
+  const tmp = _slicedToArray(closure_3(false), 2);
+  closure_0 = tmp[1];
+  closure_2(() => {
+    closure_129_0 = closure_0(function* () {
+      closure_1 = tmp3;
+      yield screenReaderEnabled.isScreenReaderEnabled();
+      if (1 === tmp7) {
+        c3 = 0;
+        const _console = console;
+        console.warn("Could not read accessibility info: defaulting to false");
+        c5 = 3;
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 !== 2) {
+        closure_128_0 = value;
+        closure_0(closure_128_0);
+        c3 = 0;
+      }
+      return value;
+    });
+    (function checkStatus() {
+      const self = this;
+      const apply = closure_0.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    })();
+    closure_0 = AccessibilityInfo.addEventListener("screenReaderChanged", (event) => {
+      closure_0(event);
+    });
+    return () => {
+      closure_0.remove();
+    };
+  }, []);
+  return tmp[0];
+}

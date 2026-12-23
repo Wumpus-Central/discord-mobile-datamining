@@ -1,4 +1,9 @@
 // _runtime/metro/05461__.js
-import _mod5462 from "05462__.js";
+import _mod19 from "00019__.js";
 
-export default _mod5462();
+const constants = _mod19.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;
+
+export (arg0) => {
+  const H = constants.H;
+  return H.useMemoCache(arg0);
+}

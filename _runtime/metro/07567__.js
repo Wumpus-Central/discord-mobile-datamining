@@ -1,13 +1,16 @@
 // _runtime/metro/07567__.js
-import registerAsset from "01120__.js";
+import GestureHandlerRefContext from "../07540_GestureHandlerRefContext.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/platforms",
-  width: 256,
-  height: 256,
-  scales: [1],
-  hash: "a9a658fd475f7a20d9e2c83953494ec4",
-  name: "img_bungie_white",
-  type: "svg",
-});
+require = arg1;
+
+export function useGestureHandlerRef() {
+  const context = noop.useContext(GestureHandlerRefContext.GestureHandlerRefContext);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find a ref for gesture handler. Are you inside a screen in Stack?");
+    throw error;
+  } else {
+    return context;
+  }
+}

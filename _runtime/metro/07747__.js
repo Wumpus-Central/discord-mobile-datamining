@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 80,
-  height: 80,
-  scales: [2, 3],
-  hash: "09576100b2002c71d4fb565492fcbdfb",
-  name: "img_nitro_icon_80px",
+  httpServerLocation: "/assets/images/platforms",
+  width: 500,
+  height: 500,
+  scales: [1],
+  hash: "59966e5b844184ad532c25b89628277b",
+  name: "img_account_sync_letterboxd_dark",
   type: "png",
 });

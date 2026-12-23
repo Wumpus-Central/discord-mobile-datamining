@@ -1,15 +1,17 @@
 // _runtime/metro/07286__.js
-import createBottomSheetScrollableComponent from "../07287_createBottomSheetScrollableComponent.js";
-import BottomSheetSectionListDefault from "../07294_BottomSheetSectionList.js";
-import BottomSheetFlatListDefault from "../07295_BottomSheetFlatList.js";
-import BottomSheetScrollViewDefault from "../07296_BottomSheetScrollView.js";
-import BottomSheetVirtualizedListDefault from "../07297_BottomSheetVirtualizedList.js";
-import _modDef7298 from "07298__.js";
+import ComposedGestureName from "../07249_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07258_resolveInternalConfigProps.js";
+import _mod7275 from "07275__.js";
 
-export const createBottomSheetScrollableComponent =
-  createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = _modDef7298;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
+
+export function useManualGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7275.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+}

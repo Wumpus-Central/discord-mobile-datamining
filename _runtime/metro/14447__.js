@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/guild_boosting",
-  width: 420,
-  height: 112,
-  scales: [2, 3],
-  hash: "6ec93cf66479cf125196683f1a810cdc",
-  name: "subscription_placeholder_pattern_light",
-  type: "png",
+  httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
+  width: 66.66666666666667,
+  height: 59,
+  scales: [3],
+  hash: "71bc5113b02cf1f99b5a343aa5c4438d",
+  name: "asset_diamond_badge_small",
+  type: "webp",
 });

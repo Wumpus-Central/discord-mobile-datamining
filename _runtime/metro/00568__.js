@@ -365,7 +365,13 @@ if (null) {
         } else {
           self = this;
           tmp6 = global;
-          obj = { fired: false, wrapFn: "Array", target: "formatToPlainString", type: "default", listener: "app" };
+          obj = {
+            fired: false,
+            wrapFn: "Array",
+            target: "formatToPlainString",
+            type: "default",
+            listener: "2026-11-mobile-voice-message-playback-speed",
+          };
           obj.target = this;
           obj.type = global;
           obj.listener = require;
@@ -392,7 +398,13 @@ if (null) {
         } else {
           self = this;
           tmp6 = global;
-          obj = { fired: false, wrapFn: "Array", target: "formatToPlainString", type: "default", listener: "app" };
+          obj = {
+            fired: false,
+            wrapFn: "Array",
+            target: "formatToPlainString",
+            type: "default",
+            listener: "2026-11-mobile-voice-message-playback-speed",
+          };
           obj.target = this;
           obj.type = global;
           obj.listener = require;

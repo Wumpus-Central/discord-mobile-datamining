@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 16,
-  height: 16,
-  scales: [2, 3],
-  hash: "caac2b07bc236ca13298daea751700e3",
-  name: "ic_arrow_down",
+  httpServerLocation: "/assets/images/platforms",
+  width: 255,
+  height: 255,
+  scales: [1],
+  hash: "e0fcff705b60ad228f8934b127b63657",
+  name: "img_account_sync_paypal_light_and_dark",
   type: "png",
 });

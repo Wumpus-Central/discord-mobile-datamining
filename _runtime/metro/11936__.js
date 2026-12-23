@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/media_keyboard/native/images",
+  width: 200,
+  height: 72,
   scales: [2, 3],
-  hash: "bc64844a7a5a9a10abdcb24c54b2c7ef",
-  name: "ChatArrowRightIcon",
+  hash: "86035f94bc8c78da758eed4788f623cf",
+  name: "empty_castle",
   type: "png",
 });

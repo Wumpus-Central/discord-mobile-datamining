@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 28,
-  height: 11,
-  scales: [1],
-  hash: "e0211a5634dfc353777a093bc9a2dd7a",
-  name: "img_logo_nitro_classic",
+  httpServerLocation: "/assets/images/native/custom_app_icons/BlurpleTwilightIcon",
+  width: 60,
+  height: 60,
+  scales: [2, 3],
+  hash: "f385b38a044809a0b451d707fc7cd058",
+  name: "BlurpleTwilightIcon",
   type: "png",
 });

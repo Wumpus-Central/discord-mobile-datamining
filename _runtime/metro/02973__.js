@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/gifting",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Bvd2VydXBz",
   scales: [1],
-  hash: "befebfaae7d30a496edb57f3f3b802ba",
-  name: "GiftingPostPurchase.compiled.messages",
+  hash: "dbb0a5f93e642ac420eee50726e94ed4",
+  name: "es-ES.messages.dbb0a5f93e642ac420eee50726e94ed4.compiled.messages",
   type: "jsona",
 });

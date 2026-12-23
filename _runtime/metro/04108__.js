@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2xvZ2l0ZWNoXzNwcA==",
+  httpServerLocation: "/assets/modules/media/intl",
   scales: [1],
-  hash: "20f2a5004019303688ae5a1cbd0ccb89",
-  name: "zh-TW.messages.20f2a5004019303688ae5a1cbd0ccb89.compiled.messages",
+  hash: "83aa33e74b858db993ee64a0767d27ca",
+  name: "MediaPip.compiled.messages",
   type: "jsona",
 });

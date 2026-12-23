@@ -1,11 +1,4 @@
 // _runtime/metro/07315__.js
-import _mod7316 from "07316__.js";
+import PressableDefault from "../07316_Pressable.js";
 
-export default function toPropertyKey(arg0) {
-  const tmp = _mod7316(arg0, "string");
-  let text = tmp;
-  if ("symbol" != obj.default(tmp)) {
-    text = `${tmp}`;
-  }
-  return text;
-}
+export default PressableDefault;

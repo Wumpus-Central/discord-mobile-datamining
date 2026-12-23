@@ -1,13 +1,3 @@
 // _runtime/metro/14767__.js
-import registerAsset from "01120__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 65.5,
-  height: 29.5,
-  scales: [2, 3],
-  hash: "51756b74b0b3dcb31f8ea83114627168",
-  name: "krisp_logo_light",
-  type: "png",
-});
+export default '"use strict";(()=>{var s="discordEmbeddedAppShim";function p(e){return e!=null&&typeof e=="object"&&Object.getOwnPropertyDescriptor(e,s)!=null}function g(e){let n=Object.getOwnPropertyDescriptor(e,"nonce")?.value;return typeof n=="string"?n:null}function y(e,n,t,l){let o=new globalThis.MessageChannel,{port1:r,port2:d}=o;l({post(a){r.postMessage(a)},listen(a){r.onmessage=C=>a(C.data)},close(){r.close()}});let i={[s]:"connection_open",nonce:t};e.postMessage(i,n,[d])}var c="discordEmbeddedAppShimBridge",u="DiscordEmbeddedAppShimBridge";var m=new Map,E=0;function S(e){let{ReactNativeWebView:n}=window;n.postMessage(JSON.stringify(e))}window[u]={start(e,n){window.addEventListener("message",t=>{if(!p(t.data))return;t.stopImmediatePropagation();let l=document.getElementById(n),o=l instanceof HTMLIFrameElement?l.contentWindow:null,r=g(t.data);o==null||t.source!==o||t.origin==="null"||t.data[s]!=="hello"||r==null||y(o,t.origin,r,d=>{let i=++E;m.set(i,d),S({[c]:e,event:"open",pipeId:i}),d.listen(a=>S({[c]:e,event:"message",pipeId:i,message:a}))})},!0)},post(e,n){m.get(e)?.post(n)},close(e){m.get(e)?.close(),m.delete(e)}};})();';

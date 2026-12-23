@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/provisional_account_avatars",
-  width: 320,
-  height: 320,
+  httpServerLocation: "/assets/images/native/avatars",
+  width: 96,
+  height: 96,
   scales: [1],
-  hash: "9aedf52dcd9c6fec7c1074de40f17b88",
-  name: "default_provisional_avatar_0",
+  hash: "07d02e9644f45d8e6e217bec83dfde03",
+  name: "default_avatar_5_small",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hY3Rpdml0eV9wcml2YWN5",
+  httpServerLocation: "/assets/modules/premium/marketing",
   scales: [1],
-  hash: "76967443acd46e8accd61be53805a1cb",
-  name: "vi.messages.76967443acd46e8accd61be53805a1cb.compiled.messages",
+  hash: "ea56683ec7f52ef5bcce304eb784629f",
+  name: "PhoenixNitroMarketing.compiled.messages",
   type: "jsona",
 });

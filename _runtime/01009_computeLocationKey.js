@@ -448,11 +448,11 @@ function wrapPatchRoutesOnNavigation(patchRoutesOnNavigation, arg1) {
                                 set.add(children);
                                 if (tmp5) {
                                   children = children.children;
-                                  let item = children.forEach(/* F83491 */ function() { ... });
+                                  let item = children.forEach(/* F83825 */ function() { ... });
                                 }
                                 tmp5 = children.children && !children.index;
                               }
-                              let item1 = set.forEach(/* F126915 */ function() { ... });
+                              let item1 = set.forEach(/* F127468 */ function() { ... });
                             });
                           }
                           tmp2 = children.children && !children.index;
@@ -843,11 +843,11 @@ function addRoutesToAllRoutes(arr) {
                         set.add(children);
                         if (tmp5) {
                           children = children.children;
-                          let item = children.forEach(/* F83491 */ function() { ... });
+                          let item = children.forEach(/* F83825 */ function() { ... });
                         }
                         tmp5 = children.children && !children.index;
                       }
-                      let item1 = set.forEach(/* F126915 */ function() { ... });
+                      let item1 = set.forEach(/* F127468 */ function() { ... });
                     });
                   }
                   tmp5 = children.children && !children.index;
@@ -1581,8 +1581,8 @@ export function createReactRouterV6CompatibleTracingIntegration(instrumentPageLo
     }
     const result1 = pickSplat.initializeRouterUtils(closure_1_7, flag);
   };
-  obj3.afterAllSetup = function afterAllSetup(f126908) {
-    result.afterAllSetup(f126908);
+  obj3.afterAllSetup = function afterAllSetup(f127461) {
+    result.afterAllSetup(f127461);
     const _location = feedbackAsyncIntegration.WINDOW.location;
     if (_location != null) {
       const pathname = _location.pathname;
@@ -1599,11 +1599,11 @@ export function createReactRouterV6CompatibleTracingIntegration(instrumentPageLo
       const _HermesInternal = HermesInternal;
       obj2[_mod681.SEMANTIC_ATTRIBUTE_SENTRY_ORIGIN] = "auto.pageload.react.reactrouter_v" + closure_1;
       obj.attributes = obj2;
-      result = feedbackAsyncIntegration.startBrowserTracingPageLoadSpan(f126908, obj);
+      result = feedbackAsyncIntegration.startBrowserTracingPageLoadSpan(f127461, obj);
       const tmp2Result = feedbackAsyncIntegration;
     }
     if (closure_11) {
-      weakSet.add(f126908);
+      weakSet.add(f127461);
     }
   };
   return obj3;
@@ -1627,7 +1627,7 @@ export function createV6CompatibleWithSentryReactRouterRouting(arg0, _6) {
                 items = [, ];
                 items[0] = tmp;
                 items[1] = tmp2;
-                tmp3 = closure_1_4(/* F126921 */ function() { ... }, items);
+                tmp3 = closure_1_4(/* F127474 */ function() { ... }, items);
                 obj = {};
                 merged = Object.assign(arg0);
                 return closure_1_9.createElement(closure_0, obj);
@@ -1652,7 +1652,7 @@ export function createV6CompatibleWithSentryReactRouterRouting(arg0, _6) {
         items = [, ];
         items[0] = tmp;
         items[1] = tmp2;
-        tmp3 = closure_1_4(/* F126921 */ function() { ... }, items);
+        tmp3 = closure_1_4(/* F127474 */ function() { ... }, items);
         obj = {};
         merged = Object.assign(arg0);
         return closure_1_9.createElement(closure_0, obj);
@@ -1861,11 +1861,11 @@ export function createV6CompatibleWrapUseRoutes(arg0, _6) {
                           set.add(children);
                           if (tmp5) {
                             children = children.children;
-                            let item = children.forEach(/* F83491 */ function() { ... });
+                            let item = children.forEach(/* F83825 */ function() { ... });
                           }
                           tmp5 = children.children && !children.index;
                         }
-                        let item1 = set.forEach(/* F126915 */ function() { ... });
+                        let item1 = set.forEach(/* F127468 */ function() { ... });
                       });
                     }
                     tmp2 = children.children && !children.index;
