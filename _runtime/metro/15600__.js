@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 424,
   height: 254,
   scales: [1],
-  hash: "d45f6c73df41aea543c0111f918386fc",
-  name: "top_perk_vanity_url",
+  hash: "f517ace497daf54eb504ff461f593c0b",
+  name: "top_perk_streaming_quality",
   type: "png",
 });

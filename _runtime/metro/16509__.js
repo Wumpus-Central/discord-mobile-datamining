@@ -1,4 +1,4 @@
 // _runtime/metro/16509__.js
-import _mod16499 from "16499__.js";
+import _mod16501 from "16501__.js";
 
-export default (arg0, arg1, arg2) => _mod16499(arg0, arg1, arg2) >= 0;
+export default (arg0, arg1, arg2) => 0 === _mod16501(arg0, arg1, arg2);

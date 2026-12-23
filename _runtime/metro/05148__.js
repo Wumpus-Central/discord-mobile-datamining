@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/user_settings/design_system/native",
+  httpServerLocation: "/assets/modules/panels/web/components/account",
   scales: [1],
-  hash: "4f857238802de4f5e35ba62638bd3b6e",
-  name: "UserSettingsDesignSystemSheets.compiled.messages",
+  hash: "4f1d77cc1e578989ba31c358f469deb1",
+  name: "LabsActiveHoverCard.compiled.messages",
   type: "jsona",
 });

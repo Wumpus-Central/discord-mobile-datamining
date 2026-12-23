@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/video_calls/native/images",
+  width: 18,
+  height: 18,
   scales: [2, 3],
-  hash: "164752cabe6d4eb331413f5b61581302",
-  name: "ic_playstation_24px",
+  hash: "ade8732f10573e5215aa029a138cb853",
+  name: "watch",
   type: "png",
 });

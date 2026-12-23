@@ -1,40 +1,12 @@
 // _runtime/metro/16775__.js
-import _mod16714 from "16714__.js";
-import _mod16715 from "16715__.js";
-import _mod16717 from "16717__.js";
-import _mod16718 from "16718__.js";
-import _mod16735 from "16735__.js";
-import _mod16744 from "16744__.js";
-import _mod16764 from "16764__.js";
-import _mod16776 from "16776__.js";
+import _mod16713 from "16713__.js";
+import all from "16739__.js";
 
-let closure_4 = _mod16718([].concat);
-if (!assign) {
-  assign = function assign(arg0, arg1) {
-    const tmp = _mod16735(arg0);
-    const f = _mod16764.f;
-    for (let num = 1; length > num; num = num + 1) {
-      let tmp5 = _mod16717(arguments[num]);
-      if (f) {
-        let tmp8 = _mod16776(tmp5);
-        let arr = closure_4(tmp8, f(tmp5));
-      } else {
-        arr = _mod16776(tmp5);
-      }
-      let length2 = arr.length;
-      for (let num2 = 0; length2 > num2; num2 = num2 + 1) {
-        let tmp9 = arr[num2];
-        let tmp12 = _mod16714;
-        if (tmp12) {
-          tmp12 = !_mod16744(tmp2, tmp5, tmp9);
-        }
-        if (!tmp12) {
-          tmp[tmp9] = tmp5[tmp9];
-        }
-      }
-    }
-    return tmp;
-  };
+let _moduleResult = all(_mod16713.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod16713.WeakMap));
+  const obj = /native code/;
 }
 
-export default assign;
+export default _moduleResult;

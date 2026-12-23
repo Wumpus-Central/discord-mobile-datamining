@@ -1,6 +1,7 @@
 // _runtime/metro/08332__.js
 import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _modDef8315 from "08315__.js";
+import _modDef8316 from "08316__.js";
+import _modDef8317 from "08317__.js";
 import _modDef8333 from "08333__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
@@ -8,7 +9,7 @@ import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const FeMerge = fn;
+const FeFlood = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,12 +30,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeMerge {
+class FeFlood {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeMerge);
+    tmp = closure_3(this, FeFlood);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeMerge);
+    obj = hasOwnProperty(FeFlood);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -49,7 +50,7 @@ class FeMerge {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeMerge, _modDef8315);
+_inherits(FeFlood, _modDef8317);
 const entry = {
   key: "render",
   value: function render() {
@@ -59,9 +60,8 @@ const entry = {
         return self.refMethod(arg0);
       },
     };
-    const merged = Object.assign(FeMerge(8314).extractFilter(this.props));
-    const obj2 = FeMerge(8314);
-    const merged1 = Object.assign(FeMerge(8314).extractFeMerge(this.props, this));
+    const merged = Object.assign(FeFlood(8316).extractFilter(this.props));
+    const merged1 = Object.assign(_modDef8316(this.props));
     return (
       <tmp
         ref={function ref(arg0) {
@@ -72,9 +72,12 @@ const entry = {
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeMerge, items);
-importDefaultResultResult.displayName = "FeMerge";
+const importDefaultResultResult = _createClass(FeFlood, items);
+importDefaultResultResult.displayName = "FeFlood";
+let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-importDefaultResultResult.defaultProps = {};
+obj.floodColor = "black";
+obj.floodOpacity = 1;
+importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;

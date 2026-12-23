@@ -1,3 +1,4 @@
 // _runtime/metro/05560__.js
+import _mod5561 from "05561__.js";
 
-export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";
+export default _mod5561();

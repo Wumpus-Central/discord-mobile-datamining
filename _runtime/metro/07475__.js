@@ -1,4 +1,4 @@
 // _runtime/metro/07475__.js
-import BottomSheetBackdrop from "../07476_BottomSheetBackdrop.js";
+import _modDef7476 from "07476__.js";
 
-export const BottomSheetBackdrop = BottomSheetBackdrop.BottomSheetBackdrop;
+export default _modDef7476;

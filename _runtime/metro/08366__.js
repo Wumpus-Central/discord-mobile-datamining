@@ -1,5 +1,5 @@
 // _runtime/metro/08366__.js
-import _modDef8298 from "08298__.js";
+import _modDef8300 from "08300__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
@@ -7,7 +7,7 @@ import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const Polyline = importDefault;
+const Polygon = importDefault;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -27,15 +27,15 @@ function _isNativeReflectConstruct() {
   } catch (err) {}
 }
 const jsx = fn(21).jsx;
-class Polyline {
+class Polygon {
   constructor() {
     self = this;
     items = [...arguments];
     closure_0 = undefined;
-    tmp = c2(this, Polyline);
+    tmp = c2(this, Polygon);
     items1 = [...items];
     tmp2 = closure_4;
-    obj = closure_4(Polyline);
+    obj = closure_4(Polygon);
     tmp3 = closure_3;
     if (closure_6()) {
       tmp5 = globalThis;
@@ -50,7 +50,7 @@ class Polyline {
       points = points.points;
       if (points) {
         const _HermesInternal = HermesInternal;
-        points.d = "M" + Polyline(8365)(points);
+        points.d = "M" + Polygon(8367)(points) + "z";
       }
       if (closure_0.root) {
         const root = closure_0.root;
@@ -60,7 +60,7 @@ class Polyline {
     return tmp3Result;
   }
 }
-_inherits(Polyline, _modDef8298);
+_inherits(Polygon, _modDef8300);
 const entry = {
   key: "render",
   value: function render() {
@@ -70,16 +70,16 @@ const entry = {
     let combined = points;
     if (points) {
       const _HermesInternal = HermesInternal;
-      combined = "M" + Polyline(8365)(points);
+      combined = "M" + Polygon(8367)(points) + "z";
     }
     obj.d = combined;
     const merged = Object.assign(props);
-    return jsx(Polyline(8360), { ref: this.refMethod, d: null });
+    return jsx(Polygon(8362), { ref: this.refMethod, d: null });
   },
 };
 let items = [entry];
-const importDefaultResultResult = _createClass(Polyline, items);
-importDefaultResultResult.displayName = "Polyline";
+const importDefaultResultResult = _createClass(Polygon, items);
+importDefaultResultResult.displayName = "Polygon";
 importDefaultResultResult.defaultProps = { points: "" };
 
 export default importDefaultResultResult;

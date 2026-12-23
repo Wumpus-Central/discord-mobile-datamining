@@ -303,7 +303,7 @@ function symbolicate(arg0) {
                         } else {
                           _self = self;
                           c1 = 3;
-                          let obj = { value: Promise.all(_self.map(/* F149515 */ function() { ... })), done: true };
+                          let obj = { value: Promise.all(_self.map(/* F149553 */ function() { ... })), done: true };
                           return obj;
                         }
                       } catch (tmp7) {

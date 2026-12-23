@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/panels/web/components/account",
+  httpServerLocation: "/assets/modules/people/web",
   scales: [1],
-  hash: "4f1d77cc1e578989ba31c358f469deb1",
-  name: "LabsActiveHoverCard.compiled.messages",
+  hash: "aba9f7140c3e4372fa461a1511832bf6",
+  name: "SuggestionRow.compiled.messages",
   type: "jsona",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wYXJlbnRfdG9vbHM=",
+  httpServerLocation: "/assets/modules/guild_settings/server_monetization/guild_theme/web",
   scales: [1],
-  hash: "32e65f33a52b6a842dfe20aff0839572",
-  name: "bg.messages.32e65f33a52b6a842dfe20aff0839572.compiled.messages",
+  hash: "0e0a1305067dc62a657024f5fcfce0a0",
+  name: "GuildSettingsGuildTheme.compiled.messages",
   type: "jsona",
 });

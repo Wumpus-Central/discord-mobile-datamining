@@ -1,9 +1,13 @@
 // _runtime/metro/05667__.js
-import baseGetAllKeys from "../00656_baseGetAllKeys.js";
-import _mod5650 from "05650__.js";
-import keysIn from "../05652_keysIn.js";
+import _process from "../00539__process.js";
+import baseUnary from "../00540_baseUnary.js";
+import baseIsMap from "../05668_baseIsMap.js";
 
-export default function getAllKeysIn(arg0) {
-  const tmp = baseGetAllKeys;
-  return tmp(arg0, keysIn, _mod5650);
+const tmp = _process && _process.isMap;
+if (tmp) {
+  let _module = baseUnary(tmp);
+} else {
+  _module = baseIsMap;
 }
+
+export default _module;

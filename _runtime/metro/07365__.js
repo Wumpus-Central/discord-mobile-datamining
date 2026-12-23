@@ -1,6 +1,4 @@
 // _runtime/metro/07365__.js
-import BottomSheetFooter from "../07366_BottomSheetFooter.js";
-import BottomSheetFooterContainer from "../07368_BottomSheetFooterContainer.js";
+import _modDef7366 from "07366__.js";
 
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+export default _modDef7366;

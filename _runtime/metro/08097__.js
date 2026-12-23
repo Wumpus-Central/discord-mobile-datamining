@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "f675dc68337355a0cf14fc6856097557",
-  name: "GameControllerIcon",
+  hash: "80139ae0e2b501617462c705b80c97d5",
+  name: "ScreenStreamIcon",
   type: "png",
 });

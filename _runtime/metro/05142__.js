@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/people/web",
+  httpServerLocation: "/assets/modules/people",
   scales: [1],
-  hash: "32af0bb9b844a8fed4374318be109bf4",
-  name: "SteamFriendMatching.compiled.messages",
+  hash: "f8db8623d09279d0055d9a20707efbfd",
+  name: "SteamFriendRequestNote.compiled.messages",
   type: "jsona",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zZXR0aW5ncw==",
+  httpServerLocation: "/assets/modules/copy_experiments/copy_refresh_v2",
   scales: [1],
-  hash: "8dac3548557758daf96a6352211d433c",
-  name: "bg.messages.8dac3548557758daf96a6352211d433c.compiled.messages",
+  hash: "2070ea4e6e81e37744824fdddff9830e",
+  name: "CopyRefreshV3Splits.compiled.messages",
   type: "jsona",
 });

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "ab7bfd0490af9a9d0729fca1ff2529c0",
-  name: "HeartIcon",
+  hash: "9037a70d8faa972c462f54c8bc0bf00a",
+  name: "HeartOutlineIcon",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/hangout_window",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9oYW5nb3V0X3dpbmRvdw==",
   scales: [1],
-  hash: "c911c7802544468b2bff63de5b2b2d5e",
-  name: "HangoutWindow.compiled.messages",
+  hash: "714eb3d0608e408e1733af398000796f",
+  name: "zh-CN.messages.714eb3d0608e408e1733af398000796f.compiled.messages",
   type: "jsona",
 });

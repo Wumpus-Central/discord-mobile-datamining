@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wYXJ0bmVyX3BlcmtzL3hib3gvcGFydG5lcl9wYXNz",
+  httpServerLocation: "/assets/modules/premium/promotions/monthly_rewards",
   scales: [1],
-  hash: "8a0240adde33c0998c1d9abfa1e6f2ce",
-  name: "bg.messages.8a0240adde33c0998c1d9abfa1e6f2ce.compiled.messages",
+  hash: "7f5e9e6525762c35caf884a82efb6f36",
+  name: "MonthlyRewards.compiled.messages",
   type: "jsona",
 });

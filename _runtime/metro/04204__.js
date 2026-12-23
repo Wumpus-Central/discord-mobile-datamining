@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/youtube_3pp",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3lvdXR1YmVfM3Bw",
   scales: [1],
-  hash: "1f62af048d93f8d83a87d5248194e567",
-  name: "Youtube3PP.compiled.messages",
+  hash: "e21bd3263c75414c70d1161eaed41617",
+  name: "zh-CN.messages.e21bd3263c75414c70d1161eaed41617.compiled.messages",
   type: "jsona",
 });

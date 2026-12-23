@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/burst_reactions/mobile",
   scales: [1],
-  hash: "982023ab2be35dcbd80339453f6823ad",
-  name: "SuperReactions_Mobile_Fireworks_v1",
+  hash: "d3b1a93b6c403640de12e8cae649e581",
+  name: "SuperReactions_Mobile_BlackHoles_v1",
   type: "lottiejson",
 });
