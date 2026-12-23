@@ -6,10 +6,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6269);
+const QuestConstants = fn(6271);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-let closure_5 = fn(17665).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
+let closure_5 = fn(17667).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
 const jsx = fn(21).jsx;
 ({ CLOSED: metroImportDefault, COLLAPSED: closure_8, EXPANDED: closure_9, SOFT_DISMISSED: closure_10 } = QuestDockMode);
 const SECOND = DurationsDefault.Millis.SECOND;
@@ -19,12 +19,12 @@ let obj = {
   lastScrollEventSourceId: null,
   questDockOffset: null,
 };
-let ReanimatedHelperTypes = fn(7607);
+let ReanimatedHelperTypes = fn(7609);
 obj.restingQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
 obj.setRestingQuestDockMode = function setRestingQuestDockMode() {};
-ReanimatedHelperTypes = fn(7607);
+ReanimatedHelperTypes = fn(7609);
 obj.lastScrollEventSourceId = ReanimatedHelperTypes.createFakeSharedValue(null);
-ReanimatedHelperTypes = fn(7607);
+ReanimatedHelperTypes = fn(7609);
 obj.questDockOffset = ReanimatedHelperTypes.createFakeSharedValue(0);
 let context = noop.createContext(obj);
 const PlatformUtils = fn(1383);

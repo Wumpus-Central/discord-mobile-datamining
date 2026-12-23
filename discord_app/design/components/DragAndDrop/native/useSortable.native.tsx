@@ -278,7 +278,7 @@ export function useSortable(id, accessibilityLabel) {
     const size = { width: layout.width, height: layout.height };
     callback3(size);
   }, items6);
-  const items7 = [c8, gestureState, isScrolling, sharedValue1, id, tmp(5934).withSpring, c4];
+  const items7 = [c8, gestureState, isScrolling, sharedValue1, id, tmp(5936).withSpring, c4];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -369,7 +369,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "AnalyticEvents", accessibilityActions: "code", onAccessibilityAction: "flexDirection" };
+    obj = { accessibilityHint: "floor", accessibilityActions: "match", onAccessibilityAction: "AnalyticEvents" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

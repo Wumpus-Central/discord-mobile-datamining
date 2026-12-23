@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/plan/useConjurePlanBotPreviewItems.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import conjurePlanBot from "conjurePlanBot.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -92,7 +92,7 @@ function mentionMember(str, username) {
 }
 const Constants = fn(1071);
 ({ MessageStates: closure_8, MessageTypes: closure_9 } = Constants);
-const guildTextChannelRecord = new fn(5251).GuildTextChannelRecord({
+const guildTextChannelRecord = new fn(5253).GuildTextChannelRecord({
   id: "1337",
   guild_id: "1337",
   type: Constants.ChannelTypes.GUILD_TEXT,
@@ -120,11 +120,11 @@ export function useConjurePlanBotExchanges(proposal) {
       } else {
         const obj2 = { message: null, reply: null, event: null };
         const intl = util.intl;
-        obj2.message = intl.string(_modDef4497.J7qggf);
+        obj2.message = intl.string(_modDef4499.J7qggf);
         const intl2 = util.intl;
-        obj2.reply = intl2.string(_modDef4497.nqYtiy);
+        obj2.reply = intl2.string(_modDef4499.nqYtiy);
         const intl3 = util.intl;
-        obj2.event = intl3.string(_modDef4497["05lU9W"]);
+        obj2.event = intl3.string(_modDef4499["05lU9W"]);
         items = conjurePlanBot.getConjurePlanBotExchanges(closure_0, tmp, obj2);
       }
       return items;
@@ -141,11 +141,11 @@ export function useConjurePlanCommandExchanges(proposal) {
       obj.bot = undefined;
       const obj2 = { message: null, reply: null, event: null };
       const intl = util.intl;
-      obj2.message = intl.string(_modDef4497.J7qggf);
+      obj2.message = intl.string(_modDef4499.J7qggf);
       const intl2 = util.intl;
-      obj2.reply = intl2.string(_modDef4497.nqYtiy);
+      obj2.reply = intl2.string(_modDef4499.nqYtiy);
       const intl3 = util.intl;
-      obj2.event = intl3.string(_modDef4497["05lU9W"]);
+      obj2.event = intl3.string(_modDef4499["05lU9W"]);
       let conjurePlanBotExchanges = conjurePlanBot.getConjurePlanBotExchanges(obj, "commands", obj2);
       const tmp2Result = conjurePlanBot;
     } else {
@@ -249,9 +249,9 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
             let obj = { bot: tmp4, currentUser: tmp, viewer: tmp3, member: tmp5 };
             let obj2 = { targetMessage: null, memberMessage: null };
             const intl = util.intl;
-            obj2.targetMessage = intl.string(_modDef4497["y+QYes"]);
+            obj2.targetMessage = intl.string(_modDef4499["y+QYes"]);
             const intl2 = util.intl;
-            obj2.memberMessage = intl2.string(_modDef4497.BUTRDc);
+            obj2.memberMessage = intl2.string(_modDef4499.BUTRDc);
             (function buildPreviewItems(arg0, arg1, memberMessage, name) {
               ({ bot, currentUser } = arg1);
               ({ viewer, member } = arg1);
@@ -263,13 +263,13 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 ({ interactionName, messageType } = obj);
                 const StringResult = String(items.length + 1);
                 const obj3 = { channelId: id.id, content: bot, author: bot2, type: null };
-                const obj2 = projectId(6333);
+                const obj2 = projectId(6335);
                 if (messageType == null) {
                   messageType = constants2.DEFAULT;
                 }
                 const obj4 = {};
                 obj3.type = messageType;
-                const merged = Object.assign(exchanges(11212)(obj3));
+                const merged = Object.assign(exchanges(11214)(obj3));
                 obj4.id = StringResult;
                 obj4.state = constants.SENT;
                 if (null != interactionName) {
@@ -277,17 +277,17 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                   obj6 = {
                     id: StringResult,
                     name: interactionName,
-                    type: projectId(6340).InteractionTypes.APPLICATION_COMMAND,
-                    user: projectId(11212).userRecordToServer(currentUser),
+                    type: projectId(6342).InteractionTypes.APPLICATION_COMMAND,
+                    user: projectId(11214).userRecordToServer(currentUser),
                   };
                   obj5.interaction = obj6;
                   let obj7 = obj5;
-                  const tmp2Result = projectId(11212);
+                  const tmp2Result = projectId(11214);
                 } else {
                   obj7 = {};
                 }
                 const merged1 = Object.assign(obj7);
-                const tmp4 = exchanges(11212);
+                const tmp4 = exchanges(11214);
                 items.push({
                   key: StringResult,
                   record: obj2.createMessageRecord(obj4),

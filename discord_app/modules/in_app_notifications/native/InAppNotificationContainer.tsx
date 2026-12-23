@@ -65,7 +65,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(11378);
+const InAppNotificationConstants = fn(11380);
 ({
   DEFAULT_ANIMATION_TIMING: metroImportDefault,
   extrapolateConfig: closure_8,
@@ -80,7 +80,7 @@ const jsx = fn(21).jsx;
 let obj = { duration: 200, easing: null };
 const Easing = fn(1662).Easing;
 obj.easing = Easing.in(fn(1662).Easing.ease);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_16 = createStyles.createStyles({
   safeAreaContainer: {
     position: "absolute",
@@ -134,8 +134,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(12075).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(12075);
+    isIOSResult = tmp2(12077).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(12077);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);
@@ -227,7 +227,7 @@ export default function InAppNotificationContainer(notification) {
       AnalyticsUtilsDefault.track(constants.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
-  const Gesture = tmp2(7187).Gesture;
+  const Gesture = tmp2(7189).Gesture;
   const tmp20 = dependencyMap2;
   const tmp2Result11 = require("initialize");
   const items4 = [

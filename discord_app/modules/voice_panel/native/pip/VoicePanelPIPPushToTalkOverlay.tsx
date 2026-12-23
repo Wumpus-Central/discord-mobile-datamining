@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
 import MediaEngineActionCreators from "../../../media_engine/MediaEngineActionCreators.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import usePushToTalkAccessibilityActionsDefault from "../usePushToTalkAccessibilityActions.tsx";
@@ -13,9 +13,9 @@ import module_1662_mod from "../../../../../_runtime/metro/01662__.js";
 
 const require = globalThis.__r;
 
-const _modDef20555 = tmp4(20555);
+const _modDef20558 = tmp4(20558);
 require = fn;
-const PUSH_TO_TALK_PIP_PHYSICS = fn(12111).PUSH_TO_TALK_PIP_PHYSICS;
+const PUSH_TO_TALK_PIP_PHYSICS = fn(12113).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 let module_1662 = module_1662_mod;
@@ -23,7 +23,7 @@ const NativeView = module_1662.createAnimatedComponent(NativeViewDefault);
 let module_1662 = module_1662_mod;
 let closure_11 = module_1662.createAnimatedComponent(fn(1189).Icon);
 const hitSlop = { top: 6, bottom: 6, left: 6, right: 6 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { iconContainer: null, overlay: null };
 let size = {
   position: "absolute",
@@ -324,7 +324,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   obj8.children = closure_7(closure_11, {
     style: animatedStyle1,
     size: require("native").Icon.Sizes.SMALL_20,
-    source: _modDef20555,
+    source: _modDef20558,
     disableColor: true,
   });
   obj7.children = closure_7(NativeView, obj8);

@@ -177,7 +177,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10162);
+let ApplicationCommandIndexStore = fn(10164);
 ({
   useContextIndexState: closure_6,
   useDiscoveryState: metroImportDefault,
@@ -185,17 +185,17 @@ let ApplicationCommandIndexStore = fn(10162);
   useUserIndexState: closure_9,
 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
-const BuiltInSectionId = fn(6893).BuiltInSectionId;
+const BuiltInSectionId = fn(6895).BuiltInSectionId;
 const NOOP = fn(1071).NOOP;
 let items = [fn(2126).ApplicationCommandType.CHAT];
-let section = { id: "placeholder-section", type: fn(8483).ApplicationCommandSectionType.APPLICATION, name: "" };
+let section = { id: "placeholder-section", type: fn(8485).ApplicationCommandSectionType.APPLICATION, name: "" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryApi.tsx");
 
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "AnalyticEvents", command: "code", section: "flexDirection" };
+    return { application: "floor", command: "match", section: "AnalyticEvents" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -246,7 +246,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "AnalyticEvents", command: "code", section: "flexDirection" };
+    return { application: "floor", command: "match", section: "AnalyticEvents" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "includes", application: "clearTimeout" };
   }, items);
 }
 export { useCommandsForApplication };

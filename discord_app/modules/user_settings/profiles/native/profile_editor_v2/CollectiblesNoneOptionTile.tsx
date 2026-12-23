@@ -1,13 +1,13 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/CollectiblesNoneOptionTile.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
-import _modDef8915 from "../../../../../../_runtime/metro/08915__.js";
+import _modDef8917 from "../../../../../../_runtime/metro/08917__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj2 = {
   icon: { flexShrink: 1 },
   label: {
@@ -43,12 +43,12 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
   const obj = { size, isSelected, onSelect, name: stringResult, children: null };
   items = [
     React3(tmp6(1189).Icon, {
-      source: _modDef8915,
+      source: _modDef8917,
       size: tmp6(1189).IconSizes.LARGE,
       style: tmp.icon,
       resizeMode: "contain",
     }),
-    React3(tmp6(5923).Text, {
+    React3(tmp6(5925).Text, {
       variant: "body-sm/medium",
       color: "mobile-text-heading-primary",
       style: tmp.label,
@@ -57,5 +57,5 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
     }),
   ];
   obj.children = items;
-  return React4(tmp6(8913).CollectiblesOptionTile, obj);
+  return React4(tmp6(8915).CollectiblesOptionTile, obj);
 }

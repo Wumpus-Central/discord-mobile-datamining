@@ -10,9 +10,9 @@ import YouBarButtonDefault from "../../../main_tabs_v2/native/you_bar/YouBarButt
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const YOU_BAR_BUTTON_ICON_SIZE = fn(17668).YOU_BAR_BUTTON_ICON_SIZE;
+const YOU_BAR_BUTTON_ICON_SIZE = fn(17670).YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE },
   badge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND },
@@ -67,7 +67,7 @@ export default noop.memo(function ConjureYouBarButton(hasNameplate) {
       str = "white";
     }
     obj4.color = str;
-    tmp9Result = jsx(tmp5(11141).MagicWandIcon, { size: "custom", style: tmp.icon, color: null });
+    tmp9Result = jsx(tmp5(11143).MagicWandIcon, { size: "custom", style: tmp.icon, color: null });
   }
   obj2.icon = tmp9Result;
   obj2.hasBadge = hasBadge;

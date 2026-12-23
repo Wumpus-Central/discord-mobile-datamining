@@ -46,8 +46,8 @@ export default function TryItOutEditableTileBannerImageButton(user) {
     pendingAccentColor: null,
     pendingThemeColors: null,
   };
-  const obj2 = user(9080);
-  obj3.pendingAvatarSrc = user(9077).getPendingAvatarSrc({ userId: user.id, image: tryItOutAvatar });
+  const obj2 = user(9082);
+  obj3.pendingAvatarSrc = user(9079).getPendingAvatarSrc({ userId: user.id, image: tryItOutAvatar });
   obj3.pendingAccentColor = pendingAccentColor;
   obj3.pendingThemeColors = tryItOutThemeColors;
   const userProfileBannerColor = obj2.useUserProfileBannerColor(obj3);
@@ -58,9 +58,9 @@ export default function TryItOutEditableTileBannerImageButton(user) {
     accessibilityValue: null,
     onPress: null,
   };
-  const obj4 = user(9077);
+  const obj4 = user(9079);
   const obj5 = { userId: user.id, image: tryItOutAvatar };
-  obj6.accessibilityValue = user(17047).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
+  obj6.accessibilityValue = user(17049).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
   obj6.onPress = user.onPress;
   return (
     <tmp4

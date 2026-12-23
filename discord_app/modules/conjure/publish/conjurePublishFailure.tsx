@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjurePublishFailure.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import conjurePublishBlockedReason from "conjurePublishBlockedReason.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -16,7 +16,7 @@ export function showConjurePublishFailure(showPublishBlocked, message) {
     message = message.message;
   } else {
     const intl = util.intl;
-    message = intl.string(_modDef4497.gMWZeG);
+    message = intl.string(_modDef4499.gMWZeG);
   }
   if (message instanceof prototype) {
     if (message.length > 60) {

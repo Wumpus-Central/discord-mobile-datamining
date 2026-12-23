@@ -6,8 +6,8 @@ import DraftStore from "../../../stores/DraftStore.tsx";
 import ApplicationCommandTypes from "../ApplicationCommandTypes.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../../actions/UploadAttachmentActionCreators.tsx";
 import showUploadPreviewActionSheetDefault from "../../media_uploads/native/showUploadPreviewActionSheet.tsx";
-import _modDef13680 from "../../../../_runtime/metro/13680__.js";
-import _modDef13681 from "../../../../_runtime/metro/13681__.js";
+import _modDef13682 from "../../../../_runtime/metro/13682__.js";
+import _modDef13683 from "../../../../_runtime/metro/13683__.js";
 import UploadAttachmentStore from "../../../stores/UploadAttachmentStore.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -23,9 +23,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13680);
+      return AvatarUtilsDefault.makeSource(_modDef13682);
     } else if (tmp10.FRECENCY === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13681);
+      return AvatarUtilsDefault.makeSource(_modDef13683);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };

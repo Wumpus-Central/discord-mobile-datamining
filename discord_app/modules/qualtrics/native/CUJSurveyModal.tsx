@@ -128,7 +128,7 @@ function CUJSurveyScreen(saveRatingOnCloseRef) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let items = [[1, 2, 3, 4, 5]];
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ action: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/qualtrics/native/CUJSurveyModal.tsx");

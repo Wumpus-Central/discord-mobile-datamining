@@ -1,7 +1,7 @@
 // discord_app/modules/media_viewer/native/useMediaViewerPanGesture.tsx
 import _mod1715 from "../../../../_runtime/metro/01715__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
-import LegacyBaseButton from "../../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07189_LegacyBaseButton.js";
 import MediaViewerAnalyticsManager from "../MediaViewerAnalyticsManager.tsx";
 import useVideoControls from "useVideoControls.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

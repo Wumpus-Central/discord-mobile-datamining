@@ -159,7 +159,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
     }
   }
 };
-const FetchState = fn(7983).FetchState;
+const FetchState = fn(7985).FetchState;
 const conjureServerWidgetUpsellDismissals = "conjureServerWidgetUpsellDismissals";
 let closure_14 = [];
 const size = fn(2);
@@ -391,7 +391,7 @@ export function useConjureCopyWidgetUpsellOffers() {
     if (!closure_1) {
       if (0 !== set.length) {
         const _Set = Set;
-        const found = dependencyMap.filter((item) => item instanceof set(8027).ApplicationWidget);
+        const found = dependencyMap.filter((item) => item instanceof set(8029).ApplicationWidget);
         set = new Set(found.map((applicationId) => applicationId.applicationId));
         const found1 = arr.filter((item) => {
           const hasItem = set.has(item);
@@ -402,7 +402,7 @@ export function useConjureCopyWidgetUpsellOffers() {
           return result;
         });
         return found1.map((applicationId) => {
-          const applicationWidget = new set(8027).ApplicationWidget({ applicationId });
+          const applicationWidget = new set(8029).ApplicationWidget({ applicationId });
           return applicationWidget;
         });
       }
@@ -418,7 +418,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
   const applicationId = widget.applicationId;
   _require = applicationId;
   const getOrFetchApplication = require("useGetOrFetchApplications").useGetOrFetchApplication(applicationId);
-  const tmp5 = dismiss(15454)(userId, applicationId);
+  const tmp5 = dismiss(15456)(userId, applicationId);
   _require = tmp5;
   items = [tmp5];
   const memo = noop.useMemo(() => {
@@ -426,6 +426,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
     const merged = Object.assign(closure_0);
     obj.isLoading = false;
     obj.hasIdentity = true;
+    obj.showPlaceholders = true;
     return obj;
   }, items);
   let obj = require("useGetOrFetchApplications");
@@ -491,7 +492,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
     obj3.rendererProps = memo;
     const intl = tmp(1114).intl;
     let obj4 = { applicationName: getOrFetchApplication.name };
-    obj3.description = intl.formatToPlainString(tmp4(4497).Kj3y54, obj4);
+    obj3.description = intl.formatToPlainString(tmp4(4499).Kj3y54, obj4);
     obj3.dismiss = dismiss;
     obj3.dismissDisabled = conjureWidgetAdd.adding;
     tmp8 = obj3;
@@ -528,8 +529,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(12358).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15454)(userId, applicationId);
+  const messageAuthorUser = tmp(12360).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15456)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

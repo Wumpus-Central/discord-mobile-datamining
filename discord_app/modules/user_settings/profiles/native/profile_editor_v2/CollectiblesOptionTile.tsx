@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   tile: {
     alignItems: "center",
@@ -71,7 +71,7 @@ export function CollectiblesOptionTile(onSelect) {
   const badge = onSelect.badge;
   ({ name, imageDescription, children } = onSelect);
   const tmp = closure_7();
-  const radioA11yNative = isSelected(5430).useRadioA11yNative({ selected: isSelected });
+  const radioA11yNative = isSelected(5432).useRadioA11yNative({ selected: isSelected });
   if (null == badge) {
     items = [name, ,];
     let label;
@@ -119,7 +119,7 @@ export function CollectiblesOptionTile(onSelect) {
     obj4.style = items4;
     items3[1] = closure_5(View, obj4);
     obj3.children = items3;
-    const items5 = [closure_6(isSelected(7029).PressableHighlight, obj3)];
+    const items5 = [closure_6(isSelected(7031).PressableHighlight, obj3)];
     let tmp16Result = null;
     if (null != icon) {
       const obj5 = { style: tmp.badge, pointerEvents: "none", children: null };
@@ -133,13 +133,13 @@ export function CollectiblesOptionTile(onSelect) {
     obj2.children = items5;
     return closure_6(View, obj2);
   } else if ("locked" === badge) {
-    const obj8 = { icon: isSelected(6983).LockIcon, label: null };
+    const obj8 = { icon: isSelected(6985).LockIcon, label: null };
     const intl = isSelected(1114).intl;
     obj8.label = intl.string(isSelected(1114).t.Ac5fm1);
   } else if ("nitro" === badge) {
-    const obj9 = { icon: isSelected(8914).NitroWheelIcon, label: null };
+    const obj9 = { icon: isSelected(8916).NitroWheelIcon, label: null };
     const intl2 = isSelected(1114).intl;
     obj9.label = intl2.string(isSelected(1114).t.X3Ekj8);
   }
-  let obj = isSelected(5430);
+  let obj = isSelected(5432);
 }

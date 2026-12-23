@@ -1081,10 +1081,10 @@ prototype2["mergeDelta"] = function mergeDelta() {
     const item1 = items1.forEach((id) => set.add(id.id));
     const _array = _before._array;
     const found = _array.filter((id) => !set.has(id.id));
-    const mapped = items.map((item) => set(6333).createMessageRecord(item));
+    const mapped = items.map((item) => set(6335).createMessageRecord(item));
     const combined = found.concat(
       mapped,
-      items1.map((item) => set(6333).createMessageRecord(item)),
+      items1.map((item) => set(6335).createMessageRecord(item)),
     );
     _before._array = combined.sort((id, id2) => items1(11).compare(id.id, id2.id));
   });
@@ -1485,7 +1485,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
         jumpType = jump.jumpType;
       }
       if (jumpType == null) {
-        jumpType = id(6722).JumpType.ANIMATED;
+        jumpType = id(6724).JumpType.ANIMATED;
       }
       let obj2 = {
         ready: true,
@@ -1676,7 +1676,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
 };
 prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   const self = this;
-  const result = reversed(6723).requireSortedDescending(messages);
+  const result = reversed(6725).requireSortedDescending(messages);
   const mapped = messages.map((item) => mergeMessage(self, item));
   reversed = mapped.reverse();
   const _array = this._array;
@@ -1691,7 +1691,7 @@ prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   if (!stale) {
     cached = self.cached;
   }
-  const obj = reversed(6723);
+  const obj = reversed(6725);
   const obj2 = { ready: true, cached: stale, error: false, initialScrollSequenceId: null };
   const initialScrollSequenceId = self.initialScrollSequenceId;
   if (cached) {

@@ -20,11 +20,11 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
 let closure_6 = fn(1633).InAppCameraUsedCameraPreviewTypes;
-let closure_7 = fn(7817).ACTION_SHEET_START_HEIGHT_RATIO;
-const NativePermissionStatus = fn(6745).NativePermissionStatus;
+let closure_7 = fn(7819).ACTION_SHEET_START_HEIGHT_RATIO;
+const NativePermissionStatus = fn(6747).NativePermissionStatus;
 const jsx = fn(21).jsx;
 const nativeEventEmitter = new NativeEventEmitter(NativeModules.PhotoLibraryHelper);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   listContainer: {
     backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND,
@@ -243,8 +243,8 @@ export default noop.memo(function MediaKeyboardList(channel) {
   );
   const tmp9Result5 = require("../../../../../_runtime/metro/01662__.js");
   if (flag) {
-    flag = tmp9(6747).isImageCaptureIntentSupported();
-    const tmp9Result6 = tmp9(6747);
+    flag = tmp9(6749).isImageCaptureIntentSupported();
+    const tmp9Result6 = tmp9(6749);
   }
   let num;
   if (assets != null) {
@@ -453,16 +453,16 @@ export default noop.memo(function MediaKeyboardList(channel) {
     obj8.onScroll = callback;
     const intl = tmp9(1114).intl;
     obj8.accessibilityLabel = intl.string(tmp9(1114).t.XONG6A);
-    obj8.footerSize = tmp9(11935).FOOTER_HEIGHT;
+    obj8.footerSize = tmp9(11937).FOOTER_HEIGHT;
     obj8.renderFooter = callback4;
     obj8.chunkBase = minimum;
     let prop;
     if (!tmp28) {
-      prop = tmp9(7606).MINIMUM_BATCHES_TO_RENDER;
+      prop = tmp9(7608).MINIMUM_BATCHES_TO_RENDER;
     }
     obj8.batchesToRender = prop;
-    mediaEmptyStateComponentOrNull = extensions(tmp6(7606), obj8);
-    let tmp6Result = tmp6(7606);
+    mediaEmptyStateComponentOrNull = extensions(tmp6(7608), obj8);
+    let tmp6Result = tmp6(7608);
   }
   return mediaEmptyStateComponentOrNull;
 });

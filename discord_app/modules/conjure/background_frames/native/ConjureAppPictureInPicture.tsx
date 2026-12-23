@@ -3,9 +3,9 @@ import initialize from "../../../../../discord_common/js/packages/flux/index.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import GuildIconDefault from "../../../guild/native/GuildIcon.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
 import getGuildIdForEmbeddedSurfaceDefault from "../../../embedded_apps/utils/getGuildIdForEmbeddedSurface.tsx";
 import useAccessibilityPressDefault from "../../../a11y/native/useAccessibilityPress.tsx";
 import XSmallBoldIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallBoldIcon.tsx";
@@ -34,7 +34,7 @@ function StaticCard(arg0) {
   const obj2 = { style: tmp.card, children: null };
   let tmp9 = null;
   if (null != stateFromStores) {
-    const obj3 = { guild: stateFromStores, size: tmp5(6871).GuildIconSizes.NORMAL };
+    const obj3 = { guild: stateFromStores, size: tmp5(6873).GuildIconSizes.NORMAL };
     tmp9 = closure_10(GuildIconDefault, obj3);
     const tmp2Result = GuildIconDefault;
   }
@@ -135,7 +135,7 @@ function BadgeButton(arg0) {
   const merged = Object.assign(tmp3);
   obj4.children = children;
   obj3.children = closure_10(_modDef1662.View, obj4);
-  return closure_10(tmp4(7187).GestureDetector, obj3);
+  return closure_10(tmp4(7189).GestureDetector, obj3);
 }
 function SoundBadge(frame) {
   frame = frame.frame;
@@ -187,12 +187,12 @@ function CloseButton(onPress) {
 }
 const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(12112).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(12114).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let DeviceUtils = fn(5353);
+let DeviceUtils = fn(5355);
 DeviceUtils = DeviceUtils.getRamSize();
 if (DeviceUtils == null) {
   DeviceUtils = Infinity;
@@ -204,9 +204,9 @@ let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
 let presentation = {
   layoutMode: FrameLayoutModes.PIP,
-  portraitSafeAreasConfig: fn(20256).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
+  portraitSafeAreasConfig: fn(20259).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj3 = {
   window: null,
   content: null,
@@ -869,7 +869,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     };
     const intl = tmp2(1114).intl;
     const obj8 = { appName: str };
-    obj7.accessibilityLabel = intl.formatToPlainString(_modDef4497.dPf03z, obj8);
+    obj7.accessibilityLabel = intl.formatToPlainString(_modDef4499.dPf03z, obj8);
     const intl2 = tmp2(1114).intl;
     obj7.accessibilityHint = intl2.string(tmp2(1114).t.X2x0MF);
     obj7.accessibilityActions = memo1.map((name) => ({ name: name.name, label: name.label }));
@@ -881,7 +881,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       importantForAccessibility: "no-hide-descendants",
       children: null,
     };
-    const obj10 = { frameId, level: tmp2(12843).FrameStackLevel.AboveAppContent, presentation };
+    const obj10 = { frameId, level: tmp2(12845).FrameStackLevel.AboveAppContent, presentation };
     const items17 = [c10(FrameRenderTargetDefault, obj10)];
     let tmp53Result = null;
     if (c12) {
@@ -892,14 +892,14 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     obj9.children = items17;
     obj7.children = height(c4, obj9);
     obj6.children = c10(c4, obj7);
-    const items18 = [c10(tmp2(7187).GestureDetector, obj6), ,];
+    const items18 = [c10(tmp2(7189).GestureDetector, obj6), ,];
     const obj12 = { frame: stateFromStores, canMute: tmp7 };
     items18[1] = c10(SoundBadge, obj12);
     const obj13 = { onPress: callback4 };
     items18[2] = c10(CloseButton, obj13);
     obj5.children = items18;
     obj3.children = height(_modDef1662.View, obj5);
-    tmp53Result2 = tmp53(tmp2(5429).ThemeContextProvider, obj3);
+    tmp53Result2 = tmp53(tmp2(5431).ThemeContextProvider, obj3);
   }
   return tmp53Result2;
 });

@@ -1,6 +1,6 @@
 // discord_common/js/packages/application-widget-renderer/src/resolvedDisplayField.tsx
-import resolvedValues from "resolvedValues.tsx";
 import ApplicationWidgetFieldPresentationType from "../../../shared/shared-constants/ApplicationWidgetFieldPresentationType.tsx";
+import resolvedValues from "resolvedValues.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 let result = size.fileFinishedImporting(

@@ -10,7 +10,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const more = "more";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   row: {
     flexDirection: "row",

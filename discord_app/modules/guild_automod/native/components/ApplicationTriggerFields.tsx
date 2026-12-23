@@ -70,7 +70,7 @@ export default function ApplicationTriggerFields(rule) {
         },
       };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(20928, dependencyMap.paths),
+        asyncRequireImpl(20931, dependencyMap.paths),
         "AutomodSelectApplication",
         obj2,
       );

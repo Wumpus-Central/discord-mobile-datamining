@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish_eval/conjurePublishEval.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import ConjurePublishEvalTypes from "ConjurePublishEvalTypes.tsx";
 import conjurePublishEvalVisit2 from "conjurePublishEvalVisit.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -48,8 +48,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   );
   let result = null;
   if (null != stateFromStores) {
-    result = tmp(11075).conjurePublishEvalShowAt(stateFromStores, arg1);
-    const tmpResult = tmp(11075);
+    result = tmp(11077).conjurePublishEvalShowAt(stateFromStores, arg1);
+    const tmpResult = tmp(11077);
   }
   importDefault = result;
   const items2 = [stateFromStores, result];
@@ -71,7 +71,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (createdAt == null) {
     createdAt = null;
   }
-  const conjureTipClock = stateFromStores(11076).useConjureTipClock(createdAt, memo);
+  const conjureTipClock = stateFromStores(11078).useConjureTipClock(createdAt, memo);
   if (null != stateFromStores) {
     if (null != result) {
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
@@ -81,7 +81,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     }
   }
   obj2 = { active: null, soaked: false };
-  const tmpResult3 = stateFromStores(11076);
+  const tmpResult3 = stateFromStores(11078);
 }
 let closure_18 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
   let projectId = arg0;
@@ -213,7 +213,7 @@ let closure_18 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
 const GuildFeatures = fn(1071).GuildFeatures;
 let closure_14 = [];
 let closure_16 = { quality: null, metExpectations: null, speed: null };
-let obj = { quality: _modDef4497["N94/JU"], metExpectations: _modDef4497["7mnit0"], speed: _modDef4497["J/xftE"] };
+let obj = { quality: _modDef4499["N94/JU"], metExpectations: _modDef4499["7mnit0"], speed: _modDef4499["J/xftE"] };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish_eval/conjurePublishEval.tsx");
 
@@ -383,7 +383,7 @@ export function conjurePublishEvalScoreLabel(dimension, score) {
   obj = { score, dimension: null };
   const intl2 = util.intl;
   obj.dimension = intl2.string(obj[dimension]);
-  return intl.formatToPlainString(_modDef4497.fML8aJ, obj);
+  return intl.formatToPlainString(_modDef4499.fML8aJ, obj);
 }
 export function useConjurePublishEvalForm(pending) {
   _require = pending;

@@ -14,7 +14,7 @@ function closeProfile() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles((arg0, backgroundColor, fontScale) => {
   const obj = {
     footer: {

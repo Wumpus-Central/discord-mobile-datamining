@@ -14,7 +14,7 @@ export default function UnsupportedFeatureModal(onDismiss) {
   let obj2 = { Unsupported: null };
   const obj3 = {
     title: onDismiss.title,
-    headerLeft: onDismiss(7048).getHeaderCloseButton(function handleClose() {
+    headerLeft: onDismiss(7050).getHeaderCloseButton(function handleClose() {
       ModalActionCreatorsDefault.pop();
       if (onDismiss != null) {
         onDismiss();
@@ -25,11 +25,11 @@ export default function UnsupportedFeatureModal(onDismiss) {
       const obj2 = { variant: "body-lg/normal", color: "text-default", children: null };
       const intl = onDismiss(1114).intl;
       obj2.children = intl.string(onDismiss(1114).t.I22zuX);
-      obj.children = jsx(onDismiss(5923).Text, { variant: "body-lg/normal", color: "text-default", children: null });
+      obj.children = jsx(onDismiss(5925).Text, { variant: "body-lg/normal", color: "text-default", children: null });
       return <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24 }}>{null}</View>;
     },
   };
   obj2.Unsupported = obj3;
   obj.screens = obj2;
-  return jsx(onDismiss(7532).Navigator, { initialRouteName: "Unsupported", screens: null });
+  return jsx(onDismiss(7534).Navigator, { initialRouteName: "Unsupported", screens: null });
 }

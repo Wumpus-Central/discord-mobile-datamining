@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useAlertStore from "../../../../design/components/AlertModal/native/useAlertStore.native.tsx";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
@@ -17,7 +17,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { failed: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -132,22 +132,22 @@ export default function ConjurePrivateLinkSection(isOwner) {
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            const open = v1(6114).open;
+            const open = v1(6116).open;
             if (value) {
               const obj6 = { text: null, icon: null };
               const intl2 = tmp4(1114).intl;
-              obj6.text = intl2.string(v1(4497).HzpEcv);
-              obj6.icon = tmp4(12837).RefreshIcon;
+              obj6.text = intl2.string(v1(4499).HzpEcv);
+              obj6.icon = tmp4(12839).RefreshIcon;
               open("CONJURE_PRIVATE_LINK_RESET", obj6);
             } else {
               const obj = { text: null, icon: null, iconColor: "icon-feedback-critical" };
               const intl = tmp4(1114).intl;
-              obj.text = intl.string(v1(4497).NAlaya);
-              obj.icon = tmp4(12837).RefreshIcon;
+              obj.text = intl.string(v1(4499).NAlaya);
+              obj.icon = tmp4(12839).RefreshIcon;
               open("CONJURE_PRIVATE_LINK_RESET", obj);
             }
             dependencyMap = 3;
-            const tmp28 = v1(6114);
+            const tmp28 = v1(6116);
           }
         } catch (tmp20) {
           dependencyMap = tmp;
@@ -163,29 +163,29 @@ export default function ConjurePrivateLinkSection(isOwner) {
     let obj = ActionSheetActionCreatorsDefault;
     const obj2 = { title: null, options: null, value: null, onChange: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4497.eMlOXz);
+    obj2.title = intl.string(_modDef4499.eMlOXz);
     const prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     obj2.options = prop.map((value) => {
-      const obj = { value, label: readyLink(12859).conjureShareLinkMaxAgeLabel(value) };
+      const obj = { value, label: readyLink(12861).conjureShareLinkMaxAgeLabel(value) };
       return obj;
     });
     obj2.value = maxAge;
     obj2.onChange = function onChange(arg0) {
       return dependencyMap(arg0);
     };
-    obj.openLazy(asyncRequireImpl(12863, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
+    obj.openLazy(asyncRequireImpl(12865, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
   }, items2);
   const items4 = [readyLink];
   const callback3 = revokeLinks.useCallback(() => {
     const obj2 = { title: null, content: null, actions: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4497.rg38hP);
+    obj2.title = intl.string(_modDef4499.rg38hP);
     const intl2 = util.intl;
-    obj2.content = intl2.string(_modDef4497.LNDHxq);
+    obj2.content = intl2.string(_modDef4499.LNDHxq);
     const obj3 = { children: null };
     const obj4 = { variant: "destructive", text: null, onPress: null };
     const intl3 = util.intl;
-    obj4.text = intl3.string(_modDef4497.Zl16qn);
+    obj4.text = intl3.string(_modDef4499.Zl16qn);
     obj4.onPress = callback1;
     items = [timestampProducer(AlertModal.AlertActionButton, obj4)];
     const obj5 = { variant: "secondary", text: null };

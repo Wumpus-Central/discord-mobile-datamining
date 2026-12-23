@@ -43,9 +43,9 @@ export function useGuildShopPreviewVisible(features) {
     CREATOR_MONETIZABLE_PROVISIONAL: arr2[1],
     ROLE_SUBSCRIPTIONS_ENABLED: arr2[2],
   } = constants2);
-  const guildEligibleForGuildProducts = tmp(7912).useGuildEligibleForGuildProducts(id);
+  const guildEligibleForGuildProducts = tmp(7914).useGuildEligibleForGuildProducts(id);
   let tmp9 = null != features;
-  const tmpResult = tmp(7912);
+  const tmpResult = tmp(7914);
   if (tmp9) {
     tmp9 = stateFromStores;
   }

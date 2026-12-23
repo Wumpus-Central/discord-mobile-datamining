@@ -10,7 +10,7 @@ const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({
   badgeNameContainer: { flexDirection: "row" },
   tenureRequirements: { marginStart: 4 },
@@ -23,13 +23,13 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/TieredTenureBadgePerkCard.tsx");
 
 export function TieredTenureBadgePerkCard() {
-  tieredTenureBadgeData = tieredTenureBadgeData(14430).useTieredTenureBadgeData();
-  let obj = tieredTenureBadgeData(14430);
-  const premiumSince = tieredTenureBadgeData(14430).usePremiumSince();
-  let obj2 = tieredTenureBadgeData(14430);
-  const timeUntilNextBadge = tieredTenureBadgeData(14432).useTimeUntilNextBadge();
+  tieredTenureBadgeData = tieredTenureBadgeData(14432).useTieredTenureBadgeData();
+  let obj = tieredTenureBadgeData(14432);
+  const premiumSince = tieredTenureBadgeData(14432).usePremiumSince();
+  let obj2 = tieredTenureBadgeData(14432);
+  const timeUntilNextBadge = tieredTenureBadgeData(14434).useTimeUntilNextBadge();
   const tmp6 = closure_9();
-  let obj3 = tieredTenureBadgeData(14432);
+  let obj3 = tieredTenureBadgeData(14434);
   items = [UserStore];
   const stateFromStores = tieredTenureBadgeData(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj4 = tieredTenureBadgeData(504);
@@ -37,7 +37,7 @@ export function TieredTenureBadgePerkCard() {
   if (tieredTenureBadgeData != null) {
     id = tieredTenureBadgeData.id;
   }
-  const mobileTenureBadgeImages = tieredTenureBadgeData(14434).useMobileTenureBadgeImages(id);
+  const mobileTenureBadgeImages = tieredTenureBadgeData(14436).useMobileTenureBadgeImages(id);
   if (mobileTenureBadgeImages != null) {
     const large = mobileTenureBadgeImages.large;
   }
@@ -52,10 +52,10 @@ export function TieredTenureBadgePerkCard() {
   } else {
     const intl9 = tmp(1114).intl;
     let stringResult = intl9.string(tmp(1114).t["jyYgZ+"]);
-    if (tieredTenureBadgeData.status === tmp(14430).TieredTenureBadgeStatus.UPCOMING) {
+    if (tieredTenureBadgeData.status === tmp(14432).TieredTenureBadgeStatus.UPCOMING) {
       const intl2 = tmp(1114).intl;
       stringResult = intl2.string(tmp(1114).t.O9TBwQ);
-    } else if (tieredTenureBadgeData.status === tmp(14430).TieredTenureBadgeStatus.WITHHELD) {
+    } else if (tieredTenureBadgeData.status === tmp(14432).TieredTenureBadgeStatus.WITHHELD) {
       const intl = tmp(1114).intl;
       stringResult = intl.string(tmp(1114).t.lHYDUu);
     }
@@ -63,11 +63,11 @@ export function TieredTenureBadgePerkCard() {
     let tmp14 = large;
     if (null != premiumSince) {
       const status = tieredTenureBadgeData.status;
-      if (tmp(14430).TieredTenureBadgeStatus.EARNED !== status) {
-        if (tmp(14430).TieredTenureBadgeStatus.WITHHELD !== status) {
+      if (tmp(14432).TieredTenureBadgeStatus.EARNED !== status) {
+        if (tmp(14432).TieredTenureBadgeStatus.WITHHELD !== status) {
           formatResult = null;
           tmp14 = large;
-          if (tmp(14430).TieredTenureBadgeStatus.UPCOMING === status) {
+          if (tmp(14432).TieredTenureBadgeStatus.UPCOMING === status) {
             formatResult = null;
             tmp14 = large;
             if (null != timeUntilNextBadge) {
@@ -80,7 +80,7 @@ export function TieredTenureBadgePerkCard() {
               const date = new Date(premiumSince);
               obj6.date = date;
               formatResult = intl3.format(tmp(1114).t.vwLvec, obj6);
-              tmp14 = stateFromStores(14459);
+              tmp14 = stateFromStores(14461);
             }
           }
         }
@@ -97,28 +97,28 @@ export function TieredTenureBadgePerkCard() {
     const obj10 = { variant: "heading-sm/medium", color: "text-default", children: null };
     const intl6 = tmp(1114).intl;
     obj10.children = intl6.string(tieredTenureBadgeData.nameUnformatted);
-    const items2 = [closure_7(tmp(5923).Text, obj10)];
+    const items2 = [closure_7(tmp(5925).Text, obj10)];
     const obj11 = {
       variant: "heading-sm/medium",
       color: "text-muted",
       style: tmp6.tenureRequirements,
-      children: tmp(14460).getTenureBadgeRequirementString(
+      children: tmp(14462).getTenureBadgeRequirementString(
         tieredTenureBadgeData.id,
         tieredTenureBadgeData.tenureReqNumMonths,
       ),
     };
-    items2[1] = closure_7(tmp(5923).Text, obj11);
+    items2[1] = closure_7(tmp(5925).Text, obj11);
     obj9.children = items2;
     const items3 = [closure_8(View, obj9)];
     let tmp30Result = null != formatResult;
     if (tmp30Result) {
       const obj12 = { variant: "heading-xs/medium", color: "text-muted", children: formatResult };
-      tmp30Result = closure_7(tmp(5923).Text, obj12);
+      tmp30Result = closure_7(tmp(5925).Text, obj12);
     }
     const obj13 = { children: null };
     items3[1] = tmp30Result;
     obj13.children = items3;
-    const tmpResult = tmp(14460);
+    const tmpResult = tmp(14462);
     const obj14 = {
       title: null,
       titleStyle: null,
@@ -138,10 +138,10 @@ export function TieredTenureBadgePerkCard() {
     obj14.buttonOnPress = tmp11;
     const obj15 = { style: tmp6.imageContainer, children: null };
     const items4 = [tmp6.image];
-    const tmp34 = stateFromStores(10557);
-    let upcomingBadge = tieredTenureBadgeData.status === tmp(14430).TieredTenureBadgeStatus.UPCOMING;
+    const tmp34 = stateFromStores(10559);
+    let upcomingBadge = tieredTenureBadgeData.status === tmp(14432).TieredTenureBadgeStatus.UPCOMING;
     if (!upcomingBadge) {
-      upcomingBadge = tieredTenureBadgeData.status === tmp(14430).TieredTenureBadgeStatus.WITHHELD;
+      upcomingBadge = tieredTenureBadgeData.status === tmp(14432).TieredTenureBadgeStatus.WITHHELD;
     }
     if (upcomingBadge) {
       upcomingBadge = tmp6.upcomingBadge;
@@ -151,10 +151,10 @@ export function TieredTenureBadgePerkCard() {
     obj16.style = items4;
     const obj17 = { uri: tmp14 };
     obj16.source = obj17;
-    obj15.children = closure_7(stateFromStores(6119), obj16);
+    obj15.children = closure_7(stateFromStores(6121), obj16);
     obj14.headerComponent = closure_7(View, obj15);
     obj14.pillText = stringResult;
     return closure_7(tmp34, obj14);
   }
-  const obj5 = tieredTenureBadgeData(14434);
+  const obj5 = tieredTenureBadgeData(14436);
 }

@@ -7,7 +7,7 @@ import Server from "../../../../../flow/Server.tsx";
 import AppAnalyticsUtils from "../../../../app_analytics/AppAnalyticsUtils.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import BaseTextButton from "../../../../../design/components/Button/native/BaseTextButton.native.tsx";
-import LinearGradientDefault from "../../../../../../_runtime/05950_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../_runtime/05952_LinearGradient.js";
 import usePreviousDefault from "../../../../../hooks/usePrevious.tsx";
 import Upload from "../../../../../lib/uploader/Upload.tsx";
 import utils_UploadUtils from "../../../../../utils/native/UploadUtils.tsx";
@@ -32,13 +32,13 @@ import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../../a11y/AccessibilityStore.tsx";
 import GuildRoleStore from "../../../../../stores/GuildRoleStore.tsx";
-import "module_13567";
-import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_dark-3x.png.js";
 import "module_13569";
+import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_dark-3x.png.js";
+import "module_13571";
 import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_light-3x.png.js";
-import "module_13613";
-import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_not_found_dark-3x.png.js";
 import "module_13615";
+import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_not_found_dark-3x.png.js";
+import "module_13617";
 import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_not_found_light-3x.png.js";
 import 01662__ from "../../../../../../_runtime/metro/01662__.js";
 
@@ -578,9 +578,9 @@ function AppLauncherCommandViewInner(command) {
         const result1 = tmp14Result3.executeAppLauncherCommand(obj4);
         const tmp14Result4 = ApplicationCommandOptionValueParser;
         result1.then(() => {
-          const result = c0(5834).triggerHapticFeedback(c0(5834).HapticFeedbackTypes.IMPACT_MEDIUM);
+          const result = c0(5836).triggerHapticFeedback(c0(5836).HapticFeedbackTypes.IMPACT_MEDIUM);
           const timerId = setTimeout(() => {
-            closure_1_8.current = command(12700).AppLauncherKeyboardCloseReason.COMMAND;
+            closure_1_8.current = command(12702).AppLauncherKeyboardCloseReason.COMMAND;
             const current = ref.current;
             if (current != null) {
               current.closeCustomKeyboard();
@@ -594,9 +594,9 @@ function AppLauncherCommandViewInner(command) {
           const result = sharedValue.set(false);
         });
         const nextPromise = result1.then(() => {
-          const result = c0(5834).triggerHapticFeedback(c0(5834).HapticFeedbackTypes.IMPACT_MEDIUM);
+          const result = c0(5836).triggerHapticFeedback(c0(5836).HapticFeedbackTypes.IMPACT_MEDIUM);
           const timerId = setTimeout(() => {
-            closure_1_8.current = command(12700).AppLauncherKeyboardCloseReason.COMMAND;
+            closure_1_8.current = command(12702).AppLauncherKeyboardCloseReason.COMMAND;
             const current = ref.current;
             if (current != null) {
               current.closeCustomKeyboard();
@@ -1034,7 +1034,7 @@ function AppLauncherCommandViewInner(command) {
   if (entrypoint === require("AppLauncherTypes").AppLauncherEntrypoint.VOICE) {
     let BottomSheetScrollView = entrypoint;
   } else {
-    BottomSheetScrollView = tmp3(7159).BottomSheetScrollView;
+    BottomSheetScrollView = tmp3(7161).BottomSheetScrollView;
   }
   if (loading) {
     let tmp77Result2 = ref6(first3, {});
@@ -1052,9 +1052,9 @@ function AppLauncherCommandViewInner(command) {
     obj4.onLayout = callback10;
     let obj6 = { style: tmp.commandNameContainer, children: null };
     let obj7 = { variant: "heading-lg/semibold", color: "text-default", children: command.displayName };
-    const items19 = [ref6(tmp3(5923).Text, obj7), ];
+    const items19 = [ref6(tmp3(5925).Text, obj7), ];
     let obj8 = { variant: "heading-xs/medium", color: "text-default", children: command.displayDescription };
-    items19[1] = ref6(tmp3(5923).Text, obj8);
+    items19[1] = ref6(tmp3(5925).Text, obj8);
     obj6.children = items19;
     const items20 = [ref7(closure_7, obj6), , , , , ];
     let tmp80Result = tmp70;
@@ -1098,7 +1098,7 @@ function AppLauncherCommandViewInner(command) {
       const obj11 = { variant: "body-sm/medium", color: "text-strong", style: { textAlign: "center" }, children: null };
       const intl = tmp3(1114).intl;
       obj11.children = intl.string(tmp3(1114).t.HS2KtY);
-      obj10.children = tmp80(tmp3(5923).Text, obj11);
+      obj10.children = tmp80(tmp3(5925).Text, obj11);
       tmp80Result3 = tmp80(tmp79, obj10);
     }
     items20[2] = tmp80Result3;
@@ -1108,7 +1108,7 @@ function AppLauncherCommandViewInner(command) {
       const obj13 = { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: null };
       const intl2 = tmp3(1114).intl;
       obj13.children = intl2.string(tmp3(1114).t.G8lEFB);
-      obj12.children = tmp80(tmp3(5923).Text, obj13);
+      obj12.children = tmp80(tmp3(5925).Text, obj13);
       tmp80Result4 = tmp80(tmp79, obj12);
     }
     items20[3] = tmp80Result4;
@@ -1117,7 +1117,7 @@ function AppLauncherCommandViewInner(command) {
       const obj15 = { style: tmp.optionalOptionsSectionTitle, variant: "body-md/normal", color: "text-default", children: null };
       const intl3 = tmp3(1114).intl;
       obj15.children = intl3.string(tmp3(1114).t["5C107K"]);
-      const items21 = [tmp80(tmp3(5923).Text, obj15), , ];
+      const items21 = [tmp80(tmp3(5925).Text, obj15), , ];
       const obj16 = {
         style: tmp.optionalOptionsContainer,
         onLayout: callback8,
@@ -1139,9 +1139,9 @@ function AppLauncherCommandViewInner(command) {
             })
       };
       items21[1] = tmp80(tmp79, obj16);
-      const obj17 = { layout: tmp3(13624).LayoutAnimation, collapsable: false, children: null };
+      const obj17 = { layout: tmp3(13626).LayoutAnimation, collapsable: false, children: null };
       const obj18 = { style: tmp.optionalOptionList, options: tmp20, onSelectOption: callback9 };
-      obj17.children = tmp80(tmp31(13655), obj18);
+      obj17.children = tmp80(tmp31(13657), obj18);
       items21[2] = tmp80(tmp31(1662).View, obj17);
       obj14.children = items21;
       tmp77Result = tmp77(tmp78, obj14);
@@ -1376,7 +1376,7 @@ function NoPermsState(command) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ActivityIndicator: closure_8, ScrollView: closure_9 } = get_ActivityIndicator);
-const ApplicationCommandIndexStore = fn(10162);
+const ApplicationCommandIndexStore = fn(10164);
 ({ useContextIndexState: closure_11, useUserIndexState: closure_12 } = ApplicationCommandIndexStore);
 const AppLauncherNativeConstants = fn(1508);
 ({ AppLauncherOptionAutoFocusType: closure_14, useAppLauncherNavigation: closure_15, DEFAULT_CONTENT_PADDING } = AppLauncherNativeConstants);
@@ -1386,30 +1386,30 @@ const MediaKeyboardTarget = fn(1633).MediaKeyboardTarget;
 const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = jsxProd);
 let metadata = metadata_mod;
-let assetHelpers = fn(7120);
+let assetHelpers = fn(7122);
 let obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
 obj2[3] = { uri: metadata };
 const darkSource = assetHelpers.getAssetSource(obj2);
 let metadata = metadata_mod;
-assetHelpers = fn(7120);
+assetHelpers = fn(7122);
 let obj4 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
 obj4[3] = { uri: metadata };
 const lightSource = assetHelpers.getAssetSource(obj4);
 let metadata = metadata_mod;
-assetHelpers = fn(7120);
+assetHelpers = fn(7122);
 let obj6 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
 obj6[3] = { uri: metadata };
 const darkSource2 = assetHelpers.getAssetSource(obj6);
 let metadata = metadata_mod;
-assetHelpers = fn(7120);
+assetHelpers = fn(7122);
 let obj8 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
 obj8[3] = { uri: metadata };
 const lightSource2 = assetHelpers.getAssetSource(obj8);
 const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj9 = { container: { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND }, optionsContainer: null, requiredOptionsContainer: null, optionalOptionsContainer: null, optionalOptionsChild: null, optionalOptionsFirstChild: null, optionalOptionsLastChild: null, footerContainer: null, submitButton: null, optionalOptionsSectionTitle: null, optionalOptionList: null, noRequiredOptionsCalloutContainer: null, noOptionCalloutContainer: null, emptyState: null, emptyStateImage: null, emptyStateContainer: null, failureStateButtonWrapper: null, failureStateButtonPill: null, commandNameContainer: null, linearGradient: null };
 let obj11 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
-obj9.optionsContainer = { paddingTop: fn(13617).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+obj9.optionsContainer = { paddingTop: fn(13619).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj9.requiredOptionsContainer = { marginTop: 24, gap: 24 };
 obj9.optionalOptionsContainer = {};
 obj9.optionalOptionsChild = { marginBottom: 24 };
@@ -1419,16 +1419,16 @@ obj9.footerContainer = { position: "absolute", left: 0, bottom: 0, right: 0, pad
 obj9.submitButton = { flex: 1, overflow: "hidden" };
 obj9.optionalOptionsSectionTitle = { marginTop: 36 };
 obj9.optionalOptionList = { marginTop: 12 };
-let obj12 = { paddingTop: fn(13617).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+let obj12 = { paddingTop: fn(13619).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj9.noRequiredOptionsCalloutContainer = { paddingVertical: 16, paddingHorizontal: 12, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, marginTop: 24, borderRadius: nativeDefault.radii.lg };
 let obj13 = { paddingVertical: 16, paddingHorizontal: 12, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, marginTop: 24, borderRadius: nativeDefault.radii.lg };
 obj9.noOptionCalloutContainer = { padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginTop: 24, borderRadius: nativeDefault.radii.lg };
 obj9.emptyState = { backgroundColor: "transparent", justifyContent: "flex-start", paddingTop: 30 };
 obj9.emptyStateImage = { width: 128, height: 128 };
 let obj14 = { padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginTop: 24, borderRadius: nativeDefault.radii.lg };
-obj9.emptyStateContainer = { paddingTop: fn(13617).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
+obj9.emptyStateContainer = { paddingTop: fn(13619).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
 obj9.failureStateButtonWrapper = { marginTop: 24, alignSelf: "center" };
-let obj15 = { paddingTop: fn(13617).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
+let obj15 = { paddingTop: fn(13619).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
 obj9.failureStateButtonPill = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: 12, paddingVertical: 8 };
 obj9.commandNameContainer = { alignItems: "center", justifyContent: "center", textAlign: "center" };
 let obj16 = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: 12, paddingVertical: 8 };

@@ -113,12 +113,12 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
   };
   importDefault = channel(1509).useNavigation();
   let obj = channel(1509);
-  const isMessageRequestRestrictedViewer = channel(13875).useIsMessageRequestRestrictedViewer();
-  let obj2 = channel(13875);
+  const isMessageRequestRestrictedViewer = channel(13877).useIsMessageRequestRestrictedViewer();
+  let obj2 = channel(13877);
   items = [closure_4];
   const stateFromStores = channel(504).useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
   let obj3 = channel(504);
-  const messageRequestActions = channel(13876).useMessageRequestActions({
+  const messageRequestActions = channel(13878).useMessageRequestActions({
     user: stateFromStores,
     onError: function handleRequestError() {
       const obj2 = { text: null, variant: "critical" };
@@ -165,7 +165,7 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
     buttonSecondaryDisabled: null,
     buttonSecondaryLoading: null,
   };
-  let obj4 = channel(13876);
+  let obj4 = channel(13878);
   let obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {

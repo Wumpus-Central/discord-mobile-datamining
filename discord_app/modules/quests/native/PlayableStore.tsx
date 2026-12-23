@@ -74,7 +74,7 @@ function markPageLoaded(pauseReasons) {
   }
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched: closure_10, makeFrameId: closure_11, MAIN_SURFACE: closure_12 } = FramesConstants);
 let c13 = 30000;
 let c3 = null;
@@ -93,6 +93,17 @@ prototype["isPendingLaunch"] = function isPendingLaunch(id) {
     launchId = _null.launchId;
   }
   return launchId === id;
+};
+prototype["isAwaitingEngagement"] = function isAwaitingEngagement(frameId) {
+  frameId = undefined;
+  if (obj != null) {
+    frameId = obj.frameId;
+  }
+  let tmp2 = frameId === frameId;
+  if (tmp2) {
+    tmp2 = !obj.hasEngaged;
+  }
+  return tmp2;
 };
 prototype["getPlayableForFrame"] = function getPlayableForFrame(frameId) {
   frameId = undefined;
@@ -244,6 +255,7 @@ obj = {
                 frameId: id,
                 iframeId,
                 hasLoaded: false,
+                hasEngaged: false,
                 playedMsBeforeRun: 0,
                 pauseReasons: null,
                 rewardReached: false,
@@ -372,6 +384,7 @@ obj = {
               frameId,
               iframeId,
               hasLoaded: false,
+              hasEngaged: false,
               playedMsBeforeRun: 0,
               pauseReasons: null,
               rewardReached: false,
@@ -538,6 +551,27 @@ obj = {
             threshold_met: obj.rewardReached,
             reward_timer_seconds: obj.playable.rewardTimerSeconds,
           };
+          obj3.properties = obj4;
+          PlayableAnalytics.trackPlayableEvent(obj.playable.id, obj.impressionId, obj3);
+        }
+      }
+    }
+    return false;
+  },
+  PLAYABLE_ENGAGED: function handlePlayableEngaged(frameId) {
+    frameId = undefined;
+    if (obj != null) {
+      frameId = obj.frameId;
+    }
+    if (frameId === frameId.frameId) {
+      if (null != obj.startedAt) {
+        if (!obj.hasEngaged) {
+          obj = {};
+          const merged = Object.assign(obj);
+          obj.hasEngaged = true;
+          const playedMs = playableStore.getPlayedMs(obj.playable.id);
+          const obj3 = { event: AnalyticEvents.AD_PLAYABLE_ENGAGED, properties: null };
+          const obj4 = { elapsed_ms: playedMs };
           obj3.properties = obj4;
           PlayableAnalytics.trackPlayableEvent(obj.playable.id, obj.impressionId, obj3);
         }

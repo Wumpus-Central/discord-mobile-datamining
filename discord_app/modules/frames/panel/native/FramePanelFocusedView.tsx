@@ -10,9 +10,9 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelConstants = fn(5580);
+const ActivityPanelConstants = fn(5582);
 ({
   ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: metroImportDefault,
   ActivityPanelModes: closure_8,

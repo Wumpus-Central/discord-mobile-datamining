@@ -8,8 +8,8 @@ import ActivityTypes from "../../../../../../discord_common/js/shared/shared-con
 import ExperimentalJoinStreamAbstractUI from "../../../../../design/components/mana-assets/native/generated/ExperimentalJoinStreamAbstractUI.native.tsx";
 import useFetchStreamPreviewDefault from "../../../../go_live/useFetchStreamPreview.tsx";
 import useLiveStageData from "useLiveStageData.tsx";
-import _modDef18808 from "../../../../../../_runtime/metro/18808__.js";
-import _modDef18809 from "../../../../../../_runtime/metro/18809__.js";
+import _modDef18810 from "../../../../../../_runtime/metro/18810__.js";
+import _modDef18811 from "../../../../../../_runtime/metro/18811__.js";
 import HappeningNowAvatarStack from "HappeningNowAvatarStack.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import StageInstanceStore from "../../../../stage_channels/StageInstanceStore.tsx";
@@ -134,10 +134,10 @@ function IconOrPreview(arg0) {
       obj8.renderFallback = renderStreamPreviewFallback;
       const intl5 = tmp28(1114).intl;
       obj8.ctaText = intl5.string(tmp28(1114).t["7Xq/nV"]);
-      obj3.children = closure_11(tmp2(14962), obj8);
+      obj3.children = closure_11(tmp2(14964), obj8);
       return closure_11(closure_5, obj3);
     } else {
-      if (tmp2(10840)(activity)) {
+      if (tmp2(10842)(activity)) {
         const intl4 = tmp28(1114).intl;
         let stringResult = intl4.string(tmp28(1114).t.rmnkz4);
       } else {
@@ -145,10 +145,10 @@ function IconOrPreview(arg0) {
         if (activity != null) {
           type = activity.type;
         }
-        if (type === tmp28(5785).ActivityTypes.LISTENING) {
+        if (type === tmp28(5787).ActivityTypes.LISTENING) {
           const intl3 = tmp28(1114).intl;
           stringResult = intl3.string(tmp28(1114).t.kUEnxN);
-        } else if (tmp2(16180)(activity)) {
+        } else if (tmp2(16182)(activity)) {
           const intl2 = tmp28(1114).intl;
           stringResult = intl2.string(tmp28(1114).t.T0uYK9);
         } else {
@@ -156,7 +156,7 @@ function IconOrPreview(arg0) {
           if (activity != null) {
             type1 = activity.type;
           }
-          if (type1 !== tmp28(5785).ActivityTypes.CUSTOM_STATUS) {
+          if (type1 !== tmp28(5787).ActivityTypes.CUSTOM_STATUS) {
             const intl = tmp28(1114).intl;
             stringResult = intl.string(tmp28(1114).t["2TbM/G"]);
           }
@@ -165,7 +165,7 @@ function IconOrPreview(arg0) {
       const obj10 = { style: memo, accessibilityLabel: stringResult, children: null };
       const obj11 = { style: tmp35, children: null };
       const obj12 = { style: tmp.cardImageAsset, source: memoizedImageSourceResult };
-      obj11.children = closure_11(tmp2(6119), obj12);
+      obj11.children = closure_11(tmp2(6121), obj12);
       obj10.children = closure_11(closure_5, obj11);
       return closure_11(closure_5, obj10);
     }
@@ -180,7 +180,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18818);
+      tmp2Result4 = tmp2(18820);
     }
   }
 }
@@ -219,7 +219,7 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17910);
+const HappeningNowConstants = fn(17912);
 ({
   HAPPENING_NOW_CONTENT_HEIGHT,
   HappeningNowCardTrackingType: closure_8,
@@ -230,8 +230,8 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18808, _modDef18809];
-const createStyles = fn(5396);
+let items = [_modDef18810, _modDef18811];
+const createStyles = fn(5398);
 let obj = {
   content: { flexShrink: 1, gap: 2 },
   avatarStackContainer: {
@@ -390,13 +390,13 @@ export default noop.memo(function ActivityCard(userId) {
     obj2.destination_channel_id = channelId;
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     if (null != stream) {
-      asyncRequireImpl(11236, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
-      const promise2 = asyncRequireImpl(11236, dependencyMap.paths);
+      asyncRequireImpl(11238, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
+      const promise2 = asyncRequireImpl(11238, dependencyMap.paths);
     } else {
-      asyncRequireImpl(5975, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5977, dependencyMap.paths).then((result) =>
         result.default({ userId, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5975, dependencyMap.paths);
+      const promise = asyncRequireImpl(5977, dependencyMap.paths);
     }
   }, items2);
   if (null == stateFromStores) {

@@ -16,7 +16,7 @@ import RTCControlSocket from "RTCControlSocket.tsx";
 import DiscordNativeDefault from "DiscordNative.tsx";
 import CrossPlatformNativeUtilsDefault from "../utils/CrossPlatformNativeUtils.native.tsx";
 import TimeUtils from "../../discord_common/js/packages/time-utils/TimeUtils.tsx";
-import flatRestDefault from "../../_runtime/05668_flatRest.js";
+import flatRestDefault from "../../_runtime/05670_flatRest.js";
 import DaveKeyHolderRosterDefault from "../modules/rtc/DaveKeyHolderRoster.tsx";
 import DaveKeyHolderLingerTrackerDefault from "../modules/rtc/DaveKeyHolderLingerTracker.tsx";
 import DaveJoinTimerDefault from "../modules/rtc/DaveJoinTimer.tsx";
@@ -119,7 +119,7 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5615).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5617).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({
   AnalyticEvents: closure_18,
@@ -128,10 +128,10 @@ let Constants = fn(1071);
   RTCConnectionQuality: closure_21,
   BoostedGuildTiers: closure_22,
 } = Constants);
-const StreamSettingsConstants = fn(5695);
+const StreamSettingsConstants = fn(5697);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5696).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5600);
+let closure_25 = fn(5698).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5602);
 ({
   Features: closure_26,
   MediaEngineContextTypes: closure_27,
@@ -1663,11 +1663,11 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp48 = new self(5701)();
+    const tmp48 = new self(5703)();
     self._daveRecipientTracker = tmp48;
     const _daveKeyHolderLingerTracker2 = self._daveKeyHolderLingerTracker;
     _daveKeyHolderLingerTracker2.finish();
-    const tmp53 = new self(5699)();
+    const tmp53 = new self(5701)();
     self._daveKeyHolderLingerTracker = tmp53;
     self._davePassthroughInit = false;
     self._daveRecipientsActive = false;
@@ -2991,16 +2991,16 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     }
     if (type === constants2.GUILD_STAGE_VOICE) {
       if (!self._videoEncoderFallbackSuppressed) {
-        const logger = self.logger;
-        logger.info("Suppressing video encoder fallback: stage channel");
+        const logger2 = self.logger;
+        logger2.info("Suppressing video encoder fallback: stage channel");
         self._videoEncoderFallbackSuppressed = true;
       }
     } else {
       const found = codecs.filter((type) => "video" === type.type);
       const mapped = found.map((name) => name.name);
-      const logger2 = self.logger;
+      const logger = self.logger;
       const _HermesInternal = HermesInternal;
-      logger2.info(
+      logger.info(
         "The originally selected video encoder is not working, fallback to the other available encoders: " +
           mapped.join(","),
       );
@@ -3016,16 +3016,16 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     }
     if (type === constants2.GUILD_STAGE_VOICE) {
       if (!self._videoDecoderFallbackSuppressed) {
-        const logger = self.logger;
-        logger.info("Suppressing video decoder fallback: stage channel");
+        const logger2 = self.logger;
+        logger2.info("Suppressing video decoder fallback: stage channel");
         self._videoDecoderFallbackSuppressed = true;
       }
     } else {
       const found = codecs.filter((type) => "video" === type.type);
       const mapped = found.map((name) => name.name);
-      const logger2 = self.logger;
+      const logger = self.logger;
       const _HermesInternal = HermesInternal;
-      logger2.info(
+      logger.info(
         "The originally selected video decoder is not working, fallback to the other available decoders: " +
           mapped.join(","),
       );
@@ -4466,11 +4466,11 @@ prototype["_handleSecureFramesPrepareTransition"] = function _handleSecureFrames
       protocol_version,
   );
   this._secureFramesTransitionPrepareCount = this._secureFramesTransitionPrepareCount + 1;
-  const nowResult = _connection(5604).now();
+  const nowResult = _connection(5606).now();
   const asyncGeneratorStep = nowResult;
   if (
     this._ensureDaveProtocolVersionAllowed(
-      _connection(5829).DaveSignal.TRANSITION,
+      _connection(5831).DaveSignal.TRANSITION,
       protocol_version,
       _secureFramesLastExecutedTransitionId,
     )

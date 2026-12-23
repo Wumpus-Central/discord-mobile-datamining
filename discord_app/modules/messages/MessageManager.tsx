@@ -318,7 +318,7 @@ function handleConnectionOpen() {
           guildId,
           channelId: currentSidebarChannelId,
           messageId: ChannelSectionStore.getCurrentSidebarMessageId(id),
-          skipFirstUnreadRecovery: "Array",
+          skipFirstUnreadRecovery: "t",
         };
         fetchMessages(obj4);
       }
@@ -361,7 +361,7 @@ function loadSelectedChannelIfNecessary() {
             guildId,
             channelId: currentSidebarChannelId,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(id3),
-            skipFirstUnreadRecovery: "Array",
+            skipFirstUnreadRecovery: "t",
           };
           fetchMessages(obj9);
         }
@@ -374,7 +374,7 @@ function loadSelectedChannelIfNecessary() {
             guildId: guildId1,
             channelId: currentSidebarChannelId1,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(id),
-            skipFirstUnreadRecovery: "Array",
+            skipFirstUnreadRecovery: "t",
           };
           fetchMessages(obj10);
         }
@@ -395,7 +395,7 @@ function handleChannelSelect(skipMessageFetch) {
         guildId,
         channelId: currentSidebarChannelId,
         messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
-        skipFirstUnreadRecovery: "Array",
+        skipFirstUnreadRecovery: "t",
       };
       fetchMessages(obj3);
     }
@@ -429,7 +429,7 @@ function handleChannelSectionStoreChange() {
             guildId,
             channelId: currentSidebarChannelId,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
-            skipFirstUnreadRecovery: "Array",
+            skipFirstUnreadRecovery: "t",
           };
           fetchMessages(obj);
         }
@@ -547,7 +547,7 @@ function handleAppWillBecomeActive() {
     const newLocalMessages = MessageActionCreatorsDefault.fetchNewLocalMessages(channelId, gesture);
   }
 }
-const isTextChannel = fn(5251).isTextChannel;
+const isTextChannel = fn(5253).isTextChannel;
 const Constants = fn(1071);
 ({
   MAX_MESSAGES_PER_CHANNEL: closure_14,
@@ -558,7 +558,7 @@ const Constants = fn(1071);
   Routes: closure_19,
   ChannelTypesSets: closure_20,
 } = Constants);
-const isStaticChannelRoute = fn(5254).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5256).isStaticChannelRoute;
 let closure_22 = 10 * DurationsDefault.Millis.SECOND;
 const logger = new LoggerDefault("MessageManager");
 let closure_26 = 90 * DurationsDefault.Millis.DAY;

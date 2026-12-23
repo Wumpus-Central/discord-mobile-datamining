@@ -1,6 +1,6 @@
 // discord_app/design/components/LottieIcon/native/generated/MicrophoneLottie.tsx
 import LottieIcon from "../LottieIcon.tsx";
-import _mod15942 from "../../../../../../_runtime/metro/15942__.js";
+import _mod15944 from "../../../../../../_runtime/metro/15944__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function MicrophoneLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15942, ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15944, ref: ref.ref, layers, markers: items });
 }

@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import HapticUtils from "../../../../haptics/HapticUtils.native.tsx";
 import CheckpointCustomizationUtils from "../../../CheckpointCustomizationUtils.tsx";
-import inlineStyles from "../../../../../../_runtime/08274_inlineStyles.js";
+import inlineStyles from "../../../../../../_runtime/08276_inlineStyles.js";
 import TraitOptionItem from "TraitOptionItem.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -27,12 +27,12 @@ function SelectedWindow(size) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6336).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6338).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({
   assetList: { paddingHorizontal: PX_16 },
   radioGroup: { flexDirection: "row", gap: PX_12 },
@@ -96,9 +96,9 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(13151)(options(13380));
-  const tmp4 = options(13151);
-  const isScreenReaderEnabled = size(5906).useIsScreenReaderEnabled();
+  closure_7 = options(13153)(options(13382));
+  const tmp4 = options(13153);
+  const isScreenReaderEnabled = size(5908).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
   closure_11 = noop.useRef(null);
@@ -106,10 +106,10 @@ export default function TraitOptionList(size) {
     options.findIndex((optionId) => optionId.optionId === dependencyMap),
     0,
   );
-  const tmp8 = options(6882)(bound);
-  let obj2 = size(5906);
+  const tmp8 = options(6884)(bound);
+  let obj2 = size(5908);
   [tmp10, c13] = disabled(noop.useState(options(1503)().width), 2);
-  const width = size(13406).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(13408).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -264,7 +264,7 @@ export default function TraitOptionList(size) {
   const obj5 = { style: tmp.radioGroup, accessibilityRole: "radiogroup", accessibilityLabel: null, children: null };
   const tmp15 = ref;
   const tmp9 = disabled(noop.useState(options(1503)().width), 2);
-  obj5.accessibilityLabel = tmp2(6704).getCustomizationOptionName(size.customizationOption);
+  obj5.accessibilityLabel = tmp2(6706).getCustomizationOptionName(size.customizationOption);
   obj5.children = options.map((traitOption, index) => {
     size = traitOption;
     closure_1 = index;
@@ -278,8 +278,8 @@ export default function TraitOptionList(size) {
       disabled: null,
       onPress: null,
     };
-    const tmp2 = options(13406);
-    obj.accessibilityLabel = size(6704).getAssetAccessibilityLabel(traitOption, {
+    const tmp2 = options(13408);
+    obj.accessibilityLabel = size(6706).getAssetAccessibilityLabel(traitOption, {
       skipRarity: skipDescription,
       skipDescription,
     });

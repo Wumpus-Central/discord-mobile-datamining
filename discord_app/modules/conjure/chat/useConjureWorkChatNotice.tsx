@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/chat/useConjureWorkChatNotice.tsx
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import useConjureProjectServerChange from "../server_share/useConjureProjectServerChange.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -54,7 +54,7 @@ export default function useConjureWorkChatNotice(arg0) {
     if (!tmp4[0]) {
       const obj2 = { message: null, onDismiss: null };
       const intl = require("util").intl;
-      obj2.message = intl.string(_modDef4497.A1sdmJ);
+      obj2.message = intl.string(_modDef4499.A1sdmJ);
       obj2.onDismiss = tmp6;
       tmp7 = obj2;
     }

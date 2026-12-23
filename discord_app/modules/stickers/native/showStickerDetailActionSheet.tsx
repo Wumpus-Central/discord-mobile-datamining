@@ -11,7 +11,7 @@ export function hideStickerDetailActionSheet() {
 }
 export function showStickerDetailActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(11675, dependencyMap.paths),
+    asyncRequireImpl(11677, dependencyMap.paths),
     sticker_detail_action_sheet,
     arg0,
   );

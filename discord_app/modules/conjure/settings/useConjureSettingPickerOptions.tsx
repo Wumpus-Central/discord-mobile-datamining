@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/settings/useConjureSettingPickerOptions.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import PermissionUtilsAll from "../../../utils/PermissionUtils.tsx";
 import GuildActionCreatorsDefault from "../../../actions/GuildActionCreators.tsx";
 import ConjureUtils from "../shared/ConjureUtils.tsx";
@@ -254,12 +254,12 @@ export function conjureChannelBotAccessWarningText(str) {
     if ("" !== trimmed) {
       const intl2 = util.intl;
       const obj = { botName: trimmed };
-      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4497["6u+3yl"], obj);
+      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["6u+3yl"], obj);
     }
     return formatToPlainStringResult;
   }
   const intl = util.intl;
-  formatToPlainStringResult = intl.string(_modDef4497.BudgU2);
+  formatToPlainStringResult = intl.string(_modDef4499.BudgU2);
 }
 export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, memo) {
   _require = projectId;
@@ -423,10 +423,10 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
     }
     if (null == trimmed) {
       const intl2 = intl(1114).intl;
-      let stringResult = intl2.string(_modDef4497.BudgU2);
+      let stringResult = intl2.string(_modDef4499.BudgU2);
     }
     intl = intl(1114).intl;
     obj = { botName: trimmed };
-    stringResult = intl.formatToPlainString(_modDef4497["6u+3yl"], obj);
+    stringResult = intl.formatToPlainString(_modDef4499["6u+3yl"], obj);
   }
 }

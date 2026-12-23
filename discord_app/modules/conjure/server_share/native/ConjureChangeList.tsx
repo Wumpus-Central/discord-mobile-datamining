@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/server_share/native/ConjureChangeList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -12,19 +12,19 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
-  bots: fn(12601).RobotIcon,
-  channels: fn(6994).AppsIcon,
-  test_app: fn(18213).BeakerIcon,
-  profile_widget: fn(8250).IdCardIcon,
-  overlay: fn(8096).GameControllerIcon,
-  automod: fn(11330).ShieldIcon,
-  collaboration: fn(6977).GroupIcon,
-  only_you: fn(11256).UserIcon,
-  location: fn(11141).MagicWandIcon,
-  server: fn(10993).ServerIcon,
-  settings: fn(10943).SettingsIcon,
+  bots: fn(12603).RobotIcon,
+  channels: fn(6996).AppsIcon,
+  test_app: fn(18215).BeakerIcon,
+  profile_widget: fn(8252).IdCardIcon,
+  overlay: fn(8098).GameControllerIcon,
+  automod: fn(11332).ShieldIcon,
+  collaboration: fn(6979).GroupIcon,
+  only_you: fn(11258).UserIcon,
+  location: fn(11143).MagicWandIcon,
+  server: fn(10995).ServerIcon,
+  settings: fn(10945).SettingsIcon,
 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj3 = {
   box: {
     padding: nativeDefault.space.PX_12,
@@ -44,7 +44,7 @@ export default function ConjureChangeList(rows) {
   obj = { spacing: 8, children: null };
   const obj2 = { variant: "body-md/semibold", color: "text-strong", children: null };
   const intl = require("util").intl;
-  obj2.children = intl.string(_modDef4497["kG/2e8"]);
+  obj2.children = intl.string(_modDef4499["kG/2e8"]);
   items = [closure_4(require("Text/Text").Text, obj2)];
   const obj3 = {
     style: tmp.box,

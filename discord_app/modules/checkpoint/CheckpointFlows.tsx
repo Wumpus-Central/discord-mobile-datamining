@@ -18,9 +18,9 @@ function getAdjacentCheckpointRoute(arg0) {
     isCharacterCreatorEnabled = true;
   }
   if (flow === require("CheckpointNavigation").CheckpointFlow.SHARED_DATA) {
-    let prop = tmp2(13106).CHECKPOINT_SHARED_DATA_FLOW;
+    let prop = tmp2(13108).CHECKPOINT_SHARED_DATA_FLOW;
   } else {
-    prop = tmp2(13107).CHECKPOINT_NO_SHARED_DATA_FLOW;
+    prop = tmp2(13109).CHECKPOINT_NO_SHARED_DATA_FLOW;
   }
   const found = prop.filter((item) => {
     if (item === CheckpointNavigation.CheckpointRoute.SHARE) {

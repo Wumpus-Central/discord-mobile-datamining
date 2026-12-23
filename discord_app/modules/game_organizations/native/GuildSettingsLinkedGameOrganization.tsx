@@ -245,7 +245,7 @@ function LinkGameOrganizationOptions(displayNoun) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const GameOrganizationsConstants = fn(21112);
+const GameOrganizationsConstants = fn(21115);
 ({
   GAME_IDS_FOR_SETTINGS_PAGE: closure_11,
   GAME_ORGANIZATION_LINK_ACCOUNT_ACTION_SHEET_KEY: closure_12,
@@ -253,7 +253,7 @@ const GameOrganizationsConstants = fn(21112);
 } = GameOrganizationsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   content: { padding: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 },
   gameName: { flex: 1 },
@@ -343,12 +343,12 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
     }
     items5[1] = tmp18Result;
     obj4.children = items5;
-    obj3.children = closure_15(tmp2(5922).Stack, obj4);
+    obj3.children = closure_15(tmp2(5924).Stack, obj4);
     return closure_14(closure_6, obj3);
   }
   const obj8 = { accessibilityLabel: null };
   const intl2 = tmp2(1114).intl;
   obj8.accessibilityLabel = intl2.string(require("util").t.ZTNur7);
-  tmp18Result = closure_14(tmp2(6865).ActivityIndicator, obj8);
+  tmp18Result = closure_14(tmp2(6867).ActivityIndicator, obj8);
   const tmp2Result2 = require("useLinkedGameOrganization");
 }

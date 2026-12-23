@@ -1,11 +1,11 @@
 // discord_app/modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkPreConnect.tsx
-import _modDef8129 from "../../../../../../../discord_assets/assets/connections/ps_discord_link.png.js";
+import _modDef8131 from "../../../../../../../discord_assets/assets/connections/ps_discord_link.png.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-let closure_4 = fn(8125).PlayStationLinkModalScenes;
+let closure_4 = fn(8127).PlayStationLinkModalScenes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles({ image: { width: 231, height: 160 } });
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -25,7 +25,7 @@ export function PlayStationLinkPreConnect(arg0) {
   const callback1 = noop.useCallback(() => {
     navigation.push(constants.ERROR, {});
   }, items1);
-  const memo = noop.useMemo(() => ({ uri: _modDef8129 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef8131 }), []);
   const obj2 = {
     platformType,
     onError: callback1,
@@ -41,7 +41,7 @@ export function PlayStationLinkPreConnect(arg0) {
   const intl2 = navigation(1114).intl;
   obj2.body = intl2.string(navigation(1114).t.JaaqIf);
   obj2.autoStart = autoStart;
-  return jsx(navigation(8104).TwoWayLinkPreConnect, {
+  return jsx(navigation(8106).TwoWayLinkPreConnect, {
     platformType,
     onError: callback1,
     onNext: callback,

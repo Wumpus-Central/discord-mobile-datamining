@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/server_share/startConjureScopeMigration.tsx
 import util from "../../../intl/index.native.tsx";
 import retryAsyncDefault from "../../../../discord_common/js/packages/backoff/retryAsync.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import createNonce from "../../messages/createNonce.tsx";
 import ConjurePublishTypes from "../publish/ConjurePublishTypes.tsx";
 import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
@@ -59,14 +59,14 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
               return 1500;
             },
             beforeRetry() {
-              return closure_0(7992).forgetEarlyTicket(closure_1_0);
+              return closure_0(7994).forgetEarlyTicket(closure_1_0);
             },
           };
           c6 = 2;
           c7 = 1;
           const obj5 = {
             value: retryAsyncDefault(
-              () => closure_0(11319).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap),
+              () => closure_0(11321).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap),
               obj4,
             ),
             done: false,
@@ -131,8 +131,8 @@ function sendConjureScopeMigration(id, removed) {
   const tmpResult = conjureMoveSettling;
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
-let obj = { added: _modDef4497.YXmrDJ, removed: _modDef4497.OYaecm, moved: _modDef4497.EmQX8f };
-let obj2 = { added: _modDef4497.QxOTur, removed: _modDef4497.vmlwZE, moved: _modDef4497.Ot15Gc };
+let obj = { added: _modDef4499.YXmrDJ, removed: _modDef4499.OYaecm, moved: _modDef4499.EmQX8f };
+let obj2 = { added: _modDef4499.QxOTur, removed: _modDef4499.vmlwZE, moved: _modDef4499.Ot15Gc };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 

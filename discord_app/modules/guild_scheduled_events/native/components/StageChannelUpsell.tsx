@@ -9,21 +9,21 @@ import components_Button_Button from "../../../../design/components/Button/nativ
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
-import _modDef8092 from "../../../../../_runtime/metro/08092__.js";
-import _modDef9390 from "../../../../../_runtime/metro/09390__.js";
+import _modDef8094 from "../../../../../_runtime/metro/08094__.js";
+import _modDef9392 from "../../../../../_runtime/metro/09392__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const createChannelRecord = fn(5251).createChannelRecord;
-let closure_6 = fn(9389).useStageChannelUpsellCardStore;
-let closure_7 = fn(9345).CREATE_GUILD_EVENT_MODAL_KEY;
+const createChannelRecord = fn(5253).createChannelRecord;
+let closure_6 = fn(9391).useStageChannelUpsellCardStore;
+let closure_7 = fn(9347).CREATE_GUILD_EVENT_MODAL_KEY;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const CREATE_CHANNEL_MODAL_KEY = "CREATE_CHANNEL_MODAL_KEY";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: {
     flexDirection: "column",
@@ -52,10 +52,10 @@ export default function StageChannelUpsell(arg0) {
   if (!tmp2[0]) {
     let obj = { style: tmp.container, children: null };
     let obj2 = { onPress: tmp3, accessibilityRole: "button", style: tmp.closeContainer, children: null };
-    let obj3 = { source: _modDef8092 };
+    let obj3 = { source: _modDef8094 };
     obj2.children = closure_9(native.Icon, obj3);
     items = [closure_9(Pressables.PressableOpacity, obj2), , , , ,];
-    const obj4 = { source: _modDef9390, style: tmp.image };
+    const obj4 = { source: _modDef9392, style: tmp.image };
     items[1] = closure_9(FastImageDefault, obj4);
     const obj5 = {
       style: tmp.header,
@@ -75,7 +75,7 @@ export default function StageChannelUpsell(arg0) {
     const obj8 = {
       suggestionsHook(children, arg1) {
         return closure_1_9(
-          guildId(5923).Text,
+          guildId(5925).Text,
           { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children },
           arg1,
         );
@@ -90,7 +90,7 @@ export default function StageChannelUpsell(arg0) {
     obj10.onPress = function handleCreateChannel() {
       ModalActionCreatorsDefault.popWithKey(closure_7);
       ModalActionCreatorsDefault.pushLazy(
-        asyncRequireImpl(9391, dependencyMap.paths),
+        asyncRequireImpl(9393, dependencyMap.paths),
         {
           guildId,
           channelType: ChannelTypes.GUILD_STAGE_VOICE,

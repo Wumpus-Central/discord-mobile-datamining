@@ -6,12 +6,12 @@ import TextStyles from "../../../rebrand/native/TextStyles.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(14200).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(14202).HubEmailConnectionSteps;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { display: "flex", alignItems: "center", justifyContent: "center", padding: 16 },
   header: null,
@@ -45,10 +45,10 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const obj5 = { DEPRECATED_style: tmp.row, leading: null, trailing: null, label: null, subLabel: null, onPress: null };
   const obj = onClose(1509);
   const obj6 = { source: null };
-  const tmp2 = invite(7803);
-  obj6.source = invite(14212);
-  obj5.leading = closure_6(invite(6119), obj6);
-  obj5.trailing = invite(7803).Arrow;
+  const tmp2 = invite(7805);
+  obj6.source = invite(14214);
+  obj5.leading = closure_6(invite(6121), obj6);
+  obj5.trailing = invite(7805).Arrow;
   const intl2 = onClose(1114).intl;
   obj5.label = intl2.string(onClose(1114).t["a7a/D+"]);
   const intl3 = onClose(1114).intl;
@@ -59,17 +59,17 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   };
   items[1] = closure_6(tmp2, obj5);
   const obj7 = { DEPRECATED_style: tmp.row, leading: null, trailing: null, label: null, onPress: null };
-  const tmp3 = invite(6119);
+  const tmp3 = invite(6121);
   const obj8 = { source: null };
-  const tmp4 = invite(7803);
-  obj8.source = invite(14213);
-  obj7.leading = closure_6(invite(6119), obj8);
-  obj7.trailing = invite(7803).Arrow;
+  const tmp4 = invite(7805);
+  obj8.source = invite(14215);
+  obj7.leading = closure_6(invite(6121), obj8);
+  obj7.trailing = invite(7805).Arrow;
   const intl4 = onClose(1114).intl;
   obj7.label = intl4.string(onClose(1114).t.GLG9n4);
   obj7.onPress = onClose;
   items[2] = closure_6(tmp4, obj7);
   obj3.children = items;
   obj2.children = closure_7(View, obj3);
-  return closure_6(onClose(14210).HubEmailConnectionScreen, obj2);
+  return closure_6(onClose(14212).HubEmailConnectionScreen, obj2);
 }

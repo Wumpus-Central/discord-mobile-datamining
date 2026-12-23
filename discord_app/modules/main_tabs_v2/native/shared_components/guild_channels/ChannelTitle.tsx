@@ -3,9 +3,9 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const UnreadSetting = fn(6264).UnreadSetting;
+const UnreadSetting = fn(6266).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_5 = createStyles.createStyleProperties({
   muted: nativeDefault.colors.TEXT_MUTED,
   normal: nativeDefault.colors.REDESIGN_CHANNEL_NAME_MUTED_TEXT,

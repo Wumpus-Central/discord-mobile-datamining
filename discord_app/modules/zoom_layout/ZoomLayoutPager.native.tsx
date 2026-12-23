@@ -1,6 +1,6 @@
 // discord_app/modules/zoom_layout/ZoomLayoutPager.native.tsx
 import _modDef1662 from "../../../_runtime/metro/01662__.js";
-import LegacyBaseButton from "../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../_runtime/07189_LegacyBaseButton.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
 let obj = {};
-let merged = Object.assign(fn(5940).springStandard);
+let merged = Object.assign(fn(5942).springStandard);
 obj.stiffness = 100;
 obj.overshootClamping = true;
 let closure_8 = {

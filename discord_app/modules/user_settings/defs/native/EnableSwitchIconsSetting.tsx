@@ -8,15 +8,15 @@ function useEnableSwitchIconsSettingValue() {
   items = [AccessibilityStore];
   return initialize.useStateFromStores(items, () => isSwitchIconsEnabled.isSwitchIconsEnabled);
 }
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["S3z+pV"]);
   },
-  parent: fn(8656).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8658).MobileUserSettings.ACCESSIBILITY,
   useValue: useEnableSwitchIconsSettingValue,
-  onValueChange: fn(16819).setSwitchIconsEnabled,
+  onValueChange: fn(16821).setSwitchIconsEnabled,
   hasIcon: true,
 });
 const size = fn(2);

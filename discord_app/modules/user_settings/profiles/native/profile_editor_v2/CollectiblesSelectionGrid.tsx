@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/CollectiblesSelectionGrid.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
-import _mod7790 from "../../../../../../discord_common/js/packages/flash-list/index.js";
+import _mod7792 from "../../../../../../discord_common/js/packages/flash-list/index.js";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -9,7 +9,7 @@ require = fn;
 function OptionRow(arg0) {
   ({ items, optionSize: require, renderOption: dependencyMap, getItemKey: _slicedToArray } = arg0);
   const tmp = closure_9();
-  const getMappingKey = _mod7790.useMappingHelper().getMappingKey;
+  const getMappingKey = _mod7792.useMappingHelper().getMappingKey;
   return <closure_5 style={tmp.row}>{items.map((item, index) => < key={getMappingKey(_slicedToArray(item), index)}>{dependencyMap(item, require)}</>)}</closure_5>;
 }
 get_ActivityIndicator = fn(17);
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 const jsx = fn(21).jsx;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { list: { flex: 1 }, loadingContainer: { paddingVertical: nativeDefault.space.PX_80, alignItems: "center" }, header: null, row: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_80, alignItems: "center" };
 obj.header = { paddingHorizontal: PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_12 };

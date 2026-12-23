@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/app_build_request/native/ConjureAppBuildProgressNotice.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import conjureAppBuildProgress2 from "../conjureAppBuildProgress.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -9,7 +9,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   pill: {
     flexDirection: "row",
@@ -30,36 +30,36 @@ let result = size.fileFinishedImporting("modules/conjure/app_build_request/nativ
 export default function ConjureAppBuildProgressNotice(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_7();
-  const conjureAppBuildProgress = projectId(19626).useConjureAppBuildProgress(projectId);
+  const conjureAppBuildProgress = projectId(19628).useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
-    const result = tmp2(19626).formatConjureAppBuildProgress(conjureAppBuildProgress);
+    const result = tmp2(19628).formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };
-      let tmp6 = closure_5(tmp2(8268).InlineNotice, obj2);
+      let tmp6 = closure_5(tmp2(8270).InlineNotice, obj2);
     } else {
       const obj3 = { style: tmp.pill, accessibilityLiveRegion: "polite", children: null };
       items = [closure_5(closure_3, { size: "small" }), ,];
       const obj4 = { variant: "body-sm/medium", color: "text-default", style: tmp.label, children: result };
-      items[1] = closure_5(tmp2(5923).Text, obj4);
+      items[1] = closure_5(tmp2(5925).Text, obj4);
       const obj5 = {
         variant: "tertiary",
         size: "sm",
-        icon: closure_5(tmp2(7104).XSmallIcon, { size: "sm" }),
+        icon: closure_5(tmp2(7106).XSmallIcon, { size: "sm" }),
         accessibilityLabel: null,
         onPress: null,
       };
       const intl = tmp2(1114).intl;
-      obj5.accessibilityLabel = intl.string(_modDef4497.KQUuAZ);
+      obj5.accessibilityLabel = intl.string(_modDef4499.KQUuAZ);
       obj5.onPress = function onPress() {
         return conjureAppBuildProgress2.dismissConjureAppBuildProgress(projectId);
       };
-      items[2] = closure_5(tmp2(8271).IconButton, obj5);
+      items[2] = closure_5(tmp2(8273).IconButton, obj5);
       obj3.children = items;
       tmp6 = closure_6(closure_4, obj3);
     }
     return tmp6;
   }
-  const obj = projectId(19626);
+  const obj = projectId(19628);
 }

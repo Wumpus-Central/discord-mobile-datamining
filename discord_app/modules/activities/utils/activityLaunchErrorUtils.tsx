@@ -1,6 +1,6 @@
 // discord_app/modules/activities/utils/activityLaunchErrorUtils.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef5105 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
+import _modDef5107 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
 import UserSettings from "../../user_settings/UserSettings.tsx";
 import InteractionCallbackErrorDefault from "../../errors/InteractionCallbackError.tsx";
 import CopyRefreshV3Split from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Split.tsx";
@@ -48,7 +48,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
           closure_131_5 = undefined;
           let articleURL;
           const intl9 = util.intl;
-          closure_131_5 = intl9.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t["IOy+I5"], _modDef5105.KxWFP3));
+          closure_131_5 = intl9.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t["IOy+I5"], _modDef5107.KxWFP3));
           if (_require instanceof EmbeddedActivityClientErrorDefault) {
             ClientError2 = ClientError.ClientError;
             reason2 = _require.reason;
@@ -167,7 +167,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
     }
   }
 };
-const DevShelfFetchState = fn(5583).DevShelfFetchState;
+const DevShelfFetchState = fn(5585).DevShelfFetchState;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const ActivityLaunchFailErrorType = {

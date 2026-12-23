@@ -59,13 +59,13 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         } else {
           closure_128_0 = value;
           if (null != closure_128_0) {
-            tmp5(5832).hideActionSheet(title);
-            const obj = tmp5(5832);
+            tmp5(5834).hideActionSheet(title);
+            const obj = tmp5(5834);
             const obj7 = { text: closure_128_0.message, variant: "success" };
-            tmp5(6114).open(title, obj7);
+            tmp5(6116).open(title, obj7);
             const _setTimeout = setTimeout;
             const timerId = setTimeout(() => closure_1_0.open(), 300);
-            const obj2 = tmp5(6114);
+            const obj2 = tmp5(6116);
           }
           c3 = 3;
           return { value: "JSON", done: null };
@@ -256,7 +256,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjureMoveProjectSheet = "ConjureMoveProjectSheet";
 const ConjureMoveProjectDestinationSheet = "ConjureMoveProjectDestinationSheet";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, progress: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.progress = { paddingBottom: nativeDefault.space.PX_16 };

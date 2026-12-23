@@ -1,7 +1,7 @@
 // discord_app/design/components/Sheet/native/BottomSheetScrollView.native.tsx
 import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
-import BottomSheetModal from "../../../../../_runtime/07159_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/07161_BottomSheetModal.js";
 import BottomSheetSnapPoints from "BottomSheetSnapPoints.tsx";
 import BottomSheetScrollRestoration from "BottomSheetScrollRestoration.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";

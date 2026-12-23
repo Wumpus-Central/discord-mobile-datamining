@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../../../../discord_common/js/packages/to
 import util from "../../../../../../../intl/index.native.tsx";
 import _modDef2769 from "../../../../../../game_organization_invites/GameOrganizationInvites.messages.js";
 import ColorUtils from "../../../../../../../utils/ColorUtils.tsx";
-import _modDef6924 from "../../../../../../../../_runtime/metro/06924__.js";
-import _modDef7615 from "../../../../../../../../_runtime/metro/07615__.js";
+import _modDef6926 from "../../../../../../../../_runtime/metro/06926__.js";
+import _modDef7617 from "../../../../../../../../_runtime/metro/07617__.js";
 import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
 import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import renderer_EmbedUtils from "../../../EmbedUtils.tsx";
@@ -12,18 +12,18 @@ import getGameOrganizationInviteCtaStateDefault from "../../../../../../game_org
 import canGoToGameOrganizationGuildDefault from "../../../../../../game_organization_invites/canGoToGameOrganizationGuild.tsx";
 import isGameOrganizationFullDefault from "../../../../../../game_organizations/isGameOrganizationFull.tsx";
 import getGameOrganizationGameDisplay from "../../../../../../game_organizations/getGameOrganizationGameDisplay.tsx";
-import _modDef12673 from "../../../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
+import _modDef12675 from "../../../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
 import GameOrganizationInviteStore from "../../../../../../game_organization_invites/GameOrganizationInviteStore.tsx";
 import GameOrganizationApplicationConfigStore from "../../../../../../game_organizations/GameOrganizationApplicationConfigStore.tsx";
 import GameOrganizationGameStore from "../../../../../../game_organizations/GameOrganizationGameStore.tsx";
 import GuildStore from "../../../../../../../stores/GuildStore.tsx";
 
 require = fn;
-const CodedLinkExtendedType = fn(13424).CodedLinkExtendedType;
-const GameOrganizationInviteConstants = fn(12009);
+const CodedLinkExtendedType = fn(13426).CodedLinkExtendedType;
+const GameOrganizationInviteConstants = fn(12011);
 ({ GameOrganizationDisplayNouns: closure_8, GameOrganizationInviteStates: closure_9 } =
   GameOrganizationInviteConstants);
-const InviteTypes = fn(6035).InviteTypes;
+const InviteTypes = fn(6037).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/GameOrganizationInviteEmbed.tsx",
@@ -56,7 +56,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
           internal3.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL),
         );
         obj4.showInvalidIcon = true;
-        obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7615);
+        obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7617);
         obj4.embedCanBeTapped = false;
         obj4.canBeAccepted = false;
         return obj4;
@@ -89,7 +89,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         obj8.headerText = intl6.formatToPlainString(_modDef2769["jKi+kc"], obj9);
         ({ name: obj16.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = _modDef12673;
+          iconUrl = _modDef12675;
         }
         obj8.thumbnailUrl = iconUrl;
         obj8.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;
@@ -112,7 +112,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         }
         obj8.memberCountText = formatToPlainStringResult;
         const tmp26Result5 = getGameOrganizationGameDisplay;
-        obj8.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6924);
+        obj8.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6926);
         const description = organization.description;
         obj8.bodyText = description;
         const tmp26Result6 = renderer_EmbedUtils;

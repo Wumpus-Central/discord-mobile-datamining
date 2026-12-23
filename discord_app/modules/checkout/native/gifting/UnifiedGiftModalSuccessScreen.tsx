@@ -11,7 +11,7 @@ const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   alertContainer: {
     paddingHorizontal: nativeDefault.space.PX_24,
@@ -48,14 +48,14 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   dependencyMap = undefined;
   const tmp = closure_9();
   [tmp3, c2] = noop.useState(false);
-  const tmp6 = giftBadgeProgress(14333).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
+  const tmp6 = giftBadgeProgress(14335).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
   items = [giftBadgeProgress, onClose];
   const callback = noop.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
       ModalActionCreatorsDefault.pushLazy(
-        asyncRequireImpl(14344, dependencyMap.paths),
+        asyncRequireImpl(14346, dependencyMap.paths),
         obj2,
         "collectibles_shop_gift_badge_modal",
       );
@@ -90,19 +90,19 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     obj3.onLoad = function onLoad() {
       return _undefined(true);
     };
-    obj2.children = closure_7(tmp10(6119), obj3);
+    obj2.children = closure_7(tmp10(6121), obj3);
     tmp13Result = closure_7(View, obj2);
-    const tmp10Result = tmp10(6119);
+    const tmp10Result = tmp10(6121);
   }
   const items4 = [tmp13Result, , ,];
   const obj4 = { variant: "heading-lg/semibold", style: tmp.title, children: null };
   const intl = tmp4(1114).intl;
   obj4.children = intl.string(giftBadgeProgress(1114).t.MqZXbv);
-  items4[1] = closure_7(giftBadgeProgress(5923).Text, obj4);
+  items4[1] = closure_7(giftBadgeProgress(5925).Text, obj4);
   const obj5 = { variant: "body-md/medium", style: tmp.description, children: null };
   const intl2 = tmp4(1114).intl;
   obj5.children = intl2.format(giftBadgeProgress(1114).t.YS2J4S, { onClick: callback1 });
-  items4[2] = closure_7(giftBadgeProgress(5923).Text, obj5);
+  items4[2] = closure_7(giftBadgeProgress(5925).Text, obj5);
   const obj6 = { onPress: callback, text: null, textVariant: "body-md/semibold", grow: true };
   const intl3 = tmp4(1114).intl;
   if (null != giftBadgeProgress) {
@@ -111,7 +111,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     cpT0Cq = tmp4(1114).t.cpT0Cq;
   }
   obj6.text = intl3.string(cpT0Cq);
-  items4[3] = closure_7(giftBadgeProgress(5938).BaseTextButton, obj6);
+  items4[3] = closure_7(giftBadgeProgress(5940).BaseTextButton, obj6);
   obj.children = items4;
-  return closure_8(onClose(5955), obj);
+  return closure_8(onClose(5957), obj);
 }

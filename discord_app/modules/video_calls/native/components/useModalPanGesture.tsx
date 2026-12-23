@@ -3,7 +3,7 @@ import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 let closure_3 = {

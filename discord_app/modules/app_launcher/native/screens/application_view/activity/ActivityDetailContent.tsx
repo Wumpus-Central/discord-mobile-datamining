@@ -104,13 +104,13 @@ function TryItOutButton(applicationId) {
     asyncGeneratorStep(async () => {
       v2(1259).track(constants.APP_DETAIL_PAGE_ENTRY_POINT_COMMAND_BUTTON_CLICKED, {
         application_id: applicationId,
-        button_action: tmp3(11200).EntryPointCommandButtonActions.OPEN_APP_DM,
+        button_action: tmp3(11202).EntryPointCommandButtonActions.OPEN_APP_DM,
       });
       const _setTimeout = setTimeout;
       closure_3.current = setTimeout(() => {
         closure_1_2(true);
       }, 250);
-      await v2(11191).launch({ applicationId, analyticsLocations });
+      await v2(11193).launch({ applicationId, analyticsLocations });
       if (1 === tmp7) {
         dependencyMap = 0;
         const _clearTimeout = clearTimeout;
@@ -134,14 +134,14 @@ function TryItOutButton(applicationId) {
   const intl = applicationId(1114).intl;
   obj.text = intl.string(applicationId(1114).t.AUM8hY);
   obj.onPress = callback;
-  return closure_11(applicationId(5937).Button, obj);
+  return closure_11(applicationId(5939).Button, obj);
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { flex: 1 },
   cardContainer: {
@@ -227,19 +227,19 @@ export default function ActivityDetailContent(application) {
   importDefault = undefined;
   ({ sectionName, onActivityItemSelected, hasCommands } = application);
   const tmp = closure_15();
-  const width = application(12700).useRequiredAppLauncherContext().width;
-  let obj = application(12700);
-  const getPrimaryAppCommand = application(13576).useGetPrimaryAppCommand(context, application.id);
-  const obj2 = application(13576);
+  const width = application(12702).useRequiredAppLauncherContext().width;
+  let obj = application(12702);
+  const getPrimaryAppCommand = application(13578).useGetPrimaryAppCommand(context, application.id);
+  const obj2 = application(13578);
   const analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.APP_DETAIL).analyticsLocations;
   [tmp8, c1] = noop.useState(undefined);
   const callback = noop.useCallback((nativeEvent) => {
     _undefined(roundToNearestPixelDefault(nativeEvent.nativeEvent.layout.width));
   }, []);
   const tmp7 = _slicedToArray(noop.useState(undefined), 2);
-  const isScreenLandscape = application(10157).useIsScreenLandscape();
-  let detailsContainerLandscape = entrypoint !== application(11200).AppLauncherEntrypoint.VOICE && isScreenLandscape;
-  const obj3 = application(10157);
+  const isScreenLandscape = application(10159).useIsScreenLandscape();
+  let detailsContainerLandscape = entrypoint !== application(11202).AppLauncherEntrypoint.VOICE && isScreenLandscape;
+  const obj3 = application(10159);
   items = [DeveloperActivityShelfStore];
   const stateFromStoresObject = application(504).useStateFromStoresObject(items, () => ({
     isDeveloperOfThisApp: DeveloperActivityShelfStore.inDevModeForApplication(application.id),
@@ -263,13 +263,13 @@ export default function ActivityDetailContent(application) {
       const obj5 = { style: null, children: null };
       obj4.marginBottom = num2;
       obj5.style = obj4;
-      const items1 = [closure_11(tmp2(7017).TableRowDivider, {}), ,];
+      const items1 = [closure_11(tmp2(7019).TableRowDivider, {}), ,];
       const obj6 = { label: null, value: null, onValueChange: null, end: true };
       let intl = tmp2(1114).intl;
       obj6.label = intl.string(tmp2(1114).t["3TSGuD"]);
       obj6.value = useActivityUrlOverride;
       obj6.onValueChange = DeveloperActivityShelfActionCreatorsAll.toggleUseActivityUrlOverride;
-      items1[1] = closure_11(tmp2(7877).TableSwitchRow, obj6);
+      items1[1] = closure_11(tmp2(7879).TableSwitchRow, obj6);
       let tmp22Result = null;
       if (useActivityUrlOverride) {
         const obj7 = { style: tmp.activityUrlOverrideInputContainer, children: null };
@@ -278,29 +278,29 @@ export default function ActivityDetailContent(application) {
         obj8.placeholder = intl2.string(tmp2(1114).t["4cDvUT"]);
         obj8.value = activityUrlOverride;
         obj8.onChange = DeveloperActivityShelfActionCreatorsAll.setActivityUrlOverride;
-        obj7.children = closure_11(tmp2(7133).TextInput, obj8);
+        obj7.children = closure_11(tmp2(7135).TextInput, obj8);
         tmp22Result = closure_11(View, obj7);
       }
       items1[2] = tmp22Result;
       obj5.children = items1;
       tmp20Result = closure_12(View, obj5);
     }
-    const getOrFetchApplication = tmp2(7838).useGetOrFetchApplication(application.id);
+    const getOrFetchApplication = tmp2(7840).useGetOrFetchApplication(application.id);
     let bot;
     if (getOrFetchApplication != null) {
       bot = getOrFetchApplication.bot;
     }
-    const tmp2Result8 = tmp2(7838);
+    const tmp2Result8 = tmp2(7840);
     const obj9 = { context, applicationId: application.id };
-    const activityAction = tmp2(13508).useActivityAction(obj9);
-    const tmp2Result9 = tmp2(13508);
-    const delayedSwapToActivityActionLeave = tmp2(13599).useDelayedSwapToActivityActionLeave(activityAction);
+    const activityAction = tmp2(13510).useActivityAction(obj9);
+    const tmp2Result9 = tmp2(13510);
+    const delayedSwapToActivityActionLeave = tmp2(13601).useDelayedSwapToActivityActionLeave(activityAction);
     const obj10 = { context, application, activityAction: delayedSwapToActivityActionLeave };
-    const tmp2Result10 = tmp2(13599);
-    ({ reason, disabled } = tmp5(13600)(obj10));
+    const tmp2Result10 = tmp2(13601);
+    ({ reason, disabled } = tmp5(13602)(obj10));
     const obj11 = { context, application, botUserId: null };
     let id;
-    tmp5(13601);
+    tmp5(13603);
     if (bot != null) {
       id = bot.id;
     }
@@ -339,7 +339,7 @@ export default function ActivityDetailContent(application) {
       let tmp39Result2 = null != reason;
       if (tmp39Result2) {
         const obj17 = { variant: "body-sm/normal", style: tmp.primaryEntryPointButtonDisabledCTA, children: reason };
-        tmp39Result2 = closure_11(tmp2(5923).Text, obj17);
+        tmp39Result2 = closure_11(tmp2(5925).Text, obj17);
       }
       items3[1] = tmp39Result2;
       obj16.children = items3;
@@ -349,15 +349,15 @@ export default function ActivityDetailContent(application) {
         isDeveloperOfThisApp = !hasCommands;
       }
       if (isDeveloperOfThisApp) {
-        isDeveloperOfThisApp = tmp2(11198).isActivityApp(application);
-        const tmp2Result11 = tmp2(11198);
+        isDeveloperOfThisApp = tmp2(11200).isActivityApp(application);
+        const tmp2Result11 = tmp2(11200);
       }
       if (isDeveloperOfThisApp) {
         const obj18 = { style: tmp.buttonContainer, children: null };
         const obj19 = { type: "warning", message: null, role: "none" };
         const intl3 = tmp2(1114).intl;
         obj19.message = intl3.format(tmp2(1114).t["s/3hjE"], {});
-        obj18.children = closure_11(tmp2(8268).InlineNotice, obj19);
+        obj18.children = closure_11(tmp2(8270).InlineNotice, obj19);
         const tmp33 = closure_11(View, obj18);
       }
     }
@@ -376,13 +376,13 @@ export default function ActivityDetailContent(application) {
     const obj24 = { style: heroMediaContainerLandscape, onLayout: callback, children: null };
     const obj25 = { applicationId: application.id, width: null, contentWidth: null };
     let result = width;
-    const tmp29 = tmp5(13600)(obj10);
+    const tmp29 = tmp5(13602)(obj10);
     if (detailsContainerLandscape) {
       result = (65 * width) / 100;
     }
     obj25.width = result;
     obj25.contentWidth = tmp8;
-    obj24.children = closure_11(tmp5(13538), obj25);
+    obj24.children = closure_11(tmp5(13540), obj25);
     const items4 = [closure_11(View, obj24)];
     const items5 = [tmp.details];
     if (detailsContainerLandscape) {
@@ -392,22 +392,22 @@ export default function ActivityDetailContent(application) {
     items5[1] = detailsContainerLandscape;
     obj26.style = items5;
     const obj27 = { application };
-    const items6 = [closure_11(tmp5(13603), obj27), , , ,];
+    const items6 = [closure_11(tmp5(13605), obj27), , , ,];
     const obj28 = { style: tmp.tagList, children: null };
     const obj29 = { icon: null, tagName: null, accessibilityLabel: null };
     const obj30 = { style: tmp.tagIcon, size: "xs" };
-    obj29.icon = closure_11(tmp2(6977).GroupIcon, obj30);
-    const tmp5Result3 = tmp5(13538);
+    obj29.icon = closure_11(tmp2(6979).GroupIcon, obj30);
+    const tmp5Result3 = tmp5(13540);
     let num5 = num;
     if (num == null) {
       num5 = 0;
     }
-    obj29.tagName = tmp2(13605).getItemSubtitleForMaxPlayersShort(num5);
-    const tmp2Result12 = tmp2(13605);
+    obj29.tagName = tmp2(13607).getItemSubtitleForMaxPlayersShort(num5);
+    const tmp2Result12 = tmp2(13607);
     if (num == null) {
       num = 0;
     }
-    obj29.accessibilityLabel = tmp5(13605)(num);
+    obj29.accessibilityLabel = tmp5(13607)(num);
     const items7 = [closure_11(Tag, obj29, "participants")];
     const tags = application.tags;
     let mapped;
@@ -431,11 +431,11 @@ export default function ActivityDetailContent(application) {
     obj22.children = closure_12(View, obj23);
     obj21.children = closure_11(View, obj22);
     obj20.children = closure_11(View, obj21);
-    return closure_11(tmp2(7832).AnalyticsLocationProvider, obj20);
+    return closure_11(tmp2(7834).AnalyticsLocationProvider, obj20);
   } else {
     const _Error = Error;
     const error = new Error("ActivityDetailContent was passed the Built-in App, which is not supported.");
     throw error;
   }
-  tmp2Result7 = application(11198);
+  tmp2Result7 = application(11200);
 }

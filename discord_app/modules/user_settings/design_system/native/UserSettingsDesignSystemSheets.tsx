@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemSheets.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef5147 from "UserSettingsDesignSystemSheets.messages.js";
+import _modDef5149 from "UserSettingsDesignSystemSheets.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -12,7 +12,7 @@ import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/B
 import ActionSheet from "../../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import ActionSheetRow from "../../../../design/components/Sheet/native/ActionSheetRow.native.tsx";
 import PromoSheet from "../../../../design/components/Sheet/native/PromoSheet.native.tsx";
-import _modDef18462 from "../../../../../discord_assets/assets/mana/asset-library/generated/BugSpotIllustration-2x.png.js";
+import _modDef18464 from "../../../../../discord_assets/assets/mana/asset-library/generated/BugSpotIllustration-2x.png.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -38,7 +38,7 @@ function DemoScrollingPickerSheet() {
     children: null,
   };
   const intl = require("util").intl;
-  obj.dismissAccessibilityLabel = intl.string(_modDef5147.VBcSLi);
+  obj.dismissAccessibilityLabel = intl.string(_modDef5149.VBcSLi);
   obj.header = closure_8(require("BottomSheetTitleHeader").BottomSheetTitleHeader, { title: "Pick an option" });
   const obj2 = { style: tmp.scrollingPickerFooter, onLayout: callback, children: null };
   const obj3 = {
@@ -48,7 +48,7 @@ function DemoScrollingPickerSheet() {
       text: "Apply",
       disabled: null == tmp2[0],
       onPress() {
-        return closure_1(5832).hideActionSheet(closure_1_12);
+        return closure_1(5834).hideActionSheet(closure_1_12);
       },
     }),
   };
@@ -60,7 +60,7 @@ function DemoScrollingPickerSheet() {
     text: "Apply",
     disabled: null == tmp2[0],
     onPress() {
-      return closure_1(5832).hideActionSheet(closure_1_12);
+      return closure_1(5834).hideActionSheet(closure_1_12);
     },
   };
   const tmp4 = closure_11(tmp3[0]);
@@ -70,7 +70,7 @@ function DemoScrollingPickerSheet() {
       return closure_0(String(arg0));
     },
     accessibilityLabel: "Pick an option",
-    children: closure_13.map((value) => closure_1_8(closure_0(7112).TableRadioRow, { value, label: value }, value)),
+    children: closure_13.map((value) => closure_1_8(closure_0(7114).TableRadioRow, { value, label: value }, value)),
   });
   obj.children = closure_8(require("Sheet/BottomSheetScrollView").BottomSheetScrollView, obj5);
   return closure_8(require("ActionSheet").ActionSheet, obj);
@@ -96,13 +96,13 @@ function DemoActionSheet() {
   let tmp14Result = first;
   if (first) {
     const obj2 = { onPress: NOOP, label: tmp12 };
-    tmp14Result = React5(tmp15(9377).ActionSheetHeaderPressableText, obj2);
+    tmp14Result = React5(tmp15(9379).ActionSheetHeaderPressableText, obj2);
   }
   obj.leading = tmp14Result;
   let tmp14Result2 = tmp2;
   if (tmp2) {
     const obj3 = { onPress: NOOP };
-    tmp14Result2 = React5(tmp15(7875).ActionSheetCloseButton, obj3);
+    tmp14Result2 = React5(tmp15(7877).ActionSheetCloseButton, obj3);
   }
   const obj4 = { header: React5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj), children: null };
   obj.trailing = tmp14Result2;
@@ -166,7 +166,7 @@ function DemoPromoSheet() {
   };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = React5(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18462 };
+  obj3.src = { uri: _modDef18464 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return React5(PromoSheet.PromoSheet, obj2);
@@ -176,7 +176,7 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj2 = {
   container: { padding: 16, alignItems: "center" },
   scrollingPickerFooter: {
@@ -186,7 +186,7 @@ let obj2 = {
   },
 };
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = { content: { paddingBottom } };
   return obj;

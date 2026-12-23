@@ -105,9 +105,9 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo2) {
                     dependencyMap.some((id) => {
                       let tmp3 = item.id === id.id;
                       if (!tmp3) {
-                        const channelName = item(6020).computeChannelName(tmp2, stateFromStores, appChannel);
-                        tmp3 = channelName === closure_1(15145)(tmp);
-                        const obj = item(6020);
+                        const channelName = item(6022).computeChannelName(tmp2, stateFromStores, appChannel);
+                        tmp3 = channelName === closure_1(15147)(tmp);
+                        const obj = item(6022);
                       }
                       return tmp3;
                     }),

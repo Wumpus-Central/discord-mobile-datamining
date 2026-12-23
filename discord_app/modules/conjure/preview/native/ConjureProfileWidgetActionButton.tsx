@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/preview/native/ConjureProfileWidgetActionButton.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import openConjureDestination from "../../destinations/openConjureDestination.native.tsx";
@@ -17,14 +17,14 @@ function ProfileWidgetAction(project) {
   const tmp = closure_8();
   const tmp4 = useConjureProfileWidgetActionDefault(project, true);
   const intl = util.intl;
-  const stringResult = intl.string(_modDef4497.B6hJQC);
+  const stringResult = intl.string(_modDef4499.B6hJQC);
   if ("publish_first" === tmp4) {
     const obj2 = { style: tmp.container, children: null };
     const obj3 = { variant: "primary", size: "sm", text: stringResult, disabled: true, onPress: NOOP };
     items = [timestampProducer(components_Button_Button.Button, obj3)];
     const obj5 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.hint, children: null };
     const intl3 = util.intl;
-    obj5.children = intl3.string(_modDef4497.kDnsfQ);
+    obj5.children = intl3.string(_modDef4499.kDnsfQ);
     items[1] = timestampProducer(Text_Text.Text, obj5);
     obj2.children = items;
     return metroImportDefault(View, obj2);
@@ -38,7 +38,7 @@ function ProfileWidgetAction(project) {
     const obj = { style: tmp.container, children: null };
     const obj13 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl2 = util.intl;
-    obj13.text = intl2.string(_modDef4497["+W6q0F"]);
+    obj13.text = intl2.string(_modDef4499["+W6q0F"]);
     obj13.onPress = function onPress() {
       return openConjureDestination.openOwnProfileWidgets();
     };
@@ -57,7 +57,7 @@ const View = fn(17).View;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { marginTop: nativeDefault.space.PX_16, alignItems: "center", gap: nativeDefault.space.PX_8 },
   hint: { textAlign: "center" },

@@ -511,7 +511,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       obj14.label = intl5.string(tmp5(tmp2[25]).t.OQ9MKu);
       obj14.IconComponent = tmp5(tmp2[34]).LinkIcon;
       obj14.onPress = function onPress() {
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10903, dependencyMap.paths), { channelId: channel.id });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10905, dependencyMap.paths), { channelId: channel.id });
       };
       buttons4.push(obj14);
     }
@@ -894,7 +894,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj43.IconComponent = tmp5(tmp2[76]).ChatIcon;
             obj43.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11353, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11355, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj43);
@@ -1148,11 +1148,11 @@ function ChannelLongPressActionSheetConnected(channel) {
               str = "danger";
             }
             return closure_1_35(
-              channel(7876).ActionSheetRow,
+              channel(7878).ActionSheetRow,
               {
                 variant: str,
                 label,
-                icon: closure_1_35(channel(7876).ActionSheetRow.Icon, {
+                icon: closure_1_35(channel(7878).ActionSheetRow.Icon, {
                   IconComponent,
                   style: iconStyle,
                   disableColor,
@@ -1290,8 +1290,8 @@ function ChannelLongPressActionSheetConnected(channel) {
   tmp79 = null != remixProject && null != guildId1;
   tmp81 = null != tmp61 && null != guildId1;
 }
-const SafetyWarningTypes = fn(10877).SafetyWarningTypes;
-const ChannelRecord = fn(5251);
+const SafetyWarningTypes = fn(10879).SafetyWarningTypes;
+const ChannelRecord = fn(5253);
 ({
   isGuildTextChannelType: closure_9,
   isGuildVocalChannelType: closure_10,
@@ -1310,7 +1310,7 @@ const Constants = fn(1071);
   Permissions: closure_32,
   ZERO_STRING_GUILD_ID: items,
 } = Constants);
-let closure_34 = fn(10878).ChannelDetailsNavigatorScreens;
+let closure_34 = fn(10880).ChannelDetailsNavigatorScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel/native/ChannelLongPressActionSheet.tsx");

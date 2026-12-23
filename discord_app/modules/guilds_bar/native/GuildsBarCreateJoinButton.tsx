@@ -108,7 +108,7 @@ const Constants = fn(1071);
 } = Constants);
 const PremiumUpsellTypes = fn(1394).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ stretch: { alignSelf: "stretch" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx");
@@ -122,9 +122,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
   const memo = noop.useMemo(
     () => ({
       onPress() {
-        const obj = { location: closure_1_1(7859).GUILDS_LIST, button: "add_server" };
-        closure_1_1(19098)(obj);
-        const tmp3 = closure_1_1(19098);
+        const obj = { location: closure_1_1(7861).GUILDS_LIST, button: "add_server" };
+        closure_1_1(19100)(obj);
+        const tmp3 = closure_1_1(19100);
         if (obj2.isAtGuildCapAndNonPremium()) {
           (function handleCreateJoinGuildPress() {
             const self = this;
@@ -137,9 +137,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
             return applyArgumentsResult;
           })();
         } else {
-          closure_1_1(15703)(closure_1_8);
+          closure_1_1(15705)(closure_1_8);
         }
-        obj2 = closure_1_0(7888);
+        obj2 = closure_1_0(7890);
       },
     }),
     [],

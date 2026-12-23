@@ -23,8 +23,8 @@ const prototype = function UserOfferManager() {
       isPremiumResult = fetchingOffer.isFetchingOffer();
     }
     if (!isPremiumResult) {
-      const userOffer = applyArgumentsResult(8806).fetchUserOffer("MobilePremiumOfferManager");
-      const obj2 = applyArgumentsResult(8806);
+      const userOffer = applyArgumentsResult(8808).fetchUserOffer("MobilePremiumOfferManager");
+      const obj2 = applyArgumentsResult(8808);
     }
   };
   return applyArgumentsResult;

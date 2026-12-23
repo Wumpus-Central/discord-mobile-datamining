@@ -118,8 +118,8 @@ class ConjureWorkVibeyardLinkSheet {
                     obj7.onLinked = function onLinked() {
                       const obj2 = { text: null };
                       const intl = closure_1_0(1114).intl;
-                      obj2.text = intl.string(closure_1_1(4497).HskzlW);
-                      return closure_1_0(6115).showToast(obj2);
+                      obj2.text = intl.string(closure_1_1(4499).HskzlW);
+                      return closure_1_0(6117).showToast(obj2);
                     };
                     obj7.onLateFailure = onLateFailure;
                     v3 = 3;
@@ -259,7 +259,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const ConjureWorkVibeyardLinkSheet = "ConjureWorkVibeyardLinkSheet";
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 } };
 const refs = createStyles.createStyles(obj2);
 const size = fn(2);

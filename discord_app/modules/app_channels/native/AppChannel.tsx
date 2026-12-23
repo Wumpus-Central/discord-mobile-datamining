@@ -208,17 +208,17 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19895).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19897).useConjureFrameUpdateAvailable;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj2 = { icon: null };
 let size = { width: 64, height: 64, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj2.icon = size;
 let closure_11 = createStyles.createStyles(obj2);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_12 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1, paddingBottom }, frameStage: null, framedUpdateBar: null };
   const obj3 = {};

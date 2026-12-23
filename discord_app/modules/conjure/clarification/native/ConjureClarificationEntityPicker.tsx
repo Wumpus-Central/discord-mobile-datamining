@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/clarification/native/ConjureClarificationEntityPicker.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
@@ -284,9 +284,9 @@ function GuildEntityPicker(value) {
                             obj4.selectedChannel = found;
                             const intl = util.intl;
                             if ("category" === question.channel_filter) {
-                              let v6wd6aa = _modDef4497["6wd6aa"];
+                              let v6wd6aa = _modDef4499["6wd6aa"];
                             } else {
-                              v6wd6aa = _modDef4497["jtBVV+"];
+                              v6wd6aa = _modDef4499["jtBVV+"];
                             }
                             let obj = { content: null, key: null, stackingBehavior: "stack" };
                             obj4.noChannelOptionLabel = intl.string(v6wd6aa);

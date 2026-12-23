@@ -9,13 +9,13 @@ import 01662__ from "../../../../../_runtime/metro/01662__.js";
 const require = globalThis.__r;
 
 const require = fn;
-const RedesignChannelListConstants = fn(5960);
+const RedesignChannelListConstants = fn(5962);
 ({ getScaledSearchBarHeight: hasOwnProperty, VIEWABILITY_CONFIG: closure_6 } = RedesignChannelListConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = module_1662.createAnimatedComponent(fn(17).Pressable);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_11 = createStyles.createStyles((arg0, arg1) => {
   let num = 5;
   if (arg0) {
@@ -265,11 +265,11 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   ChannelsUnreadBarTsx1.__initData = tmp25;
   const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ChannelsUnreadBarTsx1);
   if (first) {
-    let ArrowSmallUpIcon = tmp7(6978).AtIcon;
+    let ArrowSmallUpIcon = tmp7(6980).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(18400).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(18402).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(18398).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(18400).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

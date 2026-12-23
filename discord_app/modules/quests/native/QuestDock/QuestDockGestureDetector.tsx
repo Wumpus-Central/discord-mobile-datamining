@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
 import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import QuestDockUtils from "QuestDockUtils.tsx";
 import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext.tsx";
@@ -804,8 +804,8 @@ function useQuestDockSwipeGesture() {
   );
   return memo;
 }
-const QuestDockMode = fn(6269).QuestDockMode;
-const QuestDockConstants = fn(17665);
+const QuestDockMode = fn(6271).QuestDockMode;
+const QuestDockConstants = fn(17667);
 ({
   QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty,
   QUEST_DOCK_CLOSED_HEIGHT: closure_6,
@@ -822,7 +822,7 @@ const QuestDockConstants = fn(17665);
   QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD: closure_17,
 } = QuestDockConstants);
 const jsx = fn(21).jsx;
-const IMPACT_MEDIUM = fn(5834).HapticFeedbackTypes.IMPACT_MEDIUM;
+const IMPACT_MEDIUM = fn(5836).HapticFeedbackTypes.IMPACT_MEDIUM;
 ({
   CLOSED: closure_20,
   COLLAPSED: closure_21,
@@ -830,7 +830,7 @@ const IMPACT_MEDIUM = fn(5834).HapticFeedbackTypes.IMPACT_MEDIUM;
   RESET_TO_PREVIOUS: closure_23,
   SOFT_DISMISSED: closure_24,
 } = QuestDockMode);
-const BEGAN = fn(7187).State.BEGAN;
+const BEGAN = fn(7189).State.BEGAN;
 let closure_26 = {
   code: "(function QuestDockGestureDetectorTsx1(event){let[touchMoveCount,initialGestureOffset,questDockWrapperSpecs,restingQuestDockMode,QUEST_DOCK_MODE_EXPANDED]=this.__closure;touchMoveCount.set(0);initialGestureOffset.set({absoluteX:event.changedTouches[0].absoluteX,absoluteY:event.changedTouches[0].absoluteY,x:questDockWrapperSpecs.get().x,y:questDockWrapperSpecs.get().y,height:questDockWrapperSpecs.get().height,isDrawer:restingQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED,active:false});})",
 };

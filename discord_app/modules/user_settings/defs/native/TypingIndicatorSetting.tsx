@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/TypingIndicatorSetting.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4499 from "../../../custom_typing_indicator/intl/CustomTypingIndicator.messages.js";
+import _modDef4501 from "../../../custom_typing_indicator/intl/CustomTypingIndicator.messages.js";
 import UserSettingsProtoActionCreators from "../../UserSettingsProtoActionCreators.tsx";
 import dismissible_content from "../../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge.tsx";
@@ -9,30 +9,30 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let DismissibleBadgeUtils = fn(17218);
+let DismissibleBadgeUtils = fn(17220);
 let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
-  fn(5232).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
+  fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
   function useCanShowLaunchBadge() {
     return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting")
       .enabled;
   },
 );
-DismissibleBadgeUtils = fn(17218);
+DismissibleBadgeUtils = fn(17220);
 let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
-  fn(5232).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
+  fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
   function useCanShowNewPresetsBadge() {
     return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting")
       .enabled;
   },
 );
-const SettingBuilders = fn(12305);
+const SettingBuilders = fn(12307);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4499["pT+BVM"]);
+    return intl.string(_modDef4501["pT+BVM"]);
   },
   parent: null,
-  IconComponent: fn(17975).ChatDotsIcon,
+  IconComponent: fn(17977).ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
     const DismissibleContent = dismissible_content.DismissibleContent;
@@ -48,7 +48,7 @@ const route = SettingBuilders.createRoute({
     );
   },
   usePreNavigationAction() {
-    enabled = enabled(17974).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    enabled = enabled(17976).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     closure_1 = tmp;
     const tmp2 = closure_6();

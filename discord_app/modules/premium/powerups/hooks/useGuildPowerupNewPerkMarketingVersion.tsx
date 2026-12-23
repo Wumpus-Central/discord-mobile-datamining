@@ -8,7 +8,7 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8696);
+const GuildPowerupsConstants = fn(8698);
 ({ GuildPowerupNewPerkMarketingVersion: hasOwnProperty, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: closure_6 } =
   GuildPowerupsConstants);
 const Permissions = fn(1071).Permissions;

@@ -25,11 +25,11 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9217).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9218).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9219).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9220).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND },
 };
@@ -256,9 +256,9 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5845).openAlert(
+                    closure_1_0(5847).openAlert(
                       "staff-to-non-staff-forward",
-                      ref2(forwardOptions(9240), {
+                      ref2(forwardOptions(9242), {
                         onConfirm() {
                           return closure_0(true);
                         },

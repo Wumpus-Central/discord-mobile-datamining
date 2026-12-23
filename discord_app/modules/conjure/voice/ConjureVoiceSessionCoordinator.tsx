@@ -15,8 +15,8 @@ import VoiceStateStore from "../../../stores/VoiceStateStore.tsx";
 
 let obj2 = fn;
 const RPCErrors = fn(1071).RPCErrors;
-const constants = fn(5752).SpatialAudioOverrideSource;
-const Constants = fn(5600);
+const constants = fn(5754).SpatialAudioOverrideSource;
+const Constants = fn(5602);
 ({ Features: closure_11, MediaEngineContextTypes: closure_12 } = Constants);
 let closure_13 = { x: 0, y: 0, z: -1 };
 let closure_14 = { isSpatial: true, distanceAttenuation: { enabled: true }, airAbsorption: { enabled: true } };
@@ -63,11 +63,11 @@ const prototype = ConjureVoiceSessionCoordinator.prototype;
 prototype["getCapabilitiesForSocket"] = function getCapabilitiesForSocket(socket) {
   const self = this;
   const connectedRTCConnection = this.getConnectedRTCConnection();
-  const obj = obj2(16844);
+  const obj = obj2(16846);
   return self.buildCapabilities(
     null != connectedRTCConnection &&
       self.canUseVoiceChannel(
-        obj2(16844).validateEmbeddedAppFrameOnAnySurface(socket).frame,
+        obj2(16846).validateEmbeddedAppFrameOnAnySurface(socket).frame,
         connectedRTCConnection.channelId,
       ),
   );
@@ -90,18 +90,18 @@ prototype["buildCapabilities"] = function buildCapabilities(connected) {
 prototype["canUseVoiceChannel"] = function canUseVoiceChannel(frame, channelId) {
   let tmp2 = getChannelIdForEmbeddedSurfaceDefault(frame.surface) === channelId;
   if (!tmp2) {
-    let isConjureApplicationResult = obj2(16846).isConjureApplication(frame.applicationId);
+    let isConjureApplicationResult = obj2(16848).isConjureApplication(frame.applicationId);
     if (isConjureApplicationResult) {
-      let result = obj2(16846).isUserScopedConjureApplication(frame.applicationId);
+      let result = obj2(16848).isUserScopedConjureApplication(frame.applicationId);
       if (!result) {
-        result = obj2(16846).isVoiceChannelInFrameGuild(frame, channelId);
-        const tmp3Result2 = obj2(16846);
+        result = obj2(16848).isVoiceChannelInFrameGuild(frame, channelId);
+        const tmp3Result2 = obj2(16848);
       }
       isConjureApplicationResult = result;
-      const tmp3Result = obj2(16846);
+      const tmp3Result = obj2(16848);
     }
     tmp2 = isConjureApplicationResult;
-    const obj = obj2(16846);
+    const obj = obj2(16848);
   }
   return tmp2;
 };
@@ -287,16 +287,16 @@ prototype["enableSpatial"] = function enableSpatial(socket, session_id) {
 prototype["setAcoustics"] = function setAcoustics(socket, session_id, acoustics) {
   const self = this;
   if (this.getSpatialCapabilities().available) {
-    obj2 = obj2(16847);
+    obj2 = obj2(16849);
     const roomError = obj2.getRoomError(acoustics);
     if (null != roomError) {
       const obj3 = { errorCode: RPCErrors.INVALID_PAYLOAD };
       const tmp22 = new RPCErrorDefault(obj3, roomError);
       throw tmp22;
     } else {
-      validateSessionResult.acoustics = tmp11(16847).toSpatialAudioOverrides(acoustics);
+      validateSessionResult.acoustics = tmp11(16849).toSpatialAudioOverrides(acoustics);
       const result = self.syncSpatialAudioOverrides();
-      const tmp11Result = tmp11(16847);
+      const tmp11Result = tmp11(16849);
     }
     tmp11 = obj2;
   } else {
@@ -423,7 +423,7 @@ prototype["update"] = function update(id, id, arg2, arr) {
             if (!set.has(user_id)) {
               set.add(user_id);
               obj2 = { userId: user_id, position: null };
-              obj2.position = obj2(16848).toListenerRelativePosition(closure_0, user_id.position);
+              obj2.position = obj2(16850).toListenerRelativePosition(closure_0, user_id.position);
               return obj2;
             }
           }

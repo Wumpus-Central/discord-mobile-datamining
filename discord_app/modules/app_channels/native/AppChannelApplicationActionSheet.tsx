@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/app_channels/native/AppChanne
 export default function AppChannelApplicationActionSheet(surface) {
   let APP_CHANNEL = surface.surface;
   if (APP_CHANNEL === undefined) {
-    APP_CHANNEL = APP_CHANNEL(5579).EmbeddedSurfaceType.APP_CHANNEL;
+    APP_CHANNEL = APP_CHANNEL(5581).EmbeddedSurfaceType.APP_CHANNEL;
   }
   let label = surface.label;
   if (label === undefined) {
@@ -21,7 +21,7 @@ export default function AppChannelApplicationActionSheet(surface) {
     label = intl.string(APP_CHANNEL(1114).t.F2FMFR);
   }
   ({ guildId, selectedApplicationId, onChange } = surface);
-  const options = APP_CHANNEL(9405).useAppChannelApplicationOptions(
+  const options = APP_CHANNEL(9407).useAppChannelApplicationOptions(
     guildId,
     surface.channelId,
     selectedApplicationId,
@@ -50,13 +50,13 @@ export default function AppChannelApplicationActionSheet(surface) {
       application.id,
     );
   });
-  if (APP_CHANNEL === APP_CHANNEL(5579).EmbeddedSurfaceType.VOICE_CHANNEL) {
+  if (APP_CHANNEL === APP_CHANNEL(5581).EmbeddedSurfaceType.VOICE_CHANNEL) {
     const obj2 = { value: "", label: null };
     const intl2 = tmp5(1114).intl;
-    obj2.label = intl2.string(onChange(4595).KEB4Rm);
-    mapped.push(jsx(tmp5(7112).TableRadioRow, { value: "", label: null }, "none"));
+    obj2.label = intl2.string(onChange(4597).KEB4Rm);
+    mapped.push(jsx(tmp5(7114).TableRadioRow, { value: "", label: null }, "none"));
   }
-  const obj3 = { header: jsx(APP_CHANNEL(7815).BottomSheetTitleHeader, { title: label }), children: null };
+  const obj3 = { header: jsx(APP_CHANNEL(7817).BottomSheetTitleHeader, { title: label }), children: null };
   const obj4 = { accessibilityLabel: label, value: null, onChange: null, hasIcons: true, children: null };
   if (selectedApplicationId == null) {
     selectedApplicationId = "";
@@ -64,15 +64,15 @@ export default function AppChannelApplicationActionSheet(surface) {
   obj4.value = selectedApplicationId;
   obj4.onChange = callback;
   obj4.children = mapped;
-  obj3.children = jsx(APP_CHANNEL(7109).TableRadioGroup, {
+  obj3.children = jsx(APP_CHANNEL(7111).TableRadioGroup, {
     accessibilityLabel: label,
     value: null,
     onChange: null,
     hasIcons: true,
     children: null,
   });
-  return jsx(APP_CHANNEL(7874).ActionSheet, {
-    header: jsx(APP_CHANNEL(7815).BottomSheetTitleHeader, { title: label }),
+  return jsx(APP_CHANNEL(7876).ActionSheet, {
+    header: jsx(APP_CHANNEL(7817).BottomSheetTitleHeader, { title: label }),
     children: null,
   });
 }

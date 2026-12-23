@@ -294,11 +294,11 @@ let closure_15 = async function _mintProxyTicket(arg0) {
         const tmp = closure_1_16(arg0);
         if (null != tmp) {
           const _fetch = fetch;
-          const obj = closure_1_0(5488);
+          const obj = closure_1_0(5490);
           obj.ignoreErrors(
-            fetch(closure_1_0(8008).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }),
+            fetch(closure_1_0(8010).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }),
           );
-          const obj2 = closure_1_0(8008);
+          const obj2 = closure_1_0(8010);
         }
       })(closure_0);
     }
@@ -324,13 +324,13 @@ let closure_15 = async function _mintProxyTicket(arg0) {
       url: Endpoints.APPLICATION_PROXY_TICKET(closure_0),
       body: obj4,
       headers: (function getTraceGrantHeaders() {
-        const launchTraceGrant = closure_1_0(8010).getLaunchTraceGrant();
+        const launchTraceGrant = closure_1_0(8012).getLaunchTraceGrant();
         if (null != launchTraceGrant) {
           const obj2 = {};
           obj2[closure_1_6] = launchTraceGrant;
           return obj2;
         }
-        const obj = closure_1_0(8010);
+        const obj = closure_1_0(8012);
       })(),
       rejectWithError: true,
     };
@@ -373,7 +373,7 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = fn(1071).Endpoints;
-const TRACE_GRANT_HEADER = fn(8009).TRACE_GRANT_HEADER;
+const TRACE_GRANT_HEADER = fn(8011).TRACE_GRANT_HEADER;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");

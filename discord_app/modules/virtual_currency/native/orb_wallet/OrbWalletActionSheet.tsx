@@ -226,12 +226,12 @@ function OrbWalletContent(reopenWallet) {
   return closure_11(hasFetchedChallenges, obj4);
 }
 const View = fn(17).View;
-let closure_7 = fn(16166).OrbChallengesDisplayErrorType;
-let closure_8 = fn(17505).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_7 = fn(16168).OrbChallengesDisplayErrorType;
+let closure_8 = fn(17507).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { width: "100%", paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 },
   section: null,

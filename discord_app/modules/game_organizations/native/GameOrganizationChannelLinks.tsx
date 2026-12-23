@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_5 = createStyles.createStyles({ linkText: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationChannelLinks.tsx");
@@ -34,14 +34,14 @@ export default function GameOrganizationChannelLinks(links) {
           chatName,
           channelHook(children, arg1) {
             return closure_1_3(
-              closure_1_0(5923).Text,
+              closure_1_0(5925).Text,
               { variant: "body-sm/medium", color: "text-strong", children },
               arg1,
             );
           },
           chatHook(children, arg1) {
             return closure_1_3(
-              closure_1_0(5923).Text,
+              closure_1_0(5925).Text,
               { variant: "body-sm/medium", color: "text-strong", children },
               arg1,
             );

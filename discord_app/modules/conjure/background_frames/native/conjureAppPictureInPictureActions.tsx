@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import Sheet_showSimpleActionSheet from "../../../../design/components/Sheet/native/showSimpleActionSheet.native.tsx";
 import getConjureAppSoundButtonDefault from "../../app_channel/native/getConjureAppSoundButton.tsx";
 import closeFrameDefault from "../../../frames/closeFrame.tsx";
@@ -12,7 +12,7 @@ function getConjureAppPictureInPictureActions(id, c7, c8) {
   _require = id;
   const obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
-  obj.label = intl.formatToPlainString(_modDef4497.dPf03z, { appName });
+  obj.label = intl.formatToPlainString(_modDef4499.dPf03z, { appName });
   obj.IconComponent = require("WindowLaunchIcon").WindowLaunchIcon;
   obj.onPress = function onPress() {
     return conjureBackgroundFrames.returnToConjureFrameSurface(closure_0);
@@ -31,7 +31,7 @@ function getConjureAppPictureInPictureActions(id, c7, c8) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5578).asLaunched;
+const asLaunched = fn(5580).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting(

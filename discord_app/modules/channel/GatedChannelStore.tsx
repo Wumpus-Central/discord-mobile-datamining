@@ -163,8 +163,8 @@ function handleChannelUpdate(channel) {
   }
   return tmp;
 }
-const THREAD_CHANNEL_TYPES = fn(5251).THREAD_CHANNEL_TYPES;
-const hasPermission = fn(5304).hasPermission;
+const THREAD_CHANNEL_TYPES = fn(5253).THREAD_CHANNEL_TYPES;
+const hasPermission = fn(5306).hasPermission;
 const Constants = fn(1071);
 ({ Permissions: closure_10, GuildFeatures: closure_11 } = Constants);
 const dependencyMap = {};

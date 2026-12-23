@@ -7,7 +7,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useStableAddableWidgets.tsx");
 
 export default function useStableAddableWidgets(arg0) {
-  const arr = first(set[2])();
+  const arr = first(set[2])({ includeDeveloperApps: true });
   let tmp = _slicedToArray(noop.useState(arr), 2);
   first = tmp[0];
   const found = arr.filter((getUniqueKey) => !set.has(getUniqueKey.getUniqueKey()));

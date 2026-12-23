@@ -12,10 +12,10 @@ const result = size.fileFinishedImporting("modules/user_settings/quests/native/Q
 
 export function QuestCardPreview(quest) {
   quest = quest.quest;
-  return jsx(quest(15004).QuestContentImpressionTrackerNative, {
+  return jsx(quest(15006).QuestContentImpressionTrackerNative, {
     questOrQuests: quest,
-    questContent: quest(6272).QuestContent.INTERNAL_PREVIEW_TOOL,
-    sourceQuestContent: quest(6272).QuestContent.INTERNAL_PREVIEW_TOOL,
+    questContent: quest(6274).QuestContent.INTERNAL_PREVIEW_TOOL,
+    sourceQuestContent: quest(6274).QuestContent.INTERNAL_PREVIEW_TOOL,
     trackGuildAndChannelMetadata: false,
     children() {
       const obj = { title: null, children: null };

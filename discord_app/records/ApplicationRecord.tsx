@@ -2,6 +2,7 @@
 import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import BigFlagUtilsAll from "../../discord_common/js/shared/utils/BigFlagUtils.tsx";
 import AvatarUtilsDefault from "../utils/AvatarUtils.tsx";
+import Server from "../flow/Server.tsx";
 import ApplicationOverlayMethodFlags from "../../discord_common/js/shared/shared-constants/ApplicationOverlayMethodFlags.tsx";
 import Record from "../lib/Record.tsx";
 import CompanyRecord from "CompanyRecord.tsx";
@@ -407,6 +408,20 @@ prototype2["getCanonicalGameId"] = function getCanonicalGameId() {
   }
   return castResult;
 };
+Object.defineProperty(prototype2, "hasOfficialGameLink", {
+  get: function hasOfficialGameLink() {
+    const linkedGames = this.linkedGames;
+    let flag;
+    if (linkedGames != null) {
+      flag = linkedGames.some((type) => type.type === Server.GameLinkTypes.OFFICIAL);
+    }
+    if (flag == null) {
+      flag = false;
+    }
+    return flag;
+  },
+  set: undefined,
+});
 prototype2["mergeFromApplicationUpdate"] = function mergeFromApplicationUpdate(id) {
   const self = this;
   id = id.id;

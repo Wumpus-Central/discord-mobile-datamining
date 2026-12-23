@@ -3,11 +3,11 @@ import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/useCheckpointRelaunchCoachmark.tsx");
 
-export const useIsCheckpointRelaunchCoachmarkEligible = fn(19157).useIsCheckpointRelaunchCoachmarkEligible;
+export const useIsCheckpointRelaunchCoachmarkEligible = fn(19159).useIsCheckpointRelaunchCoachmarkEligible;
 export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;
@@ -24,15 +24,15 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
       onButtonPress: null,
     };
     const intl = visibleContent(1114).intl;
-    obj.title = intl.string(markAsDismissed(3713).gY1STb);
+    obj.title = intl.string(markAsDismissed(3715).gY1STb);
     const intl2 = visibleContent(1114).intl;
-    obj.description = intl2.string(markAsDismissed(3713)["Vlu+rH"]);
-    obj.visible = closure_0 === visibleContent(5232).DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK;
+    obj.description = intl2.string(markAsDismissed(3715)["Vlu+rH"]);
+    obj.visible = closure_0 === visibleContent(5234).DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK;
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.USER_DISMISS);
     };
     const intl3 = visibleContent(1114).intl;
-    obj.buttonLabel = intl3.string(markAsDismissed(3713).e3fPDg);
+    obj.buttonLabel = intl3.string(markAsDismissed(3715).e3fPDg);
     closure_0 = asyncGeneratorStep(async () => {
       if (c2 === 2) {
         c2 = 3;
@@ -61,7 +61,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               v1 = 1;
               c2 = 1;
               const obj5 = {
-                value: tmp4(13108).openCheckpoint(tmp4(19157).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE),
+                value: tmp4(13110).openCheckpoint(tmp4(19159).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE),
                 done: false,
               };
               return obj5;

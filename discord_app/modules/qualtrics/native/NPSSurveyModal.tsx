@@ -35,7 +35,7 @@ function SurveyScreen(arg0) {
     onNext = () => importDefault(reason);
   }
   obj3.onPress = onNext;
-  obj2.children = jsx(reason(5937).Button, {
+  obj2.children = jsx(reason(5939).Button, {
     text: intl2.string("score" === step ? t.PDTjLN : t.geKm7t),
     disabled: null == score,
     onPress: null,
@@ -67,7 +67,7 @@ function SurveyScreen(arg0) {
     obj5.description = intl4.string(_modDef2242.oQE6BC);
     obj5.value = reason;
     obj5.onChange = onReasonChange;
-    tmp2Result = jsx(reason(7618).TextArea, {
+    tmp2Result = jsx(reason(7620).TextArea, {
       label: null,
       description: null,
       value: null,
@@ -88,7 +88,7 @@ function SurveyScreen(arg0) {
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({ action: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/qualtrics/native/NPSSurveyModal.tsx");
@@ -192,7 +192,7 @@ export default function NPSSurveyModal(surveyId) {
         const obj = { title: null };
         const intl = surveyId(1114).intl;
         obj.title = intl.string(surveyKey(2242)["8I9sPr"]);
-        return onReasonChange(surveyId(19199).SurveyModalHeader, obj);
+        return onReasonChange(surveyId(19201).SurveyModalHeader, obj);
       },
       render() {
         return onReasonChange(closure_10, {

@@ -10,8 +10,8 @@ const result = size.fileFinishedImporting("modules/activities/native/useIsViewin
 export function useIsViewingActivity(channelId) {
   channelId = channelId.channelId;
   let tmp = useIsActivityFocusedDefault(channelId);
-  const isModalOpen = channelId(5541).useIsModalOpen(ChannelCallModalDefault);
-  const obj = channelId(5541);
+  const isModalOpen = channelId(5543).useIsModalOpen(ChannelCallModalDefault);
+  const obj = channelId(5543);
   items = [ChannelRTCStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(

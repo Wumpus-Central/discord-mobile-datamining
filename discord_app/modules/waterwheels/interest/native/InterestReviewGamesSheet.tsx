@@ -9,7 +9,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   header: { alignItems: "center", gap: nativeDefault.space.PX_4 },
   content: null,
@@ -49,11 +49,11 @@ export default function InterestReviewGamesSheet(onRemove) {
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl2 = onRemove(1114).intl;
   obj4.children = intl2.string(_modDef2773.FMkmoG);
-  items = [closure_6(onRemove(5923).Heading, obj4)];
+  items = [closure_6(onRemove(5925).Heading, obj4)];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl3 = onRemove(1114).intl;
   obj5.children = intl3.format(onRemove(1114).t.DbUmqv, { num: arr.length });
-  items[1] = closure_6(onRemove(5923).Text, obj5);
+  items[1] = closure_6(onRemove(5925).Text, obj5);
   obj3.children = items;
   const items1 = [closure_7(View, obj3)];
   const obj7 = {
@@ -94,5 +94,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7874).ActionSheet, obj);
+  return closure_6(onRemove(7876).ActionSheet, obj);
 }

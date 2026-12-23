@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/settings/conjureSettingsSaveError.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 function parseConjureSettingsSaveError(detail, arr) {
@@ -30,7 +30,7 @@ function parseConjureSettingsSaveError(detail, arr) {
   }
   const obj3 = { message: null, fieldKey: null };
   const intl = util.intl;
-  obj3.message = intl.string(_modDef4497["A5TC+K"]);
+  obj3.message = intl.string(_modDef4499["A5TC+K"]);
   return obj3;
 }
 const re3 = /^(?:secret )?"([A-Z][A-Z0-9_]{0,63})" /;

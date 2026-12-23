@@ -4,7 +4,7 @@ import FrameLaunchTimingManager from "FrameLaunchTimingManager.native.tsx";
 import FramesStore from "../FramesStore.tsx";
 
 require = fn;
-const makeFrameId = fn(5578).makeFrameId;
+const makeFrameId = fn(5580).makeFrameId;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/timing/frameLaunchSteps.tsx");
 
@@ -23,10 +23,10 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
       conjurePreviewSurface,
     );
   }
-  tmp3(8003).prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface);
-  const tmp3Result = tmp3(8003);
-  const result = tmp3(8003).prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING, {
+  tmp3(8005).prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface);
+  const tmp3Result = tmp3(8005);
+  const result = tmp3(8005).prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING, {
     autoTrackExposure: true,
   });
-  const tmp3Result2 = tmp3(8003);
+  const tmp3Result2 = tmp3(8005);
 }

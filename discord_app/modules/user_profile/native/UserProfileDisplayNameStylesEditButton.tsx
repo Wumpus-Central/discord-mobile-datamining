@@ -3,8 +3,8 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _modDef3489 from "../../display_name_styles/intl/DisplayNameStyles.messages.js";
-import _modDef8915 from "../../../../_runtime/metro/08915__.js";
+import _modDef3491 from "../../display_name_styles/intl/DisplayNameStyles.messages.js";
+import _modDef8917 from "../../../../_runtime/metro/08917__.js";
 import UsernameWithEffectsDefault from "../../display_name_styles/native/UsernameWithEffects.tsx";
 import getDisplayNameStylesFontNameDefault from "../../display_name_styles/getDisplayNameStylesFontName.tsx";
 import DisplayNameStylesColorSwatchDefault from "../../display_name_styles/native/DisplayNameStylesColorSwatch.tsx";
@@ -16,9 +16,9 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { ggContainer: null, noneIcon: null };
 let size = {
   height: 48,
@@ -102,8 +102,8 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   }, items1);
   const tmp16 = nativeStackNavigation(() => {
     if (null == closure_6) {
-      const obj = { source: _modDef8915, style: closure_3.noneIcon };
-      let tmp8 = jsx(native.Icon, { source: _modDef8915, style: closure_3.noneIcon });
+      const obj = { source: _modDef8917, style: closure_3.noneIcon };
+      let tmp8 = jsx(native.Icon, { source: _modDef8917, style: closure_3.noneIcon });
     } else {
       const obj2 = { style: closure_3.ggContainer, children: null };
       const obj3 = {
@@ -115,7 +115,7 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
         variant: "heading-xl/semibold",
       };
       const intl = util.intl;
-      obj3.userName = intl.string(_modDef3489["0VKwr0"]);
+      obj3.userName = intl.string(_modDef3491["0VKwr0"]);
       obj3.pendingDisplayNameStyles = tmp;
       obj2.children = jsx(UsernameWithEffectsDefault, {
         userId: user.id,

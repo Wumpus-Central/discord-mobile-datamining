@@ -25,7 +25,7 @@ export default function useHomeDrawerToggleAccessibilityAction(arg0, arg1) {
         name,
         label: stringResult,
         action() {
-          closure_0(5541).setHomeDrawerState(!dependencyMap);
+          closure_0(5543).setHomeDrawerState(!dependencyMap);
           const intl = closure_0(1114).intl;
           const string = intl.string;
           const t = closure_0(1114).t;
@@ -34,9 +34,9 @@ export default function useHomeDrawerToggleAccessibilityAction(arg0, arg1) {
           } else {
             stringResult = string(t.hfxfVb);
           }
-          const AccessibilityAnnouncer = closure_0(5405).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = closure_0(5407).AccessibilityAnnouncer;
           AccessibilityAnnouncer.announce(stringResult);
-          const obj = closure_0(5541);
+          const obj = closure_0(5543);
         },
       };
       return obj;

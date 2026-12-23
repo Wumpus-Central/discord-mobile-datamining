@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/AvatarRoseExample.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef21241 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-1x.png.js";
-import _modDef21242 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-2x.png.js";
-import _modDef21243 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-3x.png.js";
+import _modDef21244 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-1x.png.js";
+import _modDef21245 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-2x.png.js";
+import _modDef21246 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class AvatarRoseExample {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21241 }, 3: null };
-let obj2 = { uri: _modDef21241 };
-obj[2] = { uri: _modDef21242 };
-const obj3 = { uri: _modDef21242 };
-obj[3] = { uri: _modDef21243 };
+let obj = { 1: null, 2: { uri: _modDef21244 }, 3: null };
+let obj2 = { uri: _modDef21244 };
+obj[2] = { uri: _modDef21245 };
+const obj3 = { uri: _modDef21245 };
+obj[3] = { uri: _modDef21246 };
 AvatarRoseExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

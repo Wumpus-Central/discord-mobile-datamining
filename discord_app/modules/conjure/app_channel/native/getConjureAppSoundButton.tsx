@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/app_channel/native/getConjureAppSoundButton.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
 import VoiceXIcon2 from "../../../../design/components/Icon/native/redesign/generated/VoiceXIcon.tsx";
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 function showDeviceSilencedToast() {
   const obj2 = { text: null, icon: null };
   const intl = util.intl;
-  obj2.text = intl.string(_modDef4497.W8Q9fy);
+  obj2.text = intl.string(_modDef4499.W8Q9fy);
   obj2.icon = VoiceXIcon2.VoiceXIcon;
   ToastActionCreatorsDefault.open("CONJURE_APP_CHANNEL_DEVICE_SILENCED", obj2);
 }
@@ -21,12 +21,12 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   _require = arg0;
   importDefault = arg1;
   const intl = require("util").intl;
-  const tmp3 = _modDef4497;
+  const tmp3 = _modDef4499;
   const obj = { label: intl.string(arg1 ? tmp3.bd0Ufh : tmp3.dxBzpe), IconComponent: null, onPress: null };
   if (arg1) {
-    let VoiceXIcon = tmp(6989).VoiceNormalIcon;
+    let VoiceXIcon = tmp(6991).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(13400).VoiceXIcon;
+    VoiceXIcon = tmp(13402).VoiceXIcon;
   }
   obj.IconComponent = VoiceXIcon;
   obj.onPress = function onPress() {
@@ -42,16 +42,16 @@ export function getConjureAppSoundToggle(id, userMuted, stateFromStores) {
   _require = id;
   importDefault = tmp;
   const intl = require("util").intl;
-  const tmp4 = _modDef4497;
+  const tmp4 = _modDef4499;
   if (tmp) {
-    const VoiceNormalIcon = tmp2(6989).VoiceNormalIcon;
+    const VoiceNormalIcon = tmp2(6991).VoiceNormalIcon;
   } else {
-    const VoiceXIcon = tmp2(13400).VoiceXIcon;
+    const VoiceXIcon = tmp2(13402).VoiceXIcon;
   }
   if (tmp) {
-    let VoiceNormalIcon2 = tmp2(13400).VoiceXIcon;
+    let VoiceNormalIcon2 = tmp2(13402).VoiceXIcon;
   } else {
-    VoiceNormalIcon2 = tmp2(6989).VoiceNormalIcon;
+    VoiceNormalIcon2 = tmp2(6991).VoiceNormalIcon;
   }
   function onPress() {
     return FramesActionCreatorsDefault.setFrameUserMuted(closure_0, !closure_1);

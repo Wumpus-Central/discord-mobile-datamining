@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const sum = PX_16 + 24;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   title: { paddingHorizontal: sum + 8, textAlign: "center" },
   shopButton: { position: "absolute", top: 0, bottom: 0, right: PX_16 - 8, justifyContent: "center" },

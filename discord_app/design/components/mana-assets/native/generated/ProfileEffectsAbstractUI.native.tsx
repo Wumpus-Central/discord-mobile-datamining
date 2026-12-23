@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/ProfileEffectsAbstractUI.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef10285 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-1x.png.js";
-import _modDef10286 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-2x.png.js";
-import _modDef10287 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-3x.png.js";
+import _modDef10287 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-1x.png.js";
+import _modDef10288 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-2x.png.js";
+import _modDef10289 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class ProfileEffectsAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10285 }, 3: null };
-let obj2 = { uri: _modDef10285 };
-obj[2] = { uri: _modDef10286 };
-const obj3 = { uri: _modDef10286 };
-obj[3] = { uri: _modDef10287 };
+let obj = { 1: null, 2: { uri: _modDef10287 }, 3: null };
+let obj2 = { uri: _modDef10287 };
+obj[2] = { uri: _modDef10288 };
+const obj3 = { uri: _modDef10288 };
+obj[3] = { uri: _modDef10289 };
 ProfileEffectsAbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

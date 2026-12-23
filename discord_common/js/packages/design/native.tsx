@@ -1,7 +1,7 @@
 // discord_common/js/packages/design/native.tsx
 import ManaContext from "components/ManaContext/ManaContext.native.tsx";
 import GraphicTypes from "components/Graphic/GraphicTypes.native.tsx";
-import _mod5528 from "components/Graphic/GraphicTypes.shared.tsx";
+import _mod5530 from "components/Graphic/GraphicTypes.shared.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 import AccessibilityConstants from "components/AccessibilityPreferencesContext/AccessibilityConstants.tsx";
 
@@ -76,5 +76,5 @@ export const getGraphicOwnAspectRatio = GraphicTypes.getGraphicOwnAspectRatio;
 export const isAnimatedAsset = GraphicTypes.isAnimatedAsset;
 export const isIllustration = GraphicTypes.isIllustration;
 export const isImage = GraphicTypes.isImage;
-export const DEFAULT_ILLOCON_GRAPHIC_SIZE = _mod5528.DEFAULT_ILLOCON_GRAPHIC_SIZE;
-export const isIlloconComponent = _mod5528.isIlloconComponent;
+export const DEFAULT_ILLOCON_GRAPHIC_SIZE = _mod5530.DEFAULT_ILLOCON_GRAPHIC_SIZE;
+export const isIlloconComponent = _mod5530.isIlloconComponent;

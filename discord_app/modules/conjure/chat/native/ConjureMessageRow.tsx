@@ -21,14 +21,14 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   row: {
     position: "relative",
-    paddingLeft: fn(19649).MESSAGE_CONTENT_INSET,
-    paddingRight: fn(19649).MESSAGE_EDGE_INSET,
-    paddingVertical: fn(19656).ROW_PAD,
-    gap: fn(19656).BLOCK_GAP,
+    paddingLeft: fn(19651).MESSAGE_CONTENT_INSET,
+    paddingRight: fn(19651).MESSAGE_EDGE_INSET,
+    paddingVertical: fn(19658).ROW_PAD,
+    gap: fn(19658).BLOCK_GAP,
   },
   rowGroupStart: null,
   rowReplying: null,
@@ -42,32 +42,32 @@ let obj = {
 };
 let obj3 = {
   position: "relative",
-  paddingLeft: fn(19649).MESSAGE_CONTENT_INSET,
-  paddingRight: fn(19649).MESSAGE_EDGE_INSET,
-  paddingVertical: fn(19656).ROW_PAD,
-  gap: fn(19656).BLOCK_GAP,
+  paddingLeft: fn(19651).MESSAGE_CONTENT_INSET,
+  paddingRight: fn(19651).MESSAGE_EDGE_INSET,
+  paddingVertical: fn(19658).ROW_PAD,
+  gap: fn(19658).BLOCK_GAP,
 };
-obj.rowGroupStart = { marginTop: fn(19656).GROUP_GAP };
-let obj4 = { marginTop: fn(19656).GROUP_GAP };
+obj.rowGroupStart = { marginTop: fn(19658).GROUP_GAP };
+let obj4 = { marginTop: fn(19658).GROUP_GAP };
 obj.rowReplying = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
-const rect = { position: "absolute", left: fn(19649).MESSAGE_EDGE_INSET, top: fn(19656).ROW_PAD };
+const rect = { position: "absolute", left: fn(19651).MESSAGE_EDGE_INSET, top: fn(19658).ROW_PAD };
 obj.avatar = rect;
 let obj6 = { top: null };
-const sum = fn(19656).ROW_PAD + fn(19657).REPLY_PREVIEW_HEIGHT;
-obj6.top = sum + fn(19656).BLOCK_GAP;
+const sum = fn(19658).ROW_PAD + fn(19659).REPLY_PREVIEW_HEIGHT;
+obj6.top = sum + fn(19658).BLOCK_GAP;
 obj.avatarUserReplying = obj6;
 let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
-obj.spoken = { position: "relative", gap: fn(19656).BLOCK_GAP };
-const rect1 = { left: fn(19649).MESSAGE_EDGE_INSET - fn(19649).MESSAGE_CONTENT_INSET, top: 0 };
+obj.spoken = { position: "relative", gap: fn(19658).BLOCK_GAP };
+const rect1 = { left: fn(19651).MESSAGE_EDGE_INSET - fn(19651).MESSAGE_CONTENT_INSET, top: 0 };
 obj.avatarSpoken = rect1;
-let obj7 = { position: "relative", gap: fn(19656).BLOCK_GAP };
-obj.avatarSpokenReplying = { top: fn(19657).REPLY_PREVIEW_HEIGHT + fn(19656).BLOCK_GAP };
-let obj8 = { top: fn(19657).REPLY_PREVIEW_HEIGHT + fn(19656).BLOCK_GAP };
+let obj7 = { position: "relative", gap: fn(19658).BLOCK_GAP };
+obj.avatarSpokenReplying = { top: fn(19659).REPLY_PREVIEW_HEIGHT + fn(19658).BLOCK_GAP };
+let obj8 = { top: fn(19659).REPLY_PREVIEW_HEIGHT + fn(19658).BLOCK_GAP };
 obj.header = { marginBottom: -nativeDefault.space.PX_4 };
 let obj9 = { marginBottom: -nativeDefault.space.PX_4 };
-obj.activityBox = { marginLeft: -fn(19656).RAIL_INDENT };
+obj.activityBox = { marginLeft: -fn(19658).RAIL_INDENT };
 let closure_10 = createStyles.createStyles(obj);
-let obj10 = { marginLeft: -fn(19656).RAIL_INDENT };
+let obj10 = { marginLeft: -fn(19658).RAIL_INDENT };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureMessageRow.tsx");
 

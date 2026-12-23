@@ -41,14 +41,14 @@ export default function ConjureAppChannelSheetHeader(arg0) {
   const obj2 = { application, coverURL, onCoverError, onClose, types: memo, actions: null, footer: null };
   const obj = conjureProjectId(504);
   const tmp5 = stateFromStores;
-  obj2.actions = jsx(stateFromStores(12852), { remixProject, editProject, guildId, onClose });
+  obj2.actions = jsx(stateFromStores(12854), { remixProject, editProject, guildId, onClose });
   let tmp4Result = null;
   if (null != creator) {
     const obj3 = { creator, guildId, onClose };
-    tmp4Result = jsx(tmp5(12871), { creator, guildId, onClose });
+    tmp4Result = jsx(tmp5(12873), { creator, guildId, onClose });
   }
   obj2.footer = tmp4Result;
-  return jsx(stateFromStores(12828), {
+  return jsx(stateFromStores(12830), {
     application,
     coverURL,
     onCoverError,

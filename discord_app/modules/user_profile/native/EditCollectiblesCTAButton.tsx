@@ -133,7 +133,7 @@ const View = fn(17).View;
 let closure_6 = fn(1073).CollectiblesMobileShopScreen;
 let closure_7 = fn(1633).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsx = fn(21).jsx;
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 12;
   if (arg0) {
@@ -171,7 +171,7 @@ let closure_9 = createStyles.createStyles((arg0) => {
   obj.buttonContainer = rect;
   return obj;
 });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = {
     footer: {

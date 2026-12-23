@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/native/ConjurePublishRemixRow.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -17,7 +17,7 @@ export default function ConjurePublishRemixRow(arg0) {
   let tmp3Result = null;
   if (null != value) {
     const intl = util.intl;
-    const tmp7 = _modDef4497;
+    const tmp7 = _modDef4499;
     if (addingToServer) {
       let ZwhEmP = tmp7.ZcoUCJ;
       let tmp8 = importDefault;
@@ -29,7 +29,7 @@ export default function ConjurePublishRemixRow(arg0) {
     let stringResult;
     if (!addingToServer) {
       const intl2 = util.intl;
-      stringResult = intl2.string(tmp8(4497).llZUpk);
+      stringResult = intl2.string(tmp8(4499).llZUpk);
     }
     obj.subLabel = stringResult;
     obj.value = "public" === value;

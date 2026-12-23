@@ -9,10 +9,10 @@ import UserGuildSettingsStore from "../../../../stores/UserGuildSettingsStore.ts
 
 require = fn;
 const View = fn(17).View;
-const ReadStateTypes = fn(6264).ReadStateTypes;
+const ReadStateTypes = fn(6266).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({ headerIcon: { marginRight: 16 } });
 const size = fn(2);
 let result = size.fileFinishedImporting(
@@ -34,27 +34,27 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   const obj5 = { guild: stateFromStores, size: null };
   const obj2 = guildId(504);
   const tmp8 = stateFromStores1;
-  obj5.size = guildId(6871).GuildIconSizes.LARGE;
-  obj4.children = closure_7(stateFromStores1(6871), obj5);
+  obj5.size = guildId(6873).GuildIconSizes.LARGE;
+  obj4.children = closure_7(stateFromStores1(6873), obj5);
   obj3.leading = closure_7(View, obj4);
   const intl = guildId(1114).intl;
   obj3.title = intl.string(guildId(1114).t.tlopTM);
-  const items2 = [closure_7(guildId(7815).BottomSheetTitleHeader, obj3), ,];
+  const items2 = [closure_7(guildId(7817).BottomSheetTitleHeader, obj3), ,];
   const obj6 = { leading: null, label: null, onPress: null };
-  const tmp9 = stateFromStores1(6871);
-  obj6.leading = closure_7(guildId(1189).Icon, { source: stateFromStores1(13787) });
+  const tmp9 = stateFromStores1(6873);
+  obj6.leading = closure_7(guildId(1189).Icon, { source: stateFromStores1(13789) });
   const obj8 = { text: null };
   const intl2 = guildId(1114).intl;
   obj8.text = intl2.string(guildId(1114).t.e6RscS);
-  obj6.label = closure_7(guildId(8418).FormLabel, obj8);
+  obj6.label = closure_7(guildId(8420).FormLabel, obj8);
   obj6.onPress = function onPress() {
     ReadStateActionCreators.ackGuildFeature(guildId, ReadStateTypes.GUILD_EVENT);
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  items2[1] = closure_7(guildId(8418).FormRow, obj6);
+  items2[1] = closure_7(guildId(8420).FormRow, obj6);
   const obj9 = { leading: null, label: null, onPress: null };
-  const obj7 = { source: stateFromStores1(13787) };
-  obj9.leading = closure_7(guildId(1189).Icon, { source: tmp8(stateFromStores1 ? 13788 : 13789) });
+  const obj7 = { source: stateFromStores1(13789) };
+  obj9.leading = closure_7(guildId(1189).Icon, { source: tmp8(stateFromStores1 ? 13790 : 13791) });
   const intl3 = tmp2(1114).intl;
   const string = intl3.string;
   const t = tmp2(1114).t;
@@ -64,7 +64,7 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
     stringResult = string(t.ONG3Yz);
   }
   const obj11 = { children: null };
-  obj9.label = closure_7(guildId(8418).FormLabel, { text: stringResult });
+  obj9.label = closure_7(guildId(8420).FormLabel, { text: stringResult });
   obj9.onPress = function onPress() {
     const NotificationLabel = NotificationSettingsUtils.NotificationLabel;
     const result = NotificationSettingsModalActionCreatorsDefault.updateGuildNotificationSettings(
@@ -73,7 +73,7 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       NotificationLabel.mutedEvents(!stateFromStores1),
     );
   };
-  items2[2] = closure_7(guildId(8418).FormRow, obj9);
+  items2[2] = closure_7(guildId(8420).FormRow, obj9);
   obj11.children = items2;
-  return closure_8(guildId(7874).ActionSheet, obj11);
+  return closure_8(guildId(7876).ActionSheet, obj11);
 }

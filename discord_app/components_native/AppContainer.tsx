@@ -14,18 +14,18 @@ import RootNavigationRef from "../modules/main_tabs_v2/RootNavigationRef.native.
 import getInitialNavigationState from "../modules/main_tabs_v2/native/getInitialNavigationState.tsx";
 import BackPressTracking from "../modules/routing/native/BackPressTracking.android.tsx";
 import ModalDispatchQueueDefault from "../modules/main_tabs_v2/native/modal/ModalDispatchQueue.tsx";
-import Portal from "../../_runtime/05996_Portal.js";
+import Portal from "../../_runtime/05998_Portal.js";
 import useThemeDefault from "../hooks/useTheme.tsx";
 import useNavigationTheme from "../design/components/Navigator/native/useNavigationTheme.native.tsx";
 import useIsScreenLandscape from "../modules/screen/useIsScreenLandscape.native.tsx";
 import getChannelDetailsFromRouteDefault from "../modules/navigation/native/getChannelDetailsFromRoute.tsx";
 import StartupProfiler from "../modules/app_startup/StartupProfiler.tsx";
 import WebViewContext from "../modules/embedded_apps/native/WebViewContext.tsx";
-import MemoryRouter from "../../_runtime/14980_MemoryRouter.js";
+import MemoryRouter from "../../_runtime/14982_MemoryRouter.js";
 import RouteManagerDefault from "../modules/routing/RouteManager.tsx";
 import DiscordGestureHandlerRootViewDefault from "../modules/gesture_handler/native/DiscordGestureHandlerRootView.android.tsx";
 import MainNavigationLoggerDefault from "../modules/main_tabs_v2/helpers/MainNavigationLogger.tsx";
-import ReanimatedScreenProvider from "../../_runtime/16976_ReanimatedScreenProvider.js";
+import ReanimatedScreenProvider from "../../_runtime/16978_ReanimatedScreenProvider.js";
 import RootThemeContextProvider from "../modules/themes/RootThemeContextProvider.native.tsx";
 import AccessibilityPreferencesContextProviderDefault from "../modules/a11y/native/AccessibilityPreferencesContextProvider.native.tsx";
 import ErrorBoundaryDefault from "ErrorBoundary.tsx";
@@ -207,13 +207,13 @@ function AppNavigationContainerOrEmpty(arg0) {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let closure_7 = fn(11369).handleHistoryStoreNavigationChange;
+let closure_7 = fn(11371).handleHistoryStoreNavigationChange;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, Routes: map1 } = Constants);
-const isStaticChannelRoute = fn(5254).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5256).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   flex: { flex: 1 },
   rootBackgroundColor: { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND },
@@ -223,19 +223,19 @@ const module_1662 = fn(1662);
 let obj3 = { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND };
 let result = module_1662.configureReanimatedLogger({ level: fn(1662).ReanimatedLogLevel.error, strict: false });
 try {
-  fn(5851).enableFreeze();
-  let obj6 = fn(5851);
-  let obj8 = { useTrackNavigatorScreenImpression: fn(16973).useTrackNavigatorScreenImpression };
-  fn(7569).setDesignConfig(obj8);
+  fn(5853).enableFreeze();
+  let obj6 = fn(5853);
+  let obj8 = { useTrackNavigatorScreenImpression: fn(16975).useTrackNavigatorScreenImpression };
+  fn(7571).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = {
     code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})",
   };
-  let obj7 = fn(7569);
+  let obj7 = fn(7571);
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
-    const requestGatewaySocket = appEntryKey(16975).useRequestGatewaySocket("AppContainer:" + appEntryKey);
+    const requestGatewaySocket = appEntryKey(16977).useRequestGatewaySocket("AppContainer:" + appEntryKey);
     const effect = noop.useEffect(() => {
       if (!c23) {
         items = [closure_24, RNScreensTurboModule.RNScreensTurboModule];
@@ -267,8 +267,8 @@ try {
       }
       const obj = appEntryKey(1383);
     }, []);
-    let obj = appEntryKey(16975);
-    const riveAppStatePlaybackExperiment = appEntryKey(18664).useRiveAppStatePlaybackExperiment("AppContainer");
+    let obj = appEntryKey(16977);
+    const riveAppStatePlaybackExperiment = appEntryKey(18666).useRiveAppStatePlaybackExperiment("AppContainer");
     closure_129_0 = riveAppStatePlaybackExperiment;
     items = [riveAppStatePlaybackExperiment];
     const memo = noop.useMemo(() => {

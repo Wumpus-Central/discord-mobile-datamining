@@ -7,7 +7,7 @@ import FramesStore from "../../frames/FramesStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const isLaunched = fn(5578).isLaunched;
+const isLaunched = fn(5580).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/native/useAppChannelSoundButton.tsx");
 
@@ -40,12 +40,12 @@ export default function useAppChannelSoundButton(application_id, arg1) {
     if (tmp7Result.showsFrameSoundToggle(tmp3Result)) {
       const obj2 = { iconSize: "md" };
       const merged = Object.assign(
-        tmp7(14271).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores),
+        tmp7(14273).getConjureAppSoundToggle(tmp3Result.id, tmp3Result.data.userMuted, stateFromStores),
       );
       tmp9 = obj2;
-      const tmp7Result2 = tmp7(14271);
+      const tmp7Result2 = tmp7(14273);
     }
-    tmp7Result = tmp7(15112);
+    tmp7Result = tmp7(15114);
   }
   return tmp9;
 }

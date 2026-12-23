@@ -1,5 +1,5 @@
 // discord_app/modules/parent_tools/native/showSpendingLimitReachedAlert.tsx
-import _modDef2933 from "../FamilyCenter.messages.js";
+import _modDef2935 from "../FamilyCenter.messages.js";
 import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
 import V6OrEarlierAPIError from "../../../errors/index.tsx";
 import BillingError from "../../../errors/BillingError.tsx";
@@ -21,8 +21,8 @@ export function isSpendingLimitError(billingError) {
   return tmp3;
 }
 export function showSpendingLimitReachedAlert() {
-  activeLinkUserIds = activeLinkUserIds(8513).getActiveLinkUserIds();
-  const obj = activeLinkUserIds(8513);
+  activeLinkUserIds = activeLinkUserIds(8515).getActiveLinkUserIds();
+  const obj = activeLinkUserIds(8515);
   const obj3 = { title: null, body: null, isDismissable: true };
   let intl = activeLinkUserIds(1114).intl;
   obj3.title = intl.string(activeLinkUserIds(1114).t.QJKKrT);
@@ -35,8 +35,8 @@ export function showSpendingLimitReachedAlert() {
     obj4.onConfirm = function onConfirm() {
       return openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
         const intl = activeLinkUserIds(1114).intl;
-        return activeLinkUserIds(6113).presentFailedToast(
-          intl.formatToPlainString(_modDef2933.D1BwNC, { count: length.length }),
+        return activeLinkUserIds(6115).presentFailedToast(
+          intl.formatToPlainString(_modDef2935.D1BwNC, { count: length.length }),
         );
       });
     };

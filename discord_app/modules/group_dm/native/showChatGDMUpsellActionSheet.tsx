@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/group_dm/native/showChatGDMUp
 
 export default function showChatGDMUpsellActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12651, dependencyMap.paths),
+    asyncRequireImpl(12653, dependencyMap.paths),
     "ChatGDMUpsellActionSheet",
     arg0,
   );

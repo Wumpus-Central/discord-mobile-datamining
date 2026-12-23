@@ -222,14 +222,14 @@ function DurationLabel(durationMillis) {
   }
   obj4.color = str;
   obj4.children = memo;
-  items5[1] = closure_13(tmp2(5923).Text, obj4);
+  items5[1] = closure_13(tmp2(5925).Text, obj4);
   obj3.children = items5;
   return closure_14(tmp4(1662).View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(13446).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(13447);
+const useVoiceMessagesUIStore = fn(13448).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(13449);
 ({
   VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8,
   VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9,
@@ -240,7 +240,7 @@ const VoiceMessageConstants = fn(13447);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 let closure_16 = module_1662.createAnimatedComponent(ActivityIndicator);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   container: {
     height: "100%",
@@ -364,7 +364,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
     if (!timeout) {
       const _setTimeout = setTimeout;
       timeout = setTimeout(() => {
-        const obj = c0(5949);
+        const obj = c0(5951);
         const result = _undefined2.set(obj.withTiming(1, { easing: c0(1662).Easing.quad, duration: 200 }));
       }, 1000);
       return () => {

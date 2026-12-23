@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjureExternalAppName.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -85,15 +85,15 @@ export function parseConjureVibeyardLinkInput(str) {
 export function conjureVibeyardLinkErrorMessage(reason) {
   if ("invalid_url" === reason) {
     const intl4 = util.intl;
-    return intl4.string(_modDef4497["8ANI4O"]);
+    return intl4.string(_modDef4499["8ANI4O"]);
   } else if ("invalid_app_name" === reason) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4497.bEbFoO);
+    return intl3.string(_modDef4499.bEbFoO);
   } else if ("conjuring_app" === reason) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4497["+QrtrK"]);
+    return intl2.string(_modDef4499["+QrtrK"]);
   } else if ("invalid_path" === reason) {
     const intl = util.intl;
-    return intl.string(_modDef4497["74yo/H"]);
+    return intl.string(_modDef4499["74yo/H"]);
   }
 }

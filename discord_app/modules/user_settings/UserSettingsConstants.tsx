@@ -64,9 +64,10 @@ export function createEmptyEditInfo() {
     cleanupFuncs: [],
     errorCallbacks: [],
     loaded: false,
-    loading: "color",
-    triggeredMigrations: null,
-    offlineEditDataVersion: null,
+    loading: "clearTimeout",
+    triggeredMigrations: -93829384842993690000000000000000000000000000000000000000000000,
+    offlineEditDataVersion:
+      -15894055082758847000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
   };
   return obj;
 }

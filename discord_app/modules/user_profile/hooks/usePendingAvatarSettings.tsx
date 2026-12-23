@@ -11,7 +11,7 @@ let result = size.fileFinishedImporting("modules/user_profile/hooks/usePendingAv
 export default function usePendingAvatarSettings(isTryItOut) {
   isTryItOut = isTryItOut.isTryItOut;
   const guildId = isTryItOut.guildId;
-  const tmp2 = guildId(8902)(isTryItOut.analyticsLocations);
+  const tmp2 = guildId(8904)(isTryItOut.analyticsLocations);
   dependencyMap = tmp2;
   items = [UserProfileSettingsStore];
   const stateFromStoresObject = isTryItOut(563).useStateFromStoresObject(items, () => {
@@ -59,11 +59,11 @@ export default function usePendingAvatarSettings(isTryItOut) {
     setPendingAvatarDecoration: null,
   };
   if (isTryItOut) {
-    setTryItOutAvatar = tmp3(10635).setTryItOutAvatar;
+    setTryItOutAvatar = tmp3(10637).setTryItOutAvatar;
   }
   obj2.setPendingAvatar = setTryItOutAvatar;
   if (isTryItOut) {
-    setTryItOutAvatarDecoration = tmp3(10635).setTryItOutAvatarDecoration;
+    setTryItOutAvatarDecoration = tmp3(10637).setTryItOutAvatarDecoration;
   }
   obj2.setPendingAvatarDecoration = setTryItOutAvatarDecoration;
   return obj2;

@@ -6,11 +6,11 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-let closure_7 = fn(5595).MAX_FAVORITES_ADD_CHANNEL_COUNT;
-const UserRowModes = fn(9218).UserRowModes;
+let closure_7 = fn(5597).MAX_FAVORITES_ADD_CHANNEL_COUNT;
+const UserRowModes = fn(9220).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND },
 };
@@ -24,7 +24,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   dependencyMap = undefined;
   let height;
   const tmp = closure_11();
-  first(14283)(parentId.source);
+  first(14285)(parentId.source);
   [first, dependencyMap] = noop.useState([]);
   const callback = noop.useCallback((arg0) => {
     closure_2(arg0);
@@ -62,7 +62,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
               c3 = 1;
               c4 = 1;
               const obj6 = {
-                value: Promise.all(first.map(parentId(9219).getOrResolveChannelIdFromDestinationId)),
+                value: Promise.all(first.map(parentId(9221).getOrResolveChannelIdFromDestinationId)),
                 done: false,
               };
               return obj6;
@@ -83,14 +83,14 @@ export default function FavoritesGuildAddChannelModal(parentId) {
                 parentId = null;
               }
               obj8.parentId = parentId;
-              parentId(10996).addFavoriteChannels(obj8);
-              const obj2 = parentId(10996);
-              const result = parentId(14280).closeFavoritesGuildAddChannelModal();
-              const obj4 = parentId(14280);
+              parentId(10998).addFavoriteChannels(obj8);
+              const obj2 = parentId(10998);
+              const result = parentId(14282).closeFavoritesGuildAddChannelModal();
+              const obj4 = parentId(14282);
             } else {
               const intl = parentId(1114).intl;
-              parentId(6113).presentError(intl.string(parentId(1114).t.R0RpRX));
-              const obj = parentId(6113);
+              parentId(6115).presentError(intl.string(parentId(1114).t.R0RpRX));
+              const obj = parentId(6115);
             }
             c4 = 3;
           }
@@ -113,13 +113,13 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   };
   let obj2 = { title: null, onClose: null };
   const tmp2 = first;
-  const tmp4 = first(14282)();
+  const tmp4 = first(14284)();
   let intl = parentId(1114).intl;
-  obj2.title = intl.string(first(4075).Rp35U1);
-  obj2.onClose = parentId(14280).closeFavoritesGuildAddChannelModal;
-  const items2 = [closure_9(first(9279), obj2)];
+  obj2.title = intl.string(first(4077).Rp35U1);
+  obj2.onClose = parentId(14282).closeFavoritesGuildAddChannelModal;
+  const items2 = [closure_9(first(9281), obj2)];
   let obj3 = { style: tmp.container, children: null };
-  const items3 = [closure_9(first(10814), { absolute: true }), ,];
+  const items3 = [closure_9(first(10816), { absolute: true }), ,];
   let obj4 = {
     rowMode: UserRowModes.TOGGLE,
     initialSelectedDestinations: [],
@@ -131,23 +131,23 @@ export default function FavoritesGuildAddChannelModal(parentId) {
     disableSelection: null,
   };
   let num = 0;
-  const tmp12 = first(9279);
+  const tmp12 = first(9281);
   if (first.length > 0) {
     num = tmp2(575).space.PX_80;
   }
   obj4.insetEnd = num;
   obj4.disableSelection = first.length >= closure_7;
-  items3[1] = closure_9(first(14284), obj4);
+  items3[1] = closure_9(first(14286), obj4);
   let obj5 = {
     isVisible: first.length > 0,
     floatingBackgroundColor: tmp.container.backgroundColor,
     text: null,
     onPress: null,
   };
-  const tmp14 = first(14284);
-  obj5.text = parentId(14296).getFavoritesAddButtonLabel(first.length);
+  const tmp14 = first(14286);
+  obj5.text = parentId(14298).getFavoritesAddButtonLabel(first.length);
   obj5.onPress = callback1;
-  items3[2] = closure_9(parentId(14294).ModalFloatingAction, obj5);
+  items3[2] = closure_9(parentId(14296).ModalFloatingAction, obj5);
   obj3.children = items3;
   items2[1] = closure_10(View, obj3);
   obj.children = items2;

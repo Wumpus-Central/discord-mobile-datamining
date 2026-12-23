@@ -248,8 +248,8 @@ export function excludeNitroOnlyPlansForActiveTrial(premiumTier) {
 }
 export { getSubscriptionItemsForProduct };
 export function getModifySubscriptionItemsForProduct(productId, subscription) {
-  if (productId in found(8791).AppStorePremiumProductIdsToPremiumBundledItems) {
-    const tmp8 = tmp(8791).AppStorePremiumProductIdsToPremiumBundledItems[productId];
+  if (productId in found(8793).AppStorePremiumProductIdsToPremiumBundledItems) {
+    const tmp8 = tmp(8793).AppStorePremiumProductIdsToPremiumBundledItems[productId];
     if (null != tmp8.premiumTier) {
       if (tmpResult.isBoostOnlySubscription(subscription)) {
         const itemsWithUpsertedPremiumPlanId = tmp(2183).getItemsWithUpsertedPremiumPlanId(

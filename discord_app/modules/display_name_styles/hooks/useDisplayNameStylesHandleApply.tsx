@@ -6,7 +6,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const HexagonCampaignConstants = fn(5421);
+const HexagonCampaignConstants = fn(5423);
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: closure_8, HexagonCampaignPerk: closure_9 } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesHandleApply.tsx");
@@ -119,8 +119,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             closure_128_0 = undefined;
                             closure_128_1 = undefined;
                             if (closure_2_1) {
-                              const result = displayNameStyles(17025).saveHexagonCampaignPreviousDisplayNameStyles();
-                              const obj6 = displayNameStyles(17025);
+                              const result = displayNameStyles(17027).saveHexagonCampaignPreviousDisplayNameStyles();
+                              const obj6 = displayNameStyles(17027);
                             }
                             if (closure_1_10) {
                               closure_1_12.current = true;
@@ -131,8 +131,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                                 if (currentUser != null) {
                                   displayNameStyles = currentUser.displayNameStyles;
                                 }
-                                tmp70 = !displayNameStyles(5424).hasHexagonCampaignDisplayNameFont(displayNameStyles);
-                                const obj13 = displayNameStyles(5424);
+                                tmp70 = !displayNameStyles(5426).hasHexagonCampaignDisplayNameFont(displayNameStyles);
+                                const obj13 = displayNameStyles(5426);
                               }
                               closure_128_0 = tmp70;
                               c3 = 2;
@@ -140,17 +140,17 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               colors = 3;
                               c5 = 1;
                               const obj5 = {
-                                value: displayNameStyles(7519).saveProfileAndAccountChanges(obj4),
+                                value: displayNameStyles(7521).saveProfileAndAccountChanges(obj4),
                                 done: false,
                               };
                               return obj5;
                             } else if (closure_1_7) {
-                              const result1 = tmp41(10635).setTryItOutDisplayNameStyles(displayNameStyles);
-                              const tmp41Result = tmp41(10635);
+                              const result1 = tmp41(10637).setTryItOutDisplayNameStyles(displayNameStyles);
+                              const tmp41Result = tmp41(10637);
                             } else {
                               const obj7 = { guildId, displayNameStyles };
-                              tmp41(8900).setPendingChanges(obj7);
-                              const tmp41Result2 = tmp41(8900);
+                              tmp41(8902).setPendingChanges(obj7);
+                              const tmp41Result2 = tmp41(8902);
                             }
                           }
                         } else if (1 === tmp9) {
@@ -196,11 +196,11 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               const obj15 = { perks: null, content: null, contentSurface: null };
                               items = [constants2.DISPLAY_NAME_STYLE];
                               obj15.perks = items;
-                              obj15.content = displayNameStyles(6272).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                              obj15.content = displayNameStyles(6274).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
                               obj15.contentSurface =
-                                displayNameStyles(17026).HexagonCampaignContentSurface.USER_PROFILE;
-                              const result2 = displayNameStyles(17026).trackHexagonCampaignPerkAction(obj15);
-                              const obj = displayNameStyles(17026);
+                                displayNameStyles(17028).HexagonCampaignContentSurface.USER_PROFILE;
+                              const result2 = displayNameStyles(17028).trackHexagonCampaignPerkAction(obj15);
+                              const obj = displayNameStyles(17028);
                             }
                             c3 = 0;
                             closure_1_12.current = false;
@@ -214,10 +214,10 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         };
                         closure_2_1(1259).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                         if (closure_129_1) {
-                          const result3 = displayNameStyles(17025).markHexagonCampaignPerkApplied(
+                          const result3 = displayNameStyles(17027).markHexagonCampaignPerkApplied(
                             constants2.DISPLAY_NAME_STYLE,
                           );
-                          const obj12 = displayNameStyles(17025);
+                          const obj12 = displayNameStyles(17027);
                         }
                         if (closure_1_8 != null) {
                           closure_1_8();

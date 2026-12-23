@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/archive/conjureArchiveRequests.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import conjureWorkerFetch from "../connection/conjureWorkerFetch.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
@@ -153,13 +153,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4497.I94Q7H);
+    let stringResult = intl3.string(_modDef4499.I94Q7H);
   } else if (400 === status) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4497.ZXWxwN);
+    stringResult = intl2.string(_modDef4499.ZXWxwN);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4497["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4499["Q+l4Hv"]);
   }
   return stringResult;
 }

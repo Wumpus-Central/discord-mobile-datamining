@@ -5,7 +5,7 @@ import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacter
 import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(12009);
+const GameOrganizationInviteConstants = fn(12011);
 ({
   GameOrganizationCharacterMode: metroImportDefault,
   GameOrganizationInviteAcceptFailureReason: closure_8,
@@ -14,7 +14,7 @@ const GameOrganizationInviteConstants = fn(12009);
   GameOrganizationLinkedGuildJoinStatus: closure_11,
 } = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationGameStore = fn(12263);
+const GameOrganizationGameStore = fn(12265);
 let obj = {
   resolveGameOrganizationInvite(arg0) {
     closure_0 = arg0;

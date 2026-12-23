@@ -39,7 +39,7 @@ function ChannelLinkChoiceField(linkableChannels) {
   if (type === constants.EXISTING) {
     found = linkableChannels.find((id) => id.id === choice.existing_channel_id);
   }
-  let str = linkableChannels(6020)(found);
+  let str = linkableChannels(6022)(found);
   let type1;
   if (choice != null) {
     type1 = choice.type;
@@ -69,13 +69,13 @@ function ChannelLinkChoiceField(linkableChannels) {
       str2 = "text-strong";
     }
     let obj = { variant: "body-md/medium", color: str2, lineClamp: 1, children: stringResult };
-    tmp9Result = closure_8(choice(5923).Text, obj);
+    tmp9Result = closure_8(choice(5925).Text, obj);
     tmp11 = stringResult;
     tmp12 = closure_8;
   }
   const obj3 = { spacing: linkableChannels(575).space.PX_8, children: null };
   items = [
-    tmp12(linkableChannels(17071), {
+    tmp12(linkableChannels(17073), {
       label: name,
       onPress: function handlePress() {
         const obj = {
@@ -116,21 +116,21 @@ function ChannelLinkChoiceField(linkableChannels) {
     obj5.accessibilityLabel = intl.formatToPlainString(tmp4(2771).phi7L5, obj6);
     const intl2 = choice(1114).intl;
     obj5.placeholder = intl2.string(tmp4(2771).mWRWZh);
-    obj5.leadingIcon = choice(6968).TextIcon;
+    obj5.leadingIcon = choice(6970).TextIcon;
     obj5.value = new_channel_name;
     obj5.onChange = function onChange(arg0) {
       return constants(c5, channelLinkChoiceOptions.getNewChannelLinkChoice(arg0));
     };
     obj5.maxLength = MAX_CHANNEL_NAME_LENGTH;
-    tmp12Result = tmp12(choice(7133).TextInput, obj5);
+    tmp12Result = tmp12(choice(7135).TextInput, obj5);
   }
   items[1] = tmp12Result;
   obj3.children = items;
-  return closure_10(choice(5922).Stack, obj3);
+  return closure_10(choice(5924).Stack, obj3);
 }
-const GameOrganizationsConstants = fn(21112);
+const GameOrganizationsConstants = fn(21115);
 ({ GameOrganizationChannelLinkType: closure_4, LinkGameOrganizationStep: hasOwnProperty } = GameOrganizationsConstants);
-const onPress = fn(21115).closeLinkGameOrganizationModal;
+const onPress = fn(21118).closeLinkGameOrganizationModal;
 const MAX_CHANNEL_NAME_LENGTH = fn(1071).MAX_CHANNEL_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);

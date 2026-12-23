@@ -127,9 +127,9 @@ let closure_10 = async function _fetchAuthorizedApps() {
     }
   })();
 };
-const FetchState = fn(7772).FetchState;
+const FetchState = fn(7774).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const batchInvocationManager = new fn(5244).BatchInvocationManager(fetchAuthorizedApps, {
+const batchInvocationManager = new fn(5246).BatchInvocationManager(fetchAuthorizedApps, {
   predicate(arg0) {
     return AuthorizedAppsStore.getFetchStateForApplication(arg0) !== FetchState.FETCHING;
   },

@@ -30,7 +30,7 @@ import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.t
 import UserRequiredActionStore from "../../../stores/UserRequiredActionStore.tsx";
 
 require = fn;
-let closure_8 = fn(7836).ApplicationAccountLinkingConstants;
+let closure_8 = fn(7838).ApplicationAccountLinkingConstants;
 const PremiumConstants = fn(1394);
 ({
   SubscriptionTrials: closure_9,

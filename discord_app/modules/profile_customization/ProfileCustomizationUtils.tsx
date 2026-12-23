@@ -303,6 +303,6 @@ export function announceAvatarDecorationChange(arg0, arg1) {
     stringResult = string(t["85X13U"]);
     tmp6 = require;
   }
-  const AccessibilityAnnouncer = tmp6(5403).AccessibilityAnnouncer;
+  const AccessibilityAnnouncer = tmp6(5405).AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(stringResult);
 }

@@ -58,16 +58,16 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17674, dependencyMap.paths),
+      asyncRequireImpl(17676, dependencyMap.paths),
       "QuestDockContextMenuActionSheet",
       { creative, impressionId: questImpressionId, onClose, onNavigateAway },
       closure_1,
     );
   }, items);
 }
-const QuestConstants = fn(6269);
+const QuestConstants = fn(6271);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode } = QuestConstants);
-const QuestDockConstants = fn(17665);
+const QuestDockConstants = fn(17667);
 ({
   QUEST_DOCK_CLOSED_HEIGHT: closure_8,
   QUEST_DOCK_COLLAPSED_HEIGHT: closure_9,

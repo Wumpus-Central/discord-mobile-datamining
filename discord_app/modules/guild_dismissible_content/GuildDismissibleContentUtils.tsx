@@ -7,7 +7,7 @@ const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const UserSettingsDelay = fn(1081).UserSettingsDelay;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_dismissible_content/GuildDismissibleContentUtils.tsx");
@@ -58,7 +58,7 @@ export function markContentAsDismissed(GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMA
   if (arg2) {
     let UNKNOWN = AUTO_DISMISS;
     const obj3 = {
-      type: tmp(5232).DismissibleGuildContent[GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK],
+      type: tmp(5234).DismissibleGuildContent[GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK],
       guild_id: guildId,
       action: null,
     };

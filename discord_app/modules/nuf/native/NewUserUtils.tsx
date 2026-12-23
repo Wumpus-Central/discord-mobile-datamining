@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(14146).NewUserTypes;
-const NotificationPermissionConstants = fn(13831);
+const NewUserTypes = fn(14148).NewUserTypes;
+const NotificationPermissionConstants = fn(13833);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(14118).ContactPermissions;
-let closure_14 = fn(6745).NotificationAuthorizationStatus;
+const ContactPermissions = fn(14120).ContactPermissions;
+let closure_14 = fn(6747).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -504,7 +504,7 @@ let items = [
       return tmp;
     },
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15701).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15703).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -561,10 +561,10 @@ let obj4 = {
     return tmp2;
   },
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15701).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15703).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
-  shouldShowStep: fn(10921).hasDeferredInvite,
+  shouldShowStep: fn(10923).hasDeferredInvite,
   transitionStep() {
     DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
   },

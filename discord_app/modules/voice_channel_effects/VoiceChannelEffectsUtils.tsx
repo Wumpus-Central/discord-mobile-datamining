@@ -4,8 +4,6 @@ import AvatarUtilsDefault from "../../utils/AvatarUtils.tsx";
 import ImageLoaderUtils from "../image_upload/ImageLoaderUtils.tsx";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
 import EmojiUtilsDefault from "../../utils/EmojiUtils.tsx";
-import _modDef14693 from "../../../_runtime/metro/14693__.js";
-import _modDef14694 from "../../../_runtime/metro/14694__.js";
 import _modDef14695 from "../../../_runtime/metro/14695__.js";
 import _modDef14696 from "../../../_runtime/metro/14696__.js";
 import _modDef14697 from "../../../_runtime/metro/14697__.js";
@@ -26,16 +24,16 @@ import _modDef14711 from "../../../_runtime/metro/14711__.js";
 import _modDef14712 from "../../../_runtime/metro/14712__.js";
 import _modDef14713 from "../../../_runtime/metro/14713__.js";
 import _modDef14714 from "../../../_runtime/metro/14714__.js";
+import _modDef14715 from "../../../_runtime/metro/14715__.js";
+import _modDef14716 from "../../../_runtime/metro/14716__.js";
 import UserStore from "../../stores/UserStore.tsx";
 import apply from "../../../_runtime/00012_apply.js";
 
 require = fn;
-const VoiceChannelEffectsConstants = fn(14692);
+const VoiceChannelEffectsConstants = fn(14694);
 ({ EMOJI_SIZE: closure_4, VoiceChannelEffectAnimationType } = VoiceChannelEffectsConstants);
-const items = [_modDef14693];
+const items = [_modDef14695];
 const items1 = [
-  _modDef14694,
-  _modDef14695,
   _modDef14696,
   _modDef14697,
   _modDef14698,
@@ -55,6 +53,8 @@ const items1 = [
   _modDef14712,
   _modDef14713,
   _modDef14714,
+  _modDef14715,
+  _modDef14716,
 ];
 const AnimationTypeToAnimations = {
   [VoiceChannelEffectAnimationType.BASIC]: items,

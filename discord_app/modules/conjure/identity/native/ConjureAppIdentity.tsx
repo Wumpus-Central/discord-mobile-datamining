@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/identity/native/ConjureAppIdentity.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../../projects/ConjureProjectTypes.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
@@ -304,7 +304,7 @@ class ConjureAppIconTile {
           if (memo.length <= 0) {
             const obj2 = { label: null, IconComponent: null, action: null };
             const intl2 = util.intl;
-            obj2.label = intl2.string(_modDef4497.iwCCor);
+            obj2.label = intl2.string(_modDef4499.iwCCor);
             obj2.IconComponent = UploadIcon.UploadIcon;
             obj2.action = action;
             items = [obj2];
@@ -313,7 +313,7 @@ class ConjureAppIconTile {
           let items1 = [];
           const obj = { label: null, IconComponent: null, variant: "destructive", action: null };
           const intl = util.intl;
-          obj.label = intl.string(_modDef4497.gqtFOS);
+          obj.label = intl.string(_modDef4499.gqtFOS);
           obj.IconComponent = TrashIcon.TrashIcon;
           obj.action = callback1;
           items1[HermesBuiltin.arraySpread(tmp13, 0)] = obj;
@@ -554,7 +554,7 @@ function ConjureAppCoverTile(coverURL) {
           ({ onPress, accessibilityActions, onAccessibilityAction } = ref);
           const obj2 = { variant: "secondary", border: "subtle", padding: "none", radius: 16, style: action.coverTile, accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null, accessibilityHint: null, disabled: null, onPress: null, children: null };
           const intl = util.intl;
-          obj2.accessibilityLabel = intl.string(_modDef4497.hWGi2y);
+          obj2.accessibilityLabel = intl.string(_modDef4499.hWGi2y);
           obj2.accessibilityActions = accessibilityActions;
           obj2.onAccessibilityAction = onAccessibilityAction;
           let stringResult;
@@ -586,7 +586,7 @@ function ConjureAppCoverTile(coverURL) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { tileFrame: { alignSelf: "flex-start" }, tile: { padding: 0, alignItems: "center", justifyContent: "center", overflow: "hidden" }, tileEmpty: { borderStyle: "dashed" }, tileImage: { width: "100%", height: "100%" }, editIcon: null, mediaSection: null, mediaStage: null, coverFrame: null, coverTile: null, iconRow: null, iconCutout: null, coverHint: null };
 const rect = { position: "absolute", top: -nativeDefault.space.PX_4, right: -nativeDefault.space.PX_4, pointerEvents: "none" };
 obj2.editIcon = rect;
@@ -732,7 +732,7 @@ export function ConjureAppIdentitySection(arg0) {
   const obj = { style: tmp.mediaSection, children: null };
   const obj2 = { variant: "body-sm/semibold", color: "text-subtle", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4497["6ZNmn9"]);
+  obj2.children = intl.string(_modDef4499["6ZNmn9"]);
   items = [metroImportDefault(Text_Text.Text, obj2), , ];
   const obj3 = { style: tmp.mediaStage, children: null };
   const items1 = [metroImportDefault(ConjureAppCoverTile, { coverURL, disabled, onChange: onCoverChange, onRemove: onCoverRemove, onError: tmp4 }), ];
@@ -741,7 +741,7 @@ export function ConjureAppIdentitySection(arg0) {
   const items2 = [metroImportDefault(View, { style: tmp.iconCutout, children: metroImportDefault(ConjureAppIconTile, { iconURL, size: 56, radius: 12, disabled, onChange: onIconChange, onRemove: onIconRemove, onError: tmp4 }) }), ];
   const obj6 = { style: tmp.coverHint, variant: "body-xs/medium", color: "text-muted", children: null };
   const intl2 = util.intl;
-  obj6.children = intl2.string(_modDef4497.mG9jDA);
+  obj6.children = intl2.string(_modDef4499.mG9jDA);
   items2[1] = metroImportDefault(Text_Text.Text, obj6);
   obj4.children = items2;
   items1[1] = React5(View, obj4);
@@ -759,7 +759,7 @@ export function ConjureAppIdentitySection(arg0) {
   const items3 = [React5(View, obj), , ];
   const obj9 = { label: null, value: null, onChange: null, maxLength: null, disabled: null, errorMessage: null };
   const intl3 = util.intl;
-  obj9.label = intl3.string(_modDef4497.GWBCF9);
+  obj9.label = intl3.string(_modDef4499.GWBCF9);
   obj9.value = name;
   obj9.onChange = onNameChange;
   obj9.maxLength = ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH;
@@ -769,9 +769,9 @@ export function ConjureAppIdentitySection(arg0) {
   items3[1] = metroImportDefault(TextInput.TextInput, obj9);
   const obj11 = { label: null, placeholder: null, value: null, onChange: null, maxLength: null, disabled: null };
   const intl4 = util.intl;
-  obj11.label = intl4.string(_modDef4497.ynaGa1);
+  obj11.label = intl4.string(_modDef4499.ynaGa1);
   const intl5 = util.intl;
-  obj11.placeholder = intl5.string(_modDef4497["I+3UTL"]);
+  obj11.placeholder = intl5.string(_modDef4499["I+3UTL"]);
   obj11.value = description;
   obj11.onChange = onDescriptionChange;
   obj11.maxLength = ConjureProjectTypes.MAX_APP_DESCRIPTION_LENGTH;

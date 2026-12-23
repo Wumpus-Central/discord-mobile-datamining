@@ -11,7 +11,7 @@ import LocaleStore from "../../user_settings/LocaleStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const FetchState = fn(8017).FetchState;
+const FetchState = fn(8019).FetchState;
 const localizedStrings = [];
 const size = fn(2);
 const result = size.fileFinishedImporting(

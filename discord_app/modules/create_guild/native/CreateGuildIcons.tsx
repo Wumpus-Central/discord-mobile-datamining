@@ -1,11 +1,11 @@
 // discord_app/modules/create_guild/native/CreateGuildIcons.tsx
-import _modDef13768 from "../../../../_runtime/metro/13768__.js";
-import _modDef13769 from "../../../../_runtime/metro/13769__.js";
 import _modDef13770 from "../../../../_runtime/metro/13770__.js";
 import _modDef13771 from "../../../../_runtime/metro/13771__.js";
 import _modDef13772 from "../../../../_runtime/metro/13772__.js";
 import _modDef13773 from "../../../../_runtime/metro/13773__.js";
 import _modDef13774 from "../../../../_runtime/metro/13774__.js";
+import _modDef13775 from "../../../../_runtime/metro/13775__.js";
+import _modDef13776 from "../../../../_runtime/metro/13776__.js";
 import PencilIllocon from "../../../design/components/mana-assets/native/generated/PencilIllocon.native.tsx";
 import ControllerIllocon from "../../../design/components/mana-assets/native/generated/ControllerIllocon.native.tsx";
 import HeartIllocon from "../../../design/components/mana-assets/native/generated/HeartIllocon.native.tsx";
@@ -16,14 +16,14 @@ import LeafIllocon from "../../../design/components/mana-assets/native/generated
 import size from "../../../../_runtime/metro/00002__.js";
 
 const obj = {
-  CREATE: _modDef13768,
-  GAMING: _modDef13772,
-  FRIENDS: _modDef13770,
-  STUDY: _modDef13771,
-  CLUBS: _modDef13773,
-  CREATORS: _modDef13774,
-  LOCAL_COMMUNITY: _modDef13769,
-  SCHOOL_CLUB: _modDef13773,
+  CREATE: _modDef13770,
+  GAMING: _modDef13774,
+  FRIENDS: _modDef13772,
+  STUDY: _modDef13773,
+  CLUBS: _modDef13775,
+  CREATORS: _modDef13776,
+  LOCAL_COMMUNITY: _modDef13771,
+  SCHOOL_CLUB: _modDef13775,
 };
 const result = size.fileFinishedImporting("modules/create_guild/native/CreateGuildIcons.tsx");
 

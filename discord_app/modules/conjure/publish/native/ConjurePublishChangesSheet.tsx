@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/native/ConjurePublishChangesSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import showConjurePublishSheet from "showConjurePublishSheet.tsx";
@@ -52,18 +52,18 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(12847).INCLUDE_ICONS);
-obj.name = fn(9061).TagIcon;
-obj.description = fn(6136).CircleInformationIcon;
-obj.icon = fn(6975).ImageIcon;
-obj.cover = fn(18075).ImageTextIcon;
-obj.permission = fn(11330).ShieldIcon;
+const merged = Object.assign(fn(12849).INCLUDE_ICONS);
+obj.name = fn(9063).TagIcon;
+obj.description = fn(6138).CircleInformationIcon;
+obj.icon = fn(6977).ImageIcon;
+obj.cover = fn(18077).ImageTextIcon;
+obj.permission = fn(11332).ShieldIcon;
 let items = [
   {
     group: "added",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4497.X26fLM);
+      return intl.string(_modDef4499.X26fLM);
     },
     color: "text-feedback-positive",
   },
@@ -71,7 +71,7 @@ let items = [
     group: "modified",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4497.A7KWfD);
+      return intl.string(_modDef4499.A7KWfD);
     },
     color: "text-subtle",
   },
@@ -79,7 +79,7 @@ let items = [
     group: "removed",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4497.XhxiEn);
+      return intl.string(_modDef4499.XhxiEn);
     },
     color: "text-feedback-critical",
   },
@@ -87,18 +87,18 @@ let items = [
     group: "cant_add",
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4497.TK2mQq);
+      return intl.string(_modDef4499.TK2mQq);
     },
     color: "text-feedback-warning",
   },
 ];
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj4 = { section: { gap: nativeDefault.space.PX_8 }, rows: null, row: null, label: null, summary: null };
 let obj2 = {
   group: "added",
   label() {
     const intl = util.intl;
-    return intl.string(_modDef4497.X26fLM);
+    return intl.string(_modDef4499.X26fLM);
   },
   color: "text-feedback-positive",
 };
@@ -124,7 +124,7 @@ let obj7 = {
 };
 obj4.summary = { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 };
 let closure_10 = createStyles.createStyles(obj4);
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_11 = createStyles.createStyles((arg0) => {
   obj = {
     content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_32 },

@@ -22,7 +22,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_11 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   const obj = {
@@ -159,9 +159,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1114).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2773).SCFT8N);
-    obj4.icon = closure_7(tmp(8096).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(8098).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8271).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8273).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = {
@@ -275,7 +275,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const intl = tmp(1114).intl;
       const obj16 = { count: diff };
       obj15.children = intl.formatToPlainString(tmp4(2773)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5923).Text, obj15);
+      items6[3] = closure_7(tmp(5925).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;

@@ -75,7 +75,7 @@ function fetchFingerprint(arg0) {
               headers,
               context: { location: withGuildExperiments(1100).getFingerprintLocation() },
             };
-            await closure_0(16604).fetchExperiments(obj5);
+            await closure_0(16606).fetchExperiments(obj5);
             if (2 === tmp7) {
               if (arg0 === 1) {
                 c4 = 3;
@@ -109,7 +109,7 @@ function fetchFingerprint(arg0) {
                   });
                   c35 = null;
                   tmp3(572);
-                  withGuildExperiments(16605).onExperimentsLoaded();
+                  withGuildExperiments(16607).onExperimentsLoaded();
                   let tmp38 = null != closure_129_2;
                   if (tmp38) {
                     tmp38 = typeof installation === "string";
@@ -125,7 +125,7 @@ function fetchFingerprint(arg0) {
                     c4 = 1;
                     return { value: refreshInstallationExperiments(), done: false };
                   }
-                  withGuildExperiments(16605);
+                  withGuildExperiments(16607);
                 } else {
                   let obj17 = { type: "INSTALLATION_ID", installation };
                   if (null != closure_129_2) {
@@ -1021,7 +1021,7 @@ const authenticationStore = new AuthenticationStore(
           headers,
           context: { location: withGuildExperiments(1100).getFingerprintLocation() },
         };
-        await closure_0(16604).fetchExperiments(obj5);
+        await closure_0(16606).fetchExperiments(obj5);
         if (2 === tmp7) {
           if (arg0 === 1) {
             c4 = 3;
@@ -1055,7 +1055,7 @@ const authenticationStore = new AuthenticationStore(
               });
               c35 = null;
               tmp3(572);
-              withGuildExperiments(16605).onExperimentsLoaded();
+              withGuildExperiments(16607).onExperimentsLoaded();
               let tmp38 = null != closure_129_2;
               if (tmp38) {
                 tmp38 = typeof installation === "string";
@@ -1071,7 +1071,7 @@ const authenticationStore = new AuthenticationStore(
                 c4 = 1;
                 return { value: refreshInstallationExperiments(), done: false };
               }
-              withGuildExperiments(16605);
+              withGuildExperiments(16607);
             } else {
               let obj17 = { type: "INSTALLATION_ID", installation };
               if (null != closure_129_2) {

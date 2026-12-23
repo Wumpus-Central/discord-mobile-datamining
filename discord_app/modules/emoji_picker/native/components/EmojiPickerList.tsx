@@ -20,8 +20,8 @@ import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const EmojiCategoryTypes = fn(6284).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(11551).IMAGE_SIZE;
+const EmojiCategoryTypes = fn(6286).EmojiCategoryTypes;
+const IMAGE_SIZE = fn(11553).IMAGE_SIZE;
 const Constants = fn(1071);
 ({
   AnalyticsObjects: closure_6,

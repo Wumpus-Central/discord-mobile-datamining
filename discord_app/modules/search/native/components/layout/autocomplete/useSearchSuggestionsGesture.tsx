@@ -1,6 +1,6 @@
 // discord_app/modules/search/native/components/layout/autocomplete/useSearchSuggestionsGesture.tsx
 import _mod1662 from "../../../../../../../_runtime/metro/01662__.js";
-import LegacyBaseButton from "../../../../../../../_runtime/07187_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../../_runtime/07189_LegacyBaseButton.js";
 import SearchPlatformUtilsDefault from "../../../SearchPlatformUtils.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 

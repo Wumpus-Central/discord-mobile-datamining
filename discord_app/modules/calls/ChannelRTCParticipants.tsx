@@ -62,12 +62,12 @@ function sortKey(type) {
     return "" + str4 + getParticipantUserKeyDefault(type.userNick, type.user) + "\u0003";
   }
 }
-const CallConstants = fn(5590);
+const CallConstants = fn(5592);
 ({ isStreamParticipant: closure_15, ParticipantTypes: closure_16 } = CallConstants);
 const ChannelTypes = fn(1071).ChannelTypes;
-const FramesConstants = fn(5578);
+const FramesConstants = fn(5580);
 ({ asLaunched, getFrameLaunchChannelId } = FramesConstants);
-const Constants = fn(5600);
+const Constants = fn(5602);
 ({ MediaEngineContextTypes: closure_18, Features: closure_19 } = Constants);
 const __EMBEDDED_ACTIVITIES__ = "__EMBEDDED_ACTIVITIES__";
 const ChannelRTCParticipantsIndexes = {
@@ -256,11 +256,11 @@ prototype["updateStageSpeaker"] = function updateStageSpeaker(id) {
   const stageSpeakerIds2 = self.stageSpeakerIds;
   stageSpeakerIds2.delete(id);
 };
-prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f91550) {
+prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f91571) {
   const self = this;
-  const userId = f91550;
+  const userId = f91571;
   let flag;
-  if (this.participants[f91550] != null) {
+  if (this.participants[f91571] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.USER) {
@@ -302,10 +302,10 @@ prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f915
   }
   return flag;
 };
-prototype["updateParticipantQuality"] = function updateParticipantQuality(f91556, maxResolution, maxFrameRate) {
+prototype["updateParticipantQuality"] = function updateParticipantQuality(f91577, maxResolution, maxFrameRate) {
   const self = this;
   let flag;
-  if (this.participants[f91556] != null) {
+  if (this.participants[f91577] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.STREAM) {

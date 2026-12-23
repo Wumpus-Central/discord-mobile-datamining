@@ -19,7 +19,7 @@ let closure_8 = {
   updatedAt: "user",
   storedUpdatedAt: null,
   fetching: null,
-  error: "cover",
+  error: "contain",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

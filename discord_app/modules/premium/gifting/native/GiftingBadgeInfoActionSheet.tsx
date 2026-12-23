@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef3029 from "../GiftingBadge.messages.js";
+import _modDef3031 from "../GiftingBadge.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import GiftingBadgesUtils from "../GiftingBadgesUtils.tsx";
 import GiftingBadgeIconDefault from "views/GiftingBadgeIcon.tsx";
@@ -14,11 +14,11 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(9093).getSingleRequirementThreshold;
+let closure_7 = fn(9095).getSingleRequirementThreshold;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: {
     alignItems: "center",
@@ -57,7 +57,7 @@ export default function GiftingBadgeInfoActionSheet() {
   _require = tmp;
   items = [BadgeDirectoryStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
-    badgeById.getBadgeById(closure_0(8978).BadgeId.GIFTING),
+    badgeById.getBadgeById(closure_0(8980).BadgeId.GIFTING),
   );
   let obj = require("initialize");
   const items1 = [AccessibilityStore];
@@ -79,11 +79,11 @@ export default function GiftingBadgeInfoActionSheet() {
     children: null,
   };
   let intl = require("util").intl;
-  obj6.children = intl.string(_modDef3029["0MB2C6"]);
+  obj6.children = intl.string(_modDef3031["0MB2C6"]);
   const items3 = [closure_9(require("Text/Text").Text, obj6)];
   let obj7 = { style: tmp.description, variant: "body-md/medium", color: "text-default", children: null };
   const intl2 = require("util").intl;
-  obj7.children = intl2.string(_modDef3029.k9sNVH);
+  obj7.children = intl2.string(_modDef3031.k9sNVH);
   items3[1] = closure_9(require("Text/Text").Text, obj7);
   obj5.children = items3;
   const items4 = [closure_10(View, obj5)];
@@ -131,7 +131,7 @@ export default function GiftingBadgeInfoActionSheet() {
           const obj6 = { variant: "body-md/normal", color: "text-subtle", children: null };
           const intl = util.intl;
           const obj7 = { count: tmp3 };
-          obj6.children = intl.formatToPlainString(_modDef3029.qvx9E4, obj7);
+          obj6.children = intl.formatToPlainString(_modDef3031.qvx9E4, obj7);
           tmp12Result = React6(Text_Text.Text, obj6);
         }
         items[2] = tmp12Result;

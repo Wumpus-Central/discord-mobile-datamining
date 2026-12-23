@@ -43,8 +43,8 @@ export default function useBatchUpdateChannelSettings(guildId) {
         isCollapsedResult = null != channel;
       }
       if (isCollapsedResult) {
-        guildId(12447).categoryExpand(channel);
-        const obj = guildId(12447);
+        guildId(12449).categoryExpand(channel);
+        const obj = guildId(12449);
       }
       if (obj2.hasNotSetUpChannelOptIn(guildId)) {
         if (channelId === channel) {
@@ -53,23 +53,23 @@ export default function useBatchUpdateChannelSettings(guildId) {
           items = [channelId];
           set = new Set(items);
           obj3.include = set;
-          const result = guildId(12444).optIntoAllChannelsForExistingMember(guildId, obj3);
-          const tmp8Result = guildId(12444);
+          const result = guildId(12446).optIntoAllChannelsForExistingMember(guildId, obj3);
+          const tmp8Result = guildId(12446);
         } else {
           const obj4 = { exclude: null };
           const _Set = Set;
           const items1 = [channelId];
           const set1 = new Set(items1);
           obj4.exclude = set1;
-          const result1 = guildId(12444).optIntoAllChannelsForExistingMember(guildId, obj4);
-          const tmp8Result3 = guildId(12444);
+          const result1 = guildId(12446).optIntoAllChannelsForExistingMember(guildId, obj4);
+          const tmp8Result3 = guildId(12446);
         }
       } else {
-        const tmp8Result4 = guildId(7778);
+        const tmp8Result4 = guildId(7780);
         const obj5 = { section: constants.CHANNEL_BROWSER };
         const result2 = tmp8Result4.updateOptInChannelsImmediate(guildId, channelId, !isChannelOptedInResult, obj5);
       }
-      obj2 = guildId(12444);
+      obj2 = guildId(12446);
     }, []),
   };
 }

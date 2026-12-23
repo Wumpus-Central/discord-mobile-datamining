@@ -5,9 +5,9 @@ import ChannelRTCStore from "../../../calls/ChannelRTCStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const ParticipantTypes = fn(5590).ParticipantTypes;
+const ParticipantTypes = fn(5592).ParticipantTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   container: { flex: 1, marginHorizontal: 4, marginVertical: 4 },
   media: { flex: 1, borderRadius: nativeDefault.radii.sm },
@@ -22,11 +22,11 @@ export default noop.memo(function MediaTile(channel) {
   const participant = channel.participant;
   const size = channel.size;
   const tmp = closure_7();
-  const speakerTileStyles = channel(14946).useSpeakerTileStyles();
-  const obj = channel(14946);
+  const speakerTileStyles = channel(14948).useSpeakerTileStyles();
+  const obj = channel(14948);
   const tmp5 = participant;
-  const isScreenLandscape = channel(10157).useIsScreenLandscape();
-  const obj2 = channel(10157);
+  const isScreenLandscape = channel(10159).useIsScreenLandscape();
+  const obj2 = channel(10159);
   items = [ChannelRTCStore];
   const items1 = [channel.id, participant.id];
   const stateFromStores = channel(504).useStateFromStores(
@@ -39,9 +39,9 @@ export default noop.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const obj4 = { style: null, children: null };
-      const items2 = [tmp.container, tmp2(14946).getSizeStyle(size, speakerTileStyles)];
-      const tmp2Result = tmp2(14946);
-      items2[2] = tmp2(14946).getTileWidthStyle(size, participant(1503)().width, isScreenLandscape);
+      const items2 = [tmp.container, tmp2(14948).getSizeStyle(size, speakerTileStyles)];
+      const tmp2Result = tmp2(14948);
+      items2[2] = tmp2(14948).getTileWidthStyle(size, participant(1503)().width, isScreenLandscape);
       obj4.style = items2;
       const obj5 = {
         hasBottomSafeArea: false,
@@ -54,11 +54,11 @@ export default noop.memo(function MediaTile(channel) {
         shrinkStreamEmptyState: false,
         contentStyle: null,
       };
-      const tmp2Result2 = tmp2(14946);
+      const tmp2Result2 = tmp2(14948);
       obj5.avatarSize = tmp2(1189).AvatarSizes.XLARGE;
       obj5.channel = channel;
       obj5.contentStyle = tmp.media;
-      obj4.children = jsx(tmp5(14956), {
+      obj4.children = jsx(tmp5(14958), {
         hasBottomSafeArea: false,
         hasLeftSafeArea: false,
         hasRightSafeArea: false,
@@ -70,7 +70,7 @@ export default noop.memo(function MediaTile(channel) {
         contentStyle: null,
       });
       tmp8 = <View style={null}>{null}</View>;
-      const tmp5Result = tmp5(14956);
+      const tmp5Result = tmp5(14958);
     }
   }
   return tmp8;

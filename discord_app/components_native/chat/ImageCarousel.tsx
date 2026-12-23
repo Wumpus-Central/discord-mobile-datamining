@@ -12,7 +12,7 @@ import Upload from "../../lib/uploader/Upload.tsx";
 import UploadPlatform from "../../modules/media_uploads/UploadPlatform.tsx";
 import Pressables from "../../design/void/Pressables/native/Pressables.tsx";
 import EyeIcon from "../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import _modDef7484 from "../../../_runtime/metro/07484__.js";
+import _modDef7486 from "../../../_runtime/metro/07486__.js";
 import PlayIcon from "../../design/components/Icon/native/redesign/generated/PlayIcon.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../actions/UploadAttachmentActionCreators.tsx";
 import VisualEffectViewThemedDefault from "../../modules/visual_effect_view/native/VisualEffectViewThemed.tsx";
@@ -20,7 +20,7 @@ import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPrevi
 import showUploadPreviewActionSheetDefault from "../../modules/media_uploads/native/showUploadPreviewActionSheet.tsx";
 import trackMediaDraftActionsOpened from "../../modules/media_uploads/trackMediaDraftActionsOpened.tsx";
 import MediaKeyboardUtils from "../../modules/media_keyboard/native/MediaKeyboardUtils.tsx";
-import _modDef11953 from "../../../_runtime/metro/11953__.js";
+import _modDef11955 from "../../../_runtime/metro/11955__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../stores/UploadAttachmentStore.tsx";
 
@@ -461,14 +461,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8447).DraftType;
-const ImageCarouselConstants = fn(11908);
+const DraftType = fn(8449).DraftType;
+const ImageCarouselConstants = fn(11910);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   container: { width: "100%" },
   pressableContainer: { marginHorizontal: 4 },

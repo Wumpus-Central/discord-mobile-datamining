@@ -7,7 +7,7 @@ import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
-import BottomSheetModal from "../../../../_runtime/07159_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07161_BottomSheetModal.js";
 import useKeyboardActionSheetHeightDefault from "../../action_sheet/native/useKeyboardActionSheetHeight.tsx";
 import useAppLauncherOnboardingContentDefault from "onboarding/hooks/useAppLauncherOnboardingContent.tsx";
 import completeAppLauncherOnboardingDefault from "onboarding/utils/completeAppLauncherOnboarding.tsx";
@@ -21,11 +21,11 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5243).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(13487).KEYBOARD_ANIMATION_CONFIG;
+const ContentDismissActionType = fn(5245).ContentDismissActionType;
+const KEYBOARD_ANIMATION_CONFIG = fn(13489).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   onboardingRoundingView: { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm },
   onboardingHeader: null,
@@ -198,20 +198,20 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(12700).AppLauncherBottomSheetExpandReason.KEYBOARD;
-        } else if (arg2 === trackWithMetadata(7159).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(12700).AppLauncherBottomSheetExpandReason.GESTURE;
-        } else if (arg2 !== trackWithMetadata(7159).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(12700).AppLauncherBottomSheetExpandReason.OTHER;
+          let current = trackWithMetadata(12702).AppLauncherBottomSheetExpandReason.KEYBOARD;
+        } else if (arg2 === trackWithMetadata(7161).ANIMATION_SOURCE.GESTURE) {
+          current = trackWithMetadata(12702).AppLauncherBottomSheetExpandReason.GESTURE;
+        } else if (arg2 !== trackWithMetadata(7161).ANIMATION_SOURCE.USER) {
+          current = trackWithMetadata(12702).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }
-        trackWithMetadata = trackWithMetadata(5783).trackWithMetadata;
+        trackWithMetadata = trackWithMetadata(5785).trackWithMetadata;
         APP_LAUNCHER_EXPANDED = AnalyticEvents.APP_LAUNCHER_EXPANDED;
         const obj = { reason: current };
         trackWithMetadata(APP_LAUNCHER_EXPANDED, obj);
         ref1.current = undefined;
-        const trackWithMetadataResult = trackWithMetadata(5783);
+        const trackWithMetadataResult = trackWithMetadata(5785);
       }
     }
   }, items8);
@@ -282,7 +282,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   obj8.backdropComponent = callback2;
   let tmp29 = onboardingNavigatorContent;
   if (!onboardingNavigatorContent) {
-    tmp29 = entrypoint === tmp(11200).AppLauncherEntrypoint.VOICE;
+    tmp29 = entrypoint === tmp(11202).AppLauncherEntrypoint.VOICE;
   }
   obj8.disableHeaderRoundingAnimation = tmp29;
   let onboardingRoundingView = onboardingNavigatorContent;

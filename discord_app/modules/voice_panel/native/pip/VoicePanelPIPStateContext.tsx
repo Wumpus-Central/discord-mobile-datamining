@@ -10,7 +10,7 @@ let size = {
   showSecondaryPIP: "text-default",
   scale: null,
 };
-const ReanimatedHelperTypes = fn(7607);
+const ReanimatedHelperTypes = fn(7609);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);
 const context = noop.createContext(size);
 size = fn(2);

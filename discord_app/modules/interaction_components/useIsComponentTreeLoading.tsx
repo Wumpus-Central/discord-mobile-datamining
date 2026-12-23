@@ -28,7 +28,7 @@ export function useIsComponentTreeLoading(memo, callback) {
       const obj2 = { loading: true, component: tmp };
       let obj = obj2;
     } else {
-      obj = { loading: false, component: "isArray" };
+      obj = { loading: false, component: "t" };
     }
     return obj;
   }, items1);

@@ -9,7 +9,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const XLARGE_72 = fn(1189).AvatarSizes.XLARGE_72;
 const sum = fn(1189).AVATAR_SIZE_MAP[XLARGE_72] + 2 * nativeDefault.space.PX_8;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = { emptyRing: null };
 let size = {
   position: "absolute",

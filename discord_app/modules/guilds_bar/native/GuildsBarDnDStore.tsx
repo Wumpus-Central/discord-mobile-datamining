@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5312 from "../../../../_runtime/metro/05312__.js";
+import _mod5314 from "../../../../_runtime/metro/05314__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import identity from "../../../../_runtime/metro/01261__.js";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -21,12 +21,12 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragRegion: require("../../../../_runtime/metro/01662__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "goggles",
-    scrollPosition: -1163395071,
-    windowSize: -1132199935,
-    setStateShallow: -1132265471,
-    dropStart: -1065877503,
-    dropComplete: 1800470529,
+    listInsets: "frowning",
+    scrollPosition: "flag_ea",
+    windowSize: "detachInlineProps",
+    setStateShallow: "winterCGRequestToRequestData",
+    dropStart: "cV3alD",
+    dropComplete: "ReflectionBinaryReader",
   };
   let obj2 = require("../../../../_runtime/metro/01662__.js");
   obj.gestureState = require("../../../../_runtime/metro/01662__.js").makeMutable(obj);
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "defineProperty" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5312.shallow);
+  }, _mod5314.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

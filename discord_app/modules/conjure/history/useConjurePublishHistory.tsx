@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/history/useConjurePublishHistory.tsx
 import util from "../../../intl/index.native.tsx";
 import _modDef2178 from "../../../../_runtime/metro/02178__.js";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import conjurePublishHistoryRequests from "conjurePublishHistoryRequests.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -15,7 +15,7 @@ let result = size.fileFinishedImporting("modules/conjure/history/useConjurePubli
 export function publishHistoryTitle(publishedAt) {
   const intl = util.intl;
   const obj = { date: _modDef2178(publishedAt).format("LLL") };
-  return intl.formatToPlainString(_modDef4497["/spQzC"], obj);
+  return intl.formatToPlainString(_modDef4499["/spQzC"], obj);
 }
 export function useConjurePublishHistory(projectId) {
   _require = projectId;

@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/defs/native/EmailCategoryNotificationSettings.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3393 from "../../../notifications/NotificationSettings.messages.js";
+import _modDef3395 from "../../../notifications/NotificationSettings.messages.js";
 import EmailSettingsActionCreators from "../../notifications/EmailSettingsActionCreators.tsx";
 import EmailSettingsStore from "../../notifications/EmailSettingsStore.tsx";
 
@@ -49,7 +49,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
     obj4.onValueChange = function onValueChange(arg0) {
       return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
     };
-    obj.communication = COMMUNICATION(12305).createToggle(obj4);
+    obj.communication = COMMUNICATION(12307).createToggle(obj4);
     const SOCIAL = EmailCategories.SOCIAL;
     closure_129_0 = SOCIAL;
     const found1 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -78,7 +78,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
       obj6.onValueChange = function onValueChange(arg0) {
         return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
       };
-      obj.social = tmp6(12305).createToggle(obj6);
+      obj.social = tmp6(12307).createToggle(obj6);
       const UPDATES_AND_ANNOUNCEMENTS = EmailCategories.UPDATES_AND_ANNOUNCEMENTS;
       closure_130_0 = UPDATES_AND_ANNOUNCEMENTS;
       const found2 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -109,7 +109,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
         obj8.onValueChange = function onValueChange(arg0) {
           return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
         };
-        obj.updatesAndAnnouncements = tmp6(12305).createToggle(obj8);
+        obj.updatesAndAnnouncements = tmp6(12307).createToggle(obj8);
         const TIPS = EmailCategories.TIPS;
         closure_131_0 = TIPS;
         const found3 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -138,7 +138,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
           obj10.onValueChange = function onValueChange(arg0) {
             return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
           };
-          obj.tips = tmp6(12305).createToggle(obj10);
+          obj.tips = tmp6(12307).createToggle(obj10);
           const RECOMMENDATIONS_AND_EVENTS = EmailCategories.RECOMMENDATIONS_AND_EVENTS;
           closure_132_0 = RECOMMENDATIONS_AND_EVENTS;
           const found4 = closure_6.find((category) => category.category === COMMUNICATION);
@@ -169,14 +169,14 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
             obj12.onValueChange = function onValueChange(arg0) {
               return EmailSettingsActionCreators.updateEmailSetting(COMMUNICATION, arg0);
             };
-            obj.recommendationsAndEvents = tmp6(12305).createToggle(obj12);
+            obj.recommendationsAndEvents = tmp6(12307).createToggle(obj12);
             closure_133_0 = EMAIL_NOTIFICATIONS;
-            const tmp6Result7 = tmp6(12305);
+            const tmp6Result7 = tmp6(12307);
             const obj13 = {
               useTitle() {
                 const intl = util.intl;
                 if (COMMUNICATION === MobileUserSettings.REDESIGN_EMAIL_NOTIFICATIONS) {
-                  let Ra9Pwk = _modDef3393.tNdxQ1;
+                  let Ra9Pwk = _modDef3395.tNdxQ1;
                 } else {
                   Ra9Pwk = util.t.Ra9Pwk;
                 }
@@ -185,73 +185,73 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               parent: EMAIL_NOTIFICATIONS,
               variant: "danger",
               useIsDisabled: useMarketingEmailsDisabled,
-              onPress: tmp6(18116).updateMarketingEmailSettings,
+              onPress: tmp6(18118).updateMarketingEmailSettings,
             };
-            obj.unsubscribeFromAllMarketing = tmp6(12305).createPressable(obj13);
+            obj.unsubscribeFromAllMarketing = tmp6(12307).createPressable(obj13);
             return obj;
           }
-          const tmp6Result6 = tmp6(12305);
+          const tmp6Result6 = tmp6(12307);
         }
-        const tmp6Result5 = tmp6(12305);
+        const tmp6Result5 = tmp6(12307);
       }
-      const tmp6Result = tmp6(12305);
+      const tmp6Result = tmp6(12307);
     }
-    const obj2 = COMMUNICATION(12305);
+    const obj2 = COMMUNICATION(12307);
   }
 }
-const MobileUserSettings = fn(8656).MobileUserSettings;
-const EmailSettingsConstants = fn(18117);
+const MobileUserSettings = fn(8658).MobileUserSettings;
+const EmailSettingsConstants = fn(18119);
 const EmailCategories = EmailSettingsConstants.EmailCategories;
 ({ EmailCategoriesList: closure_6, MarketingEmailCategories: metroImportDefault } = EmailSettingsConstants);
 const dependencyMap = {
   [EmailCategories.COMMUNICATION]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3393.KcqVQg);
+      return intl.string(_modDef3395.KcqVQg);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3393.rjpJyr);
+      return intl.string(_modDef3395.rjpJyr);
     },
   },
   [EmailCategories.SOCIAL]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3393.ZtaadX);
+      return intl.string(_modDef3395.ZtaadX);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3393.oBkSU3);
+      return intl.string(_modDef3395.oBkSU3);
     },
   },
   [EmailCategories.UPDATES_AND_ANNOUNCEMENTS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3393.gsNOLn);
+      return intl.string(_modDef3395.gsNOLn);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3393.VKva4A);
+      return intl.string(_modDef3395.VKva4A);
     },
   },
   [EmailCategories.TIPS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3393.KniwB2);
+      return intl.string(_modDef3395.KniwB2);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3393.KpbEAR);
+      return intl.string(_modDef3395.KpbEAR);
     },
   },
   [EmailCategories.RECOMMENDATIONS_AND_EVENTS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3393.WEPL42);
+      return intl.string(_modDef3395.WEPL42);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3393.AmcFNU);
+      return intl.string(_modDef3395.AmcFNU);
     },
   },
 };

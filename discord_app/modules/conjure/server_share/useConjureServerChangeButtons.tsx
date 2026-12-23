@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/server_share/useConjureServerChangeButtons.tsx
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
 import ConjureChatStore from "../chat/ConjureChatStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
@@ -7,16 +7,16 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isProjectOwner = fn(5550).isProjectOwner;
+const isProjectOwner = fn(5552).isProjectOwner;
 let obj = {
-  add_to_server: _modDef4497["7SD3ul"],
-  remove_from_server: _modDef4497.ErhKil,
-  change_server: _modDef4497["1E5/ay"],
+  add_to_server: _modDef4499["7SD3ul"],
+  remove_from_server: _modDef4499.ErhKil,
+  change_server: _modDef4499["1E5/ay"],
 };
 let obj2 = {
-  add_to_server: _modDef4497["Wy+mGW"],
-  remove_from_server: _modDef4497.vUWHZe,
-  change_server: _modDef4497.MfnSEe,
+  add_to_server: _modDef4499["Wy+mGW"],
+  remove_from_server: _modDef4499.vUWHZe,
+  change_server: _modDef4499.MfnSEe,
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/useConjureServerChangeButtons.tsx");
@@ -56,7 +56,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
   );
   if (stateFromStores1 == null) {
     const intl = tmp(1114).intl;
-    stateFromStores1 = intl.string(_modDef4497["6bhivN"]);
+    stateFromStores1 = intl.string(_modDef4499["6bhivN"]);
   }
   const tmpResult = require("initialize");
   const tmpResult4 = require("useConjureProjectServerChange");
@@ -223,7 +223,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
   if (tmp14) {
     if (!tmp16) {
       const intl3 = tmp(1114).intl;
-      let stringResult = intl3.string(_modDef4497.Kt9exT);
+      let stringResult = intl3.string(_modDef4499.Kt9exT);
     }
     const obj4 = { project: stateFromStores, action: tmp19, latest: stateFromStores2, done: null, note: null };
     let formatToPlainStringResult = null;
@@ -243,7 +243,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
   stringResult = null;
   if (true === disabled) {
     const intl4 = tmp(1114).intl;
-    stringResult = intl4.string(_modDef4497.NXvmoQ);
+    stringResult = intl4.string(_modDef4499.NXvmoQ);
   }
   tmp13 = "add_to_server" === action.action || null == action.guild_id || result === action.guild_id;
   const tmpResult6 = require("initialize");

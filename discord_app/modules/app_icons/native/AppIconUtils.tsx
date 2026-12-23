@@ -193,7 +193,7 @@ let closure_15 = async function _setAppIcon(arg0) {
     }
   }
 };
-const AppIconConstants = fn(10293);
+const AppIconConstants = fn(10295);
 ({
   getDefaultIcon: closure_6,
   getIconById: metroImportDefault,

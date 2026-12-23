@@ -1,6 +1,6 @@
 // discord_app/modules/quests/native/BountiesBannerBackground.tsx
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
-import LinearGradientDefault from "../../../../_runtime/05950_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
 import common_Video from "../../../components_native/common/Video.tsx";
 import AssetUtils from "../lib/AssetUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

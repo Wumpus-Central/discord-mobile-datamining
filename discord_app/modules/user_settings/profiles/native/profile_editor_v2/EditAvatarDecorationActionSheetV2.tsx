@@ -8,7 +8,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 let jsx = fn(21).jsx;
-const AvatarDecorationUtils = fn(8890);
+const AvatarDecorationUtils = fn(8892);
 const decorationSizeForAvatarSize = AvatarDecorationUtils.getDecorationSizeForAvatarSize(fn(1189).AvatarSizes.XXLARGE);
 const OptionComponent = noop.memo(function AvatarDecorationOption(item) {
   item = item.item;

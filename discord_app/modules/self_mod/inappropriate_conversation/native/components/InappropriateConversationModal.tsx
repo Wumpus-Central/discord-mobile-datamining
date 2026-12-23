@@ -7,7 +7,7 @@ import UserUtilsDefault from "../../../../../utils/UserUtils.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../design/components/Button/native/Button.native.tsx";
 import ModalActionCreatorsDefault from "../../../../../actions/ModalActionCreators.tsx";
-import _mod7055 from "../../../../../../_runtime/metro/07055__.js";
+import _mod7057 from "../../../../../../_runtime/metro/07057__.js";
 import TrafficConeSpotIllustration from "../../../../../design/components/mana-assets/native/generated/TrafficConeSpotIllustration.native.tsx";
 import ShieldSpotIllustration from "../../../../../design/components/mana-assets/native/generated/ShieldSpotIllustration.native.tsx";
 import SafetyWarningUtils from "../../../shared/SafetyWarningUtils.tsx";
@@ -20,7 +20,7 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
 function ScreenContainer(children) {
-  const tmp = closure_16(_mod7055.useHeaderHeight());
+  const tmp = closure_16(_mod7057.useHeaderHeight());
   return gesture(metroImportDefault, {
     style: tmp.scrollView,
     contentContainerStyle: tmp.content,
@@ -117,7 +117,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_17();
   const obj = { children: null };
-  items = [closure_14(trackAnalyticsEvent(18366).SafetyChatSpotIllustration, {}), ,];
+  items = [closure_14(trackAnalyticsEvent(18368).SafetyChatSpotIllustration, {}), ,];
   const obj2 = { style: tmp.warningText, children: null };
   const obj3 = {
     variant: "heading-xl/semibold",
@@ -127,11 +127,11 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   };
   const intl = trackAnalyticsEvent(1114).intl;
   obj3.children = intl.string(trackAnalyticsEvent(1114).t.NUMAsF);
-  const items1 = [closure_14(trackAnalyticsEvent(5923).Text, obj3)];
+  const items1 = [closure_14(trackAnalyticsEvent(5925).Text, obj3)];
   const obj4 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: null };
   const intl2 = trackAnalyticsEvent(1114).intl;
   obj4.children = intl2.string(trackAnalyticsEvent(1114).t.uicS5l);
-  items1[1] = closure_14(trackAnalyticsEvent(5923).Text, obj4);
+  items1[1] = closure_14(trackAnalyticsEvent(5925).Text, obj4);
   obj2.children = items1;
   items[1] = closure_15(closure_8, obj2);
   const obj5 = { style: tmp.ctaContainer, children: null };
@@ -142,7 +142,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
     timestampProducer.openURL(refs);
     trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL_SMS);
   };
-  const items2 = [closure_14(trackAnalyticsEvent(5937).Button, obj6)];
+  const items2 = [closure_14(trackAnalyticsEvent(5939).Button, obj6)];
   const obj7 = { variant: "secondary", size: "lg", text: null, grow: true, onPress: null };
   const intl4 = trackAnalyticsEvent(1114).intl;
   obj7.text = intl4.string(trackAnalyticsEvent(1114).t.ogLlvy);
@@ -150,7 +150,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
     timestampProducer.openURL(closure_2_11);
     trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL_WEB);
   };
-  items2[1] = closure_14(trackAnalyticsEvent(5937).Button, obj7);
+  items2[1] = closure_14(trackAnalyticsEvent(5939).Button, obj7);
   obj5.children = items2;
   items[2] = closure_15(closure_8, obj5);
   obj.children = items;
@@ -159,7 +159,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
 const useState = fn(19).useState;
 get_ActivityIndicator = fn(17);
 ({ Linking: closure_6, ScrollView: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const Constants = fn(12154);
+const Constants = fn(12156);
 ({
   CRISIS_TEXT_LINE_SMS_URI: closure_10,
   CRISIS_TEXT_LINE_URL: closure_11,
@@ -168,7 +168,7 @@ const Constants = fn(12154);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let closure_16 = createStyles.createStyles((arg0) => {
   const obj = {
     scrollView: { height: "100%" },
@@ -184,7 +184,7 @@ let closure_16 = createStyles.createStyles((arg0) => {
   };
   return obj;
 });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj3 = {
   warningText: {
     marginBottom: nativeDefault.space.PX_16,

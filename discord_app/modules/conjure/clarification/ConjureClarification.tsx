@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/clarification/ConjureClarification.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import useChannelName from "../../channel/useChannelName.tsx";
 import conjureChatTurns from "../chat/conjureChatTurns.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -55,15 +55,15 @@ let closure_7 = {
 };
 let closure_8 = { channel: "#", role: "@", user: "@", project: "", server: "" };
 let obj = { channel: null, role: null, user: null, project: null, server: null };
-let items = [_modDef4497["9+dfPT"], _modDef4497.pGSJqE];
+let items = [_modDef4499["9+dfPT"], _modDef4499.pGSJqE];
 obj.channel = items;
-let items1 = [_modDef4497["2VkCoD"], _modDef4497.c8YlX8];
+let items1 = [_modDef4499["2VkCoD"], _modDef4499.c8YlX8];
 obj.role = items1;
-let items2 = [_modDef4497.GZIAxl, _modDef4497["4bptbQ"]];
+let items2 = [_modDef4499.GZIAxl, _modDef4499["4bptbQ"]];
 obj.user = items2;
-const items3 = [_modDef4497.twlOb6, _modDef4497.twlOb6];
+const items3 = [_modDef4499.twlOb6, _modDef4499.twlOb6];
 obj.project = items3;
-const items4 = [_modDef4497.ZWXDeI, _modDef4497.ZWXDeI];
+const items4 = [_modDef4499.ZWXDeI, _modDef4499.ZWXDeI];
 obj.server = items4;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/clarification/ConjureClarification.tsx");
@@ -136,7 +136,7 @@ export function clarificationDraftPlaceholder(options) {
   if (tmp2) {
     tmp2 = null == options.input;
   }
-  const tmp4 = _modDef4497;
+  const tmp4 = _modDef4499;
   return intl.string(tmp2 ? tmp4.yLN1x6 : tmp4["tOC+tn"]);
 }
 export function isClarificationComplete(questions, arg1) {
@@ -340,7 +340,7 @@ export function uploadNoteAnswer(upload, multi, str) {
               if (tmp != str.attachment) {
                 const obj2 = { kind: "image", attachment: str.attachment, text: null };
                 const intl = util.intl;
-                obj2.text = intl.string(_modDef4497.wTsP5l);
+                obj2.text = intl.string(_modDef4499.wTsP5l);
                 tmp2 = obj2;
               } else {
                 const options = upload.options;
@@ -559,7 +559,7 @@ export function clarificationPickerPlaceholder(input, arg1, channel_filter) {
   if ("channel" === input) {
     if ("category" === channel_filter) {
       const intl2 = util.intl;
-      const tmp5 = _modDef4497;
+      const tmp5 = _modDef4499;
       intl2.string(arg1 ? tmp5.PGwenO : tmp5["8sgO6Y"]);
     }
   }

@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef15579 from "../../../../../_runtime/metro/15579__.js";
-import _modDef15580 from "../../../../../_runtime/metro/15580__.js";
 import _modDef15581 from "../../../../../_runtime/metro/15581__.js";
+import _modDef15582 from "../../../../../_runtime/metro/15582__.js";
+import _modDef15583 from "../../../../../_runtime/metro/15583__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -28,12 +28,12 @@ function ProgressBarMarkerInnerContent(arg0) {
   if (isTierUnlocked) {
     let PREMIUM_PERK_PINK = tmp2(575).unsafe_rawColors.PREMIUM_PERK_PINK;
   } else {
-    const BoostGemSlashIconResult = BoostGemSlashIcon(5393);
+    const BoostGemSlashIconResult = BoostGemSlashIcon(5395);
     if (BoostGemSlashIconResult1.isThemeDark(tmp4)) {
       num = 0.5;
     }
     PREMIUM_PERK_PINK = BoostGemSlashIconResult.hexWithOpacity(tmp2(575).unsafe_rawColors.WHITE, num);
-    BoostGemSlashIconResult1 = BoostGemSlashIcon(5403);
+    BoostGemSlashIconResult1 = BoostGemSlashIcon(5405);
   }
   items = [isTierUnlocked, sharedValue];
   const effect = noop.useEffect(() => {
@@ -85,7 +85,7 @@ function ProgressBarMarkerInnerContent(arg0) {
     }
     return tmp18;
   } else if (isDisabled) {
-    BoostGemSlashIcon = BoostGemSlashIcon(14021).BoostGemSlashIcon;
+    BoostGemSlashIcon = BoostGemSlashIcon(14023).BoostGemSlashIcon;
     let tmp22Result = closure_6(BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
   } else {
     const obj4 = { source: obj2[tier], style: null };
@@ -96,8 +96,8 @@ function ProgressBarMarkerInnerContent(arg0) {
     const obj5 = { tintColor: isTierUnlocked ? unsafe_rawColors.WHITE : unsafe_rawColors.PREMIUM_PERK_PINK };
     items5[1] = obj5;
     obj4.style = items5;
-    tmp22Result = closure_6(tmp2(6119), obj4);
-    const tmp2Result = tmp2(6119);
+    tmp22Result = closure_6(tmp2(6121), obj4);
+    const tmp2Result = tmp2(6121);
   }
   let obj = require("../../../../../_runtime/metro/01662__.js");
 }
@@ -111,9 +111,9 @@ const TierMarkerPositions = {
   [BoostedGuildTiers.TIER_2]: 0.6666666666666666,
   [BoostedGuildTiers.TIER_3]: 1,
 };
-let obj2 = { [TIER_1]: _modDef15579, [TIER_2]: _modDef15580, [TIER_3]: _modDef15581 };
+let obj2 = { [TIER_1]: _modDef15581, [TIER_2]: _modDef15582, [TIER_3]: _modDef15583 };
 ({ TIER_1, TIER_2, TIER_3 } = BoostedGuildTiers);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let obj4 = {
   progressBarMarkerInnerCircle: {
     width: 17.5,
@@ -134,7 +134,7 @@ let closure_11 = { stiffness: 50, damping: 5 };
 let closure_12 = {
   code: "(function GuildBoostingMarketingProgressBarMarkerTsx1(){let[backgroundColor,useReducedMotion,shouldAnimate,scale]=this.__closure;return{backgroundColor:backgroundColor,transform:[{scale:useReducedMotion||!shouldAnimate?1:scale.get()}]};})",
 };
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj5 = {
   progressBarMarker: null,
   progressBarMarkerBackground: { width: "100%", height: "100%", position: "absolute", borderRadius: 28 },
@@ -275,15 +275,15 @@ export default function ProgressBarMarker(arg0) {
       tmp25Result = tier !== BoostedGuildTiers.NONE;
     }
     if (tmp25Result) {
-      const obj7 = { source: tmp2(12453), style: tmp.progressBarMarkerUnlockedIcon };
-      tmp25Result = closure_6(tmp2(6119), obj7);
-      const tmp2Result = tmp2(6119);
+      const obj7 = { source: tmp2(12455), style: tmp.progressBarMarkerUnlockedIcon };
+      tmp25Result = closure_6(tmp2(6121), obj7);
+      const tmp2Result = tmp2(6121);
     }
     const items7 = [tmp25Result];
     const obj8 = { variant: "body-xs/medium", children: null };
     const tmp5Result = tmp5(1662);
-    obj8.children = tmp5(8685).getTierName(tier, { useLevels: false });
-    items7[1] = closure_6(tmp5(5923).Text, obj8);
+    obj8.children = tmp5(8687).getTierName(tier, { useLevels: false });
+    items7[1] = closure_6(tmp5(5925).Text, obj8);
     obj6.children = items7;
     items5[2] = closure_7(View, obj6);
     obj2.children = items5;

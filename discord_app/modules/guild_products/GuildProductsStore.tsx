@@ -12,7 +12,7 @@ let closure_6 = {};
 let c7 = 0;
 let closure_8 = {};
 let closure_9 = 10 * DurationsDefault.Millis.MINUTE;
-const secondaryIndexMap = new fn(5324).SecondaryIndexMap(
+const secondaryIndexMap = new fn(5326).SecondaryIndexMap(
   (guild_id) => {
     items = ["guild:" + guild_id.guild_id];
     if (guild_id.published) {

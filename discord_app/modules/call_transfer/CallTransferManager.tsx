@@ -21,7 +21,7 @@ function isRemoteControlsEnabled() {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_9, RTCConnectionStates: closure_10 } = Constants);
-const MediaEngineContextTypes = fn(5600).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5602).MediaEngineContextTypes;
 const CallTransferManager = "CallTransferManager";
 let closure_13 = new LoggerDefault("CallTransferManager");
 class CallTransferManager extends tmp4 {
@@ -280,11 +280,11 @@ class CallTransferManager extends tmp4 {
                       return null;
                     } else {
                       const selectedParticipantId2 = selectedParticipantId.getSelectedParticipantId(found[0].channelId);
-                      let found1 = found.find((item) => closure_2_0(5985).encodeStreamKey(item) === closure_1);
+                      let found1 = found.find((item) => closure_2_0(5987).encodeStreamKey(item) === closure_1);
                       if (found1 == null) {
                         found1 = found[0];
                       }
-                      return id2(5985).encodeStreamKey(found1);
+                      return id2(5987).encodeStreamKey(found1);
                     }
                   })(),
                 );
@@ -315,15 +315,15 @@ class CallTransferManager extends tmp4 {
                             let tmp = closure_1;
                             if (closure_1 !== selfDeaf.isSelfDeaf()) {
                               const obj3 = { syncRemote: false, location: _location };
-                              closure_2_1(5750).toggleSelfDeaf(obj3);
-                              const obj2 = closure_2_1(5750);
+                              closure_2_1(5752).toggleSelfDeaf(obj3);
+                              const obj2 = closure_2_1(5752);
                             }
                             if (!tmp) {
                               tmp = closure_0 === selfDeaf.getSettings().mute;
                             }
                             if (!tmp) {
-                              closure_2_1(5750).setSelfMute(constants2.DEFAULT, closure_0);
-                              const obj4 = closure_2_1(5750);
+                              closure_2_1(5752).setSelfMute(constants2.DEFAULT, closure_0);
+                              const obj4 = closure_2_1(5752);
                             }
                           });
                         })(self_mute, self_deaf);

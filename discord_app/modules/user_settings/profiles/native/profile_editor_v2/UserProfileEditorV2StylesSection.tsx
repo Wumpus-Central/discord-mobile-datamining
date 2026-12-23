@@ -7,21 +7,21 @@ import EditableTileGroup2 from "../../../../user_profile/native/EditableTileGrou
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../../stores/UserStore.tsx";
 
-const UserProfileEditableTileNameplateButtonDefault = tmp5(17042);
-const UserProfileEditableTileAvatarButtonDefault = tmp5(17049);
-const UserProfileEditableTileAvatarDecorationButtonDefault = tmp5(17052);
-const UserProfileEditableTileDisplayNameStyleButtonDefault = tmp5(17053);
-const UserProfileEditableTileBannerImageButtonDefault = tmp5(17055);
-const UserProfileEditableTileBannerColorButtonDefault = tmp5(17058);
-const UserProfileEditableTileProfileEffectButtonDefault = tmp5(17059);
+const UserProfileEditableTileNameplateButtonDefault = tmp5(17044);
+const UserProfileEditableTileAvatarButtonDefault = tmp5(17051);
+const UserProfileEditableTileAvatarDecorationButtonDefault = tmp5(17054);
+const UserProfileEditableTileDisplayNameStyleButtonDefault = tmp5(17055);
+const UserProfileEditableTileBannerImageButtonDefault = tmp5(17057);
+const UserProfileEditableTileBannerColorButtonDefault = tmp5(17060);
+const UserProfileEditableTileProfileEffectButtonDefault = tmp5(17061);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: {
-    paddingHorizontal: fn(7884).PROFILE_SIDE_PADDING,
+    paddingHorizontal: fn(7886).PROFILE_SIDE_PADDING,
     paddingTop: nativeDefault.space.PX_24,
     gap: nativeDefault.space.PX_24,
   },

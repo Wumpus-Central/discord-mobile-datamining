@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/ScheduleMessageSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef10264 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-1x.png.js";
-import _modDef10265 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-2x.png.js";
-import _modDef10266 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-3x.png.js";
+import _modDef10266 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-1x.png.js";
+import _modDef10267 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-2x.png.js";
+import _modDef10268 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class ScheduleMessageSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10264 }, 3: null };
-let obj2 = { uri: _modDef10264 };
-obj[2] = { uri: _modDef10265 };
-const obj3 = { uri: _modDef10265 };
-obj[3] = { uri: _modDef10266 };
+let obj = { 1: null, 2: { uri: _modDef10266 }, 3: null };
+let obj2 = { uri: _modDef10266 };
+obj[2] = { uri: _modDef10267 };
+const obj3 = { uri: _modDef10267 };
+obj[3] = { uri: _modDef10268 };
 ScheduleMessageSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

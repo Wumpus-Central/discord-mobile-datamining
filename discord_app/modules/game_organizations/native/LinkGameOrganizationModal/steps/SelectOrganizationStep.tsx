@@ -8,7 +8,7 @@ import getLinkGameOrganizationSteps from "../../../getLinkGameOrganizationSteps.
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const LinkGameOrganizationStep = fn(21112).LinkGameOrganizationStep;
+const LinkGameOrganizationStep = fn(21115).LinkGameOrganizationStep;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -45,8 +45,8 @@ export function SelectOrganizationStep(arg0) {
   obj5.displayNoun = displayNoun;
   items[1] = closure_4(LinkableGameOrganizationListDefault, obj5);
   obj2.children = items;
-  obj7.children = closure_5(selectedGameOrganization(5922).Stack, obj2);
-  const items1 = [closure_4(selectedGameOrganization(8215).ModalContent, obj7)];
+  obj7.children = closure_5(selectedGameOrganization(5924).Stack, obj2);
+  const items1 = [closure_4(selectedGameOrganization(8217).ModalContent, obj7)];
   const obj8 = { children: null };
   const obj9 = { text: null, size: "lg", disabled: null, onPress: null };
   const intl3 = selectedGameOrganization(1114).intl;
@@ -63,8 +63,8 @@ export function SelectOrganizationStep(arg0) {
       obj = getLinkGameOrganizationSteps;
     }
   };
-  obj8.children = closure_4(selectedGameOrganization(5937).Button, obj9);
-  items1[1] = closure_4(selectedGameOrganization(12783).ModalFooter, obj8);
+  obj8.children = closure_4(selectedGameOrganization(5939).Button, obj9);
+  items1[1] = closure_4(selectedGameOrganization(12785).ModalFooter, obj8);
   obj6.children = items1;
-  return closure_5(selectedGameOrganization(8213).ModalScreen, obj6);
+  return closure_5(selectedGameOrganization(8215).ModalScreen, obj6);
 }

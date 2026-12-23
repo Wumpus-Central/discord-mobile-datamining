@@ -3,7 +3,7 @@ import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import CheckpointStore from "../CheckpointStore.tsx";
 
 require = fn;
-const CheckpointFetchStates = fn(13103).CheckpointFetchStates;
+const CheckpointFetchStates = fn(13105).CheckpointFetchStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useCheckpointHasUserStats.tsx");
 

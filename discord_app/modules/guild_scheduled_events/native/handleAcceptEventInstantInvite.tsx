@@ -35,13 +35,13 @@ export default function handleAcceptEventInstantInvite(code) {
               const result = code(dependencyMap[3]).transitionToEventDetailsFromInvite(guildScheduledEvent);
             },
           };
-          guildScheduledEvent(8160).acceptInvite(obj3);
-          const obj4 = guildScheduledEvent(8160);
+          guildScheduledEvent(8162).acceptInvite(obj3);
+          const obj4 = guildScheduledEvent(8162);
         }
-        tmpResult = tmp(12504);
+        tmpResult = tmp(12506);
       }
     }
   }
-  obj = code(6033);
+  obj = code(6035);
   tmp = code;
 }

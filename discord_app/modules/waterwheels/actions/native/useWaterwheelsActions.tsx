@@ -2121,7 +2121,7 @@ let closure_28 = async function _runGuarded(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes, Endpoints: closure_10, JoinGuildSources: closure_11, PlatformTypes } = Constants);
-let closure_12 = fn(6745).NotificationAuthorizationStatus;
+let closure_12 = fn(6747).NotificationAuthorizationStatus;
 let items = [, ,];
 ({
   USER_GUILD_JOIN_LARGE_GUILD_UNDERAGE_DISALLOWED: arr[0],
@@ -2131,7 +2131,7 @@ let items = [, ,];
 const set = new Set(items);
 const set1 = new Set(Object.values(PlatformTypes));
 const waterwheels = "waterwheels";
-const set2 = new Set(Object.values(fn(5768).GuildJoinRequestApplicationStatuses));
+const set2 = new Set(Object.values(fn(5770).GuildJoinRequestApplicationStatuses));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/actions/native/useWaterwheelsActions.tsx");
 
@@ -2175,7 +2175,7 @@ export function useWaterwheelsActions() {
       );
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
       return runGuarded(
-        () => type(8152).handleClick({ href: type.value.url }),
+        () => type(8154).handleClick({ href: type.value.url }),
         () => {
           const intl = type(1114).intl;
           return intl.string(closure_1_1(2773)["4a9Wgk"]);

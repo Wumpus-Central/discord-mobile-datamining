@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/community/GuildSettingsAnalyticsStore.tsx
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import _modDef21193 from "../../../../_runtime/metro/21193__.js";
+import _modDef21196 from "../../../../_runtime/metro/21196__.js";
 
 function handleFetchSuccess(arg0) {
   ({ guildId, stats } = arg0);
@@ -13,7 +13,7 @@ function handleFetchSuccess(arg0) {
   if (null != first) {
     const item = first.forEach((item) => {
       if (null != first[item]) {
-        const tmp8 = _modDef21193(item);
+        const tmp8 = _modDef21196(item);
         let tmp2 = null != dependencyMap;
         if (tmp2) {
           tmp2 = 0 !== dependencyMap[item];

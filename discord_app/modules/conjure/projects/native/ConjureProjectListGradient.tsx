@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/projects/native/ConjureProjectListGradient.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05950_LinearGradient.js";
-import inlineStyles from "../../../../../_runtime/08274_inlineStyles.js";
+import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import inlineStyles from "../../../../../_runtime/08276_inlineStyles.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const inlineStylesDefault = inlineStyles;
@@ -16,7 +16,7 @@ const start = { x: 0, y: 0.5 };
 const end = { x: 1, y: 0.5 };
 const conjureProjectListFalloff = "conjureProjectListFalloff";
 const result = 2 * nativeDefault.space.PX_192;
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles({
   gradient: { position: "absolute", top: 0, left: 0, right: 0, height: result },
 });

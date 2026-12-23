@@ -1,7 +1,7 @@
 // discord_app/modules/premium/gifting/utils/WishlistBannerUtils.tsx
 import _mod19 from "../../../../../_runtime/metro/00019__.js";
 import util from "../../../../intl/index.native.tsx";
-import _modDef5105 from "../../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
+import _modDef5107 from "../../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
 import CopyRefreshV3Split from "../../../copy_experiments/copy_refresh_v2/CopyRefreshV3Split.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -26,7 +26,7 @@ let intl2 = util.intl;
 obj4.title = intl2.string(util.t.pWG4ze);
 obj4.getSubtitle = function getSubtitle(username) {
   const intl = util.intl;
-  return intl.formatToPlainString(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dIDKgi, _modDef5105.uzcwjM), {
+  return intl.formatToPlainString(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dIDKgi, _modDef5107.uzcwjM), {
     username,
   });
 };

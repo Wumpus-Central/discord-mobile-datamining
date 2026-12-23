@@ -31,7 +31,7 @@ function getPlainText(surrogate) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   root: { gap: nativeDefault.space.PX_12 },
   heroRow: null,
@@ -83,6 +83,10 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
   if (disableInteraction === undefined) {
     disableInteraction = false;
   }
+  let flag = resolveFieldValue.showSkeletons;
+  if (flag === undefined) {
+    flag = false;
+  }
   const tmp = closure_6();
   let Text = resolveFieldValue;
   let obj = disableInteraction;
@@ -121,6 +125,11 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     items = [Text(obj[6]).ResolvedValueType.MEDIA];
     fieldValue = resolveFieldValue(thumbnail, items);
   }
+  let tmp7 = null != thumbnail;
+  if (tmp7) {
+    tmp7 = null != fieldValue || flag;
+    const tmp8 = null != fieldValue || flag;
+  }
   let title;
   if (fields != null) {
     title = fields.title;
@@ -129,13 +138,9 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     if (null == caption) {
       return { kind: "none" };
     } else {
-      items = [
-        resolvedValuesFromUserApplicationIdentityProfile.ResolvedValueType.STRING,
-        resolvedValuesFromUserApplicationIdentityProfile.ResolvedValueType.NUMBER,
-      ];
-      const iter = resolveFieldValue(caption, items);
+      const iter = resolvedValuesFromUserApplicationIdentityProfile.resolveConjureTextField(caption, resolveFieldValue);
       if (null == iter) {
-        return { kind: "skeleton" };
+        return flag ? { kind: "skeleton" } : { kind: "none" };
       } else {
         if (typeof iter.value === "number") {
           let formatResult = importDefault.format(iter.value);
@@ -199,6 +204,12 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
       const widgetName = resolveFieldValue.widgetName;
     }
   }
+  if (!tmp7) {
+    if ("none" === renderFieldTextResult.kind) {
+      let tmp14Result = null;
+    }
+    return tmp14Result;
+  }
   const obj4 = { style: tmp.root, children: null };
   const items1 = [header];
   if ("banner" === str) {
@@ -206,16 +217,16 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
   } else {
     heroBanner = [tmp.heroRow, "right" === str2 && tmp.heroRowReverse];
   }
-  const obj5 = { style: heroBanner, children: null };
-  if (null == thumbnail) {
-    const items2 = [tmp13];
+  let obj5 = { style: heroBanner, children: null };
+  if (!tmp7) {
+    const items2 = [tmp7];
     if ("none" === renderFieldTextResult.kind) {
       if ("none" === content.kind) {
         items2[1] = null;
         obj5.children = items2;
-        items1[1] = closure_5(View, obj5);
+        items1[1] = closure_5(tmp15, obj5);
         obj4.children = items1;
-        return closure_5(View, obj4);
+        tmp14Result = closure_5(tmp15, obj4);
       }
     }
     const obj6 = { style: tmp.heroText, children: null };
@@ -227,14 +238,14 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
         style: emojiOverflowStyle,
         children: renderFieldTextResult.content,
       };
-      let tmp20 = closure_4(Text(obj[10]).Heading, obj7);
+      let tmp22 = closure_4(Text(obj[10]).Heading, obj7);
     } else {
-      tmp20 = null;
+      tmp22 = null;
       if ("skeleton" === renderFieldTextResult.kind) {
-        tmp20 = closure_4(Text(obj[9]).TextSkeleton, { variant: "heading-lg/medium" });
+        tmp22 = closure_4(Text(obj[9]).TextSkeleton, { variant: "heading-lg/medium" });
       }
     }
-    const items3 = [tmp20];
+    const items3 = [tmp22];
     if ("text" === content.kind) {
       Text = Text(obj[10]).Text;
       obj = {
@@ -246,16 +257,16 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
       };
       content = content.content;
       obj.children = content;
-      let tmp23 = closure_4(Text, obj);
+      let tmp25 = closure_4(Text, obj);
     } else {
-      tmp23 = null;
+      tmp25 = null;
       if ("skeleton" === content.kind) {
-        tmp23 = closure_4(Text(obj[9]).TextSkeleton, { variant: "body-sm/normal" });
+        tmp25 = closure_4(Text(obj[9]).TextSkeleton, { variant: "body-sm/normal" });
       }
     }
-    items3[1] = tmp23;
+    items3[1] = tmp25;
     obj6.children = items3;
-    closure_5(View, obj6);
+    closure_5(tmp15, obj6);
   } else if (null != fieldValue) {
     const obj8 = { source: null, style: null, resizeMode: "cover", accessibilityLabel: null };
     const obj9 = { uri: null };
@@ -264,10 +275,10 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     obj8.source = obj9;
     obj8.style = thumbnailBanner;
     obj8.accessibilityLabel = widgetName;
-    let tmp15 = closure_4(require("FastImage"), obj8);
+    let tmp17 = closure_4(require("FastImage"), obj8);
   } else {
     const obj10 = { style: thumbnailBanner };
-    tmp15 = closure_4(Text(obj[9]).ImageSkeleton, obj10);
+    tmp17 = closure_4(Text(obj[9]).ImageSkeleton, obj10);
   }
   const obj3 = resolveFieldValue(disableInteraction[5]);
 }

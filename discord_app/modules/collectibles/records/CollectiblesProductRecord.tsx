@@ -5,7 +5,7 @@ import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord.t
 import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord.tsx";
 
 const require = fn;
-const CollectiblesItemRecord = fn(8524);
+const CollectiblesItemRecord = fn(8526);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } =
   CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
@@ -260,18 +260,18 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
                 summary: null,
                 styles: "Error",
                 type: "t",
-                premiumType: "code",
-                items: "code",
-                categorySkuId: "context",
-                categoryWillUnpublishAt: "includes",
-                isCategoryReward: "colors",
-                prices: "floor",
-                previewAssets: "skuId",
-                googleSkuIds: "enabled",
-                eligibleOffers: "hasIcons",
-                variants: "forEach",
-                bundledProducts: "skuId",
-                isFirstParty: "code",
+                premiumType: "clearTimeout",
+                items: -1707850671,
+                categorySkuId: -1717986919,
+                categoryWillUnpublishAt: -1707099751,
+                isCategoryReward: -1717986919,
+                prices: 859818393,
+                previewAssets: 858993459,
+                googleSkuIds: -851451085,
+                eligibleOffers: -858993460,
+                variants: 1363143884,
+                bundledProducts: -2108576940,
+                isFirstParty: -259174143,
               };
               let str;
               if (first != null) {

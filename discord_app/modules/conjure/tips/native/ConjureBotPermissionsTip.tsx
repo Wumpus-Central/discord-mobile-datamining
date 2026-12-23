@@ -147,7 +147,7 @@ function BotPermissionsHint(allowableBotPermissions) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19635).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(19637).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   context = context.context;
   const obj = {

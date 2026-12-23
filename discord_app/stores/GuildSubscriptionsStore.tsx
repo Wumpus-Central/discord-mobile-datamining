@@ -67,7 +67,7 @@ function handleConnectionOpenOrResumed(type) {
     const obj2 = {};
     closure_129_2 = obj2;
     const guildId = SelectedGuildStore.getGuildId();
-    const pseudoGuild = obj4(5268).getPseudoGuild(guildId);
+    const pseudoGuild = obj4(5270).getPseudoGuild(guildId);
     let extraGuildIds;
     if (pseudoGuild != null) {
       const subscriptions = pseudoGuild.subscriptions;
@@ -109,7 +109,7 @@ function handleConnectionOpenOrResumed(type) {
         }
       }
     });
-    const obj9 = obj4(5268);
+    const obj9 = obj4(5270);
     const tmp3 = set;
     if (!obj.isEmpty(obj2)) {
       const obj3 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions: obj2 };
@@ -204,7 +204,7 @@ function handleSpotifyUpdate() {
   }
   return false;
 }
-const EVERYONE_CHANNEL_ID = fn(7969).EVERYONE_CHANNEL_ID;
+const EVERYONE_CHANNEL_ID = fn(7971).EVERYONE_CHANNEL_ID;
 const Constants = fn(1071);
 ({ ChannelSections, ChannelTypes: closure_19 } = Constants);
 let closure_20 = new GuildSubscriptionsDefault((subscriptions) => {

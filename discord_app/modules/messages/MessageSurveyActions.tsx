@@ -21,6 +21,6 @@ export function fireMessageSendSurvey(hasClipUpload) {
     tmp3 = require;
     EMOJI_MESSAGE_SENT = SurveyActionTypes.SurveyActionTypes.EMOJI_MESSAGE_SENT;
   }
-  tmp3(5762).fireSurveyAction(EMOJI_MESSAGE_SENT);
-  const tmp3Result = tmp3(5762);
+  tmp3(5764).fireSurveyAction(EMOJI_MESSAGE_SENT);
+  const tmp3Result = tmp3(5764);
 }

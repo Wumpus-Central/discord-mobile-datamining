@@ -121,15 +121,15 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "2026-10-composer-character-limit-overflow",
+    shouldShowThread: "required",
   });
   return metroImportDefault(_modDef1662.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(13448).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(13450).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const React6 = createStyles.createStyles(() => {
   const obj = {
     container: {

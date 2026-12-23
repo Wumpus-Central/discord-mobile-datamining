@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjurePublishChanges.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
@@ -403,9 +403,9 @@ function conjurePublishChanges(removedAppChannels) {
                       deletable = tmp2.deletable;
                     }
                     if (true === deletable) {
-                      let kHmH4q = _modDef4497.KinYZh;
+                      let kHmH4q = _modDef4499.KinYZh;
                     } else {
-                      kHmH4q = _modDef4497.kHmH4q;
+                      kHmH4q = _modDef4499.kHmH4q;
                     }
                     let name;
                     if (tmp2 != null) {
@@ -899,18 +899,18 @@ function conjurePublishChangesPlacement(project, status, stateFromStores) {
 }
 const Permissions = fn(1071).Permissions;
 let items = [
-  fn(5551).ConjureSupportedSurface.APP_CHANNEL,
-  fn(5551).ConjureSupportedSurface.VOICE_CHANNEL,
-  fn(5551).ConjureSupportedSurface.ACTIVITY,
+  fn(5553).ConjureSupportedSurface.APP_CHANNEL,
+  fn(5553).ConjureSupportedSurface.VOICE_CHANNEL,
+  fn(5553).ConjureSupportedSurface.ACTIVITY,
 ];
 const set = new Set(items);
 let items1 = [
-  fn(5551).ConjureSupportedSurface.BOT,
-  fn(5551).ConjureSupportedSurface.AUTOMOD,
-  fn(5551).ConjureSupportedSurface.OVERLAY,
+  fn(5553).ConjureSupportedSurface.BOT,
+  fn(5553).ConjureSupportedSurface.AUTOMOD,
+  fn(5553).ConjureSupportedSurface.OVERLAY,
 ];
 const set1 = new Set(items1);
-let items2 = [fn(5551).ConjureSupportedSurface.ACTIVITY, fn(5551).ConjureSupportedSurface.VOICE_CHANNEL];
+let items2 = [fn(5553).ConjureSupportedSurface.ACTIVITY, fn(5553).ConjureSupportedSurface.VOICE_CHANNEL];
 const set2 = new Set(items2);
 const map = new Map();
 let closure_27 = [];
@@ -1001,8 +1001,8 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "AnalyticEvents",
-          removedBotPermissions: "user",
+          previewCoverImage: "clearTimeout",
+          removedBotPermissions: true,
         };
       }
       return obj;

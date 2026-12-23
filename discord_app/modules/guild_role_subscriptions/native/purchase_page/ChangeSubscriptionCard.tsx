@@ -18,7 +18,7 @@ const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { paddingVertical: 16, paddingHorizontal: 24, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
 };
@@ -44,7 +44,7 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const intl = activeSubscription(1114).intl;
   obj6.children = intl.format(activeSubscription(1114).t.l3uCCX, { activeListingName: first });
   const items1 = [
-    closure_7(activeSubscription(5923).Text, obj6),
+    closure_7(activeSubscription(5925).Text, obj6),
     closure_7(activeSubscription(1189).Spacer, { size: 16 }),
     ,
   ];
@@ -63,7 +63,7 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const intl3 = activeSubscription(1114).intl;
   items2[2] = intl3.format(activeSubscription(1114).t.KIiWca, { emphasisHook });
   obj7.children = items2;
-  items1[2] = closure_8(activeSubscription(5923).Text, obj7);
+  items1[2] = closure_8(activeSubscription(5925).Text, obj7);
   let tmp7Result = null;
   if (activeSubscription.status !== SubscriptionStatusTypes.CANCELED) {
     const obj10 = { children: null };
@@ -72,13 +72,13 @@ export default function ChangeSubscriptionCard(activeSubscription) {
     const intl4 = tmp6(1114).intl;
     obj11.text = intl4.string(tmp6(1114).t.UwHVxr);
     obj11.onPress = function handleCancelSubscription() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19449, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19451, dependencyMap.paths), {
         subscriptionId: activeSubscription.id,
       });
       const obj2 = { subscriptionId: activeSubscription.id };
       ActionSheetActionCreatorsDefault.hideActionSheet();
     };
-    items3[1] = closure_7(tmp6(19441).ArrowButton, obj11);
+    items3[1] = closure_7(tmp6(19443).ArrowButton, obj11);
     obj10.children = items3;
     tmp7Result = closure_8(closure_9, obj10);
   }
@@ -91,5 +91,5 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const obj9 = { emphasisHook };
   items1[3] = tmp7Result;
   obj4.children = items1;
-  return closure_7(activeSubscription(7816).BottomSheet, { startExpanded: true, children: closure_8(View, obj4) });
+  return closure_7(activeSubscription(7818).BottomSheet, { startExpanded: true, children: closure_8(View, obj4) });
 }

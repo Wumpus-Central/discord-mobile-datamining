@@ -61,9 +61,9 @@ export function createConjureDeepLinkRule(arg0) {
     parse(arg0) {
       if (null != arg0[1]) {
         if (null != arg0[2]) {
-          const obj2 = { label: arg0[1], target: closure_0(11172).parseConjureDeepLink(arg0[2]) };
+          const obj2 = { label: arg0[1], target: closure_0(11174).parseConjureDeepLink(arg0[2]) };
           let obj = obj2;
-          const obj3 = closure_0(11172);
+          const obj3 = closure_0(11174);
         }
         return obj;
       }
@@ -74,12 +74,12 @@ export function createConjureDeepLinkRule(arg0) {
       if (str == null) {
         str = "";
       }
-      let str3 = str.slice(closure_0(11172).CONJURE_DEEP_LINK_SCHEME.length).split(/[/?#]/, 1)[0];
+      let str3 = str.slice(closure_0(11174).CONJURE_DEEP_LINK_SCHEME.length).split(/[/?#]/, 1)[0];
       if (str3 == null) {
         str3 = "";
       }
       obj = { label: null, target: null };
-      const str2 = str.slice(closure_0(11172).CONJURE_DEEP_LINK_SCHEME.length);
+      const str2 = str.slice(closure_0(11174).CONJURE_DEEP_LINK_SCHEME.length);
       obj.label = str3.replace(/[_-]+/g, " ").trim();
       const str4 = str3.replace(/[_-]+/g, " ");
     },

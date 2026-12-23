@@ -22,7 +22,7 @@ export default function LikelyAtoMoreTipsModalActionItems(senderId) {
   const intl2 = senderId(1114).intl;
   obj3.subLabel = intl2.string(senderId(1114).t.w2ve0t);
   obj3.onPress = senderId.handleMutePressed;
-  obj3.icon = jsx(senderId(11347).BellSlashIcon, {});
-  obj2.children = jsx(senderId(7020).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
-  return jsx(senderId(7111).TableRowGroup, { hasIcons: true, children: null });
+  obj3.icon = jsx(senderId(11349).BellSlashIcon, {});
+  obj2.children = jsx(senderId(7022).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
+  return jsx(senderId(7113).TableRowGroup, { hasIcons: true, children: null });
 }

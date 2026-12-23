@@ -31,7 +31,7 @@ export function getChannelIconComponentOrDefault(channel, guild) {
     TextIcon = utils_ChannelUtils.getChannelIconComponent(channel);
   }
   if (TextIcon == null) {
-    TextIcon = tmp(6968).TextIcon;
+    TextIcon = tmp(6970).TextIcon;
   }
   return TextIcon;
 }

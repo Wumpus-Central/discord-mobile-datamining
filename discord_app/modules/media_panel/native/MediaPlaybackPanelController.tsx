@@ -7,9 +7,9 @@ import EmbeddedActivitiesStore from "../../activities/EmbeddedActivitiesStore.ts
 import VoicePanelStore from "../../voice_panel/VoicePanelStore.tsx";
 
 const require = fn;
-const MediaPlaybackPanelModes = fn(16953).MediaPlaybackPanelModes;
-const ActivityPanelModes = fn(5580).ActivityPanelModes;
-const MorphablePanelModes = fn(12112).MorphablePanelModes;
+const MediaPlaybackPanelModes = fn(16955).MediaPlaybackPanelModes;
+const ActivityPanelModes = fn(5582).ActivityPanelModes;
+const MorphablePanelModes = fn(12114).MorphablePanelModes;
 const jsx = fn(21).jsx;
 let closure_12 = {
   code: "(function MediaPlaybackPanelControllerTsx1(){let[mode,workletMediaPlaybackPanelModesPip,workletMorphablePanelModesPip,workletMorphablePanelModesUndefined]=this.__closure;switch(mode.get()){case workletMediaPlaybackPanelModesPip:{return workletMorphablePanelModesPip;}default:{return workletMorphablePanelModesUndefined;}}})",

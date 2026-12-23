@@ -90,8 +90,8 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
     return {
       colorString: null,
       colorStrings: null,
-      colorRoleId: "backgroundColor",
-      hoistRoleId: "TableRow",
+      colorRoleId: "apply",
+      hoistRoleId: "context",
       iconRoleId: "__workletHash",
       highestRoleId: "isArray",
     };

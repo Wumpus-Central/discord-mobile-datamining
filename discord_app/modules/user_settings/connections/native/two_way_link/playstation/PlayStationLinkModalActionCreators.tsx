@@ -19,7 +19,7 @@ export default {
       flag = false;
     }
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(8124, dependencyMap.paths),
+      asyncRequireImpl(8126, dependencyMap.paths),
       { locationStack, platformType, startAtSignIn: flag },
       c3,
     );

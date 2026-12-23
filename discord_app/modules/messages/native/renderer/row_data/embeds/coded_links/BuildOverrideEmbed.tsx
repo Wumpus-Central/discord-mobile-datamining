@@ -8,9 +8,9 @@ import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
 import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import BuildOverrideStore2 from "../../../../../../build_overrides/BuildOverrideStore.tsx";
 import build_overrides_BuildOverrideUtils from "../../../../../../build_overrides/native/BuildOverrideUtils.tsx";
-import _modDef12874 from "../../../../../../../../_runtime/metro/12874__.js";
-import _modDef12875 from "../../../../../../../../_runtime/metro/12875__.js";
-import _modDef15338 from "../../../../../../../../_runtime/metro/15338__.js";
+import _modDef12876 from "../../../../../../../../_runtime/metro/12876__.js";
+import _modDef12877 from "../../../../../../../../_runtime/metro/12877__.js";
+import _modDef15340 from "../../../../../../../../_runtime/metro/15340__.js";
 import validateBuildOverrideDefault from "../../../../../../build_overrides/validateBuildOverride.tsx";
 import size from "../../../../../../../../_runtime/metro/00002__.js";
 
@@ -94,7 +94,7 @@ export function createBuildOverrideEmbed(code, theme) {
               obj3.titleColor = colors.titleColor;
               obj3.subtitle = id;
               obj3.subtitleColor = colors.subtitleColor;
-              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef15338).uri;
+              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef15340).uri;
               let str2 = "primary";
               if (tmp10) {
                 str2 = "destructive";
@@ -139,9 +139,9 @@ export function createBuildOverrideEmbed(code, theme) {
     }
     obj5.subtitleColor = subtitleColor;
     if (tmp20Result.isThemeDark(theme)) {
-      let tmpResult2 = _modDef12874;
+      let tmpResult2 = _modDef12876;
     } else {
-      tmpResult2 = _modDef12875;
+      tmpResult2 = _modDef12877;
     }
     obj5.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
     obj5.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

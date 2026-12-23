@@ -165,7 +165,7 @@ function MainCallScreen(channel) {
   channel = channel.channel;
   let isConnectedToVoiceChannel;
   const tmp = closure_14();
-  isConnectedToVoiceChannel = isConnectedToVoiceChannel(10120).useIsConnectedToVoiceChannel(channel);
+  isConnectedToVoiceChannel = isConnectedToVoiceChannel(10122).useIsConnectedToVoiceChannel(channel);
   const id = noop.useId();
   items = [isConnectedToVoiceChannel, id];
   const effect = noop.useEffect(() => {
@@ -176,14 +176,14 @@ function MainCallScreen(channel) {
       const safeAreaDisableLock = state.requestSafeAreaDisableLock({ key, lockEnabled: false });
     };
   }, items);
-  let obj = isConnectedToVoiceChannel(10120);
-  const isChannelContentGated = isConnectedToVoiceChannel(6066).useIsChannelContentGated(channel);
+  let obj = isConnectedToVoiceChannel(10122);
+  const isChannelContentGated = isConnectedToVoiceChannel(6068).useIsChannelContentGated(channel);
   const effect1 = noop.useEffect(() => {
     function dismissOAuthModal() {
       if (c0) {
-        id(5971).popWithKey(closure_2_11);
+        id(5973).popWithKey(closure_2_11);
         c0 = false;
-        const obj = id(5971);
+        const obj = id(5973);
       }
     }
     function showOAuth2Modal() {
@@ -260,19 +260,19 @@ function MainCallScreen(channel) {
       const ComponentDispatch = isConnectedToVoiceChannel(1109).ComponentDispatch;
       ComponentDispatch.unsubscribe(ComponentActions.SHOW_OAUTH2_MODAL, showOAuth2Modal);
       if (c0) {
-        id(5971).popWithKey(closure_2_11);
+        id(5973).popWithKey(closure_2_11);
         c0 = false;
-        const obj = id(5971);
+        const obj = id(5973);
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14840);
+  isConnectedToVoiceChannel(14842);
   if (isChannelContentGated) {
-    let obj3 = { onReturnToSafety: id(5971).pop, guildId: null, channelId: null };
+    let obj3 = { onReturnToSafety: id(5973).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
-    let tmp14Result2 = closure_12(id(12106), obj3);
+    let tmp14Result2 = closure_12(id(12108), obj3);
     let tmp11 = closure_12;
-    const tmp20 = id(12106);
+    const tmp20 = id(12108);
   } else {
     if (!tmp10) {
       if (!channel.isVocalThread()) {
@@ -285,31 +285,31 @@ function MainCallScreen(channel) {
     let tmp14Result = null;
     if (channel.isGuildStageVoice()) {
       let obj7 = { channel };
-      tmp14Result = closure_12(id(14779), obj7);
+      tmp14Result = closure_12(id(14781), obj7);
     }
     obj5.children = tmp14Result;
     tmp14Result2 = closure_12(closure_6, obj5);
     tmp11 = closure_12;
   }
-  let obj2 = isConnectedToVoiceChannel(6066);
-  const tmp21 = id(5537)();
-  const tmp22 = id(14791);
+  let obj2 = isConnectedToVoiceChannel(6068);
+  const tmp21 = id(5539)();
+  const tmp22 = id(14793);
   const tmp2Result = isConnectedToVoiceChannel(1383);
   const tmp23 = isConnectedToVoiceChannel(1383).isAndroid() || !isConnectedToVoiceChannel;
   return tmp11(tmp22, {
     forceHide: isConnectedToVoiceChannel(1383).isAndroid() || !isConnectedToVoiceChannel,
     showWhenParticipantOnScreen: !isConnectedToVoiceChannel,
-    children: tmp11(isConnectedToVoiceChannel(5429).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }),
+    children: tmp11(isConnectedToVoiceChannel(5431).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }),
   });
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const ChannelCallScreens = fn(10117).ChannelCallScreens;
+const ChannelCallScreens = fn(10119).ChannelCallScreens;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_11 = fn(12836).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_11 = fn(12838).OAUTH2_AUTHORIZE_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   flex: { flex: 1, alignSelf: "stretch" },
   textInVoiceContainer: null,
@@ -365,6 +365,6 @@ export default function ChannelCallNavigator(channel) {
     },
     initialRouteName: ChannelCallScreens.MAIN_CALL_SCREEN,
   };
-  obj.children = closure_12(channel(7532).Navigator, obj2);
+  obj.children = closure_12(channel(7534).Navigator, obj2);
   return closure_12(GuildThemeGuildIdOverrideContextDefault.Provider, obj);
 }

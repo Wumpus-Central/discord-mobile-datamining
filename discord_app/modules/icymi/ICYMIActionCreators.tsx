@@ -1106,11 +1106,11 @@ export default {
                 }
                 closure_19 = {};
                 { picks: null }.picks = tmp3.getPicks();
-                const discoverRequestGuard = _null(9182).discoverRequestGuard;
-                discoverRequestGuard.observeGate(_null(9183).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
-                const discoverRequestGuard2 = _null(9182).discoverRequestGuard;
+                const discoverRequestGuard = _null(9184).discoverRequestGuard;
+                discoverRequestGuard.observeGate(_null(9185).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+                const discoverRequestGuard2 = _null(9184).discoverRequestGuard;
                 discoverRequestGuard2.commitPicker();
-                const discoverRequestGuard3 = _null(9182).discoverRequestGuard;
+                const discoverRequestGuard3 = _null(9184).discoverRequestGuard;
                 authSessionIdHash = tmp48.getAuthSessionIdHash();
                 let _null2 = authSessionIdHash;
                 if (authSessionIdHash == null) {
@@ -1119,7 +1119,7 @@ export default {
                 const clearDiscoverSnapshot = tmp66.clearDiscoverSnapshot;
                 dependencyMap = clearDiscoverSnapshot;
                 const obj7 = { picks: null };
-                const obj8 = _null(9183);
+                const obj8 = _null(9185);
                 if (clearDiscoverSnapshot == null) {
                   dependencyMap = false;
                 }
@@ -1161,9 +1161,9 @@ export default {
                   const obj13 = { value: HTTP.get(request), done: false };
                   return obj13;
                 }
-                tmp38Result = tmp38(9183);
+                tmp38Result = tmp38(9185);
               }
-              obj9 = _null(9194);
+              obj9 = _null(9196);
             }
           } else {
             if (1 === tmp8) {

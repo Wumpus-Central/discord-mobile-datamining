@@ -216,12 +216,7 @@ export default function getJankScreenName() {
         obj7.chatScreens = mapped.join(",");
         ({ focused, rendered } = obj7);
         if (0 === focused.length) {
-          let obj9 = {
-            screen,
-            expectedScreenIds: "",
-            focusedRoute: "t",
-            chatScreens: "auto.function.react.error_boundary",
-          };
+          let obj9 = { screen, expectedScreenIds: "", focusedRoute: "t", chatScreens: "th" };
           let obj10 = obj9;
         } else {
           obj10 = {

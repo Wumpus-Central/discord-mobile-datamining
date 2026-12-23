@@ -2,7 +2,7 @@
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import conjureChatTurns from "conjureChatTurns.tsx";
 import conjureStepTimeline from "conjureStepTimeline.tsx";
 import conjureChatHistory from "conjureChatHistory.tsx";
@@ -324,7 +324,7 @@ function applyAgentReactions(items) {
       for (const item10022 of steps) {
         if ("reaction" === item10022.kind) {
           if (null != item10022.message_id) {
-            let obj2 = map(7979);
+            let obj2 = map(7981);
             let result = obj2.agentReactionFromStep(item10022);
             if (null != result) {
               let result1 = map.set(item10022.message_id, tmp10);
@@ -1169,7 +1169,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         return false;
       } else {
         const obj2 = { ts: timestamp, id, attachments };
-        const newMessageResult = id(7978).newMessage("assistant", content, obj2);
+        const newMessageResult = id(7980).newMessage("assistant", content, obj2);
         newMessageResult.kind = "side_reply";
         newMessageResult.in_reply_to = inReplyTo;
         const findIndexResult = value.findIndex((id) => id.id === inReplyTo);
@@ -1186,12 +1186,12 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
               everyResult = steps.every((kind) => "preview_ready" === kind.kind);
             }
             if (everyResult) {
-              everyResult = !id(7976).isOutsideTurn(tmp8);
-              const tmp22Result = id(7976);
+              everyResult = !id(7978).isOutsideTurn(tmp8);
+              const tmp22Result = id(7978);
             }
             if (everyResult) {
-              everyResult = !id(7976).turnSettled(tmp8);
-              const tmp22Result3 = id(7976);
+              everyResult = !id(7978).turnSettled(tmp8);
+              const tmp22Result3 = id(7978);
             }
             tmp7 = everyResult;
           }
@@ -1219,7 +1219,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
                 if (!tmp22Result4.turnSettled(items[findLastIndexResult])) {
                   items.splice(findIndexResult + 1, 0, _slicedToArray(items.splice(findLastIndexResult, 1), 1)[0]);
                 }
-                tmp22Result4 = id(7976);
+                tmp22Result4 = id(7978);
               }
             }
           }
@@ -1232,7 +1232,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
           items1[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
           const result1 = map.set(projectId, items1);
         }
-        const obj6 = id(7978);
+        const obj6 = id(7980);
       }
     }
   },
@@ -1246,7 +1246,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id };
-      const newMessageResult = id(7978).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7980).newMessage("assistant", content, obj3);
       newMessageResult.kind = "publish_notice";
       newMessageResult.publishNotice = publishNotice;
       newMessageResult.finished = true;
@@ -1264,7 +1264,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         if (!tmpResult.turnSettled(value[findLastIndexResult])) {
           turn_id = value[findLastIndexResult];
         }
-        tmpResult = id(7976);
+        tmpResult = id(7978);
       }
       if (null != turn_id) {
         if (0 !== turn_id.steps.length) {
@@ -1294,9 +1294,9 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             obj6 = {};
           }
           arraySpreadResult4 = arraySpreadResult4 + 1;
-          items[arraySpreadResult4] = id(7978).newMessage("assistant", "", obj6);
+          items[arraySpreadResult4] = id(7980).newMessage("assistant", "", obj6);
           items = map.set(projectId, items);
-          const tmpResult2 = id(7978);
+          const tmpResult2 = id(7980);
         } else {
           const items1 = [,];
           const arraySpreadResult6 = HermesBuiltin.arraySpread(
@@ -1313,7 +1313,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items2[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result1 = map.set(projectId, items2);
       }
-      const obj2 = id(7978);
+      const obj2 = id(7980);
     }
   },
   CONJURE_CHAT_PROJECT_EVENT: function handleChatProjectEvent(arg0) {
@@ -1346,8 +1346,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (!tmp2) {
       let tmp5 = null != value;
       if (tmp5) {
-        tmp5 = -1 !== step(7976).resolveTurnIndex(value, undefined);
-        let obj2 = step(7976);
+        tmp5 = -1 !== step(7978).resolveTurnIndex(value, undefined);
+        let obj2 = step(7978);
       }
       tmp2 = tmp5;
     }
@@ -1828,17 +1828,17 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         turnSettled = dependencyMap;
         let findTurnSegmentResult = conjureChatTurns.findTurnSegment(turnSettledResult, turnId);
         if (-1 === findTurnSegmentResult) {
-          const findOpenTurnResult = tmp6(7976).findOpenTurn(turnSettledResult);
+          const findOpenTurnResult = tmp6(7978).findOpenTurn(turnSettledResult);
           let tmp10 = tmp2 != findOpenTurnResult && tmp2 == findOpenTurnResult.turn_id;
           if (tmp10) {
             const id = findOpenTurnResult.id;
-            tmp10 = !id.startsWith(tmp6(7978).TURN_ENTRY_PREFIX);
+            tmp10 = !id.startsWith(tmp6(7980).TURN_ENTRY_PREFIX);
           }
           flag = tmp10;
-          const tmp6Result = tmp6(7976);
+          const tmp6Result = tmp6(7978);
         }
       }
-      tmp6 = tmp6(7976);
+      tmp6 = tmp6(7978);
       turnSettled = tmp6.turnSettled;
       findTurnSegmentResult = turnSettled(turnSettledResult[findTurnSegmentResult]);
       flag = !findTurnSegmentResult;
@@ -1917,7 +1917,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
                     items = [];
                     const obj2 = { type: "step", kind: "terminal_error", message: null };
                     const intl = util.intl;
-                    obj2.message = intl.string(_modDef4497.lmiuFX);
+                    obj2.message = intl.string(_modDef4499.lmiuFX);
                     items[HermesBuiltin.arraySpread(disposition.steps, 0)] = obj2;
                     obj.steps = items;
                     tmp7 = obj;

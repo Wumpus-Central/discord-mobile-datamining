@@ -5,14 +5,14 @@ import NativeFileModuleDefault from "../../../../../discord_common/js/packages/r
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
-import _modDef15715 from "../../../../../_runtime/metro/15715__.js";
-import _modDef15716 from "../../../../../_runtime/metro/15716__.js";
 import _modDef15717 from "../../../../../_runtime/metro/15717__.js";
 import _modDef15718 from "../../../../../_runtime/metro/15718__.js";
 import _modDef15719 from "../../../../../_runtime/metro/15719__.js";
 import _modDef15720 from "../../../../../_runtime/metro/15720__.js";
 import _modDef15721 from "../../../../../_runtime/metro/15721__.js";
 import _modDef15722 from "../../../../../_runtime/metro/15722__.js";
+import _modDef15723 from "../../../../../_runtime/metro/15723__.js";
+import _modDef15724 from "../../../../../_runtime/metro/15724__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -48,19 +48,19 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef15715,
-  _modDef15716,
   _modDef15717,
   _modDef15718,
   _modDef15719,
   _modDef15720,
   _modDef15721,
   _modDef15722,
+  _modDef15723,
+  _modDef15724,
 ];
 const dependencyMap = {};
 let items1 = [
   {
-    avatar: _modDef15715,
+    avatar: _modDef15717,
     label() {
       const intl = util.intl;
       return intl.string(util.t["u/VENK"]);
@@ -74,104 +74,104 @@ let items1 = [
   ,
 ];
 let obj = {
-  avatar: _modDef15715,
+  avatar: _modDef15717,
   label() {
     const intl = util.intl;
     return intl.string(util.t["u/VENK"]);
   },
 };
 items1[1] = {
-  avatar: _modDef15716,
+  avatar: _modDef15718,
   label() {
     const intl = util.intl;
     return intl.string(util.t["pBx+d8"]);
   },
 };
 let obj2 = {
-  avatar: _modDef15716,
+  avatar: _modDef15718,
   label() {
     const intl = util.intl;
     return intl.string(util.t["pBx+d8"]);
   },
 };
 items1[2] = {
-  avatar: _modDef15717,
+  avatar: _modDef15719,
   label() {
     const intl = util.intl;
     return intl.string(util.t.vbERmz);
   },
 };
 let obj3 = {
-  avatar: _modDef15717,
+  avatar: _modDef15719,
   label() {
     const intl = util.intl;
     return intl.string(util.t.vbERmz);
   },
 };
 items1[3] = {
-  avatar: _modDef15718,
+  avatar: _modDef15720,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Ecxz3Z);
   },
 };
 let obj4 = {
-  avatar: _modDef15718,
+  avatar: _modDef15720,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Ecxz3Z);
   },
 };
 items1[4] = {
-  avatar: _modDef15719,
+  avatar: _modDef15721,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Jb8PYM);
   },
 };
 const obj5 = {
-  avatar: _modDef15719,
+  avatar: _modDef15721,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Jb8PYM);
   },
 };
 items1[5] = {
-  avatar: _modDef15720,
+  avatar: _modDef15722,
   label() {
     const intl = util.intl;
     return intl.string(util.t["3h0yoI"]);
   },
 };
 const obj6 = {
-  avatar: _modDef15720,
+  avatar: _modDef15722,
   label() {
     const intl = util.intl;
     return intl.string(util.t["3h0yoI"]);
   },
 };
 items1[6] = {
-  avatar: _modDef15721,
+  avatar: _modDef15723,
   label() {
     const intl = util.intl;
     return intl.string(util.t.frIpZ5);
   },
 };
 const obj7 = {
-  avatar: _modDef15721,
+  avatar: _modDef15723,
   label() {
     const intl = util.intl;
     return intl.string(util.t.frIpZ5);
   },
 };
 items1[7] = {
-  avatar: _modDef15722,
+  avatar: _modDef15724,
   label() {
     const intl = util.intl;
     return intl.string(util.t.zpfUeg);
   },
 };
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 const obj10 = {
   container: { display: "flex", alignItems: "center", flex: 1 },
   buttonsContainer: { display: "flex", flexDirection: "row", marginTop: 20, justifyContent: "space-between" },
@@ -194,7 +194,7 @@ obj10.defaultAvatarContainer = {
   justifyContent: "center",
 };
 const obj8 = {
-  avatar: _modDef15722,
+  avatar: _modDef15724,
   label() {
     const intl = util.intl;
     return intl.string(util.t.zpfUeg);

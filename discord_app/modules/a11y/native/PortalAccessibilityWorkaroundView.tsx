@@ -6,7 +6,7 @@ let _default = fn(17).View;
 const jsx = fn(21).jsx;
 const PlatformUtils = fn(1383);
 if (PlatformUtils.isIOS()) {
-  _default = fn(14080).default;
+  _default = fn(14082).default;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/a11y/native/PortalAccessibilityWorkaroundView.tsx");

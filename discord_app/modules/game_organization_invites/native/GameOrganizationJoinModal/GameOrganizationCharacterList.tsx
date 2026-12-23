@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = {
   card: {
     padding: 0,
@@ -206,7 +206,7 @@ export default function GameOrganizationCharacterList(characters) {
   const intl = characters(1114).intl;
   obj2.title = intl.formatToPlainString(_modDef2769["Xm+emB"], { displayNoun });
   const items1 = [
-    closure_5(characters(7111).TableRowGroupTitle, obj2),
+    closure_5(characters(7113).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,
@@ -224,9 +224,9 @@ export default function GameOrganizationCharacterList(characters) {
     const intl2 = tmp4(1114).intl;
     const obj5 = { displayNoun };
     obj4.children = intl2.formatToPlainString(_modDef2769.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5923).Text, obj4);
+    someResult = closure_5(tmp4(5925).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5922).Stack, obj);
+  return closure_6(characters(5924).Stack, obj);
 }

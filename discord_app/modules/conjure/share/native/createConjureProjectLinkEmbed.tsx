@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/share/native/createConjureProjectLinkEmbed.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4497 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureGuildExperiment from "../../experiments/ConjureGuildExperiment.tsx";
 import conjureDefaultAppIcon2 from "../../projects/conjureDefaultAppIcon.tsx";
 import conjureProjectLinkCard2 from "conjureProjectLinkCard.tsx";
@@ -14,8 +14,8 @@ require = fn;
 let closure_3 = ["creatorColor"];
 const processColor = fn(17).processColor;
 const ThemeTypes = fn(1071).ThemeTypes;
-const CodedLinkExtendedType = fn(13424).CodedLinkExtendedType;
-let createStyles = fn(5396);
+const CodedLinkExtendedType = fn(13426).CodedLinkExtendedType;
+let createStyles = fn(5398);
 let closure_8 = createStyles.createNativeStyleProperties({
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   borderColor: nativeDefault.colors.BORDER_SUBTLE,
@@ -28,7 +28,7 @@ let closure_8 = createStyles.createNativeStyleProperties({
   tagCoverBackgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   tagTextColor: nativeDefault.colors.TEXT_DEFAULT,
 });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let obj2 = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   borderColor: nativeDefault.colors.BORDER_SUBTLE,
@@ -72,9 +72,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       if (tmp9) {
         const intl6 = util.intl;
         if ("expired" === conjureProjectLinkCard.type) {
-          let mQma36 = _modDef4497.wahvH2;
+          let mQma36 = _modDef4499.wahvH2;
         } else {
-          mQma36 = _modDef4497.mQma36;
+          mQma36 = _modDef4499.mQma36;
         }
         const stringResult = intl6.string(mQma36);
         const obj3 = {};
@@ -132,7 +132,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         if (true === isPersonal) {
           const obj5 = { type: "personal", label: null };
           const intl = util.intl;
-          obj5.label = intl.string(_modDef4497.KxFFKT);
+          obj5.label = intl.string(_modDef4499.KxFFKT);
           items.push(obj5);
         }
         const obj6 = {};
@@ -160,7 +160,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult1 = null;
         if (null != creator) {
           const intl2 = util.intl;
-          stringResult1 = intl2.string(_modDef4497.RfW4Z7);
+          stringResult1 = intl2.string(_modDef4499.RfW4Z7);
         }
         obj6.creatorLabel = stringResult1;
         let creator1;
@@ -179,7 +179,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
           }
           obj8.linkColor = titleColor;
           obj7.nameOnClick = obj8;
-          formatToPartsResult = intl3.formatToParts(_modDef4497.dMdop9, obj7);
+          formatToPartsResult = intl3.formatToParts(_modDef4499.dMdop9, obj7);
         }
         obj6.creatorContent = formatToPartsResult;
         let creator2;
@@ -217,7 +217,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult2 = null;
         if (null == tmp25) {
           const intl4 = util.intl;
-          stringResult2 = intl4.string(_modDef4497["2DSRxV"]);
+          stringResult2 = intl4.string(_modDef4499["2DSRxV"]);
         }
         obj6.noticeText = stringResult2;
         obj6.iconUrl = iconURL;
@@ -258,7 +258,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult3 = null;
         if (true === canRemix) {
           const intl5 = util.intl;
-          stringResult3 = intl5.string(_modDef4497.XWgAfc);
+          stringResult3 = intl5.string(_modDef4499.XWgAfc);
         }
         obj6.installLabel = stringResult3;
         obj6.accessibilityLabel = application.name;

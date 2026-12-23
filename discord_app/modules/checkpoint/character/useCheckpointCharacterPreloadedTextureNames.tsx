@@ -4,8 +4,8 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const set = new Set();
 const obj = {};
-const items = [fn(13327).WIREFRAME_TEXTURE];
-obj[fn(6706).CheckpointCharacterStage.FINALIZE] = new Set(items);
+const items = [fn(13329).WIREFRAME_TEXTURE];
+obj[fn(6708).CheckpointCharacterStage.FINALIZE] = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/checkpoint/character/useCheckpointCharacterPreloadedTextureNames.tsx",

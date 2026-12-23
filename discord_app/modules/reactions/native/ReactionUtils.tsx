@@ -7,8 +7,8 @@ import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSh
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../haptics/HapticFeedbackTypes.tsx";
 import ReactionActionCreators from "../ReactionActionCreators.tsx";
-import _modDef12000 from "../../../../_runtime/metro/12000__.js";
-import _modDef12001 from "../../../../_runtime/metro/12001__.js";
+import _modDef12002 from "../../../../_runtime/metro/12002__.js";
+import _modDef12003 from "../../../../_runtime/metro/12003__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import MessageStore from "../../../stores/MessageStore.tsx";
 import SelectedGuildStore from "../../../stores/SelectedGuildStore.tsx";
@@ -22,11 +22,11 @@ const Constants = fn(1071);
 const EmojiIntention = fn(1395).EmojiIntention;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(8628).ReactionTypes.NORMAL] = _modDef12000;
-obj[fn(8628).ReactionTypes.BURST] = _modDef12001;
+obj[fn(8630).ReactionTypes.NORMAL] = _modDef12002;
+obj[fn(8630).ReactionTypes.BURST] = _modDef12003;
 let obj2 = {};
-obj2[fn(8628).ReactionTypes.NORMAL] = fn(9719).ReactionIcon;
-obj2[fn(8628).ReactionTypes.BURST] = fn(10336).SuperReactionIcon;
+obj2[fn(8630).ReactionTypes.NORMAL] = fn(9721).ReactionIcon;
+obj2[fn(8630).ReactionTypes.BURST] = fn(10338).SuperReactionIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/native/ReactionUtils.tsx");
 
@@ -37,7 +37,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
       openLazyResult = ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(11962, dependencyMap.paths),
+        asyncRequireImpl(11964, dependencyMap.paths),
         "SuperReactionUpsellActionSheet",
         obj3,
       );
@@ -159,14 +159,14 @@ export function handleViewReactions(isPoll) {
     const obj4 = { messageId, channelId, emoji: isPoll.emoji };
     const obj6 = ActionSheetActionCreatorsDefault;
     const merged2 = Object.assign(merged);
-    obj6.openLazy(asyncRequireImpl(11982, dependencyMap.paths), "MessageReactions", obj4);
-    const tmp19 = asyncRequireImpl(11982, dependencyMap.paths);
+    obj6.openLazy(asyncRequireImpl(11984, dependencyMap.paths), "MessageReactions", obj4);
+    const tmp19 = asyncRequireImpl(11984, dependencyMap.paths);
   }
   FORUM_CHANNEL_POST = constants2.FORUM_CHANNEL_POST;
   tmp4 = isPrivateResult ? React5.DM_CHANNEL : React5.GUILD_CHANNEL;
 }
 export function handleViewPreviewReactions(id2, id, emoji) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11999, dependencyMap.paths), "MessagePreviewReactions", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12001, dependencyMap.paths), "MessagePreviewReactions", {
     messageId: id2,
     channelId: id,
     emoji,

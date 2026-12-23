@@ -15,10 +15,10 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ guildId: require, stickerId } = arg0);
   dependencyMap = undefined;
   c3 = undefined;
-  ({ onGoBack: c2, ref: c3 } = stickerId(10883)());
-  const tmp2 = stickerId(10883)();
+  ({ onGoBack: c2, ref: c3 } = stickerId(10885)());
+  const tmp2 = stickerId(10885)();
   const isFocused = Link.useIsFocused();
-  stickerId(5917)(() => {
+  stickerId(5919)(() => {
     onFinish(true);
     return true;
   }, isFocused);
@@ -29,7 +29,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   } else {
     tdhW5b = util.t["3DzNjU"];
   }
-  const tmp7 = stickerId(10886);
+  const tmp7 = stickerId(10888);
   return tmp6(tmp7, {
     screenKey: "guild-settings-sticker-create",
     title: intl.string(tdhW5b),

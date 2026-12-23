@@ -6,13 +6,13 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import EllipsisDefault from "../../Ellipsis/native/Ellipsis.tsx";
 import Status_StatusUtils from "StatusUtils.tsx";
 import getStatusContainerStyleDefault from "getStatusContainerStyle.tsx";
-import _modDef16574 from "../../../../../_runtime/metro/16574__.js";
-import _modDef16575 from "../../../../../_runtime/metro/16575__.js";
 import _modDef16576 from "../../../../../_runtime/metro/16576__.js";
 import _modDef16577 from "../../../../../_runtime/metro/16577__.js";
 import _modDef16578 from "../../../../../_runtime/metro/16578__.js";
 import _modDef16579 from "../../../../../_runtime/metro/16579__.js";
 import _modDef16580 from "../../../../../_runtime/metro/16580__.js";
+import _modDef16581 from "../../../../../_runtime/metro/16581__.js";
+import _modDef16582 from "../../../../../_runtime/metro/16582__.js";
 import useFlashListAnimationDisabler from "../../../../modules/main_tabs_v2/native/shared_components/guild_channels/useFlashListAnimationDisabler.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -23,7 +23,7 @@ require = fn;
 const View = fn(17).View;
 const STATUS_PADDING = fn(1190).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
-const ChannelAnimationConstants = fn(15985);
+const ChannelAnimationConstants = fn(15987);
 ({
   TYPING_ENTERING: metroImportDefault,
   TYPING_EXITING: closure_8,
@@ -31,9 +31,9 @@ const ChannelAnimationConstants = fn(15985);
 } = ChannelAnimationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let closure_12 = createStyles.createStyles({ statusIcon: { width: "100%", height: "100%" } });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_13 = createStyles.createStyles((items, arg1) => {
   const statusTypingDimensions = Status_StatusUtils.getStatusTypingDimensions(items);
   ({ height, dotSize } = statusTypingDimensions);
@@ -102,23 +102,23 @@ export default function Status(isMobileOnline) {
   const obj2 = { style: closure_12().statusIcon, source: null, resizeMode: "stretch" };
   const tmp = closure_12();
   if (streaming) {
-    let tmp4Result = _modDef16574;
+    let tmp4Result = _modDef16576;
   } else if (flag2) {
-    tmp4Result = _modDef16575;
-  } else if (flag) {
-    tmp4Result = _modDef16576;
-  } else if (StatusTypes.IDLE === status) {
     tmp4Result = _modDef16577;
-  } else if (StatusTypes.DND === status) {
+  } else if (flag) {
     tmp4Result = _modDef16578;
+  } else if (StatusTypes.IDLE === status) {
+    tmp4Result = _modDef16579;
+  } else if (StatusTypes.DND === status) {
+    tmp4Result = _modDef16580;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp4Result = _modDef16580;
+        tmp4Result = _modDef16582;
       }
     }
-    tmp4Result = _modDef16579;
+    tmp4Result = _modDef16581;
   }
   obj2.source = tmp4Result;
   obj.children = refs(FastImageDefault, obj2);
@@ -234,23 +234,23 @@ export function StatusWithTyping(status) {
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
   const tmp5Result4 = _mod1662;
   if (streaming) {
-    let tmp3Result2 = _modDef16574;
+    let tmp3Result2 = _modDef16576;
   } else if (flag2) {
-    tmp3Result2 = _modDef16575;
-  } else if (flag) {
-    tmp3Result2 = _modDef16576;
-  } else if (StatusTypes.IDLE === status) {
     tmp3Result2 = _modDef16577;
-  } else if (StatusTypes.DND === status) {
+  } else if (flag) {
     tmp3Result2 = _modDef16578;
+  } else if (StatusTypes.IDLE === status) {
+    tmp3Result2 = _modDef16579;
+  } else if (StatusTypes.DND === status) {
+    tmp3Result2 = _modDef16580;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp3Result2 = _modDef16580;
+        tmp3Result2 = _modDef16582;
       }
     }
-    tmp3Result2 = _modDef16579;
+    tmp3Result2 = _modDef16581;
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);

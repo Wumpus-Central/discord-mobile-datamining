@@ -4,8 +4,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import QuestDockStore from "QuestDockStore.tsx";
 
 const require = fn;
-const QuestDockMode = fn(6269).QuestDockMode;
-const height = fn(17665).QUEST_DOCK_COLLAPSED_HEIGHT;
+const QuestDockMode = fn(6271).QuestDockMode;
+const height = fn(17667).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = {
   questDockWrapperSpecs: null,
@@ -15,7 +15,7 @@ const obj = {
   contentScrollOffset: null,
   panGestureRef: null,
 };
-let ReanimatedHelperTypes = fn(7607);
+let ReanimatedHelperTypes = fn(7609);
 obj.questDockWrapperSpecs = ReanimatedHelperTypes.createFakeSharedValue({
   width: 0,
   height: 0,
@@ -23,18 +23,18 @@ obj.questDockWrapperSpecs = ReanimatedHelperTypes.createFakeSharedValue({
   y: 0,
   prevDeltaY: 0,
 });
-ReanimatedHelperTypes = fn(7607);
+ReanimatedHelperTypes = fn(7609);
 obj.windowDimensions = ReanimatedHelperTypes.createFakeSharedValue({
   width: 0,
   height: 0,
   maxContentHeight: 0,
   landscape: false,
 });
-ReanimatedHelperTypes = fn(7607);
+ReanimatedHelperTypes = fn(7609);
 obj.activeQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
-ReanimatedHelperTypes = fn(7607);
+ReanimatedHelperTypes = fn(7609);
 obj.minExpandedContentHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7607);
+ReanimatedHelperTypes = fn(7609);
 obj.contentScrollOffset = ReanimatedHelperTypes.createFakeSharedValue(null);
 obj.panGestureRef = { current: "isArray" };
 const context = noop.createContext(obj);

@@ -163,9 +163,9 @@ let closure_8 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10985).setSendState;
+const setSendState = fn(10987).setSendState;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const InviteSendStates = fn(6035).InviteSendStates;
+const InviteSendStates = fn(6037).InviteSendStates;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/sendGameOrganizationInvite.tsx");

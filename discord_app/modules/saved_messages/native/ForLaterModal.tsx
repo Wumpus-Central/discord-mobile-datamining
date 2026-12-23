@@ -48,7 +48,7 @@ function ForLaterModalContent(type) {
     headerRightContainer: obj2.headerRightContainerStyle,
     header: obj2.headerStyle,
   } = tmp);
-  items = [closure_4(require("../../../../_runtime/metro/07055__.js").Header, obj3)];
+  items = [closure_4(require("../../../../_runtime/metro/07057__.js").Header, obj3)];
   const obj4 = { type, onClose: null };
   const tmp4Result2 = require("NavigatorHeader");
   obj4.onClose = ModalActionCreatorsDefault.pop;
@@ -59,7 +59,7 @@ function ForLaterModalContent(type) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: { flex: 1 },
   modal: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, height: "100%" },

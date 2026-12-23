@@ -4,7 +4,7 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import isChangelogUserDefault from "../../changelog/utils/isChangelogUser.tsx";
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet.tsx";
-import BottomSheetModal from "../../../../_runtime/07159_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07161_BottomSheetModal.js";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import openUserSettings from "../../user_settings/core/native/openUserSettings.tsx";
@@ -106,20 +106,20 @@ function ActionSheetAlignedView(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7884).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7886).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, EMPTY_STRING_SNOWFLAKE_ID: map1, UserSettingsSections: closure_14 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7817).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-let createStyles = fn(5396);
+let createStyles = fn(5398);
 let closure_18 = createStyles.createStyles({
   container: { flex: 1 },
   profileContainer: { position: "relative" },
   noPadding: { paddingHorizontal: 0 },
   profileEffect: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 1 },
 });
-createStyles = fn(5396);
+createStyles = fn(5398);
 let closure_19 = createStyles.createStyles((minHeight) => {
   const obj = { footer: { marginTop: "auto", minHeight } };
   return obj;

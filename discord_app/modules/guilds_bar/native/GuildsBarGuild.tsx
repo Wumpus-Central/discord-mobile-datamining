@@ -18,14 +18,14 @@ import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const GuildRecord = fn(5266);
+const GuildRecord = fn(5268);
 ({ getGuildIconSource: closure_4, getGuildIconURL: hasOwnProperty } = GuildRecord);
-const useItemDragState = fn(19074).useItemDragState;
-const TRANSITION_PHYSICS = fn(19071).TRANSITION_PHYSICS;
+const useItemDragState = fn(19076).useItemDragState;
+const TRANSITION_PHYSICS = fn(19073).TRANSITION_PHYSICS;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ Fragment: closure_14, jsxs: closure_15, jsx: closure_16 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj = { guildIcon: null };
 let size = {
   width: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE,
@@ -141,7 +141,7 @@ export default noop.memo(function GuildsBarGuild(guildId) {
                 const obj2 = c1(1259);
               }
             }
-            c1(15703)(_undefined);
+            c1(15705)(_undefined);
           }
         }
         const obj3 = { title: null, body: null };
@@ -149,7 +149,7 @@ export default noop.memo(function GuildsBarGuild(guildId) {
         obj3.title = intl.string(c0(1114).t.R0RpRX);
         const intl2 = c0(1114).intl;
         obj3.body = intl2.string(c0(1114).t.m9gRVN);
-        return c1(5830).show(obj3);
+        return c1(5832).show(obj3);
       },
     }),
     items4,
@@ -350,21 +350,21 @@ export default noop.memo(function GuildsBarGuild(guildId) {
   if (enableHome) {
     if (!flag2) {
       const obj10 = { guildId, onActiveHookChange: callback };
-      tmp28Result = closure_16(tmp4(19104), obj10);
+      tmp28Result = closure_16(tmp4(19106), obj10);
     }
   }
   obj8.expandedChildren = tmp28Result;
   if (isUnavailable) {
-    const obj11 = { source: tmp4(19126), style: tmp.guildIcon };
-    let tmp28Result2 = closure_16(tmp4(6119), obj11);
-    const tmp4Result3 = tmp4(6119);
+    const obj11 = { source: tmp4(19128), style: tmp.guildIcon };
+    let tmp28Result2 = closure_16(tmp4(6121), obj11);
+    const tmp4Result3 = tmp4(6121);
   } else if (null != tmp15) {
     const obj12 = { source: tmp15, style: tmp.guildIcon };
-    tmp28Result2 = closure_16(tmp4(6119), obj12);
+    tmp28Result2 = closure_16(tmp4(6121), obj12);
   } else {
-    const obj13 = { value: guildName, selected, animate: selected, size: tmp2(6871).GuildIconSizes.LARGE };
-    tmp28Result2 = closure_16(tmp4(6871), obj13);
-    const tmp4Result4 = tmp4(6871);
+    const obj13 = { value: guildName, selected, animate: selected, size: tmp2(6873).GuildIconSizes.LARGE };
+    tmp28Result2 = closure_16(tmp4(6873), obj13);
+    const tmp4Result4 = tmp4(6873);
   }
   obj8.children = tmp28Result2;
   return closure_16(GuildsBarAnimatedItemWrapperDefault, obj8);

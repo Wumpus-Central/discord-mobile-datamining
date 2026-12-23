@@ -1,6 +1,6 @@
 // discord_app/modules/app_channels/getAppChannelApplicationUnsupportedText.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef4595 from "../voice_channel_apps/VoiceChannelApps.messages.js";
+import _modDef4597 from "../voice_channel_apps/VoiceChannelApps.messages.js";
 import EmbeddedSurfaceType from "../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import GuildEmbeddedApplicationUnsupportedReason from "../../../discord_common/js/shared/shared-constants/GuildEmbeddedApplicationUnsupportedReason.tsx";
 import size from "../../../_runtime/metro/00002__.js";
@@ -19,7 +19,7 @@ export default function getAppChannelApplicationUnsupportedText(supported, arg1)
     ) {
       const intl2 = util.intl;
       if (arg1 === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL) {
-        let v13FYwI = _modDef4595["13FYwI"];
+        let v13FYwI = _modDef4597["13FYwI"];
       } else {
         v13FYwI = util.t["iUWcU/"];
       }

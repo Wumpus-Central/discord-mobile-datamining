@@ -170,11 +170,11 @@ function ChannelContent(arg0) {
   return metroImportDefault(View, obj2);
 }
 const View = fn(17).View;
-const SUBTITLE_OPACITY_NORMAL = fn(5960).SUBTITLE_OPACITY_NORMAL;
-const UnreadSetting = fn(6264).UnreadSetting;
+const SUBTITLE_OPACITY_NORMAL = fn(5962).SUBTITLE_OPACITY_NORMAL;
+const UnreadSetting = fn(6266).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let PlatformUtils = fn(1383);
 let num = -1;
 if (PlatformUtils.isIOS()) {

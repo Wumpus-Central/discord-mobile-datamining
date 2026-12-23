@@ -9,8 +9,8 @@ import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_7 = fn(5327).GUILD_SELECTABLE_CHANNELS_KEY;
-const MessageSendLocation = fn(5401).MessageSendLocation;
+let closure_7 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
+const MessageSendLocation = fn(5403).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePatchNotesComposer.tsx");
 

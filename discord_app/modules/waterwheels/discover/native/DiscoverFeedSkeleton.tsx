@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import _modDef2773 from "../../Waterwheels.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import _modDef7088 from "../../../../../_runtime/metro/07088__.js";
+import _modDef7090 from "../../../../../_runtime/metro/07090__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -14,8 +14,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = nativeDefault.space.PX_192 - fn(19025).DISCOVER_SHORT_WINDOW_ART_DELTA;
-const createStyles = fn(5396);
+const diff = nativeDefault.space.PX_192 - fn(19027).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const createStyles = fn(5398);
 let obj2 = {
   container: {
     flex: 1,
@@ -238,11 +238,11 @@ export default function DiscoverFeedSkeleton() {
     obj13.start = { x: 0, y: 0 };
     obj13.end = { x: 1, y: 0 };
     obj13.style = tmp.gradient;
-    obj11.children = closure_7(tmp4(5950), obj13);
+    obj11.children = closure_7(tmp4(5952), obj13);
     tmp19Result = closure_7(tmp4(1662).View, obj11);
   }
   obj10.children = tmp19Result;
   obj9.children = closure_7(closure_5, obj10);
-  obj8.children = closure_7(_modDef7088, obj9);
+  obj8.children = closure_7(_modDef7090, obj9);
   return closure_7(closure_5, obj8);
 }

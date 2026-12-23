@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/server_share/conjureMoveProjectBody.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4497 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -18,6 +18,6 @@ export default function conjureMoveProjectBody(arg0, onMakeCopy) {
     }
   }
   const intl = util.intl;
-  const tmp2 = _modDef4497;
+  const tmp2 = _modDef4499;
   return intl.string(fromServer ? tmp2.ZepqrX : tmp2.V2LFbV);
 }

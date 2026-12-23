@@ -60,7 +60,7 @@ function FailedUserRow(user) {
       isVROnline: null,
       size: "updateConnectionMuteDeaf",
       avatarDecoration: "updateVideo",
-      autoStatusCutout: "component",
+      autoStatusCutout: "MediaEngineStore go live",
     };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
@@ -77,7 +77,7 @@ function FailedUserRow(user) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5923).Text, obj5);
+    items2[1] = closure_10(tmp2(5925).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -98,13 +98,13 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(14277).GuildIconWithChannelType, {
+    closure_10(channel(14279).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(14277).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(14279).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
-    closure_10(channel(5923).Text, {
+    closure_10(channel(5925).Text, {
       style: tmp.label,
       variant: "body-md/medium",
       lineClamp: 1,
@@ -155,7 +155,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1082).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5396);
+const createStyles = fn(5398);
 let obj2 = {
   container: {
     borderWidth: 1,
