@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/ZGVzaWdu", scales: [1], hash: "5789997c9af2becc9ab57be4026b45c9", name: "vi.messages.5789997c9af2becc9ab57be4026b45c9.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/discord_labs/feedback", scales: [1], hash: "f8e9a5c3b7880d42839d357c144a5bd5", name: "LabsFeedback.compiled.messages", type: "jsona" });

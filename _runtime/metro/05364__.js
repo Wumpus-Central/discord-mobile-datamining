@@ -1,11 +1,7 @@
 // === Module 5364: ? ===
 
 // Module 5364
-import _mod19 from "module_19" /* 19 */;
+import registerAsset from "module_1120" /* 1120 */;
 
-const constants = _mod19.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;
 
-export (arg0) => {
-  const H = constants.H;
-  return H.useMemoCache(arg0);
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "2b6876deb34db8a2c2b4fa3c3c9a9411", name: "BurstReaction_StarBlast_v03", type: "lottiejson" });

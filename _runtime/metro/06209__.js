@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "6fbb3495ae10acfa674c85767897b421", name: "emoji-terms-lt", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/logos", width: 89.5, height: 35.5, scales: [2, 3], hash: "9af123a40395902e23c1c21c516a826d", name: "img_logo_nitro_classic_stacked", type: "png" });

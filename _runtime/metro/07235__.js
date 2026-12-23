@@ -1,107 +1,63 @@
 // === Module 7235: ? ===
 
 // Module 7235
-import _modDef7234 from "module_7234" /* 7234 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import hasOwnProperty from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
 
-const TouchableNativeFeedback = importDefault;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
+export function assignRef(fn, current) {
+  if (typeof fn === "function") {
+    const tmp = fn(current);
+    let tmp2;
+    if (typeof tmp === "function") {
+      tmp2 = tmp;
     }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+    return tmp2;
+  } else if (fn) {
+    fn.current = current;
   }
 }
-let closure_2 = ["style"];
-const Platform = fn(17).Platform;
-const jsx = fn(21).jsx;
-class TouchableNativeFeedback {
-  constructor() {
-    self = this;
-    tmp = closure_4(this, TouchableNativeFeedback);
-    tmp2 = closure_6;
-    obj = closure_6(TouchableNativeFeedback);
-    tmp3 = hasOwnProperty;
-    if (closure_9()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
+export function isHostInstance(preferHostInstanceResult) {
+  let prop;
+  if (preferHostInstanceResult != null) {
+    prop = preferHostInstanceResult.__internalInstanceHandle;
   }
+  return undefined !== prop;
 }
-_inherits(TouchableNativeFeedback, fn(19).Component);
-const entry = {
-  key: "getExtraButtonProps",
-  value: function getExtraButtonProps() {
-    const obj = {};
-    let rippleRadius = this.props.background;
-    if (!rippleRadius) {
-      obj.foreground = this.props.useForeground;
-      return obj;
-    } else {
-      if ("RippleAndroid" === rippleRadius.type) {
-        ({ borderless: obj.borderless, color: obj.rippleColor } = rippleRadius);
-      } else if ("ThemeAttrAndroid" === rippleRadius.type) {
-        obj.borderless = "selectableItemBackgroundBorderless" === rippleRadius.attribute;
+export function preferHostInstance(__internalInstanceHandle) {
+  if (null != __internalInstanceHandle) {
+    let prop;
+    if (__internalInstanceHandle != null) {
+      prop = __internalInstanceHandle.__internalInstanceHandle;
+    }
+    if (undefined === prop) {
+      const getNativeScrollRef = __internalInstanceHandle.getNativeScrollRef;
+      let nativeScrollRef;
+      if (getNativeScrollRef != null) {
+        nativeScrollRef = getNativeScrollRef();
       }
-      rippleRadius = rippleRadius.rippleRadius;
-      obj.rippleRadius = rippleRadius;
+      let prop1;
+      if (nativeScrollRef != null) {
+        prop1 = nativeScrollRef.__internalInstanceHandle;
+      }
+      let tmp4 = __internalInstanceHandle;
+      if (undefined !== prop1) {
+        tmp4 = nativeScrollRef;
+      }
+      return tmp4;
     }
   }
-};
-const items = [
-  entry,
-  {
-    key: "render",
-    value: function render() {
-      const self = this;
-      const props = this.props;
-      let style = props.style;
-      if (undefined === style) {
-        style = {};
-      }
-      const obj = {};
-      const tmp = _objectWithoutProperties(props, closure_2);
-      const merged = Object.assign(tmp);
-      obj.style = style;
-      obj.extraButtonProps = self.getExtraButtonProps();
-      return jsx(TouchableNativeFeedback(7234), {});
-    }
+  return __internalInstanceHandle;
+}
+export function resolveHostInstance(viewRef) {
+  let getHostInstance;
+  if (viewRef != null) {
+    getHostInstance = viewRef.getHostInstance;
   }
-];
-const importDefaultResultResult = _createClass(TouchableNativeFeedback, items);
-let obj = {};
-let merged = Object.assign(_modDef7234.defaultProps);
-obj.useForeground = true;
-obj.extraButtonProps = { rippleColor: null };
-importDefaultResultResult.defaultProps = obj;
-importDefaultResultResult.SelectableBackground = (rippleRadius) => ({ type: "ThemeAttrAndroid", attribute: "selectableItemBackground", rippleRadius });
-importDefaultResultResult.SelectableBackgroundBorderless = (rippleRadius) => ({ type: "ThemeAttrAndroid", attribute: "selectableItemBackgroundBorderless", rippleRadius });
-importDefaultResultResult.Ripple = (color, borderless, rippleRadius) => ({ type: "RippleAndroid", color, borderless, rippleRadius });
-importDefaultResultResult.canUseNativeForeground = () => Platform.Version >= 23;
-
-export default importDefaultResultResult;
+  let tmp2 = viewRef;
+  if (typeof getHostInstance === "function") {
+    let hostInstance = viewRef.getHostInstance();
+    if (hostInstance == null) {
+      hostInstance = viewRef;
+    }
+    tmp2 = hostInstance;
+  }
+  return tmp2;
+}

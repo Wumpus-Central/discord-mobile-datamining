@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 138, height: 45, scales: [1], hash: "fd04f49305b5ddefa6cb7490df29d3b9", name: "img_classic_subheader_mobile", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/custom_app_icons/InRainbowsIcon", width: 60, height: 60, scales: [2, 3], hash: "83afa6ade4bb460402841be8438f6e52", name: "InRainbowsIcon", type: "png" });

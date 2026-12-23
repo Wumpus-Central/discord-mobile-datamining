@@ -2,4 +2,4 @@
 
 // Module 1327
 
-export default Math.pow;
+export default Math.min;

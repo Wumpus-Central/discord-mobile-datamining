@@ -1,30 +1,7 @@
 // === Module 5379: ? ===
 
 // Module 5379
-import c from "c" /* 5363 */;
-import _mod5376 from "module_5376" /* 5376 */;
-import _slicedToArray from "module_32" /* 32 */;
+import registerAsset from "module_1120" /* 1120 */;
 
-require = arg1;
-function getBooleanProperty(booleanProperty, arg1) {
-  return booleanProperty.booleanProperty(arg1);
-}
 
-export function useRiveBoolean(reducedMotion, instance) {
-  const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5376.useRiveProperty(instance, reducedMotion, getBooleanProperty);
-  if (cResult[0] === tmp5) {
-    if (cResult[1] === tmp4) {
-      if (cResult[2] === tmp3) {
-        let tmp6 = cResult[3];
-      }
-      return tmp6;
-    }
-  }
-  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
-  cResult[0] = tmp5;
-  cResult[1] = tmp4;
-  cResult[2] = tmp3;
-  cResult[3] = obj3;
-  tmp6 = obj3;
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "34c7fc264851f4c80ac13e4a1fb0ab75", name: "SuperReactions_Mobile_Fusion_v1", type: "lottiejson" });

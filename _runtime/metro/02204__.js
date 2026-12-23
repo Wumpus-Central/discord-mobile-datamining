@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/discord_labs/web", scales: [1], hash: "3e9e26b54b5940b3bf4c5205b5930e59", name: "DiscordLabsSettingsPlaceholder.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9kaXNjb3JkX2xhYnMvd2Vi", scales: [1], hash: "8fd911fd81218af7d7e0e05db8f822a8", name: "cs.messages.8fd911fd81218af7d7e0e05db8f822a8.compiled.messages", type: "jsona" });

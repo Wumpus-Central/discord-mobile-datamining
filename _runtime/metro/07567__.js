@@ -1,7 +1,18 @@
 // === Module 7567: ? ===
 
 // Module 7567
-import registerAsset from "module_1120" /* 1120 */;
+import GestureHandlerRefContext from "GestureHandlerRefContext" /* 7540 */;
+import noop from "module_19" /* 19 */;
 
+require = arg1;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 256, height: 256, scales: [1], hash: "a9a658fd475f7a20d9e2c83953494ec4", name: "img_bungie_white", type: "svg" });
+export function useGestureHandlerRef() {
+  const context = noop.useContext(GestureHandlerRefContext.GestureHandlerRefContext);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find a ref for gesture handler. Are you inside a screen in Stack?");
+    throw error;
+  } else {
+    return context;
+  }
+}

@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9mYXZvcml0ZXMvaW50bA==", scales: [1], hash: "730c43e5183c9cfd8ada85625b4e7a98", name: "zh-TW.messages.730c43e5183c9cfd8ada85625b4e7a98.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/hangout_window", scales: [1], hash: "c911c7802544468b2bff63de5b2b2d5e", name: "HangoutWindow.compiled.messages", type: "jsona" });

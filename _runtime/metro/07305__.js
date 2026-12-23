@@ -1,9 +1,14 @@
 // === Module 7305: ? ===
 
 // Module 7305
+import ComposedGestureName from "ComposedGestureName" /* 7249 */;
+import _mod7303 from "module_7303" /* 7303 */;
 
-export default function _arrayWithHoles(arg0) {
-  if (Array.isArray(arg0)) {
-    return arg0;
-  }
-};
+require = arg1;
+const dependencyMap = arg6;
+
+export function useSimultaneousGestures() {
+  items = [...arguments];
+  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
+  return _mod7303.useComposedGesture.apply(items1);
+}

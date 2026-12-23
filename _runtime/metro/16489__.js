@@ -1,894 +1,2188 @@
 // === Module 16489: ? ===
 
 // Module 16489
-import _mod16490 from "module_16490" /* 16490 */;
-import _mod16491 from "module_16491" /* 16491 */;
-import _mod16555 from "module_16555" /* 16555 */;
-import e from "e" /* 1161 */;
+import _mod16487 from "module_16487" /* 16487 */;
+import _mod16488 from "module_16488" /* 16488 */;
+import _slicedToArray from "module_32" /* 32 */;
 
-function addLikelySubtags(arr3) {
-  const parseUnicodeLocaleIdResult = _mod16555.parseUnicodeLocaleId(arr3);
-  ({ lang, script, region, variants } = parseUnicodeLocaleIdResult.lang);
-  if (script) {
-    if (region) {
-      const obj = { lang, script, region, variants: [] };
-      const tmp4 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj)];
-      if (tmp4) {
-        const result = _mod16555.parseUnicodeLanguageId(tmp4);
-        if (undefined === variants) {
-          variants = [];
-        }
-        if (result) {
-          const obj2 = { lang: null, script: null, region: null, variants: null };
-          ({ lang: obj17.lang, script: obj17.script, region: obj17.region } = result);
-          const tmpResult = e;
-          obj2.variants = tmpResult.__spreadArray(e.__spreadArray([], variants, true), result.variants, true);
-          let obj3 = obj2;
-          const tmpResult8 = e;
-        } else {
-          obj3 = { lang: "und", script: "t", region: "AnalyticEvents", variants };
-        }
-        parseUnicodeLocaleIdResult.lang = obj3;
-        return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-      }
-    }
+const obj = {};
+const items = [];
+obj.re = items;
+const items1 = [];
+obj.safeRe = items1;
+const items2 = [];
+obj.src = items2;
+const obj2 = {};
+obj.t = obj2;
+const items3 = [["\\s", 1], , ];
+const items4 = ["\\d", _mod16487.MAX_LENGTH];
+items3[1] = items4;
+const items5 = ["[a-zA-Z0-9-]", _mod16487.MAX_SAFE_BUILD_LENGTH];
+items3[2] = items5;
+_mod16488("NUMERICIDENTIFIER", 0, "0|[1-9]\\d*");
+obj2.NUMERICIDENTIFIER = 0;
+items2[0] = "0|[1-9]\\d*";
+const regExp = new RegExp("0|[1-9]\\d*", undefined);
+items[0] = regExp;
+const regExp1 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-  if (script) {
-    const obj4 = { lang, script, variants: [] };
-    const tmp5 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj4)];
-    if (tmp5) {
-      const result1 = _mod16555.parseUnicodeLanguageId(tmp5);
-      items = variants;
-      if (undefined === variants) {
-        items = [];
-      }
-      if (result1) {
-        const obj5 = { lang: null, script: null, region: null, variants: null };
-        ({ lang: obj13.lang, script: obj13.script } = result1);
-        if (!region) {
-          region = result1.region;
-        }
-        obj5.region = region;
-        const tmpResult9 = e;
-        obj5.variants = tmpResult9.__spreadArray(e.__spreadArray([], items, true), result1.variants, true);
-        let obj6 = obj5;
-        const tmpResult10 = e;
-      } else {
-        obj6 = { lang: "und", script: "isArray", region, variants: items };
-      }
-      parseUnicodeLocaleIdResult.lang = obj6;
-      return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-    }
+  return str;
+})("0|[1-9]\\d*"), undefined);
+items1[0] = regExp1;
+const tmp = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-  if (region) {
-    const obj7 = { lang, region, variants: [] };
-    const tmp6 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj7)];
-    if (tmp6) {
-      const result2 = _mod16555.parseUnicodeLanguageId(tmp6);
-      let items1 = variants;
-      if (undefined === variants) {
-        items1 = [];
-      }
-      if (result2) {
-        const obj8 = { lang: result2.lang, script: null, region: null, variants: null };
-        if (!script) {
-          script = result2.script;
-        }
-        obj8.script = script;
-        obj8.region = result2.region;
-        const tmpResult11 = e;
-        obj8.variants = tmpResult11.__spreadArray(e.__spreadArray([], items1, true), result2.variants, true);
-        let obj9 = obj8;
-        const tmpResult12 = e;
-      } else {
-        obj9 = { lang: "und", script, region: "t", variants: items1 };
-      }
-      parseUnicodeLocaleIdResult.lang = obj9;
-      return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-    }
+  return str;
+})("0|[1-9]\\d*");
+_mod16488("NUMERICIDENTIFIERLOOSE", 1, "\\d+");
+obj2.NUMERICIDENTIFIERLOOSE = 1;
+items2[1] = "\\d+";
+const regExp2 = new RegExp("\\d+", undefined);
+items[1] = regExp2;
+const regExp3 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-  let tmp7 = _mod16555.likelySubtags[lang];
-  if (!tmp7) {
-    const obj10 = { lang: "und", script, variants: [] };
-    tmp7 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj10)];
+  return str;
+})("\\d+"), undefined);
+items1[1] = regExp3;
+const combined = "\\d*[a-zA-Z-]" + "[a-zA-Z0-9-]" + "*";
+let tmp5 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-  if (tmp7) {
-    const result3 = _mod16555.parseUnicodeLanguageId(tmp7);
-    let items2 = variants;
-    if (undefined === variants) {
-      items2 = [];
-    }
-    const obj11 = { lang: null, script: null, region: null, variants: null };
-    if (result3) {
-      obj11.lang = result3.lang;
-      let script2 = script;
-      if (!script) {
-        script2 = result3.script;
-      }
-      obj11.script = script2;
-      let region2 = region;
-      if (!region) {
-        region2 = result3.region;
-      }
-      obj11.region = region2;
-      const tmpResult13 = e;
-      obj11.variants = tmpResult13.__spreadArray(e.__spreadArray([], items2, true), result3.variants, true);
-      let tmp14 = obj11;
-      const tmpResult14 = e;
-    } else {
-      obj11.lang = "und";
-      obj11.script = script;
-      obj11.region = region;
-      obj11.variants = items2;
-      tmp14 = obj11;
-    }
-    parseUnicodeLocaleIdResult.lang = tmp14;
-    return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-  } else {
-    const _Error = Error;
-    const error = new Error("No match for addLikelySubtags");
-    throw error;
+  return str;
+})("\\d+");
+_mod16488("NONNUMERICIDENTIFIER", 2, combined);
+obj2.NONNUMERICIDENTIFIER = 2;
+items2[2] = combined;
+const regExp4 = new RegExp(combined, undefined);
+items[2] = regExp4;
+const regExp5 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-}
-const module_16490 = e.__importDefault(_mod16490);
-const re3 = /^[a-z0-9]{3,8}$/i;
-const relevantExtensionKeys = ["ca", "co", "hc", "kf", "kn", "nu", "fw"];
-const re5 = /^[a-z0-9]{3,8}(-[a-z0-9]{3,8})*$/i;
-let closure_7 = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
-let tmp2 = (() => {
-  class Locale {
-    constructor(arg0, arg1) {
-      self = this;
-      constructor = undefined;
-      if (this) {
-        tmp2 = Locale;
-        if (self instanceof Locale) {
-          constructor = self.constructor;
-        }
-      }
-      if (constructor) {
-        tmp8 = Locale;
-        prop = Locale.relevantExtensionKeys;
-        items = ["initializedLocale", "locale", "calendar", "collation", "hourCycle", "numberingSystem"];
-        str2 = "kf";
-        num = -1;
-        if (prop.indexOf("kf") > -1) {
-          str3 = "caseFirst";
-          arr1 = items.push("caseFirst");
-        }
-        str4 = "kn";
-        if (prop.indexOf("kn") > -1) {
-          str5 = "numeric";
-          arr8 = items.push("numeric");
-        }
-        tmp11 = arg0;
-        if (undefined === arg0) {
-          tmp162 = globalThis;
-          _TypeError3 = TypeError;
-          tmp163 = new.target;
-          str43 = "First argument to Intl.Locale constructor can't be empty or missing";
-          tmp164 = new.target;
-          typeError = new TypeError("First argument to Intl.Locale constructor can't be empty or missing");
-          tmp166 = typeError;
-          throw typeError;
-        } else {
-          if (typeof arg0 !== "string") {
-            if (typeof arg0 !== "object") {
-              tmp157 = globalThis;
-              _TypeError2 = TypeError;
-              tmp158 = new.target;
-              str42 = "tag must be a string or object";
-              tmp159 = new.target;
-              typeError1 = new TypeError("tag must be a string or object");
-              tmp161 = typeError1;
-              throw typeError1;
-            }
-          }
-          if (typeof arg0 === "object") {
-            tmp167 = closure_2;
-            defaultResult = closure_2.default(arg0);
-            if (defaultResult) {
-              tmp12 = closure_0;
-              tmp13 = closure_1;
-              str6 = "initializedLocale";
-              if (closure_0(closure_1[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-                locale = defaultResult.locale;
-              }
-              tmp14 = arg1;
-              tmp15 = closure_2;
-              defaultResult1 = closure_2.default(self, items);
-              tmp17 = closure_0;
-              tmp18 = closure_1;
-              result = closure_0(closure_1[2]).CoerceOptionsToObject(arg1);
-              tmp20 = closure_0;
-              tmp21 = closure_1;
-              str7 = "language tag must be a string";
-              invariantResult = closure_0(closure_1[2]).invariant(typeof locale === "string", "language tag must be a string");
-              tmp23 = closure_0;
-              tmp24 = closure_1;
-              tmp25 = closure_0;
-              tmp26 = closure_1;
-              tmp27 = globalThis;
-              _RangeError = RangeError;
-              str8 = "malformed language tag";
-              invariantResult1 = closure_0(closure_1[2]).invariant(closure_0(closure_1[3]).isStructurallyValidLanguageTag(locale), "malformed language tag", RangeError);
-              tmp29 = closure_0;
-              tmp30 = closure_1;
-              str9 = "string";
-              str10 = "language";
-              tmp31 = result;
-              str11 = "string";
-              GetOptionResult = closure_0(closure_1[2]).GetOption(result, "language", "string", undefined, undefined);
-              tmp33 = undefined !== GetOptionResult;
-              tmp34 = locale;
-              if (tmp33) {
-                tmp35 = closure_0;
-                tmp36 = closure_1;
-                tmp37 = closure_0;
-                tmp38 = closure_1;
-                _RangeError2 = RangeError;
-                str12 = "Malformed unicode_language_subtag";
-                invariantResult2 = closure_0(closure_1[2]).invariant(closure_0(closure_1[3]).isUnicodeLanguageSubtag(GetOptionResult), "Malformed unicode_language_subtag", RangeError);
-              }
-              tmp40 = closure_0;
-              tmp41 = closure_1;
-              str13 = "script";
-              tmp42 = result;
-              str14 = "string";
-              GetOptionResult1 = closure_0(closure_1[2]).GetOption(result, "script", "string", undefined, undefined);
-              tmp44 = undefined !== GetOptionResult1;
-              if (tmp44) {
-                tmp45 = closure_0;
-                tmp46 = closure_1;
-                tmp47 = closure_0;
-                tmp48 = closure_1;
-                _RangeError3 = RangeError;
-                str15 = "Malformed unicode_script_subtag";
-                invariantResult3 = closure_0(closure_1[2]).invariant(closure_0(closure_1[3]).isUnicodeScriptSubtag(GetOptionResult1), "Malformed unicode_script_subtag", RangeError);
-              }
-              tmp50 = closure_0;
-              tmp51 = closure_1;
-              str16 = "region";
-              tmp52 = result;
-              str17 = "string";
-              GetOptionResult2 = closure_0(closure_1[2]).GetOption(result, "region", "string", undefined, undefined);
-              tmp54 = undefined !== GetOptionResult2;
-              if (tmp54) {
-                tmp55 = closure_0;
-                tmp56 = closure_1;
-                tmp57 = closure_0;
-                tmp58 = closure_1;
-                _RangeError4 = RangeError;
-                str18 = "Malformed unicode_region_subtag";
-                invariantResult4 = closure_0(closure_1[2]).invariant(closure_0(closure_1[3]).isUnicodeRegionSubtag(GetOptionResult2), "Malformed unicode_region_subtag", RangeError);
-              }
-              tmp60 = closure_0;
-              tmp61 = closure_1;
-              result1 = closure_0(closure_1[3]).parseUnicodeLanguageId(locale);
-              if (tmp33) {
-                result1.lang = GetOptionResult;
-              }
-              if (tmp44) {
-                result1.script = GetOptionResult1;
-              }
-              if (tmp54) {
-                result1.region = GetOptionResult2;
-              }
-              _Intl = Intl;
-              tmp63 = closure_0;
-              tmp64 = closure_1;
-              tmp65 = closure_0;
-              tmp66 = closure_1;
-              obj = closure_0(closure_1[0]);
-              tmp67 = closure_0;
-              tmp68 = closure_1;
-              obj2 = closure_0(closure_1[0]);
-              tmp69 = closure_0;
-              tmp70 = closure_1;
-              obj1 = { lang: null };
-              obj1.lang = result1;
-              _Object = Object;
-              tmp71 = null;
-              obj5 = Object.create(null);
-              tmp73 = closure_0;
-              tmp74 = closure_1;
-              str19 = "calendar";
-              tmp75 = result;
-              str20 = "string";
-              GetOptionResult3 = closure_0(closure_1[2]).GetOption(result, "calendar", "string", undefined, undefined);
-              if (undefined !== GetOptionResult3) {
-                tmp77 = re5;
-                if (!re5.test(GetOptionResult3)) {
-                  _RangeError5 = RangeError;
-                  tmp78 = new.target;
-                  str21 = "invalid calendar";
-                  tmp79 = new.target;
-                  rangeError = new RangeError("invalid calendar");
-                  tmp81 = rangeError;
-                  throw rangeError;
-                }
-              }
-              obj5.ca = GetOptionResult3;
-              tmp82 = closure_0;
-              tmp83 = closure_1;
-              str22 = "collation";
-              tmp84 = result;
-              str23 = "string";
-              GetOptionResult4 = closure_0(closure_1[2]).GetOption(result, "collation", "string", undefined, undefined);
-              if (undefined !== GetOptionResult4) {
-                tmp86 = re5;
-                if (!re5.test(GetOptionResult4)) {
-                  _RangeError6 = RangeError;
-                  tmp87 = new.target;
-                  str24 = "invalid collation";
-                  tmp88 = new.target;
-                  rangeError1 = new RangeError("invalid collation");
-                  tmp90 = rangeError1;
-                  throw rangeError1;
-                }
-              }
-              obj5.co = GetOptionResult4;
-              tmp91 = closure_0;
-              tmp92 = closure_1;
-              str25 = "firstDayOfWeek";
-              tmp93 = result;
-              str26 = "string";
-              GetOptionResult5 = closure_0(closure_1[2]).GetOption(result, "firstDayOfWeek", "string", undefined, undefined);
-              tmp95 = GetOptionResult5;
-              if (undefined !== GetOptionResult5) {
-                tmp96 = closure_7;
-                tmp97 = closure_7[+GetOptionResult5];
-                tmp98 = re3;
-                tmp95 = tmp97;
-                if (!re3.test(tmp97)) {
-                  _RangeError7 = RangeError;
-                  tmp99 = new.target;
-                  str27 = "Invalid firstDayOfWeek";
-                  tmp100 = new.target;
-                  rangeError2 = new RangeError("Invalid firstDayOfWeek");
-                  tmp102 = rangeError2;
-                  throw rangeError2;
-                }
-              }
-              obj5.fw = tmp95;
-              tmp103 = closure_0;
-              tmp104 = closure_1;
-              str28 = "hourCycle";
-              tmp105 = result;
-              str29 = "string";
-              obj5.hc = closure_0(closure_1[2]).GetOption(result, "hourCycle", "string", ["h11", "h12", "h23", "h24"], undefined);
-              tmp106 = closure_0;
-              tmp107 = closure_1;
-              str30 = "caseFirst";
-              tmp108 = result;
-              obj5.kf = closure_0(closure_1[2]).GetOption(result, "caseFirst", "string", ["upper", "lower", "false"], undefined);
-              tmp109 = closure_0;
-              tmp110 = closure_1;
-              str31 = "boolean";
-              str32 = "numeric";
-              tmp111 = result;
-              GetOptionResult6 = closure_0(closure_1[2]).GetOption(result, "numeric", "boolean", undefined, undefined);
-              StringResult = undefined;
-              if (undefined !== GetOptionResult6) {
-                _String = String;
-                StringResult = String(GetOptionResult6);
-              }
-              obj5.kn = StringResult;
-              tmp114 = closure_0;
-              tmp115 = closure_1;
-              str33 = "numberingSystem";
-              tmp116 = result;
-              str34 = "string";
-              GetOptionResult7 = closure_0(closure_1[2]).GetOption(result, "numberingSystem", "string", undefined, undefined);
-              if (undefined !== GetOptionResult7) {
-                tmp118 = re5;
-                if (!re5.test(GetOptionResult7)) {
-                  _RangeError8 = RangeError;
-                  tmp119 = new.target;
-                  str35 = "Invalid numberingSystem";
-                  tmp120 = new.target;
-                  rangeError3 = new RangeError("Invalid numberingSystem");
-                  tmp122 = rangeError3;
-                  throw rangeError3;
-                }
-              }
-              obj5.nu = GetOptionResult7;
-              items1 = [];
-              tmp123 = closure_0;
-              tmp124 = closure_1;
-              parseUnicodeLocaleIdResult = closure_0(closure_1[3]).parseUnicodeLocaleId(Intl.getCanonicalLocales(closure_0(closure_1[3]).emitUnicodeLocaleId(obj.__assign(obj2.__assign({}, closure_0(closure_1[3]).parseUnicodeLocaleId(locale)), obj1)))[0]);
-              extensions = parseUnicodeLocaleIdResult.extensions;
-              num2 = 0;
-              num3 = 1;
-              str36 = "u";
-              num4 = 0;
-              arr5 = items1;
-              tmp127 = undefined;
-              if (0 < extensions.length) {
-                do {
-                  tmp128 = extensions[num4];
-                  tmp129 = num4;
-                  keywords = items1;
-                  tmp130 = tmp126;
-                  tmp131 = items1;
-                  if ("u" === tmp128.type) {
-                    _Array = Array;
-                    if (Array.isArray(tmp128.keywords)) {
-                      keywords = tmp128.keywords;
-                    }
-                    tmp131 = keywords;
-                    tmp130 = tmp128;
-                  }
-                  num4 = num4 + 1;
-                  items1 = tmp131;
-                  tmp126 = tmp130;
-                  arr5 = tmp131;
-                  tmp127 = tmp130;
-                } while (num4 < extensions.length);
-              }
-              _Object2 = Object;
-              obj6 = Object.create(null);
-              str37 = "Value for ";
-              str38 = " must be a string";
-              str39 = "";
-              str40 = " must be in options";
-              for (let num5 = 0; num5 < prop.length; num5 = num5 + 1) {
-                tmp133 = prop[num5];
-                tmp134 = num5;
-                num6 = 0;
-                tmp138 = undefined;
-                if (0 < arr5.length) {
-                  do {
-                    tmp139 = arr5[num6];
-                    tmp140 = num6;
-                    tmp141 = tmp135;
-                    tmp142 = tmp136;
-                    if (tmp139[0] === tmp133) {
-                      tmp142 = tmp139[1];
-                      tmp141 = tmp139;
-                    }
-                    num6 = num6 + 1;
-                    tmp135 = tmp141;
-                    tmp136 = tmp142;
-                    tmp137 = tmp141;
-                    tmp138 = tmp142;
-                  } while (num6 < arr5.length);
-                }
-                tmp143 = closure_0;
-                tmp144 = closure_1;
-                concat = "".concat;
-                tmp145 = tmp133 in obj5;
-                invariantResult5 = closure_0(closure_1[2]).invariant(tmp145, "".concat(tmp133, " must be in options"));
-                tmp147 = obj5[tmp133];
-                if (undefined !== tmp147) {
-                  tmp148 = closure_0;
-                  tmp149 = closure_1;
-                  concat2 = "Value for ".concat;
-                  invariantResult6 = closure_0(closure_1[2]).invariant(typeof tmp147 === "string", "Value for ".concat(tmp133, " must be a string"));
-                  if (tmp137) {
-                    tmp137[1] = tmp147;
-                    tmp138 = tmp147;
-                  } else {
-                    items2 = [, ];
-                    items2[0] = tmp133;
-                    items2[1] = tmp147;
-                    arr9 = arr5.push(items2);
-                    tmp138 = tmp147;
-                  }
-                }
-                obj6[tmp133] = tmp138;
-              }
-              if (tmp127) {
-                tmp127.keywords = arr5;
-              } else if (arr5.length) {
-                extensions1 = parseUnicodeLocaleIdResult.extensions;
-                obj7 = { type: "u", keywords: null, attributes: null };
-                obj7.keywords = arr5;
-                obj7.attributes = [];
-                arr10 = extensions1.push(obj7);
-              }
-              _Intl2 = Intl;
-              tmp153 = closure_0;
-              tmp154 = closure_1;
-              obj6.locale = Intl.getCanonicalLocales(closure_0(closure_1[3]).emitUnicodeLocaleId(parseUnicodeLocaleIdResult))[0];
-              ({ locale: tmp16.locale, ca: tmp16.calendar, co: tmp16.collation, fw: tmp16.firstDayOfWeek, hc: tmp16.hourCycle } = obj6);
-              if (prop.indexOf("kf") > -1) {
-                defaultResult1.caseFirst = obj6.kf;
-              }
-              if (prop.indexOf("kn") > -1) {
-                tmp155 = closure_0;
-                tmp156 = closure_1;
-                str41 = "true";
-                defaultResult1.numeric = closure_0(closure_1[2]).SameValue(obj6.kn, "true");
-              }
-              defaultResult1.numberingSystem = obj6.nu;
-              return;
-            }
-          }
-          locale = arg0.toString();
-        }
-      } else {
-        tmp3 = globalThis;
-        _TypeError = TypeError;
-        tmp4 = new.target;
-        str = "Intl.Locale must be called with 'new'";
-        tmp5 = new.target;
-        typeError2 = new TypeError("Intl.Locale must be called with 'new'");
-        tmp7 = typeError2;
-        throw typeError2;
-      }
-      return;
-    }
-    maximize() {
-      try {
-        tmp3 = Locale;
-        tmp4 = addLikelySubtags;
-        num = 0;
-        tmp5 = addLikelySubtags(tmp2);
-        obj = Object.create(Locale.prototype);
-        tmp7 = Locale(tmp5);
-        return obj;
-      } catch (err) {
-        tmp8 = Locale;
-        obj1 = Object.create(Locale.prototype);
-        tmp10 = Locale(tmp);
-        return obj1;
-      }
-      return;
-    }
-    minimize() {
-      try {
-        tmp3 = Locale;
-        num = 0;
-        tmp4 = (function removeLikelySubtags(arr3) {
-          const tmp2 = closure_1_6(arr3);
-          if (tmp2) {
-            const obj = Locale(1161);
-            const obj3 = { variants: [] };
-            const result = Locale(16555).emitUnicodeLanguageId(obj.__assign(Locale(1161).__assign({}, Locale(16555).parseUnicodeLanguageId(tmp2)), obj3));
-            const parseUnicodeLocaleIdResult = Locale(16555).parseUnicodeLocaleId(arr3);
-            ({ lang, script, region, variants } = parseUnicodeLocaleIdResult.lang);
-            const obj4 = { lang, variants: [] };
-            if (closure_1_6(Locale(16555).emitUnicodeLanguageId(obj4)) === result) {
-              const tmp3Result = Locale(1161);
-              const tmp3Result6 = Locale(1161);
-              if (undefined === variants) {
-                variants = [];
-              }
-              if (!lang) {
-                lang = "und";
-              }
-              const obj5 = { lang: null };
-              const obj6 = { lang, script: "t", region: "AnalyticEvents", variants };
-              obj5.lang = obj6;
-              let emitUnicodeLocaleIdResult = Locale(16555).emitUnicodeLocaleId(tmp3Result.__assign(Locale(1161).__assign({}, parseUnicodeLocaleIdResult), obj5));
-              const __assignResult = Locale(1161).__assign({}, parseUnicodeLocaleIdResult);
-            } else {
-              if (region) {
-                const obj7 = { lang, region, variants: [] };
-                if (closure_1_6(Locale(16555).emitUnicodeLanguageId(obj7)) === result) {
-                  const tmp3Result7 = Locale(1161);
-                  items = variants;
-                  const tmp3Result8 = Locale(1161);
-                  if (undefined === variants) {
-                    items = [];
-                  }
-                  let str2 = lang;
-                  if (!lang) {
-                    str2 = "und";
-                  }
-                  const obj8 = { lang: null };
-                  const obj9 = { lang: str2, script: "isArray", region, variants: items };
-                  obj8.lang = obj9;
-                  emitUnicodeLocaleIdResult = Locale(16555).emitUnicodeLocaleId(tmp3Result7.__assign(Locale(1161).__assign({}, parseUnicodeLocaleIdResult), obj8));
-                  const __assignResult1 = Locale(1161).__assign({}, parseUnicodeLocaleIdResult);
-                }
-              }
-              emitUnicodeLocaleIdResult = arr3;
-              if (script) {
-                const obj10 = { lang, script, variants: [] };
-                emitUnicodeLocaleIdResult = arr3;
-                if (closure_1_6(Locale(16555).emitUnicodeLanguageId(obj10)) === result) {
-                  const tmp3Result9 = Locale(1161);
-                  let items1 = variants;
-                  const tmp3Result10 = Locale(1161);
-                  if (undefined === variants) {
-                    items1 = [];
-                  }
-                  let str = lang;
-                  if (!lang) {
-                    str = "und";
-                  }
-                  const obj11 = { lang: null };
-                  const obj12 = { lang: str, script, region: "t", variants: items1 };
-                  obj11.lang = obj12;
-                  emitUnicodeLocaleIdResult = Locale(16555).emitUnicodeLocaleId(tmp3Result9.__assign(Locale(1161).__assign({}, parseUnicodeLocaleIdResult), obj11));
-                  const __assignResult2 = Locale(1161).__assign({}, parseUnicodeLocaleIdResult);
-                }
-              }
-            }
-            return emitUnicodeLocaleIdResult;
-          } else {
-            return arr3;
-          }
-        })(tmp2);
-        obj = Object.create(Locale.prototype);
-        tmp6 = Locale(tmp4);
-        return obj;
-      } catch (err) {
-        tmp7 = Locale;
-        obj1 = Object.create(Locale.prototype);
-        tmp9 = Locale(tmp);
-        return obj1;
-      }
-      return;
-    }
-    toString() {
-      return closure_1_2.default(this).locale;
-    }
-    getCalendars() {
-      self = this;
-      defaultResult = closure_1_2.default(this);
-      calendar = defaultResult.calendar;
-      region = undefined;
-      if ("root" !== defaultResult.locale) {
-        region = self.maximize().region;
-      }
-      calendarPreferenceDataForRegion = Locale(closure_1_1[4]).getCalendarPreferenceDataForRegion(region);
-      if (undefined !== calendar) {
-        items = [];
-        items[0] = calendar;
-        calendarPreferenceDataForRegion = items;
-      }
-      return Array.from(calendarPreferenceDataForRegion);
-    }
-    getCollations() {
-      defaultResult = closure_1_2.default(this);
-      collation = defaultResult.collation;
-      supportedValuesOfResult = Locale(closure_1_1[5]).supportedValuesOf("collation", defaultResult.locale);
-      found = supportedValuesOfResult.filter((item) => {
-        let tmp = "standard" !== item;
-        if (tmp) {
-          tmp = "search" !== item;
-        }
-        return tmp;
-      });
-      sorted = found.sort();
-      tmp3 = found;
-      if (undefined !== collation) {
-        items = [];
-        items[0] = collation;
-        tmp3 = items;
-      }
-      return Array.from(tmp3);
-    }
-    getHourCycles() {
-      self = this;
-      obj = closure_1_2;
-      defaultResult = closure_1_2.default(this);
-      tmp2 = Locale;
-      tmp3 = closure_1_1;
-      if (Locale(closure_1_1[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-        defaultResult1 = obj.default(self);
-        ({ hourCycle, locale } = defaultResult1);
-        str2 = "root";
-        region = undefined;
-        if ("root" !== locale) {
-          region = self.maximize().region;
-        }
-        hourCyclesPreferenceDataForLocaleOrRegion = tmp2(tmp3[4]).getHourCyclesPreferenceDataForLocaleOrRegion(locale, region);
-        if (undefined !== hourCycle) {
-          items = [];
-          items[0] = hourCycle;
-          hourCyclesPreferenceDataForLocaleOrRegion = items;
-        }
-        tmp12 = globalThis;
-        _Array = Array;
-        return Array.from(hourCyclesPreferenceDataForLocaleOrRegion);
-      } else {
-        tmp4 = globalThis;
-        _TypeError = TypeError;
-        tmp5 = new.target;
-        str = "Error uninitialized locale";
-        tmp6 = new.target;
-        typeError = new TypeError("Error uninitialized locale");
-        tmp8 = typeError;
-        throw typeError;
-      }
-    }
-    getNumberingSystems() {
-      defaultResult = closure_1_2.default(this);
-      numberingSystem = defaultResult.numberingSystem;
-      tmp2 = Locale;
-      tmp3 = closure_1_1;
-      tmp4 = Locale(closure_1_1[6]).numberingSystems[defaultResult.locale];
-      if (null === tmp4) {
-        tmp4 = tmp2(tmp3[6]).numberingSystems[this.language];
-      }
-      items = [];
-      if (tmp4) {
-        tmp2Result = tmp2(tmp3[0]);
-        flag = true;
-        __spreadArrayResult = tmp2Result.__spreadArray(items, tmp4, true);
-      } else {
-        __spreadArrayResult = items;
-      }
-      if (undefined !== numberingSystem) {
-        items1 = [];
-        items1[0] = numberingSystem;
-        __spreadArrayResult = items1;
-      }
-      return Array.from(__spreadArrayResult);
-    }
-    getTimeZones() {
-      tmp = Locale;
-      tmp2 = closure_1_1;
-      region = Locale(closure_1_1[3]).parseUnicodeLanguageId(closure_1_2.default(this).locale).region;
-      arr = undefined;
-      if (region) {
-        timeZonePreferenceForRegion = tmp(tmp2[4]).getTimeZonePreferenceForRegion(region);
-        sorted = timeZonePreferenceForRegion.sort();
-        tmp5 = globalThis;
-        _Array = Array;
-        arr = Array.from(timeZonePreferenceForRegion);
-      }
-      return arr;
-    }
-    getTextInfo() {
-      obj = Object.create(Object.prototype);
-      str = this.minimize();
-      str1 = str.toString();
-      tmp3 = Locale;
-      tmp4 = closure_1_1;
-      str2 = "ltr";
-      if ("right-to-left" === Locale(closure_1_1[7]).characterOrders[str1]) {
-        str2 = "rtl";
-      }
-      dataProperty = tmp3(tmp4[2]).createDataProperty(obj, "direction", str2);
-      return obj;
-    }
-    getWeekInfo() {
-      self = this;
-      obj1 = Object.create(Object.prototype);
-      obj = closure_1_2;
-      defaultResult = closure_1_2.default(this);
-      tmp3 = Locale;
-      tmp4 = closure_1_1;
-      if (Locale(closure_1_1[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-        str2 = "root";
-        region = undefined;
-        if ("root" !== obj.default(self).locale) {
-          region = self.maximize().region;
-        }
-        weekDataForRegion = tmp3(tmp4[4]).getWeekDataForRegion(region);
-        str3 = "firstDay";
-        dataProperty = tmp3(tmp4[2]).createDataProperty(obj1, "firstDay", weekDataForRegion.firstDay);
-        str4 = "weekend";
-        dataProperty1 = tmp3(tmp4[2]).createDataProperty(obj1, "weekend", weekDataForRegion.weekend);
-        str5 = "minimalDays";
-        dataProperty2 = tmp3(tmp4[2]).createDataProperty(obj1, "minimalDays", weekDataForRegion.minimalDays);
-        firstDayOfWeek = defaultResult.firstDayOfWeek;
-        if (undefined !== firstDayOfWeek) {
-          obj1.firstDay = firstDayOfWeek;
-        }
-        return obj1;
-      } else {
-        _TypeError = TypeError;
-        tmp5 = new.target;
-        str = "Error uninitialized locale";
-        tmp6 = new.target;
-        typeError = new TypeError("Error uninitialized locale");
-        tmp8 = typeError;
-        throw typeError;
-      }
-    }
+  return str;
+})(combined), undefined);
+items1[2] = regExp5;
+const combined1 = "(" + items2[obj2.NUMERICIDENTIFIER] + ")\\.(" + items2[obj2.NUMERICIDENTIFIER] + ")\\.(" + items2[obj2.NUMERICIDENTIFIER] + ")";
+const tmp10 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-  Object.defineProperty(Locale.prototype, "baseName", {
-    get() {
-      return Locale(16555).emitUnicodeLanguageId(Locale(16555).parseUnicodeLanguageId(module_16490.default(this).locale));
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "calendar", {
-    get() {
-      return module_16490.default(this).calendar;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "collation", {
-    get() {
-      return module_16490.default(this).collation;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "caseFirst", {
-    get() {
-      return module_16490.default(this).caseFirst;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "numeric", {
-    get() {
-      return module_16490.default(this).numeric;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "numberingSystem", {
-    get() {
-      return module_16490.default(this).numberingSystem;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "language", {
-    get() {
-      return Locale(16555).parseUnicodeLanguageId(module_16490.default(this).locale).lang;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "script", {
-    get() {
-      return Locale(16555).parseUnicodeLanguageId(module_16490.default(this).locale).script;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "region", {
-    get() {
-      return Locale(16555).parseUnicodeLanguageId(module_16490.default(this).locale).region;
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "firstDayOfWeek", {
-    get() {
-      const defaultResult = module_16490.default(this);
-      if (Locale(16491).HasOwnProperty(defaultResult, "initializedLocale")) {
-        return defaultResult.firstDayOfWeek;
-      } else {
-        const _TypeError = TypeError;
-        const typeError = new TypeError("Error uninitialized locale");
-        throw typeError;
-      }
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Object.defineProperty(Locale.prototype, "hourCycle", {
-    get() {
-      const defaultResult = module_16490.default(this);
-      if (Locale(16491).HasOwnProperty(defaultResult, "initializedLocale")) {
-        return defaultResult.hourCycle;
-      } else {
-        const _TypeError = TypeError;
-        const typeError = new TypeError("Error uninitialized locale");
-        throw typeError;
-      }
-    },
-    enumerable: false,
-    configurable: true
-  });
-  Locale.relevantExtensionKeys = relevantExtensionKeys;
-  Locale.polyfilled = true;
-  return Locale;
-})();
-try {
-  const _Symbol = Symbol;
-  if (typeof Symbol !== "undefined") {
-    let _Object2 = Object;
-    const _Symbol2 = Symbol;
-    Object.defineProperty(tmp2.prototype, Symbol.toStringTag, { value: "Intl.Locale", writable: false, enumerable: false, configurable: true });
+  return str;
+})(combined);
+_mod16488("MAINVERSION", 3, combined1);
+obj2.MAINVERSION = 3;
+items2[3] = combined1;
+const regExp6 = new RegExp(combined1, undefined);
+items[3] = regExp6;
+const regExp7 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
   }
-  let _Object = Object;
-  Object.defineProperty(tmp2.prototype.constructor, "length", { value: 1, writable: false, enumerable: false, configurable: true });
-  exports.default = tmp2;
-} catch (err) {
-}
+  return str;
+})(combined1), undefined);
+items1[3] = regExp7;
+const combined2 = "(" + items2[obj2.NUMERICIDENTIFIERLOOSE] + ")\\.(" + items2[obj2.NUMERICIDENTIFIERLOOSE] + ")\\.(" + items2[obj2.NUMERICIDENTIFIERLOOSE] + ")";
+const tmp15 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined1);
+_mod16488("MAINVERSIONLOOSE", 4, combined2);
+obj2.MAINVERSIONLOOSE = 4;
+items2[4] = combined2;
+const regExp8 = new RegExp(combined2, undefined);
+items[4] = regExp8;
+const regExp9 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined2), undefined);
+items1[4] = regExp9;
+const combined3 = "(?:" + items2[obj2.NUMERICIDENTIFIER] + "|" + items2[obj2.NONNUMERICIDENTIFIER] + ")";
+const tmp20 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined2);
+_mod16488("PRERELEASEIDENTIFIER", 5, combined3);
+obj2.PRERELEASEIDENTIFIER = 5;
+items2[5] = combined3;
+const regExp10 = new RegExp(combined3, undefined);
+items[5] = regExp10;
+const regExp11 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined3), undefined);
+items1[5] = regExp11;
+const combined4 = "(?:" + items2[obj2.NUMERICIDENTIFIERLOOSE] + "|" + items2[obj2.NONNUMERICIDENTIFIER] + ")";
+const tmp25 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined3);
+_mod16488("PRERELEASEIDENTIFIERLOOSE", 6, combined4);
+obj2.PRERELEASEIDENTIFIERLOOSE = 6;
+items2[6] = combined4;
+const regExp12 = new RegExp(combined4, undefined);
+items[6] = regExp12;
+const regExp13 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined4), undefined);
+items1[6] = regExp13;
+const combined5 = "(?:-(" + items2[obj2.PRERELEASEIDENTIFIER] + "(?:\\." + items2[obj2.PRERELEASEIDENTIFIER] + ")*))";
+const tmp30 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined4);
+_mod16488("PRERELEASE", 7, combined5);
+obj2.PRERELEASE = 7;
+items2[7] = combined5;
+const regExp14 = new RegExp(combined5, undefined);
+items[7] = regExp14;
+const regExp15 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined5), undefined);
+items1[7] = regExp15;
+const combined6 = "(?:-?(" + items2[obj2.PRERELEASEIDENTIFIERLOOSE] + "(?:\\." + items2[obj2.PRERELEASEIDENTIFIERLOOSE] + ")*))";
+const tmp35 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined5);
+_mod16488("PRERELEASELOOSE", 8, combined6);
+obj2.PRERELEASELOOSE = 8;
+items2[8] = combined6;
+const regExp16 = new RegExp(combined6, undefined);
+items[8] = regExp16;
+const regExp17 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined6), undefined);
+items1[8] = regExp17;
+const combined7 = "" + "[a-zA-Z0-9-]" + "+";
+const tmp40 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined6);
+_mod16488("BUILDIDENTIFIER", 9, combined7);
+obj2.BUILDIDENTIFIER = 9;
+items2[9] = combined7;
+const regExp18 = new RegExp(combined7, undefined);
+items[9] = regExp18;
+const regExp19 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined7), undefined);
+items1[9] = regExp19;
+const combined8 = "(?:\\+(" + items2[obj2.BUILDIDENTIFIER] + "(?:\\." + items2[obj2.BUILDIDENTIFIER] + ")*))";
+const tmp45 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined7);
+_mod16488("BUILD", 10, combined8);
+obj2.BUILD = 10;
+items2[10] = combined8;
+const regExp20 = new RegExp(combined8, undefined);
+items[10] = regExp20;
+const regExp21 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined8), undefined);
+items1[10] = regExp21;
+const combined9 = "v?" + items2[obj2.MAINVERSION] + items2[obj2.PRERELEASE] + "?" + items2[obj2.BUILD] + "?";
+const tmp50 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined8);
+_mod16488("FULLPLAIN", 11, combined9);
+obj2.FULLPLAIN = 11;
+items2[11] = combined9;
+const regExp22 = new RegExp(combined9, undefined);
+items[11] = regExp22;
+const regExp23 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined9), undefined);
+items1[11] = regExp23;
+const combined10 = "^" + items2[obj2.FULLPLAIN] + "$";
+const tmp55 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined9);
+_mod16488("FULL", 12, combined10);
+obj2.FULL = 12;
+items2[12] = combined10;
+const regExp24 = new RegExp(combined10, undefined);
+items[12] = regExp24;
+const regExp25 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined10), undefined);
+items1[12] = regExp25;
+const combined11 = "[v=\\s]*" + items2[obj2.MAINVERSIONLOOSE] + items2[obj2.PRERELEASELOOSE] + "?" + items2[obj2.BUILD] + "?";
+const tmp60 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined10);
+_mod16488("LOOSEPLAIN", 13, combined11);
+obj2.LOOSEPLAIN = 13;
+items2[13] = combined11;
+const regExp26 = new RegExp(combined11, undefined);
+items[13] = regExp26;
+const regExp27 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined11), undefined);
+items1[13] = regExp27;
+const combined12 = "^" + items2[obj2.LOOSEPLAIN] + "$";
+const tmp65 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined11);
+_mod16488("LOOSE", 14, combined12);
+obj2.LOOSE = 14;
+items2[14] = combined12;
+const regExp28 = new RegExp(combined12, undefined);
+items[14] = regExp28;
+const regExp29 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined12), undefined);
+items1[14] = regExp29;
+const tmp70 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined12);
+_mod16488("GTLT", 15, "((?:<|>)?=?)");
+obj2.GTLT = 15;
+items2[15] = "((?:<|>)?=?)";
+const regExp30 = new RegExp("((?:<|>)?=?)", undefined);
+items[15] = regExp30;
+const regExp31 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("((?:<|>)?=?)"), undefined);
+items1[15] = regExp31;
+const combined13 = "" + items2[obj2.NUMERICIDENTIFIERLOOSE] + "|x|X|\\*";
+const tmp74 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("((?:<|>)?=?)");
+_mod16488("XRANGEIDENTIFIERLOOSE", 16, combined13);
+obj2.XRANGEIDENTIFIERLOOSE = 16;
+items2[16] = combined13;
+const regExp32 = new RegExp(combined13, undefined);
+items[16] = regExp32;
+const regExp33 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined13), undefined);
+items1[16] = regExp33;
+const combined14 = "" + items2[obj2.NUMERICIDENTIFIER] + "|x|X|\\*";
+const tmp79 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined13);
+_mod16488("XRANGEIDENTIFIER", 17, combined14);
+obj2.XRANGEIDENTIFIER = 17;
+items2[17] = combined14;
+const regExp34 = new RegExp(combined14, undefined);
+items[17] = regExp34;
+const regExp35 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined14), undefined);
+items1[17] = regExp35;
+const combined15 = "[v=\\s]*(" + items2[obj2.XRANGEIDENTIFIER] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIER] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIER] + ")(?:" + items2[obj2.PRERELEASE] + ")?" + items2[obj2.BUILD] + "?)?)?";
+const tmp84 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined14);
+_mod16488("XRANGEPLAIN", 18, combined15);
+obj2.XRANGEPLAIN = 18;
+items2[18] = combined15;
+const regExp36 = new RegExp(combined15, undefined);
+items[18] = regExp36;
+const regExp37 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined15), undefined);
+items1[18] = regExp37;
+const combined16 = "[v=\\s]*(" + items2[obj2.XRANGEIDENTIFIERLOOSE] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIERLOOSE] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIERLOOSE] + ")(?:" + items2[obj2.PRERELEASELOOSE] + ")?" + items2[obj2.BUILD] + "?)?)?";
+const tmp89 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined15);
+_mod16488("XRANGEPLAINLOOSE", 19, combined16);
+obj2.XRANGEPLAINLOOSE = 19;
+items2[19] = combined16;
+const regExp38 = new RegExp(combined16, undefined);
+items[19] = regExp38;
+const regExp39 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined16), undefined);
+items1[19] = regExp39;
+const combined17 = "^" + items2[obj2.GTLT] + "\\s*" + items2[obj2.XRANGEPLAIN] + "$";
+const tmp94 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined16);
+_mod16488("XRANGE", 20, combined17);
+obj2.XRANGE = 20;
+items2[20] = combined17;
+const regExp40 = new RegExp(combined17, undefined);
+items[20] = regExp40;
+const regExp41 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined17), undefined);
+items1[20] = regExp41;
+const combined18 = "^" + items2[obj2.GTLT] + "\\s*" + items2[obj2.XRANGEPLAINLOOSE] + "$";
+const tmp99 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined17);
+_mod16488("XRANGELOOSE", 21, combined18);
+obj2.XRANGELOOSE = 21;
+items2[21] = combined18;
+const regExp42 = new RegExp(combined18, undefined);
+items[21] = regExp42;
+const regExp43 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined18), undefined);
+items1[21] = regExp43;
+const combined19 = "(^|[^\\d])(\\d{1," + _mod16487.MAX_SAFE_COMPONENT_LENGTH + "})(?:\\.(\\d{1," + _mod16487.MAX_SAFE_COMPONENT_LENGTH + "}))?(?:\\.(\\d{1," + _mod16487.MAX_SAFE_COMPONENT_LENGTH + "}))?";
+const tmp104 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined18);
+_mod16488("COERCEPLAIN", 22, combined19);
+obj2.COERCEPLAIN = 22;
+items2[22] = combined19;
+const regExp44 = new RegExp(combined19, undefined);
+items[22] = regExp44;
+const regExp45 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined19), undefined);
+items1[22] = regExp45;
+const combined20 = "" + items2[obj2.COERCEPLAIN] + "(?:$|[^\\d])";
+const tmp109 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined19);
+_mod16488("COERCE", 23, combined20);
+obj2.COERCE = 23;
+items2[23] = combined20;
+const regExp46 = new RegExp(combined20, undefined);
+items[23] = regExp46;
+const regExp47 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined20), undefined);
+items1[23] = regExp47;
+const sum = items2[obj2.COERCEPLAIN] + "(?:" + items2[obj2.PRERELEASE] + ")?";
+const sum1 = sum + "(?:" + items2[obj2.BUILD] + ")?(?:$|[^\\d])";
+const tmp114 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined20);
+_mod16488("COERCEFULL", 24, sum1);
+obj2.COERCEFULL = 24;
+items2[24] = sum1;
+const regExp48 = new RegExp(sum1, undefined);
+items[24] = regExp48;
+const regExp49 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(sum1), undefined);
+items1[24] = regExp49;
+const tmp120 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(sum1);
+_mod16488("COERCERTL", 25, items2[obj2.COERCE]);
+obj2.COERCERTL = 25;
+items2[25] = items2[obj2.COERCE];
+const regExp50 = new RegExp(tmp124, "g");
+items[25] = regExp50;
+const regExp51 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(items2[obj2.COERCE]), "g");
+items1[25] = regExp51;
+const tmp125 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(items2[obj2.COERCE]);
+_mod16488("COERCERTLFULL", 26, items2[obj2.COERCEFULL]);
+obj2.COERCERTLFULL = 26;
+items2[26] = items2[obj2.COERCEFULL];
+const regExp52 = new RegExp(tmp129, "g");
+items[26] = regExp52;
+const regExp53 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(items2[obj2.COERCEFULL]), "g");
+items1[26] = regExp53;
+const tmp130 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(items2[obj2.COERCEFULL]);
+_mod16488("LONETILDE", 27, "(?:~>?)");
+obj2.LONETILDE = 27;
+items2[27] = "(?:~>?)";
+const regExp54 = new RegExp("(?:~>?)", undefined);
+items[27] = regExp54;
+const regExp55 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("(?:~>?)"), undefined);
+items1[27] = regExp55;
+const combined21 = "(\\s*)" + items2[obj2.LONETILDE] + "\\s+";
+const tmp134 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("(?:~>?)");
+_mod16488("TILDETRIM", 28, combined21);
+obj2.TILDETRIM = 28;
+items2[28] = combined21;
+const regExp56 = new RegExp(combined21, "g");
+items[28] = regExp56;
+const regExp57 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined21), "g");
+items1[28] = regExp57;
+obj.tildeTrimReplace = "$1~";
+const combined22 = "^" + items2[obj2.LONETILDE] + items2[obj2.XRANGEPLAIN] + "$";
+const tmp139 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined21);
+_mod16488("TILDE", 29, combined22);
+obj2.TILDE = 29;
+items2[29] = combined22;
+const regExp58 = new RegExp(combined22, undefined);
+items[29] = regExp58;
+const regExp59 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined22), undefined);
+items1[29] = regExp59;
+const combined23 = "^" + items2[obj2.LONETILDE] + items2[obj2.XRANGEPLAINLOOSE] + "$";
+const tmp144 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined22);
+_mod16488("TILDELOOSE", 30, combined23);
+obj2.TILDELOOSE = 30;
+items2[30] = combined23;
+const regExp60 = new RegExp(combined23, undefined);
+items[30] = regExp60;
+const regExp61 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined23), undefined);
+items1[30] = regExp61;
+const tmp149 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined23);
+_mod16488("LONECARET", 31, "(?:\\^)");
+obj2.LONECARET = 31;
+items2[31] = "(?:\\^)";
+const regExp62 = new RegExp("(?:\\^)", undefined);
+items[31] = regExp62;
+const regExp63 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("(?:\\^)"), undefined);
+items1[31] = regExp63;
+const combined24 = "(\\s*)" + items2[obj2.LONECARET] + "\\s+";
+const tmp153 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("(?:\\^)");
+_mod16488("CARETTRIM", 32, combined24);
+obj2.CARETTRIM = 32;
+items2[32] = combined24;
+const regExp64 = new RegExp(combined24, "g");
+items[32] = regExp64;
+const regExp65 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined24), "g");
+items1[32] = regExp65;
+obj.caretTrimReplace = "$1^";
+const combined25 = "^" + items2[obj2.LONECARET] + items2[obj2.XRANGEPLAIN] + "$";
+const tmp158 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined24);
+_mod16488("CARET", 33, combined25);
+obj2.CARET = 33;
+items2[33] = combined25;
+const regExp66 = new RegExp(combined25, undefined);
+items[33] = regExp66;
+const regExp67 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined25), undefined);
+items1[33] = regExp67;
+const combined26 = "^" + items2[obj2.LONECARET] + items2[obj2.XRANGEPLAINLOOSE] + "$";
+const tmp163 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined25);
+_mod16488("CARETLOOSE", 34, combined26);
+obj2.CARETLOOSE = 34;
+items2[34] = combined26;
+const regExp68 = new RegExp(combined26, undefined);
+items[34] = regExp68;
+const regExp69 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined26), undefined);
+items1[34] = regExp69;
+const combined27 = "^" + items2[obj2.GTLT] + "\\s*(" + items2[obj2.LOOSEPLAIN] + ")$|^$";
+const tmp168 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined26);
+_mod16488("COMPARATORLOOSE", 35, combined27);
+obj2.COMPARATORLOOSE = 35;
+items2[35] = combined27;
+const regExp70 = new RegExp(combined27, undefined);
+items[35] = regExp70;
+const regExp71 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined27), undefined);
+items1[35] = regExp71;
+const combined28 = "^" + items2[obj2.GTLT] + "\\s*(" + items2[obj2.FULLPLAIN] + ")$|^$";
+const tmp173 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined27);
+_mod16488("COMPARATOR", 36, combined28);
+obj2.COMPARATOR = 36;
+items2[36] = combined28;
+const regExp72 = new RegExp(combined28, undefined);
+items[36] = regExp72;
+const regExp73 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined28), undefined);
+items1[36] = regExp73;
+const combined29 = "(\\s*)" + items2[obj2.GTLT] + "\\s*(" + items2[obj2.LOOSEPLAIN] + "|" + items2[obj2.XRANGEPLAIN] + ")";
+const tmp178 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined28);
+_mod16488("COMPARATORTRIM", 37, combined29);
+obj2.COMPARATORTRIM = 37;
+items2[37] = combined29;
+const regExp74 = new RegExp(combined29, "g");
+items[37] = regExp74;
+const regExp75 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined29), "g");
+items1[37] = regExp75;
+obj.comparatorTrimReplace = "$1$2$3";
+const combined30 = "^\\s*(" + items2[obj2.XRANGEPLAIN] + ")\\s+-\\s+(" + items2[obj2.XRANGEPLAIN] + ")\\s*$";
+const tmp183 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined29);
+_mod16488("HYPHENRANGE", 38, combined30);
+obj2.HYPHENRANGE = 38;
+items2[38] = combined30;
+const regExp76 = new RegExp(combined30, undefined);
+items[38] = regExp76;
+const regExp77 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined30), undefined);
+items1[38] = regExp77;
+const combined31 = "^\\s*(" + items2[obj2.XRANGEPLAINLOOSE] + ")\\s+-\\s+(" + items2[obj2.XRANGEPLAINLOOSE] + ")\\s*$";
+const tmp188 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined30);
+_mod16488("HYPHENRANGELOOSE", 39, combined31);
+obj2.HYPHENRANGELOOSE = 39;
+items2[39] = combined31;
+const regExp78 = new RegExp(combined31, undefined);
+items[39] = regExp78;
+const regExp79 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined31), undefined);
+items1[39] = regExp79;
+const tmp193 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})(combined31);
+_mod16488("STAR", 40, "(<|>)?=?\\s*\\*");
+obj2.STAR = 40;
+items2[40] = "(<|>)?=?\\s*\\*";
+const regExp80 = new RegExp("(<|>)?=?\\s*\\*", undefined);
+items[40] = regExp80;
+const regExp81 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("(<|>)?=?\\s*\\*"), undefined);
+items1[40] = regExp81;
+const tmp197 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("(<|>)?=?\\s*\\*");
+_mod16488("GTE0", 41, "^\\s*>=\\s*0\\.0\\.0\\s*$");
+obj2.GTE0 = 41;
+items2[41] = "^\\s*>=\\s*0\\.0\\.0\\s*$";
+const regExp82 = new RegExp("^\\s*>=\\s*0\\.0\\.0\\s*$", undefined);
+items[41] = regExp82;
+const regExp83 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("^\\s*>=\\s*0\\.0\\.0\\s*$"), undefined);
+items1[41] = regExp83;
+const tmp201 = ((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("^\\s*>=\\s*0\\.0\\.0\\s*$");
+_mod16488("GTE0PRE", 42, "^\\s*>=\\s*0\\.0\\.0-0\\s*$");
+obj2.GTE0PRE = 42;
+items2[42] = "^\\s*>=\\s*0\\.0\\.0-0\\s*$";
+const regExp84 = new RegExp("^\\s*>=\\s*0\\.0\\.0-0\\s*$", undefined);
+items[42] = regExp84;
+const regExp85 = new RegExp(((items2) => {
+  let str = items2;
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+})("^\\s*>=\\s*0\\.0\\.0-0\\s*$"), undefined);
+items1[42] = regExp85;
 
-export const Locale = tmp2;
+export default obj;

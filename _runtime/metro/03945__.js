@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/tenure_reward", scales: [1], hash: "06ea6515959c10cef1d7469b9bfa3b67", name: "TenureReward.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "ba3100039786af4c88fa6e150e9293fe", name: "cs.messages.ba3100039786af4c88fa6e150e9293fe.compiled.messages", type: "jsona" });

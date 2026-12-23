@@ -1,9 +1,21 @@
 // === Module 7384: ? ===
 
 // Module 7384
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import _mod19 from "module_19" /* 19 */;
+import _mod7164 from "module_7164" /* 7164 */;
 
+_mod19.useCallback;
 
-export const TouchableOpacity = LegacyBaseButton.TouchableOpacity;
-export const TouchableHighlight = LegacyBaseButton.TouchableHighlight;
-export const TouchableWithoutFeedback = LegacyBaseButton.TouchableWithoutFeedback;
+export function useBottomSheetContentSizeSetter() {
+  const bottomSheetInternal = _mod7164.useBottomSheetInternal();
+  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
+  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
+  const obj2 = { setContentSize: null };
+  items = [enableDynamicSizing, animatedContentHeight];
+  obj2.setContentSize = useCallback((arg0) => {
+    if (enableDynamicSizing) {
+      const result = animatedContentHeight.set(arg0);
+    }
+  }, items);
+  return obj2;
+}

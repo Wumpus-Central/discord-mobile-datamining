@@ -1,7 +1,38 @@
 // === Module 7554: ? ===
 
 // Module 7554
-import registerAsset from "module_1120" /* 1120 */;
+import noop from "module_19" /* 19 */;
 
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 255, height: 255, scales: [1], hash: "72952773756d8776abb1f02e0c8ab235", name: "img_account_sync_battlenet_light_and_dark", type: "png" });
+const View = fn(17).View;
+const jsx = fn(21).jsx;
+try {
+  let closure_0 = fn(5851);
+  exports.MaybeScreenContainer = (enabled) => {
+    const merged = Object.assign(enabled, Object.assign({ enabled: 0 }));
+    if (null != closure_0) {
+      const obj2 = { enabled: enabled.enabled };
+      const merged1 = Object.assign(merged);
+      let tmp8 = <tmp2.ScreenContainer enabled={enabled.enabled} />;
+    } else {
+      const obj = {};
+      const merged2 = Object.assign(merged);
+      tmp8 = <View />;
+    }
+    return tmp8;
+  };
+  exports.MaybeScreen = (arg0) => {
+    ({ enabled, active } = arg0);
+    const merged = Object.assign(arg0, Object.assign({ enabled: 0, active: 0 }));
+    if (null != closure_0) {
+      const obj2 = { enabled, activityState: active };
+      const merged1 = Object.assign(merged);
+      let tmp8 = <tmp2.Screen enabled={enabled} activityState={active} />;
+    } else {
+      const obj = {};
+      const merged2 = Object.assign(merged);
+      tmp8 = <View />;
+    }
+    return tmp8;
+  };
+} catch (err) {
+}

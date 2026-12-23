@@ -1,12 +1,16 @@
 // === Module 7304: ? ===
 
 // Module 7304
-import _mod7305 from "module_7305" /* 7305 */;
-import _mod7306 from "module_7306" /* 7306 */;
-import _mod7307 from "module_7307" /* 7307 */;
-import _mod7309 from "module_7309" /* 7309 */;
+import ComposedGestureName from "ComposedGestureName" /* 7249 */;
+import _mod7303 from "module_7303" /* 7303 */;
 
+require = arg1;
+const dependencyMap = arg6;
 
-export default function _slicedToArray(arg0, arg1) {
-  return _mod7305(arg0) || _mod7306(arg0, arg1) || _mod7307(arg0, arg1) || _mod7309();
-};
+export function useExclusiveGestures() {
+  items = [...arguments];
+  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
+  const applyResult = _mod7303.useComposedGesture.apply(items1);
+  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
+  return applyResult;
+}

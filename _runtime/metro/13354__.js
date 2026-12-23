@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/chat_input/native/images", width: 160, height: 120, scales: [2, 3], hash: "145762114c01b711fbf68400d2eda882", name: "omnibutton_coachmark_static", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "d6a8eeb03988caf260d6fea57b710519", name: "ArrowSmallLeftIcon", type: "png" });

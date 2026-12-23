@@ -1,13 +1,13 @@
 // === Module 7204: ? ===
 
 // Module 7204
-const require = globalThis.__r;
+import _mod17 from "module_17" /* 17 */;
+import _mod19 from "module_19" /* 19 */;
+import _modDef7205 from "module_7205" /* 7205 */;
 
-for (const key10013 in require("module_7205")) {
-  arg5[key10013] = require("module_7205")[key10013];
-  continue;
-}
-for (const key10017 in require("transformTapProps")) {
-  arg5[key10017] = require("transformTapProps")[key10017];
-  continue;
+const use = _mod19.use;
+const Platform = _mod17.Platform;
+
+export function useEnsureGestureHandlerRootView() {
+  use(_modDef7205);
 }

@@ -1,7 +1,12 @@
 // === Module 10684: ? ===
 
 // Module 10684
-import registerAsset from "module_1120" /* 1120 */;
+import _slicedToArray from "module_32" /* 32 */;
 
+const noop = fn(19);
+({ useCallback: closure_1, useState: c2 } = noop);
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/coffee", scales: [1], hash: "81e2f21a0fb9fcf9c36be0116bc057a4", name: "coffee-idle", type: "lottiejson" });
+export default function useForceUpdate() {
+  closure_0 = _slicedToArray(React2({}), 2)[1];
+  return duration(() => closure_0({}), []);
+};

@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2dpZnRpbmc=", scales: [1], hash: "37168565bde7ab7607a81836bc126366", name: "zh-TW.messages.37168565bde7ab7607a81836bc126366.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/parent_tools", scales: [1], hash: "f1f5dc0097382d75371b91b957b75e42", name: "FamilyCenter.compiled.messages", type: "jsona" });

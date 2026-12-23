@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/main_tabs_v2/native/images", width: 64, height: 64, scales: [2, 3], hash: "675a8d479909319ced8e994820f0c189", name: "screenshare", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images", width: 151, height: 119, scales: [2, 3], hash: "2a93fa6b4a038d5a151d558000723423", name: "img_wump_trash_darker", type: "png" });

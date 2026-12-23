@@ -1,19 +1,7 @@
 // === Module 16603: ? ===
 
 // Module 16603
-import _mod16604 from "module_16604" /* 16604 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default (arg0, arg1) => {
-  let tmp3 = _mod16604[arg0];
-  if (!tmp3) {
-    let obj = arg1;
-    if (!arg1) {
-      obj = {};
-    }
-    _mod16604[arg0] = obj;
-    tmp3 = obj;
-    const tmpResult = _mod16604;
-  }
-  return tmp3;
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/intl/messages", scales: [1], hash: "b076f35cb059256a96b9ed5a60c93c6b", name: "international.compiled.messages", type: "jsona" });

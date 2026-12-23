@@ -1,7 +1,13 @@
 // === Module 9533: ? ===
 
 // Module 9533
-import registerAsset from "module_1120" /* 1120 */;
+let _crypto;
+if (typeof globalThis === "object") {
+  const _globalThis2 = globalThis;
+  if ("crypto" in globalThis) {
+    const _globalThis = globalThis;
+    _crypto = crypto;
+  }
+}
 
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "80a1b67e775ddb8de80fde27e63a5302", name: "CirclePlayIcon-secondary", type: "png" });
+export const crypto = _crypto;

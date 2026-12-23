@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/people", scales: [1], hash: "f8db8623d09279d0055d9a20707efbfd", name: "SteamFriendRequestNote.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "56109a8c782d418daf1c1dd849b5154f", name: "en-GB.messages.56109a8c782d418daf1c1dd849b5154f.compiled.messages", type: "jsona" });

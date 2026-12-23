@@ -1,9 +1,11 @@
 // === Module 7076: ? ===
 
 // Module 7076
-import _mod19 from "module_19" /* 19 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
 
-const context = _mod19.createContext(null);
+({ PixelRatio, Platform } = get_ActivityIndicator);
 
-export const BottomSheetModalContext = context;
-export const BottomSheetModalProvider = context.Provider;
+export function getDefaultHeaderHeight(layout, modal, headerStatusBarHeight) {
+  ({ width, height } = layout);
+  return 64 + headerStatusBarHeight;
+}

@@ -1,15 +1,21 @@
 // === Module 7467: ? ===
 
 // Module 7467
-import _mod17 from "module_17" /* 17 */;
+import _mod19 from "module_19" /* 19 */;
+import _mod7419 from "module_7419" /* 7419 */;
 
-const Platform = _mod17.Platform;
+_mod19.useCallback;
 
-export function getShadowStyle(color) {
-  let shadowColor = color.color;
-  ({ offset, radius, opacity } = color);
-  if (shadowColor === undefined) {
-    shadowColor = "#000";
-  }
-  return { shadowOffset, shadowRadius, shadowColor, shadowOpacity };
+export () => {
+  const recyclerViewContext = _mod7419.useRecyclerViewContext();
+  const obj2 = { getMappingKey: null };
+  items = [recyclerViewContext];
+  obj2.getMappingKey = useCallback((arg0, arg1) => {
+    let tmp = arg0;
+    if (recyclerViewContext) {
+      tmp = arg1;
+    }
+    return tmp;
+  }, items);
+  return obj2;
 }

@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9uYXRpdmVfc3VydmV5cw==", scales: [1], hash: "a1a3545d2df0039b3b715cb86379e030", name: "zh-TW.messages.a1a3545d2df0039b3b715cb86379e030.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/notifications", scales: [1], hash: "75fe22ed9063e32018d4adc1f856f88b", name: "NotificationSettings.compiled.messages", type: "jsona" });

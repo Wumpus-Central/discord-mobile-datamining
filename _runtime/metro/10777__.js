@@ -1,16 +1,7 @@
 // === Module 10777: ? ===
 
 // Module 10777
+import registerAsset from "module_1120" /* 1120 */;
 
-export function debounce(arg0, arg1) {
-  closure_0 = arg0;
-  closure_1 = arg1;
-  return function() {
-    const self = this;
-    closure_0 = [...arguments];
-    clearTimeout(timeout);
-    timeout = setTimeout(() => {
-      closure_0.apply(self, closure_0);
-    }, self);
-  };
-}
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/box", scales: [1], hash: "42d4c76e4f004748399907ef7863163c", name: "box-loop", type: "lottiejson" });

@@ -1,9 +1,15 @@
 // === Module 7077: ? ===
 
 // Module 7077
-import _mod19 from "module_19" /* 19 */;
 
-const context = _mod19.createContext(null);
-
-export const BottomSheetModalInternalContext = context;
-export const BottomSheetModalInternalProvider = context.Provider;
+export function getHeaderTitle(options, name) {
+  if (typeof options.headerTitle === "string") {
+    let title = options.headerTitle;
+  } else {
+    title = name;
+    if (undefined !== options.title) {
+      title = options.title;
+    }
+  }
+  return title;
+}

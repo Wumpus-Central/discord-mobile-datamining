@@ -1,21 +1,7 @@
 // === Module 10361: ? ===
 
 // Module 10361
-const require = globalThis.__r;
+import registerAsset from "module_1120" /* 1120 */;
 
-for (const key10013 in require("RNIapAmazonModule")) {
-  arg5[key10013] = require("RNIapAmazonModule")[key10013];
-  continue;
-}
-for (const key10017 in require("module_10354")) {
-  arg5[key10017] = require("module_10354")[key10017];
-  continue;
-}
-for (const key10021 in require("module_10355")) {
-  arg5[key10021] = require("module_10355")[key10021];
-  continue;
-}
-for (const key10025 in require("module_10362")) {
-  arg5[key10025] = require("module_10362")[key10025];
-  continue;
-}
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 138, height: 45, scales: [1], hash: "f04c5d6f0fc4c7a8a21c5db105467aa0", name: "img_boost_subheader_mobile", type: "png" });

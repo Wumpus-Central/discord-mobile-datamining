@@ -1,9 +1,13 @@
 // === Module 7269: ? ===
 
 // Module 7269
-import BottomSheetFooter from "BottomSheetFooter" /* 7270 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7272 */;
+import noop from "module_19" /* 19 */;
 
+const use = noop.use;
+const context = noop.createContext(null);
 
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+export const InterceptingDetectorMode = { DEFAULT: 0, [0]: "DEFAULT", ANIMATED: 1, [1]: "ANIMATED", REANIMATED: 2, [2]: "REANIMATED" };
+export const InterceptingDetectorContext = context;
+export function useInterceptingDetectorContext() {
+  return use(context);
+}

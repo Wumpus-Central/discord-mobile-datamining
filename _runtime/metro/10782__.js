@@ -1,35 +1,7 @@
 // === Module 10782: ? ===
 
 // Module 10782
-import Link from "Link" /* 1509 */;
-import noop from "module_19" /* 19 */;
+import registerAsset from "module_1120" /* 1120 */;
 
-require = arg1;
 
-export function useInvalidPreventRemoveError(descriptors) {
-  const first = Object.keys(Link.usePreventRemoveContext().preventedRoutes)[0];
-  let prop;
-  if (descriptors[first] != null) {
-    const options = tmp2.options;
-    if (options != null) {
-      prop = options.headerBackButtonMenuEnabled;
-    }
-  }
-  let name;
-  if (descriptors[first] != null) {
-    const route = tmp2.route;
-    if (route != null) {
-      name = route.name;
-    }
-  }
-  items = [first, prop, name];
-  const effect = noop.useEffect(() => {
-    if (null != first) {
-      if (prop) {
-        const _HermesInternal = HermesInternal;
-        const _console = console;
-        console.error("The screen " + name + " uses 'usePreventRemove' hook alongside 'headerBackButtonMenuEnabled: true', which is not supported. \n\nConsider removing 'headerBackButtonMenuEnabled: true' from " + name + " screen to get rid of this error.");
-      }
-    }
-  }, items);
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest", scales: [1], hash: "1544f0c7c52bc2fc38b95f623748782c", name: "chest-idle", type: "lottiejson" });

@@ -1,17 +1,19 @@
 // === Module 7286: ? ===
 
 // Module 7286
-import createBottomSheetScrollableComponent from "createBottomSheetScrollableComponent" /* 7287 */;
-import BottomSheetSectionListDefault from "BottomSheetSectionList" /* 7294 */;
-import BottomSheetFlatListDefault from "BottomSheetFlatList" /* 7295 */;
-import BottomSheetScrollViewDefault from "BottomSheetScrollView" /* 7296 */;
-import BottomSheetVirtualizedListDefault from "BottomSheetVirtualizedList" /* 7297 */;
-import _modDef7298 from "module_7298" /* 7298 */;
+import ComposedGestureName from "ComposedGestureName" /* 7249 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7258 */;
+import _mod7275 from "module_7275" /* 7275 */;
 
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export const createBottomSheetScrollableComponent = createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = _modDef7298;
+export function useManualGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7275.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+}

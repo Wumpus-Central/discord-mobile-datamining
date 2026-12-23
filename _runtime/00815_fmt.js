@@ -12,21 +12,21 @@ export function debug(message, attributes) {
   if (arg2 === undefined) {
     obj = {};
   }
-  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "debug", message, attributes, severityNumber: "JSON" }, obj.scope);
+  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "debug", message, attributes, severityNumber: "backgroundColor" }, obj.scope);
 }
 export function error(message, attributes) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
-  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "error", message, attributes, severityNumber: "Date" }, obj.scope);
+  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "error", message, attributes, severityNumber: "JSON" }, obj.scope);
 }
 export function fatal(message, attributes) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
-  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "fatal", message, attributes, severityNumber: "backgroundColor" }, obj.scope);
+  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "fatal", message, attributes, severityNumber: "Date" }, obj.scope);
 }
 export function info(message, attributes) {
   let obj = arg2;
@@ -40,7 +40,7 @@ export function trace(message, attributes) {
   if (arg2 === undefined) {
     obj = {};
   }
-  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "trace", message, attributes, severityNumber: "code" }, obj.scope);
+  _INTERNAL_captureSerializedLog._INTERNAL_captureLog({ level: "trace", message, attributes, severityNumber: "backgroundColor" }, obj.scope);
 }
 export function warn(message, attributes) {
   let obj = arg2;

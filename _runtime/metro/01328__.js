@@ -2,4 +2,4 @@
 
 // Module 1328
 
-export default Math.round;
+export default Math.pow;

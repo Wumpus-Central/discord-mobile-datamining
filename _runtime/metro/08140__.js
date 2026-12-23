@@ -1,10 +1,7 @@
 // === Module 8140: ? ===
 
 // Module 8140
-import baseAssignValue from "baseAssignValue" /* 667 */;
-import _mod8141 from "module_8141" /* 8141 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default _mod8141((arg0, arg1, arg2) => {
-  baseAssignValue(arg0, arg2, arg1);
-});
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/user_settings", width: 234, height: 147.5, scales: [2, 3], hash: "251353afd104effe8e007def09df8df2", name: "crunchyroll_link_intro", type: "png" });

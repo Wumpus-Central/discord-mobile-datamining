@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkpoint/testing", scales: [1], hash: "d7387c0ba0ce4784aa9a08d9e2298c9b", name: "CheckpointTesting.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jYWxsX3RyYW5zZmVy", scales: [1], hash: "2f9a8fef718046a8bef85dc04c328caf", name: "de.messages.2f9a8fef718046a8bef85dc04c328caf.compiled.messages", type: "jsona" });

@@ -1,24 +1,7 @@
 // === Module 10572: ? ===
 
 // Module 10572
+import registerAsset from "module_1120" /* 1120 */;
 
-export default function areHookInputsEqual(arg0, arg1) {
-  if (arg0.length !== arg1.length) {
-    return false;
-  } else {
-    if (0 < arg1.length) {
-      let num3 = 0;
-      if (0 < arg0.length) {
-        const _Object = Object;
-        while (Object.is(arg0[num3], arg1[num3])) {
-          let sum = num3 + 1;
-          if (sum < arg1.length) {
-            num3 = sum;
-          }
-        }
-        return false;
-      }
-    }
-    return true;
-  }
-};
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 103, height: 60, scales: [1], hash: "69be3fe1823ea0fa4043dfca7e253013", name: "custom_profile", type: "png" });

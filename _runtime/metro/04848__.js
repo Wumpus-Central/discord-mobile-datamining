@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9oZXhhZ29uX2NhbXBhaWdu", scales: [1], hash: "926375825bbf4495379a4a82d7181f68", name: "zh-TW.messages.926375825bbf4495379a4a82d7181f68.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/promotions/third_party/code_blurple/blueprint", scales: [1], hash: "cd0a86d4c0dd24053bee10394750bf79", name: "CodeBlurpleBlueprints.compiled.messages", type: "jsona" });

@@ -1,7 +1,17 @@
 // === Module 7552: ? ===
 
 // Module 7552
-import registerAsset from "module_1120" /* 1120 */;
+import _mod7553 from "module_7553" /* 7553 */;
 
+require = arg1;
+const dependencyMap = arg6;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 24, height: 24, scales: [1], hash: "8b42912ce44ddbe707d5a6f54419c49d", name: "img_account_sync_youtube_light_and_dark", type: "svg" });
+export function getDistanceForDirection(layout, gestureDirection, arg2) {
+  const invertedMultiplier = _mod7553.getInvertedMultiplier(gestureDirection, arg2);
+  if ("vertical" !== gestureDirection) {
+    if ("vertical-inverted" !== gestureDirection) {
+      return layout.width * invertedMultiplier;
+    }
+  }
+  return layout.height * invertedMultiplier;
+}

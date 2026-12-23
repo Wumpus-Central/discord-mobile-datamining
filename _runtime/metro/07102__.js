@@ -1,96 +1,60 @@
 // === Module 7102: ? ===
 
 // Module 7102
-import GestureDetectorType from "GestureDetectorType" /* 7103 */;
-import NativeDetector2 from "NativeDetector" /* 7149 */;
-import VirtualDetector from "VirtualDetector" /* 7174 */;
-import transformTapProps from "transformTapProps" /* 7177 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import _mod1640 from "module_1640" /* 1640 */;
+import FrameSizeProvider from "FrameSizeProvider" /* 7079 */;
 import noop from "module_19" /* 19 */;
 
-const require = globalThis.__r;
-
 require = fn;
-let closure_2 = ["ref", "onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER"];
-const useEffect = fn(19).useEffect;
+get_ActivityIndicator = fn(17);
+({ Dimensions, Platform, StyleSheet, View: c3 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
+const size = Dimensions.get("window");
+const width = size.width;
+let num = 0;
+if (undefined !== width) {
+  num = width;
+}
+const height = size.height;
+let num2 = 0;
+if (undefined !== height) {
+  num2 = height;
+}
+if (null == fn(1640).initialWindowMetrics) {
+  let obj = { frame: null, insets: null };
+  const size1 = { x: 0, y: 0, width: num, height: num2 };
+  obj.frame = size1;
+  obj.insets = { top: 0, left: 0, right: 0, bottom: 0 };
+  let initialWindowMetrics = obj;
+} else {
+  initialWindowMetrics = fn(1640).initialWindowMetrics;
+}
+class SafeAreaProviderCompat {
+  constructor(arg0) {
+    ({ children, style } = global);
+    closure_2 = undefined;
+    closure_2 = closure_2.useContext(children(style[3]).SafeAreaInsetsContext);
+    obj = {
+      initialFrame: initialWindowMetrics.frame,
+      render(onLayout) {
+            onLayout = onLayout.onLayout;
+            if (closure_2) {
+              const obj2 = { ref: tmp, onLayout, style: null, children: null };
+              items = [container.container, style];
+              obj2.style = items;
+              obj2.children = children;
+              let tmp2Result = <React3 ref={tmp} onLayout={onLayout} style={null}>{null}</React3>;
+            } else {
+              const obj = { initialMetrics: initialWindowMetrics, style, onLayout, children };
+              tmp2Result = jsx(_mod1640.SafeAreaProvider, { initialMetrics: initialWindowMetrics, style, onLayout, children });
+            }
+            return tmp2Result;
+          }
+    };
+    return jsx(children(style[4]).FrameSizeProvider, obj);
+  }
+}
+SafeAreaProviderCompat.initialMetrics = initialWindowMetrics;
+const styles = StyleSheet.create({ container: { flex: 1 } });
 
-export default function createNativeWrapper(displayName, arg1) {
-  _require = displayName;
-  let obj = arg1;
-  if (arg1 === undefined) {
-    obj = {};
-  }
-  let Native = Intercepting;
-  if (Intercepting === undefined) {
-    Native = require("GestureDetectorType").GestureDetectorType.Native;
-  }
-  let str;
-  if (displayName != null) {
-    str = displayName.displayName;
-  }
-  if (!str) {
-    let name;
-    if (displayName != null) {
-      const render = displayName.render;
-      if (render != null) {
-        name = render.name;
-      }
-    }
-    str = name;
-  }
-  if (!str) {
-    let tmp4 = typeof displayName === "string";
-    if (typeof displayName === "string") {
-      tmp4 = displayName;
-    }
-    str = tmp4;
-  }
-  if (!str) {
-    str = "ComponentWrapper";
-  }
-  class ComponentWrapper {
-    constructor(arg0) {
-      closure_0 = displayName;
-      onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER = displayName.onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      closure_1 = onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      keys = Object.keys(closure_3(displayName, closure_2));
-      obj = { gestureHandlerProps: null, childProps: null };
-      obj1 = {};
-      merged = Object.assign(closure_1);
-      obj.gestureHandlerProps = obj1;
-      obj.childProps = { enabled: displayName.enabled, hitSlop: displayName.hitSlop, testID: displayName.testID };
-      reduced = keys.reduce(/* F129663 */ function() { ... }, obj);
-      ({ gestureHandlerProps, childProps } = reduced);
-      if (undefined === gestureHandlerProps.disableReanimated) {
-        flag = true;
-        gestureHandlerProps.disableReanimated = true;
-      }
-      tmp3 = closure_0;
-      tmp4 = closure_1;
-      obj3 = closure_0(closure_1[5]);
-      nativeGesture = obj3.useNativeGesture(gestureHandlerProps);
-      closure_2 = nativeGesture;
-      items = [, ];
-      items[0] = nativeGesture;
-      items[1] = onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      tmp6 = useEffect(/* F129664 */ function() { ... }, items);
-      tmp7 = Native;
-      if (Native === closure_0(closure_1[3]).GestureDetectorType.Intercepting) {
-        NativeDetector = tmp3(tmp4[3]).InterceptingGestureDetector;
-      } else if (tmp7 === tmp3(tmp4[3]).GestureDetectorType.Virtual) {
-        NativeDetector = tmp3(tmp4[6]).VirtualDetector;
-      } else {
-        NativeDetector = tmp3(tmp4[7]).NativeDetector;
-      }
-      obj6 = { gesture: nativeGesture, children: null };
-      obj7 = {};
-      merged1 = Object.assign(childProps);
-      obj7.ref = displayName.ref;
-      obj6.children = jsx(closure_0, obj7);
-      return jsx(NativeDetector, obj6);
-    }
-  }
-  ComponentWrapper.displayName = str;
-  return ComponentWrapper;
-};
+export { SafeAreaProviderCompat };

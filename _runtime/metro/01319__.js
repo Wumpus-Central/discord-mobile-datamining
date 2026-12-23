@@ -2,4 +2,4 @@
 
 // Module 1319
 
-export default ReferenceError;
+export default RangeError;

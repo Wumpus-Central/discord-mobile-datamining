@@ -1,10 +1,7 @@
 // === Module 7769: ? ===
 
 // Module 7769
-import _mod7771 from "module_7771" /* 7771 */;
-
-const require = globalThis.__r;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export const useClipboard = require("module_7770").useClipboard;
-export default _mod7771.Clipboard;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 1505, height: 1505, scales: [1], hash: "dad08de0f63cac4aff0fb523b64af317", name: "img_meta_quest", type: "svg" });
