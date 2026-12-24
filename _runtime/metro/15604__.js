@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 18,
-  height: 18,
+  httpServerLocation: "/assets/modules/guild_boosting/native/images",
+  width: 23,
+  height: 45,
   scales: [2, 3],
-  hash: "e2f6bbe23164693b426cb75b31cf1fd8",
-  name: "ic_add_18px",
+  hash: "05cd5f5720d5fb81034c2d2412372f33",
+  name: "sparkle_star_elongated",
   type: "png",
 });

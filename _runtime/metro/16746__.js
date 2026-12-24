@@ -1,18 +1,10 @@
 // _runtime/metro/16746__.js
-import _mod16721 from "16721__.js";
+import _mod16730 from "16730__.js";
+import _mod16747 from "16747__.js";
 
-if (_mod16721) {
-  let fn = call.bind(call);
-} else {
-  fn = () => {
-    const apply = call.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
-    } else {
-      applyArgumentsResult = apply(call, arguments);
-    }
-    return applyArgumentsResult;
+let closure_2 = _mod16730({}.hasOwnProperty);
+
+export default Object.hasOwn ||
+  function hasOwn(arg0, arg1) {
+    return closure_2(_mod16747(arg0), arg1);
   };
-}
-
-export default fn;

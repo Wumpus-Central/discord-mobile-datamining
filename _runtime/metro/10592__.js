@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 96,
   height: 56,
   scales: [1],
-  hash: "183557890ffa9adb1817f92b80b1a611",
-  name: "grey_server_boosts",
+  hash: "8c2267d61c08b4f07d0ff1698174b53c",
+  name: "grey_badge",
   type: "png",
 });

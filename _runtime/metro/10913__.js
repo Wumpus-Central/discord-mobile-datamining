@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/instant_invite/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "ff0787bdfe8164338278d2c417e963a2",
-  name: "share-android",
+  hash: "1cda1329ef5dd669ec53160c74e5d945",
+  name: "ArrowSmallRightIcon",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/nuf/native/images",
-  width: 220,
-  height: 195,
+  httpServerLocation: "/assets/modules/hub/native/images",
+  width: 120,
+  height: 80,
   scales: [2, 3],
-  hash: "28cf5aaea8f55e841b8cddb982845546",
-  name: "discoverability-header",
+  hash: "8a1b4cbcf69c94f39bb256787c4e1df8",
+  name: "search_empty_state",
   type: "png",
 });

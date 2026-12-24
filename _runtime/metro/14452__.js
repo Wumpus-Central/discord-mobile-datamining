@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
-  width: 78,
-  height: 63.666666666666664,
+  width: 59.666666666666664,
+  height: 59.666666666666664,
   scales: [3],
-  hash: "12db988a3aa80fa68601a7975c65f9c1",
-  name: "asset_emerald_badge_small",
+  hash: "315f9d4a63f13d92e18da6b9eb40f70a",
+  name: "asset_gold_badge_small",
   type: "webp",
 });

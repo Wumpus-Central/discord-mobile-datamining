@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_boosting/native/images",
-  width: 424,
-  height: 254,
-  scales: [1],
-  hash: "d45f6c73df41aea543c0111f918386fc",
-  name: "top_perk_vanity_url",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "3cb1cd2fa7a6da13fc0880992d84830f",
+  name: "ChevronLargeDownIcon",
   type: "png",
 });

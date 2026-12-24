@@ -1,19 +1,12 @@
 // _runtime/metro/16754__.js
-import _mod16720 from "16720__.js";
-import _mod16741 from "16741__.js";
-import f2 from "../16755_f.js";
-import _mod16765 from "16765__.js";
-import _mod16766 from "16766__.js";
+import _mod16749 from "16749__.js";
+import _mod16755 from "16755__.js";
 
-let closure_2 = _mod16720([].concat);
-
-export default _mod16741("Reflect", "ownKeys") ||
-  function ownKeys(arg0) {
-    const fResult = f2.f(_mod16765(arg0));
-    const f = _mod16766.f;
-    let tmp2 = fResult;
-    if (f) {
-      tmp2 = closure_2(fResult, f(arg0));
-    }
-    return tmp2;
-  };
+export default (arg0) => {
+  if (_mod16749(arg0)) {
+    return arg0;
+  } else {
+    const tmp6 = new TypeError(_mod16755(arg0) + " is not a function");
+    throw tmp6;
+  }
+};

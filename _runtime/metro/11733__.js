@@ -1,14 +1,14 @@
 // _runtime/metro/11733__.js
-import _mod11706 from "11706__.js";
-import repeatedTimeunitPattern from "../11707_repeatedTimeunitPattern.js";
-import AbstractParserWithWordBoundaryChecking from "../11714_AbstractParserWithWordBoundaryChecking.js";
+import AbstractParserWithWordBoundaryChecking from "../11717_AbstractParserWithWordBoundaryChecking.js";
+import now from "../11734_now.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 
-const ENWeekdayParser = require;
+let self = this;
+const ENCasualDateParser = require;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -27,90 +27,147 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-const regExp = new RegExp(
-  "(?:(?:\\,|\\(|\\\uFF08)\\s*)?(?:on\\s*?)?(?:(this|last|past|next)\\s*)?(" +
-    repeatedTimeunitPattern.matchAnyPattern(_mod11706.WEEKDAY_DICTIONARY) +
-    "|weekend|weekday)(?:\\s*(?:\\,|\\)|\\\uFF09))?(?:\\s*(this|last|past|next)\\s*week)?(?=\\W|$)",
-  "i",
-);
-class ENWeekdayParser {
-  constructor() {
-    self = this;
-    tmp = c2(this, ENWeekdayParser);
-    tmp2 = closure_4;
-    obj = closure_4(ENWeekdayParser);
-    tmp3 = closure_3;
-    if (hasOwnProperty()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
+let self2 = this;
+if (this) {
+  self2 = self.__createBinding;
 }
-_inherits(ENWeekdayParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
-  },
-};
-const items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(reference, arg1) {
-      const formatted = arg1[1] || arg1[3] || "".toLowerCase();
-      let str2 = "last";
-      if ("last" != formatted) {
-        str2 = "last";
-        if ("past" != formatted) {
-          str2 = "next";
-          if ("next" != formatted) {
-            str2 = null;
-            if ("this" == formatted) {
-              str2 = "this";
+if (self2) {
+  let __setModuleDefault = self;
+  if (self) {
+    __setModuleDefault = self.__setModuleDefault;
+  }
+  if (__setModuleDefault) {
+    let fn = self;
+    if (self) {
+      fn = self.__importStar;
+    }
+    if (!fn) {
+      fn = function i(arg0) {
+        fn = Object.getOwnPropertyNames;
+        if (!fn) {
+          fn = (obj) => {
+            items = [];
+            for (const key10005 in arg0) {
+              let _Object = Object;
+              hasOwnProperty = Object.prototype.hasOwnProperty;
+              let call = hasOwnProperty.call;
+              if (typeof call === "unknown") {
+                let hasOwnPropertyResult = hasOwnProperty(key10005);
+              } else {
+                hasOwnPropertyResult = call(arg0, key10005);
+              }
+              if (!hasOwnPropertyResult) {
+                continue;
+              } else {
+                items[items.length] = key10005;
+                continue;
+              }
+              continue;
+            }
+            return items;
+          };
+        }
+        return fn(arg0);
+      };
+      fn = (__esModule) => {
+        if (__esModule) {
+          if (__esModule.__esModule) {
+            return __esModule;
+          }
+        }
+        const obj = {};
+        if (null != __esModule) {
+          const arr = fn(__esModule);
+          for (let num = 0; num < arr.length; num = num + 1) {
+            if ("default" !== arr[num]) {
+              let tmp4 = self2(obj, __esModule, arr[num]);
             }
           }
         }
-      }
-      const formatted1 = arg1[2].toLowerCase();
-      if (undefined !== ENWeekdayParser(11706).WEEKDAY_DICTIONARY[formatted1]) {
-        let sum = ENWeekdayParser(11706).WEEKDAY_DICTIONARY[formatted1];
-      } else if ("weekend" == formatted1) {
-        if ("last" == str2) {
-          let SATURDAY = ENWeekdayParser(11712).Weekday.SUNDAY;
+        __setModuleDefault(obj, __esModule);
+        return obj;
+      };
+    }
+    const _Object3 = Object;
+    let closure_9 = fn(now);
+    const re10 = /(now|today|tonight|tomorrow|overmorrow|tmr|tmrw|yesterday|last\s*night)(?=\W|$)/i;
+    class ENCasualDateParser {
+      constructor() {
+        self = this;
+        tmp = c2(this, ENCasualDateParser);
+        tmp2 = closure_4;
+        obj = closure_4(ENCasualDateParser);
+        tmp3 = closure_3;
+        if (hasOwnProperty()) {
+          tmp7 = globalThis;
+          _Reflect = Reflect;
+          tmp8 = arguments;
+          constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
         } else {
-          SATURDAY = ENWeekdayParser(11712).Weekday.SATURDAY;
+          tmp4 = arguments;
+          tmp5 = arguments;
+          constructResult = obj(...arguments);
         }
-        sum = SATURDAY;
-      } else if ("weekday" != formatted1) {
-        return null;
-      } else {
-        reference = reference.reference;
-        const dateWithAdjustedTimezone = reference.getDateWithAdjustedTimezone();
-        const day = dateWithAdjustedTimezone.getDay();
-        if (day != ENWeekdayParser(11712).Weekday.SUNDAY) {
-          if (day != ENWeekdayParser(11712).Weekday.SATURDAY) {
-            const diff = day - 1;
-            sum = (("last" == str2 ? diff - 1 : diff + 1) % 5) + 1;
+        return tmp3(self, constructResult);
+      }
+    }
+    _inherits(ENCasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+    const entry = {
+      key: "innerPattern",
+      value: function innerPattern(arg0) {
+        return re10;
+      },
+    };
+    let items = [entry];
+    const entry1 = {
+      key: "innerExtract",
+      value: function innerExtract(refDate, arg1) {
+        refDate = refDate.refDate;
+        const str2 = arg1[0].toLowerCase();
+        const parsingComponents = refDate.createParsingComponents();
+        if ("now" === str2) {
+          let nowResult = closure_9.now(refDate.reference);
+        } else if ("today" === str2) {
+          nowResult = closure_9.today(refDate.reference);
+        } else if ("yesterday" === str2) {
+          nowResult = closure_9.yesterday(refDate.reference);
+        } else {
+          if ("tomorrow" !== str2) {
+            if ("tmr" !== str2) {
+              if ("tmrw" !== str2) {
+                if ("tonight" === str2) {
+                  nowResult = closure_9.tonight(refDate.reference);
+                } else if ("overmorrow" === str2) {
+                  nowResult = closure_9.theDayAfter(refDate.reference, 2);
+                } else {
+                  nowResult = parsingComponents;
+                  if (str2.match(/last\s*night/)) {
+                    let tmp = refDate;
+                    if (refDate.getHours() > 6) {
+                      const _Date = Date;
+                      const date = new Date(refDate.getTime());
+                      date.setDate(date.getDate() - 1);
+                      tmp = date;
+                    }
+                    ENCasualDateParser(11716).assignSimilarDate(parsingComponents, tmp);
+                    parsingComponents.imply("hour", 0);
+                    nowResult = parsingComponents;
+                  }
+                }
+              }
+            }
           }
+          nowResult = closure_9.tomorrow(refDate.reference);
         }
-        if ("last" == str2) {
-          let MONDAY = ENWeekdayParser(11712).Weekday.FRIDAY;
-        } else {
-          MONDAY = ENWeekdayParser(11712).Weekday.MONDAY;
-        }
-        sum = MONDAY;
-      }
-      return ENWeekdayParser(11734).createParsingComponentsAtWeekday(reference.reference, sum, str2);
-    },
-  },
-];
-
-export default _createClass(ENWeekdayParser, items);
+        nowResult.addTag("parser/ENCasualDateParser");
+        return nowResult;
+      },
+    };
+    items[1] = entry1;
+    exports.default = _createClass(ENCasualDateParser, items);
+  } else {
+    const _Object2 = Object;
+  }
+} else {
+  let _Object = Object;
+}

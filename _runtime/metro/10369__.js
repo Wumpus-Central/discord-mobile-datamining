@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 108,
-  height: 15,
+  width: 138,
+  height: 45,
   scales: [1],
-  hash: "77797f5abc20e2bffe15559db5c294c5",
-  name: "img_plan_activated",
+  hash: "9ab008309af272466a676f0ce20e00cd",
+  name: "img_boost_subheader_resub_mobile",
   type: "png",
 });

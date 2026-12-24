@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 96,
   height: 56,
   scales: [1],
-  hash: "fc9361cd790eeb979135461e044179ed",
-  name: "super_reaction",
+  hash: "77e4e1e3b6499ed3cd449f26cc43bbb3",
+  name: "sticker",
   type: "png",
 });

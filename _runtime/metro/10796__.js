@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/chest",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/cake",
   scales: [1],
-  hash: "cc18546fe018790a9fd09362f758b845",
-  name: "chest-idle",
+  hash: "66e0f05ad26e6d5a90bc966011b32e8a",
+  name: "cake-idle",
   type: "lottiejson",
 });

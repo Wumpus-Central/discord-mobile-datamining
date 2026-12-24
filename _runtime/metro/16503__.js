@@ -1,4 +1,11 @@
 // _runtime/metro/16503__.js
-import _mod16501 from "16501__.js";
+import _mod16496 from "16496__.js";
 
-export default (arg0, arg1) => _mod16501(arg0, arg1, true);
+export default (arg0, arg1) => {
+  const tmp = _mod16496(arg0, arg1);
+  let version = null;
+  if (tmp) {
+    version = tmp.version;
+  }
+  return version;
+};

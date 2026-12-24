@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/conjure/presence/native/images",
+  width: 80,
+  height: 80,
   scales: [2, 3],
-  hash: "ad50b5e2cb199dc282a7ce82f2fb5245",
-  name: "FlashIcon",
+  hash: "ff7c4c4488fa3cafa77c3ef0a4e777e8",
+  name: "conjure_activity_dark",
   type: "png",
 });

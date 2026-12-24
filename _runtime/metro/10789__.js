@@ -3,9 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/coffee",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest",
   scales: [1],
-  hash: "8075c6facb9c9198780cce9738397495",
-  name: "coffee-action",
+  hash: "ec79445fc4a41b39ff5b1d4e3c15991a",
+  name: "chest-action",
   type: "lottiejson",
 });

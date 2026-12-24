@@ -1,7 +1,11 @@
 // _runtime/metro/16613__.js
-Object.defineProperty(Intl, "Locale", {
-  value: fn(16614).Locale,
-  writable: true,
-  enumerable: false,
-  configurable: true,
+import registerAsset from "01120__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/intl/messages",
+  scales: [1],
+  hash: "8c074eb258d561f6eafaa283b4359c0e",
+  name: "untranslated.compiled.messages",
+  type: "jsona",
 });

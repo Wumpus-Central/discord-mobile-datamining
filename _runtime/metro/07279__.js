@@ -7,7 +7,7 @@ export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableRe
   closure_0 = arg0;
   closure_1 = memoizedGestureCallbacks;
   useMemo = disableReanimated;
-  const tmp = useMemo(() => ({ lastUpdateEvent: "isArray" }), []);
+  const tmp = useMemo(() => ({ lastUpdateEvent: "useEffect" }), []);
   closure_3 = tmp;
   items = [arg0, memoizedGestureCallbacks, , , ,];
   ({

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 96,
   height: 56,
   scales: [1],
-  hash: "75324d728758b3cc565629475a610bc4",
-  name: "entrance_sounds",
+  hash: "107c44fe454e6280365c9c3cd786ac16",
+  name: "emoji",
   type: "png",
 });

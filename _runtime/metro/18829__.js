@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 21,
-  height: 18,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "3f668542c0b90b79f1cfd86a9558f902",
-  name: "ic_invite",
+  hash: "1b172806bdf2366bf9d2dd1881f3c7ff",
+  name: "SpotifyNeutralIcon",
   type: "png",
 });

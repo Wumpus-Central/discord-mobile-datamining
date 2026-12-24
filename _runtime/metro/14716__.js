@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/vc_effects/min/premium",
   scales: [1],
-  hash: "647ce92089b70ffe0a6b8f25773a256b",
-  name: "FrameEffect09_5",
+  hash: "471974a2f3dd9725ab96f677f1d905a2",
+  name: "FrameEffect07_2",
   type: "lottiejson",
 });

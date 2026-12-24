@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/call_transfer",
   scales: [1],
-  hash: "cd5d1c89395f4a8df4721effe4b56423",
+  hash: "c3f6ffe897f3b3dc403c7ec655eee93f",
   name: "CallTransfer.compiled.messages",
   type: "jsona",
 });

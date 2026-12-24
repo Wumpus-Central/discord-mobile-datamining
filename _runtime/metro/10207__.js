@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 90,
   height: 57,
   scales: [1],
-  hash: "cd556c0a1705559daea1905c7f864949",
-  name: "img_guild_cap_upsell_light_placeholder",
+  hash: "1784a0994f5f1c25cfe440b358031455",
+  name: "img_guild_cap_upsell_dark_placeholder",
   type: "png",
 });
