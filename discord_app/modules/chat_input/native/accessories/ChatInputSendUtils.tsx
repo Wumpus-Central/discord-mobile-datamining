@@ -66,7 +66,7 @@ function chatInputSendMessage(params) {
     chatInputRef(1245).addBreadcrumb(obj2);
     let obj = chatInputRef(1245);
   }
-  chatInputRef(8474).saveDraft(channel.id, "", scheduledTimestamp.ChannelMessage);
+  chatInputRef(8476).saveDraft(channel.id, "", scheduledTimestamp.ChannelMessage);
   const current = chatInputRef.current;
   if (current != null) {
     current.clearText();
@@ -75,8 +75,8 @@ function chatInputSendMessage(params) {
   if (current2 != null) {
     current2.showSideActions();
   }
-  let obj3 = chatInputRef(8474);
-  const handleLegacyCommandsResult = channel(12922).handleLegacyCommands(text, { channel, isEdit: false });
+  let obj3 = chatInputRef(8476);
+  const handleLegacyCommandsResult = channel(12930).handleLegacyCommands(text, { channel, isEdit: false });
   let tmp14 = tts;
   parsed = parsedMessage;
   let tmp16 = text;
@@ -107,17 +107,17 @@ function chatInputSendMessage(params) {
   if (null != mentionTimestamps) {
     result = tmp16;
     if (mentionTimestamps.size > 0) {
-      result = tmp12(12923).serializeComposerTimestampMentions(tmp16, mentionTimestamps);
-      const tmp12Result = tmp12(12923);
+      result = tmp12(12931).serializeComposerTimestampMentions(tmp16, mentionTimestamps);
+      const tmp12Result = tmp12(12931);
     }
   }
   if (parsed == null) {
-    const tmp6Result = tmp6(8828);
+    const tmp6Result = tmp6(8830);
     parsed = tmp6Result.parse(channel, result, undefined, mentionGames);
   }
   parsed.tts = tmp14;
   const obj5 = {};
-  const obj4 = channel(12922);
+  const obj4 = channel(12930);
   const merged = Object.assign(chatInputRef(6228).getSendMessageOptionsForReply(params.pendingReply));
   obj5.location = MessageSendLocation.CHAT_INPUT;
   const id = channel.id;
@@ -126,8 +126,8 @@ function chatInputSendMessage(params) {
     if (null == uploads) {
       uploads = [];
     } else {
-      tmp6(10181).clearAll(id, tmp8.ChannelMessage);
-      const tmp6Result6 = tmp6(10181);
+      tmp6(10184).clearAll(id, tmp8.ChannelMessage);
+      const tmp6Result6 = tmp6(10184);
     }
   } else {
     items = [];
@@ -146,7 +146,7 @@ function chatInputSendMessage(params) {
     if (scheduledMessage != null) {
       scheduledTimestamp = scheduledMessage.scheduledTimestamp;
     }
-    tmp12(12559).deletePendingReply(channel.id);
+    tmp12(12565).deletePendingReply(channel.id);
     if (applicationCommandManager != null) {
       const result1 = applicationCommandManager.clearTimestampMentions();
     }
@@ -164,7 +164,7 @@ function chatInputSendMessage(params) {
       }
       obj2 = { file, guildId: channel.getGuildId(), analyticsLocations, code, reason };
     };
-    const tmp12Result2 = tmp12(12559);
+    const tmp12Result2 = tmp12(12565);
     tmp6Result8.sendMessage(id2, parsed, undefined, obj8).catch((error) => {
       if (null != scheduledTimestamp) {
         const obj = { channel, chatInputRef, content: parsed.content, attachmentsToUpload: items };
@@ -254,63 +254,127 @@ function showFileSizeExceededAlert(c8, largestFileSize) {
   obj = PremiumUtilsDefault;
 }
 let closure_18 = async function _chatInputSendApplicationCommand(arg0) {
-  const channel = params.channel;
-  const chatInputRef = params.chatInputRef;
-  const current = chatInputRef.current;
-  if (current != null) {
-    current.clearText();
-  }
-  await closure_130_0(closure_130_2[31]).installApplicationOnDemandIfNeeded({
-    applicationId: closure_129_0.applicationId,
-    channel: params.channel,
-    commandIntegrationTypes: closure_129_0.integration_types,
-  });
-  if (2 === tmp5) {
+  if (c4 === 2) {
+    c4 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
     if (arg0 === 1) {
-      c4 = 3;
       throw value;
     } else if (arg0 === 2) {
-      c4 = 3;
-      return { value, done: true };
+      const obj3 = { value, done: true };
+      return obj3;
     } else {
-      closure_129_5 = value;
-      let tmp20 =
-        closure_129_0.inputType === closure_130_0(closure_130_2[34]).ApplicationCommandInputType.BUILT_IN_TEXT;
-      if (tmp20) {
-        tmp20 = null != closure_129_5;
-      }
-      if (tmp20) {
-        closure_130_15({
-          text: closure_129_5.content,
-          parsedMessage: "t",
-          tts: closure_129_5.tts,
-          source: null,
-          params,
-        });
-      }
+      return { value: "JSON", done: null };
     }
-  } else if (arg0 === 1) {
-    c4 = 3;
-    throw value;
-  } else if (arg0 === 2) {
-    c4 = 3;
-    return { value, done: true };
-  } else if (value.isAuthorized) {
-    const obj = { command: closure_129_0, optionValues: closure_129_1, context: null, maxSizeCallback: null };
-    obj.context = closure_130_0(closure_130_2[33]).getCommandContext({ channel, type: "channel" });
-    obj.maxSizeCallback = closure_130_17;
-    c3 = 2;
-    c4 = 1;
-    closure_130_1(closure_130_2[32]);
-    return { value: closure_130_1(closure_130_2[32])(obj), done: false };
+  } else {
+    try {
+      c4 = 2;
+      if (0 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          closure_2 = tmp5;
+          closure_1 = tmp2;
+          closure_129_0 = undefined;
+          closure_129_1 = undefined;
+          let params;
+          ({ command: closure_129_0, optionValues: closure_129_1 } = _require.applicationCommand);
+          params = _require.params;
+          let channel;
+          let chatInputRef;
+          closure_129_5 = undefined;
+          c3 = 1;
+          c4 = 1;
+          return { value: "formatToPlainString", done: null };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          channel = params.channel;
+          chatInputRef = params.chatInputRef;
+          const current = chatInputRef.current;
+          if (current != null) {
+            current.clearText();
+          }
+          const obj6 = {
+            applicationId: closure_129_0.applicationId,
+            channel: params.channel,
+            commandIntegrationTypes: closure_129_0.integration_types,
+          };
+          c3 = 3;
+          c4 = 1;
+          const obj7 = {
+            value: closure_130_0(closure_130_2[31]).installApplicationOnDemandIfNeeded(obj6),
+            done: false,
+          };
+          return obj7;
+        }
+      } else {
+        if (2 === tmp5) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
+          } else {
+            closure_129_5 = value;
+            let tmp20 =
+              closure_129_0.inputType === closure_130_0(closure_130_2[34]).ApplicationCommandInputType.BUILT_IN_TEXT;
+            if (tmp20) {
+              tmp20 = null != closure_129_5;
+            }
+            if (tmp20) {
+              const obj10 = {
+                text: closure_129_5.content,
+                parsedMessage: "t",
+                tts: closure_129_5.tts,
+                source: null,
+                params,
+              };
+              closure_130_15(obj10);
+            }
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj11 = { value, done: true };
+          return obj11;
+        } else if (value.isAuthorized) {
+          const obj = { command: closure_129_0, optionValues: closure_129_1, context: null, maxSizeCallback: null };
+          const tmp10 = closure_130_1(closure_130_2[32]);
+          const obj12 = { channel, type: "channel" };
+          obj.context = closure_130_0(closure_130_2[33]).getCommandContext(obj12);
+          obj.maxSizeCallback = closure_130_17;
+          c3 = 2;
+          c4 = 1;
+          const obj13 = { value: tmp10(obj), done: false };
+          return obj13;
+        }
+        c4 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp37) {
+      c4 = tmp;
+      throw tmp37;
+    }
   }
-  await "JSON";
-  closure_1 = tmp2;
-  ({ command: closure_129_0, optionValues: closure_129_1 } = _require.applicationCommand);
-  params = _require.params;
-  return "formatToPlainString";
 };
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8451).DraftType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsSections: closure_10, UpsellTypes: closure_11 } = Constants);
 const MessageSendLocation = fn(5403).MessageSendLocation;
@@ -344,13 +408,7 @@ export function chatInputHandleSendText(text) {
             let intl2 = util.intl;
             obj3.confirmText = intl2.string(util.t.KJnHq3);
             obj3.onConfirm = function onConfirm() {
-              const obj = {
-                text,
-                parsedMessage,
-                tts: "apply",
-                source: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005967897125903085,
-                params,
-              };
+              const obj = { text, parsedMessage, tts: "backgroundColor", source: "<string:16777555>", params };
               chatInputSendMessage(obj);
             };
             let intl3 = util.intl;
@@ -366,30 +424,18 @@ export function chatInputHandleSendText(text) {
               threadId: channel.id,
               attachments: uploads,
               sendMessage() {
-                const obj = {
-                  text,
-                  parsedMessage,
-                  tts: "apply",
-                  source: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000021280472638394906,
-                  params,
-                };
+                const obj = { text, parsedMessage, tts: "backgroundColor", source: "t", params };
                 chatInputSendMessage(obj);
               },
             };
-            params(5834).openLazy(tmp19(2128)(12928, tmp20.paths), "add-media-to-original-forum-post", obj5);
+            params(5834).openLazy(tmp19(2128)(12936, tmp20.paths), "add-media-to-original-forum-post", obj5);
             const obj6 = params(5834);
           }
           obj4 = ForumPostMediaUtils;
           tmp19 = require;
           tmp20 = dependencyMap;
         }
-        const obj7 = {
-          text,
-          parsedMessage: tmp2,
-          tts: "apply",
-          source: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000073081617932614,
-          params,
-        };
+        const obj7 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "t", params };
         chatInputSendMessage(obj7);
       }
     }

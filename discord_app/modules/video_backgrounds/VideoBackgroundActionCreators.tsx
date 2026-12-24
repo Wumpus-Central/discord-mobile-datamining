@@ -211,7 +211,7 @@ let closure_9 = async function _deleteVideoFilterAsset(arg0) {
           lastUsedVideoBackgroundOption = closure_130_0(closure_130_2[7]).getLastUsedVideoBackgroundOption(
             closure_130_5.getCurrentUser(),
           );
-          const obj7 = closure_130_0(closure_130_2[7]);
+          const obj8 = closure_130_0(closure_130_2[7]);
           let result = closure_130_0(closure_130_2[8]).isCustomBackgroundOption(lastUsedVideoBackgroundOption);
           if (result) {
             result = lastUsedVideoBackgroundOption.id === closure_129_0.id;
@@ -219,15 +219,15 @@ let closure_9 = async function _deleteVideoFilterAsset(arg0) {
           if (result) {
             closure_130_10(null);
           }
-          const obj8 = closure_130_0(closure_130_2[8]);
-          const obj9 = { type: "VIDEO_FILTER_ASSET_DELETE_SUCCESS", videoFilterAsset: closure_129_0 };
-          closure_130_1(closure_130_2[5]).dispatch(obj9);
+          const obj9 = closure_130_0(closure_130_2[8]);
+          const obj7 = { type: "VIDEO_FILTER_ASSET_DELETE_SUCCESS", videoFilterAsset: closure_129_0 };
+          closure_130_1(closure_130_2[5]).dispatch(obj7);
           c4 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp20) {
+      } catch (tmp24) {
         c4 = tmp;
-        throw tmp20;
+        throw tmp24;
       }
     }
   })();

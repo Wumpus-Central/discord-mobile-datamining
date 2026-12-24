@@ -42,8 +42,8 @@ export function useConversationsHeaderButton(channel) {
     return applyArgumentsResult;
   };
   _require = conversationBackoffRef(function* () {
-    if (c3 === 2) {
-      c3 = 3;
+    if (c4 === 2) {
+      c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp6 === 3) {
       if (arg0 === 1) {
@@ -56,61 +56,73 @@ export function useConversationsHeaderButton(channel) {
       }
     } else {
       try {
-        c3 = 2;
-        if (0 === c1) {
+        c4 = 2;
+        if (0 === c3) {
           if (arg0 === 1) {
-            c3 = 3;
+            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c3 = 3;
+            c4 = 3;
             const obj5 = { value, done: true };
             return obj5;
-          } else if (c1) {
-            ref = 1;
-            const obj6 = {
-              channelId: null,
-              guildId: null,
-              direction: "before",
-              anchor: null,
-              limit: null,
-              isJump: true,
-              throwOnError: true,
-              hydrateMessages: null,
-            };
-            ({ id: obj3.channelId, guild_id: obj3.guildId } = tmp3);
-            obj6.limit = isTopicalNavEnabled;
-            const obj7 = { limit };
-            obj6.hydrateMessages = obj7;
-            c1 = 2;
-            c3 = 1;
-            const obj12 = { value: tmp3(fetchPage[7]).fetchChannelConversations(obj6), done: false };
-            return obj12;
+          } else {
+            closure_1 = tmp3;
+            let current;
+            if (closure_1) {
+              current = ref.current;
+              ref = 1;
+              const obj6 = {
+                channelId: null,
+                guildId: null,
+                direction: "before",
+                anchor: null,
+                limit: null,
+                isJump: true,
+                throwOnError: true,
+                hydrateMessages: null,
+              };
+              ({ id: obj3.channelId, guild_id: obj3.guildId } = tmp31);
+              obj6.limit = isTopicalNavEnabled;
+              const obj7 = { limit };
+              obj6.hydrateMessages = obj7;
+              c3 = 2;
+              c4 = 1;
+              const obj12 = { value: tmp31(fetchPage[7]).fetchChannelConversations(obj6), done: false };
+              return obj12;
+            }
           }
         } else {
           if (1 === tmp7) {
             ref = 0;
-            const current2 = ref.current;
-            current2.fail(closure_128_1);
+            if (ref.current !== current) {
+              c4 = 3;
+              return { value: "JSON", done: null };
+            } else {
+              current.fail(closure_129_1);
+            }
           } else if (arg0 === 1) {
-            c3 = 3;
+            c4 = 3;
             throw value;
-          } else if (arg0 !== 2) {
-            const current = ref.current;
+          } else if (arg0 === 2) {
+            ref = 0;
+            c4 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else if (ref.current === current) {
             current.succeed();
             ref = 0;
           }
           ref = 0;
-          c3 = 3;
-          const obj = { value, done: true };
-          return obj;
+          c4 = 3;
+          return { value: "JSON", done: null };
         }
-        c3 = 3;
-      } catch (tmp20) {
+        c4 = 3;
+      } catch (tmp30) {
         if (tmp4 === ref) {
-          c3 = tmp2;
-          throw tmp20;
+          c4 = tmp2;
+          throw tmp30;
         } else {
-          c1 = tmp;
+          c3 = tmp;
         }
       }
     }
@@ -120,10 +132,12 @@ export function useConversationsHeaderButton(channel) {
   items1[2] = isTopicalNavEnabled;
   items1[3] = conversationBackoffRef;
   callback = callback.useCallback(fetchPage, items1);
-  const items2 = [, , ,];
-  ({ id: arr3[0], guild_id: arr3[1] } = channel);
-  items2[2] = isTopicalNavEnabled;
-  items2[3] = callback;
+  const tmpResult = require("useConversationBackoffRef");
+  const items2 = [stateFromStores];
+  const items3 = [require("initialize").useStateFromStores(items2, () => stateFromStores.getCacheVersion()), , , ,];
+  ({ id: arr4[1], guild_id: arr4[2] } = channel);
+  items3[3] = isTopicalNavEnabled;
+  items3[4] = callback;
   const effect = callback.useEffect(() => {
     let hasChannelDataResult = !fetchPage;
     if (fetchPage) {
@@ -135,16 +149,16 @@ export function useConversationsHeaderButton(channel) {
     if (!hasChannelDataResult) {
       callback();
     }
-  }, items2);
-  const tmpResult = require("useConversationBackoffRef");
-  const items3 = [stateFromStores];
-  const items4 = [channel.id];
+  }, items3);
+  const tmpResult4 = require("initialize");
+  const items4 = [stateFromStores];
+  const items5 = [channel.id];
   stateFromStores = require("initialize").useStateFromStores(
-    items3,
-    () => ChannelConversationsStore.getEdgeMarker(user.id, "after"),
     items4,
+    () => ChannelConversationsStore.getEdgeMarker(user.id, "after"),
+    items5,
   );
-  const items5 = [stateFromStores, isTopicalNavEnabled, callback];
+  const items6 = [stateFromStores, isTopicalNavEnabled, callback];
   const effect1 = callback.useEffect(() => {
     if (fetchPage) {
       if (null != stateFromStores) {
@@ -160,12 +174,12 @@ export function useConversationsHeaderButton(channel) {
         }
       }
     }
-  }, items5);
-  const tmpResult3 = require("initialize");
-  const items6 = [stateFromStores];
-  const items7 = [channel.id];
+  }, items6);
+  const tmpResult5 = require("initialize");
+  const items7 = [stateFromStores];
+  const items8 = [channel.id];
   const stateFromStores1 = require("initialize").useStateFromStores(
-    items6,
+    items7,
     () => {
       const conversationIds = ChannelConversationsStore.getConversationIds(user.id);
       let num;
@@ -177,13 +191,13 @@ export function useConversationsHeaderButton(channel) {
       }
       return num;
     },
-    items7,
+    items8,
   );
   if (isTopicalNavEnabled) {
     isTopicalNavEnabled = stateFromStores1 > 0;
   }
   callback.useRef(null);
-  const items8 = [isTopicalNavEnabled, stateFromStores1, channel.id];
+  const items9 = [isTopicalNavEnabled, stateFromStores1, channel.id];
   const effect2 = obj3.useEffect(() => {
     let tmp = isTopicalNavEnabled;
     if (isTopicalNavEnabled) {
@@ -193,9 +207,9 @@ export function useConversationsHeaderButton(channel) {
       ref.current = user.id;
       const result = ConversationsActionCreators.trackTopicalNavigationEntrypointImpression(user.id, stateFromStores1);
     }
-  }, items8);
-  const items9 = [isTopicalNavEnabled, conversationBackoffRef, ,];
-  ({ id: arr10[2], guild_id: arr10[3] } = channel);
+  }, items9);
+  const items10 = [isTopicalNavEnabled, conversationBackoffRef, ,];
+  ({ id: arr11[2], guild_id: arr11[3] } = channel);
   return callback.useMemo(() => {
     let tmp = null;
     if (isTopicalNavEnabled) {
@@ -223,5 +237,5 @@ export function useConversationsHeaderButton(channel) {
       tmp = obj;
     }
     return tmp;
-  }, items9);
+  }, items10);
 }

@@ -52,10 +52,10 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: 36,
-    externalChildren: 51,
-    expandedChildren: "AnalyticEvents",
-    children: "AnalyticEvents",
+    label: "UsernameWithEffects",
+    externalChildren: "GPLAY_UPDATE_PURCHASE_STATE",
+    expandedChildren: null,
+    children: null,
   };
   const tmp6 = useGuildsBarBottomRightBadgeDefault({ mentionCount: 0 });
   const tmp7 = stateFromStores ? colors.WHITE : colors.MOBILE_GUILDBAR_ICON_DEFAULT;
@@ -72,9 +72,9 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: 36,
-    externalChildren: 51,
-    expandedChildren: "AnalyticEvents",
-    children: "AnalyticEvents",
+    label: "UsernameWithEffects",
+    externalChildren: "GPLAY_UPDATE_PURCHASE_STATE",
+    expandedChildren: null,
+    children: null,
   });
 });

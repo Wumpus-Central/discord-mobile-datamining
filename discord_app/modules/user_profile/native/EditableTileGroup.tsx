@@ -40,7 +40,7 @@ export function EditableTileGroup(children) {
     const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_STRONG, accessibilityLabel: null };
     const intl = tmp5(1114).intl;
     obj3.accessibilityLabel = intl.string(tmp5(1114).t["5AFxuK"]);
-    flag = closure_5(tmp5(8916).NitroWheelIcon, obj3);
+    flag = closure_5(tmp5(8918).NitroWheelIcon, obj3);
   }
   items[1] = flag;
   obj2.children = items;

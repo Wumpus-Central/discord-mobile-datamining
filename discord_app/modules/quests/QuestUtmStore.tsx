@@ -6,9 +6,9 @@ let obj = module_560.create((arg0) => {
   state = arg0;
   obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "clearTimeout",
-    utmCampaignCurrent: "pointerEvents",
-    utmContentCurrent: "height",
+    utmMediumCurrent: "fileBytes",
+    utmCampaignCurrent: "AnalyticEvents",
+    utmContentCurrent: "filter",
     setUtmCurrentContext(utmSourceCurrent) {
       return state({ utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent });
     },

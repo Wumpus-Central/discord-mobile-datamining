@@ -7,7 +7,7 @@ import FastImageDefault from "../../../../../components_native/common/FastImage.
 import BottomSheetModal from "../../../../../../_runtime/07161_BottomSheetModal.js";
 import Form from "../../../../../design/void/Form/native/index.tsx";
 import StageSparkleDefault from "../../../../stage_channels/native/components/StageSparkle.tsx";
-import _modDef9492 from "../../../../../../_runtime/metro/09492__.js";
+import _modDef9495 from "../../../../../../_runtime/metro/09495__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import PresenceStore from "../../../../../stores/PresenceStore.tsx";
 import UserStore from "../../../../../stores/UserStore.tsx";
@@ -19,7 +19,7 @@ function EmptyDisplay(arg0) {
   const obj = { style: null, children: null };
   items = [closure_9().emptyDisplayContainer, style];
   obj.style = items;
-  const obj2 = { icon: _modDef9492 };
+  const obj2 = { icon: _modDef9495 };
   const items1 = [metroImportDefault(StageSparkleDefault, obj2), children];
   obj.children = items1;
   return React5(View, obj);
@@ -54,7 +54,7 @@ function RemainingUsersRow(remainingUsersGroup) {
   const tmp = closure_9();
   const obj = { DEPRECATED_style: tmp.userListRow, leading: null, label: null };
   const obj2 = { style: tmp.remainingUsersIconContainer, children: null };
-  const obj3 = { source: _modDef9492, style: tmp.remainingUsersIcon };
+  const obj3 = { source: _modDef9495, style: tmp.remainingUsersIcon };
   obj2.children = metroImportDefault(FastImageDefault, obj3);
   obj.leading = metroImportDefault(View, obj2);
   const intl = util.intl;
@@ -154,11 +154,11 @@ const memoResult = noop.memo(function UserRow(eventUser) {
   }
   obj6.nick = nick;
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
-  obj3.label = closure_7(analyticsLocations(9493), obj6);
+  obj3.label = closure_7(analyticsLocations(9496), obj6);
   obj3.onPress = function onPress() {
     showUserProfileActionSheetDefault({ userId: eventUser.user_id, sourceAnalyticsLocations: analyticsLocations });
   };
-  return closure_7(eventUser(8420).FormRow, obj3, eventUser.user_id);
+  return closure_7(eventUser(8422).FormRow, obj3, eventUser.user_id);
 });
 size = fn(2);
 const result = size.fileFinishedImporting(
@@ -292,7 +292,7 @@ export default function EventDetailRsvpSheet(arg0) {
     obj.contentContainerStyle = items4;
     obj.data = userListItems;
     obj.renderItem = callback;
-    obj.ItemSeparatorComponent = guildId(8420).FormDivider;
+    obj.ItemSeparatorComponent = guildId(8422).FormDivider;
     obj.keyExtractor = keyExtractor;
     tmp8 = closure_7(guildId(7792).BottomSheetFlashList, obj);
   }

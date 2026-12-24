@@ -55,7 +55,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
     label = intl.string(tmp3(1114).t.pj0XBN);
   }
   obj2.text = label;
-  obj2.icon = jsx(analyticsObject(8916).NitroWheelIcon, { color: "white", size: "sm", style: tmp.nitroWheel });
+  obj2.icon = jsx(analyticsObject(8918).NitroWheelIcon, { color: "white", size: "sm", style: tmp.nitroWheel });
   return jsx(analyticsObject(5939).Button, {
     onPress() {
       const obj2 = {

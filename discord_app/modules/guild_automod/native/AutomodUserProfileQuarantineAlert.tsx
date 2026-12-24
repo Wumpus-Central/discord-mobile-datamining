@@ -7,7 +7,7 @@ import AutomodPermissionUtils from "../AutomodPermissionUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import openUserSettings from "../../user_settings/core/native/openUserSettings.tsx";
-import _modDef13030 from "../../../../_runtime/metro/13030__.js";
+import _modDef13038 from "../../../../_runtime/metro/13038__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -35,7 +35,7 @@ function ChatBlockedAlert(arg0) {
   const obj2 = { style: tmp2.body, children: null };
   const tmp6 = common_AlertDefault;
   items = [
-    closure_1_16(native.Icon, { source: _modDef13030, size: native.Icon.Sizes.CUSTOM, style: tmp2.mainIcon }),
+    closure_1_16(native.Icon, { source: _modDef13038, size: native.Icon.Sizes.CUSTOM, style: tmp2.mainIcon }),
     closure_1_16(Text_Text.Text, {
       style: tmp2.title,
       accessibilityRole: "header",
@@ -66,8 +66,8 @@ function PerServerProfileAlert(arg0) {
     stringResult = intl.string(util.t.TBeZmG);
   }
   const tmp = _objectWithoutProperties(arg0, closure_4);
-  const tmp2Result = tmp2(13031);
-  [require, tmp8] = tmp2(13031).useOpenFixQuarantinedProfileModal({ guildId });
+  const tmp2Result = tmp2(13039);
+  [require, tmp8] = tmp2(13039).useOpenFixQuarantinedProfileModal({ guildId });
   if (!tmp8) {
     const intl3 = tmp2(1114).intl;
     stringResult = intl3.string(tmp2(1114).t.FFj5Dt);
@@ -109,7 +109,7 @@ let closure_3 = ["title", "description", "buttonCta", "onConfirm"];
 let closure_4 = ["guildId", "guildName", "automodReason"];
 let closure_5 = ["guildName"];
 const View = fn(17).View;
-const QUARANTINE_USER_ALERT_KEY = fn(13022).QUARANTINE_USER_ALERT_KEY;
+const QUARANTINE_USER_ALERT_KEY = fn(13030).QUARANTINE_USER_ALERT_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, UserSettingsSections: closure_14 } = Constants);
 const GuildMemberFlags = fn(5317).GuildMemberFlags;

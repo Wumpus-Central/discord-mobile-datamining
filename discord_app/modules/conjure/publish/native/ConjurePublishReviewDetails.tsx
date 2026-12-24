@@ -215,7 +215,7 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9783).ScreenIcon, connect_user_to_voice: fn(6991).VoiceNormalIcon };
+let obj = { screen_capture: fn(9786).ScreenIcon, connect_user_to_voice: fn(6991).VoiceNormalIcon };
 const createStyles = fn(5398);
 let obj3 = {
   section: { gap: nativeDefault.space.PX_4 },

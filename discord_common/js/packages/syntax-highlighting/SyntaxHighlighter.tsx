@@ -71,7 +71,7 @@ SyntaxHighlighter["load"] = function load(arg0) {
             closure_0 = tmp2;
             closure_128_0 = undefined;
             const instantiateResult = globalThis.WebAssembly.instantiate(closure_0);
-            if (tmp18) {
+            if (tmp13) {
               c2 = 2;
               c3 = 1;
               const obj4 = { value: instantiateResult, done: false };
@@ -82,7 +82,7 @@ SyntaxHighlighter["load"] = function load(arg0) {
               const obj5 = { value: instantiateResult, done: false };
               return obj5;
             }
-            tmp18 = closure_0 instanceof globalThis.WebAssembly.Module;
+            tmp13 = closure_0 instanceof globalThis.WebAssembly.Module;
           }
         } else {
           if (1 === tmp5) {
@@ -112,9 +112,9 @@ SyntaxHighlighter["load"] = function load(arg0) {
           const obj7 = { value: new SyntaxHighlighter(closure_128_0.exports), done: true };
           return obj7;
         }
-      } catch (tmp11) {
+      } catch (tmp15) {
         c3 = tmp;
-        throw tmp11;
+        throw tmp15;
       }
     }
   })();

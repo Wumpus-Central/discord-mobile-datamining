@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(11380).NOTIFICATION_PREVIEW_LINE_CLAMP;
+let closure_5 = fn(11383).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -44,11 +44,11 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     stringResult = intl.string(channel(1114).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(12071)();
+  const tmp6 = guild(12075)();
   noop = tmp6;
-  isVoicePanelOpen = channel(12072).useIsVoicePanelOpen(channel.id);
-  let obj = channel(12072);
-  handleDismissNotification = channel(11423).useInAppNotificationContext().handleDismissNotification;
+  isVoicePanelOpen = channel(12076).useIsVoicePanelOpen(channel.id);
+  let obj = channel(12076);
+  handleDismissNotification = channel(11426).useInAppNotificationContext().handleDismissNotification;
   ref = noop.useRef(false);
   items = [handleDismissNotification];
   callback = noop.useCallback((arg0) => {
@@ -81,8 +81,8 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   }, items3);
   const obj3 = { icon: null, header: null, rightAccessory: null, children: null, onPress: null, notification: null };
   const obj4 = { style: tmp.iconContainer, children: null };
-  const obj2 = channel(11423);
-  obj4.children = ref(channel(12074).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
+  const obj2 = channel(11426);
+  obj4.children = ref(channel(12078).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
   obj3.icon = ref(isVoicePanelOpen, obj4);
   obj3.header = memo;
   const obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: null };
@@ -99,7 +99,7 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     const result = StageChannelActionCreators.audienceAckRequestToSpeak(channel, true);
     callback("declined");
   };
-  const items4 = [ref(channel(8273).IconButton, obj7)];
+  const items4 = [ref(channel(8275).IconButton, obj7)];
   const obj8 = {
     size: "sm",
     variant: "primary",
@@ -113,7 +113,7 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     speakOnStageDefault(channel);
     callback("accepted");
   };
-  items4[1] = ref(channel(8273).IconButton, obj8);
+  items4[1] = ref(channel(8275).IconButton, obj8);
   obj6.children = items4;
   obj3.rightAccessory = callback(channel(5924).Stack, obj6);
   const obj9 = {
@@ -130,5 +130,5 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     callback("notification_clicked");
   };
   obj3.notification = notification;
-  return ref(channel(11433).NotificationPressable, obj3);
+  return ref(channel(11436).NotificationPressable, obj3);
 });

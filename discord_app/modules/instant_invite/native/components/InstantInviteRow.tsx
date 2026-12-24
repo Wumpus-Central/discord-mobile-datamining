@@ -13,7 +13,7 @@ const InviteQueueDefault = InviteQueue;
 
 require = fn;
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10987);
+const InstantInviteSendStateStore = fn(10990);
 ({ setSendState: closure_9, useInstantInviteSendStates: closure_10 } = InstantInviteSendStateStore);
 const InviteSendStates = fn(6037).InviteSendStates;
 const jsx = fn(21).jsx;

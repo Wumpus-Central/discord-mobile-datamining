@@ -90,7 +90,7 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
               closure_3,
             );
           };
-    const result = tmp(8845).findMessageComponentMedia(stateFromStores.getContentMessage());
+    const result = tmp(8847).findMessageComponentMedia(stateFromStores.getContentMessage());
     return result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -170,7 +170,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
         closure_3,
       );
     };
-    const result = tmp(8845).findMessageComponentMedia(stateFromStores2.getContentMessage());
+    const result = tmp(8847).findMessageComponentMedia(stateFromStores2.getContentMessage());
     items5 = result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -178,7 +178,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
       }
       return tmp;
     });
-    const tmpResult8 = tmp(8845);
+    const tmpResult8 = tmp(8847);
   }
   return items1.length > 0 || items3.length > 0 || items5.length > 0;
 }

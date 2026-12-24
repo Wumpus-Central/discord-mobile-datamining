@@ -2,9 +2,9 @@
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const XboxLinkModalScenes = fn(8092).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(8094).XboxLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
-const XBOX_CLIENT_SCOPES = fn(8109).XBOX_CLIENT_SCOPES;
+const XBOX_CLIENT_SCOPES = fn(8111).XBOX_CLIENT_SCOPES;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -24,11 +24,11 @@ export default function XboxLinkDiscordConsent(arg0) {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
   const obj = navigation(1509);
-  return jsx(navigation(8111).TwoWayLinkDiscordConsent, {
+  return jsx(navigation(8113).TwoWayLinkDiscordConsent, {
     platformType: PlatformTypes.XBOX,
     callbackCode,
     callbackState,
-    clientId: navigation(8112).ConsoleOAuthApplications.XBOX_APPLICATION_ID,
+    clientId: navigation(8114).ConsoleOAuthApplications.XBOX_APPLICATION_ID,
     scopes: XBOX_CLIENT_SCOPES,
     onNext: callback,
     onError: callback1,

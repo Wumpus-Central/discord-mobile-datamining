@@ -22,7 +22,7 @@ let obj2 = {
 let closure_7 = createStyles.createStyles(obj2);
 const obj4 = {
   eye_slash: fn(7149).EyeSlashIcon,
-  microphone_warning: fn(15475).MicrophoneWarningIcon,
+  microphone_warning: fn(15486).MicrophoneWarningIcon,
   voice: fn(6991).VoiceNormalIcon,
 };
 const size = fn(2);

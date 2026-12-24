@@ -80,7 +80,10 @@ function getAnalyticsConfig(type) {
       linked_guild_id: null,
       is_inviter: null,
       cta_state: null,
+      character_mode: null,
       error_state: null,
+      error_code: null,
+      status_code: null,
       location_stack: null,
     };
     ({
@@ -92,7 +95,10 @@ function getAnalyticsConfig(type) {
       linkedGuildId: obj3.linked_guild_id,
       isInviter: obj3.is_inviter,
       ctaState: obj3.cta_state,
+      characterMode: obj3.character_mode,
       errorState: obj3.error_state,
+      errorCode: obj3.error_code,
+      statusCode: obj3.status_code,
     } = type);
     const items1 = [AnalyticsLocationDefault.GAME_ORGANIZATION_INVITE_EMBED];
     obj25.location_stack = items1;

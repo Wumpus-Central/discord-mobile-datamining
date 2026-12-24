@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/WinnerTrophyBadge.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef10870 from "../../../../../../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-1x.png.js";
-import _modDef10871 from "../../../../../../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-2x.png.js";
-import _modDef10872 from "../../../../../../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-3x.png.js";
+import _modDef10873 from "../../../../../../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-1x.png.js";
+import _modDef10874 from "../../../../../../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-2x.png.js";
+import _modDef10875 from "../../../../../../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class WinnerTrophyBadge {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10870 }, 3: null };
-let obj2 = { uri: _modDef10870 };
-obj[2] = { uri: _modDef10871 };
-const obj3 = { uri: _modDef10871 };
-obj[3] = { uri: _modDef10872 };
+let obj = { 1: null, 2: { uri: _modDef10873 }, 3: null };
+let obj2 = { uri: _modDef10873 };
+obj[2] = { uri: _modDef10874 };
+const obj3 = { uri: _modDef10874 };
+obj[3] = { uri: _modDef10875 };
 WinnerTrophyBadge.asset = { kind: "illustration", width: 24, height: 24 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

@@ -30,12 +30,12 @@ export function GuildRolesAndChannelsRow(guild) {
   const selected = guild.selected;
   let id;
   const tmp = closure_10();
-  const tmp4 = id(12440)(guild);
+  const tmp4 = id(12446)(guild);
   id = guild.id;
-  const result = guild(7930).useIsDismissibleContentDismissed_UNSAFE(
+  const result = guild(7931).useIsDismissibleContentDismissed_UNSAFE(
     guild(5234).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX,
   );
-  const obj = guild(7930);
+  const obj = guild(7931);
   const tmp2 = id;
   items = [ReadStateStore];
   const stateFromStores = guild(563).useStateFromStores(items, () =>
@@ -49,11 +49,11 @@ export function GuildRolesAndChannelsRow(guild) {
     () => NewChannelsStore.getNewChannelIds(guild.id).size > ChannelListState.MAX_NEW_CHANNELS_TO_SHOW,
   );
   const callback = noop.useCallback(() => {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12439, dependencyMap.paths), { guildId: id }, closure_7);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12445, dependencyMap.paths), { guildId: id }, closure_7);
   }, items2);
-  let SELECTED = guild(13792).ChannelModes.DEFAULT;
+  let SELECTED = guild(13800).ChannelModes.DEFAULT;
   if (selected) {
-    SELECTED = tmp5(13792).ChannelModes.SELECTED;
+    SELECTED = tmp5(13800).ChannelModes.SELECTED;
   }
   let tmp10 = !result;
   if (result) {
@@ -64,8 +64,8 @@ export function GuildRolesAndChannelsRow(guild) {
   }
   let tmp11 = null;
   if (tmp10) {
-    const obj4 = { style: tmp.channelInfoContainer, children: jsx(tmp5(13736).NewBadge, {}) };
-    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(tmp5(13736).NewBadge, {})}</View>;
+    const obj4 = { style: tmp.channelInfoContainer, children: jsx(tmp5(13744).NewBadge, {}) };
+    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(tmp5(13744).NewBadge, {})}</View>;
   }
   const obj5 = {
     onPress: callback,
@@ -98,11 +98,11 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     string2Result = string2(t2.et6wav);
   }
-  obj5.name = jsx(guild(13792).BaseChannelName, { name: string2Result, mode: SELECTED });
-  const tmp2Result = tmp2(13792);
-  obj5.icon = jsx(guild(13792).BaseChannelIcon, {
+  obj5.name = jsx(guild(13800).BaseChannelName, { name: string2Result, mode: SELECTED });
+  const tmp2Result = tmp2(13800);
+  obj5.icon = jsx(guild(13800).BaseChannelIcon, {
     mode: SELECTED,
-    IconComponent: guild(16439).ChannelListMagnifyingGlassIcon,
+    IconComponent: guild(16449).ChannelListMagnifyingGlassIcon,
   });
   obj5.channelInfo = tmp11;
   return (

@@ -63,7 +63,7 @@ let closure_7 = async function _redeemGiftCode(arg0) {
             closure_129_8 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -164,7 +164,7 @@ let closure_7 = async function _redeemGiftCode(arg0) {
 };
 function openGiftCodeRedeemModal(c0, fromServer) {
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(12276, dependencyMap.paths),
+    asyncRequireImpl(12282, dependencyMap.paths),
     { code: _require, giftCodeDebugOverride: fromServer },
     "GIFT_CODE_REDEEM_MODAL_KEY",
   );

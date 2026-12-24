@@ -56,8 +56,8 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
   const self = this;
   if (!this._isDelivering) {
     tmp._isDelivering = true;
-    const pendingReports = self(18742).getPendingReports();
-    let obj = self(18742);
+    const pendingReports = self(18754).getPendingReports();
+    let obj = self(18754);
     const nextPromise = pendingReports.then((result) => {
       if (0 !== result.length) {
         return scienceBatches.submitScienceEventGroups(
@@ -65,7 +65,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
           (screens) => {
             closure_0 = screens;
             obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-            let merged = Object.assign(closure_0(9952).getDeviceMetadata());
+            let merged = Object.assign(closure_0(9955).getDeviceMetadata());
             ({
               schemaVersion: obj2.schema_version,
               sessionId: obj2.jank_session_id,
@@ -87,7 +87,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
             HermesBuiltin.arraySpread(
               screens.map((item) => {
                 obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-                const merged = Object.assign(closure_2_0(9952).getDeviceMetadata());
+                const merged = Object.assign(closure_2_0(9955).getDeviceMetadata());
                 ({
                   schemaVersion: obj2.schema_version,
                   sessionId: obj2.jank_session_id,
@@ -128,7 +128,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
             (screens) => {
               closure_0 = screens;
               obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-              let merged = Object.assign(closure_0(9952).getDeviceMetadata());
+              let merged = Object.assign(closure_0(9955).getDeviceMetadata());
               ({
                 schemaVersion: obj2.schema_version,
                 sessionId: obj2.jank_session_id,
@@ -150,7 +150,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
               HermesBuiltin.arraySpread(
                 screens.map((item) => {
                   obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-                  const merged = Object.assign(closure_2_0(9952).getDeviceMetadata());
+                  const merged = Object.assign(closure_2_0(9955).getDeviceMetadata());
                   ({
                     schemaVersion: obj2.schema_version,
                     sessionId: obj2.jank_session_id,
@@ -197,7 +197,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
             (screens) => {
               closure_0 = screens;
               obj = { type: constants.ANDROID_JANK_SESSION, properties: null };
-              let merged = Object.assign(closure_0(9952).getDeviceMetadata());
+              let merged = Object.assign(closure_0(9955).getDeviceMetadata());
               ({
                 schemaVersion: obj2.schema_version,
                 sessionId: obj2.jank_session_id,
@@ -219,7 +219,7 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
               HermesBuiltin.arraySpread(
                 screens.map((item) => {
                   obj = { type: constants.ANDROID_JANK_SCREEN, properties: null };
-                  const merged = Object.assign(closure_2_0(9952).getDeviceMetadata());
+                  const merged = Object.assign(closure_2_0(9955).getDeviceMetadata());
                   ({
                     schemaVersion: obj2.schema_version,
                     sessionId: obj2.jank_session_id,

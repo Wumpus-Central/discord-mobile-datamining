@@ -11,7 +11,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_9 = fn(9996).ChannelListChannelNoticeRow;
+let closure_9 = fn(9999).ChannelListChannelNoticeRow;
 const MFALevels = fn(1071).MFALevels;
 const DismissibleContentConstants = fn(5245);
 ({ ContentDismissActionType: closure_11, DismissibleContentGroupName: closure_12 } = DismissibleContentConstants);

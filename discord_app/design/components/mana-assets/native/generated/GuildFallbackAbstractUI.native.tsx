@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/GuildFallbackAbstractUI.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef12674 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-1x.png.js";
-import _modDef12675 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
-import _modDef12676 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-3x.png.js";
+import _modDef12680 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-1x.png.js";
+import _modDef12681 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-2x.png.js";
+import _modDef12682 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class GuildFallbackAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12674 }, 3: null };
-let obj2 = { uri: _modDef12674 };
-obj[2] = { uri: _modDef12675 };
-const obj3 = { uri: _modDef12675 };
-obj[3] = { uri: _modDef12676 };
+let obj = { 1: null, 2: { uri: _modDef12680 }, 3: null };
+let obj2 = { uri: _modDef12680 };
+obj[2] = { uri: _modDef12681 };
+const obj3 = { uri: _modDef12681 };
+obj[3] = { uri: _modDef12682 };
 GuildFallbackAbstractUI.asset = { kind: "illustration", width: 144, height: 144 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

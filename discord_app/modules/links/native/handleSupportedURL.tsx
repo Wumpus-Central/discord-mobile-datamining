@@ -56,11 +56,11 @@ const Constants = fn(1071);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
 const StreamTypes = fn(5983).StreamTypes;
 const NativePermissionTypes = fn(6747).NativePermissionTypes;
-let closure_22 = fn(12838).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_23 = fn(8517).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_22 = fn(12846).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_23 = fn(8519).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_24 = fn(6151).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15666).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8658).MobileUserSettings;
+const SHARE_SCREEN_MODAL_KEY = fn(15677).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8660).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
@@ -276,7 +276,7 @@ export default function handleSupportedURL(payload) {
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
                 tmp2(5973).popAll();
-                const tmp42 = tmp3(10750);
+                const tmp42 = tmp3(10753);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
@@ -287,7 +287,7 @@ export default function handleSupportedURL(payload) {
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10623).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10624).default()),
+                    value: tmp3(10626).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10627).default()),
                     done: false,
                   };
                   return obj4;
@@ -407,7 +407,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15677, dependencyMap.paths),
+                    asyncRequireImpl(15688, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -756,7 +756,7 @@ export default function handleSupportedURL(payload) {
                       closure_134_12 = undefined;
                       c9 = 1;
                       c10 = 1;
-                      return { value: "formatToPlainString", done: true };
+                      return { value: "formatToPlainString", done: null };
                     }
                     break;
                   case 1:

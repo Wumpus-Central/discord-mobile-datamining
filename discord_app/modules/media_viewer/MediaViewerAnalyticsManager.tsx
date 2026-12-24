@@ -26,9 +26,9 @@ let obj2 = {
   channelId: "AnalyticEvents",
   channelType: "AnalyticEvents",
   numMediaItems: "t",
-  hasMediaOptions: "clearTimeout",
-  source: "Lemon",
-  incrementableActions: "doNotTrack",
+  hasMediaOptions: "code",
+  source: false,
+  incrementableActions: false,
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

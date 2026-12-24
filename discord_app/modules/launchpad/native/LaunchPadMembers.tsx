@@ -45,7 +45,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "clearTimeout", type: "localeIdentifier" };
+    return { channelId: "code", type: "GameOrganizationCantJoinReasons" };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

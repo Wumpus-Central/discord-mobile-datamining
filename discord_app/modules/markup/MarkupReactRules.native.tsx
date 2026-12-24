@@ -48,7 +48,7 @@ class MarkupText {
     tmp3 = closure_0;
     tmp4 = closure_2;
     if (closure_3.useContext(closure_0(closure_2[10]).SpoilerHiddenContext)) {
-      obj = { style: null, onPress: "apply", onLongPress: "fork", accessibilityRole: "floor" };
+      obj = { style: null, onPress: "code", onLongPress: "uint32", accessibilityRole: "match" };
       items = [,];
       items[0] = merged.style;
       tmp5 = closure_14;
@@ -105,11 +105,11 @@ function MarkupLink(arg0) {
             return LinkingDefault.openURL(formatResult);
           },
           trusted() {
-            return node(12504).isLinkTrusted(formatResult);
+            return node(12510).isLinkTrusted(formatResult);
           },
         };
-        node(8154).handleClick(obj);
-        const obj2 = node(8154);
+        node(8156).handleClick(obj);
+        const obj2 = node(8156);
       }
     },
     onLongPress(stopPropagation) {
@@ -230,13 +230,13 @@ function MarkupMention(styles) {
           const obj5 = ActionSheetActionCreatorsDefault;
           const obj3 = { guildId: null, roleId: null, channelId: null };
           ({ guildId: obj6.guildId, roleId: obj6.roleId, channelId: obj6.channelId } = node);
-          obj5.openLazy(asyncRequireImpl(12624, dependencyMap.paths), "RoleMembersActionSheet", obj3, "stack");
+          obj5.openLazy(asyncRequireImpl(12630, dependencyMap.paths), "RoleMembersActionSheet", obj3, "stack");
         }
       }
       if ("@everyone" === node.roleName) {
         if (null != node.guildId) {
           const obj2 = ActionSheetActionCreatorsDefault;
-          const tmp12 = asyncRequireImpl(12624, dependencyMap.paths);
+          const tmp12 = asyncRequireImpl(12630, dependencyMap.paths);
           const obj8 = {
             guildId: node.guildId,
             roleId: SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(node.guildId),
@@ -605,7 +605,7 @@ function MarkupChannelMention(state) {
       size = fontScale < 2 ? { width: 12, height: 12 } : { width: 16, height: 16 };
     }
     obj6.style = size;
-    obj6.source = node(12456);
+    obj6.source = node(12462);
     obj6.size = tmp4(1189).Icon.Sizes.CUSTOM;
     closure_12(tmp4(1189).ThemedIcon, obj6);
   }
@@ -615,7 +615,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(16437).SignPostIcon;
+  let SignPostIcon = state(16447).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -626,7 +626,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(16439).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(16449).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -696,7 +696,7 @@ function MarkupStaticRouteLink(state) {
     }
     const tmp2Result = tmp2(7015);
   }
-  SignPostIcon = tmp2(16437).SignPostIcon;
+  SignPostIcon = tmp2(16447).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   state = state.state;
@@ -712,7 +712,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: null };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16441), size: null };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16451), size: null };
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {
     let SMALL = tmp3(1189).Icon.Sizes.EXTRA_SMALL_10;
@@ -865,7 +865,7 @@ const obj12 = {
 obj6.blockQuote = { borderLeftWidth: 4, borderLeftColor: nativeDefault.colors.SPINE_DEFAULT, paddingLeft: 8 };
 let closure_16 = createStyles.createStyles(obj6);
 let c17 = "  ";
-const MarkupInlineChannelMentionRules = fn(11414);
+const MarkupInlineChannelMentionRules = fn(11417);
 let closure_28 = MarkupInlineChannelMentionRules.createInlineChannelReact();
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/MarkupReactRules.native.tsx");
@@ -1049,7 +1049,7 @@ export default function createRules() {
                 accessibilityLabel: surrogate.content,
                 onPress(stopPropagation) {
                   stopPropagation.stopPropagation();
-                  obj2(11594)({ surrogate: children, content: surrogate.content });
+                  obj2(11597)({ surrogate: children, content: surrogate.content });
                 },
                 children,
               };
@@ -1308,7 +1308,7 @@ export default function createRules() {
           let combined = "<@$" + gameId.gameId + ">";
         } else {
           const obj = { node: gameId, state: insideSpoiler };
-          combined = closure_1_12(obj2(11411), obj, insideSpoiler.key);
+          combined = closure_1_12(obj2(11414), obj, insideSpoiler.key);
         }
         return combined;
       },
@@ -1526,4 +1526,4 @@ export function plainSpoilerRenderer(content) {
   }
   return str;
 }
-export const createFetchingGameMentionRule = fn(11411).createFetchingGameMentionRule;
+export const createFetchingGameMentionRule = fn(11414).createFetchingGameMentionRule;

@@ -75,7 +75,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
       obj2.analyticsLocations = items;
       obj2.analyticsSource = sessionId(7861).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
       obj2.screen = constants.FEATURED_PAGE;
-      const result = currentScreen(8521).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8523).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon;
     if (currentScreen === constants.FEATURED_PAGE) {
@@ -92,7 +92,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
       obj2.analyticsLocations = items;
       obj2.analyticsSource = sessionId(7861).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
       obj2.screen = constants.SHOP_ALL;
-      const result = currentScreen(8521).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8523).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon1;
     if (currentScreen === constants.SHOP_ALL) {
@@ -109,7 +109,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
       obj2.analyticsLocations = items;
       obj2.analyticsSource = sessionId(7861).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
       obj2.screen = constants.ORBS;
-      const result = currentScreen(8521).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8523).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon2;
     if (currentScreen === constants.ORBS) {
@@ -277,7 +277,7 @@ const CollectiblesShopConstants = fn(1073);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsPages: closure_10 } = Constants);
 const RewardFilterTypes = fn(6271).RewardFilterTypes;
-const UserProfileSections = fn(8979).UserProfileSections;
+const UserProfileSections = fn(8981).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 const createStyles = fn(5398);

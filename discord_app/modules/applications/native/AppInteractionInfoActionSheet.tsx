@@ -49,7 +49,7 @@ export default function AppInteractionInfoActionSheet(message) {
   if (interactionMetadata != null) {
     tmp3 =
       interactionMetadata.authorizing_integration_owners[
-        message(undefined, 8070).ApplicationIntegrationType.USER_INSTALL
+        message(undefined, 8072).ApplicationIntegrationType.USER_INSTALL
       ];
   }
   dependencyMap = tmp3;
@@ -58,7 +58,7 @@ export default function AppInteractionInfoActionSheet(message) {
   if (interactionMetadata2 != null) {
     tmp6 =
       interactionMetadata2.authorizing_integration_owners[
-        message(undefined, 8070).ApplicationIntegrationType.GUILD_INSTALL
+        message(undefined, 8072).ApplicationIntegrationType.GUILD_INSTALL
       ];
   }
   noop = tmp6;

@@ -14,9 +14,9 @@ import openIgnoreThermalStateAlert from "../../../activities/native/openIgnoreTh
 import StreamActionCreators from "../../../../actions/StreamActionCreators.tsx";
 import useScreenshareUtilsDefault from "../useScreenshareUtils.tsx";
 import CameraLottie from "../../../../design/components/LottieIcon/native/generated/CameraLottie.tsx";
-import _modDef14850 from "../../../../../_runtime/metro/14850__.js";
-import _modDef14851 from "../../../../../_runtime/metro/14851__.js";
-import _modDef14852 from "../../../../../_runtime/metro/14852__.js";
+import _modDef14860 from "../../../../../_runtime/metro/14860__.js";
+import _modDef14861 from "../../../../../_runtime/metro/14861__.js";
+import _modDef14862 from "../../../../../_runtime/metro/14862__.js";
 import ChannelCallConnectingScreen from "ChannelCallConnectingScreen.tsx";
 import ChannelCallMicButton from "ChannelCallMicButton.tsx";
 import DisconnectRemoteButton from "DisconnectRemoteButton.tsx";
@@ -269,7 +269,7 @@ function LeaveActivityButton(isSmallSize) {
     obj2.applicationId = applicationId;
     const result = leaveEmbeddedActivity.leaveEmbeddedActivity(obj2);
   };
-  obj.source = _modDef14852;
+  obj.source = _modDef14862;
   obj.isSmallSize = isSmallSize.isSmallSize;
   return colors(CallBarActionAll.PrimaryActionButton, obj);
 }
@@ -308,8 +308,8 @@ function useActionBarSecondButton(channel) {
 }
 function useActionBarPrimaryButtons(channel) {
   channel = channel.channel;
-  const isConnectedToVoiceChannel = channel(10122).useIsConnectedToVoiceChannel(channel);
-  const obj = channel(10122);
+  const isConnectedToVoiceChannel = channel(10125).useIsConnectedToVoiceChannel(channel);
+  const obj = channel(10125);
   items = [ChannelRTCStore, AuthenticationStore];
   closure_1 = channel(504).useStateFromStores(items, () => {
     const selectedParticipant = ChannelRTCStore.getSelectedParticipant(channel.id);
@@ -363,7 +363,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5398);
 let obj2 = {
   container: {
-    height: fn(10148).CALL_ACTION_BAR_HEIGHT,
+    height: fn(10151).CALL_ACTION_BAR_HEIGHT,
     justifyContent: "center",
     alignItems: "center",
     flexDirection: "row",
@@ -371,16 +371,16 @@ let obj2 = {
   containerForFiveButtonLayout: null,
 };
 let obj3 = {
-  height: fn(10148).CALL_ACTION_BAR_HEIGHT,
+  height: fn(10151).CALL_ACTION_BAR_HEIGHT,
   justifyContent: "center",
   alignItems: "center",
   flexDirection: "row",
 };
 obj2.containerForFiveButtonLayout = {
-  height: fn(10148).FIVE_BUTTON_LAYOUT_ACTION_BAR_HEIGHT,
+  height: fn(10151).FIVE_BUTTON_LAYOUT_ACTION_BAR_HEIGHT,
   paddingHorizontal: 16,
-  paddingTop: fn(10148).FIVE_BUTTON_CONTAINER_PADDING_TOP,
-  paddingBottom: fn(10148).FIVE_BUTTON_CONTAINER_PADDING_BOTTOM,
+  paddingTop: fn(10151).FIVE_BUTTON_CONTAINER_PADDING_TOP,
+  paddingBottom: fn(10151).FIVE_BUTTON_CONTAINER_PADDING_BOTTOM,
   justifyContent: "center",
   flexDirection: "row",
 };

@@ -1,6 +1,6 @@
 // discord_app/modules/embedded_apps/native/shell/createShellHtml.tsx
 import bridgeProtocol from "../../../../../discord_common/js/packages/embedded-app-shims/src/native-shell/bridgeProtocol.tsx";
-import _modDef14769 from "../../../../../_runtime/metro/14769__.js";
+import _modDef14779 from "../../../../../_runtime/metro/14779__.js";
 import EmbeddedAppConstants from "../../EmbeddedAppConstants.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -12,7 +12,7 @@ import size from "../../../../../_runtime/metro/00002__.js";
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/createShellHtml.tsx");
 
 export function createShellHtml(shimVersion) {
-  ({ iframeUrl, iframeSandboxAttributes, iframeCsp, referrerPolicy, shellBridgeSecret } = shimVersion);
+  ({ iframeUrl, colorScheme, iframeSandboxAttributes, iframeCsp, referrerPolicy, shellBridgeSecret } = shimVersion);
   let str = "";
   let str2 = "";
   if (null != iframeCsp) {
@@ -30,7 +30,7 @@ export function createShellHtml(shimVersion) {
       ");\n            }\n          });\n      </script>";
   }
   if (2 === shimVersion.shimVersion) {
-    const tmp8 = _modDef14769;
+    const tmp8 = _modDef14779;
     const _JSON2 = JSON;
     const _JSON3 = JSON;
     const json = JSON.stringify(shellBridgeSecret);
@@ -72,6 +72,8 @@ export function createShellHtml(shimVersion) {
     JSON.stringify(shellBridgeSecret) +
     '\n              }));\n              return;\n            }\n            window.ReactNativeWebView.postMessage(JSON.stringify(e.data));\n          });\n      </script>\n      <iframe id="' +
     React4 +
+    '" style="color-scheme: ' +
+    colorScheme +
     '" width="100%" height="100%" src="' +
     iframeUrl.href +
     "\" frameborder=\"0\" allow=\"autoplay; encrypted-media; accelerometer; gyroscope; camera 'none'; microphone 'none'; display-capture 'none'\" allowfullscreen sandbox=\"" +

@@ -190,16 +190,16 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items2);
   noop = noop.useCallback(() => {
-    const obj = closure_0(17028);
+    const obj = closure_0(17039);
     const result = obj.trackHexagonCampaignContentClicked({
       content: closure_0(6274).QuestContent.AD_PERK_MODAL,
-      questContentCTA: closure_0(9945).QuestContentCTA.LEARN_MORE,
+      questContentCTA: closure_0(9948).QuestContentCTA.LEARN_MORE,
     });
     const obj2 = {
       content: closure_0(6274).QuestContent.AD_PERK_MODAL,
-      questContentCTA: closure_0(9945).QuestContentCTA.LEARN_MORE,
+      questContentCTA: closure_0(9948).QuestContentCTA.LEARN_MORE,
     };
-    const result1 = closure_0(17145).openHexagonCampaignLearnMore();
+    const result1 = closure_0(17157).openHexagonCampaignLearnMore();
   }, []);
   let obj3 = {
     illustration: jsx(require("BundleAbstractUI").BundleAbstractUI, { accessible: false }),

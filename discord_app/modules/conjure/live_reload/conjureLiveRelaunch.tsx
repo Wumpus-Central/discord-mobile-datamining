@@ -24,7 +24,7 @@ export function relaunchAppFramesForBuild(applicationId, build) {
     const _Date2 = Date;
     obj3.at = Date.now();
     const result1 = map1.set(applicationId, obj3);
-    ConjurePlatformUtilsDefault.reloadAppFrames(applicationId);
+    ConjurePlatformUtilsDefault.reloadAppFrames(applicationId, { excludeLiveOverlay: true });
     flag = true;
   }
   return flag;
@@ -41,5 +41,5 @@ export function reloadAppFramesAfterDeploy(application_id) {
   }
   const result = map1.set(application_id, { source: "deploy", at: Date.now() });
   const obj2 = { source: "deploy", at: Date.now() };
-  ConjurePlatformUtilsDefault.reloadAppFrames(application_id);
+  ConjurePlatformUtilsDefault.reloadAppFrames(application_id, { excludeLiveOverlay: true });
 }

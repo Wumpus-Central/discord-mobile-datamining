@@ -25,7 +25,7 @@ export function ChannelCallMicButton(disableTint) {
     () => null != awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo(),
   );
   const obj = mute(504);
-  const muteHandler = mute(13864).createMuteHandler(tmp3, stateFromStores);
+  const muteHandler = mute(13872).createMuteHandler(tmp3, stateFromStores);
   mute = muteHandler.mute;
   const items1 = [mute];
   const memo = noop.useMemo(() => jsx(VoicePanelRiveMicButton.VoicePanelRiveMicButton, { muted: mute }), items1);
@@ -42,7 +42,7 @@ export function ChannelCallMicButton(disableTint) {
   const intl = mute(1114).intl;
   obj3.accessibilityLabel = intl.string(mute(1114).t.B3zz0G);
   obj3.onPress = muteHandler.onPress;
-  obj3.source = importDefault(mute ? 14896 : 14897);
+  obj3.source = importDefault(mute ? 14906 : 14907);
   if (!flag) {
     flag = mute;
   }

@@ -20,11 +20,11 @@ function WaterfallRow(node) {
   ({ onSelect: dependencyMap, onToggle: noop, onExpandSubtree: closure_4 } = node);
   const tmp = closure_11();
   const detail = tmp;
-  const perfCategoryColors = node(19860).usePerfCategoryColors();
+  const perfCategoryColors = node(19874).usePerfCategoryColors();
   if (collapsed) {
-    let ChevronSmallDownIcon = tmp2(7887).ChevronSmallRightIcon;
+    let ChevronSmallDownIcon = tmp2(7888).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(13420).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(13428).ChevronSmallDownIcon;
   }
   if (node.failed) {
     let running = tmp.failed;
@@ -64,7 +64,7 @@ function WaterfallRow(node) {
   obj2.accessibilityState = obj3;
   const obj4 = { style: null, children: null };
   const items1 = [tmp.rowTop];
-  let obj = node(19860);
+  let obj = node(19874);
   items1[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
   obj4.style = items1;
   if (node.children.length > 0) {
@@ -123,7 +123,7 @@ function WaterfallRow(node) {
   let tmp13Result5 = null;
   if (node.failed) {
     const obj15 = { size: "xs", color: selected(575).colors.STATUS_DANGER };
-    tmp13Result5 = tmp13(tmp2(8271).WarningIcon, obj15);
+    tmp13Result5 = tmp13(tmp2(8273).WarningIcon, obj15);
   }
   items2[6] = tmp13Result5;
   const obj16 = { variant: "body-xs/normal", color: "text-muted", children: null };
@@ -136,7 +136,7 @@ function WaterfallRow(node) {
     children: node.operation,
   };
   const obj5 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-  obj16.children = node(19861).perfNodeDuration(node);
+  obj16.children = node(19875).perfNodeDuration(node);
   items2[7] = tmp13(node(5925).Text, obj16);
   obj4.children = items2;
   const items4 = [closure_9(closure_6, obj4), ,];
@@ -157,8 +157,8 @@ function WaterfallRow(node) {
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
     items6[1] = obj21;
     obj20.style = items6;
-    const tmp2Result2 = tmp2(19861);
-    obj20.children = tmp2(19861)
+    const tmp2Result2 = tmp2(19875);
+    obj20.children = tmp2(19875)
       .perfNodeSections(node)
       .map((item) => {
         ({ title, rows } = item);
@@ -201,7 +201,7 @@ function WaterfallRow(node) {
         return React6(timestampProducer, obj, title);
       });
     tmp13Result6 = tmp13(closure_6, obj20);
-    const perfNodeSectionsResult = tmp2(19861).perfNodeSections(node);
+    const perfNodeSectionsResult = tmp2(19875).perfNodeSections(node);
   }
   items4[2] = tmp13Result6;
   obj2.children = items4;

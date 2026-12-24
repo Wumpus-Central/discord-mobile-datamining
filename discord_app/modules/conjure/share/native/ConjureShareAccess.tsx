@@ -41,7 +41,7 @@ function PublicLinkRows(link) {
   const items2 = [closure_5(link(7022).TableRow, obj2)];
   const obj4 = { icon: null, label: null, disabled: null, onPress: null };
   const obj3 = { IconComponent: link(6130).LinkIcon };
-  obj4.icon = closure_5(link(7034).TableRowIcon, { IconComponent: link(12868).ShareIcon });
+  obj4.icon = closure_5(link(7034).TableRowIcon, { IconComponent: link(12876).ShareIcon });
   const intl3 = link(1114).intl;
   obj4.label = intl3.string(link(1114).t.RDE0Sc);
   obj4.disabled = disabled;
@@ -84,7 +84,7 @@ export default function ConjureShareAccess(sharing) {
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.openLazy(
-      asyncRequireImpl(11135, dependencyMap.paths),
+      asyncRequireImpl(11138, dependencyMap.paths),
       ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY,
       {
         options,

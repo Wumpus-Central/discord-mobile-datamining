@@ -7,12 +7,12 @@ const require = globalThis.__r;
 
 require = fn;
 function defaultGetSessionId() {
-  return Promise.resolve({ sessionId: "isArray" });
+  return Promise.resolve({ sessionId: "useEffect" });
 }
 const Constants = fn(1082);
 ({ TelemetryEndpoints: closure_4, TelemetryEvents: hasOwnProperty } = Constants);
 let c6 = "x-science-test";
-const logger = new fn(4).Logger("AnalyticsTrackingStore");
+let logger = new fn(4).Logger("AnalyticsTrackingStore");
 let closure_8 = [0, 100, 1000];
 let c9 = 3600000;
 let c10 = 60000;
@@ -166,138 +166,190 @@ export (getLaunchSignature) => {
     return applyArgumentsResult;
   }
   let timeout = async function _submitEventsImmediately(arg0) {
-    if (1 === tmp8) {
+    if (c8 === 2) {
+      c8 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp7 === 3) {
       if (arg0 === 1) {
-        c8 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c8 = 3;
-        return { value, done: true };
+        let obj2 = { value, done: true };
+        return obj2;
       } else {
-        closure_131_3 = analyticsToken;
-        const _Date = Date;
-        closure_131_4 = Date.now();
-        closure_131_5 = closure_131_0.map((properties) => {
-          obj = {};
-          const merged = Object.assign(properties);
-          const obj2 = {};
-          const merged1 = Object.assign(properties.properties);
-          obj2.client_send_timestamp = client_send_timestamp;
-          obj.properties = obj2;
-          return obj;
-        });
-        closure_131_6 = false;
-        closure_131_7 = closure_0(dependencyMap[5]).scienceBatches(closure_131_5, closure_131_3, (resolve) => {
-          c6 = true;
-          resolve = resolve.resolve;
-          if (resolve != null) {
-            resolve();
-          }
-          logger.warn("Dropping analytics event that exceeds the request byte budget");
-        });
-        if (!closure_131_2) {
-          closure_131_8 = 0;
-        } else {
-          logger.warn("Dropping analytics group that cannot fit in one request");
-        }
-        c8 = 3;
-        closure_0(dependencyMap[5]);
+        return { value: "JSON", done: null };
       }
     } else {
-      if (2 === tmp8) {
-        c6 = 0;
-        closure_131_10 = closure_5;
-        if (413 === closure_131_10.status) {
-          logger.warn("Dropping analytics batch rejected as too large");
-          const events = closure_131_7[closure_131_8].events;
-          const item = events.forEach((resolve) => {
-            resolve = resolve.resolve;
-            let resolveResult;
-            if (resolve != null) {
-              resolveResult = resolve();
+      try {
+        c8 = 2;
+        if (0 === logger) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c8 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            const client_send_timestamp = tmp3;
+            closure_3 = tmp5;
+            closure_131_2 = undefined;
+            closure_131_0 = closure_0;
+            closure_131_1 = closure_1;
+            let obj4 = dependencyMap;
+            if (dependencyMap === undefined) {
+              obj4 = {};
             }
-            return resolveResult;
-          });
-        } else {
-          const _Object = Object;
-          const obj6 = { retryEvents: null };
-          const substr = closure_131_7.slice(closure_131_8);
-          obj6.retryEvents = substr.flatMap((events) => events.events);
-          throw Object.assign(closure_131_10, obj6);
-        }
-      } else if (arg0 === 1) {
-        c8 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c6 = 0;
-        c8 = 3;
-        return { value, done: true };
-      } else {
-        const events1 = closure_131_7[closure_131_8].events;
-        const item1 = events1.forEach((resolve) => {
-          resolve = resolve.resolve;
-          let resolveResult;
-          if (resolve != null) {
-            resolveResult = resolve();
-          }
-          return resolveResult;
-        });
-        c6 = 0;
-      }
-      closure_131_8 = closure_131_8 + 1;
-    }
-    await closure_131_9(closure_131_7[closure_131_8]);
-    const client_send_timestamp = tmp3;
-    closure_3 = tmp5;
-    closure_131_0 = closure_0;
-    closure_131_1 = closure_1;
-    let obj4 = dependencyMap;
-    if (dependencyMap === undefined) {
-      obj4 = {};
-    }
-    let flag = obj4.requireSingleRequest;
-    if (flag === undefined) {
-      flag = false;
-    }
-    closure_131_2 = flag;
-    closure_131_9 = function sendBatch(body) {
-      body = body.body;
-      let headers;
-      if (null != c6) {
-        return tmp2(tmp, closure_1_3, body);
-      } else {
-        let tmp3 = closure_1_1;
-        if (closure_1_1 == null) {
-          tmp3 = closure_2;
-        }
-        headers = { "Content-Type": "application/json" };
-        if (!c24) {
-          const obj2 = closure_3_0(1273);
-          headers[closure_3_6] = closure_3_0(1273).v4();
-          c24 = true;
-          v4Result = closure_3_0(1273).v4();
-        }
-        const HTTP = closure_3_0(1289).HTTP;
-        const request = { url: tmp3, headers, body, retries: 3, rejectWithError: false };
-        return HTTP.post(request).then((headers) => {
-          if (obj[c6]) {
-            let tmp3;
-            if (headers != null) {
-              headers = headers.headers;
-              if (headers != null) {
-                tmp3 = headers[tmp];
+            let flag = obj4.requireSingleRequest;
+            if (flag === undefined) {
+              flag = false;
+            }
+            closure_131_2 = flag;
+            closure_131_3 = undefined;
+            closure_131_4 = undefined;
+            closure_131_5 = undefined;
+            closure_131_6 = undefined;
+            closure_131_7 = undefined;
+            closure_131_8 = undefined;
+            closure_131_9 = function sendBatch(body) {
+              body = body.body;
+              let headers;
+              if (null != c6) {
+                return tmp2(tmp, closure_1_3, body);
+              } else {
+                let tmp3 = closure_1_1;
+                if (closure_1_1 == null) {
+                  tmp3 = closure_2;
+                }
+                headers = { "Content-Type": "application/json" };
+                if (!c24) {
+                  const obj2 = closure_3_0(1273);
+                  headers[closure_3_6] = closure_3_0(1273).v4();
+                  c24 = true;
+                  v4Result = closure_3_0(1273).v4();
+                }
+                const HTTP = closure_3_0(1289).HTTP;
+                const request = { url: tmp3, headers, body, retries: 3, rejectWithError: false };
+                return HTTP.post(request).then((headers) => {
+                  if (obj[c6]) {
+                    let tmp3;
+                    if (headers != null) {
+                      headers = headers.headers;
+                      if (headers != null) {
+                        tmp3 = headers[tmp];
+                      }
+                    }
+                    if (tmp3 == null) {
+                      tmp3 = null;
+                    }
+                    c25 = tmp3;
+                  }
+                  return headers;
+                });
               }
-            }
-            if (tmp3 == null) {
-              tmp3 = null;
-            }
-            c25 = tmp3;
+            };
+            logger = 1;
+            c8 = 1;
+            return { value: "formatToPlainString", done: null };
           }
-          return headers;
-        });
+        } else {
+          if (1 === tmp8) {
+            if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c8 = 3;
+              const obj5 = { value, done: true };
+              return obj5;
+            } else {
+              closure_131_3 = analyticsToken;
+              const _Date = Date;
+              closure_131_4 = Date.now();
+              closure_131_5 = closure_131_0.map((properties) => {
+                obj = {};
+                const merged = Object.assign(properties);
+                const obj2 = {};
+                const merged1 = Object.assign(properties.properties);
+                obj2.client_send_timestamp = client_send_timestamp;
+                obj.properties = obj2;
+                return obj;
+              });
+              closure_131_6 = false;
+              closure_131_7 = closure_0(dependencyMap[5]).scienceBatches(closure_131_5, closure_131_3, (resolve) => {
+                c6 = true;
+                resolve = resolve.resolve;
+                if (resolve != null) {
+                  resolve();
+                }
+                logger.warn("Dropping analytics event that exceeds the request byte budget");
+              });
+              if (!closure_131_2) {
+                closure_131_8 = 0;
+              } else {
+                logger.warn("Dropping analytics group that cannot fit in one request");
+              }
+              c8 = 3;
+              const obj9 = closure_0(dependencyMap[5]);
+            }
+          } else {
+            if (2 === tmp8) {
+              c6 = 0;
+              closure_131_10 = closure_5;
+              if (413 === closure_131_10.status) {
+                logger.warn("Dropping analytics batch rejected as too large");
+                const events = closure_131_7[closure_131_8].events;
+                const item = events.forEach((resolve) => {
+                  resolve = resolve.resolve;
+                  let resolveResult;
+                  if (resolve != null) {
+                    resolveResult = resolve();
+                  }
+                  return resolveResult;
+                });
+              } else {
+                const _Object = Object;
+                const obj6 = { retryEvents: null };
+                const substr = closure_131_7.slice(closure_131_8);
+                obj6.retryEvents = substr.flatMap((events) => events.events);
+                throw Object.assign(closure_131_10, obj6);
+              }
+            } else if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 0;
+              c8 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              const events1 = closure_131_7[closure_131_8].events;
+              const item1 = events1.forEach((resolve) => {
+                resolve = resolve.resolve;
+                let resolveResult;
+                if (resolve != null) {
+                  resolveResult = resolve();
+                }
+                return resolveResult;
+              });
+              c6 = 0;
+            }
+            closure_131_8 = closure_131_8 + 1;
+          }
+          c6 = 1;
+          logger = 3;
+          c8 = 1;
+          const obj7 = { value: closure_131_9(closure_131_7[closure_131_8]), done: false };
+          return obj7;
+        }
+      } catch (tmp45) {
+        closure_5 = tmp45;
+        if (tmp4 === c6) {
+          c8 = tmp2;
+          throw tmp45;
+        } else {
+          logger = tmp;
+        }
       }
-    };
-    return "formatToPlainString";
+    }
   };
   function flushQueuedEvents() {
     if (null != closure_1_6) {
@@ -469,7 +521,7 @@ export (getLaunchSignature) => {
                   let _Math3 = Math;
                   let obj = { type: "timeout", id: null };
                   let _setTimeout = setTimeout;
-                  obj.id = setTimeout(/* F147586 */ function() { ... }, Math.max(closure_3_9 + (Math.floor(Math.random() * result * 2) - result), closure_3_10));
+                  obj.id = setTimeout(/* F147741 */ function() { ... }, Math.max(closure_3_9 + (Math.floor(Math.random() * result * 2) - result), closure_3_10));
                   closure_3_23 = obj;
                 } else {
                   throw new TypeError("Trying to call a non-function");

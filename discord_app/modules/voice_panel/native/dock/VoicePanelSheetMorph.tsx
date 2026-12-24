@@ -108,6 +108,7 @@ export const SHEET_MORPH_DOCKING_DOCK_FADE = obj;
 export const SHEET_MORPH_EXPANDING_PANEL_FADE = { start: 0.1, end: 0.45 };
 export const SHEET_MORPH_EXPANDING_DOCK_FADE = obj2;
 export const SHEET_MORPH_JOINING_PANEL_FADE = { start: 0.75, end: 1 };
+export const SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE = { start: 0.75, end: 1 };
 export const DOCK_CONTENT_SWAP_TIMING = { duration: 80 };
 export const SHEET_COMMIT_FLING_VELOCITY = 800;
 export { getSheetMorphFadeProgress };

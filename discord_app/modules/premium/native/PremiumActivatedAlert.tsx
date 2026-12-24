@@ -6,14 +6,14 @@ import shared from "../../../design/shared.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef8812 from "../../../../_runtime/metro/08812__.js";
+import _modDef8814 from "../../../../_runtime/metro/08814__.js";
 import PremiumImages4 from "PremiumImages.tsx";
 import PremiumImage from "PremiumImage.tsx";
-import _modDef10491 from "../../../../_runtime/metro/10491__.js";
-import _modDef10492 from "../../../../_runtime/metro/10492__.js";
-import _modDef10493 from "../../../../_runtime/metro/10493__.js";
 import _modDef10494 from "../../../../_runtime/metro/10494__.js";
 import _modDef10495 from "../../../../_runtime/metro/10495__.js";
+import _modDef10496 from "../../../../_runtime/metro/10496__.js";
+import _modDef10497 from "../../../../_runtime/metro/10497__.js";
+import _modDef10498 from "../../../../_runtime/metro/10498__.js";
 import ShineAnimationDefault from "ShineAnimation.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -142,7 +142,7 @@ export default function PremiumActivatedAlert(onClose) {
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    boostHeaderBackground = _modDef10491;
+    boostHeaderBackground = _modDef10494;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
@@ -159,16 +159,16 @@ export default function PremiumActivatedAlert(onClose) {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tier1Logo = _modDef10492;
+          tier1Logo = _modDef10495;
         }
       }
     }
-    tier1Logo = _modDef8812;
+    tier1Logo = _modDef8814;
   }
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10495, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10498, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result4 = FastImageDefault;
   }
@@ -201,9 +201,9 @@ export default function PremiumActivatedAlert(onClose) {
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result6 = _modDef10493;
+        let tmp4Result6 = _modDef10496;
       } else {
-        tmp4Result6 = _modDef10494;
+        tmp4Result6 = _modDef10497;
       }
       let boostActivated = tmp4Result6;
       tmp7Result5 = shared;

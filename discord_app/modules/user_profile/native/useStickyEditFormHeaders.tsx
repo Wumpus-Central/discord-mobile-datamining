@@ -129,6 +129,7 @@ export default function useStickyEditFormHeaders(sharedValue, animatedRef, onScr
   const tmpResult4 = _mod1662;
   return {
     headerStyle: animatedStyle,
+    headerTranslateY: derivedValue,
     handleHeaderLayout: callback,
     tabsAnchorRef: ref,
     measureTabsY: noop.useCallback(() => {

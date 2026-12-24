@@ -69,7 +69,7 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     const obj7 = {
       guild: stateFromStores,
       flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS,
-      settingType: tmp2(20893).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES,
+      settingType: tmp2(20907).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES,
       label: null,
       subLabel: null,
       disabled: null,
@@ -83,7 +83,7 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     const obj8 = {
       guild: stateFromStores,
       flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS,
-      settingType: tmp2(20893).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES,
+      settingType: tmp2(20907).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES,
       label: null,
       disabled: null,
     };
@@ -94,7 +94,7 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     const obj9 = {
       guild: stateFromStores,
       flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS,
-      settingType: tmp2(20893).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES,
+      settingType: tmp2(20907).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES,
       label: null,
       subLabel: null,
       disabled: null,
@@ -108,7 +108,7 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     obj6.children = items4;
     obj5.children = closure_9(tmp2(7113).TableRowGroup, obj6);
     obj4.children = closure_8(tmp2(5924).Stack, obj5);
-    const items5 = [closure_8(tmp2(8420).Form, obj4), closure_8(tmp2(7575).NavScrim, {})];
+    const items5 = [closure_8(tmp2(8422).Form, obj4), closure_8(tmp2(7575).NavScrim, {})];
     obj3.children = items5;
     tmp6 = closure_9(closure_10, obj3);
   }

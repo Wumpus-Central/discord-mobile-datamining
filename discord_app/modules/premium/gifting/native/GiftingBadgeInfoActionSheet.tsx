@@ -14,7 +14,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(9095).getSingleRequirementThreshold;
+let closure_7 = fn(9097).getSingleRequirementThreshold;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -57,7 +57,7 @@ export default function GiftingBadgeInfoActionSheet() {
   _require = tmp;
   items = [BadgeDirectoryStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
-    badgeById.getBadgeById(closure_0(8980).BadgeId.GIFTING),
+    badgeById.getBadgeById(closure_0(8982).BadgeId.GIFTING),
   );
   let obj = require("initialize");
   const items1 = [AccessibilityStore];

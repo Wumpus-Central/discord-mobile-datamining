@@ -174,7 +174,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   const items5 = [markAsDismissed];
   const callback1 = obj.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(13795, dependencyMap.paths),
+      asyncRequireImpl(13803, dependencyMap.paths),
       "DoubleTapToReactActionSheet",
       { emoji },
     );

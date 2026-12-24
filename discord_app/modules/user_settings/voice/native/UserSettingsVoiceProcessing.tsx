@@ -13,7 +13,7 @@ const Text_Text = EUNgko(5925);
 const TableRadioGroup = EUNgko(7111);
 const TableRadioRow = EUNgko(7114);
 const TableSwitchRow = EUNgko(7879);
-const UserSettingsVoice = EUNgko(14855);
+const UserSettingsVoice = EUNgko(14865);
 require = fn;
 class VoiceProcessingOptions {
   constructor() {

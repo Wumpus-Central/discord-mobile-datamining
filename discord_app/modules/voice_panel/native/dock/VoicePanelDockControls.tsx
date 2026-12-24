@@ -4,14 +4,14 @@ import util from "../../../../intl/index.native.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
-import _modDef9311 from "../../../../../_runtime/metro/09311__.js";
+import _modDef9314 from "../../../../../_runtime/metro/09314__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef13965 from "../../../../../_runtime/metro/13965__.js";
+import _modDef13973 from "../../../../../_runtime/metro/13973__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
-import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
 import SoundboardNewIcon from "../../../../design/components/Icon/native/redesign/generated/SoundboardNewIcon.tsx";
+import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
 import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton.tsx";
 import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -91,9 +91,9 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1114).intl;
   obj.accessibilityLabel = intl.string(channelId(1114).t["6vrfgt"]);
-  obj.icon = _modDef9311;
+  obj.icon = _modDef9314;
   obj.onPress = callback;
-  return closure_9(channelId(8273).IconButton, obj);
+  return closure_9(channelId(8275).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
@@ -126,7 +126,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef13965;
+    tmp5Result = _modDef13973;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;
@@ -141,7 +141,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(12137).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(12141).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
   soundboardButton: { justifyContent: "center", alignItems: "center" },
 };

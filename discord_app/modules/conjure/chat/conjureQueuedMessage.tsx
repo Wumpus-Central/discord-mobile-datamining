@@ -1,6 +1,7 @@
 // discord_app/modules/conjure/chat/conjureQueuedMessage.tsx
 import util from "../../../intl/index.native.tsx";
 import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
+import shared from "../../../design/shared.tsx";
 import conjureChatConnection from "conjureChatConnection.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ConjureChatStore from "ConjureChatStore.tsx";
@@ -11,8 +12,8 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
-export function queuedMessageActionHandler(projectId, message, stateFromStores) {
-  closure_0 = projectId;
+export function queuedMessageActionHandler(direct1, message, stateFromStores) {
+  closure_0 = direct1;
   if ("user" === message.role) {
     if ("queued" === message.disposition) {
       if (null != message.user_id) {
@@ -81,6 +82,22 @@ export function useConjureQueuedMessages(projectId) {
     }
     return tmp2;
   }, items4);
+}
+export function useAnnounceQueuedMessages(queued) {
+  let current = queued;
+  noop.useRef([]);
+  items = [queued];
+  const effect = noop.useEffect(() => {
+    current = ref.current;
+    ref.current = current;
+    if (current.some((item) => !current.some((id) => id.id === item.id))) {
+      const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
+      const intl = util.intl;
+      const obj = { count: arr.length };
+      AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef4499.REnNUn, obj), "polite");
+    }
+    arr = current;
+  }, items);
 }
 export function useConjureQueuedSteerable(projectId) {
   _require = projectId;

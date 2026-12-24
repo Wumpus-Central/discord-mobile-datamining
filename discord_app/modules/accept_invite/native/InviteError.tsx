@@ -12,7 +12,7 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
 import GuildIcon from "../../guild/native/GuildIcon.tsx";
 import InviteErrorUtils from "../../../utils/InviteErrorUtils.tsx";
-import _modDef14208 from "../../../../_runtime/metro/14208__.js";
+import _modDef14216 from "../../../../_runtime/metro/14216__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ require = fn;
 function InviteErrorBase(invite) {
   ({ onPressClose: require, inviteError } = invite);
   const tmp = closure_11();
-  const tmp4Result = importDefault(shared.isThemeDark(useThemeDefault()) ? 14206 : 14207);
+  const tmp4Result = importDefault(shared.isThemeDark(useThemeDefault()) ? 14214 : 14215);
   let code;
   if (inviteError != null) {
     code = inviteError.code;
@@ -90,7 +90,7 @@ function InviteDisabledError(onPressClose) {
     const obj4 = { children: null };
     const obj5 = { style: tmp.disabledView, children: null };
     const guildIconURL = AvatarUtilsDefault.getGuildIconURL({ id: null, icon: null, size: 64, canAnimate: false });
-    const obj6 = { style: tmp.disabledPauseIcon, source: _modDef14208 };
+    const obj6 = { style: tmp.disabledPauseIcon, source: _modDef14216 };
     items = [React5(native.Icon, obj6)];
     const obj7 = { style: tmp.guildIcon, icon: guildIconURL, size: null };
     const obj3 = { id: null, icon: null, size: 64, canAnimate: false };

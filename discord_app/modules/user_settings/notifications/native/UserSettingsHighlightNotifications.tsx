@@ -80,7 +80,7 @@ export default function UserSettingsHighlightNotifications() {
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { children: tmp3 };
-    tmp4 = jsx(stateFromStoresArray(8420).Form, { children: tmp3 });
+    tmp4 = jsx(stateFromStoresArray(8422).Form, { children: tmp3 });
   }
   return tmp4;
 }

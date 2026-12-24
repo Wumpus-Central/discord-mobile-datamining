@@ -35,8 +35,8 @@ let obj2 = {
       let tmp8 = null != frameDeepLinkChannelId;
       const obj = socket(6184);
       if (tmp8) {
-        tmp8 = !tmp4(8000).isConjurePreviewSurface(frame.surface);
-        const tmp4Result = tmp4(8000);
+        tmp8 = !tmp4(8002).isConjurePreviewSurface(frame.surface);
+        const tmp4Result = tmp4(8002);
       }
       if (tmp8) {
         tmp8 = someResult;

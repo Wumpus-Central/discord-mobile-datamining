@@ -106,13 +106,13 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
   const tmp2 = useSafeAreaInsetsDefault();
-  const baseScheduleForRecurrence = guildEvent(9339).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj = guildEvent(9339);
-  const scheduleForRecurrenceWithException = guildEvent(9339).getScheduleForRecurrenceWithException(
+  const baseScheduleForRecurrence = guildEvent(9342).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
+  let obj = guildEvent(9342);
+  const scheduleForRecurrenceWithException = guildEvent(9342).getScheduleForRecurrenceWithException(
     baseScheduleForRecurrence,
     tmp3,
   );
-  let obj2 = guildEvent(9339);
+  let obj2 = guildEvent(9342);
   [c5, c6] = noop.useState(scheduleForRecurrenceWithException);
   [first, closure_8] = noop.useState(null);
   const tmp9 = _slicedToArray(

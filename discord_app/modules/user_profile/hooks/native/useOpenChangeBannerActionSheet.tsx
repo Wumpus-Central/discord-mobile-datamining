@@ -61,7 +61,7 @@ export default function useOpenChangeBannerActionSheet(user) {
         obj3,
       );
     };
-    obj.openLazy(asyncRequireImpl(17004, dependencyMap.paths), "Change Banner", obj2);
-    const tmp3 = asyncRequireImpl(17004, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(17014, dependencyMap.paths), "Change Banner", obj2);
+    const tmp3 = asyncRequireImpl(17014, dependencyMap.paths);
   }, items);
 }

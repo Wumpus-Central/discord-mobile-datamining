@@ -27,14 +27,14 @@ export default function useAppLauncherOnboardingContent(channelId) {
     if (
       (function useHasUsedActivities(channel) {
         channel = channel.channel;
-        let result = channelId(7930).useIsDismissibleContentDismissed_UNSAFE(
+        let result = channelId(7931).useIsDismissibleContentDismissed_UNSAFE(
           channelId(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER,
         );
-        const obj = channelId(7930);
-        const result1 = channelId(7930).useIsDismissibleContentDismissed_UNSAFE(
+        const obj = channelId(7931);
+        const result1 = channelId(7931).useIsDismissibleContentDismissed_UNSAFE(
           channelId(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER,
         );
-        const obj2 = channelId(7930);
+        const obj2 = channelId(7931);
         items = [ApplicationFrecencyStore];
         const stateFromStores = channelId(504).useStateFromStores(items, () =>
           applicationFrecencyWithoutLoadingLatest.getApplicationFrecencyWithoutLoadingLatest(),
@@ -49,7 +49,7 @@ export default function useAppLauncherOnboardingContent(channelId) {
           result = result1;
         }
         obj4.fetchesShelf = !result;
-        const activityApplications = channelId(13491).useActivityApplications(obj4);
+        const activityApplications = channelId(13499).useActivityApplications(obj4);
         let flag = false;
         for (const item10042 of activityApplications) {
           if (null != stateFromStores.getEntry(item10042.id)) {
@@ -60,7 +60,7 @@ export default function useAppLauncherOnboardingContent(channelId) {
           let obj5 = { hasUsedActivities: flag };
           return obj5;
         }
-        const tmpResult = channelId(13491);
+        const tmpResult = channelId(13499);
       })(obj).hasUsedActivities
     ) {
       push(DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
@@ -70,7 +70,7 @@ export default function useAppLauncherOnboardingContent(channelId) {
   }
   let obj2 = channelId(504);
   const tmp7 = _slicedToArray(
-    channelId(9913).useSelectedDismissibleContent(items, { groupName: constants.APP_LAUNCHER_ONBOARDING }),
+    channelId(9916).useSelectedDismissibleContent(items, { groupName: constants.APP_LAUNCHER_ONBOARDING }),
     2,
   );
   return { visibleContent: tmp7[0], markAsDismissed: tmp7[1] };

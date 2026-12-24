@@ -37,12 +37,12 @@ function createNativePlaceholderConfig(listFooter) {
     placeholderFeedLabelSecondarySize: "Date",
     placeholderFeedPadding: "AnalyticEvents",
     placeholderFeedShape: "AnalyticEvents",
-    placeholderFeedShapeSize: "clearTimeout",
+    placeholderFeedShapeSize: "code",
     placeholderType: NONE,
-    width: "<string:530176>",
-    height: "<string:530432>",
-    verticalAlignment: "<string:530688>",
-    horizontalAlignment: "<string:530944>",
+    width: 530176,
+    height: 530432,
+    verticalAlignment: 530688,
+    horizontalAlignment: 530944,
   };
   if (null == listFooter) {
     return size;

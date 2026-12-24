@@ -7,11 +7,11 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import EyeIcon from "../../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import _modDef10952 from "../../../../_runtime/metro/10952__.js";
+import _modDef10955 from "../../../../_runtime/metro/10955__.js";
 import useAgeSpecificText from "../hooks/useAgeSpecificText.tsx";
-import _modDef13789 from "../../../../_runtime/metro/13789__.js";
+import _modDef13797 from "../../../../_runtime/metro/13797__.js";
 import QrCodeIcon from "../../../design/components/Icon/native/redesign/generated/QrCodeIcon.tsx";
-import _modDef17395 from "../../../../_runtime/metro/17395__.js";
+import _modDef17407 from "../../../../_runtime/metro/17407__.js";
 import ChatCheckIcon from "../../../design/components/Icon/native/redesign/generated/ChatCheckIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -48,18 +48,18 @@ export default function FamilyCenterFeatureRows() {
     intl5.string(_modDef2935["+pi4Yt"]),
     intl6.string(_modDef2935["1xPTwE"]),
   );
-  obj4.icon = _modDef17395;
+  obj4.icon = _modDef17407;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
   obj4.header = intl7.string(_modDef2935["001l3m"]);
   obj4.description = ageSpecificText;
   items = [obj4, ,];
-  const obj5 = { icon: _modDef13789, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
+  const obj5 = { icon: _modDef13797, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
   const intl8 = util.intl;
   obj5.header = intl8.string(_modDef2935.yipAeP);
   obj5.description = ageSpecificText1;
   items[1] = obj5;
-  const obj6 = { icon: _modDef10952, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
+  const obj6 = { icon: _modDef10955, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
   const intl9 = util.intl;
   obj6.header = intl9.string(_modDef2935.hhOuMe);
   obj6.description = ageSpecificText2;

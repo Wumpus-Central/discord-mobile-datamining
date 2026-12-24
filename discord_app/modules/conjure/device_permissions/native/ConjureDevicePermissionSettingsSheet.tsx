@@ -37,7 +37,7 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
       permission = permission.permission;
       const decision = permission.decision;
       const obj = {
-        label: _undefined(11044).getConjureDevicePermissionLabel(permission),
+        label: _undefined(11047).getConjureDevicePermissionLabel(permission),
         subLabel: null,
         value: null,
         onValueChange: null,
@@ -55,7 +55,7 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
       return jsx(
         _undefined(7879).TableSwitchRow,
         {
-          label: _undefined(11044).getConjureDevicePermissionLabel(permission),
+          label: _undefined(11047).getConjureDevicePermissionLabel(permission),
           subLabel: null,
           value: null,
           onValueChange: null,

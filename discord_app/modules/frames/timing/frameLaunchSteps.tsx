@@ -23,10 +23,10 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
       conjurePreviewSurface,
     );
   }
-  tmp3(8005).prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface);
-  const tmp3Result = tmp3(8005);
-  const result = tmp3(8005).prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING, {
+  tmp3(8007).prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface);
+  const tmp3Result = tmp3(8007);
+  const result = tmp3(8007).prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING, {
     autoTrackExposure: true,
   });
-  const tmp3Result2 = tmp3(8005);
+  const tmp3Result2 = tmp3(8007);
 }

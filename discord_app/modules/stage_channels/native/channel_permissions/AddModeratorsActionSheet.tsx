@@ -7,7 +7,7 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const RowType = fn(8186).RowType;
+const RowType = fn(8188).RowType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 } };
@@ -119,7 +119,7 @@ export default function AddModeratorsActionSheet(channel) {
         pendingAdditions,
         setPendingAdditions: tmp2[1],
       };
-      obj5.children = jsx(tmp7(9441), {
+      obj5.children = jsx(tmp7(9444), {
         inActionSheet: true,
         channel,
         guild: stateFromStores,

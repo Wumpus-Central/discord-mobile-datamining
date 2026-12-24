@@ -19,9 +19,6 @@ export const managedCopyFrameHandlers = {
   downstream_updates(event, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_DOWNSTREAM_UPDATES_SET", projectId: projectId.projectId, event });
   },
-  upstream_update(event, projectId) {
-    DispatcherDefault.dispatch({ type: "CONJURE_UPSTREAM_UPDATE_SET", projectId: projectId.projectId, event });
-  },
 };
 export function setConjureDownstreamUpdates(projectId, enabled) {
   closure_0 = enabled;

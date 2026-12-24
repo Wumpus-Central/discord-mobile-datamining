@@ -18,7 +18,7 @@ export function openCollectiblesShopSearchFilterSheet(arg0) {
   );
   const obj3 = ActionSheetActionCreatorsDefault;
   obj3.openLazy(
-    asyncRequireImpl(18542, dependencyMap.paths),
+    asyncRequireImpl(18554, dependencyMap.paths),
     CollectiblesShopSearchFilterSheetUtils.COLLECTIBLES_SHOP_SEARCH_FILTER_SHEET_KEY,
     { analyticsContext, onClose: obj.onClose },
   );

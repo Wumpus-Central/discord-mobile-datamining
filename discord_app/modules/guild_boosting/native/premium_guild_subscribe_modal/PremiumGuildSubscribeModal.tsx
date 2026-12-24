@@ -46,13 +46,13 @@ export default function PremiumGuildSubscribeModal(arg0) {
           headerLeft: NavigatorHeader.getHeaderCloseButton(BoostingActionCreators.closeApplyBoostModal),
           headerRight: function renderSettingsButton() {
             if (obj.isThemeDark(theme.theme)) {
-              let tmp4Result = guildBoostSlots(15568);
+              let tmp4Result = guildBoostSlots(15579);
             } else {
-              tmp4Result = guildBoostSlots(15569);
+              tmp4Result = guildBoostSlots(15580);
             }
             let obj2 = {
               source: tmp4Result,
-              IconComponent: guildId(10945).SettingsIcon,
+              IconComponent: guildId(10948).SettingsIcon,
               accessibilityLabel: null,
               accessibilityHint: null,
               onPress: null,
@@ -69,9 +69,9 @@ export default function PremiumGuildSubscribeModal(arg0) {
               const obj2 = { destinationPane: constants.GUILD_BOOSTING };
               closure_1_0(6258).closeApplyBoostModal();
               const obj3 = closure_1_0(6258);
-              closure_1_0(8441).openUserSettings({ screen: constants.GUILD_BOOSTING });
+              closure_1_0(8443).openUserSettings({ screen: constants.GUILD_BOOSTING });
             };
-            return closure_1_8(guildId(8093).HeaderActionButton, obj2);
+            return closure_1_8(guildId(8095).HeaderActionButton, obj2);
           },
           headerTitle(children) {
             children = children.children;
@@ -88,7 +88,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
           },
           render(arg0) {
             const merged = Object.assign(arg0);
-            return closure_1_8(guildBoostSlots(15570), {});
+            return closure_1_8(guildBoostSlots(15581), {});
           },
         };
         obj5[constants.OVERVIEW] = obj7;
@@ -98,7 +98,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
         obj8.headerTitle = intl.string(util.t.VJEVbu);
         obj8.render = function render(arg0) {
           const merged = Object.assign(arg0);
-          return closure_1_8(guildBoostSlots(15605), {});
+          return closure_1_8(guildBoostSlots(15616), {});
         };
         obj5[constants.CONFIRMATION] = obj8;
         obj4.screens = obj5;

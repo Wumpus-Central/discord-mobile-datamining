@@ -10,9 +10,9 @@ let closure_3 = async function _fetchPublishHistory(arg0) {
   return (async (arg0, value) => {
     closure_2 = tmp2;
     if (null != before) {
-      const tmp13 = { before };
+      const tmp15 = { before };
     }
-    await conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/publish-history", { query: tmp13 });
+    await conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/publish-history", { query: tmp15 });
     closure_130_0 = value;
     if (!closure_130_0.ok) {
       const _Error = Error;

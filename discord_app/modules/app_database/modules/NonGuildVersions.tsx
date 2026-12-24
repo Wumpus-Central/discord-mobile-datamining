@@ -160,7 +160,7 @@ obj.actions = {
     return obj3.handleConnectionOpen(arg0, arg1);
   },
 };
-const isCacheEnabled = fn(10006);
+const isCacheEnabled = fn(10009);
 if (isCacheEnabled.isCacheEnabled()) {
   SelectedGuildStore.addChangeListener(
     applyDefault.throttle(() => {

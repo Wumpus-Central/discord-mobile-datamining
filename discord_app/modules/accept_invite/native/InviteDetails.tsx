@@ -294,7 +294,7 @@ function InviteMemberCounts(invite) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InviteStates: closure_10 } = Constants);
-let closure_11 = fn(14202).INVITE_ROUTING_HUB_GUILD_ID;
+let closure_11 = fn(14210).INVITE_ROUTING_HUB_GUILD_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 const createStyles = fn(5398);
@@ -396,11 +396,11 @@ export default function InviteDetails(invite) {
   if (tmp8Result) {
     const obj9 = { style: tmp.embedDetailsCard, children: null };
     const obj10 = { event: guild_scheduled_event };
-    const items3 = [closure_12(tmp4(9457).GuildEventCardHeader, obj10), ,];
+    const items3 = [closure_12(tmp4(9460).GuildEventCardHeader, obj10), ,];
     const obj11 = { event: guild_scheduled_event };
-    items3[1] = closure_12(tmp4(9457).GuildEventCardMetaInfo, obj11);
+    items3[1] = closure_12(tmp4(9460).GuildEventCardMetaInfo, obj11);
     const obj12 = { event: guild_scheduled_event };
-    items3[2] = closure_12(tmp4(9457).GuildEventCardGuildInfo, obj12);
+    items3[2] = closure_12(tmp4(9460).GuildEventCardGuildInfo, obj12);
     obj9.children = items3;
     tmp8Result = closure_13(View, obj9);
   }

@@ -76,7 +76,7 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(19487);
+  let obj = guildId(19500);
   const tmp2 = applicationStatus;
   const guildJoinRequests = obj.useSortedMemberApplications({
     guildId,
@@ -84,8 +84,8 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
     sortOrder: guildId(5770).GuildJoinRequestSortOrders.TIMESTAMP_DESC,
   }).guildJoinRequests;
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5770).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(19488).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(19488);
+  const fetchNextPage = guildId(19501).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(19501);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(
@@ -156,7 +156,7 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
     };
     let tmp13Result = closure_7(tmp4(7792).FlashList, obj8);
   } else {
-    const obj10 = { Illustration: tmp4(11991).NoResults, body: stringResult };
+    const obj10 = { Illustration: tmp4(11994).NoResults, body: stringResult };
     tmp13Result = closure_7(tmp4(1189).EmptyState, obj10);
   }
   const obj11 = { children: null };

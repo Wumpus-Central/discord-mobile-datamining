@@ -1,11 +1,11 @@
 // discord_app/modules/timestamp_autocomplete/TimeParsingUtils.tsx
 import _modDef2178 from "../../../_runtime/metro/02178__.js";
-import _mod11701 from "../../../_runtime/metro/11701__.js";
+import _mod11704 from "../../../_runtime/metro/11704__.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
 function getChronoForLocale(locale) {
-  const tmp = _mod11701;
+  const tmp = _mod11704;
   const formatted = locale.toLowerCase();
   if ("en" !== formatted) {
     if ("en-us" !== formatted) {

@@ -20,7 +20,7 @@ function PermissionRow(display) {
   const overwrite = display.overwrite;
   ({ onChange: importDefault, onRemove: dependencyMap } = display);
   ({ guild, commandId, hasAccessToMutatePermissions } = display);
-  const commandPermissionEntryRestrictions = overwrite(21041).getCommandPermissionEntryRestrictions({
+  const commandPermissionEntryRestrictions = overwrite(21055).getCommandPermissionEntryRestrictions({
     overwrite,
     guildId: guild.id,
     commandId,
@@ -51,11 +51,11 @@ function PermissionRow(display) {
     obj5.onPress = function onPress() {
       return dependencyMap(overwrite);
     };
-    tmp4Result = closure_4(tmp(8273).IconButton, obj5);
+    tmp4Result = closure_4(tmp(8275).IconButton, obj5);
   }
   items = [tmp4Result];
   const obj6 = { permissionTitle: label, value: null, states: null, disabled: null, onValueChange: null };
-  const obj = overwrite(21041);
+  const obj = overwrite(21055);
   const obj2 = { overwrite, guildId: guild.id, commandId, hasAccessToMutatePermissions };
   const tmpResult = overwrite(5335);
   obj6.value = overwrite.permission ? tmpResult.ALLOW : tmpResult.DENY;
@@ -249,7 +249,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
       obj9.text = intl3.string(guildId(tmp3[11]).t["HO/oXl"]);
       obj9.onPress = function onPress() {
         return ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(21052, dependencyMap.paths),
+          asyncRequireImpl(21066, dependencyMap.paths),
           "DefaultMemberPermissions",
           { defaultMemberPermissions, guildId },
         );
@@ -308,7 +308,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
       obj2.search = useAddCommandPermissions.useCommandPermissionMemberRoleSearch;
       obj2.searchPlaceholder = stringResult1;
       obj2.selectedPermissionCount = selectedPermissionCount;
-      obj.openLazy(asyncRequireImpl(21047, dependencyMap.paths), "AddCommandPermissions", obj2);
+      obj.openLazy(asyncRequireImpl(21061, dependencyMap.paths), "AddCommandPermissions", obj2);
     };
     items2[2] = editPermissions(Section, obj10);
     const obj11 = {
@@ -360,7 +360,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
       obj2.search = useAddCommandPermissions.useCommandPermissionChannelSearch;
       obj2.searchPlaceholder = stringResult1;
       obj2.selectedPermissionCount = selectedPermissionCount;
-      obj.openLazy(asyncRequireImpl(21047, dependencyMap.paths), "AddCommandPermissions", obj2);
+      obj.openLazy(asyncRequireImpl(21061, dependencyMap.paths), "AddCommandPermissions", obj2);
     };
     items2[3] = editPermissions(Section, obj11);
     obj12.children = items2;

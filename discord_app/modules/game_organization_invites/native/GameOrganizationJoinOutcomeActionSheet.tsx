@@ -13,7 +13,7 @@ require = fn;
 function hideSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(React4);
 }
-const GameOrganizationInviteConstants = fn(12011);
+const GameOrganizationInviteConstants = fn(12014);
 ({ GameOrganizationInviteJoinImpressionSteps: c3, GAME_ORGANIZATION_JOIN_OUTCOME_ACTION_SHEET_KEY: closure_4 } =
   GameOrganizationInviteConstants);
 const jsx = fn(21).jsx;
@@ -22,13 +22,19 @@ const result = size.fileFinishedImporting(
   "modules/game_organization_invites/native/GameOrganizationJoinOutcomeActionSheet.tsx",
 );
 
-export default function GameOrganizationJoinOutcomeActionSheet(code) {
-  code = code.code;
-  ({ cta, title, subtitle } = useGameOrganizationJoinOutcomeDefault(code, code.result, hideSheet));
-  const tmp = useGameOrganizationJoinOutcomeDefault(code, code.result, hideSheet);
-  const obj = { invite: useResolvedGameOrganizationInviteDefault(code), step: constants.OUTCOME, type: null };
+export default function GameOrganizationJoinOutcomeActionSheet(arg0) {
+  ({ code, result } = arg0);
+  ({ cta, title, subtitle } = useGameOrganizationJoinOutcomeDefault(code, result, hideSheet));
+  const tmp = useGameOrganizationJoinOutcomeDefault(code, result, hideSheet);
+  const obj = {
+    invite: useResolvedGameOrganizationInviteDefault(code),
+    step: constants.OUTCOME,
+    type: null,
+    result: null,
+  };
   const tmp2 = useResolvedGameOrganizationInviteDefault(code);
   obj.type = discord_common_AnalyticsUtils.ImpressionTypes.HALFSHEET;
+  obj.result = result;
   useTrackGameOrganizationInviteJoinImpressionDefault(obj);
   const obj2 = {
     header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }),

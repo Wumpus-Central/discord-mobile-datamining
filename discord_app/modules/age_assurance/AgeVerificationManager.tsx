@@ -148,8 +148,8 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(12022).preloadForumThreads(channel);
-              const obj = closure_1_0(12022);
+              closure_1_0(12026).preloadForumThreads(channel);
+              const obj = closure_1_0(12026);
             }
           })(tmp22);
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);

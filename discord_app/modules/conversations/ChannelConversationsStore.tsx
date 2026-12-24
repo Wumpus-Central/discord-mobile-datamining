@@ -18,6 +18,11 @@ function evictChannel(arg0) {
   }
   return hasItem;
 }
+function resetState() {
+  navigation.reset();
+  map.clear();
+  closure_14 = closure_14 + 1;
+}
 const ConversationConstants = fn(5971);
 ({
   CONVERSATION_COLORS: closure_8,
@@ -32,10 +37,14 @@ const navigation = new privDefault({
   },
 });
 let map = new Map();
+let closure_14 = 0;
 class ChannelConversationsStore extends tmp2 {}
 const prototype = ChannelConversationsStore.prototype;
 prototype["initialize"] = function initialize() {
   this.waitFor(ChannelStore, SelectedChannelStore, ConversationStore, SelectedConversationStore);
+};
+prototype["getCacheVersion"] = function getCacheVersion() {
+  return closure_14;
 };
 prototype["hasChannelData"] = function hasChannelData(id) {
   return navigation.has(id);
@@ -437,10 +446,8 @@ const channelConversationsStore = new ChannelConversationsStore(DispatcherDefaul
     }
     return flag;
   },
-  LOGOUT: function handleLogout() {
-    navigation.reset();
-    map.clear();
-  },
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ChannelConversationsStore.tsx");

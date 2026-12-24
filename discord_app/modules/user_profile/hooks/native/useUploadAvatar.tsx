@@ -112,21 +112,21 @@ export default function useUploadAvatar(guildId) {
             }
             const obj10 = { imageUri: base64, description: null, originalMd5: null };
             tmp22 = tmp2;
-            const obj2 = tmp2(15725);
-            obj10.description = tmp2(9079).generateAvatarDescription();
+            const obj2 = tmp2(15736);
+            obj10.description = tmp2(9081).generateAvatarDescription();
             obj10.originalMd5 = originalMd5;
             closure_128_4 = obj2.createPendingImage(obj10);
             if (closure_129_1) {
-              tmp2(10637).setTryItOutAvatar(closure_128_4);
-              const tmp28Result = tmp2(10637);
+              tmp2(10640).setTryItOutAvatar(closure_128_4);
+              const tmp28Result = tmp2(10640);
             } else {
               const obj11 = { guildId: closure_129_0, avatar: closure_128_4 };
-              tmp2(8902).setPendingChanges(obj11);
-              const tmp28Result2 = tmp2(8902);
-              const result = tmp2(8907).announcePendingAvatarChange("set");
-              const obj7 = tmp2(8907);
+              tmp2(8904).setPendingChanges(obj11);
+              const tmp28Result2 = tmp2(8904);
+              const result = tmp2(8909).announcePendingAvatarChange("set");
+              const obj7 = tmp2(8909);
             }
-            const obj4 = tmp2(9079);
+            const obj4 = tmp2(9081);
           }
         } catch (tmp38) {
           c3 = tmp;

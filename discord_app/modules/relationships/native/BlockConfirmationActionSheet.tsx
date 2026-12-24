@@ -12,7 +12,7 @@ import TableRowGroup from "../../../design/components/TableRow/native/TableRowGr
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import RelationshipActionCreatorsDefault from "../../../actions/RelationshipActionCreators.tsx";
-import _modDef12188 from "../../../../_runtime/metro/12188__.js";
+import _modDef12194 from "../../../../_runtime/metro/12194__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -39,8 +39,8 @@ function BlockedInformationTable() {
   });
 }
 const View = fn(17).View;
-const UserRemediationAction = fn(8195).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(12186);
+const UserRemediationAction = fn(8197).UserRemediationAction;
+const RestrictionConfirmationConstants = fn(12192);
 ({
   BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11,
   IGNORE_CONFIRMATION_ACTION_SHEET_KEY: closure_12,
@@ -48,7 +48,7 @@ const RestrictionConfirmationConstants = fn(12186);
 } = RestrictionConfirmationConstants);
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_14, AnalyticEvents: closure_15, RelationshipTypes: closure_16 } = Constants);
-const SafetyToastType = fn(8184).SafetyToastType;
+const SafetyToastType = fn(8186).SafetyToastType;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const createStyles = fn(5398);
@@ -89,7 +89,7 @@ let closure_20 = createStyles.createStyles(obj);
 let obj8 = { textAlign: "center", marginTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4 };
 let items = [
   {
-    icon: _modDef12188,
+    icon: _modDef12194,
     text() {
       const intl = util.intl;
       return intl.string(util.t.fjFJFV);
@@ -106,7 +106,7 @@ let items = [
   ,
 ];
 let obj9 = {
-  icon: _modDef12188,
+  icon: _modDef12194,
   text() {
     const intl = util.intl;
     return intl.string(util.t.fjFJFV);
@@ -121,7 +121,7 @@ let obj9 = {
   },
 };
 items[1] = {
-  icon: _modDef12188,
+  icon: _modDef12194,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -136,7 +136,7 @@ items[1] = {
   },
 };
 let obj10 = {
-  icon: _modDef12188,
+  icon: _modDef12194,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -193,7 +193,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
   items = [channelId(7861).IGNORE_CONFIRMATION_ACTION_SHEET];
   const tmp4 = channelId(7834);
   [tmp6, c5] = noop.useState(false);
-  closure_6 = channelId(10901)();
+  closure_6 = channelId(10904)();
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   const items1 = [UserStore];
   const items2 = [userId];
@@ -259,7 +259,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     };
     const items8 = [closure_18(tmp7(1189).Avatar, obj9)];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12189) };
+    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12195) };
     obj10.children = closure_18(tmp7(1189).Icon, obj11);
     items8[1] = closure_18(closure_6, obj10);
     obj8.children = items8;
@@ -311,7 +311,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
         });
         const obj2 = { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" };
         const obj3 = ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequireImpl(12190, dependencyMap.paths);
+        const tmp2 = asyncRequireImpl(12196, dependencyMap.paths);
         obj3.openLazy(
           tmp2,
           application_id,
@@ -374,14 +374,14 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
                     dependencyMap = 1;
                     const obj6 = {
                       value: closure_2_6(
-                        tmp4(8190).getSafetyToastTypeContent(constants.BLOCK_SUCCESS, userId, channelId),
+                        tmp4(8192).getSafetyToastTypeContent(constants.BLOCK_SUCCESS, userId, channelId),
                       ),
                       done: false,
                     };
                     return obj6;
                   } else {
-                    const result = v1(8189).showBlockSuccessToast(userId, channelId);
-                    const obj2 = v1(8189);
+                    const result = v1(8191).showBlockSuccessToast(userId, channelId);
+                    const obj2 = v1(8191);
                   }
                   obj8 = tmp4(5908);
                 }

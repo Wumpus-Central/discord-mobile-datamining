@@ -17,7 +17,7 @@ import createCommonMessageDefault from "createCommonMessage.tsx";
 import AutomodNotificationEmbedTypeKeys from "../../../../../../discord_common/js/shared/shared-constants/AutomodNotificationEmbedTypeKeys.tsx";
 import AutomodRaidAlertTypes from "../../../../../../discord_common/js/shared/shared-constants/AutomodRaidAlertTypes.tsx";
 import GuildAntiRaidUtils from "../../../../guild_antiraid/GuildAntiRaidUtils.tsx";
-import _modDef8715 from "../../../../../../_runtime/metro/08715__.js";
+import _modDef8717 from "../../../../../../_runtime/metro/08717__.js";
 import getRoleIcon from "../getRoleIcon.tsx";
 import get_ActivityIndicator from "../../../../../../_runtime/metro/00017__.js";
 import ChannelStore from "../../../../../stores/ChannelStore.tsx";
@@ -151,7 +151,7 @@ export function createAutoModerationActionSystemMessage(message) {
                 internal3.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_POSITIVE),
               );
               const tmpResult42 = RowGeneratorStyleSheet;
-              obj3.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef8715)).uri;
+              obj3.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef8717)).uri;
               const tmpResult43 = AvatarUtils;
               const internal4 = nativeDefault.internal;
               obj3.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(
@@ -309,7 +309,7 @@ export function createAutoModerationActionSystemMessage(message) {
       let getRaidAlertResolveCTAText = React4.resolveAssetSource;
       let internal8 = AvatarUtils;
       let intl11 = internal8.makeSource;
-      obj9.headerIconURL = getRaidAlertResolveCTAText(intl11(importDefault(tmp43 ? 8714 : 7141))).uri;
+      obj9.headerIconURL = getRaidAlertResolveCTAText(intl11(importDefault(tmp43 ? 8716 : 7141))).uri;
       const tmpResult53 = RowGeneratorStyleSheet;
       internal8 = nativeDefault.internal;
       obj9.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(
@@ -452,7 +452,7 @@ export function createAutoModerationActionSystemMessage(message) {
       obj13.reasonDisplayText = formatToPlainStringResult1;
       const tmpResult62 = DateUtils;
       obj13.actionsIconURL = React4.resolveAssetSource(
-        AvatarUtils.makeSource(importDefault(result1 ? 8717 : 8718)),
+        AvatarUtils.makeSource(importDefault(result1 ? 8719 : 8720)),
       ).uri;
       const intl18 = util.intl;
       const string2 = intl18.string;

@@ -23,6 +23,9 @@ function removeMissingConversations() {
   }
   return flag;
 }
+function resetState() {
+  navigation.reset();
+}
 const obj = { max: fn(5971).MAX_PREVIEW_CONVERSATIONS };
 const navigation = new privDefault({ max: fn(5971).MAX_PREVIEW_CONVERSATIONS });
 class ConversationPreviewStore extends tmp2 {}
@@ -49,9 +52,8 @@ const conversationPreviewStore = new ConversationPreviewStore(DispatcherDefault,
   CONVERSATION_FETCH_FAILURE: removeMissingConversations,
   CHANNEL_DELETE: removeMissingConversations,
   GUILD_DELETE: removeMissingConversations,
-  LOGOUT: function handleLogout() {
-    navigation.reset();
-  },
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationPreviewStore.tsx");

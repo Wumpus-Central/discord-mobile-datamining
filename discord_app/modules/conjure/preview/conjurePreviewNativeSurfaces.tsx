@@ -52,27 +52,26 @@ function answerFor(cmd) {
   closure_129_0 = undefined;
   if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
     const frameByIframeId = FramesStore.getFrameByIframeId(cmd.iframeId);
-    let applicationId;
-    if (frameByIframeId != null) {
-      applicationId = frameByIframeId.applicationId;
-    }
-    closure_129_0 = applicationId;
-    let tmp8 = null;
-    if (null != applicationId) {
+    let tmp3 = null;
+    if (null != frameByIframeId) {
       obj = _require;
       let conjurePreviewGameCapture = dependencyMap;
-      tmp8 = null;
-      if (obj2.hasConjurePreviewGameCapture(applicationId)) {
-        if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
+      tmp3 = null;
+      if (obj2.isConjurePreviewOverlayFrame(frameByIframeId)) {
+        const applicationId = frameByIframeId.applicationId;
+        closure_129_0 = applicationId;
+        if (!objResult.hasConjurePreviewGameCapture(applicationId)) {
+          tmp3 = null;
+        } else if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15540);
+          obj = obj(15551);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(11044).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(11047).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -87,40 +86,40 @@ function answerFor(cmd) {
           });
           obj4.result = obj5;
         }
+        objResult = obj(15551);
       }
-      obj2 = require("conjurePreviewGameCapture");
+      obj2 = require("conjurePreviewSurface");
     }
-    let tmp3 = tmp8;
   } else {
     tmp3 = null;
   }
   if (tmp3 == null) {
-    let tmp11 = null;
+    let tmp10 = null;
     if (null != found) {
-      let tmp12Result;
+      let tmp11Result;
       if (obj[cmd.cmd] != null) {
-        tmp12Result = tmp12(cmd);
+        tmp11Result = tmp11(cmd);
       }
-      if (tmp12Result == null) {
-        tmp12Result = null;
+      if (tmp11Result == null) {
+        tmp11Result = null;
       }
-      tmp11 = tmp12Result;
+      tmp10 = tmp11Result;
     }
-    tmp3 = tmp11;
+    tmp3 = tmp10;
   }
   if (null == tmp3) {
     return null;
   } else {
     ({ options, subject } = tmp3);
-    let tmp14 = null != found;
+    let tmp13 = null != found;
     ({ result, answered } = tmp3);
-    if (tmp14) {
-      tmp14 = cmd.cmd !== RPCCommands.GET_DEVICE_PERMISSIONS;
+    if (tmp13) {
+      tmp13 = cmd.cmd !== RPCCommands.GET_DEVICE_PERMISSIONS;
     }
-    if (tmp14) {
-      tmp14 = found.recorded.length < 20;
+    if (tmp13) {
+      tmp13 = found.recorded.length < 20;
     }
-    if (!tmp14) {
+    if (!tmp13) {
       const obj6 = { result };
       return obj6;
     } else {
@@ -138,7 +137,7 @@ function answerFor(cmd) {
           obj10 = {};
         }
         const merged1 = Object.assign(obj10);
-        obj7 = tmp15(obj7);
+        obj7 = tmp14(obj7);
       }
       obj11 = {};
     }
@@ -276,8 +275,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: null }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: null }),
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "voice_isolation" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "voice_isolation" }),
 };
 let closure_7 = {
   drain() {
@@ -314,7 +313,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7966).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7967).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

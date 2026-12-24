@@ -20,7 +20,7 @@ import ThemeStore from "../../user_settings/ThemeStore.tsx";
 import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.tsx";
 import StreamerModeStore from "../../../stores/StreamerModeStore.tsx";
 
-const merged = Object.assign(fn(16861).crossPlatformCommands);
+const merged = Object.assign(fn(16871).crossPlatformCommands);
 const activities = Object.assign(commands_activitiesDefault);
 const audioSession = Object.assign(audioSessionDefault);
 const auth = Object.assign(authDefault);
@@ -32,12 +32,12 @@ const voiceSettings = Object.assign(voiceSettingsDefault);
 const userPopout = Object.assign(userPopoutDefault);
 const unsupported = Object.assign(unsupportedDefault);
 Object.assign(crossPlatformRPCEventHandlersDefault);
-const discordEnvironmentEvents = fn(16935);
+const discordEnvironmentEvents = fn(16945);
 const merged12 = Object.assign(
   discordEnvironmentEvents.createDiscordEnvironmentEvents(true, getNativeDiscordCustomThemeDefault),
 );
-const merged13 = Object.assign(fn(16937).screenCaptureEvents);
-const merged14 = Object.assign(fn(16938).voiceSettingsEventHandlers);
+const merged13 = Object.assign(fn(16947).screenCaptureEvents);
+const merged14 = Object.assign(fn(16948).voiceSettingsEventHandlers);
 const obj4 = {
   server: NativeRPCServerDefault,
   commands: {},

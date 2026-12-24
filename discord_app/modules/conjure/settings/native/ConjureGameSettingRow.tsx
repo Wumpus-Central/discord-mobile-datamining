@@ -23,7 +23,7 @@ export default function ConjureGameSettingRow(def) {
   }
   ({ value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  closure_3 = def(11192).useConjureGameNameLookup();
+  closure_3 = def(11195).useConjureGameNameLookup();
   items = value;
   if (!Array.isArray(value)) {
     items = [];
@@ -35,7 +35,7 @@ export default function ConjureGameSettingRow(def) {
   if (isArray) {
     isArray = !pickingEmpty;
   }
-  const tmp5 = def.key === def(11249).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+  const tmp5 = def.key === def(11252).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   const mapped = items.map((item) => {
     let tmp = closure_3(item);
     if (tmp == null) {
@@ -114,7 +114,7 @@ export default function ConjureGameSettingRow(def) {
     tmp12Result = null;
     if (null != hint) {
       const obj8 = { text: hint, variant: "body-xs/normal", color: "text-muted", shortLinks };
-      tmp12Result = tmp12(tmp17(11171), obj8);
+      tmp12Result = tmp12(tmp17(11174), obj8);
     }
   }
   items1[2] = tmp12Result;

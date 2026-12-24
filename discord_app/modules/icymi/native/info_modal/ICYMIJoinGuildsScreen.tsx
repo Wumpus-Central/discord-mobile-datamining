@@ -158,7 +158,7 @@ function CutoutGuildBanner(guild) {
   const obj4 = { cutouts: null, children: null };
   const size = { shape: null, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   const obj = guild(504);
-  size.shape = guild(9031).CutoutShape.RoundedRect;
+  size.shape = guild(9033).CutoutShape.RoundedRect;
   const items1 = [size];
   obj4.cutouts = items1;
   if (null != guild.banner) {
@@ -285,7 +285,7 @@ get_ActivityIndicator = fn(17);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createICYMIStyles = fn(19346);
+const createICYMIStyles = fn(19359);
 let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: {
@@ -486,7 +486,7 @@ export default function ICYMIJoinGuildsScreen() {
               const _Array = Array;
               v3 = 1;
               dependencyMap = 1;
-              const obj5 = { value: v3(9187).gravityJoinGuild(Array.from(first), "icymi_info_modal"), done: false };
+              const obj5 = { value: v3(9189).gravityJoinGuild(Array.from(first), "icymi_info_modal"), done: false };
               return obj5;
             }
           } else if (1 === tmp4) {
@@ -501,7 +501,7 @@ export default function ICYMIJoinGuildsScreen() {
               v3 = 2;
               dependencyMap = 1;
               const obj11 = {
-                value: tmp51(9187).fetchDehydrated({ isReloading: true, forceRefresh: true }),
+                value: tmp51(9189).fetchDehydrated({ isReloading: true, forceRefresh: true }),
                 done: false,
               };
               return obj11;
@@ -511,13 +511,13 @@ export default function ICYMIJoinGuildsScreen() {
               obj12.text = intl.string(stateFromStoresArray(1114).t.CG4Hks);
               tmp51(6116).open("ICYMIInfoModal", obj12);
               const tmp51Result2 = tmp51(6116);
-              const dehydrated = v3(9187).fetchDehydrated();
-              const obj7 = v3(9187);
-              const guildChannelScores = v3(9187).getGuildChannelScores();
-              const obj8 = v3(9187);
-              const recommendedGuilds = v3(9187).getRecommendedGuilds();
-              const obj9 = v3(9187);
-              v3(5973).popWithKey(stateFromStoresArray(19361).ICYMI_INFO_MODAL_KEY);
+              const dehydrated = v3(9189).fetchDehydrated();
+              const obj7 = v3(9189);
+              const guildChannelScores = v3(9189).getGuildChannelScores();
+              const obj8 = v3(9189);
+              const recommendedGuilds = v3(9189).getRecommendedGuilds();
+              const obj9 = v3(9189);
+              v3(5973).popWithKey(stateFromStoresArray(19374).ICYMI_INFO_MODAL_KEY);
               dependencyMap = 3;
               const obj13 = { value: undefined, done: true };
               return obj13;
@@ -533,7 +533,7 @@ export default function ICYMIJoinGuildsScreen() {
             } else {
               v3 = 3;
               dependencyMap = 1;
-              const obj16 = { value: v3(9187).reloadICYMITab(), done: false };
+              const obj16 = { value: v3(9189).reloadICYMITab(), done: false };
               return obj16;
             }
           } else if (arg0 === 1) {
@@ -544,11 +544,11 @@ export default function ICYMIJoinGuildsScreen() {
             const obj = { value, done: true };
             return obj;
           } else {
-            const guildChannelScores1 = v3(9187).getGuildChannelScores();
-            const obj19 = v3(9187);
-            const recommendedGuilds1 = v3(9187).getRecommendedGuilds();
-            const obj20 = v3(9187);
-            v3(5973).popWithKey(stateFromStoresArray(19361).ICYMI_INFO_MODAL_KEY);
+            const guildChannelScores1 = v3(9189).getGuildChannelScores();
+            const obj19 = v3(9189);
+            const recommendedGuilds1 = v3(9189).getRecommendedGuilds();
+            const obj20 = v3(9189);
+            v3(5973).popWithKey(stateFromStoresArray(19374).ICYMI_INFO_MODAL_KEY);
             dependencyMap = 3;
             return { value: "JSON", done: null };
           }

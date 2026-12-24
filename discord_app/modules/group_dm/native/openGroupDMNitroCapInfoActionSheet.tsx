@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/group_dm/native/openGroupDMNi
 
 export default function openGroupDMNitroCapInfoActionSheet() {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(13654, dependencyMap.paths),
+    asyncRequireImpl(13662, dependencyMap.paths),
     "GroupDMNitroCapInfoActionSheet",
   );
 }

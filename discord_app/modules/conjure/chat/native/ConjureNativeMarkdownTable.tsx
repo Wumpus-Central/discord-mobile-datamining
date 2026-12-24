@@ -243,7 +243,7 @@ export default function ConjureNativeMarkdownTable(table) {
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: null };
       const obj4 = {
-        icon: closure_7(table(11288).MaximizeIcon, { size: "xs" }),
+        icon: closure_7(table(11291).MaximizeIcon, { size: "xs" }),
         size: "sm",
         variant: "secondary-overlay",
         onPress: callback2,
@@ -251,7 +251,7 @@ export default function ConjureNativeMarkdownTable(table) {
       };
       const intl = table(1114).intl;
       obj4.accessibilityLabel = intl.string(_modDef4499.y0gNwM);
-      obj3.children = closure_7(table(8273).IconButton, obj4);
+      obj3.children = closure_7(table(8275).IconButton, obj4);
       tmp11Result = closure_7(closure_6, obj3);
     }
   }

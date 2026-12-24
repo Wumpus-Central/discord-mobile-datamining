@@ -331,7 +331,7 @@ function ShareScreenContent(appEntryKey) {
                                   let channel2;
                                   c5 = 1;
                                   c6 = 1;
-                                  return { value: "formatToPlainString", done: true };
+                                  return { value: "formatToPlainString", done: null };
                                 }
                               } else if (1 === tmp7) {
                                 if (arg0 === 1) {
@@ -655,8 +655,8 @@ const ChannelRecord = fn(5253);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9219).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9220).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9223).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9224).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const createStyles = fn(5398);

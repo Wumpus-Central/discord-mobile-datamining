@@ -5,8 +5,6 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-const map3 = new Map();
-const map4 = new Map();
 const Store = initializeDefault.Store;
 class ConjureManagedCopyStore extends Store {}
 const prototype = ConjureManagedCopyStore.prototype;
@@ -31,24 +29,10 @@ prototype["getDownstreamUpdates"] = function getDownstreamUpdates(fn) {
   }
   return value;
 };
-prototype["getUpstreamUpdate"] = function getUpstreamUpdate(arg0) {
-  value = map3.get(arg0);
-  let tmp2 = null;
-  if (null != value) {
-    if (!map4.has(arg0)) {
-      tmp2 = value;
-    } else {
-      tmp2 = null;
-    }
-  }
-  return tmp2;
-};
 const conjureManagedCopyStore = new ConjureManagedCopyStore(DispatcherDefault, {
   CONJURE_COPY_STATE_SET: function handleCopyStateSet(arg0) {
     ({ projectId, event } = arg0);
     map2.delete(projectId);
-    map3.delete(projectId);
-    map4.delete(projectId);
     const obj = {
       sourceProjectId: event.source_project_id,
       sourceName: null,
@@ -153,51 +137,8 @@ const conjureManagedCopyStore = new ConjureManagedCopyStore(DispatcherDefault, {
     }
     return flag;
   },
-  CONJURE_UPSTREAM_UPDATE_SET: function handleUpstreamUpdateSet(arg0) {
-    ({ projectId, event } = arg0);
-    if (event.available) {
-      let head = event.head;
-      if (head == null) {
-        head = null;
-      }
-      if (map4.get(projectId) !== head) {
-        map4.delete(projectId);
-      }
-      const obj2 = { head, updatedAtMs: null };
-      const updated_at = event.updated_at;
-      let tmp9 = null;
-      if (null != updated_at) {
-        const _Date = Date;
-        const parsed = Date.parse(updated_at);
-        const _Number = Number;
-        let tmp12 = null;
-        if (!Number.isNaN(parsed)) {
-          tmp12 = parsed;
-        }
-        tmp9 = tmp12;
-      }
-      obj2.updatedAtMs = tmp9;
-      const result = map3.set(projectId, obj2);
-    } else {
-      map3.delete(projectId);
-      map4.delete(projectId);
-    }
-  },
-  CONJURE_UPSTREAM_UPDATE_DISMISS: function handleUpstreamUpdateDismiss(projectId) {
-    projectId = projectId.projectId;
-    value = map3.get(projectId);
-    let flag = null != value;
-    if (flag) {
-      const result = map4.set(projectId, value.head);
-      flag = true;
-    }
-    return flag;
-  },
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/managed_copy/ConjureManagedCopyStore.tsx");
 
 export default conjureManagedCopyStore;
-export function dismissConjureUpstreamUpdate(projectId) {
-  DispatcherDefault.dispatch({ type: "CONJURE_UPSTREAM_UPDATE_DISMISS", projectId });
-}

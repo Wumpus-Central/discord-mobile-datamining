@@ -184,9 +184,9 @@ function PreviewItem(overState) {
           id: -1,
           parentId: "formatToPlainString",
           name: "t",
-          color: "backgroundColor",
-          expanded: "t",
-          children: "AnalyticEvents",
+          color: "code",
+          expanded: null,
+          children: null,
         };
         items = [tmp2];
         element.children = items;
@@ -398,7 +398,7 @@ function AnimatedItemPreview(cleanUp) {
     };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(19084), obj5);
+    let tmp22Result = tmp22(tmp4(19096), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
@@ -406,14 +406,14 @@ function AnimatedItemPreview(cleanUp) {
       tmp25 = transitionState === tmp2(5431).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(19105), obj6);
-    const tmp4Result = tmp4(19105);
+    tmp22Result = tmp22(tmp4(19117), obj6);
+    const tmp4Result = tmp4(19117);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1662.View, obj4);
 }
 let GuildsNodeType = fn(6262).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(19073).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(19085).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
 let createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({
@@ -510,7 +510,7 @@ export default noop.memo(function GuildsBarDragPreview() {
             dragRegion: 24,
             windowSize: 24,
             dropComplete: null,
-            listInsets: "964ceb6798f932043a2351717bacaa2a",
+            listInsets: "07d32c275cec4eea23627ed6a4c37375",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;

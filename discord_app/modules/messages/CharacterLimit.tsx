@@ -1,5 +1,5 @@
 // discord_app/modules/messages/CharacterLimit.tsx
-import rawDefault from "../../../_runtime/10672_raw.js";
+import rawDefault from "../../../_runtime/10675_raw.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/messages/CharacterLimit.tsx");

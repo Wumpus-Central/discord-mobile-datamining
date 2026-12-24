@@ -2,7 +2,7 @@
 import getGameMediaRefURLDefault from "../../games/getGameMediaRefURL.tsx";
 import EmojiUtilsDefault from "../../../utils/EmojiUtils.tsx";
 import useChannelName from "../../channel/useChannelName.tsx";
-import _modDef8391 from "../../../../_runtime/metro/08391__.js";
+import _modDef8393 from "../../../../_runtime/metro/08393__.js";
 import ChatInputParser from "ChatInputParser.tsx";
 import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -62,7 +62,7 @@ function buildGameMentionResult(id) {
   let uri = getGameMediaRefURLDefault(id.id, id.icon, { size: 32 });
   const obj = { location: 0, length: state(id.name).length, icon: null, iconSize: 16, iconCornerRadius: 4, iconSpacing: 4 };
   if (obj2.isNullOrEmpty(uri)) {
-    uri = Image.resolveAssetSource(_modDef8391).uri;
+    uri = Image.resolveAssetSource(_modDef8393).uri;
   }
   obj.icon = uri;
   return obj;

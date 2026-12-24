@@ -14,7 +14,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const EmojiPickerSource = fn(11553).EmojiPickerSource;
+const EmojiPickerSource = fn(11556).EmojiPickerSource;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const EmojiIntention = fn(1395).EmojiIntention;
 const jsxProd = fn(21);

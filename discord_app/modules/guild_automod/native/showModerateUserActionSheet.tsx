@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/showMode
 
 export default function showModerateUserActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12987, dependencyMap.paths),
+    asyncRequireImpl(12995, dependencyMap.paths),
     "ModerateUserActionSheet",
     arg0,
   );

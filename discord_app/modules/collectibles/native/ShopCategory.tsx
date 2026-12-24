@@ -24,7 +24,7 @@ let closure_5 = fn(1073).CollectiblesMobileShopScreen;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const sum = 100 + fn(9728).COLLECTIBLES_SHOP_CARD_HEIGHT;
+const sum = 100 + fn(9731).COLLECTIBLES_SHOP_CARD_HEIGHT;
 const createStyles = fn(5398);
 let obj2 = {
   categoryContainer: { marginTop: nativeDefault.space.PX_16, marginBottom: 24, height: sum },
@@ -77,8 +77,8 @@ obj2.categoryHeaderSkeleton = {
   backgroundColor: nativeDefault.colors.BORDER_SUBTLE,
 };
 let size = {
-  width: fn(9728).COLLECTIBLES_SHOP_CARD_WIDTH,
-  height: fn(9728).COLLECTIBLES_SHOP_CARD_HEIGHT,
+  width: fn(9731).COLLECTIBLES_SHOP_CARD_WIDTH,
+  height: fn(9731).COLLECTIBLES_SHOP_CARD_HEIGHT,
   borderRadius: nativeDefault.radii.sm,
   backgroundColor: nativeDefault.colors.BORDER_SUBTLE,
 };
@@ -156,20 +156,20 @@ export function ShopCategory(category) {
   dependencyMap = category(1509).useNavigation();
   const unpublishedAt = category.unpublishedAt;
   let obj = category(1509);
-  const filteredAndSortedProducts = category(17605).useFilteredAndSortedProducts({
+  const filteredAndSortedProducts = category(17617).useFilteredAndSortedProducts({
     products: category.products,
     bypassAndroidUnsyncedFilter: category.isOrbsExclusive,
   });
   const mobileBannerUrl = category.mobileBannerUrl;
-  let obj2 = category(17605);
+  let obj2 = category(17617);
   let obj3 = { products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
-  const collectiblesShopDeepLinkProps = category(18502).useCollectiblesShopDeepLinkProps({
+  const collectiblesShopDeepLinkProps = category(18514).useCollectiblesShopDeepLinkProps({
     products: filteredAndSortedProducts,
   });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
   const ref = unpublishedAt.useRef(null);
-  const obj4 = category(18502);
+  const obj4 = category(18514);
   items = [category.storeListingId];
   const recyclingState = category(7792).useRecyclingState(null, items, () => {
     const current = ref.current;
@@ -182,24 +182,24 @@ export function ShopCategory(category) {
   if (tmp9) {
     tmp9 = productIndex > 0;
   }
-  const obj7 = category(18505);
+  const obj7 = category(18517);
   const scrollToInitialIndexOnce = obj7.useScrollToInitialIndexOnce({
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18505).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18517).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   });
   const obj8 = {
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18505).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18517).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   };
-  collectiblesAnalyticsContext = category(8940).useCollectiblesAnalyticsContext();
-  const tmp4Result = category(8940);
-  isInImprovedMobileShopLoading = category(9761).useIsInImprovedMobileShopLoading();
+  collectiblesAnalyticsContext = category(8942).useCollectiblesAnalyticsContext();
+  const tmp4Result = category(8942);
+  isInImprovedMobileShopLoading = category(9764).useIsInImprovedMobileShopLoading();
   const items1 = [
     isInImprovedMobileShopLoading,
     initialProductSkuId,
@@ -255,7 +255,7 @@ export function ShopCategory(category) {
   const intl2 = tmp4(1114).intl;
   obj11.accessibilityHint = intl2.string(category(1114).t.F8ma9x);
   const obj12 = { category: category.name };
-  const tmp4Result2 = category(9761);
+  const tmp4Result2 = category(9764);
   obj11.androidRippleConfig = { radius: analyticsLocations(575).radii.lg };
   obj11.onPress = function onPress() {
     if (category.isOrbsExclusive) {
@@ -282,7 +282,7 @@ export function ShopCategory(category) {
   const obj13 = { radius: analyticsLocations(575).radii.lg };
   items4[1] = ref(filteredAndSortedProducts, {
     style: tmp3.viewAllIcon,
-    children: ref(category(7887).ChevronSmallRightIcon, { size: "sm", color: "white" }),
+    children: ref(category(7888).ChevronSmallRightIcon, { size: "sm", color: "white" }),
   });
   obj11.children = items4;
   const items5 = [collectiblesAnalyticsContext(category(7031).PressableOpacity, obj11, category.storeListingId)];
@@ -306,7 +306,7 @@ export function ShopCategory(category) {
   obj17.accessibilityLabel = intl3.formatToPlainString(category(1114).t.FNtLb3, { category: category.name });
   obj17.data = filteredAndSortedProducts;
   obj17.renderItem = callback;
-  obj17.snapToInterval = category(9728).COLLECTIBLES_SHOP_CARD_WIDTH + 12;
+  obj17.snapToInterval = category(9731).COLLECTIBLES_SHOP_CARD_WIDTH + 12;
   obj17.ListHeaderComponent = HeaderAndFooterSpacing;
   obj17.ListFooterComponent = HeaderAndFooterSpacing;
   obj17.ItemSeparatorComponent = Spacing;
@@ -314,5 +314,5 @@ export function ShopCategory(category) {
   items5[1] = ref(category(7792).FlashList, obj17);
   obj10.children = items5;
   obj9.children = collectiblesAnalyticsContext(filteredAndSortedProducts, obj10);
-  return ref(category(8940).CollectiblesAnalyticsProvider, obj9);
+  return ref(category(8942).CollectiblesAnalyticsProvider, obj9);
 }

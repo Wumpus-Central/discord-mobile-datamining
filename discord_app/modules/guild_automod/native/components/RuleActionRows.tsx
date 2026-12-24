@@ -1,6 +1,7 @@
 // discord_app/modules/guild_automod/native/components/RuleActionRows.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
+import shared_getNodeText from "../../../../design/utils/shared/getNodeText.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
@@ -14,40 +15,53 @@ function RuleActionRow(onPress) {
   ({ rule, actionType } = onPress);
   const actions = rule.actions;
   const found = actions.find((type) => type.type === actionType);
-  const tmp = closure_8();
+  let tmp = closure_8();
   const actionInfo = getActionInfo.getActionInfo(actionType, found, rule.triggerType);
   if (null == actionInfo) {
     return null;
   } else {
+    items = [, ,];
+    ({ headerText: arr3[0], descriptionText: arr3[1], icon } = actionInfo);
+    items[2] = shared_getNodeText.getNodeText(actionInfo.helperText);
+    const found1 = items.filter((item) => {
+      let tmp = null != item;
+      if (tmp) {
+        tmp = "" !== item;
+      }
+      return tmp;
+    });
+    const joined = found1.join(", ");
     const obj2 = {
       icon: null,
       label: null,
       subLabel: null,
       trailing: null,
+      accessibilityLabel: null,
       accessibilityValue: null,
       disabled: null,
       onPress: null,
       arrow: true,
     };
-    const obj3 = { IconComponent: actionInfo.icon };
+    const obj3 = { IconComponent: icon };
     obj2.icon = timestampProducer(TableRow.TableRow.Icon, obj3);
     obj2.label = actionInfo.headerText;
     const obj4 = { spacing: nativeDefault.space.PX_4, style: tmp.subLabel, children: null };
-    items = [actionInfo.descriptionText];
-    let tmp9Result = null != actionInfo.helperText;
-    if (tmp9Result) {
+    const items1 = [actionInfo.descriptionText];
+    let tmp10Result = null != actionInfo.helperText;
+    if (tmp10Result) {
       const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: null };
-      const items1 = [" ", actionInfo.helperText];
-      obj5.children = items1;
-      tmp9Result = metroImportDefault(Text_Text.Text, obj5);
+      const items2 = [" ", actionInfo.helperText];
+      obj5.children = items2;
+      tmp10Result = metroImportDefault(Text_Text.Text, obj5);
     }
     const obj6 = { variant: "body-xs/medium", color: "text-subtle", children: null };
-    items[1] = tmp9Result;
-    obj6.children = items;
+    items1[1] = tmp10Result;
+    obj6.children = items1;
     obj4.children = metroImportDefault(Text_Text.Text, obj6);
     obj2.subLabel = timestampProducer(Stack_Stack.Stack, obj4);
     const obj7 = { checked: null != found };
     obj2.trailing = timestampProducer(FormCheckbox.FormCheckbox, obj7);
+    obj2.accessibilityLabel = joined;
     const intl = util.intl;
     if (null != found) {
       let Yl1D84 = util.t.G00RI5;
@@ -62,7 +76,7 @@ function RuleActionRow(onPress) {
   }
 }
 let closure_4 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(13022).AutomodActionType;
+const AutomodActionType = fn(13030).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -74,7 +88,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20907).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20921).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };

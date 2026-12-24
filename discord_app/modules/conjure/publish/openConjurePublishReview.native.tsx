@@ -26,6 +26,6 @@ export function openConjurePublishReview(projectId) {
   }
   showConjurePublishSheetDefault(projectId);
 }
-export function openConjurePublishChanges(arg0) {
-  return showConjurePublishSheetDefault(arg0, "changes");
+export function openConjurePublishChanges(result) {
+  return showConjurePublishSheetDefault(result, "changes");
 }

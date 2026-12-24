@@ -20,7 +20,7 @@ import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPrevi
 import showUploadPreviewActionSheetDefault from "../../modules/media_uploads/native/showUploadPreviewActionSheet.tsx";
 import trackMediaDraftActionsOpened from "../../modules/media_uploads/trackMediaDraftActionsOpened.tsx";
 import MediaKeyboardUtils from "../../modules/media_keyboard/native/MediaKeyboardUtils.tsx";
-import _modDef11955 from "../../../_runtime/metro/11955__.js";
+import _modDef11958 from "../../../_runtime/metro/11958__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../stores/UploadAttachmentStore.tsx";
 
@@ -461,8 +461,8 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8449).DraftType;
-const ImageCarouselConstants = fn(11910);
+const DraftType = fn(8451).DraftType;
+const ImageCarouselConstants = fn(11913);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

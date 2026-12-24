@@ -4,7 +4,7 @@ import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import _modDef3491 from "../../display_name_styles/intl/DisplayNameStyles.messages.js";
-import _modDef8917 from "../../../../_runtime/metro/08917__.js";
+import _modDef8919 from "../../../../_runtime/metro/08919__.js";
 import UsernameWithEffectsDefault from "../../display_name_styles/native/UsernameWithEffects.tsx";
 import getDisplayNameStylesFontNameDefault from "../../display_name_styles/getDisplayNameStylesFontName.tsx";
 import DisplayNameStylesColorSwatchDefault from "../../display_name_styles/native/DisplayNameStylesColorSwatch.tsx";
@@ -102,8 +102,8 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   }, items1);
   const tmp16 = nativeStackNavigation(() => {
     if (null == closure_6) {
-      const obj = { source: _modDef8917, style: closure_3.noneIcon };
-      let tmp8 = jsx(native.Icon, { source: _modDef8917, style: closure_3.noneIcon });
+      const obj = { source: _modDef8919, style: closure_3.noneIcon };
+      let tmp8 = jsx(native.Icon, { source: _modDef8919, style: closure_3.noneIcon });
     } else {
       const obj2 = { style: closure_3.ggContainer, children: null };
       const obj3 = {

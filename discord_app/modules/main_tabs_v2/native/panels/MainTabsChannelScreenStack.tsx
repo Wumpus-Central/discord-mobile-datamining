@@ -24,7 +24,7 @@ const require = globalThis.__r;
 const _modDef1662 = _mod1662;
 const useChatLayoutDefault = useChatLayout;
 
-const useBackgroundConjureAppChannelIdsDefault = tmp(20057);
+const useBackgroundConjureAppChannelIdsDefault = tmp(20071);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -234,8 +234,8 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19423).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9283).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(19436).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9286).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
@@ -690,7 +690,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   if (shouldFreeze) {
     let tmp29 = null == value;
     if (!tmp29) {
-      tmp29 = value.type !== tmp6(18729).ChannelScreenType.DEFAULT;
+      tmp29 = value.type !== tmp6(18741).ChannelScreenType.DEFAULT;
     }
     shouldFreeze = tmp29;
   }

@@ -31,7 +31,7 @@ export default function useNameplateSections() {
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
   let obj2 = stateFromStores(563);
-  return first(8895)(
+  return first(8897)(
     useMemo(() => {
       let obj = CollectiblesUtils;
       const nameplates = obj.getNameplates(stateFromStores, first);

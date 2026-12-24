@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting(
 
 export default function openUserProfileWidgetEditOptionsActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(15402, dependencyMap.paths),
+    asyncRequireImpl(15413, dependencyMap.paths),
     UserProfileWidgetEditOptionsActionSheet,
     arg0,
   );

@@ -388,25 +388,25 @@ let closure_13 = async function _submitProjectSettings(arg0) {
               tmp27 = null != closure_130_1.values;
             }
             if (tmp27) {
-              const obj12 = { type: "CONJURE_SETTINGS_SET", projectId: closure_130_0, settings: null };
-              const obj13 = {};
+              const obj13 = { type: "CONJURE_SETTINGS_SET", projectId: closure_130_0, settings: null };
+              const obj14 = {};
               const merged = Object.assign(settings);
               const obj3 = closure_131_1(closure_131_2[2]);
-              obj13.values = closure_131_0(closure_131_2[7]).mergeSubmittedSettingValues(
+              obj14.values = closure_131_0(closure_131_2[7]).mergeSubmittedSettingValues(
                 settings.values,
                 closure_130_1.values,
               );
-              obj12.settings = obj13;
-              obj3.dispatch(obj12);
+              obj13.settings = obj14;
+              obj3.dispatch(obj13);
               const obj6 = closure_131_0(closure_131_2[7]);
             }
             let rebuild_required;
             if (closure_130_5 != null) {
               rebuild_required = closure_130_5.rebuild_required;
             }
-            const obj14 = { rebuildRequired: true === rebuild_required };
+            const obj15 = { rebuildRequired: true === rebuild_required };
             c6 = 3;
-            const obj16 = { value: obj14, done: true };
+            const obj16 = { value: obj15, done: true };
             return obj16;
           }
           const conjureSettingsSaveError = new closure_131_0(closure_131_2[6]).ConjureSettingsSaveError(
@@ -415,11 +415,11 @@ let closure_13 = async function _submitProjectSettings(arg0) {
           );
           throw conjureSettingsSaveError;
         }
-      } catch (tmp61) {
+      } catch (tmp65) {
         if (tmp5 === c4) {
           c6 = tmp3;
-          throw tmp61;
-        } else if (tmp2 === tmp62) {
+          throw tmp65;
+        } else if (tmp2 === tmp66) {
           c5 = tmp;
         } else {
           c5 = tmp3;
@@ -433,8 +433,8 @@ const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsConnection.tsx");
 
-export const ConjureSettingsSaveError = fn(11169).ConjureSettingsSaveError;
-export const conjureSettingsSaveErrorMessage = fn(11169).conjureSettingsSaveErrorMessage;
+export const ConjureSettingsSaveError = fn(11172).ConjureSettingsSaveError;
+export const conjureSettingsSaveErrorMessage = fn(11172).conjureSettingsSaveErrorMessage;
 export const settingsFrameHandlers = {
   settings(schema, projectId) {
     projectId = projectId.projectId;

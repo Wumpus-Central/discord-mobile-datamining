@@ -18,7 +18,7 @@ function ShopThisLookMarketingCoachmarkImage() {
 }
 const View = fn(17).View;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
-const UserProfileThemeTypes = fn(7886).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7887).UserProfileThemeTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" } });

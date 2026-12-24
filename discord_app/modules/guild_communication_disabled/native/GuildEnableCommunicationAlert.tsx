@@ -35,7 +35,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const userId = guildId.userId;
   const merged = Object.assign(guildId, Object.assign({ guildId: 0, userId: 0, onCancel: 0 }));
   _slicedToArray = async function _handleConfirmRemoveTimeout() {
-    await v2(12996).setCommunicationDisabledDuration(guildId, userId);
+    await v2(13004).setCommunicationDisabledDuration(guildId, userId);
     const obj10 = { text: null, variant: "success" };
     const intl2 = tmp3(1114).intl;
     obj10.text = intl2.string(tmp3(1114).t["/Mmbfv"]);
@@ -48,7 +48,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   };
   const tmp2 = closure_12();
   dependencyMap = tmp2;
-  closure_3 = _slicedToArray(userId(8660)(userId, guildId), 1)[0];
+  closure_3 = _slicedToArray(userId(8662)(userId, guildId), 1)[0];
   userId(5934)(() => {
     AnalyticsUtilsDefault.track(constants.OPEN_MODAL, { type, guild_id: guildId, other_user_id: userId });
   });

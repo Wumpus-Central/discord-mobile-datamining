@@ -10,7 +10,7 @@ import ConjureSharedProjectStore from "../../share/ConjureSharedProjectStore.tsx
 
 require = fn;
 function openSheet(applicationId, guildId, ticket, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12827, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12835, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,
@@ -122,7 +122,7 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
       }
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12827, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12835, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,

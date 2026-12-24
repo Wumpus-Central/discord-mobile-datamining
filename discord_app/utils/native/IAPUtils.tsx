@@ -94,7 +94,7 @@ let closure_16 = async function _makeIAPRequest() {
               };
               c7 = 2;
               c8 = 1;
-              const obj7 = { value: require("../../../_runtime/metro/10461__.js").requestPurchase(obj6), done: false };
+              const obj7 = { value: require("../../../_runtime/metro/10464__.js").requestPurchase(obj6), done: false };
               return obj7;
             }
           }
@@ -184,7 +184,7 @@ let closure_17 = async function _purchaseProduct(arg0) {
           } else {
             c5 = 1;
             c6 = 1;
-            const obj5 = { value: require("../../../_runtime/metro/10461__.js").clearTransactionIOS(), done: false };
+            const obj5 = { value: require("../../../_runtime/metro/10464__.js").clearTransactionIOS(), done: false };
             return obj5;
           }
         }
@@ -267,7 +267,7 @@ let closure_18 = async function _restorePurchases(arg0) {
             closure_132_3 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -492,7 +492,7 @@ let closure_21 = async function _fetchStoreFront() {
             c3 = 1;
             c4 = 2;
             c5 = 1;
-            const obj6 = { value: require("../../../_runtime/metro/10461__.js").getStorefront(), done: false };
+            const obj6 = { value: require("../../../_runtime/metro/10464__.js").getStorefront(), done: false };
             return obj6;
           } else {
             c5 = 3;
@@ -540,12 +540,12 @@ const RNIapIosSk2 = fn(17).NativeModules.RNIapIosSk2;
 let PlatformUtils = fn(1383);
 let _default = null;
 if (PlatformUtils.isIOS()) {
-  _default = fn(10460).default;
+  _default = fn(10463).default;
 }
 let items = [
-  fn(10461).ErrorCode.E_USER_CANCELLED,
+  fn(10464).ErrorCode.E_USER_CANCELLED,
   Constants.StoreKitErrors.PAYMENT_CANCELED,
-  fn(10461).ErrorCode.E_UNKNOWN,
+  fn(10464).ErrorCode.E_UNKNOWN,
 ];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
@@ -645,7 +645,7 @@ if (PlatformUtils) {
   let obj5 = fn(1383);
 }
 if (PlatformUtils) {
-  obj = fn(10482).default;
+  obj = fn(10485).default;
 }
 function shouldMockIAPForceEnable() {
   let isIOSResult = PlatformUtils2.isIOS();

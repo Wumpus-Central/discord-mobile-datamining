@@ -191,7 +191,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   }
   const obj9 = { children: null };
   let obj2 = modalSessionId(6052);
-  obj9.children = closure_7(modalSessionId(8217).ModalContent, {
+  obj9.children = closure_7(modalSessionId(8219).ModalContent, {
     children: closure_7(modalSessionId(5924).Stack, {
       align: "center",
       justify: "center",
@@ -199,5 +199,5 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       children: tmp15,
     }),
   });
-  return closure_7(modalSessionId(8215).ModalScreen, obj9);
+  return closure_7(modalSessionId(8217).ModalScreen, obj9);
 }

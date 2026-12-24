@@ -3,7 +3,17 @@ import ConjureWorkerTickets from "ConjureWorkerTickets.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-let closure_3 = async function _sendConjureMessageToProject(arg0) {
+function sendMessageOnShortLivedSocket() {
+  const self = this;
+  const apply = closure_4.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_4 = async function _sendMessageOnShortLivedSocket(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -69,28 +79,33 @@ let closure_3 = async function _sendConjureMessageToProject(arg0) {
               ticket,
               onEvent(type) {
                 if ("hello" === type.type) {
-                  try {
-                    closure_2_6.sendUserMessage(closure_2_0, closure_2_1);
-                  } catch (tmp19) {
-                    closure_1(tmp19);
+                  const tmp17 = closure_2_1(type);
+                  if (null == tmp17) {
+                    closure_0();
+                  } else {
+                    try {
+                      closure_2_6.sendUserMessage(tmp17, closure_2_0);
+                    } catch (tmp22) {
+                      closure_1(tmp22);
+                    }
                   }
                 } else {
                   if ("user_message" === type.type) {
-                    if (type.nonce === closure_2_1) {
+                    if (type.nonce === closure_2_0) {
                       closure_0();
                     }
                   }
-                  let tmp2 = "step" === type.type;
-                  if (tmp2) {
-                    tmp2 = "turn_result" === type.kind;
+                  let tmp3 = "step" === type.type;
+                  if (tmp3) {
+                    tmp3 = "turn_result" === type.kind;
                   }
-                  if (tmp2) {
-                    tmp2 = "error" === type.result;
+                  if (tmp3) {
+                    tmp3 = "error" === type.result;
                   }
-                  if (tmp2) {
-                    tmp2 = null == type.turn_id;
+                  if (tmp3) {
+                    tmp3 = null == type.turn_id;
                   }
-                  if (tmp2) {
+                  if (tmp3) {
                     let str4 = type.summary;
                     if (str4 == null) {
                       str4 = "The message was refused";
@@ -147,7 +162,7 @@ let closure_3 = async function _sendConjureMessageToProject(arg0) {
     }
   }
 };
-let closure_4 = async function _publishConjureProjectOnSocket(arg0) {
+let closure_5 = async function _publishConjureProjectOnSocket(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -386,19 +401,28 @@ let closure_4 = async function _publishConjureProjectOnSocket(arg0) {
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/connection/conjureSendToProject.tsx");
 
-export function sendConjureMessageToProject() {
-  const self = this;
-  const apply = closure_3.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
+export function sendConjureMessageToProject(id, stringResult1, nonce) {
+  closure_0 = stringResult1;
+  return sendMessageOnShortLivedSocket(id, nonce, () => closure_0);
+}
+export function sendConjureCopyConversionToProject(id, nonce) {
+  ({ changes: require, fallbackContent: dependencyMap } = nonce);
+  return sendMessageOnShortLivedSocket(id, nonce.nonce, (copy_conversion_wake) => {
+    if (true === copy_conversion_wake.copy_conversion_wake) {
+      let tmp2 = null;
+      if ("" !== require) {
+        tmp2 = require;
+      }
+      let tmp = tmp2;
+    } else {
+      tmp = dependencyMap;
+    }
+    return tmp;
+  });
 }
 export function publishConjureProjectOnSocket() {
   const self = this;
-  const apply = closure_4.apply;
+  const apply = closure_5.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

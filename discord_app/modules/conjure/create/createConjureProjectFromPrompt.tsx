@@ -6,7 +6,7 @@ import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen.tsx"
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-const sendUserMessage = fn(8036).sendUserMessage;
+const sendUserMessage = fn(8038).sendUserMessage;
 const prototype = function ConjurePromptUploadError() {
   return HermesBuiltin.applyArguments(new.target, new.target);
 }.prototype;

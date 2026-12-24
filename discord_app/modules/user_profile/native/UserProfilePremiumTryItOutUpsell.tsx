@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let obj2 = { card: { marginHorizontal: fn(7886).PROFILE_SIDE_PADDING - fn(17115).GRADIENT_BORDER_WIDTH } };
+let obj2 = { card: { marginHorizontal: fn(7887).PROFILE_SIDE_PADDING - fn(17127).GRADIENT_BORDER_WIDTH } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfilePremiumTryItOutUpsell.tsx");

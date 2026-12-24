@@ -377,7 +377,7 @@ class AddMembersBody {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_8, ScrollView: closure_9 } = get_ActivityIndicator);
-const ChannelPermissionsConstants = fn(8186);
+const ChannelPermissionsConstants = fn(8188);
 ({ RowType: closure_14, MEMBER_REQUEST_COUNT: closure_15 } = ChannelPermissionsConstants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
@@ -443,7 +443,7 @@ export default function AddMembersActionSheet(channel) {
         }
       }
     });
-    await closure_0(9399).savePermissionUpdates(channel.id, items);
+    await closure_0(9402).savePermissionUpdates(channel.id, items);
     if (1 === tmp7) {
       dependencyMap = 0;
       c5 = 3;

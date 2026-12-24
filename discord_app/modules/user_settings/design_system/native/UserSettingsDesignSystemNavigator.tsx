@@ -64,7 +64,7 @@ function HomeScreen(navigation) {
   });
   obj2.children = closure_7(closure_6, obj3);
   obj.children = closure_7(DemoScreen, obj2);
-  return closure_7(navigation(8215).ModalScreen, obj);
+  return closure_7(navigation(8217).ModalScreen, obj);
 }
 function SimpleScreen(arg0) {
   ({ title, description } = arg0);
@@ -180,7 +180,7 @@ function DemoNavigator(arg0) {
     obj7.headerTitle = function headerTitle() {
       return closure_1_7(closure_1_0(7050).NavigatorHeader, {
         title: constants.ICON,
-        icon: closure_1_7(closure_1_0(18454).SparklesIcon, { size: "sm" }),
+        icon: closure_1_7(closure_1_0(18466).SparklesIcon, { size: "sm" }),
       });
     };
     obj7.render = function render() {
@@ -190,7 +190,7 @@ function DemoNavigator(arg0) {
     const obj10 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj10.headerLeft = NavigatorHeader.getHeaderTextButton("Cancel", ModalActionCreatorsDefault.pop);
     obj10.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(8093).HeaderActionButton, { text: "Save", onPress: closure_1_1(5973).pop });
+      return closure_1_7(closure_1_0(8095).HeaderActionButton, { text: "Save", onPress: closure_1_1(5973).pop });
     };
     obj10.headerTitle = function headerTitle() {
       return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.TEXT_BUTTONS });

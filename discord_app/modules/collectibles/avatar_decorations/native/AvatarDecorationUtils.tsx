@@ -3,6 +3,7 @@ import native from "../../../../design/void/native.tsx";
 import AvatarDecorationConstants from "../AvatarDecorationConstants.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
+import UserProfileCosmeticSheetKeys from "../../../user_settings/profiles/native/profile_editor_v2/UserProfileCosmeticSheetKeys.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 let closure_3 = AvatarDecorationConstants.DECORATION_TO_AVATAR_RATIO;
@@ -51,16 +52,17 @@ export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
   ActionSheetActionCreatorsDefault.hideActionSheet();
   if (isUserProfileEditingRefresh) {
     if (!isTryItOut) {
+      const tmpResult = ActionSheetActionCreatorsDefault;
       const obj2 = { user, guildId, analyticsLocations };
-      ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(8893, dependencyMap.paths),
-        "Edit Avatar Decoration",
+      tmpResult.openLazy(
+        asyncRequireImpl(8895, dependencyMap.paths),
+        UserProfileCosmeticSheetKeys.AVATAR_DECORATION_SELECTION_SHEET_V2_KEY,
         obj2,
       );
-      const tmpResult = ActionSheetActionCreatorsDefault;
+      const tmp5 = asyncRequireImpl(8895, dependencyMap.paths);
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15287, dependencyMap.paths), "Edit Avatar Decoration", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15298, dependencyMap.paths), "Edit Avatar Decoration", {
     user,
     guildId,
     currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration,

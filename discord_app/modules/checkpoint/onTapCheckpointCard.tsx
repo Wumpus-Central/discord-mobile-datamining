@@ -4,37 +4,78 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 
 const require = fn;
 let closure_4 = async function _onTapCheckpointCard(arg0) {
-  if (1 === tmp5) {
+  if (c4 === 2) {
+    c4 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
     if (arg0 === 1) {
-      c4 = 3;
       throw value;
     } else if (arg0 === 2) {
-      c4 = 3;
-      return { value, done: true };
+      const obj4 = { value, done: true };
+      return obj4;
     } else {
-      if (obj8.getIsCheckpointEnabled("onTapCheckpointCard")) {
-        const result = closure_130_0(closure_130_1[3]).trackCheckpoint2026CardClicked(
-          closure_129_1,
-          closure_130_3.getChannel(closure_129_0.channel_id),
-        );
-        closure_130_0(closure_130_1[3]);
-        c3 = 2;
-        c4 = 1;
-        return { value: closure_130_0(closure_130_1[4]).openCheckpoint("message_component"), done: false };
-      }
-      obj8 = closure_130_0(closure_130_1[2]);
+      return { value: "JSON", done: null };
     }
-  } else if (arg0 === 1) {
-    c4 = 3;
-    throw value;
-  } else if (arg0 === 2) {
-    c4 = 3;
-    return { value, done: true };
+  } else {
+    try {
+      c4 = 2;
+      if (0 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          closure_2 = tmp5;
+          closure_1 = tmp2;
+          closure_129_0 = undefined;
+          closure_129_1 = undefined;
+          ({ message: closure_129_0, authorId: closure_129_1 } = closure_0);
+          c3 = 1;
+          c4 = 1;
+          return { value: "formatToPlainString", done: null };
+        }
+      } else {
+        if (1 === tmp5) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj6 = { value, done: true };
+            return obj6;
+          } else {
+            if (obj8.getIsCheckpointEnabled("onTapCheckpointCard")) {
+              const result = closure_130_0(closure_130_1[3]).trackCheckpoint2026CardClicked(
+                closure_129_1,
+                closure_130_3.getChannel(closure_129_0.channel_id),
+              );
+              const obj2 = closure_130_0(closure_130_1[3]);
+              c3 = 2;
+              c4 = 1;
+              const obj7 = { value: closure_130_0(closure_130_1[4]).openCheckpoint("message_component"), done: false };
+              return obj7;
+            }
+            obj8 = closure_130_0(closure_130_1[2]);
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        }
+        c4 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp17) {
+      c4 = tmp;
+      throw tmp17;
+    }
   }
-  await "JSON";
-  closure_1 = tmp2;
-  ({ message: closure_129_0, authorId: closure_129_1 } = closure_0);
-  return "formatToPlainString";
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/onTapCheckpointCard.tsx");

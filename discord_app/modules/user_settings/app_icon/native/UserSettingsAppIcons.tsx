@@ -8,12 +8,12 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../stores/UserStore.tsx";
 
-const NitroUpsellButtonDefault = tmp6(10274);
+const NitroUpsellButtonDefault = tmp6(10277);
 require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ UpsellTypes: closure_8, AnalyticsPages: closure_9 } = Constants);
-const getIconById = fn(10295).getIconById;
+const getIconById = fn(10298).getIconById;
 const HexagonCampaignPerk = fn(5423).HexagonCampaignPerk;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
@@ -62,7 +62,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             c7 = 2;
             c8 = 1;
             const obj6 = {
-              value: stateFromStores(17027).ensureHexagonCampaignEnrollment(constants.APP_ICON),
+              value: stateFromStores(17038).ensureHexagonCampaignEnrollment(constants.APP_ICON),
               done: false,
             };
             return obj6;
@@ -82,12 +82,12 @@ export default noop.memo(function UserSettingsAppIcons() {
             const obj7 = { value, done: true };
             return obj7;
           } else if (value) {
-            const tmp51 = stateFromStores(17027);
+            const tmp51 = stateFromStores(17038);
             dependencyMap = tmp51;
             closure_1 = tmp51.saveHexagonCampaignPreviousAppIcon;
             c7 = 3;
             c8 = 1;
-            const obj9 = { value: stateFromStores(14487).fetchCurrentAppIcon(), done: false };
+            const obj9 = { value: stateFromStores(14496).fetchCurrentAppIcon(), done: false };
             return obj9;
           } else {
             const obj10 = { text: null };
@@ -118,7 +118,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             }
             c7 = 4;
             c8 = 1;
-            const obj15 = { value: stateFromStores(14487).setAppIcon(closure_131_0, premiumType), done: false };
+            const obj15 = { value: stateFromStores(14496).setAppIcon(closure_131_0, premiumType), done: false };
             return obj15;
           }
         } else if (arg0 === 1) {
@@ -132,15 +132,15 @@ export default noop.memo(function UserSettingsAppIcons() {
           return obj16;
         } else {
           if (value) {
-            const result = stateFromStores(17027).markHexagonCampaignPerkApplied(constants.APP_ICON);
-            const obj = stateFromStores(17027);
+            const result = stateFromStores(17038).markHexagonCampaignPerkApplied(constants.APP_ICON);
+            const obj = stateFromStores(17038);
             const obj17 = { perks: null, content: null, contentSurface: null };
             items = [constants.APP_ICON];
             obj17.perks = items;
             obj17.content = stateFromStores(6274).QuestContent.APP_ICON_SETTINGS;
-            obj17.contentSurface = stateFromStores(17028).HexagonCampaignContentSurface.APP_ICON_PICKER;
-            const result1 = stateFromStores(17028).trackHexagonCampaignPerkAction(obj17);
-            const obj2 = stateFromStores(17028);
+            obj17.contentSurface = stateFromStores(17039).HexagonCampaignContentSurface.APP_ICON_PICKER;
+            const result1 = stateFromStores(17039).trackHexagonCampaignPerkAction(obj17);
+            const obj2 = stateFromStores(17039);
           }
           c5 = 0;
           closure_132_7(null);
@@ -196,12 +196,12 @@ export default noop.memo(function UserSettingsAppIcons() {
                   TIER_2_LEADING = dependencyMap;
                   if (obj7.isHexagonCampaignAppIcon(id)) {
                     if (tmp8Result.isHexagonCampaignPerkExpiredForCurrentUser(constants2.APP_ICON)) {
-                      num2 = v3(10448);
+                      num2 = v3(10451);
                       obj4 = { analyticsLocation: null, analyticsLocations: null, premiumFeatureCardOrder: null };
                       tmp19 = analyticsLocation;
                       obj4.analyticsLocation = analyticsLocation;
                       obj4.analyticsLocations = analyticsLocations;
-                      TIER_2_LEADING = tmp8(10324).PremiumFeatureCardOrder.TIER_2_LEADING;
+                      TIER_2_LEADING = tmp8(10327).PremiumFeatureCardOrder.TIER_2_LEADING;
                       obj4.premiumFeatureCardOrder = TIER_2_LEADING;
                       num2(obj4);
                     }
@@ -211,8 +211,8 @@ export default noop.memo(function UserSettingsAppIcons() {
                     if (tmp29) {
                       if (!closure_2_2) {
                         const obj6 = { initialUpsellKey: constants.APP_ICONS, imageSource: tmp30 };
-                        const result = v3(10190).handleShowUpsellAlert(obj6);
-                        const obj9 = v3(10190);
+                        const result = v3(10193).handleShowUpsellAlert(obj6);
+                        const obj9 = v3(10193);
                       }
                     }
                   }
@@ -241,7 +241,7 @@ export default noop.memo(function UserSettingsAppIcons() {
                     }
                     dependencyMap = 2;
                     v3 = num2;
-                    const obj10 = { value: tmp8(14487).setAppIcon(id, premiumType), done: false };
+                    const obj10 = { value: tmp8(14496).setAppIcon(id, premiumType), done: false };
                     return obj10;
                   }
                   tmp8Result3 = tmp8(5426);
@@ -253,7 +253,7 @@ export default noop.memo(function UserSettingsAppIcons() {
                   dependencyMap = 3;
                   v3 = num2;
                   const obj11 = {
-                    value: stateFromStores(14487).setAppIcon(
+                    value: stateFromStores(14496).setAppIcon(
                       stateFromStores(5424).FreemiumAppIconIds.DEFAULT,
                       premiumType1,
                     ),
@@ -305,8 +305,8 @@ export default noop.memo(function UserSettingsAppIcons() {
   items = [setPending];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => setPending.getCurrentUser());
   let obj = stateFromStores(504);
-  importDefault = stateFromStores(14487).useCurrentAppIcon();
-  let obj2 = stateFromStores(14487);
+  importDefault = stateFromStores(14496).useCurrentAppIcon();
+  let obj2 = stateFromStores(14496);
   const isPremiumResult = stateFromStores(2117).isPremium(stateFromStores);
   dependencyMap = isPremiumResult;
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
@@ -332,7 +332,7 @@ export default noop.memo(function UserSettingsAppIcons() {
     }),
   };
   obj5.children = closure_12(closure_6, obj6);
-  const children = [closure_12(stateFromStores(8420).Form, obj5)];
+  const children = [closure_12(stateFromStores(8422).Form, obj5)];
   let tmp11Result = !isPremiumResult;
   if (!isPremiumResult) {
     let obj8 = { style: tmp.upsellButtonContainer, children: null };

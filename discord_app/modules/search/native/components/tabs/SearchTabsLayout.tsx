@@ -16,7 +16,7 @@ import SearchTabsLayoutStore from "../../stores/SearchTabsLayoutStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9304);
+const SearchConstants = fn(9307);
 ({
   MESSAGE_SEARCH_RESULT_TABS_SET: closure_8,
   SEARCH_MESSAGE_TAB_SENTINEL: closure_9,
@@ -315,19 +315,19 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(20041).useAutoSearchGuildChannelTab(
+  const autoSearchGuildChannelTab = searchContext(20055).useAutoSearchGuildChannelTab(
     searchContext,
     !memo.has(constants.GUILD_CHANNELS),
   );
-  const obj3 = searchContext(20041);
-  const autoSearchMembersTab = searchContext(20042).useAutoSearchMembersTab(
+  const obj3 = searchContext(20055);
+  const autoSearchMembersTab = searchContext(20056).useAutoSearchMembersTab(
     searchContext,
     !memo.has(constants.MEMBERS),
   );
-  const obj4 = searchContext(20042);
-  const autoSearchPeopleTab = searchContext(20043).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(20043);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(20044).useAutoTrackSearchTabCountsViewedAnalytics({
+  const obj4 = searchContext(20056);
+  const autoSearchPeopleTab = searchContext(20057).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(20057);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(20058).useAutoTrackSearchTabCountsViewedAnalytics({
     searchContext,
     contextualProperties,
     visibleTabCounts,

@@ -186,7 +186,7 @@ export function maybeShowAgeGateModal(c0) {
 }
 export function openVoiceChannelActionSheet(channel) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequireImpl(9323, dependencyMap.paths), "" + c18 + "-" + channel.id, { channel });
+  obj.openLazy(asyncRequireImpl(9326, dependencyMap.paths), "" + c18 + "-" + channel.id, { channel });
 }
 export function hideVoiceChannelActionSheet(id) {
   ActionSheetActionCreatorsDefault.hideActionSheet("" + c18 + "-" + id.id);
@@ -359,7 +359,7 @@ export function handleStartCall(channel) {
           recipientId = closure_129_0.getRecipientId();
         }
         closure_128_1 = recipientId;
-        const tmp32 = tmp2(8193);
+        const tmp32 = tmp2(8195);
         const call = tmp32.call;
         const id = closure_129_0.id;
         let tmp35 = closure_128_0;
@@ -456,7 +456,7 @@ export function handleRedesignGroupDMCall(id) {
           return { value: "JSON", done: null };
         }
         tmp4(5991).dismissKeyboard();
-        const tmp11 = v1(8193);
+        const tmp11 = v1(8195);
         const call = tmp11.call;
         id = closure_128_0.id;
         if (typeof call === "unknown") {

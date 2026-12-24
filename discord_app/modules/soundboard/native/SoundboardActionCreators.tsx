@@ -9,20 +9,18 @@ const ComponentActions = Constants.ComponentActions;
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardActionCreators.tsx");
 
 export function openSoundboardSoundPickerActionSheet(arg0) {
-  ({ channel, analyticsSource, startExpanded } = arg0);
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(19262, dependencyMap.paths),
+    asyncRequireImpl(19283, dependencyMap.paths),
     "SoundboardSoundPickerActionSheet",
-    { channel, analyticsSource, startExpanded },
+    arg0,
   );
 }
 export function showSoundboardSoundPickerActionSheet(arg0) {
-  ({ channel, analyticsSource, startExpanded } = arg0);
   const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
   ComponentDispatch.dispatch(ComponentActions.TOGGLE_CALL_CONTROL_DRAWER);
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(19262, dependencyMap.paths),
+    asyncRequireImpl(19283, dependencyMap.paths),
     "SoundboardSoundPickerActionSheet",
-    { channel, analyticsSource, startExpanded },
+    arg0,
   );
 }

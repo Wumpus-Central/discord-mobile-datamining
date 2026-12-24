@@ -137,7 +137,7 @@ function LiveProfileFrame(frame) {
   }, items);
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
-      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(9041)(frame, containerWidth));
+      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(9043)(frame, containerWidth));
       let obj = {
         style: tmp.container,
         children: memo.map((layer) => (
@@ -175,8 +175,8 @@ function LiveProfileFrame(frame) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_5 = fn(9043).useFramePreviewOverrideStore;
-const ProfileFrameConstants = fn(9052);
+let closure_5 = fn(9045).useFramePreviewOverrideStore;
+const ProfileFrameConstants = fn(9054);
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: closure_6, PROFILE_FRAME_Z_INDEX: metroImportDefault } =
   ProfileFrameConstants);
 let jsx = fn(21).jsx;

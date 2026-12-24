@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/safety/native/BansEmptyIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_21161";
-import "module_21162";
-import "module_21163";
-import "module_21164";
-import "module_21165";
+import "module_21175";
+import "module_21176";
+import "module_21177";
+import "module_21178";
+import "module_21179";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/img_bans_empty_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;
@@ -34,7 +34,7 @@ export function BansEmptyIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp5 = metadata(6121);
-  obj2.source = metadata(9437).getIllustrationSource(theme, obj);
+  obj2.source = metadata(9440).getIllustrationSource(theme, obj);
   let num = 250;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 256;

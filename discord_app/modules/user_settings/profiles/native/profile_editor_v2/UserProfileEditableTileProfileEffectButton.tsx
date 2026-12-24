@@ -41,7 +41,7 @@ obj2.sampleProfileImage = {
   position: "absolute",
   top: 0,
   width: "100%",
-  aspectRatio: fn(9017).SAMPLE_PROFILE_ASPECT_RATIO,
+  aspectRatio: fn(9019).SAMPLE_PROFILE_ASPECT_RATIO,
 };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -95,7 +95,7 @@ export default function UserProfileEditableTileProfileEffectButton(disabled) {
   }
   items = [user, tmp8, guildId];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17062, dependencyMap.paths), "Profile Effect", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17074, dependencyMap.paths), "Profile Effect", {
       user,
       currentProfileEffect: pendingProfileEffect,
       guildId,

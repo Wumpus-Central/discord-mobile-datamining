@@ -29,7 +29,7 @@ import ForumSearchStore from "ForumSearchStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ForumTimestampFormats = fn(8463).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8465).ForumTimestampFormats;
 const Constants = fn(1071);
 ({
   AnalyticsObjectTypes: closure_20,

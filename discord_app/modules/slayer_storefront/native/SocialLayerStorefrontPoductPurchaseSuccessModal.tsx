@@ -361,7 +361,7 @@ function PurchaseSuccessModalBase(sku) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-let numDays = fn(7921).SOCIAL_LAYER_DAYS_TO_CLAIM_ITEM;
+let numDays = fn(7922).SOCIAL_LAYER_DAYS_TO_CLAIM_ITEM;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HorizontalGradient: closure_12, VerticalGradient: map1 } = Constants);
 const jsxProd = fn(21);

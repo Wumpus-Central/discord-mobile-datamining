@@ -34,6 +34,9 @@ function handleProjectEvent(event, projectId) {
     tmp3 = "voice_channel_pin" !== event.type;
   }
   if (tmp3) {
+    tmp3 = "upstream_update_notice" !== event.type;
+  }
+  if (tmp3) {
     tmp3 = "staff_notice" !== event.type;
   }
   if (tmp3) {
@@ -50,6 +53,7 @@ let obj5 = {
 };
 let obj = {
   message_disposition(disposition, projectId) {
+    let queue_reply = disposition;
     disposition = disposition.disposition;
     hasOwnProperty = Object.prototype.hasOwnProperty;
     const call = hasOwnProperty.call;
@@ -61,8 +65,17 @@ let obj = {
         activeTurnId: null,
         disposition: null,
       };
-      ({ id: obj2.id, active_turn_id: obj2.activeTurnId, disposition: obj2.disposition } = disposition);
-      DispatcherDefault.dispatch(obj3);
+      ({ id: obj2.id, active_turn_id: obj2.activeTurnId, disposition: obj2.disposition } = queue_reply);
+      if (null != queue_reply.queue_reply) {
+        obj4 = { queueReply: null };
+        queue_reply = queue_reply.queue_reply;
+        obj4.queueReply = queue_reply;
+        let obj7 = obj4;
+      } else {
+        obj7 = {};
+      }
+      const merged = Object.assign(obj7);
+      obj3 = DispatcherDefault.dispatch(obj3);
     }
   },
   setup_request_canceled(id, projectId) {
@@ -81,6 +94,7 @@ let obj = {
   app_channel_deleted: handleProjectEvent,
   remixed: handleProjectEvent,
   voice_channel_pin: handleProjectEvent,
+  upstream_update_notice: handleProjectEvent,
   staff_notice: handleProjectEvent,
   side_reply(id, projectId) {
     DispatcherDefault.dispatch({
@@ -481,7 +495,7 @@ let obj6 = { location: "build", code: ConjureAnalytics.ConjureErrorCodes.BUILD_F
 obj5.healthcheck_failed = { location: "healthcheck", code: ConjureAnalytics.ConjureErrorCodes.HEALTHCHECK_FAILED };
 let obj7 = { location: "healthcheck", code: ConjureAnalytics.ConjureErrorCodes.HEALTHCHECK_FAILED };
 obj5.error = { location: "agent", code: ConjureAnalytics.ConjureErrorCodes.AGENT_ERROR };
-let closure_6 = { steered: true, queued: true, restarting: true, answered: true };
+let closure_6 = { received: true, steered: true, queued: true, restarting: true, answered: true };
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureChatConnection.tsx");
 
 export const chatFrameHandlers = obj;

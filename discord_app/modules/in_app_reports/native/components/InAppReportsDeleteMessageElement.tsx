@@ -58,7 +58,7 @@ export default function DeleteMessageElement(message) {
   obj2.disabled = tmp[0];
   obj2.onPress = callback;
   obj2.icon = jsx(message(6141).TrashIcon, { color: "text-feedback-critical" });
-  return jsx(reportId(15482), {
+  return jsx(reportId(15493), {
     title: null,
     disabledTitle: null,
     description: null,

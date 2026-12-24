@@ -23,16 +23,16 @@ export default function DefaultMemberPermissionsSheet(guildId) {
     obj2.header = jsx(tmp(7817).BottomSheetTitleHeader, { title: null });
     const obj4 = {
       guild: stateFromStores,
-      permissions: tmp(8484).getRequiredPermissions(guildId.defaultMemberPermissions),
+      permissions: tmp(8486).getRequiredPermissions(guildId.defaultMemberPermissions),
       granted: true,
     };
-    obj2.children = jsx(tmp(21053).PermissionItems, {
+    obj2.children = jsx(tmp(21067).PermissionItems, {
       guild: stateFromStores,
-      permissions: tmp(8484).getRequiredPermissions(guildId.defaultMemberPermissions),
+      permissions: tmp(8486).getRequiredPermissions(guildId.defaultMemberPermissions),
       granted: true,
     });
     tmp4 = jsx(tmp(7876).ActionSheet, { header: null, children: null });
-    const tmpResult = tmp(8484);
+    const tmpResult = tmp(8486);
   }
   return tmp4;
 }

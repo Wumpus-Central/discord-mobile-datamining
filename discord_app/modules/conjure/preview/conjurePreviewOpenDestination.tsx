@@ -106,7 +106,7 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo2) {
                       let tmp3 = item.id === id.id;
                       if (!tmp3) {
                         const channelName = item(6022).computeChannelName(tmp2, stateFromStores, appChannel);
-                        tmp3 = channelName === closure_1(15147)(tmp);
+                        tmp3 = channelName === closure_1(15157)(tmp);
                         const obj = item(6022);
                       }
                       return tmp3;

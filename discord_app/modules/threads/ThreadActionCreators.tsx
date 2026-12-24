@@ -53,7 +53,7 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   });
 }
 let closure_4 = fn(5253).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8447).PAGE_SIZE;
+const PAGE_SIZE = fn(8449).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;

@@ -2020,7 +2020,7 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "isArray" };
+        return { v: "useEffect" };
       } else {
         items = [];
         if (!_modDef1415(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {

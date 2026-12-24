@@ -1,10 +1,10 @@
 // discord_app/modules/user_settings/connections/native/two_way_link/xbox/XboxLinkLanding.tsx
 import HelpdeskUtilsDefault from "../../../../../../utils/HelpdeskUtils.tsx";
-import _modDef8100 from "../../../../../../../discord_assets/assets/connections/xbox_link_landing.png.js";
+import _modDef8102 from "../../../../../../../discord_assets/assets/connections/xbox_link_landing.png.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const XboxLinkModalScenes = fn(8092).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(8094).XboxLinkModalScenes;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
@@ -31,7 +31,7 @@ export default function XboxLinkLanding() {
     const obj2 = { label: null, icon: null };
     const intl2 = navigation(1114).intl;
     obj2.label = intl2.string(navigation(1114).t.Xt1n4P);
-    obj2.icon = navigation(8096).ScreenStreamIcon;
+    obj2.icon = navigation(8098).ScreenStreamIcon;
     items[1] = obj2;
     const obj3 = { label: null, icon: null };
     const intl3 = navigation(1114).intl;
@@ -41,14 +41,14 @@ export default function XboxLinkLanding() {
     const obj4 = { label: null, icon: null };
     const intl4 = navigation(1114).intl;
     obj4.label = intl4.string(navigation(1114).t.iQsKVW);
-    obj4.icon = navigation(8098).GameControllerIcon;
+    obj4.icon = navigation(8100).GameControllerIcon;
     items[3] = obj4;
     return items;
   }, []);
   const callback = noop.useCallback(() => {
     navigation.push(XboxLinkModalScenes.PRE_CONNECT);
   }, items);
-  const memo1 = noop.useMemo(() => ({ uri: _modDef8100 }), []);
+  const memo1 = noop.useMemo(() => ({ uri: _modDef8102 }), []);
   let obj3 = {
     platformType: constants2.XBOX,
     img: memo1,
@@ -66,7 +66,7 @@ export default function XboxLinkLanding() {
   obj3.body = intl.format(navigation(1114).t.CIc3IN, { helpdeskArticleUrl: articleURL });
   obj3.onNext = callback;
   obj3.valueProps = memo;
-  return jsx(navigation(8101).TwoWayLinkLanding, {
+  return jsx(navigation(8103).TwoWayLinkLanding, {
     platformType: constants2.XBOX,
     img: memo1,
     imgStyle: tmp.image,

@@ -8,7 +8,7 @@ import MessageStore from "../../stores/MessageStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let useChatBottomManagerUIStore = fn(10137);
+let useChatBottomManagerUIStore = fn(10140);
 ({ useChatInputContainerHeight: closure_4, useSmallSuggestionBarHeight: hasOwnProperty } = useChatBottomManagerUIStore);
 let useChatBottomManagerUIStore = useChatBottomManagerUIStore_mod;
 const jsx = fn(21).jsx;
@@ -62,10 +62,10 @@ export default function JumpToPresentButton(channelId) {
     return tmp;
   });
   const obj = channelId(504);
-  const isVoicePanelMounted = channelId(12072).useIsVoicePanelMounted(channelId);
-  const obj2 = channelId(12072);
-  const isVoicePanelOpen = channelId(12072).useIsVoicePanelOpen(channelId);
-  const obj3 = channelId(12072);
+  const isVoicePanelMounted = channelId(12076).useIsVoicePanelMounted(channelId);
+  const obj2 = channelId(12076);
+  const isVoicePanelOpen = channelId(12076).useIsVoicePanelOpen(channelId);
+  const obj3 = channelId(12076);
   const items1 = [MessageStore];
   const stateFromStores = channelId(504).useStateFromStores(
     items1,
@@ -92,15 +92,15 @@ export default function JumpToPresentButton(channelId) {
   const items3 = [tmp.container, tmp10];
   obj5.style = items3;
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13723), onPress: channelId.onJumpToPresent };
-    let tmp12Result = jsx(screenIndex(13722), {
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13731), onPress: channelId.onJumpToPresent };
+    let tmp12Result = jsx(screenIndex(13730), {
       accessibilityLabel: stringResult,
-      icon: screenIndex(13723),
+      icon: screenIndex(13731),
       onPress: channelId.onJumpToPresent,
     });
-    const tmp16 = screenIndex(13722);
+    const tmp16 = screenIndex(13730);
   } else {
-    tmp12Result = jsx(tmp3(13724).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = jsx(tmp3(13732).MemoedVoicePanelDismissChatButton, {});
   }
   obj5.children = tmp12Result;
   return <View style={null}>{null}</View>;

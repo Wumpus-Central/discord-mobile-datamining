@@ -137,7 +137,7 @@ export function CollectiblesOptionTile(onSelect) {
     const intl = isSelected(1114).intl;
     obj8.label = intl.string(isSelected(1114).t.Ac5fm1);
   } else if ("nitro" === badge) {
-    const obj9 = { icon: isSelected(8916).NitroWheelIcon, label: null };
+    const obj9 = { icon: isSelected(8918).NitroWheelIcon, label: null };
     const intl2 = isSelected(1114).intl;
     obj9.label = intl2.string(isSelected(1114).t.X3Ekj8);
   }

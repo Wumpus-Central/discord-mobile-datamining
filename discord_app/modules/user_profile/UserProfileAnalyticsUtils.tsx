@@ -284,7 +284,7 @@ function trackUserProfileAction(dependencyMap) {
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
 const FetchState = fn(7774).FetchState;
-const constants = fn(8979).TrackUserProfileProperties;
+const constants = fn(8981).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);

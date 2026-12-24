@@ -12,8 +12,8 @@ const result = size.fileFinishedImporting("modules/in_app_reports/IarCallReporti
 
 export default apexExperiment;
 export function useIsIarCallReportingEnabled(location) {
-  let flag = stateFromStores;
-  if (stateFromStores === undefined) {
+  let flag = stateFromStores1;
+  if (stateFromStores1 === undefined) {
     flag = true;
   }
   return flag;

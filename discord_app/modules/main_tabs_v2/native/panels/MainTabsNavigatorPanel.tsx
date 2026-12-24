@@ -86,7 +86,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18730);
+        obj = obj(18742);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
         obj(5991).dismissKeyboard();

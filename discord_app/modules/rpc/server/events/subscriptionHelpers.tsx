@@ -13,7 +13,7 @@ require = fn;
 const RPCEvents = fn(1071).RPCEvents;
 const ActivityScreenOrientation = fn(2153).ActivityScreenOrientation;
 const FrameLayoutModes = fn(5580).FrameLayoutModes;
-const ActivityLayoutMode = fn(11194).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11197).ActivityLayoutMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/server/events/subscriptionHelpers.tsx");
 

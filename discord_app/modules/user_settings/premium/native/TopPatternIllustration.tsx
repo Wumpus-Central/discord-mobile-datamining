@@ -1,10 +1,10 @@
 // discord_app/modules/user_settings/premium/native/TopPatternIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_14580";
-import "module_14581";
-import "module_14582";
-import "module_14583";
-import "module_14584";
+import "module_14589";
+import "module_14590";
+import "module_14591";
+import "module_14592";
+import "module_14593";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/img_top_pattern_light-3x.png.js";
 
 const jsx = fn(21).jsx;
@@ -32,7 +32,7 @@ export function TopPatternIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6121);
-  obj2.source = metadata(9437).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9440).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 375;
   obj2.height = 301;
   return <tmp />;

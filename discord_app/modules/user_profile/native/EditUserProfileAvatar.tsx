@@ -35,6 +35,10 @@ export default function EditUserProfileAvatar(user) {
     flag2 = false;
   }
   ({ size, isUserProfileEditingRefresh } = user);
+  let flag3 = user.hideEditButton;
+  if (flag3 === undefined) {
+    flag3 = false;
+  }
   let showAnimatedAvatarUpsell;
   let pendingAvatar;
   setPendingAvatar = undefined;
@@ -136,7 +140,7 @@ export default function EditUserProfileAvatar(user) {
       }
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(17018, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(17029, dependencyMap.paths);
     if (null != guildId) {
       let avatar1;
       if (stateFromStores != null) {
@@ -196,6 +200,9 @@ export default function EditUserProfileAvatar(user) {
   if (isUserProfileEditingRefresh) {
     const obj5 = { style, children: null };
     const items4 = [tmp19Result];
+    if (result) {
+      result = !flag3;
+    }
     if (result) {
       const obj7 = { style: tmp.editButton, onPress, accessibilityLabel: null, disabled: null };
       const intl2 = tmp8(tmp3[24]).intl;

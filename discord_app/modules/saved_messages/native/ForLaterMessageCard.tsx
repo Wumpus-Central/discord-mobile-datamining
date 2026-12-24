@@ -159,7 +159,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                       } else {
                         c1 = 1;
                         c2 = 1;
-                        const obj5 = { value: v3(12045).savedMessageJumpToMessage(tmp4, c1), done: false };
+                        const obj5 = { value: v3(12049).savedMessageJumpToMessage(tmp4, c1), done: false };
                         return obj5;
                       }
                     } else if (arg0 === 1) {
@@ -186,9 +186,9 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                       }
                       obj8.message_author_id = id;
                       if (null != tmp4.saveData.dueAt) {
-                        let BOOKMARK = v3(12031).SavedMessageSortTypes.REMINDER;
+                        let BOOKMARK = v3(12035).SavedMessageSortTypes.REMINDER;
                       } else {
-                        BOOKMARK = v3(12031).SavedMessageSortTypes.BOOKMARK;
+                        BOOKMARK = v3(12035).SavedMessageSortTypes.BOOKMARK;
                       }
                       obj8.type = BOOKMARK;
                       let diffResult;

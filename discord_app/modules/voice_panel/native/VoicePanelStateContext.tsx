@@ -3,8 +3,8 @@ import VoicePanelCardLayoutManagerDefault from "card/VoicePanelCardLayoutManager
 import VoicePanelPIPHandoffDefault from "pip/VoicePanelPIPHandoff.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const VoicePanelModes = fn(12113).VoicePanelModes;
-const VoicePanelControlsConstants = fn(12111);
+const VoicePanelModes = fn(12117).VoicePanelModes;
+const VoicePanelControlsConstants = fn(12115);
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
@@ -25,10 +25,10 @@ const obj = {
   isDockSlotEmpty: null,
   dockEntryProgress: null,
   dockHeight: null,
-  dockJoinMorphOrigin: false,
+  dockJoinMorphOrigin: null,
   dockMinimizeProgress: null,
   dockPressProgress: null,
-  dockPressed: null,
+  dockPressed: false,
   dockPTTPortalHostName: null,
   dockPTTMeasureHostRef: null,
   dismissToPIPGestureRef: null,
@@ -43,6 +43,9 @@ const obj = {
   isHeldElsewhere: null,
   heldSheetTop: null,
   sheetMorphOrigin: null,
+  isRemoteDrawer: null,
+  isRemoteDrawerShown: null,
+  dockRowInset: null,
   isDockEnabled: null,
   isDockExpanding: null,
   isFocusedVideoZoomed: null,
@@ -63,9 +66,9 @@ const obj = {
   sheetExitProgress: null,
   showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101",
   showFloatingCTA: null,
-  streamOutputSinkStack: "\u{1F99E}",
-  windowDimensions: 11,
-  wrapperDimensions: 310,
+  streamOutputSinkStack: "\u{1F577}\uFE0F",
+  windowDimensions: 7,
+  wrapperDimensions: 298,
   useReducedMotion: "/developers",
   wrapperOffset: null,
   pipHandoff: "/developers/teams",
@@ -118,7 +121,7 @@ obj.dockPressProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7609);
 obj.dockPressed = ReanimatedHelperTypes.createFakeSharedValue(false);
 obj.dockPTTMeasureHostRef = { current: null };
-obj.dismissToPIPGestureRef = { current: "isArray" };
+obj.dismissToPIPGestureRef = { current: "useEffect" };
 ReanimatedHelperTypes = fn(7609);
 obj.dragScrolling = ReanimatedHelperTypes.createFakeSharedValue(false);
 ReanimatedHelperTypes = fn(7609);
@@ -144,6 +147,12 @@ obj.heldSheetTop = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7609);
 obj.sheetMorphOrigin = ReanimatedHelperTypes.createFakeSharedValue(null);
 ReanimatedHelperTypes = fn(7609);
+obj.isRemoteDrawer = ReanimatedHelperTypes.createFakeSharedValue(false);
+ReanimatedHelperTypes = fn(7609);
+obj.isRemoteDrawerShown = ReanimatedHelperTypes.createFakeSharedValue(false);
+ReanimatedHelperTypes = fn(7609);
+obj.dockRowInset = ReanimatedHelperTypes.createFakeSharedValue(0);
+ReanimatedHelperTypes = fn(7609);
 obj.isDockExpanding = ReanimatedHelperTypes.createFakeSharedValue(true);
 ReanimatedHelperTypes = fn(7609);
 obj.isFocusedVideoZoomed = ReanimatedHelperTypes.createFakeSharedValue(false);
@@ -151,7 +160,7 @@ obj.layoutManager = new VoicePanelCardLayoutManagerDefault("invalid");
 ReanimatedHelperTypes = fn(7609);
 obj.mode = ReanimatedHelperTypes.createFakeSharedValue(VoicePanelModes.PANEL);
 ReanimatedHelperTypes = fn(7609);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12114).MorphablePanelModes.PANEL);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12118).MorphablePanelModes.PANEL);
 const obj2 = {
   mode: VoicePanelControlsModes.FLOATING_DEFAULT,
   locked: false,

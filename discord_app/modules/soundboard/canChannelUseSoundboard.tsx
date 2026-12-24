@@ -40,28 +40,28 @@ export function canSelectedVoiceChannelUseSoundboard() {
   }
   return flag;
 }
-export function useCanChannelUseSoundboard(stateFromStores2) {
-  _require = stateFromStores2;
+export function useCanChannelUseSoundboard(channel) {
+  _require = channel;
   items = [PermissionStore];
-  const items1 = [stateFromStores2];
+  const items1 = [channel];
   return require("initialize").useStateFromStores(
     items,
     () => {
       let flag = false;
-      if (null != stateFromStores2) {
+      if (null != guildVoiceOrThread) {
         const CALLABLE = constants.CALLABLE;
         flag = true;
-        if (!CALLABLE.has(stateFromStores2.type)) {
-          const canResult = PermissionStore.can(constants2.USE_SOUNDBOARD, stateFromStores2);
-          const canResult1 = PermissionStore.can(constants2.SPEAK, stateFromStores2);
+        if (!CALLABLE.has(guildVoiceOrThread.type)) {
+          const canResult = PermissionStore.can(constants2.USE_SOUNDBOARD, guildVoiceOrThread);
+          const canResult1 = PermissionStore.can(constants2.SPEAK, guildVoiceOrThread);
           flag =
-            stateFromStores2.isGuildVoiceOrThread() &&
+            guildVoiceOrThread.isGuildVoiceOrThread() &&
             canResult &&
-            PermissionStore.can(constants2.SPEAK, stateFromStores2);
+            PermissionStore.can(constants2.SPEAK, guildVoiceOrThread);
           const tmp6 =
-            stateFromStores2.isGuildVoiceOrThread() &&
+            guildVoiceOrThread.isGuildVoiceOrThread() &&
             canResult &&
-            PermissionStore.can(constants2.SPEAK, stateFromStores2);
+            PermissionStore.can(constants2.SPEAK, guildVoiceOrThread);
         }
       }
       return flag;

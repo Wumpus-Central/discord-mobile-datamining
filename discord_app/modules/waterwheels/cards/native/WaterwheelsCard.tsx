@@ -124,10 +124,10 @@ function WaterwheelsCardContent(card) {
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(9191).WaterwheelsActionType.OPEN_CONNECTION) {
+      if (type === tmp2(9193).WaterwheelsActionType.OPEN_CONNECTION) {
         const obj12 = { style: tmp.card, children: null };
         const obj13 = { post: layout, action, onAction: handleAction };
-        obj12.children = closure_10(onAction(19034), obj13);
+        obj12.children = closure_10(onAction(19046), obj13);
         let tmp26Result = closure_10(closure_5, obj12);
       } else {
         const obj14 = { style: tmp.card, children: null };

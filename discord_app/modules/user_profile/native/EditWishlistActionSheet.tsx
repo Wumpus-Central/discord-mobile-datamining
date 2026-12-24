@@ -26,8 +26,8 @@ function getMovedAnnouncement(from, to) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const getWishlistProductLines = fn(8987).getWishlistProductLines;
-let closure_13 = fn(8979).TrackUserProfileWishlistActions;
+const getWishlistProductLines = fn(8989).getWishlistProductLines;
+let closure_13 = fn(8981).TrackUserProfileWishlistActions;
 const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);

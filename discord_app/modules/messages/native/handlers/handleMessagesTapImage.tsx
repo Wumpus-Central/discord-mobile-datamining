@@ -41,10 +41,10 @@ export function handleMessagesTapImage(tapImageData) {
     const renderedMessages = require("getRenderedMessages").getRenderedMessages(message);
     ({ sourceMessage, contentMessage } = renderedMessages);
     const attachments = sourceMessage.attachments;
-    const found = attachments.filter((item) => !closure_0(9109).isThumbnailAttachment(item));
+    const found = attachments.filter((item) => !closure_0(9111).isThumbnailAttachment(item));
     if ("attachment" === type) {
       if (index < found.length) {
-        const tmp6Result = tmp6(9109);
+        const tmp6Result = tmp6(9111);
         if (
           null == tmp6Result.extractMediaFromAttachment(found[index], sourceMessage, index, messageChannel.guild_id)
         ) {
@@ -60,7 +60,7 @@ export function handleMessagesTapImage(tapImageData) {
     if ("embed" === type) {
       if (null != embedIndex) {
         _require = embedIndex;
-        const tmp6Result10 = tmp6(9109);
+        const tmp6Result10 = tmp6(9111);
         const result = tmp6Result10.extractMediaSourcesFromEmbed(
           sourceMessage,
           contentMessage,
@@ -71,10 +71,10 @@ export function handleMessagesTapImage(tapImageData) {
         let found1 = result;
         let tmp19 = tmp6;
         if (_require < result.length) {
-          tmp6(9109).setMediaSourcePortal(result[_require], portal);
+          tmp6(9111).setMediaSourcePortal(result[_require], portal);
           found1 = result;
           tmp19 = tmp6;
-          const tmp6Result11 = tmp6(9109);
+          const tmp6Result11 = tmp6(9111);
         }
       }
       if (-1 !== _require) {
@@ -100,27 +100,27 @@ export function handleMessagesTapImage(tapImageData) {
           const tmp19Result6 = tmp19(6920);
         }
         obj4.contextIcon = channelIcon;
-        let flattenSourceResult = tmp19(9109).flattenSource(found1[_require]);
+        let flattenSourceResult = tmp19(9111).flattenSource(found1[_require]);
         let noCarousel;
         if (flattenSourceResult != null) {
           noCarousel = flattenSourceResult.noCarousel;
         }
         if (true !== noCarousel) {
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const result1 = tmp19(12383).openChannelMediaModal(obj4, message, messageChannel);
-            const tmp19Result9 = tmp19(12383);
+            const result1 = tmp19(12389).openChannelMediaModal(obj4, message, messageChannel);
+            const tmp19Result9 = tmp19(12389);
           }
-          tmp19Result8 = tmp19(12382);
+          tmp19Result8 = tmp19(12388);
         }
-        const tmp19Result7 = tmp19(9109);
-        tmp19(9103).openMediaModal(obj4);
-        const tmp19Result10 = tmp19(9103);
+        const tmp19Result7 = tmp19(9111);
+        tmp19(9105).openMediaModal(obj4);
+        const tmp19Result10 = tmp19(9105);
       }
     }
     if ("embedThumbnail" === type) {
       let result2;
       if (null != contentMessage.embeds[index]) {
-        const tmp6Result12 = tmp6(9109);
+        const tmp6Result12 = tmp6(9111);
         result2 = tmp6Result12.extractThumbnailMediaFromEmbed(
           tmp25,
           sourceMessage,
@@ -132,19 +132,19 @@ export function handleMessagesTapImage(tapImageData) {
       if (null != result2) {
         items = [result2];
         _require = 0;
-        tmp6(9109).setMediaSourcePortal(result2, portal);
+        tmp6(9111).setMediaSourcePortal(result2, portal);
         found1 = items;
         tmp19 = tmp6;
-        const tmp6Result13 = tmp6(9109);
+        const tmp6Result13 = tmp6(9111);
       }
     } else if ("component" === type) {
       if (null == componentId) {
         return null;
       } else {
-        const renderedComponents = tmp6(12381).getRenderedComponents(contentMessage, embedId);
+        const renderedComponents = tmp6(12387).getRenderedComponents(contentMessage, embedId);
         if (null != renderedComponents) {
           if (0 !== renderedComponents.length) {
-            const tmp6Result15 = tmp6(9109);
+            const tmp6Result15 = tmp6(9111);
             const result3 = tmp6Result15.extractMediaSourcesFromComponent(
               sourceMessage,
               renderedComponents,
@@ -154,18 +154,18 @@ export function handleMessagesTapImage(tapImageData) {
             );
             if (null != result3) {
               ({ sources, initialIndex: closure_0 } = result3);
-              tmp6(9109).setMediaSourcePortal(sources[_require], portal);
+              tmp6(9111).setMediaSourcePortal(sources[_require], portal);
               found1 = sources;
               tmp19 = tmp6;
-              const tmp6Result17 = tmp6(9109);
+              const tmp6Result17 = tmp6(9111);
             }
             const tmp6Result16 = tmp6(6346);
           }
         }
-        const tmp6Result14 = tmp6(12381);
+        const tmp6Result14 = tmp6(12387);
       }
     } else {
-      const result4 = tmp6(9109).extractMediaSourcesFromMessage(sourceMessage, contentMessage, messageChannel.guild_id);
+      const result4 = tmp6(9111).extractMediaSourcesFromMessage(sourceMessage, contentMessage, messageChannel.guild_id);
       let num2 = 0;
       found1 = result4;
       tmp19 = tmp6;
@@ -192,13 +192,13 @@ export function handleMessagesTapImage(tapImageData) {
         if (flattenSourceResult1.noCarousel) {
           const items1 = [result4[num2]];
           _require = 0;
-          tmp14(9109).setMediaSourcePortal(items1[0], portal);
+          tmp14(9111).setMediaSourcePortal(items1[0], portal);
           found1 = items1;
           tmp19 = tmp14;
-          const tmp14Result = tmp14(9109);
+          const tmp14Result = tmp14(9111);
         } else {
           _require = num2;
-          tmp14(9109).setMediaSourcePortal(result4[num2], portal);
+          tmp14(9111).setMediaSourcePortal(result4[num2], portal);
           found1 = result4.filter((item, index) => {
             const flattenSourceResult = MediaSourceUtil.flattenSource(item);
             let tmp3 = !tmp2;
@@ -211,10 +211,10 @@ export function handleMessagesTapImage(tapImageData) {
             return null != flattenSourceResult && !flattenSourceResult.noCarousel;
           });
           tmp19 = tmp14;
-          const tmp14Result2 = tmp14(9109);
+          const tmp14Result2 = tmp14(9111);
         }
       }
-      const tmp6Result18 = tmp6(9109);
+      const tmp6Result18 = tmp6(9111);
     }
     const obj3 = require("getRenderedMessages");
   } else {

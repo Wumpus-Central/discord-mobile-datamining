@@ -127,11 +127,11 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp15 = guild_id(8781)(first);
+    const tmp15 = guild_id(8783)(first);
     let result = stringResult;
     if (null != tmp15) {
-      result = tmp2(8627).formatPollResultNotificationCenterText(tmp15);
-      const tmp2Result = tmp2(8627);
+      result = tmp2(8629).formatPollResultNotificationCenterText(tmp15);
+      const tmp2Result = tmp2(8629);
     }
   } else if (stickers.length > 0) {
     const intl6 = tmp2(1114).intl;
@@ -246,7 +246,7 @@ function ForYouMessagePreviewV2(item) {
   if (acked) {
     str2 = "text-muted";
   }
-  const items5 = [item(8765).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 })];
+  const items5 = [item(8767).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 })];
   if (null == ATTACHMENT) {
     items5[1] = tmp26;
     obj5.children = items5;
@@ -256,7 +256,7 @@ function ForYouMessagePreviewV2(item) {
   } else {
     let obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp30 = guild_id(11955);
+      let tmp30 = guild_id(11958);
       const obj8 = { children: null };
       const obj9 = { source: tmp30, size: null, style: null };
       SMALL = tmp2(1189).IconSizes.SMALL;
@@ -271,12 +271,12 @@ function ForYouMessagePreviewV2(item) {
     } else if (constants4.STICKER !== ATTACHMENT) {
       tmp30 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {
-        tmp30 = guild_id(8417);
+        tmp30 = guild_id(8419);
       }
     }
-    tmp30 = guild_id(11694);
+    tmp30 = guild_id(11697);
   }
-  const tmp2Result10 = item(8765);
+  const tmp2Result10 = item(8767);
 }
 function ApplicationName(applicationId) {
   applicationId = applicationId.applicationId;
@@ -616,7 +616,7 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function* () {
-        yield tmp3(19306).deleteNotificationCenterItem(tmp3);
+        yield tmp3(19319).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };

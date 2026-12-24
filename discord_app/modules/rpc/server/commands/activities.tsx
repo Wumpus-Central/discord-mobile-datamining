@@ -7,20 +7,20 @@ require = fn;
 const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16855);
+let CONTEXT_MENU_ICON_NAMES = fn(16865);
 obj[RPCCommands.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
   RPCCommands.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS,
   {
-    scope: fn(16854).activityInstanceConnectedParticipantsScope,
+    scope: fn(16864).activityInstanceConnectedParticipantsScope,
     handler(socket) {
       const result = RPCHelpers.validatePostMessageTransport(socket.socket.transport);
       return activityInstanceConnectedParticipants.activityInstanceConnectedParticipants();
     },
   },
 );
-CONTEXT_MENU_ICON_NAMES = fn(16855);
+CONTEXT_MENU_ICON_NAMES = fn(16865);
 let obj3 = {
-  scope: fn(16854).activityInstanceConnectedParticipantsScope,
+  scope: fn(16864).activityInstanceConnectedParticipantsScope,
   handler(socket) {
     const result = RPCHelpers.validatePostMessageTransport(socket.socket.transport);
     return activityInstanceConnectedParticipants.activityInstanceConnectedParticipants();

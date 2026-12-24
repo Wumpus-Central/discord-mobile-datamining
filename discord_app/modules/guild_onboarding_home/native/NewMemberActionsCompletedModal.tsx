@@ -81,7 +81,7 @@ export default function NewMemberActionsCompleted(arg0) {
   );
   const effect1 = noop.useEffect(() => {
     const timerId = setTimeout(
-      () => _undefined2(5973).popWithKey(_undefined(7936).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY),
+      () => _undefined2(5973).popWithKey(_undefined(7937).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY),
       2500,
     );
   }, []);

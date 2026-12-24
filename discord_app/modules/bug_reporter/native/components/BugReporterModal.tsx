@@ -518,7 +518,7 @@ class BugCreateScreen {
                         c5 = 1;
                         c6 = 1;
                         const obj11 = {
-                          value: closure_2_0(11448).submitReport(closure_131_0, closure_131_1, closure_131_2),
+                          value: closure_2_0(11451).submitReport(closure_131_0, closure_131_1, closure_131_2),
                           done: false,
                         };
                         return obj11;
@@ -563,7 +563,7 @@ class BugCreateScreen {
                   } else {
                     description = 1;
                     priority = 1;
-                    let obj10 = { value: handleSubmit(11447).getAttachments(first3), done: false };
+                    let obj10 = { value: handleSubmit(11450).getAttachments(first3), done: false };
                     return obj10;
                   }
                 }
@@ -981,7 +981,7 @@ class BugCreateScreen {
       obj36.disabled = null == first7;
       obj36.onPress = function onPress() {
         return ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(11486, dependencyMap.paths),
+          asyncRequireImpl(11489, dependencyMap.paths),
           "BugReporterFeatureActionSheet",
           { features: null != first7 ? first7.features : [], feature: first8, setFeature },
         );

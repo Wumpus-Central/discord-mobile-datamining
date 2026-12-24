@@ -12,12 +12,12 @@ export default function InterestPickerStep(navigation) {
   navigation = navigation.navigation;
   noop = undefined;
   let onComplete = navigation.route.params.onComplete;
-  const interestPickerGameList = navigation(15702).useInterestPickerGameList("InterestPickerStep");
-  const tmp4 = onComplete(15736)("InterestPickerStep");
+  const interestPickerGameList = navigation(15713).useInterestPickerGameList("InterestPickerStep");
+  const tmp4 = onComplete(15747)("InterestPickerStep");
   dependencyMap = tmp4;
-  let obj = navigation(15702);
+  let obj = navigation(15713);
   const tmp3 = onComplete;
-  const setPicks = navigation(15708).useInterestPickerPicks().setPicks;
+  const setPicks = navigation(15719).useInterestPickerPicks().setPicks;
   noop = noop.useRef(false);
   items = [navigation, onComplete, setPicks];
   onComplete = noop.useCallback((arg0, arg1) => {
@@ -54,7 +54,7 @@ export default function InterestPickerStep(navigation) {
         )[0],
         onComplete,
       };
-      tmp7 = onComplete(tmp3(15738), obj3);
+      tmp7 = onComplete(tmp3(15749), obj3);
     }
   }
   return tmp7;

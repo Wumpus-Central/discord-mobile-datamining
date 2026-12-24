@@ -9,7 +9,7 @@ import EmojiStore from "../../../../emojis/EmojiStore.tsx";
 require = fn;
 const LoadState = fn(6283).LoadState;
 const EmojiCategoryTypes = fn(6286).EmojiCategoryTypes;
-let closure_7 = fn(11553).EmojiPickerRenderingDataType;
+let closure_7 = fn(11556).EmojiPickerRenderingDataType;
 const EmojiPickerItemType = {
   PLACEHOLDER: 0,
   [0]: "PLACEHOLDER",

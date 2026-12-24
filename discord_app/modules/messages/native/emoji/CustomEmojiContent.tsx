@@ -264,7 +264,7 @@ export default function CustomEmojiContent(emojiNode) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(11606, dependencyMap.paths),
+          asyncRequireImpl(11609, dependencyMap.paths),
           "EmojiOptionsActionSheet",
           { emojiSrc: emojiNode.src },
           "stack",

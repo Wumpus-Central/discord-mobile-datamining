@@ -180,7 +180,7 @@ export default function DiscoverAnnouncementCard(announcement) {
     if (null != memo) {
       const obj11 = { accessible: false, style: tmp.badgeContainer, children: null };
       const obj12 = { guild: memo, style: tmp.badge };
-      obj11.children = tmp19(tmp18(9587), obj12);
+      obj11.children = tmp19(tmp18(9590), obj12);
       tmp19Result = tmp19(closure_5, obj11);
     }
     items3[1] = tmp19Result;

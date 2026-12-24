@@ -9,7 +9,7 @@ import BigFlagUtils from "../../../../discord_common/js/shared/utils/BigFlagUtil
 
 const require = globalThis.__r;
 
-const AuditLogChange = fn(20942).AuditLogChange;
+const AuditLogChange = fn(20956).AuditLogChange;
 let closure_4 = fn(5253).isGuildSelectableChannelType;
 const hasAnyPermission = fn(5306).hasAnyPermission;
 const Constants = fn(1071);

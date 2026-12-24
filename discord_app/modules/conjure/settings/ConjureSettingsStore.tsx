@@ -47,6 +47,23 @@ const conjureSettingsStore = new ConjureSettingsStore(DispatcherDefault, {
     }
     return false;
   },
+  CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
+    projectId = projectId.projectId;
+    if (!deleteResult) {
+      if (!map1.delete(projectId)) {
+        return false;
+      }
+    }
+  },
+  LOGOUT: function handleLogout() {
+    if (0 === map.size) {
+      if (0 === map1.size) {
+        return false;
+      }
+    }
+    map.clear();
+    map1.clear();
+  },
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/ConjureSettingsStore.tsx");

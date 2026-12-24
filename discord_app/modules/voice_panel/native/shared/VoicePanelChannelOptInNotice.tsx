@@ -21,7 +21,7 @@ export default noop.memo(function VoicePanelChannelOptInNotice(channel) {
   const intl2 = channel(1114).intl;
   obj2.subLabel = intl2.string(channel(1114).t.PDUCIN);
   const tmp2 = analyticsSection(6876);
-  obj2.icon = jsx(channel(7034).TableRowIcon, { IconComponent: channel(16439).ChannelListMagnifyingGlassIcon });
+  obj2.icon = jsx(channel(7034).TableRowIcon, { IconComponent: channel(16449).ChannelListMagnifyingGlassIcon });
   obj2.onPress = callback;
   obj.children = jsx(channel(7022).TableRow, {
     label: null,

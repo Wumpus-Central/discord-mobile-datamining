@@ -10,6 +10,6 @@ let closure_0 = ApexExperiment.createApexExperiment({
 });
 const result = size.fileFinishedImporting("modules/collectibles/experiments/MobileShopSearchExperiment.tsx");
 
-export function useIsMobileShopSearchEnabled(collectibles_shop_header, NO_EXPOSURE) {
-  return closure_0.useConfig({ location: collectibles_shop_header }, NO_EXPOSURE).enabled;
+export function useIsMobileShopSearchEnabled(collectibles_shop_header, autoTrackExposure) {
+  return closure_0.useConfig({ location: collectibles_shop_header }, autoTrackExposure).enabled;
 }

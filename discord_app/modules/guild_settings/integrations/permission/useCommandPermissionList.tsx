@@ -33,8 +33,8 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
   const items1 = [arg0, arg1, stateFromStores];
   const items2 = [arg2];
   const sortedOverwrites = first.useMemo(() => {
-    closure_0 = closure_0(8483).allChannelsSentinel(closure_0);
-    let obj = closure_0(8483);
+    closure_0 = closure_0(8485).allChannelsSentinel(closure_0);
+    let obj = closure_0(8485);
     dependencyMap = stateFromStores.toReversed().reduce((acc, id, index) => {
       acc[id.id] = index;
       return acc;

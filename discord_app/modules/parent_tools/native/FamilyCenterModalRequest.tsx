@@ -12,11 +12,11 @@ import components_Button_Button from "../../../design/components/Button/native/B
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
 import NavigatorHeader2 from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _modDef8094 from "../../../../_runtime/metro/08094__.js";
+import _modDef8096 from "../../../../_runtime/metro/08096__.js";
 import ModalScreen from "../../../design/components/Modal/native/ModalScreen.native.tsx";
 import ModalContent from "../../../design/components/Modal/native/ModalContent.native.tsx";
 import FamilyCenterActionCreatorsDefault from "../FamilyCenterActionCreators.tsx";
-import _modDef12455 from "../../../../_runtime/metro/12455__.js";
+import _modDef12461 from "../../../../_runtime/metro/12461__.js";
 import ModalFooter from "../../../design/components/Modal/native/ModalFooter.native.tsx";
 import FamilyCenterModalRequestRouting from "../FamilyCenterModalRequestRouting.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
@@ -515,7 +515,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const obj2 = navigation(563);
   const syncMessages = navigation(1114).useSyncMessages(navigation(3751).messagesLoader);
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(8207);
+    const obj = stateFromStores(8209);
     const result = obj.showAgeVerificationGetStartedModal({
       entryPoint: navigation(6062).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
     });
@@ -523,7 +523,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const obj4 = { style: tmp.content, children: null };
   const obj3 = navigation(1114);
   const items2 = [
-    closure_11(View, { style: tmp.art, children: closure_11(navigation(13089).FamilyShieldSpotIllustration, {}) }),
+    closure_11(View, { style: tmp.art, children: closure_11(navigation(13097).FamilyShieldSpotIllustration, {}) }),
     ,
   ];
   const obj6 = {
@@ -574,9 +574,9 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   items4[1] = closure_11(navigation(5939).Button, obj12);
   obj10.children = items4;
   obj9.children = closure_12(navigation(6257).ButtonGroup, obj10);
-  items3[1] = closure_11(navigation(12785).ModalFooter, obj9);
+  items3[1] = closure_11(navigation(12793).ModalFooter, obj9);
   obj7.children = items3;
-  return closure_12(navigation(8215).ModalScreen, obj7);
+  return closure_12(navigation(8217).ModalScreen, obj7);
 }
 function FamilyCenterVerifyingScreen() {
   const tmp = closure_20();
@@ -670,7 +670,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   }, items1);
   const obj3 = { title: null, description: null, primaryButton: null };
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(8207);
+    const obj = stateFromStores(8209);
     const result = obj.showAgeVerificationGetStartedModal({
       entryPoint: navigation(6062).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
     });
@@ -687,7 +687,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   return closure_11(FamilyCenterPrereqScreen, obj3);
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8517);
+const FamilyCenterConstants = fn(8519);
 ({
   FAMILY_CENTER_AGE_VERIFICATION_RESUME_TIMEOUT: metroImportDefault,
   FAMILY_CENTER_LINK_REQUEST_ERROR_EXPERIENCES: closure_8,
@@ -927,13 +927,13 @@ export default function FamilyCenterRequestModal(userId) {
     return obj;
   }, items);
   let obj = {
-    initialRouteName: userId(13074).FamilyCenterModalRequestSections.PREREQ_LOADING,
+    initialRouteName: userId(13082).FamilyCenterModalRequestSections.PREREQ_LOADING,
     screens: memo,
     headerBackTitle: null,
   };
   const intl = userId(1114).intl;
   obj.headerBackTitle = intl.string(userId(1114).t["13/7kX"]);
-  return closure_11(userId(12623).Modal, obj);
+  return closure_11(userId(12629).Modal, obj);
 }
 export { FamilyCenterModalRequestConfirm };
 export { FamilyCenterModalRequestSuccess };

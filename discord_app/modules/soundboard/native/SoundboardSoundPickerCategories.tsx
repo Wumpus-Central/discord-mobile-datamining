@@ -12,8 +12,8 @@ import IndicatorDot from "../../../design/components/IndicatorDot/native/Indicat
 import ClipViewDefault from "../../../design/components/Icon/native/ClipView.tsx";
 import TrophyIcon from "../../../design/components/Icon/native/redesign/generated/TrophyIcon.tsx";
 import PremiumFeatureUpsellUtils from "../../premium/roadblocks/native/utils/PremiumFeatureUpsellUtils.tsx";
-import _modDef11664 from "../../../../_runtime/metro/11664__.js";
-import _modDef19280 from "../../../../_runtime/metro/19280__.js";
+import _modDef11667 from "../../../../_runtime/metro/11667__.js";
+import _modDef19299 from "../../../../_runtime/metro/19299__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
@@ -48,7 +48,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     stringResult = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11664;
+    tmp5 = _modDef11667;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -61,13 +61,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef19280;
+    tmp5 = _modDef19299;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     stringResult = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef19280;
+    tmp5 = _modDef19299;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
@@ -148,7 +148,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const diff = NODE_SIZE - 5 - 4 - (NODE_SIZE - CATEGORY_ICON_SIZE) / 2 - 6;
-const point = { shape: fn(9031).CutoutShape.Circle, x: diff, y: diff, size: 12 };
+const point = { shape: fn(9033).CutoutShape.Circle, x: diff, y: diff, size: 12 };
 let items = [point];
 const createStyles = fn(5398);
 let obj = {

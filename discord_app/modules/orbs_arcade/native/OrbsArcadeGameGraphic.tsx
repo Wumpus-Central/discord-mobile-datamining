@@ -69,7 +69,7 @@ export default function OrbsArcadeGameGraphic(game) {
         obj3.onError = function onError() {
           return closure_1(sheetVideoAsset.url);
         };
-        let tmp7Result = jsx(tmp2(9142).VideoComponent, {
+        let tmp7Result = jsx(tmp2(9144).VideoComponent, {
           style: tmp.graphicMedia,
           source: null,
           poster: null,

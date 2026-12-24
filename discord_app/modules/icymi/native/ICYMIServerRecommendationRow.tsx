@@ -39,7 +39,7 @@ function CutoutGuildBanner(guild) {
   const obj4 = { cutouts: null, children: null };
   const size = { shape: null, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   const obj = guild(504);
-  size.shape = guild(9031).CutoutShape.RoundedRect;
+  size.shape = guild(9033).CutoutShape.RoundedRect;
   const items2 = [size];
   obj4.cutouts = items2;
   if (null != guild.banner) {
@@ -96,8 +96,8 @@ function FeaturedServer(guild) {
               closure_1 = tmp5;
               closure_128_0 = undefined;
               closure_1(true);
-              closure_1(9187).itemInteracted("recommended_guilds", "recommended_guilds", "press_join_guild");
-              const obj17 = closure_1(9187);
+              closure_1(9189).itemInteracted("recommended_guilds", "recommended_guilds", "press_join_guild");
+              const obj17 = closure_1(9189);
               let obj5 = {
                 itemId: guild.id,
                 itemType: "recommended_guilds",
@@ -108,12 +108,12 @@ function FeaturedServer(guild) {
                   actionDestinationType: "guild",
                 },
               };
-              closure_1(9187).feedItemActioned(obj5);
-              const obj18 = closure_1(9187);
+              closure_1(9189).feedItemActioned(obj5);
+              const obj18 = closure_1(9189);
               items = [guild.id];
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: closure_1(9187).gravityJoinGuild(items, "recommended_guilds"), done: false };
+              const obj6 = { value: closure_1(9189).gravityJoinGuild(items, "recommended_guilds"), done: false };
               return obj6;
             }
           } else if (1 === tmp5) {
@@ -135,9 +135,9 @@ function FeaturedServer(guild) {
               obj12.analyticsSource = obj13;
               obj11.state = obj12;
               closure_128_0 = obj11;
-              const result = closure_1(9187).addedRecommendedGuild();
-              let obj8 = closure_1(9187);
-              const dehydrated = closure_1(9187).fetchDehydrated({ isReloading: true, forceRefresh: true });
+              const result = closure_1(9189).addedRecommendedGuild();
+              let obj8 = closure_1(9189);
+              const dehydrated = closure_1(9189).fetchDehydrated({ isReloading: true, forceRefresh: true });
               dehydrated.then(
                 asyncGeneratorStep(async () => {
                   if (dependencyMap === 2) {
@@ -167,7 +167,7 @@ function FeaturedServer(guild) {
                           closure_0 = tmp4;
                           v2 = 1;
                           dependencyMap = 1;
-                          const obj5 = { value: v2(9187).reloadICYMITab(), done: false };
+                          const obj5 = { value: v2(9189).reloadICYMITab(), done: false };
                           return obj5;
                         }
                       } else if (1 === tmp4) {
@@ -181,7 +181,7 @@ function FeaturedServer(guild) {
                         } else {
                           v2 = 2;
                           dependencyMap = 1;
-                          const obj8 = { value: v2(9187).getGuildChannelScores(), done: false };
+                          const obj8 = { value: v2(9189).getGuildChannelScores(), done: false };
                           return obj8;
                         }
                       } else if (arg0 === 1) {
@@ -192,7 +192,7 @@ function FeaturedServer(guild) {
                         const obj9 = { value, done: true };
                         return obj9;
                       } else {
-                        const recommendedGuilds = v2(9187).getRecommendedGuilds();
+                        const recommendedGuilds = v2(9189).getRecommendedGuilds();
                         dependencyMap = 3;
                         return { value: "JSON", done: null };
                       }
@@ -203,7 +203,7 @@ function FeaturedServer(guild) {
                   }
                 }),
               );
-              let obj9 = closure_1(9187);
+              let obj9 = closure_1(9189);
               const obj14 = {};
               const merged = Object.assign(closure_128_0);
               dependencyMap = 2;
@@ -315,7 +315,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createICYMIStyles = fn(19346);
+const createICYMIStyles = fn(19359);
 let closure_17 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = {
     container: { marginVertical: nativeDefault.space.PX_24 },

@@ -1,5 +1,4 @@
 // discord_app/modules/badges/useProfileEditorBadges.tsx
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators.tsx";
 import PendingBadgeSettings from "PendingBadgeSettings.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 import BadgeDirectoryStore from "BadgeDirectoryStore.tsx";
@@ -14,7 +13,7 @@ export default function useProfileEditorBadges(arg0, arg1) {
   _require = arg0;
   const tmp = require("useBadges")(arg1);
   importDefault = tmp;
-  let tmp2 = require("usePendingBadgeSettings")();
+  const tmp2 = require("usePendingBadgeSettings")();
   pendingBadgeDisplayOrder = tmp2.pendingBadgeDisplayOrder;
   const pendingBadgeHiddenBadges = tmp2.pendingBadgeHiddenBadges;
   items = [stateFromStores];
@@ -32,24 +31,18 @@ export default function useProfileEditorBadges(arg0, arg1) {
     () => BadgeDirectoryStore.getBadges(closure_0),
     items3,
   );
-  const items4 = [arg0];
-  const effect = pendingBadgeHiddenBadges.useEffect(() => {
-    if (!tmp2) {
-      const badgeDirectory = BadgeDirectoryActionCreators.fetchBadgeDirectory(closure_0, { isAutomatic: true });
-    }
-    tmp2 = BadgeDirectoryStore.hasCatalogFor(closure_0) && !BadgeDirectoryStore.isCatalogStaleFor(closure_0);
-  }, items4);
+  require("useFreshBadgeCatalog")(arg0);
   const obj3 = { pendingBadges: null, pendingCatalogBadges: null, ownsAnyBadge: null };
-  const items5 = [tmp, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
+  const items4 = [tmp, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
   obj3.pendingBadges = pendingBadgeHiddenBadges.useMemo(
     () =>
       PendingBadgeSettings.getPendingProfileBadges(closure_1, stateFromStoresArray, {
         pendingBadgeDisplayOrder,
         pendingBadgeHiddenBadges,
       }),
-    items5,
+    items4,
   );
-  const items6 = [stateFromStores, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
+  const items5 = [stateFromStores, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
   obj3.pendingCatalogBadges = pendingBadgeHiddenBadges.useMemo(() => {
     let found = null;
     if (stateFromStores) {
@@ -58,7 +51,7 @@ export default function useProfileEditorBadges(arg0, arg1) {
       found = result.filter((owned) => owned.owned && !owned.hidden);
     }
     return found;
-  }, items6);
+  }, items5);
   let someResult = !stateFromStores;
   if (stateFromStores) {
     someResult = stateFromStoresArray.some((owned) => owned.owned);

@@ -5,8 +5,8 @@ import VoicePanelPIPStateContext from "pip/VoicePanelPIPStateContext.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const VoicePanelModes = fn(12113).VoicePanelModes;
-const VoicePanelPIPModes = fn(20398).VoicePanelPIPModes;
+const VoicePanelModes = fn(12117).VoicePanelModes;
+const VoicePanelPIPModes = fn(20412).VoicePanelPIPModes;
 const jsx = fn(21).jsx;
 let closure_7 = noop.memo(fn(5905).AccessibilityViewAnimated);
 const size = fn(2);

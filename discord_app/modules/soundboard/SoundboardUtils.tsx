@@ -115,7 +115,20 @@ function canMakeSound(channel) {
   }
   return tmp2;
 }
-let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
+function isDeafenedInChannel(getGuildId) {
+  const guildId = getGuildId.getGuildId();
+  const voiceState = VoiceStateStore.getVoiceState(guildId, AuthenticationStore.getId());
+  let isDeafResult = MediaEngineStore.isDeaf();
+  if (!isDeafResult) {
+    let isVoiceDeafenedResult;
+    if (voiceState != null) {
+      isVoiceDeafenedResult = voiceState.isVoiceDeafened();
+    }
+    isDeafResult = true === isVoiceDeafenedResult;
+  }
+  return isDeafResult;
+}
+let closure_21 = async function _maybePlayCustomJoinSound(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -149,15 +162,15 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
           closure_129_4 = undefined;
           currentUser = currentUser.getCurrentUser();
           closure_129_0 = currentUser;
-          const tmp58 = getCurrentVoiceChannelDefault();
-          closure_129_1 = tmp58;
+          const tmp60 = getCurrentVoiceChannelDefault();
+          closure_129_1 = tmp60;
           const customJoinSound = require("useCustomJoinSound").getCustomJoinSound(closure_0);
           closure_129_2 = customJoinSound;
-          if (null != tmp58) {
-            if (!set.has(tmp58.type)) {
+          if (null != tmp60) {
+            if (!set.has(tmp60.type)) {
               if (null != customJoinSound) {
-                if (tmp56Result.canUseCustomCallSounds(currentUser)) {
-                  if (tmp59Result.canSelectedVoiceChannelUseSoundboard()) {
+                if (tmp58Result.canUseCustomCallSounds(currentUser)) {
+                  if (tmp61Result.canSelectedVoiceChannelUseSoundboard()) {
                     c3 = 1;
                     c4 = 1;
                     const obj4 = {
@@ -166,9 +179,9 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
                     };
                     return obj4;
                   }
-                  tmp59Result = require("canChannelUseSoundboard");
+                  tmp61Result = require("canChannelUseSoundboard");
                 }
-                tmp56Result = PremiumUtilsDefault;
+                tmp58Result = PremiumUtilsDefault;
               }
             }
           }
@@ -197,25 +210,11 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
               tmp26 = null;
               if (closure_130_19(closure_129_1)) {
                 tmp26 = null;
-                if (
-                  !(function isDeafenedInChannel(getGuildId) {
-                    const guildId = getGuildId.getGuildId();
-                    voiceState = voiceState.getVoiceState(guildId, id.getId());
-                    let isDeafResult = deaf.isDeaf();
-                    if (!isDeafResult) {
-                      let isVoiceDeafenedResult;
-                      if (voiceState != null) {
-                        isVoiceDeafenedResult = voiceState.isVoiceDeafened();
-                      }
-                      isDeafResult = true === isVoiceDeafenedResult;
-                    }
-                    return isDeafResult;
-                  })(closure_129_1)
-                ) {
+                if (!closure_130_20(closure_129_1)) {
                   (function playCustomJoinSound(sound, id) {
-                    closure_1_0(12286).playSoundLocally(id, sound);
-                    const obj = closure_1_0(12286);
-                    const result = closure_1_0(14870).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                    closure_1_0(12292).playSoundLocally(id, sound);
+                    const obj = closure_1_0(12292);
+                    const result = closure_1_0(14880).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                   })(closure_129_4, closure_129_1.id);
                 }
               }
@@ -228,9 +227,9 @@ let closure_20 = async function _maybePlayCustomJoinSound(arg0) {
       }
       c4 = 3;
       return { value: "JSON", done: null };
-    } catch (tmp38) {
+    } catch (tmp40) {
       c4 = tmp;
-      throw tmp38;
+      throw tmp40;
     }
   }
 };
@@ -280,6 +279,7 @@ export function playEcho(soundId, id, arg2) {
   const result = VoiceChannelEffectsActionCreators.sendVoiceChannelSoundboardEcho(id, soundId, false, arg2);
   DispatcherDefault.dispatch({ type: "SOUNDBOARD_TRACK_USAGE", soundId: soundId.soundId });
 }
+export { isDeafenedInChannel };
 export function hasSetAnyCustomJoinSound() {
   const guilds = UserSettingsProtoStore.settings.guilds;
   let guilds1;
@@ -294,7 +294,7 @@ export function hasSetAnyCustomJoinSound() {
 }
 export function maybePlayCustomJoinSound() {
   const self = this;
-  const apply = closure_20.apply;
+  const apply = closure_21.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

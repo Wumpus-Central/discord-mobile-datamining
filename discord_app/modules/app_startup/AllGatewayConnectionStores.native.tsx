@@ -34,6 +34,10 @@ import ConnectivityIndicatorStateStore from "../connectivity/native/Connectivity
 import ContentInventoryActivityStore from "../content_inventory/ContentInventoryActivityStore.tsx";
 import ContentInventoryOutboxStore from "../content_inventory/ContentInventoryOutboxStore.tsx";
 import ContentInventoryStore from "../content_inventory/ContentInventoryStore.tsx";
+import ChannelConversationsStore from "../conversations/ChannelConversationsStore.tsx";
+import ConversationPreviewStore from "../conversations/ConversationPreviewStore.tsx";
+import ConversationStore from "../conversations/ConversationStore.tsx";
+import SelectedConversationStore from "../conversations/SelectedConversationStore.tsx";
 import CreatorMonetizationStore from "../creator_monetization/CreatorMonetizationStore.tsx";
 import DiscordLabsStore from "../discord_labs/DiscordLabsStore.tsx";
 import LabsFeedbackStore from "../discord_labs/feedback/LabsFeedbackStore.tsx";

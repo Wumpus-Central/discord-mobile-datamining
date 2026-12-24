@@ -51,7 +51,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   navigation = navigation(1509).useNavigation();
   let obj = navigation(1509);
   const tmp5 = name;
-  ({ guild, integration } = name(21031)(applicationId));
+  ({ guild, integration } = name(21045)(applicationId));
   let application;
   if (integration != null) {
     application = integration.application;
@@ -84,7 +84,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj5 = { guild, application };
       obj4.children = closure_4(BotPermissions, obj5);
       obj3.children = closure_4(tmp2(5924).Stack, obj4);
-      const items2 = [closure_4(tmp2(8420).Form, obj3), closure_4(tmp2(7575).NavScrim, {})];
+      const items2 = [closure_4(tmp2(8422).Form, obj3), closure_4(tmp2(7575).NavScrim, {})];
       obj2.children = items2;
       tmp10 = closure_6(closure_5, obj2);
     }

@@ -129,7 +129,7 @@ const Constants = fn(1071);
   WebBrowserType: closure_6,
   ActivityFlags: metroImportDefault,
 } = Constants);
-const ActivityIntent = fn(11194).ActivityIntent;
+const ActivityIntent = fn(11197).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.native.tsx");
 

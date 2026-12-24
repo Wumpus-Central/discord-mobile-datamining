@@ -6,7 +6,7 @@ import _slicedToArray from "../../../_runtime/metro/00032__.js";
 require = fn;
 const Constants = fn(1071);
 ({ PlatformTypes: closure_4, RelationshipTypes: hasOwnProperty } = Constants);
-const MAX_NOTE_LENGTH = fn(8195).MAX_NOTE_LENGTH;
+const MAX_NOTE_LENGTH = fn(8197).MAX_NOTE_LENGTH;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/people/getSteamFriendRequestNote.tsx");
 

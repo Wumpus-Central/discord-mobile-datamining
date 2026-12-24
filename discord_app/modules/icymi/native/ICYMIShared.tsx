@@ -163,7 +163,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createICYMIStyles = fn(19346);
+const createICYMIStyles = fn(19359);
 const nativeID2 = createICYMIStyles.createICYMIStyles((paddingBottom) => {
   let num = 0;
   if (obj.isAndroid()) {
@@ -808,7 +808,7 @@ export function ThreadAsComments(arg0) {
         const obj9 = { variant: "body-sm/semibold", color: "interactive-text-default", children: str };
         items5[1] = closure_18(parentMessage(5925).Text, obj9);
         const obj10 = { style: tmp.chevron, size: "xxs" };
-        items5[2] = closure_18(parentMessage(7887).ChevronSmallRightIcon, obj10);
+        items5[2] = closure_18(parentMessage(7888).ChevronSmallRightIcon, obj10);
         obj7.children = items5;
         items4[2] = closure_19(View, obj7);
         obj3.children = items4;
@@ -833,7 +833,7 @@ export function ThreadAsComments(arg0) {
     const obj14 = { style: tmp.commentsIcon };
     const items8 = [closure_18(parentMessage(6961).ChatIcon, obj14)];
     const obj15 = { style: tmp.chevron, size: "xxs" };
-    items8[1] = closure_18(parentMessage(7887).ChevronSmallRightIcon, obj15);
+    items8[1] = closure_18(parentMessage(7888).ChevronSmallRightIcon, obj15);
     obj13.children = items8;
     items7[1] = closure_19(View, obj13);
     obj11.children = items7;

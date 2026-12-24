@@ -154,7 +154,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
                   dependencyMap = 1;
                   c3 = 2;
                   c4 = 1;
-                  const obj5 = { value: closure_0(7984).grantConjureDiscordAccess(closure_0), done: false };
+                  const obj5 = { value: closure_0(7986).grantConjureDiscordAccess(closure_0), done: false };
                   return obj5;
                 }
               }

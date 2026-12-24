@@ -10,7 +10,7 @@ import LocalSvgDefault from "../../../svg/native/LocalSvg.tsx";
 import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons.tsx";
 import conjureHomeInspirationArt from "conjureHomeInspirationArt.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
-import inlineStyles from "../../../../../_runtime/08276_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08278_inlineStyles.js";
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
 
@@ -27,7 +27,7 @@ const sum = PX_40 + 2 * PX_4;
 let size = { width: "100%", height: "100%", children: null };
 let obj = { children: null };
 let size1 = { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null };
-let items = [jsx(fn(8276).Rect, { width: "100%", height: "100%", fill: "white" })];
+let items = [jsx(fn(8278).Rect, { width: "100%", height: "100%", fill: "white" })];
 const size2 = {
   x: PX_12 - PX_4,
   y: "100%",
@@ -37,7 +37,7 @@ const size2 = {
   rx: nativeDefault.radii.sm + PX_4,
   fill: "black",
 };
-items[1] = jsx(fn(8276).Rect, {
+items[1] = jsx(fn(8278).Rect, {
   x: PX_12 - PX_4,
   y: "100%",
   translateY: -sum / 2,
@@ -47,10 +47,10 @@ items[1] = jsx(fn(8276).Rect, {
   fill: "black",
 });
 size1.children = items;
-obj.children = jsxs(fn(8276).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
+obj.children = jsxs(fn(8278).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
 let items1 = [
-  jsx(fn(8276).Defs, { children: null }),
-  jsx(fn(8276).Rect, { width: "100%", height: "100%", mask: "url(#cover)" }),
+  jsx(fn(8278).Defs, { children: null }),
+  jsx(fn(8278).Rect, { width: "100%", height: "100%", mask: "url(#cover)" }),
 ];
 size.children = items1;
 const maskElement = (

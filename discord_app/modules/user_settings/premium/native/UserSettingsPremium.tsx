@@ -40,9 +40,9 @@ const PremiumConstants = fn(1394);
 const jsx = fn(21).jsx;
 const PlatformUtils = fn(1383);
 if (PlatformUtils.isAndroid()) {
-  let useAndroidAndLegacyIOSPremiumDiscountOffer = fn(10451).usePremiumDiscountOffer;
+  let useAndroidAndLegacyIOSPremiumDiscountOffer = fn(10454).usePremiumDiscountOffer;
 } else {
-  useAndroidAndLegacyIOSPremiumDiscountOffer = fn(8804).useAndroidAndLegacyIOSPremiumDiscountOffer;
+  useAndroidAndLegacyIOSPremiumDiscountOffer = fn(8806).useAndroidAndLegacyIOSPremiumDiscountOffer;
 }
 const createStyles = fn(5398);
 let closure_21 = createStyles.createStyles({
@@ -188,7 +188,7 @@ export default function UserSettingsPremium(applicationId) {
     return flag;
   });
   const tmp5Result19 = applicationId(504);
-  const isPaymentsBlocked = applicationId(10455).useIsPaymentsBlocked();
+  const isPaymentsBlocked = applicationId(10458).useIsPaymentsBlocked();
   callback = settingNavigationRoute.useCallback(() => {
     activity_session_id(channel_id[28]).init();
     const obj = activity_session_id(channel_id[28]);
@@ -214,7 +214,7 @@ export default function UserSettingsPremium(applicationId) {
     }
     ref.current = stateFromStores;
   }, items11);
-  const tmp5Result20 = applicationId(10455);
+  const tmp5Result20 = applicationId(10458);
   premiumTrialOffer = applicationId(6218).usePremiumTrialOffer();
   const tmp25 = useAndroidAndLegacyIOSPremiumDiscountOffer();
   closure_11 = tmp25;
@@ -262,7 +262,7 @@ export default function UserSettingsPremium(applicationId) {
         const obj2 = { tags: null };
         const obj3 = {
           source: "UserSettingsPremium",
-          iap_product_missing: String(null == product.getProduct(closure_0(10453).ProductIds.PREMIUM_TIER_2_MONTHLY)),
+          iap_product_missing: String(null == product.getProduct(closure_0(10456).ProductIds.PREMIUM_TIER_2_MONTHLY)),
           has_fetched_subscription_plans: String(loadedForPremiumSKUs.isLoadedForPremiumSKUs()),
           has_fetched_subscriptions: String(premiumTrialOffer.hasFetchedSubscriptions()),
           has_fetched_entitlements: null,
@@ -370,7 +370,7 @@ export default function UserSettingsPremium(applicationId) {
       obj9.accountCredit = stateFromStores3;
       obj9.onClose = onClose;
       if (TIER_2_LEADING == null) {
-        TIER_2_LEADING = tmp5(10324).PremiumFeatureCardOrder.TIER_2_LEADING;
+        TIER_2_LEADING = tmp5(10327).PremiumFeatureCardOrder.TIER_2_LEADING;
       }
       obj9.premiumFeatureCardOrder = TIER_2_LEADING;
       obj9.entitlements = stateFromStores2;
@@ -392,9 +392,9 @@ export default function UserSettingsPremium(applicationId) {
       });
       const tmp2Result = PremiumMarketingPageDefault;
     } else if (premiumTrialOfferPremiumType === TIER_0.TIER_0) {
-      premiumFeatureCardOrder = tmp5(10324).PremiumFeatureCardOrder.TIER_0_LEADING;
+      premiumFeatureCardOrder = tmp5(10327).PremiumFeatureCardOrder.TIER_0_LEADING;
     } else if (premiumTrialOfferPremiumType === tmp36.TIER_2) {
-      premiumFeatureCardOrder = tmp5(10324).PremiumFeatureCardOrder.TIER_2_LEADING;
+      premiumFeatureCardOrder = tmp5(10327).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
     tmp5Result24 = tmp5(1383);
   }

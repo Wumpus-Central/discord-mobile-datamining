@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/controls/buttons/SoundboardButtonCoachmark.tsx
 import util from "../../../../../intl/index.native.tsx";
-import _modDef13965 from "../../../../../../_runtime/metro/13965__.js";
+import _modDef13973 from "../../../../../../_runtime/metro/13973__.js";
 import soundboard_SoundboardActionCreators from "../../../../soundboard/native/SoundboardActionCreators.tsx";
 import SpeakerSpotIllustration from "../../../../../design/components/mana-assets/native/generated/SpeakerSpotIllustration.native.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -59,7 +59,7 @@ export default function SoundboardButtonCoachmark(isVisible) {
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.DISMISS);
     };
-    obj.buttonIcon = _modDef13965;
+    obj.buttonIcon = _modDef13973;
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t["6EJvHt"]);
     obj.onButtonPress = onButtonPress;

@@ -139,9 +139,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_9, AbortCodes: closure_10, RelationshipTypes: closure_11 } = Constants);
-const SafetyToastType = fn(8184).SafetyToastType;
+const SafetyToastType = fn(8186).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8195).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8197).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -493,7 +493,7 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8189).showFailedToast();
+        channelId(8191).showFailedToast();
         const AccessibilityAnnouncer = userId(5405).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));
@@ -521,7 +521,7 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8189).showFailedToast();
+        channelId(8191).showFailedToast();
         const AccessibilityAnnouncer = userId(5405).AccessibilityAnnouncer;
         const intl = userId(1114).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1114).t.n6Jo3E));

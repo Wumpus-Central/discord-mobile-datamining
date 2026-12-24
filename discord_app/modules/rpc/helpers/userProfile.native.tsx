@@ -49,7 +49,7 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(8035).getUser(require), done: false };
+              const obj4 = { value: tmp3(8037).getUser(require), done: false };
               return obj4;
             }
           }

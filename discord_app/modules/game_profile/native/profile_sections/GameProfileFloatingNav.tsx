@@ -130,14 +130,14 @@ function FloatingNav(navigation) {
   GameProfileFloatingNavTsx1.__initData = tmp11;
   if (isGameProfileCommunitiesMobileEnabled) {
     let obj3 = {
-      tab: tmp4(9631).GameProfileNavTab.OVERVIEW,
-      IconComponent: tmp4(8098).GameControllerIcon,
+      tab: tmp4(9634).GameProfileNavTab.OVERVIEW,
+      IconComponent: tmp4(8100).GameControllerIcon,
       label: null,
     };
     const intl = tmp4(1114).intl;
     obj3.label = intl.string(tmp4(1114).t.qHmbyh);
     const items3 = [obj3];
-    let obj4 = { tab: tmp4(9631).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6979).GroupIcon, label: null };
+    let obj4 = { tab: tmp4(9634).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6979).GroupIcon, label: null };
     const intl2 = tmp4(1114).intl;
     obj4.label = intl2.string(tmp4(1114).t["3xFZEo"]);
     items3[1] = obj4;
@@ -148,7 +148,7 @@ function FloatingNav(navigation) {
     const obj8 = {
       style: tmp3.pillBlur,
       pointerEvents: "none",
-      children: closure_7(tmp4(9361).BackgroundBlurFill, {}),
+      children: closure_7(tmp4(9364).BackgroundBlurFill, {}),
     };
     const items5 = [closure_7(closure_5, obj8)];
     const obj9 = { style: tmp3.pillRow, children: null };
@@ -178,7 +178,7 @@ function FloatingNav(navigation) {
         );
       }),
     };
-    items7[1] = closure_7(tmp4(15029).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(15039).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;

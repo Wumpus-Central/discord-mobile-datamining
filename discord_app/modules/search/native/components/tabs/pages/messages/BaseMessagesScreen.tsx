@@ -8,8 +8,8 @@ import SearchMessageStore from "../../../../../SearchMessageStore.tsx";
 import SearchQueryStore from "../../../../stores/SearchQueryStore.tsx";
 
 require = fn;
-const SearchTabs = fn(9304).SearchTabs;
-const constants = fn(9303).SearchResultContentEntityTypes;
+const SearchTabs = fn(9307).SearchTabs;
+const constants = fn(9306).SearchResultContentEntityTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/BaseMessagesScreen.tsx");

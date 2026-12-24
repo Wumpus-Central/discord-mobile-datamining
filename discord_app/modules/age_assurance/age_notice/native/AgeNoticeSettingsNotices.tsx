@@ -31,7 +31,7 @@ function TeenNotice(noticeType) {
   const obj2 = { type: "info", message: null, role: "status" };
   const intl = noticeType(1114).intl;
   obj2.message = intl.format(noticeType.message, { handleOnAgeGatedContentHook: callback });
-  obj.children = jsx(noticeType(8270).InlineNotice, { type: "info", message: null, role: "status" });
+  obj.children = jsx(noticeType(8272).InlineNotice, { type: "info", message: null, role: "status" });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsTeenNotice {
@@ -84,7 +84,7 @@ function UnconfirmedNotice(noticeType) {
   obj3.text = intl2.string(AGE_CONFIRMATION_NOTICE(1114).t.FDSSia);
   obj3.onPress = callback1;
   obj2.action = obj3;
-  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8270).InlineNotice, {
+  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8272).InlineNotice, {
     type: "info",
     message: null,
     role: "status",
@@ -100,7 +100,7 @@ class MessageRequestsUnconfirmedNotice {
 }
 const View = fn(17).View;
 let closure_6 = fn(6071).AGE_NOTICE_SETTINGS_LOCATION;
-const Constants = fn(8184);
+const Constants = fn(8186);
 ({ SafetySettingsNoticeAction: metroImportDefault, SafetySettingsNoticeType: closure_8 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

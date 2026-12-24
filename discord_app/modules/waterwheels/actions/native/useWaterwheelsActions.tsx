@@ -2175,7 +2175,7 @@ export function useWaterwheelsActions() {
       );
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
       return runGuarded(
-        () => type(8154).handleClick({ href: type.value.url }),
+        () => type(8156).handleClick({ href: type.value.url }),
         () => {
           const intl = type(1114).intl;
           return intl.string(closure_1_1(2773)["4a9Wgk"]);

@@ -40,9 +40,9 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
-  const tmpResult = creator(8645);
-  roleStyle = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(
+  processColorStringsArray = creator(8647).useProcessColorStringsArray(colorStrings);
+  const tmpResult = creator(8647);
+  roleStyle = creator(8647).useIsRoleStyleAndRoleColorsEligibleForERC(
     guildId,
     creator.id,
     stateFromStores,
@@ -91,7 +91,7 @@ function CreatorLine(creator) {
   return closure_7(creator(5925).Text, obj2);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7886).CARD_PADDING;
+const CARD_PADDING = fn(7887).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let createStyles = fn(5398);

@@ -15,8 +15,10 @@ import useGetOrFetchApplicationsDefault from "../../../applications/useGetOrFetc
 import StageChannelModalActionCreators from "../../../stage_channels/StageChannelModalActionCreators.tsx";
 import FormComponents from "../shared/FormComponents.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
+import CallTransferDockedCall from "../../../call_transfer/native/CallTransferDockedCall.tsx";
 import StreamActionCreators from "../../../../actions/StreamActionCreators.tsx";
 import roundToNearestPixelDefault from "../utils/roundToNearestPixel.tsx";
+import useControlsLockDefault from "../controls/useControlsLock.tsx";
 import useActivityUsersDefault from "../../../activities/useActivityUsers.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -205,7 +207,7 @@ function ActivityInfo(activity) {
                   analyticsLocations: num3,
                 };
                 v3 = num3;
-                const obj7 = { value: v3(14727).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14736).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
@@ -260,7 +262,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6876);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20517), obj10);
+    obj9.children = closure_25(tmp2(20531), obj10);
     const items7 = [closure_25(tmp2(6876), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6876);
@@ -432,10 +434,7 @@ function PreJoinTransitioner(arg0) {
   ({ transitionState, transitionCleanUp } = arg0);
   const merged = Object.assign(arg0, Object.assign({ transitionState: 0, transitionCleanUp: 0 }));
   const context = noop.useContext(VoicePanelStateContextDefault);
-  const preJoinContentSize = context.preJoinContentSize;
-  _require = preJoinContentSize;
   ({ windowDimensions, controlsSpecs, safeArea, useReducedMotion } = context);
-  let obj = noop;
   const tmp2 = closure_28();
   items = [
     closure_40,
@@ -443,18 +442,18 @@ function PreJoinTransitioner(arg0) {
     roundToNearestPixelDefault,
     controlsSpecs,
     safeArea,
-    require("spring/spring").withSpring,
+    preJoinContentSize(5936).withSpring,
     transitionState,
-    require("native").TransitionStates.YEETED,
-    require("springPresets").Reanimated3DefaultSpringConfig,
-    require("../../../../../_runtime/metro/01662__.js").interpolate,
+    preJoinContentSize(5431).TransitionStates.YEETED,
+    preJoinContentSize(5942).Reanimated3DefaultSpringConfig,
+    preJoinContentSize(1662).interpolate,
     useReducedMotion,
     MODE_CHANGE_PHYSICS,
     closure_39,
-    require("../../../../../_runtime/metro/01715__.js").scheduleOnRN,
+    preJoinContentSize(1715).scheduleOnRN,
     transitionCleanUp,
   ];
-  _require = undefined;
+  preJoinContentSize = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
@@ -471,7 +470,7 @@ function PreJoinTransitioner(arg0) {
   [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items;
   class VoicePanelPreJoinContentTsx4 {
     constructor() {
-      height = closure_0.get().height;
+      height = preJoinContentSize.get().height;
       obj = { paddingBottom: null, opacity: null, transform: null };
       diff = height - closure_1(0.8 * height);
       sum = diff + closure_2.get().height;
@@ -541,16 +540,16 @@ function PreJoinTransitioner(arg0) {
   VoicePanelPreJoinContentTsx4.__closure = items1;
   VoicePanelPreJoinContentTsx4.__workletHash = 16834140678724;
   VoicePanelPreJoinContentTsx4.__initData = tmp6;
+  preJoinContentSize = undefined;
+  const animatedStyle = preJoinContentSize(1662).useAnimatedStyle(VoicePanelPreJoinContentTsx4);
+  preJoinContentSize = obj.useContext(tmp3(12116)).preJoinContentSize;
   let items2 = [preJoinContentSize];
-  const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(
-    VoicePanelPreJoinContentTsx4,
-  );
   const callback = obj.useCallback((nativeEvent) => {
-    const result = _undefined.set(roundToNearestPixelDefault(nativeEvent.nativeEvent.layout.height));
+    const result = closure_0.set(roundToNearestPixelDefault(nativeEvent.nativeEvent.layout.height));
   }, items2);
   const obj3 = { style: animatedStyle, collapsable: false, children: null };
   const obj4 = { onLayout: callback, collapsable: false, style: tmp2.contentWrapper, children: null };
-  let obj2 = require("../../../../../_runtime/metro/01662__.js");
+  let obj2 = preJoinContentSize(1662);
   const obj5 = {};
   const merged1 = Object.assign(merged);
   obj4.children = closure_25(closure_38, obj5);
@@ -561,19 +560,110 @@ function renderItem(arg0, arg1, transitionState, transitionCleanUp) {
   const merged = Object.assign(arg1);
   return closure_1_25(PreJoinTransitioner, { transitionState, transitionCleanUp }, arg0);
 }
+function RemoteControlsDrawerHost(channelId) {
+  channelId = channelId.channelId;
+  _require = channelId;
+  items = [ChannelStore];
+  const items1 = [channelId];
+  const stateFromStores = require("initialize").useStateFromStores(
+    items,
+    () => ChannelStore.getChannel(closure_0),
+    items1,
+  );
+  const preJoinContentSize = noop.useContext(VoicePanelStateContextDefault).preJoinContentSize;
+  closure_129_0 = preJoinContentSize;
+  const items2 = [preJoinContentSize];
+  const callback = noop.useCallback((nativeEvent) => {
+    const result = closure_0.set(roundToNearestPixelDefault(nativeEvent.nativeEvent.layout.height));
+  }, items2);
+  const tmp6 = useControlsLockDefault();
+  _require = tmp6;
+  const items3 = [tmp6];
+  const effect = noop.useEffect(() => {
+    closure_0.lock();
+    return () => closure_1_0.unlock();
+  }, items3);
+  let tmp8 = null;
+  if (null != stateFromStores) {
+    const obj2 = { onLayout: callback, collapsable: false, children: null };
+    const obj3 = { channel: stateFromStores, sessionId: channelId.sessionId };
+    obj2.children = closure_25(require("CallTransferRemoteControls").CallTransferRemoteControls, obj3);
+    tmp8 = closure_25(NativeViewDefault, obj2);
+    const tmp4Result = NativeViewDefault;
+  }
+  return tmp8;
+}
+function VoicePanelPreJoinTransitions() {
+  const context = noop.useContext(guildId(12116));
+  const channelId = context.channelId;
+  guildId = context.guildId;
+  const tmp2 = guildId(19304)(channelId);
+  dependencyMap = tmp2;
+  items = [
+    SortedVoiceStateStore,
+    VoiceChannelBlockedUserStore,
+    EmbeddedActivitiesStore,
+    MediaEngineStore,
+    ApplicationStreamingStore,
+  ];
+  let items1 = [tmp2, channelId, guildId];
+  const stateFromStores = channelId(504).useStateFromStores(
+    items,
+    () => {
+      if (!closure_2) {
+        voiceStatesForChannelAlt = voiceStatesForChannelAlt.getVoiceStatesForChannelAlt(tmp2, guildId);
+        const blockedUsersForVoiceChannel = authStore.getBlockedUsersForVoiceChannel(tmp2);
+        const ignoredUsersForVoiceChannel = authStore.getIgnoredUsersForVoiceChannel(tmp2);
+        embeddedActivitiesForChannel = embeddedActivitiesForChannel.getEmbeddedActivitiesForChannel(tmp2);
+        const obj = {
+          members: voiceStatesForChannelAlt,
+          activities: embeddedActivitiesForChannel,
+          streamingMembers: (() => {
+            items = [];
+            if (MediaEngineStore.supports(Features.VIDEO)) {
+              const iter = voiceStatesForChannelAlt[Symbol.iterator]();
+              const nextResult = iter.next();
+              while (iter !== undefined) {
+                let tmp7 = nextResult;
+                if (nextResult.voiceState.selfStream) {
+                  let streamForUser = ApplicationStreamingStore.getStreamForUser(tmp7.user.id, guildId);
+                  if (null != streamForUser) {
+                    let items1 = [tmp7];
+                    items1[1] = tmp12;
+                    let arr = items.push(items1);
+                  }
+                }
+                continue;
+              }
+              return items;
+            } else {
+              return items;
+            }
+          })(),
+          blockedMembers: blockedUsersForVoiceChannel,
+          ignoredMembers: ignoredUsersForVoiceChannel,
+        };
+        return obj;
+      }
+    },
+    items1,
+    channelId(20547).areVoicePanelPreJoinContentPropsEqual,
+  );
+  return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
+}
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(12113).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(12116).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(12117).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(12120).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(16163).VoiceChannelWarningSurfaces;
+const constants4 = fn(16173).VoiceChannelWarningSurfaces;
 const Features = fn(5602).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
 const createStyles = fn(5398);
 let obj = {
   contentWrapper: {
-    paddingTop: EDGE_GUTTER + fn(12119).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+    paddingTop: EDGE_GUTTER + fn(12123).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
     gap: 24,
     paddingBottom: 16,
   },
@@ -589,7 +679,7 @@ let obj = {
   consolePreJoinPadding: null,
 };
 let obj3 = {
-  paddingTop: EDGE_GUTTER + fn(12119).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+  paddingTop: EDGE_GUTTER + fn(12123).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
   gap: 24,
   paddingBottom: 16,
 };
@@ -762,6 +852,7 @@ let closure_37 = noop.memo(function ConsoleConnectionPadding(channelId) {
 });
 let closure_38 = noop.memo(function VoicePanelPreJoinContentInner(members) {
   members = members.members;
+  _require = members;
   const blockedMembers = members.blockedMembers;
   const ignoredMembers = members.ignoredMembers;
   const activities = members.activities;
@@ -771,13 +862,11 @@ let closure_38 = noop.memo(function VoicePanelPreJoinContentInner(members) {
   const guildId = context.guildId;
   const tmp = closure_28();
   items = [ChannelStore];
-  const stateFromStores = members(ignoredMembers[26]).useStateFromStores(items, () =>
-    ChannelStore.getChannel(channelId),
-  );
-  const obj = members(ignoredMembers[26]);
-  const tmp6 = blockedMembers(ignoredMembers[55])(stateFromStores);
-  analyticsLocations = blockedMembers(ignoredMembers[56])(
-    blockedMembers(ignoredMembers[57]).VOICE_PANEL_PRE_JOIN,
+  const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channelId));
+  const obj = require("initialize");
+  const tmp6 = blockedMembers(ignoredMembers[56])(stateFromStores);
+  analyticsLocations = blockedMembers(ignoredMembers[57])(
+    blockedMembers(ignoredMembers[58]).VOICE_PANEL_PRE_JOIN,
   ).analyticsLocations;
   const items1 = [channelId, guildId, analyticsLocations];
   const effect = analyticsLocations.useEffect(() => {
@@ -790,7 +879,7 @@ let closure_38 = noop.memo(function VoicePanelPreJoinContentInner(members) {
   const items2 = [members, blockedMembers, ignoredMembers];
   const memo = analyticsLocations.useMemo(
     () =>
-      members.filter((user) => {
+      closure_0.filter((user) => {
         const hasItem = set.has(user.user.id);
         let tmp2 = !hasItem;
         if (!hasItem) {
@@ -800,14 +889,12 @@ let closure_38 = noop.memo(function VoicePanelPreJoinContentInner(members) {
       }),
     items2,
   );
-  const tmp10 = blockedMembers(ignoredMembers[59])();
-  closure_6 = tmp10;
+  const tmp10 = blockedMembers(ignoredMembers[55])();
+  _require = tmp10;
   const items3 = [tmp10];
   const effect1 = analyticsLocations.useEffect(() => {
-    closure_6.lock();
-    return () => {
-      closure_1_6.unlock();
-    };
+    closure_0.lock();
+    return () => closure_1_0.unlock();
   }, items3);
   const items4 = [closure_25(closure_30, { hasMembers: members.length > 0 }), , , , ,];
   let tmp14Result = null;
@@ -858,60 +945,13 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/prejoin/VoicePanelPreJoinContent.tsx");
 
 export default noop.memo(function VoicePanelPreJoinWrapper() {
-  const context = noop.useContext(guildId(12112));
-  const channelId = context.channelId;
-  guildId = context.guildId;
-  const tmp2 = guildId(19291)(channelId);
-  dependencyMap = tmp2;
-  items = [
-    SortedVoiceStateStore,
-    VoiceChannelBlockedUserStore,
-    EmbeddedActivitiesStore,
-    MediaEngineStore,
-    ApplicationStreamingStore,
-  ];
-  let items1 = [tmp2, channelId, guildId];
-  const stateFromStores = channelId(504).useStateFromStores(
-    items,
-    () => {
-      if (!closure_2) {
-        voiceStatesForChannelAlt = voiceStatesForChannelAlt.getVoiceStatesForChannelAlt(tmp2, guildId);
-        const blockedUsersForVoiceChannel = authStore.getBlockedUsersForVoiceChannel(tmp2);
-        const ignoredUsersForVoiceChannel = authStore.getIgnoredUsersForVoiceChannel(tmp2);
-        embeddedActivitiesForChannel = embeddedActivitiesForChannel.getEmbeddedActivitiesForChannel(tmp2);
-        const obj = {
-          members: voiceStatesForChannelAlt,
-          activities: embeddedActivitiesForChannel,
-          streamingMembers: (() => {
-            items = [];
-            if (MediaEngineStore.supports(Features.VIDEO)) {
-              const iter = voiceStatesForChannelAlt[Symbol.iterator]();
-              const nextResult = iter.next();
-              while (iter !== undefined) {
-                let tmp7 = nextResult;
-                if (nextResult.voiceState.selfStream) {
-                  let streamForUser = ApplicationStreamingStore.getStreamForUser(tmp7.user.id, guildId);
-                  if (null != streamForUser) {
-                    let items1 = [tmp7];
-                    items1[1] = tmp12;
-                    let arr = items.push(items1);
-                  }
-                }
-                continue;
-              }
-              return items;
-            } else {
-              return items;
-            }
-          })(),
-          blockedMembers: blockedUsersForVoiceChannel,
-          ignoredMembers: ignoredUsersForVoiceChannel,
-        };
-        return obj;
-      }
-    },
-    items1,
-    channelId(20532).areVoicePanelPreJoinContentPropsEqual,
-  );
-  return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
+  const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
+  const remoteControlsSessionId = CallTransferDockedCall.useRemoteControlsSessionId(channelId);
+  if (null != remoteControlsSessionId) {
+    const obj2 = { channelId, sessionId: remoteControlsSessionId };
+    let tmp4 = closure_1_25(RemoteControlsDrawerHost, obj2);
+  } else {
+    tmp4 = closure_1_25(VoicePanelPreJoinTransitions, {});
+  }
+  return tmp4;
 });

@@ -51,8 +51,8 @@ function MuteButton(channelId) {
   obj5.onPress = callback;
   obj5.variant = token1;
   obj5.size = token;
-  obj5.icon = tmp5(stateFromStores ? 11350 : 8623);
-  return closure_15(channelId(8273).IconButton, obj5, constants.MUTE);
+  obj5.icon = tmp5(stateFromStores ? 11353 : 8625);
+  return closure_15(channelId(8275).IconButton, obj5, constants.MUTE);
 }
 function SearchButton(channelId) {
   channelId = channelId.channelId;
@@ -93,7 +93,7 @@ function SearchButton(channelId) {
   obj5.size = token;
   obj5.icon = _modDef7588;
   obj5.disabled = shouldHideChannelContent;
-  return closure_15(channelId(8273).IconButton, obj5, constants.SEARCH);
+  return closure_15(channelId(8275).IconButton, obj5, constants.SEARCH);
 }
 function SettingsButton(channel) {
   channel = channel.channel;
@@ -132,8 +132,8 @@ function SettingsButton(channel) {
   obj4.onPress = callback;
   obj4.variant = token1;
   obj4.size = token;
-  obj4.icon = navigation(10946);
-  return closure_15(channel(8273).IconButton, obj4, constants.SETTINGS);
+  obj4.icon = navigation(10949);
+  return closure_15(channel(8275).IconButton, obj4, constants.SETTINGS);
 }
 function SearchBar(channel) {
   channel = channel.channel;
@@ -346,12 +346,12 @@ function getItemKey(arg0) {
   return arg0;
 }
 const View = fn(17).View;
-const ChannelDetailsStore = fn(9302);
+const ChannelDetailsStore = fn(9305);
 ({ setIsChannelDetailsSearchActive: closure_9, useIsChannelDetailsSearchActive: closure_10 } = ChannelDetailsStore);
-const ChannelDetailsConstants = fn(10880);
+const ChannelDetailsConstants = fn(10883);
 ({ ChannelDetailsButtonTypes: closure_11, ChannelDetailsNavigatorScreens: closure_12 } = ChannelDetailsConstants);
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
-let closure_14 = fn(9303).SearchEntrypointAnalyticsLocations;
+let closure_14 = fn(9306).SearchEntrypointAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
 const createStyles = fn(5398);
@@ -359,7 +359,7 @@ let obj = {
   container: {
     position: "relative",
     zIndex: 1,
-    height: fn(13783).SEARCH_BAR_HEIGHT,
+    height: fn(13791).SEARCH_BAR_HEIGHT,
     marginTop: nativeDefault.space.PX_8,
   },
   navigationHeader: null,
@@ -370,7 +370,7 @@ let obj = {
 let obj3 = {
   position: "relative",
   zIndex: 1,
-  height: fn(13783).SEARCH_BAR_HEIGHT,
+  height: fn(13791).SEARCH_BAR_HEIGHT,
   marginTop: nativeDefault.space.PX_8,
 };
 obj.navigationHeader = {
@@ -379,7 +379,7 @@ obj.navigationHeader = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: nativeDefault.space.PX_4,
   position: "absolute",
-  height: fn(13783).SEARCH_BAR_HEIGHT,
+  height: fn(13791).SEARCH_BAR_HEIGHT,
 };
 obj.backButton = { alignSelf: "stretch", justifyContent: "center" };
 let obj4 = {
@@ -388,7 +388,7 @@ let obj4 = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: nativeDefault.space.PX_4,
   position: "absolute",
-  height: fn(13783).SEARCH_BAR_HEIGHT,
+  height: fn(13791).SEARCH_BAR_HEIGHT,
 };
 obj.buttonsContainer = {
   flex: 1,

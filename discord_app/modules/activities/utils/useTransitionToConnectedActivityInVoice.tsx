@@ -62,7 +62,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 closure_129_3 = undefined;
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else {
               if (1 === tmp5) {
@@ -76,12 +76,12 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 } else {
                   embeddedActivityLocationChannelId = handler(5320).getEmbeddedActivityLocationChannelId(_location2);
                   if (null != embeddedActivityLocationChannelId) {
-                    if (closure_2_1(11231)(embeddedActivityLocationChannelId)) {
+                    if (closure_2_1(11234)(embeddedActivityLocationChannelId)) {
                       if (voiceChannelId.getVoiceChannelId() !== embeddedActivityLocationChannelId) {
                         const obj5 = { channelId: embeddedActivityLocationChannelId };
                         c3 = 2;
                         c4 = 1;
-                        const obj6 = { value: closure_2_1(11232)(obj5), done: false };
+                        const obj6 = { value: closure_2_1(11235)(obj5), done: false };
                         return obj6;
                       }
                     }
@@ -105,7 +105,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
               closure_129_3 = guild_id;
               const _setTimeout = setTimeout;
               const timerId = setTimeout(() => {
-                closure_3_1(10117)(closure_1_3, _location);
+                closure_3_1(10120)(closure_1_3, _location);
                 if (closure_0 != null) {
                   closure_0();
                 }

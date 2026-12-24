@@ -10,7 +10,7 @@ import timing_timing from "../../../../../design/animation/reanimated/timing/tim
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import RoleIconUtils from "../../../../guild_boosting/RoleIconUtils.tsx";
 import RoleIconDefault from "../../../../roles/native/RoleIcon.tsx";
-import _modDef8874 from "../../../../../../_runtime/metro/08874__.js";
+import _modDef8876 from "../../../../../../_runtime/metro/08876__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../../a11y/AccessibilityStore.tsx";
 import GuildRoleStore from "../../../../../stores/GuildRoleStore.tsx";
@@ -176,7 +176,7 @@ export default {
     channel(504);
     [][0] = channel;
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8874;
+      let channelIconWithGuild = _modDef8876;
     } else {
       channelIconWithGuild = tmp2(6920).getChannelIconWithGuild(channel, tmp5);
       const tmp2Result = tmp2(6920);

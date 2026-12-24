@@ -85,7 +85,7 @@ class NUFChannelsManager extends tmp2 {
             }
             if (isNewUserResult) {
               ActionSheetActionCreatorsDefault.openLazy(
-                asyncRequireImpl(9326, dependencyMap.paths),
+                asyncRequireImpl(9329, dependencyMap.paths),
                 "NUFChannelsActionSheet",
               );
               const Storage2 = Storage3.Storage;

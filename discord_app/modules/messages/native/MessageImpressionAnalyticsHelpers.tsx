@@ -6,6 +6,7 @@ import MessageViewTrackingManager from "../MessageViewTrackingManager.tsx";
 import getGameOrganizationInviteCtaStateDefault from "../../game_organization_invites/getGameOrganizationInviteCtaState.tsx";
 import canGoToGameOrganizationGuildDefault from "../../game_organization_invites/canGoToGameOrganizationGuild.tsx";
 import isGameOrganizationFullDefault from "../../game_organizations/isGameOrganizationFull.tsx";
+import getGameOrganizationCharacterModeNameDefault from "../../game_organizations/getGameOrganizationCharacterModeName.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GameOrganizationInviteStore from "../../game_organization_invites/GameOrganizationInviteStore.tsx";
 import GameOrganizationApplicationConfigStore from "../../game_organizations/GameOrganizationApplicationConfigStore.tsx";
@@ -48,8 +49,8 @@ function shouldTrackVoiceInviteEmbed(state) {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, GuildFeatures: closure_11, InviteStates: closure_12, MessageFlags: map1 } = Constants);
-const LinkType = fn(12015).LinkType;
-let closure_15 = fn(12011).GameOrganizationInviteStates;
+const LinkType = fn(12018).LinkType;
+let closure_15 = fn(12014).GameOrganizationInviteStates;
 const InviteTypes = fn(6037).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
@@ -390,9 +391,9 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
         let tmp2 = nextResult;
         if (nextResult.type === CodedLink.CodedLinkType.GAME_ORGANIZATION_INVITE) {
           let invite = GameOrganizationInviteStore.getInvite(tmp2.code);
-          let tmp26 = invite;
+          let tmp27 = invite;
           if (null != invite) {
-            if (tmp26.state !== constants.RESOLVING) {
+            if (tmp27.state !== constants.RESOLVING) {
               let obj2 = {
                 type: MessageViewTrackingManager.MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
                 messageId: message.id,
@@ -401,8 +402,8 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
                 inviteCode: null,
               };
               obj2.inviteCode = tmp2.code;
-              let tmp32 = obj2;
-              if (tmp26.state !== tmp28.ERROR) {
+              let tmp33 = obj2;
+              if (tmp27.state !== tmp29.ERROR) {
                 let obj3 = {
                   accepted: null,
                   isInviter: null,
@@ -410,26 +411,29 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
                   displayNoun: null,
                   isGameOrganizationFull: null,
                 };
-                obj3.accepted = tmp26.accepted;
-                obj3.isInviter = closure_2 === tmp26.inviterId;
-                let tmp11 = getGameOrganizationInviteCtaStateDefault;
-                let tmp14 = canGoToGameOrganizationGuildDefault;
-                obj3.canGoToGuild = tmp14(tmp26, closure_2, null != GuildStore.getGuild(tmp26.guildId));
-                obj3.displayNoun = GameOrganizationApplicationConfigStore.getConfig(tmp26.application.id).displayNoun;
-                obj3.isGameOrganizationFull = isGameOrganizationFullDefault(tmp26.organization);
+                obj3.accepted = tmp27.accepted;
+                obj3.isInviter = closure_2 === tmp27.inviterId;
+                let tmp12 = getGameOrganizationInviteCtaStateDefault;
+                let tmp15 = canGoToGameOrganizationGuildDefault;
+                obj3.canGoToGuild = tmp15(tmp27, closure_2, null != GuildStore.getGuild(tmp27.guildId));
+                obj3.displayNoun = GameOrganizationApplicationConfigStore.getConfig(tmp27.application.id).displayNoun;
+                obj3.isGameOrganizationFull = isGameOrganizationFullDefault(tmp27.organization);
                 let obj4 = {};
-                let tmp11Result = tmp11(obj3);
-                let merged = Object.assign(tmp32);
-                obj4.applicationId = tmp26.application.id;
-                obj4.gameOrganizationId = tmp26.organization.id;
-                obj4.linkedGuildId = tmp26.guildId;
-                obj4.isInviter = closure_2 === tmp26.inviterId;
-                obj4.ctaState = tmp11Result.kind;
+                let tmp12Result = tmp12(obj3);
+                let merged = Object.assign(tmp33);
+                obj4.applicationId = tmp27.application.id;
+                obj4.gameOrganizationId = tmp27.organization.id;
+                obj4.linkedGuildId = tmp27.guildId;
+                obj4.isInviter = closure_2 === tmp27.inviterId;
+                obj4.ctaState = tmp12Result.kind;
+                obj4.characterMode = getGameOrganizationCharacterModeNameDefault(tmp27.application.id);
                 let arr = items.push(obj4);
               } else {
                 let obj = {};
-                let merged1 = Object.assign(tmp32);
+                let merged1 = Object.assign(tmp33);
                 obj.errorState = "invalid";
+                obj.errorCode = tmp27.error.code;
+                obj.statusCode = tmp27.error.status;
                 let arr2 = items.push(obj);
               }
             }
@@ -440,7 +444,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
     });
     const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(
       items,
-      tmp(12016).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
+      tmp(12019).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
     );
   }
   tmp = _require;

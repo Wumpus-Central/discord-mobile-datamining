@@ -43,8 +43,8 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let stateFromStores;
   let callback1;
   const tmp = closure_14();
-  [tmp5, c2] = noop.useState(guildId(18891).getInitialGuildThemeNuxSelection);
-  const tmp4 = _slicedToArray(noop.useState(guildId(18891).getInitialGuildThemeNuxSelection), 2);
+  [tmp5, c2] = noop.useState(guildId(18903).getInitialGuildThemeNuxSelection);
+  const tmp4 = _slicedToArray(noop.useState(guildId(18903).getInitialGuildThemeNuxSelection), 2);
   [tmp7, c3] = noop.useState(null);
   const tmp6 = _slicedToArray(noop.useState(null), 2);
   [tmp9, c4] = noop.useState(false);
@@ -193,7 +193,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   obj3.onDismiss = callback3;
   obj3.contentStyles = tmp.container;
   const items7 = [
-    closure_10(markAsDismissed(18892), { themeSettings: stateFromStores1, isPersonal: tmp10 }),
+    closure_10(markAsDismissed(18904), { themeSettings: stateFromStores1, isPersonal: tmp10 }),
     ,
     ,
     ,
@@ -235,7 +235,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
     const obj11 = { type: "warning", message: null, role: "status" };
     const intl7 = tmp2(1114).intl;
     obj11.message = intl7.string(tmp2(1114).t.tTHQAy);
-    obj10.children = closure_10(tmp2(8270).InlineNotice, obj11);
+    obj10.children = closure_10(tmp2(8272).InlineNotice, obj11);
     tmp20Result = closure_10(tmp21, obj10);
   }
   items7[4] = tmp20Result;
@@ -243,7 +243,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   if (null != tmp7) {
     const obj12 = { style: tmp.warning, children: null };
     const obj13 = { type: "critical", message: tmp7, role: "alert" };
-    obj12.children = closure_10(tmp2(8270).InlineNotice, obj13);
+    obj12.children = closure_10(tmp2(8272).InlineNotice, obj13);
     tmp20Result2 = closure_10(tmp21, obj12);
   }
   items7[5] = tmp20Result2;

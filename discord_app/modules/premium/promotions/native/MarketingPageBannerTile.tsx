@@ -102,19 +102,19 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(10621);
+  const obj = helpArticleLinkProps(10624);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(10621).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10624).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1267).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1267).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14430).useFormatStringWithCommonPremiumParams(
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14439).useFormatStringWithCommonPremiumParams(
     bannerFields.body,
   );
-  const tmp4Result = helpArticleLinkProps(14430);
-  helpArticleLinkProps = helpArticleLinkProps(14430).getHelpArticleLinkProps(
+  const tmp4Result = helpArticleLinkProps(14439);
+  helpArticleLinkProps = helpArticleLinkProps(14439).getHelpArticleLinkProps(
     bannerFields.helpArticle,
     bannerFields.helpArticleId,
   );

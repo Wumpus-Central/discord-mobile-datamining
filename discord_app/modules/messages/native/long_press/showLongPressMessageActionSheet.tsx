@@ -9,7 +9,7 @@ const result = size.fileFinishedImporting("modules/messages/native/long_press/sh
 export const ACTION_SHEET_KEY = "MessageLongPressActionSheet";
 export function showLongPressMessageActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12550, dependencyMap.paths),
+    asyncRequireImpl(12556, dependencyMap.paths),
     MessageLongPressActionSheet,
     arg0,
   );

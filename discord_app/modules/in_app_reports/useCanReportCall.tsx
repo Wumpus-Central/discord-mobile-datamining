@@ -1,4 +1,6 @@
 // discord_app/modules/in_app_reports/useCanReportCall.tsx
+import useIsGuildOwnerDefault from "../guild/useIsGuildOwner.tsx";
+import GuildStore from "../../stores/GuildStore.tsx";
 import RTCConnectionStore from "../../stores/RTCConnectionStore.tsx";
 import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
 
@@ -10,22 +12,40 @@ const result = size.fileFinishedImporting("modules/in_app_reports/useCanReportCa
 
 export default function useCanReportCall(arg0, location) {
   _require = arg0;
-  items = [SelectedChannelStore, RTCConnectionStore];
+  items = [GuildStore];
   const items1 = [arg0];
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
-      let isConnectedResult = null != guildVoice && guildVoice.isGuildVoice() && null != guildVoice.guild_id;
+      guild_id = undefined;
+      if (guild_id != null) {
+        guild_id = guild_id.guild_id;
+      }
+      return GuildStore.getGuild(guild_id);
+    },
+    items1,
+  );
+  const obj = require("initialize");
+  const tmp2 = useIsGuildOwnerDefault(stateFromStores);
+  const items2 = [SelectedChannelStore, RTCConnectionStore];
+  const items3 = [arg0];
+  let stateFromStores1 = require("initialize").useStateFromStores(
+    items2,
+    () => {
+      let isConnectedResult = null != guild_id && guild_id.isGuildVoice() && null != guild_id.guild_id;
       if (isConnectedResult) {
-        isConnectedResult = SelectedChannelStore.getVoiceChannelId() === guildVoice.id;
+        isConnectedResult = SelectedChannelStore.getVoiceChannelId() === guild_id.id;
       }
       if (isConnectedResult) {
         isConnectedResult = RTCConnectionStore.isConnected();
       }
       return isConnectedResult;
     },
-    items1,
+    items3,
   );
-  const obj = require("initialize");
-  return require("IarCallReportingExperiment").useIsIarCallReportingEnabled(location, stateFromStores);
+  const obj2 = require("initialize");
+  if (stateFromStores1) {
+    stateFromStores1 = !tmp2;
+  }
+  return require("IarCallReportingExperiment").useIsIarCallReportingEnabled(location, stateFromStores1);
 }

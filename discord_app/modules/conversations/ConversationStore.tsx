@@ -266,6 +266,12 @@ function evictWhere(fn) {
   }
   return flag;
 }
+function resetState() {
+  map.clear();
+  map1.clear();
+  map2.clear();
+  map3.clear();
+}
 let map = new Map();
 const map1 = new Map();
 const map2 = new Map();
@@ -633,12 +639,8 @@ const conversationStore = new ConversationStore(DispatcherDefault, {
   RELATIONSHIP_ADD: handleRelationshipUpdate,
   RELATIONSHIP_UPDATE: handleRelationshipUpdate,
   RELATIONSHIP_REMOVE: handleRelationshipUpdate,
-  LOGOUT: function handleLogout() {
-    map.clear();
-    map1.clear();
-    map2.clear();
-    map3.clear();
-  },
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState,
 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationStore.tsx");

@@ -1,7 +1,7 @@
 // discord_app/design/void/Checkbox/native/Checkbox.tsx
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _modDef16558 from "../../../../../_runtime/metro/16558__.js";
-import _modDef16559 from "../../../../../_runtime/metro/16559__.js";
+import _modDef16568 from "../../../../../_runtime/metro/16568__.js";
+import _modDef16569 from "../../../../../_runtime/metro/16569__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const jsx = fn(21).jsx;
@@ -12,10 +12,10 @@ export default function Checkbox(arg0) {
   ({ style, selected } = arg0);
   const obj = { style, source: null };
   if (selected) {
-    obj.source = _modDef16558;
+    obj.source = _modDef16568;
     let tmp5 = obj;
   } else {
-    obj.source = _modDef16559;
+    obj.source = _modDef16569;
     tmp5 = obj;
   }
   return jsx(FastImageDefault, tmp5);

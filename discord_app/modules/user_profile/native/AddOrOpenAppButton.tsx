@@ -37,7 +37,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12970).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12978).LinkExternalSmallIcon;
       let tmp6 = application;
     }
     const items1 = [application];
@@ -80,7 +80,7 @@ function AddAppButton(application) {
       icon: null,
     });
   }
-  PlusSmallIcon = application(9764).PlusSmallIcon;
+  PlusSmallIcon = application(9767).PlusSmallIcon;
   tmp6 = application;
 }
 function OpenAppButton(profileApplication) {
@@ -150,7 +150,7 @@ function OpenAppButton(profileApplication) {
                   const obj8 = { recipientIds: closure_130_1 };
                   c3 = 2;
                   c4 = 1;
-                  const obj10 = { value: tmp2(8191).openPrivateChannel(obj8), done: false };
+                  const obj10 = { value: tmp2(8193).openPrivateChannel(obj8), done: false };
                   return obj10;
                 } else {
                   c4 = 3;
@@ -215,7 +215,7 @@ function OpenAppButton(profileApplication) {
   obj.onPress = callback;
   return jsx(profileApplication(channel[17]).Button, { text: null, loading: null, onPress: null });
 }
-const getSection = fn(10164).getSection;
+const getSection = fn(10167).getSection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
 const jsx = fn(21).jsx;

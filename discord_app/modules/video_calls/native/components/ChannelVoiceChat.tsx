@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const useIsVoiceChatFocused = fn(10118).useIsVoiceChatFocused;
+const useIsVoiceChatFocused = fn(10121).useIsVoiceChatFocused;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -58,7 +58,7 @@ export default noop.memo(function ChannelVoice(channel) {
   const tmp6 = guild_id(1637)();
   const top = tmp6.top;
   ({ left, right } = tmp6);
-  const voiceChatNavigationContext = id(11357).useVoiceChatNavigationContext();
+  const voiceChatNavigationContext = id(11360).useVoiceChatNavigationContext();
   let openVoice;
   if (voiceChatNavigationContext != null) {
     openVoice = voiceChatNavigationContext.openVoice;
@@ -66,9 +66,9 @@ export default noop.memo(function ChannelVoice(channel) {
   if (openVoice == null) {
     openVoice = tmp4(12).noop;
   }
-  const obj2 = id(11357);
-  const isConnectedToVoiceChannel = id(10122).useIsConnectedToVoiceChannel(channel.channel);
-  const tmp7Result = id(10122);
+  const obj2 = id(11360);
+  const isConnectedToVoiceChannel = id(10125).useIsConnectedToVoiceChannel(channel.channel);
+  const tmp7Result = id(10125);
   let str = "no-hide-descendants";
   guild_id(6214)();
   if (tmp2) {
@@ -83,7 +83,7 @@ export default noop.memo(function ChannelVoice(channel) {
   }
   items1[1] = tmp15;
   obj3.style = items1;
-  const items2 = [closure_6(guild_id(10816), { absolute: true, tall: true })];
+  const items2 = [closure_6(guild_id(10819), { absolute: true, tall: true })];
   const obj5 = { guildId: guild_id, channelId: id, children: null };
   let tmp16Result = null;
   if (!flag) {
@@ -95,9 +95,9 @@ export default noop.memo(function ChannelVoice(channel) {
       str2 = "dark-content";
     }
     obj6.barStyle = str2;
-    tmp16Result = closure_6(tmp4(10133), obj6);
+    tmp16Result = closure_6(tmp4(10136), obj6);
     const tmp19 = !tmp2;
-    const tmp4Result = tmp4(10133);
+    const tmp4Result = tmp4(10136);
   }
   const items3 = [tmp16Result, , , ,];
   const items4 = [tmp.safeAreaTop];
@@ -116,7 +116,7 @@ export default noop.memo(function ChannelVoice(channel) {
   }
   items5[1] = { display: str4 };
   items3[2] = closure_6(View, { style: items5 });
-  items3[3] = closure_6(guild_id(12101), {
+  items3[3] = closure_6(guild_id(12105), {
     guildId: guild_id,
     channelId: id,
     chatInputRef: noop.useRef(null),
@@ -142,17 +142,17 @@ export default noop.memo(function ChannelVoice(channel) {
   obj10.accessibilityLabel = intl.string(id(1114).t["13/7kX"]);
   obj10.style = tmp.chatHeaderBackIconContainer;
   const ref = noop.useRef(null);
-  obj10.children = closure_6(id(1189).Icon, { source: guild_id(12472), size: id(1189).Icon.Sizes.MEDIUM });
+  obj10.children = closure_6(id(1189).Icon, { source: guild_id(12478), size: id(1189).Icon.Sizes.MEDIUM });
   const items7 = [closure_6(id(7031).PressableOpacity, obj10)];
-  const obj11 = { source: guild_id(12472), size: id(1189).Icon.Sizes.MEDIUM };
+  const obj11 = { source: guild_id(12478), size: id(1189).Icon.Sizes.MEDIUM };
   items7[1] = closure_6(View, {
     style: tmp.chatHeaderTitleContainer,
-    children: closure_6(id(14263).ChannelTitle, { guildId: guild_id, channelId: id }),
+    children: closure_6(id(14271).ChannelTitle, { guildId: guild_id, channelId: id }),
   });
   obj9.children = items7;
   items3[4] = closure_7(View, obj9);
   obj5.children = items3;
-  items2[1] = closure_7(id(11358).ChannelContainer, obj5);
+  items2[1] = closure_7(id(11361).ChannelContainer, obj5);
   obj3.children = items2;
   return closure_7(View, obj3);
 });

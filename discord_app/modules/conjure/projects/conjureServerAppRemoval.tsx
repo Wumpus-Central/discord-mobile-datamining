@@ -305,9 +305,9 @@ let closure_22 = async function _loadMissingApplication(arg0) {
       }
       c1 = 3;
       return { value: "JSON", done: null };
-    } catch (tmp7) {
+    } catch (tmp10) {
       c1 = tmp;
-      throw tmp7;
+      throw tmp10;
     }
   }
 };

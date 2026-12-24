@@ -50,16 +50,16 @@ let closure_3 = async function _awaitConjureSaveAnswer(arg0) {
           closure_2 = tmp7;
           closure_130_1 = undefined;
           closure_130_0 = closure_0;
-          let num8 = closure_1;
+          let num9 = closure_1;
           if (closure_1 === undefined) {
-            num8 = 15000;
+            num9 = 15000;
           }
-          closure_130_1 = num8;
+          closure_130_1 = num9;
           closure_130_2 = undefined;
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -109,11 +109,11 @@ let closure_3 = async function _awaitConjureSaveAnswer(arg0) {
         const obj = { value, done: true };
         return obj;
       }
-    } catch (tmp24) {
-      closure_4 = tmp24;
+    } catch (tmp34) {
+      closure_4 = tmp34;
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp24;
+        throw tmp34;
       } else {
         c6 = tmp;
       }

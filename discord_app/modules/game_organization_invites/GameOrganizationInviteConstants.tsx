@@ -25,6 +25,7 @@ export const GameOrganizationInviteJoinImpressionSteps = {
   LINK_ACCOUNT: "link_account",
   LINK_UNAVAILABLE: "link_unavailable",
   NO_CHARACTERS_AVAILABLE: "no_characters_available",
+  NO_ELIGIBLE_CHARACTERS: "no_eligible_characters",
   ERROR: "error",
   VIEW: "view",
   ACCEPT: "accept",

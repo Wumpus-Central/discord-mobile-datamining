@@ -61,19 +61,19 @@ export default function OrbsArcadeRewardsSheet(gameId) {
     let obj9 = {
       game: stateFromStores,
       sheetKey: "OrbsArcadeRewardsSheet",
-      location: tmp(17627).OrbsArcadeCtaLocation.REWARDS_SHEET,
+      location: tmp(17639).OrbsArcadeCtaLocation.REWARDS_SHEET,
       surface: gameId.surface,
       primaryAction: null,
       secondaryAction: null,
       style: null,
     };
     const tmp10 = OrbsArcadeSheetActionsDefault;
-    const result = tmp(17619).hasOrbsArcadeUnclaimedRewards(stateFromStores1);
-    const OrbsArcadeSheetPrimaryAction = tmp(17637).OrbsArcadeSheetPrimaryAction;
+    const result = tmp(17631).hasOrbsArcadeUnclaimedRewards(stateFromStores1);
+    const OrbsArcadeSheetPrimaryAction = tmp(17649).OrbsArcadeSheetPrimaryAction;
     obj9.primaryAction = result ? OrbsArcadeSheetPrimaryAction.CLAIM : OrbsArcadeSheetPrimaryAction.PLAY;
-    const tmpResult = tmp(17619);
-    const result1 = tmp(17619).hasOrbsArcadeUnlockedRewards(stateFromStores1);
-    let OrbsArcadeSheetSecondaryAction = tmp(17637).OrbsArcadeSheetSecondaryAction;
+    const tmpResult = tmp(17631);
+    const result1 = tmp(17631).hasOrbsArcadeUnlockedRewards(stateFromStores1);
+    let OrbsArcadeSheetSecondaryAction = tmp(17649).OrbsArcadeSheetSecondaryAction;
     const obj10 = { spacing: 0, children: null };
     obj9.secondaryAction = result1 ? OrbsArcadeSheetSecondaryAction.CLOSE : OrbsArcadeSheetSecondaryAction.HOW_TO_PLAY;
     actionsContainer = actionsContainer.actionsContainer;
@@ -84,7 +84,7 @@ export default function OrbsArcadeRewardsSheet(gameId) {
     OrbsArcadeSheetSecondaryAction = closure_5(tmp(5924).Stack, obj10);
     obj7.children = OrbsArcadeSheetSecondaryAction;
     closure_4(tmp(7876).ActionSheet, obj7);
-    const tmpResult2 = tmp(17619);
+    const tmpResult2 = tmp(17631);
   }
   const obj3 = gameId(504);
 }

@@ -360,7 +360,7 @@ let closure_15 = noop.memo(function InterestGuildRow(guild) {
     const tmp2Result = tmp2(5271);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(guild(7887).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(guild(7888).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   obj13.children = items2;
   const items3 = [closure_10(View, obj13)];
   const obj18 = { style: tmp.online, children: null };

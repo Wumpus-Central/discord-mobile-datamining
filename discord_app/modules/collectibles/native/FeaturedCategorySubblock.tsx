@@ -28,11 +28,11 @@ export default function _default(subblock) {
   const tmp = closure_9();
   importDefault = subblock(1509).useNavigation();
   let obj = subblock(1509);
-  dependencyMap = subblock(8940).useCollectiblesAnalyticsContext();
+  dependencyMap = subblock(8942).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj2 = subblock(8940);
-  closure_3 = subblock(9761).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9761);
+  let obj2 = subblock(8942);
+  closure_3 = subblock(9764).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9764);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () =>
     CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId),
@@ -52,14 +52,14 @@ export default function _default(subblock) {
     date = new Date(unpublishedAt);
   }
   let obj6 = {
-    onChange: subblock(18516).useTrackProductCardImpression(
+    onChange: subblock(18528).useTrackProductCardImpression(
       subblock.categoryStoreListingId,
       "mobile_home",
       "featured_block",
     ).handleCardVisibilityChange,
     children: null,
   };
-  let obj5 = subblock(18516);
+  let obj5 = subblock(18528);
   const obj7 = {
     accessibilityRole: "button",
     accessibilityLabel: null,
@@ -148,10 +148,10 @@ export default function _default(subblock) {
   }
   const items1 = [tmp11Result];
   const obj9 = { radius: nativeDefault.radii.lg };
-  let result = subblock(8534).shouldShowLimitedTimeBadge(date);
+  let result = subblock(8536).shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = closure_7(tmp2(8953).LimitedTimeBadge, obj12);
+    result = closure_7(tmp2(8955).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   obj7.children = items1;

@@ -76,11 +76,11 @@ export default function ConjureAppProfileCreator(creator) {
   const obj2 = creator(504);
   const obj3 = { userId: creator.id, guildId };
   const tmp8 = guildId(6712)({ userId: creator.id, guildId });
-  const displayNameStylesFont = creator(9564).useDisplayNameStylesFont({ displayNameStyles: tmp8 });
-  const tmpResult = creator(9564);
-  const processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
-  const tmpResult4 = creator(8645);
-  const isRoleStyleAndRoleColorsEligibleForERC = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(
+  const displayNameStylesFont = creator(9567).useDisplayNameStylesFont({ displayNameStyles: tmp8 });
+  const tmpResult = creator(9567);
+  const processColorStringsArray = creator(8647).useProcessColorStringsArray(colorStrings);
+  const tmpResult4 = creator(8647);
+  const isRoleStyleAndRoleColorsEligibleForERC = creator(8647).useIsRoleStyleAndRoleColorsEligibleForERC(
     guildId,
     creator.id,
     stateFromStores,

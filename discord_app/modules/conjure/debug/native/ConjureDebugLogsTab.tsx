@@ -44,15 +44,15 @@ let closure_11 = noop.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    let ChevronSmallRightIcon = tmp3(13420).ChevronSmallDownIcon;
+    let ChevronSmallRightIcon = tmp3(13428).ChevronSmallDownIcon;
     let tmp6 = tmp3;
   } else {
-    ChevronSmallRightIcon = tmp3(7887).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp3(7888).ChevronSmallRightIcon;
     tmp6 = tmp3;
   }
   const obj = { style: tmp.row, children: null };
   const obj2 = { style: tmp.rowHead, children: null };
-  let ts = tmp6(19863).formatClockTime(entry.ts);
+  let ts = tmp6(19877).formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
   }

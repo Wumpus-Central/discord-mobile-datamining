@@ -6,9 +6,9 @@ import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import openPremiumModalDefault from "../../../premium/native/openPremiumModal.tsx";
-import _modDef11682 from "../../../../../_runtime/metro/11682__.js";
-import _modDef11683 from "../../../../../_runtime/metro/11683__.js";
-import _modDef11684 from "../../../../../_runtime/metro/11684__.js";
+import _modDef11685 from "../../../../../_runtime/metro/11685__.js";
+import _modDef11686 from "../../../../../_runtime/metro/11686__.js";
+import _modDef11687 from "../../../../../_runtime/metro/11687__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import IAPStore from "../../../../stores/native/IAPStore.android.tsx";
 
@@ -49,7 +49,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [
   {
-    icon: _modDef11682,
+    icon: _modDef11685,
     description() {
       const intl = util.intl;
       return intl.string(util.t.uAfKTe);
@@ -59,7 +59,7 @@ let items = [
   ,
 ];
 let obj = {
-  icon: _modDef11682,
+  icon: _modDef11685,
   description() {
     const intl = util.intl;
     return intl.string(util.t.uAfKTe);
@@ -67,21 +67,21 @@ let obj = {
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE,
 };
 items[1] = {
-  icon: _modDef11683,
+  icon: _modDef11686,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 let obj2 = {
-  icon: _modDef11683,
+  icon: _modDef11686,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 items[2] = {
-  icon: _modDef11684,
+  icon: _modDef11687,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -103,7 +103,7 @@ let obj5 = {
   imageHeader: null,
 };
 let obj3 = {
-  icon: _modDef11684,
+  icon: _modDef11687,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -153,7 +153,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const obj = analyticsLocations(dependencyMap[14]);
     }
   }, []);
-  const tmp5 = analyticsLocations(10326)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10329)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
@@ -196,7 +196,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   let obj2 = { style: tmp.closeContainer, children: null };
   let obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: null };
   const tmp3Result = analyticsLocations(5957);
-  obj3.children = closure_13(native.Icon, { source: analyticsLocations(8094) });
+  obj3.children = closure_13(native.Icon, { source: analyticsLocations(8096) });
   obj2.children = closure_13(Pressables.PressableOpacity, obj3);
   const items1 = [closure_13(closure_4, obj2)];
   const obj5 = {
@@ -207,8 +207,8 @@ export default function StickersPremiumUpsellAlert(arg0) {
     children: null,
   };
   const obj6 = { source: null, style: null };
-  const obj4 = { source: analyticsLocations(8094) };
-  obj6.source = analyticsLocations(11685);
+  const obj4 = { source: analyticsLocations(8096) };
+  obj6.source = analyticsLocations(11688);
   obj6.style = tmp.imageHeader;
   const items2 = [closure_13(analyticsLocations(6121), obj6), ,];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };

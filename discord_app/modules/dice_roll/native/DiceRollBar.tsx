@@ -10,7 +10,7 @@ const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(13447).useDiceRollState;
+const useDiceRollState = fn(13455).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -157,12 +157,12 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13798).getBarText(flag, tmp2.results);
+    const barText = tmp3(13806).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;
     const obj6 = { style: tmp.container, children: null };
-    const obj7 = { style: tmp23, children: closure_7(tmp3(8954).DiceIcon, { size: "md" }) };
+    const obj7 = { style: tmp23, children: closure_7(tmp3(8956).DiceIcon, { size: "md" }) };
     const items8 = [closure_7(_modDef1662.View, obj7)];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: barText };
     items8[1] = closure_7(tmp3(5925).Text, obj8);

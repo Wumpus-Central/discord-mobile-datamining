@@ -56,7 +56,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -269,7 +269,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
             closure_131_11 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -493,7 +493,10 @@ let closure_15 = async function _refreshPublishedApplication() {
               const result = closure_132_0(closure_132_2[17]).reloadAppFramesAfterDeploy(closure_131_0);
               const tmp8Result = closure_132_0(closure_132_2[17]);
             } else {
-              const result1 = closure_132_0(closure_132_2[18]).reloadConjureAppFrames(closure_131_0, { refresh: true });
+              const result1 = closure_132_0(closure_132_2[18]).reloadConjureAppFrames(closure_131_0, {
+                refresh: true,
+                excludeLiveOverlay: true,
+              });
               const tmp8Result2 = closure_132_0(closure_132_2[18]);
             }
           }

@@ -45,7 +45,7 @@ function RestrictedUser(guildId) {
   ];
   if (speaker) {
     const obj6 = { style: tmp.iconContainer, children: null };
-    const obj7 = { style: tmp.icon, source: user(8417), color: user(575).unsafe_rawColors.WHITE };
+    const obj7 = { style: tmp.icon, source: user(8419), color: user(575).unsafe_rawColors.WHITE };
     obj6.children = closure_9(native.Icon, obj7);
     speaker = closure_9(View, obj6);
   }
@@ -229,9 +229,9 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp = closure_11();
   const tmp2 = items1(noop.useState(0), 2);
   dependencyMap = tmp2[1];
-  const stageBlockedUsers = channel(8418).useStageBlockedUsers(channel.id);
-  const obj = channel(8418);
-  const stageIgnoredUsers = channel(8418).useStageIgnoredUsers(channel.id);
+  const stageBlockedUsers = channel(8420).useStageBlockedUsers(channel.id);
+  const obj = channel(8420);
+  const stageIgnoredUsers = channel(8420).useStageIgnoredUsers(channel.id);
   const callback = noop.useCallback((nativeEvent) => {
     dependencyMap(nativeEvent.nativeEvent.layout.height);
   }, []);
@@ -253,7 +253,7 @@ export default function StageBlockedUsersActionSheet(channel) {
   items[1] = closure_9(channel(5939).Button, obj5);
   obj3.children = items;
   items1 = [];
-  const obj2 = channel(8418);
+  const obj2 = channel(8420);
   HermesBuiltin.arraySpread(stageIgnoredUsers, HermesBuiltin.arraySpread(stageBlockedUsers, 0));
   const obj6 = {
     scrollable: true,

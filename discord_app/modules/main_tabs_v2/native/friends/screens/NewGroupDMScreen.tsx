@@ -86,7 +86,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
           closure_131_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -154,7 +154,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                                 const obj5 = { value: closure_1_20(length, closure_2_2), done: false };
                                 return obj5;
                               } else {
-                                const obj6 = v3(8191);
+                                const obj6 = v3(8193);
                                 v3 = 1;
                                 dependencyMap = 1;
                                 const obj7 = {
@@ -191,21 +191,21 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                               const obj = { value, done: true };
                               return obj;
                             } else {
-                              const tmp8 = v3(8193);
+                              const tmp8 = v3(8195);
                               const call = tmp8.call;
                               if (typeof call === "unknown") {
                                 tmp8(false, true);
                               } else {
                                 call(tmp9, false, true);
                               }
-                              v3(11238)(closure_128_3);
+                              v3(11241)(closure_128_3);
                               dependencyMap = 3;
                               tmp9 = closure_128_3;
                             }
                             closure_128_3 = value;
                             v3 = 3;
                             dependencyMap = 1;
-                            const obj10 = { value: id(9322).monkeyPatchCall(), done: false };
+                            const obj10 = { value: id(9325).monkeyPatchCall(), done: false };
                             return obj10;
                           }
                         } catch (tmp26) {
@@ -291,7 +291,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
 };
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const UserRowModes = fn(9220).UserRowModes;
+const UserRowModes = fn(9224).UserRowModes;
 const Constants = fn(1071);
 ({
   InstantInviteSources: map1,

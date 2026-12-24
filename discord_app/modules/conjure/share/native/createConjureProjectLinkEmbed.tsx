@@ -14,7 +14,7 @@ require = fn;
 let closure_3 = ["creatorColor"];
 const processColor = fn(17).processColor;
 const ThemeTypes = fn(1071).ThemeTypes;
-const CodedLinkExtendedType = fn(13426).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13434).CodedLinkExtendedType;
 let createStyles = fn(5398);
 let closure_8 = createStyles.createNativeStyleProperties({
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,

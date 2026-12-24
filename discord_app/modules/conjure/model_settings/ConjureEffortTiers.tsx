@@ -5,9 +5,8 @@ import ConjureModelLabels from "ConjureModelLabels.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 
 require = fn;
-let closure_2 = ["thinking"];
-let closure_3 = ["fast"];
-let obj = { simple: _modDef4499.Mqb8mc, balanced: _modDef4499.zCZfA6, complex: _modDef4499["8l2atm"] };
+let closure_3 = ["thinking"];
+let closure_4 = ["fast"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 
@@ -21,8 +20,14 @@ export function conjureTierLabel(value) {
   return stringResult;
 }
 export function conjureTierDescription(value) {
-  const intl = util.intl;
-  return intl.string(obj[value]);
+  if ("simple" === value) {
+    const intl2 = util.intl;
+    let stringResult = intl2.string(_modDef4499.CxCOHy);
+  } else if ("complex" === value) {
+    const intl = util.intl;
+    stringResult = intl.string(_modDef4499["6EgzdB"]);
+  }
+  return stringResult;
 }
 export function conjureTierModel(settings, tiers, tier) {
   const models = settings.models;
@@ -42,15 +47,15 @@ export function conjureWithTier(tier, tier2) {
   let tmp = tier;
   if (tier2 !== tier.tier) {
     const thinking = tier.thinking;
-    obj = {};
-    const merged = Object.assign(_objectWithoutProperties(tier, closure_2));
+    const obj = {};
+    const merged = Object.assign(_objectWithoutProperties(tier, closure_3));
     obj.tier = tier2;
     tmp = obj;
   }
   return tmp;
 }
 export function conjurePickTierModel(settings, tier, arg2) {
-  obj = {};
+  const obj = {};
   const merged = Object.assign(settings);
   const obj2 = {};
   const merged1 = Object.assign(settings.models);
@@ -82,10 +87,10 @@ export function conjureCeilingSupportsFast(settings, tiers, main) {
   return tmp3;
 }
 export function conjureNormalizeFast(conjurePickTierModelResult) {
-  const tmp = _objectWithoutProperties(conjurePickTierModelResult, closure_3);
+  const tmp = _objectWithoutProperties(conjurePickTierModelResult, closure_4);
   let tmp2 = tmp;
   if (true === conjurePickTierModelResult.fast) {
-    obj = {};
+    const obj = {};
     const merged = Object.assign(tmp);
     obj.fast = true;
     tmp2 = obj;

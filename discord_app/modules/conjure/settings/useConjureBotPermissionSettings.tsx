@@ -205,8 +205,8 @@ export default function useConjureBotPermissionSettings(arg0) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
         return { value: "JSON", done: null };
       }
@@ -219,8 +219,8 @@ export default function useConjureBotPermissionSettings(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             closure_2 = tmp4;
             closure_1_7(deny);
@@ -228,15 +228,15 @@ export default function useConjureBotPermissionSettings(arg0) {
             c5 = 2;
             let result = deny;
             if (closure_1) {
-              const obj4 = { allow: deny };
-              let obj5 = obj4;
+              const obj5 = { allow: deny };
+              let obj6 = obj5;
             } else {
-              obj5 = { deny };
+              obj6 = { deny };
             }
-            result = deny(requested[11]).updateConjureBotPermissions(result, obj5);
+            result = deny(requested[11]).updateConjureBotPermissions(result, obj6);
             c3 = 3;
             c6 = 1;
-            const obj6 = deny(requested[11]);
+            const obj2 = deny(requested[11]);
           }
         } else if (1 === tmp8) {
           c5 = 0;
@@ -261,12 +261,12 @@ export default function useConjureBotPermissionSettings(arg0) {
           const obj = { value, done: true };
           return obj;
         }
-      } catch (tmp24) {
-        closure_4 = tmp24;
+      } catch (tmp32) {
+        closure_4 = tmp32;
         if (tmp5 === c5) {
           c6 = tmp3;
-          throw tmp24;
-        } else if (tmp2 === tmp26) {
+          throw tmp32;
+        } else if (tmp2 === tmp34) {
           c3 = tmp2;
         } else {
           c3 = tmp;

@@ -39,8 +39,8 @@ class JoinRequestRejectionReasonActionSheet {
           if (arg0 === 1) {
             throw value;
           } else if (arg0 === 2) {
-            const obj2 = { value, done: true };
-            return obj2;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             return { value: "JSON", done: null };
           }
@@ -53,30 +53,30 @@ class JoinRequestRejectionReasonActionSheet {
                 throw value;
               } else if (arg0 === 2) {
                 c4 = 3;
-                const obj3 = { value, done: true };
-                return obj3;
+                const obj4 = { value, done: true };
+                return obj4;
               } else {
                 _undefined(true);
                 c3 = 2;
-                const obj8 = v3(tmp24[6]);
+                const obj2 = v3(tmp36[6]);
                 v3 = 3;
                 c4 = 1;
-                const obj4 = {
-                  value: obj8.updateGuildJoinRequest(
+                const obj5 = {
+                  value: obj2.updateGuildJoinRequest(
                     guildId,
                     userId,
                     joinRequestId,
-                    tmp4(tmp24[7]).GuildJoinRequestApplicationStatuses.REJECTED,
+                    tmp4(tmp36[7]).GuildJoinRequestApplicationStatuses.REJECTED,
                     first,
                   ),
                   done: false,
                 };
-                return obj4;
+                return obj5;
               }
             } else if (1 === tmp8) {
               c3 = 0;
               closure_128_5(false);
-              throw tmp24;
+              throw tmp36;
             } else {
               if (2 === tmp8) {
                 c3 = 1;
@@ -88,14 +88,14 @@ class JoinRequestRejectionReasonActionSheet {
                 c4 = 3;
                 throw value;
               } else if (arg0 !== 2) {
-                const obj6 = { text: null, variant: "critical" };
-                const intl = tmp4(tmp24[9]).intl;
-                obj6.text = intl.string(tmp4(tmp24[9]).t["TQY/Rd"]);
-                v3(tmp24[8]).open("JOIN_REQUEST_REJECT", obj6);
-                const obj5 = v3(tmp24[8]);
-                v3(tmp24[10]).hideAllActionSheets();
+                const obj7 = { text: null, variant: "critical" };
+                const intl = tmp4(tmp36[9]).intl;
+                obj7.text = intl.string(tmp4(tmp36[9]).t["TQY/Rd"]);
+                v3(tmp36[8]).open("JOIN_REQUEST_REJECT", obj7);
+                const obj6 = v3(tmp36[8]);
+                v3(tmp36[10]).hideAllActionSheets();
                 c3 = 1;
-                const obj7 = v3(tmp24[10]);
+                const obj8 = v3(tmp36[10]);
               }
               c3 = 0;
               closure_128_5(false);
@@ -103,11 +103,11 @@ class JoinRequestRejectionReasonActionSheet {
               const obj = { value, done: true };
               return obj;
             }
-          } catch (tmp24) {
+          } catch (tmp36) {
             if (tmp5 === c3) {
               c4 = tmp3;
-              throw tmp24;
-            } else if (tmp2 === tmp26) {
+              throw tmp36;
+            } else if (tmp2 === tmp38) {
               v3 = tmp2;
             } else {
               v3 = tmp;

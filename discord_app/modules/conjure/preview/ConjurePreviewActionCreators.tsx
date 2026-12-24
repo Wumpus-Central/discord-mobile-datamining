@@ -19,10 +19,15 @@ function leaveConjureBuilderPreviewFrames(projectId) {
   }
   if (null != prop) {
     const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(prop);
-    for (const item10017 of conjureBuilderPreviewFrames) {
-      let obj2 = leaveFrame;
-      let leaveFrameResult = obj2.leaveFrame(item10017.id);
+    for (const item10009 of conjureBuilderPreviewFrames) {
+      let obj = leaveFrame;
+      let leaveFrameResult = obj.leaveFrame(item10009.id);
       continue;
+    }
+    const conjureBuilderPreviewOverlayFrame = conjurePreviewSurface.getConjureBuilderPreviewOverlayFrame(prop);
+    if (null != conjureBuilderPreviewOverlayFrame) {
+      leaveFrame.leaveFrame(conjureBuilderPreviewOverlayFrame.id);
+      const tmp9Result = leaveFrame;
     }
   }
 }
@@ -41,8 +46,8 @@ const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");
 
-export function reloadConjureAppFrames(applicationId, arg1) {
-  ConjurePlatformUtilsDefault.reloadAppFrames(applicationId, arg1);
+export function reloadConjureAppFrames(applicationId, refresh) {
+  ConjurePlatformUtilsDefault.reloadAppFrames(applicationId, refresh);
 }
 export function reloadConjureProjectFrames(projectId) {
   const project = ConjureProjectStore.getProject(projectId);

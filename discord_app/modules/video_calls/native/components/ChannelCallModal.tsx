@@ -54,7 +54,7 @@ class ChannelCallModal {
     return jsx(closure_30, obj);
   }
 }
-const ChannelCallStore = fn(10118);
+const ChannelCallStore = fn(10121);
 ({
   useChannelCallOrientationHandlers: metroImportDefault,
   resetChannelCallStore: closure_8,
@@ -62,8 +62,8 @@ const ChannelCallStore = fn(10118);
   setVoiceChatDrawerState: closure_10,
   useIsVoiceChatFocused: closure_11,
 } = ChannelCallStore);
-const VoiceChatDrawerState = fn(10119).VoiceChatDrawerState;
-const Constants = fn(10125);
+const VoiceChatDrawerState = fn(10122).VoiceChatDrawerState;
+const Constants = fn(10128);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: map1, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
@@ -75,10 +75,10 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14778).terminate();
-        const obj = closure_1_1(14778);
-        closure_1_1(10133).setHidden(false);
-        const obj2 = closure_1_1(10133);
+        closure_1_1(14788).terminate();
+        const obj = closure_1_1(14788);
+        closure_1_1(10136).setHidden(false);
+        const obj2 = closure_1_1(10136);
         if (!obj3.isModalOpen(closure_1_31)) {
           closure_1_8();
         }
@@ -540,7 +540,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(11357).VoiceChatNavigationContext.Provider, obj12);
+    obj11.children = closure_16(tmp(11360).VoiceChatNavigationContext.Provider, obj12);
     obj10.children = closure_15(tmp12(1662).View, obj11);
     obj9.children = closure_15(tmp(7189).GestureDetector, obj10);
     tmp66 = closure_15(tmp(7834).AnalyticsLocationProvider, obj9);

@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelControlsModes = fn(12111).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
 let closure_5 = {
   code: "(function useDrawerToggleTsx1(){let[controlsSpecs,workletVoicePanelControlsModesDrawer]=this.__closure;return controlsSpecs.get().mode===workletVoicePanelControlsModesDrawer;})",
 };

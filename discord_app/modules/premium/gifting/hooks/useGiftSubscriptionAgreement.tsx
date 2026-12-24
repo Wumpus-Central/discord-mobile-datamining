@@ -18,17 +18,17 @@ export default function useGiftSubscriptionAgreement(code) {
   items = [code, isResolvingAgreement];
   const effect = noop.useEffect(() => {
     closure_0 = async function _lookUpOnOpen(arg0) {
-      await closure_2_1(12273).resolveGiftCode(closure_0, {
+      await closure_2_1(12279).resolveGiftCode(closure_0, {
         withSubscriptionPlan: true,
         withGiftSubscriptionAgreement: true,
       });
       if (1 === tmp7) {
         c4 = 0;
         closure_129_0 = closure_3;
-        const result = isResolvingAgreement(12273).reportUnexpectedGiftCodeError(closure_129_0);
+        const result = isResolvingAgreement(12279).reportUnexpectedGiftCodeError(closure_129_0);
         tmp3(true);
         c6 = 3;
-        isResolvingAgreement(12273);
+        isResolvingAgreement(12279);
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;

@@ -5,9 +5,9 @@ const NOOP = fn(1082).NOOP;
 const obj = {
   gap: 0,
   gestureState: "y",
-  dragRegion: "clearTimeout",
-  dragSource: "WireType",
-  dropTarget: "guild_id",
+  dragRegion: "code",
+  dragSource: "no",
+  dropTarget: "hasIcons",
   isScrolling: "t",
   scrollPosition: "find",
   handleGestureEndCleanup: NOOP,

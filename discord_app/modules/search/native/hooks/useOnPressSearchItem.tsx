@@ -91,10 +91,10 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
     }
   }
 };
-const SearchConstants = fn(9304);
+const SearchConstants = fn(9307);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(19938).SearchNavigatorScreens;
-const SearchFilterAddLocations = fn(9303).SearchFilterAddLocations;
+const SearchNavigatorScreens = fn(19952).SearchNavigatorScreens;
+const SearchFilterAddLocations = fn(9306).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
@@ -534,11 +534,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(12385).delayUntilNavigationComplete(() => {
+      const result = searchContext(12391).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(12385);
+      let obj2 = searchContext(12391);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

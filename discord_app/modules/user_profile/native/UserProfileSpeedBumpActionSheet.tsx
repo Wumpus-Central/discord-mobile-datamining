@@ -6,7 +6,7 @@ import UserSettings from "../../user_settings/UserSettings.tsx";
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
-import _modDef12188 from "../../../../_runtime/metro/12188__.js";
+import _modDef12194 from "../../../../_runtime/metro/12194__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -16,11 +16,11 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 function InformationTable(speedBumpType) {
   items = undefined;
-  let obj = { icon: _modDef12188, text: null };
+  let obj = { icon: _modDef12194, text: null };
   const intl = items(1114).intl;
   obj.text = intl.string(items(1114).t.kcuWva);
   items = [obj];
-  const obj2 = { icon: _modDef12188, text: null };
+  const obj2 = { icon: _modDef12194, text: null };
   if ("block" === speedBumpType.speedBumpType) {
     const intl3 = tmp2(1114).intl;
     let stringResult = intl3.string(tmp2(1114).t.QxrDY1);
@@ -44,7 +44,7 @@ function InformationTable(speedBumpType) {
   });
 }
 const View = fn(17).View;
-let UserProfileAnalyticsTypes = fn(8979).UserProfileAnalyticsTypes;
+let UserProfileAnalyticsTypes = fn(8981).UserProfileAnalyticsTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, EMPTY_STRING_SNOWFLAKE_ID: closure_11 } = Constants);
 const jsxProd = fn(21);

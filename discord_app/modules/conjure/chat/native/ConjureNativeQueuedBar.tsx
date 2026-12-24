@@ -470,22 +470,23 @@ export default function ConjureNativeQueuedBar(arg0) {
     return id;
   });
   const conjureQueuedSteerable = conjureQueuedMessage.useConjureQueuedSteerable(projectId);
+  const announceQueuedMessages = conjureQueuedMessage.useAnnounceQueuedMessages(queued);
   if (0 === queued.length) {
     return null;
   } else if (1 === queued.length) {
     const first = queued[0];
-    const obj3 = { style: tmp.bar, testID: "conjure-queued-bar", children: null };
-    const obj4 = {
+    const obj4 = { style: tmp.bar, testID: "conjure-queued-bar", children: null };
+    const obj5 = {
       message: first,
       steerable: conjureQueuedSteerable,
       showQueuedPrefix: true,
       isSingle: true,
       onAction: conjureQueuedMessage.queuedMessageActionHandler(projectId, first, stateFromStores),
     };
-    obj3.children = React5(ConjureNativeQueuedRow, obj4);
-    return React5(timestampProducer, obj3);
+    obj4.children = React5(ConjureNativeQueuedRow, obj5);
+    return React5(timestampProducer, obj4);
   } else {
-    const obj5 = { projectId, queued, currentUserId: stateFromStores, steerable: conjureQueuedSteerable };
-    return React5(ConjureNativeQueuedMultiBar, obj5);
+    const obj6 = { projectId, queued, currentUserId: stateFromStores, steerable: conjureQueuedSteerable };
+    return React5(ConjureNativeQueuedMultiBar, obj6);
   }
 }

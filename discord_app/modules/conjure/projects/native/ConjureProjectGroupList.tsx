@@ -270,8 +270,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     hideServer = false;
   }
   let tmp = closure_11();
-  const conjureHomeProjectState = project(15023).useConjureHomeProjectState(project.id);
-  let obj = project(15023);
+  const conjureHomeProjectState = project(15033).useConjureHomeProjectState(project.id);
+  let obj = project(15033);
   items = [ConjurePublishStatusStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(
@@ -290,9 +290,9 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     items1,
   );
   let obj2 = project(504);
-  let result = project(15023).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj3 = project(15023);
-  const conjureProjectShareTargetDetails = project(15041).useConjureProjectShareTargetDetails(project);
+  let result = project(15033).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
+  let obj3 = project(15033);
+  const conjureProjectShareTargetDetails = project(15051).useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     let tmp10 = conjureProjectShareTargetDetails;
   } else {
@@ -302,8 +302,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     }
     tmp10 = null;
   }
-  let obj4 = project(15041);
-  let result1 = project(15023).conjureProjectActivityTimeLabel(project, "abbreviated");
+  let obj4 = project(15051);
+  let result1 = project(15033).conjureProjectActivityTimeLabel(project, "abbreviated");
   let stringResult = null;
   if (result) {
     const intl = tmp2(1114).intl;
@@ -328,7 +328,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         stringResult2 = intl2.string(_modDef4499.poYQxw);
       }
       label = stringResult2;
-      tmp2Result2 = tmp2(15041);
+      tmp2Result2 = tmp2(15051);
     }
     items2[1] = label;
     items2[2] = stringResult;
@@ -382,7 +382,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         } else {
           const obj9 = { style: tmp.userIconWrapper, children: null };
           const obj10 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          obj9.children = closure_8(tmp2(11258).UserIcon, obj10);
+          obj9.children = closure_8(tmp2(11261).UserIcon, obj10);
           tmp25Result4 = closure_8(View, obj9);
         }
         items4[1] = tmp25Result4;
@@ -435,7 +435,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     tmp38 = stringResult1;
   }
   tmp42Result = tmp38;
-  const tmp2Result = project(15023);
+  const tmp2Result = project(15033);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectGroupList.tsx");
@@ -503,7 +503,7 @@ export default function ConjureProjectGroupList(query) {
     let tmp18Result = null;
     if (collaborating.length > 0) {
       const obj12 = {
-        groupKey: tmp5(15044).CONJURE_COLLABORATING_GROUP_KEY,
+        groupKey: tmp5(15054).CONJURE_COLLABORATING_GROUP_KEY,
         title: null,
         projects: null,
         forceExpanded: null,

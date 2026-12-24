@@ -317,8 +317,8 @@ export default function ConjureAddToServerScene(projectId) {
   );
   const obj3 = { guildId, platform: null };
   const obj2 = projectId(504);
-  obj3.platform = projectId(19505).CONJURE_NATIVE_PUBLISH_PLATFORM;
-  const tmp3Result = navigation(11071)(projectId, obj3);
+  obj3.platform = projectId(19518).CONJURE_NATIVE_PUBLISH_PLATFORM;
+  const tmp3Result = navigation(11074)(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];
   const effect = noop.useEffect(() => {

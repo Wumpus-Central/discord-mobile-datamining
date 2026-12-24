@@ -65,7 +65,7 @@ export function PromoSheet(actions) {
         ? function SheetBackground(arg0) {
             const obj = {};
             const merged = Object.assign(arg0);
-            obj.children = closure_2_7(gradientColor(8216).ExpressiveGradient, {
+            obj.children = closure_2_7(gradientColor(8218).ExpressiveGradient, {
               offsetBottom: 0.25,
               color,
               backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND,
@@ -115,7 +115,7 @@ export function PromoSheet(actions) {
     const obj7 = {};
     const merged1 = Object.assign(graphic);
     obj7.style = tmp8Result.graphic;
-    let tmp11Result = closure_7(gradientColor(11005).Graphic, obj7);
+    let tmp11Result = closure_7(gradientColor(11008).Graphic, obj7);
   } else {
     tmp11Result = null;
     if (null != illustration) {

@@ -49,7 +49,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     items2 = [];
   }
   obj2 = first(2183);
-  const tmp5 = _slicedToArray(first(9913).useSelectedDismissibleContent(items2), 2);
+  const tmp5 = _slicedToArray(first(9916).useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   closure_1 = tmp7;
   const items3 = [first, tmp5[1]];
@@ -75,7 +75,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     obj.visible = first === closure_9;
     return obj;
   }, items3);
-  const tmpResult = first(9913);
-  const coachmark = first(11981).useCoachmark(targetRef, memo);
+  const tmpResult = first(9916);
+  const coachmark = first(11984).useCoachmark(targetRef, memo);
   return tmp5[1];
 }

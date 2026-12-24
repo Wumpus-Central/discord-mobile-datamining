@@ -248,17 +248,17 @@ export default function GuildSettingsStickerCreate(stickerId) {
                   c4 = 0;
                   closure_1_18.current = false;
                   closure_1_19(false);
-                  const result = closure_2_0(20994).showGuildSettingsStickerError();
+                  const result = closure_2_0(21008).showGuildSettingsStickerError();
                   c5 = 3;
-                  closure_2_0(20994);
+                  closure_2_0(21008);
                 } else if (arg0 === 1) {
                   c5 = 3;
                   throw value;
                 } else if (arg0 !== 2) {
                   v2();
-                  const result1 = closure_2_0(20994).showGuildSettingsStickerSuccess();
+                  const result1 = closure_2_0(21008).showGuildSettingsStickerSuccess();
                   c4 = 0;
-                  closure_2_0(20994);
+                  closure_2_0(21008);
                 }
                 return value;
               });
@@ -294,7 +294,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
                       const obj4 = {
                         value: commitSave(() => {
                           const obj2 = { name, tags: null, description: null };
-                          const obj = stickerId(11659);
+                          const obj = stickerId(11662);
                           obj2.tags = stickerId(6720).getStickerTagForEmoji(closure_2);
                           let str = closure_2_8;
                           if (closure_2_8 == null) {
@@ -326,7 +326,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
                               platform: "mobile",
                               originalMd5: null,
                             };
-                            const obj = stickerId(11659);
+                            const obj = stickerId(11662);
                             obj2.tags = stickerId(6720).getStickerTagForEmoji(closure_2);
                             let str = closure_2_8;
                             if (closure_2_8 == null) {
@@ -549,7 +549,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     obj18.style = tmp.stickerPreviewImage;
     tmp35Result = tmp35(first, obj18);
   } else {
-    tmp35Result = tmp35(tmp34(20995).StickerPlusIcon, { size: "lg" });
+    tmp35Result = tmp35(tmp34(21009).StickerPlusIcon, { size: "lg" });
   }
   obj16.children = tmp35Result;
   items4[1] = onPressEmoji(stickerId(7031).PressableHighlight, obj16);
@@ -586,7 +586,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     let tmp35Result2 = tmp35(EmojiDefault, obj22);
     const tmp15Result5 = EmojiDefault;
   } else {
-    tmp35Result2 = tmp35(tmp34(9721).ReactionIcon, { size: "md", color: "text-subtle" });
+    tmp35Result2 = tmp35(tmp34(9724).ReactionIcon, { size: "md", color: "text-subtle" });
   }
   const items5 = [tmp35Result2];
   if (null != first2) {

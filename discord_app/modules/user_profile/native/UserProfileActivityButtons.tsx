@@ -38,7 +38,7 @@ const getActivityJoinabilityDefault = getActivityJoinability;
 require = fn;
 const Constants = fn(1071);
 ({ PlatformTypes: closure_15, UserSettingsSections: closure_16 } = Constants);
-const SpotifyConstants = fn(7949);
+const SpotifyConstants = fn(7950);
 ({ SpotifyEndpoints: closure_17, SpotifyResourceTypes: closure_18 } = SpotifyConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -258,25 +258,25 @@ export function PlayOnSpotifyButton(arg0) {
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
   let tmp4 = null;
-  if (sync_id(10842)(activity)) {
+  if (sync_id(10845)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       let obj = { text: null, icon: null, variant: "secondary", onPress: null };
       const intl = util.intl;
       const obj2 = { platform: activity.name };
       obj.text = intl.formatToPlainString(util.t.LEgD7t, obj2);
-      const obj3 = { size: native.Icon.Sizes.SMALL, source: sync_id(8888), disableColor: true, style: tmp.icon };
+      const obj3 = { size: native.Icon.Sizes.SMALL, source: sync_id(8890), disableColor: true, style: tmp.icon };
       obj.icon = jsx(native.Icon, {
         size: native.Icon.Sizes.SMALL,
-        source: sync_id(8888),
+        source: sync_id(8890),
         disableColor: true,
         style: tmp.icon,
       });
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12716).attributeInstall();
-          const obj = v3(12716);
+          v3(12722).attributeInstall();
+          const obj = v3(12722);
           closure_1_1(6113).openURL(constants.APP_STORE);
         });
         await "JSON";
@@ -495,8 +495,8 @@ export function CustomActivityButton(index) {
                   c3 = 1;
                   c4 = 2;
                   c5 = 1;
-                  const obj5 = { value: id(tmp20[46]).getMetadata(activity, id.id), done: false };
-                  return obj5;
+                  const obj6 = { value: id(tmp26[46]).getMetadata(activity, id.id), done: false };
+                  return obj6;
                 }
               } else {
                 if (1 === tmp7) {
@@ -508,8 +508,8 @@ export function CustomActivityButton(index) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c5 = 3;
-                  const obj6 = { value, done: true };
-                  return obj6;
+                  const obj7 = { value, done: true };
+                  return obj7;
                 } else {
                   closure_128_0 = value;
                   if (closure_128_0.button_urls.length <= closure_129_2) {
@@ -523,7 +523,7 @@ export function CustomActivityButton(index) {
                       c5 = 3;
                       return { value: "JSON", done: null };
                     } else {
-                      closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
+                      closure_128_2 = tmp3(tmp26[47]).safeParseWithQuery(closure_128_1);
                       let protocol;
                       if (closure_128_2 != null) {
                         protocol = closure_128_2.protocol;
@@ -534,21 +534,21 @@ export function CustomActivityButton(index) {
                           hostname = closure_128_2.hostname;
                         }
                         if (null != hostname) {
-                          closure_128_3 = tmp3(tmp20[47]).format(closure_128_2);
-                          const obj = tmp3(tmp20[47]);
-                          const obj7 = {
+                          closure_128_3 = tmp3(tmp26[47]).format(closure_128_2);
+                          const obj = tmp3(tmp26[47]);
+                          const obj8 = {
                             href: closure_128_3,
                             onConfirm() {
                               return closure_1(closure_2[35]).openURL(closure_1_3);
                             },
                             trusted: false,
                           };
-                          id(tmp20[48]).handleClick(obj7);
+                          id(tmp26[48]).handleClick(obj8);
                           c3 = 0;
-                          const obj2 = id(tmp20[48]);
+                          const obj2 = id(tmp26[48]);
                         }
                       }
-                      const obj8 = tmp3(tmp20[47]);
+                      const obj9 = tmp3(tmp26[47]);
                     }
                   }
                 }
@@ -556,10 +556,10 @@ export function CustomActivityButton(index) {
                 c5 = 3;
                 return { value: "JSON", done: null };
               }
-            } catch (tmp20) {
+            } catch (tmp26) {
               if (tmp4 === c3) {
                 c5 = tmp2;
-                throw tmp20;
+                throw tmp26;
               } else {
                 c4 = tmp;
               }
@@ -604,8 +604,8 @@ export function CustomActivityButton(index) {
                   c3 = 1;
                   c4 = 2;
                   c5 = 1;
-                  const obj5 = { value: id(tmp20[46]).getMetadata(activity, id.id), done: false };
-                  return obj5;
+                  const obj6 = { value: id(tmp26[46]).getMetadata(activity, id.id), done: false };
+                  return obj6;
                 }
               } else {
                 if (1 === tmp7) {
@@ -617,8 +617,8 @@ export function CustomActivityButton(index) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c5 = 3;
-                  const obj6 = { value, done: true };
-                  return obj6;
+                  const obj7 = { value, done: true };
+                  return obj7;
                 } else {
                   closure_128_0 = value;
                   if (closure_128_0.button_urls.length <= closure_129_2) {
@@ -632,7 +632,7 @@ export function CustomActivityButton(index) {
                       c5 = 3;
                       return { value: "JSON", done: null };
                     } else {
-                      closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
+                      closure_128_2 = tmp3(tmp26[47]).safeParseWithQuery(closure_128_1);
                       let protocol;
                       if (closure_128_2 != null) {
                         protocol = closure_128_2.protocol;
@@ -643,21 +643,21 @@ export function CustomActivityButton(index) {
                           hostname = closure_128_2.hostname;
                         }
                         if (null != hostname) {
-                          closure_128_3 = tmp3(tmp20[47]).format(closure_128_2);
-                          const obj = tmp3(tmp20[47]);
-                          const obj7 = {
+                          closure_128_3 = tmp3(tmp26[47]).format(closure_128_2);
+                          const obj = tmp3(tmp26[47]);
+                          const obj8 = {
                             href: closure_128_3,
                             onConfirm() {
                               return closure_1(closure_2[35]).openURL(closure_1_3);
                             },
                             trusted: false,
                           };
-                          id(tmp20[48]).handleClick(obj7);
+                          id(tmp26[48]).handleClick(obj8);
                           c3 = 0;
-                          const obj2 = id(tmp20[48]);
+                          const obj2 = id(tmp26[48]);
                         }
                       }
-                      const obj8 = tmp3(tmp20[47]);
+                      const obj9 = tmp3(tmp26[47]);
                     }
                   }
                 }
@@ -665,10 +665,10 @@ export function CustomActivityButton(index) {
                 c5 = 3;
                 return { value: "JSON", done: null };
               }
-            } catch (tmp20) {
+            } catch (tmp26) {
               if (tmp4 === c3) {
                 c5 = tmp2;
-                throw tmp20;
+                throw tmp26;
               } else {
                 c4 = tmp;
               }

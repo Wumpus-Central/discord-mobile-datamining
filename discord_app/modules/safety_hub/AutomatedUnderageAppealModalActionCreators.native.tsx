@@ -4,7 +4,7 @@ import SafetyHubActionCreators from "SafetyHubActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-const AGE_CHECK_POLL_DELAY_MS = fn(8213).AGE_CHECK_POLL_DELAY_MS;
+const AGE_CHECK_POLL_DELAY_MS = fn(8215).AGE_CHECK_POLL_DELAY_MS;
 let closure_5 = fn(6061).AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -43,7 +43,7 @@ export default {
               onClose = tmp4;
               dependencyMap = 1;
               v3 = 1;
-              const obj6 = { value: onClose(8237).shouldShowManualReviewFallback(onClose(6062).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
+              const obj6 = { value: onClose(8239).shouldShowManualReviewFallback(onClose(6062).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -55,8 +55,8 @@ export default {
             return obj7;
           } else {
             if (value) {
-              const result = closure_1(8207).showManualReviewFallbackModal(onClose(6062).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_0);
-              const obj3 = closure_1(8207);
+              const result = closure_1(8209).showManualReviewFallbackModal(onClose(6062).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_0);
+              const obj3 = closure_1(8209);
             } else {
               const obj8 = { onClose: closure_129_0 };
               closure_1(5973).pushLazy(v3(async () => {
@@ -73,12 +73,12 @@ export default {
                   },
                   onComplete() {
                     closure_0 = closure_1_1;
-                    closure_2_0(13041).resetAgeCheckStatus();
-                    const obj = closure_2_0(13041);
+                    closure_2_0(13049).resetAgeCheckStatus();
+                    const obj = closure_2_0(13049);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                     const obj2 = closure_2_1(572);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                    const timerId = setTimeout(/* F149765 */ function() { ... }, closure_2_4);
+                    const timerId = setTimeout(/* F149919 */ function() { ... }, closure_2_4);
                   }
                 });
               }), obj8, closure_1_5);

@@ -124,8 +124,8 @@ export default function ConversationListScreen() {
     return applyArgumentsResult;
   };
   _require = conversationBackoffRef(function* () {
-    if (ref === 2) {
-      ref = 3;
+    if (c4 === 2) {
+      c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp6 === 3) {
       if (arg0 === 1) {
@@ -138,24 +138,27 @@ export default function ConversationListScreen() {
       }
     } else {
       try {
-        ref = 2;
-        if (0 === guildId) {
+        c4 = 2;
+        if (0 === ref) {
           if (arg0 === 1) {
-            ref = 3;
+            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            ref = 3;
+            c4 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const conversationIds = stateFromStores1.getConversationIds(tmp3);
+            const guildId = tmp3;
+            let current;
+            current = ref.current;
+            const conversationIds = stateFromStores1.getConversationIds(tmp35);
             if (null != conversationIds) {
               if (conversationIds.length > 0) {
                 if (length.length > 0) {
                   if (length[0].conversationId === conversationIds[conversationIds.length - 1]) {
                     c2 = 1;
                     const obj5 = {
-                      channelId: tmp3,
+                      channelId: tmp43,
                       guildId,
                       direction: "before",
                       anchor: length[length.length - 1].conversationId,
@@ -165,43 +168,51 @@ export default function ConversationListScreen() {
                     };
                     const obj6 = { limit: limit2 };
                     obj5.hydrateMessages = obj6;
-                    guildId = 2;
-                    ref = 1;
-                    const obj7 = { value: tmp3(closure_2[17]).fetchChannelConversations(obj5), done: false };
+                    ref = 2;
+                    c4 = 1;
+                    const obj7 = { value: tmp35(closure_2[17]).fetchChannelConversations(obj5), done: false };
                     return obj7;
                   }
                 }
               }
             }
-            const current2 = ref.current;
-            current2.succeed();
-            closure_1_5(false);
-            ref = 3;
+            tmp43 = tmp35;
           }
         } else if (1 === tmp7) {
           c2 = 0;
-          const current = ref.current;
-          current.fail(closure_128_1);
-          closure_1_5(true);
-          ref = 3;
-          const obj8 = { value: undefined, done: true };
-          return obj8;
+          if (ref.current !== current) {
+            c4 = 3;
+            return { value: "JSON", done: null };
+          } else {
+            current.fail(closure_129_1);
+            closure_1_5(true);
+            c4 = 3;
+            const obj8 = { value: undefined, done: true };
+            return obj8;
+          }
         } else if (arg0 === 1) {
-          ref = 3;
+          c4 = 3;
           throw value;
-        } else if (arg0 !== 2) {
+        } else if (arg0 === 2) {
+          c2 = 0;
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
           c2 = 0;
         }
-        c2 = 0;
-        ref = 3;
-        const obj = { value, done: true };
-        return obj;
-      } catch (tmp24) {
+        if (ref.current === current) {
+          current.succeed();
+          closure_1_5(false);
+        }
+        c4 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp34) {
         if (tmp4 === c2) {
-          ref = tmp2;
-          throw tmp24;
+          c4 = tmp2;
+          throw tmp34;
         } else {
-          guildId = tmp;
+          ref = tmp;
         }
       }
     }

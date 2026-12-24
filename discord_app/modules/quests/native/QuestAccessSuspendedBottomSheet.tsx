@@ -44,5 +44,5 @@ export default function QuestAccessSuspendedBottomSheet(onClose) {
   obj2.text = intl3.string(onClose(1114).t.hvVgAZ);
   obj2.onPress = callback;
   obj.actions = jsx(onClose(5939).Button, { grow: true, size: "lg", variant: "primary", text: null, onPress: null });
-  return jsx(onClose(11004).PromoSheet, { title: null, description: null, actions: null });
+  return jsx(onClose(11007).PromoSheet, { title: null, description: null, actions: null });
 }

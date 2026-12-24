@@ -30,14 +30,14 @@ let result = size.fileFinishedImporting("modules/conjure/app_build_request/nativ
 export default function ConjureAppBuildProgressNotice(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_7();
-  const conjureAppBuildProgress = projectId(19628).useConjureAppBuildProgress(projectId);
+  const conjureAppBuildProgress = projectId(19642).useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
-    const result = tmp2(19628).formatConjureAppBuildProgress(conjureAppBuildProgress);
+    const result = tmp2(19642).formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };
-      let tmp6 = closure_5(tmp2(8270).InlineNotice, obj2);
+      let tmp6 = closure_5(tmp2(8272).InlineNotice, obj2);
     } else {
       const obj3 = { style: tmp.pill, accessibilityLiveRegion: "polite", children: null };
       items = [closure_5(closure_3, { size: "small" }), ,];
@@ -55,11 +55,11 @@ export default function ConjureAppBuildProgressNotice(projectId) {
       obj5.onPress = function onPress() {
         return conjureAppBuildProgress2.dismissConjureAppBuildProgress(projectId);
       };
-      items[2] = closure_5(tmp2(8273).IconButton, obj5);
+      items[2] = closure_5(tmp2(8275).IconButton, obj5);
       obj3.children = items;
       tmp6 = closure_6(closure_4, obj3);
     }
     return tmp6;
   }
-  const obj = projectId(19628);
+  const obj = projectId(19642);
 }

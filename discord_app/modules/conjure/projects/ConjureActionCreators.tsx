@@ -373,7 +373,7 @@ function isCurrentSession(generation) {
   return tmp;
 }
 function forgetProject(projectId) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId });
+  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId, forgotten: true });
 }
 function resetMissingProjectsOnUserChange() {
   let tmp = null != obj;
@@ -935,7 +935,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
         type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
         projectId,
         integrationStatus: obj,
-        staleBotPermissions: "clearTimeout",
+        staleBotPermissions: "code",
       };
       DispatcherDefault.dispatch(obj3);
       const tmp9Result = DispatcherDefault;
@@ -1845,7 +1845,7 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7986);
+const ConjureTurnedOffBotPermissionsStore = fn(7988);
 ({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } =
   ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;
@@ -2153,13 +2153,13 @@ export function applyRemixPreview(id, remix_preview) {
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId: id,
     integrationStatus: obj3,
-    staleBotPermissions: "clearTimeout",
+    staleBotPermissions: "code",
   });
   const obj5 = {
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId: id,
     integrationStatus: obj3,
-    staleBotPermissions: "clearTimeout",
+    staleBotPermissions: "code",
   };
   const obj7 = {
     type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE",

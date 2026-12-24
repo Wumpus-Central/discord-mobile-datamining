@@ -407,7 +407,7 @@ let closure_20 = async function _highlightMobileCodeAsync(arg0) {
 };
 const useSyncExternalStore = fn(19).useSyncExternalStore;
 const AppState = fn(17).AppState;
-const CLASS_NAMES = fn(8746).CLASS_NAMES;
+const CLASS_NAMES = fn(8748).CLASS_NAMES;
 const mapped = CLASS_NAMES.map((item) => SyntaxHighlighter.CLASS_COLORS[item]);
 let closure_7 = [];
 const re8 = /^\s*$/;
@@ -649,5 +649,5 @@ export function highlightMessageCodeBlocks(content) {
   } else {
     return false;
   }
-  obj = enabled(8747);
+  obj = enabled(8749);
 }

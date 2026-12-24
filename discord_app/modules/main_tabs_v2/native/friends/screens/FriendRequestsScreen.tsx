@@ -21,10 +21,10 @@ function compareUserItems(user, user2) {
   return compareResult;
 }
 const View = fn(17).View;
-const UserRowModes = fn(9220).UserRowModes;
+const UserRowModes = fn(9224).UserRowModes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, AnalyticsSections: closure_11, RelationshipTypes: closure_12 } = Constants);
-let closure_13 = fn(10824).MINIMUM_PENDING_INCOMING_COUNT_FOR_CLEAR_ALL;
+let closure_13 = fn(10827).MINIMUM_PENDING_INCOMING_COUNT_FOR_CLEAR_ALL;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let Outgoing = { Incoming: 0, [0]: "Incoming", Outgoing: 1, [1]: "Outgoing" };
@@ -131,9 +131,9 @@ export default function FriendRequestsScreen() {
   first = tmp9[0];
   dependencyMap = tmp11;
   let obj2 = analyticsLocations(563);
-  gameRelationshipsByType = analyticsLocations(16321).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
-  let obj3 = analyticsLocations(16321);
-  gameRelationshipsByType1 = analyticsLocations(16321).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
+  gameRelationshipsByType = analyticsLocations(16331).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
+  let obj3 = analyticsLocations(16331);
+  gameRelationshipsByType1 = analyticsLocations(16331).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
   const items3 = [gameRelationshipsByType, gameRelationshipsByType1];
   const memo = gameRelationshipsByType1.useMemo(() => {
     set = new Set();
@@ -155,7 +155,7 @@ export default function FriendRequestsScreen() {
   pendingOutgoingIds = memo1.pendingOutgoingIds;
   spamIds = memo1.spamIds;
   const ignoredUserIds = memo1.ignoredUserIds;
-  let obj4 = analyticsLocations(16321);
+  let obj4 = analyticsLocations(16331);
   const items5 = [ignoredUserIds];
   const items6 = [
     ignoredUserIds,
@@ -363,15 +363,15 @@ export default function FriendRequestsScreen() {
   obj9.label = intl2.string(analyticsLocations(1114).t.tWqcIF);
   items10[1] = obj9;
   obj7.items = items10;
-  const segmentedControlState = analyticsLocations(9479).useSegmentedControlState(obj7);
+  const segmentedControlState = analyticsLocations(9482).useSegmentedControlState(obj7);
   const obj10 = { value: analyticsLocations, children: null };
-  const items11 = [outgoingData(first(10816), { absolute: true })];
+  const items11 = [outgoingData(first(10819), { absolute: true })];
   const obj11 = { style: tmp.container, children: null };
-  const tmp4Result = analyticsLocations(9479);
+  const tmp4Result = analyticsLocations(9482);
   const items12 = [
     outgoingData(pendingIncomingIds, {
       style: tmp.tabs,
-      children: outgoingData(analyticsLocations(9480).SegmentedControl, { state: segmentedControlState }),
+      children: outgoingData(analyticsLocations(9483).SegmentedControl, { state: segmentedControlState }),
     }),
     ,
   ];
@@ -407,17 +407,17 @@ export default function FriendRequestsScreen() {
       stringResult = intl4.string(tmp4(1114).t["yvzX/Z"]);
     }
     const obj17 = { title: stringResult, illustration: null, disableBackgroundOverlay: true };
-    WumpusCouchSpotIllustration = tmp4(17689).WumpusCouchSpotIllustration;
+    WumpusCouchSpotIllustration = tmp4(17701).WumpusCouchSpotIllustration;
     obj17.illustration = WumpusCouchSpotIllustration;
-    obj16.children = tmp32(tmp2(12422), obj17);
+    obj16.children = tmp32(tmp2(12428), obj17);
     tmp32(tmp33, obj16);
-    const tmp2Result = tmp2(12422);
+    const tmp2Result = tmp2(12428);
   } else {
     if (first1 === tmp25.Incoming) {
       outgoingSection = incomingSection;
     }
     const obj18 = { sections: outgoingSection, getItemProps: callback2, getSectionProps: callback1 };
-    items12[2] = tmp32(tmp4(10813).UsersFastList, obj18);
+    items12[2] = tmp32(tmp4(10816).UsersFastList, obj18);
     obj11.children = items12;
     items11[1] = tmp31(tmp33, obj11);
     obj10.children = items11;

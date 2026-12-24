@@ -11,7 +11,7 @@ Constants = fn(1071);
 ({ InstantInviteSources: closure_4, RPCCommands, RPCErrors: hasOwnProperty } = Constants);
 const NativePermissionTypes = fn(6747).NativePermissionTypes;
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16855);
+let CONTEXT_MENU_ICON_NAMES = fn(16865);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(6042).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
@@ -33,7 +33,7 @@ obj3.handler = function handler(socket) {
   }
 };
 obj[RPCCommands.OPEN_INVITE_DIALOG] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_INVITE_DIALOG, obj3);
-CONTEXT_MENU_ICON_NAMES = fn(16855);
+CONTEXT_MENU_ICON_NAMES = fn(16865);
 let obj6 = { scope: null, handler: null };
 let obj7 = {};
 const items1 = [fn(6042).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
@@ -77,18 +77,18 @@ obj6.handler = function handler(socket) {
             closure_128_0 = id;
             if (null == id) {
               const obj4 = { errorCode: constants.INVALID_COMMAND };
-              const tmp90 = new tmp3(7961)(obj4, "No application.");
+              const tmp90 = new tmp3(7962)(obj4, "No application.");
               throw tmp90;
             } else {
-              const result = socket(16873).validateSocketFrameVisible(socket);
+              const result = socket(16883).validateSocketFrameVisible(socket);
               let tmp61;
-              if (tmp3(7955)(socket)) {
+              if (tmp3(7956)(socket)) {
                 tmp61 = tmp3(5587)(socket.context.surface);
               }
               closure_128_1 = tmp61;
               if (null == tmp61) {
                 const obj5 = { errorCode: constants.UNKNOWN_ERROR };
-                const tmp82 = new tmp3(7961)(obj5, "Unable to find selected channel");
+                const tmp82 = new tmp3(7962)(obj5, "Unable to find selected channel");
                 throw tmp82;
               } else {
                 const obj6 = { mediaType: "photo", includeBase64: false, selectionLimit: 1 };
@@ -102,13 +102,13 @@ obj6.handler = function handler(socket) {
                 }
                 obj24 = tmp3(6748);
               }
-              const obj22 = socket(16873);
+              const obj22 = socket(16883);
             }
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
           const obj8 = { errorCode: constants.UNKNOWN_ERROR };
-          const tmp56 = new tmp3(7961)(obj8, "Failed requesting photo permissions");
+          const tmp56 = new tmp3(7962)(obj8, "Failed requesting photo permissions");
           throw tmp56;
         } else if (2 === tmp7) {
           if (arg0 === 1) {
@@ -122,14 +122,14 @@ obj6.handler = function handler(socket) {
             closure_128_4 = value.assets[0];
             if (null == closure_128_4) {
               const obj10 = { errorCode: constants.UNKNOWN_ERROR };
-              const tmp47 = new tmp3(7961)(obj10, "No image selected");
+              const tmp47 = new tmp3(7962)(obj10, "No image selected");
               throw tmp47;
             } else {
               const obj12 = { name: closure_128_4.fileName, type: closure_128_4.type, uri: closure_128_4.uri };
               c3 = 4;
               c4 = 1;
               const obj15 = {
-                value: socket(10163).uploadImageAttachment(closure_128_0, closure_128_1, obj12),
+                value: socket(10166).uploadImageAttachment(closure_128_0, closure_128_1, obj12),
                 done: false,
               };
               return obj15;
@@ -149,7 +149,7 @@ obj6.handler = function handler(socket) {
             dependencyMap = 0;
             if (!closure_128_3) {
               const obj17 = { errorCode: constants.UNKNOWN_ERROR };
-              const tmp38 = new tmp3(7961)(obj17, "Missing photo permissions");
+              const tmp38 = new tmp3(7962)(obj17, "Missing photo permissions");
               throw tmp38;
             }
           }
@@ -174,11 +174,11 @@ obj6.handler = function handler(socket) {
           }
           const obj21 = { errorCode: constants.UNKNOWN_ERROR };
           const _JSON = JSON;
-          const tmp212 = new tmp3(7961)(obj21, JSON.stringify(closure_128_5));
+          const tmp212 = new tmp3(7962)(obj21, JSON.stringify(closure_128_5));
           throw tmp212;
         }
-        const result1 = socket(16873).validateSocketFrameVisible(closure_129_0);
-        const obj13 = socket(16873);
+        const result1 = socket(16883).validateSocketFrameVisible(closure_129_0);
+        const obj13 = socket(16883);
         c3 = 2;
         c4 = 1;
         const obj23 = { value: tmp3(6748).launchImageLibraryAsync(closure_128_2), done: false };

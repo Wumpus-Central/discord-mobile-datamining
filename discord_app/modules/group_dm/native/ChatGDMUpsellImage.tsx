@@ -1,17 +1,17 @@
 // discord_app/modules/group_dm/native/ChatGDMUpsellImage.tsx
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef12655 from "../../../../discord_assets/assets/images/native/img_group_dm_illustration-2x.png.js";
-import _modDef12656 from "../../../../discord_assets/assets/images/native/img_group_dm_illustration-3x.png.js";
+import _modDef12661 from "../../../../discord_assets/assets/images/native/img_group_dm_illustration-2x.png.js";
+import _modDef12662 from "../../../../discord_assets/assets/images/native/img_group_dm_illustration-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12655 }, 3: null };
-const obj2 = { uri: _modDef12655 };
-obj[2] = { uri: _modDef12655 };
-const obj3 = { uri: _modDef12655 };
-obj[3] = { uri: _modDef12656 };
+let obj = { 1: null, 2: { uri: _modDef12661 }, 3: null };
+const obj2 = { uri: _modDef12661 };
+obj[2] = { uri: _modDef12661 };
+const obj3 = { uri: _modDef12661 };
+obj[3] = { uri: _modDef12662 };
 let closure_5 = { width: 275, height: 150 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/native/ChatGDMUpsellImage.tsx");

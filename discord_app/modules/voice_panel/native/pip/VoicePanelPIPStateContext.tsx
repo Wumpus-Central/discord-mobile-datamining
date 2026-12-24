@@ -6,8 +6,8 @@ let size = {
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "body-xs/medium",
-  showSecondaryPIP: "text-default",
+  containerHeight: "sku",
+  showSecondaryPIP: null,
   scale: null,
 };
 const ReanimatedHelperTypes = fn(7609);

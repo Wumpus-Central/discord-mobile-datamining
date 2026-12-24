@@ -42,7 +42,7 @@ export default function useProfileEditorBannerColor(id, displayProfile, arg2) {
     require("profile_customization/ProfileCustomizationUtils").useUserProfileBannerBackgroundColor(obj5);
   const obj6 = { bannerColor: null, automaticColor: null, pendingAvatarSrc: null };
   const obj4 = require("profile_customization/ProfileCustomizationUtils");
-  obj6.bannerColor = tmp(9082).getUserProfileBannerColor({
+  obj6.bannerColor = tmp(9084).getUserProfileBannerColor({
     displayProfile,
     pendingAccentColor,
     pendingThemeColors,

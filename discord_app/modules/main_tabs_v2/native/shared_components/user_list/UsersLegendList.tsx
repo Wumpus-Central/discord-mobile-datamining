@@ -318,5 +318,5 @@ export default noop.memo(function UsersLegendList(insetStart) {
   obj4.sharedValues = memo;
   obj4.stickyHeaderIndices = memo1.stickyHeaderIndices;
   obj4.style = style;
-  return renderListHeader(tmp3(14320).AnimatedLegendList, obj4);
+  return renderListHeader(tmp3(14329).AnimatedLegendList, obj4);
 });

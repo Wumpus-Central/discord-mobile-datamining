@@ -20,9 +20,9 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(15062).useGuildTagCreationUpsell(
+  const guildTagCreationUpsell = guildId(15072).useGuildTagCreationUpsell(
     GuildProfileCreateTagUpsell,
-    creatableGuilds(15064),
+    creatableGuilds(15074),
   );
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;

@@ -3,7 +3,7 @@ import NativeDeviceLocaleModule from "../../discord_common/js/packages/rtn-codeg
 import intl_util from "util.tsx";
 import native from "../design/void/native.tsx";
 import IntlLink from "native/IntlLink.tsx";
-import _modDef16604 from "messages/international.messages.js";
+import _modDef16614 from "messages/international.messages.js";
 import noop from "../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -73,7 +73,7 @@ export const getLanguages = fn(1116).getLanguages;
 export function useSyncMessages(arg0) {
   return intl_util.useSyncMessages(arg0, withFormattersResult);
 }
-export const t = fn(16599)._defaultMessages;
-export const international = _modDef16604;
+export const t = fn(16609)._defaultMessages;
+export const international = _modDef16614;
 export const systemLocale = str;
 export const initialLocale = normalizedLocale;

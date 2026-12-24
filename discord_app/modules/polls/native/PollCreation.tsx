@@ -16,7 +16,7 @@ import ScheduledMessagesUtils from "../../scheduled_messages/native/ScheduledMes
 import ScheduledMessageTypes from "../../scheduled_messages/ScheduledMessageTypes.tsx";
 import PollsIcon from "../../../design/components/Icon/native/redesign/generated/PollsIcon.tsx";
 import PollCreationModalActionCreators from "PollCreationModalActionCreators.tsx";
-import _modDef13662 from "../../../../_runtime/metro/13662__.js";
+import _modDef13670 from "../../../../_runtime/metro/13670__.js";
 import PollAnswerInputDefault from "PollAnswerInput.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -97,11 +97,11 @@ function AddAnswerButton(onPress) {
     accessibilityLabel: null,
     children: null,
   };
-  const obj = { source: _modDef13662, size: native.Icon.Sizes.LARGE, color: tmp.addAnswerIcon.color };
+  const obj = { source: _modDef13670, size: native.Icon.Sizes.LARGE, color: tmp.addAnswerIcon.color };
   const intl = util.intl;
   obj2.accessibilityLabel = intl.string(util.t.B2Uvme);
   items = [
-    React6(native.Icon, { source: _modDef13662, size: native.Icon.Sizes.LARGE, color: tmp.addAnswerIcon.color }),
+    React6(native.Icon, { source: _modDef13670, size: native.Icon.Sizes.LARGE, color: tmp.addAnswerIcon.color }),
   ];
   const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
   const intl2 = util.intl;
@@ -113,7 +113,7 @@ function AddAnswerButton(onPress) {
 function PollDurationSelectionRow(selectedDuration) {
   selectedDuration = selectedDuration.selectedDuration;
   const onChange = selectedDuration.onChange;
-  const tmp = onChange(13663)()[selectedDuration];
+  const tmp = onChange(13671)()[selectedDuration];
   let obj = {
     label: null,
     accessibilityLabel: null,
@@ -130,7 +130,7 @@ function PollDurationSelectionRow(selectedDuration) {
   obj.accessibilityHint = intl3.string(selectedDuration(1114).t.A4PJ1o);
   obj.onPress = function handlePollDurationPress() {
     ChatInputUtils.dismissKeyboard();
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13664, dependencyMap.paths), React5, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13672, dependencyMap.paths), React5, {
       selectedDuration,
       onChange,
     });
@@ -144,7 +144,7 @@ function PollDurationSelectionRow(selectedDuration) {
 }
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: closure_4, View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const PollsConstants = fn(8631);
+const PollsConstants = fn(8633);
 ({ MAX_POLL_QUESTION_LENGTH: metroImportDefault, POLL_CREATION_DURATION_ACTION_SHEET_KEY: closure_8 } = PollsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
@@ -258,7 +258,7 @@ export default function PollCreation(channel) {
       intl.formatToPlainString(channel(1114).t.BByGU4, { number: indexToRemove.indexToRemove + 1 }),
     );
   }, []);
-  const tmp10 = onCancel(13665)(channel, callback, callback1);
+  const tmp10 = onCancel(13673)(channel, callback, callback1);
   answers = tmp10.answers;
   ({ question: c4, allowMultiSelect } = tmp10);
   ({
@@ -275,8 +275,8 @@ export default function PollCreation(channel) {
   const setShouldFocusOnInvalidField = tmp10.setShouldFocusOnInvalidField;
   ({ handleQuestionChange, handleSubmitPoll, duration, setDuration } = tmp10);
   const tmp3 = onCancel(5932);
-  closure_18 = channel(13670).useTrackPollCreationEvents(answers, allowMultiSelect).trackPollCreationCancelled;
-  let obj2 = channel(13670);
+  closure_18 = channel(13678).useTrackPollCreationEvents(answers, allowMultiSelect).trackPollCreationCancelled;
+  let obj2 = channel(13678);
   channel(7056).useNavigatorBackPressHandler(() => {
     if (obj.isPollCreationEmpty(c4, answers)) {
       closure_18();
@@ -292,7 +292,7 @@ export default function PollCreation(channel) {
     }
     return flag;
   });
-  const obj5 = onCancel(13671)({
+  const obj5 = onCancel(13679)({
     onAddAnswer() {
       handleAddAnswer();
     },
@@ -336,7 +336,7 @@ export default function PollCreation(channel) {
   };
   obj8.source = onCancel(7107);
   obj8.style = tmp7.actionButton;
-  const items3 = [c9(channel(8093).HeaderActionButton, obj8), , ,];
+  const items3 = [c9(channel(8095).HeaderActionButton, obj8), , ,];
   const obj9 = {
     accessibilityRole: "header",
     variant: "heading-md/semibold",
@@ -356,7 +356,7 @@ export default function PollCreation(channel) {
   if (null != scheduledTimestamp) {
     TEXT_BRAND = tmp(575).colors.TEXT_BRAND;
   }
-  obj10.icon = c9(channel(10262).CalendarPlusIcon, { color: TEXT_BRAND });
+  obj10.icon = c9(channel(10265).CalendarPlusIcon, { color: TEXT_BRAND });
   obj10.onPress = function onPress() {
     const obj2 = { onSelect, currentTimestamp: scheduledTimestamp, onClear: null, entryPoint: null, channelId: null };
     let fn;
@@ -368,7 +368,7 @@ export default function PollCreation(channel) {
     obj2.channelId = channel.id;
     return ScheduledMessagesUtils.pickScheduledMessageTime(obj2);
   };
-  items3[2] = c9(channel(8093).HeaderActionButton, obj10);
+  items3[2] = c9(channel(8095).HeaderActionButton, obj10);
   const obj11 = { text: null, style: null, disabled: null, onPress: null };
   const intl4 = tmp4(1114).intl;
   obj11.text = intl4.string(channel(1114).t.JOj8Zk);
@@ -377,7 +377,7 @@ export default function PollCreation(channel) {
   obj11.style = items4;
   obj11.disabled = submitting;
   obj11.onPress = handleSubmitPoll;
-  items3[3] = c9(channel(8093).HeaderActionButton, obj11);
+  items3[3] = c9(channel(8095).HeaderActionButton, obj11);
   obj7.children = items3;
   const items5 = [c11(allowMultiSelect, obj7), ,];
   const obj12 = {
@@ -393,8 +393,8 @@ export default function PollCreation(channel) {
       anyErrorMessage = createPollError.getAnyErrorMessage();
     }
     const obj13 = { children: anyErrorMessage };
-    tmp13Result = tmp13(tmp(13672), obj13);
-    let tmpResult = tmp(13672);
+    tmp13Result = tmp13(tmp(13680), obj13);
+    let tmpResult = tmp(13680);
   }
   const items6 = [tmp13Result, ,];
   const obj14 = {
@@ -415,7 +415,7 @@ export default function PollCreation(channel) {
   obj16.text = intl5.string(channel(1114).t.oMBfeS);
   obj16.style = tmp7.label;
   const items7 = [
-    c9(channel(8420).FormLabel, obj16),
+    c9(channel(8422).FormLabel, obj16),
     answers.map((localCreationAnswerId, index) => {
       const obj = {
         inputRef: obj5.refWithKey("answer-" + localCreationAnswerId.localCreationAnswerId),

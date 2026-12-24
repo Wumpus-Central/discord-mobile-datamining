@@ -61,14 +61,14 @@ let obj2 = {
   typeLabel: _modDef2340.uKMqrF,
 };
 obj.warning = {
-  Icon: fn(8271).WarningIcon,
+  Icon: fn(8273).WarningIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING,
   border: nativeDefault.colors.INLINENOTICE_BORDER_WARNING,
   typeLabel: _modDef2340["7vL/d/"],
 };
 let obj3 = {
-  Icon: fn(8271).WarningIcon,
+  Icon: fn(8273).WarningIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING,
   border: nativeDefault.colors.INLINENOTICE_BORDER_WARNING,

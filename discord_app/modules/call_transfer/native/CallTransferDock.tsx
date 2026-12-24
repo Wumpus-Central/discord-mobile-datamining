@@ -1,17 +1,23 @@
 // discord_app/modules/call_transfer/native/CallTransferDock.tsx
-import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
+import native from "../../../../discord_common/js/packages/tokens/native.tsx";
+import util from "../../../intl/index.native.tsx";
 import _modDef3651 from "../CallTransfer.messages.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
+import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
+import CallTransferDockedCall from "CallTransferDockedCall.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef19245 from "../../../../_runtime/metro/19245__.js";
+import _modDef19258 from "../../../../_runtime/metro/19258__.js";
+import CallTransferDevices from "../CallTransferDevices.tsx";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
+import _modDef19271 from "../../../../_runtime/metro/19271__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import VoicePanelStore from "../../voice_panel/VoicePanelStore.tsx";
 import RTCConnectionStore from "../../../stores/RTCConnectionStore.tsx";
 
 const require = globalThis.__r;
+const nativeDefault = native;
 
 require = fn;
 function useCallTransferStatus(channelId) {
@@ -109,10 +115,10 @@ function useCallTransferStatus(channelId) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let obj = {
-  browser: fn(19238).ExperimentalBrowserTransferIcon,
-  computer: fn(19240).ExperimentalScreenTransferIcon,
-  laptop: fn(19242).ExperimentalLaptopTransferIcon,
-  phone: fn(19244).ExperimentalMobilePhoneTransferIcon,
+  browser: fn(19251).ExperimentalBrowserTransferIcon,
+  computer: fn(19253).ExperimentalScreenTransferIcon,
+  laptop: fn(19255).ExperimentalLaptopTransferIcon,
+  phone: fn(19257).ExperimentalMobilePhoneTransferIcon,
 };
 const createStyles = fn(5398);
 let obj3 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
@@ -187,6 +193,13 @@ export function useCallTransferPanel() {
     }
   }, items1);
 }
+export function getHeldCallStatus(name, glyph) {
+  obj = { text: null, glyph: null, moment: false };
+  const intl = util.intl;
+  obj.text = intl.formatToPlainString(_modDef3651.TeD6sn, { deviceName: name });
+  obj.glyph = glyph;
+  return obj;
+}
 export { useCallTransferStatus };
 export function CallTransferAnnouncer(channelId) {
   let announcement;
@@ -224,7 +237,7 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef19245,
+    icon: _modDef19258,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
@@ -242,10 +255,49 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef19245,
+    icon: _modDef19258,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
   });
   return <View style={null}>{null}</View>;
+}
+export function CallTransferRemoteControlsButton(arg0) {
+  ({ channelId, onPress } = arg0);
+  const tmp = closure_10();
+  const tmp4Result = useDockBoxShadowDefault(native.Shadow.SHADOW_LOW);
+  const remoteControlsSessionId = CallTransferDockedCall.useRemoteControlsSessionId(channelId);
+  CallTransferDevices;
+  let tmp10 = null;
+  if (null != remoteControlsSessionId) {
+    const obj2 = { style: null, children: null };
+    items = [tmp.button];
+    const obj3 = { boxShadow: tmp4Result };
+    items[1] = obj3;
+    obj2.style = items;
+    const obj4 = {
+      variant: "secondary",
+      size: "sm",
+      icon: _modDef19271,
+      accessibilityLabel: null,
+      accessibilityHint: null,
+      onPress: null,
+    };
+    const intl = util.intl;
+    obj4.accessibilityLabel = intl.string(util.t.PdRCRg);
+    const intl2 = util.intl;
+    const obj5 = { deviceName: tmp9 };
+    obj4.accessibilityHint = intl2.formatToPlainString(_modDef3651.uWHJZf, obj5);
+    obj4.onPress = onPress;
+    obj2.children = jsx(IconButton.IconButton, {
+      variant: "secondary",
+      size: "sm",
+      icon: _modDef19271,
+      accessibilityLabel: null,
+      accessibilityHint: null,
+      onPress: null,
+    });
+    tmp10 = <View style={null}>{null}</View>;
+  }
+  return tmp10;
 }

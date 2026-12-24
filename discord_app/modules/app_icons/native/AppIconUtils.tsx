@@ -129,7 +129,7 @@ let closure_15 = async function _setAppIcon(arg0) {
           closure_131_2 = flag;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -193,7 +193,7 @@ let closure_15 = async function _setAppIcon(arg0) {
     }
   }
 };
-const AppIconConstants = fn(10295);
+const AppIconConstants = fn(10298);
 ({
   getDefaultIcon: closure_6,
   getIconById: metroImportDefault,

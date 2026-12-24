@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
   Image: metroImportDefault,
   ActivityIndicator: closure_8,
 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8213);
+const SafetyHubConstants = fn(8215);
 ({
   DEFAULT_MEDIA_MAX_WIDTH: closure_12,
   DEFAULT_MEDIA_MAX_HEIGHT: map1,
@@ -48,10 +48,10 @@ export default function ClassificationEvidence(arg0) {
   const items1 = [id];
   const resolveAssetSource = first3.resolveAssetSource;
   if (obj3.useStateFromStores(items1, () => ref(5405).isThemeLight(id.theme))) {
-    let assetSource = resolveAssetSource(tmp11(13051));
+    let assetSource = resolveAssetSource(tmp11(13059));
     let tmp13 = tmp11;
   } else {
-    assetSource = resolveAssetSource(tmp11(13052));
+    assetSource = resolveAssetSource(tmp11(13060));
     tmp13 = tmp11;
   }
   let first2 = arg0.flaggedContent[0];
@@ -73,10 +73,10 @@ export default function ClassificationEvidence(arg0) {
         str = "";
       }
       obj.filename = str;
-      obj.flags = ref(8212).getSpoilerFlagsForAttachment(filename);
+      obj.flags = ref(8214).getSpoilerFlagsForAttachment(filename);
       obj.size = 0;
       obj.proxy_url = filename.url;
-      const obj2 = ref(8212);
+      const obj2 = ref(8214);
       if (obj3.isImageFile(filename.filename)) {
         const obj4 = {};
         const merged1 = Object.assign(obj);
@@ -234,7 +234,7 @@ export default function ClassificationEvidence(arg0) {
     obj5.children = first2.map((uri, index) => {
       closure_0 = uri;
       return closure_1_18(
-        first(9143),
+        first(9145),
         {
           source: { uri: uri.url },
           onLoad(arg0) {
@@ -260,9 +260,9 @@ export default function ClassificationEvidence(arg0) {
     let obj10 = obj4;
   } else {
     const obj6 = { ref, onTapImage: callback, inverted: false };
-    const items9 = [closure_18(tmp13(12688), obj6)];
+    const items9 = [closure_18(tmp13(12694), obj6)];
     const obj7 = { rowGenerator, message: null, modifyRow: null, pointerEvents: "none" };
-    const tmp13Result = tmp13(10255);
+    const tmp13Result = tmp13(10258);
     const obj8 = {
       id: first2.id,
       timestamp: null,

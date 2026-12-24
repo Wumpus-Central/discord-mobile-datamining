@@ -54,7 +54,7 @@ let closure_8 = async function _showReportModal(arg0, arg1, arg2) {
             closure_131_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp7) {
@@ -169,7 +169,7 @@ let closure_8 = async function _showReportModal(arg0, arg1, arg2) {
   iter.next();
   return iter;
 };
-let closure_5 = fn(8493).getVoiceCallMediaSessionId;
+let closure_5 = fn(8495).getVoiceCallMediaSessionId;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const IN_APP_REPORT_MODAL_KEY = "IN_APP_REPORT_MODAL_KEY";
 const size = fn(2);

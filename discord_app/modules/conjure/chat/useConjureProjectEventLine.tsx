@@ -111,55 +111,55 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
         moved_to_guild_name = actor_user_id.moved_to_guild_name;
       }
       if (moved_to_guild_name == null) {
-        const intl12 = tmp2(tmp3[3]).intl;
-        moved_to_guild_name = intl12.string(tmp6(tmp3[4]).R1tPlP);
+        const intl18 = tmp2(tmp3[3]).intl;
+        moved_to_guild_name = intl18.string(tmp6(tmp3[4]).R1tPlP);
       }
       if (null == tmp13) {
-        const intl14 = tmp2(tmp3[3]).intl;
+        const intl20 = tmp2(tmp3[3]).intl;
         const obj5 = { app: tmp7, server: stateFromStores1, newServer: moved_to_guild_name };
-        let formatResult = intl14.format(tmp6(tmp3[4]).NVM0sD, obj5);
+        let formatResult = intl20.format(tmp6(tmp3[4]).NVM0sD, obj5);
       } else {
-        const intl13 = tmp2(tmp3[3]).intl;
+        const intl19 = tmp2(tmp3[3]).intl;
         const obj6 = { app: tmp7, server: stateFromStores1, newServer: moved_to_guild_name };
         const merged = Object.assign(tmp13);
-        formatResult = intl13.format(tmp6(tmp3[4])["/hlliy"], obj6);
+        formatResult = intl19.format(tmp6(tmp3[4])["/hlliy"], obj6);
       }
       return formatResult;
     } else {
       if (null == tmp13) {
-        const intl11 = tmp2(tmp3[3]).intl;
+        const intl17 = tmp2(tmp3[3]).intl;
         const obj7 = { app: tmp7, server: stateFromStores1 };
-        let formatResult1 = intl11.format(tmp6(tmp3[4]).Lwsrhg, obj7);
+        let formatResult1 = intl17.format(tmp6(tmp3[4]).Lwsrhg, obj7);
       } else {
-        const intl10 = tmp2(tmp3[3]).intl;
+        const intl16 = tmp2(tmp3[3]).intl;
         const obj8 = { app: tmp7, server: stateFromStores1 };
         const merged1 = Object.assign(tmp13);
-        formatResult1 = intl10.format(tmp6(tmp3[4]).qqePfT, obj8);
+        formatResult1 = intl16.format(tmp6(tmp3[4]).qqePfT, obj8);
       }
       return formatResult1;
     }
   } else if ("bot_removed" === type) {
     if (null == tmp13) {
-      const intl9 = tmp2(tmp3[3]).intl;
+      const intl15 = tmp2(tmp3[3]).intl;
       const obj9 = { app: tmp7, server: stateFromStores1 };
-      let formatResult2 = intl9.format(tmp6(tmp3[4]).mT7EQG, obj9);
+      let formatResult2 = intl15.format(tmp6(tmp3[4]).mT7EQG, obj9);
     } else {
-      const intl8 = tmp2(tmp3[3]).intl;
+      const intl14 = tmp2(tmp3[3]).intl;
       const obj10 = { app: tmp7, server: stateFromStores1 };
       const merged2 = Object.assign(tmp13);
-      formatResult2 = intl8.format(tmp6(tmp3[4])["lA/crI"], obj10);
+      formatResult2 = intl14.format(tmp6(tmp3[4])["lA/crI"], obj10);
     }
     return formatResult2;
   } else if ("preview_bot_removed" === type) {
     if (null == tmp13) {
-      const intl7 = tmp2(tmp3[3]).intl;
+      const intl13 = tmp2(tmp3[3]).intl;
       const obj11 = { app: tmp7, server: stateFromStores1 };
-      let formatResult3 = intl7.format(tmp6(tmp3[4])["4LVIeo"], obj11);
+      let formatResult3 = intl13.format(tmp6(tmp3[4])["4LVIeo"], obj11);
     } else {
-      const intl6 = tmp2(tmp3[3]).intl;
+      const intl12 = tmp2(tmp3[3]).intl;
       const obj12 = { app: tmp7, server: stateFromStores1 };
       const merged3 = Object.assign(tmp13);
-      formatResult3 = intl6.format(tmp6(tmp3[4]).YJOV6D, obj12);
+      formatResult3 = intl12.format(tmp6(tmp3[4]).YJOV6D, obj12);
     }
     return formatResult3;
   } else if ("app_channel_deleted" === type) {
@@ -168,43 +168,78 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
       str4 = "";
     }
     if (null == tmp13) {
-      const intl5 = tmp2(tmp3[3]).intl;
+      const intl11 = tmp2(tmp3[3]).intl;
       const obj13 = { channel: str4, server: stateFromStores1 };
-      let formatResult4 = intl5.format(tmp6(tmp3[4])["4VQfid"], obj13);
+      let formatResult4 = intl11.format(tmp6(tmp3[4])["4VQfid"], obj13);
     } else {
-      const intl4 = tmp2(tmp3[3]).intl;
+      const intl10 = tmp2(tmp3[3]).intl;
       const obj14 = { channel: str4, server: stateFromStores1 };
       const merged4 = Object.assign(tmp13);
-      formatResult4 = intl4.format(tmp6(tmp3[4]).RlMIJN, obj14);
+      formatResult4 = intl10.format(tmp6(tmp3[4]).RlMIJN, obj14);
     }
     return formatResult4;
   } else if ("remixed" === type) {
-    const intl3 = tmp2(tmp3[3]).intl;
-    const obj15 = { source: actor_user_id.source_name };
-    return intl3.format(tmp6(tmp3[4]).mHCXtm, obj15);
+    if ("personal_to_server" === actor_user_id.conversion) {
+      const intl9 = tmp2(tmp3[3]).intl;
+      const obj15 = { source: actor_user_id.source_name };
+      let formatResult5 = intl9.format(tmp6(tmp3[4]).JWCfwt, obj15);
+    } else if ("server_to_personal" === actor_user_id.conversion) {
+      const intl8 = tmp2(tmp3[3]).intl;
+      const obj16 = { source: actor_user_id.source_name };
+      formatResult5 = intl8.format(tmp6(tmp3[4]).sdBqx4, obj16);
+    } else {
+      const intl7 = tmp2(tmp3[3]).intl;
+      const obj17 = { source: actor_user_id.source_name };
+      formatResult5 = intl7.format(tmp6(tmp3[4]).mHCXtm, obj17);
+    }
+    return formatResult5;
   } else if ("voice_channel_pin" === type) {
-    const intl2 = tmp2(tmp3[3]).intl;
-    return intl2.string(tmp6(tmp3[4]).UGAfl9);
+    const intl6 = tmp2(tmp3[3]).intl;
+    return intl6.string(tmp6(tmp3[4]).UGAfl9);
+  } else if ("upstream_update_notice" === type) {
+    if (true === actor_user_id.auto_applied) {
+      if (null != actor_user_id.source_name) {
+        const intl5 = tmp2(tmp3[3]).intl;
+        const obj18 = { source: actor_user_id.source_name };
+        let formatResult6 = intl5.format(tmp6(tmp3[4]).q2etFp, obj18);
+      } else {
+        const intl4 = tmp2(tmp3[3]).intl;
+        formatResult6 = intl4.string(tmp6(tmp3[4])["ra+sQs"]);
+      }
+    } else {
+      if (null != actor_user_id.source_name) {
+        const intl3 = tmp2(tmp3[3]).intl;
+        const obj19 = { source: actor_user_id.source_name };
+        let formatResult7 = intl3.format(tmp6(tmp3[4])["NJZ6X+"], obj19);
+      } else {
+        const intl2 = tmp2(tmp3[3]).intl;
+        formatResult7 = intl2.string(tmp6(tmp3[4]).BEgrH8);
+      }
+      return formatResult7;
+    }
   } else {
     return "staff_notice" === type ? actor_user_id.message : undefined;
   }
-  const tmp2Result = require("initialize");
 }
-export function getRemixedEventBullets(arg0) {
-  const intl = util.intl;
-  const format = intl.format;
-  const tmp4 = _modDef4499;
-  if (arg0) {
-    items = [format(tmp4.YNr0YO, {}), ,];
-    const intl3 = util.intl;
-    items[1] = intl3.format(_modDef4499["9BOi1s"], {});
-    const intl4 = util.intl;
-    items[2] = intl4.format(_modDef4499.BjYCsY, {});
-    let items1 = items;
+export function getRemixedEventBullets(stateFromStores, conversion) {
+  if (null != conversion) {
+    items = [];
   } else {
-    items1 = [format(tmp4.s8PIYh, {})];
-    const intl2 = util.intl;
-    items1[1] = intl2.format(_modDef4499.TQN0MY, {});
+    const intl4 = util.intl;
+    const format = intl4.format;
+    const tmp5 = _modDef4499;
+    if (stateFromStores) {
+      const items1 = [format(tmp5.YNr0YO, {}), ,];
+      const intl2 = util.intl;
+      items1[1] = intl2.format(_modDef4499["9BOi1s"], {});
+      const intl3 = util.intl;
+      items1[2] = intl3.format(_modDef4499.BjYCsY, {});
+      items = items1;
+    } else {
+      items = [format(tmp5.s8PIYh, {})];
+      const intl = util.intl;
+      items[1] = intl.format(_modDef4499.TQN0MY, {});
+    }
   }
-  return items1;
+  return items;
 }

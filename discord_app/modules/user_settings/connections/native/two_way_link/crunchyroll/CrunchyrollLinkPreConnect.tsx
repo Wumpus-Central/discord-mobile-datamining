@@ -1,11 +1,11 @@
 // discord_app/modules/user_settings/connections/native/two_way_link/crunchyroll/CrunchyrollLinkPreConnect.tsx
-import _modDef8145 from "../../../../../../../_runtime/metro/08145__.js";
+import _modDef8147 from "../../../../../../../_runtime/metro/08147__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-let closure_4 = fn(8138).CrunchyrollLinkModalScenes;
+let closure_4 = fn(8140).CrunchyrollLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
-const redirectDestination = fn(8144).CRUNCHYROLL_LINK_DEST_ORIGIN;
+const redirectDestination = fn(8146).CRUNCHYROLL_LINK_DEST_ORIGIN;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ image: { width: 152, height: 123 } });
@@ -29,7 +29,7 @@ export default function CrunchyrollLinkPreConnect() {
     platformType: PlatformTypes.CRUNCHYROLL,
     onError: callback1,
     onNext: callback,
-    img: _modDef8145,
+    img: _modDef8147,
     imgStyle: tmp.image,
     title: null,
     body: null,
@@ -40,11 +40,11 @@ export default function CrunchyrollLinkPreConnect() {
   const intl2 = navigation(1114).intl;
   obj2.body = intl2.string(navigation(1114).t.oS4NEH);
   obj2.redirectDestination = redirectDestination;
-  return jsx(navigation(8106).TwoWayLinkPreConnect, {
+  return jsx(navigation(8108).TwoWayLinkPreConnect, {
     platformType: PlatformTypes.CRUNCHYROLL,
     onError: callback1,
     onNext: callback,
-    img: _modDef8145,
+    img: _modDef8147,
     imgStyle: tmp.image,
     title: null,
     body: null,

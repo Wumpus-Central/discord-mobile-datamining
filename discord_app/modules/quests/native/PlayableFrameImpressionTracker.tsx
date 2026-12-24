@@ -32,7 +32,7 @@ export default function PlayableFrameImpressionTracker(frameId) {
         return dependencyMap;
       },
     };
-    tmp4 = jsx(tmp(15006).QuestContentImpressionTrackerNative, {
+    tmp4 = jsx(tmp(15016).QuestContentImpressionTrackerNative, {
       adContentId: stateFromStores.id,
       adCreativeType: tmp(6278).AdCreativeType.PLAYABLE,
       questContent: tmp(6274).QuestContent.PLAYABLE_SHEET_MOBILE,

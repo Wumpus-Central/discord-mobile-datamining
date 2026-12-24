@@ -136,7 +136,7 @@ export default function ConnectAccountStep(clientId) {
     const obj9 = { source: applicationIconSource, size: tmp5(1189).AvatarSizes.XLARGE };
     const items4 = [closure_8(tmp5(1189).Avatar, obj9), ,];
     const obj10 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-    items4[1] = closure_8(tmp5(8087).MoreHorizontalIcon, obj10);
+    items4[1] = closure_8(tmp5(8089).MoreHorizontalIcon, obj10);
     const obj11 = { source: userAvatarSource, size: tmp5(1189).AvatarSizes.XLARGE };
     items4[2] = closure_8(tmp5(1189).Avatar, obj11);
     obj8.children = items4;

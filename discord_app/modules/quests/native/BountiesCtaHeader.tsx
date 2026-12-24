@@ -12,10 +12,10 @@ import AnalyticsTypes from "../lib/analytics/AnalyticsTypes.tsx";
 import AssetUtils from "../lib/AssetUtils.tsx";
 import BountiesModalActionCreatorsDefault from "BountiesModal/BountiesModalActionCreators.tsx";
 import BountiesModalTypes from "BountiesModal/BountiesModalTypes.tsx";
-import _modDef17586 from "../../../../discord_assets/assets/quests/bounties/starfield_bg.mp4.js";
+import _modDef17598 from "../../../../discord_assets/assets/quests/bounties/starfield_bg.mp4.js";
 import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet.tsx";
 import BountiesBannerBackgroundDefault from "BountiesBannerBackground.tsx";
-import _modDef17611 from "../../../../discord_assets/assets/quests/bounties/bounty_banner.mp4.js";
+import _modDef17623 from "../../../../discord_assets/assets/quests/bounties/bounty_banner.mp4.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -37,9 +37,9 @@ function StarfieldBackground(isInView) {
     paused: null,
     importantForAccessibility: "no-hide-descendants",
   };
-  obj2.source = { uri: _modDef17586 };
-  const obj3 = { uri: _modDef17586 };
-  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17586);
+  obj2.source = { uri: _modDef17598 };
+  const obj3 = { uri: _modDef17598 };
+  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17598);
   obj2.poster = result;
   obj2.style = timestampProducer.absoluteFillObject;
   if (!stateFromStores) {
@@ -161,7 +161,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, isInView: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef17611;
+  obj4.uri = _modDef17623;
   obj4.isInView = isInView;
   const items4 = [tmp.header, ,];
   let headerWithFooter = tmp7Result;

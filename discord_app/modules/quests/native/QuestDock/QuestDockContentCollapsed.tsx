@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const _modDef1662 = _mod1662;
 
 require = fn;
-let closure_4 = fn(17667).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(17679).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
 const COLLAPSED = fn(6271).QuestDockMode.COLLAPSED;
 const createStyles = fn(5398);

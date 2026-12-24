@@ -10,7 +10,7 @@ function filterLayer(responsive) {
   return true !== responsive.responsive;
 }
 const View = fn(17).View;
-const Constants = fn(7886);
+const Constants = fn(7887);
 ({ PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: metroImportDefault, UserProfileThemeTypes: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -129,26 +129,26 @@ export default function UserProfilePreview(compact) {
     pendingLegacyUsernameDisabled,
     pendingPrimaryGuildId,
   } = stateFromStoresObject);
-  const tmp5 = isPremiumTryItOut(8998)(user.id, guildId);
+  const tmp5 = isPremiumTryItOut(9000)(user.id, guildId);
   let obj = guildId(504);
-  ({ theme, primaryColor, secondaryColor } = isPremiumTryItOut(9072)({
+  ({ theme, primaryColor, secondaryColor } = isPremiumTryItOut(9074)({
     user,
     displayProfile: tmp5,
     pendingThemeColors,
     isPreview: isPremiumTryItOut,
   }));
   const tmp8 = closure_12(flag, null != primaryColor, maxWidth);
-  const tmp9 = isPremiumTryItOut(9074)();
-  const tmp6 = isPremiumTryItOut(9072)({
+  const tmp9 = isPremiumTryItOut(9076)();
+  const tmp6 = isPremiumTryItOut(9074)({
     user,
     displayProfile: tmp5,
     pendingThemeColors,
     isPreview: isPremiumTryItOut,
   });
-  const customStatusActivity = guildId(9075).useCustomStatusActivity();
+  const customStatusActivity = guildId(9077).useCustomStatusActivity();
   let tmp28Result5 = null != customStatusActivity && !flag;
-  const obj2 = guildId(9075);
-  const userProfileColors = guildId(8983).useUserProfileColors({ theme, primaryColor, secondaryColor });
+  const obj2 = guildId(9077);
+  const userProfileColors = guildId(8985).useUserProfileColors({ theme, primaryColor, secondaryColor });
   ({ containerBackground, gradientFallbackBackground, avatarBackground } = userProfileColors);
   if (undefined !== avatarDecorationOverride) {
     pendingAvatarDecoration = avatarDecorationOverride;
@@ -162,7 +162,7 @@ export default function UserProfilePreview(compact) {
   if (undefined !== displayNameStylesOverride) {
     pendingDisplayNameStyles = displayNameStylesOverride;
   }
-  const tmpResult = guildId(8983);
+  const tmpResult = guildId(8985);
   let obj3 = { pendingValue: pendingProfileEffect, userValue: null, guildValue: null, guildId: null };
   let profileEffect;
   if (tmp5 != null) {
@@ -178,7 +178,7 @@ export default function UserProfilePreview(compact) {
   }
   obj3.guildValue = profileEffect1;
   obj3.guildId = guildId;
-  let str = guildId(8907).getProfilePreviewValue(obj3);
+  let str = guildId(8909).getProfilePreviewValue(obj3);
   let profilePreviewValue;
   if (!flag2) {
     const obj4 = { pendingValue: pendingProfileFrame, userValue: null, guildValue: null, guildId: null };
@@ -196,22 +196,22 @@ export default function UserProfilePreview(compact) {
     }
     obj4.guildValue = profileFrame1;
     obj4.guildId = guildId;
-    profilePreviewValue = guildId(8907).getProfilePreviewValue(obj4);
-    const tmpResult6 = guildId(8907);
+    profilePreviewValue = guildId(8909).getProfilePreviewValue(obj4);
+    const tmpResult6 = guildId(8909);
   }
   let skuId1;
-  const tmpResult5 = guildId(8907);
+  const tmpResult5 = guildId(8909);
   if (profilePreviewValue != null) {
     skuId1 = profilePreviewValue.skuId;
   }
-  const tmp4ResultResult = isPremiumTryItOut(9076)(skuId1);
+  const tmp4ResultResult = isPremiumTryItOut(9078)(skuId1);
   dependencyMap = tmp4ResultResult;
-  const tmp4Result = isPremiumTryItOut(9076);
-  const pendingAvatarSrc = guildId(9079).getPendingAvatarSrc({ userId: user.id, image: pendingAvatar });
+  const tmp4Result = isPremiumTryItOut(9078);
+  const pendingAvatarSrc = guildId(9081).getPendingAvatarSrc({ userId: user.id, image: pendingAvatar });
   const obj5 = { userId: user.id, image: pendingAvatar };
-  const tmpResult7 = guildId(9079);
-  const userPrimaryGuild = guildId(8903).useUserPrimaryGuild(pendingPrimaryGuildId);
-  const arr2 = isPremiumTryItOut(9080)(tmp5, pendingLegacyUsernameDisabled);
+  const tmpResult7 = guildId(9081);
+  const userPrimaryGuild = guildId(8905).useUserPrimaryGuild(pendingPrimaryGuildId);
+  const arr2 = isPremiumTryItOut(9082)(tmp5, pendingLegacyUsernameDisabled);
   let str2 = globalThis;
   set = new Set(arr2.map((id) => id.id));
   const items1 = [...arr2, ...additionalBadges.filter((id) => !set.has(id.id))];
@@ -284,13 +284,13 @@ export default function UserProfilePreview(compact) {
       frame: tmp4ResultResult,
       filterLayer,
       profileThemeType: constants.PREVIEW,
-      frameOrder: guildId(9047).ProfileFrameLayerOrder.BACK,
+      frameOrder: guildId(9049).ProfileFrameLayerOrder.BACK,
       containerWidth: null,
       containerHeight: null,
     };
     ({ width: obj14.containerWidth, height: obj14.containerHeight } = first);
-    tmp28Result = closure_9(tmp4(9042), obj9);
-    const tmp4Result7 = tmp4(9042);
+    tmp28Result = closure_9(tmp4(9044), obj9);
+    const tmp4Result7 = tmp4(9044);
   }
   const items4 = [tmp28Result, ,];
   const obj10 = { onLayout: callback, style: tmp8.profileContentContainer, children: null };
@@ -304,8 +304,8 @@ export default function UserProfilePreview(compact) {
     pendingThemeColors: null,
     disableInteraction: true,
   };
-  const tmpResult8 = guildId(8903);
-  obj11.bannerHeight = guildId(9022).PFX_MOBILE_ACTION_SHEET_BANNER_HEIGHT;
+  const tmpResult8 = guildId(8905);
+  obj11.bannerHeight = guildId(9024).PFX_MOBILE_ACTION_SHEET_BANNER_HEIGHT;
   obj11.pendingBanner = pendingBanner;
   obj11.pendingAvatarSrc = pendingAvatarSrc;
   obj11.pendingAccentColor = pendingAccentColor;
@@ -314,10 +314,10 @@ export default function UserProfilePreview(compact) {
     tmp36 = pendingThemeColors;
   }
   obj11.pendingThemeColors = tmp36;
-  const items5 = [closure_9(isPremiumTryItOut(9081), obj11), ,];
+  const items5 = [closure_9(isPremiumTryItOut(9083), obj11), ,];
   const obj12 = { style: tmp8.profileInnerContent, children: null };
   const items6 = [
-    closure_9(isPremiumTryItOut(9090), {
+    closure_9(isPremiumTryItOut(9092), {
       user,
       guildId,
       pendingAvatarSrc,
@@ -336,7 +336,7 @@ export default function UserProfilePreview(compact) {
   const items7 = [, ,];
   ({ profileContentWrapper: arr9[0], profileContent: arr9[1] } = tmp9);
   let tmp38 = !tmp28Result5;
-  const tmp4Result8 = isPremiumTryItOut(9081);
+  const tmp4Result8 = isPremiumTryItOut(9083);
   if (!tmp28Result5) {
     const obj15 = { paddingTop };
     tmp38 = obj15;
@@ -352,7 +352,7 @@ export default function UserProfilePreview(compact) {
       emojiOnlyStyle: null,
     };
     ({ customStatusBubble: obj20.style, emojiOnlyCustomStatusBubble: obj20.emojiOnlyStyle } = tmp9);
-    tmp28Result5 = closure_9(tmp4(15217), obj16);
+    tmp28Result5 = closure_9(tmp4(15227), obj16);
   }
   const items8 = [tmp28Result5, ,];
   const obj17 = {
@@ -369,7 +369,7 @@ export default function UserProfilePreview(compact) {
     hideBadges: null,
     stableDisplayNameHeight: null,
   };
-  const tmp4Result9 = isPremiumTryItOut(15215);
+  const tmp4Result9 = isPremiumTryItOut(15225);
   if (displayName == null) {
     displayName = pendingGlobalName;
   }
@@ -397,7 +397,7 @@ export default function UserProfilePreview(compact) {
   obj17.guildId = guildId;
   obj17.hideBadges = flag3;
   obj17.stableDisplayNameHeight = flag6;
-  items8[1] = closure_9(isPremiumTryItOut(15230), obj17);
+  items8[1] = closure_9(isPremiumTryItOut(15240), obj17);
   let tmp28Result6 = !flag;
   if (!flag) {
     const obj18 = { userId: user.id, displayProfile: tmp5, themeType: constants.PREVIEW, style: null, bioLineClamp: 1 };
@@ -405,7 +405,7 @@ export default function UserProfilePreview(compact) {
     const obj19 = { backgroundColor: containerBackground };
     items9[2] = obj19;
     obj18.style = items9;
-    tmp28Result6 = closure_9(tmp4(15242), obj18);
+    tmp28Result6 = closure_9(tmp4(15252), obj18);
   }
   items8[2] = tmp28Result6;
   obj13.children = items8;
@@ -422,13 +422,13 @@ export default function UserProfilePreview(compact) {
         frame: tmp4ResultResult,
         filterLayer,
         profileThemeType: constants.PREVIEW,
-        frameOrder: guildId(9047).ProfileFrameLayerOrder.FRONT,
+        frameOrder: guildId(9049).ProfileFrameLayerOrder.FRONT,
         containerWidth: null,
         containerHeight: null,
       };
       ({ width: obj25.containerWidth, height: obj25.containerHeight } = first);
-      tmp28Result7 = closure_9(tmp4(9042), obj21);
-      const tmp4Result11 = tmp4(9042);
+      tmp28Result7 = closure_9(tmp4(9044), obj21);
+      const tmp4Result11 = tmp4(9044);
     }
     items4[2] = tmp28Result7;
     obj8.children = items4;
@@ -444,8 +444,8 @@ export default function UserProfilePreview(compact) {
     } else {
       skuId = `-`.skuId;
     }
-    closure_9(tmp4(9020), obj22, skuId);
-    const tmp4Result12 = tmp4(9020);
+    closure_9(tmp4(9022), obj22, skuId);
+    const tmp4Result12 = tmp4(9022);
   }
-  const tmp4Result10 = isPremiumTryItOut(15230);
+  const tmp4Result10 = isPremiumTryItOut(15240);
 }

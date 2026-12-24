@@ -20,7 +20,7 @@ function sortChannelsByLastMessageId(id, id2) {
 }
 const isTextChannel = fn(5253).isTextChannel;
 let closure_6 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
-const TextAreaCta = fn(13450).TextAreaCta;
+const TextAreaCta = fn(13458).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;

@@ -17,7 +17,7 @@ import _mod7677 from "../../../../../_runtime/metro/07677__.js";
 import ClydeIcon from "../../../../design/components/Icon/native/redesign/generated/ClydeIcon.tsx";
 import SteamFriendMatchingExperimentDefault from "../SteamFriendMatchingExperiment.tsx";
 import LocalSvgDefault from "../../../svg/native/LocalSvg.tsx";
-import _mod15732 from "../../../../../_runtime/metro/15732__.js";
+import _mod15743 from "../../../../../_runtime/metro/15743__.js";
 import SteamContactSyncUtils from "../SteamContactSyncUtils.tsx";
 import useSteamContactSyncDefault from "../useSteamContactSync.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -27,7 +27,7 @@ import RelationshipStore from "../../../../stores/RelationshipStore.tsx";
 const AvatarUtilsDefault = tmp3(1419);
 const _modDef2240 = tmp3(2240);
 const FastImageDefault = tmp3(6121);
-const InviteButtonDefault = tmp3(10989);
+const InviteButtonDefault = tmp3(10992);
 require = fn;
 function SteamHeroMark() {
   const tmp = closure_15(0);
@@ -66,7 +66,7 @@ function EclipseHero(landing) {
   };
   const obj2 = { style: tmp.eclipse, children: null };
   const obj3 = { style: tmp.discordMark, children: null };
-  const size = { asset: _mod15732, width: sum, height: sum };
+  const size = { asset: _mod15743, width: sum, height: sum };
   obj3.children = refs(LocalSvgDefault, size);
   items = [refs(timestampProducer, obj3)];
   items[1] = refs(timestampProducer, { style: tmp.steamMask, children: refs(SteamHeroMark, {}) });
@@ -600,7 +600,7 @@ export default function SteamContactSyncStep(navigation) {
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
   const tmp6Result = navigation(504);
-  result1 = navigation(15733).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
+  result1 = navigation(15744).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   if (!result1) {
     num = top;
@@ -741,14 +741,14 @@ export default function SteamContactSyncStep(navigation) {
         } else if ("rate_limited" === status) {
           MagnifyingGlassIcon = tmp6(6143).ClockIcon;
         } else if ("ok" === status) {
-          MagnifyingGlassIcon = tmp6(9614).SteamNeutralIcon;
+          MagnifyingGlassIcon = tmp6(9617).SteamNeutralIcon;
         } else {
           if ("synced" !== status) {
             if ("saving_settings" !== status) {
               MagnifyingGlassIcon = tmp6(7145).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp6(12839).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(12847).RefreshIcon;
         }
       }
       const items19 = [isScreenReaderEnabled];
@@ -966,7 +966,7 @@ export default function SteamContactSyncStep(navigation) {
         let tmp48Result4 = null;
         if (tmp15) {
           const obj25 = { style: tmp17Result.connected, children: null };
-          const items28 = [tmp50(tmp6(9614).SteamNeutralIcon, { size: "sm", accessible: false })];
+          const items28 = [tmp50(tmp6(9617).SteamNeutralIcon, { size: "sm", accessible: false })];
           const obj26 = { variant: "body-sm/medium", color: "text-muted", children: null };
           const intl13 = tmp6(1114).intl;
           obj26.children = intl13.string(tmp(2240).zRaFky);

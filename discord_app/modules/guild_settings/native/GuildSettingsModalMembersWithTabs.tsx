@@ -127,12 +127,12 @@ export default noop.memo(function GuildSettingsModalMembersWithTabs(guildId) {
       items: membersManagementActions,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-        const obj = { source: num2(9487), accessibilityLabel: null, ref: null };
+        const obj = { source: num2(9490), accessibilityLabel: null, ref: null };
         const intl = guildId(1114).intl;
         obj.accessibilityLabel = intl.string(guildId(1114).t.ogxXGq);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(guildId(8093).HeaderActionButton, obj);
+        return closure_1_8(guildId(8095).HeaderActionButton, obj);
       },
     });
   }, items5);

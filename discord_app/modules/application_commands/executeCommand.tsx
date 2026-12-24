@@ -110,7 +110,7 @@ let closure_21 = async function _executeCommand(arg0) {
             closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp4) {
@@ -892,8 +892,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(11022).createNonce();
-      let obj2 = onMessageSuccess(11022);
+      nonce = onMessageSuccess(11025).createNonce();
+      let obj2 = onMessageSuccess(11025);
     }
     message.nonce = nonce;
     message.attachments = attachments;
@@ -1340,7 +1340,7 @@ let closure_29 = async function _stageAttachments(arg0) {
             }
             const intl = closure_0(1114).intl;
             const obj2 = { maxSize: null };
-            const obj = closure_2(8866);
+            const obj = closure_2(8868);
             obj2.maxSize = closure_0(6742).sizeString(dependencyMap);
             obj.setFailed(
               closure_1_1,

@@ -10,7 +10,7 @@ import TableRow from "../../../design/components/TableRow/native/TableRow.native
 import UserProfileGameWidgetTypes from "../UserProfileGameWidgetTypes.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
-import _mod9879 from "../../../../_runtime/metro/09879__.js";
+import _mod9882 from "../../../../_runtime/metro/09882__.js";
 import WidgetUtils from "../WidgetUtils.tsx";
 import GamePlatformBadgeRowDefault from "../../games/native/GamePlatformBadgeRow.tsx";
 import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet.tsx";
@@ -21,7 +21,7 @@ import WidgetStore from "../WidgetStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(8979).TrackUserProfileEditActions;
+let closure_8 = fn(8981).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -276,11 +276,11 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     return UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId: stateFromStores, widgetEdited: widgetType });
   }, items8);
   const items9 = [tmp7, memo1];
-  callback1 = obj.useCallback((query) => {
+  callback1 = obj.useCallback((normalizeResult) => {
     if (!closure_4) {
-      if ("" !== query.trim()) {
+      if ("" !== normalizeResult.trim()) {
         const obj2 = { keys: ["label"] };
-        let length = _mod9879.matchSorter(memo1, query, obj2).length;
+        let length = _mod9882.matchSorter(memo1, normalizeResult, obj2).length;
       }
       return length;
     }

@@ -91,7 +91,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                       closure_129_0 = undefined;
                       if (dependencyMap()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "isArray" }, done: true };
+                        const obj5 = { value: { v: "useEffect" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -144,7 +144,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "isArray" }, done: true };
+                        const obj11 = { value: { v: "useEffect" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
@@ -169,12 +169,12 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                     }
                     c6 = 3;
                   }
-                } catch (tmp36) {
-                  closure_3 = tmp36;
+                } catch (tmp38) {
+                  closure_3 = tmp38;
                   if (tmp4 === c4) {
                     c6 = tmp2;
-                    throw tmp36;
-                  } else if (tmp === tmp38) {
+                    throw tmp38;
+                  } else if (tmp === tmp40) {
                     c5 = tmp;
                   } else {
                     c5 = tmp5;

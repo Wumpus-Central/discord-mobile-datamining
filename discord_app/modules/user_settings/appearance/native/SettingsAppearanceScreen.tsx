@@ -10,9 +10,9 @@ import ThemeStore from "../../ThemeStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const FontScaleStore = fn(17876);
+const FontScaleStore = fn(17888);
 ({ DEFAULT_FONT_SCALE_STORE_STATE: metroImportDefault, useFontScaleStore: closure_8 } = FontScaleStore);
-const MobileUserSettings = fn(8658).MobileUserSettings;
+const MobileUserSettings = fn(8660).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -21,8 +21,8 @@ const result = size.fileFinishedImporting("modules/user_settings/appearance/nati
 export default noop.memo(function SettingsAppearanceScreen() {
   nativeStackNavigation(5934)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
-      const userCustomThemes = closure_0(17877).fetchUserCustomThemes();
-      const obj = closure_0(17877);
+      const userCustomThemes = closure_0(17889).fetchUserCustomThemes();
+      const obj = closure_0(17889);
     }
   });
   items = [ThemeStore, ClientThemesBackgroundStore];
@@ -55,7 +55,7 @@ export default noop.memo(function SettingsAppearanceScreen() {
     if (obj.isAndroid()) {
       if (closure_0.persistedFontScale === closure_0.fontScale) {
         if (closure_0.persistedIsClassicChatFontScaleEnabled === closure_0.isClassicChatFontScaleEnabled) {
-          nativeStackNavigation.setOptions({ headerRight: "isArray" });
+          nativeStackNavigation.setOptions({ headerRight: "useEffect" });
         }
       }
       const obj2 = { headerRight: null };
@@ -112,7 +112,7 @@ export default noop.memo(function SettingsAppearanceScreen() {
     obj7.settings = items5;
     const intl3 = closure_0(1114).intl;
     const obj8 = { helpCenterLink: null };
-    const obj = closure_0(12307);
+    const obj = closure_0(12313);
     obj8.helpCenterLink = nativeStackNavigation(2198).getArticleURL(constants2.FAVORITES_GUILD);
     obj7.subLabel = intl3.format(nativeStackNavigation(4077).GR2KOG, obj8);
     items1[4] = obj7;
@@ -136,5 +136,5 @@ export default noop.memo(function SettingsAppearanceScreen() {
     return obj.createList(obj2);
   }, []);
   let obj2 = require("useNavigation");
-  return jsx(nativeStackNavigation(17183), { node }, "" + theme + "-" + gradientPresetId);
+  return jsx(nativeStackNavigation(17195), { node }, "" + theme + "-" + gradientPresetId);
 });

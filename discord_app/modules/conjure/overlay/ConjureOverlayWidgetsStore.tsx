@@ -86,7 +86,7 @@ function markServerListStale(guildId) {
   const arraySpreadResult = HermesBuiltin.arraySpread(closure_9, 0);
 }
 const OverlayWidgets = fn(1071).OverlayWidgets;
-const OVERLAY_V3_LAYOUT_ID = fn(16082).OVERLAY_V3_LAYOUT_ID;
+const OVERLAY_V3_LAYOUT_ID = fn(16091).OVERLAY_V3_LAYOUT_ID;
 let items = [];
 let closure_7 = items;
 let closure_8 = items;
@@ -94,6 +94,7 @@ let closure_9 = items;
 let c10 = false;
 let c11 = 0;
 let closure_12 = 0;
+let set = new Set();
 const Store = initializeDefault.Store;
 class ConjureOverlayWidgetsStore extends Store {}
 const prototype = ConjureOverlayWidgetsStore.prototype;
@@ -160,15 +161,25 @@ const conjureOverlayWidgetsStore = new ConjureOverlayWidgetsStore(DispatcherDefa
       const arraySpreadResult = HermesBuiltin.arraySpread(projectIds, 0);
     }
     if (null != set) {
-      let found = closure_9.filter((id) => !set.has(id.id));
+      let found = items1.filter((id) => !set.has(id.id));
     } else {
       found = [];
     }
-    let items1 = [...found, ...projects.filter(conjureOverlayApps.isConjureServerOverlayApp)];
+    items1 = [
+      ...found,
+      ...projects.filter((id) => {
+        const hasItem = set.has(id.id);
+        let result = !hasItem;
+        if (!hasItem) {
+          result = set(dependencyMap[4]).isConjureServerOverlayApp(id);
+          const obj = set(dependencyMap[4]);
+        }
+        return result;
+      }),
+    ];
     if (0 === items1.length) {
       items1 = items;
     }
-    closure_9 = items1;
     c10 = true;
     c11 = 0;
     syncProjects();
@@ -191,6 +202,24 @@ const conjureOverlayWidgetsStore = new ConjureOverlayWidgetsStore(DispatcherDefa
       syncProjects();
     }
   },
+  CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
+    projectId = projectId.projectId;
+    if (true === projectId.forgotten) {
+      return false;
+    } else {
+      set.add(projectId);
+      let found = closure_9.filter((id) => id.id !== projectId);
+      if (found.length === closure_9.length) {
+        return false;
+      } else {
+        if (0 === found.length) {
+          found = items;
+        }
+        closure_9 = found;
+        syncProjects();
+      }
+    }
+  },
   CONNECTION_OPEN: function handleConnectionOpen() {
     c10 = false;
     c11 = 0;
@@ -204,6 +233,7 @@ const conjureOverlayWidgetsStore = new ConjureOverlayWidgetsStore(DispatcherDefa
     c10 = false;
     c11 = 0;
     closure_12 = closure_12 + 1;
+    set.clear();
   },
 });
 const size = fn(2);

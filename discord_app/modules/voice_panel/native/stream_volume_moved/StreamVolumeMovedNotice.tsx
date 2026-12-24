@@ -15,8 +15,8 @@ import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const showStreamVolumeMovedHint = fn(16302).showStreamVolumeMovedHint;
-const VoicePanelControlsModes = fn(12111).VoicePanelControlsModes;
+const showStreamVolumeMovedHint = fn(16312).showStreamVolumeMovedHint;
+const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);

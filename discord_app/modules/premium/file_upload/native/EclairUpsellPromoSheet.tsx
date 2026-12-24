@@ -52,8 +52,8 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   }, items1);
   let obj = markAsDismissed(5934);
   const items2 = [analyticsLocations(7861).ECLAIR_UPSELL];
-  const tmp6 = analyticsLocations(10271);
-  ({ loading, onPress } = analyticsLocations(10271)(
+  const tmp6 = analyticsLocations(10274);
+  ({ loading, onPress } = analyticsLocations(10274)(
     true,
     callback1,
     onPress.PREMIUM_UPSELL_FILE_UPLOAD,
@@ -69,15 +69,15 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   const callback3 = noop.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
-  const tmp6Result = analyticsLocations(10271)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
-  const eclairAnnouncementCopy = markAsDismissed(20310).getEclairAnnouncementCopy(
-    markAsDismissed(20311).EclairAnnouncementVariant.UPSELL,
+  const tmp6Result = analyticsLocations(10274)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
+  const eclairAnnouncementCopy = markAsDismissed(20324).getEclairAnnouncementCopy(
+    markAsDismissed(20325).EclairAnnouncementVariant.UPSELL,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items5 = [
-    closure_8(markAsDismissed(20304).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_8(markAsDismissed(20318).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
     closure_8(markAsDismissed(7038).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items5;
@@ -94,5 +94,5 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   }
   obj5.onPress = tmp12;
   obj3.actions = closure_8(markAsDismissed(5939).Button, obj5);
-  return closure_8(markAsDismissed(11004).PromoSheet, obj3);
+  return closure_8(markAsDismissed(11007).PromoSheet, obj3);
 }

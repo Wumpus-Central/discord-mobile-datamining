@@ -99,7 +99,7 @@ export default function AppChannelApplicationSelector(description) {
       obj2.selectedApplicationId = selectedApplicationId;
       obj2.onChange = onChange;
       obj.openLazy(
-        asyncRequireImpl(9410, dependencyMap.paths),
+        asyncRequireImpl(9413, dependencyMap.paths),
         AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY,
         obj2,
       );

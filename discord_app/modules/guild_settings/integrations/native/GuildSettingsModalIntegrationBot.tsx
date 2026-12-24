@@ -44,7 +44,7 @@ function BotDetails(arg0) {
     const obj8 = { verified: null };
     const tmp4Result3 = tmp4(1419);
     obj8.verified = bot.isVerifiedBot();
-    items[2] = closure_4(tmp4(9494), obj8);
+    items[2] = closure_4(tmp4(9497), obj8);
     obj3.children = items;
     const items1 = [closure_5(application(5924).Stack, obj3), ,];
     let tmp7Result = null;
