@@ -1,6 +1,6 @@
-// === Module 9465: getGuildEventImage ===
+// === Module 9468: getGuildEventImage ===
 
-// Module 9465 (getGuildEventImage)
+// Module 9468 (getGuildEventImage)
 import Constants from "Constants" /* 1071 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import size from "module_2" /* 2 */;

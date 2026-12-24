@@ -1,6 +1,6 @@
-// === Module 8568: ShopVariantsReturnStyle ===
+// === Module 8570: ShopVariantsReturnStyle ===
 
-// Module 8568 (ShopVariantsReturnStyle)
+// Module 8570 (ShopVariantsReturnStyle)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ShopVariantsReturnStyle.tsx");

@@ -1,13 +1,13 @@
-// === Module 8134: PlayStationLinkSuccess ===
+// === Module 8136: PlayStationLinkSuccess ===
 
-// Module 8134 (PlayStationLinkSuccess)
+// Module 8136 (PlayStationLinkSuccess)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8102 */;
-import _modDef8119 from "module_8119" /* 8119 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8104 */;
+import _modDef8121 from "module_8121" /* 8121 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ export function PlayStationLinkSuccess(onClose) {
   const twoWayLinkStyles = TwoWayLinkStyles.useTwoWayLinkStyles();
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
-  const memo = noop.useMemo(() => ({ uri: _modDef8119 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef8121 }), []);
   items = [hasOwnProperty(FastImageDefault, { source: memo, style: tmp.image }), , ];
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };
   const intl = util.intl;

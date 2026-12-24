@@ -1,13 +1,13 @@
-// === Module 12107: AdminRestrictedServerUtils ===
+// === Module 12111: AdminRestrictedServerUtils ===
 
-// Module 12107 (AdminRestrictedServerUtils)
+// Module 12111 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import AgeGroup from "AgeGroup" /* 6094 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import useUserIsTeen from "useUserIsTeen" /* 8514 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
+import useUserIsTeen from "useUserIsTeen" /* 8516 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6071 */;
 import size from "module_2" /* 2 */;

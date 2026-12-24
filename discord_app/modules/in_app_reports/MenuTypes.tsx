@@ -1,6 +1,6 @@
-// === Module 8494: MenuTypes ===
+// === Module 8496: MenuTypes ===
 
-// Module 8494 (MenuTypes)
+// Module 8496 (MenuTypes)
 import MediaTakedownRegulation from "MediaTakedownRegulation" /* 6059 */;
 import size from "module_2" /* 2 */;
 

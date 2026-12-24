@@ -1,13 +1,13 @@
-// === Module 15293: EditCollectiblesPreviewDetails ===
+// === Module 15304: EditCollectiblesPreviewDetails ===
 
-// Module 15293 (EditCollectiblesPreviewDetails)
+// Module 15304 (EditCollectiblesPreviewDetails)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8919 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8921 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 

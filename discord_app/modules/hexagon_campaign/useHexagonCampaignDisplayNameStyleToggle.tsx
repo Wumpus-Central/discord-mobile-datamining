@@ -1,9 +1,9 @@
-// === Module 17148: useHexagonCampaignDisplayNameStyleToggle ===
+// === Module 17160: useHexagonCampaignDisplayNameStyleToggle ===
 
-// Module 17148 (useHexagonCampaignDisplayNameStyleToggle)
+// Module 17160 (useHexagonCampaignDisplayNameStyleToggle)
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6712 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

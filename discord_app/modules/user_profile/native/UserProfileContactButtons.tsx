@@ -1,14 +1,14 @@
-// === Module 16430: UserProfileContactButtons ===
+// === Module 16440: UserProfileContactButtons ===
 
-// Module 16430 (UserProfileContactButtons)
+// Module 16440 (UserProfileContactButtons)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12704 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14064 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 15132 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12710 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14072 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 15142 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -40,15 +40,15 @@ function FriendRequestButton(user) {
   let stateFromStores;
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
-  const trackUserProfileAction = user(9093).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const trackUserProfileAction = user(9095).useUserProfileAnalyticsContext().trackUserProfileAction;
   if (newestAnalyticsLocation == null) {
     newestAnalyticsLocation = trackUserProfileAction(7834)().newestAnalyticsLocation;
   }
   dependencyMap = { location: newestAnalyticsLocation };
-  let obj = user(9093);
+  let obj = user(9095);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(16321).useGameFriendsForUser(user.id);
-  const tmp3Result = user(16321);
+  const gameFriendsForUser = user(16331).useGameFriendsForUser(user.id);
+  const tmp3Result = user(16331);
   items = [RelationshipStore];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
@@ -61,7 +61,7 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(16431).UserClockIcon;
+          let UserPlusIcon = tmp3(16441).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(6124).UserPlusIcon;
         }

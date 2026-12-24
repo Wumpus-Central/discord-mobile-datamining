@@ -1,6 +1,6 @@
-// === Module 12016: MessageViewTrackingManager ===
+// === Module 12019: MessageViewTrackingManager ===
 
-// Module 12016 (MessageViewTrackingManager)
+// Module 12019 (MessageViewTrackingManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -37,8 +37,8 @@ function getAnalyticsConfig(type) {
     return obj22;
   } else if (tmp.GAME_ORGANIZATION_INVITE_EMBED === type) {
     const obj24 = { event: discord_common_AnalyticsUtils.ImpressionNames.GAME_ORGANIZATION_INVITE_EMBED, properties: null };
-    const obj25 = { impression_type: discord_common_AnalyticsUtils.ImpressionTypes.VIEW, guild_id: null, channel_id: null, invite_code: null, application_id: null, game_organization_id: null, linked_guild_id: null, is_inviter: null, cta_state: null, error_state: null, location_stack: null };
-    ({ guildId: obj3.guild_id, channelId: obj3.channel_id, inviteCode: obj3.invite_code, applicationId: obj3.application_id, gameOrganizationId: obj3.game_organization_id, linkedGuildId: obj3.linked_guild_id, isInviter: obj3.is_inviter, ctaState: obj3.cta_state, errorState: obj3.error_state } = type);
+    const obj25 = { impression_type: discord_common_AnalyticsUtils.ImpressionTypes.VIEW, guild_id: null, channel_id: null, invite_code: null, application_id: null, game_organization_id: null, linked_guild_id: null, is_inviter: null, cta_state: null, character_mode: null, error_state: null, error_code: null, status_code: null, location_stack: null };
+    ({ guildId: obj3.guild_id, channelId: obj3.channel_id, inviteCode: obj3.invite_code, applicationId: obj3.application_id, gameOrganizationId: obj3.game_organization_id, linkedGuildId: obj3.linked_guild_id, isInviter: obj3.is_inviter, ctaState: obj3.cta_state, characterMode: obj3.character_mode, errorState: obj3.error_state, errorCode: obj3.error_code, statusCode: obj3.status_code } = type);
     const items1 = [AnalyticsLocationDefault.GAME_ORGANIZATION_INVITE_EMBED];
     obj25.location_stack = items1;
     obj24.properties = obj25;

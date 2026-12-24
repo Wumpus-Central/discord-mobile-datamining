@@ -1,6 +1,6 @@
-// === Module 18986: GenericUpsellActionSheet ===
+// === Module 18998: GenericUpsellActionSheet ===
 
-// Module 18986 (GenericUpsellActionSheet)
+// Module 18998 (GenericUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import noop from "module_19" /* 19 */;
@@ -22,7 +22,7 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
   markAsDismissed = markAsDismissed.markAsDismissed;
   ({ imageSource, header, body, onCTAPress, cta } = markAsDismissed);
   const tmp = closure_7();
-  const bottomSheetRef1 = markAsDismissed(8909).useBottomSheetRef();
+  const bottomSheetRef1 = markAsDismissed(8911).useBottomSheetRef();
   ({ bottomSheetRef, bottomSheetClose } = bottomSheetRef1);
   const obj2 = {
     ref: bottomSheetRef,

@@ -1,8 +1,8 @@
-// === Module 20862: FavoriteManager ===
+// === Module 20876: FavoriteManager ===
 
-// Module 20862 (FavoriteManager)
+// Module 20876 (FavoriteManager)
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10998 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11001 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FavoriteStore from "FavoriteStore" /* 5596 */;
@@ -147,7 +147,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
             channel2 = channel.channel;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp7) {
@@ -197,7 +197,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(18931);
+const FavoritesGuildSuggestionsStore = fn(18943);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

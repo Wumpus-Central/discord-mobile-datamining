@@ -1,12 +1,12 @@
-// === Module 10497: showSpendingLimitReachedAlert ===
+// === Module 10500: showSpendingLimitReachedAlert ===
 
-// Module 10497 (showSpendingLimitReachedAlert)
+// Module 10500 (showSpendingLimitReachedAlert)
 import _modDef2935 from "module_2935" /* 2935 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
 import BillingError from "BillingError" /* 6080 */;
-import LayerActionCreators from "LayerActionCreators" /* 8566 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10498 */;
+import LayerActionCreators from "LayerActionCreators" /* 8568 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10501 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");
@@ -23,8 +23,8 @@ export function isSpendingLimitError(billingError) {
   return tmp3;
 }
 export function showSpendingLimitReachedAlert() {
-  activeLinkUserIds = activeLinkUserIds(8515).getActiveLinkUserIds();
-  const obj = activeLinkUserIds(8515);
+  activeLinkUserIds = activeLinkUserIds(8517).getActiveLinkUserIds();
+  const obj = activeLinkUserIds(8517);
   const obj3 = { title: null, body: null, isDismissable: true };
   let intl = activeLinkUserIds(1114).intl;
   obj3.title = intl.string(activeLinkUserIds(1114).t.QJKKrT);

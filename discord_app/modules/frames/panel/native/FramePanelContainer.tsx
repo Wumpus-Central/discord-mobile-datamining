@@ -1,9 +1,9 @@
-// === Module 20435: FramePanelContainer ===
+// === Module 20449: FramePanelContainer ===
 
-// Module 20435 (FramePanelContainer)
-import WakeLockDefault from "WakeLock" /* 14093 */;
-import FramePanelControllerDefault from "FramePanelController" /* 20436 */;
-import FramePanelUIDefault from "FramePanelUI" /* 20438 */;
+// Module 20449 (FramePanelContainer)
+import WakeLockDefault from "WakeLock" /* 14101 */;
+import FramePanelControllerDefault from "FramePanelController" /* 20450 */;
+import FramePanelUIDefault from "FramePanelUI" /* 20452 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 

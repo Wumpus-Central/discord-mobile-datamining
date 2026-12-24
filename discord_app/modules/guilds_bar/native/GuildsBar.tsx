@@ -1,14 +1,14 @@
-// === Module 19074: GuildsBar ===
+// === Module 19086: GuildsBar ===
 
-// Module 19074 (GuildsBar)
+// Module 19086 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6876 */;
 import FastListDefault from "FastList" /* 7608 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12362 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18909 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19075 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19083 */;
-import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19151 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19152 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12368 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18921 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19087 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19095 */;
+import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19163 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19164 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -36,7 +36,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   useRecomputeBlocksOnChunkBaseChangeDefault(listProps.chunkBase, fastListRef);
   const obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(12362).Profiles.Guilds;
+  obj.profile = fastListRef(12368).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp9 = StartupProfilerDefault;

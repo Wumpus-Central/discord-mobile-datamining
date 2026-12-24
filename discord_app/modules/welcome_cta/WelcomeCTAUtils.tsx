@@ -1,12 +1,12 @@
-// === Module 8682: WelcomeCTAUtils ===
+// === Module 8684: WelcomeCTAUtils ===
 
-// Module 8682 (WelcomeCTAUtils)
+// Module 8684 (WelcomeCTAUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import UserStore from "UserStore" /* 1392 */;
 
-const WELCOME_STICKERS = fn(8683).WELCOME_STICKERS;
+const WELCOME_STICKERS = fn(8685).WELCOME_STICKERS;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/welcome_cta/WelcomeCTAUtils.tsx");

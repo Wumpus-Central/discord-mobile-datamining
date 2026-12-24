@@ -1,21 +1,21 @@
-// === Module 7984: ConjureActionCreators ===
+// === Module 7986: ConjureActionCreators ===
 
-// Module 7984 (ConjureActionCreators)
+// Module 7986 (ConjureActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7994 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7996 */;
-import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8021 */;
-import conjureAppInServer from "conjureAppInServer" /* 8024 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7998 */;
+import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8023 */;
+import conjureAppInServer from "conjureAppInServer" /* 8026 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7989 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
@@ -365,7 +365,7 @@ function isCurrentSession(generation) {
   return tmp;
 }
 function forgetProject(projectId) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId });
+  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId, forgotten: true });
 }
 function resetMissingProjectsOnUserChange() {
   let tmp = null != obj;
@@ -890,7 +890,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
       ({ bot_permissions_changed: obj.bot_permissions_changed, integration_installed: obj.integration_installed, preview_ready: obj.preview_ready, has_activity: obj.has_activity, owner_authorization_revoked: obj.owner_authorization_revoked } = project);
       obj.test_app_authorization_missing = true === project.test_app_authorization_missing;
       ({ preview_app_channels: obj.preview_app_channels, approvable_bot_permissions: obj.approvable_bot_permissions, pending_bot_permissions: obj.pending_bot_permissions, approved_bot_permissions: obj.approved_bot_permissions, removed_bot_permissions: obj.removed_bot_permissions, cover_image: obj.cover_image, preview_cover_image: obj.preview_cover_image } = project);
-      const obj3 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj, staleBotPermissions: "clearTimeout" };
+      const obj3 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj, staleBotPermissions: "code" };
       DispatcherDefault.dispatch(obj3);
       const tmp9Result = DispatcherDefault;
     }
@@ -1785,7 +1785,7 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7986);
+const ConjureTurnedOffBotPermissionsStore = fn(7988);
 ({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } = ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;
 const ReadStateTypes = fn(6266).ReadStateTypes;
@@ -2063,8 +2063,8 @@ export function applyRemixPreview(id, remix_preview) {
   DispatcherDefault.dispatch({ type: "APPLICATION_FETCH_SUCCESS", application: remix_preview.application, isHydrated: true });
   const obj2 = { type: "APPLICATION_FETCH_SUCCESS", application: remix_preview.application, isHydrated: true };
   const obj3 = { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false };
-  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "clearTimeout" });
-  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "clearTimeout" };
+  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "code" });
+  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "code" };
   const obj7 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: null, previewAppChannels: null };
   let str = null;
   if (remix_preview.has_activity) {

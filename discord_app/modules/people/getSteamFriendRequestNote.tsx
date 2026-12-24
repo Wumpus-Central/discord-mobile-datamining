@@ -1,6 +1,6 @@
-// === Module 8200: getSteamFriendRequestNote ===
+// === Module 8202: getSteamFriendRequestNote ===
 
-// Module 8200 (getSteamFriendRequestNote)
+// Module 8202 (getSteamFriendRequestNote)
 import util from "util" /* 1114 */;
 import _modDef5141 from "module_5141" /* 5141 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -8,7 +8,7 @@ import _slicedToArray from "module_32" /* 32 */;
 require = fn;
 const Constants = fn(1071);
 ({ PlatformTypes: closure_4, RelationshipTypes: hasOwnProperty } = Constants);
-const MAX_NOTE_LENGTH = fn(8195).MAX_NOTE_LENGTH;
+const MAX_NOTE_LENGTH = fn(8197).MAX_NOTE_LENGTH;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/people/getSteamFriendRequestNote.tsx");
 

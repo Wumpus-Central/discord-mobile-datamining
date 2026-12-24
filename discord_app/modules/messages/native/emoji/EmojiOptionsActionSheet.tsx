@@ -1,6 +1,6 @@
-// === Module 11606: EmojiOptionsActionSheet ===
+// === Module 11609: EmojiOptionsActionSheet ===
 
-// Module 11606 (EmojiOptionsActionSheet)
+// Module 11609 (EmojiOptionsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;

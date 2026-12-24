@@ -1,12 +1,12 @@
-// === Module 11038: ConjurePublishNotesSheet ===
+// === Module 11041: ConjurePublishNotesSheet ===
 
-// Module 11038 (ConjurePublishNotesSheet)
+// Module 11041 (ConjurePublishNotesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 11039 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11056 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 11042 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11059 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

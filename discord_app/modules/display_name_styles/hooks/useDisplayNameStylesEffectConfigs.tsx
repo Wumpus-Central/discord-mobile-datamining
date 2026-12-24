@@ -1,10 +1,10 @@
-// === Module 10669: useDisplayNameStylesEffectConfigs ===
+// === Module 10672: useDisplayNameStylesEffectConfigs ===
 
-// Module 10669 (useDisplayNameStylesEffectConfigs)
+// Module 10672 (useDisplayNameStylesEffectConfigs)
 import util from "util" /* 1114 */;
 import DisplayNameFont from "DisplayNameFont" /* 1402 */;
 import _modDef3491 from "module_3491" /* 3491 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10670 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10673 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

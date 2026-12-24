@@ -1,9 +1,9 @@
-// === Module 15091: JoinVoiceChannelButton ===
+// === Module 15101: JoinVoiceChannelButton ===
 
-// Module 15091 (JoinVoiceChannelButton)
+// Module 15101 (JoinVoiceChannelButton)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14842 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14852 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

@@ -1,17 +1,17 @@
-// === Module 20438: FramePanelUI ===
+// === Module 20452: FramePanelUI ===
 
-// Module 20438 (FramePanelUI)
-import ActivityPanelUI from "ActivityPanelUI" /* 20415 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20437 */;
-import FramePanelSystemUIManagerDefault from "FramePanelSystemUIManager" /* 20443 */;
+// Module 20452 (FramePanelUI)
+import ActivityPanelUI from "ActivityPanelUI" /* 20429 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20451 */;
+import FramePanelSystemUIManagerDefault from "FramePanelSystemUIManager" /* 20457 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function renderActivityOrPIP(key, arg1, transitionState, transitionCleanUp) {
   if ("pip" === arg1) {
-    let tmp4 = 20439;
+    let tmp4 = 20453;
   } else {
-    tmp4 = 20440;
+    tmp4 = 20454;
   }
   return jsx(importDefault(tmp4), { transitionState, transitionCleanUp }, key);
 }

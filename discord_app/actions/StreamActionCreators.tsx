@@ -1,6 +1,6 @@
-// === Module 12511: StreamActionCreators ===
+// === Module 12517: StreamActionCreators ===
 
-// Module 12511 (StreamActionCreators)
+// Module 12517 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -10,13 +10,13 @@ import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 *
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import ChannelUtils from "ChannelUtils" /* 6013 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8193 */;
-import transitionToStreamDefault from "transitionToStream" /* 12514 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8195 */;
+import transitionToStreamDefault from "transitionToStream" /* 12520 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12512 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12513 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12518 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12519 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -364,7 +364,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12514)(closure_1_1);
+          closure_1(12520)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

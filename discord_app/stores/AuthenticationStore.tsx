@@ -12,8 +12,8 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Server from "Server" /* 2126 */;
 import APIErrorDefault from "APIError" /* 6079 */;
 import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7494 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9966 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13838 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9969 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13846 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
@@ -73,7 +73,7 @@ function fetchFingerprint(arg0) {
           _require = true;
           _fetchAndDispatch = async function _fetchAndDispatch() {
             const obj5 = { withGuildExperiments, headers, context: { location: withGuildExperiments(1100).getFingerprintLocation() } };
-            await closure_0(16606).fetchExperiments(obj5);
+            await closure_0(16616).fetchExperiments(obj5);
             if (2 === tmp7) {
               if (arg0 === 1) {
                 c4 = 3;
@@ -102,7 +102,7 @@ function fetchFingerprint(arg0) {
                   tmp3(572).dispatch({ type: "EXPERIMENTS_FETCH_SUCCESS", fingerprint, experiments: assignments, guildExperiments: guild_experiments });
                   c35 = null;
                   tmp3(572);
-                  withGuildExperiments(16607).onExperimentsLoaded();
+                  withGuildExperiments(16617).onExperimentsLoaded();
                   let tmp38 = null != closure_129_2;
                   if (tmp38) {
                     tmp38 = typeof installation === "string";
@@ -118,7 +118,7 @@ function fetchFingerprint(arg0) {
                     c4 = 1;
                     return { value: refreshInstallationExperiments(), done: false };
                   }
-                  withGuildExperiments(16607);
+                  withGuildExperiments(16617);
                 } else {
                   let obj17 = { type: "INSTALLATION_ID", installation };
                   if (null != closure_129_2) {
@@ -930,7 +930,7 @@ const authenticationStore = new AuthenticationStore(Dispatcher, {
     closure_2 = undefined;
     dependencyMap = async function _fetchAndDispatch() {
       const obj5 = { withGuildExperiments, headers, context: { location: withGuildExperiments(1100).getFingerprintLocation() } };
-      await closure_0(16606).fetchExperiments(obj5);
+      await closure_0(16616).fetchExperiments(obj5);
       if (2 === tmp7) {
         if (arg0 === 1) {
           c4 = 3;
@@ -959,7 +959,7 @@ const authenticationStore = new AuthenticationStore(Dispatcher, {
             tmp3(572).dispatch({ type: "EXPERIMENTS_FETCH_SUCCESS", fingerprint, experiments: assignments, guildExperiments: guild_experiments });
             c35 = null;
             tmp3(572);
-            withGuildExperiments(16607).onExperimentsLoaded();
+            withGuildExperiments(16617).onExperimentsLoaded();
             let tmp38 = null != closure_129_2;
             if (tmp38) {
               tmp38 = typeof installation === "string";
@@ -975,7 +975,7 @@ const authenticationStore = new AuthenticationStore(Dispatcher, {
               c4 = 1;
               return { value: refreshInstallationExperiments(), done: false };
             }
-            withGuildExperiments(16607);
+            withGuildExperiments(16617);
           } else {
             let obj17 = { type: "INSTALLATION_ID", installation };
             if (null != closure_129_2) {

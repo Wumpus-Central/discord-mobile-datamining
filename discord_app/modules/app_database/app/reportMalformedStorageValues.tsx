@@ -1,6 +1,6 @@
-// === Module 20727: reportMalformedStorageValues ===
+// === Module 20741: reportMalformedStorageValues ===
 
-// Module 20727 (reportMalformedStorageValues)
+// Module 20741 (reportMalformedStorageValues)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _mod5278 from "module_5278" /* 5278 */;
 import size from "module_2" /* 2 */;

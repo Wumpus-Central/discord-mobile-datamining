@@ -1,6 +1,6 @@
-// === Module 19561: ConjureNativePreview ===
+// === Module 19576: ConjureNativePreview ===
 
-// Module 19561 (ConjureNativePreview)
+// Module 19576 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -10,19 +10,19 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import Card from "Card" /* 7024 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8000 */;
-import leaveFrame from "leaveFrame" /* 8023 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8029 */;
-import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8068 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
-import restartFrames from "restartFrames" /* 15120 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15443 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19562 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19563 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19569 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19570 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
+import leaveFrame from "leaveFrame" /* 8025 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
+import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8070 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
+import restartFrames from "restartFrames" /* 15130 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15454 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19577 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19578 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19584 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19585 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -32,7 +32,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 require = fn;
 function StatusCard(body) {
@@ -460,7 +460,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_26();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  const obj = applicationId(8983);
+  const obj = applicationId(8985);
   items = [AuthenticationStore];
   const stateFromStores = applicationId(504).useStateFromStores(items, () => id.getId());
   const items1 = [applicationId];
@@ -618,10 +618,10 @@ function PreviewBot(projectId) {
     items8[1] = obj8;
     obj7.style = items8;
     const obj9 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp22, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true };
-    const items9 = [closure_24(tmp2(12101), obj9, stateFromStores.id), ];
+    const items9 = [closure_24(tmp2(12105), obj9, stateFromStores.id), ];
     let tmp32Result = null;
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = closure_24(tmp4(19572).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = closure_24(tmp4(19587).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     obj7.children = items9;
@@ -632,7 +632,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19521);
+const conjureDesignFeedbackStore = fn(19534);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);

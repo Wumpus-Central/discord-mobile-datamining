@@ -1,11 +1,11 @@
-// === Module 18386: PhoenixSettingsScreen ===
+// === Module 18398: PhoenixSettingsScreen ===
 
-// Module 18386 (PhoenixSettingsScreen)
+// Module 18398 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10324 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
-import switchToPhoenix from "switchToPhoenix" /* 18387 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
+import switchToPhoenix from "switchToPhoenix" /* 18399 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -42,8 +42,8 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(14429).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
-  let obj2 = bottom(14429);
+  const requiresNitro = bottom(14438).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
+  let obj2 = bottom(14438);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2));
   let obj3 = require("initialize");
@@ -153,7 +153,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: null, text: null, loading: null, onPress: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      obj8.icon = closure_10(tmp5(15055).FireIcon, obj9);
+      obj8.icon = closure_10(tmp5(15065).FireIcon, obj9);
       const intl5 = tmp5(1114).intl;
       obj8.text = intl5.string(tmp2(4979).vVxb4Y);
       obj8.loading = tmp10;
@@ -165,7 +165,7 @@ export default function PhoenixSettingsScreen() {
     obj6.title = string(tmp2Result.y9iUhJ);
     const intl2 = tmp5(1114).intl;
     obj6.body = intl2.string(tmp2(4979)["4AA4MK"]);
-    const obj10 = { variant: "expressive", icon: tmp2(8790), text: null, onPress: null };
+    const obj10 = { variant: "expressive", icon: tmp2(8792), text: null, onPress: null };
     const intl3 = tmp5(1114).intl;
     obj10.text = intl3.string(tmp2(4979).SdwcaZ);
     obj10.onPress = openNitroUpgrade;

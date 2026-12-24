@@ -1,9 +1,9 @@
-// === Module 8274: AgeVerificationRateLimitNotice ===
+// === Module 8276: AgeVerificationRateLimitNotice ===
 
-// Module 8274 (AgeVerificationRateLimitNotice)
+// Module 8276 (AgeVerificationRateLimitNotice)
 import util from "util" /* 1114 */;
 import _modDef3719 from "module_3719" /* 3719 */;
-import InlineNotice from "InlineNotice" /* 8270 */;
+import InlineNotice from "InlineNotice" /* 8272 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

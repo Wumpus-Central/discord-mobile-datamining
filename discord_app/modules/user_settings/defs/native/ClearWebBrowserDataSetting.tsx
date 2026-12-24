@@ -1,6 +1,6 @@
-// === Module 18100: ClearWebBrowserDataSetting ===
+// === Module 18112: ClearWebBrowserDataSetting ===
 
-// Module 18100 (ClearWebBrowserDataSetting)
+// Module 18112 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -8,13 +8,13 @@ import BrowserManager from "BrowserManager" /* 6145 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.HNqvOh);
   },
-  parent: fn(8658).MobileUserSettings.WEB_BROWSER,
+  parent: fn(8660).MobileUserSettings.WEB_BROWSER,
   variant: "danger",
   onPress: function showClearWebBrowserDataAlert() {
     const obj2 = { key: "clear-web-browser-data", title: null, content: null, confirmText: null, onConfirm: null };

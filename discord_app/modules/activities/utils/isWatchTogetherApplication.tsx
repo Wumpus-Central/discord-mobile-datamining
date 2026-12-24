@@ -1,6 +1,6 @@
-// === Module 14666: isWatchTogetherApplication ===
+// === Module 14675: isWatchTogetherApplication ===
 
-// Module 14666 (isWatchTogetherApplication)
+// Module 14675 (isWatchTogetherApplication)
 import Constants from "Constants" /* 2153 */;
 import size from "module_2" /* 2 */;
 

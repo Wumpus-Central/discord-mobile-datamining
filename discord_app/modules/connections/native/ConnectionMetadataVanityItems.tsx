@@ -1,6 +1,6 @@
-// === Module 12468: ConnectionMetadataVanityItems ===
+// === Module 12474: ConnectionMetadataVanityItems ===
 
-// Module 12468 (ConnectionMetadataVanityItems)
+// Module 12474 (ConnectionMetadataVanityItems)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import native from "native" /* 1189 */;
 import NumberUtils from "NumberUtils" /* 2034 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
-import _modDef12469 from "module_12469" /* 12469 */;
-import _modDef12470 from "module_12470" /* 12470 */;
+import _modDef12475 from "module_12475" /* 12475 */;
+import _modDef12476 from "module_12476" /* 12476 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -214,7 +214,7 @@ export function generateSteamMetadataItems(metadata) {
     const intl = util.intl;
     const obj3 = { count: NumberResult1 };
     obj2.label = intl.format(util.t.Y88M5x, obj3);
-    obj2.imageSrc = _modDef12469;
+    obj2.imageSrc = _modDef12475;
     const intl2 = util.intl;
     obj2.imageAlt = intl2.string(util.t.HKUEZo);
     items.push(timestampProducer(VanityItem, obj2, constants.STEAM_ITEM_COUNT_DOTA2));
@@ -224,7 +224,7 @@ export function generateSteamMetadataItems(metadata) {
     const intl3 = util.intl;
     const obj5 = { count: NumberResult2 };
     obj4.label = intl3.format(util.t.Y88M5x, obj5);
-    obj4.imageSrc = _modDef12470;
+    obj4.imageSrc = _modDef12476;
     const intl4 = util.intl;
     obj4.imageAlt = intl4.string(util.t.C8p1Sh);
     items.push(timestampProducer(VanityItem, obj4, constants.STEAM_ITEM_COUNT_TF2));

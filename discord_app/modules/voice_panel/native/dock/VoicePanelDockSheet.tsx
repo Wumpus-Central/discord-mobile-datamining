@@ -1,25 +1,25 @@
-// === Module 20470: VoicePanelDockSheet ===
+// === Module 20484: VoicePanelDockSheet ===
 
-// Module 20470 (VoicePanelDockSheet)
+// Module 20484 (VoicePanelDockSheet)
 import _mod1662 from "module_1662" /* 1662 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12149 */;
-import VoicePanelDockDefault from "VoicePanelDock" /* 19210 */;
-import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20471 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
+import VoicePanelDockDefault from "VoicePanelDock" /* 19222 */;
+import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20485 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
-const VoicePanelConstants = fn(12113);
+const VoicePanelConstants = fn(12117);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-const VoicePanelDockConstants = fn(12137);
+const VoicePanelDockConstants = fn(12141);
 ({ DOCK_SETTLE_PROGRESS, DOCK_PRESS_EXTENSION } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let items = [{ code: "(function getDockSheetTransform_VoicePanelDockSheetTsx1({connected:connected,progress:progress,wrapperDimensions:wrapperDimensions,dockHeight:dockHeight,dockBottom:dockBottom,dockJoinMorphOrigin:dockJoinMorphOrigin,dockEntryProgress:dockEntryProgress,sheetExitProgress:sheetExitProgress,dockPressProgress:dockPressProgress}){let[getDockRect,shrinkDockAroundCenter,scaleDockAroundCenter,DOCK_PRESS_EXTENSION]=this.__closure;const{drawerWidth:drawerWidth,drawerHeight:drawerHeight,drawerX:drawerX,drawerY:drawerY}=wrapperDimensions;if(!connected&&progress<=0||drawerWidth<=0||drawerHeight<=0){return null;}const fullRect={x:drawerX,y:drawerY,width:drawerWidth,height:drawerHeight};const restRect={...getDockRect(fullRect,dockHeight),y:drawerY+Math.max(Math.max(dockBottom-drawerY,drawerHeight)-dockHeight,0)};const origin=dockJoinMorphOrigin!=null?{...dockJoinMorphOrigin,height:drawerHeight*(dockJoinMorphOrigin.width/drawerWidth)}:fullRect;const geometry=shrinkDockAroundCenter(progress,origin,restRect);const{translateX:translateX,translateY:translateY,scale:scale}=scaleDockAroundCenter(geometry,drawerWidth,drawerHeight);const onScreenHeight=dockHeight+(drawerHeight-dockHeight)*(1-progress);const offscreen=(1-dockEntryProgress+sheetExitProgress)*onScreenHeight;const pressExtension=dockPressProgress*DOCK_PRESS_EXTENSION;return{translateX:translateX,translateY:translateY+offscreen-pressExtension,scale:scale};})" }, fn(12149).getDockRect, fn(12149).shrinkDockAroundCenter, fn(12149).scaleDockAroundCenter, DOCK_PRESS_EXTENSION];
+let items = [{ code: "(function getDockSheetTransform_VoicePanelDockSheetTsx1({connected:connected,progress:progress,wrapperDimensions:wrapperDimensions,dockHeight:dockHeight,dockBottom:dockBottom,dockJoinMorphOrigin:dockJoinMorphOrigin,dockEntryProgress:dockEntryProgress,sheetExitProgress:sheetExitProgress,dockPressProgress:dockPressProgress}){let[getDockRect,shrinkDockAroundCenter,scaleDockAroundCenter,DOCK_PRESS_EXTENSION]=this.__closure;const{drawerWidth:drawerWidth,drawerHeight:drawerHeight,drawerX:drawerX,drawerY:drawerY}=wrapperDimensions;if(!connected&&progress<=0||drawerWidth<=0||drawerHeight<=0){return null;}const fullRect={x:drawerX,y:drawerY,width:drawerWidth,height:drawerHeight};const restRect={...getDockRect(fullRect,dockHeight),y:drawerY+Math.max(Math.max(dockBottom-drawerY,drawerHeight)-dockHeight,0)};const origin=dockJoinMorphOrigin!=null?{...dockJoinMorphOrigin,height:drawerHeight*(dockJoinMorphOrigin.width/drawerWidth)}:fullRect;const geometry=shrinkDockAroundCenter(progress,origin,restRect);const{translateX:translateX,translateY:translateY,scale:scale}=scaleDockAroundCenter(geometry,drawerWidth,drawerHeight);const onScreenHeight=dockHeight+(drawerHeight-dockHeight)*(1-progress);const offscreen=(1-dockEntryProgress+sheetExitProgress)*onScreenHeight;const pressExtension=dockPressProgress*DOCK_PRESS_EXTENSION;return{translateX:translateX,translateY:translateY+offscreen-pressExtension,scale:scale};})" }, fn(12155).getDockRect, fn(12155).shrinkDockAroundCenter, fn(12155).scaleDockAroundCenter, DOCK_PRESS_EXTENSION];
 let closure_129_0;
 let closure_129_1;
 let closure_129_2;
@@ -150,11 +150,11 @@ const items7 = [tmp21, tmp22, tmp23];
 getDockSheetShadowOpacity.__closure = items7;
 getDockSheetShadowOpacity.__workletHash = 12557842886465;
 getDockSheetShadowOpacity.__initData = tmp20;
-let closure_9 = { code: "(function VoicePanelDockSheetTsx5(){let[dockMinimizeProgress,wrapperDimensions,dockJoinMorphOrigin,isDockConnected,mode,VoicePanelModes,SHEET_MORPH_JOINING_PANEL_FADE,isDockExpanding,SHEET_MORPH_EXPANDING_PANEL_FADE,SHEET_MORPH_DOCKING_PANEL_FADE,dockContentSwap,getSheetMorphFadeProgress,isDockRowTouchable]=this.__closure;const progress=1-dockMinimizeProgress.get();const{drawerHeight:drawerHeight}=wrapperDimensions.get();const isJoining=dockJoinMorphOrigin.get()!=null;if(!isDockConnected.get()||drawerHeight<=0){const isShowingContent=mode.get()!==VoicePanelModes.PIP||isJoining;return{opacity:isShowingContent?1:0,pointerEvents:'box-none'};}const fade=isJoining?SHEET_MORPH_JOINING_PANEL_FADE:isDockExpanding.get()?SHEET_MORPH_EXPANDING_PANEL_FADE:SHEET_MORPH_DOCKING_PANEL_FADE;return{opacity:Math.max(dockContentSwap.get(),getSheetMorphFadeProgress(progress,fade.start,fade.end)),pointerEvents:isDockRowTouchable(progress)?'none':'box-none'};})" };
+let closure_9 = { code: "(function VoicePanelDockSheetTsx5(){let[dockMinimizeProgress,wrapperDimensions,dockJoinMorphOrigin,isDockConnected,mode,VoicePanelModes,SHEET_MORPH_JOINING_PANEL_FADE,isRemoteDrawer,SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE,isDockExpanding,SHEET_MORPH_EXPANDING_PANEL_FADE,SHEET_MORPH_DOCKING_PANEL_FADE,getSheetMorphFadeProgress,isRemoteDrawerShown,dockContentSwap,isDockRowTouchable]=this.__closure;const progress=1-dockMinimizeProgress.get();const{drawerHeight:drawerHeight}=wrapperDimensions.get();const isJoining=dockJoinMorphOrigin.get()!=null;if(!isDockConnected.get()||drawerHeight<=0){const isShowingContent=mode.get()!==VoicePanelModes.PIP||isJoining;return{opacity:isShowingContent?1:0,pointerEvents:'box-none'};}const fade=isJoining?SHEET_MORPH_JOINING_PANEL_FADE:isRemoteDrawer.get()?SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE:isDockExpanding.get()?SHEET_MORPH_EXPANDING_PANEL_FADE:SHEET_MORPH_DOCKING_PANEL_FADE;const fadeProgress=getSheetMorphFadeProgress(progress,fade.start,fade.end);return{opacity:!isJoining&&isRemoteDrawerShown.get()?1:Math.max(dockContentSwap.get(),fadeProgress),pointerEvents:isDockRowTouchable(progress)?'none':'box-none'};})" };
 let closure_10 = noop.memo(function SheetFullscreenContent(children) {
   const context = noop.useContext(VoicePanelStateContextDefault);
-  ({ dockContentSwap, isDockConnected, isDockExpanding, dockJoinMorphOrigin, mode, dockMinimizeProgress, wrapperDimensions } = context);
-  items = [closure_9, dockMinimizeProgress, wrapperDimensions, dockJoinMorphOrigin, isDockConnected, mode, VoicePanelModes, VoicePanelSheetMorph.SHEET_MORPH_JOINING_PANEL_FADE, isDockExpanding, VoicePanelSheetMorph.SHEET_MORPH_EXPANDING_PANEL_FADE, VoicePanelSheetMorph.SHEET_MORPH_DOCKING_PANEL_FADE, dockContentSwap, VoicePanelSheetMorph.getSheetMorphFadeProgress, VoicePanelSheetMorph.isDockRowTouchable];
+  ({ dockContentSwap, isDockConnected, isDockExpanding, isRemoteDrawer, isRemoteDrawerShown, dockJoinMorphOrigin, mode, dockMinimizeProgress, wrapperDimensions } = context);
+  items = [_undefined8, dockMinimizeProgress, wrapperDimensions, dockJoinMorphOrigin, isDockConnected, mode, VoicePanelModes, VoicePanelSheetMorph.SHEET_MORPH_JOINING_PANEL_FADE, isRemoteDrawer, VoicePanelSheetMorph.SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE, isDockExpanding, VoicePanelSheetMorph.SHEET_MORPH_EXPANDING_PANEL_FADE, VoicePanelSheetMorph.SHEET_MORPH_DOCKING_PANEL_FADE, VoicePanelSheetMorph.getSheetMorphFadeProgress, isRemoteDrawerShown, dockContentSwap, VoicePanelSheetMorph.isDockRowTouchable];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -168,7 +168,10 @@ let closure_10 = noop.memo(function SheetFullscreenContent(children) {
   c10 = undefined;
   c11 = undefined;
   c12 = undefined;
-  [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17] = items;
+  c13 = undefined;
+  c14 = undefined;
+  c15 = undefined;
+  [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items;
   class VoicePanelDockSheetTsx5 {
     constructor() {
       diff = 1 - closure_0.get();
@@ -177,21 +180,31 @@ let closure_10 = noop.memo(function SheetFullscreenContent(children) {
         num = 0;
         if (closure_1.get().drawerHeight > 0) {
           if (tmp2) {
-            tmp4 = closure_6;
+            tmp5 = closure_6;
           } else {
             tmp3 = closure_7;
-            tmp4 = closure_7.get() ? closure_8 : closure_9;
+            if (closure_7.get()) {
+              tmp5 = closure_8;
+            } else {
+              tmp4 = closure_9;
+              tmp5 = closure_9.get() ? closure_10 : closure_11;
+            }
+          }
+          tmp6 = closure_12;
+          if (tmp2) {
+            tmp9 = globalThis;
+            _Math = Math;
+            tmp10 = closure_14;
+            num2 = Math.max(closure_14.get(), tmp7);
+          } else {
+            tmp8 = closure_13;
+            num2 = 1;
           }
           obj = { opacity: null, pointerEvents: null };
-          tmp5 = globalThis;
-          _Math = Math;
-          tmp6 = closure_10;
-          tmp8 = closure_11;
-          value = closure_10.get();
-          obj.opacity = Math.max(value, closure_11(diff, tmp4.start, tmp4.end));
-          tmp9 = closure_12;
+          obj.opacity = num2;
+          tmp11 = closure_15;
           str = "box-none";
-          if (closure_12(diff)) {
+          if (closure_15(diff)) {
             str = "none";
           }
           obj.pointerEvents = str;
@@ -206,9 +219,9 @@ let closure_10 = noop.memo(function SheetFullscreenContent(children) {
       return { opacity, pointerEvents: "box-none" };
     }
   }
-  const items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17];
+  const items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
   VoicePanelDockSheetTsx5.__closure = items1;
-  VoicePanelDockSheetTsx5.__workletHash = 14755707317578;
+  VoicePanelDockSheetTsx5.__workletHash = 10153951810125;
   VoicePanelDockSheetTsx5.__initData = tmp4;
   const animatedStyle = _mod1662.useAnimatedStyle(VoicePanelDockSheetTsx5);
   const obj2 = { style: null, children: children.children };

@@ -1,12 +1,12 @@
-// === Module 19499: conjureStandaloneScenes ===
+// === Module 19512: conjureStandaloneScenes ===
 
-// Module 19499 (conjureStandaloneScenes)
+// Module 19512 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import openConjureProject from "openConjureProject" /* 11265 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
+import openConjureProject from "openConjureProject" /* 11268 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

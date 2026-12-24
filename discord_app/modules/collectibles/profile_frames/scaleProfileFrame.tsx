@@ -1,6 +1,6 @@
-// === Module 9041: scaleProfileFrame ===
+// === Module 9043: scaleProfileFrame ===
 
-// Module 9041 (scaleProfileFrame)
+// Module 9043 (scaleProfileFrame)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/profile_frames/scaleProfileFrame.tsx");

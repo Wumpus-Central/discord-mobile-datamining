@@ -1,6 +1,6 @@
-// === Module 21086: isGameOrganizationRole ===
+// === Module 21100: isGameOrganizationRole ===
 
-// Module 21086 (isGameOrganizationRole)
+// Module 21100 (isGameOrganizationRole)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/isGameOrganizationRole.tsx");

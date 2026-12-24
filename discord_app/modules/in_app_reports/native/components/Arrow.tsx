@@ -1,9 +1,9 @@
-// === Module 8504: Arrow ===
+// === Module 8506: Arrow ===
 
-// Module 8504 (Arrow)
+// Module 8506 (Arrow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _modDef8505 from "module_8505" /* 8505 */;
+import _modDef8507 from "module_8507" /* 8507 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("modules/in_app_reports/native/compone
 
 export default function Arrow() {
   const tmp = closure_4();
-  return jsx(native.Icon, { source: _modDef8505, size: native.Icon.Sizes.MEDIUM, style: closure_4().tintColor });
+  return jsx(native.Icon, { source: _modDef8507, size: native.Icon.Sizes.MEDIUM, style: closure_4().tintColor });
 };

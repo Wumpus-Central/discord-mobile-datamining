@@ -1,6 +1,6 @@
-// === Module 8751: ChangeLogStandardTemplate ===
+// === Module 8753: ChangeLogStandardTemplate ===
 
-// Module 8751 (ChangeLogStandardTemplate)
+// Module 8753 (ChangeLogStandardTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -9,7 +9,7 @@ import _mod2077 from "module_2077" /* 2077 */;
 import getLocalizedLinkDefault from "getLocalizedLink" /* 5213 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8754 */;
+import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8756 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 
@@ -85,7 +85,7 @@ function LinkInner(target) {
   items = [LocaleStore];
   const stateFromStores = target(563).useStateFromStores(items, () => locale.locale);
   let obj = target(563);
-  const changelog = target(8752).useChangelog(changelogId, stateFromStores).changelog;
+  const changelog = target(8754).useChangelog(changelogId, stateFromStores).changelog;
   return closure_10(target(1189).LegacyText, {
     accessibilityRole: "link",
     style: className,
@@ -196,27 +196,27 @@ export default noop.memo((video) => {
   obj2.children = items1;
   const items2 = [closure_11(closure_5, obj2), ];
   const obj7 = { bottom: true, style: tmp.footer, children: null };
-  const obj8 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8759).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  const obj8 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8761).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl = onScroll(1114).intl;
   obj8.accessibilityLabel = intl.string(onScroll(1114).t["/lXfom"]);
   obj8.onPress = function onPress() {
     LinkingDefault.openURL(getLocalizedLinkDefault(constants.TWITTER));
   };
-  const items3 = [closure_10(onScroll(8273).IconButton, obj8), , ];
-  const obj9 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8761).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  const items3 = [closure_10(onScroll(8275).IconButton, obj8), , ];
+  const obj9 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8763).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl2 = onScroll(1114).intl;
   obj9.accessibilityLabel = intl2.string(onScroll(1114).t["h0or/l"]);
   obj9.onPress = function onPress() {
     LinkingDefault.openURL(constants2.FACEBOOK_URL);
   };
-  items3[1] = closure_10(onScroll(8273).IconButton, obj9);
-  const obj10 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8763).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  items3[1] = closure_10(onScroll(8275).IconButton, obj9);
+  const obj10 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8765).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl3 = onScroll(1114).intl;
   obj10.accessibilityLabel = intl3.string(onScroll(1114).t["5uVPyf"]);
   obj10.onPress = function onPress() {
     LinkingDefault.openURL(constants2.INSTAGRAM_URL);
   };
-  items3[2] = closure_10(onScroll(8273).IconButton, obj10);
+  items3[2] = closure_10(onScroll(8275).IconButton, obj10);
   obj7.children = items3;
   items2[1] = closure_11(onScroll(7790).SafeAreaPaddingView, obj7);
   obj.children = items2;

@@ -1,14 +1,14 @@
-// === Module 14665: PictureInPictureVideo ===
+// === Module 14674: PictureInPictureVideo ===
 
-// Module 14665 (PictureInPictureVideo)
+// Module 14674 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import transitionToActivityDefault from "transitionToActivity" /* 10117 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10141 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10144 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10145 */;
+import transitionToActivityDefault from "transitionToActivity" /* 10120 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10144 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10147 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10148 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -17,7 +17,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SpeakingStore from "SpeakingStore" /* 6246 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10138 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10141 */;
 
 require = fn;
 function areParticipantsEqual(arg0, arg1) {
@@ -27,7 +27,7 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(10118);
+const ChannelCallStore = fn(10121);
 ({ togglePipFocus: map1, useIsVoiceChatFocused: closure_14 } = ChannelCallStore);
 const ParticipantTypes = fn(5592).ParticipantTypes;
 const jsxProd = fn(21);

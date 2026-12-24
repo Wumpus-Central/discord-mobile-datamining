@@ -1,6 +1,6 @@
-// === Module 15803: ShareScreenModal ===
+// === Module 15814: ShareScreenModal ===
 
-// Module 15803 (ShareScreenModal)
+// Module 15814 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
@@ -13,7 +13,7 @@ require = fn;
 function onClose() {
   ModalActionCreatorsDefault.popWithKey(SHARE_SCREEN_MODAL_KEY);
 }
-const SHARE_SCREEN_MODAL_KEY = fn(15666).SHARE_SCREEN_MODAL_KEY;
+const SHARE_SCREEN_MODAL_KEY = fn(15677).SHARE_SCREEN_MODAL_KEY;
 const jsx = fn(21).jsx;
 let closure_9 = new LoggerDefault("ShareScreenModal");
 const size = fn(2);

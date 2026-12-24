@@ -1,6 +1,6 @@
-// === Module 13009: BanConfirm ===
+// === Module 13017: BanConfirm ===
 
-// Module 13009 (BanConfirm)
+// Module 13017 (BanConfirm)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
@@ -170,7 +170,7 @@ export default noop.memo(function BanConfirm(arg0) {
       const obj5 = { paddingHorizontal: require("native").space.PX_24, paddingBottom: insets.bottom };
       obj4.contentContainerStyle = obj5;
       const obj6 = { style: tmp.iconLabelBlock, children: null };
-      const obj7 = { style: tmp.iconStyles, source: require("module_13010"), resizeMode: "contain" };
+      const obj7 = { style: tmp.iconStyles, source: require("module_13018"), resizeMode: "contain" };
       const items4 = [closure_9(require("FastImage"), obj7), , ];
       const obj8 = { style: tmp.redText, variant: "body-md/semibold", children: null };
       const intl = require("util").intl;

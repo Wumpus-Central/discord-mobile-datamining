@@ -1,6 +1,6 @@
-// === Module 9414: GuildProfileStore ===
+// === Module 9417: GuildProfileStore ===
 
-// Module 9414 (GuildProfileStore)
+// Module 9417 (GuildProfileStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

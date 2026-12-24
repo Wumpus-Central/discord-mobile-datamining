@@ -1,14 +1,14 @@
-// === Module 18298: DevToolsBountyQaScreen ===
+// === Module 18310: DevToolsBountyQaScreen ===
 
-// Module 18298 (DevToolsBountyQaScreen)
+// Module 18310 (DevToolsBountyQaScreen)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import QuestActionCreators from "QuestActionCreators" /* 9931 */;
+import QuestActionCreators from "QuestActionCreators" /* 9934 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9929 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9932 */;
 
 require = fn;
 function toast(text, arg1) {
@@ -62,7 +62,7 @@ export default function DevToolsBountyQaScreen() {
               } else {
                 c1 = 3;
                 c3 = 1;
-                const obj7 = { value: tmp3(14996).resetCreativePreviewDeliveryState(tmp22, tmp3(6274).AdPlacement.MOBILE_HOME_DOCK_AREA), done: false };
+                const obj7 = { value: tmp3(15006).resetCreativePreviewDeliveryState(tmp22, tmp3(6274).AdPlacement.MOBILE_HOME_DOCK_AREA), done: false };
                 return obj7;
               }
             } else {
@@ -70,7 +70,7 @@ export default function DevToolsBountyQaScreen() {
               const NumberResult = Number(tmp37);
               c1 = 2;
               c3 = 1;
-              const obj8 = { value: tmp3(14996).resetPreviewDeliveryStateLookback(NumberResult), done: false };
+              const obj8 = { value: tmp3(15006).resetPreviewDeliveryStateLookback(NumberResult), done: false };
               return obj8;
             }
           }
@@ -94,10 +94,10 @@ export default function DevToolsBountyQaScreen() {
               const obj = { value, done: true };
               return obj;
             }
-            const questToDeliver = tmp3(9931).fetchQuestToDeliver(tmp3(6274).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
+            const questToDeliver = tmp3(9934).fetchQuestToDeliver(tmp3(6274).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
             toast("Reset delivery state and refreshing dock", "bounty-qa-reset-and-refresh");
             dependencyMap = 0;
-            const obj2 = tmp3(9931);
+            const obj2 = tmp3(9934);
           }
           dependencyMap = 0;
           c3 = 3;
@@ -126,7 +126,7 @@ export default function DevToolsBountyQaScreen() {
     if (first != null) {
       creative = first.creative;
     }
-    const deliveredBounty = stateFromStores(9912).getDeliveredBounty(creative);
+    const deliveredBounty = stateFromStores(9915).getDeliveredBounty(creative);
     let id;
     if (deliveredBounty != null) {
       id = deliveredBounty.id;
@@ -194,7 +194,7 @@ export default function DevToolsBountyQaScreen() {
     closure_8(stateFromStores(7022).TableRow, {
       label: "Reset and re-serve",
       subLabel: "Clears serve, dismiss, claim, and impression for the selected scope, then asks the dock for a new decision.",
-      icon: closure_8(stateFromStores(17682).UndoIcon, {}),
+      icon: closure_8(stateFromStores(17694).UndoIcon, {}),
       onPress: function handleResetAndRefresh() {
         const self = this;
         const apply = closure_2.apply;
@@ -212,7 +212,7 @@ export default function DevToolsBountyQaScreen() {
   let obj5 = {
     label: "Reset and re-serve",
     subLabel: "Clears serve, dismiss, claim, and impression for the selected scope, then asks the dock for a new decision.",
-    icon: closure_8(stateFromStores(17682).UndoIcon, {}),
+    icon: closure_8(stateFromStores(17694).UndoIcon, {}),
     onPress: function handleResetAndRefresh() {
       const self = this;
       const apply = closure_2.apply;
@@ -227,10 +227,10 @@ export default function DevToolsBountyQaScreen() {
   items6[1] = closure_8(stateFromStores(7022).TableRow, {
     label: "Refresh Organic Serve",
     subLabel: "Re-runs the dock decision without clearing delivery state. Use to confirm a cooldown still blocks.",
-    icon: closure_8(stateFromStores(17680).RedoIcon, {}),
+    icon: closure_8(stateFromStores(17692).RedoIcon, {}),
     onPress: function handleRefreshOrganicServe() {
-      const questToDeliver = stateFromStores(9931).fetchQuestToDeliver(stateFromStores(6274).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
-      const obj = stateFromStores(9931);
+      const questToDeliver = stateFromStores(9934).fetchQuestToDeliver(stateFromStores(6274).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
+      const obj = stateFromStores(9934);
       str(6116).open("bounty-qa-refresh", { text: "Refreshing dock serve" });
     }
   });

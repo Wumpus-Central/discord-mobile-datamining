@@ -1,6 +1,6 @@
-// === Module 19385: ICYMIShared ===
+// === Module 19398: ICYMIShared ===
 
-// Module 19385 (ICYMIShared)
+// Module 19398 (ICYMIShared)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -13,14 +13,14 @@ import Client from "Client" /* 6724 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7901 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import ClipView from "ClipView" /* 9031 */;
-import ICYMIUtils from "ICYMIUtils" /* 9186 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19386 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7902 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import ClipView from "ClipView" /* 9033 */;
+import ICYMIUtils from "ICYMIUtils" /* 9188 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19399 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8457 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -150,7 +150,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsObjectTypes: closure_11, AnalyticsPages: closure_12, DEFAULT_ROLE_COLOR_HEX: map1, MAX_MESSAGES_FOR_JUMP: closure_14, MessageFlags: closure_15, Permissions: closure_16, Routes: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createICYMIStyles = fn(19346);
+const createICYMIStyles = fn(19359);
 const nativeID2 = createICYMIStyles.createICYMIStyles((paddingBottom) => {
   let num = 0;
   if (obj.isAndroid()) {
@@ -602,7 +602,7 @@ export function ThreadAsComments(arg0) {
         const obj9 = { variant: "body-sm/semibold", color: "interactive-text-default", children: str };
         items5[1] = closure_18(parentMessage(5925).Text, obj9);
         const obj10 = { style: tmp.chevron, size: "xxs" };
-        items5[2] = closure_18(parentMessage(7887).ChevronSmallRightIcon, obj10);
+        items5[2] = closure_18(parentMessage(7888).ChevronSmallRightIcon, obj10);
         obj7.children = items5;
         items4[2] = closure_19(View, obj7);
         obj3.children = items4;
@@ -621,7 +621,7 @@ export function ThreadAsComments(arg0) {
     const obj14 = { style: tmp.commentsIcon };
     const items8 = [closure_18(parentMessage(6961).ChatIcon, obj14), ];
     const obj15 = { style: tmp.chevron, size: "xxs" };
-    items8[1] = closure_18(parentMessage(7887).ChevronSmallRightIcon, obj15);
+    items8[1] = closure_18(parentMessage(7888).ChevronSmallRightIcon, obj15);
     obj13.children = items8;
     items7[1] = closure_19(View, obj13);
     obj11.children = items7;

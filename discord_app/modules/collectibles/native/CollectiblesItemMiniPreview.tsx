@@ -1,23 +1,23 @@
-// === Module 9068: CollectiblesItemMiniPreview ===
+// === Module 9070: CollectiblesItemMiniPreview ===
 
-// Module 9068 (CollectiblesItemMiniPreview)
+// Module 9070 (CollectiblesItemMiniPreview)
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2118 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ProfileEffectDefault from "ProfileEffect" /* 9020 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9028 */;
-import NameplateDefault from "Nameplate" /* 9036 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9040 */;
-import _modDef9055 from "module_9055" /* 9055 */;
+import ProfileEffectDefault from "ProfileEffect" /* 9022 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9030 */;
+import NameplateDefault from "Nameplate" /* 9038 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9042 */;
+import _modDef9057 from "module_9057" /* 9057 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isAvatarDecorationRecord = fn(8527).isAvatarDecorationRecord;
+const isAvatarDecorationRecord = fn(8529).isAvatarDecorationRecord;
 const isNameplateRecord = fn(2119).isNameplateRecord;
-const isProfileEffectRecord = fn(8528).isProfileEffectRecord;
-const isProfileFrameRecord = fn(8529).isProfileFrameRecord;
-let closure_8 = fn(9052).PROFILE_FRAME_ASPECT_RATIO;
+const isProfileEffectRecord = fn(8530).isProfileEffectRecord;
+const isProfileFrameRecord = fn(8531).isProfileFrameRecord;
+let closure_8 = fn(9054).PROFILE_FRAME_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
@@ -25,7 +25,7 @@ const createStyles = fn(5398);
 const obj = { tile: { overflow: "hidden", alignItems: "center", justifyContent: "center" }, framePreview: { width: "100%", height: "100%", paddingVertical: PX_8, overflow: "hidden", alignItems: "center", justifyContent: "center" }, profileEffect: null, sampleProfile: null, nameplate: null, nameplateTile: null, nameplateStrip: null };
 let size = { overflow: "hidden", width: "100%", height: "100%", borderRadius: nativeDefault.radii.sm };
 obj.profileEffect = size;
-obj.sampleProfile = { aspectRatio: fn(9017).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
+obj.sampleProfile = { aspectRatio: fn(9019).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
 obj.nameplate = { overflow: "hidden", borderTopRightRadius: nativeDefault.radii.xs, borderBottomRightRadius: nativeDefault.radii.xs };
 obj.nameplateTile = { alignItems: "flex-start" };
 obj.nameplateStrip = { width: "90%", aspectRatio: 1.6, position: "relative" };
@@ -54,7 +54,7 @@ export default noop.memo(function CollectiblesItemMiniPreview(arg0) {
     const obj7 = { style: items, children: null };
     const obj8 = { style: tmp.profileEffect, accessible: false, importantForAccessibility: "no", children: null };
     const obj9 = { source: null, style: null, resizeMode: "cover" };
-    const obj10 = { uri: _modDef9055 };
+    const obj10 = { uri: _modDef9057 };
     obj9.source = obj10;
     obj9.style = tmp.sampleProfile;
     const items1 = [React6(FastImageDefault, obj9), ];

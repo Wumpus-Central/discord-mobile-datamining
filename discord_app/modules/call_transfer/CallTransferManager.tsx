@@ -1,18 +1,21 @@
-// === Module 20749: CallTransferManager ===
+// === Module 20763: CallTransferManager ===
 
-// Module 20749 (CallTransferManager)
+// Module 20763 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 12141 */;
-import CallTransferSession from "CallTransferSession" /* 12142 */;
-import StreamActionCreators from "StreamActionCreators" /* 12511 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19252 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 12147 */;
+import CallTransferSession from "CallTransferSession" /* 12148 */;
+import StreamActionCreators from "StreamActionCreators" /* 12517 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19265 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
+import SoundboardStore from "SoundboardStore" /* 5593 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import UserStore from "UserStore" /* 1392 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
@@ -20,17 +23,103 @@ function isRemoteControlsEnabled() {
   const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
   return CallTransferExperiment.getConfig({ location: CallTransferManager }, CallTransferExperiment2.NO_EXPOSURE).remoteControls;
 }
+function canObeyRemoteCommands() {
+  const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
+  let remoteControls = CallTransferExperiment.getConfig({ location: CallTransferManager }, CallTransferExperiment2.NO_EXPOSURE).remoteControls;
+  if (remoteControls) {
+    remoteControls = null != RTCConnectionStore.getChannelId();
+  }
+  return remoteControls;
+}
+let closure_20 = async function _playRemoteSound(arg0) {
+  if (c5 === 2) {
+    c5 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj5 = { value, done: true };
+      return obj5;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c5 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj7 = { value, done: true };
+          return obj7;
+        } else {
+          closure_3 = tmp5;
+          closure_2 = tmp2;
+          closure_130_0 = closure_0;
+          closure_130_1 = closure_1;
+          let sound;
+          let channel;
+          c4 = 1;
+          c5 = 1;
+          const obj8 = { value: require("SoundboardActionCreators").maybeFetchSoundboardSounds({ disableAnalytics: true }), done: false };
+          return obj8;
+        }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        const obj9 = { value, done: true };
+        return obj9;
+      } else {
+        sound = closure_131_5.getSound(closure_130_0, closure_130_1);
+        channel = closure_131_8.getChannel(closure_131_10.getChannelId());
+        let canMakeSoundResult = null != sound;
+        if (canMakeSoundResult) {
+          canMakeSoundResult = null != channel;
+        }
+        if (canMakeSoundResult) {
+          canMakeSoundResult = closure_131_1(closure_131_2[18])(channel);
+        }
+        if (canMakeSoundResult) {
+          canMakeSoundResult = closure_131_0(closure_131_2[19]).canMakeSound(channel);
+          const obj = closure_131_0(closure_131_2[19]);
+        }
+        if (canMakeSoundResult) {
+          canMakeSoundResult = closure_131_0(closure_131_2[19]).canUseSoundboardSound(closure_131_11.getCurrentUser(), sound, channel);
+          const obj2 = closure_131_0(closure_131_2[19]);
+        }
+        if (canMakeSoundResult) {
+          if (!obj3.isDeafenedInChannel(channel)) {
+            closure_131_0(closure_131_2[19]).playSound(sound, channel.id);
+            const obj4 = closure_131_0(closure_131_2[19]);
+          }
+          obj3 = closure_131_0(closure_131_2[19]);
+        }
+        c5 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp42) {
+      c5 = tmp;
+      throw tmp42;
+    }
+  }
+};
 const Constants = fn(1071);
-({ ApplicationStreamStates: closure_9, RTCConnectionStates: closure_10 } = Constants);
+({ ApplicationStreamStates: closure_12, RTCConnectionStates: map1 } = Constants);
+const NativePermissionTypes = fn(6747).NativePermissionTypes;
 const MediaEngineContextTypes = fn(5602).MediaEngineContextTypes;
 const CallTransferManager = "CallTransferManager";
-let closure_13 = new LoggerDefault("CallTransferManager");
+let closure_17 = new LoggerDefault("CallTransferManager");
 class CallTransferManager extends tmp4 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.watchedStreamCarry = null;
-    timeout = new closure_0(closure_2[14]).Timeout();
+    timeout = new closure_0(closure_2[22]).Timeout();
     applyArgumentsResult.watchedStreamCarryTimeout = timeout;
     set = new Set();
     applyArgumentsResult.askedDeviceInfoSessionIds = set;
@@ -227,8 +316,8 @@ class CallTransferManager extends tmp4 {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              let obj3 = { value, done: true };
-              return obj3;
+              let obj4 = { value, done: true };
+              return obj4;
             } else {
               closure_3 = tmp5;
               const selectedParticipantId = tmp2;
@@ -237,11 +326,13 @@ class CallTransferManager extends tmp4 {
               let from_session_id;
               let self_mute;
               let self_deaf;
+              let guild_id;
+              let sound_id;
               let watchedStreamCarry;
               let stream_key;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -254,8 +345,8 @@ class CallTransferManager extends tmp4 {
             } else {
               from_session_id = payload.from_session_id;
               const type = payload.type;
-              if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_QUERY === type) {
-                const result = closure_0(sendRemoteDeviceInfo[16]).sendRemoteWatchedStream(from_session_id, (function findWatchedStreamKey() {
+              if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.WATCHED_STREAM_QUERY === type) {
+                const result = closure_0(sendRemoteDeviceInfo[24]).sendRemoteWatchedStream(from_session_id, (function findWatchedStreamKey() {
                   const id2 = id.getId();
                   allActiveStreams = allActiveStreams.getAllActiveStreams();
                   const found = allActiveStreams.filter((ownerId) => {
@@ -280,67 +371,102 @@ class CallTransferManager extends tmp4 {
                   }
                 })());
                 c7 = 3;
-                const obj7 = { value: undefined, done: true };
-                return obj7;
-              } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DEVICE_INFO_QUERY === type) {
-                const tmp47 = closure_0(sendRemoteDeviceInfo[16]);
-                let allActiveStreams = tmp47;
-                sendRemoteDeviceInfo = tmp47.sendRemoteDeviceInfo;
+                const obj6 = { value: undefined, done: true };
+                return obj6;
+              } else if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.DEVICE_INFO_QUERY === type) {
+                const tmp51 = closure_0(sendRemoteDeviceInfo[24]);
+                closure_5 = tmp51;
+                sendRemoteDeviceInfo = tmp51.sendRemoteDeviceInfo;
                 closure_1 = from_session_id;
                 c6 = 2;
                 c7 = 1;
-                const obj9 = { value: closure_0(sendRemoteDeviceInfo[17]).getLocalTransferDeviceInfo(), done: false };
-                return obj9;
-              } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.VOICE_STATE_UPDATE === type) {
+                const obj7 = { value: closure_0(sendRemoteDeviceInfo[25]).getLocalTransferDeviceInfo(), done: false };
+                return obj7;
+              } else if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.VOICE_STATE_UPDATE === type) {
                 self_mute = payload.self_mute;
                 self_deaf = payload.self_deaf;
                 if (typeof self_mute === "boolean") {
                   if (typeof self_deaf === "boolean") {
-                    if (isRemoteControlsEnabled()) {
-                      if (null != RTCConnectionStore.getChannelId()) {
-                        (function applyRemoteVoiceState(self_mute, self_deaf) {
-                          closure_0 = self_mute;
-                          closure_1 = self_deaf;
-                          const Emitter = closure_1(504).Emitter;
-                          Emitter.batched(() => {
-                            let tmp = closure_1;
-                            if (closure_1 !== selfDeaf.isSelfDeaf()) {
-                              const obj3 = { syncRemote: false, location: _location };
-                              closure_2_1(5752).toggleSelfDeaf(obj3);
-                              const obj2 = closure_2_1(5752);
+                    if (canObeyRemoteCommands()) {
+                      (function applyRemoteVoiceState(self_mute, self_deaf) {
+                        closure_0 = self_mute;
+                        closure_1 = self_deaf;
+                        const Emitter = closure_1(504).Emitter;
+                        Emitter.batched(() => {
+                          let isSelfDeafResult = selfDeaf.isSelfDeaf();
+                          let tmp2 = closure_1;
+                          if (closure_1 !== isSelfDeafResult) {
+                            const obj3 = { syncRemote: false, location: _location };
+                            closure_2_1(5752).toggleSelfDeaf(obj3);
+                            const obj2 = closure_2_1(5752);
+                          }
+                          if (!tmp2) {
+                            if (isSelfDeafResult) {
+                              isSelfDeafResult = closure_0;
                             }
-                            if (!tmp) {
-                              tmp = closure_0 === selfDeaf.getSettings().mute;
-                            }
-                            if (!tmp) {
-                              closure_2_1(5752).setSelfMute(constants2.DEFAULT, closure_0);
-                              const obj4 = closure_2_1(5752);
-                            }
-                          });
-                        })(self_mute, self_deaf);
-                        c7 = 3;
-                        return { value: "JSON", done: null };
-                      }
+                            tmp2 = isSelfDeafResult;
+                          }
+                          if (!tmp2) {
+                            tmp2 = closure_0 === selfDeaf.getSettings().mute;
+                          }
+                          if (!tmp2) {
+                            closure_2_1(5752).setSelfMute(constants2.DEFAULT, closure_0);
+                            const obj4 = closure_2_1(5752);
+                          }
+                        });
+                      })(self_mute, self_deaf);
+                      c7 = 3;
+                      return { value: "JSON", done: null };
+                    } else {
+                      c7 = 3;
+                      return { value: "JSON", done: null };
                     }
-                    c7 = 3;
-                    return { value: "JSON", done: null };
                   }
                 }
                 c7 = 3;
                 return { value: "JSON", done: null };
-              } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DISCONNECT === type) {
-                if (isRemoteControlsEnabled()) {
-                  if (null != RTCConnectionStore.getChannelId()) {
-                    closure_1(sendRemoteDeviceInfo[18]).disconnect();
-                    c7 = 3;
-                    const obj10 = { value: undefined, done: true };
-                    return obj10;
+              } else if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.DISCONNECT === type) {
+                if (canObeyRemoteCommands()) {
+                  closure_1(sendRemoteDeviceInfo[26]).disconnect();
+                  c7 = 3;
+                  const obj9 = { value: undefined, done: true };
+                  return obj9;
+                } else {
+                  c7 = 3;
+                  return { value: "JSON", done: null };
+                }
+              } else if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.SOUNDBOARD_PLAY === type) {
+                guild_id = payload.guild_id;
+                sound_id = payload.sound_id;
+                if (typeof guild_id === "string") {
+                  if (typeof sound_id === "string") {
+                    if (canObeyRemoteCommands()) {
+                      c6 = 3;
+                      c7 = 1;
+                      const obj11 = {
+                        value: (function playRemoteSound() {
+                                          const self = this;
+                                          const apply = closure_1_20.apply;
+                                          if (typeof apply === "unknown") {
+                                            let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                                          } else {
+                                            applyArgumentsResult = apply(self, arguments);
+                                          }
+                                          return applyArgumentsResult;
+                                        })(guild_id, sound_id),
+                        done: false
+                      };
+                      return obj11;
+                    } else {
+                      c7 = 3;
+                      return { value: "JSON", done: null };
+                    }
                   }
                 }
                 c7 = 3;
                 return { value: "JSON", done: null };
               } else {
-                if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
+                if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
                   stream_key = payload.stream_key;
                   if (null != watchedStreamCarry) {
@@ -348,8 +474,8 @@ class CallTransferManager extends tmp4 {
                       if (typeof stream_key !== "string") {
                         const result1 = closure_131_1.clearWatchedStreamCarry();
                         c7 = 3;
-                        const obj11 = { value: undefined, done: true };
-                        return obj11;
+                        const obj13 = { value: undefined, done: true };
+                        return obj13;
                       } else {
                         watchedStreamCarry.streamKey = stream_key;
                         const result2 = closure_131_1.maybeWatchCarriedStream();
@@ -363,22 +489,43 @@ class CallTransferManager extends tmp4 {
                 return { value: "JSON", done: null };
               }
             }
+          } else if (2 === tmp5) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              const obj14 = { value, done: true };
+              return obj14;
+            } else {
+              const obj15 = { remoteControls: isRemoteControlsEnabled(), micUnavailable: null };
+              const isEnabledResult = enabled.isEnabled();
+              let tmp10 = !isEnabledResult;
+              if (isEnabledResult) {
+                tmp10 = !closure_1(sendRemoteDeviceInfo[14]).didHavePermission(constants.AUDIO);
+                let obj3 = closure_1(sendRemoteDeviceInfo[14]);
+              }
+              obj15.micUnavailable = tmp10;
+              sendRemoteDeviceInfo(closure_1, value, obj15);
+              c7 = 3;
+              const obj16 = { value: undefined, done: true };
+              return obj16;
+            }
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj12 = { value, done: true };
-            return obj12;
+            const obj17 = { value, done: true };
+            return obj17;
           } else {
-            sendRemoteDeviceInfo(closure_1, value, isRemoteControlsEnabled());
             c7 = 3;
             const obj = { value: undefined, done: true };
             return obj;
           }
-        } catch (tmp58) {
+        } catch (tmp62) {
           c7 = tmp;
-          throw tmp58;
+          throw tmp62;
         }
       }
     });

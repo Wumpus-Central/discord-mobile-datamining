@@ -1,11 +1,11 @@
-// === Module 9215: ForwardModalUtils ===
+// === Module 9219: ForwardModalUtils ===
 
-// Module 9215 (ForwardModalUtils)
+// Module 9219 (ForwardModalUtils)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import useAlertStore from "useAlertStore" /* 5847 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9216 */;
-import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9217 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9220 */;
+import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9221 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export function openForwardModal(arg0) {
   }
   ({ forwardOptions, customSendHandler } = arg0);
   ForwardingAnalyticsUtils.trackForwardStart(message.channel_id, message.id, source);
-  showSearchableDestinationListModalDefault(asyncRequireImpl(9218, dependencyMap.paths), { message, initialSelectedDestinations, forwardOptions, source, customSendHandler }, c5);
+  showSearchableDestinationListModalDefault(asyncRequireImpl(9222, dependencyMap.paths), { message, initialSelectedDestinations, forwardOptions, source, customSendHandler }, c5);
 }
 export function closeForwardModal() {
   ModalActionCreatorsDefault.popWithKey(c5);

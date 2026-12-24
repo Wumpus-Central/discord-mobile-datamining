@@ -1,6 +1,6 @@
-// === Module 15271: useOrbCheckoutOrder ===
+// === Module 15281: useOrbCheckoutOrder ===
 
-// Module 15271 (useOrbCheckoutOrder)
+// Module 15281 (useOrbCheckoutOrder)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -124,7 +124,7 @@ export function useOrbCheckoutOrder(skuId) {
               c5 = 3;
             }
             const obj13 = { checkoutSucceeded: false, order: closure_128_0 };
-            skuId(10759).discardDraftOrder(obj13);
+            skuId(10762).discardDraftOrder(obj13);
             c3 = 0;
             tmp66(false);
             c5 = 3;

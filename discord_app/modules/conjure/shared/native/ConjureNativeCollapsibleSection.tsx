@@ -1,6 +1,6 @@
-// === Module 19739: ConjureNativeCollapsibleSection ===
+// === Module 19753: ConjureNativeCollapsibleSection ===
 
-// Module 19739 (ConjureNativeCollapsibleSection)
+// Module 19753 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -223,7 +223,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (flag2) {
     const obj4 = { style: animatedStyle1, children: null };
     const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    obj4.children = tmp29(obj10(7887).ChevronSmallRightIcon, obj6);
+    obj4.children = tmp29(obj10(7888).ChevronSmallRightIcon, obj6);
     tmp29Result = tmp29(_modDef1662.View, obj4);
   }
   const obj7 = { children: null };
@@ -270,7 +270,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
     obj.accessibilityState = obj10;
     obj.onPress = callback1;
     obj.children = tmp27Result;
-    let tmp29Result4 = tmp29(obj10(9361).PressableScale, obj);
+    let tmp29Result4 = tmp29(obj10(9364).PressableScale, obj);
   } else {
     const obj11 = { style: obj.header, children: tmp27Result };
     tmp29Result4 = tmp29(tmp30, obj11);

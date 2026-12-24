@@ -1,6 +1,6 @@
-// === Module 11135: ConjureSharingModeSheet ===
+// === Module 11138: ConjureSharingModeSheet ===
 
-// Module 11135 (ConjureSharingModeSheet)
+// Module 11138 (ConjureSharingModeSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRadioGroup from "TableRadioGroup" /* 7111 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
@@ -10,7 +10,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsx = fn(21).jsx;
 const ConjureSharingModeSheet = "ConjureSharingModeSheet";
-let obj = { collaborators: fn(6985).LockIcon, link: fn(6130).LinkIcon, public: fn(9418).GlobeEarthIcon };
+let obj = { collaborators: fn(6985).LockIcon, link: fn(6130).LinkIcon, public: fn(9421).GlobeEarthIcon };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureSharingModeSheet.tsx");
 

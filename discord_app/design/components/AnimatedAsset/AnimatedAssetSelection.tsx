@@ -1,6 +1,6 @@
-// === Module 18475: AnimatedAssetSelection ===
+// === Module 18487: AnimatedAssetSelection ===
 
-// Module 18475 (AnimatedAssetSelection)
+// Module 18487 (AnimatedAssetSelection)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { renderer: "poster" };

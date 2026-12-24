@@ -1,6 +1,6 @@
-// === Module 9363: TwinButtons ===
+// === Module 9366: TwinButtons ===
 
-// Module 9363 (TwinButtons)
+// Module 9366 (TwinButtons)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import noop from "module_19" /* 19 */;

@@ -1,13 +1,13 @@
-// === Module 17045: EditNameplateActionSheet ===
+// === Module 17057: EditNameplateActionSheet ===
 
-// Module 17045 (EditNameplateActionSheet)
+// Module 17057 (EditNameplateActionSheet)
 import nativeDefault from "native" /* 575 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import EditNameplateSection from "EditNameplateSection" /* 17047 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8904 */;
+import useShopProductItems from "useShopProductItems" /* 8908 */;
+import EditNameplateSection from "EditNameplateSection" /* 17059 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 require = fn;
@@ -103,7 +103,7 @@ function NameplateActionSheetPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_13();
-  const tmp4 = purchase(8919)(previewSkuId);
+  const tmp4 = purchase(8921)(previewSkuId);
   const product = tmp4.product;
   _require = product;
   purchase = tmp4.purchase;
@@ -139,15 +139,15 @@ function NameplateActionSheetPreview(arg0) {
   }
   obj.accessibilityLabel = formatToPlainStringResult;
   const obj3 = { style: tmp.nameplateGradientContainer, children: null };
-  const items1 = [closure_10(tmp10(9035).NameplateDummyUserPreview, { width: 100 }), closure_10(tmp10(9035).NameplateDummyUserPreview, { width: 140 }), ];
+  const items1 = [closure_10(tmp10(9037).NameplateDummyUserPreview, { width: 100 }), closure_10(tmp10(9037).NameplateDummyUserPreview, { width: 140 }), ];
   const obj4 = { style: tmp.nameplatePreviewGradient, start: { x: 0, y: 0.1 }, end: { x: 0, y: 0.8 }, colors: null };
   const items2 = [tmp.nameplatePreviewGradient.color, "" + tmp.nameplatePreviewGradient.color + "00"];
   obj4.colors = items2;
   items1[2] = closure_10(purchase(5952), obj4);
   obj3.children = items1;
-  const items3 = [closure_11(View, obj3), closure_10(tmp10(10664).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
+  const items3 = [closure_11(View, obj3), closure_10(tmp10(10667).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
   const obj5 = { style: tmp.nameplateGradientContainer, children: null };
-  const items4 = [closure_10(tmp10(9035).NameplateDummyUserPreview, { width: 140 }), closure_10(tmp10(9035).NameplateDummyUserPreview, { width: 100 }), ];
+  const items4 = [closure_10(tmp10(9037).NameplateDummyUserPreview, { width: 140 }), closure_10(tmp10(9037).NameplateDummyUserPreview, { width: 100 }), ];
   const obj6 = { style: tmp.nameplatePreviewGradient, start: { x: 0, y: 0.2 }, end: { x: 0, y: 0.9 }, colors: null };
   const tmp2Result = purchase(5952);
   const items5 = ["" + tmp.nameplatePreviewGradient.color + "00", tmp.nameplatePreviewGradient.color];
@@ -180,7 +180,7 @@ export default function EditNameplateActionSheet(arg0) {
   if (undefined !== first) {
     tmp6 = first;
   }
-  let obj = guildId(8909);
+  let obj = guildId(8911);
   const tmp7 = first;
   const analyticsLocations = first(7834)(first(7861).EDIT_NAMEPLATE_SHEET).analyticsLocations;
   items = [first, guildId];
@@ -224,7 +224,7 @@ export default function EditNameplateActionSheet(arg0) {
   obj7.onApply = callback1;
   obj7.analyticsLocations = analyticsLocations;
   obj7.analyticsSource = tmp7(7861).EDIT_NAMEPLATE_SHEET;
-  items1[1] = closure_10(first(8918), obj7);
+  items1[1] = closure_10(first(8920), obj7);
   obj4.children = items1;
   obj3.children = closure_11(guildId(7818).BottomSheet, obj4);
   return closure_10(guildId(7834).AnalyticsLocationProvider, obj3);

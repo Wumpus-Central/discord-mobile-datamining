@@ -1,6 +1,6 @@
-// === Module 10835: ActivityStatusText ===
+// === Module 10838: ActivityStatusText ===
 
-// Module 10835 (ActivityStatusText)
+// Module 10838 (ActivityStatusText)
 import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 

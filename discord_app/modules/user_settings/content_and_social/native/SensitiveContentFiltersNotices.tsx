@@ -1,17 +1,17 @@
-// === Module 17329: SensitiveContentFiltersNotices ===
+// === Module 17341: SensitiveContentFiltersNotices ===
 
-// Module 17329 (SensitiveContentFiltersNotices)
+// Module 17341 (SensitiveContentFiltersNotices)
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17181 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17193 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SafetySettingsNoticeType = fn(8184).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(8186).SafetySettingsNoticeType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/content_and_social/native/SensitiveContentFiltersNotices.tsx");
@@ -21,7 +21,7 @@ export function SensitiveContentFiltersTeenNotice() {
   let obj = require("AgeNoticeSettingsNoticesLazy");
   _require = require("SensitiveMediaGoreRedactionSettingsUtils").useSensitiveContentFilterHelpArticle();
   if (isAgeNoticeSettingsNoticeEnabled) {
-    let tmp4Result = jsx(tmp(17319).ContentFiltersTeenNotice, {});
+    let tmp4Result = jsx(tmp(17331).ContentFiltersTeenNotice, {});
   } else {
     const obj3 = {
       label: tmp(1114).t.EUo0yj,

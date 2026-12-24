@@ -1,6 +1,6 @@
-// === Module 19176: FadeInOut ===
+// === Module 19188: FadeInOut ===
 
-// Module 19176 (FadeInOut)
+// Module 19188 (FadeInOut)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

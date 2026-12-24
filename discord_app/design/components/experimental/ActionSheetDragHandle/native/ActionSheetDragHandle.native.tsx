@@ -1,6 +1,6 @@
-// === Module 9370: ActionSheetDragHandle ===
+// === Module 9373: ActionSheetDragHandle ===
 
-// Module 9370 (ActionSheetDragHandle)
+// Module 9373 (ActionSheetDragHandle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -9,7 +9,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ TouchableWithoutFeedback: c3, View: closure_4 } = get_ActivityIndicator);
-const ActionSheetDragHandleConstants = fn(9362);
+const ActionSheetDragHandleConstants = fn(9365);
 ({ DRAG_HANDLE_BAR_HEIGHT, DRAG_HANDLE_PADDING, DRAG_HANDLE_HEIGHT } = ActionSheetDragHandleConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

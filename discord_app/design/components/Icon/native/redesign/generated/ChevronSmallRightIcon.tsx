@@ -1,6 +1,6 @@
-// === Module 7887: ChevronSmallRightIcon ===
+// === Module 7888: ChevronSmallRightIcon ===
 
-// Module 7887 (ChevronSmallRightIcon)
+// Module 7888 (ChevronSmallRightIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
 import _mod7036 from "module_7036" /* 7036 */;

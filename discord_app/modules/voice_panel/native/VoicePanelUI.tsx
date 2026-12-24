@@ -1,6 +1,6 @@
-// === Module 20467: VoicePanelUI ===
+// === Module 20481: VoicePanelUI ===
 
-// Module 20467 (VoicePanelUI)
+// Module 20481 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -13,41 +13,41 @@ import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6162 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10147 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12117 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12123 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12149 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13486 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13539 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14789 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20397 */;
-import PanelSizeUtils from "PanelSizeUtils" /* 20453 */;
-import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20469 */;
-import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20470 */;
-import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20472 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20473 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10150 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12127 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13494 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14799 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20411 */;
+import PanelSizeUtils from "PanelSizeUtils" /* 20467 */;
+import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20483 */;
+import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20484 */;
+import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20486 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20487 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import AppFreezeStore from "AppFreezeStore" /* 9133 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import AppFreezeStore from "AppFreezeStore" /* 9135 */;
+import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 
 const require = globalThis.__r;
 const module_1662 = _mod1662;
 
-const closeVoicePanelsDefault = tmp2(10107);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(12119);
-const useControlsLockDefault = tmp2(20468);
-const useControlsHoverGestureDefault = tmp2(20474);
-const VoicePanelHeaderDefault = tmp2(20475);
-const VoicePanelCardViewDefault = tmp2(20496);
-const VoicePanelPreJoinContentDefault = tmp2(20529);
-const VoicePanelVoiceChannelAppDefault = tmp2(20533);
-const VoicePanelSystemUIManagerDefault = tmp2(20536);
-const VoicePanelAccessibilityViewDefault = tmp2(20537);
-const VoicePanelDismissableContentDefault = tmp2(20538);
-const VoicePanelControlsDefault = tmp2(20559);
+const closeVoicePanelsDefault = tmp2(10110);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(12123);
+const useControlsLockDefault = tmp2(20482);
+const useControlsHoverGestureDefault = tmp2(20488);
+const VoicePanelHeaderDefault = tmp2(20489);
+const VoicePanelCardViewDefault = tmp2(20510);
+const VoicePanelPreJoinContentDefault = tmp2(20543);
+const VoicePanelVoiceChannelAppDefault = tmp2(20548);
+const VoicePanelSystemUIManagerDefault = tmp2(20551);
+const VoicePanelAccessibilityViewDefault = tmp2(20552);
+const VoicePanelDismissableContentDefault = tmp2(20553);
+const VoicePanelControlsDefault = tmp2(20574);
 require = fn;
 function NOOP() {
 
@@ -640,13 +640,13 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 let StyleSheet = get_ActivityIndicator.StyleSheet;
 ({ Pressable: closure_6, ScrollView } = get_ActivityIndicator);
-const VoicePanelConstants = fn(12113);
+const VoicePanelConstants = fn(12117);
 ({ BORDER_RADIUS_PHYSICS: closure_10, DEFAULT_BORDER_RADIUS, DRAWER_SPRING_PHYSICS, IS_IOS: closure_11, MODE_CHANGE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ LAYOUT_PHYSICS, DRAWER_SPRING_PHYSICS_GESTURE_ACTIVE: closure_14, DEFAULT_BORDER_RADIUS_PIP } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(12111).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
 const isActivityParticipant = fn(5592).isActivityParticipant;
-const POP_RESISTANCE = fn(12114).POP_RESISTANCE;
+const POP_RESISTANCE = fn(12118).POP_RESISTANCE;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 log = new LoggerDefault("VoicePanelUI");
@@ -732,7 +732,7 @@ let closure_38 = { code: "(function VoicePanelUITsx11(event){let[gestureState,is
 let closure_39 = { code: "(function VoicePanelUITsx12(event,manager){let[workletStateBegan,gestureState,mode,workletVoicePanelModesPanel,scrollPosition,isQuest,MIN_GESTURE_MOVE,focused,isDockEnabled,workletVoicePanelModesPip,scheduleOnRN,triggerIOSHaptic,updateSharedValueIfChanged,wrapperOffset,lockScrolling]=this.__closure;if(event.state!==workletStateBegan||gestureState.get().active||gestureState.get().cancel)return;const{absoluteY:absoluteY,absoluteX:absoluteX}=event.changedTouches[0];const yDiff=gestureState.get().absoluteYStart-absoluteY;const xDiff=gestureState.get().absoluteXStart-absoluteX;const absoluteMovement=Math.max(Math.abs(yDiff),Math.abs(xDiff));const isNotPullDownGesture=Math.abs(xDiff)>=Math.abs(yDiff)||yDiff>0;let startGesture=false;if(mode.get()===workletVoicePanelModesPanel){var _focused$get;const scrollPos=Math.floor(scrollPosition.get());if(yDiff<0&&scrollPos<=0){if(isQuest){startGesture=absoluteMovement>MIN_GESTURE_MOVE;}else{startGesture=true;}}else if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)!=null&&isNotPullDownGesture){manager.fail();}}else if(!isDockEnabled&&mode.get()===workletVoicePanelModesPip&&absoluteMovement>MIN_GESTURE_MOVE){startGesture=true;scheduleOnRN(triggerIOSHaptic);}if(startGesture){updateSharedValueIfChanged(wrapperOffset,{gestureActive:true});gestureState.set({absoluteXStart:absoluteX,absoluteYStart:absoluteY+scrollPosition.get(),cancel:false,active:true,requiresPop:gestureState.get().requiresPop});lockScrolling.set(true);manager.activate();}else{updateSharedValueIfChanged(gestureState,{absoluteYStart:absoluteY,absoluteXStart:absoluteX});}})" };
 let closure_40 = { code: "(function VoicePanelUITsx13(event){let[gestureState,isDockEnabled,mode,workletVoicePanelModesPip,updateSharedValueIfChanged,wrapperOffset,connected,lockScrolling,scrollPosition,PIP_POP_HEIGHT,POP_RESISTANCE,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium]=this.__closure;if(gestureState.get().cancel)return;if(!isDockEnabled&&mode.get()===workletVoicePanelModesPip){updateSharedValueIfChanged(wrapperOffset,{x:(gestureState.get().absoluteXStart-event.absoluteX)*-1,y:(gestureState.get().absoluteYStart-event.absoluteY)*-1});return;}const minYOffset=0;let newYOffset=(gestureState.get().absoluteYStart-event.absoluteY)*-1;if(!isDockEnabled&&connected.get()&&!gestureState.get().requiresPop&&newYOffset<=minYOffset){gestureState.set({...gestureState.get(),requiresPop:true});}if(lockScrolling.get()&&newYOffset<minYOffset){lockScrolling.set(false);}else if(!lockScrolling.get()&&scrollPosition.get()<=0){lockScrolling.set(true);}if(isDockEnabled){if(connected.get()){updateSharedValueIfChanged(gestureState,{requiresPop:newYOffset<=PIP_POP_HEIGHT});}}else if(gestureState.get().requiresPop){const distance=Math.max(newYOffset,0);const resistance=distance*POP_RESISTANCE;if(distance<=PIP_POP_HEIGHT){newYOffset=distance-resistance;}else{gestureState.set({...gestureState.get(),requiresPop:false});scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);}}updateSharedValueIfChanged(wrapperOffset,{y:newYOffset,x:0});})" };
 let closure_41 = { code: "(function VoicePanelUITsx14(_e){let[lockScrolling,gestureState,updateSharedValueIfChanged,isDockEnabled,mode,VoicePanelModes,wrapperOffset]=this.__closure;lockScrolling.set(false);const wasActive=gestureState.get().active;updateSharedValueIfChanged(gestureState,{cancel:false,active:false});if(!isDockEnabled||wasActive||mode.get()===VoicePanelModes.PANEL){updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});}console.log('onTouchesCancelled');})" };
-let closure_42 = { code: "(function VoicePanelUITsx15(event){let[gestureState,isDockEnabled,mode,workletVoicePanelModesPanel,lockScrolling,wrapperDimensions,connected,isHeldElsewhere,wrapperOffset,MIN_DISMISS_MOVE_PERCENTAGE,SHEET_COMMIT_FLING_VELOCITY,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,committedMode,workletVoicePanelModesPip,setMode,updateSharedValueIfChanged,dismissPanel,calculatePIPPositionFromVelocity,windowDimensions,safeArea]=this.__closure;if(gestureState.get().cancel)return;const{velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY}=event;if(isDockEnabled){if(mode.get()!==workletVoicePanelModesPanel){lockScrolling.set(false);return;}const panelHeight=wrapperDimensions.get().drawerHeight-wrapperDimensions.get().drawerY;if(velocityY>0){if(connected.get()||isHeldElsewhere.get()){if(wrapperOffset.get().y>panelHeight*MIN_DISMISS_MOVE_PERCENTAGE||velocityY>SHEET_COMMIT_FLING_VELOCITY){scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);committedMode.set(workletVoicePanelModesPip);scheduleOnRN(setMode,workletVoicePanelModesPip);updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});return;}}else if(wrapperOffset.get().y>panelHeight*MIN_DISMISS_MOVE_PERCENTAGE){updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});scheduleOnRN(dismissPanel);return;}}updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);return;}if(mode.get()===workletVoicePanelModesPip){const{pipX:pipX,pipY:pipY}=calculatePIPPositionFromVelocity({velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY,windowDimensions:windowDimensions.get(),safeArea:safeArea.get()});updateSharedValueIfChanged(wrapperDimensions,{pipX:pipX,pipY:pipY});updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});}else if(mode.get()===workletVoicePanelModesPanel){if(velocityY>0){if(connected.get()){if(!gestureState.get().requiresPop){scheduleOnRN(setMode,workletVoicePanelModesPip);updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});}else{updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);}}else{const panelHeight=wrapperDimensions.get().drawerHeight-wrapperDimensions.get().drawerY;const dismissThreshold=panelHeight*MIN_DISMISS_MOVE_PERCENTAGE;if(wrapperOffset.get().y>dismissThreshold){updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});scheduleOnRN(dismissPanel);return;}else{updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);}}}else{updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);}}})" };
+let closure_42 = { code: "(function VoicePanelUITsx15(event){let[gestureState,isDockEnabled,mode,workletVoicePanelModesPanel,lockScrolling,wrapperDimensions,heldSheetTop,connected,isHeldElsewhere,wrapperOffset,MIN_DISMISS_MOVE_PERCENTAGE,SHEET_COMMIT_FLING_VELOCITY,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,committedMode,workletVoicePanelModesPip,setMode,updateSharedValueIfChanged,dismissPanel,calculatePIPPositionFromVelocity,windowDimensions,safeArea]=this.__closure;if(gestureState.get().cancel)return;const{velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY}=event;if(isDockEnabled){if(mode.get()!==workletVoicePanelModesPanel){lockScrolling.set(false);return;}const panelHeight=wrapperDimensions.get().drawerHeight-wrapperDimensions.get().drawerY-heldSheetTop.get();if(velocityY>0){if(connected.get()||isHeldElsewhere.get()){if(wrapperOffset.get().y>panelHeight*MIN_DISMISS_MOVE_PERCENTAGE||velocityY>SHEET_COMMIT_FLING_VELOCITY){scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);committedMode.set(workletVoicePanelModesPip);scheduleOnRN(setMode,workletVoicePanelModesPip);updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});return;}}else if(wrapperOffset.get().y>panelHeight*MIN_DISMISS_MOVE_PERCENTAGE){updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});scheduleOnRN(dismissPanel);return;}}updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);return;}if(mode.get()===workletVoicePanelModesPip){const{pipX:pipX,pipY:pipY}=calculatePIPPositionFromVelocity({velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY,windowDimensions:windowDimensions.get(),safeArea:safeArea.get()});updateSharedValueIfChanged(wrapperDimensions,{pipX:pipX,pipY:pipY});updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});}else if(mode.get()===workletVoicePanelModesPanel){if(velocityY>0){if(connected.get()){if(!gestureState.get().requiresPop){scheduleOnRN(setMode,workletVoicePanelModesPip);updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});}else{updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);}}else{const panelHeight=wrapperDimensions.get().drawerHeight-wrapperDimensions.get().drawerY;const dismissThreshold=panelHeight*MIN_DISMISS_MOVE_PERCENTAGE;if(wrapperOffset.get().y>dismissThreshold){updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});scheduleOnRN(dismissPanel);return;}else{updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);}}}else{updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});lockScrolling.set(false);}}})" };
 let closure_43 = { code: "(function VoicePanelUITsx16(){let[isDockEnabled,updateSharedValueIfChanged,gestureState,wrapperOffset,lockScrolling,scheduleOnRN,workletControlsLockUnlock,mode,workletVoicePanelModesPanel]=this.__closure;if(isDockEnabled){updateSharedValueIfChanged(gestureState,{cancel:false,active:false});updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});lockScrolling.set(false);scheduleOnRN(workletControlsLockUnlock);return;}const pendingModeChange=wrapperOffset.get().y!==0&&mode.get()===workletVoicePanelModesPanel;if(!pendingModeChange){updateSharedValueIfChanged(gestureState,{cancel:false,active:false});}scheduleOnRN(workletControlsLockUnlock);})" };
 let closure_44 = { code: "(function onBeginDrag_VoicePanelUITsx17(event){let[scrollPosition,dragScrolling]=this.__closure;scrollPosition.set(event.contentOffset.y);dragScrolling.set(true);})" };
 let closure_45 = { code: "(function onEndDrag_VoicePanelUITsx18(){let[dragScrolling]=this.__closure;dragScrolling.set(false);})" };
@@ -740,7 +740,7 @@ let closure_46 = { code: "(function onMomentumEnd_VoicePanelUITsx19(){let[dragSc
 let closure_47 = { code: "(function onScroll_VoicePanelUITsx20(event){let[lockScrolling,isSnappingBack,scrollPosition,scrollTo,scrollerRef,computeViewableChunksFromScrollPosition,windowDimensions,scrollableRegionSize,updateSharedValueIfChanged,viewableChunks]=this.__closure;if(lockScrolling.get()){if(isSnappingBack.get()){return;}if(scrollPosition.get()<0){scrollPosition.set(0);}const targetScrollPosition=scrollPosition.get();if(Math.abs(event.contentOffset.y-targetScrollPosition)<0.1){return;}isSnappingBack.set(true);scrollTo(scrollerRef,0,targetScrollPosition,false);isSnappingBack.set(false);}else{let newViewableChunks;if(scrollPosition.get()!==event.contentOffset.y){newViewableChunks=computeViewableChunksFromScrollPosition(scrollPosition.get(),windowDimensions.get().height,scrollableRegionSize.get());}scrollPosition.set(event.contentOffset.y);newViewableChunks!=null&&updateSharedValueIfChanged(viewableChunks,newViewableChunks);}})" };
 let closure_48 = { code: "(function VoicePanelUITsx21(){let[mode]=this.__closure;return mode.get();})" };
 let closure_49 = { code: "(function VoicePanelUITsx22(mode,previous){let[workletVoicePanelModesPanel,workletVoicePanelModesPip,lockScrolling]=this.__closure;if(previous==null||mode===previous)return;if(mode===workletVoicePanelModesPanel&&previous===workletVoicePanelModesPip){lockScrolling.set(false);}else if(mode===workletVoicePanelModesPip){lockScrolling.set(true);}})" };
-let closure_50 = { code: "(function VoicePanelUITsx23(){let[mode,workletVoicePanelModesPip,focused,lockScrolling,calculateVoicePanelHeaderSpecs,safeArea,edgeGutter]=this.__closure;const isPIPMode=mode.get()===workletVoicePanelModesPip;const disableScroll=isPIPMode||focused.get()!=null;return{pointerEvents:isPIPMode?'none':'auto',scrollEnabled:!disableScroll,showsVerticalScrollIndicator:lockScrolling.get()?false:!disableScroll,scrollIndicatorInsets:{top:calculateVoicePanelHeaderSpecs(safeArea.get(),edgeGutter).height-safeArea.get().top,bottom:safeArea.get().bottom}};})" };
+let closure_50 = { code: "(function VoicePanelUITsx23(){let[mode,workletVoicePanelModesPip,focused,isRemoteDrawer,lockScrolling,calculateVoicePanelHeaderSpecs,safeArea,edgeGutter]=this.__closure;const isPIPMode=mode.get()===workletVoicePanelModesPip;const disableScroll=isPIPMode||focused.get()!=null||isRemoteDrawer.get();return{pointerEvents:isPIPMode?'none':'auto',scrollEnabled:!disableScroll,showsVerticalScrollIndicator:lockScrolling.get()?false:!disableScroll,scrollIndicatorInsets:{top:calculateVoicePanelHeaderSpecs(safeArea.get(),edgeGutter).height-safeArea.get().top,bottom:safeArea.get().bottom}};})" };
 let closure_51 = { code: "(function VoicePanelUITsx24(){let[isDockConnected,sheetExitProgress,sheetMorphOrigin,windowDimensions,dockMinimizeProgress,mode,workletVoicePanelModesPip,workletVoicePanelModesDismissed,connected,gestureState,wrapperDimensions,wrapperOffset]=this.__closure;if(isDockConnected.get()){const exitShade=1-sheetExitProgress.get();const join=sheetMorphOrigin.get();if(join!=null){const screenSize=windowDimensions.get().height;const startShade=Math.min(Math.max((screenSize-join.y)/screenSize,0),1);return startShade*(1-dockMinimizeProgress.get())*exitShade;}return(1-dockMinimizeProgress.get())*exitShade;}switch(mode.get()){case workletVoicePanelModesPip:case workletVoicePanelModesDismissed:return 0;default:{if(connected.get()&&gestureState.get().active&&gestureState.get().requiresPop){return 1;}const drawerTop=wrapperDimensions.get().drawerY+wrapperOffset.get().y;const screenSize=windowDimensions.get().height;const percentage=(screenSize-drawerTop)/screenSize;return Math.min(Math.max(percentage,0),1);}}})" };
 let items4 = [{ code: "(function computeBorderRadii_VoicePanelUITsx25({mode:mode,connected:connected}){let[workletVoicePanelModesPip,DEFAULT_BORDER_RADIUS_PIP,DEFAULT_BORDER_RADIUS]=this.__closure;if(mode===workletVoicePanelModesPip){return DEFAULT_BORDER_RADIUS_PIP;}return!connected?DEFAULT_BORDER_RADIUS:0;})" }, VoicePanelModes.PIP, DEFAULT_BORDER_RADIUS_PIP, DEFAULT_BORDER_RADIUS];
 let closure_131_0;
@@ -822,7 +822,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelUI
 export default noop.memo(function VoicePanelUI() {
   let tmp = closure_27();
   let tmp2 = importDefault;
-  let tmp108Result3 = dependencyMap;
+  let tmp109Result3 = dependencyMap;
   const context = noop.useContext(VoicePanelStateContextDefault);
   ({ scrollPosition, dragScrolling, channelId } = context);
   _require = channelId;
@@ -863,13 +863,13 @@ export default noop.memo(function VoicePanelUI() {
     state.setChannelPanelOpen(c0, arg0);
   }, items1);
   closure_129_0 = scrollPosition;
-  closure_129_28 = undefined;
   closure_129_29 = undefined;
   closure_129_30 = undefined;
   closure_129_31 = undefined;
   closure_129_32 = undefined;
   closure_129_33 = undefined;
   closure_129_34 = undefined;
+  closure_129_35 = undefined;
   const callback2 = noop.useCallback((arg0) => {
     state = VoicePanelStore.getState();
     state.setChannelPanelPIP(c0, arg0);
@@ -889,60 +889,62 @@ export default noop.memo(function VoicePanelUI() {
   closure_129_6 = dismissToPIPGestureRef;
   const focused = context1.focused;
   closure_129_7 = focused;
+  const heldSheetTop = context1.heldSheetTop;
+  closure_129_8 = heldSheetTop;
   const hideControls = context1.hideControls;
-  closure_129_8 = hideControls;
+  closure_129_9 = hideControls;
   const isDockEnabled2 = context1.isDockEnabled;
-  closure_129_9 = isDockEnabled2;
+  closure_129_10 = isDockEnabled2;
   const isFocusedVideoZoomed = context1.isFocusedVideoZoomed;
-  closure_129_10 = isFocusedVideoZoomed;
+  closure_129_11 = isFocusedVideoZoomed;
   const isHeldElsewhere = context1.isHeldElsewhere;
-  closure_129_11 = isHeldElsewhere;
+  closure_129_12 = isHeldElsewhere;
   const mode = context1.mode;
-  closure_129_12 = mode;
+  closure_129_13 = mode;
   const safeArea = context1.safeArea;
-  closure_129_13 = safeArea;
+  closure_129_14 = safeArea;
   const setMode = context1.setMode;
-  closure_129_14 = setMode;
+  closure_129_15 = setMode;
   const showControls = context1.showControls;
-  closure_129_15 = showControls;
+  closure_129_16 = showControls;
   const windowDimensions = context1.windowDimensions;
-  closure_129_16 = windowDimensions;
+  closure_129_17 = windowDimensions;
   const wrapperDimensions = context1.wrapperDimensions;
-  closure_129_17 = wrapperDimensions;
+  closure_129_18 = wrapperDimensions;
   const wrapperOffset = context1.wrapperOffset;
-  closure_129_18 = wrapperOffset;
-  ({ sheetMorphOrigin, isDockConnected, dockMinimizeProgress, sheetExitProgress } = context1);
+  closure_129_19 = wrapperOffset;
+  ({ sheetMorphOrigin, isDockConnected, isRemoteDrawer, dockMinimizeProgress, sheetExitProgress } = context1);
   const tmp12 = useSafeAreaInsetsDefault();
-  closure_129_19 = tmp12;
+  closure_129_20 = tmp12;
   let tmp4 = useAnalyticsLocationsDefault;
   const sharedValue = require("module_1662").useSharedValue(0);
-  closure_129_20 = sharedValue;
+  closure_129_21 = sharedValue;
   obj2 = require("module_1662");
   const sharedValue1 = require("module_1662").useSharedValue(false);
-  closure_129_21 = sharedValue1;
+  closure_129_22 = sharedValue1;
   let obj3 = require("module_1662");
   const sharedValue2 = require("module_1662").useSharedValue(false);
   const obj4 = require("module_1662");
   const sharedValue3 = require("module_1662").useSharedValue({ start: 0, end: VOICE_PANEL_CHUNK_DIVISOR });
   const tmp18 = c3(noop.useState(true), 2);
   let first = tmp18[0];
-  closure_129_22 = first;
-  closure_129_23 = tmp18[1];
+  closure_129_23 = first;
+  closure_129_24 = tmp18[1];
   const memo = noop.useMemo(() => {
     const Gesture = _undefined(_undefined3[19]).Gesture;
     return Gesture.Native();
   }, []);
-  closure_129_24 = memo;
+  closure_129_25 = memo;
   let obj5 = require("module_1662");
   let obj6 = { start: 0, end: VOICE_PANEL_CHUNK_DIVISOR };
   const animatedRef = require("module_1662").useAnimatedRef();
   const obj7 = require("module_1662");
   const sharedValue4 = require("module_1662").useSharedValue({ absoluteXStart: 0, absoluteYStart: 0, cancel: false, active: false, requiresPop: false });
-  closure_129_25 = sharedValue4;
+  closure_129_26 = sharedValue4;
   const PANEL = VoicePanelModes.PANEL;
-  closure_129_26 = PANEL;
+  closure_129_27 = PANEL;
   const PIP = VoicePanelModes.PIP;
-  closure_129_27 = PIP;
+  closure_129_28 = PIP;
   const obj8 = require("module_1662");
   let items3 = [closure_30, sharedValue4, connected, mode];
   _require = undefined;
@@ -1045,7 +1047,7 @@ export default noop.memo(function VoicePanelUI() {
     if (tmp) {
       tmp = isActivityParticipant(ChannelRTCStore.getParticipant(c1, arg0));
     }
-    log(!tmp);
+    scrollViewLayoutTransition(!tmp);
   }, items11);
   const tmp13Result = require("module_1662");
   let items12 = [closure_34, mode, PANEL, focused];
@@ -1094,29 +1096,29 @@ export default noop.memo(function VoicePanelUI() {
   const animatedReaction2 = require("module_1662").useAnimatedReaction(VoicePanelUITsx7, VoicePanelUITsx8);
   const tmp53 = useControlsLockDefault();
   const HIDDEN = VoicePanelControlsModes.HIDDEN;
-  closure_129_28 = HIDDEN;
+  closure_129_29 = HIDDEN;
   const DRAWER = VoicePanelControlsModes.DRAWER;
-  closure_129_29 = DRAWER;
+  closure_129_30 = DRAWER;
   const FLOATING_DEFAULT = VoicePanelControlsModes.FLOATING_DEFAULT;
-  closure_129_30 = FLOATING_DEFAULT;
+  closure_129_31 = FLOATING_DEFAULT;
   const lock = tmp53.lock;
-  closure_129_31 = lock;
+  closure_129_32 = lock;
   const BEGAN = tmp13(7189).State.BEGAN;
-  closure_129_32 = BEGAN;
+  closure_129_33 = BEGAN;
   const IMPACT_MEDIUM = tmp13(5836).HapticFeedbackTypes.IMPACT_MEDIUM;
-  closure_129_33 = IMPACT_MEDIUM;
+  closure_129_34 = IMPACT_MEDIUM;
   const unlock = tmp53.unlock;
-  closure_129_34 = unlock;
-  const items16 = [tmp12, committedMode, connected, controlsSpecs, dismissPanel, dismissToPIPGestureRef, focused, first, hideControls, sharedValue4, isDockEnabled2, isFocusedVideoZoomed, isHeldElsewhere, sharedValue1, mode, safeArea, scrollPosition, memo, setMode, showControls, windowDimensions, wrapperDimensions, wrapperOffset, PIP, HIDDEN, PANEL, DRAWER, FLOATING_DEFAULT, lock, BEGAN, IMPACT_MEDIUM, unlock];
+  closure_129_35 = unlock;
+  const items16 = [tmp12, committedMode, connected, controlsSpecs, dismissPanel, dismissToPIPGestureRef, focused, first, hideControls, sharedValue4, heldSheetTop, isDockEnabled2, isFocusedVideoZoomed, isHeldElsewhere, sharedValue1, mode, safeArea, scrollPosition, memo, setMode, showControls, windowDimensions, wrapperDimensions, wrapperOffset, PIP, HIDDEN, PANEL, DRAWER, FLOATING_DEFAULT, lock, BEGAN, IMPACT_MEDIUM, unlock];
   const memo1 = obj.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const Gesture2 = LegacyBaseButton.Gesture;
-    const rect1 = { left: -1 * closure_1_19.left, right: -1 * closure_1_19.right };
-    const rect = closure_1_19;
+    const rect1 = { left: -1 * closure_1_20.left, right: -1 * closure_1_20.right };
+    const rect = closure_1_20;
     const TapResult = Gesture2.Tap();
     const hitSlopResult = Gesture2.Tap().hitSlop(rect1);
-    const enabledResult = Gesture2.Tap().hitSlop(rect1).enabled(log);
-    items = [closure_36, c3, VOICE_PANEL_CHUNK_DIVISOR, closure_1_27, c4, closure_1_28, _mod1715.scheduleOnRN, VoicePanelControlsModes, c8];
+    const enabledResult = Gesture2.Tap().hitSlop(rect1).enabled(closure_1_23);
+    items = [closure_36, c3, closure_1_13, closure_1_28, c4, closure_1_29, _mod1715.scheduleOnRN, isActivityParticipant, c9];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1152,18 +1154,18 @@ export default noop.memo(function VoicePanelUI() {
     VoicePanelUITsx9.__closure = items1;
     VoicePanelUITsx9.__workletHash = 12105726416421;
     VoicePanelUITsx9.__initData = tmp8;
-    const maxDistanceResult = Gesture2.Tap().hitSlop(rect1).enabled(log).maxDistance(30);
+    const maxDistanceResult = Gesture2.Tap().hitSlop(rect1).enabled(closure_1_23).maxDistance(30);
     const Gesture3 = LegacyBaseButton.Gesture;
-    const onStartResult = Gesture2.Tap().hitSlop(rect1).enabled(log).maxDistance(30).onStart(VoicePanelUITsx9);
+    const onStartResult = Gesture2.Tap().hitSlop(rect1).enabled(closure_1_23).maxDistance(30).onStart(VoicePanelUITsx9);
     const PanResult = Gesture3.Pan();
-    const enabledResult1 = Gesture3.Pan().enabled(log);
-    const manualActivationResult = Gesture3.Pan().enabled(log).manualActivation(true);
+    const enabledResult1 = Gesture3.Pan().enabled(closure_1_23);
+    const manualActivationResult = Gesture3.Pan().enabled(closure_1_23).manualActivation(true);
     const rect2 = { left: -1 * rect.left, right: -1 * rect.right };
-    const maxPointersResult = Gesture3.Pan().enabled(log).manualActivation(true).maxPointers(1);
-    const hitSlopResult1 = Gesture3.Pan().enabled(log).manualActivation(true).maxPointers(1).hitSlop(rect2);
-    let result = Gesture3.Pan().enabled(log).manualActivation(true).maxPointers(1).hitSlop(rect2).withRef(c6).shouldCancelWhenOutside(false);
-    let result1 = result.simultaneousWithExternalGesture(scrollViewLayoutTransition);
-    const items2 = [closure_37, closure_2_11, isActivityParticipant, closure_1_13, obj2, c10, VOICE_PANEL_CHUNK_DIVISOR, computeViewableChunksFromScrollPosition, c4, closure_1_29];
+    const maxPointersResult = Gesture3.Pan().enabled(closure_1_23).manualActivation(true).maxPointers(1);
+    const hitSlopResult1 = Gesture3.Pan().enabled(closure_1_23).manualActivation(true).maxPointers(1).hitSlop(rect2);
+    let result = Gesture3.Pan().enabled(closure_1_23).manualActivation(true).maxPointers(1).hitSlop(rect2).withRef(c6).shouldCancelWhenOutside(false);
+    let result1 = result.simultaneousWithExternalGesture(obj2);
+    const items2 = [closure_37, closure_2_11, closure_1_17, closure_1_14, computeViewableChunksFromScrollPosition, c11, closure_1_13, closure_1_27, c4, closure_1_30];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1224,8 +1226,8 @@ export default noop.memo(function VoicePanelUI() {
     VoicePanelUITsx10.__closure = items3;
     VoicePanelUITsx10.__workletHash = 423838697148;
     VoicePanelUITsx10.__initData = tmp22;
-    const withRefResult = Gesture3.Pan().enabled(log).manualActivation(true).maxPointers(1).hitSlop(rect2).withRef(c6);
-    const items4 = [closure_38, obj2, c9, VOICE_PANEL_CHUNK_DIVISOR, VoicePanelModes, updateSharedValueIfChangedDefault, closure_1_18, c3, computeViewableChunksFromScrollPosition, c4, closure_1_30, _mod1715.scheduleOnRN, closure_1_31];
+    const withRefResult = Gesture3.Pan().enabled(closure_1_23).manualActivation(true).maxPointers(1).hitSlop(rect2).withRef(c6);
+    const items4 = [closure_38, computeViewableChunksFromScrollPosition, c10, closure_1_13, VoicePanelModes, updateSharedValueIfChangedDefault, closure_1_19, c3, closure_1_27, c4, closure_1_31, _mod1715.scheduleOnRN, closure_1_32];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1282,7 +1284,7 @@ export default noop.memo(function VoicePanelUI() {
     VoicePanelUITsx11.__workletHash = 8712490218950;
     VoicePanelUITsx11.__initData = tmp36;
     const onTouchesDownResult = result1.onTouchesDown(VoicePanelUITsx10);
-    const items6 = [closure_39, closure_1_32, obj2, VOICE_PANEL_CHUNK_DIVISOR, computeViewableChunksFromScrollPosition, c0, closure_29, 10, c7, c9, closure_1_27, _mod1715.scheduleOnRN, utils_triggerIOSHapticDefault, updateSharedValueIfChangedDefault, closure_1_18, NOOP];
+    const items6 = [closure_39, closure_1_33, computeViewableChunksFromScrollPosition, closure_1_13, closure_1_27, c0, closure_29, 10, c7, c10, closure_1_28, _mod1715.scheduleOnRN, utils_triggerIOSHapticDefault, updateSharedValueIfChangedDefault, closure_1_19, closure_1_22];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1404,7 +1406,7 @@ export default noop.memo(function VoicePanelUI() {
     VoicePanelUITsx12.__initData = tmp51;
     const onBeginResult = result1.onTouchesDown(VoicePanelUITsx10).onBegin(VoicePanelUITsx11);
     const tmp49 = c0;
-    const items8 = [closure_40, obj2, c9, VOICE_PANEL_CHUNK_DIVISOR, closure_1_27, updateSharedValueIfChangedDefault, closure_1_18, c3, NOOP, tmp49, 180, POP_RESISTANCE, _mod1715.scheduleOnRN, HapticUtils.triggerHapticFeedback, closure_1_33];
+    const items8 = [closure_40, computeViewableChunksFromScrollPosition, c10, closure_1_13, closure_1_28, updateSharedValueIfChangedDefault, closure_1_19, c3, closure_1_22, tmp49, 180, POP_RESISTANCE, _mod1715.scheduleOnRN, HapticUtils.triggerHapticFeedback, closure_1_34];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1530,7 +1532,7 @@ export default noop.memo(function VoicePanelUI() {
     VoicePanelUITsx13.__workletHash = 9108776786773;
     VoicePanelUITsx13.__initData = tmp68;
     const onTouchesMoveResult = result1.onTouchesDown(VoicePanelUITsx10).onBegin(VoicePanelUITsx11).onTouchesMove(VoicePanelUITsx12);
-    const items10 = [closure_41, NOOP, obj2, updateSharedValueIfChangedDefault, c9, VOICE_PANEL_CHUNK_DIVISOR, VoicePanelModes, closure_1_18];
+    const items10 = [closure_41, closure_1_22, computeViewableChunksFromScrollPosition, updateSharedValueIfChangedDefault, c10, closure_1_13, VoicePanelModes, closure_1_19];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1565,7 +1567,7 @@ export default noop.memo(function VoicePanelUI() {
     VoicePanelUITsx14.__workletHash = 9035609133030;
     VoicePanelUITsx14.__initData = tmp83;
     const onChangeResult = result1.onTouchesDown(VoicePanelUITsx10).onBegin(VoicePanelUITsx11).onTouchesMove(VoicePanelUITsx12).onChange(VoicePanelUITsx13);
-    const items12 = [closure_42, obj2, c9, VOICE_PANEL_CHUNK_DIVISOR, computeViewableChunksFromScrollPosition, NOOP, closure_1_17, c3, c11, closure_1_18, 0.2, VoicePanelSheetMorph.SHEET_COMMIT_FLING_VELOCITY, _mod1715.scheduleOnRN, HapticUtils.triggerHapticFeedback, closure_1_33, c2, closure_1_27, closure_1_14, updateSharedValueIfChangedDefault, c5, VoicePanelPIPUtils.calculatePIPPositionFromVelocity, isActivityParticipant, closure_1_13];
+    const items12 = [closure_42, computeViewableChunksFromScrollPosition, c10, closure_1_13, closure_1_27, closure_1_22, closure_1_18, c8, c3, VOICE_PANEL_CHUNK_DIVISOR, closure_1_19, 0.2, VoicePanelSheetMorph.SHEET_COMMIT_FLING_VELOCITY, _mod1715.scheduleOnRN, HapticUtils.triggerHapticFeedback, closure_1_34, c2, closure_1_28, VoicePanelControlsModes, updateSharedValueIfChangedDefault, c5, VoicePanelPIPUtils.calculatePIPPositionFromVelocity, closure_1_17, closure_1_14];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1588,7 +1590,8 @@ export default noop.memo(function VoicePanelUI() {
     c19 = undefined;
     c20 = undefined;
     c21 = undefined;
-    [tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113] = items12;
+    c22 = undefined;
+    [tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114] = items12;
     class VoicePanelUITsx15 {
       constructor(arg0) {
         obj = closure_0;
@@ -1608,115 +1611,117 @@ export default noop.memo(function VoicePanelUI() {
               return;
             } else {
               tmp75 = closure_5;
+              tmp77 = closure_6;
               diff = closure_5.get().drawerHeight - closure_5.get().drawerY;
+              diff1 = diff - closure_6.get();
               num2 = 0;
               if (velocityY > 0) {
-                tmp77 = closure_6;
-                if (!closure_6.get()) {
-                  tmp45 = closure_7;
-                  if (!closure_7.get()) {
-                    tmp46 = closure_8;
-                    tmp47 = closure_9;
-                    if (closure_8.get().y > diff * closure_9) {
-                      tmp48 = closure_17;
-                      tmp49 = closure_17(tmp46, { gestureActive: false });
-                      tmp50 = closure_11;
-                      tmp51 = closure_18;
-                      tmp52 = closure_11(closure_18);
+                tmp79 = closure_7;
+                if (!closure_7.get()) {
+                  tmp45 = closure_8;
+                  if (!closure_8.get()) {
+                    tmp46 = closure_9;
+                    tmp47 = closure_10;
+                    if (closure_9.get().y > diff1 * closure_10) {
+                      tmp48 = closure_18;
+                      tmp49 = closure_18(tmp46, { gestureActive: false });
+                      tmp50 = closure_12;
+                      tmp51 = closure_19;
+                      tmp52 = closure_12(closure_19);
                       return;
                     }
                   }
                 }
-                tmp53 = closure_8;
-                tmp54 = closure_9;
-                if (closure_8.get().y <= diff * closure_9) {
-                  tmp55 = closure_10;
+                tmp53 = closure_9;
+                tmp54 = closure_10;
+                if (closure_9.get().y <= diff1 * closure_10) {
+                  tmp55 = closure_11;
                 }
-                tmp61 = closure_11;
-                tmp62 = closure_12;
-                tmp63 = closure_13;
-                tmp64 = closure_11(closure_12, closure_13);
-                tmp65 = closure_14;
-                tmp66 = closure_15;
-                result1 = closure_14.set(closure_15);
-                tmp68 = closure_16;
-                tmp69 = closure_11(closure_16, closure_15);
-                tmp70 = closure_17;
-                tmp71 = closure_17(tmp53, { gestureActive: false, x: 0, y: 0 });
+                tmp61 = closure_12;
+                tmp62 = closure_13;
+                tmp63 = closure_14;
+                tmp64 = closure_12(closure_13, closure_14);
+                tmp65 = closure_15;
+                tmp66 = closure_16;
+                result1 = closure_15.set(closure_16);
+                tmp68 = closure_17;
+                tmp69 = closure_12(closure_17, closure_16);
+                tmp70 = closure_18;
+                tmp71 = closure_18(tmp53, { gestureActive: false, x: 0, y: 0 });
                 return;
               }
-              tmp56 = closure_17;
-              tmp57 = closure_8;
-              tmp58 = closure_17(closure_8, { gestureActive: false, x: 0, y: 0 });
+              tmp56 = closure_18;
+              tmp57 = closure_9;
+              tmp58 = closure_18(closure_9, { gestureActive: false, x: 0, y: 0 });
               tmp59 = closure_4;
               flag4 = false;
               result2 = closure_4.set(false);
               return;
             }
-          } else if (value === closure_15) {
-            tmp35 = closure_19;
+          } else if (value === closure_16) {
+            tmp35 = closure_20;
             obj1 = { velocityX: null, velocityY: null, absoluteX: null, absoluteY: null, windowDimensions: null, safeArea: null };
             obj1.velocityX = velocityX;
             obj1.velocityY = velocityY;
             obj1.absoluteX = absoluteX;
             obj1.absoluteY = absoluteY;
-            tmp36 = closure_20;
-            obj1.windowDimensions = closure_20.get();
-            tmp37 = closure_21;
-            obj1.safeArea = closure_21.get();
-            tmp38 = closure_19(obj1);
-            tmp39 = closure_17;
+            tmp36 = closure_21;
+            obj1.windowDimensions = closure_21.get();
+            tmp37 = closure_22;
+            obj1.safeArea = closure_22.get();
+            tmp38 = closure_20(obj1);
+            tmp39 = closure_18;
             tmp40 = closure_5;
             obj5 = { pipX: null, pipY: null };
             ({ pipX: obj4.pipX, pipY: obj4.pipY } = tmp38);
-            tmp41 = closure_17(closure_5, obj5);
-            tmp42 = closure_8;
-            tmp43 = closure_17(closure_8, { gestureActive: false });
+            tmp41 = closure_18(closure_5, obj5);
+            tmp42 = closure_9;
+            tmp43 = closure_18(closure_9, { gestureActive: false });
           } else {
             tmp74 = closure_3;
             if (obj2.get() === closure_3) {
               num = 0;
               if (velocityY > 0) {
-                tmp10 = closure_6;
-                if (closure_6.get()) {
+                tmp10 = closure_7;
+                if (closure_7.get()) {
                   if (obj.get().requiresPop) {
-                    tmp30 = closure_17;
-                    tmp31 = closure_8;
-                    tmp32 = closure_17(closure_8, { gestureActive: false, x: 0, y: 0 });
+                    tmp30 = closure_18;
+                    tmp31 = closure_9;
+                    tmp32 = closure_18(closure_9, { gestureActive: false, x: 0, y: 0 });
                     tmp33 = closure_4;
                     flag3 = false;
                     result3 = closure_4.set(false);
                   } else {
-                    tmp24 = closure_11;
-                    tmp25 = closure_16;
-                    tmp26 = closure_11(closure_16, tmp4);
-                    tmp27 = closure_17;
-                    tmp28 = closure_8;
-                    tmp29 = closure_17(closure_8, { gestureActive: false, x: 0, y: 0 });
+                    tmp24 = closure_12;
+                    tmp25 = closure_17;
+                    tmp26 = closure_12(closure_17, tmp4);
+                    tmp27 = closure_18;
+                    tmp28 = closure_9;
+                    tmp29 = closure_18(closure_9, { gestureActive: false, x: 0, y: 0 });
                   }
                 } else {
                   tmp11 = closure_5;
-                  tmp13 = closure_8;
-                  diff1 = closure_5.get().drawerHeight - closure_5.get().drawerY;
-                  tmp14 = closure_9;
-                  if (closure_8.get().y > diff1 * closure_9) {
-                    tmp19 = closure_17;
-                    tmp20 = closure_17(tmp13, { gestureActive: false });
-                    tmp21 = closure_11;
-                    tmp22 = closure_18;
-                    tmp23 = closure_11(closure_18);
+                  tmp13 = closure_9;
+                  diff2 = closure_5.get().drawerHeight - closure_5.get().drawerY;
+                  tmp14 = closure_10;
+                  if (closure_9.get().y > diff2 * closure_10) {
+                    tmp19 = closure_18;
+                    tmp20 = closure_18(tmp13, { gestureActive: false });
+                    tmp21 = closure_12;
+                    tmp22 = closure_19;
+                    tmp23 = closure_12(closure_19);
                   } else {
-                    tmp15 = closure_17;
-                    tmp16 = closure_17(tmp13, { gestureActive: false, x: 0, y: 0 });
+                    tmp15 = closure_18;
+                    tmp16 = closure_18(tmp13, { gestureActive: false, x: 0, y: 0 });
                     tmp17 = closure_4;
                     flag2 = false;
                     result4 = closure_4.set(false);
                   }
                 }
               } else {
-                tmp5 = closure_17;
-                tmp6 = closure_8;
-                tmp7 = closure_17(closure_8, { gestureActive: false, x: 0, y: 0 });
+                tmp5 = closure_18;
+                tmp6 = closure_9;
+                tmp7 = closure_18(closure_9, { gestureActive: false, x: 0, y: 0 });
                 tmp8 = closure_4;
                 flag = false;
                 result5 = closure_4.set(false);
@@ -1727,12 +1732,12 @@ export default noop.memo(function VoicePanelUI() {
         return;
       }
     }
-    const items13 = [tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113];
+    const items13 = [tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114];
     VoicePanelUITsx15.__closure = items13;
-    VoicePanelUITsx15.__workletHash = 13804769324129;
+    VoicePanelUITsx15.__workletHash = 802714476825;
     VoicePanelUITsx15.__initData = tmp91;
     const onTouchesCancelledResult = result1.onTouchesDown(VoicePanelUITsx10).onBegin(VoicePanelUITsx11).onTouchesMove(VoicePanelUITsx12).onChange(VoicePanelUITsx13).onTouchesCancelled(VoicePanelUITsx14);
-    const items14 = [closure_43, c9, updateSharedValueIfChangedDefault, obj2, closure_1_18, NOOP, _mod1715.scheduleOnRN, closure_1_34, VOICE_PANEL_CHUNK_DIVISOR, computeViewableChunksFromScrollPosition];
+    const items14 = [closure_43, c10, updateSharedValueIfChangedDefault, computeViewableChunksFromScrollPosition, closure_1_19, closure_1_22, _mod1715.scheduleOnRN, closure_1_35, closure_1_13, closure_1_27];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1742,7 +1747,7 @@ export default noop.memo(function VoicePanelUI() {
     c6 = undefined;
     c7 = undefined;
     c8 = undefined;
-    [tmp114, tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121, tmp122, tmp123] = items14;
+    [tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121, tmp122, tmp123, tmp124] = items14;
     class VoicePanelUITsx16 {
       constructor() {
         if (closure_0) {
@@ -1779,10 +1784,10 @@ export default noop.memo(function VoicePanelUI() {
         }
       }
     }
-    const items15 = [tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121, tmp122, tmp123];
+    const items15 = [tmp116, tmp117, tmp118, tmp119, tmp120, tmp121, tmp122, tmp123, tmp124];
     VoicePanelUITsx16.__closure = items15;
     VoicePanelUITsx16.__workletHash = 14843745454425;
-    VoicePanelUITsx16.__initData = tmp114;
+    VoicePanelUITsx16.__initData = tmp115;
     return Gesture.Race(onStartResult, result1.onTouchesDown(VoicePanelUITsx10).onBegin(VoicePanelUITsx11).onTouchesMove(VoicePanelUITsx12).onChange(VoicePanelUITsx13).onTouchesCancelled(VoicePanelUITsx14).onEnd(VoicePanelUITsx15).onFinalize(VoicePanelUITsx16));
   }, items16);
   const tmp13Result7 = require("module_1662");
@@ -1912,7 +1917,7 @@ export default noop.memo(function VoicePanelUI() {
   const tmp13Result9 = require("module_1662");
   const token = require("useToken").useToken(nativeDefault.modules.mobile.VOICE_PANEL_GUTTER);
   const tmp13Result10 = require("useToken");
-  const items29 = [closure_50, mode, PIP, focused, sharedValue1, calculateVoicePanelHeaderSpecsDefault, safeArea, token];
+  const items29 = [closure_50, mode, PIP, focused, isRemoteDrawer, sharedValue1, calculateVoicePanelHeaderSpecsDefault, safeArea, token];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -1920,42 +1925,45 @@ export default noop.memo(function VoicePanelUI() {
   noop = undefined;
   StyleSheet = undefined;
   c6 = undefined;
-  [tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89] = items29;
+  c7 = undefined;
+  [tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90] = items29;
   class VoicePanelUITsx23 {
     constructor() {
       tmp = closure_0.get() === closure_1;
-      tmp2 = tmp;
+      value = tmp;
       if (!tmp) {
         tmp3 = closure_2;
         tmp4 = null;
-        tmp2 = null != closure_2.get();
+        value = null != closure_2.get();
+      }
+      if (!value) {
+        tmp5 = closure_3;
+        value = closure_3.get();
       }
       str = "auto";
       if (tmp) {
         str = "none";
       }
-      obj = { pointerEvents: str, scrollEnabled: null, showsVerticalScrollIndicator: null, scrollIndicatorInsets: null };
-      tmp5 = !tmp2;
-      obj.scrollEnabled = tmp5;
-      value = closure_3.get();
-      tmp7 = !value;
-      if (!value) {
-        tmp7 = tmp5;
+      obj = { pointerEvents: str, scrollEnabled: !value, showsVerticalScrollIndicator: null, scrollIndicatorInsets: null };
+      value1 = closure_4.get();
+      tmp7 = !value1;
+      if (!value1) {
+        tmp7 = !value;
       }
       obj.showsVerticalScrollIndicator = tmp7;
-      rect = { top: closure_4(closure_5.get(), closure_6).height - closure_5.get().top, bottom: closure_5.get().bottom };
+      rect = { top: closure_5(closure_6.get(), closure_7).height - closure_6.get().top, bottom: closure_6.get().bottom };
       obj.scrollIndicatorInsets = rect;
       return obj;
     }
   }
-  const items30 = [tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89];
+  const items30 = [tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90];
   VoicePanelUITsx23.__closure = items30;
-  VoicePanelUITsx23.__workletHash = 11338297059190;
+  VoicePanelUITsx23.__workletHash = 5542943560771;
   VoicePanelUITsx23.__initData = tmp82;
   const items31 = [sharedValue];
   const animatedProps = require("module_1662").useAnimatedProps(VoicePanelUITsx23);
   const callback4 = obj.useCallback((arg0, arg1) => {
-    const result = closure_1_20.set(arg1);
+    const result = NOOP.set(arg1);
   }, items31);
   const tmp13Result11 = require("module_1662");
   const items32 = [closure_51, isDockConnected, sheetExitProgress, sheetMorphOrigin, windowDimensions, dockMinimizeProgress, mode, PIP, DISMISSED, connected, sharedValue4, wrapperDimensions, wrapperOffset];
@@ -1971,7 +1979,7 @@ export default noop.memo(function VoicePanelUI() {
   c9 = undefined;
   c10 = undefined;
   c11 = undefined;
-  [tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104] = items32;
+  [tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105] = items32;
   class VoicePanelUITsx24 {
     constructor() {
       if (closure_0.get()) {
@@ -2030,16 +2038,16 @@ export default noop.memo(function VoicePanelUI() {
       }
     }
   }
-  const items33 = [tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104];
+  const items33 = [tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105];
   VoicePanelUITsx24.__closure = items33;
   VoicePanelUITsx24.__workletHash = 6371591153257;
-  VoicePanelUITsx24.__initData = tmp92;
+  VoicePanelUITsx24.__initData = tmp93;
   const derivedValue = require("module_1662").useDerivedValue(VoicePanelUITsx24);
   const obj11 = { children: null };
   const tmp13Result12 = require("module_1662");
   const obj12 = { zIndex: 2, children: null };
   const obj13 = { wrapperOffset, gestureState: sharedValue4, layout: null };
-  const tmp106 = useControlsHoverGestureDefault();
+  const tmp107 = useControlsHoverGestureDefault();
   obj13.layout = voicePanelLayoutTransitionDefault;
   obj12.children = closure_18(VoicePanelHeaderDefault, obj13);
   const items34 = [closure_18(require("LayerScope").LayerScope, obj12), , ];
@@ -2055,7 +2063,7 @@ export default noop.memo(function VoicePanelUI() {
   items34[1] = closure_18(require("LegacyBaseButton").GestureDetector, obj14);
   items34[2] = closure_18(VoicePanelVoiceChannelAppDefault, {});
   obj11.children = items34;
-  const tmp110 = closure_19(closure_20, obj11);
+  const tmp111 = closure_19(closure_20, obj11);
   const effect = obj.useEffect(() => _undefined2(true), []);
   if (!tmp6[0]) {
     return null;
@@ -2064,7 +2072,7 @@ export default noop.memo(function VoicePanelUI() {
     const items36 = [closure_18(VoicePanelSystemUIManagerDefault, {}), , ];
     const obj19 = { opacity: derivedValue, onPress: context.dismissPanel };
     items36[1] = closure_18(closure_67, obj19);
-    let obj20 = { gesture: tmp106, children: null };
+    let obj20 = { gesture: tmp107, children: null };
     let obj21 = { style: tmp.accessibilityView, nativeID: null, accessibilityViewIsModal: true, layout: null, onAccessibilityEscape: null, children: null };
     let _HermesInternal = HermesInternal;
     obj21.nativeID = "voice-panel-ui-" + channelId;
@@ -2072,19 +2080,19 @@ export default noop.memo(function VoicePanelUI() {
     obj21.onAccessibilityEscape = closeVoicePanelsDefault;
     const items37 = [closure_18(VoicePanelDismissableContentDefault, {}), , , ];
     const obj22 = { wrapperOffset, children: null };
-    let tmp108Result = tmp110;
+    let tmp109Result = tmp111;
     if (isDockEnabled) {
-      const obj23 = { children: tmp110 };
-      tmp108Result = closure_18(tmp13(20470).VoicePanelContentWithDock, obj23);
+      const obj23 = { children: tmp111 };
+      tmp109Result = closure_18(tmp13(20484).VoicePanelContentWithDock, obj23);
     }
-    obj22.children = tmp108Result;
+    obj22.children = tmp109Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 20540 : 20550), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20555 : 20565), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
-    tmp108Result3 = closure_18(tmp2, obj25);
-    items37[3] = tmp108Result3;
+    tmp109Result3 = closure_18(tmp2, obj25);
+    items37[3] = tmp109Result3;
     obj21.children = items37;
     obj21 = closure_19(VoicePanelAccessibilityViewDefault, obj21);
     obj20.children = obj21;

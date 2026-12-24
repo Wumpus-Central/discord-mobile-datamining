@@ -1,6 +1,6 @@
-// === Module 12288: GiftSubscriptionRenewalNotice ===
+// === Module 12294: GiftSubscriptionRenewalNotice ===
 
-// Module 12288 (GiftSubscriptionRenewalNotice)
+// Module 12294 (GiftSubscriptionRenewalNotice)
 import util from "util" /* 1114 */;
 import _modDef2999 from "module_2999" /* 2999 */;
 import Text_Text from "Text/Text" /* 5925 */;

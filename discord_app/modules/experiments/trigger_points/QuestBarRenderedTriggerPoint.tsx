@@ -1,8 +1,8 @@
-// === Module 17774: QuestBarRenderedTriggerPoint ===
+// === Module 17786: QuestBarRenderedTriggerPoint ===
 
-// Module 17774 (QuestBarRenderedTriggerPoint)
+// Module 17786 (QuestBarRenderedTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5824 */;
-import Helpers from "Helpers" /* 10505 */;
+import Helpers from "Helpers" /* 10508 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.QUEST_BAR_RENDERED, { location: "quest bar rendered" });

@@ -1,6 +1,6 @@
-// === Module 8086: ConnectAccountStep ===
+// === Module 8088: ConnectAccountStep ===
 
-// Module 8086 (ConnectAccountStep)
+// Module 8088 (ConnectAccountStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -11,7 +11,7 @@ import useThemeDefault from "useTheme" /* 6214 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7045 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8091 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,7 +86,7 @@ export default function ConnectAccountStep(clientId) {
     const obj9 = { source: applicationIconSource, size: tmp5(1189).AvatarSizes.XLARGE };
     const items4 = [closure_8(tmp5(1189).Avatar, obj9), , ];
     const obj10 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-    items4[1] = closure_8(tmp5(8087).MoreHorizontalIcon, obj10);
+    items4[1] = closure_8(tmp5(8089).MoreHorizontalIcon, obj10);
     const obj11 = { source: userAvatarSource, size: tmp5(1189).AvatarSizes.XLARGE };
     items4[2] = closure_8(tmp5(1189).Avatar, obj11);
     obj8.children = items4;

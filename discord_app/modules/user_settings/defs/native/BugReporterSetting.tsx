@@ -1,28 +1,28 @@
-// === Module 18392: BugReporterSetting ===
+// === Module 18404: BugReporterSetting ===
 
-// Module 18392 (BugReporterSetting)
+// Module 18404 (BugReporterSetting)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import BugReporterExperimentDefault from "BugReporterExperiment" /* 11488 */;
-import BugReportStore from "BugReportStore" /* 11445 */;
+import BugReporterExperimentDefault from "BugReporterExperiment" /* 11491 */;
+import BugReportStore from "BugReportStore" /* 11448 */;
 
 require = fn;
 function useBugReporterExperimentSettingPredicate() {
   return BugReporterExperimentDefault.useConfig({ location: "native-settings" }).hasBugReporterAccess;
 }
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["/tZh0A"]);
   },
   parent: null,
-  IconComponent: fn(18393).BugIcon,
+  IconComponent: fn(18405).BugIcon,
   onPress: function handleBugReporterSettingPress() {
     if (!BugReportStore.getField("isReportOpen")) {
       BugReportStore.setState({ isReportOpen: true });
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11446, dependencyMap.paths));
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11449, dependencyMap.paths));
     }
   },
   withArrow: true,

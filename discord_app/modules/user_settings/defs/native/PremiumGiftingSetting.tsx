@@ -1,24 +1,24 @@
-// === Module 17502: PremiumGiftingSetting ===
+// === Module 17514: PremiumGiftingSetting ===
 
-// Module 17502 (PremiumGiftingSetting)
+// Module 17514 (PremiumGiftingSetting)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
-import PromotionsHooks from "PromotionsHooks" /* 9826 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10455 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10484 */;
+import PromotionsHooks from "PromotionsHooks" /* 9829 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10458 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10487 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["jcSP+g"]);
   },
   parent: null,
-  IconComponent: fn(13082).GiftIcon,
+  IconComponent: fn(13090).GiftIcon,
   usePredicate() {
     return BillingPlatformUtils.isPremiumGiftingSupported();
   },

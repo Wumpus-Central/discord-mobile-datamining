@@ -1,7 +1,7 @@
-// === Module 10453: premium/ProductIds ===
+// === Module 10456: premium/ProductIds ===
 
-// Module 10453 (premium/ProductIds)
-import AppleProductIds from "AppleProductIds" /* 10454 */;
+// Module 10456 (premium/ProductIds)
+import AppleProductIds from "AppleProductIds" /* 10457 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 

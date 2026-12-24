@@ -1,9 +1,9 @@
-// === Module 13637: AppLauncherTextInputOption ===
+// === Module 13645: AppLauncherTextInputOption ===
 
-// Module 13637 (AppLauncherTextInputOption)
+// Module 13645 (AppLauncherTextInputOption)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11541 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11975 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11544 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -117,7 +117,7 @@ export default function AppLauncherTextInputOption(initialValue) {
   const obj5 = { style: null, children: null };
   const items3 = [inputStyles.padding, tmp.content];
   obj5.style = items3;
-  const obj6 = { ref, autoFocus: false, value, style: null, selectionColor: "t", maxLength: "off", autoComplete: null, onChangeText: null, onSelectionChange: null, onFocus: null, onBlur: null, onEndEditing: "center", textAlignVertical: "default", returnKeyType: true, multiline: null, keyboardType: null, onPressIn: "processingStart" };
+  const obj6 = { ref, autoFocus: false, value, style: null, selectionColor: "t", maxLength: "off", autoComplete: null, onChangeText: null, onSelectionChange: null, onFocus: null, onBlur: null, onEndEditing: "center", textAlignVertical: "default", returnKeyType: true, multiline: null, keyboardType: null, onPressIn: "getAuthorizationStatus" };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;
   let result;

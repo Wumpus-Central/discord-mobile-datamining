@@ -1,7 +1,7 @@
-// === Module 18654: RedesignSettingsFriendActivityTitleScreen ===
+// === Module 18666: RedesignSettingsFriendActivityTitleScreen ===
 
-// Module 18654 (RedesignSettingsFriendActivityTitleScreen)
-import RedesignSettingsCategoryFriendsActivityScreenDefault from "RedesignSettingsCategoryFriendsActivityScreen" /* 18653 */;
+// Module 18666 (RedesignSettingsFriendActivityTitleScreen)
+import RedesignSettingsCategoryFriendsActivityScreenDefault from "RedesignSettingsCategoryFriendsActivityScreen" /* 18665 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsFriendActivityTitleScreen.tsx");

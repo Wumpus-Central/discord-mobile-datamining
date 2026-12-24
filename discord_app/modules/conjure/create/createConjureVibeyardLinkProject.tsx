@@ -1,10 +1,10 @@
-// === Module 19853: createConjureVibeyardLinkProject ===
+// === Module 19867: createConjureVibeyardLinkProject ===
 
-// Module 19853 (createConjureVibeyardLinkProject)
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11053 */;
+// Module 19867 (createConjureVibeyardLinkProject)
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11056 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 require = fn;
 let closure_7 = async function _finishLinkedChannelRefresh(arg0) {
@@ -148,7 +148,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp10) {
         if (arg0 === 1) {
@@ -389,7 +389,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
     }
   }
 };
-const ensureConnection = fn(8036).ensureConnection;
+const ensureConnection = fn(8038).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/create/createConjureVibeyardLinkProject.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 9917: DismissibleContentAvailability ===
+// === Module 9920: DismissibleContentAvailability ===
 
-// Module 9917 (DismissibleContentAvailability)
+// Module 9920 (DismissibleContentAvailability)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7931 */;
-import DismissibleContentScope from "DismissibleContentScope" /* 9916 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7932 */;
+import DismissibleContentScope from "DismissibleContentScope" /* 9919 */;
 import size from "module_2" /* 2 */;
 
 function canShowTimeRecurringDismissibleContent(lastDismissedAtMs, numTimesDismissed, cooldownDurationMs, settings) {

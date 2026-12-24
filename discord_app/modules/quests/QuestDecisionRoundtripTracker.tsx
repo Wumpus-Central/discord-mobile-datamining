@@ -1,13 +1,13 @@
-// === Module 10038: QuestDecisionRoundtripTracker ===
+// === Module 10041: QuestDecisionRoundtripTracker ===
 
-// Module 10038 (QuestDecisionRoundtripTracker)
+// Module 10041 (QuestDecisionRoundtripTracker)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import NetStats from "NetStats" /* 6235 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9912 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9951 */;
-import SessionForegroundUtils from "SessionForegroundUtils" /* 10039 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9929 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9915 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9954 */;
+import SessionForegroundUtils from "SessionForegroundUtils" /* 10042 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9932 */;
 import NetworkStore from "NetworkStore" /* 5739 */;
 
 require = fn;

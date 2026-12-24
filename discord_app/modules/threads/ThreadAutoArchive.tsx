@@ -1,6 +1,6 @@
-// === Module 10180: ThreadAutoArchive ===
+// === Module 10183: ThreadAutoArchive ===
 
-// Module 10180 (ThreadAutoArchive)
+// Module 10183 (ThreadAutoArchive)
 import memoizeDefault from "memoize" /* 594 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;

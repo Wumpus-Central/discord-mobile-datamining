@@ -1,6 +1,6 @@
-// === Module 9178: GuildAffinitiesActionCreators ===
+// === Module 9180: GuildAffinitiesActionCreators ===
 
-// Module 9178 (GuildAffinitiesActionCreators)
+// Module 9180 (GuildAffinitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

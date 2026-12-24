@@ -1,6 +1,6 @@
-// === Module 9243: MessageManager ===
+// === Module 9247: MessageManager ===
 
-// Module 9243 (MessageManager)
+// Module 9247 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,16 +12,16 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6722 */;
 import Client from "Client" /* 6724 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8480 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9244 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9274 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9275 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9276 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8160 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8482 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9209 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9248 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9278 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9279 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;

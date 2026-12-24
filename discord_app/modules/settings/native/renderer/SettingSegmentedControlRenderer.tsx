@@ -1,17 +1,17 @@
-// === Module 17198: SettingSegmentedControlRenderer ===
+// === Module 17210: SettingSegmentedControlRenderer ===
 
-// Module 17198 (SettingSegmentedControlRenderer)
+// Module 17210 (SettingSegmentedControlRenderer)
 import nativeDefault from "native" /* 575 */;
-import SettingTreeManagerDefault from "SettingTreeManager" /* 17188 */;
+import SettingTreeManagerDefault from "SettingTreeManager" /* 17200 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17185 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17197 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const NodeType = fn(12308).NodeType;
+const NodeType = fn(12314).NodeType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -25,7 +25,7 @@ export default function SettingSegmentedControl(node) {
   settings = undefined;
   ({ defaultIndex: c0, settings } = node.node);
   let tmp = closure_11();
-  const tmp3 = settings(9066)();
+  const tmp3 = settings(9068)();
   const width = tmp3.width;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -36,13 +36,13 @@ export default function SettingSegmentedControl(node) {
   const memo = noop.useMemo(() => {
     items = [];
     const item = settings.forEach((id) => {
-      const tmp = items(16998).SETTING_RENDERER_CONFIG[id];
+      const tmp = items(17008).SETTING_RENDERER_CONFIG[id];
       settings(38)(tmp.type === constants.ROUTE, "Invalid setting type for segmented control: " + id);
       const screen = tmp.screen;
       const obj = { label: null, id: null, page: null };
       const component = screen.getComponent();
       const tmp2 = settings(38);
-      obj.label = items(17187).getSettingTitle(id);
+      obj.label = items(17199).getSettingTitle(id);
       obj.id = id;
       obj.page = closure_2_8(component, {});
       items.push(obj);

@@ -1,14 +1,14 @@
-// === Module 16197: UserProfileSpeedBumpActionSheet ===
+// === Module 16207: UserProfileSpeedBumpActionSheet ===
 
-// Module 16197 (UserProfileSpeedBumpActionSheet)
+// Module 16207 (UserProfileSpeedBumpActionSheet)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import TableRow from "TableRow" /* 7022 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
-import _modDef12188 from "module_12188" /* 12188 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
+import _modDef12194 from "module_12194" /* 12194 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -18,11 +18,11 @@ import UserStore from "UserStore" /* 1392 */;
 require = fn;
 function InformationTable(speedBumpType) {
   items = undefined;
-  let obj = { icon: _modDef12188, text: null };
+  let obj = { icon: _modDef12194, text: null };
   const intl = items(1114).intl;
   obj.text = intl.string(items(1114).t.kcuWva);
   items = [obj, ];
-  const obj2 = { icon: _modDef12188, text: null };
+  const obj2 = { icon: _modDef12194, text: null };
   if ("block" === speedBumpType.speedBumpType) {
     const intl3 = tmp2(1114).intl;
     let stringResult = intl3.string(tmp2(1114).t.QxrDY1);
@@ -41,7 +41,7 @@ function InformationTable(speedBumpType) {
   });
 }
 const View = fn(17).View;
-let UserProfileAnalyticsTypes = fn(8979).UserProfileAnalyticsTypes;
+let UserProfileAnalyticsTypes = fn(8981).UserProfileAnalyticsTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, EMPTY_STRING_SNOWFLAKE_ID: closure_11 } = Constants);
 const jsxProd = fn(21);

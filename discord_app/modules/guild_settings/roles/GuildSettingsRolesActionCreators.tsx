@@ -1,6 +1,6 @@
-// === Module 21090: GuildSettingsRolesActionCreators ===
+// === Module 21104: GuildSettingsRolesActionCreators ===
 
-// Module 21090 (GuildSettingsRolesActionCreators)
+// Module 21104 (GuildSettingsRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -148,7 +148,7 @@ let closure_7 = async function _saveRoleSettings(arg0) {
               closure_145_14 = undefined;
               c20 = 1;
               c21 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           break;
           case 1:

@@ -1,6 +1,6 @@
-// === Module 9146: NativeVideo ===
+// === Module 9148: NativeVideo ===
 
-// Module 9146 (NativeVideo)
+// Module 9148 (NativeVideo)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -124,7 +124,7 @@ export default function NativeVideo(ref) {
         num = 100;
       }
       if (null != ref.current) {
-        const Commands = merged(9147).Commands;
+        const Commands = merged(9149).Commands;
         Commands.seek(tmp.current, arg0, num);
       }
     },
@@ -146,7 +146,7 @@ export default function NativeVideo(ref) {
         tmp3 = null != ref.current;
       }
       if (tmp3) {
-        const Commands = merged(9147).Commands;
+        const Commands = merged(9149).Commands;
         Commands.reset(ref.current);
       }
       dependencyMap((arg0) => {
@@ -289,7 +289,7 @@ export default function NativeVideo(ref) {
       }
     }
   };
-  const items2 = [ref(ref(9147), obj6), ];
+  const items2 = [ref(ref(9149), obj6), ];
   let tmp25Result = null != obj2.poster && tmp20 !== id;
   if (tmp25Result) {
     let obj8 = { accessible: false, style: tmp2.content, source: null, resizeMode: null };

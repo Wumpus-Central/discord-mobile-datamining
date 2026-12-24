@@ -1,6 +1,6 @@
-// === Module 14200: useEaseInEaseOutLayoutAnimations ===
+// === Module 14208: useEaseInEaseOutLayoutAnimations ===
 
-// Module 14200 (useEaseInEaseOutLayoutAnimations)
+// Module 14208 (useEaseInEaseOutLayoutAnimations)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -19,7 +19,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
   const items1 = [stateFromStores];
   return noop.useMemo(() => {
     if (obj.isAndroid()) {
-      return { entering: "floor", exiting: "match", layout: "AnalyticEvents" };
+      return { entering: "fileBytes", exiting: "AnalyticEvents", layout: "AnalyticEvents" };
     } else {
       const ReduceMotion = _mod1662.ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
@@ -52,7 +52,7 @@ export function useTriggeredLayoutTransition() {
   if (tmp3) {
     layout = noop.useMemo(() => {
       if (obj.isAndroid()) {
-        return { entering: "floor", exiting: "match", layout: "AnalyticEvents" };
+        return { entering: "fileBytes", exiting: "AnalyticEvents", layout: "AnalyticEvents" };
       } else {
         const ReduceMotion = _mod1662.ReduceMotion;
         const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;

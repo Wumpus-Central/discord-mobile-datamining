@@ -1,36 +1,36 @@
-// === Module 8028: UserProfileWidgetConstants ===
+// === Module 8030: UserProfileWidgetConstants ===
 
-// Module 8028 (UserProfileWidgetConstants)
+// Module 8030 (UserProfileWidgetConstants)
 import util from "util" /* 1114 */;
 import _modDef2737 from "module_2737" /* 2737 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;
-const items = [fn(8026).WidgetType.CLIPS_GALLERY, fn(8026).WidgetType.APPLICATION, fn(8026).WidgetType.FAVORITE_GAMES, fn(8026).WidgetType.PLAYED_GAMES, fn(8026).WidgetType.CURRENT_GAMES, fn(8026).WidgetType.WANT_TO_PLAY_GAMES];
-const items1 = [fn(8026).WidgetType.FAVORITE_GAMES];
-const items2 = [fn(8026).WidgetType.CURRENT_GAMES, fn(8026).WidgetType.FAVORITE_GAMES, fn(8026).WidgetType.CLIPS_GALLERY];
+const items = [fn(8028).WidgetType.CLIPS_GALLERY, fn(8028).WidgetType.APPLICATION, fn(8028).WidgetType.FAVORITE_GAMES, fn(8028).WidgetType.PLAYED_GAMES, fn(8028).WidgetType.CURRENT_GAMES, fn(8028).WidgetType.WANT_TO_PLAY_GAMES];
+const items1 = [fn(8028).WidgetType.FAVORITE_GAMES];
+const items2 = [fn(8028).WidgetType.CURRENT_GAMES, fn(8028).WidgetType.FAVORITE_GAMES, fn(8028).WidgetType.CLIPS_GALLERY];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileWidgetConstants.tsx");
 
 export const WIDGET_SORT_ORDER = items;
 export const WIDGET_TITLES_BY_TYPE = {
-  [fn(8026).WidgetType.FAVORITE_GAMES]: () => {
+  [fn(8028).WidgetType.FAVORITE_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.Rpf6Ak);
   },
-  [fn(8026).WidgetType.CURRENT_GAMES]: () => {
+  [fn(8028).WidgetType.CURRENT_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.zs6NsE);
   },
-  [fn(8026).WidgetType.WANT_TO_PLAY_GAMES]: () => {
+  [fn(8028).WidgetType.WANT_TO_PLAY_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.I509Dl);
   },
-  [fn(8026).WidgetType.PLAYED_GAMES]: () => {
+  [fn(8028).WidgetType.PLAYED_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.QTq6Pf);
   },
-  [fn(8026).WidgetType.APPLICATION]: (applicationId) => {
+  [fn(8028).WidgetType.APPLICATION]: (applicationId) => {
     const application = ApplicationStore.getApplication(applicationId.applicationId);
     let str;
     if (application != null) {
@@ -41,7 +41,7 @@ export const WIDGET_TITLES_BY_TYPE = {
     }
     return str;
   },
-  [fn(8026).WidgetType.CLIPS_GALLERY]: () => {
+  [fn(8028).WidgetType.CLIPS_GALLERY]: () => {
     const intl = util.intl;
     return intl.string(_modDef2737.zY8Ghg);
   }

@@ -1,6 +1,6 @@
-// === Module 16966: CollectiblesMarketingCacheExperiment ===
+// === Module 16976: CollectiblesMarketingCacheExperiment ===
 
-// Module 16966 (CollectiblesMarketingCacheExperiment)
+// Module 16976 (CollectiblesMarketingCacheExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

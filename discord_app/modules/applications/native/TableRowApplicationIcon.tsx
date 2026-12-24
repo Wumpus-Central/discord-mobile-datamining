@@ -1,6 +1,6 @@
-// === Module 9409: TableRowApplicationIcon ===
+// === Module 9412: TableRowApplicationIcon ===
 
-// Module 9409 (TableRowApplicationIcon)
+// Module 9412 (TableRowApplicationIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6121 */;

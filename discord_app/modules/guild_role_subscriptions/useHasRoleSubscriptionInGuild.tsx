@@ -1,6 +1,6 @@
-// === Module 7908: useHasRoleSubscriptionInGuild ===
+// === Module 7909: useHasRoleSubscriptionInGuild ===
 
-// Module 7908 (useHasRoleSubscriptionInGuild)
+// Module 7909 (useHasRoleSubscriptionInGuild)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

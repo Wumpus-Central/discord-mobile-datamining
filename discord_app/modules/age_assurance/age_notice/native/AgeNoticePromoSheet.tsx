@@ -1,14 +1,14 @@
-// === Module 17216: AgeNoticePromoSheet ===
+// === Module 17228: AgeNoticePromoSheet ===
 
-// Module 17216 (AgeNoticePromoSheet)
+// Module 17228 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17215 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17227 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   const isVerifiedTeen = dismissOnce(6052).useIsVerifiedTeen();
   let obj = dismissOnce(6052);
-  dismissOnce = dismissOnce(17217).useDismissOnce(markAsDismissed.markAsDismissed);
+  dismissOnce = dismissOnce(17229).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,8 +82,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(17217);
-  obj5.source = tmp14(17218);
+  let obj2 = dismissOnce(17229);
+  obj5.source = tmp14(17230);
   obj5.style = tmp.illustration;
   obj4.illustration = closure_8(tmp14(6121), obj5);
   const intl2 = tmp2(1114).intl;
@@ -109,5 +109,5 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   items5[1] = closure_8(dismissOnce(5939).Button, obj10);
   obj8.children = items5;
   obj4.actions = closure_9(dismissOnce(6257).ButtonGroup, obj8);
-  return closure_8(dismissOnce(11004).PromoSheet, obj4);
+  return closure_8(dismissOnce(11007).PromoSheet, obj4);
 };

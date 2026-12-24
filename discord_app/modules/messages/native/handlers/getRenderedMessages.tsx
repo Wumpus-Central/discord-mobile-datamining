@@ -1,7 +1,7 @@
-// === Module 12381: getRenderedMessages ===
+// === Module 12387: getRenderedMessages ===
 
-// Module 12381 (getRenderedMessages)
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8611 */;
+// Module 12387 (getRenderedMessages)
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8613 */;
 
 const MessageTypes = fn(1071).MessageTypes;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 15256: ExpressiveNitroUpsell ===
+// === Module 15266: ExpressiveNitroUpsell ===
 
-// Module 15256 (ExpressiveNitroUpsell)
+// Module 15266 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -64,8 +64,8 @@ export default function _default(onTrackPress) {
     obj2.title = intl.string(util.t.XcOMLu);
     const intl2 = util.intl;
     obj2.description = intl2.string(util.t.JhE8nA);
-    obj.openLazy(asyncRequireImpl(15257, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
-    const tmp4 = asyncRequireImpl(15257, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(15267, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
+    const tmp4 = asyncRequireImpl(15267, dependencyMap.paths);
   }, items);
   const callback1 = noop.useCallback((children, id) => metroImportDefault(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", style: strikedPrice.strikedPrice, children }, id), items1);
   let obj2 = { onPress: callback, style: tmp.nitroUpsellPill, accessibilityRole: "button", children: null };
@@ -87,7 +87,7 @@ export default function _default(onTrackPress) {
   items3[1] = closure_7(onTrackPress(5925).Text, obj5);
   const obj6 = { style: tmp.nitroUpsellCta, children: null };
   obj9 = onTrackPress(1383);
-  const items5 = [closure_7(onTrackPress(8916).NitroWheelIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon }), , ];
+  const items5 = [closure_7(onTrackPress(8918).NitroWheelIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon }), , ];
   const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon };
   let androidTextPadding1;
   if (tmp5Result.isAndroid()) {
@@ -98,7 +98,7 @@ export default function _default(onTrackPress) {
   obj8.children = intl2.string(onTrackPress(1114).t["8x0jKT"]);
   items5[1] = closure_7(onTrackPress(5925).Text, obj8);
   tmp5Result = onTrackPress(1383);
-  items5[2] = closure_7(onTrackPress(7887).ChevronSmallRightIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "xs", style: tmp.nitroUpsellChevron });
+  items5[2] = closure_7(onTrackPress(7888).ChevronSmallRightIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "xs", style: tmp.nitroUpsellChevron });
   obj6.children = items5;
   items3[2] = closure_8(closure_5, obj6);
   obj2.children = items3;

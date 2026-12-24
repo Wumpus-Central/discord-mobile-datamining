@@ -1,6 +1,6 @@
-// === Module 12467: LegacyUserProfileConnections ===
+// === Module 12473: LegacyUserProfileConnections ===
 
-// Module 12467 (LegacyUserProfileConnections)
+// Module 12473 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -9,12 +9,12 @@ import Text_Text from "Text/Text" /* 5925 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8156 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import StreamerModeStore from "StreamerModeStore" /* 5599 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 
 const require = globalThis.__r;
 
@@ -476,7 +476,7 @@ export default function LegacyUserProfileConnections(user) {
   const items5 = [LocaleStore];
   closure_130_3 = user(504).useStateFromStores(items5, () => LocaleStore.locale);
   const tmpResult7 = user(504);
-  closure_130_4 = user(9980).usePlatformAllowed({ forUserProfile: true });
+  closure_130_4 = user(9983).usePlatformAllowed({ forUserProfile: true });
   const found = memo1.filter((type) => {
     value = PlatformsDefault.get(type.type);
     let tmp2 = null != value;
@@ -498,8 +498,8 @@ export default function LegacyUserProfileConnections(user) {
         const intl = tmp(1114).intl;
         obj4.title = intl.string(tmp(1114).t.PHjkRE);
         obj4.children = mapped;
-        tmp10 = closure_14(stateFromStores(12475), obj4);
-        const tmp13 = stateFromStores(12475);
+        tmp10 = closure_14(stateFromStores(12481), obj4);
+        const tmp13 = stateFromStores(12481);
       }
       const obj5 = { children: null };
       const items6 = [tmp10, ];
@@ -507,10 +507,10 @@ export default function LegacyUserProfileConnections(user) {
       const intl2 = tmp(1114).intl;
       obj6.title = intl2.string(tmp(1114).t["3fe7U5"]);
       obj6.children = tmp8;
-      items6[1] = closure_14(stateFromStores(12475), obj6);
+      items6[1] = closure_14(stateFromStores(12481), obj6);
       obj5.children = items6;
       tmp17Result = closure_15(closure_16, obj5);
-      const tmp16 = stateFromStores(12475);
+      const tmp16 = stateFromStores(12481);
     }
   }
   return tmp17Result;

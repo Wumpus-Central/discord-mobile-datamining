@@ -1,8 +1,8 @@
-// === Module 18861: VoiceUserSummary ===
+// === Module 18873: VoiceUserSummary ===
 
-// Module 18861 (VoiceUserSummary)
+// Module 18873 (VoiceUserSummary)
 import native from "native" /* 1189 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9299 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default noop.memo(function UserSummaryItem(guildId) {
     transparentBorder = tmp.transparentBorder;
   }
   const obj2 = { style: null, children: null };
-  items = [noPadding ? tmp.containerNoPadding : tmp.container, guildId(9298).useClientThemesOverride()];
+  items = [noPadding ? tmp.containerNoPadding : tmp.container, guildId(9301).useClientThemesOverride()];
   obj2.style = items;
   if (renderIcon) {
     if (stageIcon) {
@@ -53,6 +53,6 @@ export default noop.memo(function UserSummaryItem(guildId) {
     return tmp5(tmp6, obj2);
   }
   VoiceNormalIcon = tmp4(6991).VoiceNormalIcon;
-  let obj = guildId(9298);
+  let obj = guildId(9301);
 });
 export const VOICE_USER_SUMMARY_HEIGHT = 40;

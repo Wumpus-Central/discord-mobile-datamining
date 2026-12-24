@@ -1,11 +1,11 @@
-// === Module 21143: GameOrganizationSection ===
+// === Module 21157: GameOrganizationSection ===
 
-// Module 21143 (GameOrganizationSection)
+// Module 21157 (GameOrganizationSection)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
-import ChevronLargeRightIcon from "ChevronLargeRightIcon" /* 12424 */;
+import ChevronLargeRightIcon from "ChevronLargeRightIcon" /* 12430 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

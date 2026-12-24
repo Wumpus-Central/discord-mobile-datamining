@@ -1,6 +1,6 @@
-// === Module 21152: GuildSettingsModalInstantInvites ===
+// === Module 21166: GuildSettingsModalInstantInvites ===
 
-// Module 21152 (GuildSettingsModalInstantInvites)
+// Module 21166 (GuildSettingsModalInstantInvites)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,17 +10,17 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
 import TableRowIcon from "TableRowIcon" /* 7034 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8711 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8713 */;
-import InstantInvite from "InstantInvite" /* 10906 */;
-import _modDef15606 from "module_15606" /* 15606 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8713 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8715 */;
+import InstantInvite from "InstantInvite" /* 10909 */;
+import _modDef15617 from "module_15617" /* 15617 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11361 */;
-import InviteRecord from "InviteRecord" /* 8164 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11364 */;
+import InviteRecord from "InviteRecord" /* 8166 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
 
 require = fn;
 function InviteSeparator() {
@@ -149,7 +149,7 @@ function GuildSettingsModalInstantInvites(invites) {
       try {
         const obj = { source: GuildAntiRaidTypes.GuildIncidentActionSources.MESSAGE, alertType: GuildAntiRaidUtils.getIncidentAlertType(stateFromStores) };
         const obj4 = { guild, analyticsData: obj };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12981, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12989, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp17) {
         tmp2(false);

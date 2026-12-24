@@ -1,6 +1,6 @@
-// === Module 17252: TwoFASetupModalActionCreators ===
+// === Module 17264: TwoFASetupModalActionCreators ===
 
-// Module 17252 (TwoFASetupModalActionCreators)
+// Module 17264 (TwoFASetupModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/user_settings/account/native/
 
 export default {
   open(initialRouteName) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17253, dependencyMap.paths), { initialRouteName }, TWO_FA_SETUP_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17265, dependencyMap.paths), { initialRouteName }, TWO_FA_SETUP_MODAL_KEY);
   },
   close() {
     ModalActionCreatorsDefault.popWithKey(TWO_FA_SETUP_MODAL_KEY);

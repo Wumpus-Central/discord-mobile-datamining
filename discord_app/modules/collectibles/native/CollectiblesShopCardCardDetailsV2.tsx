@@ -1,11 +1,11 @@
-// === Module 9744: CollectiblesShopCardCardDetailsV2 ===
+// === Module 9747: CollectiblesShopCardCardDetailsV2 ===
 
-// Module 9744 (CollectiblesShopCardCardDetailsV2)
+// Module 9747 (CollectiblesShopCardCardDetailsV2)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import CollectiblesShopCardVariantsDefault from "CollectiblesShopCardVariants" /* 9762 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import CollectiblesShopCardVariantsDefault from "CollectiblesShopCardVariants" /* 9765 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6204 */;
 
@@ -31,15 +31,15 @@ const memoResult = noop.memo((arg0) => {
   ({ product, hasShopDiscount } = arg0);
   ({ styles, collectibleProductState } = arg0);
   ({ discountSource, isFetchingGoogleSkus, preferVCPrice, isDisabled } = arg0);
-  const defaultVariantIndex = hasShopDiscount(9729).useDefaultVariantIndex(product);
-  const obj = hasShopDiscount(9729);
-  const selectedProduct = hasShopDiscount(8533).getSelectedProduct(product, defaultVariantIndex);
-  const obj2 = hasShopDiscount(8533);
-  const formattedPriceForCollectiblesProduct = hasShopDiscount(9745).getFormattedPriceForCollectiblesProduct(selectedProduct, hasShopDiscount, true);
-  const obj3 = hasShopDiscount(9745);
-  const isFiatExclusiveTargetedOfferPromotion = hasShopDiscount(9747).useIsFiatExclusiveTargetedOfferPromotion(selectedProduct);
-  const obj4 = hasShopDiscount(9747);
-  const virtualCurrencyData = hasShopDiscount(9748).useVirtualCurrencyData(selectedProduct, hasShopDiscount);
+  const defaultVariantIndex = hasShopDiscount(9732).useDefaultVariantIndex(product);
+  const obj = hasShopDiscount(9732);
+  const selectedProduct = hasShopDiscount(8535).getSelectedProduct(product, defaultVariantIndex);
+  const obj2 = hasShopDiscount(8535);
+  const formattedPriceForCollectiblesProduct = hasShopDiscount(9748).getFormattedPriceForCollectiblesProduct(selectedProduct, hasShopDiscount, true);
+  const obj3 = hasShopDiscount(9748);
+  const isFiatExclusiveTargetedOfferPromotion = hasShopDiscount(9750).useIsFiatExclusiveTargetedOfferPromotion(selectedProduct);
+  const obj4 = hasShopDiscount(9750);
+  const virtualCurrencyData = hasShopDiscount(9751).useVirtualCurrencyData(selectedProduct, hasShopDiscount);
   ({ price, canAfford } = virtualCurrencyData);
   items = [selectedProduct, hasShopDiscount];
   const memo = noop.useMemo(() => CollectiblesUtils.getProductDiscount(selectedProduct, hasShopDiscount).discountPercentage, items);
@@ -47,7 +47,7 @@ const memoResult = noop.memo((arg0) => {
   const memo1 = noop.useMemo(() => CollectiblesUtils.getProductDiscount(selectedProduct, hasShopDiscount, constants.DISCORD_ORB).discountPercentage, items1);
   if (isFetchingGoogleSkus) {
     if (null == formattedPriceForCollectiblesProduct) {
-      return closure_8(hasShopDiscount(9759).CollectiblesShopPricePlaceholder, {});
+      return closure_8(hasShopDiscount(9762).CollectiblesShopPricePlaceholder, {});
     }
   }
   if ("partiallyOwnedBundle" === collectibleProductState) {
@@ -104,7 +104,7 @@ const memoResult = noop.memo((arg0) => {
           items2[1] = obj17;
           obj16.style = items2;
           const obj18 = { size: "xxs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-          const items3 = [closure_8(hasShopDiscount(8957).OrbsIcon, obj18), , ];
+          const items3 = [closure_8(hasShopDiscount(8959).OrbsIcon, obj18), , ];
           const obj19 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, accessibilityLabel: null, style: null, children: null };
           const intl = hasShopDiscount(1114).intl;
           const obj20 = { orbAmount: price.amount };
@@ -115,7 +115,7 @@ const memoResult = noop.memo((arg0) => {
           obj19.style = items4;
           obj19.children = price.amount;
           items3[1] = closure_8(hasShopDiscount(5925).Text, obj19);
-          let tmp14Result = memo1 >= hasShopDiscount(8534).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+          let tmp14Result = memo1 >= hasShopDiscount(8536).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
           if (tmp14Result) {
             const items5 = [, , ];
             ({ discountPercentage: arr6[0], text: arr6[1] } = styles);
@@ -146,7 +146,7 @@ const memoResult = noop.memo((arg0) => {
         obj23.style = items7;
         obj23.children = formattedPriceForCollectiblesProduct;
         items6[1] = closure_8(hasShopDiscount(5925).Text, obj23);
-        let tmp24Result = memo >= hasShopDiscount(8534).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+        let tmp24Result = memo >= hasShopDiscount(8536).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
         if (tmp24Result) {
           const items8 = [, , ];
           ({ discountPercentage: arr9[0], text: arr9[1] } = styles);
@@ -166,17 +166,17 @@ const memoResult = noop.memo((arg0) => {
         obj22.children = items6;
         obj16 = obj22;
         const tmp25 = hasShopDiscount(1383).isAndroid() && styles.androidTextPadding;
-      } else if (discountSource === hasShopDiscount(8534).ShopDiscountSource.THIRDPARTY) {
+      } else if (discountSource === hasShopDiscount(8536).ShopDiscountSource.THIRDPARTY) {
         const obj25 = { size: "xs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-        let tmp21 = closure_8(hasShopDiscount(9063).TagIcon, obj25);
+        let tmp21 = closure_8(hasShopDiscount(9065).TagIcon, obj25);
       } else {
         const obj26 = { size: "xs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-        tmp21 = closure_8(hasShopDiscount(8916).NitroWheelIcon, obj26);
+        tmp21 = closure_8(hasShopDiscount(8918).NitroWheelIcon, obj26);
       }
     }
     return tmp11Result;
   }
-  const obj5 = hasShopDiscount(9748);
+  const obj5 = hasShopDiscount(9751);
 });
 memoResult.displayName = "PriceDescription";
 let obj3 = { display: "flex", flexDirection: "row", justifyContent: "space-between", alignItems: "center", width: "100%", gap: nativeDefault.space.PX_4 };
@@ -188,11 +188,11 @@ export default noop.memo(function CardDetailsV2(arg0) {
   let isInImprovedMobileShopLoading;
   ({ collectibleProductState, preferVCPrice, isDisabled } = arg0);
   const tmp = closure_10();
-  const currentUser = isInImprovedMobileShopLoading(8924).useCurrentUser();
-  const obj = isInImprovedMobileShopLoading(8924);
+  const currentUser = isInImprovedMobileShopLoading(8926).useCurrentUser();
+  const obj = isInImprovedMobileShopLoading(8926);
   const canUseShopDiscountsResult = PremiumUtilsDefault.canUseShopDiscounts(currentUser);
-  const shopDiscountSource = isInImprovedMobileShopLoading(8534).getShopDiscountSource(currentUser);
-  const obj3 = isInImprovedMobileShopLoading(8534);
+  const shopDiscountSource = isInImprovedMobileShopLoading(8536).getShopDiscountSource(currentUser);
+  const obj3 = isInImprovedMobileShopLoading(8536);
   const token = isInImprovedMobileShopLoading(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   const obj4 = isInImprovedMobileShopLoading(5916);
   const obj5 = isInImprovedMobileShopLoading(5395);
@@ -201,10 +201,10 @@ export default noop.memo(function CardDetailsV2(arg0) {
   const obj7 = isInImprovedMobileShopLoading(5395);
   const obj8 = isInImprovedMobileShopLoading(5395);
   const hexToRgbaStringResult1 = obj7.hexToRgbaString(isInImprovedMobileShopLoading(5395).hexWithOpacity(token, 0));
-  const cardProductName = isInImprovedMobileShopLoading(9760).getCardProductName(product);
-  const obj9 = isInImprovedMobileShopLoading(9760);
-  isInImprovedMobileShopLoading = isInImprovedMobileShopLoading(9761).useIsInImprovedMobileShopLoading();
-  const obj10 = isInImprovedMobileShopLoading(9761);
+  const cardProductName = isInImprovedMobileShopLoading(9763).getCardProductName(product);
+  const obj9 = isInImprovedMobileShopLoading(9763);
+  isInImprovedMobileShopLoading = isInImprovedMobileShopLoading(9764).useIsInImprovedMobileShopLoading();
+  const obj10 = isInImprovedMobileShopLoading(9764);
   items = [IAPStore];
   const items1 = [isInImprovedMobileShopLoading];
   const stateFromStores = isInImprovedMobileShopLoading(504).useStateFromStores(items, () => {

@@ -1,16 +1,16 @@
-// === Module 13143: CheckpointSounds ===
+// === Module 13151: CheckpointSounds ===
 
-// Module 13143 (CheckpointSounds)
+// Module 13151 (CheckpointSounds)
 import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
-import _modDef13144 from "module_13144" /* 13144 */;
-import _modDef13145 from "module_13145" /* 13145 */;
-import _modDef13146 from "module_13146" /* 13146 */;
-import _modDef13147 from "module_13147" /* 13147 */;
-import _modDef13148 from "module_13148" /* 13148 */;
-import _modDef13149 from "module_13149" /* 13149 */;
+import _modDef13152 from "module_13152" /* 13152 */;
+import _modDef13153 from "module_13153" /* 13153 */;
+import _modDef13154 from "module_13154" /* 13154 */;
+import _modDef13155 from "module_13155" /* 13155 */;
+import _modDef13156 from "module_13156" /* 13156 */;
+import _modDef13157 from "module_13157" /* 13157 */;
 
 require = fn;
-let items = [_modDef13144, _modDef13145, _modDef13146, _modDef13147, _modDef13148, _modDef13149];
+let items = [_modDef13152, _modDef13153, _modDef13154, _modDef13155, _modDef13156, _modDef13157];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointSounds.tsx");
 
@@ -24,16 +24,16 @@ export function getCheckpointRouteSounds(arg0) {
   }
   if (previousRoute === CheckpointNavigation.CheckpointRoute.FINALIZE_CHARACTER) {
     if (route === CheckpointNavigation.CheckpointRoute.SUMMARY) {
-      const obj = { source: _modDef13146, delayMs: 0 };
+      const obj = { source: _modDef13154, delayMs: 0 };
       items = [obj];
       return items;
     }
   }
   const items1 = [];
   if (route === CheckpointNavigation.CheckpointRoute.INTRODUCTION) {
-    const obj2 = { source: _modDef13144, delayMs: 0 };
+    const obj2 = { source: _modDef13152, delayMs: 0 };
     items1.push(obj2);
-    const obj3 = { source: _modDef13145, delayMs: 2800 };
+    const obj3 = { source: _modDef13153, delayMs: 2800 };
     items1.push(obj3);
   } else {
     let tmp4 = previousRoute !== CheckpointNavigation.CheckpointRoute.HOME;
@@ -43,7 +43,7 @@ export function getCheckpointRouteSounds(arg0) {
     }
     if (tmp4) {
       if (null != tmpResult4.getCheckpointRoutePresentation(route).statsScreen) {
-        const obj4 = { source: _modDef13147, delayMs: 0 };
+        const obj4 = { source: _modDef13155, delayMs: 0 };
         items1.push(obj4);
       }
       tmpResult4 = CheckpointNavigation;
@@ -58,7 +58,7 @@ export function getCheckpointRouteSounds(arg0) {
       tmp7 = tmp8;
     }
     if (tmp7) {
-      const obj5 = { source: _modDef13148, delayMs: 0 };
+      const obj5 = { source: _modDef13156, delayMs: 0 };
       items1.push(obj5);
     }
     const tmpResult5 = CheckpointNavigation;

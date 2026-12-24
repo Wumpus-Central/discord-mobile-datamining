@@ -1,18 +1,18 @@
-// === Module 15807: ShareScreen ===
+// === Module 15818: ShareScreen ===
 
-// Module 15807 (ShareScreen)
+// Module 15818 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7031 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15809 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15811 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15815 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15820 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15822 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15826 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13836 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15808 */;
+import MultiAccountStore from "MultiAccountStore" /* 13844 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15819 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -315,7 +315,7 @@ function ShareScreenContent(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "formatToPlainString", done: null };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {
@@ -584,8 +584,8 @@ const ChannelRecord = fn(5253);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9219).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9220).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9223).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9224).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const createStyles = fn(5398);

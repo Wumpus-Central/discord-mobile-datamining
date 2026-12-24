@@ -1,6 +1,6 @@
-// === Module 17758: MobileQuestPreviewContainer ===
+// === Module 17770: MobileQuestPreviewContainer ===
 
-// Module 17758 (MobileQuestPreviewContainer)
+// Module 17770 (MobileQuestPreviewContainer)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;

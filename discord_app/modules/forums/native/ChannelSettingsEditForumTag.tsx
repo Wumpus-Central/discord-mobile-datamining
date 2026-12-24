@@ -1,11 +1,11 @@
-// === Module 20188: ChannelSettingsEditForumTag ===
+// === Module 20202: ChannelSettingsEditForumTag ===
 
-// Module 20188 (ChannelSettingsEditForumTag)
+// Module 20202 (ChannelSettingsEditForumTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9316 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11975 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9319 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
@@ -214,7 +214,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "isArray" });
+      setOptions({ headerRight: "useEffect" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };
@@ -351,5 +351,5 @@ export default function ChannelSettingsEditForumTag(channelId) {
     tmp31 = tag;
     const tmp32 = tag(7798);
   }
-  tmp27Result4 = tmp27(tmp3(9721).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9724).ReactionIcon, {});
 };

@@ -1,6 +1,6 @@
-// === Module 12522: Constants ===
+// === Module 12528: Constants ===
 
-// Module 12522 (Constants)
+// Module 12528 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/native/Constants.tsx");

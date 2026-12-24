@@ -1,12 +1,12 @@
-// === Module 19463: HomeWelcomeMessage ===
+// === Module 19476: HomeWelcomeMessage ===
 
-// Module 19463 (HomeWelcomeMessage)
+// Module 19476 (HomeWelcomeMessage)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7935 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
 
 const require = fn;
 const View = fn(17).View;

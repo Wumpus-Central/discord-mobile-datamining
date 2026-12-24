@@ -1,6 +1,6 @@
-// === Module 11517: getPreCompressionFileSize ===
+// === Module 11520: getPreCompressionFileSize ===
 
-// Module 11517 (getPreCompressionFileSize)
+// Module 11520 (getPreCompressionFileSize)
 import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

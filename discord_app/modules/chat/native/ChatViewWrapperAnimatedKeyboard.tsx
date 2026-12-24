@@ -1,14 +1,14 @@
-// === Module 12134: ChatViewWrapperAnimatedKeyboard ===
+// === Module 12138: ChatViewWrapperAnimatedKeyboard ===
 
-// Module 12134 (ChatViewWrapperAnimatedKeyboard)
+// Module 12138 (ChatViewWrapperAnimatedKeyboard)
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6869 */;
 import LayerScope from "LayerScope" /* 7826 */;
-import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 12135 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 12150 */;
-import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 12152 */;
-import StickyWrapper from "StickyWrapper" /* 12153 */;
+import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 12139 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 12156 */;
+import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 12158 */;
+import StickyWrapper from "StickyWrapper" /* 12159 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;

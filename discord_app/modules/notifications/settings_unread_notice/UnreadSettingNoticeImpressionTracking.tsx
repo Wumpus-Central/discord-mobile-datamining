@@ -1,6 +1,6 @@
-// === Module 12255: UnreadSettingNoticeImpressionTracking ===
+// === Module 12261: UnreadSettingNoticeImpressionTracking ===
 
-// Module 12255 (UnreadSettingNoticeImpressionTracking)
+// Module 12261 (UnreadSettingNoticeImpressionTracking)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
 import size from "module_2" /* 2 */;

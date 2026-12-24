@@ -1,8 +1,8 @@
-// === Module 15222: computeInitialClearAfter ===
+// === Module 15232: computeInitialClearAfter ===
 
-// Module 15222 (computeInitialClearAfter)
+// Module 15232 (computeInitialClearAfter)
 import UserSettings from "UserSettings" /* 5226 */;
-import Constants from "Constants" /* 15220 */;
+import Constants from "Constants" /* 15230 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;

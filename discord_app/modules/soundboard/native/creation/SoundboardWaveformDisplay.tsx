@@ -1,19 +1,19 @@
-// === Module 21011: SoundboardWaveformDisplay ===
+// === Module 21025: SoundboardWaveformDisplay ===
 
-// Module 21011 (SoundboardWaveformDisplay)
+// Module 21025 (SoundboardWaveformDisplay)
 import nativeDefault from "native" /* 575 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13711 */;
-import VoiceMessageChat from "VoiceMessageChat" /* 14095 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13719 */;
+import VoiceMessageChat from "VoiceMessageChat" /* 14103 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const WAVEFORM_WAVE_MAX_VALUE = fn(13449).WAVEFORM_WAVE_MAX_VALUE;
+const WAVEFORM_WAVE_MAX_VALUE = fn(13457).WAVEFORM_WAVE_MAX_VALUE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let obj2 = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: { width: fn(14095).WAVE_WIDTH, borderRadius: fn(14095).WAVE_WIDTH / 2 }, barActive: null, barTrimmedOut: null };
-const obj3 = { width: fn(14095).WAVE_WIDTH, borderRadius: fn(14095).WAVE_WIDTH / 2 };
+let obj2 = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: { width: fn(14103).WAVE_WIDTH, borderRadius: fn(14103).WAVE_WIDTH / 2 }, barActive: null, barTrimmedOut: null };
+const obj3 = { width: fn(14103).WAVE_WIDTH, borderRadius: fn(14103).WAVE_WIDTH / 2 };
 obj2.barActive = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 const obj4 = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 obj2.barTrimmedOut = { backgroundColor: nativeDefault.colors.ICON_MUTED };

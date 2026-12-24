@@ -1,11 +1,11 @@
-// === Module 19434: NavigationTTIRegionDebugOverlay ===
+// === Module 19447: NavigationTTIRegionDebugOverlay ===
 
-// Module 19434 (NavigationTTIRegionDebugOverlay)
+// Module 19447 (NavigationTTIRegionDebugOverlay)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12691 */;
-import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12693 */;
-import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 19432 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12697 */;
+import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12699 */;
+import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 19445 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -213,16 +213,16 @@ export function NavigationTTIRegionDebugOverlay(name) {
   noop = undefined;
   closure_5 = undefined;
   const tmp = closure_11();
-  const navTTISurface = name(12690).useNavTTISurface();
-  let obj = name(12690);
+  const navTTISurface = name(12696).useNavTTISurface();
+  let obj = name(12696);
   const tmp2 = name;
   [tmp6, c2] = noop.useState(false);
-  const syncExternalStore = noop.useSyncExternalStore(name(12693).subscribeNavigationTTIDebugFreezeTarget, name(12693).getNavigationTTIDebugFreezeTarget, name(12693).getNavigationTTIDebugFreezeTarget);
+  const syncExternalStore = noop.useSyncExternalStore(name(12699).subscribeNavigationTTIDebugFreezeTarget, name(12699).getNavigationTTIDebugFreezeTarget, name(12699).getNavigationTTIDebugFreezeTarget);
   closure_129_0 = name;
   closure_129_1 = regionId;
   closure_129_2 = tracking;
   const tmp5 = _slicedToArray(noop.useState(false), 2);
-  const navTTISurface1 = name(12690).useNavTTISurface();
+  const navTTISurface1 = name(12696).useNavTTISurface();
   closure_129_3 = navTTISurface1;
   items = [name, regionId, navTTISurface1, tracking];
   const callback = noop.useCallback((arg0) => {
@@ -504,5 +504,5 @@ export function NavigationTTIRegionDebugOverlay(name) {
     return closure_7(closure_6, obj3);
   }
   str21 = " \u00B7 " + combined;
-  let obj2 = name(12690);
+  let obj2 = name(12696);
 }

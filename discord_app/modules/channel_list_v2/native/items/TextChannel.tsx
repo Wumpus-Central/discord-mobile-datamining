@@ -1,13 +1,13 @@
-// === Module 18958: TextChannel ===
+// === Module 18970: TextChannel ===
 
-// Module 18958 (TextChannel)
+// Module 18970 (TextChannel)
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6903 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10877 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18959 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10880 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18971 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;

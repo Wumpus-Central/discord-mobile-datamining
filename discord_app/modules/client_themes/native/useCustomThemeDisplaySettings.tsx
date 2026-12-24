@@ -1,6 +1,6 @@
-// === Module 10817: useCustomThemeDisplaySettings ===
+// === Module 10820: useCustomThemeDisplaySettings ===
 
-// Module 10817 (useCustomThemeDisplaySettings)
+// Module 10820 (useCustomThemeDisplaySettings)
 import initialize from "initialize" /* 504 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import _slicedToArray from "module_32" /* 32 */;

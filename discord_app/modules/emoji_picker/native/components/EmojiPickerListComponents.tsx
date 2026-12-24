@@ -1,17 +1,17 @@
-// === Module 11570: EmojiPickerListComponents ===
+// === Module 11573: EmojiPickerListComponents ===
 
-// Module 11570 (EmojiPickerListComponents)
+// Module 11573 (EmojiPickerListComponents)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import _modDef8891 from "module_8891" /* 8891 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11568 */;
+import _modDef8893 from "module_8893" /* 8893 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11571 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const EmojiPickerListConstants = fn(11553);
+const EmojiPickerListConstants = fn(11556);
 ({ LABEL_BOTTOM_PADDING, LABEL_TOP_PADDING, NSFW_ROW_HEIGHT } = EmojiPickerListConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
@@ -25,7 +25,7 @@ const obj4 = { flexDirection: "row", height: NSFW_ROW_HEIGHT, alignItems: "cente
 const memoResult = noop.memo(function EmojiPickerListNSFWRow() {
   const tmp = closure_6();
   const obj = { style: tmp.nsfwContainer, children: null };
-  items = [React4(native.Icon, { source: _modDef8891, size: native.Icon.Sizes.SMALL }), ];
+  items = [React4(native.Icon, { source: _modDef8893, size: native.Icon.Sizes.SMALL }), ];
   const obj3 = { style: tmp.nsfwText, variant: "body-sm/normal", color: "interactive-text-active", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t.SLzV5z);

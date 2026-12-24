@@ -1,11 +1,11 @@
-// === Module 13796: SelectDoubleTapEmojiRow ===
+// === Module 13804: SelectDoubleTapEmojiRow ===
 
-// Module 13796 (SelectDoubleTapEmojiRow)
+// Module 13804 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11975 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8632 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -120,10 +120,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   let obj = selectedEmoji(substr[13]);
   items = [onPressEmoji];
   const stateFromStores = selectedEmoji(substr[9]).useStateFromStores(items, () => onPressEmoji.useReducedMotion);
-  const found = frequentlyUsedReactionEmojis.filter((emoji) => {
-    const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
-    return !onPressEmoji(substr[15]).isEmojiFilteredOrLocked(obj2);
-  });
+  const found = frequentlyUsedReactionEmojis.filter((emoji) => !onPressEmoji(substr[15]).isEmojiFilteredOrLocked({ emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI }));
   substr = found.slice(0, rounded - 1);
   const items1 = [substr, selectedEmoji];
   memo = memo.useMemo(() => substr.findIndex((item) => selectedEmoji(substr[16]).areEmojisEqual(closure_1_0, item)), items1);

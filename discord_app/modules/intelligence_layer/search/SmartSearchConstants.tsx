@@ -1,6 +1,6 @@
-// === Module 12387: SmartSearchConstants ===
+// === Module 12393: SmartSearchConstants ===
 
-// Module 12387 (SmartSearchConstants)
+// Module 12393 (SmartSearchConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 30 * DurationsDefault.Millis.SECOND;

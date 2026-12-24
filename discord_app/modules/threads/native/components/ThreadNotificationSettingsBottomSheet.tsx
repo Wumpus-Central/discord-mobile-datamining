@@ -1,9 +1,9 @@
-// === Module 12021: ThreadNotificationSettingsBottomSheet ===
+// === Module 12025: ThreadNotificationSettingsBottomSheet ===
 
-// Module 12021 (ThreadNotificationSettingsBottomSheet)
+// Module 12025 (ThreadNotificationSettingsBottomSheet)
 import jsxProd from "jsxProd" /* 21 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8448 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = ThreadConstants.getThreadNotificationOptions;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/threads/native/components/Thr
 
 export default function ThreadNotificationsBottomSheet(channel) {
   channel = channel.channel;
-  const threadNotificationSetting = channel(11369).useThreadNotificationSetting(channel);
+  const threadNotificationSetting = channel(11372).useThreadNotificationSetting(channel);
   const obj2 = { header: null, children: null };
   const obj3 = { title: null };
   const intl = channel(1114).intl;
@@ -29,7 +29,7 @@ export default function ThreadNotificationsBottomSheet(channel) {
   };
   const intl2 = channel(1114).intl;
   obj4.accessibilityLabel = intl2.string(channel(1114).t.h850Ss);
-  const obj = channel(11369);
+  const obj = channel(11372);
   obj4.children = closure_3().map((label) => {
     const setting = label.setting;
     return jsx(channel(dependencyMap[8]).TableRadioRow, { value: setting, label: label.label }, "" + setting);

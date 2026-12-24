@@ -1,6 +1,6 @@
-// === Module 12729: getShouldShowAppAuthPrompt ===
+// === Module 12735: getShouldShowAppAuthPrompt ===
 
-// Module 12729 (getShouldShowAppAuthPrompt)
+// Module 12735 (getShouldShowAppAuthPrompt)
 import useAuthorizationApp from "useAuthorizationApp" /* 7839 */;
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;

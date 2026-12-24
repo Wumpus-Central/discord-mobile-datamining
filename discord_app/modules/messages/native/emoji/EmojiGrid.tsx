@@ -1,6 +1,6 @@
-// === Module 11609: EmojiGrid ===
+// === Module 11612: EmojiGrid ===
 
-// Module 11609 (EmojiGrid)
+// Module 11612 (EmojiGrid)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
@@ -49,7 +49,7 @@ export function EmojiGrid(numberToShow) {
     num2 = 5;
   }
   let obj = {};
-  const merged = Object.assign(doNotDisplayEmojiIds(11597).useSharedMessageEmojiStyles());
+  const merged = Object.assign(doNotDisplayEmojiIds(11600).useSharedMessageEmojiStyles());
   const merged1 = Object.assign(closure_4());
   let emojis;
   if (expressionSourceGuild != null) {
@@ -61,14 +61,14 @@ export function EmojiGrid(numberToShow) {
   const substr = emojis.slice(0, num + 1);
   const found = substr.filter((id) => !doNotDisplayEmojiIds.includes(id.id));
   const substr1 = found.slice(0, num);
-  const obj2 = doNotDisplayEmojiIds(11597);
+  const obj2 = doNotDisplayEmojiIds(11600);
   const tmp = doNotDisplayEmojiIds;
-  const arr4 = obj(11610)(substr1, num2);
+  const arr4 = obj(11613)(substr1, num2);
   return jsx(tmp(5924).Stack, {
     spacing: 8,
     align: "center",
     style: obj.emojiGridContainer,
-    children: obj(11610)(substr1, num2).map((arr, index) => {
+    children: obj(11613)(substr1, num2).map((arr, index) => {
       obj = { direction: "horizontal", spacing: 32, justify: "center", style: obj.emojiGridRowContainer, children: arr.map((guildEmoji) => closure_1_3(closure_1_5, { guildEmoji }, guildEmoji.id)) };
       return jsx(Stack_Stack.Stack, { direction: "horizontal", spacing: 32, justify: "center", style: obj.emojiGridRowContainer, children: arr.map((guildEmoji) => closure_1_3(closure_1_5, { guildEmoji }, guildEmoji.id)) }, index);
     })

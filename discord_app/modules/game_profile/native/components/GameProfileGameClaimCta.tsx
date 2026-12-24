@@ -1,6 +1,6 @@
-// === Module 9804: GameProfileGameClaimCta ===
+// === Module 9807: GameProfileGameClaimCta ===
 
-// Module 9804 (GameProfileGameClaimCta)
+// Module 9807 (GameProfileGameClaimCta)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -41,10 +41,10 @@ export default function GameProfileGameClaimCta(trackAction) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            trackAction(v3(9606).GameProfileTrackActionActions.ClaimGame);
+            trackAction(v3(9609).GameProfileTrackActionActions.ClaimGame);
             v1 = 1;
             v3 = 1;
-            const obj4 = { value: v1(9805).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9809).LoginHandoffSource.GAME_CLAIM), done: false };
+            const obj4 = { value: v1(9808).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9812).LoginHandoffSource.GAME_CLAIM), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {

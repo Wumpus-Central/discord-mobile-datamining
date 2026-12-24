@@ -1,9 +1,9 @@
-// === Module 11342: MessageRequestActionCreators ===
+// === Module 11345: MessageRequestActionCreators ===
 
-// Module 11342 (MessageRequestActionCreators)
+// Module 11345 (MessageRequestActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
-import MessageRequestTypes from "MessageRequestTypes" /* 11343 */;
+import MessageRequestTypes from "MessageRequestTypes" /* 11346 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

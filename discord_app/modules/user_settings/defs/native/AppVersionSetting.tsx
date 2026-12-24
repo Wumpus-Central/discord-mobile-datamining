@@ -1,20 +1,20 @@
-// === Module 18186: AppVersionSetting ===
+// === Module 18198: AppVersionSetting ===
 
-// Module 18186 (AppVersionSetting)
+// Module 18198 (AppVersionSetting)
 import util from "util" /* 1114 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 18187 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 18199 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1382 */;
 
 require = fn;
 const constants = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 let obj = {
   useTitle: function useAppVersionSettingTitle() {
     const intl = util.intl;
     return intl.string(util.t.H66MEk);
   },
   parent: null,
-  IconComponent: fn(10764).ClydeIcon,
+  IconComponent: fn(10767).ClydeIcon,
   useTrailing: function useAppVersionSettingTrailing() {
     const clientInfoString = CopyClientInfoSetting.getClientInfoString(closure_3.ReleaseChannel);
     const obj2 = CopyClientInfoSetting;
@@ -39,7 +39,7 @@ export default SettingBuilders.createStatic({
     return intl.string(util.t.H66MEk);
   },
   parent: null,
-  IconComponent: fn(10764).ClydeIcon,
+  IconComponent: fn(10767).ClydeIcon,
   useTrailing: function useAppVersionSettingTrailing() {
     const clientInfoString = CopyClientInfoSetting.getClientInfoString(closure_3.ReleaseChannel);
     const obj2 = CopyClientInfoSetting;

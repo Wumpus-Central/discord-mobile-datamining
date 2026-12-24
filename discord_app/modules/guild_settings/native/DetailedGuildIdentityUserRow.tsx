@@ -1,14 +1,14 @@
-// === Module 10918: DetailedGuildIdentityUserRow ===
+// === Module 10921: DetailedGuildIdentityUserRow ===
 
-// Module 10918 (DetailedGuildIdentityUserRow)
+// Module 10921 (DetailedGuildIdentityUserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import TableRow from "TableRow" /* 7022 */;
-import Form from "Form" /* 8420 */;
-import DiscordTagDefault from "DiscordTag" /* 9493 */;
+import Form from "Form" /* 8422 */;
+import DiscordTagDefault from "DiscordTag" /* 9496 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

@@ -1,6 +1,6 @@
-// === Module 10930: openInstantInviteActionSheet ===
+// === Module 10933: openInstantInviteActionSheet ===
 
-// Module 10930 (openInstantInviteActionSheet)
+// Module 10933 (openInstantInviteActionSheet)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -19,6 +19,6 @@ export default function openInstantInviteActionSheet(invite_channel_id) {
   const merged = Object.assign(invite_channel_id);
   obj2.impressionName = discord_common_AnalyticsUtils.ImpressionNames.GUILD_INVITE;
   obj2.impressionProperties = { invite_channel_id: invite_channel_id.channel.id, invite_guild_id: invite_channel_id.channel.guild_id };
-  obj.openLazy(asyncRequireImpl(10931, dependencyMap.paths), combined, obj2, invite_channel_id.stackingBehavior);
-  const tmp3 = asyncRequireImpl(10931, dependencyMap.paths);
+  obj.openLazy(asyncRequireImpl(10934, dependencyMap.paths), combined, obj2, invite_channel_id.stackingBehavior);
+  const tmp3 = asyncRequireImpl(10934, dependencyMap.paths);
 };

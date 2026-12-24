@@ -1,11 +1,11 @@
-// === Module 16929: frameRelaunchDeepLink ===
+// === Module 16939: frameRelaunchDeepLink ===
 
-// Module 16929 (frameRelaunchDeepLink)
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16848 */;
+// Module 16939 (frameRelaunchDeepLink)
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16858 */;
 import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16855 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16865 */;
 import size from "module_2" /* 2 */;
 
 let Constants = Constants_mod;
@@ -37,8 +37,8 @@ let obj2 = {
       let tmp8 = null != frameDeepLinkChannelId;
       const obj = socket(6184);
       if (tmp8) {
-        tmp8 = !tmp4(8000).isConjurePreviewSurface(frame.surface);
-        const tmp4Result = tmp4(8000);
+        tmp8 = !tmp4(8002).isConjurePreviewSurface(frame.surface);
+        const tmp4Result = tmp4(8002);
       }
       if (tmp8) {
         tmp8 = someResult;

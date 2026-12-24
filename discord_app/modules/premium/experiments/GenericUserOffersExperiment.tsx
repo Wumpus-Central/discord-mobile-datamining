@@ -1,6 +1,6 @@
-// === Module 8807: GenericUserOffersExperiment ===
+// === Module 8809: GenericUserOffersExperiment ===
 
-// Module 8807 (GenericUserOffersExperiment)
+// Module 8809 (GenericUserOffersExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

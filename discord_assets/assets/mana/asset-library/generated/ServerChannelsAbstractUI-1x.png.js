@@ -1,6 +1,6 @@
-// === Module 9329: ? ===
+// === Module 9332: ? ===
 
-// Module 9329
+// Module 9332
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ServerChannelsAbstractUI-1x.png.js");

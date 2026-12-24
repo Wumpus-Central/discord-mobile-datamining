@@ -1,10 +1,10 @@
-// === Module 15819: ShareScreenFooter ===
+// === Module 15830: ShareScreenFooter ===
 
-// Module 15819 (ShareScreenFooter)
+// Module 15830 (ShareScreenFooter)
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 15159 */;
-import ShareFooterLayoutDefault from "ShareFooterLayout" /* 15160 */;
-import ShareChatInputDefault from "ShareChatInput" /* 15171 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 15169 */;
+import ShareFooterLayoutDefault from "ShareFooterLayout" /* 15170 */;
+import ShareChatInputDefault from "ShareChatInput" /* 15181 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

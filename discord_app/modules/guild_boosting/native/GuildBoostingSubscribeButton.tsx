@@ -1,10 +1,10 @@
-// === Module 14027: GuildBoostingSubscribeButton ===
+// === Module 14035: GuildBoostingSubscribeButton ===
 
-// Module 14027 (GuildBoostingSubscribeButton)
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13977 */;
+// Module 14035 (GuildBoostingSubscribeButton)
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13985 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8690 */;
 
 require = fn;
 let closure_14 = async function _handleBoostPress() {

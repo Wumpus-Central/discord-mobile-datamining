@@ -1,6 +1,6 @@
-// === Module 13766: GuildDirectoryAddAlert ===
+// === Module 13774: GuildDirectoryAddAlert ===
 
-// Module 13766 (GuildDirectoryAddAlert)
+// Module 13774 (GuildDirectoryAddAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

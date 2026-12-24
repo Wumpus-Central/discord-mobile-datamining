@@ -1,6 +1,6 @@
-// === Module 12580: PollLayoutTypes ===
+// === Module 12586: PollLayoutTypes ===
 
-// Module 12580 (PollLayoutTypes)
+// Module 12586 (PollLayoutTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PollLayoutTypes.tsx");

@@ -1,12 +1,12 @@
-// === Module 12110: ChannelSpoiler ===
+// === Module 12114: ChannelSpoiler ===
 
-// Module 12110 (ChannelSpoiler)
+// Module 12114 (ChannelSpoiler)
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import GatedContentDefault from "GatedContent" /* 12109 */;
+import GatedContentDefault from "GatedContent" /* 12113 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelControlsModes = fn(12111).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const createStyles = fn(5398);
@@ -45,7 +45,7 @@ export default function ChannelSpoiler(channelId) {
     isVocalResult = stateFromStores1.isVocal();
   }
   dependencyMap = isVocalResult;
-  setControlsMode = noop.useContext(tmp6(12112)).setControlsMode;
+  setControlsMode = noop.useContext(tmp6(12116)).setControlsMode;
   const items2 = [, , , ];
   ({ guildId: arr3[0], channelId: arr3[1] } = channelId);
   items2[2] = setControlsMode;

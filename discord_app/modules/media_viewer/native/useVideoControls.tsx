@@ -1,9 +1,9 @@
-// === Module 9106: useVideoControls ===
+// === Module 9108: useVideoControls ===
 
-// Module 9106 (useVideoControls)
+// Module 9108 (useVideoControls)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 9104 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9107 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 9106 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 require = fn;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
-let obj4 = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
+let obj4 = module_560.create(() => ({ controls: "formatToPlainString", paused: null }));
 const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 const size = fn(2);
@@ -72,7 +72,7 @@ export default function useVideoControls(index, portal, controls) {
 export const useVideoStateStore = obj4;
 export function initVideoStateStore() {
   ReactBatchUpdates.batchUpdates(() => {
-    state.setState({ controls: "formatToPlainString", paused: true });
+    state.setState({ controls: "formatToPlainString", paused: null });
   });
 }
 export function setMuted(isMuted) {

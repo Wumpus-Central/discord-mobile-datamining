@@ -1,12 +1,12 @@
-// === Module 14349: GiftingBadgeProgress ===
+// === Module 14358: GiftingBadgeProgress ===
 
-// Module 14349 (GiftingBadgeProgress)
+// Module 14358 (GiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10700 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10701 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10703 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10704 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function GiftingBadgeProgressBar(percent) {
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
-let closure_4 = fn(9095).getSingleRequirementThreshold;
+let closure_4 = fn(9097).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

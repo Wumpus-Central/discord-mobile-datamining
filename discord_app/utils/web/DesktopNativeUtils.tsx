@@ -152,11 +152,11 @@ let closure_28 = async function _transcodeImageToPng(arg0) {
           const obj = { value, done: true };
           return obj;
         }
-      } catch (tmp25) {
-        closure_4 = tmp25;
+      } catch (tmp33) {
+        closure_4 = tmp33;
         if (tmp4 === c5) {
           c7 = tmp2;
-          throw tmp25;
+          throw tmp33;
         } else {
           c6 = tmp;
         }
@@ -1928,11 +1928,11 @@ obj2.canInstallPhoenix = function canInstallPhoenix() {
             if (app != null) {
               updatePhoenix = app.updatePhoenix;
             }
-            let tmp8 = null != updatePhoenix;
-            if (tmp8) {
-              tmp8 = null != app.canInstallPhoenix;
+            let tmp9 = null != updatePhoenix;
+            if (tmp9) {
+              tmp9 = null != app.canInstallPhoenix;
             }
-            if (tmp8) {
+            if (tmp9) {
               c1 = 1;
               c0 = 1;
               const obj4 = { value: app.canInstallPhoenix(), done: false };
@@ -1948,9 +1948,9 @@ obj2.canInstallPhoenix = function canInstallPhoenix() {
         c0 = 3;
         const obj = { value, done: true };
         return obj;
-      } catch (tmp10) {
+      } catch (tmp11) {
         c0 = tmp;
-        throw tmp10;
+        throw tmp11;
       }
     }
   })();

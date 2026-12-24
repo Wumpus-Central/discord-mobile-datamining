@@ -1,16 +1,16 @@
-// === Module 20668: AppAnalyticsManager ===
+// === Module 20683: AppAnalyticsManager ===
 
-// Module 20668 (AppAnalyticsManager)
+// Module 20683 (AppAnalyticsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import Timers from "Timers" /* 5246 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
 import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6104 */;
-import getGamePlatformDefault from "getGamePlatform" /* 20067 */;
+import getGamePlatformDefault from "getGamePlatform" /* 20081 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7972 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
 import SpeakingStore from "SpeakingStore" /* 6246 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

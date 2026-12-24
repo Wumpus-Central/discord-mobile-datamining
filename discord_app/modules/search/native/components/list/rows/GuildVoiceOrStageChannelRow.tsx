@@ -1,14 +1,14 @@
-// === Module 19952: GuildVoiceOrStageChannelRow ===
+// === Module 19966: GuildVoiceOrStageChannelRow ===
 
-// Module 19952 (GuildVoiceOrStageChannelRow)
+// Module 19966 (GuildVoiceOrStageChannelRow)
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6255 */;
-import ChannelListLayout from "ChannelListLayout" /* 11404 */;
-import renderChannelBadge from "renderChannelBadge" /* 13736 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19953 */;
-import guild_channels_VoiceOrStageSummaryRowDefault from "guild_channels/VoiceOrStageSummaryRow" /* 19954 */;
-import GuildChannelRowDefault from "GuildChannelRow" /* 19956 */;
+import ChannelListLayout from "ChannelListLayout" /* 11407 */;
+import renderChannelBadge from "renderChannelBadge" /* 13744 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19967 */;
+import guild_channels_VoiceOrStageSummaryRowDefault from "guild_channels/VoiceOrStageSummaryRow" /* 19968 */;
+import GuildChannelRowDefault from "GuildChannelRow" /* 19970 */;
 import noop from "module_19" /* 19 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 
@@ -156,7 +156,7 @@ function GuildVoiceChannelExtras(arg0) {
   return <View style={tmp.subtitle}>{null}</View>;
 }
 const View = fn(17).View;
-const layout = fn(9304).CHANNEL_LIST_SEARCH_LAYOUT;
+const layout = fn(9307).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ users: { marginTop: 4 }, subtitle: { marginEnd: 16 }, trailing: { paddingVertical: 4, alignItems: "center", alignSelf: "center" } });

@@ -1,6 +1,6 @@
-// === Module 11492: useNativeForumPostHandlers ===
+// === Module 11495: useNativeForumPostHandlers ===
 
-// Module 11492 (useNativeForumPostHandlers)
+// Module 11495 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
@@ -9,19 +9,19 @@ import transitionToChannel from "transitionToChannel" /* 5965 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import Tracking from "Tracking" /* 8448 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import openMediaModal from "openMediaModal" /* 9103 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11494 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11962 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11963 */;
+import Tracking from "Tracking" /* 8450 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8632 */;
+import openMediaModal from "openMediaModal" /* 9105 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11497 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11965 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11966 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11493 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8453 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11496 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -34,7 +34,7 @@ export default function useNativeForumPostHandlers(threadId) {
   threadId = threadId.threadId;
   let NORMAL = threadId.reactionType;
   if (NORMAL === undefined) {
-    NORMAL = threadId(8630).ReactionTypes.NORMAL;
+    NORMAL = threadId(8632).ReactionTypes.NORMAL;
   }
   items = [threadId];
   const items1 = [threadId];

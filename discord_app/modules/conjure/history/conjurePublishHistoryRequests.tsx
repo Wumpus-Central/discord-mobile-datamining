@@ -1,7 +1,7 @@
-// === Module 11283: conjurePublishHistoryRequests ===
+// === Module 11286: conjurePublishHistoryRequests ===
 
-// Module 11283 (conjurePublishHistoryRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11167 */;
+// Module 11286 (conjurePublishHistoryRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11170 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -12,9 +12,9 @@ let closure_3 = async function _fetchPublishHistory(arg0) {
   return (async (arg0, value) => {
     closure_2 = tmp2;
     if (null != before) {
-      const tmp13 = { before };
+      const tmp15 = { before };
     }
-    await conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/publish-history", { query: tmp13 });
+    await conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/publish-history", { query: tmp15 });
     closure_130_0 = value;
     if (!closure_130_0.ok) {
       const _Error = Error;

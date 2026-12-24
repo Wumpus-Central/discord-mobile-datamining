@@ -1,17 +1,17 @@
-// === Module 15904: GuildActionSheetGameProfileButton ===
+// === Module 15915: GuildActionSheetGameProfileButton ===
 
-// Module 15904 (GuildActionSheetGameProfileButton)
+// Module 15915 (GuildActionSheetGameProfileButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import _modDef8099 from "module_8099" /* 8099 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9597 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15902 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15903 */;
+import _modDef8101 from "module_8101" /* 8101 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9600 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15913 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15914 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function GameProfileButton(applicationId) {
   const guildId = applicationId.guildId;
-  let obj = { applicationId: applicationId.applicationId, source: guildId(9606).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
+  let obj = { applicationId: applicationId.applicationId, source: guildId(9609).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
   const tmp3Result = useOpenGameProfileModalDefault(obj, {
     onOpened(gameId) {
       const obj = GuildActionSheetAnalyticsUtils;
@@ -24,12 +24,12 @@ function GameProfileButton(applicationId) {
     const obj3 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl = tmp4(1114).intl;
     obj3.label = intl.string(tmp4(1114).t.f7aVGn);
-    obj3.icon = _modDef8099;
+    obj3.icon = _modDef8101;
     obj3.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       closure_1();
     };
-    tmp6 = jsx(tmp4(8273).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
+    tmp6 = jsx(tmp4(8275).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
   }
   return tmp6;
 }

@@ -1,9 +1,10 @@
-// === Module 13646: AppLauncherRoleListActionSheet ===
+// === Module 13654: AppLauncherRoleListActionSheet ===
 
-// Module 13646 (AppLauncherRoleListActionSheet)
+// Module 13654 (AppLauncherRoleListActionSheet)
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7797 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9428 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13644 */;
+import getIconColorOnRoleColor from "getIconColorOnRoleColor" /* 7883 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9431 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13652 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7796 */;
@@ -15,28 +16,28 @@ require = fn;
 class RoleIcon {
   constructor(arg0) {
     role = global.role;
-    if (null == role) {
-      tmp3 = jsx;
-      tmp4 = closure_1;
-      tmp5 = closure_3;
-      tmp7 = closure_0;
-      tmp6 = closure_1(closure_3[7]);
-      str = "interactive-text-default";
-      if (null != role) {
-        str = "white";
-      }
-      obj1 = { icon: null, wrapperStyle: null };
-      obj4 = { size: "sm", color: null };
-      obj4.color = str;
-      obj1.icon = tmp3(closure_0(closure_3[8]).ShieldUserIcon, obj4);
-      obj1.wrapperStyle = tmp;
-      return tmp3(tmp6, obj1);
-    } else {
+    colorString = undefined;
+    if (role != null) {
+      colorString = role.colorString;
+    }
+    if (colorString == null) {
+      colorString = DEFAULT_ROLE_COLOR_HEX;
+    }
+    str = "interactive-text-default";
+    if (null != role) {
       obj = { backgroundColor: null };
-      obj.backgroundColor = null != role.colorString ? role.colorString : DEFAULT_ROLE_COLOR_HEX;
+      obj.backgroundColor = colorString;
+      tmp3 = closure_0;
+      tmp4 = closure_3;
+      obj2 = closure_0(closure_3[7]);
+      str = obj2.getIconColorOnRoleColor(colorString);
       tmp2 = obj;
     }
-    return;
+    obj1 = { icon: null, wrapperStyle: null };
+    tmp5 = closure_1(closure_3[8]);
+    obj1.icon = jsx(closure_0(closure_3[9]).ShieldUserIcon, { size: "sm", color: str });
+    obj1.wrapperStyle = {};
+    return jsx(tmp5, obj1);
   }
 }
 class RoleRow {
@@ -46,7 +47,7 @@ class RoleRow {
     merged = Object.assign(global, Object.assign({ guildRole: 0, guildId: 0 }));
     tmp2 = guildRole;
     tmp3 = closure_3;
-    obj = guildRole(closure_3[9]);
+    obj = guildRole(closure_3[10]);
     items = [];
     items[0] = closure_6;
     stateFromStores = obj.useStateFromStores(items, () => {
@@ -66,7 +67,7 @@ class RoleRow {
     tmp7 = jsx;
     obj1 = { label: null, icon: jsx(RoleIcon, { role: guildRole }), trailing: null };
     obj5 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guildRole.name };
-    obj1.label = jsx(guildRole(closure_3[12]).Text, obj5);
+    obj1.label = jsx(guildRole(closure_3[13]).Text, obj5);
     tmp8 = null;
     if (!tmp5) {
       tmp8 = null;
@@ -74,17 +75,17 @@ class RoleRow {
         tmp9 = jsxs;
         obj6 = { variant: "body-sm/normal", color: "text-muted", children: null };
         items2 = [, , ];
-        items2[0] = tmp7(tmp2(tmp3[13]).GroupIcon, { size: "xxs", color: "text-muted" });
+        items2[0] = tmp7(tmp2(tmp3[14]).GroupIcon, { size: "xxs", color: "text-muted" });
         str = " ";
         items2[1] = " ";
         items2[2] = stateFromStores;
         obj6.children = items2;
-        tmp8 = jsxs(tmp2(tmp3[12]).Text, obj6);
+        tmp8 = jsxs(tmp2(tmp3[13]).Text, obj6);
       }
     }
     obj1.trailing = tmp8;
     merged1 = Object.assign(merged);
-    return tmp7(guildRole(closure_3[11]).TableRow, obj1, guildRole.id);
+    return tmp7(guildRole(closure_3[12]).TableRow, obj1, guildRole.id);
   }
 }
 const isEveryoneRole = fn(5306).isEveryoneRole;
@@ -110,8 +111,8 @@ export default function AppLauncherRoleListActionSheet(channel) {
     let tmp = closure_1_3 === id.id;
     if (!tmp) {
       const trimmed = closure_1_3.trim();
-      tmp = onActionSheetDismiss(first[14])(trimmed, id.name.toLowerCase());
-      const tmp4 = onActionSheetDismiss(first[14]);
+      tmp = onActionSheetDismiss(first[15])(trimmed, id.name.toLowerCase());
+      const tmp4 = onActionSheetDismiss(first[15]);
     }
     return tmp;
   }), items1);
@@ -142,7 +143,7 @@ export default function AppLauncherRoleListActionSheet(channel) {
             guildRole: item,
             onPress() {
               require({ role: item });
-              closure_1_1(first[15]).hideActionSheet(closure_1_12);
+              closure_1_1(first[16]).hideActionSheet(closure_1_12);
               onActionSheetDismiss();
             },
             start: 0 === index,

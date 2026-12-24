@@ -1,9 +1,9 @@
-// === Module 16420: AddToWishlistItemCard ===
+// === Module 16430: AddToWishlistItemCard ===
 
-// Module 16420 (AddToWishlistItemCard)
+// Module 16430 (AddToWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
-import HeartOutlineIcon from "HeartOutlineIcon" /* 8973 */;
-import SKUPreviewDefault from "SKUPreview" /* 8981 */;
+import HeartOutlineIcon from "HeartOutlineIcon" /* 8975 */;
+import SKUPreviewDefault from "SKUPreview" /* 8983 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

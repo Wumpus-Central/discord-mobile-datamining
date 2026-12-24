@@ -1,6 +1,6 @@
-// === Module 9902: QuestExpirationUtils ===
+// === Module 9905: QuestExpirationUtils ===
 
-// Module 9902 (QuestExpirationUtils)
+// Module 9905 (QuestExpirationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/utils/QuestExpirationUtils.tsx");

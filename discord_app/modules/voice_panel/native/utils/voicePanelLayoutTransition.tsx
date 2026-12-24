@@ -1,8 +1,8 @@
-// === Module 20473: voicePanelLayoutTransition ===
+// === Module 20487: voicePanelLayoutTransition ===
 
-// Module 20473 (voicePanelLayoutTransition)
+// Module 20487 (voicePanelLayoutTransition)
 import spring_spring from "spring/spring" /* 5936 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function voicePanelLayoutTransition_voicePanelLayoutTransitionTsx1(values){let[withSpring,LAYOUT_PHYSICS]=this.__closure;return{animations:{originX:withSpring(values.targetOriginX,LAYOUT_PHYSICS,'respect-motion-settings'),originY:withSpring(values.targetOriginY,LAYOUT_PHYSICS,'respect-motion-settings'),width:withSpring(values.targetWidth,LAYOUT_PHYSICS,'respect-motion-settings'),height:withSpring(values.targetHeight,LAYOUT_PHYSICS,'respect-motion-settings')},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})" }, spring_spring.withSpring, VoicePanelConstants.LAYOUT_PHYSICS];

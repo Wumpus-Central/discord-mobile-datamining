@@ -1,6 +1,6 @@
-// === Module 13813: ApplicationCommandDiscovery ===
+// === Module 13821: ApplicationCommandDiscovery ===
 
-// Module 13813 (ApplicationCommandDiscovery)
+// Module 13821 (ApplicationCommandDiscovery)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,12 +9,12 @@ import Server from "Server" /* 2126 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import useFontScale from "useFontScale" /* 5946 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10170 */;
-import _modDef11692 from "module_11692" /* 11692 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13815 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13816 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13817 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10173 */;
+import _modDef11695 from "module_11695" /* 11695 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13823 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13824 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13825 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,8 +25,8 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, SectionList: metroImportDefault } = get_ActivityIndicator);
 const ApplicationCommandConstants = fn(6895);
 ({ BuiltInSectionId: closure_8, DISCOVERY_COMMANDS_QUERY_LIMIT: closure_9 } = ApplicationCommandConstants);
-const ITEM_HEIGHT = fn(13814).ITEM_HEIGHT;
-const AUTOCOMPLETE_ROW_HEIGHT = fn(11526).AUTOCOMPLETE_ROW_HEIGHT;
+const ITEM_HEIGHT = fn(13822).ITEM_HEIGHT;
+const AUTOCOMPLETE_ROW_HEIGHT = fn(11529).AUTOCOMPLETE_ROW_HEIGHT;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, SectionListElementType: map1 } = Constants);
 const jsxProd = fn(21);
@@ -67,7 +67,7 @@ export default function ApplicationCommandDiscovery(channel) {
   obj6.applicationCommands = !canOnlyUseTextCommands;
   obj5.filters = obj6;
   obj5.options = { placeholderCount: 3, limit: commandDiscoveryManager, includeFrecency: true };
-  const discovery = channel(11211).useDiscovery(obj5);
+  const discovery = channel(11214).useDiscovery(obj5);
   const sectionDescriptors = discovery.sectionDescriptors;
   ({ activeSections: c11, commandsByActiveSection } = discovery);
   ({ hasMoreAfter: c13, filteredSectionId } = discovery);
@@ -308,7 +308,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const section = item.section;
     let found;
     if (item.inputType === ApplicationCommandTypes.ApplicationCommandInputType.PLACEHOLDER) {
-      return filteredSectionId(onHeightChange(13818), {});
+      return filteredSectionId(onHeightChange(13826), {});
     } else {
       found = sectionDescriptors.find((id) => id.id === item.applicationId);
       const obj = {
@@ -324,7 +324,7 @@ export default function ApplicationCommandDiscovery(channel) {
         showIcon: item.applicationId !== section.section.id,
         guildId: found.guild_id
       };
-      return filteredSectionId(onHeightChange(13819), obj);
+      return filteredSectionId(onHeightChange(13827), obj);
     }
   };
   obj9.renderSectionHeader = function renderSectionHeader(section) {
@@ -332,7 +332,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const children = [gesture(ApplicationSectionHeaderDefault, { section: section.section, guildId: channel.guild_id }, section.section.id), ];
     let tmp3Result = 0 === section.data.length;
     if (tmp3Result) {
-      const obj3 = { lightSource: _modDef11692, darkSource: _modDef11692, body: null, containerStyle: null, imageStyle: null };
+      const obj3 = { lightSource: _modDef11695, darkSource: _modDef11695, body: null, containerStyle: null, imageStyle: null };
       const intl = util.intl;
       const obj5 = { applicationName: section.section.name };
       obj3.body = intl.format(util.t.WoQXT6, obj5);

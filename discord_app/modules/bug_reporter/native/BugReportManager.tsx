@@ -1,6 +1,6 @@
-// === Module 11487: BugReportManager ===
+// === Module 11490: BugReportManager ===
 
-// Module 11487 (BugReportManager)
+// Module 11490 (BugReportManager)
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -128,10 +128,10 @@ function showNotification(uri) {
             }
             closure_128_0 = tmp7;
             BUG_REPORTER = constants.BUG_REPORTER;
-            notificationDuration = tmp2(11379).getNotificationDuration(BUG_REPORTER);
-            const obj5 = tmp2(11379);
+            notificationDuration = tmp2(11382).getNotificationDuration(BUG_REPORTER);
+            const obj5 = tmp2(11382);
             const obj11 = { type: BUG_REPORTER, duration: notificationDuration, key: null, image: null, imageUri: null, onDismiss: null, inAppNotificationId: null };
-            const obj6 = tmp3(11381);
+            const obj6 = tmp3(11384);
             obj11.key = tmp2(1273).v4();
             obj11.image = closure_128_0;
             uri = undefined;

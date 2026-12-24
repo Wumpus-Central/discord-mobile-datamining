@@ -1,9 +1,9 @@
-// === Module 15756: InterestReviewGamesSheet ===
+// === Module 15767: InterestReviewGamesSheet ===
 
-// Module 15756 (InterestReviewGamesSheet)
+// Module 15767 (InterestReviewGamesSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9652 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9655 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

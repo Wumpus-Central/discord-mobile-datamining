@@ -1,6 +1,6 @@
-// === Module 15028: getIconSize ===
+// === Module 15038: getIconSize ===
 
-// Module 15028 (getIconSize)
+// Module 15038 (getIconSize)
 import size from "module_2" /* 2 */;
 
 const ICON_SIZE = { xxs: 12, xs: 16, sm: 18, md: 24, lg: 32, custom: "fileBytes", refresh_sm: true };

@@ -1,7 +1,7 @@
-// === Module 19025: selectDiscoverServerAction ===
+// === Module 19037: selectDiscoverServerAction ===
 
-// Module 19025 (selectDiscoverServerAction)
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9191 */;
+// Module 19037 (selectDiscoverServerAction)
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9193 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/selectDiscoverServerAction.tsx");

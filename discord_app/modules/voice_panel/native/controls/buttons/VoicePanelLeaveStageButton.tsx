@@ -1,7 +1,7 @@
-// === Module 20595: VoicePanelLeaveStageButton ===
+// === Module 20610: VoicePanelLeaveStageButton ===
 
-// Module 20595 (VoicePanelLeaveStageButton)
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
+// Module 20610 (VoicePanelLeaveStageButton)
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8185 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -13,13 +13,13 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/controls/b
 export default function LeaveStageButton(arg0) {
   let stateFromStores;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = noop.useContext(stateFromStores(12112)).channelId;
+  const channelId = noop.useContext(stateFromStores(12116)).channelId;
   items = [ChannelStore];
   const items1 = [channelId];
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   const obj = channelId(504);
   const tmp = stateFromStores;
-  const voicePanelButtonStyles = channelId(20573).useVoicePanelButtonStyles(wrapperSpecs);
+  const voicePanelButtonStyles = channelId(20588).useVoicePanelButtonStyles(wrapperSpecs);
   let tmp6 = null;
   if (null != stateFromStores) {
     const element = {
@@ -35,8 +35,8 @@ export default function LeaveStageButton(arg0) {
     element.accessibilityLabel = intl.string(tmp3(1114).t.ezLpY6);
     element.style = voicePanelButtonStyles.iconBg;
     const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-    element.children = jsx(tmp3(14817).GroupArrowDownIcon, { color: voicePanelButtonStyles.iconFill.color });
-    tmp6 = jsx(tmp(20574), {
+    element.children = jsx(tmp3(14827).GroupArrowDownIcon, { color: voicePanelButtonStyles.iconFill.color });
+    tmp6 = jsx(tmp(20589), {
       onPress() {
           return StageChannelActionCreators.audienceAckRequestToSpeak(stateFromStores, true);
         },
@@ -45,7 +45,7 @@ export default function LeaveStageButton(arg0) {
       style: null,
       children: null
     });
-    const tmpResult = tmp(20574);
+    const tmpResult = tmp(20589);
   }
   return tmp6;
 };

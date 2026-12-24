@@ -1,6 +1,6 @@
-// === Module 15670: AddFriendById ===
+// === Module 15681: AddFriendById ===
 
-// Module 15670 (AddFriendById)
+// Module 15681 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,8 +8,8 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import TextField from "TextField" /* 7142 */;
-import FriendsUtils from "FriendsUtils" /* 8198 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8199 */;
+import FriendsUtils from "FriendsUtils" /* 8200 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8201 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -131,21 +131,21 @@ export default function _default(arg0) {
         substr = trimmed.substring(1);
         tmp2 = substr;
       }
-      const validateDiscordTagResult = sourcePage(8198).validateDiscordTag(tmp2);
+      const validateDiscordTagResult = sourcePage(8200).validateDiscordTag(tmp2);
       if (null != validateDiscordTagResult) {
         let obj3 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: validateDiscordTagResult };
         closure_6(obj3);
       } else {
         let obj4 = { status: constants.LOADING };
         closure_6(obj4);
-        const obj6 = { discordTag: tmp2, context: { location: "Search - Add Friend Search" }, errorUxConfig: sourcePage(8194).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED, note: null };
+        const obj6 = { discordTag: tmp2, context: { location: "Search - Add Friend Search" }, errorUxConfig: sourcePage(8196).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED, note: null };
         let tmp9;
         if (trimmed1.length > 0) {
           tmp9 = trimmed1;
         }
         obj6.note = tmp9;
-        const obj5 = ref(8194);
-        ref(8194).sendRequest(obj6).then(() => {
+        const obj5 = ref(8196);
+        ref(8196).sendRequest(obj6).then(() => {
           const obj = { validatedText: "", hint: null };
           const intl = util.intl;
           obj.hint = intl.string(util.t["6p7Mhh"]);
@@ -207,9 +207,9 @@ export default function _default(arg0) {
             closure_6(obj4);
           }
         });
-        const sendRequestResult = ref(8194).sendRequest(obj6);
+        const sendRequestResult = ref(8196).sendRequest(obj6);
       }
-      let obj = sourcePage(8198);
+      let obj = sourcePage(8200);
     }
   }
   ({ style, onFocus, autoFocusInput, headerText, ref } = arg0);

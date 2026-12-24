@@ -1,6 +1,6 @@
-// === Module 19217: trackVoicePanelTabOpened ===
+// === Module 19229: trackVoicePanelTabOpened ===
 
-// Module 19217 (trackVoicePanelTabOpened)
+// Module 19229 (trackVoicePanelTabOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 
@@ -16,4 +16,4 @@ export default function trackVoicePanelTabOpened(arg0, tab, source) {
   AnalyticsUtilsDefault.track(AnalyticEvents.VOICE_PANEL_TAB_OPENED, { tab, source, is_chat_badged: hasUnreadResult });
   const obj3 = { tab, source, is_chat_badged: hasUnreadResult };
 };
-export const VoicePanelTabAnalyticsSources = { STORE: "store", GESTURE: "gesture", PREJOIN_BUTTON: "prejoin button", CONNECTED_BUTTON: "connected button", VOICE_CONTROLS: "voice controls", HEADER_BUTTON: "header button", DOCK_CONTEXT_MENU: "dock context menu" };
+export const VoicePanelTabAnalyticsSources = { STORE: "store", GESTURE: "gesture", PREJOIN_BUTTON: "prejoin button", CONNECTED_BUTTON: "connected button", VOICE_CONTROLS: "voice controls", HEADER_BUTTON: "header button", DOCK_CONTEXT_MENU: "dock context menu", REMOTE_CONTROLS: "remote controls" };

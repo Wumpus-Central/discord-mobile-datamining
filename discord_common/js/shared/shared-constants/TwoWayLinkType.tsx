@@ -1,6 +1,6 @@
-// === Module 8107: TwoWayLinkType ===
+// === Module 8109: TwoWayLinkType ===
 
-// Module 8107 (TwoWayLinkType)
+// Module 8109 (TwoWayLinkType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["desktop", "device_code", "mobile", "web"]) };

@@ -1,11 +1,11 @@
-// === Module 15042: useConjureProjectGroupState ===
+// === Module 15052: useConjureProjectGroupState ===
 
-// Module 15042 (useConjureProjectGroupState)
-import conjureRailActivity2 from "conjureRailActivity" /* 15045 */;
-import ConjureProjectGroupsActionCreators from "ConjureProjectGroupsActionCreators" /* 15046 */;
+// Module 15052 (useConjureProjectGroupState)
+import conjureRailActivity2 from "conjureRailActivity" /* 15055 */;
+import ConjureProjectGroupsActionCreators from "ConjureProjectGroupsActionCreators" /* 15056 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectGroupsCollapseStore from "ConjureProjectGroupsCollapseStore" /* 15043 */;
+import ConjureProjectGroupsCollapseStore from "ConjureProjectGroupsCollapseStore" /* 15053 */;
 
 const require = globalThis.__r;
 

@@ -1,10 +1,10 @@
-// === Module 11020: ConjureRemix ===
+// === Module 11023: ConjureRemix ===
 
-// Module 11020 (ConjureRemix)
+// Module 11023 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7992 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7994 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7994 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -39,15 +39,15 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
                     if (closure_8 == null) {
-                      const obj2 = c0(11021);
+                      const obj2 = c0(11024);
                       let tmp;
                       if (null != closure_1_3) {
                         const obj = { share_ticket: tmp7 };
                         tmp = obj;
                       }
-                      const obj3 = c0(7994);
-                      closure_8 = obj2.acceptRemix(c0(7994).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
-                      const acceptRemixResult = obj2.acceptRemix(c0(7994).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+                      const obj3 = c0(7996);
+                      closure_8 = obj2.acceptRemix(c0(7996).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
+                      const acceptRemixResult = obj2.acceptRemix(c0(7996).mintRemixTicket(v0.id, tmp), id, closure_1_1);
                     }
                     return closure_8;
                   })(closure_128_0.id),
@@ -114,7 +114,7 @@ function startRemix(id, guildId, arg2, onReserved) {
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
       }
-      tmpResult = tmp(7904);
+      tmpResult = tmp(7905);
     }
     tmp4 = tmp7;
   }
@@ -219,7 +219,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     }
   };
 }
-const ConjureConnectionStore = fn(8036);
+const ConjureConnectionStore = fn(8038);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();
@@ -285,7 +285,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

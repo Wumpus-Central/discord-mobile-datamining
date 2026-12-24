@@ -1,6 +1,6 @@
-// === Module 9442: EditGuildEventStepHeader ===
+// === Module 9445: EditGuildEventStepHeader ===
 
-// Module 9442 (EditGuildEventStepHeader)
+// Module 9445 (EditGuildEventStepHeader)
 import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 

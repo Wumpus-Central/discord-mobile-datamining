@@ -1,7 +1,7 @@
-// === Module 9475: useCanCreateAnEvent ===
+// === Module 9478: useCanCreateAnEvent ===
 
-// Module 9475 (useCanCreateAnEvent)
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9344 */;
+// Module 9478 (useCanCreateAnEvent)
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9347 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;

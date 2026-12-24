@@ -109,7 +109,7 @@ function matchesClearFilters(arg0, arr) {
   return tmp;
 }
 const RelationshipTypes = fn(1071).RelationshipTypes;
-const ClearFriendRequestFilters = fn(8195).ClearFriendRequestFilters;
+const ClearFriendRequestFilters = fn(8197).ClearFriendRequestFilters;
 const map = new Map();
 let set = new Set();
 const set1 = new Set();

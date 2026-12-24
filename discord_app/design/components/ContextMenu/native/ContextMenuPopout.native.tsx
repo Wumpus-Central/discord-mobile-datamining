@@ -1,6 +1,6 @@
-// === Module 15971: ContextMenuPopout ===
+// === Module 15982: ContextMenuPopout ===
 
-// Module 15971 (ContextMenuPopout)
+// Module 15982 (ContextMenuPopout)
 import logAppStart from "logAppStart" /* 1 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -14,8 +14,8 @@ import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10248 */;
-import ContextMenuState from "ContextMenuState" /* 10249 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10251 */;
+import ContextMenuState from "ContextMenuState" /* 10252 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -69,13 +69,13 @@ const jsxProd = fn(21);
 let createStyles = fn(5398);
 let obj2 = { container: null, titleContainer: null, divider: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
-obj2.container = { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, minWidth: fn(10248).CONTEXT_MENU_MIN_WIDTH };
-let obj3 = { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, minWidth: fn(10248).CONTEXT_MENU_MIN_WIDTH };
-obj2.titleContainer = { padding: fn(10248).CONTEXT_MENU_ITEM_PADDING };
-let obj4 = { padding: fn(10248).CONTEXT_MENU_ITEM_PADDING };
-obj2.divider = { borderBottomWidth: fn(10248).CONTEXT_MENU_DIVIDER_HEIGHT, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
+obj2.container = { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, minWidth: fn(10251).CONTEXT_MENU_MIN_WIDTH };
+let obj3 = { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, minWidth: fn(10251).CONTEXT_MENU_MIN_WIDTH };
+obj2.titleContainer = { padding: fn(10251).CONTEXT_MENU_ITEM_PADDING };
+let obj4 = { padding: fn(10251).CONTEXT_MENU_ITEM_PADDING };
+obj2.divider = { borderBottomWidth: fn(10251).CONTEXT_MENU_DIVIDER_HEIGHT, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
 let closure_10 = createStyles.createStyles(obj2);
-let items = [{ code: "(function getCollapsedOffset_ContextMenuPopoutNativeTsx1(width,height,positionX,positionY){let[CONTEXT_MENU_MIN_SCALE]=this.__closure;const scaleOffset=1-CONTEXT_MENU_MIN_SCALE;return{translateX:(positionX==='left'?-1:1)*(width/2)*scaleOffset,translateY:(positionY==='below'?-1:1)*(height/2)*scaleOffset};})" }, fn(10248).CONTEXT_MENU_MIN_SCALE];
+let items = [{ code: "(function getCollapsedOffset_ContextMenuPopoutNativeTsx1(width,height,positionX,positionY){let[CONTEXT_MENU_MIN_SCALE]=this.__closure;const scaleOffset=1-CONTEXT_MENU_MIN_SCALE;return{translateX:(positionX==='left'?-1:1)*(width/2)*scaleOffset,translateY:(positionY==='below'?-1:1)*(height/2)*scaleOffset};})" }, fn(10251).CONTEXT_MENU_MIN_SCALE];
 let closure_129_0;
 [tmp5, tmp6] = items;
 function getCollapsedOffset(arg0, arg1, arg2, arg3) {
@@ -110,7 +110,7 @@ const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj8.height = "auto";
 obj7.accessibleDismiss = obj8;
 let closure_18 = createStyles.createStyles(obj7);
-let items2 = [{ code: "(function backdropEnteringAnimation_ContextMenuPopoutNativeTsx7(){let[withSpring,CONTEXT_MENU_SPRING]=this.__closure;return{initialValues:{opacity:0},animations:{opacity:withSpring(1,CONTEXT_MENU_SPRING)}};})" }, fn(5936).withSpring, fn(10248).CONTEXT_MENU_SPRING];
+let items2 = [{ code: "(function backdropEnteringAnimation_ContextMenuPopoutNativeTsx7(){let[withSpring,CONTEXT_MENU_SPRING]=this.__closure;return{initialValues:{opacity:0},animations:{opacity:withSpring(1,CONTEXT_MENU_SPRING)}};})" }, fn(5936).withSpring, fn(10251).CONTEXT_MENU_SPRING];
 let closure_130_0;
 let closure_130_1;
 [tmp8, tmp9, tmp10] = items2;
@@ -194,10 +194,10 @@ export function ContextMenuPopout(cleanUp) {
   const callback = noop.useCallback(ContextMenuPopoutNativeTsx2, items4);
   if ("below" === positionY) {
     const diff1 = diff - bottom;
-    let diff2 = diff1 - tmp6(10248).CONTEXT_MENU_EDGE_OFFSET;
+    let diff2 = diff1 - tmp6(10251).CONTEXT_MENU_EDGE_OFFSET;
   } else {
     const diff3 = diff - top;
-    diff2 = diff3 - tmp6(10248).CONTEXT_MENU_EDGE_OFFSET;
+    diff2 = diff3 - tmp6(10251).CONTEXT_MENU_EDGE_OFFSET;
   }
   c7 = diff2;
   const tmp20 = scale(noop.useState(menu.height >= diff2), 2);

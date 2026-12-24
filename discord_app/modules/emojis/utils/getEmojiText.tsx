@@ -1,6 +1,6 @@
-// === Module 13852: getEmojiText ===
+// === Module 13860: getEmojiText ===
 
-// Module 13852 (getEmojiText)
+// Module 13860 (getEmojiText)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/utils/getEmojiText.tsx");

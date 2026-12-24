@@ -1,10 +1,16 @@
-// === Module 12339: SelectedConversationStore ===
+// === Module 12345: SelectedConversationStore ===
 
-// Module 12339 (SelectedConversationStore)
+// Module 12345 (SelectedConversationStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12340 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12346 */;
 
+function resetState() {
+  c1 = null;
+  closure_2 = 0;
+  closure_3 = 0;
+  closure_4 = null;
+}
 let c1 = null;
 let closure_2 = 0;
 let closure_3 = 0;
@@ -65,6 +71,7 @@ const selectedConversationStore = new SelectedConversationStore(DispatcherDefaul
       if (tmp3) {
         _null = null;
         closure_3 = closure_2;
+        closure_4 = null;
       }
       tmp2 = tmp3;
     }
@@ -75,6 +82,7 @@ const selectedConversationStore = new SelectedConversationStore(DispatcherDefaul
       if (_null.channelId !== tmp) {
         _null = null;
         closure_3 = closure_2;
+        closure_4 = null;
       }
     }
     return false;
@@ -89,6 +97,7 @@ const selectedConversationStore = new SelectedConversationStore(DispatcherDefaul
     } else {
       _null = null;
       closure_3 = closure_2;
+      closure_4 = null;
     }
   },
   GUILD_DELETE: function handleGuildDelete(guild) {
@@ -105,6 +114,7 @@ const selectedConversationStore = new SelectedConversationStore(DispatcherDefaul
       if (tmp4) {
         _null = null;
         closure_3 = closure_2;
+        closure_4 = null;
       }
       tmp = tmp4;
     }
@@ -118,10 +128,8 @@ const selectedConversationStore = new SelectedConversationStore(DispatcherDefaul
     }
     closure_4 = { messageId };
   },
-  LOGOUT: function handleLogout() {
-    c1 = null;
-    closure_3 = closure_2;
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conversations/SelectedConversationStore.tsx");

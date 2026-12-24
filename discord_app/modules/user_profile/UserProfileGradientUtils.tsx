@@ -1,6 +1,6 @@
-// === Module 8984: UserProfileGradientUtils ===
+// === Module 8986: UserProfileGradientUtils ===
 
-// Module 8984 (UserProfileGradientUtils)
+// Module 8986 (UserProfileGradientUtils)
 import apply2 from "apply" /* 12 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;

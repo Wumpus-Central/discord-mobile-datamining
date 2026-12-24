@@ -1,6 +1,6 @@
-// === Module 16354: AvailableWidgetFooter ===
+// === Module 16364: AvailableWidgetFooter ===
 
-// Module 16354 (AvailableWidgetFooter)
+// Module 16364 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -8,8 +8,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9764 */;
+import transitionToGuild from "transitionToGuild" /* 9206 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9767 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -42,9 +42,9 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
-  const tmpResult = creator(8645);
-  roleStyle = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  processColorStringsArray = creator(8647).useProcessColorStringsArray(colorStrings);
+  const tmpResult = creator(8647);
+  roleStyle = creator(8647).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const obj2 = {
     variant: "body-sm/normal",
     color: "text-subtle",
@@ -88,7 +88,7 @@ function CreatorLine(creator) {
   return closure_7(creator(5925).Text, obj2);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7886).CARD_PADDING;
+const CARD_PADDING = fn(7887).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let createStyles = fn(5398);

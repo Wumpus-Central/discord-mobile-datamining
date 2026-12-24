@@ -1,6 +1,6 @@
-// === Module 15527: AuthorizeScopes ===
+// === Module 15538: AuthorizeScopes ===
 
-// Module 15527 (AuthorizeScopes)
+// Module 15538 (AuthorizeScopes)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
@@ -80,7 +80,7 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(8070).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(8072).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
       hasItem = requestedScopes.includes(tmp5(6042).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }

@@ -1,10 +1,10 @@
-// === Module 17286: KeyImage ===
+// === Module 17298: KeyImage ===
 
-// Module 17286 (KeyImage)
+// Module 17298 (KeyImage)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SecurityKeySpotIllustration from "SecurityKeySpotIllustration" /* 17287 */;
+import SecurityKeySpotIllustration from "SecurityKeySpotIllustration" /* 17299 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 10555: PremiumAccountCredit ===
+// === Module 10558: PremiumAccountCredit ===
 
-// Module 10555 (PremiumAccountCredit)
+// Module 10558 (PremiumAccountCredit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,9 +8,9 @@ import PremiumUtils from "PremiumUtils" /* 2183 */;
 import _modDef3911 from "module_3911" /* 3911 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import GameIcon from "GameIcon" /* 7844 */;
-import BoostGemIcon from "BoostGemIcon" /* 10340 */;
+import BoostGemIcon from "BoostGemIcon" /* 10343 */;
 import noop from "module_19" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8570 */;
+import EntitlementStore from "EntitlementStore" /* 8572 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 const GameIconDefault = GameIcon;

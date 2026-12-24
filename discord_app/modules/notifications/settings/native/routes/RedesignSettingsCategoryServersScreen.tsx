@@ -1,13 +1,13 @@
-// === Module 18655: RedesignSettingsCategoryServersScreen ===
+// === Module 18667: RedesignSettingsCategoryServersScreen ===
 
-// Module 18655 (RedesignSettingsCategoryServersScreen)
-import SettingBuilders from "SettingBuilders" /* 12307 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18643 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18644 */;
+// Module 18667 (RedesignSettingsCategoryServersScreen)
+import SettingBuilders from "SettingBuilders" /* 12313 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18655 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18656 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8658).MobileUserSettings;
+const MobileUserSettings = fn(8660).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsCategoryServersScreen.tsx");

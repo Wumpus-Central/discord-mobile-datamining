@@ -1,13 +1,13 @@
-// === Module 12974: CustomColorPickerActionSheet ===
+// === Module 12982: CustomColorPickerActionSheet ===
 
-// Module 12974 (CustomColorPickerActionSheet)
+// Module 12982 (CustomColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12976 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12984 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -174,7 +174,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   }
   obj12.color = memo;
   items3[1] = sharedValue2(SuggestedColors, obj12);
-  items3[2] = sharedValue2(tmp16(12977), {
+  items3[2] = sharedValue2(tmp16(12985), {
     hue: sharedValue,
     saturation: sharedValue1,
     value: sharedValue2,

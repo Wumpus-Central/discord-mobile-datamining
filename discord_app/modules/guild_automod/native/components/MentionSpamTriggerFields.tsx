@@ -1,13 +1,13 @@
-// === Module 20923: MentionSpamTriggerFields ===
+// === Module 20937: MentionSpamTriggerFields ===
 
-// Module 20923 (MentionSpamTriggerFields)
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20906 */;
+// Module 20937 (MentionSpamTriggerFields)
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20920 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(13022);
+const Constants = fn(13030);
 ({ MAX_MENTION_SPAM_LIMIT: hasOwnProperty, MIN_MENTION_SPAM_LIMIT: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -22,10 +22,10 @@ export default function MentionSpamTriggerFields(rule) {
   noop = undefined;
   ({ mentionTotalLimit, mentionRaidProtectionEnabled } = rule.triggerMetadata);
   const tmp = closure_9();
-  let hasMentionRaidLimitAccess = rule(19763).useHasMentionRaidLimitAccess(rule.guildId);
+  let hasMentionRaidLimitAccess = rule(19777).useHasMentionRaidLimitAccess(rule.guildId);
   const intl = rule(1114).intl;
   const stringResult = intl.string(rule(1114).t["s/26oQ"]);
-  let obj = rule(19763);
+  let obj = rule(19777);
   [tmp7, c3] = noop.useState(true);
   let obj2 = { title: null, hasIcons: false, helperText: null, children: null };
   const intl2 = rule(1114).intl;

@@ -1,10 +1,10 @@
-// === Module 14219: InkQuillSpotIllustration ===
+// === Module 14227: InkQuillSpotIllustration ===
 
-// Module 14219 (InkQuillSpotIllustration)
+// Module 14227 (InkQuillSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef14220 from "module_14220" /* 14220 */;
-import _modDef14221 from "module_14221" /* 14221 */;
-import _modDef14222 from "module_14222" /* 14222 */;
+import _modDef14228 from "module_14228" /* 14228 */;
+import _modDef14229 from "module_14229" /* 14229 */;
+import _modDef14230 from "module_14230" /* 14230 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class InkQuillSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14220 }, 3: null };
-let obj2 = { uri: _modDef14220 };
-obj[2] = { uri: _modDef14221 };
-const obj3 = { uri: _modDef14221 };
-obj[3] = { uri: _modDef14222 };
+let obj = { 1: null, 2: { uri: _modDef14228 }, 3: null };
+let obj2 = { uri: _modDef14228 };
+obj[2] = { uri: _modDef14229 };
+const obj3 = { uri: _modDef14229 };
+obj[3] = { uri: _modDef14230 };
 InkQuillSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/InkQuillSpotIllustration.native.tsx");

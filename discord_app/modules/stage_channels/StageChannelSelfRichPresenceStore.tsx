@@ -1,6 +1,6 @@
-// === Module 15555: StageChannelSelfRichPresenceStore ===
+// === Module 15566: StageChannelSelfRichPresenceStore ===
 
-// Module 15555 (StageChannelSelfRichPresenceStore)
+// Module 15566 (StageChannelSelfRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1348 from "module_1348" /* 1348 */;
@@ -9,7 +9,7 @@ import ActivityTypes2 from "ActivityTypes" /* 5787 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import StageMediaHooks from "StageMediaHooks" /* 6244 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10843 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10846 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

@@ -1,6 +1,6 @@
-// === Module 11298: ConjureLinkedAppsTab ===
+// === Module 11301: ConjureLinkedAppsTab ===
 
-// Module 11298 (ConjureLinkedAppsTab)
+// Module 11301 (ConjureLinkedAppsTab)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -11,7 +11,7 @@ import AppsIcon from "AppsIcon" /* 6996 */;
 import TableRow from "TableRow" /* 7022 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import TableSwitchRow from "TableSwitchRow" /* 7879 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 11299 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 11302 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ function ConnectionSection(purpose) {
   const obj5 = { style: tmp.app, children: null };
   if (null != otherProject) {
     const obj6 = { project: otherProject, size: "header" };
-    let tmp15 = closure_5(otherName(11300), obj6);
+    let tmp15 = closure_5(otherName(11303), obj6);
     let tmp14 = closure_5;
   } else {
     tmp14 = closure_5;

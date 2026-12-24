@@ -1,10 +1,10 @@
-// === Module 20702: ConversationPreviewStore ===
+// === Module 16100: ConversationPreviewStore ===
 
-// Module 20702 (ConversationPreviewStore)
+// Module 16100 (ConversationPreviewStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1460 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12340 */;
-import ConversationStore from "ConversationStore" /* 8612 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12346 */;
+import ConversationStore from "ConversationStore" /* 8614 */;
 
 function removeMissingConversations() {
   let flag = false;
@@ -24,6 +24,9 @@ function removeMissingConversations() {
     continue;
   }
   return flag;
+}
+function resetState() {
+  navigation.reset();
 }
 const obj = { max: fn(5971).MAX_PREVIEW_CONVERSATIONS };
 const navigation = new privDefault({ max: fn(5971).MAX_PREVIEW_CONVERSATIONS });
@@ -52,9 +55,8 @@ const conversationPreviewStore = new ConversationPreviewStore(DispatcherDefault,
   CONVERSATION_FETCH_FAILURE: removeMissingConversations,
   CHANNEL_DELETE: removeMissingConversations,
   GUILD_DELETE: removeMissingConversations,
-  LOGOUT: function handleLogout() {
-    navigation.reset();
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationPreviewStore.tsx");

@@ -1,6 +1,6 @@
-// === Module 12786: AcceptStep ===
+// === Module 12794: AcceptStep ===
 
-// Module 12786 (AcceptStep)
+// Module 12794 (AcceptStep)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -8,9 +8,9 @@ import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const GameOrganizationInviteConstants = fn(12011);
+const GameOrganizationInviteConstants = fn(12014);
 ({ GameOrganizationInviteJoinImpressionSteps: metroImportDefault, GameOrganizationCharacterMode: closure_8, GameOrganizationInviteAcceptStatus: closure_9 } = GameOrganizationInviteConstants);
-const onPress = fn(12780).closeGameOrganizationJoinModal;
+const onPress = fn(12787).closeGameOrganizationJoinModal;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5398);

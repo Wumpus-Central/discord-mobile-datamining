@@ -1,6 +1,6 @@
-// === Module 21042: useCommandPermissionEntryDisplay ===
+// === Module 21056: useCommandPermissionEntryDisplay ===
 
-// Module 21042 (useCommandPermissionEntryDisplay)
+// Module 21056 (useCommandPermissionEntryDisplay)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
@@ -8,9 +8,9 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import TextIcon from "TextIcon" /* 6970 */;
 import TableRow from "TableRow" /* 7022 */;
 import useRoleIconProps from "useRoleIconProps" /* 7866 */;
-import RoleIconDefault from "RoleIcon" /* 7884 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9428 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 21043 */;
+import RoleIconDefault from "RoleIcon" /* 7885 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9431 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 21057 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

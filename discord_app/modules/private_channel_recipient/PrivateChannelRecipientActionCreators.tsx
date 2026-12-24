@@ -1,6 +1,6 @@
-// === Module 13441: PrivateChannelRecipientActionCreators ===
+// === Module 13449: PrivateChannelRecipientActionCreators ===
 
-// Module 13441 (PrivateChannelRecipientActionCreators)
+// Module 13449 (PrivateChannelRecipientActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;

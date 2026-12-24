@@ -1,16 +1,16 @@
-// === Module 10905: GroupDMInviteManagementScreen ===
+// === Module 10908: GroupDMInviteManagementScreen ===
 
-// Module 10905 (GroupDMInviteManagementScreen)
+// Module 10908 (GroupDMInviteManagementScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import InstantInviteDefault from "InstantInvite" /* 10906 */;
+import InstantInviteDefault from "InstantInvite" /* 10909 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteRecord from "InviteRecord" /* 8164 */;
+import InviteRecord from "InviteRecord" /* 8166 */;
 
 require = fn;
 function GroupDMInviteManagement(channelId) {
@@ -76,9 +76,9 @@ function GroupDMInviteManagement(channelId) {
             v3 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp13) {
+        } catch (tmp17) {
           v3 = tmp;
-          throw tmp13;
+          throw tmp17;
         }
       }
     };
@@ -113,12 +113,12 @@ function GroupDMInviteManagement(channelId) {
   if (tmp3[0]) {
     let tmp12 = jsx(channelId(7574).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
-    let obj2 = { lightSource: tmp4(10993), darkSource: tmp4(10994), title: null, body: null };
+    let obj2 = { lightSource: tmp4(10996), darkSource: tmp4(10997), title: null, body: null };
     const intl = channelId(1114).intl;
     obj2.title = intl.string(channelId(1114).t["+nLJkZ"]);
     const intl2 = channelId(1114).intl;
     obj2.body = intl2.string(channelId(1114).t.F53CAc);
-    tmp12 = jsx(channelId(1189).EmptyState, { lightSource: tmp4(10993), darkSource: tmp4(10994), title: null, body: null });
+    tmp12 = jsx(channelId(1189).EmptyState, { lightSource: tmp4(10996), darkSource: tmp4(10997), title: null, body: null });
   } else {
     let obj = { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp9 };
     tmp12 = jsx(channelId(7792).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp9 });
@@ -127,7 +127,7 @@ function GroupDMInviteManagement(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_6 } = get_ActivityIndicator);
-const ChannelSettingsStore = fn(8445);
+const ChannelSettingsStore = fn(8447);
 const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_8, Endpoints: closure_9 } = Constants);
 const jsx = fn(21).jsx;

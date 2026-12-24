@@ -1,6 +1,6 @@
-// === Module 12880: DevToolsExperimentsScreen ===
+// === Module 12888: DevToolsExperimentsScreen ===
 
-// Module 12880 (DevToolsExperimentsScreen)
+// Module 12888 (DevToolsExperimentsScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -12,7 +12,7 @@ import TableRowGroup from "TableRowGroup" /* 7113 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12878 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12886 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;

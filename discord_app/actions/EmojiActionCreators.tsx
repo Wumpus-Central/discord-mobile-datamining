@@ -1,6 +1,6 @@
-// === Module 11602: EmojiActionCreators ===
+// === Module 11605: EmojiActionCreators ===
 
-// Module 11602 (EmojiActionCreators)
+// Module 11605 (EmojiActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import wrappers from "wrappers" /* 1229 */;
@@ -55,7 +55,7 @@ let closure_13 = async function _updateEmoji(arg0) {
           ({ guildId: closure_129_0, emojiId: closure_129_1, name: closure_129_2, roles: closure_129_3 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

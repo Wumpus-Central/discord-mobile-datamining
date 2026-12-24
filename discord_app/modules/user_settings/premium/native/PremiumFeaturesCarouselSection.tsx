@@ -1,16 +1,16 @@
-// === Module 14519: PremiumFeaturesCarouselSection ===
+// === Module 14528: PremiumFeaturesCarouselSection ===
 
-// Module 14519 (PremiumFeaturesCarouselSection)
+// Module 14528 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14520 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14523 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14526 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14529 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14529 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14532 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14535 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14538 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -137,7 +137,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp7
       };
-      let tmp19 = closure_10(currentIndex(10710), obj3);
+      let tmp19 = closure_10(currentIndex(10713), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -183,7 +183,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const tmp = closure_14();
   const analyticsLocations = first(7834)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(9066)());
+  ({ width, ref, onLayout } = first(9068)());
   if (undefined === width) {
     width = analyticsLocations(1503).getWindowDimensions().width;
     let obj2 = analyticsLocations(1503);

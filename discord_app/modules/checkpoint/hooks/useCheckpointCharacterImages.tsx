@@ -1,8 +1,8 @@
-// === Module 13124: useCheckpointCharacterImages ===
+// === Module 13132: useCheckpointCharacterImages ===
 
-// Module 13124 (useCheckpointCharacterImages)
+// Module 13132 (useCheckpointCharacterImages)
 import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6360 */;
-import useCompositeImagesLoadedDefault from "useCompositeImagesLoaded" /* 13125 */;
+import useCompositeImagesLoadedDefault from "useCompositeImagesLoaded" /* 13133 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

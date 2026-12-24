@@ -1,6 +1,6 @@
-// === Module 19771: allowConjurePlanPermissions ===
+// === Module 19785: allowConjurePlanPermissions ===
 
-// Module 19771 (allowConjurePlanPermissions)
+// Module 19785 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -155,7 +155,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                             const str3 = bot_permissions.reduce((acc, item) => {
-                              const result = closure_2_0(19750).conjurePlanPermissionFlag(item);
+                              const result = closure_2_0(19764).conjurePlanPermissionFlag(item);
                               let addResult = acc;
                               if (null != result) {
                                 addResult = acc;
@@ -174,12 +174,12 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             const deserializeResult = deserializer.deserialize(str);
                             let result = null;
                             if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                              result = tmp9(8024).conjureChangeableBotPermissions(project, guild, str3.toString());
-                              const tmp9Result = tmp9(8024);
+                              result = tmp9(8026).conjureChangeableBotPermissions(project, guild, str3.toString());
+                              const tmp9Result = tmp9(8026);
                             }
                             return result;
                           }
-                          obj5 = closure_0(7987);
+                          obj5 = closure_0(7989);
                           tmp9 = closure_0;
                         }
                       }

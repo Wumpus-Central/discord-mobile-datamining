@@ -1,13 +1,13 @@
-// === Module 15499: resolveInvite ===
+// === Module 15510: resolveInvite ===
 
-// Module 15499 (resolveInvite)
+// Module 15510 (resolveInvite)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import TypeUtils from "TypeUtils" /* 5261 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6035 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 14205 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15500 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14213 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15511 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

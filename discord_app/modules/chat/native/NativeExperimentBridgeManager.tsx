@@ -1,14 +1,14 @@
-// === Module 21378: NativeExperimentBridgeManager ===
+// === Module 21392: NativeExperimentBridgeManager ===
 
-// Module 21378 (NativeExperimentBridgeManager)
+// Module 21392 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10030 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10031 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 12077 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21379 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10033 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10034 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 12081 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21393 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -128,7 +128,7 @@ function updateAndroidExperiments() {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let MediaPlaybackExperiment = fn(9144);
+let MediaPlaybackExperiment = fn(9146);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
 let c9 = false;
 !(function initializeExperiments() {

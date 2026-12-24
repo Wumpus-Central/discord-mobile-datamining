@@ -1,6 +1,6 @@
-// === Module 11447: BugReportUtils ===
+// === Module 11450: BugReportUtils ===
 
-// Module 11447 (BugReportUtils)
+// Module 11450 (BugReportUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

@@ -1,6 +1,6 @@
-// === Module 11265: openConjureProject ===
+// === Module 11268: openConjureProject ===
 
-// Module 11265 (openConjureProject)
+// Module 11268 (openConjureProject)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;

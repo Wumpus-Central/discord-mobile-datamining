@@ -1,6 +1,6 @@
-// === Module 15263: ProductDetailsActionSheetPurchaseSection ===
+// === Module 15273: ProductDetailsActionSheetPurchaseSection ===
 
-// Module 15263 (ProductDetailsActionSheetPurchaseSection)
+// Module 15273 (ProductDetailsActionSheetPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -13,12 +13,12 @@ import Text_Text from "Text/Text" /* 5925 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6162 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import OrbsIcon from "OrbsIcon" /* 8957 */;
-import openGiftModal from "openGiftModal" /* 14326 */;
+import OrbsIcon from "OrbsIcon" /* 8959 */;
+import openGiftModal from "openGiftModal" /* 14335 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
 
 require = fn;
 function GiftButton(onTrackPress) {
@@ -111,11 +111,11 @@ function VCButton(balance) {
   closure_8 = undefined;
   const tmp = closure_19();
   noop = tmp;
-  const virtualCurrencyData = balance(9748).useVirtualCurrencyData(product, flag);
+  const virtualCurrencyData = balance(9751).useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj = balance(9748);
-  let isPartiallyOwnedBundle = balance(9766).useProductDisableState(product.skuId).isDisabled;
-  let obj2 = balance(9766);
+  let obj = balance(9751);
+  let isPartiallyOwnedBundle = balance(9769).useProductDisableState(product.skuId).isDisabled;
+  let obj2 = balance(9769);
   if (!isPartiallyOwnedBundle) {
     isPartiallyOwnedBundle = !canAfford;
   }
@@ -127,7 +127,7 @@ function VCButton(balance) {
   } else {
     str = "primary";
   }
-  obj3 = balance(9060);
+  obj3 = balance(9062);
   color = balance(5945).useButtonTextColorStyles(str);
   const tmp2Result = balance(5945);
   navigation = balance(1509).useNavigation();
@@ -135,12 +135,12 @@ function VCButton(balance) {
   items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15265, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15275, dependencyMap.paths), {
       skuId: product.skuId,
       analyticsLocations,
       onCheckoutSuccess(arg0) {
-        const collectiblesPurchases = balance(8521).fetchCollectiblesPurchases();
-        const obj = balance(8521);
+        const collectiblesPurchases = balance(8523).fetchCollectiblesPurchases();
+        const obj = balance(8523);
         product(5973).popWithKey(ORB_CHECKOUT_MODAL);
         if (product.skuId === constants.ORB_PROFILE_BADGE) {
           const obj3 = {
@@ -150,7 +150,7 @@ function VCButton(balance) {
               },
             orbBalancePriorToPurchase
           };
-          product(5973).pushLazy(balance(2128)(15272, dependencyMap.paths), obj3, modalKey);
+          product(5973).pushLazy(balance(2128)(15282, dependencyMap.paths), obj3, modalKey);
           const tmp4Result = product(5973);
         } else {
           const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
@@ -174,12 +174,12 @@ function VCButton(balance) {
               navigation.navigate(constants2.PREMIUM_MANAGE_PLAN);
               product(5834).hideActionSheet();
             };
-            tmp4Result3.openLazy(balance(2128)(15273, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
-            const tmp10 = balance(2128)(15273, dependencyMap.paths);
+            tmp4Result3.openLazy(balance(2128)(15283, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
+            const tmp10 = balance(2128)(15283, dependencyMap.paths);
           } else {
             const obj5 = { product, useCategoryImage: true, showOrbBalancePill: true, orbBalancePriorToPurchase, stageCollectibleChangeForEditProfile };
-            product(10626).open(obj5);
-            const tmp4Result4 = product(10626);
+            product(10629).open(obj5);
+            const tmp4Result4 = product(10629);
           }
         }
         const obj2 = product(5973);
@@ -254,7 +254,7 @@ const CollectiblesShopConstants = fn(1073);
 ({ EXTERNAL_PRODUCT_SKU_IDS: closure_8, ShopCtaEnum: closure_9 } = CollectiblesShopConstants);
 const Constants = fn(1071);
 ({ MarketingURLs: closure_10, UserSettingsSections: closure_11 } = Constants);
-const RootNavigatorScreen = fn(10633).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10636).RootNavigatorScreen;
 const PremiumTypes = fn(1394).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
@@ -305,8 +305,8 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const obj7 = require("CollectiblesUtils");
   const result2 = require("CollectiblesProductUtils").isOrbsExclusiveProduct(product);
   const obj8 = require("CollectiblesProductUtils");
-  const balance = require("module_9749").useFetchVirtualCurrencyBalance().balance;
-  const obj9 = require("module_9749");
+  const balance = require("module_9752").useFetchVirtualCurrencyBalance().balance;
+  const obj9 = require("module_9752");
   const nativePaymentsConnected = require("NativePaymentHooks").useNativeIAPPayments().nativePaymentsConnected;
   const obj10 = require("NativePaymentHooks");
   closure_4 = require("ShopStandalonePdpMobileExperiment").useIsShopStandalonePdpMobileEnabled("product_details_action_sheet");

@@ -1,6 +1,6 @@
-// === Module 15357: SpotifyApplicationRecord ===
+// === Module 15368: SpotifyApplicationRecord ===
 
-// Module 15357 (SpotifyApplicationRecord)
+// Module 15368 (SpotifyApplicationRecord)
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import Platforms from "Platforms" /* 7643 */;
 

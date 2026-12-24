@@ -1,13 +1,13 @@
-// === Module 16371: useWidgetPickerCategories ===
+// === Module 16381: useWidgetPickerCategories ===
 
-// Module 16371 (useWidgetPickerCategories)
+// Module 16381 (useWidgetPickerCategories)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16346 */;
-import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 16372 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16356 */;
+import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 16382 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

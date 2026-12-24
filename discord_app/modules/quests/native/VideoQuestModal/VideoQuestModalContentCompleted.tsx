@@ -1,15 +1,15 @@
-// === Module 17737: VideoQuestModalContentCompleted ===
+// === Module 17749: VideoQuestModalContentCompleted ===
 
-// Module 17737 (VideoQuestModalContentCompleted)
+// Module 17749 (VideoQuestModalContentCompleted)
 import nativeDefault from "native" /* 575 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import showShareActionSheet from "showShareActionSheet" /* 9206 */;
-import AssetUtils from "AssetUtils" /* 10044 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 10054 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10626 */;
-import VideoQuestModalCloseButtonDefault from "VideoQuestModalCloseButton" /* 17727 */;
-import VideoQuestModalRewardDefault from "VideoQuestModalReward" /* 17728 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
+import showShareActionSheet from "showShareActionSheet" /* 9211 */;
+import AssetUtils from "AssetUtils" /* 10047 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 10057 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10629 */;
+import VideoQuestModalCloseButtonDefault from "VideoQuestModalCloseButton" /* 17739 */;
+import VideoQuestModalRewardDefault from "VideoQuestModalReward" /* 17740 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -23,10 +23,10 @@ let closure_9 = { mass: 1.9, damping: 18, stiffness: 80, overshootClamping: fals
 const createStyles = fn(5398);
 let obj = { wrapper: { flexGrow: 1, flexShrink: 1 }, headerContentCopy: { flexGrow: 1, flexShrink: 1 }, closeButton: { opacity: 0.5 }, scroll: { flexGrow: 1, flexShrink: 1 }, scrollContent: { flexGrow: 1 }, content: { padding: nativeDefault.space.PX_16 }, contentRewardsAnimatedWrapper: { flexGrow: 1, flexShrink: 0 }, contentRewardsWrapper: null, contentRewards: null, contentRewardsCopy: null, contentEndCardHeader: null, contentEndCardHeaderCopy: null, contentEndCard: null, image: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
-obj.contentRewardsWrapper = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17711).COMPLETION_GLOW_CLEARANCE };
+obj.contentRewardsWrapper = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17723).COMPLETION_GLOW_CLEARANCE };
 obj.contentRewards = { alignItems: "center" };
 obj.contentRewardsCopy = { textAlign: "center" };
-let obj4 = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17711).COMPLETION_GLOW_CLEARANCE };
+let obj4 = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17723).COMPLETION_GLOW_CLEARANCE };
 obj.contentEndCardHeader = { marginBottom: nativeDefault.space.PX_16 };
 obj.contentEndCardHeaderCopy = { flexGrow: 1, flexShrink: 1 };
 let obj5 = { marginBottom: nativeDefault.space.PX_16 };
@@ -110,7 +110,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   const layoutEffect = obj2.useLayoutEffect(() => {
     _undefined(_undefined3[17]).applyOrientationLock("PORTRAIT");
   }, []);
-  const height = tmp5(9111)(obj2.useContext(tmp2(17668).QuestDockGestureContext).windowDimensions).height;
+  const height = tmp5(9113)(obj2.useContext(tmp2(17680).QuestDockGestureContext).windowDimensions).height;
   let str = "md";
   if (height >= 760) {
     let str2 = "lg";
@@ -122,9 +122,9 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   const tmp2Result7 = require("utils/QuestUtils");
   ({ height: height2, ref, onLayout } = useMeasuredLayoutDefault());
   if (height2 == null) {
-    height2 = tmp2(17711).QUEST_PROGRESS_DIAMETER_BY_SIZE[str];
+    height2 = tmp2(17723).QUEST_PROGRESS_DIAMETER_BY_SIZE[str];
   }
-  const sum = height2 + tmp2(17711).COMPLETION_GLOW_CLEARANCE;
+  const sum = height2 + tmp2(17723).COMPLETION_GLOW_CLEARANCE;
   const sum1 = sum + tmp5(575).space.PX_16;
   const obj7 = { align: "center", direction: "horizontal", justify: "space-between", style: tmp.content, children: null };
   const obj8 = { variant: "heading-xs/semibold", color: "text-subtle", style: tmp.headerContentCopy, children: null };
@@ -156,7 +156,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         obj14.text = intl3.string(tmp2(1114).t.cfY4PE);
         let tmp5Result;
         if (isQuestAccessSuspended) {
-          tmp5Result = tmp5(17695);
+          tmp5Result = tmp5(17707);
         }
         obj14.onPressDisabled = tmp5Result;
         tmp28Result = closure_7(tmp2(5939).Button, obj14);
@@ -182,7 +182,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
       obj20.accessibilityLabel = intl4.string(tmp2(1114).t.YsCuyF);
       obj20.onPress = onRestartVideo.onRestartVideo;
       const obj21 = { color: tmp5(575).colors.INTERACTIVE_TEXT_DEFAULT };
-      obj20.children = closure_7(tmp2(11441).RetryIcon, obj21);
+      obj20.children = closure_7(tmp2(11444).RetryIcon, obj21);
       items13[1] = closure_7(tmp2(7031).PressableOpacity, obj20);
       obj16.children = items13;
       const items14 = [closure_8(tmp2(5924).Stack, obj16), , ];
@@ -209,7 +209,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         onPress() {
               return _undefined2(QuestTypes.QuestContent.VIDEO_MODAL_END_CARD);
             },
-        text: tmp2(10054).getExternalCtaLabel(quest)
+        text: tmp2(10057).getExternalCtaLabel(quest)
       };
       const items15 = [closure_7(tmp2(5939).Button, obj27), ];
       if (isShareableQuestResult) {
@@ -218,7 +218,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         obj28.accessibilityLabel = intl6.string(tmp2(1114).t.Ej3B3Y);
         obj28.onPress = callback;
         const obj29 = { color: tmp5(575).colors.INTERACTIVE_TEXT_DEFAULT };
-        obj28.children = closure_7(tmp2(12868).ShareIcon, obj29);
+        obj28.children = closure_7(tmp2(12876).ShareIcon, obj29);
         isShareableQuestResult = closure_7(tmp2(7031).PressableOpacity, obj28);
       }
       items15[1] = isShareableQuestResult;

@@ -1,6 +1,6 @@
-// === Module 18593: useAuthorizedSlayerApplications ===
+// === Module 18605: useAuthorizedSlayerApplications ===
 
-// Module 18593 (useAuthorizedSlayerApplications)
+// Module 18605 (useAuthorizedSlayerApplications)
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
 import noop from "module_19" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;

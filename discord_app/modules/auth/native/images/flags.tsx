@@ -1,18 +1,6 @@
-// === Module 18044: flags ===
+// === Module 18056: flags ===
 
-// Module 18044 (flags)
-import _mod18045 from "module_18045" /* 18045 */;
-import _mod18046 from "module_18046" /* 18046 */;
-import _mod18047 from "module_18047" /* 18047 */;
-import _mod18048 from "module_18048" /* 18048 */;
-import _mod18049 from "module_18049" /* 18049 */;
-import _mod18050 from "module_18050" /* 18050 */;
-import _mod18051 from "module_18051" /* 18051 */;
-import _mod18052 from "module_18052" /* 18052 */;
-import _mod18053 from "module_18053" /* 18053 */;
-import _mod18054 from "module_18054" /* 18054 */;
-import _mod18055 from "module_18055" /* 18055 */;
-import _mod18056 from "module_18056" /* 18056 */;
+// Module 18056 (flags)
 import _mod18057 from "module_18057" /* 18057 */;
 import _mod18058 from "module_18058" /* 18058 */;
 import _mod18059 from "module_18059" /* 18059 */;
@@ -32,8 +20,20 @@ import _mod18072 from "module_18072" /* 18072 */;
 import _mod18073 from "module_18073" /* 18073 */;
 import _mod18074 from "module_18074" /* 18074 */;
 import _mod18075 from "module_18075" /* 18075 */;
+import _mod18076 from "module_18076" /* 18076 */;
+import _mod18077 from "module_18077" /* 18077 */;
+import _mod18078 from "module_18078" /* 18078 */;
+import _mod18079 from "module_18079" /* 18079 */;
+import _mod18080 from "module_18080" /* 18080 */;
+import _mod18081 from "module_18081" /* 18081 */;
+import _mod18082 from "module_18082" /* 18082 */;
+import _mod18083 from "module_18083" /* 18083 */;
+import _mod18084 from "module_18084" /* 18084 */;
+import _mod18085 from "module_18085" /* 18085 */;
+import _mod18086 from "module_18086" /* 18086 */;
+import _mod18087 from "module_18087" /* 18087 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
-export const flags = { bg: _mod18045, cs: _mod18046, da: _mod18047, de: _mod18048, el: _mod18049, "en-GB": _mod18050, "en-US": _mod18051, "es-ES": _mod18052, "es-419": _mod18053, fi: _mod18054, fr: _mod18055, hi: _mod18056, hr: _mod18057, hu: _mod18058, it: _mod18059, ja: _mod18060, ko: _mod18061, lt: _mod18062, nl: _mod18063, no: _mod18064, pl: _mod18065, "pt-BR": _mod18066, ro: _mod18067, ru: _mod18068, "sv-SE": _mod18069, th: _mod18070, tr: _mod18071, uk: _mod18072, vi: _mod18073, "zh-CN": _mod18074, "zh-TW": _mod18075 };
+export const flags = { bg: _mod18057, cs: _mod18058, da: _mod18059, de: _mod18060, el: _mod18061, "en-GB": _mod18062, "en-US": _mod18063, "es-ES": _mod18064, "es-419": _mod18065, fi: _mod18066, fr: _mod18067, hi: _mod18068, hr: _mod18069, hu: _mod18070, it: _mod18071, ja: _mod18072, ko: _mod18073, lt: _mod18074, nl: _mod18075, no: _mod18076, pl: _mod18077, "pt-BR": _mod18078, ro: _mod18079, ru: _mod18080, "sv-SE": _mod18081, th: _mod18082, tr: _mod18083, uk: _mod18084, vi: _mod18085, "zh-CN": _mod18086, "zh-TW": _mod18087 };

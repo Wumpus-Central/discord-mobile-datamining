@@ -1,9 +1,9 @@
-// === Module 13577: ApplicationFrecencyHooks ===
+// === Module 13585: ApplicationFrecencyHooks ===
 
-// Module 13577 (ApplicationFrecencyHooks)
+// Module 13585 (ApplicationFrecencyHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import noop from "module_19" /* 19 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10165 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10168 */;
 
 const require = globalThis.__r;
 

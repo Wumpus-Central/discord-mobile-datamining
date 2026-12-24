@@ -1,9 +1,9 @@
-// === Module 20418: getActivityContainerPIPStylesSpec ===
+// === Module 20432: getActivityContainerPIPStylesSpec ===
 
-// Module 20418 (getActivityContainerPIPStylesSpec)
+// Module 20432 (getActivityContainerPIPStylesSpec)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13539 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getActivityContainerPipStylesSpec_getActivityContainerPIPStylesSpecTsx1({pipWidth:pipWidth,pipHeight:pipHeight,pipOrientationLockState:pipOrientationLockState,isLandscape:isLandscape}){let[ORIENTATION_LOCK_UNLOCKED,ORIENTATION_LOCK_PORTRAIT,LANDSCAPE_ACTIVITY_ASPECT_RATIO,roundToNearestPixel]=this.__closure;const nonNullPipOrientationLockState=pipOrientationLockState!==null&&pipOrientationLockState!==void 0?pipOrientationLockState:ORIENTATION_LOCK_UNLOCKED;const shouldUsePortraitAspectRatio=nonNullPipOrientationLockState===ORIENTATION_LOCK_PORTRAIT||nonNullPipOrientationLockState===ORIENTATION_LOCK_UNLOCKED&&!isLandscape;let width=pipWidth;let height=pipHeight;let shouldHorizontallyCenter=false;let shouldVerticallyCenter=false;let marginLeft=0;let marginTop=0;if(shouldUsePortraitAspectRatio){width=pipWidth;height=width*LANDSCAPE_ACTIVITY_ASPECT_RATIO;shouldVerticallyCenter=true;marginTop=roundToNearestPixel(height/2)*-1;}else{height=pipHeight;width=height*LANDSCAPE_ACTIVITY_ASPECT_RATIO;shouldHorizontallyCenter=true;marginLeft=roundToNearestPixel(width/2)*-1;}return{width:width,height:height,shouldHorizontallyCenter:shouldHorizontallyCenter,shouldVerticallyCenter:shouldVerticallyCenter,marginLeft:marginLeft,marginTop:marginTop};})" }, EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.PORTRAIT, ActivityPanelConstants.LANDSCAPE_ACTIVITY_ASPECT_RATIO, roundToNearestPixelDefault];

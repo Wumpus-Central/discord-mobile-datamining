@@ -1,9 +1,9 @@
-// === Module 10051: QuestOrbMultiplierHooks ===
+// === Module 10054: QuestOrbMultiplierHooks ===
 
-// Module 10051 (QuestOrbMultiplierHooks)
+// Module 10054 (QuestOrbMultiplierHooks)
 import initialize from "initialize" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10052 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10055 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

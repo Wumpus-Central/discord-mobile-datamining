@@ -1,9 +1,9 @@
-// === Module 9190: parseWaterwheelsCard ===
+// === Module 9192: parseWaterwheelsCard ===
 
-// Module 9190 (parseWaterwheelsCard)
+// Module 9192 (parseWaterwheelsCard)
 import LoggerDefault from "Logger" /* 3 */;
 import apply from "apply" /* 12 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9191 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9193 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;

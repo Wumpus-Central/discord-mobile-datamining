@@ -1,6 +1,6 @@
-// === Module 17040: ProfileSelectorActionSheetConstants ===
+// === Module 17052: ProfileSelectorActionSheetConstants ===
 
-// Module 17040 (ProfileSelectorActionSheetConstants)
+// Module 17052 (ProfileSelectorActionSheetConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/ProfileSelectorActionSheetConstants.tsx");

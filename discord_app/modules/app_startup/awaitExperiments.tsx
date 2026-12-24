@@ -1,7 +1,7 @@
-// === Module 16607: awaitExperiments ===
+// === Module 16617: awaitExperiments ===
 
-// Module 16607 (awaitExperiments)
-import Future from "Future" /* 10167 */;
+// Module 16617 (awaitExperiments)
+import Future from "Future" /* 10170 */;
 import size from "module_2" /* 2 */;
 
 const future = new Future.Future();

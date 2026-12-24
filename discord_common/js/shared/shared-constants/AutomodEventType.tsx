@@ -1,6 +1,6 @@
-// === Module 13024: AutomodEventType ===
+// === Module 13032: AutomodEventType ===
 
-// Module 13024 (AutomodEventType)
+// Module 13032 (AutomodEventType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodEventType.tsx");

@@ -1,8 +1,8 @@
-// === Module 7939: MemberSafetyPermissionsUtils ===
+// === Module 7940: MemberSafetyPermissionsUtils ===
 
-// Module 7939 (MemberSafetyPermissionsUtils)
+// Module 7940 (MemberSafetyPermissionsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import BulkRoleActionsExperimentDefault from "BulkRoleActionsExperiment" /* 7940 */;
+import BulkRoleActionsExperimentDefault from "BulkRoleActionsExperiment" /* 7941 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

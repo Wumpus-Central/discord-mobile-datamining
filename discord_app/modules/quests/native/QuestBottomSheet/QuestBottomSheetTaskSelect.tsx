@@ -1,6 +1,6 @@
-// === Module 17745: QuestBottomSheetTaskSelect ===
+// === Module 17757: QuestBottomSheetTaskSelect ===
 
-// Module 17745 (QuestBottomSheetTaskSelect)
+// Module 17757 (QuestBottomSheetTaskSelect)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestBottomShee
 export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   onTaskSelect = onTaskSelect.onTaskSelect;
   const obj = { hasIcons: true, children: null };
-  const obj2 = { arrow: true, icon: closure_3(onTaskSelect(9783).ScreenIcon, {}), label: null, onPress: null };
+  const obj2 = { arrow: true, icon: closure_3(onTaskSelect(9786).ScreenIcon, {}), label: null, onPress: null };
   const intl = onTaskSelect(1114).intl;
   obj2.label = intl.string(onTaskSelect(1114).t["QXc01+"]);
   obj2.onPress = function onPress() {
@@ -24,7 +24,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
     return tmpResult;
   };
   items = [closure_3(onTaskSelect(7022).TableRow, obj2), ];
-  const obj3 = { arrow: true, icon: closure_3(onTaskSelect(8098).GameControllerIcon, {}), label: null, onPress: null };
+  const obj3 = { arrow: true, icon: closure_3(onTaskSelect(8100).GameControllerIcon, {}), label: null, onPress: null };
   const intl2 = onTaskSelect(1114).intl;
   obj3.label = intl2.string(onTaskSelect(1114).t["8lAfuB"]);
   obj3.onPress = function onPress() {

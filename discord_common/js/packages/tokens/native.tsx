@@ -40,41 +40,41 @@ export default {
   colors: mapValuesDefault(SemanticColors, (arg0, arg1) => ({ [closure_1_6]: arg1 })),
   unsafe_rawColors: RawColors,
   shadows: mapValuesDefault(Shadows, (arg0) => {
-    let f82901 = (shadowOffset, arg1) => {
+    let f82976 = (shadowOffset, arg1) => {
       shadowOffset = undefined;
       if (!arg1) {
         shadowOffset = shadowOffset.shadowOffset;
       }
       return shadowOffset;
     };
-    f82901 = (shadowColorAndroid, arg1) => arg1 ? shadowColorAndroid.shadowColorAndroid : shadowColorAndroid.shadowColor;
-    f82901 = (shadowOpacity) => shadowOpacity.shadowOpacity;
-    f82901 = (shadowRadius) => shadowRadius.shadowRadius;
-    f82901 = (elevation) => elevation.elevation;
+    f82976 = (shadowColorAndroid, arg1) => arg1 ? shadowColorAndroid.shadowColorAndroid : shadowColorAndroid.shadowColor;
+    f82976 = (shadowOpacity) => shadowOpacity.shadowOpacity;
+    f82976 = (shadowRadius) => shadowRadius.shadowRadius;
+    f82976 = (elevation) => elevation.elevation;
     return {
       shadowOffset: {
         resolve(isAndroid) {
-          return f82901(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f82976(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       shadowColor: {
         resolve(isAndroid) {
-          return f82901(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f82976(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       shadowOpacity: {
         resolve(isAndroid) {
-          return f82901(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f82976(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       shadowRadius: {
         resolve(isAndroid) {
-          return f82901(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f82976(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       elevation: {
         resolve(isAndroid) {
-          return f82901(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f82976(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       }
     };
@@ -109,8 +109,8 @@ export default {
       }
       return tmp;
     },
-    getSemanticColorName(BACKGROUND_BASE_LOW) {
-      return BACKGROUND_BASE_LOW[closure_6];
+    getSemanticColorName(token) {
+      return token[closure_6];
     },
     resolveSemanticColor(theme, TEXT_FEEDBACK_CRITICAL, semanticColorContextFromThemeContext) {
       sanitizeTheme(theme);

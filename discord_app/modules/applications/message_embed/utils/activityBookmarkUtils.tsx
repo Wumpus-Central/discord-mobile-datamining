@@ -1,6 +1,6 @@
-// === Module 13432: activityBookmarkUtils ===
+// === Module 13440: activityBookmarkUtils ===
 
-// Module 13432 (activityBookmarkUtils)
+// Module 13440 (activityBookmarkUtils)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;
 

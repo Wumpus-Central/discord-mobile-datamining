@@ -1,9 +1,9 @@
-// === Module 15704: WaterwheelsDiscoverNavigation ===
+// === Module 15715: WaterwheelsDiscoverNavigation ===
 
-// Module 15704 (WaterwheelsDiscoverNavigation)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9185 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15705 */;
+// Module 15715 (WaterwheelsDiscoverNavigation)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9187 */;
+import transitionToGuild from "transitionToGuild" /* 9206 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15716 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 
 require = fn;

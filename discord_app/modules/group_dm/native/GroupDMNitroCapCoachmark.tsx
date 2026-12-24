@@ -1,14 +1,14 @@
-// === Module 15143: GroupDMNitroCapCoachmark ===
+// === Module 15153: GroupDMNitroCapCoachmark ===
 
-// Module 15143 (GroupDMNitroCapCoachmark)
+// Module 15153 (GroupDMNitroCapCoachmark)
 import util from "util" /* 1114 */;
-import _modDef11335 from "module_11335" /* 11335 */;
+import _modDef11338 from "module_11338" /* 11338 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(12641).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_6 = fn(12647).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -20,9 +20,9 @@ export default function GroupDMNitroCapCoachmark(channelId) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   const ref = noop.useRef(null);
-  const groupDMNitroAudience = channelId(12639).useGroupDMNitroAudience();
-  const obj2 = channelId(12639);
-  channelId(9913);
+  const groupDMNitroAudience = channelId(12645).useGroupDMNitroAudience();
+  const obj2 = channelId(12645);
+  channelId(9916);
   if (obj3.useConfig({ location: _location }).enabled) {
     if ("entitled" === groupDMNitroAudience) {
       items = [tmp2(5234).DismissibleContent.NITRO_GDM_CAP_COACHMARK];
@@ -44,16 +44,16 @@ export default function GroupDMNitroCapCoachmark(channelId) {
       };
       const intl3 = util.intl;
       obj.buttonLabel = intl3.string(util.t.yZOtoD);
-      obj.buttonIcon = _modDef11335;
+      obj.buttonIcon = _modDef11338;
       obj.onButtonPress = function onButtonPress() {
-        _location(12638)(channelId, closure_1_1);
+        _location(12644)(channelId, closure_1_1);
         dependencyMap(constants.TAKE_ACTION);
       };
       return obj;
     }, items1);
-    const coachmark = tmp2(11981).useCoachmark(ref, memo);
+    const coachmark = tmp2(11984).useCoachmark(ref, memo);
     const obj4 = { ref, collapsable: false, children: channelId.children };
     return <View ref={ref} collapsable={false}>{channelId.children}</View>;
   }
-  obj3 = _location(12644);
+  obj3 = _location(12650);
 };

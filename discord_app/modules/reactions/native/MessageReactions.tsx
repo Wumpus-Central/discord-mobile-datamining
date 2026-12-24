@@ -1,6 +1,6 @@
-// === Module 11984: MessageReactions ===
+// === Module 11987: MessageReactions ===
 
-// Module 11984 (MessageReactions)
+// Module 11987 (MessageReactions)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import noop from "module_19" /* 19 */;
@@ -68,9 +68,9 @@ export default function MessageReactions(emoji) {
   if (items3.length > 0) {
     let obj3 = { channelId, messageId, emoji: emoji.emoji, reactions: items3, isSelectedBurst };
     let merged1 = Object.assign(merged);
-    let tmp9Result = jsx(tmp4(11985).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: items3, isSelectedBurst });
+    let tmp9Result = jsx(tmp4(11988).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: items3, isSelectedBurst });
   } else {
-    tmp9Result = jsx(tmp4(11985).MessageReactionsEmpty, {});
+    tmp9Result = jsx(tmp4(11988).MessageReactionsEmpty, {});
   }
   obj2.children = tmp9Result;
   return jsx(items3(7834).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.MESSAGE_REACTIONS).analyticsLocations, children: null });

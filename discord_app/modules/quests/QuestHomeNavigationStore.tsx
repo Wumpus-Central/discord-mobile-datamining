@@ -1,6 +1,6 @@
-// === Module 9926: QuestHomeNavigationStore ===
+// === Module 9929: QuestHomeNavigationStore ===
 
-// Module 9926 (QuestHomeNavigationStore)
+// Module 9929 (QuestHomeNavigationStore)
 import ZustandStore from "ZustandStore" /* 5995 */;
 import size from "module_2" /* 2 */;
 

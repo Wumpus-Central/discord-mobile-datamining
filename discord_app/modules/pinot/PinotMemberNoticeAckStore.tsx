@@ -1,6 +1,6 @@
-// === Module 12226: PinotMemberNoticeAckStore ===
+// === Module 12232: PinotMemberNoticeAckStore ===
 
-// Module 12226 (PinotMemberNoticeAckStore)
+// Module 12232 (PinotMemberNoticeAckStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,7 +1,7 @@
-// === Module 10990: InviteRolesDisplay ===
+// === Module 10993: InviteRolesDisplay ===
 
-// Module 10990 (InviteRolesDisplay)
-import RolePillDefault from "RolePill" /* 10991 */;
+// Module 10993 (InviteRolesDisplay)
+import RolePillDefault from "RolePill" /* 10994 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 

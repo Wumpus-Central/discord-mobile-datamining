@@ -1,9 +1,9 @@
-// === Module 9545: SecureFramesTracking ===
+// === Module 9548: SecureFramesTracking ===
 
-// Module 9545 (SecureFramesTracking)
+// Module 9548 (SecureFramesTracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;

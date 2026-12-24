@@ -1,6 +1,6 @@
-// === Module 13899: CommunicationDisabledManager ===
+// === Module 13907: CommunicationDisabledManager ===
 
-// Module 13899 (CommunicationDisabledManager)
+// Module 13907 (CommunicationDisabledManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
 import GuildMemberStore_mod from "GuildMemberStore" /* 5311 */;

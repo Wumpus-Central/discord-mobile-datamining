@@ -1,6 +1,6 @@
-// === Module 19579: MediaKeyboardBottomSheet ===
+// === Module 19594: MediaKeyboardBottomSheet ===
 
-// Module 19579 (MediaKeyboardBottomSheet)
+// Module 19594 (MediaKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,7 +12,7 @@ import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import BottomSheetModalDefault from "BottomSheetModal" /* 7161 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13535 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13543 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,11 +1,11 @@
-// === Module 11179: useConjurePatchNotesLink ===
+// === Module 11182: useConjurePatchNotesLink ===
 
-// Module 11179 (useConjurePatchNotesLink)
+// Module 11182 (useConjurePatchNotesLink)
 import router_utils from "router_utils" /* 1100 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11071 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11074 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 const require = globalThis.__r;
 

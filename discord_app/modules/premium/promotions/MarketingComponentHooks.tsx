@@ -1,6 +1,6 @@
-// === Module 10705: MarketingComponentHooks ===
+// === Module 10708: MarketingComponentHooks ===
 
-// Module 10705 (MarketingComponentHooks)
+// Module 10708 (MarketingComponentHooks)
 import initialize from "initialize" /* 504 */;
 import themes from "themes" /* 5420 */;
 import useThemeDefault from "useTheme" /* 6214 */;

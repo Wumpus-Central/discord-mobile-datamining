@@ -1,6 +1,6 @@
-// === Module 11568: PremiumUpsellGradientBackground ===
+// === Module 11571: PremiumUpsellGradientBackground ===
 
-// Module 11568 (PremiumUpsellGradientBackground)
+// Module 11571 (PremiumUpsellGradientBackground)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import noop from "module_19" /* 19 */;

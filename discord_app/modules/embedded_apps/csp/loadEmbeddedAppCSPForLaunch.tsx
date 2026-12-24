@@ -1,11 +1,11 @@
-// === Module 8006: loadEmbeddedAppCSPForLaunch ===
+// === Module 8008: loadEmbeddedAppCSPForLaunch ===
 
-// Module 8006 (loadEmbeddedAppCSPForLaunch)
+// Module 8008 (loadEmbeddedAppCSPForLaunch)
 import getURLForApplication from "getURLForApplication" /* 5583 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8008 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8009 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8010 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8011 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8007 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8009 */;
 
 const getURLForApplicationDefault = getURLForApplication;
 

@@ -1,19 +1,19 @@
-// === Module 8981: SKUPreview ===
+// === Module 8983: SKUPreview ===
 
-// Module 8981 (SKUPreview)
+// Module 8983 (SKUPreview)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import ThemeAwareNitroWishlistingWumpusRive from "ThemeAwareNitroWishlistingWumpusRive" /* 5527 */;
 import useToken from "useToken" /* 5916 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 8982 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 9016 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9018 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9028 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9040 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9056 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9057 */;
+import useShopProductItems from "useShopProductItems" /* 8908 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 8984 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 9018 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9020 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9030 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9042 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9058 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9059 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -129,7 +129,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(8982).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(8984).DEFAULT_ITEM_SIZE;
   }
   items = [sku];
   const memo = noop.useMemo(() => closure_5(sku), items);
@@ -185,7 +185,7 @@ class PremiumSKUPreview {
   }
 }
 const View = fn(17).View;
-let closure_5 = fn(8526).transformSKUToCollectiblesItem;
+let closure_5 = fn(8528).transformSKUToCollectiblesItem;
 const SKUProductLines = fn(1071).SKUProductLines;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -204,7 +204,7 @@ const React5 = createStyles.createStyles((width, height) => {
   obj.premiumRiveContainer = { width, height };
   return obj;
 });
-let size = { width: fn(8982).DEFAULT_ITEM_SIZE, height: fn(8982).DEFAULT_ITEM_SIZE };
+let size = { width: fn(8984).DEFAULT_ITEM_SIZE, height: fn(8984).DEFAULT_ITEM_SIZE };
 size = fn(2);
 const result = size.fileFinishedImporting("modules/skus/native/SKUPreview.tsx");
 

@@ -1,8 +1,8 @@
-// === Module 10145: useIsViewingActivity ===
+// === Module 10148: useIsViewingActivity ===
 
-// Module 10145 (useIsViewingActivity)
-import ChannelCallModalDefault from "ChannelCallModal" /* 10124 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10127 */;
+// Module 10148 (useIsViewingActivity)
+import ChannelCallModalDefault from "ChannelCallModal" /* 10127 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10130 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 
 const require = fn;

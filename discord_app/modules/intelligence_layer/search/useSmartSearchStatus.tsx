@@ -1,9 +1,9 @@
-// === Module 20033: useSmartSearchStatus ===
+// === Module 20047: useSmartSearchStatus ===
 
-// Module 20033 (useSmartSearchStatus)
-import SmartSearchUtils from "SmartSearchUtils" /* 12388 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12389 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 12390 */;
+// Module 20047 (useSmartSearchStatus)
+import SmartSearchUtils from "SmartSearchUtils" /* 12394 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12395 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 12396 */;
 
 const require = globalThis.__r;
 

@@ -1,7 +1,7 @@
-// === Module 15120: restartFrames ===
+// === Module 15130: restartFrames ===
 
-// Module 15120 (restartFrames)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
+// Module 15130 (restartFrames)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 function restartFrame(frame, arg1) {

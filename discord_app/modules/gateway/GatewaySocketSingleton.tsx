@@ -1,16 +1,16 @@
-// === Module 16012: GatewaySocketSingleton ===
+// === Module 16023: GatewaySocketSingleton ===
 
-// Module 16012 (GatewaySocketSingleton)
+// Module 16023 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import DiscordNativeDefault from "DiscordNative" /* 5212 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 10060 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11513 */;
-import GatewaySocketDefault from "GatewaySocket" /* 16013 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 16048 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 16051 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15808 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10063 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11516 */;
+import GatewaySocketDefault from "GatewaySocket" /* 16024 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 16059 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 16062 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15819 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import NetworkUtils_mod from "NetworkUtils" /* 1485 */;
 

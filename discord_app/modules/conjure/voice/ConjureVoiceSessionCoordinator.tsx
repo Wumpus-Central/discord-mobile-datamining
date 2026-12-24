@@ -1,13 +1,13 @@
-// === Module 16845: ConjureVoiceSessionCoordinator ===
+// === Module 16855: ConjureVoiceSessionCoordinator ===
 
-// Module 16845 (ConjureVoiceSessionCoordinator)
+// Module 16855 (ConjureVoiceSessionCoordinator)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
 import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5755 */;
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16846 */;
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16856 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -65,8 +65,8 @@ const prototype = ConjureVoiceSessionCoordinator.prototype;
 prototype["getCapabilitiesForSocket"] = function getCapabilitiesForSocket(socket) {
   const self = this;
   const connectedRTCConnection = this.getConnectedRTCConnection();
-  const obj = obj2(16846);
-  return self.buildCapabilities(null != connectedRTCConnection && self.canUseVoiceChannel(obj2(16846).validateEmbeddedAppFrameOnAnySurface(socket).frame, connectedRTCConnection.channelId));
+  const obj = obj2(16856);
+  return self.buildCapabilities(null != connectedRTCConnection && self.canUseVoiceChannel(obj2(16856).validateEmbeddedAppFrameOnAnySurface(socket).frame, connectedRTCConnection.channelId));
 };
 prototype["getParticipantsForSession"] = function getParticipantsForSession(socket, session_id) {
   return this.getParticipants(this.validateSession(socket, session_id).channelId);
@@ -80,18 +80,18 @@ prototype["buildCapabilities"] = function buildCapabilities(connected) {
 prototype["canUseVoiceChannel"] = function canUseVoiceChannel(frame, channelId) {
   let tmp2 = getChannelIdForEmbeddedSurfaceDefault(frame.surface) === channelId;
   if (!tmp2) {
-    let isConjureApplicationResult = obj2(16848).isConjureApplication(frame.applicationId);
+    let isConjureApplicationResult = obj2(16858).isConjureApplication(frame.applicationId);
     if (isConjureApplicationResult) {
-      let result = obj2(16848).isUserScopedConjureApplication(frame.applicationId);
+      let result = obj2(16858).isUserScopedConjureApplication(frame.applicationId);
       if (!result) {
-        result = obj2(16848).isVoiceChannelInFrameGuild(frame, channelId);
-        const tmp3Result2 = obj2(16848);
+        result = obj2(16858).isVoiceChannelInFrameGuild(frame, channelId);
+        const tmp3Result2 = obj2(16858);
       }
       isConjureApplicationResult = result;
-      const tmp3Result = obj2(16848);
+      const tmp3Result = obj2(16858);
     }
     tmp2 = isConjureApplicationResult;
-    const obj = obj2(16848);
+    const obj = obj2(16858);
   }
   return tmp2;
 };
@@ -229,16 +229,16 @@ prototype["enableSpatial"] = function enableSpatial(socket, session_id) {
 prototype["setAcoustics"] = function setAcoustics(socket, session_id, acoustics) {
   const self = this;
   if (this.getSpatialCapabilities().available) {
-    obj2 = obj2(16849);
+    obj2 = obj2(16859);
     const roomError = obj2.getRoomError(acoustics);
     if (null != roomError) {
       const obj3 = { errorCode: RPCErrors.INVALID_PAYLOAD };
       const tmp22 = new RPCErrorDefault(obj3, roomError);
       throw tmp22;
     } else {
-      validateSessionResult.acoustics = tmp11(16849).toSpatialAudioOverrides(acoustics);
+      validateSessionResult.acoustics = tmp11(16859).toSpatialAudioOverrides(acoustics);
       const result = self.syncSpatialAudioOverrides();
-      const tmp11Result = tmp11(16849);
+      const tmp11Result = tmp11(16859);
     }
     tmp11 = obj2;
   } else {
@@ -365,7 +365,7 @@ prototype["update"] = function update(id, id, arg2, arr) {
             if (!set.has(user_id)) {
               set.add(user_id);
               obj2 = { userId: user_id, position: null };
-              obj2.position = obj2(16850).toListenerRelativePosition(closure_0, user_id.position);
+              obj2.position = obj2(16860).toListenerRelativePosition(closure_0, user_id.position);
               return obj2;
             }
           }

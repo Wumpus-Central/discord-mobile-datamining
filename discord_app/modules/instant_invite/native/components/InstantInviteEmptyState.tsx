@@ -1,12 +1,12 @@
-// === Module 10943: InstantInviteEmptyState ===
+// === Module 10946: InstantInviteEmptyState ===
 
-// Module 10943 (InstantInviteEmptyState)
+// Module 10946 (InstantInviteEmptyState)
 import nativeDefault from "native" /* 575 */;
 import FreeFormTextInputDefault from "FreeFormTextInput" /* 7485 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10925 */;
-import _modDef10944 from "module_10944" /* 10944 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10928 */;
+import _modDef10947 from "module_10947" /* 10947 */;
 import noop from "module_19" /* 19 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10924 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10927 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -28,7 +28,7 @@ export default function InstantInviteEmptyState(link) {
   items = [CreateInviteModalStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => inviteSettings.getInviteSettings());
   const obj2 = { style: tmp.container, children: null };
-  const obj3 = { containerStyle: tmp.emptyStateContainer, imageStyle: tmp.emptyStateArt, titleStyle: tmp.emptyStateTitle, source: _modDef10944, title: null, body: null };
+  const obj3 = { containerStyle: tmp.emptyStateContainer, imageStyle: tmp.emptyStateArt, titleStyle: tmp.emptyStateTitle, source: _modDef10947, title: null, body: null };
   const intl = stateFromStores(1114).intl;
   obj3.title = intl.string(stateFromStores(1114).t.tQc0l8);
   const intl2 = stateFromStores(1114).intl;
@@ -49,7 +49,7 @@ export default function InstantInviteEmptyState(link) {
   obj6.accessibilityLabel = intl3.string(stateFromStores(1114).t["3D5yo/"]);
   obj6.onPress = onPressSettings;
   obj6.style = tmp.settingsButton;
-  obj6.children = closure_5(stateFromStores(10945).SettingsIcon, {});
+  obj6.children = closure_5(stateFromStores(10948).SettingsIcon, {});
   items2[1] = closure_5(stateFromStores(7031).PressableOpacity, obj6);
   obj4.children = items2;
   items1[1] = closure_6(View, obj4);

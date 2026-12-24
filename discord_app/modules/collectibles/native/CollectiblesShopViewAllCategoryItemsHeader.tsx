@@ -1,12 +1,12 @@
-// === Module 18562: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 18574: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 18562 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18574 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import HeaderShared from "HeaderShared" /* 9282 */;
-import _modDef9293 from "module_9293" /* 9293 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14499 */;
+import HeaderShared from "HeaderShared" /* 9285 */;
+import _modDef9296 from "module_9296" /* 9296 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14508 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,7 +29,7 @@ export default function CollectiblesShopViewAllCategoryItemsHeader(arg0) {
   obj4.paddingTop = youBarSettingsCustomHeaderPaddingTop;
   obj3.style = obj4;
   const obj5 = { style: tmp.backButton, children: null };
-  const obj6 = { source: _modDef9293, color: buttonColor, accessibilityLabel: null, onPress: null };
+  const obj6 = { source: _modDef9296, color: buttonColor, accessibilityLabel: null, onPress: null };
   const intl = util.intl;
   obj6.accessibilityLabel = intl.string(util.t["13/7kX"]);
   obj6.onPress = function onPress() {

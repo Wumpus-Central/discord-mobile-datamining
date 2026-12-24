@@ -1,6 +1,6 @@
-// === Module 15699: ParentalConsentStore ===
+// === Module 15710: ParentalConsentStore ===
 
-// Module 15699 (ParentalConsentStore)
+// Module 15710 (ParentalConsentStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

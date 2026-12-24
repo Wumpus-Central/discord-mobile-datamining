@@ -1,6 +1,6 @@
-// === Module 19055: DiscoverFeedSkeleton ===
+// === Module 19067: DiscoverFeedSkeleton ===
 
-// Module 19055 (DiscoverFeedSkeleton)
+// Module 19067 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef2773 from "module_2773" /* 2773 */;
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = nativeDefault.space.PX_192 - fn(19027).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const diff = nativeDefault.space.PX_192 - fn(19039).DISCOVER_SHORT_WINDOW_ART_DELTA;
 const createStyles = fn(5398);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, shortArt: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };

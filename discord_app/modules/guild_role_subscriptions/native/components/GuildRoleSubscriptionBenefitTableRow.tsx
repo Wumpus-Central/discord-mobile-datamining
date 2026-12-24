@@ -1,13 +1,13 @@
-// === Module 21319: GuildRoleSubscriptionBenefitTableRow ===
+// === Module 21333: GuildRoleSubscriptionBenefitTableRow ===
 
-// Module 21319 (GuildRoleSubscriptionBenefitTableRow)
+// Module 21333 (GuildRoleSubscriptionBenefitTableRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import TableRow from "TableRow" /* 7022 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17841 */;
-import EmojiIconDefault from "EmojiIcon" /* 17850 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17853 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17853 */;
+import EmojiIconDefault from "EmojiIcon" /* 17862 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17865 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ function ChannelBenefitLabel(benefit) {
   return tmp8;
 }
 const View = fn(17).View;
-const constants = fn(17814).GuildRoleSubscriptionBenefitTypes;
+const constants = fn(17826).GuildRoleSubscriptionBenefitTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

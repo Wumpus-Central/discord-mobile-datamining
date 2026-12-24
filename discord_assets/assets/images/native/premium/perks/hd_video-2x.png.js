@@ -1,6 +1,6 @@
-// === Module 10596: ? ===
+// === Module 10599: ? ===
 
-// Module 10596
+// Module 10599
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/hd_video-2x.png.js");

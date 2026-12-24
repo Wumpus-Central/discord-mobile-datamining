@@ -1,6 +1,6 @@
-// === Module 14930: ScreenshareParticipant ===
+// === Module 14940: ScreenshareParticipant ===
 
-// Module 14930 (ScreenshareParticipant)
+// Module 14940 (ScreenshareParticipant)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;

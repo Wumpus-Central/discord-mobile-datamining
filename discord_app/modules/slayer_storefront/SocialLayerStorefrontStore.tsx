@@ -1,6 +1,6 @@
-// === Module 7920: SocialLayerStorefrontStore ===
+// === Module 7921: SocialLayerStorefrontStore ===
 
-// Module 7920 (SocialLayerStorefrontStore)
+// Module 7921 (SocialLayerStorefrontStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -403,7 +403,7 @@ obj = {
       const merged7 = Object.assign(obj12);
       obj12 = obj8;
     } else {
-      obj = { state: "error", fetchedAt: null, storefront: "t" };
+      obj = { state: "error", fetchedAt: null, storefront: "Date" };
       const _Date = Date;
       obj.fetchedAt = Date.now();
       if (null != guildId) {

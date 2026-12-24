@@ -1,11 +1,11 @@
-// === Module 9434: TagListInputTag ===
+// === Module 9437: TagListInputTag ===
 
-// Module 9434 (TagListInputTag)
+// Module 9437 (TagListInputTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 9435 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 9438 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 16024: ConnectionState ===
+// === Module 16035: ConnectionState ===
 
-// Module 16024 (ConnectionState)
+// Module 16035 (ConnectionState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/ConnectionState.tsx");

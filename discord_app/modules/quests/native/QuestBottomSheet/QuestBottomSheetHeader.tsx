@@ -1,12 +1,12 @@
-// === Module 17741: QuestBottomSheetHeader ===
+// === Module 17753: QuestBottomSheetHeader ===
 
-// Module 17741 (QuestBottomSheetHeader)
+// Module 17753 (QuestBottomSheetHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9942 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17697 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17709 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -34,9 +34,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   let isScreenReaderEnabled;
   let ref;
   let tmp = closure_9();
-  const questCreative = isScreenReaderEnabled(17701).useQuestCreative(quest);
-  let obj = isScreenReaderEnabled(17701);
-  let obj2 = isScreenReaderEnabled(17664);
+  const questCreative = isScreenReaderEnabled(17713).useQuestCreative(quest);
+  let obj = isScreenReaderEnabled(17713);
+  let obj2 = isScreenReaderEnabled(17676);
   closure_129_0 = quest;
   closure_129_1 = step;
   closure_129_2 = undefined;
@@ -52,43 +52,43 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   closure_129_12 = undefined;
   const userStatus = quest.userStatus;
   let completedAt;
-  ({ onPress, menuButtonRef } = isScreenReaderEnabled(17664).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway }));
+  ({ onPress, menuButtonRef } = isScreenReaderEnabled(17676).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway }));
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
   closure_129_2 = tmp7;
   const gameTitle = quest.config.messages.gameTitle;
   closure_129_3 = gameTitle;
-  const actionSheetPressHandlerWithFocus = isScreenReaderEnabled(17664).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway });
-  const questTaskDetails = isScreenReaderEnabled(9928).useQuestTaskDetails(quest);
-  const tmp2Result = isScreenReaderEnabled(9928);
-  const hasWatchVideoTasksResult = isScreenReaderEnabled(9942).hasWatchVideoTasks(quest);
+  const actionSheetPressHandlerWithFocus = isScreenReaderEnabled(17676).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway });
+  const questTaskDetails = isScreenReaderEnabled(9931).useQuestTaskDetails(quest);
+  const tmp2Result = isScreenReaderEnabled(9931);
+  const hasWatchVideoTasksResult = isScreenReaderEnabled(9945).hasWatchVideoTasks(quest);
   closure_129_4 = hasWatchVideoTasksResult;
-  const tmp2Result10 = isScreenReaderEnabled(9942);
-  const isInGameQuestResult = isScreenReaderEnabled(9942).isInGameQuest(quest);
+  const tmp2Result10 = isScreenReaderEnabled(9945);
+  const isInGameQuestResult = isScreenReaderEnabled(9945).isInGameQuest(quest);
   closure_129_5 = isInGameQuestResult;
-  const tmp2Result11 = isScreenReaderEnabled(9942);
-  const first = _slicedToArray(isScreenReaderEnabled(9928).useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
+  const tmp2Result11 = isScreenReaderEnabled(9945);
+  const first = _slicedToArray(isScreenReaderEnabled(9931).useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
   closure_129_6 = first;
   const targetMinutes = questTaskDetails.targetMinutes;
   closure_129_7 = targetMinutes;
   items = [quest];
   const memo = noop.useMemo(() => QuestTaskUtils.hasStreamOnDesktopTask({ quest: isScreenReaderEnabled }), items);
   closure_129_8 = memo;
-  const tmp2Result12 = isScreenReaderEnabled(9928);
-  const hasWatchVideoOnMobileTasks = isScreenReaderEnabled(17661).useHasWatchVideoOnMobileTasks(quest.config);
+  const tmp2Result12 = isScreenReaderEnabled(9931);
+  const hasWatchVideoOnMobileTasks = isScreenReaderEnabled(17673).useHasWatchVideoOnMobileTasks(quest.config);
   closure_129_9 = hasWatchVideoOnMobileTasks;
-  const tmp2Result13 = isScreenReaderEnabled(17661);
+  const tmp2Result13 = isScreenReaderEnabled(17673);
   const items1 = [UserStore];
   const stateFromStores = isScreenReaderEnabled(504).useStateFromStores(items1, () => currentUser.getCurrentUser());
   const tmp2Result14 = isScreenReaderEnabled(504);
-  const defaultRewardNameWithArticle = isScreenReaderEnabled(10049).getDefaultRewardNameWithArticle(quest.config, stateFromStores);
+  const defaultRewardNameWithArticle = isScreenReaderEnabled(10052).getDefaultRewardNameWithArticle(quest.config, stateFromStores);
   closure_129_10 = defaultRewardNameWithArticle;
-  const tmp2Result15 = isScreenReaderEnabled(10049);
-  const isSponsoredPlayQuestResult = isScreenReaderEnabled(9940).isSponsoredPlayQuest(quest);
+  const tmp2Result15 = isScreenReaderEnabled(10052);
+  const isSponsoredPlayQuestResult = isScreenReaderEnabled(9943).isSponsoredPlayQuest(quest);
   closure_129_11 = isSponsoredPlayQuestResult;
-  const tmp2Result16 = isScreenReaderEnabled(9940);
-  const questJoinServerBarCopy = isScreenReaderEnabled(17742).useQuestJoinServerBarCopy(quest);
+  const tmp2Result16 = isScreenReaderEnabled(9943);
+  const questJoinServerBarCopy = isScreenReaderEnabled(17754).useQuestJoinServerBarCopy(quest);
   let title;
   if (questJoinServerBarCopy != null) {
     title = questJoinServerBarCopy.title;
@@ -145,7 +145,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
       return stringResult;
     }
   }, items2);
-  const tmp2Result17 = isScreenReaderEnabled(17742);
+  const tmp2Result17 = isScreenReaderEnabled(17754);
   isScreenReaderEnabled = isScreenReaderEnabled(5908).useIsScreenReaderEnabled();
   ref = noop.useRef(null);
   const items3 = [isScreenReaderEnabled];
@@ -187,7 +187,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
     obj5.onPress = onPress;
     obj5.style = tmp.actionSheetButton;
     let obj6 = { color: ref(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    obj5.children = closure_7(tmp2(8087).MoreHorizontalIcon, obj6);
+    obj5.children = closure_7(tmp2(8089).MoreHorizontalIcon, obj6);
     withActionSheet = closure_7(tmp2(7031).PressableOpacity, obj5);
   }
   items6[1] = withActionSheet;

@@ -1,16 +1,16 @@
-// === Module 20061: AutoAnalytics ===
+// === Module 20075: AutoAnalytics ===
 
-// Module 20061 (AutoAnalytics)
+// Module 20075 (AutoAnalytics)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8465 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8469 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 20062 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 20063 */;
-import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 20064 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 20065 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8467 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8471 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 20076 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 20077 */;
+import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 20078 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 20079 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
@@ -24,7 +24,7 @@ import NetworkStore from "NetworkStore" /* 5739 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7972 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
 

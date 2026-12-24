@@ -1,6 +1,6 @@
-// === Module 7938: guildHasOnboardingHome ===
+// === Module 7939: guildHasOnboardingHome ===
 
-// Module 7938 (guildHasOnboardingHome)
+// Module 7939 (guildHasOnboardingHome)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

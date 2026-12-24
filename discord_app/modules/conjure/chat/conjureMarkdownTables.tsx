@@ -1,6 +1,6 @@
-// === Module 11286: conjureMarkdownTables ===
+// === Module 11289: conjureMarkdownTables ===
 
-// Module 11286 (conjureMarkdownTables)
+// Module 11289 (conjureMarkdownTables)
 import _modDef2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 

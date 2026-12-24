@@ -1,11 +1,11 @@
-// === Module 12978: SaturationValueColorPicker ===
+// === Module 12986: SaturationValueColorPicker ===
 
-// Module 12978 (SaturationValueColorPicker)
+// Module 12986 (SaturationValueColorPicker)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12976 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12984 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

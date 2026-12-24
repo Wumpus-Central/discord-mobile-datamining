@@ -1,6 +1,6 @@
-// === Module 12571: ExplicitMediaRedactionActionCreators ===
+// === Module 12577: ExplicitMediaRedactionActionCreators ===
 
-// Module 12571 (ExplicitMediaRedactionActionCreators)
+// Module 12577 (ExplicitMediaRedactionActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;

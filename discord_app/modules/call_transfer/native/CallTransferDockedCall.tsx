@@ -1,35 +1,38 @@
-// === Module 12139: CallTransferDockedCall ===
+// === Module 12143: CallTransferDockedCall ===
 
-// Module 12139 (CallTransferDockedCall)
-import ApexExperiment from "ApexExperiment" /* 1456 */;
-import MobileRTCV2Experiment2 from "MobileRTCV2Experiment" /* 12140 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 12141 */;
-import CallTransferSession from "CallTransferSession" /* 12142 */;
-import size from "module_2" /* 2 */;
+// Module 12143 (CallTransferDockedCall)
+import MobileRTCV2Experiment2 from "MobileRTCV2Experiment" /* 12146 */;
+import CallTransferExperiment3 from "CallTransferExperiment" /* 12147 */;
+import CallTransferSession from "CallTransferSession" /* 12148 */;
+import CallTransferStore from "CallTransferStore" /* 12144 */;
 
 const require = globalThis.__r;
 
+require = fn;
 const CallTransferDock = "CallTransferDock";
-let items = [...CallTransferSession.OTHER_DEVICE_CALL_STORES, ApexExperiment.ApexExperimentStore];
+let items = [...fn(12148).OTHER_DEVICE_CALL_STORES, fn(1456).ApexExperimentStore];
+const items1 = [];
+items1[HermesBuiltin.arraySpread(items, 0)] = CallTransferStore;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/call_transfer/native/CallTransferDockedCall.tsx");
 
 export function getDockCandidate(channelId) {
   const MobileRTCV2Experiment = MobileRTCV2Experiment2.MobileRTCV2Experiment;
   let otherDeviceCall = null;
-  if (MobileRTCV2Experiment.getConfig(obj, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+  if (MobileRTCV2Experiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
     otherDeviceCall = CallTransferSession.getOtherDeviceCall(channelId);
     const tmpResult = CallTransferSession;
   }
   return otherDeviceCall;
 }
 export function getDockedCall(c0) {
-  const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
+  const CallTransferExperiment = CallTransferExperiment3.CallTransferExperiment;
   let tmp4 = null;
-  if (CallTransferExperiment.getConfig(obj, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+  if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
     const MobileRTCV2Experiment = MobileRTCV2Experiment2.MobileRTCV2Experiment;
     const obj2 = { location: CallTransferDock };
     let otherDeviceCall = null;
-    if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+    if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
       otherDeviceCall = CallTransferSession.getOtherDeviceCall(c0);
       const tmpResult = CallTransferSession;
     }
@@ -42,13 +45,13 @@ export function useDockedSessionId(channelId) {
   _require = channelId;
   items = [channelId];
   return require("initialize").useStateFromStores(items, () => {
-    const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
+    const CallTransferExperiment = CallTransferExperiment3.CallTransferExperiment;
     let tmp5 = null;
-    if (CallTransferExperiment.getConfig(obj, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+    if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
       const MobileRTCV2Experiment = MobileRTCV2Experiment2.MobileRTCV2Experiment;
       const obj2 = { location: CallTransferDock };
       let otherDeviceCall = null;
-      if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+      if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
         otherDeviceCall = CallTransferSession.getOtherDeviceCall(closure_0);
         const tmp2Result = CallTransferSession;
       }
@@ -68,13 +71,13 @@ export function useIsHeldElsewhere(channelId) {
   _require = channelId;
   items = [channelId];
   return null != require("initialize").useStateFromStores(items, () => {
-    const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
+    const CallTransferExperiment = CallTransferExperiment3.CallTransferExperiment;
     let tmp5 = null;
-    if (CallTransferExperiment.getConfig(obj, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+    if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
       const MobileRTCV2Experiment = MobileRTCV2Experiment2.MobileRTCV2Experiment;
       const obj2 = { location: CallTransferDock };
       let otherDeviceCall = null;
-      if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment2.NO_EXPOSURE).enabled) {
+      if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
         otherDeviceCall = CallTransferSession.getOtherDeviceCall(closure_0);
         const tmp2Result = CallTransferSession;
       }
@@ -88,5 +91,40 @@ export function useIsHeldElsewhere(channelId) {
       sessionId = null;
     }
     return sessionId;
+  }, items);
+}
+export function useRemoteControlsSessionId(channelId) {
+  _require = channelId;
+  items = [channelId];
+  return require("initialize").useStateFromStores(items1, () => {
+    const CallTransferExperiment = CallTransferExperiment3.CallTransferExperiment;
+    let tmp5 = null;
+    if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
+      const MobileRTCV2Experiment = MobileRTCV2Experiment2.MobileRTCV2Experiment;
+      const obj2 = { location: CallTransferDock };
+      let otherDeviceCall = null;
+      if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
+        otherDeviceCall = CallTransferSession.getOtherDeviceCall(closure_0);
+        const tmp2Result = CallTransferSession;
+      }
+      tmp5 = otherDeviceCall;
+    }
+    let sessionId;
+    if (tmp5 != null) {
+      sessionId = tmp5.sessionId;
+    }
+    let tmp8 = null;
+    if (null != sessionId) {
+      tmp8 = null;
+      if (CallTransferStore.supportsRemoteControls(sessionId)) {
+        const CallTransferExperiment2 = CallTransferExperiment3.CallTransferExperiment;
+        const obj3 = { location: CallTransferDock };
+        tmp8 = null;
+        if (CallTransferExperiment2.getConfig(obj3, CallTransferExperiment3.NO_EXPOSURE).remoteControls) {
+          tmp8 = sessionId;
+        }
+      }
+    }
+    return tmp8;
   }, items);
 }

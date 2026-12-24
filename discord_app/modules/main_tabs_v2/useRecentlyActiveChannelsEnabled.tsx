@@ -1,6 +1,6 @@
-// === Module 9998: useRecentlyActiveChannelsEnabled ===
+// === Module 10001: useRecentlyActiveChannelsEnabled ===
 
-// Module 9998 (useRecentlyActiveChannelsEnabled)
+// Module 10001 (useRecentlyActiveChannelsEnabled)
 import useDesignToggleDefault from "useDesignToggle" /* 7052 */;
 import DesignTogglesStore from "DesignTogglesStore" /* 7053 */;
 

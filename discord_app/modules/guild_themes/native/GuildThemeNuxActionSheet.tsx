@@ -1,6 +1,6 @@
-// === Module 18890: GuildThemeNuxActionSheet ===
+// === Module 18902: GuildThemeNuxActionSheet ===
 
-// Module 18890 (GuildThemeNuxActionSheet)
+// Module 18902 (GuildThemeNuxActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -8,7 +8,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9999 */;
+import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 10002 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -45,8 +45,8 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let stateFromStores;
   let callback1;
   const tmp = closure_14();
-  [tmp5, c2] = noop.useState(guildId(18891).getInitialGuildThemeNuxSelection);
-  const tmp4 = _slicedToArray(noop.useState(guildId(18891).getInitialGuildThemeNuxSelection), 2);
+  [tmp5, c2] = noop.useState(guildId(18903).getInitialGuildThemeNuxSelection);
+  const tmp4 = _slicedToArray(noop.useState(guildId(18903).getInitialGuildThemeNuxSelection), 2);
   [tmp7, c3] = noop.useState(null);
   const tmp6 = _slicedToArray(noop.useState(null), 2);
   [tmp9, c4] = noop.useState(false);
@@ -181,7 +181,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   obj3.dismissAccessibilityLabel = intl2.string(guildId(1114).t.cpT0Cq);
   obj3.onDismiss = callback3;
   obj3.contentStyles = tmp.container;
-  const items7 = [closure_10(markAsDismissed(18892), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
+  const items7 = [closure_10(markAsDismissed(18904), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
   const obj4 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   const intl3 = tmp2(1114).intl;
   obj4.children = intl3.string(guildId(1114).t.Q9zFy9);
@@ -211,7 +211,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
     const obj11 = { type: "warning", message: null, role: "status" };
     const intl7 = tmp2(1114).intl;
     obj11.message = intl7.string(tmp2(1114).t.tTHQAy);
-    obj10.children = closure_10(tmp2(8270).InlineNotice, obj11);
+    obj10.children = closure_10(tmp2(8272).InlineNotice, obj11);
     tmp20Result = closure_10(tmp21, obj10);
   }
   items7[4] = tmp20Result;
@@ -219,7 +219,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   if (null != tmp7) {
     const obj12 = { style: tmp.warning, children: null };
     const obj13 = { type: "critical", message: tmp7, role: "alert" };
-    obj12.children = closure_10(tmp2(8270).InlineNotice, obj13);
+    obj12.children = closure_10(tmp2(8272).InlineNotice, obj13);
     tmp20Result2 = closure_10(tmp21, obj12);
   }
   items7[5] = tmp20Result2;

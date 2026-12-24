@@ -1,6 +1,6 @@
-// === Module 20812: ParentalConsentWarningModal ===
+// === Module 20826: ParentalConsentWarningModal ===
 
-// Module 20812 (ParentalConsentWarningModal)
+// Module 20826 (ParentalConsentWarningModal)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -10,16 +10,16 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5976 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8519 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8521 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8517);
+const FamilyCenterConstants = fn(8519);
 ({ FamilyCenterSubPages: closure_6, UserLinkStatus: metroImportDefault, UserLinkType: closure_8 } = FamilyCenterConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, UserSettingsSections: closure_10 } = Constants);
@@ -98,7 +98,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       ModalDispatchQueueDefault.enqueue(() => daysRemaining(callback[10]).openUserSettings({ screen: constants3.FAMILY_CENTER }));
       const tmp2Result3 = ModalDispatchQueueDefault;
     } else {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20813, dependencyMap.paths));
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20827, dependencyMap.paths));
       const tmp2Result4 = ModalActionCreatorsDefault;
     }
   }, items2);

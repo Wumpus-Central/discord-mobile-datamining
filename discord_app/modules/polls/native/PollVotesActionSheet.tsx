@@ -1,6 +1,6 @@
-// === Module 12576: PollVotesActionSheet ===
+// === Module 12582: PollVotesActionSheet ===
 
-// Module 12576 (PollVotesActionSheet)
+// Module 12582 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -12,11 +12,11 @@ import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import PollsUtils from "PollsUtils" /* 8627 */;
-import PollTextUtils from "PollTextUtils" /* 8739 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12577 */;
-import _modDef12584 from "module_12584" /* 12584 */;
-import _modDef12585 from "module_12585" /* 12585 */;
+import PollsUtils from "PollsUtils" /* 8629 */;
+import PollTextUtils from "PollTextUtils" /* 8741 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12583 */;
+import _modDef12590 from "module_12590" /* 12590 */;
+import _modDef12591 from "module_12591" /* 12591 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12584;
+    let tmp2Result = _modDef12590;
   } else {
-    tmp2Result = _modDef12585;
+    tmp2Result = _modDef12591;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];

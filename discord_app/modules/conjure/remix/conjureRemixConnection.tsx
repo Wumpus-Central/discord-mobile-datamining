@@ -1,9 +1,9 @@
-// === Module 11021: conjureRemixConnection ===
+// === Module 11024: conjureRemixConnection ===
 
-// Module 11021 (conjureRemixConnection)
+// Module 11024 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7994 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -52,7 +52,7 @@ let closure_5 = async function _acceptRemix(arg0) {
           closure_131_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {

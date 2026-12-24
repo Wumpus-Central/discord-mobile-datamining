@@ -1,6 +1,6 @@
-// === Module 12865: InviteSelectActionSheet ===
+// === Module 12873: InviteSelectActionSheet ===
 
-// Module 12865 (InviteSelectActionSheet)
+// Module 12873 (InviteSelectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRadioGroup from "TableRadioGroup" /* 7111 */;

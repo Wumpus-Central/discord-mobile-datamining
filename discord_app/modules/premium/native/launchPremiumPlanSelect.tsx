@@ -1,11 +1,11 @@
-// === Module 10540: launchPremiumPlanSelect ===
+// === Module 10543: launchPremiumPlanSelect ===
 
-// Module 10540 (launchPremiumPlanSelect)
+// Module 10543 (launchPremiumPlanSelect)
 import Constants from "Constants" /* 1071 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10344 */;
-import PremiumModal from "PremiumModal" /* 10449 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10347 */;
+import PremiumModal from "PremiumModal" /* 10452 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;
@@ -47,8 +47,8 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
   } else {
     const obj4 = { initialRoute: PREMIUM_PLAN_SELECT, analyticsLocation, analyticsLocations, predicate: wrappedPredicate, showCurrentPlan, isBoostPurchaseFlow: flag, planId, applicationId, guildId, onBack: tmp, onPaymentSuccess, onPaymentDismiss };
     const obj3 = flag2(5973);
-    obj3.pushLazy(asyncRequireImpl(10449, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
-    const tmp7 = asyncRequireImpl(10449, dependencyMap.paths);
+    obj3.pushLazy(asyncRequireImpl(10452, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
+    const tmp7 = asyncRequireImpl(10452, dependencyMap.paths);
   }
   let result = UserSettingsUtils.trackUserSettingsPaneViewed({ destinationPane: PREMIUM_PLAN_SELECT });
 }

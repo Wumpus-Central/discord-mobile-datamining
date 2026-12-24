@@ -1,9 +1,9 @@
-// === Module 12743: ImageSparkleIcon ===
+// === Module 12749: ImageSparkleIcon ===
 
-// Module 12743 (ImageSparkleIcon)
+// Module 12749 (ImageSparkleIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod12744 from "module_12744" /* 12744 */;
+import _mod12750 from "module_12750" /* 12750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ImageSparkleIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12744, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12750, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

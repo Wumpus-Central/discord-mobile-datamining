@@ -1,13 +1,13 @@
-// === Module 8524: CollectiblesProductRecord ===
+// === Module 8526: CollectiblesProductRecord ===
 
-// Module 8524 (CollectiblesProductRecord)
+// Module 8526 (CollectiblesProductRecord)
 import getPricesFromServerDefault from "getPricesFromServer" /* 2179 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8525 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8531 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8527 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8533 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8526);
+const CollectiblesItemRecord = fn(8528);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "clearTimeout", items: -1707850671, categorySkuId: -1717986919, categoryWillUnpublishAt: -1707099751, isCategoryReward: -1717986919, prices: 859818393, previewAssets: 858993459, googleSkuIds: -851451085, eligibleOffers: -858993460, variants: 1363143884, bundledProducts: -2108576940, isFirstParty: -259174143 };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "fileBytes", items: false, categorySkuId: false, categoryWillUnpublishAt: false, isCategoryReward: false, prices: "announcement_modal_video_led", previewAssets: "message", googleSkuIds: "properties", eligibleOffers: null, variants: "\u{1F939}\u{1F3FC}", bundledProducts: true, isFirstParty: null };
               let str;
               if (first != null) {
                 str = first.optionValue;

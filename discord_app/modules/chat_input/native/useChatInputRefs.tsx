@@ -1,34 +1,34 @@
-// === Module 13475: useChatInputRefs ===
+// === Module 13483: useChatInputRefs ===
 
-// Module 13475 (useChatInputRefs)
+// Module 13483 (useChatInputRefs)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import StickersUtils from "StickersUtils" /* 6720 */;
 import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7573 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8474 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8632 */;
-import MessageParser from "MessageParser" /* 8828 */;
-import useMessageMaxLength from "useMessageMaxLength" /* 10177 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12558 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12559 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12921 */;
-import ChatInputParser from "ChatInputParser" /* 12924 */;
-import ChatInputContentLength from "ChatInputContentLength" /* 12926 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13476 */;
-import CharacterLimitOverflowExperiment2 from "CharacterLimitOverflowExperiment" /* 13478 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8476 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8634 */;
+import MessageParser from "MessageParser" /* 8830 */;
+import useMessageMaxLength from "useMessageMaxLength" /* 10180 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12564 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12565 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12929 */;
+import ChatInputParser from "ChatInputParser" /* 12932 */;
+import ChatInputContentLength from "ChatInputContentLength" /* 12934 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13484 */;
+import CharacterLimitOverflowExperiment2 from "CharacterLimitOverflowExperiment" /* 13486 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8477 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8479 */;
 import StickersStore from "StickersStore" /* 6324 */;
-import DraftStore from "DraftStore" /* 8449 */;
-import EditMessageStore from "EditMessageStore" /* 12271 */;
-import SlowmodeStore from "SlowmodeStore" /* 10179 */;
+import DraftStore from "DraftStore" /* 8451 */;
+import EditMessageStore from "EditMessageStore" /* 12277 */;
+import SlowmodeStore from "SlowmodeStore" /* 10182 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const DraftType = fn(8449).DraftType;
-let closure_11 = fn(10137).updateChatInputContainerHeight;
+const DraftType = fn(8451).DraftType;
+let closure_11 = fn(10140).updateChatInputContainerHeight;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const COMMAND_SENTINEL = fn(6896).COMMAND_SENTINEL;
 const MessageSendLocation = fn(5403).MessageSendLocation;
@@ -526,7 +526,7 @@ export default function useChatInputRefs(chatInputProps) {
           ref4.current.sending = true;
           dependencyMap.cancel();
           if (null != threadCreationCallback) {
-            const text = chatInputTextFieldHeight(13476).getText(channelOnCooldown.current, ref.current, (text) => {
+            const text = chatInputTextFieldHeight(13484).getText(channelOnCooldown.current, ref.current, (text) => {
               const current = chatInputRef.current;
               let result;
               if (current != null) {
@@ -557,7 +557,7 @@ export default function useChatInputRefs(chatInputProps) {
               }
             });
             ref4.current.sending = false;
-            let obj2 = chatInputTextFieldHeight(13476);
+            let obj2 = chatInputTextFieldHeight(13484);
           } else {
             let current = chatInputRef.current;
             let applicationCommandManager = current.getApplicationCommandManager();
@@ -569,11 +569,11 @@ export default function useChatInputRefs(chatInputProps) {
                 const merged = Object.assign(ref.current);
                 obj4.chatInputRef = chatInputRef;
                 obj2.params = obj4;
-                const result = threadCreationCallback(12921).chatInputSendApplicationCommand(obj2);
+                const result = threadCreationCallback(12929).chatInputSendApplicationCommand(obj2);
               });
             }
             if (!sendCommandResult) {
-              const text1 = chatInputTextFieldHeight(13476).getText(channelOnCooldown.current, ref.current, (text) => {
+              const text1 = chatInputTextFieldHeight(13484).getText(channelOnCooldown.current, ref.current, (text) => {
                 if (null != props.current.pendingEdit) {
                   closure_1_8.cancel();
                   const current = chatInputRef.current;
@@ -596,8 +596,8 @@ export default function useChatInputRefs(chatInputProps) {
                     const merged = Object.assign(tmp.current);
                     obj4.chatInputRef = chatInputRef;
                     obj.params = obj4;
-                    const result1 = chatInputProps(12921).chatInputHandleSendText(obj);
-                    const obj3 = chatInputProps(12921);
+                    const result1 = chatInputProps(12929).chatInputHandleSendText(obj);
+                    const obj3 = chatInputProps(12929);
                   }
                 }
                 const keyboardType = chatInputProps(5993).getKeyboardType();
@@ -607,7 +607,7 @@ export default function useChatInputRefs(chatInputProps) {
                 }
                 const obj2 = chatInputProps(5993);
               });
-              let obj = chatInputTextFieldHeight(13476);
+              let obj = chatInputTextFieldHeight(13484);
             }
             ref4.current.sending = false;
           }
@@ -859,7 +859,7 @@ export default function useChatInputRefs(chatInputProps) {
   const disposeContentLength = memo.disposeContentLength;
   const chatInput = noop.useRef(memo.chatInputRefObject);
   const map = new Map();
-  const tmp7 = chatInputTextFieldHeight(10177)();
+  const tmp7 = chatInputTextFieldHeight(10180)();
   const items4 = [chatInputAppCommandManager];
   const items5 = [chatInputProps.channel.id];
   const stateFromStores = chatInputProps(504).useStateFromStores(items4, () => ApplicationCommandStore.getActiveCommand(chatInputProps.channel.id), items5);

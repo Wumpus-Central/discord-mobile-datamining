@@ -1,16 +1,16 @@
-// === Module 8183: StageChannelActionCreators ===
+// === Module 8185: StageChannelActionCreators ===
 
-// Module 8183 (StageChannelActionCreators)
+// Module 8185 (StageChannelActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2126 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8177 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8189 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8205 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8179 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8191 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8207 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
@@ -18,7 +18,7 @@ import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 const HTTPUtils = obj(1289);
 const AppAnalyticsUtils = obj(5785);
 const useStageSpeakingForCurrentUser = obj(6248);
-const StageChannelUtils = obj(8185);
+const StageChannelUtils = obj(8187);
 require = fn;
 function audienceAckRequestToSpeak(channel, suppress) {
   let flag = arg2;
@@ -240,7 +240,7 @@ let closure_14 = async function _endStage(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, AnalyticEvents: closure_8, Endpoints: closure_9 } = Constants);
-const SafetyToastType = fn(8184).SafetyToastType;
+const SafetyToastType = fn(8186).SafetyToastType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stage_channels/StageChannelActionCreators.tsx");
 

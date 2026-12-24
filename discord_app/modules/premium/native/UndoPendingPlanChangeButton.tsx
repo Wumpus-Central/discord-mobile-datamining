@@ -1,9 +1,9 @@
-// === Module 10546: UndoPendingPlanChangeButton ===
+// === Module 10549: UndoPendingPlanChangeButton ===
 
-// Module 10546 (UndoPendingPlanChangeButton)
+// Module 10549 (UndoPendingPlanChangeButton)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1273 */;
-import BillingActionCreators from "BillingActionCreators" /* 10457 */;
+import BillingActionCreators from "BillingActionCreators" /* 10460 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -149,7 +149,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
   const tmp = closure_9();
   [tmp3, c1] = noop.useState(false);
   const tmp2 = _slicedToArray(noop.useState(false), 2);
-  const appleSubscriptionOwnership = subscription(10541).useAppleSubscriptionOwnership(subscription);
+  const appleSubscriptionOwnership = subscription(10544).useAppleSubscriptionOwnership(subscription);
   if (subscription.isACOM) {
     if (null != subscription.renewalMutations) {
       if (subscription.isOnPlatformMatchingExternalPaymentGateway) {

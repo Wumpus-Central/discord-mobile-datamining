@@ -1,6 +1,6 @@
-// === Module 7905: useAppChannelApplication ===
+// === Module 7906: useAppChannelApplication ===
 
-// Module 7905 (useAppChannelApplication)
+// Module 7906 (useAppChannelApplication)
 import Constants from "Constants" /* 1071 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
 import size from "module_2" /* 2 */;

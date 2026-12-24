@@ -1,6 +1,6 @@
-// === Module 19109: HomeDrawerGuildVoiceState ===
+// === Module 19121: HomeDrawerGuildVoiceState ===
 
-// Module 19109 (HomeDrawerGuildVoiceState)
+// Module 19121 (HomeDrawerGuildVoiceState)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14967 */;
-import AvatarPile from "AvatarPile" /* 15985 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14977 */;
+import AvatarPile from "AvatarPile" /* 15996 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

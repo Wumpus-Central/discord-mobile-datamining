@@ -1,6 +1,6 @@
-// === Module 9662: ? ===
+// === Module 9665: ? ===
 
-// Module 9662
+// Module 9665
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-mighty.png.js");

@@ -1,13 +1,13 @@
-// === Module 20604: HideSelfStreamAndVideoConfirmDialog ===
+// === Module 20619: HideSelfStreamAndVideoConfirmDialog ===
 
-// Module 20604 (HideSelfStreamAndVideoConfirmDialog)
+// Module 20619 (HideSelfStreamAndVideoConfirmDialog)
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5793 */;
 import common_AlertDefault from "common/Alert" /* 5957 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const constants = fn(20603).SelfStreamAndVideoAlertType;
+const constants = fn(20618).SelfStreamAndVideoAlertType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

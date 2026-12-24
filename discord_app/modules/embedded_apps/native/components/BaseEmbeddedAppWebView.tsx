@@ -1,41 +1,24 @@
-// === Module 14757: BaseEmbeddedAppWebView ===
+// === Module 14767: BaseEmbeddedAppWebView ===
 
-// Module 14757 (BaseEmbeddedAppWebView)
+// Module 14767 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import WebView from "WebView" /* 8223 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14758 */;
+import WebView from "WebView" /* 8225 */;
+import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14746 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14768 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5585 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
-function getSafeArea(arg0, arg1) {
-  let override = arg0;
-  let num = arg1;
-  if (null != arg0) {
-    if (override.disable) {
-      num = 0;
-    } else if (null != override.override) {
-      const _Math2 = Math;
-      override = override.override;
-      let bound = Math.max(0, override);
-    } else {
-      bound = arg1;
-      if (null != override.offset) {
-        const _Math = Math;
-        bound = Math.max(0, arg1 + override.offset);
-      }
-    }
-  }
-  return num;
-}
 function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   ({ framePolicy, iframeId } = shellBridgeSecret);
+  _require = iframeId;
   let deepLinkQueryParams = shellBridgeSecret.deepLinkQueryParams;
   if (deepLinkQueryParams === undefined) {
     deepLinkQueryParams = {};
@@ -53,62 +36,69 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   const channelId = shellBridgeSecret.channelId;
   const guildId = shellBridgeSecret.guildId;
   const activitySessionId = shellBridgeSecret.activitySessionId;
-  c10 = undefined;
+  c11 = undefined;
   let stateFromStores;
   closure_18 = undefined;
   let ref;
+  let callback3;
   let origin;
-  const context = safeAreasConfig.useContext(iframeId(onActivityCrash[9]).WebViewContext);
-  let tmp = c10();
+  const context = safeAreasConfig.useContext(require("WebViewContext").WebViewContext);
+  let tmp = c11();
   [tmp6, tmp7] = onInvalidUrl(safeAreasConfig.useState(false), 2);
-  const tmp9 = activityUrl(onActivityCrash[26])(tmp6);
-  c10 = tmp6;
+  const tmp9 = activityUrl(onActivityCrash[28])(tmp6);
+  jsx = tmp6;
   c11 = tmp7;
-  closure_12 = tmp9;
+  const logger = tmp9;
   items = [iframeId];
-  const memo = safeAreasConfig.useMemo(() => WebView.getWebViewProxy(iframeId), items);
-  let rect = activityUrl(onActivityCrash[11])();
+  const memo = safeAreasConfig.useMemo(() => WebView.getWebViewProxy(closure_0), items);
+  let rect = activityUrl(onActivityCrash[12])();
   const tmp5 = onInvalidUrl(safeAreasConfig.useState(false), 2);
-  const embeddedAppShimVersion = iframeId(onActivityCrash[12]).useEmbeddedAppShimVersion("BaseEmbeddedAppWebView");
-  let obj3 = iframeId(onActivityCrash[12]);
+  const embeddedAppShimVersion = require("EmbeddedAppShimExperiment").useEmbeddedAppShimVersion("BaseEmbeddedAppWebView");
+  const obj3 = require("EmbeddedAppShimExperiment");
   let obj = {};
-  constants = applicationId(onActivityCrash[13]).getConstants();
+  constants = applicationId(onActivityCrash[14]).getConstants();
   const merged = Object.assign(queryParams);
   const merged1 = Object.assign(deepLinkQueryParams);
   obj.frame_id = iframeId;
-  obj.platform = iframeId(onActivityCrash[14]).ActivityPlatform.MOBILE;
+  obj.platform = require("ActivityPlatform").ActivityPlatform.MOBILE;
   obj.mobile_app_version = constants.Version;
   let max = globalThis;
-  obj[iframeId(onActivityCrash[15]).SHIM_VERSION_PARAM] = "" + embeddedAppShimVersion;
-  let obj4 = applicationId(onActivityCrash[13]);
-  const tmp15 = activityUrl(onActivityCrash[16])({ allowPopups });
+  obj[require("shimVersion").SHIM_VERSION_PARAM] = "" + embeddedAppShimVersion;
+  const obj4 = applicationId(onActivityCrash[14]);
+  const tmp15 = activityUrl(onActivityCrash[17])({ allowPopups });
   const str1 = new URLSearchParams(obj).toString();
   const items1 = [activityUrl, str1];
   const memo1 = safeAreasConfig.useMemo(() => URLUtilsDefault.toURLSafe("" + activityUrl + "?" + str1), items1);
   let result;
   if (null != framePolicy) {
-    result = tmp2(tmp3[18]).deriveIframeCSPAttributeFromPolicy(framePolicy.policy);
-    const tmp2Result = tmp2(tmp3[18]);
+    result = tmp2(tmp3[19]).deriveIframeCSPAttributeFromPolicy(framePolicy.policy);
+    const tmp2Result = tmp2(tmp3[19]);
   }
-  const tmp19 = activityUrl(onActivityCrash[19])({ embeddedAppUrl: activityUrl, iframeUrl: memo1, iframeSandboxAttributes: tmp15, iframeCsp: result, referrerPolicy, shimVersion: embeddedAppShimVersion, shellBridgeSecret: shellBridgeSecret.shellBridgeSecret });
-  const items2 = [applicationId];
+  const str = new URLSearchParams(obj);
+  const items2 = [guildId];
+  let str2 = "light";
+  if (tmp2Result4.useStateFromStores(items2, () => closure_0(onActivityCrash[21]).isThemeDark(guildId.theme))) {
+    str2 = "dark";
+  }
+  const tmp19 = activityUrl(onActivityCrash[22])({ colorScheme: str2, embeddedAppUrl: activityUrl, iframeUrl: memo1, iframeSandboxAttributes: tmp15, iframeCsp: result, referrerPolicy, shimVersion: embeddedAppShimVersion, shellBridgeSecret: shellBridgeSecret.shellBridgeSecret });
   const items3 = [applicationId];
+  const items4 = [applicationId];
   const callback = obj2.useCallback((nativeEvent) => {
-    _undefined.warn("activity WebView error for appId " + applicationId + ". " + JSON.stringify(nativeEvent.nativeEvent));
-  }, items2);
-  const items4 = [applicationId, channelId, guildId, activitySessionId, onActivityCrash];
-  const callback1 = obj2.useCallback((nativeEvent) => {
-    _undefined.warn("activity WebView render process gone for appId " + applicationId + ". " + JSON.stringify(nativeEvent.nativeEvent));
+    logger.warn("activity WebView error for appId " + applicationId + ". " + JSON.stringify(nativeEvent.nativeEvent));
   }, items3);
+  const items5 = [applicationId, channelId, guildId, activitySessionId, onActivityCrash];
+  const callback1 = obj2.useCallback((nativeEvent) => {
+    logger.warn("activity WebView render process gone for appId " + applicationId + ". " + JSON.stringify(nativeEvent.nativeEvent));
+  }, items4);
   const callback2 = obj2.useCallback(() => {
-    _undefined.warn("activity WebView content process terminated for appId " + applicationId);
+    logger.warn("activity WebView content process terminated for appId " + applicationId);
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_WEB_VIEW_CONTENT_PROCESS_TERMINATED, { application_id: applicationId, channel_id: channelId, guild_id: guildId, activity_session_id: activitySessionId });
     onActivityCrash();
-  }, items4);
-  const str = new URLSearchParams(obj);
-  const items5 = [channelId];
-  stateFromStores = iframeId(onActivityCrash[21]).useStateFromStores(items5, () => channelId.getUseActivityUrlOverride());
-  const items6 = [memo1, activityUrl, stateFromStores, tmp7];
+  }, items5);
+  tmp2Result4 = require("useStateFromStores");
+  const items6 = [channelId];
+  stateFromStores = require("useStateFromStores").useStateFromStores(items6, () => channelId.getUseActivityUrlOverride());
+  const items7 = [memo1, activityUrl, stateFromStores, tmp7];
   const effect = obj2.useEffect(() => {
     if (null == memo1) {
       if (stateFromStores) {
@@ -120,8 +110,8 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
         throw typeError;
       }
     }
-  }, items6);
-  const items7 = [tmp9, tmp6];
+  }, items7);
+  const items8 = [tmp9, tmp6];
   const effect1 = obj2.useEffect(() => {
     let tmp = !closure_12;
     if (!closure_12) {
@@ -137,8 +127,8 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       obj2.confirmText = intl3.string(util.t.BddRzS);
       AlertActionCreatorsDefault.show(obj2);
     }
-  }, items7);
-  const items8 = [tmp6, tmp9, onInvalidUrl];
+  }, items8);
+  const items9 = [tmp6, tmp9, onInvalidUrl];
   const effect2 = obj2.useEffect(() => {
     let tmp2 = null != onInvalidUrl;
     if (tmp2) {
@@ -150,7 +140,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     if (tmp2) {
       onInvalidUrl();
     }
-  }, items8);
+  }, items9);
   let left;
   if (safeAreasConfig != null) {
     left = safeAreasConfig.left;
@@ -167,13 +157,13 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     if (left.disable) {
       num2 = 0;
     } else if (null != left.override) {
-      const _Math2 = Math;
+      let _Math2 = Math;
       left = left.override;
       let bound = Math.max(0, left);
     } else {
       bound = num;
       if (null != left.offset) {
-        const _Math = Math;
+        let _Math = Math;
         bound = Math.max(0, num + left.offset);
       }
     }
@@ -195,13 +185,13 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     if (right.disable) {
       num6 = 0;
     } else if (null != right.override) {
-      const _Math4 = Math;
+      let _Math4 = Math;
       right = right.override;
       let bound1 = Math.max(0, right);
     } else {
       bound1 = num5;
       if (null != right.offset) {
-        const _Math3 = Math;
+        let _Math3 = Math;
         bound1 = Math.max(0, num5 + right.offset);
       }
     }
@@ -223,13 +213,13 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     if (top.disable) {
       num10 = 0;
     } else if (null != top.override) {
-      const _Math6 = Math;
+      let _Math6 = Math;
       top = top.override;
       let bound2 = Math.max(0, top);
     } else {
       bound2 = num9;
       if (null != top.offset) {
-        const _Math5 = Math;
+        let _Math5 = Math;
         bound2 = Math.max(0, num9 + top.offset);
       }
     }
@@ -251,22 +241,22 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     if (bottom.disable) {
       num14 = 0;
     } else if (null != bottom.override) {
-      const _Math8 = max.Math;
+      let _Math8 = max.Math;
       max = _Math8.max;
       bottom = bottom.override;
       let maxResult = max(0, bottom);
     } else {
       maxResult = num13;
       if (null != bottom.offset) {
-        const _Math7 = Math;
+        let _Math7 = Math;
         maxResult = Math.max(0, num13 + bottom.offset);
       }
     }
   }
   rect1.bottom = num14;
-  let obj5 = { applicationId, shellUrl: null, iframeUrl: null, framePolicy: null, frameInsets: null, waitForPreviewContent: null };
+  const obj5 = { applicationId, shellUrl: null, iframeUrl: null, framePolicy: null, frameInsets: null, waitForPreviewContent: null };
   let url;
-  const tmp2Result2 = iframeId(onActivityCrash[21]);
+  const tmp2Result5 = require("useStateFromStores");
   if (tmp19 != null) {
     url = tmp19.url;
   }
@@ -278,168 +268,183 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   obj5.framePolicy = framePolicy;
   obj5.frameInsets = rect1;
   obj5.waitForPreviewContent = waitForPreviewContent;
-  const tmp8ResultResult = activityUrl(onActivityCrash[24])(obj5);
+  const tmp8ResultResult = activityUrl(onActivityCrash[26])(obj5);
   closure_18 = tmp42;
   ref = obj2.useRef(null);
+  _require = isPipOrGridMode(function*(arg0) {
+    closure_2 = tmp3;
+    closure_129_0 = closure_0;
+    yield memo.injectJavaScript(closure_0);
+    if (1 === tmp7) {
+      c3 = 0;
+      const current = ref.current;
+      if (current != null) {
+        current.injectJavaScript(closure_129_0);
+      }
+      c5 = 3;
+    } else if (arg0 === 1) {
+      c5 = 3;
+      throw value;
+    } else if (arg0 !== 2) {
+      c3 = 0;
+    }
+    return value;
+  });
+  const items10 = [memo];
+  callback3 = obj2.useCallback(function() {
+    const self = this;
+    const apply = closure_0.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
+    return applyArgumentsResult;
+  }, items10);
+  const tmp8Result = activityUrl(onActivityCrash[26]);
+  let tmp45 = null;
+  if (null != tmp8ResultResult) {
+    tmp45 = callback3;
+  }
   origin = undefined;
+  const syncIframeColorScheme = require("useEmbeddedAppShell").useSyncIframeColorScheme(str2, tmp45);
   if (memo1 != null) {
     origin = memo1.origin;
   }
-  const items9 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig];
+  const items11 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig, callback3];
   const effect3 = obj2.useEffect(() => {
     if (closure_18) {
       if (null != memo) {
-        closure_0 = async function _tryInjectJavaScript() {
-          if (c9 === 2) {
-            c9 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp6 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
+        if (null != origin) {
+          rect = isPipOrGridMode ? { top: 0, bottom: 0, left: 0, right: 0 } : rect;
+          const rect2 = safeAreasConfig;
+          let left;
+          if (safeAreasConfig != null) {
+            left = rect2.left;
+          }
+          let num;
+          if (rect != null) {
+            num = rect.left;
+          }
+          if (num == null) {
+            num = 0;
+          }
+          let num2 = num;
+          if (null != left) {
+            if (left.disable) {
+              num2 = 0;
+            } else if (null != left.override) {
+              const _Math2 = Math;
+              left = left.override;
+              let bound = Math.max(0, left);
             } else {
-              return { value: "JSON", done: null };
-            }
-          } else {
-            try {
-              c9 = 2;
-              if (0 === c8) {
-                if (arg0 === 1) {
-                  c9 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c9 = 3;
-                  const obj3 = { value, done: true };
-                  return obj3;
-                } else {
-                  closure_5 = tmp3;
-                  closure_4 = tmp7;
-                  closure_132_0 = undefined;
-                  if (null != memo) {
-                    if (null != origin) {
-                      if (closure_5) {
-                        rect = { top: 0, bottom: 0, left: 0, right: 0 };
-                      } else {
-                        rect = closure_1_14;
-                      }
-                      const rect2 = closure_6;
-                      let left;
-                      if (closure_6 != null) {
-                        left = rect2.left;
-                      }
-                      let left1;
-                      if (rect != null) {
-                        left1 = rect.left;
-                      }
-                      c0 = left1;
-                      if (left1 == null) {
-                        c0 = 0;
-                      }
-                      const rect1 = { left: closure_2_12(left, c0), right: null, top: null, bottom: null };
-                      let right;
-                      if (rect2 != null) {
-                        right = rect2.right;
-                      }
-                      let right1;
-                      if (rect != null) {
-                        right1 = rect.right;
-                      }
-                      c1 = right1;
-                      if (right1 == null) {
-                        c1 = 0;
-                      }
-                      rect1.right = closure_2_12(right, c1);
-                      let top;
-                      if (rect2 != null) {
-                        top = rect2.top;
-                      }
-                      let top1;
-                      if (rect != null) {
-                        top1 = rect.top;
-                      }
-                      c2 = top1;
-                      if (top1 == null) {
-                        c2 = 0;
-                      }
-                      rect1.top = closure_2_12(top, c2);
-                      let bottom;
-                      if (rect2 != null) {
-                        bottom = rect2.bottom;
-                      }
-                      let bottom1;
-                      if (rect != null) {
-                        bottom1 = rect.bottom;
-                      }
-                      c3 = bottom1;
-                      if (bottom1 == null) {
-                        c3 = 0;
-                      }
-                      const obj4 = { type: "safeAreaUpdateEvent", data: null };
-                      const obj5 = { insets: null };
-                      rect1.bottom = closure_2_12(bottom, c3);
-                      obj5.insets = rect1;
-                      obj4.data = obj5;
-                      const tmp33 = activityUrl(onActivityCrash[25])(obj4, tmp16);
-                      closure_132_0 = tmp33;
-                      c7 = 1;
-                      c8 = 2;
-                      c9 = 1;
-                      const obj6 = { value: memo.injectJavaScript(tmp33), done: false };
-                      return obj6;
-                    }
-                  }
-                }
-              } else {
-                if (1 === tmp7) {
-                  c7 = 0;
-                  if (null != ref.current) {
-                    const current = ref.current;
-                    current.injectJavaScript(closure_132_0);
-                  }
-                } else if (arg0 === 1) {
-                  c9 = 3;
-                  throw value;
-                } else if (arg0 !== 2) {
-                  c7 = 0;
-                }
-                c7 = 0;
-                c9 = 3;
-                const obj = { value, done: true };
-                return obj;
-              }
-              c9 = 3;
-            } catch (tmp34) {
-              closure_6 = tmp34;
-              if (tmp4 === c7) {
-                c9 = tmp2;
-                throw tmp34;
-              } else {
-                c8 = tmp;
+              bound = num;
+              if (null != left.offset) {
+                const _Math = Math;
+                bound = Math.max(0, num + left.offset);
               }
             }
           }
-        };
-        (function tryInjectJavaScript() {
-          const self = this;
-          const apply = closure_0.apply;
-          if (typeof apply === "unknown") {
-            let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-          } else {
-            applyArgumentsResult = apply(self, arguments);
+          const rect1 = { left: num2, right: null, top: null, bottom: null };
+          let right;
+          if (rect2 != null) {
+            right = rect2.right;
           }
-          return applyArgumentsResult;
-        })();
+          let num5;
+          if (rect != null) {
+            num5 = rect.right;
+          }
+          if (num5 == null) {
+            num5 = 0;
+          }
+          let num6 = num5;
+          if (null != right) {
+            if (right.disable) {
+              num6 = 0;
+            } else if (null != right.override) {
+              const _Math4 = Math;
+              right = right.override;
+              let bound1 = Math.max(0, right);
+            } else {
+              bound1 = num5;
+              if (null != right.offset) {
+                const _Math3 = Math;
+                bound1 = Math.max(0, num5 + right.offset);
+              }
+            }
+          }
+          rect1.right = num6;
+          let top;
+          if (rect2 != null) {
+            top = rect2.top;
+          }
+          let num9;
+          if (rect != null) {
+            num9 = rect.top;
+          }
+          if (num9 == null) {
+            num9 = 0;
+          }
+          let num10 = num9;
+          if (null != top) {
+            if (top.disable) {
+              num10 = 0;
+            } else if (null != top.override) {
+              const _Math6 = Math;
+              top = top.override;
+              let bound2 = Math.max(0, top);
+            } else {
+              bound2 = num9;
+              if (null != top.offset) {
+                const _Math5 = Math;
+                bound2 = Math.max(0, num9 + top.offset);
+              }
+            }
+          }
+          rect1.top = num10;
+          let bottom;
+          if (rect2 != null) {
+            bottom = rect2.bottom;
+          }
+          let num13;
+          if (rect != null) {
+            num13 = rect.bottom;
+          }
+          if (num13 == null) {
+            num13 = 0;
+          }
+          let num14 = num13;
+          if (null != bottom) {
+            if (bottom.disable) {
+              num14 = 0;
+            } else if (null != bottom.override) {
+              const _Math8 = Math;
+              bottom = bottom.override;
+              let bound3 = Math.max(0, bottom);
+            } else {
+              bound3 = num13;
+              if (null != bottom.offset) {
+                const _Math7 = Math;
+                bound3 = Math.max(0, num13 + bottom.offset);
+              }
+            }
+          }
+          const obj = { type: "safeAreaUpdateEvent", data: null };
+          const obj2 = { insets: null };
+          rect1.bottom = num14;
+          obj2.insets = rect1;
+          obj.data = obj2;
+          callback3(getPostMessageJavaScriptDefault(obj, tmp27));
+        }
       }
     }
-  }, items9);
-  let tmp46 = null;
+  }, items11);
+  let tmp49 = null;
   if (null != tmp8ResultResult) {
-    tmp46 = null;
+    tmp49 = null;
     if (null != tmp19) {
-      let obj6 = { style: tmp.webView, ref, source: null };
-      ({ html: obj11.html, url: obj11.baseUrl } = tmp19);
+      const obj6 = { style: tmp.webView, ref, source: null };
+      ({ html: obj13.html, url: obj13.baseUrl } = tmp19);
       obj6.source = { html: null, baseUrl: null };
       const merged2 = Object.assign(tmp8ResultResult);
       obj6.originWhitelist = ["*"];
@@ -447,6 +452,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       obj6.scrollEnabled = false;
       obj6.cacheEnabled = true;
       obj6.onError = callback;
+      obj6.onLoad = syncIframeColorScheme;
       obj6.onLoadEnd = onLoadEnd;
       obj6.onContentProcessDidTerminate = callback2;
       obj6.onRenderProcessGone = callback1;
@@ -459,17 +465,17 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       obj6.minimumFontSize = 1;
       obj6.bounces = false;
       obj6.allowsProtectedMedia = true;
-      tmp46 = activitySessionId(tmp2(tmp3[10]).WebView, obj6);
+      tmp49 = jsx(tmp2(tmp3[11]).WebView, { style: tmp.webView, ref, source: null });
       const obj7 = { html: null, baseUrl: null };
     }
   }
-  return tmp46;
+  return tmp49;
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const jsx = fn(21).jsx;
+let jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let closure_10 = createStyles.createStyles({ webView: { backgroundColor: "transparent" } });
-let closure_11 = new LoggerDefault("BaseEmbeddedAppWebView");
+let closure_11 = createStyles.createStyles({ webView: { backgroundColor: "transparent" } });
+let closure_12 = new LoggerDefault("BaseEmbeddedAppWebView");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/embedded_apps/native/components/BaseEmbeddedAppWebView.tsx");
 

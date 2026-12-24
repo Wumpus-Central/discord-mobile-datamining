@@ -1,9 +1,9 @@
-// === Module 16563: IconPill ===
+// === Module 16573: IconPill ===
 
-// Module 16563 (IconPill)
+// Module 16573 (IconPill)
 import nativeDefault from "native" /* 575 */;
 import IconDefault from "Icon" /* 5941 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8437 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8439 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

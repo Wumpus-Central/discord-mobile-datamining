@@ -1,9 +1,9 @@
-// === Module 9337: UpcomingEventNoticesStore ===
+// === Module 9340: UpcomingEventNoticesStore ===
 
-// Module 9337 (UpcomingEventNoticesStore)
+// Module 9340 (UpcomingEventNoticesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9338 */;
+import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 

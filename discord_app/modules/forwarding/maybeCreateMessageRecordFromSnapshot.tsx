@@ -1,6 +1,6 @@
-// === Module 9716: maybeCreateMessageRecordFromSnapshot ===
+// === Module 9719: maybeCreateMessageRecordFromSnapshot ===
 
-// Module 9716 (maybeCreateMessageRecordFromSnapshot)
+// Module 9719 (maybeCreateMessageRecordFromSnapshot)
 import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 13006: ConjureRemovedItems ===
+// === Module 13014: ConjureRemovedItems ===
 
-// Module 13006 (ConjureRemovedItems)
+// Module 13014 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,8 +12,8 @@ import AppsIcon from "AppsIcon" /* 6996 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
 import FormCheckbox from "FormCheckbox" /* 7041 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
-import BotTagDefault from "BotTag" /* 9494 */;
-import RobotIcon from "RobotIcon" /* 12603 */;
+import BotTagDefault from "BotTag" /* 9497 */;
+import RobotIcon from "RobotIcon" /* 12609 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

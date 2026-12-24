@@ -1,6 +1,6 @@
-// === Module 13635: AppLauncherAutocompleteOption ===
+// === Module 13643: AppLauncherAutocompleteOption ===
 
-// Module 13635 (AppLauncherAutocompleteOption)
+// Module 13643 (AppLauncherAutocompleteOption)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -9,7 +9,7 @@ import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
 import InputFieldContainer from "InputFieldContainer" /* 7155 */;
-import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13634 */;
+import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13642 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,7 +31,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
       tmp();
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13636, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13644, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
       option,
       initChoice,
       onChoiceSelect(arg0) {

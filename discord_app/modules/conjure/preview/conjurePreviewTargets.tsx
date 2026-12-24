@@ -1,11 +1,11 @@
-// === Module 19502: conjurePreviewTargets ===
+// === Module 19515: conjurePreviewTargets ===
 
-// Module 19502 (conjurePreviewTargets)
+// Module 19515 (conjurePreviewTargets)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 11083 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19503 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 11086 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19516 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {

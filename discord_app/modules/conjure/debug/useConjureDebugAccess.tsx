@@ -1,6 +1,6 @@
-// === Module 19512: useConjureDebugAccess ===
+// === Module 19525: useConjureDebugAccess ===
 
-// Module 19512 (useConjureDebugAccess)
+// Module 19525 (useConjureDebugAccess)
 import UserSettings from "UserSettings" /* 5226 */;
 import size from "module_2" /* 2 */;
 

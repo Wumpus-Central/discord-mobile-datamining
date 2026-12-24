@@ -1,6 +1,6 @@
-// === Module 21136: useChannelLinkChoiceLinks ===
+// === Module 21150: useChannelLinkChoiceLinks ===
 
-// Module 21136 (useChannelLinkChoiceLinks)
+// Module 21150 (useChannelLinkChoiceLinks)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -8,7 +8,7 @@ import UserStore from "UserStore" /* 1392 */;
 const require = globalThis.__r;
 
 const require = fn;
-let closure_5 = fn(21115).GameOrganizationChannelLinkType;
+let closure_5 = fn(21129).GameOrganizationChannelLinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/useChannelLinkChoiceLinks.tsx");
 

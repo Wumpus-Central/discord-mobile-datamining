@@ -1,26 +1,26 @@
-// === Module 18616: ParentalControlsFriendRequestsMutualFriendsSetting ===
+// === Module 18628: ParentalControlsFriendRequestsMutualFriendsSetting ===
 
-// Module 18616 (ParentalControlsFriendRequestsMutualFriendsSetting)
+// Module 18628 (ParentalControlsFriendRequestsMutualFriendsSetting)
 import util from "util" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17323 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17327 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17335 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17339 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.IqlCSq);
   },
-  parent: fn(8658).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8660).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsMutualFriendsSettingValue() {
-    const selectedTeenId = controlledSetting(8582).useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17323).ParentalControlledFriendSourceFlags;
+    const selectedTeenId = controlledSetting(8584).useSelectedTeenId();
+    const ParentalControlledFriendSourceFlags = controlledSetting(17335).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(controlledSetting), items).mutualFriends;

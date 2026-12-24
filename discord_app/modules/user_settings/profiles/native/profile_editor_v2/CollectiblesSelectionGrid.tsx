@@ -1,6 +1,6 @@
-// === Module 15285: CollectiblesSelectionGrid ===
+// === Module 15295: CollectiblesSelectionGrid ===
 
-// Module 15285 (CollectiblesSelectionGrid)
+// Module 15295 (CollectiblesSelectionGrid)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import _mod7792 from "module_7792" /* 7792 */;

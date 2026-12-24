@@ -1,6 +1,6 @@
-// === Module 11486: BugReporterFeatureActionSheet ===
+// === Module 11489: BugReporterFeatureActionSheet ===
 
-// Module 11486 (BugReporterFeatureActionSheet)
+// Module 11489 (BugReporterFeatureActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -31,11 +31,11 @@ let closure_10 = noop.memo(function BugReporterFeature(item) {
   item = item.item;
   const setFeature = item.setFeature;
   ({ feature, start, end } = item);
-  const obj = { start, end, value: item(11448).getFeatureId(item), label: item.name, legacyCompat_selected: null, legacyCompat_onPress: null };
-  const obj2 = item(11448);
-  const featureId = item(11448).getFeatureId(item);
-  const obj3 = item(11448);
-  obj.legacyCompat_selected = featureId === item(11448).getFeatureId(feature);
+  const obj = { start, end, value: item(11451).getFeatureId(item), label: item.name, legacyCompat_selected: null, legacyCompat_onPress: null };
+  const obj2 = item(11451);
+  const featureId = item(11451).getFeatureId(item);
+  const obj3 = item(11451);
+  obj.legacyCompat_selected = featureId === item(11451).getFeatureId(feature);
   obj.legacyCompat_onPress = function legacyCompat_onPress() {
     setFeature(item);
     ActionSheetActionCreatorsDefault.hideActionSheet();

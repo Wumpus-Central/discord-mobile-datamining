@@ -1,9 +1,9 @@
-// === Module 10191: PremiumFeatureUtils ===
+// === Module 10194: PremiumFeatureUtils ===
 
-// Module 10191 (PremiumFeatureUtils)
+// Module 10194 (PremiumFeatureUtils)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import UploadLimits from "UploadLimits" /* 6771 */;
-import EclairExperiment2 from "EclairExperiment" /* 10192 */;
+import EclairExperiment2 from "EclairExperiment" /* 10195 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
 
 require = fn;
@@ -28,7 +28,7 @@ function getUserMaxFileSize(currentUser) {
       let fileSize = getNitroFileUploadLimitBytes(obj);
     } else {
       if (currentUser.premiumType === tmp4.TIER_0) {
-        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10192);
+        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10195);
         if (nitroFileUploadLimitBytes1.getIsEclairEnabled("getUserMaxFileSize")) {
           fileSize = hasOwnProperty;
         }

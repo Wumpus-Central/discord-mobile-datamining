@@ -1,13 +1,13 @@
-// === Module 12828: useConjureSharedProject ===
+// === Module 12836: useConjureSharedProject ===
 
-// Module 12828 (useConjureSharedProject)
-import conjureShareApplicationDefault from "conjureShareApplication" /* 12356 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12358 */;
+// Module 12836 (useConjureSharedProject)
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12362 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12364 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12360 */;
 
 const require = globalThis.__r;
 

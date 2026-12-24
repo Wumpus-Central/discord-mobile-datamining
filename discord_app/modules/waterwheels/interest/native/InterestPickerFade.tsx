@@ -1,10 +1,10 @@
-// === Module 15766: InterestPickerFade ===
+// === Module 15777: InterestPickerFade ===
 
-// Module 15766 (InterestPickerFade)
+// Module 15777 (InterestPickerFade)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useToken from "useToken" /* 5916 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8278 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -138,8 +138,8 @@ export default function InterestPickerFade() {
     size5.fill = "url(#" + combined1 + ")";
     items3[2] = closure_6(inlineStyles.Rect, size5);
     size3.children = items3;
-    tmp14Result = closure_7(tmp7(8276), size3);
-    const tmp7Result2 = tmp7(8276);
+    tmp14Result = closure_7(tmp7(8278), size3);
+    const tmp7Result2 = tmp7(8278);
   }
   obj6.children = tmp14Result;
   items1[1] = closure_6(View, obj6);

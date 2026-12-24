@@ -1,10 +1,10 @@
-// === Module 18509: HeroBlockHeader ===
+// === Module 18521: HeroBlockHeader ===
 
-// Module 18509 (HeroBlockHeader)
+// Module 18521 (HeroBlockHeader)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import QuestContent from "QuestContent" /* 6276 */;
-import QuestUtils from "QuestUtils" /* 9925 */;
+import QuestUtils from "QuestUtils" /* 9928 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, UserSettingsSections: hasOwnProperty, VerticalGradient: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const result = 0.75 * fn(9728).COLLECTIBLES_SHOP_CARD_WIDTH;
+const result = 0.75 * fn(9731).COLLECTIBLES_SHOP_CARD_WIDTH;
 const createStyles = fn(5398);
 let obj2 = { heroBannerContainer: null, heroBannerImage: { width: "100%", height: "100%", resizeMode: "cover" }, orbsBackgroundGradient: { position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }, fadeOutGradient: { position: "absolute", bottom: 0, height: "50%", width: "100%", zIndex: 1 }, heroInfoContainer: { display: "flex", justifyContent: "center", flex: 1, minWidth: "100%", maxHeight: 240, aspectRatio: 2.2 }, innerContainer: null, heroLogoContainer: null, heroLogo: null, heroViewAllIcon: null, orbsInnerContainer: null, orbsTitle: null };
 const rect = { position: "absolute", top: 0, left: 0, width: "100%", maxHeight: 240 + result, aspectRatio: 1.4883720930232558 };
@@ -39,8 +39,8 @@ export default function HeroBlockHeader(heroBlock) {
   const category = heroBlock.category;
   dependencyMap = heroBlock(1509).useNavigation();
   let obj = heroBlock(1509);
-  const analyticsContext = heroBlock(8940).useCollectiblesAnalyticsContext();
-  let obj2 = heroBlock(8940);
+  const analyticsContext = heroBlock(8942).useCollectiblesAnalyticsContext();
+  let obj2 = heroBlock(8942);
   const tmp5 = closure_10();
   const tmp4 = category(6214)();
   const token = heroBlock(5916).useToken(category(575).colors.BACKGROUND_BASE_LOW);
@@ -51,7 +51,7 @@ export default function HeroBlockHeader(heroBlock) {
   const isOrbsExclusive = category.isOrbsExclusive;
   const token1 = heroBlock(5916).useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
   const obj6 = heroBlock(5916);
-  let isEligibleForQuests = heroBlock(9920).getIsEligibleForQuests();
+  let isEligibleForQuests = heroBlock(9923).getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
     heroBannerUrl = heroBlock.heroBannerUrl;
@@ -163,7 +163,7 @@ export default function HeroBlockHeader(heroBlock) {
         tmp16Result6 = closure_7(tmp17, obj26);
       }
       const items5 = [tmp16Result6, ];
-      const obj29 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7887).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
+      const obj29 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7888).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
       items5[1] = closure_7(tmp17, obj29);
       obj25.children = items5;
       obj22.children = closure_9(tmp17, obj25);
@@ -176,11 +176,11 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(18510);
+      let tmp3Result = tmp3(18522);
     } else {
-      tmp3Result = tmp3(18511);
+      tmp3Result = tmp3(18523);
     }
     tmpResult = tmp(5405);
   }
-  const obj7 = heroBlock(9920);
+  const obj7 = heroBlock(9923);
 };

@@ -1,6 +1,6 @@
-// === Module 20559: VoicePanelControls ===
+// === Module 20574: VoicePanelControls ===
 
-// Module 20559 (VoicePanelControls)
+// Module 20574 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -10,27 +10,28 @@ import HapticUtils from "HapticUtils" /* 5836 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import useRefValueDefault from "useRefValue" /* 6875 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import native2 from "native" /* 9361 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12119 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13486 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13539 */;
-import VoicePanelControlsUtils from "VoicePanelControlsUtils" /* 13725 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19217 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19291 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20449 */;
-import useControlsLockDefault from "useControlsLock" /* 20468 */;
-import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20537 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20560 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20562 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20566 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20567 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20568 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20571 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20596 */;
-import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20598 */;
-import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20599 */;
-import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20600 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
+import native2 from "native" /* 9364 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12123 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13494 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
+import VoicePanelControlsUtils from "VoicePanelControlsUtils" /* 13733 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19229 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19304 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20463 */;
+import useControlsLockDefault from "useControlsLock" /* 20482 */;
+import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20552 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20575 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20577 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20581 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20582 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20583 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20586 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20611 */;
+import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20613 */;
+import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20614 */;
+import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20615 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -41,11 +42,11 @@ const _modDef1662 = _mod1662;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelConstants = fn(12113);
+const VoicePanelConstants = fn(12117);
 ({ UI_SHOW_HIDE_PHYSICS: metroImportDefault, MODE_CHANGE_PHYSICS: closure_8, BORDER_RADIUS_PHYSICS: closure_9, PANEL_CONTROLS_HEIGHT_PHYSICS: closure_10, VoicePanelModes: closure_11 } = VoicePanelConstants);
-const VoicePanelCardConstants = fn(12116);
+const VoicePanelCardConstants = fn(12120);
 ({ CALL_TILE_GUTTER: closure_12, EDGE_GUTTER: map1 } = VoicePanelCardConstants);
-const VoicePanelControlsConstants = fn(12111);
+const VoicePanelControlsConstants = fn(12115);
 ({ CONTROLS_DRAWER_HEADER_EXPANDED_SIZE: closure_14, VoicePanelControlsModes: closure_15 } = VoicePanelControlsConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_16, ThemeTypes: closure_17 } = Constants);
@@ -81,8 +82,8 @@ let closure_31 = { code: "(function VoicePanelControlsTsx6({velocityY:velocityY}
 let closure_32 = { code: "(function VoicePanelControlsTsx7(){let[scrollLock,isDragScrolling,scheduleOnRN,workletGestureLockUnlock]=this.__closure;scrollLock.set(false);isDragScrolling.set(false);scheduleOnRN(workletGestureLockUnlock);})" };
 let closure_33 = { code: "(function VoicePanelControlsTsx8(){let[wrapperSpecs]=this.__closure;return wrapperSpecs.get().drawerMode;})" };
 let closure_34 = { code: "(function VoicePanelControlsTsx9(current,previous){let[scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium]=this.__closure;if(current===previous)return;scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);})" };
-let closure_35 = { code: "(function VoicePanelControlsTsx10(){let[connected,controlsSpecs,mode,windowDimensions,windowDimensionsIgnoringKeyboard,safeArea]=this.__closure;return{connected:connected.get(),currentControlsMode:controlsSpecs.get().mode,mode:mode.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,windowHeightIgnoringKeyboard:windowDimensionsIgnoringKeyboard.get().height,controlsHeightValue:controlsSpecs.get().height,safeArea:safeArea.get()};})" };
-let closure_36 = { code: "(function VoicePanelControlsTsx11(props,previous){let[cheapWorkletShallowEqual,workletVoicePanelModesDismissed,workletVoicePanelModesPip,wrapperSpecs,workletVoicePanelModesPanel,workletVoicePanelControlsModesReset,scheduleOnRN,setControlsMode,workletVoicePanelControlsModesFloatingDefault,workletVoicePanelControlsModesHidden,isScreenReaderEnabled,EDGE_GUTTER,getControlsDefaultWidth,workletVoicePanelControlsModesDrawer,getDrawerSpec,getControlsDrawerOpenWidth]=this.__closure;var _previous$currentCont;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{currentControlsMode:currentControlsMode,mode:mode,windowWidth:windowWidth,windowHeightIgnoringKeyboard:windowHeightIgnoringKeyboard,controlsHeightValue:controlsHeightValue,safeArea:safeArea}=props;switch(mode){case workletVoicePanelModesDismissed:case workletVoicePanelModesPip:if(!wrapperSpecs.get().hidden){wrapperSpecs.set({...wrapperSpecs.get(),hidden:true});}return;case workletVoicePanelModesPanel:default:break;}switch(currentControlsMode){case workletVoicePanelControlsModesReset:scheduleOnRN(setControlsMode,{mode:(_previous$currentCont=previous===null||previous===void 0?void 0:previous.currentControlsMode)!==null&&_previous$currentCont!==void 0?_previous$currentCont:workletVoicePanelControlsModesFloatingDefault});return;case workletVoicePanelControlsModesHidden:if(isScreenReaderEnabled){wrapperSpecs.set({...wrapperSpecs.get(),hidden:false});break;}if(!wrapperSpecs.get().hidden){wrapperSpecs.set({...wrapperSpecs.get(),hidden:true});}break;case workletVoicePanelControlsModesFloatingDefault:wrapperSpecs.set({x:0,y:Math.max(safeArea.bottom,EDGE_GUTTER)*-1,width:getControlsDefaultWidth(windowWidth,safeArea.left,safeArea.right),height:controlsHeightValue,drawerMode:false,hidden:false});break;case workletVoicePanelControlsModesDrawer:const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(windowHeightIgnoringKeyboard,safeArea.top);const heightMidpoint=(maxHeight+minHeight)/2;let height;if(wrapperSpecs.get().height<=controlsHeightValue){height=maxHeight;}else if(previous!=null&&wrapperSpecs.get().height===getDrawerSpec(previous.windowHeight,previous.safeArea.top).maxHeight){height=maxHeight;}else if(wrapperSpecs.get().height>=heightMidpoint){height=maxHeight;}else{height=minHeight;}wrapperSpecs.set({x:0,y:0,width:getControlsDrawerOpenWidth(windowWidth,safeArea.left,safeArea.right),height:height,drawerMode:true,hidden:false});break;}})" };
+let closure_35 = { code: "(function VoicePanelControlsTsx10(){let[connected,controlsSpecs,isRemoteDrawer,mode,windowDimensions,windowDimensionsIgnoringKeyboard,safeArea]=this.__closure;return{connected:connected.get(),currentControlsMode:controlsSpecs.get().mode,isRemoteDrawer:isRemoteDrawer.get(),mode:mode.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,windowHeightIgnoringKeyboard:windowDimensionsIgnoringKeyboard.get().height,controlsHeightValue:controlsSpecs.get().height,safeArea:safeArea.get()};})" };
+let closure_36 = { code: "(function VoicePanelControlsTsx11(props,previous){let[cheapWorkletShallowEqual,workletVoicePanelModesDismissed,workletVoicePanelModesPip,wrapperSpecs,workletVoicePanelModesPanel,workletVoicePanelControlsModesReset,scheduleOnRN,setControlsMode,workletVoicePanelControlsModesFloatingDefault,workletVoicePanelControlsModesHidden,isScreenReaderEnabled,EDGE_GUTTER,getControlsDefaultWidth,workletVoicePanelControlsModesDrawer,getDrawerSpec,getControlsDrawerOpenWidth]=this.__closure;var _previous$currentCont;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{currentControlsMode:currentControlsMode,mode:mode,windowWidth:windowWidth,windowHeightIgnoringKeyboard:windowHeightIgnoringKeyboard,controlsHeightValue:controlsHeightValue,safeArea:safeArea}=props;switch(mode){case workletVoicePanelModesDismissed:case workletVoicePanelModesPip:if(!wrapperSpecs.get().hidden){wrapperSpecs.set({...wrapperSpecs.get(),hidden:true});}return;case workletVoicePanelModesPanel:default:break;}switch(currentControlsMode){case workletVoicePanelControlsModesReset:scheduleOnRN(setControlsMode,{mode:(_previous$currentCont=previous===null||previous===void 0?void 0:previous.currentControlsMode)!==null&&_previous$currentCont!==void 0?_previous$currentCont:workletVoicePanelControlsModesFloatingDefault});return;case workletVoicePanelControlsModesHidden:if(isScreenReaderEnabled&&!props.isRemoteDrawer){wrapperSpecs.set({...wrapperSpecs.get(),hidden:false});break;}if(!wrapperSpecs.get().hidden){wrapperSpecs.set({...wrapperSpecs.get(),hidden:true});}break;case workletVoicePanelControlsModesFloatingDefault:wrapperSpecs.set({x:0,y:Math.max(safeArea.bottom,EDGE_GUTTER)*-1,width:getControlsDefaultWidth(windowWidth,safeArea.left,safeArea.right),height:controlsHeightValue,drawerMode:false,hidden:props.isRemoteDrawer});break;case workletVoicePanelControlsModesDrawer:const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(windowHeightIgnoringKeyboard,safeArea.top);const heightMidpoint=(maxHeight+minHeight)/2;let height;if(wrapperSpecs.get().height<=controlsHeightValue){height=maxHeight;}else if(previous!=null&&wrapperSpecs.get().height===getDrawerSpec(previous.windowHeight,previous.safeArea.top).maxHeight){height=maxHeight;}else if(wrapperSpecs.get().height>=heightMidpoint){height=maxHeight;}else{height=minHeight;}wrapperSpecs.set({x:0,y:0,width:getControlsDrawerOpenWidth(windowWidth,safeArea.left,safeArea.right),height:height,drawerMode:true,hidden:false});break;}})" };
 let closure_37 = noop.memo(function FloatingBars(controlsSpecs) {
   ({ channelId, wrapperSpecs } = controlsSpecs);
   controlsSpecs = controlsSpecs.controlsSpecs;
@@ -241,7 +242,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   _require = channelId;
   const controlsSpecs = context.controlsSpecs;
   ({ isDockEnabled, setControlsMode } = context);
-  ({ dockContentSwap, isDockExpanding, dockJoinMorphOrigin, mode, dockMinimizeProgress, useReducedMotion } = context);
+  ({ dockContentSwap, isDockExpanding, dockJoinMorphOrigin, mode, dockMinimizeProgress, isRemoteDrawer, useReducedMotion } = context);
   let tmp6 = closure_21();
   const tmp8 = c3(noop.useState(null), 2);
   const first = tmp8[0];
@@ -322,7 +323,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(19217).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(19229).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "chat", source });
     }
@@ -332,7 +333,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(19217).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(19229).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "app_launcher", source });
     }
@@ -572,7 +573,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   closure_129_2 = sharedValue1;
   closure_129_3 = callback;
   ({ hiddenProps, hiddenStyles } = useControlsHiddenPresentationDefault(mode, sharedValue1));
-  const context1 = obj2.useContext(tmp4(12112));
+  const context1 = obj2.useContext(tmp4(12116));
   const controlsSpecs2 = context1.controlsSpecs;
   closure_129_4 = controlsSpecs2;
   const windowDimensions = context1.windowDimensions;
@@ -1032,29 +1033,30 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   const tmpResult25 = require("module_1662");
   const isScreenReaderEnabled1 = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   const tmpResult26 = require("useIsScreenReaderEnabled");
-  const context2 = obj2.useContext(tmp4(12112));
-  ({ controlsSpecs: controlsSpecs3, windowDimensions: windowDimensions2, mode: mode2, setControlsMode: setControlsMode2, safeArea: safeArea2, connected } = context2);
+  const context2 = obj2.useContext(tmp4(12116));
+  ({ controlsSpecs: controlsSpecs3, windowDimensions: windowDimensions2, mode: mode2, setControlsMode: setControlsMode2, safeArea: safeArea2, connected, isRemoteDrawer: isRemoteDrawer2 } = context2);
   ({ DISMISSED, PANEL, PIP } = c11);
   ({ DRAWER, FLOATING_DEFAULT, HIDDEN, RESET } = c15);
   const tmp74 = useWindowDimensionsSharedValueDefault({ ignoreKeyboard: true });
   const tmp76 = c15;
-  const items17 = [closure_35, connected, controlsSpecs3, mode2, windowDimensions2, tmp74, safeArea2];
+  const items17 = [closure_35, connected, controlsSpecs3, isRemoteDrawer2, mode2, windowDimensions2, tmp74, safeArea2];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
   noop = undefined;
   c5 = undefined;
-  [tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83] = items17;
+  c6 = undefined;
+  [tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84] = items17;
   class VoicePanelControlsTsx10 {
     constructor() {
-      obj = { connected: closure_0.get(), currentControlsMode: closure_1.get().mode, mode: closure_2.get(), windowWidth: closure_3.get().width, windowHeight: closure_3.get().height, windowHeightIgnoringKeyboard: closure_4.get().height, controlsHeightValue: closure_1.get().height, safeArea: closure_5.get() };
+      obj = { connected: closure_0.get(), currentControlsMode: closure_1.get().mode, isRemoteDrawer: closure_2.get(), mode: closure_3.get(), windowWidth: closure_4.get().width, windowHeight: closure_4.get().height, windowHeightIgnoringKeyboard: closure_5.get().height, controlsHeightValue: closure_1.get().height, safeArea: closure_6.get() };
       return obj;
     }
   }
-  const items18 = [tmp78, tmp79, tmp80, tmp81, tmp82, tmp83];
+  const items18 = [tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84];
   VoicePanelControlsTsx10.__closure = items18;
-  VoicePanelControlsTsx10.__workletHash = 5812012898269;
+  VoicePanelControlsTsx10.__workletHash = 1576004540407;
   VoicePanelControlsTsx10.__initData = tmp77;
   const items19 = [closure_36, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, DISMISSED, PIP, sharedValue1, PANEL, RESET, require("module_1715").scheduleOnRN, setControlsMode2, FLOATING_DEFAULT, HIDDEN, isScreenReaderEnabled1, c13, require("VoicePanelControlsUtils").getControlsDefaultWidth, DRAWER, require("VoicePanelControlUtils").getDrawerSpec, require("VoicePanelControlsUtils").getControlsDrawerOpenWidth];
   _require = undefined;
@@ -1072,7 +1074,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   c12 = undefined;
   c13 = undefined;
   c14 = undefined;
-  [tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100] = items19;
+  [tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101] = items19;
   class VoicePanelControlsTsx11 {
     constructor(arg0, arg1) {
       tmp2 = arg1;
@@ -1081,13 +1083,13 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         ({ currentControlsMode, mode, windowWidth, controlsHeightValue, safeArea } = gestureState);
         tmp4 = closure_1;
         if (closure_1 !== mode) {
-          tmp26 = closure_2;
+          tmp27 = closure_2;
           if (closure_2 !== mode) {
-            tmp27 = closure_4;
+            tmp28 = closure_4;
             if (closure_4 === currentControlsMode) {
               currentControlsMode1 = undefined;
-              tmp19 = closure_5;
-              tmp20 = closure_6;
+              tmp20 = closure_5;
+              tmp21 = closure_6;
               if (arg1 != null) {
                 currentControlsMode1 = arg1.currentControlsMode;
               }
@@ -1096,33 +1098,37 @@ export default noop.memo(function VoicePanelControls(gestureState) {
               }
               obj1 = { mode: null };
               obj1.mode = currentControlsMode1;
-              tmp19Result = tmp19(tmp20, obj1);
+              tmp20Result = tmp20(tmp21, obj1);
               return;
             } else {
-              tmp28 = closure_8;
+              tmp29 = closure_8;
               if (closure_8 === currentControlsMode) {
                 tmp12 = closure_9;
-                obj3 = closure_3;
                 if (closure_9) {
-                  obj10 = {};
-                  tmp16 = obj10;
-                  merged = Object.assign(obj3.get());
-                  flag2 = false;
-                  obj10.hidden = false;
-                  result = obj3.set(obj10);
-                } else if (!obj3.get().hidden) {
+                  if (!gestureState.isRemoteDrawer) {
+                    tmp13 = closure_3;
+                    obj10 = {};
+                    tmp14 = obj10;
+                    merged = Object.assign(closure_3.get());
+                    flag = false;
+                    obj10.hidden = false;
+                    result = closure_3.set(obj10);
+                  }
+                }
+                obj4 = closure_3;
+                if (!closure_3.get().hidden) {
                   obj11 = {};
-                  tmp13 = obj11;
-                  merged1 = Object.assign(obj3.get());
-                  flag = true;
+                  tmp17 = obj11;
+                  merged1 = Object.assign(obj4.get());
+                  flag2 = true;
                   obj11.hidden = true;
-                  result1 = obj3.set(obj11);
+                  result1 = obj4.set(obj11);
                 }
               } else {
-                tmp29 = closure_7;
+                tmp30 = closure_7;
                 if (closure_7 === currentControlsMode) {
                   tmp7 = closure_3;
-                  size = { x: 0, y: null, width: null, height: null, drawerMode: false, hidden: false };
+                  size = { x: 0, y: null, width: null, height: null, drawerMode: false, hidden: null };
                   tmp8 = globalThis;
                   _Math = Math;
                   tmp9 = closure_10;
@@ -1131,13 +1137,14 @@ export default noop.memo(function VoicePanelControls(gestureState) {
                   tmp10 = closure_11;
                   size.width = closure_11(windowWidth, safeArea.left, safeArea.right);
                   size.height = controlsHeightValue;
+                  size.hidden = gestureState.isRemoteDrawer;
                   result2 = closure_3.set(size);
                 } else {
-                  tmp30 = closure_12;
+                  tmp31 = closure_12;
                   if (closure_12 === currentControlsMode) {
-                    tmp31 = closure_13;
-                    tmp32 = closure_13(tmp3, safeArea.top);
-                    ({ minHeight, maxHeight } = tmp32);
+                    tmp32 = closure_13;
+                    tmp33 = closure_13(tmp3, safeArea.top);
+                    ({ minHeight, maxHeight } = tmp33);
                     obj9 = closure_3;
                     if (closure_3.get().height <= controlsHeightValue) {
                       minHeight = maxHeight;
@@ -1158,7 +1165,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         obj7 = closure_3;
         if (!closure_3.get().hidden) {
           obj12 = {};
-          tmp23 = obj12;
+          tmp24 = obj12;
           merged2 = Object.assign(obj7.get());
           flag3 = true;
           obj12.hidden = true;
@@ -1169,32 +1176,32 @@ export default noop.memo(function VoicePanelControls(gestureState) {
       return;
     }
   }
-  const items20 = [tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100];
+  const items20 = [tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101];
   VoicePanelControlsTsx11.__closure = items20;
-  VoicePanelControlsTsx11.__workletHash = 7341171539595;
-  VoicePanelControlsTsx11.__initData = tmp84;
+  VoicePanelControlsTsx11.__workletHash = 11670376073527;
+  VoicePanelControlsTsx11.__initData = tmp85;
   const animatedReaction2 = require("module_1662").useAnimatedReaction(VoicePanelControlsTsx10, VoicePanelControlsTsx11);
   const tmpResult27 = require("module_1662");
-  [tmp103, tmp104] = c3(noop.useState(false), 2);
+  [tmp104, tmp105] = c3(noop.useState(false), 2);
   const tmp7Result = c3(noop.useState(false), 2);
   const items21 = [closure_44, controlsSpecs];
   _require = undefined;
-  [tmp105, tmp106] = items21;
+  [tmp106, tmp107] = items21;
   class VoicePanelControlsTsx17 {
     constructor() {
       return closure_0.get().mode;
     }
   }
-  const items22 = [tmp106];
+  const items22 = [tmp107];
   VoicePanelControlsTsx17.__closure = items22;
   VoicePanelControlsTsx17.__workletHash = 2590752982287;
-  VoicePanelControlsTsx17.__initData = tmp105;
-  const items23 = [closure_45, isScreenReaderEnabled, tmp76.DRAWER, require("module_1715").scheduleOnRN, tmp104];
+  VoicePanelControlsTsx17.__initData = tmp106;
+  const items23 = [closure_45, isScreenReaderEnabled, tmp76.DRAWER, require("module_1715").scheduleOnRN, tmp105];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
-  [tmp107, tmp108, tmp109, tmp110, tmp111] = items23;
+  [tmp108, tmp109, tmp110, tmp111, tmp112] = items23;
   class VoicePanelControlsTsx18 {
     constructor(arg0, arg1) {
       tmp = gestureState !== arg1 && closure_0;
@@ -1219,30 +1226,30 @@ export default noop.memo(function VoicePanelControls(gestureState) {
       return;
     }
   }
-  const items24 = [tmp108, tmp109, tmp110, tmp111];
+  const items24 = [tmp109, tmp110, tmp111, tmp112];
   VoicePanelControlsTsx18.__closure = items24;
   VoicePanelControlsTsx18.__workletHash = 12969072078762;
-  VoicePanelControlsTsx18.__initData = tmp107;
+  VoicePanelControlsTsx18.__initData = tmp108;
   const animatedReaction3 = require("module_1662").useAnimatedReaction(VoicePanelControlsTsx17, VoicePanelControlsTsx18);
   const tmpResult28 = require("module_1662");
-  [tmp114, tmp115] = c3(noop.useState(false), 2);
+  [tmp115, tmp116] = c3(noop.useState(false), 2);
   const tmp7Result2 = c3(noop.useState(false), 2);
   const items25 = [closure_46, sharedValue1];
   _require = undefined;
-  [tmp116, tmp117] = items25;
+  [tmp117, tmp118] = items25;
   class VoicePanelControlsTsx19 {
     constructor() {
       return closure_0.get().drawerMode;
     }
   }
-  const items26 = [tmp117];
+  const items26 = [tmp118];
   VoicePanelControlsTsx19.__closure = items26;
   VoicePanelControlsTsx19.__workletHash = 16288224560950;
-  VoicePanelControlsTsx19.__initData = tmp116;
-  const items27 = [closure_47, require("module_1715").scheduleOnRN, tmp115];
+  VoicePanelControlsTsx19.__initData = tmp117;
+  const items27 = [closure_47, require("module_1715").scheduleOnRN, tmp116];
   _require = undefined;
   importDefault = undefined;
-  [tmp118, tmp119, tmp120] = items27;
+  [tmp119, tmp120, tmp121] = items27;
   class VoicePanelControlsTsx20 {
     constructor(arg0, arg1) {
       if (gestureState !== arg1) {
@@ -1253,11 +1260,12 @@ export default noop.memo(function VoicePanelControls(gestureState) {
       return;
     }
   }
-  const items28 = [tmp119, tmp120];
+  const items28 = [tmp120, tmp121];
   VoicePanelControlsTsx20.__closure = items28;
   VoicePanelControlsTsx20.__workletHash = 8307481518393;
-  VoicePanelControlsTsx20.__initData = tmp118;
+  VoicePanelControlsTsx20.__initData = tmp119;
   const animatedReaction4 = require("module_1662").useAnimatedReaction(VoicePanelControlsTsx19, VoicePanelControlsTsx20);
+  const tmp123 = useStateFromSharedValueDefault(isRemoteDrawer) && !tmp115;
   const items29 = [setControlsMode];
   const id = obj2.useId();
   const callback1 = obj2.useCallback(() => {
@@ -1265,19 +1273,25 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   }, items29);
   const obj7 = { value: memo, children: null };
   const items30 = [c18(VoicePanelControlsDimOverlayDefault, { wrapperSpecs: sharedValue1 }), c18(closure_37, { channelId, wrapperSpecs: sharedValue1, controlsSpecs, accessoryHeights: tmp16, gestureState }), ];
-  const obj11 = { nativeID: id, style: tmp6.accessibilityWrapper, accessibilityViewIsModal: tmp103, onAccessibilityEscape: callback1, pointerEvents: "box-none", children: null };
+  const obj11 = { nativeID: id, style: tmp6.accessibilityWrapper, accessibilityViewIsModal: tmp104, accessibilityElementsHidden: tmp123, importantForAccessibility: null, onAccessibilityEscape: null, pointerEvents: "box-none", children: null };
+  let str = "auto";
   const tmpResult29 = require("module_1662");
+  if (tmp123) {
+    str = "no-hide-descendants";
+  }
+  obj11.importantForAccessibility = str;
+  obj11.onAccessibilityEscape = callback1;
   let obj12 = { gesture: memo1, children: null };
   const items31 = [tmp6.wrapper, animatedStyle, ];
-  let tmp127;
+  let tmp129;
   if (!isDockEnabled) {
-    tmp127 = hiddenStyles;
+    tmp129 = hiddenStyles;
   }
   const obj13 = { style: items31, animatedProps: hiddenProps, children: null };
-  items31[2] = tmp127;
+  items31[2] = tmp129;
   let ONYX;
   if (tmp13) {
-    if (!tmp114) {
+    if (!tmp115) {
       ONYX = c17.ONYX;
     }
   }
@@ -1287,12 +1301,12 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   const items33 = [closure_20(require("native").ThemeContextProvider, obj14), c18(VoicePanelControlsDrawerDefault, { wrapperSpecs: sharedValue1, tab: first, sharedTab: sharedValue, gestureSpecs: sharedValue3, openTab: callback }), ];
   const obj15 = { matchAppTheme: !tmp13 };
   const tmp4Result = VoicePanelAccessibilityViewDefault;
-  let tmp125Result = null;
+  let tmp127Result = null;
   if (!tmpResult30.isMetaQuest()) {
     const obj16 = { openTab: callback };
-    tmp125Result = tmp125(closure_25, obj16);
+    tmp127Result = tmp127(closure_25, obj16);
   }
-  items33[2] = tmp125Result;
+  items33[2] = tmp127Result;
   obj13.children = items33;
   obj12.children = closure_20(_modDef1662.View, obj13);
   obj11.children = c18(require("LegacyBaseButton").GestureDetector, obj12);

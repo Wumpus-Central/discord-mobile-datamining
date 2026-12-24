@@ -1,8 +1,8 @@
-// === Module 8801: PaymentGatewayOfferNamesUtils ===
+// === Module 8803: PaymentGatewayOfferNamesUtils ===
 
-// Module 8801 (PaymentGatewayOfferNamesUtils)
-import ProductIds from "ProductIds" /* 8793 */;
-import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8802 */;
+// Module 8803 (PaymentGatewayOfferNamesUtils)
+import ProductIds from "ProductIds" /* 8795 */;
+import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8804 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/PaymentGatewayOfferNamesUtils.android.tsx");

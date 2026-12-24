@@ -1,9 +1,9 @@
-// === Module 19679: conjureSetupAskCard ===
+// === Module 19693: conjureSetupAskCard ===
 
-// Module 19679 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19615 */;
+// Module 19693 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19629 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8052 */;
 
 const require = globalThis.__r;
 
@@ -55,12 +55,12 @@ export function useConjureSetupAskCard(projectId, merged) {
     const fields1 = request.fields;
     obj4.tags = fields1.map((id) => ({ id: id.name, label: id.label }));
     const fields2 = request.fields;
-    obj4.summary = tmp2(19617).conjureSavedKeysSummary(fields2.map((label) => label.label));
+    obj4.summary = tmp2(19631).conjureSavedKeysSummary(fields2.map((label) => label.label));
     obj4.awaiting = null != awaiting;
     obj4.transitionId = cardId;
     let tmp9 = askId1;
     let obj6 = obj4;
-    const tmp2Result = tmp2(19617);
+    const tmp2Result = tmp2(19631);
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;
@@ -113,7 +113,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(11249).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(11252).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj8 = { state: conjureSetupAskStateResult, copy: null, awaiting: null, note: null, tags: null, summary: null, editForm: null, entering: null, transitionId: null, markSaved: null };
   const obj9 = { title: null, open: null, saved: null, canceled: null, superseded: null };

@@ -1,11 +1,11 @@
-// === Module 10696: PremiumGiftingIntentActionCreators ===
+// === Module 10699: PremiumGiftingIntentActionCreators ===
 
-// Module 10696 (PremiumGiftingIntentActionCreators)
+// Module 10699 (PremiumGiftingIntentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MessageStore from "MessageStore" /* 6333 */;
 

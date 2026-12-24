@@ -1,6 +1,6 @@
-// === Module 8412: ManualReviewDecidedTeenAlertModal ===
+// === Module 8414: ManualReviewDecidedTeenAlertModal ===
 
-// Module 8412 (ManualReviewDecidedTeenAlertModal)
+// Module 8414 (ManualReviewDecidedTeenAlertModal)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef3815 from "module_3815" /* 3815 */;
@@ -21,7 +21,7 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
       variant: "body-md/normal",
       color: "text-link",
       onPress() {
-        const obj = closure_1_1(8207);
+        const obj = closure_1_1(8209);
         const intl = closure_1_0(1114).intl;
         return obj.openUrl(closure_1_1(2198).getArticleURL(intl.string(closure_1_1(3815).agiNYw)));
       },

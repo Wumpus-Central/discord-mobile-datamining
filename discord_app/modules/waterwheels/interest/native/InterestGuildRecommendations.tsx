@@ -1,6 +1,6 @@
-// === Module 15743: InterestGuildRecommendations ===
+// === Module 15754: InterestGuildRecommendations ===
 
-// Module 15743 (InterestGuildRecommendations)
+// Module 15754 (InterestGuildRecommendations)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -8,12 +8,12 @@ import _modDef2773 from "module_2773" /* 2773 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import ClipViewDefault from "ClipView" /* 9031 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9587 */;
-import InterestGhostDefault from "InterestGhost" /* 15744 */;
-import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 15745 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15748 */;
-import InterestGuildActions from "InterestGuildActions" /* 15749 */;
+import ClipViewDefault from "ClipView" /* 9033 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9590 */;
+import InterestGhostDefault from "InterestGhost" /* 15755 */;
+import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 15756 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15759 */;
+import InterestGuildActions from "InterestGuildActions" /* 15760 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
@@ -236,7 +236,7 @@ let closure_15 = noop.memo(function InterestGuildRow(guild) {
     const tmp2Result = tmp2(5271);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(guild(7887).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(guild(7888).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   obj13.children = items2;
   const items3 = [closure_10(View, obj13), ];
   const obj18 = { style: tmp.online, children: null };

@@ -1,8 +1,8 @@
-// === Module 12762: AcceptGuildTemplateActionCreators ===
+// === Module 12768: AcceptGuildTemplateActionCreators ===
 
-// Module 12762 (AcceptGuildTemplateActionCreators)
+// Module 12768 (AcceptGuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
+import transitionToGuild from "transitionToGuild" /* 9206 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

@@ -1,16 +1,16 @@
-// === Module 8839: GuildSpaceLeaderboardSystemMessage ===
+// === Module 8841: GuildSpaceLeaderboardSystemMessage ===
 
-// Module 8839 (GuildSpaceLeaderboardSystemMessage)
+// Module 8841 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8636 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8648 */;
-import _modDef8840 from "module_8840" /* 8840 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8622 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8638 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
+import _modDef8842 from "module_8842" /* 8842 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -103,7 +103,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           obj4.previousUsernameOnClick = tmp22Result2Result;
           obj7.content = intl.formatToParts(mobileLeaderboardSystemMessage.message, obj4);
           const tmp22Result3 = formatUsernameOnClickDefault;
-          obj7.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8840);
+          obj7.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8842);
           obj7.iconTintColor = tmp13.iconTintColor;
           const merged1 = Object.assign(createCommonMessageDefault(theme));
           return obj7;

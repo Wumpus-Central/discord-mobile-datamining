@@ -1,8 +1,8 @@
-// === Module 16937: screenCaptureEvents ===
+// === Module 16947: screenCaptureEvents ===
 
-// Module 16937 (screenCaptureEvents)
+// Module 16947 (screenCaptureEvents)
 import Constants2 from "Constants" /* 1071 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16848 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16858 */;
 import Constants from "Constants" /* 6083 */;
 import size from "module_2" /* 2 */;
 

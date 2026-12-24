@@ -1,11 +1,11 @@
-// === Module 15287: EditAvatarDecorationActionSheet ===
+// === Module 15298: EditAvatarDecorationActionSheet ===
 
-// Module 15287 (EditAvatarDecorationActionSheet)
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15289 */;
+// Module 15298 (EditAvatarDecorationActionSheet)
+import useShopProductItems from "useShopProductItems" /* 8908 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15300 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 require = fn;
@@ -98,7 +98,7 @@ function EditAvatarDecorationInner(pendingAvatarSrc) {
 function AvatarDecorationSectionPreview(previewSkuId) {
   ({ user, guildId, pendingAvatarSrc } = previewSkuId);
   let purchase;
-  const tmp4 = purchase(8919)(previewSkuId.previewSkuId);
+  const tmp4 = purchase(8921)(previewSkuId.previewSkuId);
   const product = tmp4.product;
   _require = product;
   purchase = tmp4.purchase;
@@ -136,12 +136,12 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: null };
   const tmp = closure_13();
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
-  const items1 = [closure_10(purchase(9091), obj3), closure_10(purchase(15295), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  const items1 = [closure_10(purchase(9093), obj3), closure_10(purchase(15306), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   obj.children = items1;
   return closure_11(View, obj);
 }
 const View = fn(17).View;
-const isAvatarDecorationRecord = fn(8527).isAvatarDecorationRecord;
+const isAvatarDecorationRecord = fn(8529).isAvatarDecorationRecord;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
@@ -153,15 +153,15 @@ const result = size.fileFinishedImporting("modules/user_profile/native/EditAvata
 export default function EditAvatarDecorationActionSheet(arg0) {
   ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
   let selectedAvatarDecoration;
-  const tmp4 = selectedAvatarDecoration(10665)({ analyticsLocations, isTryItOut, guildId });
+  const tmp4 = selectedAvatarDecoration(10668)({ analyticsLocations, isTryItOut, guildId });
   const setPendingAvatarDecoration = tmp4.setPendingAvatarDecoration;
   const tmp = closure_13();
-  const pendingAvatarSrc = setPendingAvatarDecoration(9079).getPendingAvatarSrc({ userId: user.id, image: tmp4.pendingAvatar });
+  const pendingAvatarSrc = setPendingAvatarDecoration(9081).getPendingAvatarSrc({ userId: user.id, image: tmp4.pendingAvatar });
   const tmp7 = _slicedToArray(noop.useState(currentAvatarDecoration), 2);
   selectedAvatarDecoration = tmp7[0];
-  let obj = setPendingAvatarDecoration(9079);
+  let obj = setPendingAvatarDecoration(9081);
   const obj2 = { userId: user.id, image: tmp4.pendingAvatar };
-  const obj4 = setPendingAvatarDecoration(8909);
+  const obj4 = setPendingAvatarDecoration(8911);
   if (analyticsLocations == null) {
     analyticsLocations = [];
   }
@@ -206,7 +206,7 @@ export default function EditAvatarDecorationActionSheet(arg0) {
   obj9.onApply = callback1;
   obj9.analyticsLocations = analyticsLocations2;
   obj9.analyticsSource = selectedAvatarDecoration(7861).EDIT_AVATAR_DECORATION_SHEET;
-  items1[1] = closure_10(selectedAvatarDecoration(8918), obj9);
+  items1[1] = closure_10(selectedAvatarDecoration(8920), obj9);
   obj6.children = items1;
   obj5.children = closure_11(setPendingAvatarDecoration(7818).BottomSheet, obj6);
   obj10.children = closure_10(setPendingAvatarDecoration(7834).AnalyticsLocationProvider, obj5);

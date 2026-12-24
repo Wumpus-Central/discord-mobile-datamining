@@ -1,6 +1,6 @@
-// === Module 20898: ? ===
+// === Module 20912: ? ===
 
-// Module 20898
+// Module 20912
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_settings/overview/asset_gradient-2x.png.js");

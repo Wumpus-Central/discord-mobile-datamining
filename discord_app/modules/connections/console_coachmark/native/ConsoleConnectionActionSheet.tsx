@@ -1,6 +1,6 @@
-// === Module 20106: ConsoleConnectionActionSheet ===
+// === Module 20120: ConsoleConnectionActionSheet ===
 
-// Module 20106 (ConsoleConnectionActionSheet)
+// Module 20120 (ConsoleConnectionActionSheet)
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRow from "TableRow" /* 7022 */;
@@ -8,10 +8,10 @@ import TableRowGroup from "TableRowGroup" /* 7113 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8090 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8125 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9628 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9785 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8092 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8127 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9631 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9788 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ function connectXbox() {
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(20107).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
+let items = [fn(20121).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/native/ConsoleConnectionActionSheet.tsx");
 

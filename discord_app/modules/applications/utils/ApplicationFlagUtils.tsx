@@ -1,6 +1,6 @@
-// === Module 8080: ApplicationFlagUtils ===
+// === Module 8082: ApplicationFlagUtils ===
 
-// Module 8080 (ApplicationFlagUtils)
+// Module 8082 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 

@@ -1,7 +1,7 @@
-// === Module 10326: usePremiumPlanPrice ===
+// === Module 10329: usePremiumPlanPrice ===
 
-// Module 10326 (usePremiumPlanPrice)
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7913 */;
+// Module 10329 (usePremiumPlanPrice)
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7914 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import IAPStore from "IAPStore" /* 6204 */;

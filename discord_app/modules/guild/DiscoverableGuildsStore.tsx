@@ -1,10 +1,10 @@
-// === Module 9815: DiscoverableGuildsStore ===
+// === Module 9818: DiscoverableGuildsStore ===
 
-// Module 9815 (DiscoverableGuildsStore)
+// Module 9818 (DiscoverableGuildsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9203 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9205 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

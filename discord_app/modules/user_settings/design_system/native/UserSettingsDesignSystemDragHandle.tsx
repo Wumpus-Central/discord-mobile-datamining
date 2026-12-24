@@ -1,6 +1,6 @@
-// === Module 18483: UserSettingsDesignSystemDragHandle ===
+// === Module 18495: UserSettingsDesignSystemDragHandle ===
 
-// Module 18483 (UserSettingsDesignSystemDragHandle)
+// Module 18495 (UserSettingsDesignSystemDragHandle)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -9,7 +9,7 @@ import TableRow from "TableRow" /* 7022 */;
 import Card from "Card" /* 7024 */;
 import DragHandle from "DragHandle" /* 7026 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
-import SettingsIcon from "SettingsIcon" /* 10945 */;
+import SettingsIcon from "SettingsIcon" /* 10948 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

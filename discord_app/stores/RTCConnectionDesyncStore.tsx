@@ -1,12 +1,12 @@
-// === Module 16186: RTCConnectionDesyncStore ===
+// === Module 16196: RTCConnectionDesyncStore ===
 
-// Module 16186 (RTCConnectionDesyncStore)
+// Module 16196 (RTCConnectionDesyncStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CachedEntriesMapDefault from "CachedEntriesMap" /* 2169 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10132 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10135 */;
 import VoiceStateRecord from "VoiceStateRecord" /* 5591 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

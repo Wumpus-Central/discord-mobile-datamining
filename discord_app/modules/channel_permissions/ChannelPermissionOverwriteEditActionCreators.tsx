@@ -1,13 +1,13 @@
-// === Module 20166: ChannelPermissionOverwriteEditActionCreators ===
+// === Module 20180: ChannelPermissionOverwriteEditActionCreators ===
 
-// Module 20166 (ChannelPermissionOverwriteEditActionCreators)
+// Module 20180 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20162 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20176 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20161 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20175 */;
 
 require = fn;
 function dispatchEditFailure(channelId, overwriteId, mutations) {
@@ -344,7 +344,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                     const readyEdits = c5.getReadyEdits(closure_2_0, closure_2_1);
                     if (0 === readyEdits.length) {
                       c7 = 3;
-                      const obj4 = { value: { v: "isArray" }, done: true };
+                      const obj4 = { value: { v: "useEffect" }, done: true };
                       return obj4;
                     } else {
                       const mapped = readyEdits.map((editId) => ({ flagKey: String(editId.flag), editId: editId.editId }));
@@ -352,8 +352,8 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                       const channel = tmp50.getChannel(closure_2_0);
                       let channelPermissionOverwrite;
                       if (null != channel) {
-                        channelPermissionOverwrite = closure_0(20162).getChannelPermissionOverwrite(channel, closure_2_1);
-                        const obj10 = closure_0(20162);
+                        channelPermissionOverwrite = closure_0(20176).getChannelPermissionOverwrite(channel, closure_2_1);
+                        const obj10 = closure_0(20176);
                       }
                       if (null == channelPermissionOverwrite) {
                         c6 = 1;
@@ -365,7 +365,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         while (closure_0 !== undefined) {
                           c5 = 1;
                           ({ flag, value } = nextResult);
-                          let obj11 = closure_0(20162);
+                          let obj11 = closure_0(20176);
                           channelPermissionOverwrite = obj11.applyChannelPermissionOverwriteEdit(channelPermissionOverwrite, flag, value);
                           c5 = 0;
                           continue;
@@ -374,7 +374,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         nextResult = closure_0.next();
                         c6 = 6;
                         c7 = 1;
-                        const obj6 = { value: readyEdits(8191).updatePermissionOverwrite(closure_2_0, channelPermissionOverwrite), done: false };
+                        const obj6 = { value: readyEdits(8193).updatePermissionOverwrite(closure_2_0, channelPermissionOverwrite), done: false };
                         return obj6;
                       }
                     }
@@ -389,7 +389,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                     return obj7;
                   } else {
                     c7 = 3;
-                    const obj8 = { value: { v: "isArray" }, done: true };
+                    const obj8 = { value: { v: "useEffect" }, done: true };
                     return obj8;
                   }
                 } else if (2 === tmp8) {
@@ -555,7 +555,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
     }
   }
 };
-let closure_6 = fn(20161).getChannelPermissionOverwriteResourceKey;
+let closure_6 = fn(20175).getChannelPermissionOverwriteResourceKey;
 let closure_7 = 0;
 const set = new Set();
 const size = fn(2);

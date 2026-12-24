@@ -1,6 +1,6 @@
-// === Module 10627: ProductPurchaseSuccessModal ===
+// === Module 10630: ProductPurchaseSuccessModal ===
 
-// Module 10627 (ProductPurchaseSuccessModal)
+// Module 10630 (ProductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -10,9 +10,9 @@ import spring_spring from "spring/spring" /* 5936 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import _mod7057 from "module_7057" /* 7057 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
-import tinycolorDefault from "tinycolor" /* 8532 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10626 */;
-import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10628 */;
+import tinycolorDefault from "tinycolor" /* 8534 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10629 */;
+import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10631 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
@@ -367,7 +367,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const obj8 = { style: tmp6.headerLeading, children: null };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance: tmp2Result22.useFetchVirtualCurrencyBalance().balance };
-      showOrbBalancePill = tmp40(tmp2(10644).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp40(tmp2(10647).BalanceWidgetPill, obj9);
     }
     obj8.children = showOrbBalancePill;
     const items11 = [tmp40(closure_7, obj8), ];
@@ -396,24 +396,24 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         ({ firstAvatarDecoration: obj31.deco, firstProfileEffect: obj31.pfx, firstNameplate: obj31.nameplate } = shopProductItems);
         obj14.previewAssets = product.previewAssets;
         obj14.targetSize = tmp34;
-        tmp39Result = tmp39(tmp4(9016), obj14);
+        tmp39Result = tmp39(tmp4(9018), obj14);
       }
       obj13.children = tmp39Result;
       let tmp39Result2 = tmp39(closure_7, obj13);
     } else if (tmp2(2121).CollectiblesItemType.AVATAR_DECORATION === type) {
       const obj15 = { item: _slicedToArray(product.items, 1)[0], size: avatarDecorationSize, avatarSource, animate: !stateFromStores };
-      tmp39Result2 = tmp39(tmp4(9028), obj15);
+      tmp39Result2 = tmp39(tmp4(9030), obj15);
     } else if (tmp2(2121).CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(9070), obj16);
+      tmp39Result2 = tmp39(tmp4(9072), obj16);
     } else if (tmp2(2121).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(10663), obj17);
+      tmp39Result2 = tmp39(tmp4(10666), obj17);
     } else {
       tmp39Result2 = null;
       if (tmp2(2121).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(10664).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(10667).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;
@@ -430,7 +430,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       obj20.children = intl3.format(tmp2(1114).t.YNaxMp, obj21);
       const items16 = [tmp40(tmp2(5925).Heading, obj20), ];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
-      let result = tmp2(8534).isPremiumCollectiblesProduct(product);
+      let result = tmp2(8536).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1114).intl;
       const format = intl4.format;
       const t = tmp2(1114).t;
@@ -446,7 +446,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       items16[1] = tmp40(tmp2(5925).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
-      const tmp2Result24 = tmp2(8534);
+      const tmp2Result24 = tmp2(8536);
     }
     obj19.children = renderMessagesResult;
     items14[1] = tmp40(tmp4(1662).View, obj19);

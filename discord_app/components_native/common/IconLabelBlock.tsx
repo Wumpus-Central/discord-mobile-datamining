@@ -1,12 +1,12 @@
-// === Module 20183: IconLabelBlock ===
+// === Module 20197: IconLabelBlock ===
 
-// Module 20183 (IconLabelBlock)
+// Module 20197 (IconLabelBlock)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import IconUploaderDefault from "IconUploader" /* 10902 */;
+import IconUploaderDefault from "IconUploader" /* 10905 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

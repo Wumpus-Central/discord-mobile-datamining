@@ -1,25 +1,25 @@
-// === Module 18493: CollectiblesShopV2 ===
+// === Module 18505: CollectiblesShopV2 ===
 
-// Module 18493 (CollectiblesShopV2)
+// Module 18505 (CollectiblesShopV2)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8574 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9745 */;
-import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9761 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9775 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10327 */;
-import takeWhileDefault from "takeWhile" /* 18500 */;
-import ShopCategory from "ShopCategory" /* 18504 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18506 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8576 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9748 */;
+import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9764 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9778 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10330 */;
+import takeWhileDefault from "takeWhile" /* 18512 */;
+import ShopCategory from "ShopCategory" /* 18516 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18518 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5928 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserStore from "UserStore" /* 1392 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8564 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8566 */;
 
 require = fn;
 function ImprovedLoadingCollectiblesShopInternal(arg0) {
@@ -119,7 +119,7 @@ class CollectiblesShopV2 {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FeedBlockRecord = fn(8558).FeedBlockRecord;
+const FeedBlockRecord = fn(8560).FeedBlockRecord;
 const CollectiblesShopConstants = fn(1073);
 ({ COLLECTIBLES_SHOP_CACHE_DURATION_MS: map1, CollectiblesMobileShopScreen: closure_14, CollectibleShopTab: closure_15, SHOP_ALL_PAGE_SIZE } = CollectiblesShopConstants);
 let closure_17 = CollectiblesShopConstants.TWELVE_DAYS_COLLECTION_SKU_ID;

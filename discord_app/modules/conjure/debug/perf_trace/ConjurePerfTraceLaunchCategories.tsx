@@ -1,7 +1,7 @@
-// === Module 19867: ConjurePerfTraceLaunchCategories ===
+// === Module 19881: ConjurePerfTraceLaunchCategories ===
 
-// Module 19867 (ConjurePerfTraceLaunchCategories)
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 8059 */;
+// Module 19881 (ConjurePerfTraceLaunchCategories)
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 8061 */;
 import size from "module_2" /* 2 */;
 
 const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", CLOUDFLARE: "cloudflare", APP: "app", NETWORK: "network", BROWSER_CACHE: "browser_cache", CONJURE_MARK: "conjure_mark", UNATTRIBUTED: "unattributed" };

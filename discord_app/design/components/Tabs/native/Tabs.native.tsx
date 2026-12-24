@@ -1,6 +1,6 @@
-// === Module 11270: Tabs/Tabs ===
+// === Module 11273: Tabs/Tabs ===
 
-// Module 11270 (Tabs/Tabs)
+// Module 11273 (Tabs/Tabs)
 import nativeDefault from "native" /* 575 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import noop from "module_19" /* 19 */;
@@ -412,7 +412,7 @@ export function Tabs(state) {
         const result = pressed.set(-1);
       };
       obj.variant = variant;
-      return _undefined7(state(11271).TabItem, obj, id);
+      return _undefined7(state(11274).TabItem, obj, id);
     })
   }), items19);
   const memo1 = obj2.useMemo(() => {

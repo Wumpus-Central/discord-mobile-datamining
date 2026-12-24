@@ -1,18 +1,18 @@
-// === Module 15145: GuildChannelHeader ===
+// === Module 15155: GuildChannelHeader ===
 
-// Module 15145 (GuildChannelHeader)
+// Module 15155 (GuildChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import ChannelHeader from "ChannelHeader" /* 15134 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15148 */;
+import ChannelHeader from "ChannelHeader" /* 15144 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15158 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15146 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15156 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7971 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -69,7 +69,7 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(12240);
+    const tmpResult = tmp(12246);
     return tmpResult.renderMemberCountText(online, total, flag, tmp(7154).ICON_SIZE[token]);
   }
   const obj2 = channel(504);
@@ -104,7 +104,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
   const channel = guild.channel;
   _slicedToArray = undefined;
   items = [guild(5234).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
-  const tmp = _slicedToArray(guild(9913).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
+  const tmp = _slicedToArray(guild(9916).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp2;
   const tmp3 = tmp[0] === guild(5234).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP;
   _slicedToArray = tmp3;
@@ -132,8 +132,8 @@ function ChannelLinkedLobbyCoachmark(guild) {
     obj.imgSource = channelIconWithGuild;
     return obj;
   }, items1);
-  let obj = guild(9913);
-  const coachmark = guild(11981).useCoachmark(guild.iconRef, memo);
+  let obj = guild(9916);
+  const coachmark = guild(11984).useCoachmark(guild.iconRef, memo);
   return null;
 }
 const View = fn(17).View;

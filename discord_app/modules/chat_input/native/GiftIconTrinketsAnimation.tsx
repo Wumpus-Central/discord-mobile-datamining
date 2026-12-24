@@ -1,12 +1,12 @@
-// === Module 13701: GiftIconTrinketsAnimation ===
+// === Module 13709: GiftIconTrinketsAnimation ===
 
-// Module 13701 (GiftIconTrinketsAnimation)
+// Module 13709 (GiftIconTrinketsAnimation)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import useToken from "useToken" /* 5916 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import DynamicRive from "DynamicRive" /* 13702 */;
+import DynamicRive from "DynamicRive" /* 13710 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

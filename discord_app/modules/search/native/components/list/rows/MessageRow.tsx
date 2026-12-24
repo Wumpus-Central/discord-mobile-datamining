@@ -1,6 +1,6 @@
-// === Module 19971: MessageRow ===
+// === Module 19985: MessageRow ===
 
-// Module 19971 (MessageRow)
+// Module 19985 (MessageRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,16 +9,16 @@ import UserUtilsDefault from "UserUtils" /* 5598 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import useMessageAuthorDefault from "useMessageAuthor" /* 6711 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9305 */;
-import BotTagDefault from "BotTag" /* 9494 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11399 */;
-import _modDef11430 from "module_11430" /* 11430 */;
-import _modDef11664 from "module_11664" /* 11664 */;
-import BellZIcon from "BellZIcon" /* 12053 */;
-import SearchListRow from "SearchListRow" /* 19949 */;
-import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19972 */;
-import PollBadgeDefault from "PollBadge" /* 19973 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8647 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9308 */;
+import BotTagDefault from "BotTag" /* 9497 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11402 */;
+import _modDef11433 from "module_11433" /* 11433 */;
+import _modDef11667 from "module_11667" /* 11667 */;
+import BellZIcon from "BellZIcon" /* 12057 */;
+import SearchListRow from "SearchListRow" /* 19963 */;
+import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19986 */;
+import PollBadgeDefault from "PollBadge" /* 19987 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import FavoriteStore from "FavoriteStore" /* 5596 */;
@@ -48,12 +48,12 @@ function GuildChannelMessageRowHeader(channel) {
   const tmp7 = useChannelNameDefault(channel);
   const items1 = [closure_11(channel(1189).Icon, { source: channelIcon, size: channel(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.channelIcon }), closure_11(channel(5925).Text, { lineClamp: 1, variant: "body-sm/semibold", color: "interactive-text-default", children: tmp7 }), , , ];
   if (muted) {
-    const obj6 = { source: _modDef11430, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj6 = { source: _modDef11433, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     muted = closure_11(tmp2(1189).Icon, obj6);
   }
   items1[2] = muted;
   if (isFavorite) {
-    const obj7 = { source: _modDef11664, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj7 = { source: _modDef11667, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     isFavorite = closure_11(tmp2(1189).Icon, obj7);
   }
   items1[3] = isFavorite;
@@ -86,21 +86,21 @@ function PrivateChannelMessageRowLabel(message) {
     }
     tmp = channel.isDM() || channel.isGroupDM();
   }, items1);
-  const searchMessageTimestamp = message(19972).useSearchMessageTimestamp(message, channel);
+  const searchMessageTimestamp = message(19986).useSearchMessageTimestamp(message, channel);
   const obj2 = { style: tmp.labelContainer, children: null };
   const obj3 = { style: tmp.authorRow, children: null };
   ({ timestamp, timestampAccessibilityLabel } = searchMessageTimestamp);
   const items2 = [closure_11(message(5925).Text, { lineClamp: 1, variant: "body-md/semibold", color: "interactive-text-active", children: memo }), , ];
   if (muted) {
-    const obj4 = { source: channel(11430), size: tmp4(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj4 = { source: channel(11433), size: tmp4(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     muted = closure_11(tmp4(1189).Icon, obj4);
   }
   items2[1] = muted;
   let isSystemDMResult = channel.isSystemDM();
   if (isSystemDMResult) {
-    const obj5 = { type: channel(9494).Types.SYSTEM_DM, verified: true };
-    isSystemDMResult = closure_11(channel(9494), obj5);
-    const tmp13 = channel(9494);
+    const obj5 = { type: channel(9497).Types.SYSTEM_DM, verified: true };
+    isSystemDMResult = closure_11(channel(9497), obj5);
+    const tmp13 = channel(9497);
   }
   items2[2] = isSystemDMResult;
   obj3.children = items2;
@@ -108,13 +108,13 @@ function PrivateChannelMessageRowLabel(message) {
   let tmp9Result = null;
   if (message.hasFlag(MessageFlags.SUPPRESS_NOTIFICATIONS)) {
     const obj7 = { size: "xs", style: tmp.suppressNotificationsIcon };
-    tmp9Result = closure_11(tmp4(12053).BellZIcon, obj7);
+    tmp9Result = closure_11(tmp4(12057).BellZIcon, obj7);
   }
   items3[2] = tmp9Result;
   let tmp9Result2 = null;
   if (message.isPoll()) {
     const obj8 = { style: tmp.pollBadge };
-    tmp9Result2 = closure_11(channel(19973), obj8);
+    tmp9Result2 = closure_11(channel(19987), obj8);
   }
   items3[3] = tmp9Result2;
   obj2.children = items3;

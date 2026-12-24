@@ -1,6 +1,6 @@
-// === Module 17688: QuestDisclosureModalInner ===
+// === Module 17700: QuestDisclosureModalInner ===
 
-// Module 17688 (QuestDisclosureModalInner)
+// Module 17700 (QuestDisclosureModalInner)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -38,22 +38,22 @@ export default function QuestDisclosureModalInner(isTargetedDisclosure) {
   const setting = DropsOptedOut.useSetting();
   let obj = { icon: null, text: null };
   if (setting) {
-    obj.icon = closure_6(tmp2(10995).ServerIcon, { size: "xs" });
+    obj.icon = closure_6(tmp2(10998).ServerIcon, { size: "xs" });
     const intl4 = tmp2(1114).intl;
     obj.text = intl4.string(tmp2(1114).t["2bL0wT"]);
     items = [obj];
     let tmp6 = closure_6;
     items1 = items;
   } else {
-    obj.icon = closure_6(tmp2(9418).GlobeEarthIcon, { size: "xs" });
+    obj.icon = closure_6(tmp2(9421).GlobeEarthIcon, { size: "xs" });
     const intl = tmp2(1114).intl;
     obj.text = intl.string(tmp2(1114).t.xQSdPv);
     items1 = [obj, , ];
-    const obj2 = { icon: closure_6(tmp2(11258).UserIcon, { size: "xs" }), text: null };
+    const obj2 = { icon: closure_6(tmp2(11261).UserIcon, { size: "xs" }), text: null };
     const intl2 = tmp2(1114).intl;
     obj2.text = intl2.string(tmp2(1114).t.mYt7hQ);
     items1[1] = obj2;
-    const obj3 = { icon: closure_6(tmp2(8098).GameControllerIcon, { size: "xs" }), text: null };
+    const obj3 = { icon: closure_6(tmp2(8100).GameControllerIcon, { size: "xs" }), text: null };
     const intl3 = tmp2(1114).intl;
     obj3.text = intl3.string(tmp2(1114).t.XAsWxQ);
     items1[2] = obj3;

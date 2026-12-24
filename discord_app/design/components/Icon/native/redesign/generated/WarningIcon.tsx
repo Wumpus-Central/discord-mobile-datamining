@@ -1,9 +1,9 @@
-// === Module 8271: WarningIcon ===
+// === Module 8273: WarningIcon ===
 
-// Module 8271 (WarningIcon)
+// Module 8273 (WarningIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod8272 from "module_8272" /* 8272 */;
+import _mod8274 from "module_8274" /* 8274 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8272, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8274, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

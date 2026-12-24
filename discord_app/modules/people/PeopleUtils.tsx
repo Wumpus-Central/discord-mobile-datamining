@@ -1,11 +1,11 @@
-// === Module 10821: PeopleUtils ===
+// === Module 10824: PeopleUtils ===
 
-// Module 10821 (PeopleUtils)
+// Module 10824 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10822 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10823 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10825 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10826 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

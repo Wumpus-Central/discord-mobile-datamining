@@ -1,6 +1,6 @@
-// === Module 13826: FloatingChatInputContainer ===
+// === Module 13834: FloatingChatInputContainer ===
 
-// Module 13826 (FloatingChatInputContainer)
+// Module 13834 (FloatingChatInputContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;

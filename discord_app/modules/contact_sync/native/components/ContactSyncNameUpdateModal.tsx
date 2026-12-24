@@ -1,6 +1,6 @@
-// === Module 17350: ContactSyncNameUpdateModal ===
+// === Module 17362: ContactSyncNameUpdateModal ===
 
-// Module 17350 (ContactSyncNameUpdateModal)
+// Module 17362 (ContactSyncNameUpdateModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import Navigator from "Navigator" /* 7534 */;
@@ -25,7 +25,7 @@ function ContactSyncNameInputScreen() {
   }
   dependencyMap = async function _onNext(arg0) {
     _require(true);
-    await tmp3(14126).updateName(closure_0);
+    await tmp3(14134).updateName(closure_0);
     if (1 === tmp7) {
       c3 = 0;
       const obj7 = { text: null, variant: "critical" };
@@ -67,7 +67,7 @@ function ContactSyncNameInputScreen() {
     str = "";
   }
   obj3.initialName = str;
-  obj2.children = jsx(onNext(14140), {
+  obj2.children = jsx(onNext(14148), {
     onNext,
     onRemoveName() {
       return onNext(null);
@@ -78,7 +78,7 @@ function ContactSyncNameInputScreen() {
   return <View style={tmp.container}>{null}</View>;
 }
 const View = fn(17).View;
-const ContactSyncScenes = fn(14120).ContactSyncScenes;
+const ContactSyncScenes = fn(14128).ContactSyncScenes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(7108).NAV_BAR_HEIGHT + 32 } };

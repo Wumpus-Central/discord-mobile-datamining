@@ -1,6 +1,6 @@
-// === Module 8485: ApplicationCommandTypes ===
+// === Module 8487: ApplicationCommandTypes ===
 
-// Module 8485 (ApplicationCommandTypes)
+// Module 8487 (ApplicationCommandTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandTypes.tsx");

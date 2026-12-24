@@ -1,6 +1,6 @@
-// === Module 16184: PrivateChannelReadStateStore ===
+// === Module 16194: PrivateChannelReadStateStore ===
 
-// Module 16184 (PrivateChannelReadStateStore)
+// Module 16194 (PrivateChannelReadStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FunctionUtils from "FunctionUtils" /* 2170 */;

@@ -1,6 +1,6 @@
-// === Module 15242: UserProfileAboutMeCard ===
+// === Module 15252: UserProfileAboutMeCard ===
 
-// Module 15242 (UserProfileAboutMeCard)
+// Module 15252 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,12 +10,12 @@ import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7885 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 9093 */;
-import BioTextDefault from "BioText" /* 15243 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 15244 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15246 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7886 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8156 */;
+import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 9095 */;
+import BioTextDefault from "BioText" /* 15253 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 15254 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15256 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -141,7 +141,7 @@ function MemberJoinDates(userId) {
   const obj8 = { style: null, children: null };
   const items4 = [tmp.memberJoinDates, { columnGap }];
   obj8.style = items4;
-  const obj9 = { themeType, icon: closure_11(userId(10764).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
+  const obj9 = { themeType, icon: closure_11(userId(10767).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
   const intl2 = tmp4(1114).intl;
   obj9.accessibilityLabel = intl2.formatToPlainString(userId(1114).t["9t7w53"], { date: createdAtDate });
   obj9.children = createdAtDate;
@@ -289,7 +289,7 @@ function BotSlashCommands(channel) {
   return tmp8Result;
 }
 const View = fn(17).View;
-const Constants = fn(7886);
+const Constants = fn(7887);
 ({ DIVIDER_DOT: closure_8, UserProfileThemeTypes } = Constants);
 const Routes = fn(1071).Routes;
 const AppLauncherRouteName = fn(1508).AppLauncherRouteName;

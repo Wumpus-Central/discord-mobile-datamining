@@ -1,12 +1,12 @@
-// === Module 8899: UserProfileSettingsStore ===
+// === Module 8901: UserProfileSettingsStore ===
 
-// Module 8899 (UserProfileSettingsStore)
+// Module 8901 (UserProfileSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import FavoritesConstants from "FavoritesConstants" /* 5597 */;
-import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8900 */;
-import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8901 */;
+import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8902 */;
+import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8903 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

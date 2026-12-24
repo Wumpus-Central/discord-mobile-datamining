@@ -1,9 +1,9 @@
-// === Module 17911: SettingsAppearanceActivityCardItem ===
+// === Module 17923: SettingsAppearanceActivityCardItem ===
 
-// Module 17911 (SettingsAppearanceActivityCardItem)
+// Module 17923 (SettingsAppearanceActivityCardItem)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ClipView from "ClipView" /* 9031 */;
+import ClipView from "ClipView" /* 9033 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -14,7 +14,7 @@ const ClipViewDefault = ClipView;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17912);
+const HappeningNowConstants = fn(17924);
 ({ HAPPENING_NOW_BADGE_SIZE, HAPPENING_NOW_CONTENT_HEIGHT, HAPPENING_NOW_CARD_HEIGHT, HAPPENING_NOW_CARD_MARGIN_RIGHT, HAPPENING_NOW_CARD_PADDING, HAPPENING_NOW_CARD_PADDING_RIGHT } = HappeningNowConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);

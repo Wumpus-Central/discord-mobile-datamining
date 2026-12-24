@@ -1,6 +1,6 @@
-// === Module 11502: ForumComposer ===
+// === Module 11505: ForumComposer ===
 
-// Module 11502 (ForumComposer)
+// Module 11505 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -13,28 +13,28 @@ import transitionToChannel from "transitionToChannel" /* 5965 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import useKeyboardTypeDefault from "useKeyboardType" /* 5993 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
-import Tracking from "Tracking" /* 8448 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8474 */;
-import MessageParser from "MessageParser" /* 8828 */;
-import TagIcon from "TagIcon" /* 9063 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9405 */;
-import useFocusHandlers from "useFocusHandlers" /* 11522 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11530 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11534 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11904 */;
-import ImageCarouselDefault from "ImageCarousel" /* 11909 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11917 */;
+import Tracking from "Tracking" /* 8450 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8476 */;
+import MessageParser from "MessageParser" /* 8830 */;
+import TagIcon from "TagIcon" /* 9065 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9408 */;
+import useFocusHandlers from "useFocusHandlers" /* 11525 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11533 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11537 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11907 */;
+import ImageCarouselDefault from "ImageCarousel" /* 11912 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import DraftStore from "DraftStore" /* 8449 */;
+import DraftStore from "DraftStore" /* 8451 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SlowmodeStore from "SlowmodeStore" /* 10179 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import SlowmodeStore from "SlowmodeStore" /* 10182 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -122,7 +122,7 @@ function ActionBar(channel) {
       const items5 = [, ];
       ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
       obj6.style = items5;
-      obj6.IconComponent = tmp2(9063).TagIcon;
+      obj6.IconComponent = tmp2(9065).TagIcon;
       obj6.onPress = function handlePressTagsButton() {
         timestampProducer.dismiss();
         const obj2 = {
@@ -148,20 +148,20 @@ function ActionBar(channel) {
           }
           tmp4 = closure_1_7 !== channel(1635).KeyboardTypes.SYSTEM && closure_1_7 !== channel(1635).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11958, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11961, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
-      tmp10 = closure_29(tmp2(8093).HeaderActionButton, obj6);
+      tmp10 = closure_29(tmp2(8095).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11522).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11525).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = { accessibilityLabel: null, style: null, IconComponent: null, onPress: null, foregroundRipple: true };
       const intl3 = tmp2(1114).intl;
       obj7.accessibilityLabel = intl3.string(tmp2(1114).t.iZ7Mz9);
       obj7.style = tmp.actionButton;
-      obj7.IconComponent = tmp2(9721).ReactionIcon;
+      obj7.IconComponent = tmp2(9724).ReactionIcon;
       obj7.onPress = onShowExpressionPicker;
-      tmp18 = closure_29(tmp2(8093).HeaderActionButton, obj7);
+      tmp18 = closure_29(tmp2(8095).HeaderActionButton, obj7);
     }
     items4[2] = tmp18;
     const obj8 = { style: tmp.postButtonWrapper, children: null };
@@ -199,7 +199,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11956).KeyboardIcon;
+      let ImageIcon = tmp2(11959).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6977).ImageIcon;
     }
@@ -213,14 +213,14 @@ function ActionBar(channel) {
       }
       const result1 = Tracking.trackForumChannelMediaUploaderClicked({ isMobile: true });
     };
-    closure_29(tmp2(8093).HeaderActionButton, obj11);
+    closure_29(tmp2(8095).HeaderActionButton, obj11);
   }
   let obj2 = channel(504);
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_6, Pressable: metroImportDefault, StyleSheet, Text: closure_8, View: closure_9 } = get_ActivityIndicator);
-const DraftType = fn(8449).DraftType;
-const SlowmodeType = fn(10179).SlowmodeType;
+const DraftType = fn(8451).DraftType;
+const SlowmodeType = fn(10182).SlowmodeType;
 let Constants = fn(1071);
 ({ AbortCodes: closure_21, MAX_CHANNEL_NAME_LENGTH: closure_22, Permissions: closure_23 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;
@@ -679,7 +679,7 @@ export default function ForumComposer(parentChannel) {
             let content;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp8) {

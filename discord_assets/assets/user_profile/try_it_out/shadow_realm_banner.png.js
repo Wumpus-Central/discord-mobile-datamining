@@ -1,6 +1,6 @@
-// === Module 17103: ? ===
+// === Module 17115: ? ===
 
-// Module 17103
+// Module 17115
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/shadow_realm_banner.png.js");

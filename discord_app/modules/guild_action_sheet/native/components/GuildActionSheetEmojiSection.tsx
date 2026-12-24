@@ -1,13 +1,13 @@
-// === Module 15909: GuildActionSheetEmojiSection ===
+// === Module 15920: GuildActionSheetEmojiSection ===
 
-// Module 15909 (GuildActionSheetEmojiSection)
+// Module 15920 (GuildActionSheetEmojiSection)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10190 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6283 */;

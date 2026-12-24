@@ -1,16 +1,16 @@
-// === Module 21123: SelectOrganizationStep ===
+// === Module 21137: SelectOrganizationStep ===
 
-// Module 21123 (SelectOrganizationStep)
+// Module 21137 (SelectOrganizationStep)
 import nativeDefault from "native" /* 575 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12777 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21120 */;
-import LinkableGameOrganizationListDefault from "LinkableGameOrganizationList" /* 21124 */;
-import getLinkGameOrganizationSteps from "getLinkGameOrganizationSteps" /* 21127 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12783 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21134 */;
+import LinkableGameOrganizationListDefault from "LinkableGameOrganizationList" /* 21138 */;
+import getLinkGameOrganizationSteps from "getLinkGameOrganizationSteps" /* 21141 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const LinkGameOrganizationStep = fn(21115).LinkGameOrganizationStep;
+const LinkGameOrganizationStep = fn(21129).LinkGameOrganizationStep;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -46,7 +46,7 @@ export function SelectOrganizationStep(arg0) {
   items[1] = closure_4(LinkableGameOrganizationListDefault, obj5);
   obj2.children = items;
   obj7.children = closure_5(selectedGameOrganization(5924).Stack, obj2);
-  const items1 = [closure_4(selectedGameOrganization(8217).ModalContent, obj7), ];
+  const items1 = [closure_4(selectedGameOrganization(8219).ModalContent, obj7), ];
   const obj8 = { children: null };
   const obj9 = { text: null, size: "lg", disabled: null, onPress: null };
   const intl3 = selectedGameOrganization(1114).intl;
@@ -64,7 +64,7 @@ export function SelectOrganizationStep(arg0) {
     }
   };
   obj8.children = closure_4(selectedGameOrganization(5939).Button, obj9);
-  items1[1] = closure_4(selectedGameOrganization(12785).ModalFooter, obj8);
+  items1[1] = closure_4(selectedGameOrganization(12793).ModalFooter, obj8);
   obj6.children = items1;
-  return closure_5(selectedGameOrganization(8215).ModalScreen, obj6);
+  return closure_5(selectedGameOrganization(8217).ModalScreen, obj6);
 }

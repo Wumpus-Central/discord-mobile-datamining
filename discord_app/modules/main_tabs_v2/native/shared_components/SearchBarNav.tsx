@@ -1,6 +1,6 @@
-// === Module 13782: SearchBarNav ===
+// === Module 13790: SearchBarNav ===
 
-// Module 13782 (SearchBarNav)
+// Module 13790 (SearchBarNav)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

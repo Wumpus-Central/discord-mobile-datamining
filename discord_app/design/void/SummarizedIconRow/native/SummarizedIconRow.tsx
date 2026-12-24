@@ -1,6 +1,6 @@
-// === Module 16567: SummarizedIconRow ===
+// === Module 16577: SummarizedIconRow ===
 
-// Module 16567 (SummarizedIconRow)
+// Module 16577 (SummarizedIconRow)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 13324: ? ===
+// === Module 13332: ? ===
 
-// Module 13324
+// Module 13332
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_14_catBackpack.webp.js");

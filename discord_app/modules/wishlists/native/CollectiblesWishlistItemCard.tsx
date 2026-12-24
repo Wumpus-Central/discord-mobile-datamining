@@ -1,12 +1,12 @@
-// === Module 14353: CollectiblesWishlistItemCard ===
+// === Module 14362: CollectiblesWishlistItemCard ===
 
-// Module 14353 (CollectiblesWishlistItemCard)
-import SKUPreview from "SKUPreview" /* 8981 */;
+// Module 14362 (CollectiblesWishlistItemCard)
+import SKUPreview from "SKUPreview" /* 8983 */;
 import noop from "module_19" /* 19 */;
-import SentGiftsStore from "SentGiftsStore" /* 14354 */;
+import SentGiftsStore from "SentGiftsStore" /* 14363 */;
 
 require = fn;
-let closure_4 = fn(8526).transformSKUToCollectiblesItem;
+let closure_4 = fn(8528).transformSKUToCollectiblesItem;
 const jsx = fn(21).jsx;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/wishlists/native/CollectiblesWishlistItemCard.tsx");

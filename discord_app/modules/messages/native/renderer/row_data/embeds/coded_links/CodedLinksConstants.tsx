@@ -1,6 +1,6 @@
-// === Module 13426: CodedLinksConstants ===
+// === Module 13434: CodedLinksConstants ===
 
-// Module 13426 (CodedLinksConstants)
+// Module 13434 (CodedLinksConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinksConstants.tsx");

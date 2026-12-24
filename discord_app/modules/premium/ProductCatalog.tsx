@@ -1,6 +1,6 @@
-// === Module 12643: ProductCatalog ===
+// === Module 12649: ProductCatalog ===
 
-// Module 12643 (ProductCatalog)
+// Module 12649 (ProductCatalog)
 import LoggerDefault from "Logger" /* 3 */;
 import PerksStateUtils from "PerksStateUtils" /* 1398 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;

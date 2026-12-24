@@ -1,16 +1,16 @@
-// === Module 10621: PremiumMarketingButtonActions ===
+// === Module 10624: PremiumMarketingButtonActions ===
 
-// Module 10621 (PremiumMarketingButtonActions)
+// Module 10624 (PremiumMarketingButtonActions)
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import ProductIds from "ProductIds" /* 8793 */;
-import cta_button from "cta_button" /* 9836 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10622 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10625 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10674 */;
-import PromotionsStore from "PromotionsStore" /* 9827 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
+import ProductIds from "ProductIds" /* 8795 */;
+import cta_button from "cta_button" /* 9839 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10625 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10628 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10677 */;
+import PromotionsStore from "PromotionsStore" /* 9830 */;
 
 const require = globalThis.__r;
 

@@ -1,7 +1,7 @@
-// === Module 9112: MediaModalPortal ===
+// === Module 9114: MediaModalPortal ===
 
-// Module 9112 (MediaModalPortal)
-import PortalViewNativeComponentDefault from "PortalViewNativeComponent" /* 9113 */;
+// Module 9114 (MediaModalPortal)
+import PortalViewNativeComponentDefault from "PortalViewNativeComponent" /* 9115 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -56,7 +56,7 @@ export default noop.memo(function MediaModalPortal(paused) {
       MediaPlayerManager.setLoopPlayback(tmp, true);
       return () => {
         loopPlayback.setLoopPlayback(portal, false);
-        muted(9114).unregisterView(portal);
+        muted(9116).unregisterView(portal);
         set.add(portal);
       };
     }

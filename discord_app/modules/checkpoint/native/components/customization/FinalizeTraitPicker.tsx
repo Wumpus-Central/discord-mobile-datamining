@@ -1,6 +1,6 @@
-// === Module 13406: FinalizeTraitPicker ===
+// === Module 13414: FinalizeTraitPicker ===
 
-// Module 13406 (FinalizeTraitPicker)
+// Module 13414 (FinalizeTraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
@@ -8,12 +8,12 @@ import Text_Text from "Text/Text" /* 5925 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
 import CheckpointTrait from "CheckpointTrait" /* 6384 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
-import TraitOptionItem from "TraitOptionItem" /* 13408 */;
-import TraitPicker from "TraitPicker" /* 13409 */;
-import useTraitPicker from "useTraitPicker" /* 13412 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13416 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13417 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13418 */;
+import TraitOptionItem from "TraitOptionItem" /* 13416 */;
+import TraitPicker from "TraitPicker" /* 13417 */;
+import useTraitPicker from "useTraitPicker" /* 13420 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13424 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13425 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13426 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,8 +84,8 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { message: { paddingHorizontal: fn(13407).CONTENT_INSET }, description: null };
-let obj3 = { paddingHorizontal: fn(13407).CONTENT_INSET };
+let obj2 = { message: { paddingHorizontal: fn(13415).CONTENT_INSET }, description: null };
+let obj3 = { paddingHorizontal: fn(13415).CONTENT_INSET };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,13 +1,13 @@
-// === Module 9453: EditGuildEventPreview ===
+// === Module 9456: EditGuildEventPreview ===
 
-// Module 9453 (EditGuildEventPreview)
+// Module 9456 (EditGuildEventPreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ScheduleUtils from "ScheduleUtils" /* 9339 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9352 */;
-import guildEventDetailsParser from "guildEventDetailsParser" /* 9456 */;
+import ScheduleUtils from "ScheduleUtils" /* 9342 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9355 */;
+import guildEventDetailsParser from "guildEventDetailsParser" /* 9459 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -44,7 +44,7 @@ function PreviewBody(event) {
     const intl2 = tmp2(1114).intl;
     const obj6 = { channelName: null };
     const obj7 = { channel: stateFromStores };
-    obj6.channelName = tmp5(9455)(obj7);
+    obj6.channelName = tmp5(9458)(obj7);
     formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.sxcQPE, obj6);
   }
   obj5.accessibilityLabel = formatToPlainStringResult;

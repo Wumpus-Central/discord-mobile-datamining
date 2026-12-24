@@ -1,6 +1,6 @@
-// === Module 8409: NativePlayIntegrityModule ===
+// === Module 8411: NativePlayIntegrityModule ===
 
-// Module 8409 (NativePlayIntegrityModule)
+// Module 8411 (NativePlayIntegrityModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 16537: KeyboardLayoutMapUtils ===
+// === Module 16547: KeyboardLayoutMapUtils ===
 
-// Module 16537 (KeyboardLayoutMapUtils)
+// Module 16547 (KeyboardLayoutMapUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import keyCodeDefault from "keyCode" /* 16536 */;
+import keyCodeDefault from "keyCode" /* 16546 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -54,17 +54,17 @@ let closure_12 = async function _syncKeyboardLayoutMap() {
         } else {
           closure_1 = tmp3;
           closure_128_0 = undefined;
-          const _navigator2 = navigator;
+          const _navigator = navigator;
           getLayoutMap = undefined;
-          if (keyboard2 != null) {
-            getLayoutMap = keyboard2.getLayoutMap;
+          if (keyboard != null) {
+            getLayoutMap = keyboard.getLayoutMap;
           }
           if (null != getLayoutMap) {
             c3 = 1;
-            const _navigator = navigator;
+            const _navigator2 = navigator;
             c4 = 2;
             c5 = 1;
-            const obj4 = { value: keyboard.getLayoutMap(), done: false };
+            const obj4 = { value: keyboard2.getLayoutMap(), done: false };
             return obj4;
           }
         }
@@ -346,7 +346,7 @@ function getExactKeyboardEventMatchFromAny(key) {
   }
   return tmp4;
 }
-const KeyboardConstants = fn(9981);
+const KeyboardConstants = fn(9984);
 ({ LinuxKeyToCode, MacosKeyToCode, WindowsKeyToCode } = KeyboardConstants);
 const logger = new LoggerDefault("KeyboardLayoutMapUtils");
 const PlatformUtils = fn(1383);

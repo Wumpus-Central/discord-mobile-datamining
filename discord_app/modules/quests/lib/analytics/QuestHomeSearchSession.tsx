@@ -1,8 +1,8 @@
-// === Module 10033: QuestHomeSearchSession ===
+// === Module 10036: QuestHomeSearchSession ===
 
-// Module 10033 (QuestHomeSearchSession)
+// Module 10036 (QuestHomeSearchSession)
 import v1 from "v1" /* 1273 */;
-import SessionUtils from "SessionUtils" /* 9938 */;
+import SessionUtils from "SessionUtils" /* 9941 */;
 import size from "module_2" /* 2 */;
 
 let c2 = null;

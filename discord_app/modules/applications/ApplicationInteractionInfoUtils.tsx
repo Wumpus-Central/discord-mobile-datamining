@@ -1,6 +1,6 @@
-// === Module 12517: ApplicationInteractionInfoUtils ===
+// === Module 12523: ApplicationInteractionInfoUtils ===
 
-// Module 12517 (ApplicationInteractionInfoUtils)
+// Module 12523 (ApplicationInteractionInfoUtils)
 import Server from "Server" /* 2126 */;
 import InteractionTypes from "InteractionTypes" /* 6342 */;
 import size from "module_2" /* 2 */;

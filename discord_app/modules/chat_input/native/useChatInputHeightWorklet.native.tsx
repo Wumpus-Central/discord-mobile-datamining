@@ -1,9 +1,9 @@
-// === Module 13483: useChatInputHeightWorklet ===
+// === Module 13491: useChatInputHeightWorklet ===
 
-// Module 13483 (useChatInputHeightWorklet)
+// Module 13491 (useChatInputHeightWorklet)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useKeyboardStateSharedValueDefault from "useKeyboardStateSharedValue" /* 13485 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13486 */;
+import useKeyboardStateSharedValueDefault from "useKeyboardStateSharedValue" /* 13493 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13494 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// === Module 18868: FavoritesGuildActionSheet ===
+// === Module 18880: FavoritesGuildActionSheet ===
 
-// Module 18868 (FavoritesGuildActionSheet)
+// Module 18880 (FavoritesGuildActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef4077 from "module_4077" /* 4077 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18869 */;
-import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18870 */;
-import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18873 */;
+import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18881 */;
+import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18882 */;
+import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18885 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5596 */;
 
@@ -37,7 +37,7 @@ export default function FavoritesGuildActionSheet(onClose) {
   obj5.icon = closure_4(onClose(7878).ActionSheetRow.Icon, { IconComponent: onClose(6963).ThreadIcon });
   obj5.onPress = function onPress() {
     onClose();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18871, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18883, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
   };
   obj4.children = closure_4(onClose(7878).ActionSheetRow, obj5);
   const items1 = [closure_4(onClose(7878).ActionSheetRow.Group, obj4), , ];
@@ -47,7 +47,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     const obj8 = { label: null, icon: null, onPress: null };
     const intl3 = tmp4(1114).intl;
     obj8.label = intl3.string(tmp4(1114).t["0dOFq+"]);
-    const obj9 = { IconComponent: tmp4(13612).ArrowsUpDownIcon };
+    const obj9 = { IconComponent: tmp4(13620).ArrowsUpDownIcon };
     obj8.icon = closure_4(tmp4(7878).ActionSheetRow.Icon, obj9);
     obj8.onPress = function onPress() {
       onClose();

@@ -1,10 +1,10 @@
-// === Module 14607: TreasureChestBannerSpotIllustration ===
+// === Module 14616: TreasureChestBannerSpotIllustration ===
 
-// Module 14607 (TreasureChestBannerSpotIllustration)
+// Module 14616 (TreasureChestBannerSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef14608 from "module_14608" /* 14608 */;
-import _modDef14609 from "module_14609" /* 14609 */;
-import _modDef14610 from "module_14610" /* 14610 */;
+import _modDef14617 from "module_14617" /* 14617 */;
+import _modDef14618 from "module_14618" /* 14618 */;
+import _modDef14619 from "module_14619" /* 14619 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class TreasureChestBannerSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14608 }, 3: null };
-let obj2 = { uri: _modDef14608 };
-obj[2] = { uri: _modDef14609 };
-const obj3 = { uri: _modDef14609 };
-obj[3] = { uri: _modDef14610 };
+let obj = { 1: null, 2: { uri: _modDef14617 }, 3: null };
+let obj2 = { uri: _modDef14617 };
+obj[2] = { uri: _modDef14618 };
+const obj3 = { uri: _modDef14618 };
+obj[3] = { uri: _modDef14619 };
 TreasureChestBannerSpotIllustration.asset = { kind: "illustration", width: 173, height: 138 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/TreasureChestBannerSpotIllustration.native.tsx");

@@ -1,9 +1,9 @@
-// === Module 10524: WhatYouLoseProfileTier1 ===
+// === Module 10527: WhatYouLoseProfileTier1 ===
 
-// Module 10524 (WhatYouLoseProfileTier1)
+// Module 10527 (WhatYouLoseProfileTier1)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import _mod9437 from "module_9437" /* 9437 */;
+import _mod9440 from "module_9440" /* 9440 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,55 +14,55 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/WhatYouLoseProfileTier1.tsx");
 
 export function getWhatYouLoseProfileTier1Source(theme) {
-  return _mod9437.getIllustrationSource(theme, {
+  return _mod9440.getIllustrationSource(theme, {
     dark() {
-      return require("module_10525");
+      return require("module_10528");
     },
     darker() {
-      return require("module_10526");
+      return require("module_10529");
     },
     light() {
-      return require("module_10527");
+      return require("module_10530");
     }
   });
 }
 export function useWhatYouLoseProfileTier1Source() {
   const obj = shared;
-  return _mod9437.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_10525");
+      return require("module_10528");
     },
     darker() {
-      return require("module_10526");
+      return require("module_10529");
     },
     light() {
-      return require("module_10527");
+      return require("module_10530");
     }
   });
 }
 export function WhatYouLoseProfileTier1(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9437.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_10525");
+      return require("module_10528");
     },
     darker() {
-      return require("module_10526");
+      return require("module_10529");
     },
     light() {
-      return require("module_10527");
+      return require("module_10530");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_10525");
+      return require("module_10528");
     },
     darker() {
-      return require("module_10526");
+      return require("module_10529");
     },
     light() {
-      return require("module_10527");
+      return require("module_10530");
     }
   };
   const merged = Object.assign(arg0);

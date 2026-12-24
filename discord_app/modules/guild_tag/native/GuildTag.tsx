@@ -1,19 +1,19 @@
-// === Module 9575: GuildTag ===
+// === Module 9578: GuildTag ===
 
-// Module 9575 (GuildTag)
+// Module 9578 (GuildTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import GuildTagUtils from "GuildTagUtils" /* 8903 */;
+import GuildTagUtils from "GuildTagUtils" /* 8905 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let GuildTagBadgeSize = fn(8616).GuildTagBadgeSize;
+let GuildTagBadgeSize = fn(8618).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

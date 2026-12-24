@@ -1,12 +1,12 @@
-// === Module 12956: GameInvitesChannelUtils ===
+// === Module 12964: GameInvitesChannelUtils ===
 
-// Module 12956 (GameInvitesChannelUtils)
+// Module 12964 (GameInvitesChannelUtils)
 import _modDef38 from "module_38" /* 38 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
 import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6331 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9405 */;
-import hasFlagDefault from "hasFlag" /* 9568 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 12022 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9408 */;
+import hasFlagDefault from "hasFlag" /* 9571 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 12026 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -18,7 +18,7 @@ const useMemo = fn(19).useMemo;
 const Constants = fn(1071);
 ({ ActivityFlags: metroImportDefault, MAX_CHANNEL_NAME_LENGTH: closure_8 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;
-const MAX_FORUM_POST_TAGS = fn(8463).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8465).MAX_FORUM_POST_TAGS;
 let c11 = "No Mic";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_invite_channels/GameInvitesChannelUtils.tsx");

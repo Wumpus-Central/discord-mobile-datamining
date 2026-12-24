@@ -1,6 +1,6 @@
-// === Module 17254: TwoFAConstants ===
+// === Module 17266: TwoFAConstants ===
 
-// Module 17254 (TwoFAConstants)
+// Module 17266 (TwoFAConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

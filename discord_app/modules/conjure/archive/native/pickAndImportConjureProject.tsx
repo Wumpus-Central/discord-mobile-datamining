@@ -1,6 +1,6 @@
-// === Module 19850: pickAndImportConjureProject ===
+// === Module 19864: pickAndImportConjureProject ===
 
-// Module 19850 (pickAndImportConjureProject)
+// Module 19864 (pickAndImportConjureProject)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -39,7 +39,7 @@ let closure_4 = async function _pickAndImportConjureProject(arg0) {
           closure_129_4 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp10) {
         if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 11990: TabBar ===
+// === Module 11993: TabBar ===
 
-// Module 11990 (TabBar)
+// Module 11993 (TabBar)
 import nativeDefault from "native" /* 575 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import _mod7792 from "module_7792" /* 7792 */;

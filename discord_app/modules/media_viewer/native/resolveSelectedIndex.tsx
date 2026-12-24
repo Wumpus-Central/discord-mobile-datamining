@@ -1,6 +1,6 @@
-// === Module 9138: resolveSelectedIndex ===
+// === Module 9140: resolveSelectedIndex ===
 
-// Module 9138 (resolveSelectedIndex)
+// Module 9140 (resolveSelectedIndex)
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function resolveSelectedIndex_resolveSelectedIndexTsx1({offsetX:offsetX,pageSize:pageSize,minIndex=0,maxIndex:maxIndex}){let[VIEWER_SETTLED_EPSILON_PX]=this.__closure;if(pageSize<=0||!Number.isFinite(offsetX)||maxIndex<minIndex){return null;}const nearest=Math.max(minIndex,Math.min(Math.round(offsetX/pageSize),maxIndex));if(Math.abs(offsetX-nearest*pageSize)>VIEWER_SETTLED_EPSILON_PX){return null;}return nearest;})" }, 1];

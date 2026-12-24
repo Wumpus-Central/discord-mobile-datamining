@@ -1,11 +1,11 @@
-// === Module 11161: useConjureSettingPickerOptions ===
+// === Module 11164: useConjureSettingPickerOptions ===
 
-// Module 11161 (useConjureSettingPickerOptions)
+// Module 11164 (useConjureSettingPickerOptions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import ConjureUtils from "ConjureUtils" /* 7904 */;
+import ConjureUtils from "ConjureUtils" /* 7905 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

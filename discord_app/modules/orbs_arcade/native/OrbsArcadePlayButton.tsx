@@ -1,14 +1,14 @@
-// === Module 17641: OrbsArcadePlayButton ===
+// === Module 17653: OrbsArcadePlayButton ===
 
-// Module 17641 (OrbsArcadePlayButton)
+// Module 17653 (OrbsArcadePlayButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17627 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17645 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17639 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17657 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9926 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17618 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9929 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17630 */;
 
 require = fn;
 function OrbsArcadePaidPlayLabel(count) {
@@ -19,7 +19,7 @@ function OrbsArcadePaidPlayLabel(count) {
   const formatResult = intl.format(size(1114).t.oSWYca, {
     count: count.orbCost,
     orbIconHook() {
-      return jsx(size(8957).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
+      return jsx(size(8959).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
     }
   });
   let arr = formatResult;
@@ -38,7 +38,7 @@ function OrbsArcadePaidPlayLabel(count) {
   })}</View>;
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9926).QuestHomeSection;
+const QuestHomeSection = fn(9929).QuestHomeSection;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({ paidPlayLabel: { flexDirection: "row", alignItems: "center" }, paidPlayText: { flexShrink: 1 } });
@@ -87,7 +87,7 @@ export default function OrbsArcadePlayButton(game) {
     return tmp18Result2;
   }
   if (null != str) {
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "Array" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "t" };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {
       const intl2 = formatOrbsArcadeTimeUntil(tmp4[6]).intl;

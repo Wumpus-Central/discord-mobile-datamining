@@ -1,6 +1,6 @@
-// === Module 19426: HideCoveredChannelsExperiment ===
+// === Module 19439: HideCoveredChannelsExperiment ===
 
-// Module 19426 (HideCoveredChannelsExperiment)
+// Module 19439 (HideCoveredChannelsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

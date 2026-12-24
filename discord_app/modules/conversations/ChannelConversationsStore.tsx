@@ -1,15 +1,15 @@
-// === Module 12479: ChannelConversationsStore ===
+// === Module 12485: ChannelConversationsStore ===
 
-// Module 12479 (ChannelConversationsStore)
+// Module 12485 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1460 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12340 */;
-import ConversationStore from "ConversationStore" /* 8612 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12339 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12346 */;
+import ConversationStore from "ConversationStore" /* 8614 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12345 */;
 
 const require = fn;
 function evictChannel(arg0) {
@@ -20,6 +20,11 @@ function evictChannel(arg0) {
   }
   return hasItem;
 }
+function resetState() {
+  navigation.reset();
+  map.clear();
+  closure_14 = closure_14 + 1;
+}
 const ConversationConstants = fn(5971);
 ({ CONVERSATION_COLORS: closure_8, CONVERSATION_FEEDBACK_RATINGS_CACHE_MAX: closure_9, MAX_CONVERSATIONS_PER_CHANNEL: closure_10, MAX_CHANNELS_WITH_CONVERSATIONS } = ConversationConstants);
 const navigation = new privDefault({
@@ -29,11 +34,15 @@ const navigation = new privDefault({
   }
 });
 let map = new Map();
+let closure_14 = 0;
 class ChannelConversationsStore extends tmp2 {
 }
 const prototype = ChannelConversationsStore.prototype;
 prototype["initialize"] = function initialize() {
   this.waitFor(ChannelStore, SelectedChannelStore, ConversationStore, SelectedConversationStore);
+};
+prototype["getCacheVersion"] = function getCacheVersion() {
+  return closure_14;
 };
 prototype["hasChannelData"] = function hasChannelData(id) {
   return navigation.has(id);
@@ -425,10 +434,8 @@ const channelConversationsStore = new ChannelConversationsStore(DispatcherDefaul
     }
     return flag;
   },
-  LOGOUT: function handleLogout() {
-    navigation.reset();
-    map.clear();
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ChannelConversationsStore.tsx");

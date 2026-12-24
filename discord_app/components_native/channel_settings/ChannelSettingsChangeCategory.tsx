@@ -1,6 +1,6 @@
-// === Module 20186: ChannelSettingsChangeCategory ===
+// === Module 20200: ChannelSettingsChangeCategory ===
 
-// Module 20186 (ChannelSettingsChangeCategory)
+// Module 20200 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,7 +11,7 @@ import useChannelName from "useChannelName" /* 6022 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
 import TableRow from "TableRow" /* 7022 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
-import Form from "Form" /* 8420 */;
+import Form from "Form" /* 8422 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
@@ -286,7 +286,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const obj = channelId(504);
   const navigation = channelId(1509).useNavigation();
   const obj2 = channelId(1509);
-  const appChannelBotUserId = channelId(12662).useAppChannelBotUserId(channel);
+  const appChannelBotUserId = channelId(12668).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 };

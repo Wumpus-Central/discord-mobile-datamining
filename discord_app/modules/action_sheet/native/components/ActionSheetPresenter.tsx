@@ -1,7 +1,7 @@
-// === Module 20268: components/ActionSheetPresenter ===
+// === Module 20282: components/ActionSheetPresenter ===
 
-// Module 20268 (components/ActionSheetPresenter)
-import ActionSheetPresenter from "ActionSheetPresenter" /* 15934 */;
+// Module 20282 (components/ActionSheetPresenter)
+import ActionSheetPresenter from "ActionSheetPresenter" /* 15945 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/action_sheet/native/components/ActionSheetPresenter.tsx");

@@ -1,6 +1,6 @@
-// === Module 19084: GuildsBarGuildFolder ===
+// === Module 19096: GuildsBarGuildFolder ===
 
-// Module 19084 (GuildsBarGuildFolder)
+// Module 19096 (GuildsBarGuildFolder)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -12,14 +12,14 @@ import FastImageDefault from "FastImage" /* 6121 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import _modDef6923 from "module_6923" /* 6923 */;
-import ListUtils from "ListUtils" /* 14063 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19078 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 19085 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 19088 */;
-import isGuildsBarGuildLabelEqualDefault from "isGuildsBarGuildLabelEqual" /* 19095 */;
+import ListUtils from "ListUtils" /* 14071 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19090 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 19097 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 19100 */;
+import isGuildsBarGuildLabelEqualDefault from "isGuildsBarGuildLabelEqual" /* 19107 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
@@ -229,11 +229,11 @@ function renderGuildFolderContent(arg0, type, state, cleanUp) {
   }
 }
 const GuildsNodeType = fn(6262).GuildsNodeType;
-const GuildsBarDnDStore = fn(19076);
+const GuildsBarDnDStore = fn(19088);
 ({ useItemDragState: closure_10, useFolderBGHeightOffset: closure_11 } = GuildsBarDnDStore);
-let GuildsBarConstants = fn(19081);
+let GuildsBarConstants = fn(19093);
 ({ DEFAULT_FOLDER_COLOR: closure_12, isDefaultFolderColor: map1, normalizeFolderColor: closure_14 } = GuildsBarConstants);
-GuildsBarConstants = fn(19073);
+GuildsBarConstants = fn(19085);
 ({ TRANSITION_PHYSICS: closure_15, FOLDER_SPRING_PHYSICS: closure_16 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
@@ -695,7 +695,7 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
   let tmp28Result2;
   if (!flag2) {
     const obj11 = { folderId: id, expanded };
-    tmp28Result2 = closure_17(tmp3(19096), obj11);
+    tmp28Result2 = closure_17(tmp3(19108), obj11);
   }
   obj9.expandedChildren = tmp28Result2;
   obj9.children = closure_17(tmp(5431).TransitionGroup, { renderItem: renderGuildFolderContent, getItemKey, items: memo3, wrapChildren: callback });

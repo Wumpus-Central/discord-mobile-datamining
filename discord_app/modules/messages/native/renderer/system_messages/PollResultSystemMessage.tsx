@@ -1,16 +1,16 @@
-// === Module 8738: PollResultSystemMessage ===
+// === Module 8740: PollResultSystemMessage ===
 
-// Module 8738 (PollResultSystemMessage)
+// Module 8740 (PollResultSystemMessage)
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
-import PollTextUtils from "PollTextUtils" /* 8739 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8781 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
+import PollTextUtils from "PollTextUtils" /* 8741 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8783 */;
 import size from "module_2" /* 2 */;
 
 const AvatarUtilsDefault = getEmojiURL(1419);
 const UnicodeEmojisDefault = getEmojiURL(5344);
-const formatUsernameOnClickDefault = getEmojiURL(8646);
-const createCommonMessageDefault = getEmojiURL(8648);
+const formatUsernameOnClickDefault = getEmojiURL(8648);
+const createCommonMessageDefault = getEmojiURL(8650);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PollResultSystemMessage.tsx");
 
@@ -51,7 +51,7 @@ export function createPollResultSystemMessage(message) {
           items = [];
           let id = tmp.victorEmoji;
           if (null == id) {
-            const parsePollMarkupResult = v9dPxsm(8740).parsePollMarkup(tmp.victorAnswerText, false);
+            const parsePollMarkupResult = v9dPxsm(8742).parsePollMarkup(tmp.victorAnswerText, false);
             if (null != parsePollMarkupResult) {
               const push = items.push;
               const _Array = Array;
@@ -71,7 +71,7 @@ export function createPollResultSystemMessage(message) {
             obj7.answerHook = () => obj8;
             obj7.percentage = messageAuthorWithProcessedColor;
             formatToPartsResult = intl.formatToParts(v9dPxsm(1114).t.zFwIxC, obj7);
-            const v9dPxsmResult = v9dPxsm(8740);
+            const v9dPxsmResult = v9dPxsm(8742);
           } else {
             if (null != id.id) {
               const obj10 = { id: null, type: "customEmoji", alt: null, src: null, frozenSrc: null };

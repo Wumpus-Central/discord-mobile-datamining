@@ -1,11 +1,11 @@
-// === Module 12979: HuePicker ===
+// === Module 12987: HuePicker ===
 
-// Module 12979 (HuePicker)
+// Module 12987 (HuePicker)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12976 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12984 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,13 +1,13 @@
-// === Module 20489: VoicePanelConsoleFacepile ===
+// === Module 20503: VoicePanelConsoleFacepile ===
 
-// Module 20489 (VoicePanelConsoleFacepile)
+// Module 20503 (VoicePanelConsoleFacepile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
-import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14898 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 15073 */;
+import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14908 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 15083 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

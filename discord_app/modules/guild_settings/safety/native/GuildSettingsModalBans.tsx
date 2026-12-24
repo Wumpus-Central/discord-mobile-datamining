@@ -1,6 +1,6 @@
-// === Module 21159: GuildSettingsModalBans ===
+// === Module 21173: GuildSettingsModalBans ===
 
-// Module 21159 (GuildSettingsModalBans)
+// Module 21173 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);

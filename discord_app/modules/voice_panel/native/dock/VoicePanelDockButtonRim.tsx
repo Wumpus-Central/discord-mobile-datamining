@@ -1,10 +1,10 @@
-// === Module 19292: VoicePanelDockButtonRim ===
+// === Module 19305: VoicePanelDockButtonRim ===
 
-// Module 19292 (VoicePanelDockButtonRim)
+// Module 19305 (VoicePanelDockButtonRim)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8278 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ const inlineStylesDefault = inlineStyles;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const DOCK_FADE_TIMING = fn(12137).DOCK_FADE_TIMING;
+const DOCK_FADE_TIMING = fn(12141).DOCK_FADE_TIMING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = noop.memo(function ButtonRimGradient(arg0) {

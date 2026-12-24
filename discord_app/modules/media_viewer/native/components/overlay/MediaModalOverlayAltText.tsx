@@ -1,8 +1,8 @@
-// === Module 15185: MediaModalOverlayAltText ===
+// === Module 15195: MediaModalOverlayAltText ===
 
-// Module 15185 (MediaModalOverlayAltText)
+// Module 15195 (MediaModalOverlayAltText)
 import nativeDefault from "native" /* 575 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12364 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12370 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

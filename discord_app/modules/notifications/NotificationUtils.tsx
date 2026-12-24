@@ -1,6 +1,6 @@
-// === Module 11432: notifications/NotificationUtils ===
+// === Module 11435: notifications/NotificationUtils ===
 
-// Module 11432 (notifications/NotificationUtils)
+// Module 11435 (notifications/NotificationUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;

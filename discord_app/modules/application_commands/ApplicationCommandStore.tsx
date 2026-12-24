@@ -1,12 +1,12 @@
-// === Module 8477: ApplicationCommandStore ===
+// === Module 8479: ApplicationCommandStore ===
 
-// Module 8477 (ApplicationCommandStore)
+// Module 8479 (ApplicationCommandStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8485 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;
@@ -135,7 +135,7 @@ function handleUpdateOptionStates(channelId) {
           }
         }
       } else {
-        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "JSON" };
+        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "bottom", length: "opacity" };
         if (tmp.activeOptionName === tmp9) {
           tmp.activeOptionName = null;
         }

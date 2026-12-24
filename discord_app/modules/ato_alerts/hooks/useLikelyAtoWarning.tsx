@@ -1,11 +1,11 @@
-// === Module 12166: useLikelyAtoWarning ===
+// === Module 12172: useLikelyAtoWarning ===
 
-// Module 12166 (useLikelyAtoWarning)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10879 */;
-import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 12158 */;
-import useIsMessageRequest from "useIsMessageRequest" /* 12159 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 12160 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12161 */;
+// Module 12172 (useLikelyAtoWarning)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10882 */;
+import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 12164 */;
+import useIsMessageRequest from "useIsMessageRequest" /* 12165 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 12166 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12167 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

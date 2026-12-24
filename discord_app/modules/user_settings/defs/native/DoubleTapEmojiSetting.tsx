@@ -1,12 +1,12 @@
-// === Module 18609: DoubleTapEmojiSetting ===
+// === Module 18621: DoubleTapEmojiSetting ===
 
-// Module 18609 (DoubleTapEmojiSetting)
+// Module 18621 (DoubleTapEmojiSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8652 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8654 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,14 +35,14 @@ const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { textEmoji: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT } };
 let closure_7 = createStyles.createStyles(obj2);
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["96WKNB"]);
   },
-  parent: fn(8658).MobileUserSettings.CHAT,
+  parent: fn(8660).MobileUserSettings.CHAT,
   useTrailing: function useDoubleTapEmojiSettingTrailing() {
     const DoubleTapReactionEmoji = UserSettings.DoubleTapReactionEmoji;
     const setting = DoubleTapReactionEmoji.useSetting();

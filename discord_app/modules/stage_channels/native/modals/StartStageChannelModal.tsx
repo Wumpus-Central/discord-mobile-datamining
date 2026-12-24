@@ -1,6 +1,6 @@
-// === Module 15082: StartStageChannelModal ===
+// === Module 15092: StartStageChannelModal ===
 
-// Module 15082 (StartStageChannelModal)
+// Module 15092 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,9 +12,9 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import Pressables from "Pressables" /* 7031 */;
 import _modDef7624 from "module_7624" /* 7624 */;
-import HotspotStore2 from "HotspotStore" /* 7891 */;
-import Form from "Form" /* 8420 */;
-import StageSparkleDefault from "StageSparkle" /* 9489 */;
+import HotspotStore2 from "HotspotStore" /* 7892 */;
+import Form from "Form" /* 8422 */;
+import StageSparkleDefault from "StageSparkle" /* 9492 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -179,10 +179,10 @@ export default function StartStageChannelModal(arg0) {
                 if (null != memo) {
                   c4 = 3;
                   c5 = 1;
-                  const obj8 = { value: tmp66(8183).editStage(channel, first1, first2), done: false };
+                  const obj8 = { value: tmp66(8185).editStage(channel, first1, first2), done: false };
                   return obj8;
                 } else {
-                  obj5 = tmp66(8183);
+                  obj5 = tmp66(8185);
                   c4 = 2;
                   c5 = 1;
                   const obj9 = { value: obj5.startStage(channel, first1, first2, first3), done: false };
@@ -211,8 +211,8 @@ export default function StartStageChannelModal(arg0) {
                   tmp8 = closure_129_13;
                 }
                 if (tmp8) {
-                  tmp66(7894).hideHotspot(closure_0(7891).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
-                  const obj2 = tmp66(7894);
+                  tmp66(7895).hideHotspot(closure_0(7892).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
+                  const obj2 = tmp66(7895);
                 }
               }
             } else if (arg0 === 1) {

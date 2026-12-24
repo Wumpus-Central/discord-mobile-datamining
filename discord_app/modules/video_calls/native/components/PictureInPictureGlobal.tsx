@@ -1,18 +1,18 @@
-// === Module 20263: PictureInPictureGlobal ===
+// === Module 20277: PictureInPictureGlobal ===
 
-// Module 20263 (PictureInPictureGlobal)
+// Module 20277 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import NavigatorConstants from "NavigatorConstants" /* 7108 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9322 */;
-import transitionToActivityDefault from "transitionToActivity" /* 10117 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10128 */;
-import PictureInPictureDefault from "PictureInPicture" /* 10140 */;
-import isChannelFocused from "isChannelFocused" /* 11370 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20264 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
+import transitionToActivityDefault from "transitionToActivity" /* 10120 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10131 */;
+import PictureInPictureDefault from "PictureInPicture" /* 10143 */;
+import isChannelFocused from "isChannelFocused" /* 11373 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20278 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -25,7 +25,7 @@ const _modDef1662 = _mod1662;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, TouchableOpacity: metroImportDefault } = get_ActivityIndicator);
-let closure_10 = fn(10137).useBestActiveChatInputContainerHeight;
+let closure_10 = fn(10140).useBestActiveChatInputContainerHeight;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
 const ParticipantTypes = fn(5592).ParticipantTypes;
 const jsxProd = fn(21);

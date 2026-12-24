@@ -1,12 +1,12 @@
-// === Module 13695: ChatInputActionButtonGiftOrThread ===
+// === Module 13703: ChatInputActionButtonGiftOrThread ===
 
-// Module 13695 (ChatInputActionButtonGiftOrThread)
+// Module 13703 (ChatInputActionButtonGiftOrThread)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
 import useToken from "useToken" /* 5916 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13689 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13696 */;
-import ChatInputActionButtonGiftDefault from "ChatInputActionButtonGift" /* 13698 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13697 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13704 */;
+import ChatInputActionButtonGiftDefault from "ChatInputActionButtonGift" /* 13706 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function renderChatInputActionButtonGiftAndThread(key, styleButton, state, clean
     const intl = onPress(1114).intl;
     obj2.accessibilityLabel = intl.string(onPress(1114).t["4WNcpu"]);
     obj2.disabled = !canStartThreads;
-    obj2.IconComponent = onPress(13687).ThreadPlusIcon;
+    obj2.IconComponent = onPress(13695).ThreadPlusIcon;
     obj2.onPress = function onPress(arg0) {
       return onPress(arg0, ChatInputActionType.THREAD);
     };
@@ -42,7 +42,7 @@ function getChatInputActionButtonGiftAndThreadKey(shouldShowThread) {
   return str;
 }
 const View = fn(17).View;
-const ChatInputActionType = fn(13450).ChatInputActionType;
+const ChatInputActionType = fn(13458).ChatInputActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles((height, arg1) => {

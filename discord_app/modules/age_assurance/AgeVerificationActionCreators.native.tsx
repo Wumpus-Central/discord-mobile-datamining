@@ -1,14 +1,14 @@
-// === Module 8207: AgeVerificationActionCreators ===
+// === Module 8209: AgeVerificationActionCreators ===
 
-// Module 8207 (AgeVerificationActionCreators)
+// Module 8209 (AgeVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useAlertStore from "useAlertStore" /* 5847 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8189 */;
-import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8412 */;
-import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8413 */;
-import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8414 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8191 */;
+import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8414 */;
+import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8415 */;
+import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8416 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -43,10 +43,10 @@ function openIncodeAgeVerificationModal(arg0) {
       await tmp3(6754).requestPermission(constants.CAMERA, { showAuthorizationError: true });
       if (1 === tmp7) {
         dependencyMap = 0;
-        tmp3(8189).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+        tmp3(8191).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
         closure_129_0();
         c4 = 3;
-        tmp3(8189);
+        tmp3(8191);
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c4 = 3;
@@ -177,9 +177,9 @@ function showManualReviewFallbackModal(AUTOMATED_UNDERAGE_APPEALS, arg1) {
 }
 const AgeVerificationConstants = fn(6061);
 ({ AGE_VERIFICATION_MODAL_KEY: hasOwnProperty, AGE_VERIFICATION_GET_STARTED_MODAL_KEY: closure_6, AGE_VERIFICATION_QUEST_UNSUPPORTED_ALERT_KEY: metroImportDefault, MANUAL_REVIEW_DECIDED_TEEN_ALERT_KEY: closure_8, MANUAL_REVIEW_FALLBACK_ALERT_KEY: closure_9, MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10, VerificationVendorName: closure_11 } = AgeVerificationConstants);
-let closure_12 = fn(8208).AGE_VERIFICATION_INCODE_PATH;
+let closure_12 = fn(8210).AGE_VERIFICATION_INCODE_PATH;
 const NativePermissionTypes = fn(6747).NativePermissionTypes;
-const SafetyToastType = fn(8184).SafetyToastType;
+const SafetyToastType = fn(8186).SafetyToastType;
 const jsx = fn(21).jsx;
 let c18 = false;
 const size = fn(2);
@@ -254,7 +254,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(8237).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8239).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {

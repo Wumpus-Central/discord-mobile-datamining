@@ -1,6 +1,6 @@
-// === Module 18083: UserSettingsText ===
+// === Module 18095: UserSettingsText ===
 
-// Module 18083 (UserSettingsText)
+// Module 18095 (UserSettingsText)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

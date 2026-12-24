@@ -1,6 +1,6 @@
-// === Module 14083: PortalKeyboardInlineComponent ===
+// === Module 14091: PortalKeyboardInlineComponent ===
 
-// Module 14083 (PortalKeyboardInlineComponent)
+// Module 14091 (PortalKeyboardInlineComponent)
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -58,8 +58,8 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
                 ref.current = true;
                 const obj2 = messagesRef(5994);
                 const DCDChatManager3 = keyboardContextForType.DCDChatManager;
-                const result1 = DCDChatManager3.customKeyboardWillShow(tmp38, messagesRef(12147).getKeyboardActionSheetHeight().minimum, 0.25, 7);
-                const obj3 = messagesRef(12147);
+                const result1 = DCDChatManager3.customKeyboardWillShow(tmp38, messagesRef(12153).getKeyboardActionSheetHeight().minimum, 0.25, 7);
+                const obj3 = messagesRef(12153);
               }
             }
           }

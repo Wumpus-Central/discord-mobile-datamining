@@ -1,6 +1,6 @@
-// === Module 19108: isHomeDrawerChannelInChannelList ===
+// === Module 19120: isHomeDrawerChannelInChannelList ===
 
-// Module 19108 (isHomeDrawerChannelInChannelList)
+// Module 19120 (isHomeDrawerChannelInChannelList)
 import initialize from "initialize" /* 504 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 

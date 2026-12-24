@@ -1,15 +1,15 @@
-// === Module 11958: ForumPostTagsActionSheet ===
+// === Module 11961: ForumPostTagsActionSheet ===
 
-// Module 11958 (ForumPostTagsActionSheet)
+// Module 11961 (ForumPostTagsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9316 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11959 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9319 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11962 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8463).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8465).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11503).useAppliedTags(thread);
+  let appliedTags = thread(11506).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11503);
+  let obj = thread(11506);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11503).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11506).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -70,7 +70,7 @@ export default function ForumPostTagsActionSheet(thread) {
   obj3.subtitle = intl2.string(thread(1114).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
   obj2.header = toggleTag(thread(7817).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11503);
+  const tmp4Result = thread(11506);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,

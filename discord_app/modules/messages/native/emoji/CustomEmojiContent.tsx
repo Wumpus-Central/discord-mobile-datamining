@@ -1,6 +1,6 @@
-// === Module 11604: CustomEmojiContent ===
+// === Module 11607: CustomEmojiContent ===
 
-// Module 11604 (CustomEmojiContent)
+// Module 11607 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -9,12 +9,12 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5352 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 10082 */;
-import StarIcon from "StarIcon" /* 10084 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11602 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11607 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 10085 */;
+import StarIcon from "StarIcon" /* 10087 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11605 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11610 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5353 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11606, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11609, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);

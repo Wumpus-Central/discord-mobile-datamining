@@ -1,6 +1,6 @@
-// === Module 13599: useLaunchingActivityButtonState ===
+// === Module 13607: useLaunchingActivityButtonState ===
 
-// Module 13599 (useLaunchingActivityButtonState)
+// Module 13607 (useLaunchingActivityButtonState)
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;

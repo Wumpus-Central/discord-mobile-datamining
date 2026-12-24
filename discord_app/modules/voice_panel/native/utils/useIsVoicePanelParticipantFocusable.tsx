@@ -1,8 +1,8 @@
-// === Module 20456: useIsVoicePanelParticipantFocusable ===
+// === Module 20470: useIsVoicePanelParticipantFocusable ===
 
-// Module 20456 (useIsVoicePanelParticipantFocusable)
+// Module 20470 (useIsVoicePanelParticipantFocusable)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import participantHasVideo from "participantHasVideo" /* 12118 */;
+import participantHasVideo from "participantHasVideo" /* 12122 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;

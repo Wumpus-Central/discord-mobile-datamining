@@ -1,10 +1,10 @@
-// === Module 11192: conjureGamePickerOptions ===
+// === Module 11195: conjureGamePickerOptions ===
 
-// Module 11192 (conjureGamePickerOptions)
+// Module 11195 (conjureGamePickerOptions)
 import initialize from "initialize" /* 504 */;
-import _mod9879 from "module_9879" /* 9879 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11161 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11193 */;
+import _mod9882 from "module_9882" /* 9882 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11164 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11196 */;
 import noop from "module_19" /* 19 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
@@ -61,10 +61,10 @@ export function useConjureGameOptions() {
   const items3 = [memo, stateFromStores1];
   return noop.useMemo(() => ({ allOptions: memo, runningIds: stateFromStores1.split(",") }), items3);
 }
-export function conjureGamePickerOptions(allOptions, query, runningIds, first1) {
+export function conjureGamePickerOptions(allOptions, normalizeResult, runningIds, first1) {
   closure_1 = runningIds;
   new Set(first1);
-  if ("" === query.trim()) {
+  if ("" === normalizeResult.trim()) {
     let found = allOptions.filter((value) => {
       let hasItem = set.has(value.value);
       if (!hasItem) {
@@ -76,8 +76,8 @@ export function conjureGamePickerOptions(allOptions, query, runningIds, first1) 
     items = [];
     HermesBuiltin.arraySpread(allOptions, 0);
     const obj2 = { keys };
-    found = _mod9879.matchSorter(items, query, obj2).slice(0, 50);
-    const matchSorterResult = _mod9879.matchSorter(items, query, obj2);
+    found = _mod9882.matchSorter(items, normalizeResult, obj2).slice(0, 50);
+    const matchSorterResult = _mod9882.matchSorter(items, normalizeResult, obj2);
   }
   new Set(found.map((value) => value.value));
   const found1 = first1.filter((item) => !set1.has(item));

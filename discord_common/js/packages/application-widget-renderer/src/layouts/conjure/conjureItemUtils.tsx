@@ -1,10 +1,10 @@
-// === Module 11088: conjureItemUtils ===
+// === Module 11091: conjureItemUtils ===
 
-// Module 11088 (conjureItemUtils)
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11085 */;
-import resolvedValues from "resolvedValues" /* 11090 */;
-import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11091 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11092 */;
+// Module 11091 (conjureItemUtils)
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11088 */;
+import resolvedValues from "resolvedValues" /* 11093 */;
+import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11094 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11095 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -110,7 +110,7 @@ function isConjureItemVisible(fields, components, c1) {
     }
     const label = fields.label;
     if (null != label) {
-      if (label.value_type === tmp(11091).ApplicationWidgetFieldValueType.DATA) {
+      if (label.value_type === tmp(11094).ApplicationWidgetFieldValueType.DATA) {
         if (null == resolveConjureTextField(fields.label, components)) {
           if (!closure_4.some((item) => {
             let tmp = "label" !== item;
@@ -135,7 +135,7 @@ function isConjureItemVisible(fields, components, c1) {
             if (thumbnail != null) {
               value_type = thumbnail.value_type;
             }
-            if (value_type !== tmp(11091).ApplicationWidgetFieldValueType.DATA) {
+            if (value_type !== tmp(11094).ApplicationWidgetFieldValueType.DATA) {
               const current = fields.current;
               let value_type2;
               if (current != null) {
@@ -155,7 +155,7 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
     return false;
   } else if (result1) {
     return true;
-  } else if (surfaceConfigs.layout === components(11092).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO) {
+  } else if (surfaceConfigs.layout === components(11095).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO) {
     const hero = surfaceConfigs.components.hero;
     let fields;
     if (hero != null) {
@@ -165,7 +165,7 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
     if (tmp8) {
       let tmp10 = null != resolveConjureTextField(fields.title, fn) || null != resolveConjureTextField(fields.caption, fn);
       if (!tmp10) {
-        items = [tmp2(11090).ResolvedValueType.MEDIA];
+        items = [tmp2(11093).ResolvedValueType.MEDIA];
         tmp10 = null != fn(fields.thumbnail, items);
       }
       tmp8 = tmp10;
@@ -173,7 +173,7 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
     return tmp8;
   } else {
     const layout = surfaceConfigs.layout;
-    const tmp4 = layout === tmp2(11092).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID || layout === tmp2(11092).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_DOUBLE_LINE_LIST || layout === tmp2(11092).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
+    const tmp4 = layout === tmp2(11095).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID || layout === tmp2(11095).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_DOUBLE_LINE_LIST || layout === tmp2(11095).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
     let tmp5 = !tmp4;
     if (tmp4) {
       components = fn;
@@ -207,10 +207,10 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
   }
 }
 let obj = {};
-obj[fn(11089).ApplicationWidgetFieldPresentationType.TEXT] = fn(11090).ResolvedValueType.STRING;
-obj[fn(11089).ApplicationWidgetFieldPresentationType.NUMBER] = fn(11090).ResolvedValueType.NUMBER;
-obj[fn(11089).ApplicationWidgetFieldPresentationType.DURATION] = fn(11090).ResolvedValueType.NUMBER;
-obj[fn(11089).ApplicationWidgetFieldPresentationType.IMAGE] = fn(11090).ResolvedValueType.MEDIA;
+obj[fn(11092).ApplicationWidgetFieldPresentationType.TEXT] = fn(11093).ResolvedValueType.STRING;
+obj[fn(11092).ApplicationWidgetFieldPresentationType.NUMBER] = fn(11093).ResolvedValueType.NUMBER;
+obj[fn(11092).ApplicationWidgetFieldPresentationType.DURATION] = fn(11093).ResolvedValueType.NUMBER;
+obj[fn(11092).ApplicationWidgetFieldPresentationType.IMAGE] = fn(11093).ResolvedValueType.MEDIA;
 let closure_4 = ["label", "sublabel", "left_label", "right_label"];
 let set = new Set(["title", "caption", "thumbnail", "label", "sublabel", "left_label", "right_label", "current"]);
 const size = fn(2);

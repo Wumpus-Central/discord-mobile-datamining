@@ -1,9 +1,9 @@
-// === Module 15321: CustomActivityLinkUtils ===
+// === Module 15332: CustomActivityLinkUtils ===
 
-// Module 15321 (CustomActivityLinkUtils)
+// Module 15332 (CustomActivityLinkUtils)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15322 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15333 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -176,7 +176,7 @@ let closure_8 = async function _getCustomActivityLinkParams(arg0) {
       } else if (1 === tmp6) {
         c6 = 0;
         c7 = 3;
-        const obj9 = { value: { customId: "isArray" }, done: true };
+        const obj9 = { value: { customId: "useEffect" }, done: true };
         return obj9;
       } else if (arg0 === 1) {
         c7 = 3;

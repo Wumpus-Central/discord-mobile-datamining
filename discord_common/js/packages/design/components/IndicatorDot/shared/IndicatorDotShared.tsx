@@ -1,6 +1,6 @@
-// === Module 9015: IndicatorDotShared ===
+// === Module 9017: IndicatorDotShared ===
 
-// Module 9015 (IndicatorDotShared)
+// Module 9017 (IndicatorDotShared)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/IndicatorDot/shared/IndicatorDotShared.tsx");

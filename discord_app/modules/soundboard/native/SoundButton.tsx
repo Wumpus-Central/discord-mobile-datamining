@@ -1,13 +1,13 @@
-// === Module 19272: SoundButton ===
+// === Module 19291: SoundButton ===
 
-// Module 19272 (SoundButton)
+// Module 19291 (SoundButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13098 */;
-import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19277 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13106 */;
+import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19296 */;
 import noop from "module_19" /* 19 */;
 
 const module_1662_mod = _mod1662;
@@ -187,8 +187,8 @@ let closure_12 = { damping: 10, stiffness: 300, mass: 1 };
 const createStyles = fn(5398);
 let obj = { button: null, buttonPressed: null, buttonDisabled: null, buttonPlaying: null, playingBackground: null, newBackground: null, newSheenClip: null, emoji: null, emojiWrapper: null, text: null, textPlaying: null, lock: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
-obj.button = { marginTop: 4, height: fn(19264).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
-let obj2 = { marginTop: 4, height: fn(19264).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
+obj.button = { marginTop: 4, height: fn(19285).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
+let obj2 = { marginTop: 4, height: fn(19285).SOUND_BUTTON_HEIGHT, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
 obj.buttonPressed = { backgroundColor: nativeDefault.colors.CARD_PRIMARY_PRESSED_BG };
 obj.buttonDisabled = { opacity: 0.5 };
 let obj4 = { backgroundColor: nativeDefault.colors.CARD_PRIMARY_PRESSED_BG };
@@ -234,14 +234,13 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   if (flag2 === undefined) {
     flag2 = false;
   }
-  const newSheenStartTime = sound.newSheenStartTime;
-  let sharedValue1;
+  ({ newSheenStartTime, onPress } = sound);
+  let sharedValue1 = onPress;
   const buttonWidth = isPlayingSound(sharedValue1[16]).useSoundButtonStyleConfig().buttonWidth;
   let tmp3 = null != sound.emojiId || null != sound.emojiName;
   const tmp4 = closure_13();
   const tmp5 = sharedValue(sharedValue1[17])(sound, channel.id);
   const playSoundboardSound = tmp5.playSoundboardSound;
-  sharedValue1 = playSoundboardSound;
   isPlayingSound = tmp5.isPlayingSound;
   const obj = isPlayingSound(sharedValue1[16]);
   const analyticsLocations = sharedValue(sharedValue1[18])(sharedValue(tmp2[19]).SOUNDBOARD_BUTTON).analyticsLocations;
@@ -249,13 +248,15 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   const soundboardSoundLock = isPlayingSound(sharedValue1[20]).useSoundboardSoundLock(sound, channel);
   let isLocked = soundboardSoundLock.isLocked;
   const onLockedPress = soundboardSoundLock.onLockedPress;
-  items = [analyticsLocations, onLockedPress, playSoundboardSound, isLocked];
+  items = [analyticsLocations, onLockedPress, playSoundboardSound, isLocked, onPress, sound];
   sharedValue1 = undefined;
-  const callback = analyticsLocations.useCallback(() => {
+  const callback = playSoundboardSound.useCallback(() => {
     if (isLocked) {
       onLockedPress();
+    } else if (null != sharedValue1) {
+      tmp(isPlayingSound);
     } else {
-      sharedValue1(analyticsLocations);
+      playSoundboardSound(analyticsLocations);
     }
   }, items);
   const tmpResult = isPlayingSound(sharedValue1[20]);
@@ -264,14 +265,14 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   sharedValue1 = isPlayingSound(sharedValue1[4]).useSharedValue(0);
   const items1 = [sharedValue];
   const items2 = [sharedValue];
-  const callback1 = analyticsLocations.useCallback(() => {
+  const callback1 = playSoundboardSound.useCallback(() => {
     const result = sharedValue.set(1);
   }, items1);
   const items3 = [isPlayingSound, sharedValue1, sharedValue];
-  const callback2 = analyticsLocations.useCallback(() => {
+  const callback2 = playSoundboardSound.useCallback(() => {
     const result = sharedValue.set(0);
   }, items2);
-  const effect = analyticsLocations.useEffect(() => {
+  const effect = playSoundboardSound.useEffect(() => {
     let num = 0;
     if (isPlayingSound) {
       num = 1;
@@ -285,7 +286,7 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   const tmp14 = useAnimation({ sharedValues: obj2, scaleFactors: { pressed: 0.95, playing: 1.05 } });
   const items5 = [tmp4.button, { width: buttonWidth }, , , , , ];
   let buttonPressed = null;
-  const callback3 = analyticsLocations.useCallback(() => {
+  const callback3 = playSoundboardSound.useCallback(() => {
     openSoundboardSoundPreviewActionSheetDefault(sharedValue, isPlayingSound, analyticsLocations[analyticsLocations.length - 1]);
   }, items4);
   if (tmp15) {
@@ -321,22 +322,26 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   obj3.onPressIn = callback1;
   obj3.onPressOut = callback2;
   obj3.onPress = callback;
-  obj3.onLongPress = callback3;
-  let tmp25 = isPlayingSound;
+  let tmp25;
+  if (null == onPress) {
+    tmp25 = callback3;
+  }
+  obj3.onLongPress = tmp25;
+  let tmp26 = isPlayingSound;
   if (isPlayingSound) {
     const obj4 = { style: tmp4.playingBackground };
-    tmp25 = closure_6(tmp18, obj4);
+    tmp26 = onLockedPress(tmp18, obj4);
   }
-  const items6 = [tmp25, , , , ];
-  let tmp27 = flag2;
+  const items6 = [tmp26, , , , ];
+  let tmp28 = flag2;
   if (flag2) {
-    tmp27 = !isPlayingSound;
+    tmp28 = !isPlayingSound;
   }
-  if (tmp27) {
+  if (tmp28) {
     const obj5 = { style: tmp4.newBackground };
-    tmp27 = closure_6(tmp18, obj5);
+    tmp28 = onLockedPress(tmp18, obj5);
   }
-  items6[1] = tmp27;
+  items6[1] = tmp28;
   if (flag2) {
     flag2 = !isPlayingSound;
   }
@@ -345,12 +350,12 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   }
   if (flag2) {
     const obj6 = { startTime: newSheenStartTime, buttonWidth };
-    flag2 = closure_6(NewSoundSheen, obj6);
+    flag2 = onLockedPress(NewSoundSheen, obj6);
   }
   items6[2] = flag2;
   if (tmp3) {
     const obj7 = { sharedValues: obj2, sound };
-    tmp3 = closure_6(SoundButtonEmoji, obj7);
+    tmp3 = onLockedPress(SoundButtonEmoji, obj7);
   }
   items6[3] = tmp3;
   const items7 = [tmp4.text, ];
@@ -359,7 +364,7 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
     textPlaying = tmp4.textPlaying;
   }
   items7[1] = textPlaying;
-  items6[4] = closure_6(isPlayingSound(sharedValue1[23]).Text, { lineClamp: 1, style: items7, variant: "body-sm/semibold", children: sound.name });
+  items6[4] = onLockedPress(isPlayingSound(sharedValue1[23]).Text, { lineClamp: 1, style: items7, variant: "body-sm/semibold", children: sound.name });
   obj3.children = items6;
   const children = [closure_7(closure_14, obj3), ];
   if (isLocked) {
@@ -367,8 +372,8 @@ export const SoundButton = noop.memo(function SoundButtonComponent(sound) {
   }
   if (isLocked) {
     const obj9 = { style: tmp4.lock };
-    isLocked = closure_6(tmp(tmp2[24]).LockIcon, obj9);
+    isLocked = tmp34(tmp(tmp2[24]).LockIcon, obj9);
   }
   children[1] = isLocked;
-  return closure_7(onLockedPress, { children });
+  return closure_7(isLocked, { children });
 });

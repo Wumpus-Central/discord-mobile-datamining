@@ -1,6 +1,6 @@
-// === Module 19958: guild_channels/ChannelTitle ===
+// === Module 19972: guild_channels/ChannelTitle ===
 
-// Module 19958 (guild_channels/ChannelTitle)
+// Module 19972 (guild_channels/ChannelTitle)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

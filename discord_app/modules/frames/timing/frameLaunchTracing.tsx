@@ -1,8 +1,8 @@
-// === Module 8012: frameLaunchTracing ===
+// === Module 8014: frameLaunchTracing ===
 
-// Module 8012 (frameLaunchTracing)
+// Module 8014 (frameLaunchTracing)
 import UserSettings from "UserSettings" /* 5226 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 8013 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 8015 */;
 
 require = fn;
 const size = fn(2);

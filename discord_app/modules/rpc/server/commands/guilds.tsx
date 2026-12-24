@@ -1,17 +1,17 @@
-// === Module 16879: guilds ===
+// === Module 16889: guilds ===
 
-// Module 16879 (guilds)
+// Module 16889 (guilds)
 import GuildRecord from "GuildRecord" /* 5268 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import Constants2 from "Constants" /* 6083 */;
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import botScopedAccess from "botScopedAccess" /* 7964 */;
-import RPCHelpers from "RPCHelpers" /* 14749 */;
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import botScopedAccess from "botScopedAccess" /* 7965 */;
+import RPCHelpers from "RPCHelpers" /* 14759 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16855 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16865 */;
 import size from "module_2" /* 2 */;
 
 const getGuildIconURL = GuildRecord.getGuildIconURL;

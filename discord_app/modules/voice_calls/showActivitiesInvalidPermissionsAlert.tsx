@@ -1,6 +1,6 @@
-// === Module 14663: showActivitiesInvalidPermissionsAlert ===
+// === Module 14672: showActivitiesInvalidPermissionsAlert ===
 
-// Module 14663 (showActivitiesInvalidPermissionsAlert)
+// Module 14672 (showActivitiesInvalidPermissionsAlert)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import size from "module_2" /* 2 */;

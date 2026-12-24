@@ -1,11 +1,11 @@
-// === Module 19654: ConjureIdeasIntroTip ===
+// === Module 19668: ConjureIdeasIntroTip ===
 
-// Module 19654 (ConjureIdeasIntroTip)
+// Module 19668 (ConjureIdeasIntroTip)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import LightbulbIcon from "LightbulbIcon" /* 11615 */;
-import ConjureTipCallout from "ConjureTipCallout" /* 19655 */;
+import LightbulbIcon from "LightbulbIcon" /* 11618 */;
+import ConjureTipCallout from "ConjureTipCallout" /* 19669 */;
 import noop from "module_19" /* 19 */;
 
 const ConjureTipCalloutDefault = ConjureTipCallout;
@@ -14,7 +14,7 @@ require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(19636).CONJURE_IDEAS_INTRO_TIP_BASE);
+const merged = Object.assign(fn(19650).CONJURE_IDEAS_INTRO_TIP_BASE);
 obj.render = function render(arg0, context) {
   const onAskForIdeas = context.context.onAskForIdeas;
   const dismiss = context.dismiss;

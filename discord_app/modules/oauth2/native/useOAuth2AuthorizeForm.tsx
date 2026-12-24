@@ -1,6 +1,6 @@
-// === Module 8073: useOAuth2AuthorizeForm ===
+// === Module 8075: useOAuth2AuthorizeForm ===
 
-// Module 8073 (useOAuth2AuthorizeForm)
+// Module 8075 (useOAuth2AuthorizeForm)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
@@ -9,9 +9,9 @@ import Authorize from "Authorize" /* 6040 */;
 import scopes2 from "scopes" /* 6041 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
-import permissions2 from "permissions" /* 7988 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8070 */;
-import SamsungManagerDefault from "SamsungManager" /* 8075 */;
+import permissions2 from "permissions" /* 7990 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
+import SamsungManagerDefault from "SamsungManager" /* 8077 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let Constants = fn(8074);
+let Constants = fn(8076);
 ({ EMOJI_POINTING_DOWN_CODE_POINT: map1, OAuth2Steps: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, Endpoints: closure_16 } = Constants);
@@ -512,7 +512,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             let body;
             state = 1;
             nonce = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp8) {
@@ -706,36 +706,24 @@ export default function useOAuth2AuthorizeForm(clientId) {
     if (first9) {
       const result = _undefined(_undefined3[22]).showConnectionDisclaimer();
       const obj2 = _undefined(_undefined3[22]);
-      const nextPromise = result.then(() => _undefined(8075).getAccountUrlAndAuthCode());
-      const nextPromise1 = result.then(() => _undefined(8075).getAccountUrlAndAuthCode()).then((result) => {
+      const nextPromise = result.then(() => _undefined(8077).getAccountUrlAndAuthCode());
+      const nextPromise1 = result.then(() => _undefined(8077).getAccountUrlAndAuthCode()).then((result) => {
         [tmp, tmp2] = result;
-        items = [tmp2, isAuthorized(8081).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
+        items = [tmp2, isAuthorized(8083).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
         return Promise.all(items);
       });
-      const nextPromise2 = result.then(() => _undefined(8075).getAccountUrlAndAuthCode()).then((result) => {
+      const nextPromise2 = result.then(() => _undefined(8077).getAccountUrlAndAuthCode()).then((result) => {
         [tmp, tmp2] = result;
-        items = [tmp2, isAuthorized(8081).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
+        items = [tmp2, isAuthorized(8083).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
         return Promise.all(items);
       }).then((result) => {
         [tmp, ] = result;
         items = [tmp, callback2(closure_0)];
         return Promise.all(items);
       });
-      const nextPromise3 = result.then(() => _undefined(8075).getAccountUrlAndAuthCode()).then((result) => {
+      const nextPromise3 = result.then(() => _undefined(8077).getAccountUrlAndAuthCode()).then((result) => {
         [tmp, tmp2] = result;
-        items = [tmp2, isAuthorized(8081).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
-        return Promise.all(items);
-      }).then((result) => {
-        [tmp, ] = result;
-        items = [tmp, callback2(closure_0)];
-        return Promise.all(items);
-      }).then((result) => {
-        [tmp, tmp2] = result;
-        return c1(8075).finishSamsungAuthorization(tmp, tmp2, text1);
-      });
-      result.then(() => _undefined(8075).getAccountUrlAndAuthCode()).then((result) => {
-        [tmp, tmp2] = result;
-        items = [tmp2, isAuthorized(8081).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
+        items = [tmp2, isAuthorized(8083).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
         return Promise.all(items);
       }).then((result) => {
         [tmp, ] = result;
@@ -743,7 +731,19 @@ export default function useOAuth2AuthorizeForm(clientId) {
         return Promise.all(items);
       }).then((result) => {
         [tmp, tmp2] = result;
-        return c1(8075).finishSamsungAuthorization(tmp, tmp2, text1);
+        return c1(8077).finishSamsungAuthorization(tmp, tmp2, text1);
+      });
+      result.then(() => _undefined(8077).getAccountUrlAndAuthCode()).then((result) => {
+        [tmp, tmp2] = result;
+        items = [tmp2, isAuthorized(8083).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
+        return Promise.all(items);
+      }).then((result) => {
+        [tmp, ] = result;
+        items = [tmp, callback2(closure_0)];
+        return Promise.all(items);
+      }).then((result) => {
+        [tmp, tmp2] = result;
+        return c1(8077).finishSamsungAuthorization(tmp, tmp2, text1);
       }).then(() => {
         let tmp;
         if (dismissOAuthModal != null) {
@@ -753,9 +753,9 @@ export default function useOAuth2AuthorizeForm(clientId) {
       }).catch((error) => {
         _undefined(1245).captureException(error);
       });
-      const nextPromise4 = result.then(() => _undefined(8075).getAccountUrlAndAuthCode()).then((result) => {
+      const nextPromise4 = result.then(() => _undefined(8077).getAccountUrlAndAuthCode()).then((result) => {
         [tmp, tmp2] = result;
-        items = [tmp2, isAuthorized(8081).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
+        items = [tmp2, isAuthorized(8083).startSamsungAuthorization(isAuthorized, requestedScopes, _undefined, tmp, text1)];
         return Promise.all(items);
       }).then((result) => {
         [tmp, ] = result;
@@ -763,7 +763,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
         return Promise.all(items);
       }).then((result) => {
         [tmp, tmp2] = result;
-        return c1(8075).finishSamsungAuthorization(tmp, tmp2, text1);
+        return c1(8077).finishSamsungAuthorization(tmp, tmp2, text1);
       }).then(() => {
         let tmp;
         if (dismissOAuthModal != null) {
@@ -1043,7 +1043,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
     if (first2 instanceof Error) {
       let obj3 = { body: null, goBackOrCancel: null, footer: null, obscured: false };
       let obj4 = { error: first2.message, hideFooter: true };
-      obj3.body = loading(tmp87(8084), obj4);
+      obj3.body = loading(tmp87(8086), obj4);
       obj3.goBackOrCancel = callback5;
       let obj5 = { size: "lg", text: null, onPress: null };
       const intl = tmp20(1114).intl;
@@ -1095,7 +1095,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             }
           }
           obj8.platformName = str4;
-          let tmp94 = loading(tmp87(8086), obj8);
+          let tmp94 = loading(tmp87(8088), obj8);
           let flag9 = true;
           let flag6 = false;
           let flag7 = false;
@@ -1118,7 +1118,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
                 return jsx(View, obj);
               }
             }
-            tmp94 = loading(tmp87(15522), obj10);
+            tmp94 = loading(tmp87(15533), obj10);
             flag6 = false;
             flag7 = false;
             flag8 = false;
@@ -1151,7 +1151,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
                 }
                 let tmp98 = hasItem;
                 if (!hasItem) {
-                  const tmp99 = first6 === tmp20(8070).ApplicationIntegrationType.GUILD_INSTALL;
+                  const tmp99 = first6 === tmp20(8072).ApplicationIntegrationType.GUILD_INSTALL;
                   if (tmp99) {
                     let hasItem1 = requestedScopes.includes(tmp20(6042).OAuth2Scopes.BOT);
                     if (!hasItem1) {
@@ -1167,7 +1167,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
                   tmp98 = tmp99;
                 }
                 let tmp104 = null;
-                const isSocialLayerParentApplication = tmp20(8079).getIsSocialLayerParentApplication(first.application);
+                const isSocialLayerParentApplication = tmp20(8081).getIsSocialLayerParentApplication(first.application);
                 if (null != stateFromStores1) {
                   tmp104 = null;
                   if (tmp25) {
@@ -1180,22 +1180,22 @@ export default function useOAuth2AuthorizeForm(clientId) {
                     }
                     obj12.connectedAccount = stateFromStores1;
                     obj12.applicationName = first.application.name;
-                    tmp104 = loading(tmp20(8086).ConnectedAccountCard, obj12);
+                    tmp104 = loading(tmp20(8088).ConnectedAccountCard, obj12);
                   }
                 }
                 const items26 = [tmp104, , , , ];
                 let obj13 = { application: first.application, accountScopes };
-                items26[1] = loading(tmp87(15523), obj13);
+                items26[1] = loading(tmp87(15534), obj13);
                 let obj14 = { application: first.application, accountScopes, requestedScopes, integrationType: first6, errors: obj11, isTrustedName: null };
-                const tmp20Result14 = tmp20(8079);
+                const tmp20Result14 = tmp20(8081);
                 if (!flag2) {
                   flag2 = isSocialLayerParentApplication;
                 }
                 obj14.isTrustedName = flag2;
-                items26[2] = loading(tmp87(15527), obj14);
+                items26[2] = loading(tmp87(15538), obj14);
                 let tmp102Result = null;
                 if (tmp98) {
-                  const items27 = [tmp106(tmp20(15526).AuthorizeFormSeparator, {}), ];
+                  const items27 = [tmp106(tmp20(15537).AuthorizeFormSeparator, {}), ];
                   class Spinner {
                     constructor() {
                       obj = { style: closure_17.loading, children: jsx(closure_0(closure_3[39]).ActivityIndicator, {}) };
@@ -1219,15 +1219,15 @@ export default function useOAuth2AuthorizeForm(clientId) {
                   }
                   let obj16 = { children: null };
                   obj15.disabled = tmp110;
-                  items27[1] = tmp106(tmp87(15528), obj15);
+                  items27[1] = tmp106(tmp87(15539), obj15);
                   obj16.children = items27;
                   tmp102Result = tmp102(tmp103, obj16);
-                  const tmp87Result6 = tmp87(15528);
+                  const tmp87Result6 = tmp87(15539);
                 }
                 items26[3] = tmp102Result;
                 let tmp102Result3 = null;
                 if (hasItem) {
-                  const items29 = [tmp106(tmp20(15526).AuthorizeFormSeparator, {}), ];
+                  const items29 = [tmp106(tmp20(15537).AuthorizeFormSeparator, {}), ];
                   class Spinner {
                     constructor() {
                       obj = { style: closure_17.loading, children: jsx(closure_0(closure_3[39]).ActivityIndicator, {}) };
@@ -1239,15 +1239,15 @@ export default function useOAuth2AuthorizeForm(clientId) {
                   }
                   const obj17 = { children: null };
                   const obj18 = { error: items30[0], selectedChannelId: first4, selectedGuildId: first3, onChannelChange: tmp15 };
-                  items29[1] = tmp106(tmp87(15529), obj18);
+                  items29[1] = tmp106(tmp87(15540), obj18);
                   obj17.children = items29;
                   tmp102Result3 = tmp102(tmp103, obj17);
-                  const tmp87Result7 = tmp87(15529);
+                  const tmp87Result7 = tmp87(15540);
                 }
                 const obj19 = { children: null };
                 items26[4] = tmp102Result3;
                 obj19.children = items26;
-                const tmp87Result5 = tmp87(15527);
+                const tmp87Result5 = tmp87(15538);
                 let hasItem2 = requestedScopes.includes(tmp20(6042).OAuth2Scopes.BOT);
                 if (hasItem2) {
                   hasItem2 = !tmp16(1083).equals(memo4, tmp16(5335).NONE);
@@ -1315,7 +1315,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
               obj22.deniedPermissions = first5;
               obj22.onPermissionsChange = tmp90;
               obj22.guild = memo;
-              tmp94 = loading(tmp87(15530), obj22);
+              tmp94 = loading(tmp87(15541), obj22);
               flag6 = true;
               flag7 = true;
               flag8 = false;
@@ -1360,8 +1360,8 @@ export default function useOAuth2AuthorizeForm(clientId) {
               obj23.approximateGuildCount = tmp126;
               obj23.isEmbeddedFlow = flag3;
               obj23.connectedAccount = stateFromStores1;
-              tmp123Result = tmp123(tmp87(15531), obj23);
-              const tmp87Result8 = tmp87(15531);
+              tmp123Result = tmp123(tmp87(15542), obj23);
+              const tmp87Result8 = tmp87(15542);
             }
           }
         }
@@ -1385,7 +1385,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
           }
           obj24.accountScopes = accountScopes;
           obj24.bot = first.bot;
-          tmp127 = loading(tmp87(15534), obj24);
+          tmp127 = loading(tmp87(15545), obj24);
         }
         let tmp129 = flag8;
         if (flag8) {

@@ -1,6 +1,6 @@
-// === Module 12686: getGameOrganizationInviteURL ===
+// === Module 12692: getGameOrganizationInviteURL ===
 
-// Module 12686 (getGameOrganizationInviteURL)
+// Module 12692 (getGameOrganizationInviteURL)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteURL.tsx");

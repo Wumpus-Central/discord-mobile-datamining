@@ -1,6 +1,6 @@
-// === Module 20520: ActivityShelfItem ===
+// === Module 20534: ActivityShelfItem ===
 
-// Module 20520 (ActivityShelfItem)
+// Module 20534 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,18 +10,18 @@ import Text_Text from "Text/Text" /* 5925 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import Pressables from "Pressables" /* 7031 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import TestModeUtils from "TestModeUtils" /* 10507 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13510 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13511 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13542 */;
-import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13599 */;
-import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13607 */;
-import _modDef14267 from "module_14267" /* 14267 */;
-import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20517 */;
-import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20518 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20519 */;
-import _modDef20521 from "module_20521" /* 20521 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
+import TestModeUtils from "TestModeUtils" /* 10510 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13518 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13519 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13550 */;
+import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13607 */;
+import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13615 */;
+import _modDef14275 from "module_14275" /* 14275 */;
+import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20531 */;
+import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20532 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20533 */;
+import _modDef20535 from "module_20535" /* 20535 */;
 import noop from "module_19" /* 19 */;
 
 const useActivityShelfItemDefault = useActivityShelfItem;
@@ -67,7 +67,7 @@ function ParticipantsText(arg0) {
   ({ participantsContainer: arr2[0], overlayBubble: arr2[1] } = tmp);
   obj2.style = items;
   const tmp2Result = NativeViewDefault;
-  const items1 = [timestampProducer(native.Icon, { source: _modDef14267, size: native.Icon.Sizes.EXTRA_SMALL, color: "white" }), ];
+  const items1 = [timestampProducer(native.Icon, { source: _modDef14275, size: native.Icon.Sizes.EXTRA_SMALL, color: "white" }), ];
   const obj4 = { lineClamp: 1, style: tmp.participantsText, variant: "footnote/medium", color: "text-overlay-light", children: null };
   if (action === useActivityShelfItem.ActivityAction.START) {
     let num2 = activityItem.application.maxParticipants;
@@ -162,7 +162,7 @@ export default function ActivityShelfItem(arg0) {
     tmp15Result3 = null;
     if (isTestModeForApplication) {
       const obj9 = { style: tmp.developerIconContainer, children: null };
-      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef20521, color: tmp.developerIconColor.color };
+      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef20535, color: tmp.developerIconColor.color };
       obj9.children = timestampProducer(native.Icon, obj10);
       tmp15Result3 = timestampProducer(NativeViewDefault, obj9);
       const tmp3Result4 = NativeViewDefault;

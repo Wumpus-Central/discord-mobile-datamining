@@ -1,6 +1,6 @@
-// === Module 15282: useHandleBuyNow ===
+// === Module 15292: useHandleBuyNow ===
 
-// Module 15282 (useHandleBuyNow)
+// Module 15292 (useHandleBuyNow)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -42,7 +42,7 @@ function useHandleBuyNow(product) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj6 = { value: tmp4(8521).fetchCollectiblesPurchases(), done: false };
+            const obj6 = { value: tmp4(8523).fetchCollectiblesPurchases(), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -57,7 +57,7 @@ function useHandleBuyNow(product) {
           v1(5834).hideAllActionSheets();
           const obj = v1(5834);
           const obj8 = { product: closure_128_0, useCategoryImage: true, stageCollectibleChangeForEditProfile: closure_128_2 };
-          v1(10626).open(obj8);
+          v1(10629).open(obj8);
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }
@@ -69,7 +69,7 @@ function useHandleBuyNow(product) {
   };
   ({ analyticsLocations, orderId } = product);
   [isBuying, _slicedToArray] = noop.useState(false);
-  const tmp3 = onBuySettled(14333)({
+  const tmp3 = onBuySettled(14342)({
     product,
     analyticsLocations,
     onPurchaseComplete() {
@@ -128,7 +128,7 @@ function useHandleBuyNow(product) {
               const combined = "" + constants.COLLECTIBLES_SHOP + "#itemSkuId=" + product.skuId;
               c4 = 3;
               c5 = 1;
-              const obj6 = { value: tmp4(tmp55[10]).redirectWithHandoffToken(combined, { forceExternalBrowser: true }), done: false };
+              const obj6 = { value: tmp4(tmp56[10]).redirectWithHandoffToken(combined, { forceExternalBrowser: true }), done: false };
               return obj6;
             } else {
               c3 = 2;
@@ -142,31 +142,31 @@ function useHandleBuyNow(product) {
                 return obj8;
               }
             }
-            obj17 = product(tmp55[9]);
+            obj17 = product(tmp56[9]);
           }
         } else if (1 === tmp8) {
           c3 = 0;
-          closure_128_0 = tmp55;
+          closure_128_0 = tmp56;
           const _JSON2 = JSON;
           const _HermesInternal2 = HermesInternal;
           logger.error("Error performing web handoff: " + JSON.stringify(closure_128_0));
           const obj9 = { tags: null };
           const obj11 = { source: "useHandleBuyNow", skuId: closure_129_0.skuId };
           obj9.tags = obj11;
-          const result = product(tmp55[11]).captureBillingException(closure_128_0, obj9);
-          const obj4 = product(tmp55[11]);
+          const result = product(tmp56[11]).captureBillingException(closure_128_0, obj9);
+          const obj4 = product(tmp56[11]);
           const obj12 = { text: null };
-          const intl = product(tmp55[13]).intl;
-          obj12.text = intl.string(product(tmp55[13]).t["rTU7/z"]);
-          tmp4(tmp55[12]).open("SHOP_ITEM_HANDOFF_ERROR", obj12);
+          const intl = product(tmp56[13]).intl;
+          obj12.text = intl.string(product(tmp56[13]).t["rTU7/z"]);
+          tmp4(tmp56[12]).open("SHOP_ITEM_HANDOFF_ERROR", obj12);
           if (closure_129_1 != null) {
             closure_129_1();
           }
-          const obj7 = tmp4(tmp55[12]);
+          const obj7 = tmp4(tmp56[12]);
         } else {
           if (2 === tmp8) {
             c3 = 0;
-            closure_128_1 = tmp55;
+            closure_128_1 = tmp56;
             closure_129_4(false);
             if (closure_129_1 != null) {
               closure_129_1();
@@ -182,20 +182,20 @@ function useHandleBuyNow(product) {
               const obj13 = { tags: null };
               const obj15 = { source: "useHandleBuyNow", skuId: closure_129_0.skuId };
               obj13.tags = obj15;
-              const result1 = product(tmp55[11]).captureBillingException(closure_128_1, obj13);
-              const obj14 = product(tmp55[11]);
+              const result1 = product(tmp56[11]).captureBillingException(closure_128_1, obj13);
+              const obj14 = product(tmp56[11]);
             }
           } else if (3 === tmp8) {
             if (arg0 === 1) {
               c5 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              tmp4(tmp55[7]).hideActionSheet();
+              tmp4(tmp56[7]).hideActionSheet();
               if (closure_129_1 != null) {
                 closure_129_1();
               }
               c3 = 0;
-              const obj2 = tmp4(tmp55[7]);
+              const obj2 = tmp4(tmp56[7]);
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -212,11 +212,11 @@ function useHandleBuyNow(product) {
           return obj16;
         }
         c5 = 3;
-      } catch (tmp55) {
+      } catch (tmp56) {
         if (tmp5 === c3) {
           c5 = tmp3;
-          throw tmp55;
-        } else if (tmp2 === tmp57) {
+          throw tmp56;
+        } else if (tmp2 === tmp58) {
           c4 = tmp2;
         } else {
           c4 = tmp;

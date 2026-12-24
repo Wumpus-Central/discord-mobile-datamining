@@ -1,17 +1,17 @@
-// === Module 12734: useScreenshareUtils ===
+// === Module 12740: useScreenshareUtils ===
 
-// Module 12734 (useScreenshareUtils)
+// Module 12740 (useScreenshareUtils)
 import util from "util" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import inject from "inject" /* 2142 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import CallsUtils from "CallsUtils" /* 9498 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11512 */;
-import StreamActionCreators from "StreamActionCreators" /* 12511 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12733 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12740 */;
+import CallsUtils from "CallsUtils" /* 9501 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11515 */;
+import StreamActionCreators from "StreamActionCreators" /* 12517 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12739 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12746 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -97,7 +97,7 @@ export default function useScreenshareUtils(arg0) {
         if (tmp11) {
           if (flag) {
             let fn = function l() {
-              return closure_0(12735).showMobileGoLiveActionSheet(closure_1);
+              return closure_0(12741).showMobileGoLiveActionSheet(closure_1);
             };
           } else {
             fn = tmp14;
@@ -113,17 +113,17 @@ export default function useScreenshareUtils(arg0) {
           const obj = closure_0(5811);
           obj.reportAVError({ type: closure_0(5811).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
           const obj2 = { type: closure_0(5811).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-          const result = closure_0(9498).showMinOSScreenshareRequirementAlert();
+          const result = closure_0(9501).showMinOSScreenshareRequirementAlert();
         };
       }
       obj.onPress = fn;
       if (obj2.isMetaQuest()) {
-        importDefault(tmp ? 12745 : 12746);
+        importDefault(tmp ? 12751 : 12752);
       } else {
         if (showMobileGoLiveUpsell) {
-          let tmp20 = 12747;
+          let tmp20 = 12753;
         } else {
-          tmp20 = tmp ? 12748 : 12747;
+          tmp20 = tmp ? 12754 : 12753;
         }
         obj.imgSource = importDefault(tmp20);
         return obj;
@@ -159,7 +159,7 @@ export function getStreamPressHandler(analyticsLocations) {
     if (hasPermission) {
       if (showMobileGoLiveUpsell) {
         let fn = function l() {
-          return closure_0(12735).showMobileGoLiveActionSheet(closure_1);
+          return closure_0(12741).showMobileGoLiveActionSheet(closure_1);
         };
       } else {
         fn = tmp;
@@ -175,7 +175,7 @@ export function getStreamPressHandler(analyticsLocations) {
       const obj = closure_0(5811);
       obj.reportAVError({ type: closure_0(5811).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
       const obj2 = { type: closure_0(5811).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-      const result = closure_0(9498).showMinOSScreenshareRequirementAlert();
+      const result = closure_0(9501).showMinOSScreenshareRequirementAlert();
     };
   }
   return fn;

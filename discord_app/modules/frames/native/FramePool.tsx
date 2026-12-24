@@ -1,12 +1,12 @@
-// === Module 20381: FramePool ===
+// === Module 20395: FramePool ===
 
-// Module 20381 (FramePool)
+// Module 20395 (FramePool)
 import initialize from "initialize" /* 504 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 12843 */;
-import makeIframeIdDefault from "makeIframeId" /* 14733 */;
-import WebViewContext from "WebViewContext" /* 14759 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12851 */;
+import makeIframeIdDefault from "makeIframeId" /* 14743 */;
+import WebViewContext from "WebViewContext" /* 14769 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -22,7 +22,7 @@ function PooledFrame(frame) {
   [tmp2, tmp3] = iframeId(noop.useState(() => ({ iframeId: makeIframeIdDefault(), proxyTicket })), 2);
   dependencyMap = tmp3;
   if (tmp2.proxyTicket !== proxyTicket) {
-    const obj2 = { iframeId: proxyTicket(14733)(), proxyTicket };
+    const obj2 = { iframeId: proxyTicket(14743)(), proxyTicket };
     tmp3(obj2);
   }
   iframeId = tmp2.iframeId;
@@ -46,7 +46,7 @@ function PooledFrame(frame) {
       return obj;
     });
   }, []);
-  let syncExternalStore = noop.useSyncExternalStore(proxyTicket(12843).subscribe, () => FramePoolManagerDefault.getWinningTargetState(id));
+  let syncExternalStore = noop.useSyncExternalStore(proxyTicket(12851).subscribe, () => FramePoolManagerDefault.getWinningTargetState(id));
   const obj3 = { frame, iframeId, onActivityCrash: callback, presentation: null };
   const tmp = iframeId(noop.useState(() => ({ iframeId: makeIframeIdDefault(), proxyTicket })), 2);
   if (syncExternalStore == null) {
@@ -54,7 +54,7 @@ function PooledFrame(frame) {
     syncExternalStore = obj4;
   }
   obj3.presentation = syncExternalStore;
-  return jsx(proxyTicket(20382), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
+  return jsx(proxyTicket(20396), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
 }
 const View = fn(17).View;
 const FramesConstants = fn(5580);

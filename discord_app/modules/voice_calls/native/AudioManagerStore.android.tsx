@@ -1,12 +1,12 @@
-// === Module 9499: AudioManagerStore ===
+// === Module 9502: AudioManagerStore ===
 
-// Module 9499 (AudioManagerStore)
+// Module 9502 (AudioManagerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import NativeAudioManagerModule2 from "NativeAudioManagerModule" /* 9500 */;
+import NativeAudioManagerModule2 from "NativeAudioManagerModule" /* 9503 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
@@ -151,9 +151,9 @@ const MediaEngineContextTypes = fn(5602).MediaEngineContextTypes;
 const nativeEventEmitter = new fn(17).NativeEventEmitter(NativeAudioManagerModuleDefault);
 let closure_8 = new LoggerDefault("AudioManagerStore");
 let global = [];
-let NativeAudioManagerModule = fn(9500);
+let NativeAudioManagerModule = fn(9503);
 global = NativeAudioManagerModule.getInvalidAndroidDevice();
-NativeAudioManagerModule = fn(9500);
+NativeAudioManagerModule = fn(9503);
 let device = NativeAudioManagerModule.getInvalidAndroidDevice();
 let c12 = false;
 const Store = initializeDefault.Store;

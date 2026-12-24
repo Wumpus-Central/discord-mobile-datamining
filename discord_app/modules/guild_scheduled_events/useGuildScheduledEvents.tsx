@@ -1,6 +1,6 @@
-// === Module 9336: useGuildScheduledEvents ===
+// === Module 9339: useGuildScheduledEvents ===
 
-// Module 9336 (useGuildScheduledEvents)
+// Module 9339 (useGuildScheduledEvents)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6036 */;
-import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9337 */;
+import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9340 */;
 
 const require = globalThis.__r;
 
@@ -326,11 +326,11 @@ export function useImminentUpcomingGuildEvents(id) {
   }, items1);
   const items2 = [stateFromStores];
   return noop.useMemo(() => stateFromStores.filter((status) => {
-    const eventSchedule = id(9342).getEventSchedule(status);
+    const eventSchedule = id(9345).getEventSchedule(status);
     ({ startTime, endTime } = eventSchedule);
-    const obj = id(9342);
+    const obj = id(9345);
     let toISOStringResult1;
-    const obj2 = id(9339);
+    const obj2 = id(9342);
     if (endTime != null) {
       toISOStringResult1 = endTime.toISOString();
     }

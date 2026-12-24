@@ -1,11 +1,11 @@
-// === Module 20284: GooglePlayPriceChangeActionSheet ===
+// === Module 20298: GooglePlayPriceChangeActionSheet ===
 
-// Module 20284 (GooglePlayPriceChangeActionSheet)
+// Module 20298 (GooglePlayPriceChangeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20285 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20299 */;
 
 const require = fn;
 const View = fn(17).View;

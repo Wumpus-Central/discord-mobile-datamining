@@ -1,20 +1,20 @@
-// === Module 20613: VoicePanelControlsAppLauncher ===
+// === Module 20628: VoicePanelControlsAppLauncher ===
 
-// Module 20613 (VoicePanelControlsAppLauncher)
+// Module 20628 (VoicePanelControlsAppLauncher)
 import _modDef38 from "module_38" /* 38 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9111 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13537 */;
-import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13726 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13545 */;
+import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13734 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelControlsConstants = fn(12111);
+const VoicePanelControlsConstants = fn(12115);
 ({ VoicePanelControlsModes: hasOwnProperty, CONTROLS_DRAWER_HEADER_SIZE } = VoicePanelControlsConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);

@@ -1,10 +1,10 @@
-// === Module 14673: VideoEmptyState ===
+// === Module 14682: VideoEmptyState ===
 
-// Module 14673 (VideoEmptyState)
+// Module 14682 (VideoEmptyState)
 import nativeDefault from "native" /* 575 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import StreamActionCreators from "StreamActionCreators" /* 12511 */;
+import StreamActionCreators from "StreamActionCreators" /* 12517 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -32,7 +32,7 @@ export default function VideoEmptyState(style) {
   if (obj.STREAM_ENDED === type) {
     let tmp10 = !removeSplashImage;
     if (!removeSplashImage) {
-      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14674).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
+      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14683).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
       tmp10 = closure_5(View, obj2);
     }
     let obj3 = { children: null };

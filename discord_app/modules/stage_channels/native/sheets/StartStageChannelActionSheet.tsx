@@ -1,6 +1,6 @@
-// === Module 8182: StartStageChannelActionSheet ===
+// === Module 8184: StartStageChannelActionSheet ===
 
-// Module 8182 (StartStageChannelActionSheet)
+// Module 8184 (StartStageChannelActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -65,10 +65,10 @@ export default function StartStageChannelEventActionSheet(channel) {
               if (null != stateFromStores) {
                 c4 = 3;
                 c5 = 1;
-                const obj6 = { value: tmp45(8183).editStage(channel, importAll, constants.GUILD_ONLY), done: false };
+                const obj6 = { value: tmp45(8185).editStage(channel, importAll, constants.GUILD_ONLY), done: false };
                 return obj6;
               } else {
-                const tmp33Result2 = tmp45(8183);
+                const tmp33Result2 = tmp45(8185);
                 c4 = 2;
                 c5 = 1;
                 const obj7 = { value: tmp33Result2.startStage(channel, importAll, constants.GUILD_ONLY, false), done: false };
@@ -194,7 +194,7 @@ export default function StartStageChannelEventActionSheet(channel) {
   obj8.placeholder = intl7.string(channel(1114).t.ZwWruY);
   obj8.onSubmitEditing = handleSave;
   items2[1] = closure_13(channel(7135).TextInput, obj8);
-  items2[2] = closure_13(tmp11(8206), {
+  items2[2] = closure_13(tmp11(8208), {
     onConfirmPress() {
       return stateFromStores(_undefined[17]).hideActionSheet(closure_1_10);
     },

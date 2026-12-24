@@ -1,9 +1,9 @@
-// === Module 12848: conjurePublishReview ===
+// === Module 12856: conjurePublishReview ===
 
-// Module 12848 (conjurePublishReview)
+// Module 12856 (conjurePublishReview)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11046 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,13 +76,13 @@ export function conjureAddedSurfaces(project) {
     return hasItem;
   });
 }
-export function conjurePublishReviewReason(project, publishStatus, stateFromStores2) {
+export function conjurePublishReviewReason(project, stateFromStores, stateFromStores2) {
   let tmp = null;
-  if (null != publishStatus) {
+  if (null != stateFromStores) {
     tmp = null;
-    if (true !== publishStatus.safetyHold) {
+    if (true !== stateFromStores.safetyHold) {
       let str2 = "first_publish";
-      if (obj.isConjureLive(publishStatus.publishState)) {
+      if (obj.isConjureLive(stateFromStores.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         if (supported_surfaces == null) {
           supported_surfaces = [];
@@ -99,7 +99,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
           }
           return hasItem;
         }).length <= 0) {
-          let newAppChannels = publishStatus.newAppChannels;
+          let newAppChannels = stateFromStores.newAppChannels;
           if (newAppChannels == null) {
             newAppChannels = [];
           }
@@ -111,27 +111,27 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(11046);
+      obj = set(11049);
     }
   }
   return tmp;
 }
-export function conjurePlacesViewsAsFirstPublish(install_scope, status, conjureBotInGuild) {
+export function conjurePlacesViewsAsFirstPublish(install_scope, publishStatus, conjureBotInGuild) {
   let isConjureLiveResult = "guild" === install_scope;
   if (isConjureLiveResult) {
-    isConjureLiveResult = null != status;
+    isConjureLiveResult = null != publishStatus;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = ConjurePublishTypes.isConjureLive(status.publishState);
+    isConjureLiveResult = ConjurePublishTypes.isConjureLive(publishStatus.publishState);
   }
   if (isConjureLiveResult) {
     isConjureLiveResult = false === conjureBotInGuild;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = null != status.views;
+    isConjureLiveResult = null != publishStatus.views;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = !status.views.placed;
+    isConjureLiveResult = !publishStatus.views.placed;
   }
   return isConjureLiveResult;
 }

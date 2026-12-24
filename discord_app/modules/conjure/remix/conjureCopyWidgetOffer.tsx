@@ -1,6 +1,6 @@
-// === Module 11036: conjureCopyWidgetOffer ===
+// === Module 11039: conjureCopyWidgetOffer ===
 
-// Module 11036 (conjureCopyWidgetOffer)
+// Module 11039 (conjureCopyWidgetOffer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;

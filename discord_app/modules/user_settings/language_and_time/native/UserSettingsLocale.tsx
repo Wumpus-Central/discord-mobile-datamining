@@ -1,11 +1,11 @@
-// === Module 18043: UserSettingsLocale ===
+// === Module 18055: UserSettingsLocale ===
 
-// Module 18043 (UserSettingsLocale)
+// Module 18055 (UserSettingsLocale)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import TableRadioRow from "TableRadioRow" /* 7114 */;
-import flags from "flags" /* 18044 */;
+import flags from "flags" /* 18056 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

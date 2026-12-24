@@ -1,6 +1,6 @@
-// === Module 12485: useAppFrame ===
+// === Module 12491: useAppFrame ===
 
-// Module 12485 (useAppFrame)
+// Module 12491 (useAppFrame)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

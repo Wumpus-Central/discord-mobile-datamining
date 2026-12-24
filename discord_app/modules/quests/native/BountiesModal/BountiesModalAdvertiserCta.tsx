@@ -1,11 +1,11 @@
-// === Module 17574: BountiesModalAdvertiserCta ===
+// === Module 17586: BountiesModalAdvertiserCta ===
 
-// Module 17574 (BountiesModalAdvertiserCta)
+// Module 17586 (BountiesModalAdvertiserCta)
 import QuestContent from "QuestContent" /* 6276 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8951 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10071 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8953 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10074 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -79,8 +79,8 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17537).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
-  let obj = animatedStyle(17537);
+  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17549).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
+  let obj = animatedStyle(17549);
   items = [c4];
   let num = 0;
   const stateFromStores = animatedStyle(504).useStateFromStores(items, () => _undefined2.useReducedMotion);
@@ -121,7 +121,7 @@ export default function BountiesModalAdvertiserCta(visible) {
     return <BountiesModalAdvertiserCtaContent />;
   }, items3);
   const tmp2Result = animatedStyle(1662);
-  const tmp2Result2 = animatedStyle(17538);
+  const tmp2Result2 = animatedStyle(17550);
   const visibilityTransition = tmp2Result2.useVisibilityTransition({ visible, entranceTiming: animatedStyle(6861).timingStandard, exitTiming: animatedStyle(6861).timingFast });
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {

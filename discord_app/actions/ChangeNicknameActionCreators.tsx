@@ -1,6 +1,6 @@
-// === Module 10176: ChangeNicknameActionCreators ===
+// === Module 10179: ChangeNicknameActionCreators ===
 
-// Module 10176 (ChangeNicknameActionCreators)
+// Module 10179 (ChangeNicknameActionCreators)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;

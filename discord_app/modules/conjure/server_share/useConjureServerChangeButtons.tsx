@@ -1,9 +1,9 @@
-// === Module 19794: useConjureServerChangeButtons ===
+// === Module 19808: useConjureServerChangeButtons ===
 
-// Module 19794 (useConjureServerChangeButtons)
+// Module 19808 (useConjureServerChangeButtons)
 import _modDef4499 from "module_4499" /* 4499 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;

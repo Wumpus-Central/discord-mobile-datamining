@@ -1,11 +1,11 @@
-// === Module 17031: useGuildProfileEditForm ===
+// === Module 17042: useGuildProfileEditForm ===
 
-// Module 17031 (useGuildProfileEditForm)
+// Module 17042 (useGuildProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
@@ -13,7 +13,7 @@ import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
 let closure_3 = ["bannerOriginalMd5"];
-const IGNORE_GUILD_IDS = fn(8899).IGNORE_GUILD_IDS;
+const IGNORE_GUILD_IDS = fn(8901).IGNORE_GUILD_IDS;
 let FormStates = fn(1071).FormStates;
 const HexagonCampaignPerk = fn(5423).HexagonCampaignPerk;
 const size = fn(2);
@@ -143,15 +143,15 @@ export default function useGuildProfileEditForm() {
               if (!closure_15) {
                 if (null != stateFromStores) {
                   const obj5 = { pendingAvatar, pendingNickname, pendingAvatarDecoration, pendingNameplate, pendingDisplayNameStyles };
-                  const guildMemberChangesForUpdateRequest = stateFromStores(10635).getGuildMemberChangesForUpdateRequest(obj5);
+                  const guildMemberChangesForUpdateRequest = stateFromStores(10638).getGuildMemberChangesForUpdateRequest(obj5);
                   closure_131_0 = guildMemberChangesForUpdateRequest;
-                  const obj21 = stateFromStores(10635);
+                  const obj21 = stateFromStores(10638);
                   const obj7 = { pendingBanner, pendingBio, pendingPronouns, pendingThemeColors, pendingProfileEffect, pendingProfileFrame };
                   let id;
                   if (selectedGuild != null) {
                     id = selectedGuild.id;
                   }
-                  profileChangesForUpdateRequest = stateFromStores(10635).getProfileChangesForUpdateRequest(obj7, id);
+                  profileChangesForUpdateRequest = stateFromStores(10638).getProfileChangesForUpdateRequest(obj7, id);
                   let id1;
                   if (selectedGuild != null) {
                     id1 = selectedGuild.id;
@@ -181,7 +181,7 @@ export default function useGuildProfileEditForm() {
                     }
                     c5 = 1;
                     c6 = 1;
-                    const obj8 = { value: stateFromStores(10643).saveGuildIdentityChanges(id2, guildMemberChangesForUpdateRequest), done: false };
+                    const obj8 = { value: stateFromStores(10646).saveGuildIdentityChanges(id2, guildMemberChangesForUpdateRequest), done: false };
                     return obj8;
                   } else {
                     const _Object2 = Object;
@@ -194,11 +194,11 @@ export default function useGuildProfileEditForm() {
                       }
                       c5 = 2;
                       c6 = 1;
-                      const obj12 = { value: stateFromStores(10637).saveProfileChanges(closure_131_8, id3, bannerOriginalMd5), done: false };
+                      const obj12 = { value: stateFromStores(10640).saveProfileChanges(closure_131_8, id3, bannerOriginalMd5), done: false };
                       return obj12;
                     }
                   }
-                  const obj23 = stateFromStores(10635);
+                  const obj23 = stateFromStores(10638);
                 }
               }
               c6 = 3;
@@ -231,9 +231,9 @@ export default function useGuildProfileEditForm() {
                   items = [constants.DISPLAY_NAME_STYLE];
                   obj17.perks = items;
                   obj17.content = stateFromStores(6274).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
-                  obj17.contentSurface = stateFromStores(17028).HexagonCampaignContentSurface.GUILD_PROFILE;
-                  const result2 = stateFromStores(17028).trackHexagonCampaignPerkAction(obj17);
-                  const obj6 = stateFromStores(17028);
+                  obj17.contentSurface = stateFromStores(17039).HexagonCampaignContentSurface.GUILD_PROFILE;
+                  const result2 = stateFromStores(17039).trackHexagonCampaignPerkAction(obj17);
+                  const obj6 = stateFromStores(17039);
                 }
               } else {
                 let avatar;
@@ -251,9 +251,9 @@ export default function useGuildProfileEditForm() {
                     const intl = stateFromStores(1114).intl;
                     stateFromStores = intl.string(stateFromStores(1114).t.s35OuK);
                   }
-                  const result3 = stateFromStores(17029).showGenericGuildProfileUpdateFailureToast(stateFromStores);
+                  const result3 = stateFromStores(17040).showGenericGuildProfileUpdateFailureToast(stateFromStores);
                   closure_131_4 = true;
-                  const obj19 = stateFromStores(17029);
+                  const obj19 = stateFromStores(17040);
                 }
               }
               let tmp61 = closure_131_3;
@@ -287,9 +287,9 @@ export default function useGuildProfileEditForm() {
               const aPIError1 = new stateFromStores(6078).APIError(closure_131_9);
               firstFieldErrorMessage2 = aPIError1.getFirstFieldErrorMessage("banner");
               if (null != firstFieldErrorMessage2) {
-                const result4 = stateFromStores(17029).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
+                const result4 = stateFromStores(17040).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
                 closure_131_4 = true;
-                const obj2 = stateFromStores(17029);
+                const obj2 = stateFromStores(17040);
               }
             }
             let tmp24 = closure_131_3;
@@ -312,8 +312,8 @@ export default function useGuildProfileEditForm() {
           }
           if (!tmp82) {
             const intl2 = stateFromStores(1114).intl;
-            const result5 = stateFromStores(17029).showGenericGuildProfileUpdateFailureToast(intl2.string(stateFromStores(1114).t.s35OuK));
-            const obj11 = stateFromStores(17029);
+            const result5 = stateFromStores(17040).showGenericGuildProfileUpdateFailureToast(intl2.string(stateFromStores(1114).t.s35OuK));
+            const obj11 = stateFromStores(17040);
           }
           if (closure_131_3) {
             closure_132_13.delay();

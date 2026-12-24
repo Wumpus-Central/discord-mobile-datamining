@@ -1,7 +1,8 @@
-// === Module 16367: ConjureCustomWidget ===
+// === Module 16377: ConjureCustomWidget ===
 
-// Module 16367 (ConjureCustomWidget)
-import ConjureUtils from "ConjureUtils" /* 7904 */;
+// Module 16377 (ConjureCustomWidget)
+import ConjureUtils from "ConjureUtils" /* 7905 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15565 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;
@@ -27,7 +28,12 @@ export function useCanConjureCustomWidget(ConjureCustomWidgetAddOption, arg1) {
     return result;
   }, items1);
 }
-export function composeConjureCustomWidgetPrompt(arg0) {
-  items = ["Build a profile card (an application profile widget) for my Discord profile.", "Read the data from the public source below \u2014 it must be reachable without a login.", "Recommend which fields the card should show and ask me to confirm or edit them before you build.", "", arg0];
+export function composeConjureCustomWidgetPrompt(arr) {
+  items = ["Build a profile widget for my Discord profile."];
+  const arraySpreadResult = HermesBuiltin.arraySpread(conjureLinkEmbeds.conjureLinkUrls(arr).length > 0 ? ["Read the data from the public source below \u2014 it must be reachable without a login."] : [], 1);
+  items[arraySpreadResult] = "Recommend which fields the widget should show and ask me to confirm or edit them before you build.";
+  const sum = arraySpreadResult + 1;
+  items[sum] = "";
+  items[sum + 1] = arr;
   return items.join("\n");
 }

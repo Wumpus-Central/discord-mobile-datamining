@@ -1,6 +1,6 @@
-// === Module 16534: hasPerformanceForKrispFullband ===
+// === Module 16544: hasPerformanceForKrispFullband ===
 
-// Module 16534 (hasPerformanceForKrispFullband)
+// Module 16544 (hasPerformanceForKrispFullband)
 import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5728 */;
 import size from "module_2" /* 2 */;
 

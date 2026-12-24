@@ -1,13 +1,13 @@
-// === Module 19614: conjureSetupAsk ===
+// === Module 19628: conjureSetupAsk ===
 
-// Module 19614 (conjureSetupAsk)
-import conjureChatTurns from "conjureChatTurns" /* 7978 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11162 */;
-import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19613 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19615 */;
+// Module 19628 (conjureSetupAsk)
+import conjureChatTurns from "conjureChatTurns" /* 7979 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11165 */;
+import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19627 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19629 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8052 */;
 
 const require = globalThis.__r;
 
@@ -200,7 +200,7 @@ export function useConjureSetupAskBar(projectId, memo) {
               obj5.query = obj7;
               c3 = 2;
               c4 = 1;
-              const obj9 = { value: projectId(11167).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5), done: false };
+              const obj9 = { value: projectId(11170).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5), done: false };
               return obj9;
             }
           }
@@ -210,8 +210,8 @@ export function useConjureSetupAskBar(projectId, memo) {
             const obj10 = { text: null, variant: "critical" };
             const intl2 = projectId(1114).intl;
             obj10.text = intl2.string(tmp3(4499).FFdCVj);
-            tmp3(8068).showToast(obj10);
-            const obj6 = tmp3(8068);
+            tmp3(8070).showToast(obj10);
+            const obj6 = tmp3(8070);
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -224,9 +224,9 @@ export function useConjureSetupAskBar(projectId, memo) {
               const obj12 = { text: null, variant: "success" };
               const intl = projectId(1114).intl;
               obj12.text = intl.string(tmp3(4499)["XXvWV+"]);
-              tmp3(8068).showToast(obj12);
+              tmp3(8070).showToast(obj12);
               dependencyMap = 0;
-              const obj3 = tmp3(8068);
+              const obj3 = tmp3(8070);
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;

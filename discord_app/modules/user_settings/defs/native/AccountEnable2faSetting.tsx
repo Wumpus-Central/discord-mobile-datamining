@@ -1,20 +1,20 @@
-// === Module 17251: AccountEnable2faSetting ===
+// === Module 17263: AccountEnable2faSetting ===
 
-// Module 17251 (AccountEnable2faSetting)
+// Module 17263 (AccountEnable2faSetting)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 17178 */;
-import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 17252 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 17190 */;
+import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 17264 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const SettingBuilders = fn(12307);
+const SettingBuilders = fn(12313);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.cDgKte);
   },
-  parent: fn(8658).MobileUserSettings.ACCOUNT,
+  parent: fn(8660).MobileUserSettings.ACCOUNT,
   onPress: function onAccountEnable2FASettingPress() {
     const currentUser = UserStore.getCurrentUser();
     let verified;

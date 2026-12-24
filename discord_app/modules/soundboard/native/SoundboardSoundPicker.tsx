@@ -1,12 +1,12 @@
-// === Module 19262: SoundboardSoundPicker ===
+// === Module 19283: SoundboardSoundPicker ===
 
-// Module 19262 (SoundboardSoundPicker)
+// Module 19283 (SoundboardSoundPicker)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
 import SoundboardTypes from "SoundboardTypes" /* 6912 */;
-import searchSounds from "searchSounds" /* 15567 */;
-import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19271 */;
+import searchSounds from "searchSounds" /* 15578 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19290 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
@@ -14,22 +14,22 @@ import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-const ExpressionPickerStore = fn(19263);
+const ExpressionPickerStore = fn(19284);
 ({ setSearchQuery: closure_6, useExpressionPickerStore: metroImportDefault } = ExpressionPickerStore);
 let SoundboardPickerType = fn(6910).SoundboardPickerType;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5398);
-let obj = { title: { marginBottom: 8 }, container: { flex: 1, alignItems: "center" }, header: { paddingHorizontal: fn(19264).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" }, body: { flex: 1, width: "100%" } };
+let obj = { title: { marginBottom: 8 }, container: { flex: 1, alignItems: "center" }, header: { paddingHorizontal: fn(19285).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" }, body: { flex: 1, width: "100%" } };
 let closure_14 = createStyles.createStyles(obj);
-let obj3 = { paddingHorizontal: fn(19264).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" };
+let obj3 = { paddingHorizontal: fn(19285).SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault.space.PX_8, width: "100%" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPicker.tsx");
 
-export default noop.memo(function SoundboardSoundPicker(channel) {
-  channel = channel.channel;
-  ({ analyticsSource, startExpanded } = channel);
+export default noop.memo(function SoundboardSoundPicker(onPressSound) {
+  const channel = onPressSound.channel;
+  ({ analyticsSource, startExpanded } = onPressSound);
   if (startExpanded === undefined) {
     startExpanded = true;
   }
@@ -194,13 +194,13 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
   items10[1] = callback1(isNewSound, obj12);
   const tmp39 = callback1;
   tmp7Result10 = channel(stateFromStores[27]);
-  items10[2] = callback1(isNewSound, { style: tmp.body, children: callback1(channel(stateFromStores[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: tmp14.markGuildSeen }) });
+  items10[2] = callback1(isNewSound, { style: tmp.body, children: callback1(channel(stateFromStores[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: tmp14.markGuildSeen, onPressSound: onPressSound.onPressSound }) });
   items10[3] = callback1(ref(stateFromStores[34]), { shouldShow: sharedValue2 });
   obj10.children = items10;
   const items11 = [closure_13(isNewSound, obj10), ];
   const obj15 = { guildId: channel.guild_id, categories, categoryIndex: tmp4, newSoundCountsByGuildId: null, onPressCategory: null };
   let tmp41;
-  const obj14 = { style: tmp.body, children: callback1(channel(stateFromStores[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: tmp14.markGuildSeen }) };
+  const obj14 = { style: tmp.body, children: callback1(channel(stateFromStores[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: tmp14.markGuildSeen, onPressSound: onPressSound.onPressSound }) };
   if (tmp17) {
     tmp41 = memo;
   }

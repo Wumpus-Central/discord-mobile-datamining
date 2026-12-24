@@ -1,6 +1,6 @@
-// === Module 14418: BadgeUnit ===
+// === Module 14427: BadgeUnit ===
 
-// Module 14418 (BadgeUnit)
+// Module 14427 (BadgeUnit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/BadgeUnit.tsx");

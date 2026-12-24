@@ -1,6 +1,6 @@
-// === Module 13727: VoicePanelHeaderGlassBlur ===
+// === Module 13735: VoicePanelHeaderGlassBlur ===
 
-// Module 13727 (VoicePanelHeaderGlassBlur)
+// Module 13735 (VoicePanelHeaderGlassBlur)
 import _mod1662 from "module_1662" /* 1662 */;
 import shared from "shared" /* 5405 */;
 import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5910 */;

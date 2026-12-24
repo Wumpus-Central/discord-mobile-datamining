@@ -1,12 +1,12 @@
-// === Module 11284: ConjureNativeMarkdown ===
+// === Module 11287: ConjureNativeMarkdown ===
 
-// Module 11284 (ConjureNativeMarkdown)
+// Module 11287 (ConjureNativeMarkdown)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import conjureMarkup from "conjureMarkup" /* 11172 */;
-import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 11285 */;
-import ConjureNativeMarkdownTableDefault from "ConjureNativeMarkdownTable" /* 11287 */;
-import useConjureRevealedText from "useConjureRevealedText" /* 11290 */;
+import conjureMarkup from "conjureMarkup" /* 11175 */;
+import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 11288 */;
+import ConjureNativeMarkdownTableDefault from "ConjureNativeMarkdownTable" /* 11290 */;
+import useConjureRevealedText from "useConjureRevealedText" /* 11293 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -38,7 +38,7 @@ class ConjureNativeMarkdown {
                 const obj3 = { style: list.marker, children: closure_2_5(source(5925).Text, { variant: "body-md/normal", color: "text-default", children: children.marker }) };
                 const items1 = [closure_2_5(View, obj3), ];
                 const obj5 = { style: list.itemText, children: null };
-                const obj6 = { variant: "body-md/normal", color: "text-default", children: source(11172).parseConjureMarkup(children.text, true, obj2) };
+                const obj6 = { variant: "body-md/normal", color: "text-default", children: source(11175).parseConjureMarkup(children.text, true, obj2) };
                 obj5.children = closure_2_5(source(5925).Text, obj6);
                 items1[1] = closure_2_5(View, obj5);
                 obj.children = items1;

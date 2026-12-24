@@ -1,13 +1,13 @@
-// === Module 15116: IconActionButton ===
+// === Module 15126: IconActionButton ===
 
-// Module 15116 (IconActionButton)
+// Module 15126 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useFontScale from "useFontScale" /* 5946 */;
 import Pressables from "Pressables" /* 7031 */;
-import shared_components_Badge from "shared_components/Badge" /* 9295 */;
+import shared_components_Badge from "shared_components/Badge" /* 9298 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

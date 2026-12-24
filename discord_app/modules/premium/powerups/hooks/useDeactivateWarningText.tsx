@@ -1,9 +1,9 @@
-// === Module 13981: useDeactivateWarningText ===
+// === Module 13989: useDeactivateWarningText ===
 
-// Module 13981 (useDeactivateWarningText)
+// Module 13989 (useDeactivateWarningText)
 import util from "util" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import Powerups from "Powerups" /* 8617 */;
+import Powerups from "Powerups" /* 8619 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

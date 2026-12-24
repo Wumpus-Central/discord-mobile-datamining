@@ -1,6 +1,6 @@
-// === Module 15141: ChatLoadingIndicator ===
+// === Module 15151: ChatLoadingIndicator ===
 
-// Module 15141 (ChatLoadingIndicator)
+// Module 15151 (ChatLoadingIndicator)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

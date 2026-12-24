@@ -1,11 +1,11 @@
-// === Module 16347: useAddableWidgets ===
+// === Module 16357: useAddableWidgets ===
 
-// Module 16347 (useAddableWidgets)
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8017 */;
-import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11084 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11085 */;
+// Module 16357 (useAddableWidgets)
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11087 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11088 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ function hasAddableApplicationWidgetSurfaces(found) {
   }
   return result;
 }
-const WIDGET_SORT_ORDER = fn(8028).WIDGET_SORT_ORDER;
+const WIDGET_SORT_ORDER = fn(8030).WIDGET_SORT_ORDER;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/useAddableWidgets.tsx");
 
@@ -80,11 +80,11 @@ export default function useAddableWidgets() {
   }, items4);
   const items5 = [tmp3, stateFromStores1, stateFromStores2, stateFromStores3, tmp6Result, tmp13];
   return stateFromStores2.useMemo(() => {
-    let found = set1.filter((item) => item instanceof set(8029).ApplicationWidget);
+    let found = set1.filter((item) => item instanceof set(8031).ApplicationWidget);
     set = new Set(found.map((applicationId) => applicationId.applicationId));
     set1 = new Set(set1.map((type) => type.type));
     let found1 = WIDGET_SORT_ORDER.filter((item) => {
-      const ADDABLE_WIDGET_TYPES = set(16349).ADDABLE_WIDGET_TYPES;
+      const ADDABLE_WIDGET_TYPES = set(16359).ADDABLE_WIDGET_TYPES;
       return ADDABLE_WIDGET_TYPES.has(item);
     });
     return found1.flatMap((type) => {

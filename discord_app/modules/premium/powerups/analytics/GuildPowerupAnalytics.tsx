@@ -1,6 +1,6 @@
-// === Module 13982: GuildPowerupAnalytics ===
+// === Module 13990: GuildPowerupAnalytics ===
 
-// Module 13982 (GuildPowerupAnalytics)
+// Module 13990 (GuildPowerupAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
 

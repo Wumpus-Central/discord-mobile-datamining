@@ -1,12 +1,12 @@
-// === Module 8587: InAppReportsMessagePreview ===
+// === Module 8589: InAppReportsMessagePreview ===
 
-// Module 8587 (InAppReportsMessagePreview)
+// Module 8589 (InAppReportsMessagePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import RowGeneratorDefault from "RowGenerator" /* 8588 */;
-import ChatItemDefault from "ChatItem" /* 10255 */;
+import RowGeneratorDefault from "RowGenerator" /* 8590 */;
+import ChatItemDefault from "ChatItem" /* 10258 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

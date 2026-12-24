@@ -1,19 +1,19 @@
-// === Module 12355: conjureProjectLinkCard ===
+// === Module 12361: conjureProjectLinkCard ===
 
-// Module 12355 (conjureProjectLinkCard)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9923 */;
-import conjureShareApplicationDefault from "conjureShareApplication" /* 12356 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12357 */;
+// Module 12361 (conjureProjectLinkCard)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8647 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8649 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9926 */;
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12362 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12363 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12360 */;
 
 require = fn;
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {

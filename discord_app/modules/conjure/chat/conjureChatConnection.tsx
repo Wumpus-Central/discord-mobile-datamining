@@ -1,13 +1,13 @@
-// === Module 8053: conjureChatConnection ===
+// === Module 8055: conjureChatConnection ===
 
-// Module 8053 (conjureChatConnection)
+// Module 8055 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7981 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8054 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7983 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8056 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -36,6 +36,9 @@ function handleProjectEvent(event, projectId) {
     tmp3 = "voice_channel_pin" !== event.type;
   }
   if (tmp3) {
+    tmp3 = "upstream_update_notice" !== event.type;
+  }
+  if (tmp3) {
     tmp3 = "staff_notice" !== event.type;
   }
   if (tmp3) {
@@ -48,13 +51,23 @@ let obj4 = { location: "agent", code: ConjureAnalytics.ConjureErrorCodes.AGENT_E
 let obj5 = { build_error: { location: "build", code: ConjureAnalytics.ConjureErrorCodes.BUILD_FAILED }, healthcheck_failed: null, error: null };
 let obj = {
   message_disposition(disposition, projectId) {
+    let queue_reply = disposition;
     disposition = disposition.disposition;
     hasOwnProperty = Object.prototype.hasOwnProperty;
     const call = hasOwnProperty.call;
     if (typeof call === "unknown" ? hasOwnProperty(disposition) : call(closure_6, disposition)) {
       obj3 = { type: "CONJURE_CHAT_MESSAGE_DISPOSITION", projectId: projectId.projectId, id: null, activeTurnId: null, disposition: null };
-      ({ id: obj2.id, active_turn_id: obj2.activeTurnId, disposition: obj2.disposition } = disposition);
-      DispatcherDefault.dispatch(obj3);
+      ({ id: obj2.id, active_turn_id: obj2.activeTurnId, disposition: obj2.disposition } = queue_reply);
+      if (null != queue_reply.queue_reply) {
+        obj4 = { queueReply: null };
+        queue_reply = queue_reply.queue_reply;
+        obj4.queueReply = queue_reply;
+        let obj7 = obj4;
+      } else {
+        obj7 = {};
+      }
+      const merged = Object.assign(obj7);
+      obj3 = DispatcherDefault.dispatch(obj3);
     }
   },
   setup_request_canceled(id, projectId) {
@@ -69,6 +82,7 @@ let obj = {
   app_channel_deleted: handleProjectEvent,
   remixed: handleProjectEvent,
   voice_channel_pin: handleProjectEvent,
+  upstream_update_notice: handleProjectEvent,
   staff_notice: handleProjectEvent,
   side_reply(id, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_CHAT_SIDE_REPLY", projectId: projectId.projectId, id: id.id, inReplyTo: id.in_reply_to, content: id.content, timestamp: id.ts, attachments: id.attachments });
@@ -394,7 +408,7 @@ let obj6 = { location: "build", code: ConjureAnalytics.ConjureErrorCodes.BUILD_F
 obj5.healthcheck_failed = { location: "healthcheck", code: ConjureAnalytics.ConjureErrorCodes.HEALTHCHECK_FAILED };
 let obj7 = { location: "healthcheck", code: ConjureAnalytics.ConjureErrorCodes.HEALTHCHECK_FAILED };
 obj5.error = { location: "agent", code: ConjureAnalytics.ConjureErrorCodes.AGENT_ERROR };
-let closure_6 = { steered: true, queued: true, restarting: true, answered: true };
+let closure_6 = { received: true, steered: true, queued: true, restarting: true, answered: true };
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureChatConnection.tsx");
 
 export const chatFrameHandlers = obj;

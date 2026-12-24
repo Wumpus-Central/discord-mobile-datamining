@@ -1,10 +1,10 @@
-// === Module 15706: NewUserModal ===
+// === Module 15717: NewUserModal ===
 
-// Module 15706 (NewUserModal)
+// Module 15717 (NewUserModal)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import NewUserUtils from "NewUserUtils" /* 15698 */;
-import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 15708 */;
+import NewUserUtils from "NewUserUtils" /* 15709 */;
+import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 15719 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const NativeModules = fn(17).NativeModules;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = new LoggerDefault("SteamContactSync");
-const NativeStackNavigator = fn(10889);
+const NativeStackNavigator = fn(10892);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5398);
 let obj3 = { header: null };
@@ -106,14 +106,14 @@ export default function NewUserModal(arg0) {
     closure_5(Navigator.Screen, {
       name: "enable-notification",
       getComponent() {
-        return closure_0(15710).RedesignNotificationScreen;
+        return closure_0(15721).RedesignNotificationScreen;
       },
       initialParams: { onComplete }
     }),
     closure_5(Navigator.Screen, {
       name: "choose-avatar",
       getComponent() {
-        return closure_0(15715).default;
+        return closure_0(15726).default;
       },
       options() {
         return {
@@ -129,7 +129,7 @@ export default function NewUserModal(arg0) {
                 }
               }));
             };
-            return closure_2_5(closure_1(14139), obj);
+            return closure_2_5(closure_1(14147), obj);
           }
         };
       },
@@ -139,7 +139,7 @@ export default function NewUserModal(arg0) {
       name: "contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(14127).ContactSyncOnboardingModal;
+        return closure_0(14135).ContactSyncOnboardingModal;
       },
       initialParams: { onComplete }
     }),
@@ -147,7 +147,7 @@ export default function NewUserModal(arg0) {
       name: "steam-contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15730).default;
+        return closure_0(15741).default;
       },
       initialParams: { onComplete }
     }),
@@ -155,7 +155,7 @@ export default function NewUserModal(arg0) {
       name: "interest-picker",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15735).default;
+        return closure_0(15746).default;
       },
       initialParams: { onComplete }
     }),
@@ -163,14 +163,14 @@ export default function NewUserModal(arg0) {
       name: "discoverability",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15768).default;
+        return closure_0(15779).default;
       },
       initialParams: { onComplete }
     }),
     closure_5(Navigator.Screen, {
       name: "connect-guardian",
       getComponent() {
-        return closure_0(15774).default;
+        return closure_0(15785).default;
       },
       initialParams: { onComplete }
     })

@@ -1,11 +1,11 @@
-// === Module 19066: useFavoritesGuildSuggestionCandidates ===
+// === Module 19078: useFavoritesGuildSuggestionCandidates ===
 
-// Module 19066 (useFavoritesGuildSuggestionCandidates)
-import sortByMatchScore from "sortByMatchScore" /* 9223 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9235 */;
+// Module 19078 (useFavoritesGuildSuggestionCandidates)
+import sortByMatchScore from "sortByMatchScore" /* 9227 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9239 */;
 import noop from "module_19" /* 19 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 19067 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 19079 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;
@@ -17,8 +17,8 @@ function getAffineChannelId(channelId) {
 function getAffineUserDMId(otherUserId) {
   return ChannelStore.getDMFromUserId(otherUserId.otherUserId);
 }
-const NO_SUGGESTIONS = fn(18931).NO_SUGGESTIONS;
-const isAllowedType = fn(9237).isAllowedType;
+const NO_SUGGESTIONS = fn(18943).NO_SUGGESTIONS;
+const isAllowedType = fn(9241).isAllowedType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/favorites/hooks/useFavoritesGuildSuggestionCandidates.tsx");
 

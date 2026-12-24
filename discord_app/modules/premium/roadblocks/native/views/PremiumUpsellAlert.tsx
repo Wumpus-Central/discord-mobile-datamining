@@ -1,6 +1,6 @@
-// === Module 10294: PremiumUpsellAlert ===
+// === Module 10297: PremiumUpsellAlert ===
 
-// Module 10294 (PremiumUpsellAlert)
+// Module 10297 (PremiumUpsellAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,10 +15,10 @@ import useThemeDefault from "useTheme" /* 6214 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6218 */;
 import assetHelpers from "assetHelpers" /* 7122 */;
 import TableSwitchRow from "TableSwitchRow" /* 7879 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10177 */;
-import _modDef10193 from "module_10193" /* 10193 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10194 */;
-import _modDef10323 from "module_10323" /* 10323 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10180 */;
+import _modDef10196 from "module_10196" /* 10196 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10197 */;
+import _modDef10326 from "module_10326" /* 10326 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -97,7 +97,7 @@ function GlobalEmojiUpsell(arg0) {
     }
   }
   const obj5 = { alertWidth, upsellItem: null };
-  const obj6 = { image: _modDef10193, title: null, description: null };
+  const obj6 = { image: _modDef10196, title: null, description: null };
   const intl4 = util.intl;
   obj6.title = intl4.string(util.t.UNtcBV);
   obj6.description = formatResult1;
@@ -275,7 +275,7 @@ class PremiumUpsellAlert {
     obj24.confirmColor = formatToPlainString(closure_2[35]).ButtonColors.GREEN;
     obj24.confirmText = getNitroText;
     obj24.renderConfirmIcon = function renderConfirmIcon() {
-      const obj = { source: _modDef10323, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
+      const obj = { source: _modDef10326, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
       if (constants2.GLOBAL_EMOJI !== initialUpsellKey) {
         if (constants2.ANIMATED_EMOJI !== initialUpsellKey) {
           if (constants2.CUSTOM_PROFILES !== initialUpsellKey) {
@@ -391,7 +391,7 @@ const PremiumConstants = fn(1394);
 ({ PremiumSubscriptionSKUs: closure_8, PremiumTypes: closure_9 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UpsellTypes: closure_11 } = Constants);
-const getIcons = fn(10295).getIcons;
+const getIcons = fn(10298).getIcons;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 const createStyles = fn(5398);

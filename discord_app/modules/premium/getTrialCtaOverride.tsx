@@ -1,6 +1,6 @@
-// === Module 10292: getTrialCtaOverride ===
+// === Module 10295: getTrialCtaOverride ===
 
-// Module 10292 (getTrialCtaOverride)
+// Module 10295 (getTrialCtaOverride)
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import size from "module_2" /* 2 */;
 

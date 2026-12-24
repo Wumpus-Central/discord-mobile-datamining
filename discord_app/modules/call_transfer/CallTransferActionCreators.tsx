@@ -1,11 +1,11 @@
-// === Module 19252: CallTransferActionCreators ===
+// === Module 19265: CallTransferActionCreators ===
 
-// Module 19252 (CallTransferActionCreators)
+// Module 19265 (CallTransferActionCreators)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
-import CallTransferSession from "CallTransferSession" /* 12142 */;
-import CallTransferTypes from "CallTransferTypes" /* 16076 */;
+import CallTransferTypes from "CallTransferTypes" /* 12145 */;
+import CallTransferSession from "CallTransferSession" /* 12148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
@@ -26,11 +26,11 @@ export function sendRemoteWatchedStream(sessionId, stream_key) {
     DispatcherDefault.dispatch(action);
   }
 }
-export function queryRemoteDeviceInfo(sessionId) {
+export function queryRemoteDeviceInfo(c1) {
   const obj = { type: CallTransferTypes.CallTransferCommandTypes.DEVICE_INFO_QUERY };
-  sessionId = AuthenticationStore.getSessionId();
+  const sessionId = AuthenticationStore.getSessionId();
   if (null != sessionId) {
-    const action = { type: "REMOTE_COMMAND", sessionId, payload: null };
+    const action = { type: "REMOTE_COMMAND", sessionId: importDefault, payload: null };
     const obj3 = {};
     const merged = Object.assign(obj);
     obj3.from_session_id = sessionId;
@@ -38,9 +38,10 @@ export function queryRemoteDeviceInfo(sessionId) {
     DispatcherDefault.dispatch(action);
   }
 }
-export function sendRemoteDeviceInfo(sessionId, value, remote_controls) {
-  const obj = { type: CallTransferTypes.CallTransferCommandTypes.DEVICE_INFO_STATE, platform, form_factor: formFactor, name, remote_controls };
+export function sendRemoteDeviceInfo(sessionId, value, arg2) {
+  const obj = { type: CallTransferTypes.CallTransferCommandTypes.DEVICE_INFO_STATE, platform, form_factor: formFactor, name, remote_controls: remoteControls, mic_unavailable: micUnavailable };
   ({ platform, formFactor, name } = value);
+  ({ remoteControls, micUnavailable } = arg2);
   sessionId = AuthenticationStore.getSessionId();
   if (null != sessionId) {
     const action = { type: "REMOTE_COMMAND", sessionId, payload: null };
@@ -51,12 +52,12 @@ export function sendRemoteDeviceInfo(sessionId, value, remote_controls) {
     DispatcherDefault.dispatch(action);
   }
 }
-export function setRemoteVoiceState(sessionId, arg1) {
+export function setRemoteVoiceState(c1, arg1) {
   const obj = { type: CallTransferTypes.CallTransferCommandTypes.VOICE_STATE_UPDATE, self_mute: selfMute, self_deaf: selfDeaf };
   ({ selfMute, selfDeaf } = arg1);
-  sessionId = AuthenticationStore.getSessionId();
+  const sessionId = AuthenticationStore.getSessionId();
   if (null != sessionId) {
-    const action = { type: "REMOTE_COMMAND", sessionId, payload: null };
+    const action = { type: "REMOTE_COMMAND", sessionId: importDefault, payload: null };
     const obj3 = {};
     const merged = Object.assign(obj);
     obj3.from_session_id = sessionId;
@@ -64,8 +65,21 @@ export function setRemoteVoiceState(sessionId, arg1) {
     DispatcherDefault.dispatch(action);
   }
 }
-export function disconnectRemoteCall(sessionId) {
+export function disconnectRemoteCall(c1) {
   const obj = { type: CallTransferTypes.CallTransferCommandTypes.DISCONNECT };
+  const sessionId = AuthenticationStore.getSessionId();
+  if (null != sessionId) {
+    const action = { type: "REMOTE_COMMAND", sessionId: importDefault, payload: null };
+    const obj3 = {};
+    const merged = Object.assign(obj);
+    obj3.from_session_id = sessionId;
+    action.payload = obj3;
+    DispatcherDefault.dispatch(action);
+  }
+}
+export function playRemoteSoundboardSound(sessionId, arg1) {
+  const obj = { type: CallTransferTypes.CallTransferCommandTypes.SOUNDBOARD_PLAY, guild_id: guildId, sound_id: soundId };
+  ({ guildId, soundId } = arg1);
   sessionId = AuthenticationStore.getSessionId();
   if (null != sessionId) {
     const action = { type: "REMOTE_COMMAND", sessionId, payload: null };

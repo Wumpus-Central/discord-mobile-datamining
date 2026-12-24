@@ -1,11 +1,11 @@
-// === Module 11608: ExpressionGuildDetails ===
+// === Module 11611: ExpressionGuildDetails ===
 
-// Module 11608 (ExpressionGuildDetails)
+// Module 11611 (ExpressionGuildDetails)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11607 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11610 */;
 import noop from "module_19" /* 19 */;
 
 const GuildBadgeDefault = tmp10(6877);

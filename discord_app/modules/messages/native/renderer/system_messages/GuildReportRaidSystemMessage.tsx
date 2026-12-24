@@ -1,15 +1,15 @@
-// === Module 8736: GuildReportRaidSystemMessage ===
+// === Module 8738: GuildReportRaidSystemMessage ===
 
-// Module 8736 (GuildReportRaidSystemMessage)
+// Module 8738 (GuildReportRaidSystemMessage)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8637 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8648 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8729 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8730 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8639 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8731 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8732 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

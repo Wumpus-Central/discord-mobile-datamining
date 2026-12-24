@@ -1,6 +1,6 @@
-// === Module 7932: DcfNewUserCooldownExperiment ===
+// === Module 7933: DcfNewUserCooldownExperiment ===
 
-// Module 7932 (DcfNewUserCooldownExperiment)
+// Module 7933 (DcfNewUserCooldownExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;

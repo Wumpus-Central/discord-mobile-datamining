@@ -1,6 +1,6 @@
-// === Module 8461: ForumPostAnalyticsManager ===
+// === Module 8463: ForumPostAnalyticsManager ===
 
-// Module 8461 (ForumPostAnalyticsManager)
+// Module 8463 (ForumPostAnalyticsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,14 +1,14 @@
-// === Module 15895: GuildActionSheetHeader ===
+// === Module 15906: GuildActionSheetHeader ===
 
-// Module 15895 (GuildActionSheetHeader)
+// Module 15906 (GuildActionSheetHeader)
 import nativeDefault from "native" /* 575 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15897 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15908 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15896 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15907 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7947 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7948 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ function CommunityPill(guildVisibility) {
   _require = intl.string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(12236).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(12242).ExperimentalWebIcon;
   }
   const obj = {
     style: tmp.communityPill,
@@ -34,10 +34,10 @@ function CommunityPill(guildVisibility) {
   };
   if (tmp4) {
     const obj2 = { size: "xs", color: ExperimentalWebIcon(575).colors.BADGE_INVERTED_BACKGROUND, secondaryColor: ExperimentalWebIcon(575).colors.BADGE_INVERTED_TEXT, style: tmp.communityPillIcon };
-    let tmp7Result = closure_9(tmp2(9588).ExperimentalWebBadgeIcon, obj2);
+    let tmp7Result = closure_9(tmp2(9591).ExperimentalWebBadgeIcon, obj2);
     let tmp10 = closure_9;
   } else {
-    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9592), disableColor: true };
+    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9595), disableColor: true };
     tmp7Result = closure_9(tmp2(1189).Icon, obj3);
     tmp10 = closure_9;
   }

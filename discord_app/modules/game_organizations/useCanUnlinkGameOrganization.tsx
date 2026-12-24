@@ -1,7 +1,7 @@
-// === Module 21150: useCanUnlinkGameOrganization ===
+// === Module 21164: useCanUnlinkGameOrganization ===
 
-// Module 21150 (useCanUnlinkGameOrganization)
-import isGameOrganizationRole from "isGameOrganizationRole" /* 21086 */;
+// Module 21164 (useCanUnlinkGameOrganization)
+import isGameOrganizationRole from "isGameOrganizationRole" /* 21100 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

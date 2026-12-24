@@ -1,9 +1,9 @@
-// === Module 14333: useMobileCollectiblesPurchaseSKU ===
+// === Module 14342: useMobileCollectiblesPurchaseSKU ===
 
-// Module 14333 (useMobileCollectiblesPurchaseSKU)
+// Module 14342 (useMobileCollectiblesPurchaseSKU)
 import initialize from "initialize" /* 504 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9745 */;
-import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10762 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9748 */;
+import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10765 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

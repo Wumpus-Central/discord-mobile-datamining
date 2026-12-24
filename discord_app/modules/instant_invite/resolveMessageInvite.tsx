@@ -1,10 +1,10 @@
-// === Module 20791: resolveMessageInvite ===
+// === Module 20805: resolveMessageInvite ===
 
-// Module 20791 (resolveMessageInvite)
+// Module 20805 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 6025 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15500 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15511 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import InviteStore from "InviteStore" /* 6024 */;
@@ -940,7 +940,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f124497 = () => {
+  const f124638 = () => {
     signal = signal.signal;
     if (signal != null) {
       const removed = signal.removeEventListener("abort", closure_3);
@@ -966,7 +966,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f124497();
+    f124638();
     set1.delete(retry);
     let tmp4 = 0 === set1.size;
     if (tmp4) {

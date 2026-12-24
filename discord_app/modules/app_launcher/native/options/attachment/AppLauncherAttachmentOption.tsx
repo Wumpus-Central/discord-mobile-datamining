@@ -1,11 +1,11 @@
-// === Module 13640: AppLauncherAttachmentOption ===
+// === Module 13648: AppLauncherAttachmentOption ===
 
-// Module 13640 (AppLauncherAttachmentOption)
+// Module 13648 (AppLauncherAttachmentOption)
 import nativeDefault from "native" /* 575 */;
-import FileIcon from "FileIcon" /* 11185 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11471 */;
+import FileIcon from "FileIcon" /* 11188 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11474 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
 
 require = fn;
 function AttachmentPreviewAppLauncher(arg0) {
@@ -16,7 +16,7 @@ function AttachmentPreviewAppLauncher(arg0) {
   return jsx(AttachmentPreviewDefault, { uri, isImage, isVideo, width, height, style: tmp.selectedImage, defaultPreview: jsx(FileIcon.FileIcon, { size: "sm" }) });
 }
 const View = fn(17).View;
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8451).DraftType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { imageIconWrapper: null, selectedImage: null };

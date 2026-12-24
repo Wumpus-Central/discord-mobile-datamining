@@ -1,22 +1,22 @@
-// === Module 20679: background_sync/BackgroundSync ===
+// === Module 20694: background_sync/BackgroundSync ===
 
-// Module 20679 (background_sync/BackgroundSync)
+// Module 20694 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
-import modules_Messages from "modules/Messages" /* 9954 */;
-import GuildVersionsDefault from "GuildVersions" /* 10010 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 10011 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10013 */;
+import modules_Messages from "modules/Messages" /* 9957 */;
+import GuildVersionsDefault from "GuildVersions" /* 10013 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 10014 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10016 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import FileSystemStore from "FileSystemStore" /* 9956 */;
+import FileSystemStore from "FileSystemStore" /* 9959 */;
 
 require = fn;
 let closure_17 = async function _backgroundSync(arg0) {
@@ -76,7 +76,7 @@ let closure_17 = async function _backgroundSync(arg0) {
             closure_130_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {

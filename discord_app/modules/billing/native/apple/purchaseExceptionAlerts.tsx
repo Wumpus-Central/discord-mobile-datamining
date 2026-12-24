@@ -1,6 +1,6 @@
-// === Module 10500: purchaseExceptionAlerts ===
+// === Module 10503: purchaseExceptionAlerts ===
 
-// Module 10500 (purchaseExceptionAlerts)
+// Module 10503 (purchaseExceptionAlerts)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

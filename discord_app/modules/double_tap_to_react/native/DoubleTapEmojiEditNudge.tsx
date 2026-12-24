@@ -1,9 +1,9 @@
-// === Module 12592: DoubleTapEmojiEditNudge ===
+// === Module 12598: DoubleTapEmojiEditNudge ===
 
-// Module 12592 (DoubleTapEmojiEditNudge)
+// Module 12598 (DoubleTapEmojiEditNudge)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8652 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8654 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -89,7 +89,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
               return obj16;
             } else {
               const obj17 = { emoji: closure_129_0 };
-              const result = _location(11978).showDoubleTapEmojiUpdatedToast(obj17);
+              const result = _location(11981).showDoubleTapEmojiUpdatedToast(obj17);
               c4 = 3;
               return { value: "JSON", done: null };
             }
@@ -110,7 +110,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
       }
       return applyArgumentsResult;
     };
-    let result = _location(11975).openEmojiPickerActionSheet(obj2, "stack");
+    let result = _location(11978).openEmojiPickerActionSheet(obj2, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: null };
   const intl = _location(1114).intl;

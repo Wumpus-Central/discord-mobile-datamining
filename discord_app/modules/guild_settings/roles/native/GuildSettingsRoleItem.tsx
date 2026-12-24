@@ -1,6 +1,6 @@
-// === Module 21084: GuildSettingsRoleItem ===
+// === Module 21098: GuildSettingsRoleItem ===
 
-// Module 21084 (GuildSettingsRoleItem)
+// Module 21098 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -16,7 +16,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
 const createStyles = fn(5398);
-let obj = { row: { flexDirection: "row", gap: 4, alignItems: "center" }, everyone: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: 20, padding: 8 }, label: null, sparkleIcon: null, container: null, gradient: null, image: null };
+let obj = { row: { flexDirection: "row", gap: 4, alignItems: "center" }, everyone: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: 20, padding: 8 }, label: null, sparkleIcon: null, container: null, gradient: null };
 let prop = fn(5925).TextStyleSheet["body-md/semibold"];
 let num;
 if (prop != null) {
@@ -33,7 +33,6 @@ let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.round, ove
 obj.container = size;
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj.gradient = {};
-obj.image = { tintColor: "white" };
 let closure_10 = createStyles.createStyles(obj);
 let obj5 = { tintColor: nativeDefault.colors.ICON_MUTED };
 let obj6 = {};
@@ -128,7 +127,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                   } else if (closure_1_5) {
                     c1 = 1;
                     c2 = 1;
-                    const obj6 = { value: tmp2(12466).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
+                    const obj6 = { value: tmp2(12472).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
                     return obj6;
                   }
                 } else if (arg0 === 1) {
@@ -181,7 +180,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     if (null != roleIconProps) {
       const obj11 = {};
       const merged1 = Object.assign(roleIconProps);
-      let tmp23Result = closure_7(require("RoleIcon"), obj11);
+      let tmp25 = closure_7(require("RoleIcon"), obj11);
       let tmp26 = closure_7;
       const tmpResult = require("RoleIcon");
     } else {
@@ -192,39 +191,52 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
       }
       if (null === guild_connections1) {
         const obj12 = { size: 32, guildId, role };
-        tmp23Result = closure_7(require("VerifiedRoleIcon"), obj12);
+        tmp25 = closure_7(require("VerifiedRoleIcon"), obj12);
         tmp26 = closure_7;
       } else {
         if (tmp3) {
           if (null != role.colors) {
             if (null != role.colors.secondary_color) {
+              const tmpResult3 = require("module_671");
+              const int2hexResult = tmp5(onMoveUp[24]).int2hex(role.colors.primary_color);
+              const tmp5Result5 = tmp5(onMoveUp[24]);
+              const tmp5Result6 = tmp5(onMoveUp[24]);
+              const mixResult = tmpResult3.mix(int2hexResult, tmp5(onMoveUp[24]).int2hex(role.colors.secondary_color), 0.5, "rgb");
+              const hexResult = tmpResult3.mix(int2hexResult, tmp5(onMoveUp[24]).int2hex(role.colors.secondary_color), 0.5, "rgb").hex();
               const obj13 = { style: tmp4.container, children: null };
+              const iconColorOnRoleColor = tmp5(onMoveUp[25]).getIconColorOnRoleColor(hexResult);
               const obj14 = { colors: null, start: null, end: null, style: null };
               const items2 = [role.colors.primary_color, role.colors.secondary_color, role.colors.tertiary_color];
-              const found = items2.filter(tmp5(onMoveUp[24]).isNotNullish);
-              obj14.colors = found.map((item) => role(onMoveUp[25]).int2hex(item));
+              const tmp5Result7 = tmp5(onMoveUp[25]);
+              const found = items2.filter(tmp5(onMoveUp[27]).isNotNullish);
+              obj14.colors = found.map((item) => role(onMoveUp[24]).int2hex(item));
               obj14.start = { x: 0, y: 0 };
               obj14.end = { x: 1, y: 0 };
               obj14.style = tmp4.gradient;
               const items3 = [closure_7(require("LinearGradient"), obj14), ];
-              const obj15 = { size: "md", style: tmp4.image };
+              const obj15 = { size: "md", color: iconColorOnRoleColor };
               items3[1] = closure_7(ShieldUserIcon, obj15);
               obj13.children = items3;
-              tmp23Result = closure_8(closure_5, obj13);
+              tmp25 = closure_8(closure_5, obj13);
               tmp26 = closure_7;
-              const tmpResult2 = require("LinearGradient");
+              const tmpResult4 = require("LinearGradient");
             }
           }
         }
-        const items4 = [tmp4.container, ];
+        let colorString = role.colorString;
+        if (colorString == null) {
+          colorString = DEFAULT_ROLE_COLOR_HEX;
+        }
         const obj16 = { style: null, children: null };
-        const obj17 = { backgroundColor: null != role.colorString ? role.colorString : DEFAULT_ROLE_COLOR_HEX };
+        const items4 = [tmp4.container, ];
+        const obj17 = { backgroundColor: colorString };
         items4[1] = obj17;
         obj16.style = items4;
-        const obj18 = { size: "md", style: tmp4.image };
+        const obj18 = { size: "md", color: tmp5(onMoveUp[25]).getIconColorOnRoleColor(colorString) };
         obj16.children = closure_7(ShieldUserIcon, obj18);
-        tmp23Result = closure_7(closure_5, obj16);
+        tmp25 = closure_7(closure_5, obj16);
         tmp26 = closure_7;
+        const tmp5Result8 = tmp5(onMoveUp[25]);
       }
     }
     const obj19 = { onLongPress, onPress: null, disabled: null, draggable: null, dragHandlePressableProps: null, trailing: null, arrow: null, icon: null, label: null, subLabel: null, start: null, end: null };
@@ -246,10 +258,10 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     obj19.trailing = tmp18;
     obj19.arrow = flag;
     if (isEveryoneRole) {
-      const obj20 = { style: tmp4.everyone, children: tmp26(tmp5(onMoveUp[27]).GroupIcon, {}) };
+      const obj20 = { style: tmp4.everyone, children: tmp26(tmp5(onMoveUp[29]).GroupIcon, {}) };
       let obj21 = obj20;
     } else {
-      obj21 = { children: tmp23Result };
+      obj21 = { children: tmp25 };
     }
     obj19.icon = tmp26(closure_5, obj21);
     const obj22 = { style: tmp4.row, children: null };
@@ -262,16 +274,16 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     }
     let tmp26Result = null;
     if (null != prop) {
-      const obj24 = { size: tmp5(onMoveUp[28]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11562"), "aria-label": null, style: null };
+      const obj24 = { size: tmp5(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11565"), "aria-label": null, style: null };
       const intl7 = tmp5(onMoveUp[12]).intl;
       obj24["aria-label"] = intl7.string(tmp5(onMoveUp[12]).t.a2Ak8b);
       obj24.style = tmp4.sparkleIcon;
-      tmp26Result = tmp26(tmp5(onMoveUp[28]).Icon, obj24);
+      tmp26Result = tmp26(tmp5(onMoveUp[30]).Icon, obj24);
     }
     items5[1] = tmp26Result;
     let tmp26Result2 = null;
     if (locked) {
-      tmp26Result2 = tmp26(tmp5(onMoveUp[30]).LockIcon, { size: "xxs", color: "icon-subtle" });
+      tmp26Result2 = tmp26(tmp5(onMoveUp[32]).LockIcon, { size: "xxs", color: "icon-subtle" });
     }
     items5[2] = tmp26Result2;
     obj22.children = items5;
@@ -291,7 +303,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     obj19.subLabel = stringResult;
     obj19.start = isFirstRole;
     obj19.end = isLastRole;
-    return tmp26(tmp5(onMoveUp[26]).TableRow, obj19);
+    return tmp26(tmp5(onMoveUp[28]).TableRow, obj19);
   }
   flag = false;
   flag2 = false;

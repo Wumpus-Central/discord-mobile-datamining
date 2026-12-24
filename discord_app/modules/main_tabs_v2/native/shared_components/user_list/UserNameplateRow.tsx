@@ -1,13 +1,13 @@
-// === Module 10873: UserNameplateRow ===
+// === Module 10876: UserNameplateRow ===
 
-// Module 10873 (UserNameplateRow)
+// Module 10876 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import TableRowDivider from "TableRowDivider" /* 7019 */;
 import TableRow from "TableRow" /* 7022 */;
 import TableRowGroupContext from "TableRowGroupContext" /* 7023 */;
 import Card from "Card" /* 7024 */;
-import NameplateDefault from "Nameplate" /* 9036 */;
+import NameplateDefault from "Nameplate" /* 9038 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

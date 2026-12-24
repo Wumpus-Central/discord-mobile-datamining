@@ -1,11 +1,11 @@
-// === Module 16894: providers ===
+// === Module 16904: providers ===
 
-// Module 16894 (providers)
+// Module 16904 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14746 */;
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14756 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 
@@ -189,7 +189,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
           closure_129_5 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

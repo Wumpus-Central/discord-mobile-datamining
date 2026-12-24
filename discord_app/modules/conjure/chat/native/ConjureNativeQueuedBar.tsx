@@ -1,6 +1,6 @@
-// === Module 19818: ConjureNativeQueuedBar ===
+// === Module 19832: ConjureNativeQueuedBar ===
 
-// Module 19818 (ConjureNativeQueuedBar)
+// Module 19832 (ConjureNativeQueuedBar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,11 +8,11 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
-import FileIcon from "FileIcon" /* 11185 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12593 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13420 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14372 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19608 */;
+import FileIcon from "FileIcon" /* 11188 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12599 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13428 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14381 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19622 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -322,16 +322,17 @@ export default function ConjureNativeQueuedBar(arg0) {
     return id;
   });
   const conjureQueuedSteerable = conjureQueuedMessage.useConjureQueuedSteerable(projectId);
+  const announceQueuedMessages = conjureQueuedMessage.useAnnounceQueuedMessages(queued);
   if (0 === queued.length) {
     return null;
   } else if (1 === queued.length) {
     const first = queued[0];
-    const obj3 = { style: tmp.bar, testID: "conjure-queued-bar", children: null };
-    const obj4 = { message: first, steerable: conjureQueuedSteerable, showQueuedPrefix: true, isSingle: true, onAction: conjureQueuedMessage.queuedMessageActionHandler(projectId, first, stateFromStores) };
-    obj3.children = React5(ConjureNativeQueuedRow, obj4);
-    return React5(timestampProducer, obj3);
+    const obj4 = { style: tmp.bar, testID: "conjure-queued-bar", children: null };
+    const obj5 = { message: first, steerable: conjureQueuedSteerable, showQueuedPrefix: true, isSingle: true, onAction: conjureQueuedMessage.queuedMessageActionHandler(projectId, first, stateFromStores) };
+    obj4.children = React5(ConjureNativeQueuedRow, obj5);
+    return React5(timestampProducer, obj4);
   } else {
-    const obj5 = { projectId, queued, currentUserId: stateFromStores, steerable: conjureQueuedSteerable };
-    return React5(ConjureNativeQueuedMultiBar, obj5);
+    const obj6 = { projectId, queued, currentUserId: stateFromStores, steerable: conjureQueuedSteerable };
+    return React5(ConjureNativeQueuedMultiBar, obj6);
   }
 };

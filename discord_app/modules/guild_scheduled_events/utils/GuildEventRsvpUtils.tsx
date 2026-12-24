@@ -1,12 +1,12 @@
-// === Module 9356: GuildEventRsvpUtils ===
+// === Module 9359: GuildEventRsvpUtils ===
 
-// Module 9356 (GuildEventRsvpUtils)
+// Module 9359 (GuildEventRsvpUtils)
 import util from "util" /* 1114 */;
 import _modDef5107 from "module_5107" /* 5107 */;
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6848 */;
-import ScheduleUtils from "ScheduleUtils" /* 9339 */;
-import useEventSchedule from "useEventSchedule" /* 9342 */;
-import useEventException from "useEventException" /* 9343 */;
+import ScheduleUtils from "ScheduleUtils" /* 9342 */;
+import useEventSchedule from "useEventSchedule" /* 9345 */;
+import useEventException from "useEventException" /* 9346 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 

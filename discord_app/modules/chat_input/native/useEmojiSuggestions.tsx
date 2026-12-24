@@ -1,6 +1,6 @@
-// === Module 13850: useEmojiSuggestions ===
+// === Module 13858: useEmojiSuggestions ===
 
-// Module 13850 (useEmojiSuggestions)
+// Module 13858 (useEmojiSuggestions)
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -98,7 +98,7 @@ function findWordSpan(text, selectionStart, selectionEnd) {
   }
 }
 const LoadState = fn(6283).LoadState;
-const EnglishEmojiSuggestionsConstants = fn(13851);
+const EnglishEmojiSuggestionsConstants = fn(13859);
 ({ QUERY_DENYLIST: metroImportDefault, SHORT_QUERY_ALLOWLIST: closure_8 } = EnglishEmojiSuggestionsConstants);
 const EmojiIntention = fn(1395).EmojiIntention;
 const re10 = /(\S+)\s$/;

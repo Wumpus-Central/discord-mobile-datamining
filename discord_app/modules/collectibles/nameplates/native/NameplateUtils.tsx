@@ -1,6 +1,6 @@
-// === Module 9037: NameplateUtils ===
+// === Module 9039: NameplateUtils ===
 
-// Module 9037 (NameplateUtils)
+// Module 9039 (NameplateUtils)
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2115 */;
 import size from "module_2" /* 2 */;
 

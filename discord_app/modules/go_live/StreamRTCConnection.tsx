@@ -15,10 +15,10 @@ import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 6100
 import VideoStreamStatsDefault from "VideoStreamStats" /* 6101 */;
 import combineFragmentVideoStatsDefault from "combineFragmentVideoStats" /* 6102 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6103 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15990 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15991 */;
-import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15996 */;
-import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15997 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 16001 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 16002 */;
+import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 16007 */;
+import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 16008 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
@@ -372,10 +372,10 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj2 = {};
-            const merged = Object.assign(self(15990)(desktopSource1));
+            const merged = Object.assign(self(16001)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj.track(constants.SOUNDSHARE_ATTACHED, obj2);
-            const tmp6 = self(15990);
+            const tmp6 = self(16001);
           }
         });
       }
@@ -406,14 +406,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj = {};
-            const merged = Object.assign(self(15990)(desktopSource1));
+            const merged = Object.assign(self(16001)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj3.track(constants.SOUNDSHARE_TRANSMITTING, obj);
             if (null != hookError.getHookError(constants2.SOUND)) {
               self(572).dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               const tmp13Result = self(572);
             }
-            const tmp16 = self(15990);
+            const tmp16 = self(16001);
           }
         });
       }
@@ -475,8 +475,8 @@ prototype["initializeEvents"] = function initializeEvents() {
             const combined = "" + AuthenticationStore.getId() + ":" + closure_1_1.surveySessionKey;
             let isOwner = closure_1_1.isOwner;
             if (!isOwner) {
-              isOwner = "active" !== self(10060).getState();
-              const obj2 = self(10060);
+              isOwner = "active" !== self(10063).getState();
+              const obj2 = self(10063);
             }
             if (!isOwner) {
               isOwner = map.has(combined);

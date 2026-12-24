@@ -1,16 +1,15 @@
-// === Module 12781: ViewStep ===
+// === Module 12788: ViewStep ===
 
-// Module 12781 (ViewStep)
+// Module 12788 (ViewStep)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const constants = fn(12011).GameOrganizationInviteJoinImpressionSteps;
-let closure_6 = fn(12780).GameOrganizationJoinScenes;
+let closure_5 = fn(12787).GameOrganizationJoinScenes;
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
+({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/steps/ViewStep.tsx");
 
@@ -20,19 +19,20 @@ export function ViewStep(code) {
   let selectedCharacterId;
   let found;
   _require = require("useNavigation").useNavigation();
-  const tmp4 = selectedCharacterId(found[6])(code);
+  const tmp4 = selectedCharacterId(found[5])(code);
   let id;
   const obj = require("useNavigation");
   if (tmp4 != null) {
     id = tmp4.application.id;
   }
-  const tmp5 = selectedCharacterId(found[7]);
-  const obj2 = { invite: tmp4, step: constants.VIEW, type: null };
-  const tmp5Result = selectedCharacterId(found[7])(id);
+  const tmp5 = selectedCharacterId(found[6]);
+  const tmp5Result = selectedCharacterId(found[6])(id);
+  const data = require("useGameOrganizationCharacterEligibilityFetch").useGameOrganizationCharacterEligibilityFetch(code).data;
+  const obj2 = { invite: tmp4, step: null, type: null };
+  const tmpResult = require("useGameOrganizationCharacterEligibilityFetch");
+  obj2.step = selectedCharacterId(found[9])(data);
   obj2.type = require("discord_common/AnalyticsUtils").ImpressionTypes.MODAL;
   selectedCharacterId(found[8])(obj2);
-  const tmp3Result = selectedCharacterId(found[8]);
-  const data = require("useGameOrganizationCharacterEligibilityFetch").useGameOrganizationCharacterEligibilityFetch(code).data;
   const tmp10 = _slicedToArray(noop.useState(null), 2);
   selectedCharacterId = tmp10[0];
   found = undefined;
@@ -45,12 +45,12 @@ export function ViewStep(code) {
     const obj4 = { children: null };
     const obj5 = { spacing: tmp3(tmp2[14]).space.PX_48, children: null };
     const obj6 = { invite: tmp4 };
-    items = [closure_7(tmp3(tmp2[15]), obj6), ];
+    items = [closure_6(tmp3(tmp2[15]), obj6), ];
     const obj7 = { characters: data, selectedCharacterId, onSelect: tmp10[1], displayNoun: tmp5Result.displayNoun };
-    items[1] = closure_7(tmp3(tmp2[16]), obj7);
+    items[1] = closure_6(tmp3(tmp2[16]), obj7);
     obj5.children = items;
-    obj4.children = closure_8(tmp(tmp2[13]).Stack, obj5);
-    const items1 = [closure_7(tmp(tmp2[12]).ModalContent, obj4), ];
+    obj4.children = closure_7(tmp(tmp2[13]).Stack, obj5);
+    const items1 = [closure_6(tmp(tmp2[12]).ModalContent, obj4), ];
     const obj8 = { children: null };
     const obj9 = { text: null, size: "lg", disabled: null, onPress: null };
     const intl = tmp(tmp2[19]).intl;
@@ -59,10 +59,10 @@ export function ViewStep(code) {
     obj9.onPress = function onPress() {
       return navigation.navigate(constants.ACCEPT, { character: found });
     };
-    obj8.children = closure_7(tmp(tmp2[18]).Button, obj9);
-    items1[1] = closure_7(tmp(tmp2[17]).ModalFooter, obj8);
+    obj8.children = closure_6(tmp(tmp2[18]).Button, obj9);
+    items1[1] = closure_6(tmp(tmp2[17]).ModalFooter, obj8);
     obj3.children = items1;
-    tmp13 = closure_8(tmp(tmp2[11]).ModalScreen, obj3);
+    tmp13 = closure_7(tmp(tmp2[11]).ModalScreen, obj3);
   }
   return tmp13;
 }

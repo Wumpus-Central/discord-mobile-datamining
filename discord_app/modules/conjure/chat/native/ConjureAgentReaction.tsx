@@ -1,11 +1,11 @@
-// === Module 19672: ConjureAgentReaction ===
+// === Module 19686: ConjureAgentReaction ===
 
-// Module 19672 (ConjureAgentReaction)
+// Module 19686 (ConjureAgentReaction)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7981 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7983 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 10642: ProfileCustomizationNavigationStore ===
+// === Module 10645: ProfileCustomizationNavigationStore ===
 
-// Module 10642 (ProfileCustomizationNavigationStore)
+// Module 10645 (ProfileCustomizationNavigationStore)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ZustandStore from "ZustandStore" /* 5995 */;
-import Constants from "Constants" /* 8979 */;
+import Constants from "Constants" /* 8981 */;
 import size from "module_2" /* 2 */;
 
 const UserProfileSections = Constants.UserProfileSections;

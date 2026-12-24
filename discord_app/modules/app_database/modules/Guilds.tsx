@@ -1,6 +1,6 @@
-// === Module 10007: Guilds ===
+// === Module 10010: Guilds ===
 
-// Module 10007 (Guilds)
+// Module 10010 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
 import GuildRecordUtilsAll from "GuildRecordUtils" /* 5271 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;

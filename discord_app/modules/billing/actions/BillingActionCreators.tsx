@@ -651,7 +651,7 @@ let closure_29 = async function _createSubscription(arg0) {
           closure_135_14 = undefined;
           c10 = 1;
           c11 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp6) {
@@ -1386,7 +1386,7 @@ let closure_37 = async function _fetchIpCountryCode() {
           let country_code;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1490,7 +1490,7 @@ let closure_38 = async function _fetchIpLocation() {
           let subdivision_code;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

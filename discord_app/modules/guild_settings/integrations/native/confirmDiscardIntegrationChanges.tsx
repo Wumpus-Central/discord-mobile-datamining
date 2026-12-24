@@ -1,6 +1,6 @@
-// === Module 21038: confirmDiscardIntegrationChanges ===
+// === Module 21052: confirmDiscardIntegrationChanges ===
 
-// Module 21038 (confirmDiscardIntegrationChanges)
+// Module 21052 (confirmDiscardIntegrationChanges)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5851 */;
 import size from "module_2" /* 2 */;

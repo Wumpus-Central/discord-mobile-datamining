@@ -1,9 +1,9 @@
-// === Module 11641: FavoriteGIFHooks ===
+// === Module 11644: FavoriteGIFHooks ===
 
-// Module 11641 (FavoriteGIFHooks)
+// Module 11644 (FavoriteGIFHooks)
 import applyDefault from "apply" /* 12 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11638 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11642 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11641 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11645 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -93,7 +93,7 @@ export function useFavoriteGIFCategories() {
     flag = true;
   }
   let categories;
-  const favoriteGifs = categories(11642).useFrecencySettings(flag).favoriteGifs;
+  const favoriteGifs = categories(11645).useFrecencySettings(flag).favoriteGifs;
   categories = undefined;
   if (favoriteGifs != null) {
     categories = favoriteGifs.categories;

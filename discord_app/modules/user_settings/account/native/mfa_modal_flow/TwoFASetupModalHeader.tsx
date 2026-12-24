@@ -1,6 +1,6 @@
-// === Module 17255: TwoFASetupModalHeader ===
+// === Module 17267: TwoFASetupModalHeader ===
 
-// Module 17255 (TwoFASetupModalHeader)
+// Module 17267 (TwoFASetupModalHeader)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

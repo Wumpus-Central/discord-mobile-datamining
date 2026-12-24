@@ -1,14 +1,14 @@
-// === Module 14378: useGiftingPostPurchaseBadge ===
+// === Module 14387: useGiftingPostPurchaseBadge ===
 
-// Module 14378 (useGiftingPostPurchaseBadge)
-import BadgeId from "BadgeId" /* 8980 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
+// Module 14387 (useGiftingPostPurchaseBadge)
+import BadgeId from "BadgeId" /* 8982 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9102 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 
 require = fn;
-let closure_5 = fn(9095).getSingleRequirementThreshold;
-const GiftingBadgeConstants = fn(14348);
+let closure_5 = fn(9097).getSingleRequirementThreshold;
+const GiftingBadgeConstants = fn(14357);
 ({ getNextTierForProgress: closure_6, getRemainingGiftsToNextTier: metroImportDefault, getTierForProgress: closure_8 } = GiftingBadgeConstants);
 const TierState = { UNLOCKED: "unlocked", CURRENT: "current", LOCKED: "locked" };
 const size = fn(2);
@@ -210,7 +210,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
     }
     obj5.subtitle = formatToPlainStringResult;
     obj5.tiers = memo1;
-    const obj7 = { percent: tmp(10700).getGiftingBadgeProgressPercent(sum, tmp9, tmp10), iconUrl: null };
+    const obj7 = { percent: tmp(10703).getGiftingBadgeProgressPercent(sum, tmp9, tmp10), iconUrl: null };
     if (tmp9 == null) {
       tmp9 = tmp10;
     }
@@ -224,7 +224,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
     obj7.iconUrl = simple_icon_url1;
     obj5.progressRing = obj7;
     tmp19 = obj5;
-    const tmpResult4 = tmp(10700);
+    const tmpResult4 = tmp(10703);
   }
   return tmp19;
 }

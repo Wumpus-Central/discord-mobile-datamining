@@ -1,18 +1,18 @@
-// === Module 20757: HolidayEventsManager ===
+// === Module 20771: HolidayEventsManager ===
 
-// Module 20757 (HolidayEventsManager)
-import getSoundsForPackDefault from "getSoundsForPack" /* 11390 */;
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20758 */;
-import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20760 */;
-import SoundpackActions from "SoundpackActions" /* 20761 */;
-import setIncomingRingtone from "setIncomingRingtone" /* 20762 */;
+// Module 20771 (HolidayEventsManager)
+import getSoundsForPackDefault from "getSoundsForPack" /* 11393 */;
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20772 */;
+import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20774 */;
+import SoundpackActions from "SoundpackActions" /* 20775 */;
+import setIncomingRingtone from "setIncomingRingtone" /* 20776 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import SoundpackStore from "SoundpackStore" /* 11388 */;
+import SoundpackStore from "SoundpackStore" /* 11391 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
-const Soundpacks = fn(11389).Soundpacks;
+const Soundpacks = fn(11392).Soundpacks;
 class HolidayEventsManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

@@ -1,13 +1,13 @@
-// === Module 14579: TopPatternIllustration ===
+// === Module 14588: TopPatternIllustration ===
 
-// Module 14579 (TopPatternIllustration)
+// Module 14588 (TopPatternIllustration)
 import noop from "module_19" /* 19 */;
-import "module_14580";
-import "module_14581";
-import "module_14582";
-import "module_14583";
-import "module_14584";
-import metadata from "module_14585" /* 14585 */;
+import "module_14589";
+import "module_14590";
+import "module_14591";
+import "module_14592";
+import "module_14593";
+import metadata from "module_14594" /* 14594 */;
 
 const jsx = fn(21).jsx;
 let obj = { dark: null, darker: null, light: null };
@@ -34,7 +34,7 @@ export function TopPatternIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6121);
-  obj2.source = metadata(9437).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9440).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 375;
   obj2.height = 301;
   return <tmp />;

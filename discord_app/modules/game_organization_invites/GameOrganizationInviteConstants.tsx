@@ -1,6 +1,6 @@
-// === Module 12011: GameOrganizationInviteConstants ===
+// === Module 12014: GameOrganizationInviteConstants ===
 
-// Module 12011 (GameOrganizationInviteConstants)
+// Module 12014 (GameOrganizationInviteConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/GameOrganizationInviteConstants.tsx");
@@ -17,7 +17,7 @@ export const GameOrganizationCantJoinReasons = { NO_CHARACTERS: "NO_CHARACTERS",
 export const GAME_ORGANIZATION_INVITE_EXPIRY_DAYS = 7;
 export const GameOrganizationInviteSources = { GUILD_ACTION_SHEET: "guild_action_sheet", GUILD_HEADER_POPOUT: "guild_header_popout", DM_MEMBER_LIST: "dm_member_list", DM_CONTEXT_MENU: "dm_context_menu", USER_PROFILE: "user_profile" };
 export const GameOrganizationInviteSendFailureSteps = { DM_CHANNEL: "dm_channel", MESSAGE: "message" };
-export const GameOrganizationInviteJoinImpressionSteps = { LINK_ACCOUNT: "link_account", LINK_UNAVAILABLE: "link_unavailable", NO_CHARACTERS_AVAILABLE: "no_characters_available", ERROR: "error", VIEW: "view", ACCEPT: "accept", OUTCOME: "outcome" };
+export const GameOrganizationInviteJoinImpressionSteps = { LINK_ACCOUNT: "link_account", LINK_UNAVAILABLE: "link_unavailable", NO_CHARACTERS_AVAILABLE: "no_characters_available", NO_ELIGIBLE_CHARACTERS: "no_eligible_characters", ERROR: "error", VIEW: "view", ACCEPT: "accept", OUTCOME: "outcome" };
 export const GameOrganizationInviteStates = { RESOLVING: "RESOLVING", RESOLVED: "RESOLVED", ERROR: "ERROR" };
 export const GameOrganizationDisplayNouns = { GUILD: "GUILD", ALLIANCE: "ALLIANCE", CLAN: "CLAN" };
 export const GameOrganizationCharacterMode = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", SINGLE: 1, [1]: "SINGLE", MULTI: 2, [2]: "MULTI" };

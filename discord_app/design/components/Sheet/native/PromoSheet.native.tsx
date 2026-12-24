@@ -1,9 +1,9 @@
-// === Module 11004: PromoSheet ===
+// === Module 11007: PromoSheet ===
 
-// Module 11004 (PromoSheet)
+// Module 11007 (PromoSheet)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -47,7 +47,7 @@ export function PromoSheet(actions) {
   const memo = noop.useMemo(() => null != gradientColor ? (function SheetBackground(arg0) {
     const obj = {};
     const merged = Object.assign(arg0);
-    obj.children = closure_2_7(gradientColor(8216).ExpressiveGradient, { offsetBottom: 0.25, color, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND });
+    obj.children = closure_2_7(gradientColor(8218).ExpressiveGradient, { offsetBottom: 0.25, color, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND });
     return closure_2_7(View, obj);
   }) : undefined, items);
   const obj3 = {};
@@ -90,7 +90,7 @@ export function PromoSheet(actions) {
     const obj7 = {};
     const merged1 = Object.assign(graphic);
     obj7.style = tmp8Result.graphic;
-    let tmp11Result = closure_7(gradientColor(11005).Graphic, obj7);
+    let tmp11Result = closure_7(gradientColor(11008).Graphic, obj7);
   } else {
     tmp11Result = null;
     if (null != illustration) {

@@ -1,6 +1,6 @@
-// === Module 10258: SystemMessageViewNativeComponent ===
+// === Module 10261: SystemMessageViewNativeComponent ===
 
-// Module 10258 (SystemMessageViewNativeComponent)
+// Module 10261 (SystemMessageViewNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

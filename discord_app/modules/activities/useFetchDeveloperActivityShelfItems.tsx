@@ -1,7 +1,7 @@
-// === Module 13574: useFetchDeveloperActivityShelfItems ===
+// === Module 13582: useFetchDeveloperActivityShelfItems ===
 
-// Module 13574 (useFetchDeveloperActivityShelfItems)
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10113 */;
+// Module 13582 (useFetchDeveloperActivityShelfItems)
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10116 */;
 import noop from "module_19" /* 19 */;
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5585 */;
 

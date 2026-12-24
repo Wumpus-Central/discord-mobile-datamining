@@ -1,6 +1,6 @@
-// === Module 15236: ? ===
+// === Module 15246: ? ===
 
-// Module 15236
+// Module 15246
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/orbs_badge_asset.png.js");

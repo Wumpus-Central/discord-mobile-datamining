@@ -1,6 +1,6 @@
-// === Module 9808: MobileWebHandoffUtils ===
+// === Module 9811: MobileWebHandoffUtils ===
 
-// Module 9808 (MobileWebHandoffUtils)
+// Module 9811 (MobileWebHandoffUtils)
 import v1 from "v1" /* 1273 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -61,9 +61,9 @@ let closure_4 = async function _createHandoffToken(key) {
           throw error;
         }
       }
-    } catch (tmp14) {
+    } catch (tmp18) {
       c3 = tmp;
-      throw tmp14;
+      throw tmp18;
     }
   }
 };

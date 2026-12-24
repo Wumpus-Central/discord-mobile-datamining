@@ -1,12 +1,12 @@
-// === Module 14892: VoiceChatHeaderIcon ===
+// === Module 14902: VoiceChatHeaderIcon ===
 
-// Module 14892 (VoiceChatHeaderIcon)
+// Module 14902 (VoiceChatHeaderIcon)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import native2 from "native" /* 5431 */;
 import Pressables from "Pressables" /* 7031 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14829 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14839 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 

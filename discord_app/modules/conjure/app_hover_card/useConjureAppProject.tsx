@@ -1,8 +1,8 @@
-// === Module 14310: useConjureAppProject ===
+// === Module 14318: useConjureAppProject ===
 
-// Module 14310 (useConjureAppProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14311 */;
+// Module 14318 (useConjureAppProject)
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14319 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
 

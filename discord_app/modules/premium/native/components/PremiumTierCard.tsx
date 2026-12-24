@@ -1,17 +1,17 @@
-// === Module 14650: PremiumTierCard ===
+// === Module 14659: PremiumTierCard ===
 
-// Module 14650 (PremiumTierCard)
+// Module 14659 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Card from "Card" /* 7024 */;
-import _modDef8812 from "module_8812" /* 8812 */;
-import PremiumImages from "PremiumImages" /* 10352 */;
-import PremiumImage from "PremiumImage" /* 10353 */;
-import _modDef14651 from "module_14651" /* 14651 */;
-import _modDef14652 from "module_14652" /* 14652 */;
+import _modDef8814 from "module_8814" /* 8814 */;
+import PremiumImages from "PremiumImages" /* 10355 */;
+import PremiumImage from "PremiumImage" /* 10356 */;
+import _modDef14660 from "module_14660" /* 14660 */;
+import _modDef14661 from "module_14661" /* 14661 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,11 +44,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14651;
+    let tmp5Result = _modDef14660;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14652;
+    tmp5Result = _modDef14661;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8812;
+    tmp5Result = _modDef8814;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);

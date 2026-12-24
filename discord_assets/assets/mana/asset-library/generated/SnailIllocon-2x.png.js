@@ -1,6 +1,6 @@
-// === Module 19692: ? ===
+// === Module 19706: ? ===
 
-// Module 19692
+// Module 19706
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SnailIllocon-2x.png.js");

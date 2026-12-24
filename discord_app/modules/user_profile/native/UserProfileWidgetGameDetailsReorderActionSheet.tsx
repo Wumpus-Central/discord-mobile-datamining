@@ -1,14 +1,14 @@
-// === Module 15403: UserProfileWidgetGameDetailsReorderActionSheet ===
+// === Module 15414: UserProfileWidgetGameDetailsReorderActionSheet ===
 
-// Module 15403 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 15414 (UserProfileWidgetGameDetailsReorderActionSheet)
 import util from "util" /* 1114 */;
-import WidgetUtils from "WidgetUtils" /* 11029 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15397 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15404 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15405 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15417 */;
-import ReorderUtils from "ReorderUtils" /* 15420 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15425 */;
+import WidgetUtils from "WidgetUtils" /* 11032 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15408 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15415 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15416 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15428 */;
+import ReorderUtils from "ReorderUtils" /* 15431 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15436 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

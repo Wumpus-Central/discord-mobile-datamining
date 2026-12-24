@@ -1,12 +1,15 @@
-// === Module 19632: ConjureRepliedMessage ===
+// === Module 19646: ConjureRepliedMessage ===
 
-// Module 19632 (ConjureRepliedMessage)
-import conjureChatTurns from "conjureChatTurns" /* 7978 */;
-import conjureChatHistory from "conjureChatHistory" /* 7980 */;
+// Module 19646 (ConjureRepliedMessage)
+import util from "util" /* 1114 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureChatTurns from "conjureChatTurns" /* 7979 */;
+import conjureChatHistory from "conjureChatHistory" /* 7981 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 7982 */;
 import size from "module_2" /* 2 */;
 
 function hasDurableReplyId(id) {
-  const isMatch = re2.test(id);
+  const isMatch = re3.test(id);
   let tmp2 = !isMatch;
   if (!isMatch) {
     tmp2 = !id.startsWith("optimistic:");
@@ -16,90 +19,32 @@ function hasDurableReplyId(id) {
 function isUnreplyableRow(nextResult) {
   let tmp = true === nextResult.interrupted || true === nextResult.continued;
   if (!tmp) {
-    tmp = "side_reply" === nextResult.kind;
+    let tmp2 = "side_reply" === nextResult.kind;
+    if (tmp2) {
+      const id = nextResult.id;
+      tmp2 = !id.startsWith("at:");
+    }
+    tmp = tmp2;
   }
   if (!tmp) {
     tmp = "publish_notice" === nextResult.kind;
   }
   if (!tmp) {
-    tmp = "project_event" === nextResult.kind;
+    let tmp3 = "project_event" === nextResult.kind;
+    if (tmp3) {
+      const projectEvent = nextResult.projectEvent;
+      let type;
+      if (projectEvent != null) {
+        type = projectEvent.type;
+      }
+      tmp3 = "upstream_update_notice" !== type || true === nextResult.projectEvent.auto_applied;
+      const tmp6 = "upstream_update_notice" !== type || true === nextResult.projectEvent.auto_applied;
+    }
+    tmp = tmp3;
   }
   return tmp;
 }
-function repliedMessageFromChatMessage(content, arg1) {
-  let str = arg1;
-  if (arg1 == null) {
-    str = content.content;
-  }
-  if ("" !== str.trim()) {
-    if ("assistant" === content.role) {
-      if (true !== content.continued) {
-        if (null != content.turn_id) {
-          const id = content.id;
-          if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
-            const _HermesInternal = HermesInternal;
-            let id2 = "" + conjureChatHistory.TURN_ENTRY_PREFIX + content.turn_id;
-          }
-          const obj = { id: id2, role: content.role, content: str };
-          if ("user" === content.role) {
-            if (null != content.user_id) {
-              const obj2 = { userId: content.user_id };
-              let obj5 = obj2;
-            }
-            const merged = Object.assign(obj5);
-            obj.createdAt = content.created_at;
-            if (null != undefined) {
-              const obj3 = { previewFallback: undefined };
-              let obj4 = obj3;
-            } else {
-              obj4 = {};
-            }
-            const merged1 = Object.assign(obj4);
-            return obj;
-          }
-          obj5 = {};
-        }
-      }
-    }
-    id2 = content.id;
-  } else {
-    const proposal = content.proposal;
-    let summary;
-    if (proposal != null) {
-      summary = proposal.summary;
-    }
-    if (null == summary) {
-      let joined;
-      if (null != content.attachments) {
-        if (content.attachments.length > 0) {
-          const attachments = content.attachments;
-          const mapped = attachments.map((name) => name.name);
-          joined = mapped.join(", ");
-        }
-      }
-    }
-    joined = content.proposal.summary.trim();
-  }
-}
-const re2 = /^m\d+$/;
-let result = size.fileFinishedImporting("modules/conjure/chat/ConjureRepliedMessage.tsx");
-
-export function conjureMessageReplyId(role) {
-  if ("assistant" === role.role) {
-    if (true !== role.continued) {
-      if (null != role.turn_id) {
-        const id = role.id;
-        if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
-          const _HermesInternal = HermesInternal;
-          let id2 = "" + conjureChatHistory.TURN_ENTRY_PREFIX + role.turn_id;
-        }
-        return id2;
-      }
-    }
-  }
-  id2 = role.id;
-}
-export function conjureReplyPreviewFallback(proposal) {
+function conjureReplyPreviewFallback(proposal) {
   proposal = proposal.proposal;
   let summary;
   if (proposal != null) {
@@ -107,84 +52,75 @@ export function conjureReplyPreviewFallback(proposal) {
   }
   if (null != summary) {
     if ("" !== str.trim()) {
-      let trimmed = proposal.proposal.summary.trim();
+      return proposal.proposal.summary.trim();
     }
-    return trimmed;
+    str = proposal.proposal.summary;
   }
   if (null != proposal.attachments) {
     if (proposal.attachments.length > 0) {
       const attachments = proposal.attachments;
       const mapped = attachments.map((name) => name.name);
-      trimmed = mapped.join(", ");
+      return mapped.join(", ");
     }
   }
+  const projectEvent = proposal.projectEvent;
+  let type;
+  if (projectEvent != null) {
+    type = projectEvent.type;
+  }
+  if ("upstream_update_notice" === type) {
+    const source_name = proposal.projectEvent.source_name;
+    if (null != source_name) {
+      const intl2 = util.intl;
+      const obj = { source: source_name };
+      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["uYy/XJ"], obj);
+    } else {
+      const intl = util.intl;
+      formatToPlainStringResult = intl.string(_modDef4499.wut0GX);
+    }
+    return formatToPlainStringResult;
+  }
 }
-export function canReplyToConjureMessage(message, arg1) {
-  let tmp = true === message.interrupted || true === message.continued;
-  if (!tmp) {
-    tmp = "side_reply" === message.kind;
+function repliedMessageFromChatMessage(content, arg1) {
+  let str = arg1;
+  if (arg1 == null) {
+    str = content.content;
   }
-  if (!tmp) {
-    tmp = "publish_notice" === message.kind;
+  if ("" === str.trim()) {
+    const tmp = conjureReplyPreviewFallback(content);
   }
-  if (!tmp) {
-    tmp = "project_event" === message.kind;
-  }
-  if (!tmp) {
-    if ("assistant" === message.role) {
-      if (true !== message.continued) {
-        if (null != message.turn_id) {
-          const id = message.id;
-          if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
-            const _HermesInternal = HermesInternal;
-            let id2 = "" + conjureChatHistory.TURN_ENTRY_PREFIX + message.turn_id;
-          }
-          const isMatch = re2.test(id2);
-          let tmp8 = !isMatch;
-          if (!isMatch) {
-            tmp8 = !id2.startsWith("optimistic:");
-          }
-          if (tmp8) {
-            let str7 = arg1;
-            if (arg1 == null) {
-              str7 = message.content;
-            }
-            const trimmed = str7.trim();
-            if ("user" === message.role) {
-              let tmp17 = "" !== trimmed;
-              if (!tmp17) {
-                let tmp18 = null != message.attachments;
-                if (tmp18) {
-                  tmp18 = message.attachments.length > 0;
-                }
-                tmp17 = tmp18;
-              }
-              let turnSettledResult = tmp17;
-            } else {
-              turnSettledResult = conjureChatTurns.turnSettled(message);
-              if (turnSettledResult) {
-                let tmp15 = "" !== trimmed || null != message.proposal;
-                if (!tmp15) {
-                  let tmp16 = null != message.attachments;
-                  if (tmp16) {
-                    tmp16 = message.attachments.length > 0;
-                  }
-                  tmp15 = tmp16;
-                }
-                turnSettledResult = tmp15;
-              }
-            }
-            return turnSettledResult;
-          }
+  if ("assistant" === content.role) {
+    if (true !== content.continued) {
+      if (null != content.turn_id) {
+        const id = content.id;
+        if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
+          const _HermesInternal = HermesInternal;
+          let id2 = "" + conjureChatHistory.TURN_ENTRY_PREFIX + content.turn_id;
         }
+        const obj = { id: id2, role: content.role, content: str };
+        if ("user" === content.role) {
+          if (null != content.user_id) {
+            const obj2 = { userId: content.user_id };
+            let obj5 = obj2;
+          }
+          const merged = Object.assign(obj5);
+          obj.createdAt = content.created_at;
+          if (null != tmp) {
+            const obj3 = { previewFallback: tmp };
+            let obj4 = obj3;
+          } else {
+            obj4 = {};
+          }
+          const merged1 = Object.assign(obj4);
+          return obj;
+        }
+        obj5 = {};
       }
     }
-    id2 = message.id;
   }
-  return false;
+  id2 = content.id;
 }
-export { repliedMessageFromChatMessage };
-export function repliedMessagesById(memo) {
+function repliedMessagesById(memo) {
   const map = new Map();
   const iter = memo[Symbol.iterator]();
   const nextResult = iter.next();
@@ -202,6 +138,227 @@ export function repliedMessagesById(memo) {
         if (tmp8Result) {
           let result1 = map.set(tmp2.id, tmp7);
         }
+      }
+    }
+    continue;
+  }
+  return map;
+}
+const re3 = /^m\d+$/;
+let result = size.fileFinishedImporting("modules/conjure/chat/ConjureRepliedMessage.tsx");
+
+export function conjureMessageReplyId(role) {
+  if ("assistant" === role.role) {
+    if (true !== role.continued) {
+      if (null != role.turn_id) {
+        const id = role.id;
+        if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
+          const _HermesInternal = HermesInternal;
+          let id2 = "" + conjureChatHistory.TURN_ENTRY_PREFIX + role.turn_id;
+        }
+        return id2;
+      }
+    }
+  }
+  id2 = role.id;
+}
+export { conjureReplyPreviewFallback };
+export function canReplyToConjureMessage(message, arg1) {
+  let tmp = true === message.interrupted || true === message.continued;
+  if (!tmp) {
+    let tmp2 = "side_reply" === message.kind;
+    if (tmp2) {
+      const id = message.id;
+      tmp2 = !id.startsWith("at:");
+    }
+    tmp = tmp2;
+  }
+  if (!tmp) {
+    tmp = "publish_notice" === message.kind;
+  }
+  if (!tmp) {
+    let tmp3 = "project_event" === message.kind;
+    if (tmp3) {
+      const projectEvent = message.projectEvent;
+      let type;
+      if (projectEvent != null) {
+        type = projectEvent.type;
+      }
+      tmp3 = "upstream_update_notice" !== type || true === message.projectEvent.auto_applied;
+      const tmp6 = "upstream_update_notice" !== type || true === message.projectEvent.auto_applied;
+    }
+    tmp = tmp3;
+  }
+  if (!tmp) {
+    if ("assistant" === message.role) {
+      if (true !== message.continued) {
+        if (null != message.turn_id) {
+          const id2 = message.id;
+          if (!id2.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
+            const _HermesInternal = HermesInternal;
+            let id3 = "" + conjureChatHistory.TURN_ENTRY_PREFIX + message.turn_id;
+          }
+          const isMatch = re3.test(id3);
+          let tmp13 = !isMatch;
+          if (!isMatch) {
+            tmp13 = !id3.startsWith("optimistic:");
+          }
+          if (tmp13) {
+            let str9 = arg1;
+            if (arg1 == null) {
+              str9 = message.content;
+            }
+            const trimmed = str9.trim();
+            if ("user" === message.role) {
+              let tmp22 = "" !== trimmed;
+              if (!tmp22) {
+                let tmp23 = null != message.attachments;
+                if (tmp23) {
+                  tmp23 = message.attachments.length > 0;
+                }
+                tmp22 = tmp23;
+              }
+              let turnSettledResult = tmp22;
+            } else {
+              turnSettledResult = conjureChatTurns.turnSettled(message);
+              if (turnSettledResult) {
+                let tmp17 = "" !== trimmed || null != message.proposal;
+                if (!tmp17) {
+                  let tmp18 = null != message.attachments;
+                  if (tmp18) {
+                    tmp18 = message.attachments.length > 0;
+                  }
+                  tmp17 = tmp18;
+                }
+                if (!tmp17) {
+                  const projectEvent2 = message.projectEvent;
+                  let type1;
+                  if (projectEvent2 != null) {
+                    type1 = projectEvent2.type;
+                  }
+                  tmp17 = "upstream_update_notice" === type1 && true !== message.projectEvent.auto_applied;
+                  const tmp20 = "upstream_update_notice" === type1 && true !== message.projectEvent.auto_applied;
+                }
+                turnSettledResult = tmp17;
+              }
+            }
+            return turnSettledResult;
+          }
+        }
+      }
+    }
+    id3 = message.id;
+  }
+  return false;
+}
+export { repliedMessageFromChatMessage };
+export { repliedMessagesById };
+export function repliesByMessage(memo) {
+  function resolve(inReplyTo, arg1) {
+    let flag = arg1;
+    if (arg1 === undefined) {
+      flag = false;
+    }
+    if (null != inReplyTo) {
+      return closure_1.get(inReplyTo);
+    }
+  }
+  closure_1 = repliedMessagesById(memo);
+  const map = new Map();
+  set = new Set();
+  let num = 0;
+  c3 = 0;
+  const iter = memo[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    let obj3 = conjureChatTurns;
+    if (!obj3.isCopyMarker(nextResult)) {
+      let tmp6 = "user" === tmp2.role;
+      if (!tmp6) {
+        tmp6 = "queued" === tmp2.acknowledges;
+      }
+      let resolveResult = resolve(tmp2.in_reply_to, tmp6);
+      let tmp9 = resolveResult;
+      if (null != resolveResult) {
+        let obj = { direct: null };
+        obj.direct = tmp9;
+        let result = map.set(tmp2.render_id, obj);
+      }
+      if ("user" !== tmp2.role) {
+        let tmp20;
+        let tmp3Result = ConjureTimelineTree;
+        let streamedContentResult = tmp3Result.streamedContent(tmp2.steps);
+        for (const item10079 of streamedContentResult) {
+          if ("message" === item10079.type) {
+            let resolveResult1 = resolve(item10079.inReplyTo);
+            if (null != resolveResult1) {
+              let obj6 = tmp20;
+              if (tmp20 == null) {
+                let _Map = Map;
+                let tmp29 = new.target;
+                let tmp30 = new.target;
+                let map1 = new Map();
+                tmp20 = map1;
+                obj6 = map1;
+              }
+              let result1 = obj6.set(item10079.key, tmp28);
+            }
+            let id;
+            num = 0;
+            c3 = 0;
+          }
+          continue;
+        }
+        if (null != tmp20) {
+          let obj2 = { direct: null, prose: null };
+          obj2.direct = tmp9;
+          obj2.prose = tmp20;
+          let result2 = map.set(tmp2.render_id, obj2);
+        }
+        let obj8 = conjureChatTurns;
+        let isOutsideTurnResult = obj8.isOutsideTurn(tmp2);
+        let turnSettledResult = !isOutsideTurnResult;
+        if (!isOutsideTurnResult) {
+          turnSettledResult = true !== tmp2.continued;
+        }
+        if (turnSettledResult) {
+          let tmp41Result = conjureChatTurns;
+          turnSettledResult = tmp41Result.turnSettled(tmp2);
+        }
+        let isOutsideTurnResult1 = "" !== tmp2.content;
+        let tmp48 = turnSettledResult;
+        if (!isOutsideTurnResult1) {
+          let tmp41Result3 = conjureChatTurns;
+          isOutsideTurnResult1 = tmp41Result3.isOutsideTurn(tmp2);
+        }
+        if (!isOutsideTurnResult1) {
+          isOutsideTurnResult1 = turnSettledResult;
+        }
+        if (!isOutsideTurnResult1) {
+          let steps = tmp2.steps;
+          isOutsideTurnResult1 = steps.some(ConjureTimelineTree.isTurnWorkFrame);
+        }
+        if (!isOutsideTurnResult1) {
+          let tmp41Result4 = ConjureTimelineTree;
+          isOutsideTurnResult1 = null != tmp41Result4.latestTodos(tmp2.steps);
+        }
+        if (isOutsideTurnResult1) {
+          id = undefined;
+          num = 0;
+          c3 = 0;
+        }
+        if (tmp48) {
+          let clearResult = set.clear();
+        }
+      } else {
+        if (null != tmp2.user_id) {
+          let addResult = set.add(tmp2.user_id);
+        }
+        id = tmp2.id;
+        let sum = num + 1;
+        num = sum;
+        c3 = sum;
       }
     }
     continue;

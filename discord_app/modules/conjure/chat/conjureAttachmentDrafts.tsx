@@ -1,10 +1,10 @@
-// === Module 19621: conjureAttachmentDrafts ===
+// === Module 19635: conjureAttachmentDrafts ===
 
-// Module 19621 (conjureAttachmentDrafts)
+// Module 19635 (conjureAttachmentDrafts)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11142 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11183 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11145 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11186 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
@@ -129,7 +129,7 @@ function takeConjureAttachmentRefs(projectId, chat) {
   }
 }
 let closure_3 = ["converted"];
-const sendUserMessage = fn(8036).sendUserMessage;
+const sendUserMessage = fn(8038).sendUserMessage;
 let closure_7 = [];
 let c8 = 1;
 const zustandStore = fn(5995).createZustandStore(() => ({ draftsByProject: {} }));
@@ -161,7 +161,7 @@ export function conjureAttachmentTooLargeText(contentType) {
 export function uploadConjureAttachment(arg0, size, name, contentType) {
   _require = contentType;
   if (obj.isConjureAttachmentWithinLimit(size.size, contentType)) {
-    let tmpResult = tmp(11183);
+    let tmpResult = tmp(11186);
     const result = tmpResult.uploadAttachmentBytes(arg0, size, name, contentType);
     let catchPromise = result.catch((error) => {
       if (error instanceof conjureAttachmentRequests.ConjureAttachmentTooLargeError) {
@@ -180,11 +180,11 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
     let obj2 = { errorText: null };
     let intl = tmp(1114).intl;
     const obj3 = { size: null };
-    const tmpResult3 = tmp(11142);
-    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(11142).conjureAttachmentLimit(contentType));
+    const tmpResult3 = tmp(11145);
+    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(11145).conjureAttachmentLimit(contentType));
     obj2.errorText = intl.formatToPlainString(_modDef4499.JZ59Bo, obj3);
     catchPromise = Promise.resolve(obj2);
-    const tmpResult4 = tmp(11142);
+    const tmpResult4 = tmp(11145);
   }
   return catchPromise;
 }

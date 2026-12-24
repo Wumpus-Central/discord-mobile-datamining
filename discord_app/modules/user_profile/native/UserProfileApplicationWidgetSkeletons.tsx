@@ -1,6 +1,6 @@
-// === Module 15446: UserProfileApplicationWidgetSkeletons ===
+// === Module 15457: UserProfileApplicationWidgetSkeletons ===
 
-// Module 15446 (UserProfileApplicationWidgetSkeletons)
+// Module 15457 (UserProfileApplicationWidgetSkeletons)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;

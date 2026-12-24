@@ -1,13 +1,13 @@
-// === Module 20032: useSmartSearchMessages ===
+// === Module 20046: useSmartSearchMessages ===
 
-// Module 20032 (useSmartSearchMessages)
-import SmartSearchUtils from "SmartSearchUtils" /* 12388 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 12390 */;
+// Module 20046 (useSmartSearchMessages)
+import SmartSearchUtils from "SmartSearchUtils" /* 12394 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 12396 */;
 import noop from "module_19" /* 19 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12386 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12392 */;
 
 require = fn;
-const SearchListItemTypes = fn(9304).SearchListItemTypes;
+const SearchListItemTypes = fn(9307).SearchListItemTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchMessages.tsx");
 

@@ -1,17 +1,17 @@
-// === Module 11053: ConjurePublishActionCreators ===
+// === Module 11056: ConjurePublishActionCreators ===
 
-// Module 11053 (ConjurePublishActionCreators)
+// Module 11056 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8017 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8018 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8054 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8056 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 require = fn;
 function unpublishProject() {
@@ -58,7 +58,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -257,7 +257,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
             closure_131_11 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -478,7 +478,7 @@ let closure_15 = async function _refreshPublishedApplication() {
               const result = closure_132_0(closure_132_2[17]).reloadAppFramesAfterDeploy(closure_131_0);
               const tmp8Result = closure_132_0(closure_132_2[17]);
             } else {
-              const result1 = closure_132_0(closure_132_2[18]).reloadConjureAppFrames(closure_131_0, { refresh: true });
+              const result1 = closure_132_0(closure_132_2[18]).reloadConjureAppFrames(closure_131_0, { refresh: true, excludeLiveOverlay: true });
               const tmp8Result2 = closure_132_0(closure_132_2[18]);
             }
           }

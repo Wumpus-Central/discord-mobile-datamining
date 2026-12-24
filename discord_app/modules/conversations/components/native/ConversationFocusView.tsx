@@ -1,10 +1,10 @@
-// === Module 12500: ConversationFocusView ===
+// === Module 12506: ConversationFocusView ===
 
-// Module 12500 (ConversationFocusView)
+// Module 12506 (ConversationFocusView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12481 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12486 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12487 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12492 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 15258: DiscountsMegaphoneSpotIllustration ===
+// === Module 15268: DiscountsMegaphoneSpotIllustration ===
 
-// Module 15258 (DiscountsMegaphoneSpotIllustration)
+// Module 15268 (DiscountsMegaphoneSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef15259 from "module_15259" /* 15259 */;
-import _modDef15260 from "module_15260" /* 15260 */;
-import _modDef15261 from "module_15261" /* 15261 */;
+import _modDef15269 from "module_15269" /* 15269 */;
+import _modDef15270 from "module_15270" /* 15270 */;
+import _modDef15271 from "module_15271" /* 15271 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class DiscountsMegaphoneSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15259 }, 3: null };
-let obj2 = { uri: _modDef15259 };
-obj[2] = { uri: _modDef15260 };
-const obj3 = { uri: _modDef15260 };
-obj[3] = { uri: _modDef15261 };
+let obj = { 1: null, 2: { uri: _modDef15269 }, 3: null };
+let obj2 = { uri: _modDef15269 };
+obj[2] = { uri: _modDef15270 };
+const obj3 = { uri: _modDef15270 };
+obj[3] = { uri: _modDef15271 };
 DiscountsMegaphoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DiscountsMegaphoneSpotIllustration.native.tsx");

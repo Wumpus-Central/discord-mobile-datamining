@@ -1,6 +1,6 @@
-// === Module 11354: ChannelCollapseActionCreators ===
+// === Module 11357: ChannelCollapseActionCreators ===
 
-// Module 11354 (ChannelCollapseActionCreators)
+// Module 11357 (ChannelCollapseActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7783 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;

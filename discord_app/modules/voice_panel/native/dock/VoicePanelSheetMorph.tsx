@@ -1,6 +1,6 @@
-// === Module 12149: VoicePanelSheetMorph ===
+// === Module 12155: VoicePanelSheetMorph ===
 
-// Module 12149 (VoicePanelSheetMorph)
+// Module 12155 (VoicePanelSheetMorph)
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getSheetMorphFadeProgress_VoicePanelSheetMorphTsx1(progress,start,end){const t=Math.min(Math.max((progress-start)/(end-start),0),1);return t*t*(3-2*t);})" }];
@@ -70,6 +70,7 @@ export const SHEET_MORPH_DOCKING_DOCK_FADE = obj;
 export const SHEET_MORPH_EXPANDING_PANEL_FADE = { start: 0.1, end: 0.45 };
 export const SHEET_MORPH_EXPANDING_DOCK_FADE = obj2;
 export const SHEET_MORPH_JOINING_PANEL_FADE = { start: 0.75, end: 1 };
+export const SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE = { start: 0.75, end: 1 };
 export const DOCK_CONTENT_SWAP_TIMING = { duration: 80 };
 export const SHEET_COMMIT_FLING_VELOCITY = 800;
 export { getSheetMorphFadeProgress };

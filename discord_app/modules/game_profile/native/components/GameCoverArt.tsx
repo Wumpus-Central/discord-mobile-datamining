@@ -1,11 +1,11 @@
-// === Module 9641: GameCoverArt ===
+// === Module 9644: GameCoverArt ===
 
-// Module 9641 (GameCoverArt)
+// Module 9644 (GameCoverArt)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import useGameArtworkDefault from "useGameArtwork" /* 9642 */;
+import useGameArtworkDefault from "useGameArtwork" /* 9645 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

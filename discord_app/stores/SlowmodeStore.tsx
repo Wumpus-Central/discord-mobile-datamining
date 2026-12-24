@@ -1,6 +1,6 @@
-// === Module 10179: SlowmodeStore ===
+// === Module 10182: SlowmodeStore ===
 
-// Module 10179 (SlowmodeStore)
+// Module 10182 (SlowmodeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

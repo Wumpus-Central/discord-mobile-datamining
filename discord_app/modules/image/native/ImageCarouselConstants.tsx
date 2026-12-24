@@ -1,6 +1,6 @@
-// === Module 11910: ImageCarouselConstants ===
+// === Module 11913: ImageCarouselConstants ===
 
-// Module 11910 (ImageCarouselConstants)
+// Module 11913 (ImageCarouselConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/image/native/ImageCarouselConstants.tsx");

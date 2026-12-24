@@ -1,6 +1,6 @@
-// === Module 13740: Divider ===
+// === Module 13748: Divider ===
 
-// Module 13740 (Divider)
+// Module 13748 (Divider)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

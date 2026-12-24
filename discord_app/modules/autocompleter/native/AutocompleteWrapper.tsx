@@ -1,6 +1,6 @@
-// === Module 13799: AutocompleteWrapper ===
+// === Module 13807: AutocompleteWrapper ===
 
-// Module 13799 (AutocompleteWrapper)
+// Module 13807 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
@@ -9,20 +9,20 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6796 */;
 import TimestampUtils from "TimestampUtils" /* 6915 */;
 import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7573 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import GameSearchSession from "GameSearchSession" /* 9231 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9232 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9812 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10190 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11525 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 11697 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11699 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13681 */;
-import Autocomplete from "Autocomplete" /* 13800 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13811 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
+import GameSearchSession from "GameSearchSession" /* 9235 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9236 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9815 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11528 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 11700 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11702 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13689 */;
+import Autocomplete from "Autocomplete" /* 13808 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13819 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8477 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8479 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import StickersStore from "StickersStore" /* 6324 */;
@@ -75,11 +75,11 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_11, WHITESPACE_RE: closure_12, AnalyticEvents: map1, UpsellTypes: closure_14 } = Constants);
 const BOOLEAN_CHOICES = fn(6895).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(11526);
+const ApplicationCommandsConstants = fn(11529);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
 const ChannelAutocompleteConstants = fn(6896);
 ({ MENTION_SENTINEL: closure_18, CHANNEL_SENTINEL: closure_19, EMOJI_SENTINEL: closure_20, COMMAND_SENTINEL: closure_21, GAME_MENTION_INPUT_PREFIX: closure_22, TIMESTAMP_MENTION_INPUT_PREFIX: closure_23 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11698).AutocompleteTypes;
+const AutocompleteTypes = fn(11701).AutocompleteTypes;
 const EmojiInteractionPoint = fn(1395).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
@@ -846,7 +846,7 @@ class ACWrapper {
     items18 = [];
     items18[0] = autocompleteType;
     effect6 = obj5.useEffect(() => autocompleteType === AutocompleteTypes.GAME_MENTIONS ? (() => {
-      const gameSearchSession = analyticsLocations(9231).getGameSearchSession(analyticsLocations(9812).GameSearchSurface.CHAT_MENTION, analyticsLocations(9232).GameSearchFilterGroup.DEFAULT);
+      const gameSearchSession = analyticsLocations(9235).getGameSearchSession(analyticsLocations(9815).GameSearchSurface.CHAT_MENTION, analyticsLocations(9236).GameSearchFilterGroup.DEFAULT);
       return gameSearchSession.end();
     }) : undefined, items18);
     closure_52 = obj5.useRef(null);

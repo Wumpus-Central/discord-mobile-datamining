@@ -1,6 +1,6 @@
-// === Module 21306: EmojiAlias ===
+// === Module 21320: EmojiAlias ===
 
-// Module 21306 (EmojiAlias)
+// Module 21320 (EmojiAlias)
 import Text_Text from "Text/Text" /* 5925 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 18369: ? ===
+// === Module 18381: ? ===
 
-// Module 18369
+// Module 18381
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-1x.png.js");

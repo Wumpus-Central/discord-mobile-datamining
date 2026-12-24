@@ -1,9 +1,9 @@
-// === Module 14404: ExperimentalRareIcon ===
+// === Module 14413: ExperimentalRareIcon ===
 
-// Module 14404 (ExperimentalRareIcon)
+// Module 14413 (ExperimentalRareIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod14405 from "module_14405" /* 14405 */;
+import _mod14414 from "module_14414" /* 14414 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalRareIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14405, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14414, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

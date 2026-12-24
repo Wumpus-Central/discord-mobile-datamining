@@ -1,16 +1,16 @@
-// === Module 15523: ApplicationEducation ===
+// === Module 15534: ApplicationEducation ===
 
-// Module 15523 (ApplicationEducation)
+// Module 15534 (ApplicationEducation)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import FriendsIcon from "FriendsIcon" /* 6119 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8079 */;
-import GameControllerIcon from "GameControllerIcon" /* 8098 */;
-import SettingsIcon from "SettingsIcon" /* 10945 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15524 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15526 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8081 */;
+import GameControllerIcon from "GameControllerIcon" /* 8100 */;
+import SettingsIcon from "SettingsIcon" /* 10948 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15535 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15537 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12138: GestureConstants ===
+// === Module 12142: GestureConstants ===
 
-// Module 12138 (GestureConstants)
+// Module 12142 (GestureConstants)
 import _mod1662 from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;
 

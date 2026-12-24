@@ -1,6 +1,6 @@
-// === Module 9459: canViewInviteModal ===
+// === Module 9462: canViewInviteModal ===
 
-// Module 9459 (canViewInviteModal)
+// Module 9462 (canViewInviteModal)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// === Module 15383: InAppReportsWidgetPreviewElement ===
+// === Module 15394: InAppReportsWidgetPreviewElement ===
 
-// Module 15383 (InAppReportsWidgetPreviewElement)
+// Module 15394 (InAppReportsWidgetPreviewElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
-import UserProfileWidgetsBoard from "UserProfileWidgetsBoard" /* 15384 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
+import UserProfileWidgetsBoard from "UserProfileWidgetsBoard" /* 15395 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

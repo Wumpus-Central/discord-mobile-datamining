@@ -1,6 +1,6 @@
-// === Module 9928: hooks/QuestHooks ===
+// === Module 9931: hooks/QuestHooks ===
 
-// Module 9928 (hooks/QuestHooks)
+// Module 9931 (hooks/QuestHooks)
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
@@ -16,32 +16,32 @@ import _mod6178 from "module_6178" /* 6178 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
 import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9902 */;
-import QuestActionCreators from "QuestActionCreators" /* 9931 */;
-import AnalyticsActions from "AnalyticsActions" /* 9934 */;
-import QuestDataUtils from "QuestDataUtils" /* 9939 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9940 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9942 */;
-import QuestType from "QuestType" /* 9944 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
-import AssetUtils from "AssetUtils" /* 10044 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 10049 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10071 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10099 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 10102 */;
-import QuestConsoleStartError from "QuestConsoleStartError" /* 10104 */;
-import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 10105 */;
-import QuestHomeBountiesSharedAdRefreshExperiment2 from "QuestHomeBountiesSharedAdRefreshExperiment" /* 14995 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9905 */;
+import QuestActionCreators from "QuestActionCreators" /* 9934 */;
+import AnalyticsActions from "AnalyticsActions" /* 9937 */;
+import QuestDataUtils from "QuestDataUtils" /* 9942 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9943 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
+import QuestType from "QuestType" /* 9947 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
+import AssetUtils from "AssetUtils" /* 10047 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 10052 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10074 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10102 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 10105 */;
+import QuestConsoleStartError from "QuestConsoleStartError" /* 10107 */;
+import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 10108 */;
+import QuestHomeBountiesSharedAdRefreshExperiment2 from "QuestHomeBountiesSharedAdRefreshExperiment" /* 15005 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9929 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9932 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
-import BountyStore from "BountyStore" /* 9930 */;
-import QuestStore from "QuestStore" /* 9895 */;
+import BountyStore from "BountyStore" /* 9933 */;
+import QuestStore from "QuestStore" /* 9898 */;
 
 const require = globalThis.__r;
 
@@ -75,7 +75,7 @@ function useQuests(arg0) {
   const isFetchingCurrentQuests = stateFromStoresObject.isFetchingCurrentQuests;
   lastFetchedCurrentQuests = stateFromStoresObject.lastFetchedCurrentQuests;
   const obj4 = obj(504);
-  isEligibleForQuests = obj(9920).getIsEligibleForQuests();
+  isEligibleForQuests = obj(9923).getIsEligibleForQuests();
   const items3 = [obj.fetchPolicy, isEligibleForQuests, hasFetched, isFetchingCurrentQuests, lastFetchedCurrentQuests, obj.callerSource];
   const effect = isEligibleForQuests.useEffect(() => {
     const fetchPolicy = obj.fetchPolicy;
@@ -778,7 +778,7 @@ function useQuestHomeBountiesData(enabled) {
     return flatMapResult.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
   }, items3);
 }
-const useConsoleQuestUIStore = fn(9896).useConsoleQuestUIStore;
+const useConsoleQuestUIStore = fn(9899).useConsoleQuestUIStore;
 const QuestConstants = fn(6271);
 ({ QuestTaskPlatform: closure_14, QuestsExperimentLocations: closure_15, MEMBER_LIST_SOCIAL_ENTRY_POINT_ALLOWED_TASK_TYPES: closure_16, QuestHomeSortMethods: closure_17, SORTED_QUEST_HOME_FILTER_GROUPS: closure_18, TaskFilterTypes: closure_19, RewardFilterTypes: closure_20, MOBILE_ORBS_INTRO_QUEST_ID: closure_21, ORBS_INTRO_QUEST_ID: closure_22, QuestVariants: closure_23 } = QuestConstants);
 const Constants = fn(1071);
@@ -1150,7 +1150,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   let obj = quest(504);
   const tmp = quest;
   const tmp5 = useIsQuestProgressing(quest);
-  let isConsoleQuestResult = quest(9942).isConsoleQuest(quest);
+  let isConsoleQuestResult = quest(9945).isConsoleQuest(quest);
   if (isConsoleQuestResult) {
     isConsoleQuestResult = 0 === memo.xboxAndPlaystationAccounts.length;
   }
@@ -1158,8 +1158,8 @@ export function useConnectedConsoleLinkOnClick(quest) {
     isConsoleQuestResult = !tmp5;
   }
   c3 = isConsoleQuestResult;
-  obj2 = quest(9942);
-  closure_4 = tmp(10069).useGetQuestImpressionId();
+  obj2 = quest(9945);
+  closure_4 = tmp(10072).useGetQuestImpressionId();
   return () => {
     const obj = QuestPlatformUtils;
     if (c3) {
@@ -1235,23 +1235,23 @@ export function useQuestPreviewActions(id) {
   items = [id];
   return noop.useMemo(() => ({
     handleComplete() {
-      return closure_0(9931).completeQuestPreview(id);
+      return closure_0(9934).completeQuestPreview(id);
     },
     handleProgress(random) {
-      return closure_0(9931).completeQuestPreview(id, random);
+      return closure_0(9934).completeQuestPreview(id, random);
     },
     handleResetStatusClick() {
-      return closure_0(9931).resetQuestPreviewStatus(id);
+      return closure_0(9934).resetQuestPreviewStatus(id);
     },
     handleResetDismissibilityClick() {
-      return closure_0(9931).resetQuestDismissibilityStatus(id);
+      return closure_0(9934).resetQuestDismissibilityStatus(id);
     },
     handleOverridePreviewClick(ContextMenu) {
-      return closure_0(9931).overrideQuestForPlacement(ContextMenu, id);
+      return closure_0(9934).overrideQuestForPlacement(ContextMenu, id);
     },
     handleResetHasBeenSeenClick() {
       items = [id];
-      return closure_0(9931).markAdContentUnseen(closure_0(6278).AdCreativeType.QUEST, items);
+      return closure_0(9934).markAdContentUnseen(closure_0(6278).AdCreativeType.QUEST, items);
     }
   }), items);
 }
@@ -1391,7 +1391,7 @@ export function useWaitingForConsoleConnection(quest) {
   ({ xboxAccounts, playstationAccounts } = memo);
   const obj = accounts(504);
   const tmp3 = useIsQuestProgressing(quest);
-  let isConsoleQuestResult = accounts(9942).isConsoleQuest(quest);
+  let isConsoleQuestResult = accounts(9945).isConsoleQuest(quest);
   if (isConsoleQuestResult) {
     isConsoleQuestResult = 0 === memo.xboxAndPlaystationAccounts.length;
   }
@@ -1697,8 +1697,8 @@ export function useQuestWarningTips(userStatus) {
     tmp19 = null != completedAt;
     let tmp22 = require("PlatformUtils").isWeb() && tmp17;
     if (tmp22) {
-      tmp22 = !tmp11(10071).isQuestSupportedOnWeb(userStatus);
-      const tmp11Result3 = tmp11(10071);
+      tmp22 = !tmp11(10074).isQuestSupportedOnWeb(userStatus);
+      const tmp11Result3 = tmp11(10074);
     }
     const tmp11Result = require("PlatformUtils");
     let isMacResult = require("PlatformUtils").isMac();
@@ -2315,7 +2315,7 @@ export function useFetchQuestHomeBounties(arg0) {
               c3 = 1;
               if (null != closure_0) {
                 if (arr.length > 0) {
-                  const fetchBountyPreview = previewAdCreativeIds(14996).fetchBountyPreview;
+                  const fetchBountyPreview = previewAdCreativeIds(15006).fetchBountyPreview;
                   const VIDEO_MODAL_MOBILE = previewAdCreativeIds(6274).AdPlacement.VIDEO_MODAL_MOBILE;
                   if (closure_2) {
                     c1 = 4;
@@ -2328,12 +2328,12 @@ export function useFetchQuestHomeBounties(arg0) {
                     const obj6 = { value: fetchBountyPreview(arr, VIDEO_MODAL_MOBILE), done: false };
                     return obj6;
                   }
-                  const tmp35 = previewAdCreativeIds(14996);
+                  const tmp35 = previewAdCreativeIds(15006);
                 }
               }
               c1 = 2;
               v3 = 1;
-              const obj7 = { value: previewAdCreativeIds(14996).fetchQuestHomeBounties(previewAdCreativeIds(6274).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
+              const obj7 = { value: previewAdCreativeIds(15006).fetchQuestHomeBounties(previewAdCreativeIds(6274).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
               return obj7;
             }
           } else if (1 === tmp7) {

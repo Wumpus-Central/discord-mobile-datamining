@@ -1,6 +1,6 @@
-// === Module 8047: ConjureOverlayBackgroundStore ===
+// === Module 8049: ConjureOverlayBackgroundStore ===
 
-// Module 8047 (ConjureOverlayBackgroundStore)
+// Module 8049 (ConjureOverlayBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

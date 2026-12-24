@@ -1,8 +1,8 @@
-// === Module 7978: conjureChatTurns ===
+// === Module 7979: conjureChatTurns ===
 
-// Module 7978 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7979 */;
-import conjureChatHistory from "conjureChatHistory" /* 7980 */;
+// Module 7979 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7980 */;
+import conjureChatHistory from "conjureChatHistory" /* 7981 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -217,18 +217,18 @@ export function resolveTurnIndex(value, activeTurnId) {
     return -1;
   }
 }
-export function replaceAt(value, diff, arg2) {
+export function replaceAt(value, findIndexResult, arg2) {
   const substr = value.slice();
-  substr[diff] = arg2;
+  substr[findIndexResult] = arg2;
   return substr;
 }
-export function isOutsideTurn(items2) {
-  let tmp = "side_reply" === items2.kind;
+export function isOutsideTurn(value) {
+  let tmp = "side_reply" === value.kind;
   if (!tmp) {
-    tmp = "publish_notice" === items2.kind;
+    tmp = "publish_notice" === value.kind;
   }
   if (!tmp) {
-    tmp = "project_event" === items2.kind;
+    tmp = "project_event" === value.kind;
   }
   return tmp;
 }
@@ -268,13 +268,13 @@ export function stoppable(role) {
   }
   return tmp;
 }
-export function isCopyMarker(role) {
-  let tmp = "user" === role.role;
+export function isCopyMarker(nextResult) {
+  let tmp = "user" === nextResult.role;
   if (tmp) {
-    tmp = "" === role.content;
+    tmp = "" === nextResult.content;
   }
   if (tmp) {
-    const attachments = role.attachments;
+    const attachments = nextResult.attachments;
     let num;
     if (attachments != null) {
       num = attachments.length;

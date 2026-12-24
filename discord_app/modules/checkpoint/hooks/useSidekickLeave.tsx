@@ -1,6 +1,6 @@
-// === Module 13393: useSidekickLeave ===
+// === Module 13401: useSidekickLeave ===
 
-// Module 13393 (useSidekickLeave)
+// Module 13401 (useSidekickLeave)
 import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
 import noop from "module_19" /* 19 */;
 

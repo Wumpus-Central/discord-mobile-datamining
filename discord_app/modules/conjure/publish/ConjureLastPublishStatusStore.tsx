@@ -1,10 +1,10 @@
-// === Module 8048: ConjureLastPublishStatusStore ===
+// === Module 8050: ConjureLastPublishStatusStore ===
 
-// Module 8048 (ConjureLastPublishStatusStore)
+// Module 8050 (ConjureLastPublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7998 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8000 */;
 
 require = fn;
 let obj = { statuses: [] };

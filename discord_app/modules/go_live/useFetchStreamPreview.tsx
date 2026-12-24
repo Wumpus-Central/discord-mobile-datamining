@@ -1,9 +1,9 @@
-// === Module 14967: useFetchStreamPreview ===
+// === Module 14977: useFetchStreamPreview ===
 
-// Module 14967 (useFetchStreamPreview)
-import StreamActionCreators from "StreamActionCreators" /* 12511 */;
+// Module 14977 (useFetchStreamPreview)
+import StreamActionCreators from "StreamActionCreators" /* 12517 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12513 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12519 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -78,5 +78,5 @@ export default function useFetchStreamPreview(guildId, channelId, ownerId) {
     }
     return obj5;
   }
-  obj5 = { previewUrl: "formatToPlainString", isLoading: true };
+  obj5 = { previewUrl: "formatToPlainString", isLoading: null };
 };

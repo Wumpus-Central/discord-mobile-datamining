@@ -1,19 +1,19 @@
-// === Module 14523: PremiumFeaturesUploadsImage ===
+// === Module 14532: PremiumFeaturesUploadsImage ===
 
-// Module 14523 (PremiumFeaturesUploadsImage)
+// Module 14532 (PremiumFeaturesUploadsImage)
 import FastImageDefault from "FastImage" /* 6121 */;
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef14524 from "module_14524" /* 14524 */;
-import _modDef14525 from "module_14525" /* 14525 */;
+import _modDef14533 from "module_14533" /* 14533 */;
+import _modDef14534 from "module_14534" /* 14534 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14524 }, 3: null };
-const obj2 = { uri: _modDef14524 };
-obj[2] = { uri: _modDef14524 };
-const obj3 = { uri: _modDef14524 };
-obj[3] = { uri: _modDef14525 };
+let obj = { 1: null, 2: { uri: _modDef14533 }, 3: null };
+const obj2 = { uri: _modDef14533 };
+obj[2] = { uri: _modDef14533 };
+const obj3 = { uri: _modDef14533 };
+obj[3] = { uri: _modDef14534 };
 let closure_5 = { width: 250, height: 175 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesUploadsImage.tsx");

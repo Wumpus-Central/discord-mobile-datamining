@@ -1,14 +1,14 @@
-// === Module 7996: prefetchConjurePreviewFrame ===
+// === Module 7998: prefetchConjurePreviewFrame ===
 
-// Module 7996 (prefetchConjurePreviewFrame)
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 8000 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8001 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 8002 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8015 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7983 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7989 */;
+// Module 7998 (prefetchConjurePreviewFrame)
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 8002 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8003 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 8004 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8017 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7985 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 require = fn;
 const isLaunched = fn(5580).isLaunched;

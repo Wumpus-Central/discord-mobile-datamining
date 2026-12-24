@@ -1,10 +1,10 @@
-// === Module 9497: EndEventActionSheet ===
+// === Module 9500: EndEventActionSheet ===
 
-// Module 9497 (EndEventActionSheet)
+// Module 9500 (EndEventActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9351 */;
-import CallsUtils from "CallsUtils" /* 9498 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9354 */;
+import CallsUtils from "CallsUtils" /* 9501 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/guild_scheduled_events/native
 export default function EndEventActionSheet(channel) {
   channel = channel.channel;
   const tmp = closure_7();
-  const activeEvent = channel(9336).useActiveEvent(channel.id);
+  const activeEvent = channel(9339).useActiveEvent(channel.id);
   if (null == activeEvent) {
     return null;
   } else {
@@ -61,7 +61,7 @@ export default function EndEventActionSheet(channel) {
     items[3] = closure_5(View, obj8);
     obj3.children = items;
     obj2.children = closure_6(View, obj3);
-    return closure_5(activeEvent(15074), obj2);
+    return closure_5(activeEvent(15084), obj2);
   }
-  let obj = channel(9336);
+  let obj = channel(9339);
 };

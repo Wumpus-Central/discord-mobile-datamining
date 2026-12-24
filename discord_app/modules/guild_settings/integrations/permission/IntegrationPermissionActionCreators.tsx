@@ -1,11 +1,11 @@
-// === Module 21037: IntegrationPermissionActionCreators ===
+// === Module 21051: IntegrationPermissionActionCreators ===
 
-// Module 21037 (IntegrationPermissionActionCreators)
+// Module 21051 (IntegrationPermissionActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8484 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8485 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8486 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -88,7 +88,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

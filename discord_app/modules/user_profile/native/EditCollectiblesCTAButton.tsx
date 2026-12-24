@@ -1,6 +1,6 @@
-// === Module 8918: EditCollectiblesCTAButton ===
+// === Module 8920: EditCollectiblesCTAButton ===
 
-// Module 8918 (EditCollectiblesCTAButton)
+// Module 8920 (EditCollectiblesCTAButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -9,9 +9,9 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8921 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8922 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8923 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8924 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

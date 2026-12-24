@@ -1,6 +1,6 @@
-// === Module 16157: RewardProgram ===
+// === Module 16167: RewardProgram ===
 
-// Module 16157 (RewardProgram)
+// Module 16167 (RewardProgram)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/RewardProgram.tsx");

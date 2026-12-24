@@ -1,9 +1,9 @@
-// === Module 11047: conjurePublishFailure ===
+// === Module 11050: conjurePublishFailure ===
 
-// Module 11047 (conjurePublishFailure)
+// Module 11050 (conjurePublishFailure)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11048 */;
+import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11051 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function ConjurePublishWorkerError() {

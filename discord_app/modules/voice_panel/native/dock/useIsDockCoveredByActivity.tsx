@@ -1,7 +1,7 @@
-// === Module 20455: useIsDockCoveredByActivity ===
+// === Module 20469: useIsDockCoveredByActivity ===
 
-// Module 20455 (useIsDockCoveredByActivity)
-import ActivityPanelUtils from "ActivityPanelUtils" /* 20409 */;
+// Module 20469 (useIsDockCoveredByActivity)
+import ActivityPanelUtils from "ActivityPanelUtils" /* 20423 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 15373: createMediaPostPreviewEmbedContent ===
+// === Module 15384: createMediaPostPreviewEmbedContent ===
 
-// Module 15373 (createMediaPostPreviewEmbedContent)
+// Module 15384 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import LinkUtils from "LinkUtils" /* 5970 */;
@@ -9,10 +9,10 @@ import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6017 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
 import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6020 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12266 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12272 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5928 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -92,7 +92,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
             if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
               const obj5 = {};
               const merged = Object.assign(mediaPostEmbedCommonData);
-              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15374)).uri;
+              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15385)).uri;
               obj5.footer = formatToPartsResult;
               obj5.ctaButtonColor = tmp11;
               return obj5;

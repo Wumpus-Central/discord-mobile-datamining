@@ -1,11 +1,11 @@
-// === Module 8745: MobileCodeHighlighter ===
+// === Module 8747: MobileCodeHighlighter ===
 
-// Module 8745 (MobileCodeHighlighter)
+// Module 8747 (MobileCodeHighlighter)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8746 */;
-import syntaxHighlighter from "syntaxHighlighter" /* 8747 */;
-import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8748 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8750 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8748 */;
+import syntaxHighlighter from "syntaxHighlighter" /* 8749 */;
+import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8750 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8752 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -383,7 +383,7 @@ let closure_20 = async function _highlightMobileCodeAsync(arg0) {
 };
 const useSyncExternalStore = fn(19).useSyncExternalStore;
 const AppState = fn(17).AppState;
-const CLASS_NAMES = fn(8746).CLASS_NAMES;
+const CLASS_NAMES = fn(8748).CLASS_NAMES;
 const mapped = CLASS_NAMES.map((item) => SyntaxHighlighter.CLASS_COLORS[item]);
 let closure_7 = [];
 const re8 = /^\s*$/;
@@ -618,5 +618,5 @@ export function highlightMessageCodeBlocks(content) {
   } else {
     return false;
   }
-  obj = enabled(8747);
+  obj = enabled(8749);
 }

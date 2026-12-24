@@ -1,6 +1,6 @@
-// === Module 8480: SidebarActionTypes ===
+// === Module 8482: SidebarActionTypes ===
 
-// Module 8480 (SidebarActionTypes)
+// Module 8482 (SidebarActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/sidebar/SidebarActionTypes.tsx");

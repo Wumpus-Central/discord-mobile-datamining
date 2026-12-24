@@ -1,13 +1,13 @@
-// === Module 19796: useConjureMakePersonal ===
+// === Module 19810: useConjureMakePersonal ===
 
-// Module 19796 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import conjureChangeRows from "conjureChangeRows" /* 18949 */;
+// Module 19810 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import conjureChangeRows from "conjureChangeRows" /* 18961 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 const require = globalThis.__r;
 
@@ -134,7 +134,7 @@ export default function useConjureMakePersonal(id) {
             const obj8 = user(11323);
             c3 = 2;
             c4 = 1;
-            const obj6 = { value: user(7984).makeConjureProjectPersonal(user.id), done: false };
+            const obj6 = { value: user(7986).makeConjureProjectPersonal(user.id), done: false };
             return obj6;
           }
         } else if (1 === tmp7) {
@@ -157,7 +157,7 @@ export default function useConjureMakePersonal(id) {
         } else {
           dependencyMap = 0;
           closure_129_1(false);
-          tmp3(11319)(closure_129_0, "removed");
+          tmp3(11324)(closure_129_0, "removed");
           integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
           let prop;
           if (integrationStatus != null) {
@@ -191,8 +191,8 @@ export default function useConjureMakePersonal(id) {
   obj4.destructive = tmp13;
   let result = null;
   if (null != target) {
-    result = tmp4(11156).conjureRemoveAppKeptChannels(target);
-    const tmp4Result = tmp4(11156);
+    result = tmp4(11159).conjureRemoveAppKeptChannels(target);
+    const tmp4Result = tmp4(11159);
   }
   obj4.keptChannels = result;
   obj4.pending = tmp[0];

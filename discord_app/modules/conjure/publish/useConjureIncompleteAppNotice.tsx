@@ -1,6 +1,6 @@
-// === Module 19603: useConjureIncompleteAppNotice ===
+// === Module 19617: useConjureIncompleteAppNotice ===
 
-// Module 19603 (useConjureIncompleteAppNotice)
+// Module 19617 (useConjureIncompleteAppNotice)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -11,16 +11,18 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjureIncompleteAppNotice.tsx");
 
-export default function useConjureIncompleteAppNotice(arg0) {
-  _require = arg0;
-  const tmp3 = guildId(11071)(arg0);
+export default function useConjureIncompleteAppNotice(projectId) {
+  _require = projectId;
+  const conjureMoveSettlingState = require("conjureMoveSettling").useConjureMoveSettlingState(projectId);
+  const tmp5 = guildId(11074)(projectId);
   guildId = undefined;
-  if (tmp3 != null) {
-    guildId = tmp3.guildId;
+  if (tmp5 != null) {
+    guildId = tmp5.guildId;
   }
   if (guildId == null) {
     guildId = null;
   }
+  const obj = require("conjureMoveSettling");
   items = [GuildStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
     let tmp2 = null;
@@ -37,37 +39,48 @@ export default function useConjureIncompleteAppNotice(arg0) {
     }
     return tmp2;
   });
-  const tmp7 = _slicedToArray(noop.useState(null), 2);
-  dependencyMap = tmp7[1];
+  const tmp8 = _slicedToArray(noop.useState(null), 2);
+  dependencyMap = tmp8[1];
   let missingSurface;
-  if (tmp3 != null) {
-    missingSurface = tmp3.missingSurface;
+  if (tmp5 != null) {
+    missingSurface = tmp5.missingSurface;
   }
   if (missingSurface == null) {
     missingSurface = null;
   }
-  let tmp9 = null;
+  let tmp10 = null;
   if (null != missingSurface) {
-    tmp9 = null;
-    if (tmp7[0] !== arg0) {
-      const intl = require("util").intl;
-      if ("channel" === missingSurface) {
-        let Lm7IRC = tmp(4499)["1cm4fj"];
-      } else {
-        Lm7IRC = tmp(4499).Lm7IRC;
+    tmp10 = null;
+    if (tmp8[0] !== projectId) {
+      tmp10 = null;
+      if ("settling" !== conjureMoveSettlingState) {
+        if ("settled" !== conjureMoveSettlingState) {
+          const intl = tmp(1114).intl;
+          if ("channel" === missingSurface) {
+            let Lm7IRC = tmp4(4499)["1cm4fj"];
+          } else {
+            Lm7IRC = tmp4(4499).Lm7IRC;
+          }
+          let str2 = stateFromStores;
+          if (stateFromStores == null) {
+            str2 = "";
+          }
+          const obj2 = { message: null, onDismiss: null };
+          const obj3 = { server: str2 };
+          obj2.message = intl.format(Lm7IRC, obj3);
+          obj2.onDismiss = function onDismiss() {
+            return closure_2(closure_0);
+          };
+          tmp10 = obj2;
+        } else {
+          let adds;
+          if (tmp5 != null) {
+            adds = tmp5.adds;
+          }
+          tmp10 = null;
+        }
       }
-      let str2 = stateFromStores;
-      if (stateFromStores == null) {
-        str2 = "";
-      }
-      const obj2 = { message: null, onDismiss: null };
-      const obj3 = { server: str2 };
-      obj2.message = intl.format(Lm7IRC, obj3);
-      obj2.onDismiss = function onDismiss() {
-        return closure_2(closure_0);
-      };
-      tmp9 = obj2;
     }
   }
-  return tmp9;
+  return tmp10;
 };

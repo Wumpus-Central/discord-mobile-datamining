@@ -1,7 +1,7 @@
-// === Module 9467: GuildScheduledEventManager ===
+// === Module 9470: GuildScheduledEventManager ===
 
-// Module 9467 (GuildScheduledEventManager)
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9351 */;
+// Module 9470 (GuildScheduledEventManager)
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9354 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;

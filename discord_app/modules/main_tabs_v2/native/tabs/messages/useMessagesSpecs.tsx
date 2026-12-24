@@ -1,10 +1,10 @@
-// === Module 18760: useMessagesSpecs ===
+// === Module 18772: useMessagesSpecs ===
 
-// Module 18760 (useMessagesSpecs)
+// Module 18772 (useMessagesSpecs)
 import nativeDefault from "native" /* 575 */;
-import MessagesHeader from "MessagesHeader" /* 18761 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18764 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18775 */;
+import MessagesHeader from "MessagesHeader" /* 18773 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18776 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18787 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

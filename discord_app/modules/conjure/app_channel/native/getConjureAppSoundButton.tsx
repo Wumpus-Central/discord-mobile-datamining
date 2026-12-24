@@ -1,11 +1,11 @@
-// === Module 14273: getConjureAppSoundButton ===
+// === Module 14281: getConjureAppSoundButton ===
 
-// Module 14273 (getConjureAppSoundButton)
+// Module 14281 (getConjureAppSoundButton)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
-import VoiceXIcon2 from "VoiceXIcon" /* 13402 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
+import VoiceXIcon2 from "VoiceXIcon" /* 13410 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   if (arg1) {
     let VoiceXIcon = tmp(6991).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(13402).VoiceXIcon;
+    VoiceXIcon = tmp(13410).VoiceXIcon;
   }
   obj.IconComponent = VoiceXIcon;
   obj.onPress = function onPress() {
@@ -48,10 +48,10 @@ export function getConjureAppSoundToggle(id, userMuted, stateFromStores) {
   if (tmp) {
     const VoiceNormalIcon = tmp2(6991).VoiceNormalIcon;
   } else {
-    const VoiceXIcon = tmp2(13402).VoiceXIcon;
+    const VoiceXIcon = tmp2(13410).VoiceXIcon;
   }
   if (tmp) {
-    let VoiceNormalIcon2 = tmp2(13402).VoiceXIcon;
+    let VoiceNormalIcon2 = tmp2(13410).VoiceXIcon;
   } else {
     VoiceNormalIcon2 = tmp2(6991).VoiceNormalIcon;
   }

@@ -1,13 +1,13 @@
-// === Module 14834: useRaiseHandControl ===
+// === Module 14844: useRaiseHandControl ===
 
-// Module 14834 (useRaiseHandControl)
+// Module 14844 (useRaiseHandControl)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6248 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import useLocalStorageState from "useLocalStorageState" /* 14836 */;
-import useCanRaiseHand from "useCanRaiseHand" /* 14837 */;
-import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 14838 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
+import useLocalStorageState from "useLocalStorageState" /* 14846 */;
+import useCanRaiseHand from "useCanRaiseHand" /* 14847 */;
+import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 14848 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,8 +19,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/stage_channels/native/useRaiseHandControl.tsx");
 
 export default function useRaiseHandControl(id) {
-  [tmp2, require] = shouldAgeVerifyToSpeakForCurrentUser(first(14835)(id), 2);
-  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(14835)(id), 2);
+  [tmp2, require] = shouldAgeVerifyToSpeakForCurrentUser(first(14845)(id), 2);
+  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(14845)(id), 2);
   const tmp3 = shouldAgeVerifyToSpeakForCurrentUser(useLocalStorageState.useLocalStorageState("age-verification-stage-popover-dismissed", false), 2);
   first = tmp3[0];
   dependencyMap = tmp5;

@@ -1,6 +1,6 @@
-// === Module 17033: useStickyEditFormHeaders ===
+// === Module 17044: useStickyEditFormHeaders ===
 
-// Module 17033 (useStickyEditFormHeaders)
+// Module 17044 (useStickyEditFormHeaders)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import noop from "module_19" /* 19 */;
@@ -123,6 +123,7 @@ export default function useStickyEditFormHeaders(sharedValue, animatedRef, onScr
   const tmpResult4 = _mod1662;
   return {
     headerStyle: animatedStyle,
+    headerTranslateY: derivedValue,
     handleHeaderLayout: callback,
     tabsAnchorRef: ref,
     measureTabsY: noop.useCallback(() => {

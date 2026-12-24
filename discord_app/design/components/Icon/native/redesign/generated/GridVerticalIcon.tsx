@@ -1,9 +1,9 @@
-// === Module 17127: GridVerticalIcon ===
+// === Module 17139: GridVerticalIcon ===
 
-// Module 17127 (GridVerticalIcon)
+// Module 17139 (GridVerticalIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod17128 from "module_17128" /* 17128 */;
+import _mod17140 from "module_17140" /* 17140 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GridVerticalIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17128, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17140, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

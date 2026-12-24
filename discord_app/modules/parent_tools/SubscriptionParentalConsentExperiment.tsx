@@ -1,6 +1,6 @@
-// === Module 8581: SubscriptionParentalConsentExperiment ===
+// === Module 8583: SubscriptionParentalConsentExperiment ===
 
-// Module 8581 (SubscriptionParentalConsentExperiment)
+// Module 8583 (SubscriptionParentalConsentExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

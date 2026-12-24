@@ -1,10 +1,10 @@
-// === Module 9906: Task ===
+// === Module 9909: Task ===
 
-// Module 9906 (Task)
+// Module 9909 (Task)
 import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9907 */;
-import v2_Video from "v2/Video" /* 9908 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9909 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9910 */;
+import v2_Video from "v2/Video" /* 9911 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9912 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {

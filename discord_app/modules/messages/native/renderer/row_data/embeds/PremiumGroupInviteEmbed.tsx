@@ -1,13 +1,13 @@
-// === Module 8786: PremiumGroupInviteEmbed ===
+// === Module 8788: PremiumGroupInviteEmbed ===
 
-// Module 8786 (PremiumGroupInviteEmbed)
+// Module 8788 (PremiumGroupInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3911 from "module_3911" /* 3911 */;
 import createStyles from "createStyles" /* 5398 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import _modDef8787 from "module_8787" /* 8787 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8788 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8622 */;
+import _modDef8789 from "module_8789" /* 8789 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8790 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2197 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export function createPremiumGroupInviteEmbed(message, theme, id, channel) {
     ({ backgroundColor, headerTextColor, bodyTextColor, linkTextColor, betaPillTextColor, betaPillBackgroundColor } = createStyles.createNativeStyleProperties(obj2)(theme));
     const tmp9 = createStyles.createNativeStyleProperties(obj2)(theme);
     const author = message.author;
-    const assetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8787);
+    const assetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8789);
     const obj3 = { sender: author, channel, isSender: id === author.id, inviteState: constants.UNKNOWN };
     const premiumGroupInviteEmbedText = PremiumGroupUtils.getPremiumGroupInviteEmbedText(obj3);
     if (null != premiumGroupInviteEmbedText) {

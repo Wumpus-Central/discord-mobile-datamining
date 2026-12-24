@@ -1,6 +1,6 @@
-// === Module 8181: useStateChannelIsLive ===
+// === Module 8183: useStateChannelIsLive ===
 
-// Module 8181 (useStateChannelIsLive)
+// Module 8183 (useStateChannelIsLive)
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 
 const require = globalThis.__r;

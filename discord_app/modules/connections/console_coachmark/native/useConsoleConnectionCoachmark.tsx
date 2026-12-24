@@ -1,9 +1,9 @@
-// === Module 20104: useConsoleConnectionCoachmark ===
+// === Module 20118: useConsoleConnectionCoachmark ===
 
-// Module 20104 (useConsoleConnectionCoachmark)
+// Module 20118 (useConsoleConnectionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef20108 from "module_20108" /* 20108 */;
+import _modDef20122 from "module_20122" /* 20122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,11 +1,11 @@
-// === Module 9035: NameplateDummyUserPreview ===
+// === Module 9037: NameplateDummyUserPreview ===
 
-// Module 9035 (NameplateDummyUserPreview)
+// Module 9037 (NameplateDummyUserPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import themes from "themes" /* 5420 */;
-import NameplateDefault from "Nameplate" /* 9036 */;
+import NameplateDefault from "Nameplate" /* 9038 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -67,7 +67,7 @@ export function NameplateDummyUserPreview(hideAvatar) {
   const items2 = [hasOwnProperty(NameplateDefault, { nameplate, fullOpacity: true, style: tmp3.nameplate, animate }), , ];
   const obj4 = { style: tmp3.avatarContainer, children: null };
   const obj3 = { nameplate, fullOpacity: true, style: tmp3.nameplate, animate };
-  obj4.children = hasOwnProperty(native.Avatar, { source: importDefault(stateFromStores ? 9038 : 9039), size: NORMAL, "aria-hidden": true, style: tmp3.avatar });
+  obj4.children = hasOwnProperty(native.Avatar, { source: importDefault(stateFromStores ? 9040 : 9041), size: NORMAL, "aria-hidden": true, style: tmp3.avatar });
   items2[1] = hasOwnProperty(View, obj4);
   const obj6 = { style: null };
   const items3 = [tmp3.placeholderBar, { width: hideAvatar.width }];

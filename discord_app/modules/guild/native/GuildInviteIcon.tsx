@@ -1,6 +1,6 @@
-// === Module 14107: GuildInviteIcon ===
+// === Module 14115: GuildInviteIcon ===
 
-// Module 14107 (GuildInviteIcon)
+// Module 14115 (GuildInviteIcon)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;

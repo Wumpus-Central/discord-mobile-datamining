@@ -1,6 +1,6 @@
-// === Module 14341: ? ===
+// === Module 14350: ? ===
 
-// Module 14341
+// Module 14350
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/gifting/halloween-card-small.png.js");

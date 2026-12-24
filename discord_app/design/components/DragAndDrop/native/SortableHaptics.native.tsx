@@ -1,6 +1,6 @@
-// === Module 15429: SortableHaptics ===
+// === Module 15440: SortableHaptics ===
 
-// Module 15429 (SortableHaptics)
+// Module 15440 (SortableHaptics)
 import HapticUtils from "HapticUtils" /* 5836 */;
 import debounce from "debounce" /* 551 */;
 

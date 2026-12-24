@@ -1,6 +1,6 @@
-// === Module 12240: ChannelHeaderShared ===
+// === Module 12246: ChannelHeaderShared ===
 
-// Module 12240 (ChannelHeaderShared)
+// Module 12246 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,11 +10,11 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import Pressables from "Pressables" /* 7031 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10253 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10666 */;
-import _modDef12241 from "module_12241" /* 12241 */;
-import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12242 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12243 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10256 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10669 */;
+import _modDef12247 from "module_12247" /* 12247 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12248 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -48,7 +48,7 @@ function TitleWrapper(headerAccessibilityLabel) {
 }
 function ChannelTitleArrow() {
   const tmp = closure_11();
-  return React5(native.Icon, { source: _modDef12241, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
+  return React5(native.Icon, { source: _modDef12247, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
 }
 function ChannelTitle(guildId) {
   ({ title, accessibleTitle, subtitle, disableArrow } = guildId);

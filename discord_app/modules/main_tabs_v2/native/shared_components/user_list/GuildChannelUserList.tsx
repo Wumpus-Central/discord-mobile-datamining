@@ -1,6 +1,6 @@
-// === Module 12625: GuildChannelUserList ===
+// === Module 12631: GuildChannelUserList ===
 
-// Module 12625 (GuildChannelUserList)
+// Module 12631 (GuildChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
 import util from "util" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
@@ -8,10 +8,10 @@ import UserUtilsDefault from "UserUtils" /* 5598 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import GuildUtilsDefault from "GuildUtils" /* 6799 */;
-import sortByMatchScore from "sortByMatchScore" /* 9223 */;
+import sortByMatchScore from "sortByMatchScore" /* 9227 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7971 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7972 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -22,7 +22,7 @@ const sortByMatchScoreDefault = sortByMatchScore;
 
 require = fn;
 const View = fn(17).View;
-let ChannelMemberStore = fn(7971);
+let ChannelMemberStore = fn(7972);
 ({ EVERYONE_CHANNEL_ID: metroImportDefault, MemberListRowTypes: closure_8 } = ChannelMemberStore);
 let ChannelMemberStore = ChannelMemberStore_mod;
 const Constants = fn(1071);

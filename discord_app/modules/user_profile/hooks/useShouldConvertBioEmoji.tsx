@@ -1,6 +1,6 @@
-// === Module 10638: useShouldConvertBioEmoji ===
+// === Module 10641: useShouldConvertBioEmoji ===
 
-// Module 10638 (useShouldConvertBioEmoji)
+// Module 10641 (useShouldConvertBioEmoji)
 import UserSettings from "UserSettings" /* 5226 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 19551: requestConjureAppIcon ===
+// === Module 19567: requestConjureAppIcon ===
 
-// Module 19551 (requestConjureAppIcon)
+// Module 19567 (requestConjureAppIcon)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

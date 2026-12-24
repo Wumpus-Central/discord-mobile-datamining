@@ -1,6 +1,6 @@
-// === Module 10566: ? ===
+// === Module 10569: ? ===
 
-// Module 10566
+// Module 10569
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/badge-2x.png.js");

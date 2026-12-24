@@ -1,17 +1,17 @@
-// === Module 20566: VoicePanelFloatingCTAContainer ===
+// === Module 20581: VoicePanelFloatingCTAContainer ===
 
-// Module 20566 (VoicePanelFloatingCTAContainer)
+// Module 20581 (VoicePanelFloatingCTAContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
-import RowButton from "RowButton" /* 8422 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13539 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13652 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20449 */;
-import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20452 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20567 */;
+import RowButton from "RowButton" /* 8424 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13660 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20463 */;
+import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20466 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20582 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -181,8 +181,8 @@ class VoicePanelFloatingCTAContainer {
     return tmp27(tmp2(tmp3[19]).View, obj1);
   }
 }
-const UI_SHOW_HIDE_PHYSICS = fn(12113).UI_SHOW_HIDE_PHYSICS;
-const CALL_TILE_GUTTER = fn(12116).CALL_TILE_GUTTER;
+const UI_SHOW_HIDE_PHYSICS = fn(12117).UI_SHOW_HIDE_PHYSICS;
+const CALL_TILE_GUTTER = fn(12120).CALL_TILE_GUTTER;
 const ThemeTypes = fn(1082).ThemeTypes;
 let jsx = fn(21).jsx;
 const createStyles = fn(5398);

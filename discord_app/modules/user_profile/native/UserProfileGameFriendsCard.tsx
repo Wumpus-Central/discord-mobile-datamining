@@ -1,11 +1,11 @@
-// === Module 16394: UserProfileGameFriendsCard ===
+// === Module 16404: UserProfileGameFriendsCard ===
 
-// Module 16394 (UserProfileGameFriendsCard)
+// Module 16404 (UserProfileGameFriendsCard)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14073 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14081 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileCardDefault = tmp2(7885);
+const UserProfileCardDefault = tmp2(7886);
 const require = fn;
 let jsx = fn(21).jsx;
 const createStyles = fn(5398);

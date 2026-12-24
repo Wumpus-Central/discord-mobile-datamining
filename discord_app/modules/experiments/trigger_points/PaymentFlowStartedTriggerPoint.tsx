@@ -1,10 +1,10 @@
-// === Module 10504: PaymentFlowStartedTriggerPoint ===
+// === Module 10507: PaymentFlowStartedTriggerPoint ===
 
-// Module 10504 (PaymentFlowStartedTriggerPoint)
+// Module 10507 (PaymentFlowStartedTriggerPoint)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ExperimentConstants from "ExperimentConstants" /* 5824 */;
-import Helpers from "Helpers" /* 10505 */;
+import Helpers from "Helpers" /* 10508 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

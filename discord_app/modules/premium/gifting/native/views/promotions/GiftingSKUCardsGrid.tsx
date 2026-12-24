@@ -1,6 +1,6 @@
-// === Module 14360: GiftingSKUCardsGrid ===
+// === Module 14369: GiftingSKUCardsGrid ===
 
-// Module 14360 (GiftingSKUCardsGrid)
+// Module 14369 (GiftingSKUCardsGrid)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,15 +11,15 @@ import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import Pressables from "Pressables" /* 7031 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 9012 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12284 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 9014 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12290 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function GiftingSKUCardItemPreview(arg0) {
   ({ item, isSelected } = arg0);
   const tmp = closure_18();
-  const currentUser = isSelected(8924).useCurrentUser();
+  const currentUser = isSelected(8926).useCurrentUser();
   items = [isSelected, currentUser];
   const memo = noop.useMemo(() => {
     let avatarSource;
@@ -30,19 +30,19 @@ function GiftingSKUCardItemPreview(arg0) {
   }, items);
   if (isNameplateRecord(item)) {
     const obj2 = { item, animate: isSelected };
-    let tmp8 = closure_10(currentUser(9056), obj2);
+    let tmp8 = closure_10(currentUser(9058), obj2);
   } else if (isAvatarDecorationRecord(item)) {
     const obj3 = { item, size, animate: isSelected, avatarSource: memo };
-    tmp8 = closure_10(currentUser(9028), obj3);
+    tmp8 = closure_10(currentUser(9030), obj3);
   } else if (isProfileEffectRecord(item)) {
     const obj4 = { style: tmp.profileEffect, children: null };
     const obj5 = { source: null, style: null, resizeMode: "cover" };
-    const obj6 = { uri: currentUser(9055) };
+    const obj6 = { uri: currentUser(9057) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
     const items1 = [closure_10(currentUser(6121), obj5), ];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
-    items1[1] = closure_10(currentUser(9020), obj7);
+    items1[1] = closure_10(currentUser(9022), obj7);
     obj4.children = items1;
     tmp8 = closure_11(closure_4, obj4);
     const tmp19 = currentUser(6121);
@@ -51,9 +51,9 @@ function GiftingSKUCardItemPreview(arg0) {
     if (isProfileFrameRecord(item)) {
       const obj8 = { style: tmp.profileFrame, children: null };
       const obj9 = { profileFrame: item, previewWidth, previewHeight, profileBackgroundColor: currentUser(575).colors.BACKGROUND_BASE_LOW };
-      obj8.children = closure_10(currentUser(9040), obj9);
+      obj8.children = closure_10(currentUser(9042), obj9);
       tmp8 = closure_10(closure_4, obj8);
-      const tmp12 = currentUser(9040);
+      const tmp12 = currentUser(9042);
     }
   }
   return tmp8;
@@ -109,10 +109,10 @@ function GiftingSKUCardPreview(isSelected) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const isAvatarDecorationRecord = fn(8527).isAvatarDecorationRecord;
+const isAvatarDecorationRecord = fn(8529).isAvatarDecorationRecord;
 const isNameplateRecord = fn(2119).isNameplateRecord;
-const isProfileEffectRecord = fn(8528).isProfileEffectRecord;
-const isProfileFrameRecord = fn(8529).isProfileFrameRecord;
+const isProfileEffectRecord = fn(8530).isProfileEffectRecord;
+const isProfileFrameRecord = fn(8531).isProfileFrameRecord;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
@@ -136,7 +136,7 @@ obj.claimed = { opacity: 0.4 };
 obj.checkmark = { position: "absolute", opacity: 1, fontWeight: "bold" };
 const rect = { position: "absolute", top: -PX_12, left: 0, right: 0, overflow: "hidden", height: sum + PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.profileEffect = rect;
-obj.sampleProfile = { aspectRatio: fn(9017).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
+obj.sampleProfile = { aspectRatio: fn(9019).SAMPLE_PROFILE_ASPECT_RATIO, width: "100%" };
 obj.profileFrame = { position: "absolute", top: 0, left: 0, right: 0, height: sum, alignItems: "center" };
 const rect1 = { position: "absolute", left: 0, right: 0, bottom: 0, height: "45%", borderBottomLeftRadius: nativeDefault.radii.sm, borderBottomRightRadius: nativeDefault.radii.sm };
 obj.collectibleTextFade = rect1;

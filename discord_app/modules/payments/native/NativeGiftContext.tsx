@@ -1,6 +1,6 @@
-// === Module 10677: NativeGiftContext ===
+// === Module 10680: NativeGiftContext ===
 
-// Module 10677 (NativeGiftContext)
+// Module 10680 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
@@ -9,14 +9,14 @@ import BillingUtils from "BillingUtils" /* 5214 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import ContextUtilsDefault from "ContextUtils" /* 6199 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10489 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10696 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10492 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10699 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
-import PromotionsStore from "PromotionsStore" /* 9827 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10678 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
+import PromotionsStore from "PromotionsStore" /* 9830 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10681 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -274,7 +274,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "default", giftInfo: "2026-11-mobile-voice-message-playback-speed" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "default", giftInfo: "app" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);

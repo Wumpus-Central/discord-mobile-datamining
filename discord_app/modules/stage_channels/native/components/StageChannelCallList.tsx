@@ -1,20 +1,20 @@
-// === Module 14946: StageChannelCallList ===
+// === Module 14956: StageChannelCallList ===
 
-// Module 14946 (StageChannelCallList)
+// Module 14956 (StageChannelCallList)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12465 */;
-import SpeakerTile from "SpeakerTile" /* 14948 */;
-import StageSectionHeaderDefault from "StageSectionHeader" /* 14955 */;
-import StageGridRowDefault from "StageGridRow" /* 14956 */;
-import AudienceGridRowDefault from "AudienceGridRow" /* 14973 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12471 */;
+import SpeakerTile from "SpeakerTile" /* 14958 */;
+import StageSectionHeaderDefault from "StageSectionHeader" /* 14965 */;
+import StageGridRowDefault from "StageGridRow" /* 14966 */;
+import AudienceGridRowDefault from "AudienceGridRow" /* 14983 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const StageChannelListStore = fn(14947);
+const StageChannelListStore = fn(14957);
 ({ useActiveSpeakerPillScrollHandler: hasOwnProperty, useActiveSpeakerPillState: closure_6 } = StageChannelListStore);
 const MAX_AUDIENCE_ROW_LIMIT = fn(6242).MAX_AUDIENCE_ROW_LIMIT;
 const jsxProd = fn(21);
@@ -285,10 +285,10 @@ export default function StageChannelCallList(channel) {
   channel = channel.channel;
   let width;
   let isScreenLandscape;
-  const throttleDurationForChannel = width(14824).useThrottleDurationForChannel(channel.id);
+  const throttleDurationForChannel = width(14834).useThrottleDurationForChannel(channel.id);
   width = isScreenLandscape(1503)().width;
-  let obj = width(14824);
-  isScreenLandscape = width(10159).useIsScreenLandscape();
+  let obj = width(14834);
+  isScreenLandscape = width(10162).useIsScreenLandscape();
   items = [width, isScreenLandscape];
   const memo = noop.useMemo(() => {
     let num = 3;
@@ -302,7 +302,7 @@ export default function StageChannelCallList(channel) {
     obj[StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE] = MAX_AUDIENCE_ROW_LIMIT;
     return obj;
   }, items);
-  const obj2 = width(10159);
-  const tmp4 = _slicedToArray(width(14824).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
+  const obj2 = width(10162);
+  const tmp4 = _slicedToArray(width(14834).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
   return closure_8(closure_12, { channel, listSections: tmp4[0], rowsBySection: tmp4[1] });
 };

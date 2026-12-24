@@ -1,6 +1,6 @@
-// === Module 14419: BadgeSocialComparisonMobileExperiment ===
+// === Module 14428: BadgeSocialComparisonMobileExperiment ===
 
-// Module 14419 (BadgeSocialComparisonMobileExperiment)
+// Module 14428 (BadgeSocialComparisonMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

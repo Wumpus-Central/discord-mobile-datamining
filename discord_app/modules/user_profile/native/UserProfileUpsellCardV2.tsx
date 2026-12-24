@@ -1,12 +1,12 @@
-// === Module 17115: UserProfileUpsellCardV2 ===
+// === Module 17127: UserProfileUpsellCardV2 ===
 
-// Module 17115 (UserProfileUpsellCardV2)
+// Module 17127 (UserProfileUpsellCardV2)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8918 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

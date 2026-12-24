@@ -1,6 +1,6 @@
-// === Module 16105: ContentInventoryExperiments ===
+// === Module 16115: ContentInventoryExperiments ===
 
-// Module 16105 (ContentInventoryExperiments)
+// Module 16115 (ContentInventoryExperiments)
 import ExperimentConstants from "ExperimentConstants" /* 5824 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import createExperiment from "module_5821" /* 5821 */;

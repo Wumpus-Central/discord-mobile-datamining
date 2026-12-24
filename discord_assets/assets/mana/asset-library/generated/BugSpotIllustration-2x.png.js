@@ -1,6 +1,6 @@
-// === Module 18464: ? ===
+// === Module 18476: ? ===
 
-// Module 18464
+// Module 18476
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BugSpotIllustration-2x.png.js");

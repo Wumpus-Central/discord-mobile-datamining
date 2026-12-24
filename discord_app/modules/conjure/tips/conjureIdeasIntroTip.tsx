@@ -1,8 +1,8 @@
-// === Module 19636: conjureIdeasIntroTip ===
+// === Module 19650: conjureIdeasIntroTip ===
 
-// Module 19636 (conjureIdeasIntroTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19637 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19638 */;
+// Module 19650 (conjureIdeasIntroTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19651 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19652 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,12 +1,12 @@
-// === Module 19805: ConjureUsageSheet ===
+// === Module 19819: ConjureUsageSheet ===
 
-// Module 19805 (ConjureUsageSheet)
+// Module 19819 (ConjureUsageSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8039 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 
 require = fn;
 function RoleRow(arg0) {
@@ -39,10 +39,10 @@ export default function ConjureUsageSheet(projectId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp2Result = tmp2(8039);
-    const tmp2Result8 = tmp2(8039);
-    const sumTokenUsageResult = tmp2(8039).sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
-    const tmp2Result9 = tmp2(8039);
+    const tmp2Result = tmp2(8041);
+    const tmp2Result8 = tmp2(8041);
+    const sumTokenUsageResult = tmp2(8041).sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
+    const tmp2Result9 = tmp2(8041);
     const obj2 = { header: null, children: null };
     const obj3 = { title: null };
     const intl = tmp2(1114).intl;
@@ -53,9 +53,9 @@ export default function ConjureUsageSheet(projectId) {
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: null };
     const intl2 = tmp2(1114).intl;
     const obj7 = { mp: null };
-    const sumTokenUsageResult1 = tmp2Result.sumTokenUsage(sumTokenUsageResult, tmp2(8039).usageOrEmpty(stateFromStores.compaction));
-    const tmp2Result10 = tmp2(8039);
-    obj7.mp = tmp2(8039).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
+    const sumTokenUsageResult1 = tmp2Result.sumTokenUsage(sumTokenUsageResult, tmp2(8041).usageOrEmpty(stateFromStores.compaction));
+    const tmp2Result10 = tmp2(8041);
+    obj7.mp = tmp2(8041).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
     obj6.children = intl2.formatToPlainString(_modDef4499.gMuw5d, obj7);
     const items2 = [closure_5(tmp2(5925).Text, obj6), , ];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: null };
@@ -72,20 +72,20 @@ export default function ConjureUsageSheet(projectId) {
     const obj11 = { label: null, usage: null };
     const intl5 = tmp2(1114).intl;
     obj11.label = intl5.string(_modDef4499.ANCEo3);
-    const runesFromUsdResult = tmp2(8039).runesFromUsd(stateFromStores.cost_usd);
-    obj11.usage = tmp2(8039).usageOrEmpty(stateFromStores.compaction);
+    const runesFromUsdResult = tmp2(8041).runesFromUsd(stateFromStores.cost_usd);
+    obj11.usage = tmp2(8041).usageOrEmpty(stateFromStores.compaction);
     items3[2] = closure_5(RoleRow, obj11);
     const obj12 = { label: null, usage: null };
     const intl6 = tmp2(1114).intl;
     obj12.label = intl6.string(_modDef4499.ugL6D4);
-    const tmp2Result11 = tmp2(8039);
-    obj12.usage = tmp2(8039).usageOrEmpty(stateFromStores.classifier);
+    const tmp2Result11 = tmp2(8041);
+    obj12.usage = tmp2(8041).usageOrEmpty(stateFromStores.classifier);
     items3[3] = closure_5(RoleRow, obj12);
     const obj13 = { label: null, usage: null };
     const intl7 = tmp2(1114).intl;
     obj13.label = intl7.string(_modDef4499.DHr5On);
-    const tmp2Result12 = tmp2(8039);
-    obj13.usage = tmp2(8039).usageOrEmpty(stateFromStores.image);
+    const tmp2Result12 = tmp2(8041);
+    obj13.usage = tmp2(8041).usageOrEmpty(stateFromStores.image);
     items3[4] = closure_5(RoleRow, obj13);
     obj8.children = items3;
     items2[1] = closure_6(tmp2(5924).Stack, obj8);
@@ -98,9 +98,9 @@ export default function ConjureUsageSheet(projectId) {
     const items4 = [closure_5(View, obj15), ];
     const obj17 = { variant: "body-sm/medium", color: "text-default", children: null };
     const _Math = Math;
-    const tmp2Result13 = tmp2(8039);
+    const tmp2Result13 = tmp2(8041);
     const _HermesInternal = HermesInternal;
-    obj17.children = "" + Math.round(100 * tmp2(8039).cacheHitRate(sumTokenUsageResult1)) + "%";
+    obj17.children = "" + Math.round(100 * tmp2(8041).cacheHitRate(sumTokenUsageResult1)) + "%";
     items4[1] = closure_5(tmp2(5925).Text, obj17);
     obj14.children = items4;
     items2[2] = closure_6(View, obj14);

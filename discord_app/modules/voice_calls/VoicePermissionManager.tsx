@@ -1,6 +1,6 @@
-// === Module 20675: VoicePermissionManager ===
+// === Module 20690: VoicePermissionManager ===
 
-// Module 20675 (VoicePermissionManager)
+// Module 20690 (VoicePermissionManager)
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6754 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;

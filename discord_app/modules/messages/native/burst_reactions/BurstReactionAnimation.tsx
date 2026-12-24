@@ -1,6 +1,6 @@
-// === Module 11996: BurstReactionAnimation ===
+// === Module 11999: BurstReactionAnimation ===
 
-// Module 11996 (BurstReactionAnimation)
+// Module 11999 (BurstReactionAnimation)
 import initialize from "initialize" /* 504 */;
 import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5356 */;
 import noop from "module_19" /* 19 */;
@@ -42,6 +42,6 @@ export default function BurstReactionAnimation(arg0) {
     const merged1 = Object.assign(merged);
     const merged2 = Object.assign(obj3);
     obj4.source = burstReactionAnimationSource;
-    return jsx(importDefault(withFadeOut ? 11973 : 6808), { style: tmp2.content, loop: false, speed: null });
+    return jsx(importDefault(withFadeOut ? 11976 : 6808), { style: tmp2.content, loop: false, speed: null });
   }
 };

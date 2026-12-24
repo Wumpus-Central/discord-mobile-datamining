@@ -1,12 +1,12 @@
-// === Module 8509: SensitiveMediaExplicitRedactionSettingsUtils ===
+// === Module 8511: SensitiveMediaExplicitRedactionSettingsUtils ===
 
-// Module 8509 (SensitiveMediaExplicitRedactionSettingsUtils)
+// Module 8511 (SensitiveMediaExplicitRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8510 */;
-import SensitiveMediaRedactionSettingUtils from "SensitiveMediaRedactionSettingUtils" /* 8511 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8512 */;
+import SensitiveMediaRedactionSettingUtils from "SensitiveMediaRedactionSettingUtils" /* 8513 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

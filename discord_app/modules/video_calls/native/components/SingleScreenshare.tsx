@@ -1,11 +1,11 @@
-// === Module 14929: SingleScreenshare ===
+// === Module 14939: SingleScreenshare ===
 
-// Module 14929 (SingleScreenshare)
+// Module 14939 (SingleScreenshare)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
 import noop from "module_19" /* 19 */;
 
-const ChannelCallStore = fn(10118);
+const ChannelCallStore = fn(10121);
 ({ resetFocus: c2, toggleFocus: c3 } = ChannelCallStore);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -36,7 +36,7 @@ export default function SingleScreenshare(channel) {
     stageStreamContainer = tmp.stageStreamContainer;
   }
   obj.containerStyle = stageStreamContainer;
-  return jsx(channel(14930), {
+  return jsx(channel(14940), {
     participant: channel.participant,
     onSingleTap() {
       closure_1_3();

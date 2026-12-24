@@ -1,11 +1,12 @@
-// === Module 19608: conjureQueuedMessage ===
+// === Module 19622: conjureQueuedMessage ===
 
-// Module 19608 (conjureQueuedMessage)
+// Module 19622 (conjureQueuedMessage)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureChatConnection from "conjureChatConnection" /* 8053 */;
+import shared from "shared" /* 5405 */;
+import conjureChatConnection from "conjureChatConnection" /* 8055 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 
 const require = globalThis.__r;
 
@@ -13,8 +14,8 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
-export function queuedMessageActionHandler(projectId, message, stateFromStores) {
-  closure_0 = projectId;
+export function queuedMessageActionHandler(direct1, message, stateFromStores) {
+  closure_0 = direct1;
   if ("user" === message.role) {
     if ("queued" === message.disposition) {
       if (null != message.user_id) {
@@ -75,6 +76,22 @@ export function useConjureQueuedMessages(projectId) {
     }
     return tmp2;
   }, items4);
+}
+export function useAnnounceQueuedMessages(queued) {
+  let current = queued;
+  noop.useRef([]);
+  items = [queued];
+  const effect = noop.useEffect(() => {
+    current = ref.current;
+    ref.current = current;
+    if (current.some((item) => !current.some((id) => id.id === item.id))) {
+      const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
+      const intl = util.intl;
+      const obj = { count: arr.length };
+      AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef4499.REnNUn, obj), "polite");
+    }
+    arr = current;
+  }, items);
 }
 export function useConjureQueuedSteerable(projectId) {
   _require = projectId;

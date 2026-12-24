@@ -1,16 +1,16 @@
-// === Module 8492: ReportModals ===
+// === Module 8494: ReportModals ===
 
-// Module 8492 (ReportModals)
+// Module 8494 (ReportModals)
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import MenuTypes from "MenuTypes" /* 8494 */;
-import showReportModal from "showReportModal" /* 8495 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8498 */;
+import MenuTypes from "MenuTypes" /* 8496 */;
+import showReportModal from "showReportModal" /* 8497 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8500 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import VoiceCallReportStore from "VoiceCallReportStore" /* 8493 */;
+import VoiceCallReportStore from "VoiceCallReportStore" /* 8495 */;
 
 require = fn;
 let closure_10 = async function _submitHamReportForFirstDM() {
@@ -66,7 +66,7 @@ let closure_11 = async function _submitReportForInappropriateConversationSafetyA
     return value;
   })();
 };
-let closure_8 = fn(8493).getVoiceCallMediaSessionId;
+let closure_8 = fn(8495).getVoiceCallMediaSessionId;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/ReportModals.tsx");
@@ -225,7 +225,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "includes", channel_id: "clearTimeout" });
+  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "t" });
   const obj2 = { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "t" };
   const obj3 = showReportModal;

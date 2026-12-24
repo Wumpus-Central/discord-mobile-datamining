@@ -1,13 +1,13 @@
-// === Module 19019: MobileGameCommunitiesActionCreators ===
+// === Module 19031: MobileGameCommunitiesActionCreators ===
 
-// Module 19019 (MobileGameCommunitiesActionCreators)
+// Module 19031 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef1496 from "module_1496" /* 1496 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16136 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18252 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16146 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18264 */;
 
 require = fn;
 let closure_7 = async function _fetchDetectedGameCommunities() {

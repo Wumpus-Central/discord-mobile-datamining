@@ -1,11 +1,11 @@
-// === Module 9455: getChannelA11yLabel ===
+// === Module 9458: getChannelA11yLabel ===
 
-// Module 9455 (getChannelA11yLabel)
+// Module 9458 (getChannelA11yLabel)
 import util from "util" /* 1114 */;
 import UserUtils from "UserUtils" /* 5598 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6952 */;
-import utils from "utils" /* 8884 */;
+import utils from "utils" /* 8886 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 

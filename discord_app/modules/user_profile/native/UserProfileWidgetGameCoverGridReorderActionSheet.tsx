@@ -1,13 +1,13 @@
-// === Module 15432: UserProfileWidgetGameCoverGridReorderActionSheet ===
+// === Module 15443: UserProfileWidgetGameCoverGridReorderActionSheet ===
 
-// Module 15432 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 15443 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import DragHandle from "DragHandle" /* 7026 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import WidgetUtils from "WidgetUtils" /* 11029 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15405 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15407 */;
+import WidgetUtils from "WidgetUtils" /* 11032 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15416 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15418 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,6 +1,6 @@
-// === Module 15150: ConjureAppChannelSheet ===
+// === Module 15160: ConjureAppChannelSheet ===
 
-// Module 15150 (ConjureAppChannelSheet)
+// Module 15160 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
@@ -9,15 +9,15 @@ import Text_Text from "Text/Text" /* 5925 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10923 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11018 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12243 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15148 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15151 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10926 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11021 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12249 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15158 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15161 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15146 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15156 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

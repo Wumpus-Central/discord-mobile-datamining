@@ -1,8 +1,8 @@
-// === Module 11128: discord_common/resolvedValuesFromUserApplicationIdentityProfile ===
+// === Module 11131: discord_common/resolvedValuesFromUserApplicationIdentityProfile ===
 
-// Module 11128 (discord_common/resolvedValuesFromUserApplicationIdentityProfile)
-import resolvedValues from "resolvedValues" /* 11090 */;
-import ProfileDataDynamicType from "ProfileDataDynamicType" /* 11129 */;
+// Module 11131 (discord_common/resolvedValuesFromUserApplicationIdentityProfile)
+import resolvedValues from "resolvedValues" /* 11093 */;
+import ProfileDataDynamicType from "ProfileDataDynamicType" /* 11132 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 12578: buildPlatformPollResources ===
+// === Module 12584: buildPlatformPollResources ===
 
-// Module 12578 (buildPlatformPollResources)
+// Module 12584 (buildPlatformPollResources)
 import nativeDefault from "native" /* 575 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
 import _modDef7042 from "module_7042" /* 7042 */;
 import _modDef7812 from "module_7812" /* 7812 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8622 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
-let closure_3 = apply.mapValues(fn(12579).pollStyleSets, (arg0) => {
+let closure_3 = apply.mapValues(fn(12585).pollStyleSets, (arg0) => {
   _require = arg0;
   closure_1 = require("createStyles").createNativeStyleProperties((arg0) => {
     let tmp = closure_0(nativeDefault, arg0);

@@ -1,6 +1,6 @@
-// === Module 20213: MessageRequestMutualServers ===
+// === Module 20227: MessageRequestMutualServers ===
 
-// Module 20213 (MessageRequestMutualServers)
+// Module 20227 (MessageRequestMutualServers)
 import GuildIconDefault from "GuildIcon" /* 6873 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ export default function MessageRequestMutualServers(textVariant) {
   }
   const suffix = textVariant.suffix;
   const tmp3 = closure_6();
-  const mutualGuildsForMessageRequests = iconSize(20214).useMutualGuildsForMessageRequests(userId);
+  const mutualGuildsForMessageRequests = iconSize(20228).useMutualGuildsForMessageRequests(userId);
   const substr = mutualGuildsForMessageRequests.slice(0, 3);
   if (mutualGuildsForMessageRequests.length > 0) {
     const intl2 = tmp4(1114).intl;
@@ -41,7 +41,7 @@ export default function MessageRequestMutualServers(textVariant) {
   let tmp9 = length > 0;
   if (tmp9) {
     const obj4 = { size: iconSize, names: substr.map((name) => name.name), children: substr.map((guild) => React4(GuildIconDefault, { guild, size: iconSize }, guild.id)) };
-    tmp9 = closure_4(tmp4(14060).GuildIconPile, obj4);
+    tmp9 = closure_4(tmp4(14068).GuildIconPile, obj4);
   }
   const items1 = [tmp9, ];
   const obj5 = { variant: str, color: "text-muted", lineClamp: 1, style: tmp3.label, children: null };

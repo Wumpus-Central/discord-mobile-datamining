@@ -1,14 +1,14 @@
-// === Module 19396: ICYMIShareModal ===
+// === Module 19409: ICYMIShareModal ===
 
-// Module 19396 (ICYMIShareModal)
+// Module 19409 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
-import ShareEventUtils from "ShareEventUtils" /* 9460 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 15159 */;
-import ShareChatInputDefault from "ShareChatInput" /* 15171 */;
+import ShareEventUtils from "ShareEventUtils" /* 9463 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 15169 */;
+import ShareChatInputDefault from "ShareChatInput" /* 15181 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -242,7 +242,7 @@ class ICYMIShareModal {
 }
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
-const UserRowModes = fn(9220).UserRowModes;
+const UserRowModes = fn(9224).UserRowModes;
 const MessageSendLocation = fn(5403).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(19397).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(19410).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {

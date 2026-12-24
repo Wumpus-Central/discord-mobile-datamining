@@ -1,6 +1,6 @@
-// === Module 13399: CheckpointSummaryStatsScreen ===
+// === Module 13407: CheckpointSummaryStatsScreen ===
 
-// Module 13399 (CheckpointSummaryStatsScreen)
+// Module 13407 (CheckpointSummaryStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,19 +15,19 @@ import CheckpointCardColors from "CheckpointCardColors" /* 6363 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8390 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import FlagIcon from "FlagIcon" /* 11625 */;
-import CheckpointScreen from "CheckpointScreen" /* 13338 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13339 */;
-import CheckpointTextDefault from "CheckpointText" /* 13340 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13348 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13369 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13375 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 13400 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8392 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
+import FlagIcon from "FlagIcon" /* 11628 */;
+import CheckpointScreen from "CheckpointScreen" /* 13346 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13347 */;
+import CheckpointTextDefault from "CheckpointText" /* 13348 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13356 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13377 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13383 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 13408 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CheckpointStore from "CheckpointStore" /* 13105 */;
+import CheckpointStore from "CheckpointStore" /* 13113 */;
 
 const GuildIconDefault = GuildIcon;
 const CheckpointScreenDefault = CheckpointScreen;

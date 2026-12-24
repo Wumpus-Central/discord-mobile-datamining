@@ -1,6 +1,6 @@
-// === Module 20782: NativeJankStatsModule ===
+// === Module 20796: NativeJankStatsModule ===
 
-// Module 20782 (NativeJankStatsModule)
+// Module 20796 (NativeJankStatsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

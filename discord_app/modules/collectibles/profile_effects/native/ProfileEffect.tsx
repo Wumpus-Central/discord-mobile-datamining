@@ -1,13 +1,13 @@
-// === Module 9020: ProfileEffect ===
+// === Module 9022: ProfileEffect ===
 
-// Module 9020 (ProfileEffect)
+// Module 9022 (ProfileEffect)
 import initialize from "initialize" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 9021 */;
-import constants from "constants" /* 9022 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 9023 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 9026 */;
-import useProfileEffectDefault from "useProfileEffect" /* 9027 */;
+import utils from "utils" /* 9023 */;
+import constants from "constants" /* 9024 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 9025 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 9028 */;
+import useProfileEffectDefault from "useProfileEffect" /* 9029 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -114,7 +114,7 @@ function ProfileEffect(profileEffect) {
       }
     }
   }, []);
-  jsx = noop.useRef(-memo(9022).PROFILE_EFFECT_INTRO_DELAY);
+  jsx = noop.useRef(-memo(9024).PROFILE_EFFECT_INTRO_DELAY);
   [c10, c11] = ref(noop.useState([]), 2);
   noop.useRef([]);
   noop.useRef(false);
@@ -130,7 +130,7 @@ function ProfileEffect(profileEffect) {
   }, items3);
   const items4 = [ref];
   const tmp7 = ref(noop.useState([]), 2);
-  const tmp9Result = memo1(9025)(noop.useCallback((arg0) => {
+  const tmp9Result = memo1(9027)(noop.useCallback((arg0) => {
     if (ref.current) {
       if (!ref3.current) {
         tmp.current = true;
@@ -156,7 +156,7 @@ function ProfileEffect(profileEffect) {
   }, items4));
   const stop = tmp9Result.stop;
   const reset = tmp9Result.reset;
-  const tmp9 = memo1(9025);
+  const tmp9 = memo1(9027);
   const items5 = [onLoad];
   const stateFromStores = memo(504).useStateFromStores(items5, () => onLoad.getState());
   noop.useRef(null);

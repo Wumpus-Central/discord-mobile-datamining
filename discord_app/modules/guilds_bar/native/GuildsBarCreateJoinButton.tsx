@@ -1,12 +1,12 @@
-// === Module 19142: GuildsBarCreateJoinButton ===
+// === Module 19154: GuildsBarCreateJoinButton ===
 
-// Module 19142 (GuildsBarCreateJoinButton)
+// Module 19154 (GuildsBarCreateJoinButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12426 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19085 */;
-import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19143 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12432 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19097 */;
+import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19155 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
@@ -114,8 +114,8 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
   const memo = noop.useMemo(() => ({
     onPress() {
       const obj = { location: closure_1_1(7861).GUILDS_LIST, button: "add_server" };
-      closure_1_1(19100)(obj);
-      const tmp3 = closure_1_1(19100);
+      closure_1_1(19112)(obj);
+      const tmp3 = closure_1_1(19112);
       if (obj2.isAtGuildCapAndNonPremium()) {
         (function handleCreateJoinGuildPress() {
           const self = this;
@@ -128,9 +128,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
           return applyArgumentsResult;
         })();
       } else {
-        closure_1_1(15705)(closure_1_8);
+        closure_1_1(15716)(closure_1_8);
       }
-      obj2 = closure_1_0(7890);
+      obj2 = closure_1_0(7891);
     }
   }), []);
   const obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: null, expandedChildren: false, children: null };

@@ -1,9 +1,9 @@
-// === Module 12014: GameOrganizationApplicationConfigStore ===
+// === Module 12017: GameOrganizationApplicationConfigStore ===
 
-// Module 12014 (GameOrganizationApplicationConfigStore)
+// Module 12017 (GameOrganizationApplicationConfigStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12011 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
 import size from "module_2" /* 2 */;
 
 function storeConfig(id, application_config) {
@@ -58,10 +58,20 @@ function handleOrganizationUpdate(applicationConfig) {
 }
 let closure_0 = { displayNoun: GameOrganizationInviteConstants.GameOrganizationDisplayNouns.GUILD, characterMode: GameOrganizationInviteConstants.GameOrganizationCharacterMode.SINGLE };
 let map = new Map();
-const Store = initializeDefault.Store;
-class GameOrganizationApplicationConfigStore extends Store {
+const OfflineCacheStore = initializeDefault.OfflineCacheStore;
+class GameOrganizationApplicationConfigStore extends OfflineCacheStore {
 }
 const prototype = GameOrganizationApplicationConfigStore.prototype;
+prototype["initialize"] = function initialize(arg0) {
+  let obj = arg0;
+  if (arg0 == null) {
+    obj = {};
+  }
+  map = new Map(Object.entries(obj));
+};
+prototype["getUserAgnosticState"] = function getUserAgnosticState() {
+  return Object.fromEntries(map);
+};
 prototype["getConfigs"] = function getConfigs() {
   return map;
 };
@@ -76,6 +86,7 @@ prototype["getConfig"] = function getConfig(arg0) {
   return value;
 };
 GameOrganizationApplicationConfigStore.displayName = "GameOrganizationApplicationConfigStore";
+GameOrganizationApplicationConfigStore.persistKey = "GameOrganizationApplicationConfigStore";
 const gameOrganizationApplicationConfigStore = new GameOrganizationApplicationConfigStore(DispatcherDefault, {
   GAME_ORGANIZATION_LINK_SUCCESS: handleOrganizationUpdate,
   GAME_ORGANIZATION_FETCH_SUCCESS: handleOrganizationUpdate,

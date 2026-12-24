@@ -1,21 +1,21 @@
-// === Module 19581: ConjureEditorReplyPreview ===
+// === Module 19596: ConjureEditorReplyPreview ===
 
-// Module 19581 (ConjureEditorReplyPreview)
+// Module 19596 (ConjureEditorReplyPreview)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
-import conjureMentions from "conjureMentions" /* 19582 */;
+import conjureMentions from "conjureMentions" /* 19597 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 
 require = fn;
 function ReplyBubble(onPress) {
   const summary = onPress.summary;
   const tmp = closure_7();
   items = [summary.text];
-  const conjureMentionNames = summary(19582).useConjureMentionNames(summary.text);
+  const conjureMentionNames = summary(19597).useConjureMentionNames(summary.text);
   const effect = noop.useEffect(() => {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(conjureMentions.withConjureMentionNames(summary.text), "polite");

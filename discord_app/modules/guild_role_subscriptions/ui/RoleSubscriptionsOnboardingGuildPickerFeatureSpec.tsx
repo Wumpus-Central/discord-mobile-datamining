@@ -1,6 +1,6 @@
-// === Module 15797: RoleSubscriptionsOnboardingGuildPickerFeatureSpec ===
+// === Module 15808: RoleSubscriptionsOnboardingGuildPickerFeatureSpec ===
 
-// Module 15797 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
+// Module 15808 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
@@ -26,9 +26,9 @@ export default {
       let result = closure_1_3(guild, arg1);
       if (result) {
         const obj2 = { guild, isOwner: true, canManageGuildRoleSubscriptions: true, isUserInCreatorMonetizationEligibleCountry: null, shouldRestrictUpdatingRoleSubscriptionSettings: null };
-        const obj = closure_1_0(7916);
-        obj2.isUserInCreatorMonetizationEligibleCountry = closure_1_0(7917).isUserInCreatorMonetizationEligibleCountry();
-        const obj3 = closure_1_0(7917);
+        const obj = closure_1_0(7917);
+        obj2.isUserInCreatorMonetizationEligibleCountry = closure_1_0(7918).isUserInCreatorMonetizationEligibleCountry();
+        const obj3 = closure_1_0(7918);
         obj2.shouldRestrictUpdatingRoleSubscriptionSettings = closure_1_0(5323).shouldRestrictUpdatingCreatorMonetizationSettings(guild.id);
         result = obj.canSeeGuildRoleSubscriptionSettings(obj2);
         const obj4 = closure_1_0(5323);

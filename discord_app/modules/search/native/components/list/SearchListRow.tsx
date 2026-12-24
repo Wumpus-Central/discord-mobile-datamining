@@ -1,6 +1,6 @@
-// === Module 19949: SearchListRow ===
+// === Module 19963: SearchListRow ===
 
-// Module 19949 (SearchListRow)
+// Module 19963 (SearchListRow)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const paddingVertical = fn(9304).SEARCH_ROW_TAP_STATE_PADDING;
+const paddingVertical = fn(9307).SEARCH_ROW_TAP_STATE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

@@ -1,13 +1,13 @@
-// === Module 8983: useUserProfileColors ===
+// === Module 8985: useUserProfileColors ===
 
-// Module 8983 (useUserProfileColors)
+// Module 8985 (useUserProfileColors)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import useToken from "useToken" /* 5916 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import useProfileThemeValues from "useProfileThemeValues" /* 7863 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8984 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8986 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;

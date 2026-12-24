@@ -1,8 +1,8 @@
-// === Module 8977: useWishlistNUXActionSheet ===
+// === Module 8979: useWishlistNUXActionSheet ===
 
-// Module 8977 (useWishlistNUXActionSheet)
+// Module 8979 (useWishlistNUXActionSheet)
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;

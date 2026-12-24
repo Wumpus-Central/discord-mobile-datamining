@@ -1,6 +1,6 @@
-// === Module 18299: DevToolsQuickActionsScreen ===
+// === Module 18311: DevToolsQuickActionsScreen ===
 
-// Module 18299 (DevToolsQuickActionsScreen)
+// Module 18311 (DevToolsQuickActionsScreen)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -8,24 +8,24 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import dismissible_content from "dismissible_content" /* 5234 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5793 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import NUFActionCreators from "NUFActionCreators" /* 14147 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14235 */;
-import requestReviewModalDefault from "requestReviewModal" /* 16111 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16821 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 18208 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18321 */;
+import NUFActionCreators from "NUFActionCreators" /* 14155 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14243 */;
+import requestReviewModalDefault from "requestReviewModal" /* 16121 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16831 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 18220 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18333 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CheckpointStore from "CheckpointStore" /* 13105 */;
+import CheckpointStore from "CheckpointStore" /* 13113 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserStore from "UserStore" /* 1392 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9935 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9938 */;
 
 require = fn;
 function handleNewUserOnboarding() {
@@ -44,12 +44,12 @@ function handleReducedMotionChange(arg0) {
 }
 function launchPasskeyPromoSheet() {
   ModalActionCreatorsDefault.pop();
-  asyncRequireImpl(18316, dependencyMap.paths).then((result) => {
+  asyncRequireImpl(18328, dependencyMap.paths).then((result) => {
     result = result.default.openPasskeyUpsellPromoSheet();
   });
 }
 function showVibingWumpus() {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12209, dependencyMap.paths), {
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12215, dependencyMap.paths), {
     onClose() {
 
     }
@@ -65,7 +65,7 @@ function handleResetDoubleTapState() {
 }
 function launchTotpSetupSuccess() {
   ModalActionCreatorsDefault.pop();
-  items = [asyncRequireImpl(17252, dependencyMap.paths), asyncRequireImpl(17254, dependencyMap.paths)];
+  items = [asyncRequireImpl(17264, dependencyMap.paths), asyncRequireImpl(17266, dependencyMap.paths)];
   Promise.all(items).then((result) => {
     const iter = result[Symbol.iterator]();
     let nextResult;
@@ -158,10 +158,10 @@ let closure_36 = async function _handleShowAppRatingModal() {
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const ThemeTypes = fn(1071).ThemeTypes;
-const NewUserTypes = fn(14148).NewUserTypes;
+const NewUserTypes = fn(14156).NewUserTypes;
 const PremiumConstants = fn(1394);
 ({ PREMIUM_TYPE_OVERRIDE_OPTIONS: closure_19, UNSELECTED_PREMIUM_TYPE_OVERRIDE: closure_20 } = PremiumConstants);
-const VIBING_WUMPUS_MODAL_KEY = fn(12156).VIBING_WUMPUS_MODAL_KEY;
+const VIBING_WUMPUS_MODAL_KEY = fn(12162).VIBING_WUMPUS_MODAL_KEY;
 const SystemThemeState = fn(1197).SystemThemeState;
 const jsxProd = fn(21);
 ({ jsx: closure_23, jsxs: closure_24, Fragment: closure_25 } = jsxProd);
@@ -172,7 +172,7 @@ obj2.content = { padding: nativeDefault.space.PX_16 };
 let closure_26 = createStyles.createStyles(obj2);
 function launchMFA() {
   ModalActionCreatorsDefault.pop();
-  asyncRequireImpl(18300, dependencyMap.paths).then((openMFAModal) => {
+  asyncRequireImpl(18312, dependencyMap.paths).then((openMFAModal) => {
     const obj = { ticket: "ticket", methods: null };
     items = [{ type: "webauthn", challenge: "{}" }, { type: "totp" }, { type: "backup" }, { type: "sms" }, { type: "password" }];
     obj.methods = items;
@@ -218,7 +218,7 @@ export default function DevToolsQuickActionsScreen() {
   [][0] = locale;
   const stateFromStores = locale(504).useStateFromStores(items4, () => useReducedMotion.useReducedMotion);
   if (tmp11) {
-    return closure_23(locale(18320).default, {});
+    return closure_23(locale(18332).default, {});
   } else {
     let obj3 = { style: tmp.container, contentContainerStyle: null, children: null };
     const items5 = [tmp.content, ];
@@ -242,9 +242,9 @@ export default function DevToolsQuickActionsScreen() {
       str = "(using system theme)";
     }
     const obj8 = { title: "Appearance", hasIcons: true, children: null };
-    const obj9 = { label: str, disabled: usingSystemTheme, icon: closure_23(locale(17880).ThemeLightIcon, {}), value: locale(5405).isThemeLight(stateFromStoresObject.theme), onValueChange: handleThemeChange };
+    const obj9 = { label: str, disabled: usingSystemTheme, icon: closure_23(locale(17892).ThemeLightIcon, {}), value: locale(5405).isThemeLight(stateFromStoresObject.theme), onValueChange: handleThemeChange };
     const items7 = [closure_23(locale(7879).TableSwitchRow, obj9), ];
-    const obj10 = { label: "Reduced Motion", icon: closure_23(locale(17944).AccessibilityIcon, {}), value: stateFromStores, onValueChange: handleReducedMotionChange };
+    const obj10 = { label: "Reduced Motion", icon: closure_23(locale(17956).AccessibilityIcon, {}), value: stateFromStores, onValueChange: handleReducedMotionChange };
     items7[1] = closure_23(locale(7879).TableSwitchRow, obj10);
     obj8.children = items7;
     items6[2] = closure_24(locale(7113).TableRowGroup, obj8);
@@ -261,7 +261,7 @@ export default function DevToolsQuickActionsScreen() {
               const result = OverridePremiumTypeActions.updateClientPremiumTypeOverride(arg0 ? value : nativeID, closure_2);
             },
             label,
-            icon: closure_1_23(locale(10246).PencilIcon, {}),
+            icon: closure_1_23(locale(10249).PencilIcon, {}),
             value: value === closure_3
           }, label);
         })
@@ -276,7 +276,7 @@ export default function DevToolsQuickActionsScreen() {
     if ("en-US" === locale) {
       str2 = "Change to pt-BR";
     }
-    const obj15 = { label: str2, subLabel: "Toggle to a non-english locale for change log testing, etc.", onPress: tmp14, icon: closure_23(locale(9821).LanguageIcon, {}), trailing: closure_23(locale(7035).TableRowArrow, {}) };
+    const obj15 = { label: str2, subLabel: "Toggle to a non-english locale for change log testing, etc.", onPress: tmp14, icon: closure_23(locale(9824).LanguageIcon, {}), trailing: closure_23(locale(7035).TableRowArrow, {}) };
     const items8 = [closure_23(locale(7022).TableRow, obj15), , , , , , , , , , , , , , , ];
     const obj16 = { label: "Reset Double Tap Emoji State", subLabel: "Clears double tap emoji and resets dismissible content.", onPress: handleResetDoubleTapState, icon: closure_23(locale(7504).KeyIcon, {}), trailing: closure_23(locale(7035).TableRowArrow, {}) };
     items8[1] = closure_23(locale(7022).TableRow, obj16);
@@ -284,7 +284,7 @@ export default function DevToolsQuickActionsScreen() {
     const intl2 = locale(1114).intl;
     obj17.label = intl2.string(locale(1114).t.yoWDXU);
     obj17.onPress = handleNewUserOnboarding;
-    obj17.icon = closure_23(locale(18192).WrenchIcon, {});
+    obj17.icon = closure_23(locale(18204).WrenchIcon, {});
     obj17.trailing = closure_23(locale(7035).TableRowArrow, {});
     items8[2] = closure_23(locale(7022).TableRow, obj17);
     const obj18 = { label: "Launch MFA Challenge Modal", subLabel: "Dismisses dev tools when launching.", onPress: launchMFA, icon: closure_23(locale(7504).KeyIcon, {}), trailing: closure_23(locale(7035).TableRowArrow, {}) };
@@ -301,7 +301,7 @@ export default function DevToolsQuickActionsScreen() {
         label: "Launch Checkpoint",
         subLabel: "Look back at your year on Discord",
         onPress() {
-              return locale(13110).openCheckpoint("devtools");
+              return locale(13118).openCheckpoint("devtools");
             },
         icon: tmp5Result,
         trailing: closure_23(locale(7035).TableRowArrow, {})
@@ -314,8 +314,8 @@ export default function DevToolsQuickActionsScreen() {
       const obj23 = {
         label: "Reset Checkpoint Progress",
         onPress() {
-              const result = locale(13113).resetCheckpointProgress();
-              const obj = locale(13113);
+              const result = locale(13121).resetCheckpointProgress();
+              const obj = locale(13121);
               showDevWidget(6116).open("CHECKPOINT_RESET", { text: "success" });
             },
         icon: closure_23(locale(7504).KeyIcon, {}),
@@ -355,7 +355,7 @@ export default function DevToolsQuickActionsScreen() {
                     } else {
                       v1 = 1;
                       dependencyMap = 1;
-                      const obj6 = { value: tmp4(13113).resetCheckpointCharacter(), done: false };
+                      const obj6 = { value: tmp4(13121).resetCheckpointCharacter(), done: false };
                       return obj6;
                     }
                   } else if (arg0 === 1) {
@@ -393,7 +393,7 @@ export default function DevToolsQuickActionsScreen() {
         label: "Launch Checkpoint with fake data",
         subLabel: "Use mock stats in place of your own",
         onPress() {
-              return locale(13110).openCheckpoint("devtools", locale(16403).CheckpointMocks.FAKE_DATA);
+              return locale(13118).openCheckpoint("devtools", locale(16413).CheckpointMocks.FAKE_DATA);
             },
         icon: tmp5Result,
         trailing: closure_23(locale(7035).TableRowArrow, {})
@@ -407,7 +407,7 @@ export default function DevToolsQuickActionsScreen() {
         label: "Launch Checkpoint with No Personal Data",
         subLabel: "Use the no-shared-data flow with null stats",
         onPress() {
-              return locale(13110).openCheckpoint("devtools", locale(16403).CheckpointMocks.GLOBAL_STATS);
+              return locale(13118).openCheckpoint("devtools", locale(16413).CheckpointMocks.GLOBAL_STATS);
             },
         icon: tmp5Result,
         trailing: closure_23(locale(7035).TableRowArrow, {})
@@ -420,7 +420,7 @@ export default function DevToolsQuickActionsScreen() {
         label: "Launch Checkpoint with Zero Data",
         subLabel: "Use mock stats with every stat at zero",
         onPress() {
-              return locale(13110).openCheckpoint("devtools", locale(16403).CheckpointMocks.ZERO_STATS);
+              return locale(13118).openCheckpoint("devtools", locale(16413).CheckpointMocks.ZERO_STATS);
             },
         icon: tmp5Result,
         trailing: closure_23(locale(7035).TableRowArrow, {})
@@ -428,7 +428,7 @@ export default function DevToolsQuickActionsScreen() {
       isCheckpointEnabled = closure_23(locale(7022).TableRow, obj27);
     }
     items8[12] = isCheckpointEnabled;
-    const obj28 = { label: "Test captcha", onPress: locale(18322).showCaptchaTestModal, icon: closure_23(locale(7504).KeyIcon, {}), trailing: closure_23(locale(7035).TableRowArrow, {}) };
+    const obj28 = { label: "Test captcha", onPress: locale(18334).showCaptchaTestModal, icon: closure_23(locale(7504).KeyIcon, {}), trailing: closure_23(locale(7035).TableRowArrow, {}) };
     items8[13] = closure_23(locale(7022).TableRow, obj28);
     const obj29 = {
       label: "Ignored Profile Speedbump Suppression",
@@ -441,14 +441,14 @@ export default function DevToolsQuickActionsScreen() {
         }
     };
     items8[14] = closure_23(locale(7879).TableSwitchRow, obj29);
-    const obj30 = { label: "Show App Rating Modal", subLabel: "Attempts to show the app rating modal and toasts the request outcome. The prompt may not visually appear on debug builds, or if the OS declines to render it (recent prompt, quota) -- a success toast only means the request was sent without error.", onPress: handleShowAppRatingModal, icon: closure_23(locale(18192).WrenchIcon, {}) };
+    const obj30 = { label: "Show App Rating Modal", subLabel: "Attempts to show the app rating modal and toasts the request outcome. The prompt may not visually appear on debug builds, or if the OS declines to render it (recent prompt, quota) -- a success toast only means the request was sent without error.", onPress: handleShowAppRatingModal, icon: closure_23(locale(18204).WrenchIcon, {}) };
     items8[15] = closure_23(locale(7022).TableRow, obj30);
     obj14.children = items8;
     items6[6] = closure_24(locale(7113).TableRowGroup, obj14);
     const obj31 = { size: tmp7(575).space.PX_16 };
     items6[7] = closure_23(locale(1189).Spacer, obj31);
     const obj32 = {
-      icon: closure_23(locale(18192).WrenchIcon, {}),
+      icon: closure_23(locale(18204).WrenchIcon, {}),
       label: "Force Native Crash",
       onPress() {
           return showDevWidget(1245).crash();
@@ -459,7 +459,7 @@ export default function DevToolsQuickActionsScreen() {
     let isIOSResult = locale(1383).isIOS();
     if (isIOSResult) {
       const obj33 = {
-        icon: closure_23(locale(18192).WrenchIcon, {}),
+        icon: closure_23(locale(18204).WrenchIcon, {}),
         label: "Simulate App Hang",
         subLabel: "Blocks the main thread forever. Background the app for 5+ seconds to let the system watchdog kill it.",
         onPress() {
@@ -471,7 +471,7 @@ export default function DevToolsQuickActionsScreen() {
     const obj34 = { title: "Crash Actions", hasIcons: true, children: null };
     items9[1] = isIOSResult;
     const obj35 = {
-      icon: closure_23(locale(18192).WrenchIcon, {}),
+      icon: closure_23(locale(18204).WrenchIcon, {}),
       label: "Force JS Crash",
       onPress() {
           const error = new Error("Force JS Crash");
@@ -480,7 +480,7 @@ export default function DevToolsQuickActionsScreen() {
     };
     items9[2] = closure_23(locale(7022).TableRow, obj35);
     const obj36 = {
-      icon: closure_23(locale(18192).WrenchIcon, {}),
+      icon: closure_23(locale(18204).WrenchIcon, {}),
       label: "Force JS Boundary Crash",
       onPress() {
           asyncGeneratorStep(true);
@@ -488,7 +488,7 @@ export default function DevToolsQuickActionsScreen() {
     };
     items9[3] = closure_23(locale(7022).TableRow, obj36);
     const obj37 = {
-      icon: closure_23(locale(18192).WrenchIcon, {}),
+      icon: closure_23(locale(18204).WrenchIcon, {}),
       label: "Force libdiscore Crash",
       onPress() {
           locale(1369).crash();
@@ -496,7 +496,7 @@ export default function DevToolsQuickActionsScreen() {
     };
     items9[4] = closure_23(locale(7022).TableRow, obj37);
     const obj38 = {
-      icon: closure_23(locale(18192).WrenchIcon, {}),
+      icon: closure_23(locale(18204).WrenchIcon, {}),
       label: "Force libdiscore Store Crash",
       subLabel: "Dispatches LIBDISCORE_SIMULATE_CRASH to NoteStore",
       onPress() {
@@ -505,7 +505,7 @@ export default function DevToolsQuickActionsScreen() {
     };
     items9[5] = closure_23(locale(7022).TableRow, obj38);
     const obj39 = {
-      icon: closure_23(locale(18192).WrenchIcon, {}),
+      icon: closure_23(locale(18204).WrenchIcon, {}),
       label: "Force libdiscore Store Error",
       subLabel: "Dispatches LIBDISCORE_SIMULATE_STORE_ERROR with socket reset",
       onPress() {
@@ -527,7 +527,7 @@ export default function DevToolsQuickActionsScreen() {
       const items10 = [closure_23(locale(1189).Spacer, obj41), ];
       const obj42 = { title: "Memory Actions", hasIcons: true, children: null };
       const obj43 = {
-        icon: closure_23(locale(18192).WrenchIcon, {}),
+        icon: closure_23(locale(18204).WrenchIcon, {}),
         label: "Trigger Memory Warning",
         subLabel: "Simulates a memory warning to test cache-eviction behavior (e.g. SDWebImage).",
         onPress() {

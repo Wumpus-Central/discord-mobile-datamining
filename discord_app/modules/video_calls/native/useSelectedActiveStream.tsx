@@ -1,6 +1,6 @@
-// === Module 15101: useSelectedActiveStream ===
+// === Module 15111: useSelectedActiveStream ===
 
-// Module 15101 (useSelectedActiveStream)
+// Module 15111 (useSelectedActiveStream)
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 

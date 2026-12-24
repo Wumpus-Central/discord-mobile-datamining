@@ -1,10 +1,10 @@
-// === Module 20083: IncomingRequestRow ===
+// === Module 20097: IncomingRequestRow ===
 
-// Module 20083 (IncomingRequestRow)
+// Module 20097 (IncomingRequestRow)
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14073 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18777 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14081 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18789 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -116,7 +116,7 @@ function IncomingGameFriendRequestRow(arg0) {
   const merged1 = Object.assign(merged);
   return <IncomingRequestRow user={user} applicationId={application.id} accessibilityLabel={null} acceptedRequestLabel={null} acceptedRequestAccessibilityLabel={null} acceptRequestAccessibilityLabel={null} ignoreRequestAccessibilityLabel={null} />;
 }
-const UserRowModes = fn(9220).UserRowModes;
+const UserRowModes = fn(9224).UserRowModes;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 let closure_9 = { ACCEPT: "accept", DECLINE: "decline", WAVE: "wave" };

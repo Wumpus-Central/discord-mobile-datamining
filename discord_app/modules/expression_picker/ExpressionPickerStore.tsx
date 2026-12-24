@@ -1,6 +1,6 @@
-// === Module 19263: ExpressionPickerStore ===
+// === Module 19284: ExpressionPickerStore ===
 
-// Module 19263 (ExpressionPickerStore)
+// Module 19284 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import uniqueIdDefault from "uniqueId" /* 5933 */;
 import identity_mod from "module_1261" /* 1261 */;
@@ -55,8 +55,8 @@ export function closeExpressionPicker(arg0, arg1, toggle) {
   if (!tmp2) {
     if (null !== state.activeView) {
       if (null != toggle) {
-        const result = state(11544).setExpressionPickerCloseReason(toggle);
-        const obj = state(11544);
+        const result = state(11547).setExpressionPickerCloseReason(toggle);
+        const obj = state(11547);
       }
       state(1266).batchUpdates(() => {
         const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
@@ -176,7 +176,7 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
 }
 export function setExpressionPickerView(activeView) {
   _require = activeView;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "fileBytes" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "backgroundColor" }));
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;

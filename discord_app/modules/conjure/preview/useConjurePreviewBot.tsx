@@ -1,17 +1,17 @@
-// === Module 19500: useConjurePreviewBot ===
+// === Module 19513: useConjurePreviewBot ===
 
-// Module 19500 (useConjurePreviewBot)
+// Module 19513 (useConjurePreviewBot)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7987 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11071 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15550 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11074 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15561 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
@@ -131,8 +131,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7987).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7987);
+    usesPreviewAppResult = id(7989).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7989);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];

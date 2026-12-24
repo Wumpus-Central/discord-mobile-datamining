@@ -1,10 +1,10 @@
-// === Module 10274: NitroUpsellButton ===
+// === Module 10277: NitroUpsellButton ===
 
-// Module 10274 (NitroUpsellButton)
+// Module 10277 (NitroUpsellButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8918 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

@@ -1,10 +1,10 @@
-// === Module 7901: safeTransitionTo ===
+// === Module 7902: safeTransitionTo ===
 
-// Module 7901 (safeTransitionTo)
+// Module 7902 (safeTransitionTo)
 import router_utils from "router_utils" /* 1100 */;
 import LinkUtils from "LinkUtils" /* 5970 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7902 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7903 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7903 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -151,7 +151,7 @@ let closure_7 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "isArray" };
+        closure_2 = { guildId: "useEffect" };
       }
       c5 = 2;
       c6 = 1;

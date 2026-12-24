@@ -1,20 +1,20 @@
-// === Module 20921: GuildSettingsAutomodRule ===
+// === Module 20935: GuildSettingsAutomodRule ===
 
-// Module 20921 (GuildSettingsAutomodRule)
+// Module 20935 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20906 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useAutomodRulesList = fn(20903).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20905);
+const useAutomodRulesList = fn(20917).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20919);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } = GuildSettingsAutomodRuleStore);
-const MAX_RULE_NAME_LENGTH = fn(13022).MAX_RULE_NAME_LENGTH;
+const MAX_RULE_NAME_LENGTH = fn(13030).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = "automod-delete-rule";
@@ -324,7 +324,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                         let v0 = 1;
                         c5 = 2;
                         c6 = 1;
-                        const obj6 = { value: closure_0(13027).deleteAutomodRule(id, closure_0), done: false };
+                        const obj6 = { value: closure_0(13035).deleteAutomodRule(id, closure_0), done: false };
                         return obj6;
                       }
                     } else if (1 === tmp7) {

@@ -1,15 +1,15 @@
-// === Module 15187: MediaModalOverlayFooter ===
+// === Module 15197: MediaModalOverlayFooter ===
 
-// Module 15187 (MediaModalOverlayFooter)
+// Module 15197 (MediaModalOverlayFooter)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12366 */;
-import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 15188 */;
-import MediaMessagePreviewDefault from "MediaMessagePreview" /* 15189 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12372 */;
+import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 15198 */;
+import MediaMessagePreviewDefault from "MediaMessagePreview" /* 15199 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "apply" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "code" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "useEffect" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
 let c9 = -1;
 let items = [{ code: "(function clamp_MediaModalOverlayFooterTsx1(value,min,max){return Math.max(Math.min(value,max),min);})" }];
@@ -695,7 +695,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
     obj10.style = items28;
     const obj11 = { syncer };
-    obj10.children = tmp81(tmp53(15179), obj11);
+    obj10.children = tmp81(tmp53(15189), obj11);
     tmp81Result = tmp81(tmp53(1662).View, obj10);
   }
   const rect = { bottom: true, left: true, right: true, children: null };

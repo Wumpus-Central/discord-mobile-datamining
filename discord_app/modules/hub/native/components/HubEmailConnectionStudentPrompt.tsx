@@ -1,6 +1,6 @@
-// === Module 14213: HubEmailConnectionStudentPrompt ===
+// === Module 14221: HubEmailConnectionStudentPrompt ===
 
-// Module 14213 (HubEmailConnectionStudentPrompt)
+// Module 14221 (HubEmailConnectionStudentPrompt)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import TextStyles from "TextStyles" /* 6010 */;
 
 const require = fn;
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(14202).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(14210).HubEmailConnectionSteps;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, Fonts } = Constants);
 const jsxProd = fn(21);
@@ -40,7 +40,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const obj = onClose(1509);
   const obj6 = { source: null };
   const tmp2 = invite(7805);
-  obj6.source = invite(14214);
+  obj6.source = invite(14222);
   obj5.leading = closure_6(invite(6121), obj6);
   obj5.trailing = invite(7805).Arrow;
   const intl2 = onClose(1114).intl;
@@ -56,7 +56,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const tmp3 = invite(6121);
   const obj8 = { source: null };
   const tmp4 = invite(7805);
-  obj8.source = invite(14215);
+  obj8.source = invite(14223);
   obj7.leading = closure_6(invite(6121), obj8);
   obj7.trailing = invite(7805).Arrow;
   const intl4 = onClose(1114).intl;
@@ -65,5 +65,5 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   items[2] = closure_6(tmp4, obj7);
   obj3.children = items;
   obj2.children = closure_7(View, obj3);
-  return closure_6(onClose(14212).HubEmailConnectionScreen, obj2);
+  return closure_6(onClose(14220).HubEmailConnectionScreen, obj2);
 };

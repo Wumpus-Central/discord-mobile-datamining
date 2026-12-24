@@ -1,9 +1,9 @@
-// === Module 9494: BotTag ===
+// === Module 9497: BotTag ===
 
-// Module 9494 (BotTag)
+// Module 9497 (BotTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9495 */;
+import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9498 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

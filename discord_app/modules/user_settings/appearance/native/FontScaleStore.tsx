@@ -1,6 +1,6 @@
-// === Module 17876: FontScaleStore ===
+// === Module 17888: FontScaleStore ===
 
-// Module 17876 (FontScaleStore)
+// Module 17888 (FontScaleStore)
 import NativeFontModuleDefault from "NativeFontModule" /* 5964 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import identity from "module_1261" /* 1261 */;

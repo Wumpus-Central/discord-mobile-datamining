@@ -1,20 +1,20 @@
-// === Module 16214: NonUserBotProfileContent ===
+// === Module 16224: NonUserBotProfileContent ===
 
-// Module 16214 (NonUserBotProfileContent)
+// Module 16224 (NonUserBotProfileContent)
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import useProfileThemeDefault from "useProfileTheme" /* 9072 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
-import useBadgesDefault from "useBadges" /* 9080 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16209 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 16215 */;
+import useProfileThemeDefault from "useProfileTheme" /* 9074 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
+import useBadgesDefault from "useBadges" /* 9082 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16219 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 16225 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(7886);
+const Constants = fn(7887);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: closure_4, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: hasOwnProperty } = Constants);
 const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
@@ -27,8 +27,8 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
   let trackUserProfileAction;
   importDefault = undefined;
   const tmp3 = UserProfileSharedStylesDefault();
-  trackUserProfileAction = trackUserProfileAction(9093).useUserProfileAnalyticsContext().trackUserProfileAction;
-  let obj = trackUserProfileAction(9093);
+  trackUserProfileAction = trackUserProfileAction(9095).useUserProfileAnalyticsContext().trackUserProfileAction;
+  let obj = trackUserProfileAction(9095);
   let guild_id;
   if (channel != null) {
     guild_id = channel.guild_id;
@@ -46,12 +46,12 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
   const tmp10 = useUserProfileOverscrollStylesDefault({ scrollPosition: scrollPosition.scrollPosition, bannerHeight: tmp9 });
   ({ theme, primaryColor, secondaryColor } = useProfileThemeDefault({ user, displayProfile }));
   const tmp11 = useProfileThemeDefault({ user, displayProfile });
-  const userProfileColors = trackUserProfileAction(8983).useUserProfileColors({ theme, primaryColor, secondaryColor });
+  const userProfileColors = trackUserProfileAction(8985).useUserProfileColors({ theme, primaryColor, secondaryColor });
   if (null == user) {
     return null;
   } else {
     const obj3 = { user, displayProfile, bannerHeight: tmp9, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    items = [closure_7(tmp(16216), obj3), ];
+    items = [closure_7(tmp(16226), obj3), ];
     const obj4 = { style: contentAnimatedStyle, children: null };
     const obj5 = { user, guildId: null, backgroundColor: null, disableStatus: true };
     let guildId;
@@ -60,7 +60,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     }
     obj5.guildId = guildId;
     obj5.backgroundColor = tmp13;
-    const items1 = [closure_7(tmp4(9090).OpenableUserProfileAvatar, obj5), ];
+    const items1 = [closure_7(tmp4(9092).OpenableUserProfileAvatar, obj5), ];
     const obj6 = { style: null, children: null };
     const items2 = [, , ];
     ({ profileContentWrapper: arr2[0], profileContent: arr2[1] } = tmp3);
@@ -96,11 +96,11 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
       trackUserProfileAction({ action: "PRESS_PRONOUNS" });
       ToastUtils.presentUserPronouns();
     };
-    obj8.children = closure_7(tmp(15230), obj9);
+    obj8.children = closure_7(tmp(15240), obj9);
     const items3 = [closure_7(View, obj8), ];
     const obj11 = { style: tmp3.cards, children: null };
     const obj12 = { userId: user.id, displayProfile, channel };
-    obj11.children = closure_7(tmp(15242), obj12);
+    obj11.children = closure_7(tmp(15252), obj12);
     items3[1] = closure_7(View, obj11);
     obj6.children = items3;
     items1[1] = closure_8(View, obj6);
@@ -109,5 +109,5 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     obj10.children = items;
     return closure_8(closure_9, obj10);
   }
-  const tmp4Result = trackUserProfileAction(8983);
+  const tmp4Result = trackUserProfileAction(8985);
 });

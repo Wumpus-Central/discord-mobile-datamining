@@ -1,6 +1,6 @@
-// === Module 20484: ConsoleVoiceUpsellStore ===
+// === Module 20498: ConsoleVoiceUpsellStore ===
 
-// Module 20484 (ConsoleVoiceUpsellStore)
+// Module 20498 (ConsoleVoiceUpsellStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

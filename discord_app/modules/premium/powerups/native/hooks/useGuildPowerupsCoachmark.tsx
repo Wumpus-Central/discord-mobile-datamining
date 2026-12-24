@@ -1,12 +1,12 @@
-// === Module 18899: useGuildPowerupsCoachmark ===
+// === Module 18911: useGuildPowerupsCoachmark ===
 
-// Module 18899 (useGuildPowerupsCoachmark)
+// Module 18911 (useGuildPowerupsCoachmark)
 import nativeDefault from "native" /* 575 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13956 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13957 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13959 */;
-import _modDef18901 from "module_18901" /* 18901 */;
-import _modDef18902 from "module_18902" /* 18902 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13964 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13965 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13967 */;
+import _modDef18913 from "module_18913" /* 18913 */;
+import _modDef18914 from "module_18914" /* 18914 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -14,7 +14,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8698);
+const GuildPowerupsConstants = fn(8700);
 ({ GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET: closure_6, GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET: metroImportDefault, GuildPowerupType: closure_8 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_9, AnalyticsSections: closure_10 } = Constants);
@@ -163,7 +163,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj9.visible = true;
           obj9.renderImgComponent = function renderImgComponent() {
             if (powerups.length > 1) {
-              let str = _modDef18901;
+              let str = _modDef18913;
             } else {
               str = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(powerups[0], stateFromStores1, true);
               if (str == null) {
@@ -224,7 +224,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj12.renderImgComponent = function renderImgComponent() {
             guildPowerupBannerImage = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(found1, stateFromStores1, true);
             if (guildPowerupBannerImage == null) {
-              guildPowerupBannerImage = _modDef18902;
+              guildPowerupBannerImage = _modDef18914;
             }
             const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !stateFromStores1, style: null };
             items = [, ];

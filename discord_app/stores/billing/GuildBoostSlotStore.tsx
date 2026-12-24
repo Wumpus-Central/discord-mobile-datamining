@@ -1,6 +1,6 @@
-// === Module 8688: GuildBoostSlotStore ===
+// === Module 8690: GuildBoostSlotStore ===
 
-// Module 8688 (GuildBoostSlotStore)
+// Module 8690 (GuildBoostSlotStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;

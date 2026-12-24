@@ -1,6 +1,6 @@
-// === Module 8924: useCurrentUser ===
+// === Module 8926: useCurrentUser ===
 
-// Module 8924 (useCurrentUser)
+// Module 8926 (useCurrentUser)
 import _modDef38 from "module_38" /* 38 */;
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1392 */;

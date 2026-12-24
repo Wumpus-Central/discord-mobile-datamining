@@ -1,6 +1,6 @@
-// === Module 20218: useMessageRequestsCount ===
+// === Module 20232: useMessageRequestsCount ===
 
-// Module 20218 (useMessageRequestsCount)
+// Module 20232 (useMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 

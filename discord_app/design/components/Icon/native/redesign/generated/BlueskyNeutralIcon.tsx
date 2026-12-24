@@ -1,9 +1,9 @@
-// === Module 9794: BlueskyNeutralIcon ===
+// === Module 9797: BlueskyNeutralIcon ===
 
-// Module 9794 (BlueskyNeutralIcon)
+// Module 9797 (BlueskyNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod9795 from "module_9795" /* 9795 */;
+import _mod9798 from "module_9798" /* 9798 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BlueskyNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9795, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9798, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

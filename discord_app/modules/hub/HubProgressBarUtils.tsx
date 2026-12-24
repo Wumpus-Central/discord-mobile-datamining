@@ -1,6 +1,6 @@
-// === Module 14111: HubProgressBarUtils ===
+// === Module 14119: HubProgressBarUtils ===
 
-// Module 14111 (HubProgressBarUtils)
+// Module 14119 (HubProgressBarUtils)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -9,7 +9,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 
 require = fn;
-const HUB_PROGRESS_STEP_ORDER = fn(10934).HUB_PROGRESS_STEP_ORDER;
+const HUB_PROGRESS_STEP_ORDER = fn(10937).HUB_PROGRESS_STEP_ORDER;
 const PlatformTypes = fn(1071).PlatformTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/HubProgressBarUtils.tsx");

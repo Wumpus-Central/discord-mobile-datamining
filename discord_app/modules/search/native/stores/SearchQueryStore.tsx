@@ -1,12 +1,12 @@
-// === Module 12400: SearchQueryStore ===
+// === Module 12406: SearchQueryStore ===
 
-// Module 12400 (SearchQueryStore)
+// Module 12406 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 6022 */;
-import SearchUtils from "SearchUtils" /* 12393 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12401 */;
+import SearchUtils from "SearchUtils" /* 12399 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12407 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -46,9 +46,9 @@ function getInitialTags(searchContext) {
     return items;
   }
 }
-const SearchConstants = fn(9304);
+const SearchConstants = fn(9307);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_6, SearchQueryTagTypes: metroImportDefault } = SearchConstants);
-const SearchFilterAddLocations = fn(9303).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9306).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ SearchTokenTypes: closure_9, SearchTypes: closure_10 } = Constants);
 const prototype = function SearchQueryStateManager(searchContext) {

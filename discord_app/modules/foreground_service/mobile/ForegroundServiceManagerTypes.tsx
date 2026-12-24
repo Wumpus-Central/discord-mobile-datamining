@@ -1,6 +1,6 @@
-// === Module 11515: ForegroundServiceManagerTypes ===
+// === Module 11518: ForegroundServiceManagerTypes ===
 
-// Module 11515 (ForegroundServiceManagerTypes)
+// Module 11518 (ForegroundServiceManagerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/foreground_service/mobile/ForegroundServiceManagerTypes.tsx");

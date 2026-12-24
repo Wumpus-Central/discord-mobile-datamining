@@ -1,6 +1,6 @@
-// === Module 11954: ViewMeasureUtils ===
+// === Module 11957: ViewMeasureUtils ===
 
-// Module 11954 (ViewMeasureUtils)
+// Module 11957 (ViewMeasureUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/view_measure/ViewMeasureUtils.native.tsx");

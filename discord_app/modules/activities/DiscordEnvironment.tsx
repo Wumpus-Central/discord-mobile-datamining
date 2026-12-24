@@ -1,6 +1,6 @@
-// === Module 14730: DiscordEnvironment ===
+// === Module 14739: DiscordEnvironment ===
 
-// Module 14730 (DiscordEnvironment)
+// Module 14739 (DiscordEnvironment)
 import UserSettings from "UserSettings" /* 5226 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -29,9 +29,16 @@ function getDiscordCustomTheme() {
             obj[itemResult] = str.trim();
           }
         }
-        const trimmed = computedStyle.getPropertyValue("--background-gradient-chat").trim();
-        if ("" !== trimmed) {
-          obj["--background-gradient-chat"] = trimmed;
+        const iter = items[Symbol.iterator]();
+        const nextResult = iter.next();
+        while (iter !== undefined) {
+          let tmp7 = nextResult;
+          let str3 = computedStyle.getPropertyValue(nextResult);
+          let trimmed = str3.trim();
+          if ("" !== trimmed) {
+            obj[tmp7] = tmp9;
+          }
+          continue;
         }
         const obj2 = { classNames: found, variables: obj };
         return obj2;
@@ -40,10 +47,12 @@ function getDiscordCustomTheme() {
   }
   return null;
 }
-const UIDensityConstants = fn(14731);
+const UIDensityConstants = fn(14740);
 ({ RESPONSIVE_DENSITY_FALLBACK: hasOwnProperty, RESPONSIVE_DENSITY_MEDIA_QUERY: closure_6, resolveUIDensity: metroImportDefault } = UIDensityConstants);
 const frozen = Object.freeze({ baseTheme: "dark", customTheme: null, uiDensity: "default", messageDisplayCompact: false, fontScale: 100, reducedMotion: false, highContrast: false, forcedColors: false, underlineLinks: false, formFactor: "desktop", hidePersonalInformation: false });
 let closure_9 = ["custom-theme-background", "custom-client-theme"];
+const items = ["--background-gradient-chat"];
+HermesBuiltin.arraySpread(fn(14741).GRADIENT_THEME_COLORS, 1);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/DiscordEnvironment.tsx");
 

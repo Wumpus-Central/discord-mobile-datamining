@@ -1,6 +1,6 @@
-// === Module 21285: ListingImageUtil ===
+// === Module 21299: ListingImageUtil ===
 
-// Module 21285 (ListingImageUtil)
+// Module 21299 (ListingImageUtil)
 import StoreUtils from "StoreUtils" /* 6155 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 9113: PortalViewNativeComponent ===
+// === Module 9115: PortalViewNativeComponent ===
 
-// Module 9113 (PortalViewNativeComponent)
+// Module 9115 (PortalViewNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;

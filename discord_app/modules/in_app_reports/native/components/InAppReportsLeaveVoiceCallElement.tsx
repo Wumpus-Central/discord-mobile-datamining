@@ -1,6 +1,6 @@
-// === Module 15480: InAppReportsLeaveVoiceCallElement ===
+// === Module 15491: InAppReportsLeaveVoiceCallElement ===
 
-// Module 15480 (InAppReportsLeaveVoiceCallElement)
+// Module 15491 (InAppReportsLeaveVoiceCallElement)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -33,7 +33,7 @@ export default function LeaveVoiceCallElement(channel) {
   const intl2 = tmp5(1114).intl;
   obj3.children = intl2.formatToPlainString(channel(1114).t["TUtm8/"], { channelName: tmp2 });
   obj2.subLabel = jsx(channel(5925).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
-  obj2.icon = jsx(channel(9310).PhoneHangUpIcon, { color: "text-feedback-critical" });
+  obj2.icon = jsx(channel(9313).PhoneHangUpIcon, { color: "text-feedback-critical" });
   obj2.disabled = tmp4;
   obj2.onPress = function leaveCall() {
     let tmp = closure_3;

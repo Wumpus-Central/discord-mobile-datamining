@@ -1,9 +1,9 @@
-// === Module 10181: UploadAttachmentActionCreators ===
+// === Module 10184: UploadAttachmentActionCreators ===
 
-// Module 10181 (UploadAttachmentActionCreators)
+// Module 10184 (UploadAttachmentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10183 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10186 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
 
 require = fn;
 const size = fn(2);
@@ -16,12 +16,12 @@ export default {
   addFiles(draftType) {
     ({ files, channelId } = draftType);
     draftType = draftType.draftType;
-    if (files.some(channelId(10182).itemNeedsImagePreConversion)) {
+    if (files.some(channelId(10185).itemNeedsImagePreConversion)) {
       function dispatch(files) {
         DispatcherDefault.dispatch({ type: "UPLOAD_ATTACHMENT_ADD_FILES", channelId, files, draftType });
       }
-      Promise.all(files.map(channelId(10182).maybePreConvertImageItem)).then(dispatch);
-      const allPromises = Promise.all(files.map(channelId(10182).maybePreConvertImageItem));
+      Promise.all(files.map(channelId(10185).maybePreConvertImageItem)).then(dispatch);
+      const allPromises = Promise.all(files.map(channelId(10185).maybePreConvertImageItem));
     } else {
       const obj2 = { type: "UPLOAD_ATTACHMENT_ADD_FILES", channelId, files, draftType };
       draftType(572).dispatch(obj2);

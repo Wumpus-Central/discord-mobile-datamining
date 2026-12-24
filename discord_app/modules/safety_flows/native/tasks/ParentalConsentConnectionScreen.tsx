@@ -1,21 +1,21 @@
-// === Module 21436: ParentalConsentConnectionScreen ===
+// === Module 21450: ParentalConsentConnectionScreen ===
 
-// Module 21436 (ParentalConsentConnectionScreen)
+// Module 21450 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef3363 from "module_3363" /* 3363 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15778 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15789 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_9 = fn(8517).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
+let closure_9 = fn(8519).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "https://support.discord.com/hc/articles/14155060633623";
@@ -194,7 +194,7 @@ export default function ParentalConsentConnectionScreen() {
     obj2.title = intl.string(_modDef3363.dMMSA0);
     const intl2 = util.intl;
     obj2.body = intl2.format(_modDef3363["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(17391, dependencyMap.paths), closure_9, obj2);
+    obj.openLazy(asyncRequireImpl(17403, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

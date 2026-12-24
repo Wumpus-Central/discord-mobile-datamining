@@ -1,6 +1,6 @@
-// === Module 13210: ? ===
+// === Module 13218: ? ===
 
-// Module 13210
+// Module 13218
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_01_elvenHeadpiece.webp.js");

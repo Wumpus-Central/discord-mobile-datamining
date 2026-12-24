@@ -1,10 +1,10 @@
-// === Module 19543: openConjurePublishReview ===
+// === Module 19560: openConjurePublishReview ===
 
-// Module 19543 (openConjurePublishReview)
-import conjurePublishReview from "conjurePublishReview" /* 12848 */;
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19544 */;
+// Module 19560 (openConjurePublishReview)
+import conjurePublishReview from "conjurePublishReview" /* 12856 */;
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19561 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 require = fn;
 const size = fn(2);
@@ -28,6 +28,6 @@ export function openConjurePublishReview(projectId) {
   }
   showConjurePublishSheetDefault(projectId);
 }
-export function openConjurePublishChanges(arg0) {
-  return showConjurePublishSheetDefault(arg0, "changes");
+export function openConjurePublishChanges(result) {
+  return showConjurePublishSheetDefault(result, "changes");
 }

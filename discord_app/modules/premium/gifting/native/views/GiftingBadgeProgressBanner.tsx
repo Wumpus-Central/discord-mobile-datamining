@@ -1,6 +1,6 @@
-// === Module 10709: GiftingBadgeProgressBanner ===
+// === Module 10712: GiftingBadgeProgressBanner ===
 
-// Module 10709 (GiftingBadgeProgressBanner)
+// Module 10712 (GiftingBadgeProgressBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
@@ -8,7 +8,7 @@ import _modDef3031 from "module_3031" /* 3031 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10701 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10704 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

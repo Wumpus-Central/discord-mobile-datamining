@@ -1,8 +1,8 @@
-// === Module 21054: CommandList ===
+// === Module 21068: CommandList ===
 
-// Module 21054 (CommandList)
+// Module 21068 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20968 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20982 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -18,7 +18,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(21055).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(21069).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -40,11 +40,11 @@ export default function CommandList(onPressCommand) {
           children: results.map((type) => {
                   closure_0 = type;
                   if (type.type === onPressCommand(2126).ApplicationCommandType.CHAT) {
-                    let PaperIcon = onPressCommand(12700).SlashBoxIcon;
+                    let PaperIcon = onPressCommand(12706).SlashBoxIcon;
                   } else {
-                    PaperIcon = onPressCommand(15110).PaperIcon;
+                    PaperIcon = onPressCommand(15120).PaperIcon;
                   }
-                  const obj = { icon: closure_1_3(onPressCommand(7022).TableRow.Icon, { IconComponent: PaperIcon }), label: onPressCommand(8484).commandName(type.type, type.displayName), trailing: null, arrow: true, onPress: null };
+                  const obj = { icon: closure_1_3(onPressCommand(7022).TableRow.Icon, { IconComponent: PaperIcon }), label: onPressCommand(8486).commandName(type.type, type.displayName), trailing: null, arrow: true, onPress: null };
                   let permissions = type.permissions;
                   if (permissions == null) {
                     permissions = {};
@@ -76,7 +76,7 @@ export default function CommandList(onPressCommand) {
       closure_4(TableRowGroup(5924).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(21055);
+  let obj2 = onPressCommand(21069);
   let intl = TableRowGroup(1114).intl;
   const string = intl.string;
   const t = TableRowGroup(1114).t;

@@ -1,6 +1,6 @@
-// === Module 11194: Constants ===
+// === Module 11197: Constants ===
 
-// Module 11194 (Constants)
+// Module 11197 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/activities/Constants.tsx");

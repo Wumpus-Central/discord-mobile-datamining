@@ -1,9 +1,9 @@
-// === Module 15038: PinUprightSlashIcon ===
+// === Module 15048: PinUprightSlashIcon ===
 
-// Module 15038 (PinUprightSlashIcon)
+// Module 15048 (PinUprightSlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod15039 from "module_15039" /* 15039 */;
+import _mod15049 from "module_15049" /* 15049 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PinUprightSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15039, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15049, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

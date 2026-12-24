@@ -1,6 +1,6 @@
-// === Module 12356: conjureShareApplication ===
+// === Module 12362: conjureShareApplication ===
 
-// Module 12356 (conjureShareApplication)
+// Module 12362 (conjureShareApplication)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/share/conjureShareApplication.tsx");

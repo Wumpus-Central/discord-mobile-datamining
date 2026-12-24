@@ -1,9 +1,9 @@
-// === Module 12228: usePinotMemberCoachmark ===
+// === Module 12234: usePinotMemberCoachmark ===
 
-// Module 12228 (usePinotMemberCoachmark)
+// Module 12234 (usePinotMemberCoachmark)
 import dismissible_content from "dismissible_content" /* 5234 */;
-import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12229 */;
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12232 */;
+import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12235 */;
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12238 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,17 +12,17 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotMemberCoachmark.tsx");
 
 export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
-  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12229).useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
-  let obj = pinotPromotableChannelId(12229);
-  pinotPromotableChannelId = pinotPromotableChannelId(12224).usePinotPromotableChannelId(channel, mobile_member_coachmark);
-  const obj2 = pinotPromotableChannelId(12224);
+  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12235).useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
+  let obj = pinotPromotableChannelId(12235);
+  pinotPromotableChannelId = pinotPromotableChannelId(12230).usePinotPromotableChannelId(channel, mobile_member_coachmark);
+  const obj2 = pinotPromotableChannelId(12230);
   if (isPinotMemberCoachmarkEligible) {
     items = [tmp(5234).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;
   } else {
     items1 = [];
   }
-  const tmp5 = _slicedToArray(pinotPromotableChannelId(9913).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }), 2);
+  const tmp5 = _slicedToArray(pinotPromotableChannelId(9916).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp6;
   const items2 = [tmp5[1], pinotPromotableChannelId];
   const obj4 = { visible: null, markAsDismissed: null };

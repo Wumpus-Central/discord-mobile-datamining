@@ -1,6 +1,6 @@
-// === Module 13427: ContentClassificationVisibility ===
+// === Module 13435: ContentClassificationVisibility ===
 
-// Module 13427 (ContentClassificationVisibility)
+// Module 13435 (ContentClassificationVisibility)
 import initialize from "initialize" /* 504 */;
 import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 7003 */;
 import AgeRestrictionStatus from "AgeRestrictionStatus" /* 7005 */;

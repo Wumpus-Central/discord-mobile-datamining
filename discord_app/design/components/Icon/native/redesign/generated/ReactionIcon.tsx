@@ -1,9 +1,9 @@
-// === Module 9721: ReactionIcon ===
+// === Module 9724: ReactionIcon ===
 
-// Module 9721 (ReactionIcon)
+// Module 9724 (ReactionIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod9722 from "module_9722" /* 9722 */;
+import _mod9725 from "module_9725" /* 9725 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ReactionIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9722, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9725, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

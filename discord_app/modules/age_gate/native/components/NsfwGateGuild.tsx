@@ -1,16 +1,16 @@
-// === Module 7896: NsfwGateGuild ===
+// === Module 7897: NsfwGateGuild ===
 
-// Module 7896 (NsfwGateGuild)
+// Module 7897 (NsfwGateGuild)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7898 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7899 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7897).NsfwGateSource;
+const NsfwGateSource = fn(7898).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -63,7 +63,7 @@ export default function NsfwGateGuild(guildId) {
   const obj4 = { source: null, style: null };
   const obj5 = { uri: null };
   const formatResult = intl3.format(guildId(1114).t.Z12LNW, obj);
-  obj5.uri = currentUser(7900);
+  obj5.uri = currentUser(7901);
   obj4.source = obj5;
   obj4.style = tmp.image;
   items1[1] = closure_10(currentUser(6121), obj4);

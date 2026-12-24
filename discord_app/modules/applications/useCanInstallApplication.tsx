@@ -1,7 +1,7 @@
-// === Module 13591: useCanInstallApplication ===
+// === Module 13599: useCanInstallApplication ===
 
-// Module 13591 (useCanInstallApplication)
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11217 */;
+// Module 13599 (useCanInstallApplication)
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11220 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 

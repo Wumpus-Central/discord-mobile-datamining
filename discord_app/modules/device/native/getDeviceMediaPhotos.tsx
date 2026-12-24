@@ -1,11 +1,11 @@
-// === Module 11927: getDeviceMediaPhotos ===
+// === Module 11930: getDeviceMediaPhotos ===
 
-// Module 11927 (getDeviceMediaPhotos)
+// Module 11930 (getDeviceMediaPhotos)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod17 from "module_17" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import DCDPhotosDefault from "DCDPhotos" /* 11928 */;
+import DCDPhotosDefault from "DCDPhotos" /* 11931 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

@@ -1,6 +1,6 @@
-// === Module 13644: AppLauncherOptionIcon ===
+// === Module 13652: AppLauncherOptionIcon ===
 
-// Module 13644 (AppLauncherOptionIcon)
+// Module 13652 (AppLauncherOptionIcon)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

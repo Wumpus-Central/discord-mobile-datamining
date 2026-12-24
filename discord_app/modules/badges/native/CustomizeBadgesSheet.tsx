@@ -1,6 +1,6 @@
-// === Module 17077: CustomizeBadgesSheet ===
+// === Module 17089: CustomizeBadgesSheet ===
 
-// Module 17077 (CustomizeBadgesSheet)
+// Module 17089 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -18,23 +18,22 @@ import EyeSlashIcon2 from "EyeSlashIcon" /* 7149 */;
 import EyeIcon from "EyeIcon" /* 7151 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import useStableCallbackDefault from "useStableCallback" /* 7510 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
-import native from "native" /* 9361 */;
-import ContextMenu from "ContextMenu" /* 10247 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10248 */;
-import ContextMenuState from "ContextMenuState" /* 10249 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10324 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14390 */;
-import BadgeUtils from "BadgeUtils" /* 14392 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15424 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16387 */;
-import BadgeGrid from "BadgeGrid" /* 17078 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
+import native from "native" /* 9364 */;
+import ContextMenu from "ContextMenu" /* 10250 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10251 */;
+import ContextMenuState from "ContextMenuState" /* 10252 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14399 */;
+import BadgeUtils from "BadgeUtils" /* 14401 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15435 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16397 */;
+import BadgeGrid from "BadgeGrid" /* 17090 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 
 require = fn;
 function BadgeVisibilityMenu(badge) {
@@ -149,7 +148,7 @@ let size = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDef
 obj10.indicator = size;
 obj10.iconHidden = { opacity: 0.3 };
 let closure_18 = createStyles.createStyles(obj10);
-let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17078).BADGE_GRID_COLUMNS, fn(17078).BADGE_GRID_GAP];
+let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17090).BADGE_GRID_COLUMNS, fn(17090).BADGE_GRID_GAP];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -377,7 +376,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__initData = tmp23;
     const animatedReaction = tmp2(1662).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
     const DRAG_AND_DROP_MOVE = tmp2(5836).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
-    let items4 = [items15, orderShared, tileSize, tmp2(17078).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17078).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16387).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5836).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
+    let items4 = [items15, orderShared, tileSize, tmp2(17090).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17090).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16397).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5836).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -861,32 +860,24 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       AnalyticsUtilsDefault.track(React5.PREMIUM_UPSELL_VIEWED, obj2);
     }
   }, items7);
-  const items8 = [stateFromStores];
-  const effect2 = context.useEffect(() => {
-    if (null != stateFromStores) {
-      if (!tmp2) {
-        const badgeDirectory = BadgeDirectoryActionCreators.fetchBadgeDirectory(stateFromStores);
-      }
-      tmp2 = BadgeDirectoryStore.hasCatalogFor(stateFromStores) && !BadgeDirectoryStore.isCatalogStaleFor(stateFromStores);
-    }
-  }, items8);
+  stateFromStores1(analyticsLocations[44])(stateFromStores, { fetchOnOpen: true });
   const tmp5Result8 = stateFromStores(analyticsLocations[35]);
-  const items9 = [hasCatalog];
-  const stateFromStoresObject1 = stateFromStores(analyticsLocations[35]).useStateFromStoresObject(items9, () => {
+  const items8 = [hasCatalog];
+  const stateFromStoresObject1 = stateFromStores(analyticsLocations[35]).useStateFromStoresObject(items8, () => {
     const pendingChanges = hasCatalog.getPendingChanges();
     return { pendingBadgeDisplayOrder: pendingChanges.pendingBadgeDisplayOrder, pendingBadgeHiddenBadges: pendingChanges.pendingBadgeHiddenBadges };
   }, []);
   pendingBadgeDisplayOrder = stateFromStoresObject1.pendingBadgeDisplayOrder;
   pendingBadgeHiddenBadges = stateFromStoresObject1.pendingBadgeHiddenBadges;
-  const items10 = [stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
-  memo = context.useMemo(() => PendingBadgeSettings.applyPendingBadgeSettings(stateFromStoresArray, { pendingBadgeDisplayOrder, pendingBadgeHiddenBadges }), items10);
-  const items11 = [memo];
-  const memo1 = context.useMemo(() => BadgeUtils.groupCustomizableBadges(memo), items11);
+  const items9 = [stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
+  memo = context.useMemo(() => PendingBadgeSettings.applyPendingBadgeSettings(stateFromStoresArray, { pendingBadgeDisplayOrder, pendingBadgeHiddenBadges }), items9);
+  const items10 = [memo];
+  const memo1 = context.useMemo(() => BadgeUtils.groupCustomizableBadges(memo), items10);
   fixedBadges = memo1.fixedBadges;
   reorderableBadges = memo1.reorderableBadges;
   hiddenBadges = memo1.hiddenBadges;
-  const items12 = [reorderableBadges];
-  memo2 = context.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items12);
+  const items11 = [reorderableBadges];
+  memo2 = context.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items11);
   const tmp5Result9 = stateFromStores(analyticsLocations[35]);
   sharedValue = stateFromStores(analyticsLocations[25]).useSharedValue(memo2);
   onCommitOrder = tmp2(tmp3[24])((arr) => {
@@ -894,12 +885,12 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   });
   const tmp5Result10 = stateFromStores(analyticsLocations[25]);
   sharedValue1 = stateFromStores(analyticsLocations[25]).useSharedValue(false);
-  const items13 = [memo2, sharedValue1, sharedValue];
-  const effect3 = context.useEffect(() => {
+  const items12 = [memo2, sharedValue1, sharedValue];
+  const effect2 = context.useEffect(() => {
     if (!sharedValue1.get()) {
       const result = sharedValue.set(memo2);
     }
-  }, items13);
+  }, items12);
   closure_16 = tmp2(tmp3[24])((badgeId) => {
     const obj = PendingBadgeSettings;
     const result = obj.setPendingBadgeVisibility({ badgeId: badgeId.badge_id, hidden: false, reorderableBadgeIds: memo2, hiddenBadgeIds: hiddenBadges.map((badge_id) => badge_id.badge_id), canReorder: stateFromStores1 });
@@ -970,13 +961,13 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       tmp36 = onCommitOrder(tmp2(tmp3[47]), obj4);
       const tmp2Result = tmp2(tmp3[47]);
     }
-    const items14 = [tmp36, ];
+    const items13 = [tmp36, ];
     const obj6 = { accessibilityRole: "list", style: null, children: null };
-    const items15 = [tmp.grid, ];
+    const items14 = [tmp.grid, ];
     const obj7 = { height: num };
-    items15[1] = obj7;
-    obj6.style = items15;
-    const items16 = [
+    items14[1] = obj7;
+    obj6.style = items14;
+    const items15 = [
       fixedBadges.map((badge, index) => {
           const obj = { badge, index, tileSize: badgeTileSize, alwaysVisible: null, onPress: null };
           const UNHIDEABLE_BADGE_IDS = BadgeUtils.UNHIDEABLE_BADGE_IDS;
@@ -1017,9 +1008,9 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
           return gesture(closure_21, obj, badge.badge_id);
         })
     ];
-    obj6.children = items16;
-    items14[1] = sharedValue1(stateFromStoresArray, obj6);
-    obj3.children = items14;
+    obj6.children = items15;
+    items13[1] = sharedValue1(stateFromStoresArray, obj6);
+    obj3.children = items13;
     let tmp31Result = tmp34(tmp35, obj3);
   } else {
     if (stateFromStoresObject.hasCatalogError) {

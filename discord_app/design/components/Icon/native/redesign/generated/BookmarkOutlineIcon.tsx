@@ -1,9 +1,9 @@
-// === Module 12601: BookmarkOutlineIcon ===
+// === Module 12607: BookmarkOutlineIcon ===
 
-// Module 12601 (BookmarkOutlineIcon)
+// Module 12607 (BookmarkOutlineIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod12602 from "module_12602" /* 12602 */;
+import _mod12608 from "module_12608" /* 12608 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BookmarkOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12602, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12608, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

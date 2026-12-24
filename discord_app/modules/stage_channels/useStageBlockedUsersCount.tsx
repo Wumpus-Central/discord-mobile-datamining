@@ -1,6 +1,6 @@
-// === Module 8418: useStageBlockedUsersCount ===
+// === Module 8420: useStageBlockedUsersCount ===
 
-// Module 8418 (useStageBlockedUsersCount)
+// Module 8420 (useStageBlockedUsersCount)
 import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
 

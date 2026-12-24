@@ -1,13 +1,13 @@
-// === Module 9357: EditGuildEventModalNavbar ===
+// === Module 9360: EditGuildEventModalNavbar ===
 
-// Module 9357 (EditGuildEventModalNavbar)
+// Module 9360 (EditGuildEventModalNavbar)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import HeaderActionButton from "HeaderActionButton" /* 8093 */;
-import _modDef8094 from "module_8094" /* 8094 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9352 */;
+import HeaderActionButton from "HeaderActionButton" /* 8095 */;
+import _modDef8096 from "module_8096" /* 8096 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9355 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,7 +45,7 @@ export default function EditGuildEventModalNavbar(screen) {
   const intl2 = util.intl;
   obj5.accessibilityLabel = intl2.string(util.t.cpT0Cq);
   obj5.onPress = screen.onClose;
-  obj5.source = _modDef8094;
+  obj5.source = _modDef8096;
   obj5.style = tmp.rightButton;
   obj4.children = hasOwnProperty(HeaderActionButton.HeaderActionButton, obj5);
   items1[2] = hasOwnProperty(View, obj4);

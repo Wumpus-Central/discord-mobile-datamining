@@ -294,7 +294,7 @@ export default function GuildOnboardingCompleted(guildId) {
       items19[1] = ref(c4, obj24);
       const obj28 = { source: null, style: null };
       const obj32 = tmp7(2178)();
-      obj28.source = tmp7(7889);
+      obj28.source = tmp7(7890);
       obj28.style = tmp.wave;
       items19[2] = isScreenReaderEnabled(tmp7(6121), obj28);
       obj22.children = items19;

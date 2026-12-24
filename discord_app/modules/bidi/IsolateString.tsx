@@ -1,6 +1,6 @@
-// === Module 8832: IsolateString ===
+// === Module 8834: IsolateString ===
 
-// Module 8832 (IsolateString)
+// Module 8834 (IsolateString)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/bidi/IsolateString.tsx");

@@ -1,12 +1,12 @@
-// === Module 14400: BadgeDetailsUtils ===
+// === Module 14409: BadgeDetailsUtils ===
 
-// Module 14400 (BadgeDetailsUtils)
+// Module 14409 (BadgeDetailsUtils)
 import util from "util" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import BadgeId from "BadgeId" /* 8980 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 9096 */;
-import BadgeUtils from "BadgeUtils" /* 14392 */;
+import BadgeId from "BadgeId" /* 8982 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 9098 */;
+import BadgeUtils from "BadgeUtils" /* 14401 */;
 import size from "module_2" /* 2 */;
 
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;
@@ -74,7 +74,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: "BASE_URL" };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: null };
     let combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;

@@ -1,6 +1,6 @@
-// === Module 9104: useMediaViewerSources ===
+// === Module 9106: useMediaViewerSources ===
 
-// Module 9104 (useMediaViewerSources)
+// Module 9106 (useMediaViewerSources)
 import ZustandStore from "ZustandStore" /* 5995 */;
 import size from "module_2" /* 2 */;
 

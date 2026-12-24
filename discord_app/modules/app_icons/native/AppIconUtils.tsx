@@ -1,12 +1,12 @@
-// === Module 14487: AppIconUtils ===
+// === Module 14496: AppIconUtils ===
 
-// Module 14487 (AppIconUtils)
+// Module 14496 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import AppIconTypes from "AppIconTypes" /* 5424 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import NativeAppIconModuleDefault from "NativeAppIconModule" /* 14488 */;
+import NativeAppIconModuleDefault from "NativeAppIconModule" /* 14497 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -131,7 +131,7 @@ let closure_15 = async function _setAppIcon(arg0) {
           closure_131_2 = flag;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -195,7 +195,7 @@ let closure_15 = async function _setAppIcon(arg0) {
     }
   }
 };
-const AppIconConstants = fn(10295);
+const AppIconConstants = fn(10298);
 ({ getDefaultIcon: closure_6, getIconById: metroImportDefault, getLimitedAlternateIcons: closure_8, getOfficialAlternateIcons: closure_9 } = AppIconConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumTypes = fn(1394).PremiumTypes;

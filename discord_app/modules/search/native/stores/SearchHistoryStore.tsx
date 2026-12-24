@@ -1,10 +1,10 @@
-// === Module 19936: SearchHistoryStore ===
+// === Module 19950: SearchHistoryStore ===
 
-// Module 19936 (SearchHistoryStore)
+// Module 19950 (SearchHistoryStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchConstants from "SearchConstants" /* 9304 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
 import size from "module_2" /* 2 */;
 
 const SearchHistoryItemTypes = SearchConstants.SearchHistoryItemTypes;

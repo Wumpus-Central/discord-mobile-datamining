@@ -1,6 +1,6 @@
-// === Module 7892: hotspot/HotspotStore ===
+// === Module 7893: hotspot/HotspotStore ===
 
-// Module 7892 (hotspot/HotspotStore)
+// Module 7893 (hotspot/HotspotStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConferenceModeConstants from "ConferenceModeConstants" /* 1078 */;

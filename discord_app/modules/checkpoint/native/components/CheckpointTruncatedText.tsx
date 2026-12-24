@@ -1,6 +1,6 @@
-// === Module 13379: CheckpointTruncatedText ===
+// === Module 13387: CheckpointTruncatedText ===
 
-// Module 13379 (CheckpointTruncatedText)
+// Module 13387 (CheckpointTruncatedText)
 import Text_Text from "Text/Text" /* 5925 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import _slicedToArray from "module_32" /* 32 */;

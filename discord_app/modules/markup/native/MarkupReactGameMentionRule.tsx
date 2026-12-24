@@ -1,10 +1,10 @@
-// === Module 11411: MarkupReactGameMentionRule ===
+// === Module 11414: MarkupReactGameMentionRule ===
 
-// Module 11411 (MarkupReactGameMentionRule)
+// Module 11414 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
-import useGame from "useGame" /* 9572 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9601 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9606 */;
+import useGame from "useGame" /* 9575 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9604 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9609 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,12 +1,12 @@
-// === Module 9481: SegmentedControlItem ===
+// === Module 9484: SegmentedControlItem ===
 
-// Module 9481 (SegmentedControlItem)
+// Module 9484 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import spring_spring from "spring/spring" /* 5936 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 9111 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 9113 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

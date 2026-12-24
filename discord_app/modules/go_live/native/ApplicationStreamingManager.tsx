@@ -1,12 +1,12 @@
-// === Module 21412: ApplicationStreamingManager ===
+// === Module 21426: ApplicationStreamingManager ===
 
-// Module 21412 (ApplicationStreamingManager)
+// Module 21426 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12740 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12746 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
-import ApplicationStreamingManager from "go_live/ApplicationStreamingManager" /* 21413 */;
+import ApplicationStreamingManager from "go_live/ApplicationStreamingManager" /* 21427 */;
 
 const require = fn;
 const ApplicationStreamPresets = fn(5697).ApplicationStreamPresets;

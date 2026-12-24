@@ -1,6 +1,6 @@
-// === Module 10991: RolePill ===
+// === Module 10994: RolePill ===
 
-// Module 10991 (RolePill)
+// Module 10994 (RolePill)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
@@ -91,9 +91,9 @@ export default function RolePill(role) {
     const obj9 = { style: tmp9.roleIcon, children: null };
     const obj10 = {};
     const merged = Object.assign(roleIconProps);
-    obj9.children = closure_6(combined(7884), obj10);
+    obj9.children = closure_6(combined(7885), obj10);
     tmp10Result2 = closure_6(View, obj9);
-    const tmp18 = combined(7884);
+    const tmp18 = combined(7885);
   }
   items1[1] = tmp10Result2;
   items1[2] = closure_6(role(5925).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });

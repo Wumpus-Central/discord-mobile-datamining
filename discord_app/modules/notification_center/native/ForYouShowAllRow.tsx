@@ -1,6 +1,6 @@
-// === Module 19335: ForYouShowAllRow ===
+// === Module 19348: ForYouShowAllRow ===
 
-// Module 19335 (ForYouShowAllRow)
+// Module 19348 (ForYouShowAllRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,10 +10,10 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useFontScale from "useFontScale" /* 5946 */;
 import Pressables from "Pressables" /* 7031 */;
 import _modDef7810 from "module_7810" /* 7810 */;
-import ChannelListLayout from "ChannelListLayout" /* 11404 */;
-import AvatarDuoPile from "AvatarDuoPile" /* 15989 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19330 */;
-import ChannelWrapper from "ChannelWrapper" /* 19331 */;
+import ChannelListLayout from "ChannelListLayout" /* 11407 */;
+import AvatarDuoPile from "AvatarDuoPile" /* 16000 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19343 */;
+import ChannelWrapper from "ChannelWrapper" /* 19344 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -52,7 +52,7 @@ function ForYouShowAllRow(panelVariant) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Sections = fn(14142).Sections;
+const Sections = fn(14150).Sections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -104,7 +104,7 @@ export function ForYouSuggestedFriendShowAllRow(suggestedFriends) {
     children: noop.useMemo(() => {
       const substr = suggestedFriends.slice(2, 4);
       return substr.map((user) => {
-        const obj = { user: user.user, guildId: "t", size: "BASE_URL" };
+        const obj = { user: user.user, guildId: "t", size: null };
         const obj2 = suggestedFriends(messagesTabLayout[6]);
         const AvatarSizes = suggestedFriends(messagesTabLayout[11]).AvatarSizes;
         obj.size = suggestedFriends(messagesTabLayout[6]).isLayoutCompact(closure_1_2) ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL;

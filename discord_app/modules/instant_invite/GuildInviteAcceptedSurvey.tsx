@@ -1,6 +1,6 @@
-// === Module 15503: GuildInviteAcceptedSurvey ===
+// === Module 15514: GuildInviteAcceptedSurvey ===
 
-// Module 15503 (GuildInviteAcceptedSurvey)
+// Module 15514 (GuildInviteAcceptedSurvey)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -43,7 +43,7 @@ let closure_6 = async function _fireGuildInviteAcceptedSurvey(arg0) {
           let member;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp8) {

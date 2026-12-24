@@ -1,6 +1,6 @@
-// === Module 8687: GuildBoostingUtils ===
+// === Module 8689: GuildBoostingUtils ===
 
-// Module 8687 (GuildBoostingUtils)
+// Module 8689 (GuildBoostingUtils)
 import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -9,13 +9,13 @@ import PremiumUtilsAll from "PremiumUtils" /* 2183 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3911 from "module_3911" /* 3911 */;
 import FileSizeUtils from "FileSizeUtils" /* 6084 */;
-import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8689 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8690 */;
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8693 */;
+import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8691 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8692 */;
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8695 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8690 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import apply from "apply" /* 12 */;
 
@@ -794,7 +794,7 @@ export function getNextPremiumTierForSubscriberCount(arg0) {
 }
 export const TierMarkerPositions = obj3;
 export function getGuildBoostingProgressBarFillFactor(c0) {
-  totalAvailableBoostsCount = totalAvailableBoostsCount(8701).getGuildPowerupBoostLevelProgress(_require.id);
+  totalAvailableBoostsCount = totalAvailableBoostsCount(8703).getGuildPowerupBoostLevelProgress(_require.id);
   let NONE = reversed.find((item) => totalAvailableBoostsCount >= AppliedGuildBoostsRequiredForBoostedGuildTier[item]);
   if (NONE == null) {
     NONE = BoostedGuildTiers.NONE;

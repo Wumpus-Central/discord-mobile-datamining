@@ -1,6 +1,6 @@
-// === Module 12336: ApexActionCreators ===
+// === Module 12342: ApexActionCreators ===
 
-// Module 12336 (ApexActionCreators)
+// Module 12342 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import experiment from "experiment" /* 6032 */;
@@ -95,55 +95,95 @@ let closure_10 = async function _fetchUserExperimentAssignments(arg0) {
   }
 };
 let closure_11 = async function _fetchInstallationExperiments(arg0) {
-  if (1 === tmp5) {
+  if (c5 === 2) {
+    c5 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
     if (arg0 === 1) {
-      c5 = 3;
       throw value;
     } else if (arg0 === 2) {
-      c5 = 3;
-      return { value, done: true };
+      const obj2 = { value, done: true };
+      return obj2;
     } else {
-      let hasLoadedResult = null != closure_130_0;
-      if (hasLoadedResult) {
-        hasLoadedResult = closure_131_7.hasLoaded(closure_130_0);
-      }
-      if (!hasLoadedResult) {
-        let tmp12 = closure_130_1;
-        if (!closure_130_1) {
-          const isFetchingResult = closure_131_7.isFetching(closure_131_0(closure_131_2[7]).INSTALLATION_UNIT_ID);
-          let tmp18 = !isFetchingResult;
-          if (!isFetchingResult) {
-            tmp18 = !closure_131_7.hasLoaded(closure_131_0(closure_131_2[7]).INSTALLATION_UNIT_ID);
-          }
-          tmp12 = tmp18;
-        }
-        if (tmp12) {
-          c4 = 2;
-          c5 = 1;
-          return { value: closure_131_12(closure_131_0(closure_131_2[7]).INSTALLATION_UNIT_ID), done: false };
-        }
-      }
+      return { value: "JSON", done: null };
     }
-  } else if (arg0 === 1) {
-    c5 = 3;
-    throw value;
-  } else if (arg0 === 2) {
-    c5 = 3;
-    return { value, done: true };
+  } else {
+    try {
+      c5 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_3 = tmp5;
+          closure_2 = tmp2;
+          closure_130_1 = undefined;
+          closure_130_0 = closure_0;
+          let obj4 = closure_1;
+          if (closure_1 === undefined) {
+            obj4 = {};
+          }
+          let flag = obj4.refresh;
+          if (flag === undefined) {
+            flag = false;
+          }
+          closure_130_1 = flag;
+          c4 = 1;
+          c5 = 1;
+          return { value: "formatToPlainString", done: null };
+        }
+      } else {
+        if (1 === tmp5) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            let hasLoadedResult = null != closure_130_0;
+            if (hasLoadedResult) {
+              hasLoadedResult = closure_131_7.hasLoaded(closure_130_0);
+            }
+            if (!hasLoadedResult) {
+              let tmp12 = closure_130_1;
+              if (!closure_130_1) {
+                const isFetchingResult = closure_131_7.isFetching(closure_131_0(closure_131_2[7]).INSTALLATION_UNIT_ID);
+                let tmp18 = !isFetchingResult;
+                if (!isFetchingResult) {
+                  tmp18 = !closure_131_7.hasLoaded(closure_131_0(closure_131_2[7]).INSTALLATION_UNIT_ID);
+                }
+                tmp12 = tmp18;
+              }
+              if (tmp12) {
+                c4 = 2;
+                c5 = 1;
+                const obj6 = { value: closure_131_12(closure_131_0(closure_131_2[7]).INSTALLATION_UNIT_ID), done: false };
+                return obj6;
+              }
+            }
+          }
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj = { value, done: true };
+          return obj;
+        }
+        c5 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp28) {
+      c5 = tmp;
+      throw tmp28;
+    }
   }
-  await "JSON";
-  closure_2 = tmp2;
-  closure_130_0 = closure_0;
-  let obj4 = closure_1;
-  if (closure_1 === undefined) {
-    obj4 = {};
-  }
-  let flag = obj4.refresh;
-  if (flag === undefined) {
-    flag = false;
-  }
-  closure_130_1 = flag;
-  return "formatToPlainString";
 };
 function fetchAppExperimentAssignments() {
   const self = this;

@@ -1,18 +1,18 @@
-// === Module 11309: ConjureModelSettingsSheet ===
+// === Module 11312: ConjureModelSettingsSheet ===
 
-// Module 11309 (ConjureModelSettingsSheet)
+// Module 11312 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8064 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11310 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11311 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8066 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8046 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8048 */;
 
 require = fn;
 class ConjureModelSettingsContent {

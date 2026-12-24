@@ -1,15 +1,15 @@
-// === Module 8627: PollsUtils ===
+// === Module 8629: PollsUtils ===
 
-// Module 8627 (PollsUtils)
+// Module 8629 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import v1 from "v1" /* 1273 */;
 import utils_StringUtils from "utils/StringUtils" /* 2163 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import useMessageAuthor from "useMessageAuthor" /* 6711 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8632 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8634 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8628 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8630 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 require = fn;
 function getSampleOfVoterUsernamesForAnswer(message, id) {
   const channelId = message.getChannelId();
-  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(8630).ReactionTypes.VOTE);
+  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(8632).ReactionTypes.VOTE);
   channel = ChannelStore.getChannel(channelId);
   let guildId = null;
   if (null != channel) {
@@ -94,7 +94,7 @@ function formatVoterTooltipText(arr, arg1) {
     return intl.formatToPlainString(util.t.yVX6kE, obj);
   }
 }
-const PollsConstants = fn(8631);
+const PollsConstants = fn(8633);
 ({ POLL_RESULT_MESSAGE_POLL_TITLE_MAX_VISIBLE_CHARS: closure_8, VOTES_TOOLTIP_MAX_USERS: closure_9 } = PollsConstants);
 const Constants = fn(1071);
 ({ ChannelTypesSets: closure_10, Permissions: closure_11 } = Constants);

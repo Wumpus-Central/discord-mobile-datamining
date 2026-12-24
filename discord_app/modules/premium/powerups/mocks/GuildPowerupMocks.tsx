@@ -1,7 +1,7 @@
-// === Module 13929: GuildPowerupMocks ===
+// === Module 13937: GuildPowerupMocks ===
 
-// Module 13929 (GuildPowerupMocks)
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
+// Module 13937 (GuildPowerupMocks)
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8700 */;
 import size from "module_2" /* 2 */;
 
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;

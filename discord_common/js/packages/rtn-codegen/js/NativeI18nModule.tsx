@@ -1,6 +1,6 @@
-// === Module 21472: NativeI18nModule ===
+// === Module 21486: NativeI18nModule ===
 
-// Module 21472 (NativeI18nModule)
+// Module 21486 (NativeI18nModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

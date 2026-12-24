@@ -1,6 +1,6 @@
-// === Module 17213: AgeNoticeVisibility ===
+// === Module 17225: AgeNoticeVisibility ===
 
-// Module 17213 (AgeNoticeVisibility)
+// Module 17225 (AgeNoticeVisibility)
 import Server from "Server" /* 2126 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;

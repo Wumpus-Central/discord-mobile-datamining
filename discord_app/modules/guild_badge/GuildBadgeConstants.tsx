@@ -1,9 +1,9 @@
-// === Module 9584: GuildBadgeConstants ===
+// === Module 9587: GuildBadgeConstants ===
 
-// Module 9584 (GuildBadgeConstants)
+// Module 9587 (GuildBadgeConstants)
 import util from "util" /* 1114 */;
-import GuildTraits from "GuildTraits" /* 9585 */;
-import BadgeCategory from "BadgeCategory" /* 9586 */;
+import GuildTraits from "GuildTraits" /* 9588 */;
+import BadgeCategory from "BadgeCategory" /* 9589 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_badge/GuildBadgeConstants.tsx");

@@ -1,6 +1,6 @@
-// === Module 15173: DestinationFailedAlertModal ===
+// === Module 15183: DestinationFailedAlertModal ===
 
-// Module 15173 (DestinationFailedAlertModal)
+// Module 15183 (DestinationFailedAlertModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import UserUtilsDefault from "UserUtils" /* 5598 */;
 import AlertModal from "AlertModal" /* 5851 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10253 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10256 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -77,7 +77,7 @@ function FailedChannelRow(channel) {
   const obj2 = { style: tmp.row, children: null };
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
-  const items1 = [closure_10(channel(14279).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(14279).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5925).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
+  const items1 = [closure_10(channel(14287).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(14287).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5925).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
   obj2.children = items1;
   return closure_11(View, obj2);
 }

@@ -1,6 +1,6 @@
-// === Module 11245: showCallBeforeFrameLaunch ===
+// === Module 11248: showCallBeforeFrameLaunch ===
 
-// Module 11245 (showCallBeforeFrameLaunch)
+// Module 11248 (showCallBeforeFrameLaunch)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/builder/showCallBeforeFrameLaunch.native.tsx");

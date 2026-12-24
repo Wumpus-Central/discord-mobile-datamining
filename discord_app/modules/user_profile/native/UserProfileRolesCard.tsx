@@ -10,7 +10,7 @@ import ToastUtils from "ToastUtils" /* 6115 */;
 import useRoleGradient from "useRoleGradient" /* 7865 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7882 */;
-import RoleIconDefault from "RoleIcon" /* 7884 */;
+import RoleIconDefault from "RoleIcon" /* 7885 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -214,8 +214,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7885), obj2);
-    const tmp7 = guildId(7885);
+    tmp4 = closure_9(guildId(7886), obj2);
+    const tmp7 = guildId(7886);
   }
   return tmp4;
 };

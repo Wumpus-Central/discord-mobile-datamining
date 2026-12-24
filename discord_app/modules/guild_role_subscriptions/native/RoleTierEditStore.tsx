@@ -1,9 +1,9 @@
-// === Module 21291: RoleTierEditStore ===
+// === Module 21305: RoleTierEditStore ===
 
-// Module 21291 (RoleTierEditStore)
+// Module 21305 (RoleTierEditStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5314 from "module_5314" /* 5314 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17821 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17833 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -77,7 +77,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0) => {
     return (async () => {
       closure_1 = tmp3;
       priceTiers(1266).batchUpdates(() => priceTiers({ priceTierState: constants.LOADING }));
-      await closure_2_2(7912).getPriceTiers(priceTiers);
+      await closure_2_2(7913).getPriceTiers(priceTiers);
       if (1 === tmp7) {
         c2 = 0;
         priceTiers(1266).batchUpdates(() => priceTiers({ priceTierState: constants.ERROR }));

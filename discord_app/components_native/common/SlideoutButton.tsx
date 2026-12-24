@@ -1,6 +1,6 @@
-// === Module 11986: SlideoutButton ===
+// === Module 11989: SlideoutButton ===
 
-// Module 11986 (SlideoutButton)
+// Module 11989 (SlideoutButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7031 */;

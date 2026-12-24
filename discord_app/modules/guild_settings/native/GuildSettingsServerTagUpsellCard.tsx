@@ -1,14 +1,14 @@
-// === Module 21016: GuildSettingsServerTagUpsellCard ===
+// === Module 21030: GuildSettingsServerTagUpsellCard ===
 
-// Module 21016 (GuildSettingsServerTagUpsellCard)
+// Module 21030 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import Powerups from "Powerups" /* 8617 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13928 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13956 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13959 */;
+import Powerups from "Powerups" /* 8619 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13936 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13964 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13967 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8699 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -79,7 +79,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   const obj13 = { variant: "primary", size: "lg", text: null, icon: null, iconPosition: "start", onPress: null };
   const intl3 = tmp2(1114).intl;
   obj13.text = intl3.string(guildId(1114).t.kMRDWs);
-  obj13.icon = closure_7(guildId(18952).BoostTier2Icon, { color: "white" });
+  obj13.icon = closure_7(guildId(18964).BoostTier2Icon, { color: "white" });
   obj13.onPress = guildId.onUnlockPress;
   items5[2] = closure_7(guildId(5939).Button, obj13);
   obj7.children = items5;

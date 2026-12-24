@@ -1,19 +1,19 @@
-// === Module 17424: FamilyCenterRequestsPage ===
+// === Module 17436: FamilyCenterRequestsPage ===
 
-// Module 17424 (FamilyCenterRequestsPage)
+// Module 17436 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import useUserLinks from "useUserLinks" /* 8515 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 12200 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13078 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13079 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17379 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17382 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17430 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17438 */;
+import useUserLinks from "useUserLinks" /* 8517 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 12206 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13086 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17391 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17394 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17442 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17450 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -67,9 +67,9 @@ function FamilyCenterHelpLineInfo() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
-const FamilyCenterConstants = fn(8517);
+const FamilyCenterConstants = fn(8519);
 ({ MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: hasOwnProperty, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: closure_6 } = FamilyCenterConstants);
-const THROUGHLINE_URL = fn(12156).THROUGHLINE_URL;
+const THROUGHLINE_URL = fn(12162).THROUGHLINE_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let createStyles = fn(5398);
@@ -96,7 +96,7 @@ export default function FamilyCenterRequestsPage() {
   const obj2 = { style: tmp.container, children: null };
   items = [React5(FamilyCenterParentalConsentNoticeDefault, {}), , , , , ];
   const obj3 = { bottom: true, children: null };
-  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 17380 : 17425), {});
+  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 17392 : 17437), {});
   items[2] = React5(FamilyCenterAcceptedLinksDefault, {});
   items[3] = React5(FamilyCenterPendingLinksDefault, {});
   items[4] = React5(FamilyCenterMaxConnectionsBlurb, {});

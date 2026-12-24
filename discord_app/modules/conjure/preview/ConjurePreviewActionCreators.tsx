@@ -1,16 +1,16 @@
-// === Module 8066: ConjurePreviewActionCreators ===
+// === Module 8068: ConjurePreviewActionCreators ===
 
-// Module 8066 (ConjurePreviewActionCreators)
+// Module 8068 (ConjurePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8000 */;
-import leaveFrame from "leaveFrame" /* 8023 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8068 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15544 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
+import leaveFrame from "leaveFrame" /* 8025 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15555 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 8067 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 8069 */;
 
 require = fn;
 function leaveConjureBuilderPreviewFrames(projectId) {
@@ -21,10 +21,15 @@ function leaveConjureBuilderPreviewFrames(projectId) {
   }
   if (null != prop) {
     const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(prop);
-    for (const item10017 of conjureBuilderPreviewFrames) {
-      let obj2 = leaveFrame;
-      let leaveFrameResult = obj2.leaveFrame(item10017.id);
+    for (const item10009 of conjureBuilderPreviewFrames) {
+      let obj = leaveFrame;
+      let leaveFrameResult = obj.leaveFrame(item10009.id);
       continue;
+    }
+    const conjureBuilderPreviewOverlayFrame = conjurePreviewSurface.getConjureBuilderPreviewOverlayFrame(prop);
+    if (null != conjureBuilderPreviewOverlayFrame) {
+      leaveFrame.leaveFrame(conjureBuilderPreviewOverlayFrame.id);
+      const tmp9Result = leaveFrame;
     }
   }
 }
@@ -43,8 +48,8 @@ const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");
 
-export function reloadConjureAppFrames(applicationId, arg1) {
-  ConjurePlatformUtilsDefault.reloadAppFrames(applicationId, arg1);
+export function reloadConjureAppFrames(applicationId, refresh) {
+  ConjurePlatformUtilsDefault.reloadAppFrames(applicationId, refresh);
 }
 export function reloadConjureProjectFrames(projectId) {
   const project = ConjureProjectStore.getProject(projectId);

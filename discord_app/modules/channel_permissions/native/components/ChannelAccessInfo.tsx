@@ -1,11 +1,11 @@
-// === Module 13907: ChannelAccessInfo ===
+// === Module 13915: ChannelAccessInfo ===
 
-// Module 13907 (ChannelAccessInfo)
+// Module 13915 (ChannelAccessInfo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9398 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12660 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9401 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12666 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -39,7 +39,7 @@ export default function ChannelAccessInfo(guild) {
   }
   const memberIds = GuildMemberStore.getMemberIds(id);
   let obj = guild(504);
-  const existingMembers = guild(9398).getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
+  const existingMembers = guild(9401).getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
   let tmp8 = 0 === stateFromStoresArray.length;
   if (tmp8) {
     tmp8 = 1 === existingMembers.length;
@@ -123,19 +123,19 @@ export default function ChannelAccessInfo(guild) {
     }
     obj10 = { children: null };
     const MEMBERS = constants.MEMBERS;
-    channel(13906);
+    channel(13914);
     const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(6979).GroupIcon), ];
     const ROLES = constants.ROLES;
-    channel(9430);
-    items5[1] = renderCounts(ROLES, stateFromStoresArray.length, 0, tmp2(9428).ShieldUserIcon);
+    channel(9433);
+    items5[1] = renderCounts(ROLES, stateFromStoresArray.length, 0, tmp2(9431).ShieldUserIcon);
     obj10.children = items5;
     tmp16 = channel;
   }
   const obj11 = { children: null };
   obj3.children = closure_9(closure_10, obj10);
   const items6 = [closure_8(View, obj3), ];
-  const tmp2Result = guild(9398);
-  items6[1] = closure_8(guild(1189).Icon, { source: tmp16(13908), size: guild(1189).Icon.Sizes.SMALL });
+  const tmp2Result = guild(9401);
+  items6[1] = closure_8(guild(1189).Icon, { source: tmp16(13916), size: guild(1189).Icon.Sizes.SMALL });
   obj2.children = items6;
   items2[1] = closure_9(guild(7031).PressableOpacity, obj2);
   obj11.children = items2;

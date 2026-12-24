@@ -1,14 +1,14 @@
-// === Module 12824: getSharedFrameDestination ===
+// === Module 12832: getSharedFrameDestination ===
 
-// Module 12824 (getSharedFrameDestination)
+// Module 12832 (getSharedFrameDestination)
 import GuildRecord from "GuildRecord" /* 5268 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11046 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11199 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12825 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11202 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12833 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 import size from "module_2" /* 2 */;
 
 const isGuildLurker = GuildRecord.isGuildLurker;

@@ -1,6 +1,6 @@
-// === Module 19896: AppChannel ===
+// === Module 19910: AppChannel ===
 
-// Module 19896 (AppChannel)
+// Module 19910 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -9,15 +9,15 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8066 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9307 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11303 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11374 */;
-import useChannelContentGate from "useChannelContentGate" /* 12102 */;
-import InsetFrame from "InsetFrame" /* 19491 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19563 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19912 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19914 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9310 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11306 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
+import useChannelContentGate from "useChannelContentGate" /* 12106 */;
+import InsetFrame from "InsetFrame" /* 19504 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19578 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19926 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19928 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -203,7 +203,7 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19897).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19911).useConjureFrameUpdateAvailable;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);

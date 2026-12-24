@@ -1,6 +1,6 @@
-// === Module 8956: LimitedTimeBadge ===
+// === Module 8958: LimitedTimeBadge ===
 
-// Module 8956 (LimitedTimeBadge)
+// Module 8958 (LimitedTimeBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

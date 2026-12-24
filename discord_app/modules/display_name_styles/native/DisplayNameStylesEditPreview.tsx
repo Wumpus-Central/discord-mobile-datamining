@@ -1,6 +1,6 @@
-// === Module 17973: DisplayNameStylesEditPreview ===
+// === Module 17985: DisplayNameStylesEditPreview ===
 
-// Module 17973 (DisplayNameStylesEditPreview)
+// Module 17985 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,16 +8,16 @@ import native from "native" /* 1189 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9079 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9082 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10132 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10665 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10666 */;
-import types from "types" /* 10667 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15231 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9081 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9084 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10135 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10668 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10669 */;
+import types from "types" /* 10670 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15241 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
 
 require = fn;
 function ChatPreview(chatMessage) {

@@ -1,10 +1,10 @@
-// === Module 12999: TransferOwnershipModal ===
+// === Module 13007: TransferOwnershipModal ===
 
-// Module 12999 (TransferOwnershipModal)
+// Module 13007 (TransferOwnershipModal)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12998 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 13006 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 function closeModal() {
   TransferOwnershipModalActionCreatorsDefault.close();
 }
-const TransferOwnershipConstants = fn(13000);
+const TransferOwnershipConstants = fn(13008);
 ({ TransferOwnershipModalScenes: hasOwnProperty, TransferOwnershipVerificationTypes: closure_6 } = TransferOwnershipConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -48,7 +48,7 @@ export default function TransferOwnershipModal(guild) {
         c2 = 0;
         c1 = 0;
         return (function*(arg0) {
-          yield toUser(9444).transferOwnership(id.id, id2.id, constants.EMAIL, id);
+          yield toUser(9447).transferOwnership(id.id, id2.id, constants.EMAIL, id);
           return value;
         })();
       });
@@ -63,10 +63,10 @@ export default function TransferOwnershipModal(guild) {
         return applyArgumentsResult;
       };
       obj.onSuccess = function onSuccess() {
-        toUser(12998).close();
-        const obj = toUser(12998);
-        toUser(9444).close();
-        const obj2 = toUser(9444);
+        toUser(13006).close();
+        const obj = toUser(13006);
+        toUser(9447).close();
+        const obj2 = toUser(9447);
         const result = closure_0(6115).showTransferOwnershipSuccess();
       };
       obj.onResend = closure_1_3(function*() {

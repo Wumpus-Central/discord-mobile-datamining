@@ -1,8 +1,8 @@
-// === Module 15955: NitroGem12Lottie ===
+// === Module 15966: NitroGem12Lottie ===
 
-// Module 15955 (NitroGem12Lottie)
-import LottieIcon from "LottieIcon" /* 10649 */;
-import _mod15956 from "module_15956" /* 15956 */;
+// Module 15966 (NitroGem12Lottie)
+import LottieIcon from "LottieIcon" /* 10652 */;
+import _mod15967 from "module_15967" /* 15967 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function NitroGem12Lottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15956, animation: "all", ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15967, animation: "all", ref: ref.ref, layers, markers: items });
 }

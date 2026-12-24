@@ -1,6 +1,6 @@
-// === Module 9033: shared/colors ===
+// === Module 9035: shared/colors ===
 
-// Module 9033 (shared/colors)
+// Module 9035 (shared/colors)
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

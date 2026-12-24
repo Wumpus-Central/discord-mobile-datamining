@@ -1,6 +1,6 @@
-// === Module 20354: LaunchPad ===
+// === Module 20368: LaunchPad ===
 
-// Module 20354 (LaunchPad)
+// Module 20368 (LaunchPad)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -9,23 +9,23 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import Pressables from "Pressables" /* 7031 */;
-import AutocompleterDefault from "Autocompleter" /* 9224 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9235 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 14271 */;
-import RouteManagerDefault from "RouteManager" /* 14988 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16995 */;
+import AutocompleterDefault from "Autocompleter" /* 9228 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9239 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 14279 */;
+import RouteManagerDefault from "RouteManager" /* 14998 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 17005 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
-import ChannelListStore from "ChannelListStore" /* 9988 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11371 */;
+import ChannelListStore from "ChannelListStore" /* 9991 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11374 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9936 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9939 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16184 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16194 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
@@ -66,7 +66,7 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(11371);
+let NavigationHistoryStore = fn(11374);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
 const ChannelRecord = fn(5253);
@@ -303,7 +303,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   return closure_28(sharedValue, obj5);
 });
 const results = [];
-let items = [fn(9223).AutocompleterResultTypes.GUILD, fn(9223).AutocompleterResultTypes.TEXT_CHANNEL, fn(9223).AutocompleterResultTypes.GROUP_DM, fn(9223).AutocompleterResultTypes.VOICE_CHANNEL, fn(9223).AutocompleterResultTypes.USER];
+let items = [fn(9227).AutocompleterResultTypes.GUILD, fn(9227).AutocompleterResultTypes.TEXT_CHANNEL, fn(9227).AutocompleterResultTypes.GROUP_DM, fn(9227).AutocompleterResultTypes.VOICE_CHANNEL, fn(9227).AutocompleterResultTypes.USER];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = { code: "(function LaunchPadTsx4(hidden,prevHidden){let[scheduleOnRN,clearQuery,cancelTimeout]=this.__closure;if(hidden===prevHidden)return;if(hidden&&hidden!==prevHidden){scheduleOnRN(clearQuery);}else if(!hidden&&hidden!==prevHidden){scheduleOnRN(cancelTimeout);}})" };
 let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -751,14 +751,14 @@ export default noop.memo(function LaunchPad(arg0) {
   let tmp59Result = 0 === str.trim().length && first3 === constants3.SEARCH;
   if (tmp59Result) {
     const obj9 = { selectedGuildId: first1, setSelectedGuild: tmp22, unreadPrivateChannelIds: stateFromStores, unreadGuilds: stateFromStoresArray, guildHistory: memo, visible };
-    tmp59Result = closure_27(tmp43(20355), obj9);
+    tmp59Result = closure_27(tmp43(20369), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(20362).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(20376).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -785,13 +785,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(20362).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(20376).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(18398), {});
+    tmp59Result2 = closure_27(tmp43(18410), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(20375), {});
+    tmp59Result2 = closure_27(tmp43(20389), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(20376), {});
+    tmp59Result2 = closure_27(tmp43(20390), {});
   }
   tmp56 = str.trim().length > 0;
 });

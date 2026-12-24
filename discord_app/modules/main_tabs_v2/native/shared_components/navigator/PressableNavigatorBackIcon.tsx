@@ -1,11 +1,11 @@
-// === Module 9284: PressableNavigatorBackIcon ===
+// === Module 9287: PressableNavigatorBackIcon ===
 
-// Module 9284 (PressableNavigatorBackIcon)
+// Module 9287 (PressableNavigatorBackIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 12408: SearchSessionAnalyticsManager ===
+// === Module 12414: SearchSessionAnalyticsManager ===
 
-// Module 12408 (SearchSessionAnalyticsManager)
-import TrackingConstants from "TrackingConstants" /* 9303 */;
-import SearchUtils from "SearchUtils" /* 12393 */;
-import AbstractSearchSessionAnalyticsManager from "AbstractSearchSessionAnalyticsManager" /* 12409 */;
+// Module 12414 (SearchSessionAnalyticsManager)
+import TrackingConstants from "TrackingConstants" /* 9306 */;
+import SearchUtils from "SearchUtils" /* 12399 */;
+import AbstractSearchSessionAnalyticsManager from "AbstractSearchSessionAnalyticsManager" /* 12415 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = TrackingConstants.SEARCH_TAB_TO_ANALYTICS_SEARCH_TAB;

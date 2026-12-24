@@ -1,6 +1,6 @@
-// === Module 20509: VoicePanelCTACardCallerDisconnected ===
+// === Module 20523: VoicePanelCTACardCallerDisconnected ===
 
-// Module 20509 (VoicePanelCTACardCallerDisconnected)
+// Module 20523 (VoicePanelCTACardCallerDisconnected)
 import nativeDefault from "native" /* 575 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import _slicedToArray from "module_32" /* 32 */;

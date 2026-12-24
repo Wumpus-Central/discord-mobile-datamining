@@ -1,11 +1,11 @@
-// === Module 12271: EditMessageStore ===
+// === Module 12277: EditMessageStore ===
 
-// Module 12271 (EditMessageStore)
+// Module 12277 (EditMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import MessageParserDefault from "MessageParser" /* 8828 */;
-import SlateUtils from "SlateUtils" /* 11210 */;
+import MessageParserDefault from "MessageParser" /* 8830 */;
+import SlateUtils from "SlateUtils" /* 11213 */;
 import MessageStore from "MessageStore" /* 6333 */;
 
 require = fn;

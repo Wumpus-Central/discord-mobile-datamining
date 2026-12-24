@@ -1,6 +1,6 @@
-// === Module 10671: PerLetterEffect ===
+// === Module 10674: PerLetterEffect ===
 
-// Module 10671 (PerLetterEffect)
+// Module 10674 (PerLetterEffect)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -21,10 +21,10 @@ export default function PerLetterEffect(name) {
   const items1 = [closure_7().container, containerStyle];
   obj.style = items1;
   const memo = noop.useMemo(() => {
-    regex = colors(10672)();
+    regex = colors(10675)();
     closure_1 = 0;
-    let obj = name(10673);
-    return name(10673).splitGraphemes(regex).map((children, index) => {
+    let obj = name(10676);
+    return name(10676).splitGraphemes(regex).map((children, index) => {
       regex.lastIndex = 0;
       const tmp = regex.test(children) || 0 === children.trim().length;
       let tmp2;
@@ -54,7 +54,7 @@ export default function PerLetterEffect(name) {
     accessibilityLabel = name;
   }
   obj2.accessibilityLabel = accessibilityLabel;
-  const items2 = [textStyle, { lineHeight: "isArray" }];
+  const items2 = [textStyle, { lineHeight: "useEffect" }];
   obj2.style = items2;
   obj2.children = memo;
   obj.children = jsx(name(5925).Text, {});

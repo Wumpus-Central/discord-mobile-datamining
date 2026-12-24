@@ -1,6 +1,6 @@
-// === Module 18974: InlineCustomEmojiLayout ===
+// === Module 18986: InlineCustomEmojiLayout ===
 
-// Module 18974 (InlineCustomEmojiLayout)
+// Module 18986 (InlineCustomEmojiLayout)
 import _mod17 from "module_17" /* 17 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useFontScale from "useFontScale" /* 5946 */;

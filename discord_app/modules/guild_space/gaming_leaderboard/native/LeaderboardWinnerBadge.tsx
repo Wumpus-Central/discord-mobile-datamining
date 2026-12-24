@@ -1,8 +1,8 @@
-// === Module 10854: LeaderboardWinnerBadge ===
+// === Module 10857: LeaderboardWinnerBadge ===
 
-// Module 10854 (LeaderboardWinnerBadge)
-import canUseGuildSpace from "canUseGuildSpace" /* 10855 */;
-import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10858 */;
+// Module 10857 (LeaderboardWinnerBadge)
+import canUseGuildSpace from "canUseGuildSpace" /* 10858 */;
+import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10861 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -30,14 +30,14 @@ export default function LeaderboardWinnerBadge(guildId) {
   }, items1);
   const tmp5 = useActiveLeaderboardWinnerDataDefault(guildId, userId);
   let obj = guildId(504);
-  const activeLeaderboardLeaderData = guildId(10858).useActiveLeaderboardLeaderData(guildId, userId);
+  const activeLeaderboardLeaderData = guildId(10861).useActiveLeaderboardLeaderData(guildId, userId);
   if (stateFromStores) {
     if (null == tmp5) {
       let tmp9 = null;
       if (null != activeLeaderboardLeaderData) {
-        const obj3 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10859).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData), children: jsx(tmp2(10861).MedalFirstBadge, { width: 16, height: 16 }) };
-        tmp9 = <View style={tmp.container} accessible accessibilityLabel={tmp2(10859).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData)}>{jsx(tmp2(10861).MedalFirstBadge, { width: 16, height: 16 })}</View>;
-        const tmp2Result = tmp2(10859);
+        const obj3 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10862).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData), children: jsx(tmp2(10864).MedalFirstBadge, { width: 16, height: 16 }) };
+        tmp9 = <View style={tmp.container} accessible accessibilityLabel={tmp2(10862).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData)}>{jsx(tmp2(10864).MedalFirstBadge, { width: 16, height: 16 })}</View>;
+        const tmp2Result = tmp2(10862);
       }
       return tmp9;
     } else {
@@ -46,15 +46,15 @@ export default function LeaderboardWinnerBadge(guildId) {
         num = 0;
       }
       if (num > 1) {
-        let WinnerTrophyBadge = tmp2(10865).StreakTrophyBadge;
+        let WinnerTrophyBadge = tmp2(10868).StreakTrophyBadge;
       } else {
-        WinnerTrophyBadge = tmp2(10869).WinnerTrophyBadge;
+        WinnerTrophyBadge = tmp2(10872).WinnerTrophyBadge;
       }
-      const obj4 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10859).getLeaderboardWinnerBadgeText(tmp5), children: <WinnerTrophyBadge width={16} height={16} /> };
-      return <View style={tmp.container} accessible accessibilityLabel={tmp2(10859).getLeaderboardWinnerBadgeText(tmp5)}><WinnerTrophyBadge width={16} height={16} /></View>;
+      const obj4 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10862).getLeaderboardWinnerBadgeText(tmp5), children: <WinnerTrophyBadge width={16} height={16} /> };
+      return <View style={tmp.container} accessible accessibilityLabel={tmp2(10862).getLeaderboardWinnerBadgeText(tmp5)}><WinnerTrophyBadge width={16} height={16} /></View>;
     }
   } else {
     return null;
   }
-  const obj2 = guildId(10858);
+  const obj2 = guildId(10861);
 };

@@ -1,8 +1,8 @@
-// === Module 12835: useConjureRecipientFrame ===
+// === Module 12843: useConjureRecipientFrame ===
 
-// Module 12835 (useConjureRecipientFrame)
+// Module 12843 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import leaveFrame from "leaveFrame" /* 8023 */;
+import leaveFrame from "leaveFrame" /* 8025 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -117,7 +117,7 @@ export default function useConjureRecipientFrame(channelId) {
               const shareTicket = tmp3;
               closure_1 = tmp7;
               c4 = 1;
-              let launchFrame = guildId(10108).launchFrame;
+              let launchFrame = guildId(10111).launchFrame;
               const obj4 = { applicationId, surface, showErrorModal: false };
               if (closure_1_14) {
                 const obj5 = { shareTicket };
@@ -135,7 +135,7 @@ export default function useConjureRecipientFrame(channelId) {
               launchFrame = launchFrame(obj4);
               c5 = 2;
               applicationId = 1;
-              const tmp50 = guildId(10108);
+              const tmp50 = guildId(10111);
             }
           } else {
             if (1 === tmp7) {

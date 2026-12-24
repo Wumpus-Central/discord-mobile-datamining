@@ -1,6 +1,6 @@
-// === Module 18247: DevToolsDismissableContentsScreen ===
+// === Module 18259: DevToolsDismissableContentsScreen ===
 
-// Module 18247 (DevToolsDismissableContentsScreen)
+// Module 18259 (DevToolsDismissableContentsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
@@ -13,10 +13,10 @@ import TableRowArrow from "TableRowArrow" /* 7035 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import Search_SearchBar from "Search/SearchBar" /* 7586 */;
 import TableSwitchRow from "TableSwitchRow" /* 7879 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 11014 */;
-import SearchEmpty from "SearchEmpty" /* 11579 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18248 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 18249 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 11017 */;
+import SearchEmpty from "SearchEmpty" /* 11582 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18260 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 18261 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5237 */;
@@ -88,8 +88,8 @@ export default function DevToolsDismissableContentsScreen() {
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
   const tmp2 = useSafeAreaInsetsDefault();
-  let obj = ref(14836);
-  [dependencyMap, tmp5] = ref(14836).useLocalStorageState("devtools-dc-search", "");
+  let obj = ref(14846);
+  [dependencyMap, tmp5] = ref(14846).useLocalStorageState("devtools-dc-search", "");
   _slicedToArray = tmp5;
   initialSearchQuery = _slicedToArray(initialSearchQuery.useState(() => {
     let str = dependencyMap;
@@ -127,7 +127,7 @@ export default function DevToolsDismissableContentsScreen() {
     const sorted = items.sort((localeCompare, arg1) => localeCompare.localeCompare(arg1));
     return items;
   });
-  let tmp4 = _slicedToArray(ref(14836).useLocalStorageState("devtools-dc-search", ""), 2);
+  let tmp4 = _slicedToArray(ref(14846).useLocalStorageState("devtools-dc-search", ""), 2);
   items = [closure_6];
   const stateFromStoresObject = ref(504).useStateFromStoresObject(items, () => ({ dailyCapOverridden: closure_6.dailyCapOverridden, newUserMinAgeRequiredOverridden: closure_6.newUserMinAgeRequiredOverridden }));
   const dailyCapOverridden = stateFromStoresObject.dailyCapOverridden;

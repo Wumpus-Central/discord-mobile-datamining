@@ -1,6 +1,6 @@
-// === Module 20094: UserSettingsFriendRequests ===
+// === Module 20108: UserSettingsFriendRequests ===
 
-// Module 20094 (UserSettingsFriendRequests)
+// Module 20108 (UserSettingsFriendRequests)
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;

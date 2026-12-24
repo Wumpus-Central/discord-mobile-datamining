@@ -1,24 +1,24 @@
-// === Module 11504: ReportToModUtils ===
+// === Module 11507: ReportToModUtils ===
 
-// Module 11504 (ReportToModUtils)
+// Module 11507 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7939 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7941 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8845 */;
-import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8848 */;
-import SelfModUtils from "SelfModUtils" /* 8852 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9997 */;
-import ReportUtils from "ReportUtils" /* 11506 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 11507 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7940 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7942 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8847 */;
+import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8850 */;
+import SelfModUtils from "SelfModUtils" /* 8854 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 10000 */;
+import ReportUtils from "ReportUtils" /* 11509 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 11510 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8453 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const ReportToModPermissions = fn(11505).ReportToModPermissions;
+const ReportToModPermissions = fn(11508).ReportToModPermissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/report_to_mod/ReportToModUtils.tsx");
 

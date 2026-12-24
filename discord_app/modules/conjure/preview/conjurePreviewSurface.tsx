@@ -1,29 +1,30 @@
-// === Module 8000: conjurePreviewSurface ===
+// === Module 8002: conjurePreviewSurface ===
 
-// Module 8000 (conjurePreviewSurface)
+// Module 8002 (conjurePreviewSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8001 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8003 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
 const FramesConstants = fn(5580);
-({ getFrameHostWindowKey: c3, isLaunched: closure_4, makeFrameId: hasOwnProperty, OVERLAY_SURFACE: closure_6 } = FramesConstants);
-let c7 = "0";
+({ isLaunched: c3, makeFrameId: closure_4 } = FramesConstants);
+let c5 = "0";
 const CONJURE_PREVIEW_SURFACE = { type: fn(5581).EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
+let obj2 = { type: fn(5581).EmbeddedSurfaceType.OVERLAY, ticketChannelId: "0" };
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewSurface.tsx");
 
 export const CONJURE_UNKNOWN_CHANNEL = "0";
 export { CONJURE_PREVIEW_SURFACE };
-export const CONJURE_PREVIEW_OVERLAY_SURFACE = { type: fn(5581).EmbeddedSurfaceType.OVERLAY, ticketChannelId: "0" };
+export const CONJURE_PREVIEW_OVERLAY_SURFACE = obj2;
 export function isConjurePreviewSurface(surface) {
   let tmp3 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
   if (!tmp3) {
     tmp3 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
   }
   if (tmp3) {
-    tmp3 = surface.channelId === c7;
+    tmp3 = surface.channelId === c5;
   }
   return tmp3;
 }
@@ -48,7 +49,7 @@ export function getConjurePreviewSurface(conjurePreviewGuildId) {
   if (result === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
     if (null == conjurePreviewGuildId) {
       if (null == customId) {
-        let obj2 = obj;
+        obj2 = obj;
       }
       return obj2;
     }
@@ -92,14 +93,14 @@ export function getConjureBuilderPreviewFrames(prop) {
         tmp4 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
       }
       if (tmp4) {
-        tmp4 = surface.channelId === c7;
+        tmp4 = surface.channelId === c5;
       }
       tmp = tmp4;
     }
     return tmp;
   });
 }
-export function setConjureBuilderPreviewShownFrame(View, frameSurface, id1) {
+export function setConjureBuilderPreviewShownFrame(arg0, frameSurface, id1) {
   let APP_CHANNEL = frameSurface;
   if (frameSurface === undefined) {
     APP_CHANNEL = EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
@@ -108,9 +109,9 @@ export function setConjureBuilderPreviewShownFrame(View, frameSurface, id1) {
   const result = obj.previewFrameLaunchType(APP_CHANNEL);
   if (result === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
     if (null == id1) {
-      let obj2 = obj;
+      obj2 = obj;
     }
-    const result1 = map.set(View, hasOwnProperty(View, obj2));
+    const result1 = map.set(arg0, React4(arg0, obj2));
   }
   obj2 = { type: result, channelId };
   const merged = Object.assign(false);
@@ -135,7 +136,7 @@ export function getConjureBuilderPreviewFrame(prop) {
         tmp4 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
       }
       if (tmp4) {
-        tmp4 = surface.channelId === c7;
+        tmp4 = surface.channelId === c5;
       }
       tmp = tmp4;
     }
@@ -144,27 +145,20 @@ export function getConjureBuilderPreviewFrame(prop) {
   closure_0 = map.get(prop);
   let found1 = found.find((id) => id.id === closure_0);
   if (found1 == null) {
-    found1 = found.find(closure_4);
+    found1 = found.find(closure_3);
   }
   if (found1 == null) {
     found1 = found[0];
   }
   return found1;
 }
-export function isConjurePreviewOverlayFrame(surface) {
-  let tmp = surface.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
+export function isConjurePreviewOverlayFrame(frameByIframeId) {
+  let tmp = frameByIframeId.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
   if (tmp) {
-    tmp = null == React3(surface);
+    tmp = frameByIframeId.surface.ticketChannelId === c5;
   }
   return tmp;
 }
-export function getConjureBuilderPreviewOverlayFrame(View) {
-  const frame = FramesStore.getFrame(hasOwnProperty(View, timestampProducer));
-  let tmp2;
-  if (null != frame) {
-    if (null == React3(frame)) {
-      tmp2 = frame;
-    }
-  }
-  return tmp2;
+export function getConjureBuilderPreviewOverlayFrame(prop) {
+  return FramesStore.getFrame(React4(prop, obj2));
 }

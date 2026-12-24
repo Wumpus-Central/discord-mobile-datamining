@@ -1,22 +1,22 @@
-// === Module 10699: GiftingBadgeInfoActionSheet ===
+// === Module 10702: GiftingBadgeInfoActionSheet ===
 
-// Module 10699 (GiftingBadgeInfoActionSheet)
+// Module 10702 (GiftingBadgeInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10700 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10701 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10703 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10704 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(9095).getSingleRequirementThreshold;
+let closure_7 = fn(9097).getSingleRequirementThreshold;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -42,7 +42,7 @@ export default function GiftingBadgeInfoActionSheet() {
   const tmp = closure_11();
   _require = tmp;
   items = [BadgeDirectoryStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => badgeById.getBadgeById(closure_0(8980).BadgeId.GIFTING));
+  const stateFromStores = require("initialize").useStateFromStores(items, () => badgeById.getBadgeById(closure_0(8982).BadgeId.GIFTING));
   let obj = require("initialize");
   const items1 = [AccessibilityStore];
   importDefault = require("initialize").useStateFromStores(items1, () => useReducedMotion.useReducedMotion);

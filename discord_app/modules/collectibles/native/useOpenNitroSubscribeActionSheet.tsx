@@ -1,6 +1,6 @@
-// === Module 15279: useOpenNitroSubscribeActionSheet ===
+// === Module 15289: useOpenNitroSubscribeActionSheet ===
 
-// Module 15279 (useOpenNitroSubscribeActionSheet)
+// Module 15289 (useOpenNitroSubscribeActionSheet)
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
 import noop from "module_19" /* 19 */;
 

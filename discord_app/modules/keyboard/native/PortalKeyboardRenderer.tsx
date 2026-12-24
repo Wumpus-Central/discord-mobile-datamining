@@ -1,12 +1,12 @@
-// === Module 19572: PortalKeyboardRenderer ===
+// === Module 19587: PortalKeyboardRenderer ===
 
-// Module 19572 (PortalKeyboardRenderer)
+// Module 19587 (PortalKeyboardRenderer)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import native from "native" /* 5431 */;
 import useKeyboardType from "useKeyboardType" /* 5993 */;
 import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5994 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19573 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19588 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1505 */;
 
@@ -125,7 +125,7 @@ export function PortalKeyboardRenderer(portal) {
     let tmp10Result = jsx(tmp5(5997).PortalKeyboard, { children: tmp11 });
   } else {
     const obj4 = { value: true, children: tmp11 };
-    tmp10Result = jsx(tmp5(11584).PortalKeyboardInModalContext.Provider, { value: true, children: tmp11 });
+    tmp10Result = jsx(tmp5(11587).PortalKeyboardInModalContext.Provider, { value: true, children: tmp11 });
   }
   return tmp10Result;
 }

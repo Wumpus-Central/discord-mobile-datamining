@@ -1,6 +1,6 @@
-// === Module 7942: GameServerExperiment ===
+// === Module 7943: GameServerExperiment ===
 
-// Module 7942 (GameServerExperiment)
+// Module 7943 (GameServerExperiment)
 import createExperiment from "module_5821" /* 5821 */;
 import size from "module_2" /* 2 */;
 

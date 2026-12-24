@@ -1,6 +1,6 @@
-// === Module 14317: IarCallReportingExperiment ===
+// === Module 14326: IarCallReportingExperiment ===
 
-// Module 14317 (IarCallReportingExperiment)
+// Module 14326 (IarCallReportingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
@@ -9,8 +9,8 @@ const result = size.fileFinishedImporting("modules/in_app_reports/IarCallReporti
 
 export default apexExperiment;
 export function useIsIarCallReportingEnabled(location) {
-  let flag = stateFromStores;
-  if (stateFromStores === undefined) {
+  let flag = stateFromStores1;
+  if (stateFromStores1 === undefined) {
     flag = true;
   }
   return flag;

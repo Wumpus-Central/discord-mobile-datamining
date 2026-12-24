@@ -1,6 +1,6 @@
-// === Module 7894: HotspotActionCreators ===
+// === Module 7895: HotspotActionCreators ===
 
-// Module 7894 (HotspotActionCreators)
+// Module 7895 (HotspotActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

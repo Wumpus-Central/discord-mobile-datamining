@@ -1,6 +1,6 @@
-// === Module 18913: useGuildHasLiveChannelNotice ===
+// === Module 18925: useGuildHasLiveChannelNotice ===
 
-// Module 18913 (useGuildHasLiveChannelNotice)
+// Module 18925 (useGuildHasLiveChannelNotice)
 import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
 import noop from "module_19" /* 19 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
@@ -9,7 +9,7 @@ import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
-import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18914 */;
+import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18926 */;
 
 require = fn;
 let closure_11 = fn(5255).GuildScheduledEventEntityTypes;

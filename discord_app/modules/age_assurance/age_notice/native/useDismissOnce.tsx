@@ -1,6 +1,6 @@
-// === Module 17217: useDismissOnce ===
+// === Module 17229: useDismissOnce ===
 
-// Module 17217 (useDismissOnce)
+// Module 17229 (useDismissOnce)
 import noop from "module_19" /* 19 */;
 
 const ContentDismissActionType = fn(5245).ContentDismissActionType;

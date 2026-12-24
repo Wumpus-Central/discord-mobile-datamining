@@ -1,6 +1,6 @@
-// === Module 8008: EmbeddedAppFramePolicyExperiment ===
+// === Module 8010: EmbeddedAppFramePolicyExperiment ===
 
-// Module 8008 (EmbeddedAppFramePolicyExperiment)
+// Module 8010 (EmbeddedAppFramePolicyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 10615: usePremiumPrimaryGradientColors ===
+// === Module 10618: usePremiumPrimaryGradientColors ===
 
-// Module 10615 (usePremiumPrimaryGradientColors)
+// Module 10618 (usePremiumPrimaryGradientColors)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import size from "module_2" /* 2 */;

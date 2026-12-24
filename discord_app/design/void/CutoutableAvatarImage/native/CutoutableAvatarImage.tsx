@@ -1,6 +1,6 @@
-// === Module 15986: CutoutableAvatarImage ===
+// === Module 15997: CutoutableAvatarImage ===
 
-// Module 15986 (CutoutableAvatarImage)
+// Module 15997 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import v1 from "v1" /* 1273 */;
@@ -8,15 +8,15 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ClipView from "ClipView" /* 9031 */;
-import getChannelIcon from "getChannelIcon" /* 15331 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15988 */;
+import ClipView from "ClipView" /* 9033 */;
+import getChannelIcon from "getChannelIcon" /* 15342 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15999 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
 
-const inlineStyles = Circle(8276);
-const inlineStylesDefault = tmp9(8276);
+const inlineStyles = Circle(8278);
+const inlineStylesDefault = tmp9(8278);
 require = fn;
 function StaticNativeCutoutAvatarImage(cutout) {
   cutout = cutout.cutout;
@@ -215,7 +215,7 @@ function CutoutAvatarImage(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHANNEL_SPRING_CONFIG = fn(15987).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15998).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const shape = new LoggerDefault("UIKit - AvatarImage");

@@ -1,16 +1,16 @@
-// === Module 8995: maybeFetchUserProfile ===
+// === Module 8997: maybeFetchUserProfile ===
 
-// Module 8995 (maybeFetchUserProfile)
+// Module 8997 (maybeFetchUserProfile)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import useAvatarColor from "useAvatarColor" /* 8881 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8996 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
+import useAvatarColor from "useAvatarColor" /* 8883 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8998 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 
 require = fn;
 let closure_7 = async function _waitForProfileFetch() {

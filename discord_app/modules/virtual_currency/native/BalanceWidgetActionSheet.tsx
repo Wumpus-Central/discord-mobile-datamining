@@ -1,15 +1,15 @@
-// === Module 10656: BalanceWidgetActionSheet ===
+// === Module 10659: BalanceWidgetActionSheet ===
 
-// Module 10656 (BalanceWidgetActionSheet)
+// Module 10659 (BalanceWidgetActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
-import _mod10657 from "module_10657" /* 10657 */;
-import _mod10658 from "module_10658" /* 10658 */;
-import _mod10659 from "module_10659" /* 10659 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import _mod10660 from "module_10660" /* 10660 */;
+import _mod10661 from "module_10661" /* 10661 */;
+import _mod10662 from "module_10662" /* 10662 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ export default function _default(balance) {
   const memo = noop.useMemo(() => {
     let tmp = null;
     if (num > 4100) {
-      const obj = { backgroundVideo: _mod10657.default, backgroundImage: _mod10658.default, bannerImage: _mod10659.default, bannerText: null };
+      const obj = { backgroundVideo: _mod10660.default, backgroundImage: _mod10661.default, bannerImage: _mod10662.default, bannerText: null };
       const intl = util.intl;
       obj.bannerText = intl.string(util.t.LaMEFL);
       tmp = obj;

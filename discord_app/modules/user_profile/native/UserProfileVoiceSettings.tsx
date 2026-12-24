@@ -1,13 +1,13 @@
-// === Module 16300: UserProfileVoiceSettings ===
+// === Module 16310: UserProfileVoiceSettings ===
 
-// Module 16300 (UserProfileVoiceSettings)
+// Module 16310 (UserProfileVoiceSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5762 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9546 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14064 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 16303 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9549 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14072 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 16313 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
@@ -246,8 +246,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(9093).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(9093);
+  const trackUserProfileAction = channel(9095).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(9095);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -280,9 +280,9 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(9519).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(9522).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(13130).MicrophoneIcon;
+      MicrophoneIcon = tmp2(13138).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;
@@ -290,11 +290,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7885).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7885).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7886).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7886).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7885), obj4);
-    const tmp6Result = trackUserProfileAction(7885);
+    closure_13(trackUserProfileAction(7886), obj4);
+    const tmp6Result = trackUserProfileAction(7886);
   }
   return tmp8;
 }

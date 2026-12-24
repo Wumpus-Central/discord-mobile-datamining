@@ -1,6 +1,6 @@
-// === Module 18799: findActivityWithMostParticipants ===
+// === Module 18811: findActivityWithMostParticipants ===
 
-// Module 18799 (findActivityWithMostParticipants)
+// Module 18811 (findActivityWithMostParticipants)
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 const size = fn(2);

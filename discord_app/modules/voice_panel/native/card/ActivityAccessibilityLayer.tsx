@@ -1,6 +1,6 @@
-// === Module 20514: ActivityAccessibilityLayer ===
+// === Module 20528: ActivityAccessibilityLayer ===
 
-// Module 20514 (ActivityAccessibilityLayer)
+// Module 20528 (ActivityAccessibilityLayer)
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -71,7 +71,7 @@ function FocusedActivityAccessibilityLayer(activityName) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const IS_IOS = fn(12113).IS_IOS;
+const IS_IOS = fn(12117).IS_IOS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

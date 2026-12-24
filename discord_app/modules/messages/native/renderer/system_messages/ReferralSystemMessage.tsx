@@ -1,12 +1,12 @@
-// === Module 8791: ReferralSystemMessage ===
+// === Module 8793: ReferralSystemMessage ===
 
-// Module 8791 (ReferralSystemMessage)
+// Module 8793 (ReferralSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8648 */;
-import _modDef8790 from "module_8790" /* 8790 */;
-import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8792 */;
-import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8811 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8622 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
+import _modDef8792 from "module_8792" /* 8792 */;
+import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8794 */;
+import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8813 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -38,7 +38,7 @@ export function createReferralSystemMessage(message) {
         const merged = Object.assign(createCommonMessageDefault(message));
         obj2.referralTrialOfferInfo = referralTrialEmbedRedeemable;
         const tmp17 = closure_5(theme);
-        obj2.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8790);
+        obj2.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8792);
         ({ iconTintColor: obj4.iconTintColor, iconDividerColor: obj4.iconDividerColor } = tmp17);
         return obj2;
       }
@@ -52,7 +52,7 @@ export function createReferralSystemMessage(message) {
         const merged1 = Object.assign(createCommonMessageDefault(message));
         obj.referralTrialOfferInfoRedesign = referralTrialEmbedRedesign;
         const tmp4 = closure_5(theme);
-        obj.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8790);
+        obj.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8792);
         ({ iconTintColor: obj.iconTintColor, iconDividerColor: obj.iconDividerColor } = tmp4);
         obj.timestamp = undefined;
         return obj;

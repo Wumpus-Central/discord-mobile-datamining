@@ -1,10 +1,10 @@
-// === Module 20144: VoiceChannelAppSetting ===
+// === Module 20158: VoiceChannelAppSetting ===
 
-// Module 20144 (VoiceChannelAppSetting)
+// Module 20158 (VoiceChannelAppSetting)
 import util from "util" /* 1114 */;
 import _modDef4597 from "module_4597" /* 4597 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import AppChannelApplicationSelectorDefault from "AppChannelApplicationSelector" /* 9406 */;
+import AppChannelApplicationSelectorDefault from "AppChannelApplicationSelector" /* 9409 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

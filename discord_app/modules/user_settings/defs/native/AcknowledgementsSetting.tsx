@@ -1,11 +1,11 @@
-// === Module 18170: AcknowledgementsSetting ===
+// === Module 18182: AcknowledgementsSetting ===
 
-// Module 18170 (AcknowledgementsSetting)
+// Module 18182 (AcknowledgementsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

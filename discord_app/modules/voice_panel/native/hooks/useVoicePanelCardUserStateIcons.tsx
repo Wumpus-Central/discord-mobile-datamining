@@ -1,11 +1,11 @@
-// === Module 20480: useVoicePanelCardUserStateIcons ===
+// === Module 20494: useVoicePanelCardUserStateIcons ===
 
-// Module 20480 (useVoicePanelCardUserStateIcons)
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9510 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14858 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14923 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20449 */;
+// Module 20494 (useVoicePanelCardUserStateIcons)
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9513 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14868 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14933 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20463 */;
 import noop from "module_19" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -172,7 +172,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
             muteDeafenIconState: tmp19,
             withLeftMargin: items1.length > 0,
             onPress() {
-                    if (closure_0(9510).MuteDeafenIconState.DEAFENED_SERVER === muteDeafenIconState) {
+                    if (closure_0(9513).MuteDeafenIconState.DEAFENED_SERVER === muteDeafenIconState) {
                       const _HermesInternal4 = HermesInternal;
                       const obj2 = { text: null };
                       const combined = "" + id + "-status";
@@ -180,7 +180,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
                       obj2.text = intl4.string(closure_0(1114).t.btxSdB);
                       closure_1(6116).open(combined, obj2);
                       const obj7 = closure_1(6116);
-                    } else if (closure_0(9510).MuteDeafenIconState.DEAFENED === muteDeafenIconState) {
+                    } else if (closure_0(9513).MuteDeafenIconState.DEAFENED === muteDeafenIconState) {
                       const _HermesInternal3 = HermesInternal;
                       const obj4 = { text: null };
                       const combined1 = "" + id + "-status";
@@ -188,7 +188,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
                       obj4.text = intl3.string(closure_0(1114).t.NjmiOL);
                       closure_1(6116).open(combined1, obj4);
                       const obj5 = closure_1(6116);
-                    } else if (closure_0(9510).MuteDeafenIconState.MUTED_SERVER === muteDeafenIconState) {
+                    } else if (closure_0(9513).MuteDeafenIconState.MUTED_SERVER === muteDeafenIconState) {
                       const _HermesInternal2 = HermesInternal;
                       const obj6 = { text: null };
                       const combined2 = "" + id + "-status";
@@ -196,7 +196,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
                       obj6.text = intl2.string(closure_0(1114).t.uLddbQ);
                       closure_1(6116).open(combined2, obj6);
                       const obj3 = closure_1(6116);
-                    } else if (closure_0(9510).MuteDeafenIconState.MUTED_LOCAL === muteDeafenIconState) {
+                    } else if (closure_0(9513).MuteDeafenIconState.MUTED_LOCAL === muteDeafenIconState) {
                       const _HermesInternal = HermesInternal;
                       const obj8 = { text: null };
                       const combined3 = "" + id + "-status";
@@ -204,7 +204,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
                       obj8.text = intl.string(closure_0(1114).t.Q8Uzof);
                       closure_1(6116).open(combined3, obj8);
                       const obj = closure_1(6116);
-                    } else if (closure_0(9510).MuteDeafenIconState.MUTED === muteDeafenIconState) {
+                    } else if (closure_0(9513).MuteDeafenIconState.MUTED === muteDeafenIconState) {
                       const _HermesInternal5 = HermesInternal;
                       const obj10 = { text: null };
                       const combined4 = "" + id + "-status";

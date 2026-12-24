@@ -1,12 +1,12 @@
-// === Module 18489: ProfileCustomizationTryItOutSettingScreen ===
+// === Module 18501: ProfileCustomizationTryItOutSettingScreen ===
 
-// Module 18489 (ProfileCustomizationTryItOutSettingScreen)
+// Module 18501 (ProfileCustomizationTryItOutSettingScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10637 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10640 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

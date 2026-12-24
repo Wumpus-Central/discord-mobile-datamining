@@ -1,6 +1,6 @@
-// === Module 8780: ChannelLinkUrls ===
+// === Module 8782: ChannelLinkUrls ===
 
-// Module 8780 (ChannelLinkUrls)
+// Module 8782 (ChannelLinkUrls)
 import LinkUtils from "LinkUtils" /* 5970 */;
 import _slicedToArray from "module_32" /* 32 */;
 

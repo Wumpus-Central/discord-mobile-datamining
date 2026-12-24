@@ -1,13 +1,13 @@
-// === Module 17668: QuestDockGestureContext ===
+// === Module 17680: QuestDockGestureContext ===
 
-// Module 17668 (QuestDockGestureContext)
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13487 */;
+// Module 17680 (QuestDockGestureContext)
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13495 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17665 */;
+import QuestDockStore from "QuestDockStore" /* 17677 */;
 
 const require = fn;
 const QuestDockMode = fn(6271).QuestDockMode;
-const height = fn(17667).QUEST_DOCK_COLLAPSED_HEIGHT;
+const height = fn(17679).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = { questDockWrapperSpecs: null, windowDimensions: null, activeQuestDockMode: null, minExpandedContentHeight: null, contentScrollOffset: null, panGestureRef: null };
 let ReanimatedHelperTypes = fn(7609);
@@ -20,7 +20,7 @@ ReanimatedHelperTypes = fn(7609);
 obj.minExpandedContentHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7609);
 obj.contentScrollOffset = ReanimatedHelperTypes.createFakeSharedValue(null);
-obj.panGestureRef = { current: "isArray" };
+obj.panGestureRef = { current: "useEffect" };
 const context = noop.createContext(obj);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockGestureContext.tsx");

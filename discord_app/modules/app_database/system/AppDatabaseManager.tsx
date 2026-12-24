@@ -1,10 +1,10 @@
-// === Module 10002: AppDatabaseManager ===
+// === Module 10005: AppDatabaseManager ===
 
-// Module 10002 (AppDatabaseManager)
+// Module 10005 (AppDatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
-import actions2 from "actions" /* 10003 */;
+import actions2 from "actions" /* 10006 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

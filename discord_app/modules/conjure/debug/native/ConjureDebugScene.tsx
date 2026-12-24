@@ -1,24 +1,24 @@
-// === Module 19857: ConjureDebugScene ===
+// === Module 19871: ConjureDebugScene ===
 
-// Module 19857 (ConjureDebugScene)
+// Module 19871 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import CopyIcon from "CopyIcon" /* 6134 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 8057 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 19498 */;
-import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19858 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19872 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 8059 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 19511 */;
+import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19872 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19886 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 8037 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 8039 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ConjureConnectionStore = fn(8036);
+const ConjureConnectionStore = fn(8038);
 ({ openConjureBuilder: metroImportDefault, subscribeDebugBacklog: closure_8 } = ConjureConnectionStore);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

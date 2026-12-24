@@ -1,6 +1,6 @@
-// === Module 8445: ChannelSettingsStore ===
+// === Module 8447: ChannelSettingsStore ===
 
-// Module 8445 (ChannelSettingsStore)
+// Module 8447 (ChannelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
@@ -12,7 +12,7 @@ import ForumLayout2 from "ForumLayout" /* 5259 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import InviteRecord from "InviteRecord" /* 8164 */;
+import InviteRecord from "InviteRecord" /* 8166 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Constants from "Constants" /* 1071 */;

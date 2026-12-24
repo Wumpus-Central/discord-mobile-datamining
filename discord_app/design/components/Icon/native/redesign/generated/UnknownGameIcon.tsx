@@ -1,9 +1,9 @@
-// === Module 8390: UnknownGameIcon ===
+// === Module 8392: UnknownGameIcon ===
 
-// Module 8390 (UnknownGameIcon)
+// Module 8392 (UnknownGameIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod8391 from "module_8391" /* 8391 */;
+import _mod8393 from "module_8393" /* 8393 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UnknownGameIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8391, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8393, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

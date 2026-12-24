@@ -1,12 +1,12 @@
-// === Module 9999: GuildThemeRuntimeStore ===
+// === Module 10002: GuildThemeRuntimeStore ===
 
-// Module 9999 (GuildThemeRuntimeStore)
+// Module 10002 (GuildThemeRuntimeStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import guildThemeSerialization from "guildThemeSerialization" /* 5273 */;
-import Powerups from "Powerups" /* 8617 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
+import Powerups from "Powerups" /* 8619 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8699 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 

@@ -1,6 +1,6 @@
-// === Module 13533: ApplicationCollectionActiveState ===
+// === Module 13541: ApplicationCollectionActiveState ===
 
-// Module 13533 (ApplicationCollectionActiveState)
+// Module 13541 (ApplicationCollectionActiveState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationCollectionActiveState.tsx");

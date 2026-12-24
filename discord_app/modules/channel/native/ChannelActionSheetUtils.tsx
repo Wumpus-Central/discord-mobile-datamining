@@ -1,6 +1,6 @@
-// === Module 11338: ChannelActionSheetUtils ===
+// === Module 11341: ChannelActionSheetUtils ===
 
-// Module 11338 (ChannelActionSheetUtils)
+// Module 11341 (ChannelActionSheetUtils)
 import ChannelUtils from "ChannelUtils" /* 6013 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;

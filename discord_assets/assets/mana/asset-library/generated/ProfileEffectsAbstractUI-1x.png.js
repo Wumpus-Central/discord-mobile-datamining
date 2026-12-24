@@ -1,6 +1,6 @@
-// === Module 10287: ? ===
+// === Module 10290: ? ===
 
-// Module 10287
+// Module 10290
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-1x.png.js");

@@ -1,8 +1,8 @@
-// === Module 19604: useConjureWorkChatNotice ===
+// === Module 19618: useConjureWorkChatNotice ===
 
-// Module 19604 (useConjureWorkChatNotice)
+// Module 19618 (useConjureWorkChatNotice)
 import _modDef4499 from "module_4499" /* 4499 */;
-import useConjureProjectServerChange from "useConjureProjectServerChange" /* 18947 */;
+import useConjureProjectServerChange from "useConjureProjectServerChange" /* 18959 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

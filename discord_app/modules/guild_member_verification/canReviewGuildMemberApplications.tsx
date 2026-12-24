@@ -1,6 +1,6 @@
-// === Module 7933: canReviewGuildMemberApplications ===
+// === Module 7934: canReviewGuildMemberApplications ===
 
-// Module 7933 (canReviewGuildMemberApplications)
+// Module 7934 (canReviewGuildMemberApplications)
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

@@ -1,9 +1,9 @@
-// === Module 13326: CheckpointCharacterDataBinding ===
+// === Module 13334: CheckpointCharacterDataBinding ===
 
-// Module 13326 (CheckpointCharacterDataBinding)
+// Module 13334 (CheckpointCharacterDataBinding)
 import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13160 */;
-import CheckpointCharacterRiveTraits from "CheckpointCharacterRiveTraits" /* 13327 */;
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13168 */;
+import CheckpointCharacterRiveTraits from "CheckpointCharacterRiveTraits" /* 13335 */;
 import size from "module_2" /* 2 */;
 
 let items = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14"];

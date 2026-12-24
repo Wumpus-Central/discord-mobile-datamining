@@ -1,9 +1,9 @@
-// === Module 9177: GuildAffinitiesStore ===
+// === Module 9179: GuildAffinitiesStore ===
 
-// Module 9177 (GuildAffinitiesStore)
+// Module 9179 (GuildAffinitiesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAffinitiesActionCreators from "GuildAffinitiesActionCreators" /* 9178 */;
+import GuildAffinitiesActionCreators from "GuildAffinitiesActionCreators" /* 9180 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 require = fn;

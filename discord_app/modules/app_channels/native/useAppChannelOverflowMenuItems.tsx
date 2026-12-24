@@ -1,16 +1,16 @@
-// === Module 15117: useAppChannelOverflowMenuItems ===
+// === Module 15127: useAppChannelOverflowMenuItems ===
 
-// Module 15117 (useAppChannelOverflowMenuItems)
+// Module 15127 (useAppChannelOverflowMenuItems)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import ShieldIcon from "ShieldIcon" /* 11332 */;
-import FlagIcon from "FlagIcon" /* 11625 */;
-import RefreshIcon from "RefreshIcon" /* 12839 */;
-import DoorExitIcon from "DoorExitIcon" /* 14274 */;
-import closeFrameDefault from "closeFrame" /* 14276 */;
-import restartFrames from "restartFrames" /* 15120 */;
+import ShieldIcon from "ShieldIcon" /* 11335 */;
+import FlagIcon from "FlagIcon" /* 11628 */;
+import RefreshIcon from "RefreshIcon" /* 12847 */;
+import DoorExitIcon from "DoorExitIcon" /* 14282 */;
+import closeFrameDefault from "closeFrame" /* 14284 */;
+import restartFrames from "restartFrames" /* 15130 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,16 +23,16 @@ function useAppChannelAppActions(channel) {
   items = [, ];
   ({ id: arr[0], guild_id: arr[1] } = channel);
   const memo = bot.useMemo(() => ({ type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id }), items);
-  const tmp5 = application_id(15113)(application_id, memo);
+  const tmp5 = application_id(15123)(application_id, memo);
   dependencyMap = tmp5;
   const appChannelApplication = require("useAppChannelApplication").useAppChannelApplication(channel);
   bot = undefined;
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp8 = application_id(15118)(application_id);
+  const tmp8 = application_id(15128)(application_id);
   closure_4 = tmp8;
-  const tmp9 = application_id(15119)(application_id).length > 0;
+  const tmp9 = application_id(15129)(application_id).length > 0;
   closure_5 = tmp9;
   const items1 = [application_id, bot, channel, tmp8, tmp5, tmp9];
   return bot.useMemo(() => {
@@ -60,7 +60,7 @@ function useAppChannelAppActions(channel) {
       if (null != appName) {
         fn3 = null;
         if (closure_5) {
-          fn3 = () => application_id(15121)({ applicationId, appName });
+          fn3 = () => application_id(15131)({ applicationId, appName });
         }
       }
     }
@@ -75,7 +75,7 @@ function useAppChannelAppActions(channel) {
     obj.appInfo = fn4;
     let fn5 = null;
     if (null != application_id) {
-      fn5 = () => application_id(15124)(applicationId, closure_0, "app_channel_header_mobile");
+      fn5 = () => application_id(15134)(applicationId, closure_0, "app_channel_header_mobile");
     }
     obj.report = fn5;
     return obj;

@@ -1,11 +1,11 @@
-// === Module 18524: FeaturedBlock ===
+// === Module 18536: FeaturedBlock ===
 
-// Module 18524 (FeaturedBlock)
+// Module 18536 (FeaturedBlock)
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
-import FeaturedCategorySubblockDefault from "FeaturedCategorySubblock" /* 18525 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8942 */;
+import FeaturedCategorySubblockDefault from "FeaturedCategorySubblock" /* 18537 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;

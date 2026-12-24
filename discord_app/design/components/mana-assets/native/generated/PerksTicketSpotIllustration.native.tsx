@@ -1,10 +1,10 @@
-// === Module 21230: PerksTicketSpotIllustration ===
+// === Module 21244: PerksTicketSpotIllustration ===
 
-// Module 21230 (PerksTicketSpotIllustration)
+// Module 21244 (PerksTicketSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef21231 from "module_21231" /* 21231 */;
-import _modDef21232 from "module_21232" /* 21232 */;
-import _modDef21233 from "module_21233" /* 21233 */;
+import _modDef21245 from "module_21245" /* 21245 */;
+import _modDef21246 from "module_21246" /* 21246 */;
+import _modDef21247 from "module_21247" /* 21247 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class PerksTicketSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21231 }, 3: null };
-let obj2 = { uri: _modDef21231 };
-obj[2] = { uri: _modDef21232 };
-const obj3 = { uri: _modDef21232 };
-obj[3] = { uri: _modDef21233 };
+let obj = { 1: null, 2: { uri: _modDef21245 }, 3: null };
+let obj2 = { uri: _modDef21245 };
+obj[2] = { uri: _modDef21246 };
+const obj3 = { uri: _modDef21246 };
+obj[3] = { uri: _modDef21247 };
 PerksTicketSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PerksTicketSpotIllustration.native.tsx");

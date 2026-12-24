@@ -1,6 +1,6 @@
-// === Module 17611: ? ===
+// === Module 17623: ? ===
 
-// Module 17611
+// Module 17623
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/bounty_banner.mp4.js");

@@ -1,10 +1,10 @@
-// === Module 9410: AppChannelApplicationActionSheet ===
+// === Module 9413: AppChannelApplicationActionSheet ===
 
-// Module 9410 (AppChannelApplicationActionSheet)
+// Module 9413 (AppChannelApplicationActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRadioRow from "TableRadioRow" /* 7114 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9409 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9411 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9412 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9414 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ export default function AppChannelApplicationActionSheet(surface) {
     label = intl.string(APP_CHANNEL(1114).t.F2FMFR);
   }
   ({ guildId, selectedApplicationId, onChange } = surface);
-  const options = APP_CHANNEL(9407).useAppChannelApplicationOptions(guildId, surface.channelId, selectedApplicationId, APP_CHANNEL).options;
+  const options = APP_CHANNEL(9410).useAppChannelApplicationOptions(guildId, surface.channelId, selectedApplicationId, APP_CHANNEL).options;
   items = [onChange];
   const callback = noop.useCallback((arg0) => {
     let tmp2 = null;

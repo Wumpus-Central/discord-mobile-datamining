@@ -1,15 +1,15 @@
-// === Module 13560: SearchLocalAndGlobalContentView ===
+// === Module 13568: SearchLocalAndGlobalContentView ===
 
-// Module 13560 (SearchLocalAndGlobalContentView)
+// Module 13568 (SearchLocalAndGlobalContentView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import TableRow from "TableRow" /* 7022 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11202 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13504 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 13507 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8485 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11205 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13512 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 13515 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -39,15 +39,15 @@ function CommandRow(arg0) {
   let hasOptions;
   let onPressSend;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  const appLauncherIconSource = hasOptions(13504).getAppLauncherIconSource(application);
+  const appLauncherIconSource = hasOptions(13512).getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13509), obj2);
+    tmp4 = closure_10(onPressSend(13517), obj2);
   }
-  obj = hasOptions(13504);
-  const tmpResult = hasOptions(13561);
-  const commandRowSend = tmpResult.useCommandRowSend({ command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(11202).AppLauncherSectionName.SEARCH });
+  obj = hasOptions(13512);
+  const tmpResult = hasOptions(13569);
+  const commandRowSend = tmpResult.useCommandRowSend({ command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(11205).AppLauncherSectionName.SEARCH });
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
   items = [hasOptions];
@@ -69,14 +69,14 @@ function CommandRow(arg0) {
     }
   }, items1);
   const obj4 = { icon: tmp4, label: command.displayName, subLabel: null, subLabelLineClamp: 1, start: null, end: null, onPress: null, accessibilityActions: null, onAccessibilityAction: null, trailing: null };
-  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(11202).AppLauncherSectionName.SEARCH };
-  obj4.subLabel = hasOptions(11200).getSectionName(application);
+  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(11205).AppLauncherSectionName.SEARCH };
+  obj4.subLabel = hasOptions(11203).getSectionName(application);
   obj4.start = isFirstRow;
   obj4.end = isLastRow;
   obj4.onPress = onPress;
   obj4.accessibilityActions = memo;
   obj4.onAccessibilityAction = callback;
-  obj4.trailing = closure_10(onPressSend(13561), { hasOptions, sending: commandRowSend.sending, onPressSend });
+  obj4.trailing = closure_10(onPressSend(13569), { hasOptions, sending: commandRowSend.sending, onPressSend });
   return closure_10(hasOptions(7022).TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
@@ -151,8 +151,8 @@ function CommandsExpandableList(expandedOverride) {
   return closure_10(context(beforeExecuteCommand[30]), { items: items1, expandedOverride: expandedOverride.expanded, showsExpandCTAOverride: false });
 }
 const View = fn(17).View;
-const getSection = fn(10164).getSection;
-const FetchState = fn(13523).FetchState;
+const getSection = fn(10167).getSection;
+const FetchState = fn(13531).FetchState;
 const AppLauncherNativeConstants = fn(1508);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;

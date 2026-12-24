@@ -1,11 +1,11 @@
-// === Module 17250: AccountConfirmPasswordSetting ===
+// === Module 17262: AccountConfirmPasswordSetting ===
 
-// Module 17250 (AccountConfirmPasswordSetting)
+// Module 17262 (AccountConfirmPasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import UserSettingsConfirmPassword from "UserSettingsConfirmPassword" /* 7528 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const route = SettingBuilders.createRoute({

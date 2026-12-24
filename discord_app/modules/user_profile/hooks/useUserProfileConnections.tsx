@@ -1,8 +1,8 @@
-// === Module 16398: useUserProfileConnections ===
+// === Module 16408: useUserProfileConnections ===
 
-// Module 16398 (useUserProfileConnections)
+// Module 16408 (useUserProfileConnections)
 import _mod19 from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

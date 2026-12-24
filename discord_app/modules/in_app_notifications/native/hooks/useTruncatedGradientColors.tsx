@@ -1,6 +1,6 @@
-// === Module 11398: useTruncatedGradientColors ===
+// === Module 11401: useTruncatedGradientColors ===
 
-// Module 11398 (useTruncatedGradientColors)
+// Module 11401 (useTruncatedGradientColors)
 import _mod19 from "module_19" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;

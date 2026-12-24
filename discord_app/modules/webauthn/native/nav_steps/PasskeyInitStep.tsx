@@ -1,12 +1,12 @@
-// === Module 17274: PasskeyInitStep ===
+// === Module 17286: PasskeyInitStep ===
 
-// Module 17274 (PasskeyInitStep)
+// Module 17286 (PasskeyInitStep)
 import nativeDefault from "native" /* 575 */;
 import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 17176 */;
+import WebAuthnStore from "WebAuthnStore" /* 17188 */;
 
 require = fn;
 function CredentialList(navigation) {
@@ -21,7 +21,7 @@ function CredentialList(navigation) {
   [c2, c3] = noop.useState(false);
   if (0 === credentials.length) {
     let obj2 = { style: tmp3.upsellContainer, children: null };
-    const items1 = [closure_9(tmp(17275).PasskeysSpotIllustration, { scale: 0.6 }), ];
+    const items1 = [closure_9(tmp(17287).PasskeysSpotIllustration, { scale: 0.6 }), ];
     let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: null };
     let intl2 = tmp(1114).intl;
     obj3.children = intl2.string(tmp(1114).t.FSNwFW);

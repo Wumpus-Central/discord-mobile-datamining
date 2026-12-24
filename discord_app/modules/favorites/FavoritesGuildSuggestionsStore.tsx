@@ -1,6 +1,6 @@
-// === Module 18931: FavoritesGuildSuggestionsStore ===
+// === Module 18943: FavoritesGuildSuggestionsStore ===
 
-// Module 18931 (FavoritesGuildSuggestionsStore)
+// Module 18943 (FavoritesGuildSuggestionsStore)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5242 */;

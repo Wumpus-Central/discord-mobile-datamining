@@ -1,9 +1,9 @@
-// === Module 21408: AVErrorVideoStreamSenderReadyTimeoutNoStream ===
+// === Module 21422: AVErrorVideoStreamSenderReadyTimeoutNoStream ===
 
-// Module 21408 (AVErrorVideoStreamSenderReadyTimeoutNoStream)
+// Module 21422 (AVErrorVideoStreamSenderReadyTimeoutNoStream)
 import AVError from "AVError" /* 5811 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VideoStreamStore from "VideoStreamStore" /* 10129 */;
+import VideoStreamStore from "VideoStreamStore" /* 10132 */;
 
 require = fn;
 const size = fn(2);

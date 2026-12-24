@@ -1,6 +1,6 @@
-// === Module 8050: ConjureSettingsStore ===
+// === Module 8052: ConjureSettingsStore ===
 
-// Module 8050 (ConjureSettingsStore)
+// Module 8052 (ConjureSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -49,6 +49,23 @@ const conjureSettingsStore = new ConjureSettingsStore(DispatcherDefault, {
       const result = map1.set(projectId, state);
     }
     return false;
+  },
+  CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
+    projectId = projectId.projectId;
+    if (!deleteResult) {
+      if (!map1.delete(projectId)) {
+        return false;
+      }
+    }
+  },
+  LOGOUT: function handleLogout() {
+    if (0 === map.size) {
+      if (0 === map1.size) {
+        return false;
+      }
+    }
+    map.clear();
+    map1.clear();
   }
 });
 const size = fn(2);

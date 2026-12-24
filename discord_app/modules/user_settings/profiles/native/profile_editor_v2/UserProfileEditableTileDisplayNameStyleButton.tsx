@@ -1,6 +1,6 @@
-// === Module 17055: UserProfileEditableTileDisplayNameStyleButton ===
+// === Module 17067: UserProfileEditableTileDisplayNameStyleButton ===
 
-// Module 17055 (UserProfileEditableTileDisplayNameStyleButton)
+// Module 17067 (UserProfileEditableTileDisplayNameStyleButton)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
@@ -21,32 +21,32 @@ export default function _default(disabled) {
   const tmp = closure_8();
   const nativeStackNavigation = guildId(1509).useNativeStackNavigation();
   const obj = guildId(1509);
-  const displayNameAfterSave = guildId(17056).useDisplayNameAfterSave(user, guildId);
-  const obj2 = guildId(17056);
-  const guildMemberOrUserPendingDisplayNameStyles = guildId(8907).useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
+  const displayNameAfterSave = guildId(17068).useDisplayNameAfterSave(user, guildId);
+  const obj2 = guildId(17068);
+  const guildMemberOrUserPendingDisplayNameStyles = guildId(8909).useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
   ({ userDisplayNameStyles, guildDisplayNameStyles, pendingDisplayNameStyles } = guildMemberOrUserPendingDisplayNameStyles);
-  const obj3 = guildId(8907);
-  let profilePreviewValue = guildId(8907).getProfilePreviewValue({ userValue: userDisplayNameStyles, guildValue: guildDisplayNameStyles, pendingValue: pendingDisplayNameStyles, guildId });
+  const obj3 = guildId(8909);
+  let profilePreviewValue = guildId(8909).getProfilePreviewValue({ userValue: userDisplayNameStyles, guildValue: guildDisplayNameStyles, pendingValue: pendingDisplayNameStyles, guildId });
   items = [nativeStackNavigation, guildId];
   const callback = noop.useCallback(() => {
     AnalyticsUtilsDefault.track(constants.DISPLAY_NAME_STYLES_FROM_SETTINGS);
     nativeStackNavigation.navigate(constants2.DISPLAY_NAME_STYLES, { guildId });
   }, items);
   const obj5 = { variant: "growingBar", onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
-  const obj4 = guildId(8907);
+  const obj4 = guildId(8909);
   const intl = guildId(1114).intl;
   obj5.accessibilityLabel = intl.string(guildId(1114).t.vKBV4A);
-  const tmp10 = nativeStackNavigation(17048);
-  obj5.accessibilityValue = guildId(17049).getDisplayNameStyleAccessibleValue(profilePreviewValue);
+  const tmp10 = nativeStackNavigation(17060);
+  obj5.accessibilityValue = guildId(17061).getDisplayNameStyleAccessibleValue(profilePreviewValue);
   const obj7 = { style: tmp.preview, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj8 = { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
-  const obj6 = guildId(17049);
+  const obj6 = guildId(17061);
   if (profilePreviewValue == null) {
     profilePreviewValue = null;
   }
   obj8.pendingDisplayNameStyles = profilePreviewValue;
-  obj8.effectDisplayType = guildId(10667).EffectDisplayType.STATIC;
-  obj7.children = jsx(nativeStackNavigation(10666), { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
+  obj8.effectDisplayType = guildId(10670).EffectDisplayType.STATIC;
+  obj7.children = jsx(nativeStackNavigation(10669), { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
   obj5.children = <View style={tmp.preview} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">{null}</View>;
   return <tmp10 variant="growingBar" onPress={callback} disabled={disabled.disabled} accessibilityLabel={null} accessibilityValue={null}>{null}</tmp10>;
 };

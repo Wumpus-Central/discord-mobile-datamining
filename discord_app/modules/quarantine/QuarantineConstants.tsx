@@ -1,6 +1,6 @@
-// === Module 13888: QuarantineConstants ===
+// === Module 13896: QuarantineConstants ===
 
-// Module 13888 (QuarantineConstants)
+// Module 13896 (QuarantineConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quarantine/QuarantineConstants.tsx");

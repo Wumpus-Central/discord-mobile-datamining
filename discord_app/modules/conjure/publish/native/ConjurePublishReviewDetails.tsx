@@ -1,20 +1,20 @@
-// === Module 19553: ConjurePublishReviewDetails ===
+// === Module 19569: ConjurePublishReviewDetails ===
 
-// Module 19553 (ConjurePublishReviewDetails)
+// Module 19569 (ConjurePublishReviewDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 6995 */;
 import Badge from "Badge" /* 7038 */;
-import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11139 */;
-import ShieldIcon from "ShieldIcon" /* 11332 */;
-import conjurePublishReview from "conjurePublishReview" /* 12848 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12849 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19554 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19555 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19556 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19557 */;
+import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11142 */;
+import ShieldIcon from "ShieldIcon" /* 11335 */;
+import conjurePublishReview from "conjurePublishReview" /* 12856 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12857 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19570 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19571 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19572 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19573 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -199,7 +199,7 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9783).ScreenIcon, connect_user_to_voice: fn(6991).VoiceNormalIcon };
+let obj = { screen_capture: fn(9786).ScreenIcon, connect_user_to_voice: fn(6991).VoiceNormalIcon };
 const createStyles = fn(5398);
 let obj3 = { section: { gap: nativeDefault.space.PX_4 }, row: null, rowLabel: null, rowTrailing: null, readOnlyIcon: null, readOnlyText: null };
 let obj4 = { gap: nativeDefault.space.PX_4 };

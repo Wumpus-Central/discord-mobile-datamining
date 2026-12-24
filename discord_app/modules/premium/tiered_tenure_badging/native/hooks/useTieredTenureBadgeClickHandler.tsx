@@ -1,11 +1,11 @@
-// === Module 15232: useTieredTenureBadgeClickHandler ===
+// === Module 15242: useTieredTenureBadgeClickHandler ===
 
-// Module 15232 (useTieredTenureBadgeClickHandler)
+// Module 15242 (useTieredTenureBadgeClickHandler)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 15234 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 15244 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -13,10 +13,10 @@ const require = globalThis.__r;
 
 require = fn;
 const PremiumTypes = fn(1394).PremiumTypes;
-const DEFAULT_PREMIUM_BADGE_ID = fn(9097).DEFAULT_PREMIUM_BADGE_ID;
+const DEFAULT_PREMIUM_BADGE_ID = fn(9099).DEFAULT_PREMIUM_BADGE_ID;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
-const UserProfileThemeTypes = fn(7886).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7887).UserProfileThemeTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/hooks/useTieredTenureBadgeClickHandler.tsx");
 
@@ -28,8 +28,8 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
   let tmp5 = typeof id === "string";
   let canUseTenureBadge = require("useCanUseTenureBadge").useCanUseTenureBadge();
   if (typeof id === "string") {
-    tmp5 = null != tmp(8031).getTieredTenureBadge(id);
-    const tmpResult = tmp(8031);
+    tmp5 = null != tmp(8033).getTieredTenureBadge(id);
+    const tmpResult = tmp(8033);
   }
   let obj2 = require("useCanUseTenureBadge");
   items = [canUseTenureBadge];
@@ -58,7 +58,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
         openUserSettings.openUserSettings(obj2);
       } else {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp4 = asyncRequireImpl(15234, dependencyMap.paths);
+        const tmp4 = asyncRequireImpl(15244, dependencyMap.paths);
         const obj4 = { userId };
         obj.openLazy(tmp4, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj4, "stack");
       }

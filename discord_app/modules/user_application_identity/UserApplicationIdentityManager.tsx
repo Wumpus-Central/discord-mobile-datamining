@@ -1,7 +1,7 @@
-// === Module 21446: UserApplicationIdentityManager ===
+// === Module 21460: UserApplicationIdentityManager ===
 
-// Module 21446 (UserApplicationIdentityManager)
-import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 8018 */;
+// Module 21460 (UserApplicationIdentityManager)
+import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 8020 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;

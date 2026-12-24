@@ -10,7 +10,7 @@ import shared from "shared" /* 5405 */;
 import OverlayOpacityMultiplier from "OverlayOpacityMultiplier" /* 5538 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16452 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16462 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -201,8 +201,8 @@ export function getGradientAngle(gradientPreset) {
   }
   return gradientAngle;
 }
-export function getGradientThemeMetadata(gradientThemeFromFlags, gradient) {
-  if (null != gradientThemeFromFlags) {
+export function getGradientThemeMetadata(dark, gradient) {
+  if (null != dark) {
     if (null != gradient) {
       const tmp14 = calculateGradientValueWithOpacity(gradient, obj3.START, gradient.theme);
       const tmp16 = calculateGradientValueWithOpacity(gradient, obj3.END, gradient.theme);
@@ -246,10 +246,10 @@ export function getGradientThemeMetadata(gradientThemeFromFlags, gradient) {
         const result3 = result2.set("hsl.l", 0.9);
         const hexResult1 = result3.hex();
         let tmp6 = hexResult1;
-        if ("dark" === gradientThemeFromFlags) {
+        if ("dark" === dark) {
           tmp6 = hexResult;
         }
-        if ("dark" === gradientThemeFromFlags) {
+        if ("dark" === dark) {
           hexResult = hexResult1;
         }
         tmp5 = hexResult;
@@ -261,7 +261,7 @@ export function getGradientThemeMetadata(gradientThemeFromFlags, gradient) {
         num2 = OverlayOpacityMultiplier.normalizeOverlayOpacityMultiplier(gradient);
         const tmp17Result = OverlayOpacityMultiplier;
       }
-      const obj = { theme: gradientThemeFromFlags };
+      const obj = { theme: dark };
       if (1 !== num2) {
         obj2 = { unsupported_overlayOpacityMultiplier: num2 };
         obj3 = obj2;

@@ -1,6 +1,6 @@
-// === Module 10649: LottieIcon ===
+// === Module 10652: LottieIcon ===
 
-// Module 10649 (LottieIcon)
+// Module 10652 (LottieIcon)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5412 */;
 import useToken from "useToken" /* 5916 */;

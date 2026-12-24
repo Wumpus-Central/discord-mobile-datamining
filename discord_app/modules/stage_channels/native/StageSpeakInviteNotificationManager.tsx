@@ -1,15 +1,15 @@
-// === Module 20850: StageSpeakInviteNotificationManager ===
+// === Module 20864: StageSpeakInviteNotificationManager ===
 
-// Module 20850 (StageSpeakInviteNotificationManager)
+// Module 20864 (StageSpeakInviteNotificationManager)
 import util from "util" /* 1114 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
 import useChannelName from "useChannelName" /* 6022 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11366 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11379 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11381 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12073 */;
-import PushNotificationDefault from "PushNotification" /* 13829 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11369 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11384 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
+import PushNotificationDefault from "PushNotification" /* 13837 */;
+import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

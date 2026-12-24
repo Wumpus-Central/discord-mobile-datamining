@@ -1,10 +1,10 @@
-// === Module 14131: FindFriendsSpotIllustration ===
+// === Module 14139: FindFriendsSpotIllustration ===
 
-// Module 14131 (FindFriendsSpotIllustration)
+// Module 14139 (FindFriendsSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef14132 from "module_14132" /* 14132 */;
-import _modDef14133 from "module_14133" /* 14133 */;
-import _modDef14134 from "module_14134" /* 14134 */;
+import _modDef14140 from "module_14140" /* 14140 */;
+import _modDef14141 from "module_14141" /* 14141 */;
+import _modDef14142 from "module_14142" /* 14142 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class FindFriendsSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14132 }, 3: null };
-let obj2 = { uri: _modDef14132 };
-obj[2] = { uri: _modDef14133 };
-const obj3 = { uri: _modDef14133 };
-obj[3] = { uri: _modDef14134 };
+let obj = { 1: null, 2: { uri: _modDef14140 }, 3: null };
+let obj2 = { uri: _modDef14140 };
+obj[2] = { uri: _modDef14141 };
+const obj3 = { uri: _modDef14141 };
+obj[3] = { uri: _modDef14142 };
 FindFriendsSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FindFriendsSpotIllustration.native.tsx");

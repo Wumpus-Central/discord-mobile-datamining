@@ -1,6 +1,6 @@
-// === Module 21173: ? ===
+// === Module 21187: ? ===
 
-// Module 21173
+// Module 21187
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/intro_header_darker-3x.png.js");

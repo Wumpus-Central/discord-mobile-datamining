@@ -1,11 +1,11 @@
-// === Module 19281: PremiumSoundboardFeatureUpsell ===
+// === Module 19300: PremiumSoundboardFeatureUpsell ===
 
-// Module 19281 (PremiumSoundboardFeatureUpsell)
+// Module 19300 (PremiumSoundboardFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10229 */;
-import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11590 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10232 */;
+import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11593 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

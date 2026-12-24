@@ -1,6 +1,6 @@
-// === Module 16199: UserProfileActionSheet ===
+// === Module 16209: UserProfileActionSheet ===
 
-// Module 16199 (UserProfileActionSheet)
+// Module 16209 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -8,21 +8,21 @@ import isChangelogUserDefault from "isChangelogUser" /* 5300 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9041 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9042 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9047 */;
-import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16200 */;
-import ConjureBotProfileFooterDefault from "ConjureBotProfileFooter" /* 16201 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16210 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 9043 */;
+import ProfileFrameDefault from "ProfileFrame" /* 9044 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9049 */;
+import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16210 */;
+import ConjureBotProfileFooterDefault from "ConjureBotProfileFooter" /* 16211 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16220 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;
@@ -101,7 +101,7 @@ function ActionSheetAlignedView(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7886).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7887).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, EMPTY_STRING_SNOWFLAKE_ID: map1, UserSettingsSections: closure_14 } = Constants);
 const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;

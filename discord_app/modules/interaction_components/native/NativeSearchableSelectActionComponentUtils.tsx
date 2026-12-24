@@ -1,14 +1,14 @@
-// === Module 8872: NativeSearchableSelectActionComponentUtils ===
+// === Module 8874: NativeSearchableSelectActionComponentUtils ===
 
-// Module 8872 (NativeSearchableSelectActionComponentUtils)
+// Module 8874 (NativeSearchableSelectActionComponentUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6346 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import RoleIconUtils from "RoleIconUtils" /* 7867 */;
-import _modDef8873 from "module_8873" /* 8873 */;
-import _modDef8874 from "module_8874" /* 8874 */;
+import _modDef8875 from "module_8875" /* 8875 */;
+import _modDef8876 from "module_8876" /* 8876 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -55,7 +55,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
           if (null == roleIconData) {
             const obj2 = {};
             const merged1 = Object.assign(type);
-            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8873).uri;
+            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8875).uri;
             if (null != role.colorString) {
               let hex2intResult = utils_ColorUtils.hex2int(role.colorString);
               const tmpResult10 = utils_ColorUtils;
@@ -95,7 +95,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
         let tmpResult11 = utils_AvatarUtils;
         let hex2int = tmpResult11.ensureAvatarSource;
         if (channel.type === constants.GUILD_CATEGORY) {
-          let channelIconWithGuild = _modDef8874;
+          let channelIconWithGuild = _modDef8876;
         } else {
           channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, id);
           const tmpResult12 = utils_ChannelUtils;
@@ -113,7 +113,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
 }
 export function getChannelIconData(channel, guild) {
   if (channel.type === constants.GUILD_CATEGORY) {
-    let channelIconWithGuild = _modDef8874;
+    let channelIconWithGuild = _modDef8876;
   } else {
     channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, guild);
   }

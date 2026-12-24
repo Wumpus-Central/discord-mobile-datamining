@@ -1,12 +1,12 @@
-// === Module 13996: useGuildPowerupExpiringNotificationsConfig ===
+// === Module 14004: useGuildPowerupExpiringNotificationsConfig ===
 
-// Module 13996 (useGuildPowerupExpiringNotificationsConfig)
+// Module 14004 (useGuildPowerupExpiringNotificationsConfig)
 import util from "util" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import _modDef3555 from "module_3555" /* 3555 */;
-import Powerups from "Powerups" /* 8617 */;
-import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13997 */;
-import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13998 */;
+import Powerups from "Powerups" /* 8619 */;
+import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 14005 */;
+import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 14006 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupExpiringNotificationsConfig.tsx");

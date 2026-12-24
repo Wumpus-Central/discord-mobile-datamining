@@ -1,25 +1,45 @@
-// === Module 16075: CallTransferStore ===
+// === Module 12144: CallTransferStore ===
 
-// Module 16075 (CallTransferStore)
+// Module 12144 (CallTransferStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CallTransferTypes from "CallTransferTypes" /* 16076 */;
+import CallTransferTypes from "CallTransferTypes" /* 12145 */;
 
 require = fn;
 function reset() {
-  set.clear();
+
 }
-const set = new Set();
 const Store = initializeDefault.Store;
 class CallTransferStore extends Store {
 }
 const prototype = CallTransferStore.prototype;
 prototype["getDeviceInfo"] = function getDeviceInfo(arg0) {
-  return obj2[arg0];
+  let info;
+  if (obj3[arg0] != null) {
+    info = tmp.info;
+  }
+  return info;
 };
-prototype["supportsRemoteControls"] = function supportsRemoteControls(channelId) {
-  return set.has(channelId);
+prototype["supportsRemoteControls"] = function supportsRemoteControls(sessionId) {
+  let flag;
+  if (obj3[sessionId] != null) {
+    flag = tmp.remoteControls;
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  return flag;
+};
+prototype["isMicUnavailable"] = function isMicUnavailable(c1) {
+  let flag;
+  if (obj3[c1] != null) {
+    flag = tmp.micUnavailable;
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  return flag;
 };
 CallTransferStore.displayName = "CallTransferStore";
 const callTransferStore = new CallTransferStore(DispatcherDefault, {
@@ -53,23 +73,15 @@ const callTransferStore = new CallTransferStore(DispatcherDefault, {
       if (null == tmp3) {
         return false;
       } else {
-        const isEqualResult = apply.isEqual(obj2[from_session_id], tmp3);
-        if (isEqualResult) {
-          if (set.has(from_session_id) === tmp12) {
-            return false;
-          }
-        }
-        if (!isEqualResult) {
-          obj2 = {};
-          const merged = Object.assign(obj2);
-          obj2[from_session_id] = tmp3;
-        }
-        if (true === payload.remote_controls) {
-          set.add(from_session_id);
+        const obj2 = { info: tmp3, remoteControls: true === payload.remote_controls, micUnavailable: true === payload.mic_unavailable };
+        if (tmpResult.isEqual(obj3[from_session_id], obj2)) {
+          return false;
         } else {
-          set.delete(from_session_id);
+          obj3 = {};
+          const merged = Object.assign(obj3);
+          obj3[from_session_id] = obj2;
         }
-        const tmpResult = apply;
+        tmpResult = apply;
       }
     }
   }

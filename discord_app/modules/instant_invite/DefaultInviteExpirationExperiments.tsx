@@ -1,7 +1,7 @@
-// === Module 10927: DefaultInviteExpirationExperiments ===
+// === Module 10930: DefaultInviteExpirationExperiments ===
 
-// Module 10927 (DefaultInviteExpirationExperiments)
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10925 */;
+// Module 10930 (DefaultInviteExpirationExperiments)
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10928 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = fn;

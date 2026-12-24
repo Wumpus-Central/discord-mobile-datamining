@@ -1,20 +1,20 @@
-// === Module 13452: TypingIndicator ===
+// === Module 13460: TypingIndicator ===
 
-// Module 13452 (TypingIndicator)
+// Module 13460 (TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import useTypingTextDefault from "useTypingText" /* 12952 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13453 */;
-import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13454 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13456 */;
+import useTypingTextDefault from "useTypingText" /* 12960 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13461 */;
+import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13462 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13464 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5928 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6284 */;
-import TypingStore from "TypingStore" /* 12949 */;
+import TypingStore from "TypingStore" /* 12957 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -220,7 +220,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(13466), obj6);
+    let tmp32Result = closure_12(tmp4(13474), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -238,7 +238,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: analyticsLocations.SendMessage };
-    tmp31Result4 = closure_12(tmp4(13470), obj9);
+    tmp31Result4 = closure_12(tmp4(13478), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;
@@ -253,8 +253,8 @@ function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   return application_id(TypingIndicatorInner, obj, arg0);
 }
 const View = fn(17).View;
-let closure_5 = fn(10137).useChatShowingAutoComplete;
-const SlowmodeType = fn(10179).SlowmodeType;
+let closure_5 = fn(10140).useChatShowingAutoComplete;
+const SlowmodeType = fn(10182).SlowmodeType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);

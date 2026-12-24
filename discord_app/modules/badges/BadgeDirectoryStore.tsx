@@ -1,13 +1,14 @@
-// === Module 9095: BadgeDirectoryStore ===
+// === Module 9097: BadgeDirectoryStore ===
 
-// Module 9095 (BadgeDirectoryStore)
+// Module 9097 (BadgeDirectoryStore)
+import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import privDefault from "priv" /* 1460 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 9096 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 9098 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9102 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -67,6 +68,17 @@ prototype["isCatalogStaleFor"] = function isCatalogStaleFor(id) {
     tmp3 = Date.now() - fetchedAt >= HOUR;
   }
   return tmp3;
+};
+prototype["getInvalidatedAt"] = function getInvalidatedAt(arg0) {
+  const peekResult = closure_5.peek(arg0);
+  let invalidatedAt;
+  if (peekResult != null) {
+    invalidatedAt = peekResult.invalidatedAt;
+  }
+  if (invalidatedAt == null) {
+    invalidatedAt = null;
+  }
+  return invalidatedAt;
 };
 prototype["hasCatalogFetchErrorFor"] = function hasCatalogFetchErrorFor(displayedUserId) {
   let tmp = displayedUserId;
@@ -194,11 +206,11 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
     }
   },
   BADGE_DIRECTORY_FETCH_SUCCESS: function handleFetchSuccess(arg0) {
-    ({ userId, badges, requestedAt: require } = arg0);
+    ({ userId, badges, requestedAt } = arg0);
     c1 = undefined;
     let peekResult = closure_5.peek(userId);
     if (peekResult == null) {
-      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, acks: null };
+      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, invalidatedAt: null, appliedRequestedAt: null, acks: null };
       const _Map = Map;
       const map = new Map();
       obj2.badges = map;
@@ -208,6 +220,12 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
       peekResult = obj2;
     }
     c1 = peekResult;
+    if (null != peekResult.appliedRequestedAt) {
+      if (requestedAt < peekResult.appliedRequestedAt) {
+        return false;
+      }
+    }
+    peekResult.appliedRequestedAt = requestedAt;
     peekResult.badges = new Map(badges.map((badge_id) => {
       const acks = _undefined.acks;
       value = acks.get(badge_id.badge_id);
@@ -226,6 +244,9 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
     peekResult.catalogFetched = true;
     peekResult.fetchError = false;
     peekResult.fetchedAt = Date.now();
+    if (tmp12) {
+      peekResult.invalidatedAt = null;
+    }
     const result = closure_5.set(userId, peekResult);
     const map2 = new Map(badges.map((badge_id) => {
       const acks = _undefined.acks;
@@ -242,12 +263,13 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
       items[1] = value2;
       return items;
     }));
+    tmp12 = null != peekResult.invalidatedAt && requestedAt > peekResult.invalidatedAt;
   },
   BADGE_DIRECTORY_FETCH_FAILURE: function handleFetchFailure(userId) {
     userId = userId.userId;
     let peekResult = closure_5.peek(userId);
     if (peekResult == null) {
-      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, acks: null };
+      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, invalidatedAt: null, appliedRequestedAt: null, acks: null };
       const _Map = Map;
       const map = new Map();
       obj2.badges = map;
@@ -263,31 +285,7 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
     ({ userId, badge } = requestedAt);
     let peekResult = closure_5.peek(userId);
     if (peekResult == null) {
-      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, acks: null };
-      const _Map = Map;
-      const map = new Map();
-      obj2.badges = map;
-      const _Map2 = Map;
-      const map1 = new Map();
-      obj2.acks = map1;
-      peekResult = obj2;
-    }
-    const acks = peekResult.acks;
-    value = acks.get(badge.badge_id);
-    if (tmp12) {
-      return false;
-    } else {
-      const badges = peekResult.badges;
-      const result = badges.set(badge.badge_id, badge);
-      const result1 = closure_5.set(userId, peekResult);
-    }
-    tmp12 = null != value && requestedAt.requestedAt < value;
-  },
-  BADGE_SUMMARY_FETCH_SUCCESS: function handleBadgeSummaryFetchSuccess(requestedAt) {
-    ({ userId, badge } = requestedAt);
-    let peekResult = closure_5.peek(userId);
-    if (peekResult == null) {
-      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, acks: null };
+      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, invalidatedAt: null, appliedRequestedAt: null, acks: null };
       const _Map = Map;
       const map = new Map();
       obj2.badges = map;
@@ -303,8 +301,50 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
     } else {
       const badges = peekResult.badges;
       const value2 = badges.get(badge.badge_id);
+      let isEqualResult = null != value2 && value2.owned === badge.owned && value2.obtained_at === badge.obtained_at;
+      if (isEqualResult) {
+        isEqualResult = apply.isEqual(value2.tier_obtained_at, badge.tier_obtained_at);
+      }
+      if (!isEqualResult) {
+        const _Date = Date;
+        peekResult.invalidatedAt = Date.now();
+      }
       const badges2 = peekResult.badges;
-      const obj3 = {};
+      const result = badges2.set(badge.badge_id, badge);
+      const result1 = closure_5.set(userId, peekResult);
+    }
+    tmp12 = null != value && requestedAt.requestedAt < value;
+  },
+  BADGE_SUMMARY_FETCH_SUCCESS: function handleBadgeSummaryFetchSuccess(requestedAt) {
+    ({ userId, badge } = requestedAt);
+    let peekResult = closure_5.peek(userId);
+    if (peekResult == null) {
+      const obj2 = { badges: null, catalogFetched: false, fetchError: false, fetchedAt: null, driftBackoff: null, driftFetchGateUntil: null, invalidatedAt: null, appliedRequestedAt: null, acks: null };
+      const _Map = Map;
+      const map = new Map();
+      obj2.badges = map;
+      const _Map2 = Map;
+      const map1 = new Map();
+      obj2.acks = map1;
+      peekResult = obj2;
+    }
+    const acks = peekResult.acks;
+    value = acks.get(badge.badge_id);
+    if (tmp12) {
+      return false;
+    } else {
+      const badges = peekResult.badges;
+      const value2 = badges.get(badge.badge_id);
+      let isEqualResult = null != value2 && value2.owned === badge.owned && value2.obtained_at === badge.obtained_at;
+      if (isEqualResult) {
+        isEqualResult = apply.isEqual(value2.tier_obtained_at, badge.tier_obtained_at);
+      }
+      if (!isEqualResult) {
+        const _Date = Date;
+        peekResult.invalidatedAt = Date.now();
+      }
+      const badges2 = peekResult.badges;
+      const obj4 = {};
       const merged = Object.assign(badge);
       let progress = badge.progress;
       if (progress == null) {
@@ -314,7 +354,7 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
         }
         progress = progress1;
       }
-      obj3.progress = progress;
+      obj4.progress = progress;
       let info_label = badge.info_label;
       if (info_label == null) {
         let info_label1;
@@ -323,7 +363,7 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
         }
         info_label = info_label1;
       }
-      obj3.info_label = info_label;
+      obj4.info_label = info_label;
       let stats = badge.stats;
       if (stats == null) {
         let stats1;
@@ -332,8 +372,8 @@ const badgeDirectoryStore = new BadgeDirectoryStore(DispatcherDefault, {
         }
         stats = stats1;
       }
-      obj3.stats = stats;
-      const result = badges2.set(badge.badge_id, obj3);
+      obj4.stats = stats;
+      const result = badges2.set(badge.badge_id, obj4);
       const result1 = closure_5.set(userId, peekResult);
     }
     tmp12 = null != value && requestedAt.requestedAt < value;

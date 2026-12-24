@@ -1,8 +1,8 @@
-// === Module 17608: usePurchasedProductsSort ===
+// === Module 17620: usePurchasedProductsSort ===
 
-// Module 17608 (usePurchasedProductsSort)
+// Module 17620 (usePurchasedProductsSort)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -14,46 +14,45 @@ const result = size.fileFinishedImporting("modules/collectibles/hooks/usePurchas
 export function usePurchasedProductsSort(memo) {
   _require = memo;
   items = [CollectiblesPurchaseStore];
-  const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => purchases.purchases);
-  closure_129_0 = stateFromStores;
+  stateFromStores = require("useStateFromStores").useStateFromStores(items, () => purchases.purchases);
   const items1 = [stateFromStores];
   const tmp2 = useMemo(() => {
-    items = [...closure_0];
+    items = [...stateFromStores];
     return items.map((item) => {
       [tmp] = item;
       return tmp;
     });
   }, items1);
-  dependencyMap = tmp2;
+  useMemo = tmp2;
   let items2 = [memo, tmp2];
   return useMemo(() => {
     items = [...closure_0];
     return items.sort((type, type2) => {
-      const obj = closure_1_1;
-      if (type.type === closure_0(dependencyMap[2]).CollectiblesItemType.BUNDLE) {
+      const obj = closure_1_2;
+      if (type.type === closure_0(stateFromStores[2]).CollectiblesItemType.BUNDLE) {
         items = type.items;
-        if (items.some((skuId) => closure_0.includes(skuId.skuId))) {
+        if (items.some((skuId) => obj.includes(skuId.skuId))) {
           let NOT_PURCHASED = constants.PARTIAL_OWNED_BUNDLE;
           let tmp4 = constants;
         }
-        if (type2.type === closure_0(dependencyMap[2]).CollectiblesItemType.BUNDLE) {
+        if (type2.type === closure_0(stateFromStores[2]).CollectiblesItemType.BUNDLE) {
           const items2 = type2.items;
-          if (items2.some((skuId) => closure_0.includes(skuId.skuId))) {
+          if (items2.some((skuId) => obj.includes(skuId.skuId))) {
             let PARTIAL_OWNED_BUNDLE = tmp4.PARTIAL_OWNED_BUNDLE;
           }
           return NOT_PURCHASED - PARTIAL_OWNED_BUNDLE;
         }
         if (tmpResult.getIsVariantProduct(type2)) {
           const variants2 = type2.variants;
-          variants2.every((skuId) => closure_0.includes(skuId.skuId)) ? tmp4.PURCHASED : tmp4.NOT_PURCHASED;
+          variants2.every((skuId) => obj.includes(skuId.skuId)) ? tmp4.PURCHASED : tmp4.NOT_PURCHASED;
         } else {
           PARTIAL_OWNED_BUNDLE = obj.includes(type2.skuId) ? tmp4.PURCHASED : tmp4.NOT_PURCHASED;
         }
-        tmpResult = closure_0(dependencyMap[3]);
+        tmpResult = closure_0(stateFromStores[3]);
       }
       if (tmpResult2.getIsVariantProduct(type)) {
         const variants = type.variants;
-        if (variants.every((skuId) => closure_0.includes(skuId.skuId))) {
+        if (variants.every((skuId) => obj.includes(skuId.skuId))) {
           let NOT_PURCHASED2 = constants.PURCHASED;
         } else {
           NOT_PURCHASED2 = constants.NOT_PURCHASED;
@@ -65,52 +64,7 @@ export function usePurchasedProductsSort(memo) {
         NOT_PURCHASED = constants.NOT_PURCHASED;
         tmp4 = constants;
       }
-      tmpResult2 = closure_0(dependencyMap[3]);
+      tmpResult2 = closure_0(stateFromStores[3]);
     });
-  }, items2);
-}
-export function usePurchasedSkuIdsSort(arg0, arg1) {
-  _require = arg0;
-  dependencyMap = arg1;
-  items = [CollectiblesPurchaseStore];
-  const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => purchases.purchases);
-  closure_129_0 = stateFromStores;
-  const items1 = [stateFromStores];
-  const tmp2 = useMemo(() => {
-    items = [...closure_0];
-    return items.map((item) => {
-      [tmp] = item;
-      return tmp;
-    });
-  }, items1);
-  useMemo = tmp2;
-  const items2 = [arg0, arg1, tmp2];
-  return useMemo(() => {
-    function getSkuPurchaseStatus(arg0) {
-      let product;
-      if (dependencyMap[arg0] != null) {
-        product = tmp.product;
-      }
-      if (null != product) {
-        getSkuPurchaseStatus = closure_1_2;
-        if (product.type !== getSkuPurchaseStatus(2121).CollectiblesItemType.BUNDLE) {
-          if (tmp4Result.getIsVariantProduct(product)) {
-            const variants = product.variants;
-            variants.every((skuId) => closure_0.includes(skuId.skuId)) ? constants.PURCHASED : constants.NOT_PURCHASED;
-          } else {
-            let PARTIAL_OWNED_BUNDLE = closure_1_2.includes(product.skuId) ? constants.PURCHASED : constants.NOT_PURCHASED;
-          }
-          tmp4Result = tmp4(8533);
-        } else {
-          items = product.items;
-        }
-        PARTIAL_OWNED_BUNDLE = constants.PARTIAL_OWNED_BUNDLE;
-        tmp4 = getSkuPurchaseStatus;
-      } else {
-        return constants.NOT_PURCHASED;
-      }
-    }
-    items = [...getSkuPurchaseStatus];
-    return items.sort((arg0, arg1) => getSkuPurchaseStatus(arg0) - getSkuPurchaseStatus(arg1));
   }, items2);
 }

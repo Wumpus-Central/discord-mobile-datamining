@@ -1,13 +1,13 @@
-// === Module 9426: AddMembersActionSheet ===
+// === Module 9429: AddMembersActionSheet ===
 
-// Module 9426 (AddMembersActionSheet)
+// Module 9429 (AddMembersActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import RegexUtilsDefault from "RegexUtils" /* 5972 */;
 import GuildUtilsDefault from "GuildUtils" /* 6799 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9398 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9401 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -354,7 +354,7 @@ class AddMembersBody {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_8, ScrollView: closure_9 } = get_ActivityIndicator);
-const ChannelPermissionsConstants = fn(8186);
+const ChannelPermissionsConstants = fn(8188);
 ({ RowType: closure_14, MEMBER_REQUEST_COUNT: closure_15 } = ChannelPermissionsConstants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
@@ -402,7 +402,7 @@ export default function AddMembersActionSheet(channel) {
         }
       }
     });
-    await closure_0(9399).savePermissionUpdates(channel.id, items);
+    await closure_0(9402).savePermissionUpdates(channel.id, items);
     if (1 === tmp7) {
       dependencyMap = 0;
       c5 = 3;

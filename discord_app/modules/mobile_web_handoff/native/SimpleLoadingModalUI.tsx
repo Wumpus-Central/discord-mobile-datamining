@@ -1,6 +1,6 @@
-// === Module 9807: SimpleLoadingModalUI ===
+// === Module 9810: SimpleLoadingModalUI ===
 
-// Module 9807 (SimpleLoadingModalUI)
+// Module 9810 (SimpleLoadingModalUI)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

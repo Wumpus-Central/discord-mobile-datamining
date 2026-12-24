@@ -1,6 +1,6 @@
-// === Module 19629: conjureTranscriptScroll ===
+// === Module 19643: conjureTranscriptScroll ===
 
-// Module 19629 (conjureTranscriptScroll)
+// Module 19643 (conjureTranscriptScroll)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureTranscriptScroll.tsx");

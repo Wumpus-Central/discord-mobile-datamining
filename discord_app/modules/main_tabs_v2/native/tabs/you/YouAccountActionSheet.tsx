@@ -1,6 +1,6 @@
-// === Module 19169: YouAccountActionSheet ===
+// === Module 19181: YouAccountActionSheet ===
 
-// Module 19169 (YouAccountActionSheet)
+// Module 19181 (YouAccountActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -24,35 +24,35 @@ import EmojiDefault from "Emoji" /* 7798 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
-import userSettingToActivity from "userSettingToActivity" /* 9075 */;
-import getChannelA11yLabel from "getChannelA11yLabel" /* 9455 */;
-import ReactionIcon from "ReactionIcon" /* 9721 */;
-import useGameMentionsAsPlainText from "useGameMentionsAsPlainText" /* 10830 */;
-import FocusModeUtils from "FocusModeUtils" /* 11375 */;
-import setUserStatusDefault from "setUserStatus" /* 11376 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 12067 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13435 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13840 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 15218 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 15225 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17763 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17880 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17882 */;
-import DevToolsContentDefault from "DevToolsContent" /* 18398 */;
-import ThemeGrayIcon from "ThemeGrayIcon" /* 19170 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 19172 */;
-import YouSwitchClientsRadioGroupDefault from "YouSwitchClientsRadioGroup" /* 19178 */;
+import userSettingToActivity from "userSettingToActivity" /* 9077 */;
+import getChannelA11yLabel from "getChannelA11yLabel" /* 9458 */;
+import ReactionIcon from "ReactionIcon" /* 9724 */;
+import useGameMentionsAsPlainText from "useGameMentionsAsPlainText" /* 10833 */;
+import FocusModeUtils from "FocusModeUtils" /* 11378 */;
+import setUserStatusDefault from "setUserStatus" /* 11379 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 12071 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13443 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13848 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 15228 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 15235 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17775 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17892 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17894 */;
+import DevToolsContentDefault from "DevToolsContent" /* 18410 */;
+import ThemeGrayIcon from "ThemeGrayIcon" /* 19182 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 19184 */;
+import YouSwitchClientsRadioGroupDefault from "YouSwitchClientsRadioGroup" /* 19190 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13836 */;
+import MultiAccountStore from "MultiAccountStore" /* 13844 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9936 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9939 */;
 import StreamerModeStore from "StreamerModeStore" /* 5599 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const TableRowGroup = currentLocale(7113);
 const TableSwitchRow = currentLocale(7879);
-const BellSlashIcon = currentLocale(11349);
+const BellSlashIcon = currentLocale(11352);
 require = fn;
 function AccountSectionHeading(children) {
   const tmp = closure_21();
@@ -60,21 +60,21 @@ function AccountSectionHeading(children) {
 }
 function YouStatusRadioGroup() {
   const memo = noop.useMemo(() => {
-    const obj = { icon: closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16582), variant: "text-status-online" }), value: constants.ONLINE };
+    const obj = { icon: closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16592), variant: "text-status-online" }), value: constants.ONLINE };
     items = [obj, , , ];
     const obj3 = { icon: null, value: null };
-    const obj2 = { source: closure_1(16582), variant: "text-status-online" };
-    obj3.icon = closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16579), variant: "text-status-idle" });
+    const obj2 = { source: closure_1(16592), variant: "text-status-online" };
+    obj3.icon = closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16589), variant: "text-status-idle" });
     obj3.value = constants.IDLE;
     items[1] = obj3;
     const obj5 = { icon: null, value: null };
-    const obj4 = { source: closure_1(16579), variant: "text-status-idle" };
-    obj5.icon = closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16580), variant: "text-status-dnd" });
+    const obj4 = { source: closure_1(16589), variant: "text-status-idle" };
+    obj5.icon = closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16590), variant: "text-status-dnd" });
     obj5.value = constants.DND;
     items[2] = obj5;
     const obj7 = { icon: null, value: null };
-    const obj6 = { source: closure_1(16580), variant: "text-status-dnd" };
-    obj7.icon = closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16581), variant: "text-status-offline" });
+    const obj6 = { source: closure_1(16590), variant: "text-status-dnd" };
+    obj7.icon = closure_1_19(setting(7034).TableRowIcon, { source: closure_1(16591), variant: "text-status-offline" });
     obj7.value = constants.INVISIBLE;
     items[3] = obj7;
     return items;
@@ -190,9 +190,9 @@ function YouAccountRadioGroup() {
   items = [UserStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj = stateFromStores(504);
-  const multiAccountUsers = stateFromStores(15812).useMultiAccountUsers().multiAccountUsers;
+  const multiAccountUsers = stateFromStores(15823).useMultiAccountUsers().multiAccountUsers;
   closure_129_0 = multiAccountUsers;
-  let obj2 = stateFromStores(15812);
+  let obj2 = stateFromStores(15823);
   const items1 = [StreamerModeStore];
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
   closure_129_1 = stateFromStores1;
@@ -212,8 +212,8 @@ function YouAccountRadioGroup() {
       str2 = "never";
     }
     const obj3 = { label: multiAccountUsers(5598).getUserTag(obj, { mode: "username", identifiable: str2 }), value: id.id, subLabel: combined, icon: null };
-    const obj4 = { user: obj, guildId: "t", size: stateFromStores(1189).AvatarSizes.REFRESH_MEDIUM_32 };
-    obj3.icon = closure_2_19(stateFromStores(1189).Avatar, obj4);
+    const obj2 = multiAccountUsers(5598);
+    obj3.icon = closure_2_19(stateFromStores(1189).Avatar, { user: obj, guildId: "t", size: stateFromStores(1189).AvatarSizes.REFRESH_MEDIUM_32 });
     return obj3;
   }), items2);
   const items3 = [multiAccountUsers, ];
@@ -231,7 +231,7 @@ function YouAccountRadioGroup() {
     let obj5 = { style: tmp.manage, children: null };
     const obj6 = {
       onPress() {
-          return multiAccountUsers(19172)();
+          return multiAccountUsers(19184)();
         },
       children: null
     };
@@ -280,11 +280,11 @@ function FocusModeSetting() {
       if (arg0) {
         const obj3 = {
           onSelect(quiet_mode_enabled, arg1) {
-              closure_1_0(11375).setFocusMode(quiet_mode_enabled, arg1);
-              const obj = closure_1_0(11375);
+              closure_1_0(11378).setFocusMode(quiet_mode_enabled, arg1);
+              const obj = closure_1_0(11378);
               closure_1_1(5834).hideActionSheet();
               const obj2 = closure_1_1(5834);
-              const result = closure_1_0(19167).showYouAccountActionSheet();
+              const result = closure_1_0(19179).showYouAccountActionSheet();
             }
         };
         require("ActionSheetActionCreators").openLazy(require("asyncRequireImpl")(paths[48], paths.paths), "FocusModeOptionsActionSheet", obj3);
@@ -444,11 +444,11 @@ function CustomStatus() {
   return closure_1_19(TableRowGroup.TableRowGroup, { hasIcons: false, children: nativeID(Card.Card, obj4) });
 }
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13836).MultiAccountTokenStatus;
+const MultiAccountTokenStatus = fn(13844).MultiAccountTokenStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AuthStates: closure_14, StatusTypes: closure_15, ThemeTypes: closure_16 } = Constants);
 const EMOJI_URL_BASE_SIZE = fn(1395).EMOJI_URL_BASE_SIZE;
-let closure_18 = fn(13837).MultiAccountSwitchLocation;
+let closure_18 = fn(13845).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
 const createStyles = fn(5398);

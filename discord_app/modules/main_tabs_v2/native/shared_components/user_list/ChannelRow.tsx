@@ -1,6 +1,6 @@
-// === Module 10876: ChannelRow ===
+// === Module 10879: ChannelRow ===
 
-// Module 10876 (ChannelRow)
+// Module 10879 (ChannelRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import DateUtils from "DateUtils" /* 5223 */;
@@ -9,9 +9,9 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import TextIcon2 from "TextIcon" /* 6970 */;
 import ForumIcon from "ForumIcon" /* 6978 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9455 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10877 */;
-import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14279 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9458 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10880 */;
+import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14287 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -21,7 +21,7 @@ import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let UserRowModes = fn(9220).UserRowModes;
+let UserRowModes = fn(9224).UserRowModes;
 const ReadStateTypes = fn(6266).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);

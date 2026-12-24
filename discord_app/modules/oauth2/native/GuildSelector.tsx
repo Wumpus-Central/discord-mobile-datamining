@@ -1,6 +1,6 @@
-// === Module 15528: GuildSelector ===
+// === Module 15539: GuildSelector ===
 
-// Module 15528 (GuildSelector)
+// Module 15539 (GuildSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -41,8 +41,8 @@ export default function GuildSelector(disabled) {
       onGuildChange(dependencyMap[6]).hideActionSheet(GuildSelector);
     };
     obj2.selectedItem = selectedGuildId;
-    obj.openLazy(asyncRequireImpl(9371, dependencyMap.paths), GuildSelector, obj2);
-    const tmp = asyncRequireImpl(9371, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(9374, dependencyMap.paths), GuildSelector, obj2);
+    const tmp = asyncRequireImpl(9374, dependencyMap.paths);
   }, items);
   let found = guilds.find((id) => id.id === selectedGuildId);
   let obj = { style: tmp.selectorGroup, children: null };
@@ -67,7 +67,7 @@ export default function GuildSelector(disabled) {
     const intl2 = selectedGuildId(1114).intl;
     name = intl2.string(selectedGuildId(1114).t.oM4E1A);
   }
-  items1[2] = closure_7(selectedGuildId(8420).FormRow, { label: name, disabled: disabled.disabled, trailing: closure_7(selectedGuildId(8420).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback });
+  items1[2] = closure_7(selectedGuildId(8422).FormRow, { label: name, disabled: disabled.disabled, trailing: closure_7(selectedGuildId(8422).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback });
   const obj5 = { style: tmp.label, children: null };
   const intl3 = selectedGuildId(1114).intl;
   obj5.children = intl3.format(selectedGuildId(1114).t.t9Jm9o, {});

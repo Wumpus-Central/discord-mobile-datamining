@@ -1,9 +1,9 @@
-// === Module 8763: InstagramNeutralIcon ===
+// === Module 8765: InstagramNeutralIcon ===
 
-// Module 8763 (InstagramNeutralIcon)
+// Module 8765 (InstagramNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod8764 from "module_8764" /* 8764 */;
+import _mod8766 from "module_8766" /* 8766 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function InstagramNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8764, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8766, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

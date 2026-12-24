@@ -1,6 +1,6 @@
-// === Module 14421: BadgeTierGrid ===
+// === Module 14430: BadgeTierGrid ===
 
-// Module 14421 (BadgeTierGrid)
+// Module 14430 (BadgeTierGrid)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -8,7 +8,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(8980).BadgeId.ORB_VOID];
+let items = [fn(8982).BadgeId.ORB_VOID];
 const set = new Set(items);
 const createStyles = fn(5398);
 let obj2 = { section: { gap: nativeDefault.space.PX_16 }, grid: null, row: null, item: null, wideItem: null, progressLabel: null, icon: null, dimmedIcon: null, subtitleRow: null, centeredText: null };
@@ -57,9 +57,9 @@ export default function BadgeTierGrid(badge) {
   if (tiers == null) {
     tiers = [];
   }
-  const tmp10 = isViewingOtherUser(11610);
+  const tmp10 = isViewingOtherUser(11613);
   const tmp9 = hasItem;
-  obj4.children = isViewingOtherUser(11610)(tiers, num).map((arr) => React4(View, {
+  obj4.children = isViewingOtherUser(11613)(tiers, num).map((arr) => React4(View, {
     style: row.row,
     collapsable: false,
     children: arr.map((owned) => {
@@ -72,7 +72,7 @@ export default function BadgeTierGrid(badge) {
       if (complex_icon_static_url == null) {
         complex_icon_static_url = owned.complex_icon_static_url;
       }
-      const tierRowSubtitle = badge(14392).getTierRowSubtitle({ tier: owned, isUnlocked: owned, isViewingOtherUser, isViewerOnUpgradeableNitro });
+      const tierRowSubtitle = badge(14401).getTierRowSubtitle({ tier: owned, isUnlocked: owned, isViewingOtherUser, isViewerOnUpgradeableNitro });
       const intl = badge(1114).intl;
       const t = badge(1114).t;
       items = [owned.name, tierRowSubtitle, intl.string(owned ? t.sTFApF : t.uHtDcT)];
@@ -99,8 +99,8 @@ export default function BadgeTierGrid(badge) {
         }
         items2[1] = dimmedIcon;
         obj4.style = items2;
-        tmp9Result = hasItem(isViewingOtherUser(14391), obj4);
-        const tmp11 = isViewingOtherUser(14391);
+        tmp9Result = hasItem(isViewingOtherUser(14400), obj4);
+        const tmp11 = isViewingOtherUser(14400);
       }
       const items3 = [tmp9Result, , ];
       let tmp13Result = null != owned.name;

@@ -1,6 +1,6 @@
-// === Module 16227: useSheetDismissPointerEvents ===
+// === Module 16237: useSheetDismissPointerEvents ===
 
-// Module 16227 (useSheetDismissPointerEvents)
+// Module 16237 (useSheetDismissPointerEvents)
 import _mod1662 from "module_1662" /* 1662 */;
 import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;

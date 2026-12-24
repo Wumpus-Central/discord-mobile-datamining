@@ -1,6 +1,6 @@
-// === Module 18775: MessagesItemSuggestedFriend ===
+// === Module 18787: MessagesItemSuggestedFriend ===
 
-// Module 18775 (MessagesItemSuggestedFriend)
+// Module 18787 (MessagesItemSuggestedFriend)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,9 +8,9 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
 import _mod7792 from "module_7792" /* 7792 */;
-import _mod14321 from "module_14321" /* 14321 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18776 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18777 */;
+import _mod14330 from "module_14330" /* 14330 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18788 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18789 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -150,7 +150,7 @@ export const MessagesItemSuggestedFriendFast = memoResult;
 export const MessagesItemSuggestedFriendFlash = memoResult1;
 export const MessagesItemSuggestedFriendLegend = noop.memo(function MessagesItemSuggestedFriendLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod14321.useRecyclingState(false);
+  [tmp2, tmp3] = _mod14330.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;

@@ -1,6 +1,6 @@
-// === Module 15448: MarkupLiteralImageRule ===
+// === Module 15459: MarkupLiteralImageRule ===
 
-// Module 15448 (MarkupLiteralImageRule)
+// Module 15459 (MarkupLiteralImageRule)
 import _modDef2077 from "module_2077" /* 2077 */;
 import MarkupTypes from "MarkupTypes" /* 5959 */;
 

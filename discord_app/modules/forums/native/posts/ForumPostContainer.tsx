@@ -1,10 +1,10 @@
-// === Module 12953: ForumPostContainer ===
+// === Module 12961: ForumPostContainer ===
 
-// Module 12953 (ForumPostContainer)
+// Module 12961 (ForumPostContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Card from "Card" /* 7024 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11492 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11495 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

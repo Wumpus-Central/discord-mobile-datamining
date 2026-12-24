@@ -1,11 +1,11 @@
-// === Module 12653: ChatGDMUpsellActionSheet ===
+// === Module 12659: ChatGDMUpsellActionSheet ===
 
-// Module 12653 (ChatGDMUpsellActionSheet)
+// Module 12659 (ChatGDMUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,10 +40,10 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onClick();
   }, items);
-  let obj = { showGradient: true, scrollable: true, startExpanded: true, header: closure_5(View, { style: tmp.titleImage, children: closure_5(onClick(12654).ChatGDMUpsellImage, { resizeMode: "contain" }) }), footer: null, children: null };
+  let obj = { showGradient: true, scrollable: true, startExpanded: true, header: closure_5(View, { style: tmp.titleImage, children: closure_5(onClick(12660).ChatGDMUpsellImage, { resizeMode: "contain" }) }), footer: null, children: null };
   const obj3 = { style: null, children: null };
   const items1 = [tmp.footer, ];
-  const obj2 = { style: tmp.titleImage, children: closure_5(onClick(12654).ChatGDMUpsellImage, { resizeMode: "contain" }) };
+  const obj2 = { style: tmp.titleImage, children: closure_5(onClick(12660).ChatGDMUpsellImage, { resizeMode: "contain" }) };
   items1[1] = { padding: 16, paddingBottom: useSafeAreaInsetsDefault().bottom + 16 };
   obj3.style = items1;
   const obj5 = { text: null, onPress: null };
@@ -74,7 +74,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj11 = { style: tmp.noticeContainer, children: null };
   const obj12 = { style: tmp.innerContainer, children: null };
   const obj4 = { padding: 16, paddingBottom: useSafeAreaInsetsDefault().bottom + 16 };
-  const items4 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(12657).TimerIcon, { size: "sm" }) }), ];
+  const items4 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(12663).TimerIcon, { size: "sm" }) }), ];
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl5 = onClick(1114).intl;
   obj14.children = intl5.string(onClick(1114).t.Fq3DJb);
@@ -82,7 +82,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   obj12.children = items4;
   const items5 = [closure_6(View, obj12), ];
   const obj15 = { style: tmp.secondInnerContainer, children: null };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12657).TimerIcon, { size: "sm" }) };
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12663).TimerIcon, { size: "sm" }) };
   const items6 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(6130).LinkIcon, { size: "sm" }) }), ];
   const obj17 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl6 = onClick(1114).intl;

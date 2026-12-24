@@ -1,13 +1,13 @@
-// === Module 19800: useConjureDiscordAccessCard ===
+// === Module 19814: useConjureDiscordAccessCard ===
 
-// Module 19800 (useConjureDiscordAccessCard)
+// Module 19814 (useConjureDiscordAccessCard)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
@@ -141,7 +141,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
                 dependencyMap = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj5 = { value: closure_0(7984).grantConjureDiscordAccess(closure_0), done: false };
+                const obj5 = { value: closure_0(7986).grantConjureDiscordAccess(closure_0), done: false };
                 return obj5;
               }
             }

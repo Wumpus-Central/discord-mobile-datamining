@@ -1,9 +1,9 @@
-// === Module 9519: MicrophoneSlashIcon ===
+// === Module 9522: MicrophoneSlashIcon ===
 
-// Module 9519 (MicrophoneSlashIcon)
+// Module 9522 (MicrophoneSlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod9520 from "module_9520" /* 9520 */;
+import _mod9523 from "module_9523" /* 9523 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MicrophoneSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9520, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9523, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

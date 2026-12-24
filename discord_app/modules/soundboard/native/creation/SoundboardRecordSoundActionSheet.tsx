@@ -1,12 +1,12 @@
-// === Module 21003: SoundboardRecordSoundActionSheet ===
+// === Module 21017: SoundboardRecordSoundActionSheet ===
 
-// Module 21003 (SoundboardRecordSoundActionSheet)
+// Module 21017 (SoundboardRecordSoundActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13710 */;
-import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 21012 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13718 */;
+import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 21026 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const NativePermissionTypes = fn(6747).NativePermissionTypes;
-const VoiceMessageConstants = fn(13449);
+const VoiceMessageConstants = fn(13457);
 ({ VOICE_RECORDING_MAX_DB: closure_10, WAVEFORM_WAVE_MAX_VALUE: closure_11 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -184,8 +184,8 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
           mediaEngine.removeListener(guildId(5623).MediaEngineEvent.VoiceActivity, c0);
           c0 = null;
         }
-        closure_0 = guildId(13710).generateBase64EncodedWaveform(arg0);
-        const obj2 = guildId(13710);
+        closure_0 = guildId(13718).generateBase64EncodedWaveform(arg0);
+        const obj2 = guildId(13718);
         return new Promise((waveform) => {
           const timeout = setTimeout(() => waveform({ uri: "", durationSecs: 0, waveform }), 5000);
           mediaEngine = mediaEngine.getMediaEngine();
@@ -280,8 +280,8 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
           mediaEngine.removeListener(guildId(5623).MediaEngineEvent.VoiceActivity, c0);
           c0 = null;
         }
-        closure_0 = guildId(13710).generateBase64EncodedWaveform(arg0);
-        const obj2 = guildId(13710);
+        closure_0 = guildId(13718).generateBase64EncodedWaveform(arg0);
+        const obj2 = guildId(13718);
         return new Promise((waveform) => {
           const timeout = setTimeout(() => waveform({ uri: "", durationSecs: 0, waveform }), 5000);
           mediaEngine = mediaEngine.getMediaEngine();
@@ -400,7 +400,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const stringResult = intl.string("idle" !== tmp5 ? t.hHBkuG : t["/VJ/Sp"]);
   let obj2 = guildId(1662);
   let first1 = tmp23;
-  ({ accessibilityActions, onAccessibilityAction } = analyticsSource(9435)(() => {
+  ({ accessibilityActions, onAccessibilityAction } = analyticsSource(9438)(() => {
     if ("idle" === first.status) {
       first.start();
     } else {
@@ -417,7 +417,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   obj3.header = release(guildId(7817).BottomSheetTitleHeader, obj4);
   let tmp26Result = null;
   if ("idle" !== tmp5) {
-    tmp26Result = tmp26(tmp2(14093), { wakeLockKey: "SoundboardRecordSoundActionSheet" });
+    tmp26Result = tmp26(tmp2(14101), { wakeLockKey: "SoundboardRecordSoundActionSheet" });
   }
   const items6 = [tmp26Result, ];
   let obj5 = { style: tmp.body, children: null };
@@ -425,7 +425,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const obj7 = { style: tmp.pill, children: null };
   if ("idle" !== tmp5) {
     const obj8 = { isRecording: tmp23, initialAnimation: sharedValue, recording: null, leftAccessory: null };
-    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(21012).MAX_RECORDING_SECONDS };
+    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(21026).MAX_RECORDING_SECONDS };
     obj8.recording = obj9;
     const obj10 = { style: tmp.trashButton, children: null };
     const obj11 = { icon: tmp2(6142), variant: null, size: "sm", maxFontSizeMultiplier: 2, accessibilityLabel: null, onPress: null };
@@ -439,15 +439,15 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     obj11.onPress = function onPress() {
       return first.cancel();
     };
-    obj10.children = tmp26(tmp9(8273).IconButton, obj11);
+    obj10.children = tmp26(tmp9(8275).IconButton, obj11);
     obj8.leftAccessory = tmp26(tmp28, obj10);
-    let tmp26Result2 = tmp26(tmp2(14095), obj8);
-    const tmp2Result = tmp2(14095);
+    let tmp26Result2 = tmp26(tmp2(14103), obj8);
+    const tmp2Result = tmp2(14103);
   } else {
     const obj12 = { style: tmp.idlePill, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl3 = tmp9(1114).intl;
-    const obj14 = { maxSeconds: tmp9(21012).MAX_RECORDING_SECONDS };
+    const obj14 = { maxSeconds: tmp9(21026).MAX_RECORDING_SECONDS };
     obj13.children = intl3.formatToPlainString(tmp9(1114).t.TYmU48, obj14);
     obj12.children = tmp26(tmp9(5925).Text, obj13);
     tmp26Result2 = tmp26(tmp28, obj12);
@@ -456,7 +456,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const items7 = [release(sharedValue1, obj7), ];
   const obj15 = { gesture: memo, children: null };
   const obj16 = { style: tmp.recordButton, children: null };
-  const obj17 = { icon: analyticsSource(13131), variant: null, size: "lg", accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null, onPress: null };
+  const obj17 = { icon: analyticsSource(13139), variant: null, size: "lg", accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null, onPress: null };
   let str2 = "primary";
   if (first1) {
     str2 = "secondary";
@@ -468,7 +468,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   obj17.onPress = function onPress() {
 
   };
-  obj16.children = release(guildId(8273).IconButton, obj17);
+  obj16.children = release(guildId(8275).IconButton, obj17);
   obj15.children = release(sharedValue1, obj16);
   items7[1] = release(guildId(7189).GestureDetector, obj15);
   obj6.children = items7;

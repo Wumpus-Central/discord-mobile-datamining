@@ -1,11 +1,11 @@
-// === Module 13632: AppLauncherList ===
+// === Module 13640: AppLauncherList ===
 
-// Module 13632 (AppLauncherList)
+// Module 13640 (AppLauncherList)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import mergeProps from "mergeProps" /* 5534 */;
 import Search_SearchBar from "Search/SearchBar" /* 7586 */;
-import _modDef13633 from "module_13633" /* 13633 */;
+import _modDef13641 from "module_13641" /* 13641 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,25 +21,25 @@ export function AppLauncherList(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   let appLauncherFlashListProps;
   const bottom = appLauncherFlashListProps(1637)().bottom;
-  appLauncherFlashListProps = ref(13558).useAppLauncherFlashListProps();
+  appLauncherFlashListProps = ref(13566).useAppLauncherFlashListProps();
   items = [appLauncherFlashListProps.scrollerRef, ref];
   const memo = noop.useMemo(() => mergeProps.mergeRefs(appLauncherFlashListProps.scrollerRef, ref), items);
   const obj3 = { contentContainerStyle: null, scrollIndicatorInsets: { bottom }, ref: memo };
   const items1 = [{ paddingBottom: bottom }, merged.contentContainerStyle];
   obj3.contentContainerStyle = items1;
-  const obj = ref(13558);
+  const obj = ref(13566);
   const merged1 = Object.assign(merged);
   ({ onScroll: obj2.animatedOnScroll, gestureRef: obj2.simultaneousHandlers, animatedProps: obj2.animatedProps } = appLauncherFlashListProps);
-  return jsx(appLauncherFlashListProps(13558), { contentContainerStyle: null, scrollIndicatorInsets: { bottom }, ref: memo });
+  return jsx(appLauncherFlashListProps(13566), { contentContainerStyle: null, scrollIndicatorInsets: { bottom }, ref: memo });
 }
 export function AppLauncherListEmptyState() {
   const tmp = closure_6();
-  const obj = { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13633, darkSource: _modDef13633, title: null, body: null };
+  const obj = { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13641, darkSource: _modDef13641, title: null, body: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.vYocDz);
   const intl2 = util.intl;
   obj.body = intl2.string(util.t.V6nAfF);
-  return jsx(native.EmptyState, { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13633, darkSource: _modDef13633, title: null, body: null });
+  return jsx(native.EmptyState, { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: _modDef13641, darkSource: _modDef13641, title: null, body: null });
 }
 export function AppLauncherListSearchBar(arg0) {
   const obj = { style: closure_6().searchBarContainer, children: null };

@@ -1,11 +1,11 @@
-// === Module 13387: CheckpointGameCard ===
+// === Module 13395: CheckpointGameCard ===
 
-// Module 13387 (CheckpointGameCard)
+// Module 13395 (CheckpointGameCard)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import CheckpointTextDefault from "CheckpointText" /* 13340 */;
+import CheckpointTextDefault from "CheckpointText" /* 13348 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 
@@ -60,7 +60,7 @@ export function CheckpointGameCard(game) {
     const items2 = [, ];
     ({ coverImage: arr3[0], unknownCover: arr3[1] } = tmp);
     obj6.style = items2;
-    obj6.children = closure_5(id(8390).UnknownGameIcon, { size: "lg" });
+    obj6.children = closure_5(id(8392).UnknownGameIcon, { size: "lg" });
     tmp9 = closure_5(View, obj6);
   }
   const items3 = [tmp9, children];

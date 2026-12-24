@@ -1,22 +1,22 @@
-// === Module 14292: ChannelTabsActionCreators ===
+// === Module 14300: ChannelTabsActionCreators ===
 
-// Module 14292 (ChannelTabsActionCreators)
+// Module 14300 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 14290 */;
-import TabsExperiment from "TabsExperiment" /* 14291 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 14298 */;
+import TabsExperiment from "TabsExperiment" /* 14299 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import TypingStore from "TypingStore" /* 12949 */;
+import TypingStore from "TypingStore" /* 12957 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 14289 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 14297 */;
 
 const require = globalThis.__r;
 
@@ -550,14 +550,14 @@ export function navigateActiveTabHistory(arg0) {
               const uRL = new URL(tmp11);
               ({ pathname, search, hash } = uRL);
               const _HermesInternal = HermesInternal;
-              const tabLocationForPath = tmp(14290).getTabLocationForPath("" + pathname + search + hash);
+              const tabLocationForPath = tmp(14298).getTabLocationForPath("" + pathname + search + hash);
               let isSameTabLocationResult = null != tabLocationForPath;
               if (isSameTabLocationResult) {
-                isSameTabLocationResult = tmp(14290).isSameTabLocation(tabLocationForPath, tmp30);
-                const tmpResult2 = tmp(14290);
+                isSameTabLocationResult = tmp(14298).isSameTabLocation(tabLocationForPath, tmp30);
+                const tmpResult2 = tmp(14298);
               }
               flag = isSameTabLocationResult;
-              const tmpResult = tmp(14290);
+              const tmpResult = tmp(14298);
             }
           }
           if (!flag) {

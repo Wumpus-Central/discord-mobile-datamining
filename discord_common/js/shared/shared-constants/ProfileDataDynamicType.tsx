@@ -1,6 +1,6 @@
-// === Module 11129: ProfileDataDynamicType ===
+// === Module 11132: ProfileDataDynamicType ===
 
-// Module 11129 (ProfileDataDynamicType)
+// Module 11132 (ProfileDataDynamicType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileDataDynamicType.tsx");

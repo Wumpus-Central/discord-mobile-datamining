@@ -1,9 +1,9 @@
-// === Module 8063: conjureManagedCopyConnection ===
+// === Module 8065: conjureManagedCopyConnection ===
 
-// Module 8063 (conjureManagedCopyConnection)
+// Module 8065 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8045 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8047 */;
 
 const require = globalThis.__r;
 
@@ -20,9 +20,6 @@ export const managedCopyFrameHandlers = {
   },
   downstream_updates(event, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_DOWNSTREAM_UPDATES_SET", projectId: projectId.projectId, event });
-  },
-  upstream_update(event, projectId) {
-    DispatcherDefault.dispatch({ type: "CONJURE_UPSTREAM_UPDATE_SET", projectId: projectId.projectId, event });
   }
 };
 export function setConjureDownstreamUpdates(projectId, enabled) {

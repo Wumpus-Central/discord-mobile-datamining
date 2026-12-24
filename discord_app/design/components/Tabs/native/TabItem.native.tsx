@@ -1,6 +1,6 @@
-// === Module 11271: TabItem ===
+// === Module 11274: TabItem ===
 
-// Module 11271 (TabItem)
+// Module 11274 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -177,7 +177,7 @@ export function TabItem(arg0) {
       str = "neutral";
     }
     const obj6 = { variant: str };
-    obj5.children = closure_5(tmp3(9014).IndicatorDot, obj6);
+    obj5.children = closure_5(tmp3(9016).IndicatorDot, obj6);
     tmp14Result2 = closure_5(closure_4, obj5);
   }
   items3[2] = tmp14Result2;

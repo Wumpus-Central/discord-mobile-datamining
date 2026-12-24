@@ -1,6 +1,6 @@
-// === Module 13195: ? ===
+// === Module 13203: ? ===
 
-// Module 13195
+// Module 13203
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_env_labNight_fgLeft.webp.js");
