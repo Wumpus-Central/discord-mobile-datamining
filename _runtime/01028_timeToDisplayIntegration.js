@@ -192,7 +192,7 @@ export () => {
                   let found;
                   if (null !== spans) {
                     if (debug1 !== closure_129_4) {
-                      found = closure_129_4.find(/* F149712 */ function() { ... });
+                      found = closure_129_4.find(/* F149866 */ function() { ... });
                     }
                   }
                   closure_128_1 = found;
@@ -239,9 +239,9 @@ export () => {
                   let _HermesInternal4 = HermesInternal;
                   str2("[" + c3 + "] Updated existing ttid span.", closure_128_1);
                 }
-              } catch (tmp87) {
+              } catch (tmp91) {
                 c3 = tmp;
-                throw tmp87;
+                throw tmp91;
               }
             }
           });
@@ -308,7 +308,7 @@ export () => {
                       let found;
                       if (null !== spans) {
                         if (debug1 !== closure_129_4) {
-                          found = closure_129_4.find(/* F149714 */ function() { ... });
+                          found = closure_129_4.find(/* F149868 */ function() { ... });
                         }
                       }
                       closure_128_1 = found;

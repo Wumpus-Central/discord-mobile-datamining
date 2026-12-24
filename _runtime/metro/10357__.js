@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 138, height: 45, scales: [1], hash: "6d5196682bd1780f0f3ce9c76b33f86f", name: "img_boost_subheader_error_mobile", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 88, height: 14, scales: [1], hash: "f1156968068e890dc5d7424e6550d5a8", name: "img_boost_activated_border", type: "png" });

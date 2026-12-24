@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/cake", scales: [1], hash: "5e97f77fa84a52c399dbcd36bc129d4c", name: "cake-loop", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box", scales: [1], hash: "d39cc96091eed83286d751e1626388c0", name: "box-loop", type: "lottiejson" });

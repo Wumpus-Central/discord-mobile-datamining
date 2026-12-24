@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest", scales: [1], hash: "1544f0c7c52bc2fc38b95f623748782c", name: "chest-idle", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/cake", scales: [1], hash: "e7f9e70c28c400a96f0d558cf5e5f2c1", name: "cake-idle", type: "lottiejson" });

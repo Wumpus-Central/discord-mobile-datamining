@@ -57,7 +57,7 @@ function _getGraphQLOperation(operationName) {
           const obj3 = { operationType: match1[1], operationName: "t" };
           obj = obj3;
         } else {
-          obj = { operationType: "includes", operationName: "clearTimeout" };
+          obj = { operationType: "t", operationName: "formatToPlainString" };
         }
       }
       let operationName2 = obj.operationName;
@@ -333,7 +333,7 @@ export function parseGraphQLQuery(str) {
       const obj3 = { operationType: match1[1], operationName: "t" };
       let obj = obj3;
     } else {
-      obj = { operationType: "includes", operationName: "clearTimeout" };
+      obj = { operationType: "t", operationName: "formatToPlainString" };
     }
     return obj;
   }

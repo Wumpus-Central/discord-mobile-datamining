@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "dc61f45d0cc4d873f94fb631a2db066a", name: "CircleCheckIcon", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/self_mod/stranger_danger/images", width: 20.5, height: 20, scales: [2, 3], hash: "299af2ed269e4c4a219cf298ab102ec4", name: "ic_thumbsup", type: "png" });

@@ -2,15 +2,19 @@
 
 // Module 8382
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8300 from "module_8300" /* 8300 */;
+import appendTransformPropsDefault from "appendTransformProps" /* 8286 */;
+import extractFontDefault from "extractFont" /* 8300 */;
+import _modDef8302 from "module_8302" /* 8302 */;
+import _modDef8379 from "module_8379" /* 8379 */;
 import _modDef8383 from "module_8383" /* 8383 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const Use = fn;
+const TextPath = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -30,68 +34,93 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
+let closure_3 = ["children", "xlinkHref", "href", "startOffset", "method", "spacing", "side", "alignmentBaseline", "midLine"];
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class Use {
+class TextPath {
   constructor() {
     self = this;
-    tmp = closure_3(this, Use);
-    tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(Use);
-    tmp3 = closure_4;
-    if (metroImportDefault()) {
-      tmp7 = globalThis;
+    items = [...arguments];
+    closure_0 = undefined;
+    tmp = hasOwnProperty(this, TextPath);
+    items1 = [...items];
+    tmp2 = metroImportDefault;
+    obj = metroImportDefault(TextPath);
+    tmp3 = closure_6;
+    if (closure_9()) {
+      tmp5 = globalThis;
       _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
     } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
+      constructResult = obj.apply(self, items1);
     }
-    return tmp3(self, constructResult);
+    tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.setNativeProps = (matrix) => {
+      matrix = matrix.matrix;
+      let tmp = !matrix;
+      if (!matrix) {
+        tmp = appendTransformPropsDefault(matrix);
+      }
+      if (tmp) {
+        matrix.matrix = tmp;
+      }
+      const merged = Object.assign(matrix, TextPath(8294).pickNotNil(extractFontDefault(matrix, true)));
+      if (closure_0.root) {
+        const root = closure_0.root;
+        root.setNativeProps(matrix);
+      }
+      const obj = TextPath(8294);
+    };
+    return tmp3Result;
   }
 }
-_inherits(Use, _modDef8300);
+_inherits(TextPath, _modDef8302);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
     const props = this.props;
-    let str = props.href;
-    ({ children, x, y, width, height } = props);
-    if (undefined === str) {
-      str = props.xlinkHref;
+    ({ children, href } = props);
+    if (undefined === href) {
+      href = props.xlinkHref;
     }
-    let match = str;
-    if (str) {
-      match = str.match(Use(8292).idPattern);
+    const startOffset = props.startOffset;
+    let num = 0;
+    if (undefined !== startOffset) {
+      num = startOffset;
     }
-    let tmp4 = match;
+    ({ method, spacing, side, alignmentBaseline, midLine } = props);
+    let match = href;
+    if (href) {
+      match = href.match(TextPath(8294).idPattern);
+    }
+    let tmp5 = match;
     if (match) {
-      tmp4 = match[1];
+      tmp5 = match[1];
     }
-    if (!tmp4) {
+    if (tmp5) {
+      const withoutXYResult = TextPath(8293).withoutXY(self, tmp);
+      const _Object = Object;
+      const obj3 = { children };
+      const obj4 = { href: tmp5, startOffset: num, method, spacing, side, alignmentBaseline, midLine };
+      const merged = Object.assign(withoutXYResult, extractFontDefault(obj3, true), obj4);
+      withoutXYResult.ref = self.refMethod;
+      const obj5 = {};
+      const obj2 = TextPath(8293);
+      const merged1 = Object.assign(withoutXYResult);
+      return jsx(_modDef8383, {});
+    } else {
       const _console = console;
-      console.warn(`Invalid \`href\` prop for \`Use\` element, expected a href like "#id", but got: "${str}"`);
+      console.warn(`Invalid \`href\` prop for \`TextPath\` element, expected a href like "#id", but got: "${href}"`);
+      const obj = { ref: self.refMethod, children };
+      return jsx(_modDef8379, { ref: self.refMethod, children });
     }
-    const size = { href: tmp4, x, y, width, height };
-    const obj = {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    };
-    const merged = Object.assign(Use(8291).withoutXY(this, props));
-    const merged1 = Object.assign(size);
-    obj.children = children;
-    return <tmp7 ref={function ref(arg0) {
-      return self.refMethod(arg0);
-    }} />;
+    tmp = _objectWithoutProperties(props, closure_3);
   }
 };
-const items = [entry];
-const importDefaultResultResult = _createClass(Use, items);
-importDefaultResultResult.displayName = "Use";
-importDefaultResultResult.defaultProps = { x: 0, y: 0, width: 0, height: 0 };
+let items = [entry];
+const importDefaultResultResult = _createClass(TextPath, items);
+importDefaultResultResult.displayName = "TextPath";
 
 export default importDefaultResultResult;

@@ -1,17 +1,14 @@
 // === Module 16748: ? ===
 
 // Module 16748
-import _mod16717 from "module_16717" /* 16717 */;
-import element from "element" /* 16749 */;
-import getOwnPropertyDescriptor from "module_16716" /* 16716 */;
+import _mod16749 from "module_16749" /* 16749 */;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16717(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
-    }
-  }).a);
-}
 
-export default tmp2;
+export default (obj) => {
+  if (typeof obj === "object") {
+    let tmp2 = null !== obj;
+  } else {
+    tmp2 = _mod16749(obj);
+  }
+  return tmp2;
+};

@@ -1,269 +1,81 @@
 // === Module 11898: ? ===
 
 // Module 11898
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11714 */;
-import now from "now" /* 11731 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11710 */;
+import findMostLikelyADYear from "findMostLikelyADYear" /* 11711 */;
 
-let self = this;
-const SVCasualDateParser = require;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
+const combined = "(" + exports.NUMBER_PATTERN + ")\\s{0,5}(" + repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_DICTIONARY) + ")\\s{0,5}";
+const regExp = new RegExp(combined, "i");
+const combined1 = "(" + exports.NUMBER_PATTERN + ")\\s{0,5}(" + repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_NO_ABBR_DICTIONARY) + ")\\s{0,5}";
+
+export function parseDuration(arg0) {
+  let str = arg0;
+  const obj = {};
+  let match = regExp.exec(arg0);
+  while (match) {
+    let str2 = match[1];
+    let formatted = str2.toLowerCase();
+    if (undefined !== exports.INTEGER_WORD_DICTIONARY[formatted]) {
+      let parsed = exports.INTEGER_WORD_DICTIONARY[formatted];
     } else {
-      callResult = call(constructResult);
+      let _parseInt = parseInt;
+      parsed = parseInt(formatted);
     }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+    let str3 = match[2];
+    obj[exports.TIME_UNIT_DICTIONARY[str3.toLowerCase(str3)]] = parsed;
+    let substr = str.substring(match[0].length);
+    match = regExp.exec(substr);
+    str = substr;
   }
+  return obj;
 }
-let self2 = this;
-if (this) {
-  self2 = self.__createBinding;
-}
-if (self2) {
-  let __setModuleDefault = self;
-  if (self) {
-    __setModuleDefault = self.__setModuleDefault;
-  }
-  if (__setModuleDefault) {
-    let fn = self;
-    if (self) {
-      fn = self.__importStar;
-    }
-    if (!fn) {
-      fn = function c(arg0) {
-        fn = Object.getOwnPropertyNames;
-        if (!fn) {
-          fn = (obj) => {
-            items = [];
-            for (const key10005 in arg0) {
-              let _Object = Object;
-              hasOwnProperty = Object.prototype.hasOwnProperty;
-              let call = hasOwnProperty.call;
-              if (typeof call === "unknown") {
-                let hasOwnPropertyResult = hasOwnProperty(key10005);
-              } else {
-                hasOwnPropertyResult = call(arg0, key10005);
-              }
-              if (!hasOwnPropertyResult) {
-                continue;
-              } else {
-                items[items.length] = key10005;
-                continue;
-              }
-              continue;
-            }
-            return items;
-          };
-        }
-        return fn(arg0);
-      };
-      fn = (__esModule) => {
-        if (__esModule) {
-          if (__esModule.__esModule) {
-            return __esModule;
-          }
-        }
-        const obj = {};
-        if (null != __esModule) {
-          const arr = fn(__esModule);
-          for (let num = 0; num < arr.length; num = num + 1) {
-            if ("default" !== arr[num]) {
-              let tmp4 = self2(obj, __esModule, arr[num]);
-            }
-          }
-        }
-        __setModuleDefault(obj, __esModule);
-        return obj;
-      };
-    }
-    const _Object3 = Object;
-    let closure_9 = fn(now);
-    const _RegExp = RegExp;
-    const regExp = new RegExp("(nu|idag|imorgon|\u00F6vermorgon|ig\u00E5r|f\u00F6rrg\u00E5r|i\\s*f\u00F6rrg\u00E5r)(?:\\s*(?:p\u00E5\\s*)?(morgonen?|f\u00F6rmiddagen?|middagen?|eftermiddagen?|kv\u00E4llen?|natten?|midnatt))?(?=\\W|$)", "i");
-    class SVCasualDateParser {
-      constructor() {
-        self = this;
-        tmp = c2(this, SVCasualDateParser);
-        tmp2 = closure_4;
-        obj = closure_4(SVCasualDateParser);
-        tmp3 = closure_3;
-        if (hasOwnProperty()) {
-          tmp7 = globalThis;
-          _Reflect = Reflect;
-          tmp8 = arguments;
-          constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-        } else {
-          tmp4 = arguments;
-          tmp5 = arguments;
-          constructResult = obj(...arguments);
-        }
-        return tmp3(self, constructResult);
-      }
-    }
-    _inherits(SVCasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-    const entry = {
-      key: "innerPattern",
-      value: function innerPattern(arg0) {
-            return regExp;
-          }
-    };
-    let items = [entry, ];
-    const entry1 = {
-      key: "innerExtract",
-      value: function innerExtract(refDate, arg1) {
-            refDate = refDate.refDate;
-            const formatted = arg1[1] || "".toLowerCase();
-            const formatted1 = arg1[2] || "".toLowerCase();
-            const parsingComponents = refDate.createParsingComponents();
-            if ("nu" === formatted) {
-              let nowResult = closure_9.now(refDate.reference);
-            } else if ("idag" === formatted) {
-              nowResult = closure_9.today(refDate.reference);
-            } else {
-              if ("imorgon" !== formatted) {
-                if ("imorn" !== formatted) {
-                  if ("ig\u00E5r" === formatted) {
-                    const _Date2 = Date;
-                    const date = new Date(refDate.getTime());
-                    date.setDate(date.getDate() - 1);
-                    SVCasualDateParser(11713).assignSimilarDate(parsingComponents, date);
-                    SVCasualDateParser(11713).implySimilarTime(parsingComponents, date);
-                    nowResult = parsingComponents;
-                  } else if ("f\u00F6rrg\u00E5r" === formatted) {
-                    const _Date = Date;
-                    const date1 = new Date(refDate.getTime());
-                    date1.setDate(date1.getDate() - 2);
-                    SVCasualDateParser(11713).assignSimilarDate(parsingComponents, date1);
-                    SVCasualDateParser(11713).implySimilarTime(parsingComponents, date1);
-                    nowResult = parsingComponents;
-                  } else {
-                    nowResult = parsingComponents;
-                  }
-                }
-              }
-              const _Date3 = Date;
-              const date2 = new Date(refDate.getTime());
-              date2.setDate(date2.getDate() + 1);
-              SVCasualDateParser(11713).assignSimilarDate(parsingComponents, date2);
-              SVCasualDateParser(11713).implySimilarTime(parsingComponents, date2);
-              nowResult = parsingComponents;
-            }
-            switch (formatted1) {
-              case "morgon":
-                nowResult.imply("hour", 6);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-                return nowResult;
-              case "morgonen":
-                nowResult.imply("hour", 6);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-                return nowResult;
-              case "f\u00F6rmiddag":
-                nowResult.imply("hour", 9);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "f\u00F6rmiddagen":
-                nowResult.imply("hour", 9);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "middag":
-                nowResult.imply("hour", 12);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "middagen":
-                nowResult.imply("hour", 12);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "eftermiddag":
-                nowResult.imply("hour", 15);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "eftermiddagen":
-                nowResult.imply("hour", 15);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "kv\u00E4ll":
-                nowResult.imply("hour", 20);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "kv\u00E4llen":
-                nowResult.imply("hour", 20);
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "natt":
-                if ("midnatt" === formatted1) {
-                  nowResult.imply("hour", 0);
-                } else {
-                  nowResult.imply("hour", 2);
-                }
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "natten":
-                if ("midnatt" === formatted1) {
-                  nowResult.imply("hour", 0);
-                } else {
-                  nowResult.imply("hour", 2);
-                }
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-              case "midnatt":
-                if ("midnatt" === formatted1) {
-                  nowResult.imply("hour", 0);
-                } else {
-                  nowResult.imply("hour", 2);
-                }
-                nowResult.imply("minute", 0);
-                nowResult.imply("second", 0);
-                nowResult.imply("millisecond", 0);
-              break;
-            }
-            const str = arg1[1] || "";
-            const str2 = arg1[2] || "";
-          }
-    };
-    items[1] = entry1;
-    exports.default = _createClass(SVCasualDateParser, items);
+export function parseNumberPattern(match) {
+  const formatted = match.toLowerCase();
+  if (undefined !== exports.INTEGER_WORD_DICTIONARY[formatted]) {
+    let parsed = exports.INTEGER_WORD_DICTIONARY[formatted];
   } else {
-    const _Object2 = Object;
+    const _parseInt = parseInt;
+    parsed = parseInt(formatted);
   }
-} else {
-  let _Object = Object;
+  return parsed;
 }
+export function parseOrdinalNumberPattern(match) {
+  const formatted = match.toLowerCase();
+  if (undefined !== exports.ORDINAL_NUMBER_DICTIONARY[formatted]) {
+    return exports.ORDINAL_NUMBER_DICTIONARY[formatted];
+  } else {
+    const _parseInt = parseInt;
+    return parseInt(formatted);
+  }
+}
+export function parseYear(match) {
+  if (obj.test(match)) {
+    const _parseInt2 = parseInt;
+    const parsed = parseInt(match);
+    let findMostLikelyADYearResult = parsed;
+    if (parsed < 100) {
+      findMostLikelyADYearResult = findMostLikelyADYear.findMostLikelyADYear(parsed);
+    }
+    return findMostLikelyADYearResult;
+  } else {
+    const formatted = match.toLowerCase();
+    if (undefined !== exports.INTEGER_WORD_DICTIONARY[formatted]) {
+      return exports.INTEGER_WORD_DICTIONARY[formatted];
+    } else {
+      const _parseInt = parseInt;
+      return parseInt(match);
+    }
+  }
+  obj = /\d+/;
+}
+export const WEEKDAY_DICTIONARY = { "söndag": 0, "sön": 0, so: 0, "måndag": 1, "mån": 1, "må": 1, tisdag: 2, tis: 2, ti: 2, onsdag: 3, ons: 3, on: 3, torsdag: 4, tors: 4, to: 4, fredag: 5, fre: 5, fr: 5, "lördag": 6, "lör": 6, "lö": 6 };
+export const MONTH_DICTIONARY = { januari: 1, jan: 1, "jan.": 1, februari: 2, feb: 2, "feb.": 2, mars: 3, mar: 3, "mar.": 3, april: 4, apr: 4, "apr.": 4, maj: 5, juni: 6, jun: 6, "jun.": 6, juli: 7, jul: 7, "jul.": 7, augusti: 8, aug: 8, "aug.": 8, september: 9, sep: 9, "sep.": 9, sept: 9, oktober: 10, okt: 10, "okt.": 10, november: 11, nov: 11, "nov.": 11, december: 12, dec: 12, "dec.": 12 };
+export const ORDINAL_NUMBER_DICTIONARY = { "första": 1, andra: 2, tredje: 3, "fjärde": 4, femte: 5, "sjätte": 6, sjunde: 7, "åttonde": 8, nionde: 9, tionde: 10, elfte: 11, tolfte: 12, trettonde: 13, fjortonde: 14, femtonde: 15, sextonde: 16, sjuttonde: 17, artonde: 18, nittonde: 19, tjugonde: 20, "tjugoförsta": 21, tjugoandra: 22, tjugotredje: 23, "tjugofjärde": 24, tjugofemte: 25, "tjugosjätte": 26, tjugosjunde: 27, "tjugoåttonde": 28, tjugonionde: 29, trettionde: 30, "trettioförsta": 31 };
+export const INTEGER_WORD_DICTIONARY = { en: 1, ett: 1, "två": 2, tre: 3, fyra: 4, fem: 5, sex: 6, sju: 7, "åtta": 8, nio: 9, tio: 10, elva: 11, tolv: 12, tretton: 13, fjorton: 14, femton: 15, sexton: 16, sjutton: 17, arton: 18, nitton: 19, tjugo: 20, "trettiо": 30, fyrtio: 40, femtio: 50, sextio: 60, sjuttio: 70, "åttio": 80, nittio: 90, hundra: 100, tusen: 1000 };
+export const TIME_UNIT_DICTIONARY = { sek: "second", sekund: "second", sekunder: "second", min: "minute", minut: "minute", minuter: "minute", tim: "hour", timme: "hour", timmar: "hour", dag: "day", dagar: "day", vecka: "week", veckor: "week", "mån": "month", "månad": "month", "månader": "month", "år": "year", "kvartаl": "quarter", kvartal: "quarter" };
+export const TIME_UNIT_NO_ABBR_DICTIONARY = { sekund: "second", sekunder: "second", minut: "minute", minuter: "minute", timme: "hour", timmar: "hour", dag: "day", dagar: "day", vecka: "week", veckor: "week", "månad": "month", "månader": "month", "år": "year", kvartal: "quarter" };
+export const NUMBER_PATTERN = "(?:" + repeatedTimeunitPattern.matchAnyPattern(exports.INTEGER_WORD_DICTIONARY) + "|\\d+)";
+export const ORDINAL_NUMBER_PATTERN = "(?:" + repeatedTimeunitPattern.matchAnyPattern(exports.ORDINAL_NUMBER_DICTIONARY) + "|\\d{1,2}(?:e|:e))";
+export const TIME_UNIT_PATTERN = "(?:" + repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_DICTIONARY) + ")";
+export const TIME_UNITS_PATTERN = repeatedTimeunitPattern.repeatedTimeunitPattern("", combined);
+export const TIME_UNITS_NO_ABBR_PATTERN = repeatedTimeunitPattern.repeatedTimeunitPattern("", combined1);

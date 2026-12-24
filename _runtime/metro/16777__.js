@@ -1,42 +1,73 @@
 // === Module 16777: ? ===
 
 // Module 16777
-import _mod16716 from "module_16716" /* 16716 */;
-import _mod16717 from "module_16717" /* 16717 */;
-import _mod16719 from "module_16719" /* 16719 */;
-import _mod16720 from "module_16720" /* 16720 */;
-import _mod16737 from "module_16737" /* 16737 */;
-import _mod16746 from "module_16746" /* 16746 */;
-import _mod16766 from "module_16766" /* 16766 */;
+import _mod16726 from "module_16726" /* 16726 */;
+import text from "text" /* 16735 */;
+import _mod16758 from "module_16758" /* 16758 */;
+import _mod16775 from "module_16775" /* 16775 */;
 import _mod16778 from "module_16778" /* 16778 */;
 
-let closure_4 = _mod16720([].concat);
-if (!assign) {
-  assign = function assign(arg0, arg1) {
-    const tmp = _mod16737(arg0);
-    const f = _mod16766.f;
-    for (let num = 1; length > num; num = num + 1) {
-      let tmp5 = _mod16719(arguments[num]);
-      if (f) {
-        let tmp8 = _mod16778(tmp5);
-        let arr = closure_4(tmp8, f(tmp5));
-      } else {
-        arr = _mod16778(tmp5);
+const enumerable = "enumerable";
+const configurable = "configurable";
+const writable = "writable";
+if (_mod16726) {
+  if (_mod16778) {
+    defineProperty = function defineProperty(fn, arg1, value) {
+      _mod16775(fn);
+      const tmp2 = text(arg1);
+      _mod16775(value);
+      let tmp4 = value;
+      if (typeof fn === "function") {
+        tmp4 = value;
+        if ("prototype" === tmp2) {
+          tmp4 = value;
+          if ("value" in value) {
+            tmp4 = value;
+            if (writable in value) {
+              tmp4 = value;
+              if (!value[writable]) {
+                const tmp7 = getOwnPropertyDescriptor(fn, tmp2);
+                let tmp8 = tmp7;
+                if (tmp7) {
+                  tmp8 = tmp7[writable];
+                }
+                tmp4 = value;
+                if (tmp8) {
+                  fn[tmp2] = value.value;
+                  const obj = { configurable: configurable in value ? value[configurable] : tmp7[configurable], enumerable: enumerable in value ? value[enumerable] : tmp7[enumerable], writable: false };
+                }
+              }
+            }
+          }
+        }
       }
-      let length2 = arr.length;
-      for (let num2 = 0; length2 > num2; num2 = num2 + 1) {
-        let tmp9 = arr[num2];
-        let tmp12 = _mod16716;
-        if (tmp12) {
-          tmp12 = !_mod16746(tmp2, tmp5, tmp9);
+      return defineProperty(fn, tmp2, tmp4);
+    };
+  }
+  let defineProperty2 = defineProperty;
+} else {
+  defineProperty2 = function defineProperty(arg0, arg1, value) {
+    _mod16775(arg0);
+    const tmp2 = text(arg1);
+    _mod16775(value);
+    if (!_mod16758) {
+      if (!("get" in value)) {
+        if (!("set" in value)) {
+          if ("value" in value) {
+            arg0[tmp2] = value.value;
+          }
+          return arg0;
         }
-        if (!tmp12) {
-          tmp[tmp9] = tmp5[tmp9];
-        }
+      }
+      const tmp8 = new TypeError("Accessors not supported");
+      throw tmp8;
+    } else {
+      try {
+        return defineProperty(arg0, tmp2, value);
+      } catch (err) {
       }
     }
-    return tmp;
   };
 }
 
-export default assign;
+export const f = defineProperty2;

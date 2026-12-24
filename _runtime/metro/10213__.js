@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 101, height: 66, scales: [1], hash: "057972d3e261e9df4e35d232305547cc", name: "guild_identity_education_light_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 104, height: 67, scales: [1], hash: "e803c89e1ed60645812f57cc69aa2632", name: "guild_identity_education_dark_placeholder", type: "png" });

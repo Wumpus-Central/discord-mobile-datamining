@@ -1,29 +1,30 @@
 // === Module 8170: ? ===
 
 // Module 8170
-import _mod518 from "module_518" /* 518 */;
-import _mod521 from "module_521" /* 521 */;
-import _mod543 from "module_543" /* 543 */;
-import eq from "eq" /* 615 */;
+import baseFlatten from "baseFlatten" /* 5679 */;
+import baseRest from "baseRest" /* 8171 */;
+import _mod8172 from "module_8172" /* 8172 */;
+import baseOrderBy from "baseOrderBy" /* 8173 */;
 
 
-export default function isIterateeCall(arg0, num, arg2) {
-  if (_mod521(arg2)) {
-    if (typeof num === "number") {
-      let tmp5 = _mod518(arg2) && _mod543(num, arg2.length);
-      const tmp4 = _mod518(arg2) && _mod543(num, arg2.length);
-    } else {
-      tmp5 = typeof num === "string";
-      if (typeof num === "string") {
-        tmp5 = num in arg2;
-      }
-    }
-    let tmp6 = tmp5;
-    if (tmp6) {
-      tmp6 = eq(arg2[num], arg0);
-    }
-    return tmp6;
+export default baseRest((arg0, arg1) => {
+  if (null == arg0) {
+    return [];
   } else {
-    return false;
+    if (arg1.length > 1) {
+      if (_mod8172(arg0, arg1[0], arg1[1])) {
+        items = [];
+      }
+      return baseOrderBy(arg0, baseFlatten(items, 1), []);
+    }
+    let tmp3 = length > 2;
+    if (tmp3) {
+      tmp3 = _mod8172(arg1[0], arg1[1], arg1[2]);
+    }
+    items = arg1;
+    if (tmp3) {
+      const items1 = [arg1[0]];
+      items = items1;
+    }
   }
-};
+});

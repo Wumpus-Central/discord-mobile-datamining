@@ -1,10 +1,10 @@
 // === Module 16778: ? ===
 
 // Module 16778
-import _mod16756 from "module_16756" /* 16756 */;
-import _mod16757 from "module_16757" /* 16757 */;
+import _mod16726 from "module_16726" /* 16726 */;
+import _mod16727 from "module_16727" /* 16727 */;
 
 
-export default Object.keys || (function keys(arg0) {
-  return _mod16757(arg0, _mod16756);
-});
+export default _mod16726 && _mod16727(() => 42 !== Object.defineProperty(() => {
+
+}, "prototype", { value: 42, writable: false }).prototype);

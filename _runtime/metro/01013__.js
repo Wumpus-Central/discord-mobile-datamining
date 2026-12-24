@@ -755,14 +755,14 @@ export () => {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                let tmp5 = !c2;
+                let tmp6 = !c2;
                 if (c2) {
-                  tmp5 = tmp4;
+                  tmp6 = tmp4;
                 }
-                if (!tmp5) {
-                  tmp5 = "transaction" !== tmp4.type;
+                if (!tmp6) {
+                  tmp6 = "transaction" !== tmp4.type;
                 }
-                if (!tmp5) {
+                if (!tmp6) {
                   c1 = 1;
                   c2 = 1;
                   const obj4 = { value: attachAppStartToTransactionEvent(tmp4), done: false };
@@ -780,9 +780,9 @@ export () => {
             c2 = 3;
             const obj5 = { value: closure_128_0, done: true };
             return obj5;
-          } catch (tmp10) {
+          } catch (tmp11) {
             c2 = tmp;
-            throw tmp10;
+            throw tmp11;
           }
         }
       });

@@ -1,17 +1,9 @@
 // === Module 16721: ? ===
 
 // Module 16721
-import _mod16717 from "module_16717" /* 16717 */;
+import _mod16787 from "module_16787" /* 16787 */;
+import module_16722 from "module_16722" /* 16722 */;
 
-
-export default !_mod16717(() => {
-  const fn = () => {
-
-  };
-  const bindResult = fn.bind();
-  let hasOwnPropertyResult = typeof bindResult !== "function";
-  if (typeof bindResult === "function") {
-    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
-  }
-  return hasOwnPropertyResult;
-});
+const obj = { target: "Object", stat: true, arity: 2, forced: null };
+obj.forced = Object.assign !== _mod16787;
+module_16722(obj, { assign: _mod16787 });

@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 37, height: 28, scales: [1], hash: "299f636eb73073e7cb520c2965129e47", name: "img_wumpus_nitro_rev", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 32, height: 13, scales: [1], hash: "dc53e419fdc801d60aec9559a3b42ae0", name: "img_discord_nitro_logo_left_light", type: "png" });
