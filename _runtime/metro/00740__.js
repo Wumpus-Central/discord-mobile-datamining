@@ -433,7 +433,7 @@ _classCallCheck = asyncGeneratorStep(async function(arg0) {
       return true;
     }
     self.emit("flush");
-    await self._isClientDoneProcessing(tmp11);
+    await self._isClientDoneProcessing(tmp17);
     closure_130_2 = value;
     await closure_130_1.flush(closure_130_0);
     closure_130_3 = value;
@@ -855,7 +855,7 @@ React = asyncGeneratorStep(async function(arg0) {
             closure_130_0 = closure_1;
             closure_130_1 = 0;
             if (closure_1) {
-              if (closure_130_1 >= tmp12) {
+              if (closure_130_1 >= tmp23) {
                 c5 = 3;
               }
             }
@@ -879,9 +879,9 @@ React = asyncGeneratorStep(async function(arg0) {
         c5 = 3;
         const obj = { value, done: true };
         return obj;
-      } catch (tmp19) {
+      } catch (tmp17) {
         c5 = tmp;
-        throw tmp19;
+        throw tmp17;
       }
     }
   })();

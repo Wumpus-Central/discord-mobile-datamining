@@ -1,30 +1,13 @@
 // === Module 18186: ? ===
 
 // Module 18186
-import _regeneratorRuntime2 from "_regeneratorRuntime" /* 18187 */;
+import _mod18191 from "module_18191" /* 18191 */;
 import module_9124 from "module_9124" /* 9124 */;
 
-let _regeneratorRuntime = module_9124(_regeneratorRuntime2);
+const require = globalThis.__r;
 
-export function getYoutubeMeta(arg0) {
-  _regeneratorRuntime = arg0;
-  return _regeneratorRuntime.default.async(async function getYoutubeMeta$(next) {
-    next = next.next;
-    next.prev = next;
-    while (0 !== next) {
-      if (2 === next) {
-        sent = next.sent;
-        next.next = 5;
-        let _default = _regeneratorRuntime.default;
-        return _default.awrap(sent.json());
-      } else if (5 === next) {
-        let str = "return";
-        return next.abrupt("return", next.sent);
-      } else {
-        return next.stop();
-      }
-    }
-    next.next = 2;
-    return _regeneratorRuntime.default.awrap(fetch("https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=" + closure_0 + "&format=json"));
-  }, null, null, null, Promise);
-}
+
+export const getYoutubeMeta = require("module_18187").getYoutubeMeta;
+export const PLAYER_STATES = require("PLAY_MODE").PLAYER_STATES_NAMES;
+export const PLAYER_ERRORS = require("PLAY_MODE").PLAYER_ERROR_NAMES;
+export default module_9124(_mod18191).default;

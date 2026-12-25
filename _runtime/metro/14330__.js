@@ -99,7 +99,7 @@ function toNativeHorizontalOffset(state, offsetWithOffsetPosition, contentSize) 
 function StateProvider(children) {
   return <redux.Provider value={_slicedToArray(frozen.useState(() => {
     if (typeof createAnimatedValue === "function") {
-      const obj = { animatedScrollY: null, columnWrapperStyle: "Date", containerLayoutTriggers: "t", contextNum: 0, listeners: "isArray", mapViewabilityAmountCallbacks: "addEventListener", mapViewabilityAmountValues: null, mapViewabilityCallbacks: "None Yearly", mapViewabilityConfigStates: null, mapViewabilityValues: null, pendingContainerIds: 1, positionListeners: "center", scrollAxisGap: "center", state: null, values: "box-none", viewRefs: "addListener" };
+      const obj = { animatedScrollY: null, columnWrapperStyle: "Date", containerLayoutTriggers: "t", contextNum: 0, listeners: "isArray", mapViewabilityAmountCallbacks: "POP_TO_TOP", mapViewabilityAmountValues: "comma", mapViewabilityCallbacks: "separator", mapViewabilityConfigStates: "bracket-separator", mapViewabilityValues: "beforeRemove", pendingContainerIds: null, positionListeners: null, scrollAxisGap: true, state: null, values: null, viewRefs: null };
       value = new Animated.Animated.Value(0);
       obj.animatedScrollY = value;
       const _Map = Map;
@@ -3880,7 +3880,7 @@ function rearmBootstrapInitialScroll(context, scroll) {
                                           if (bootstrap1) {
                                             if (undefined === bootstrap1.frameHandle) {
                                               const _requestAnimationFrame = requestAnimationFrame;
-                                              bootstrap1.frameHandle = requestAnimationFrame(/* F109780 */ function() { ... });
+                                              bootstrap1.frameHandle = requestAnimationFrame(/* F109809 */ function() { ... });
                                             }
                                           }
                                         }
@@ -4462,7 +4462,7 @@ function retargetActiveInitialScrollAtEnd(context) {
                                       state = tmp9.state;
                                       state.preservedEndAnchorCorrection = obj4;
                                       const _requestAnimationFrame = requestAnimationFrame;
-                                      const animationFrame = requestAnimationFrame(/* F109781 */ function() { ... });
+                                      const animationFrame = requestAnimationFrame(/* F109810 */ function() { ... });
                                     }
                                   }
                                   state3.preservedEndAnchorCorrection = undefined;
@@ -6536,7 +6536,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num18 = bound;
                 } while (num16 < tmp16);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp143);
               let tmp157 = bound1;
@@ -6976,7 +6976,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                             if (closure_1_4[iter.order]) {
                               return 1;
                             } else {
-                              const findIndexResult = items.findIndex(/* F149563 */ function() { ... });
+                              const findIndexResult = items.findIndex(/* F149610 */ function() { ... });
                               if (-1 !== findIndexResult) {
                                 const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                 if (typeof assign === "function") {
@@ -8066,7 +8066,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num18 = bound;
                 } while (num16 < tmp16);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp143);
               let tmp157 = bound1;
@@ -8506,7 +8506,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                             if (closure_1_4[iter.order]) {
                               return 1;
                             } else {
-                              const findIndexResult = items.findIndex(/* F149563 */ function() { ... });
+                              const findIndexResult = items.findIndex(/* F149610 */ function() { ... });
                               if (-1 !== findIndexResult) {
                                 const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                 if (typeof assign === "function") {
@@ -10548,7 +10548,7 @@ function doInitialAllocateContainers(context) {
                           num18 = bound;
                         } while (num16 < tmp16);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp143);
                       let tmp157 = bound1;
@@ -10992,11 +10992,11 @@ function doInitialAllocateContainers(context) {
                                 }
                                 function assignFromPool(found, items, arg2) {
                                   if (closure_0) {
-                                    assignMatching(found, items, /* F148718 */ function() { ... });
+                                    assignMatching(found, items, /* F148764 */ function() { ... });
                                   }
-                                  assignMatching(found, items, /* F148719 */ function() { ... });
+                                  assignMatching(found, items, /* F148765 */ function() { ... });
                                   if (arg2) {
-                                    assignMatching(found, items, /* F148720 */ function() { ... });
+                                    assignMatching(found, items, /* F148766 */ function() { ... });
                                   }
                                 }
                                 assignFromPool(found, items, true);
@@ -12040,7 +12040,7 @@ function doInitialAllocateContainers(context) {
                         num18 = bound;
                       } while (num16 < tmp16);
                     }
-                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
                     let _Math4 = Math;
                     const bound1 = Math.max(0, tmp143);
                     let tmp157 = bound1;
@@ -12480,7 +12480,7 @@ function doInitialAllocateContainers(context) {
                                   if (closure_1_4[iter.order]) {
                                     return 1;
                                   } else {
-                                    const findIndexResult = items.findIndex(/* F149563 */ function() { ... });
+                                    const findIndexResult = items.findIndex(/* F149610 */ function() { ... });
                                     if (-1 !== findIndexResult) {
                                       const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                       if (typeof assign === "function") {
@@ -13051,7 +13051,7 @@ frozen.memo(function DebugView2() {
   let first;
   const context = frozen.useContext(closure_17);
   const context1 = frozen.useContext(closure_17);
-  let f109827 = context1;
+  let f109856 = context1;
   if (1 === items.length) {
     first = items[0];
   } else {
@@ -13103,7 +13103,7 @@ frozen.memo(function DebugView2() {
     };
   }, items1);
   const get = memo.get;
-  const tmp6 = _slicedToArray(f109827(first[6]).useSyncExternalStore(memo.subscribe, get, get), 7);
+  const tmp6 = _slicedToArray(f109856(first[6]).useSyncExternalStore(memo.subscribe, get, get), 7);
   const first1 = tmp6[0];
   let num = 0;
   if (undefined !== first1) {
@@ -13121,15 +13121,15 @@ frozen.memo(function DebugView2() {
   if (undefined !== tmp6[3]) {
     num4 = tmp10;
   }
-  const obj2 = f109827(first[6]);
+  const obj2 = f109856(first[6]);
   const tmp12 = undefined !== tmp6[6] && tmp6[6];
   _slicedToArray(noop.useReducer((arg0) => arg0 + 1, 0), 2)[1];
-  f109827 = () => {
-    f109827();
+  f109856 = () => {
+    f109856();
   };
   const items2 = [100];
   const effect = noop.useEffect(() => {
-    const interval = setInterval(f109827, 100);
+    const interval = setInterval(f109856, 100);
     return () => clearInterval(closure_0);
   }, items2);
   ({ createElement, createElement: createElement2 } = frozen);
@@ -13878,7 +13878,7 @@ let closure_121 = memo(function Container2(id) {
   const callback = num6.useCallback((arg0) => {
     current = onLayoutChange.current;
     closure_1 = measureInLayoutEffect;
-    let f145681;
+    let f145727;
     const itemKey = current.itemKey;
     current.didLayout = true;
     let size = arg0;
@@ -13893,7 +13893,7 @@ let closure_121 = memo(function Container2(id) {
     }
     const sizesKnown = measureInLayoutEffect.state.sizesKnown;
     value = sizesKnown.get(itemKey);
-    f145681 = () => {
+    f145727 = () => {
 
     };
     if (!closure_27) {
@@ -13907,7 +13907,7 @@ let closure_121 = memo(function Container2(id) {
           const call = measure.call;
           const fn = (arg0, arg1, width, height) => {
             size = { height, width };
-            if (typeof f145681 === "function") {
+            if (typeof f145727 === "function") {
               current.lastSize = size;
               const obj = { containerId, itemKey, size };
               items = [obj];
@@ -13980,10 +13980,10 @@ let closure_121 = memo(function Container2(id) {
     const layoutEffect2 = obj3.useLayoutEffect(() => {
       current = measureInLayoutEffect;
       if (measureInLayoutEffect) {
-        current = f109873.current;
+        current = f109902.current;
       }
       if (current) {
-        const current2 = f109873.current;
+        const current2 = f109902.current;
         current2.measure((x, y, width, height) => {
           const size = { height, width, x, y };
           onLayoutChange(size, true);
@@ -14487,10 +14487,10 @@ function LayoutView(onLayoutChange) {
     const layoutEffect = noop.useLayoutEffect(() => {
       current = measureInLayoutEffect;
       if (measureInLayoutEffect) {
-        current = f109873.current;
+        current = f109902.current;
       }
       if (current) {
-        const current2 = f109873.current;
+        const current2 = f109902.current;
         current2.measure((x, y, width, height) => {
           const size = { height, width, x, y };
           onLayoutChange(size, true);
@@ -15747,7 +15747,7 @@ let items = [
                     num18 = bound;
                   } while (num16 < tmp16);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp143);
                 let tmp157 = bound1;
@@ -16187,7 +16187,7 @@ let items = [
                               if (closure_1_4[iter.order]) {
                                 return 1;
                               } else {
-                                const findIndexResult = items.findIndex(/* F149563 */ function() { ... });
+                                const findIndexResult = items.findIndex(/* F149610 */ function() { ... });
                                 if (-1 !== findIndexResult) {
                                   const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                   if (typeof assign === "function") {
@@ -16864,7 +16864,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
   }
   const alignItemsAtEnd = recycleItems.alignItemsAtEnd;
   let anchoredEndSpace = recycleItems.anchoredEndSpace;
-  f109873 = anchoredEndSpace;
+  f109902 = anchoredEndSpace;
   const alwaysRender = recycleItems.alwaysRender;
   measureInLayoutEffect = alwaysRender;
   ({ columnWrapperStyle, contentInset, data, contentContainerStyle } = recycleItems);
@@ -17164,8 +17164,8 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         items[8] = finishCalculateItemsInView;
         const memo = snapToIndices.useMemo(() => {
           let anchorIndex;
-          if (null != f109873) {
-            anchorIndex = f109873.anchorIndex;
+          if (null != f109902) {
+            anchorIndex = f109902.anchorIndex;
           }
           let tmp5 = (function getAlwaysRenderIndices(measureInLayoutEffect, onLayoutProp, fn, anchorIndex) {
             let bound;
@@ -17304,7 +17304,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                 str16 = initialMode;
               }
               let result = values.set("adaptiveRender", str16);
-              const obj15 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: null, containerItemMetadata: null, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: 16777216, idCache: 113, idsInView: 7430400, indexByKey: 1644167168, initialScroll: 28930, initialScrollSession: 23134208, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: 0, lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: 33554432, minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1902182400, positions: 22, props: 32550209, queuedCalculateItemsInView: 10965504, queuedFullDrawDistancePrewarm: 1359053556, refScroller: 17955496, scroll: 2161, scrollAdjustHandler: 1411076608, scrollForNextCalculateItemsInView: 393319789, scrollHistory: 1090519040, scrollLength: 127179, scrollPending: -201283758, scrollPrev: -1420754558, scrollPrevTime: 1895895546, scrollProcessingEnabled: 8, scrollTime: 1890477906, sizes: 1696223637, sizesKnown: 1601796, startBuffered: -985595904, startNoBuffer: 1375732208, startReachedSnapshot: -2097938265, stickyContainerPool: -89239295, stickyContainers: 141623569, timeoutAdaptiveRender: 1895825408, timeouts: 25, totalSize: 32556865, viewabilityConfigCallbackPairs: 10965504 };
+              const obj15 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: null, containerItemMetadata: null, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: 16777216, idCache: 113, idsInView: 7430400, indexByKey: 1644167168, initialScroll: 28930, initialScrollSession: 23134208, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: 0, lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: 33554432, minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1902182400, positions: 20, props: 32546625, queuedCalculateItemsInView: 10965504, queuedFullDrawDistancePrewarm: 1359053499, refScroller: 17955496, scroll: 2161, scrollAdjustHandler: 1410617856, scrollForNextCalculateItemsInView: 359765380, scrollHistory: 1090519040, scrollLength: 93164, scrollPending: -1157585070, scrollPrev: -1420754558, scrollPrevTime: 1895895546, scrollProcessingEnabled: 8, scrollTime: -2018598062, sizes: 1470869, sizesKnown: -1707016192, startBuffered: 1375732208, startNoBuffer: -2101673817, startReachedSnapshot: -89239295, stickyContainerPool: 141623569, stickyContainers: 1375731712, timeoutAdaptiveRender: -1786073183, timeouts: 6001, totalSize: -256360192, viewabilityConfigCallbackPairs: -1487798271 };
               const _Map = Map;
               map = new Map();
               obj15.containerItemKeys = map;
@@ -18003,7 +18003,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                             num18 = bound;
                           } while (num16 < tmp16);
                         }
-                        let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+                        let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
                         let _Math4 = Math;
                         const bound1 = Math.max(0, tmp143);
                         let tmp157 = bound1;
@@ -18447,11 +18447,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                   }
                                   function assignFromPool(found, items, arg2) {
                                     if (closure_0) {
-                                      assignMatching(found, items, /* F148718 */ function() { ... });
+                                      assignMatching(found, items, /* F148764 */ function() { ... });
                                     }
-                                    assignMatching(found, items, /* F148719 */ function() { ... });
+                                    assignMatching(found, items, /* F148765 */ function() { ... });
                                     if (arg2) {
-                                      assignMatching(found, items, /* F148720 */ function() { ... });
+                                      assignMatching(found, items, /* F148766 */ function() { ... });
                                     }
                                   }
                                   assignFromPool(found, items, true);
@@ -19015,7 +19015,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           current.didDataChange = true;
           current.previousData = current.props.data;
         }
-        f109873 = snapToIndices.useRef(null);
+        f109902 = snapToIndices.useRef(null);
         measureInLayoutEffect = snapToIndices.useRef(0);
         snapToIndices.useRef(null);
         onLayoutChange = function clearTimeoutRef() {
@@ -19054,7 +19054,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                 items = [];
                 HermesBuiltin.arraySpread(onLayoutProp.current, 0);
                 HermesBuiltin.apply(items, undefined);
-                f109873.current = null;
+                f109902.current = null;
                 onLayoutProp.current = null;
               }
             }, arg1 - (timestamp - measureInLayoutEffect.current));
@@ -19066,7 +19066,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         if (scrollEventThrottle) {
           fn2 = onScroll;
           if (onScroll) {
-            fn2 = (nativeEvent) => onLayoutProp(f109873, measureInLayoutEffect, { nativeEvent: nativeEvent.nativeEvent });
+            fn2 = (nativeEvent) => onLayoutProp(f109902, measureInLayoutEffect, { nativeEvent: nativeEvent.nativeEvent });
           }
         }
         let tmp156 = !isFirst;
@@ -19086,7 +19086,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           tmp156 = anchorIndex1 !== anchorIndex2;
         }
         closure_33 = tmp156;
-        const obj22 = { adaptiveRender: experimental_adaptiveRender, alignItemsAtEnd: tmp8, alignItemsAtEndPaddingEnabled: tmp15, alwaysRender, alwaysRenderIndicesArr: null, alwaysRenderIndicesSet: null, anchoredEndSpace: null, animatedProps: null, contentContainerAlignItems: null, contentInset: null, contentInsetEndAdjustment: "getId", data: false, dataKey: false, dataVersion: false, drawDistance: false, estimatedItemSize: false, getFixedItemSize: false, getItemType: false, horizontal: "dollar", itemsAreEqual: "yen", keyExtractor: "yen_banknote", maintainScrollAtEnd: "euro", maintainScrollAtEndThreshold: "euro_banknote", maintainVisibleContentPosition: "coin", numColumns: "moneybag", onEndReached: "money_bag", onEndReachedThreshold: "invalid_format", onFirstVisibleItemChanged: "credit_card", onItemSizeChanged: null, onLoad: null, onMomentumScrollEnd: null, onScroll: "gem", onScrollBeginDrag: "gem_stone", onStartReached: "\u{1F531}", onStartReachedThreshold: 6, onStickyHeaderChange: 1135, overrideItemLayout: "scales", positionComponentInternal: "balance_scale", recycleItems: "ladder", renderItem: "toolbox", rtl: "row", snapToIndices: "flex-end", stickyHeaderIndicesArr: null, stickyHeaderIndicesSet: "center", stickyPositionComponentInternal: "100%", stylePaddingBottom: null, stylePaddingLeft: "body-xs/medium", stylePaddingRight: "text-overlay-light", stylePaddingTop: true, useWindowScroll: 1 };
+        const obj22 = { adaptiveRender: experimental_adaptiveRender, alignItemsAtEnd: tmp8, alignItemsAtEndPaddingEnabled: tmp15, alwaysRender, alwaysRenderIndicesArr: null, alwaysRenderIndicesSet: null, anchoredEndSpace: null, animatedProps: null, contentContainerAlignItems: null, contentInset: null, contentInsetEndAdjustment: "getId", data: false, dataKey: false, dataVersion: false, drawDistance: false, estimatedItemSize: false, getFixedItemSize: false, getItemType: false, horizontal: "beers", itemsAreEqual: "champagne_glass", keyExtractor: "clinking_glass", maintainScrollAtEnd: "code", maintainScrollAtEndThreshold: "Array", maintainVisibleContentPosition: "intl", numColumns: "color", onEndReached: "diversity", onEndReachedThreshold: "flexDirection", onFirstVisibleItemChanged: "plain", onItemSizeChanged: "GiftIconCoachmark", onLoad: "tropical_drink", onMomentumScrollEnd: "saleAmount", onScroll: "AVAudioSessionMode", onScrollBeginDrag: "containsGif", onStartReached: "ice_cube", onStartReachedThreshold: "APP_FIRST_LOGIN", onStickyHeaderChange: "GifIcon", overrideItemLayout: "fork_and_knife", positionComponentInternal: "GF", recycleItems: "GP", renderItem: "MQ", rtl: "NC", snapToIndices: "PF", stickyHeaderIndicesArr: "PM", stickyHeaderIndicesSet: "RE", stickyPositionComponentInternal: "TF", stylePaddingBottom: "WF", stylePaddingLeft: "YT", stylePaddingRight: "validation", stylePaddingTop: "AUTO_ENABLED", useWindowScroll: "USER_ADD" };
         ({ arr: obj24.alwaysRenderIndicesArr, set: obj24.alwaysRenderIndicesSet } = memo);
         obj22.anchoredEndSpace = anchoredEndSpace;
         obj22.animatedProps = animatedPropsInternal;
@@ -19100,7 +19100,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         const items3 = [getFixedItemSize];
         obj22.getFixedItemSize = snapToIndices.useMemo(() => {
           let fn;
-          if (f109873) {
+          if (f109902) {
             fn = (arg0, arg1, arg2) => {
               let tmp;
               if (undefined !== arg0) {
@@ -19116,7 +19116,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         const items4 = [getItemType];
         obj22.getItemType = snapToIndices.useMemo(() => {
           let fn;
-          if (f109873) {
+          if (f109902) {
             fn = (arg0, arg1, arg2) => {
               let tmp;
               if (undefined !== arg0) {
@@ -19131,11 +19131,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         }, items4);
         obj22.horizontal = horizontal;
         obj22.itemsAreEqual = itemsAreEqual;
-        f109873 = finishCalculateItemsInView;
+        f109902 = finishCalculateItemsInView;
         const items5 = [finishCalculateItemsInView];
         obj22.keyExtractor = snapToIndices.useMemo(() => {
           let fn;
-          if (f109873) {
+          if (f109902) {
             fn = (arg0, arg1, arg2) => {
               let tmp;
               if (undefined !== arg0) {
@@ -19545,7 +19545,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                                   if (bootstrap1) {
                                                     if (undefined === bootstrap1.frameHandle) {
                                                       const _requestAnimationFrame = requestAnimationFrame;
-                                                      bootstrap1.frameHandle = requestAnimationFrame(/* F109780 */ function() { ... });
+                                                      bootstrap1.frameHandle = requestAnimationFrame(/* F109809 */ function() { ... });
                                                     }
                                                   }
                                                 }
@@ -20879,7 +20879,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                   num18 = bound;
                                 } while (num16 < tmp16);
                               }
-                              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+                              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
                               let _Math4 = Math;
                               const bound1 = Math.max(0, tmp143);
                               let tmp157 = bound1;
@@ -21323,11 +21323,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                         }
                                         function assignFromPool(found, items, arg2) {
                                           if (closure_0) {
-                                            assignMatching(found, items, /* F148718 */ function() { ... });
+                                            assignMatching(found, items, /* F148764 */ function() { ... });
                                           }
-                                          assignMatching(found, items, /* F148719 */ function() { ... });
+                                          assignMatching(found, items, /* F148765 */ function() { ... });
                                           if (arg2) {
-                                            assignMatching(found, items, /* F148720 */ function() { ... });
+                                            assignMatching(found, items, /* F148766 */ function() { ... });
                                           }
                                         }
                                         assignFromPool(found, items, true);
@@ -21936,7 +21936,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                                             state = tmp9.state;
                                                             state.preservedEndAnchorCorrection = obj4;
                                                             const _requestAnimationFrame = requestAnimationFrame;
-                                                            const animationFrame = requestAnimationFrame(/* F109781 */ function() { ... });
+                                                            const animationFrame = requestAnimationFrame(/* F109810 */ function() { ... });
                                                           }
                                                         }
                                                         state3.preservedEndAnchorCorrection = undefined;
@@ -21990,11 +21990,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           onLayoutProp: onLayout,
           ref
         };
-        f109873 = undefined;
+        f109902 = undefined;
         measureInLayoutEffect = undefined;
         onLayoutProp = undefined;
         onLayoutChange = undefined;
-        ({ ref: f109873, measureInLayoutEffect } = obj25);
+        ({ ref: f109902, measureInLayoutEffect } = obj25);
         if (measureInLayoutEffect === undefined) {
           measureInLayoutEffect = true;
         }
@@ -22013,10 +22013,10 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           const layoutEffect4 = snapToIndices.useLayoutEffect(() => {
             current = measureInLayoutEffect;
             if (measureInLayoutEffect) {
-              current = f109873.current;
+              current = f109902.current;
             }
             if (current) {
-              const current2 = f109873.current;
+              const current2 = f109902.current;
               current2.measure((x, y, width, height) => {
                 const size = { height, width, x, y };
                 onLayoutChange(size, true);
@@ -22744,7 +22744,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                         num18 = bound;
                       } while (num16 < tmp16);
                     }
-                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: null };
+                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: "c\u0338" };
                     let _Math4 = Math;
                     const bound1 = Math.max(0, tmp143);
                     let tmp157 = bound1;
@@ -23188,11 +23188,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                               }
                               function assignFromPool(found, items, arg2) {
                                 if (closure_0) {
-                                  assignMatching(found, items, /* F148718 */ function() { ... });
+                                  assignMatching(found, items, /* F148764 */ function() { ... });
                                 }
-                                assignMatching(found, items, /* F148719 */ function() { ... });
+                                assignMatching(found, items, /* F148765 */ function() { ... });
                                 if (arg2) {
-                                  assignMatching(found, items, /* F148720 */ function() { ... });
+                                  assignMatching(found, items, /* F148766 */ function() { ... });
                                 }
                               }
                               assignFromPool(found, items, true);
@@ -23746,12 +23746,12 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
             tmp8.scrollForNextCalculateItemsInView = undefined;
           }
         }, items22);
-        f109873 = () => {
+        f109902 = () => {
           if (!closure_27) {
             doInitialAllocateContainers(context);
           }
         };
-        const state1 = snapToIndices.useState(() => f109886());
+        const state1 = snapToIndices.useState(() => f109915());
         const imperativeHandle = snapToIndices.useImperativeHandle(arg1, () => {
           closure_0 = context;
           closure_1 = closure_21;
@@ -25009,8 +25009,8 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         const obj26 = {};
         const memo4 = snapToIndices.useMemo(() => {
           let length;
-          if (null != f109873) {
-            length = f109873.length;
+          if (null != f109902) {
+            length = f109902.length;
           }
           if (length) {
             if (horizontal) {
@@ -25407,7 +25407,7 @@ export function useViewability(arg0, arg1) {
   closure_1 = arg1;
   const context = frozen.useContext(closure_17);
   const context1 = noop.useContext(closure_115);
-  let f109884 = () => {
+  let f109913 = () => {
     if (context1) {
       let str = "";
       if (null != closure_1) {
@@ -25416,11 +25416,11 @@ export function useViewability(arg0, arg1) {
       const mapViewabilityValues = context.mapViewabilityValues;
       value = mapViewabilityValues.get(context1.containerId + str);
       if (value) {
-        f109884(value);
+        f109913(value);
       }
     }
   };
-  state = noop.useState(() => f109886());
+  state = noop.useState(() => f109915());
   items = [context, arg0, arg1, context1];
   const effect = noop.useEffect(() => {
     if (context1) {
@@ -25429,8 +25429,8 @@ export function useViewability(arg0, arg1) {
         str = closure_1;
       }
       const sum = context1.containerId + str;
-      f109884 = sum;
-      const result = context.mapViewabilityCallbacks.set(sum, f109884);
+      f109913 = sum;
+      const result = context.mapViewabilityCallbacks.set(sum, f109913);
       return () => {
         context.mapViewabilityCallbacks.delete(sum);
       };
@@ -25440,16 +25440,16 @@ export function useViewability(arg0, arg1) {
 export function useViewabilityAmount(arg0) {
   const context = frozen.useContext(closure_17);
   const context1 = noop.useContext(closure_115);
-  const f109886 = () => {
+  const f109915 = () => {
     if (context1) {
       const mapViewabilityAmountValues = context.mapViewabilityAmountValues;
       value = mapViewabilityAmountValues.get(context1.containerId);
       if (value) {
-        f109886(value);
+        f109915(value);
       }
     }
   };
-  state = noop.useState(() => f109886());
+  state = noop.useState(() => f109915());
   items = [context, arg0, context1];
   const effect = noop.useEffect(() => {
     if (context1) {

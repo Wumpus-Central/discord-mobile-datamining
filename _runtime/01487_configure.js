@@ -87,7 +87,7 @@ function addEventListener(notifyListeners) {
   obj.add(notifyListeners);
   return () => {
     if (closure_8) {
-      closure_8.remove(f85240);
+      closure_8.remove(f85253);
     }
   };
 }
@@ -111,7 +111,7 @@ function useNetInfo(arg0) {
   const tmp15 = _slicedToArray(closure_4({ type: NetInfoStateTypeAll.NetInfoStateType.unknown, isConnected: null, isInternetReachable: null, details: null }), 2);
   importDefault = tmp15[1];
   closure_5(() => {
-    let f85240 = closure_0;
+    let f85253 = closure_0;
     obj = closure_8;
     if (!closure_8) {
       if (typeof createState === "function") {
@@ -123,13 +123,13 @@ function useNetInfo(arg0) {
       }
     }
     obj.add(closure_0);
-    f85240 = () => {
+    f85253 = () => {
       if (closure_8) {
-        closure_8.remove(f85240);
+        closure_8.remove(f85253);
       }
     };
     return () => {
-      if (typeof f85240 === "function") {
+      if (typeof f85253 === "function") {
         if (closure_1_8) {
           closure_1_8.remove(closure_128_0);
         }

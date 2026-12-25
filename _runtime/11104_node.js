@@ -365,7 +365,7 @@ if (self2) {
       enumerable: true,
       configurable: true
     };
-    let closure_5 = { value: "formatToPlainString", enumerable: null };
+    let closure_5 = { value: "formatToPlainString", enumerable: true };
     const _WeakSet = WeakSet;
     const _Object4 = Object;
     let items = [Object.prototype, ];

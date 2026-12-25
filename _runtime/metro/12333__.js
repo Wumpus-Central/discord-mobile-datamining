@@ -322,113 +322,159 @@ asyncGeneratorStep(async function(arg0) {
   c5 = 0;
   c6 = 0;
   const iter = (async (arg0) => {
-    closure_4 = self;
-    closure_3 = tmp2;
-    closure_131_3 = self;
-    closure_131_1 = closure_1;
-    let obj4 = closure_2;
-    if (closure_2 === undefined) {
-      obj4 = {};
-    }
-    closure_131_2 = obj4;
-    await "formatToPlainString";
-    closure_131_0 = closure_4;
-    return new Promise((arg0, arg1) => {
-      closure_1 = arg1;
-      closure_0 = closure_1_2(function*() {
-        if (c5 === 2) {
-          c5 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp6 === 3) {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        let obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c6 = 2;
+        if (0 === c5) {
           if (arg0 === 1) {
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            const obj3 = { value, done: true };
+            c6 = 3;
+            let obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            closure_4 = self;
+            closure_3 = tmp2;
+            closure_131_3 = self;
+            closure_131_2 = undefined;
+            closure_131_1 = closure_1;
+            let obj4 = closure_2;
+            if (closure_2 === undefined) {
+              obj4 = {};
+            }
+            closure_131_2 = obj4;
+            closure_131_0 = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: true };
           }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
         } else {
-          try {
-            c5 = 2;
-            if (0 === c4) {
-              if (arg0 === 1) {
+          closure_131_0 = closure_4;
+          const promise = new Promise((arg0, arg1) => {
+            closure_1 = arg1;
+            closure_0 = closure_1_2(function*() {
+              if (c5 === 2) {
                 c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 3;
-                const obj4 = { value, done: true };
-                return obj4;
-              } else {
-                _throwOnTimeout._pendingCount = _throwOnTimeout._pendingCount + 1;
-                _throwOnTimeout._intervalCount = _throwOnTimeout._intervalCount + 1;
-                c3 = 1;
-                if (undefined !== _throwOnTimeout._timeout) {
-                  const resolved = Promise.resolve(tmp3());
-                  if (undefined === config.timeout) {
-                    let timeout = _throwOnTimeout._timeout;
-                  } else {
-                    timeout = tmp23.timeout;
-                  }
-                  self(dependencyMap[6]).default(resolved, timeout, () => {
-                    if (undefined === throwOnTimeout.throwOnTimeout) {
-                      throwOnTimeout = _throwOnTimeout._throwOnTimeout;
-                    } else {
-                      throwOnTimeout = tmp.throwOnTimeout;
-                    }
-                    if (throwOnTimeout) {
-                      closure_1_1(closure_3_8);
-                    }
-                  });
-                  c4 = 2;
-                  c5 = 1;
-                  const obj2 = self(dependencyMap[6]);
+                throw new TypeError("Generator functions may not be called on executing generators");
+              } else if (tmp6 === 3) {
+                if (arg0 === 1) {
+                  throw value;
+                } else if (arg0 === 2) {
+                  const obj3 = { value, done: true };
+                  return obj3;
+                } else {
+                  return { value: "JSON", done: null };
                 }
-                tmp3();
+              } else {
+                try {
+                  c5 = 2;
+                  if (0 === c4) {
+                    if (arg0 === 1) {
+                      c5 = 3;
+                      throw value;
+                    } else if (arg0 === 2) {
+                      c5 = 3;
+                      const obj4 = { value, done: true };
+                      return obj4;
+                    } else {
+                      _throwOnTimeout._pendingCount = _throwOnTimeout._pendingCount + 1;
+                      _throwOnTimeout._intervalCount = _throwOnTimeout._intervalCount + 1;
+                      c3 = 1;
+                      if (undefined !== _throwOnTimeout._timeout) {
+                        const resolved = Promise.resolve(tmp3());
+                        if (undefined === config.timeout) {
+                          let timeout = _throwOnTimeout._timeout;
+                        } else {
+                          timeout = tmp23.timeout;
+                        }
+                        self(dependencyMap[6]).default(resolved, timeout, () => {
+                          if (undefined === throwOnTimeout.throwOnTimeout) {
+                            throwOnTimeout = _throwOnTimeout._throwOnTimeout;
+                          } else {
+                            throwOnTimeout = tmp.throwOnTimeout;
+                          }
+                          if (throwOnTimeout) {
+                            closure_1_1(closure_3_8);
+                          }
+                        });
+                        c4 = 2;
+                        c5 = 1;
+                        const obj2 = self(dependencyMap[6]);
+                      }
+                      tmp3();
+                    }
+                  } else {
+                    if (1 === tmp7) {
+                      c3 = 0;
+                      tmp3(throwOnTimeout);
+                      _throwOnTimeout._next();
+                      c5 = 3;
+                    } else if (arg0 === 1) {
+                      c5 = 3;
+                      throw value;
+                    } else if (arg0 !== 2) {
+                      _throwOnTimeout(value);
+                      c3 = 0;
+                    }
+                    c3 = 0;
+                    c5 = 3;
+                    const obj = { value, done: true };
+                    return obj;
+                  }
+                } catch (tmp29) {
+                  throwOnTimeout = tmp29;
+                  if (tmp4 === c3) {
+                    c5 = tmp2;
+                    throw tmp29;
+                  } else {
+                    c4 = tmp;
+                  }
+                }
               }
-            } else {
-              if (1 === tmp7) {
-                c3 = 0;
-                tmp3(throwOnTimeout);
-                _throwOnTimeout._next();
-                c5 = 3;
-              } else if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 !== 2) {
-                _throwOnTimeout(value);
-                c3 = 0;
+            });
+            const _queue = closure_3._queue;
+            _queue.enqueue(function run() {
+              self = this;
+              const apply = closure_0.apply;
+              if (typeof apply === "unknown") {
+                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+              } else {
+                applyArgumentsResult = apply(self, arguments);
               }
-              c3 = 0;
-              c5 = 3;
-              const obj = { value, done: true };
-              return obj;
-            }
-          } catch (tmp29) {
-            throwOnTimeout = tmp29;
-            if (tmp4 === c3) {
-              c5 = tmp2;
-              throw tmp29;
-            } else {
-              c4 = tmp;
-            }
-          }
+              return applyArgumentsResult;
+            }, config);
+            closure_3._tryToStartAnother();
+            closure_3.emit("add");
+          });
+          c6 = 3;
+          let obj = { value: promise, done: true };
+          return obj;
         }
-      });
-      const _queue = closure_3._queue;
-      _queue.enqueue(function run() {
-        self = this;
-        const apply = closure_0.apply;
-        if (typeof apply === "unknown") {
-          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-        } else {
-          applyArgumentsResult = apply(self, arguments);
-        }
-        return applyArgumentsResult;
-      }, config);
-      closure_3._tryToStartAnother();
-      closure_3.emit("add");
-    });
+      } catch (tmp15) {
+        c6 = tmp;
+        throw tmp15;
+      }
+    }
   })();
   iter.next();
   return iter;

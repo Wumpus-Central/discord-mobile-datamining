@@ -7,14 +7,72 @@ get_ActivityIndicator = fn(17);
 ({ Linking: c2, NativeModules } = get_ActivityIndicator);
 ({ RNIapModule: c3, RNIapModule } = NativeModules);
 let closure_0 = asyncGeneratorStep(async (arg0) => {
-  closure_4 = tmp2;
-  const sku = closure_0.sku;
-  await "formatToPlainString";
-  const result = closure_0(openURL[3]).checkNativeAndroidAvailable();
-  openURL = openURL.openURL;
-  await packageName.getPackageName();
-  const _HermesInternal = HermesInternal;
-  return openURL("https://play.google.com/store/account/subscriptions?package=" + value + "&sku=" + sku);
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          const packageName = tmp5;
+          closure_4 = tmp2;
+          let sku;
+          sku = closure_0.sku;
+          c5 = 1;
+          c6 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          const result = closure_0(openURL[3]).checkNativeAndroidAvailable();
+          openURL = openURL.openURL;
+          c5 = 2;
+          c6 = 1;
+          const obj6 = { value: packageName.getPackageName(), done: false };
+          return obj6;
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c6 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
+      } else {
+        const _HermesInternal = HermesInternal;
+        c6 = 3;
+        const obj = { value: openURL("https://play.google.com/store/account/subscriptions?package=" + value + "&sku=" + sku), done: true };
+        return obj;
+      }
+    } catch (tmp18) {
+      c6 = tmp;
+      throw tmp18;
+    }
+  }
 });
 let closure_129_0 = asyncGeneratorStep(async (arg0) => {
   if (c3 === 2) {
@@ -52,7 +110,7 @@ let closure_129_0 = asyncGeneratorStep(async (arg0) => {
           closure_129_6 = undefined;
           c2 = 1;
           c3 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
