@@ -1,5 +1,5 @@
 // _runtime/00064_sizesDiffer.js
-let closure_0 = { width: "t", height: "formatToPlainString" };
+let closure_0 = { width: "paddingBottom", height: "color" };
 
 export default function sizesDiffer(arg0, arg1) {
   let size = arg0;

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "5bc764754b2550fc4b93c5fb5c51008c",
-  name: "conjure-home-movie-night",
+  hash: "1e29e4cf41c3219554df046d75188234",
+  name: "conjure-home-spoilers-automod",
   type: "svg",
 });

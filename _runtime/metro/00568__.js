@@ -365,7 +365,13 @@ if (null) {
         } else {
           self = this;
           tmp6 = global;
-          obj = { fired: false, wrapFn: "Array", target: "formatToPlainString", type: "default", listener: "app" };
+          obj = {
+            fired: false,
+            wrapFn: "Array",
+            target: "formatToPlainString",
+            type: "default",
+            listener: "person_tipping_hand_tone3",
+          };
           obj.target = this;
           obj.type = global;
           obj.listener = require;
@@ -392,7 +398,13 @@ if (null) {
         } else {
           self = this;
           tmp6 = global;
-          obj = { fired: false, wrapFn: "Array", target: "formatToPlainString", type: "default", listener: "app" };
+          obj = {
+            fired: false,
+            wrapFn: "Array",
+            target: "formatToPlainString",
+            type: "default",
+            listener: "person_tipping_hand_tone3",
+          };
           obj.target = this;
           obj.type = global;
           obj.listener = require;

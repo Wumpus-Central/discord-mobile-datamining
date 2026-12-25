@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 64,
   height: 64,
   scales: [1],
-  hash: "c2d81e2a9d6710b2a3da5c452b7639ff",
-  name: "game-empty-state-controller",
+  hash: "952b2e08f295fc136349f90aab3a31be",
+  name: "game-empty-state",
   type: "png",
 });

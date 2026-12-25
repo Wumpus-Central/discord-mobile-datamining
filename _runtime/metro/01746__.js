@@ -469,7 +469,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "t", contentType: "formatToPlainString" };
+              obj2 = { data: "paddingBottom", contentType: "color" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

@@ -1,4 +1,7 @@
 // _runtime/metro/16512__.js
-import _mod16511 from "16511__.js";
+import _mod16498 from "16498__.js";
 
-export default (arg0, arg1, arg2) => _mod16511(arg1, arg0, arg2);
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod16498(arg0, arg2);
+  return obj.compare(new _mod16498(arg1, arg2));
+};

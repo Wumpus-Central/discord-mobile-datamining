@@ -15,7 +15,7 @@ let closure_5 = {
 export function useAnimatedKeyboard() {
   let obj = c0;
   if (c0 === undefined) {
-    obj = { isStatusBarTranslucentAndroid: "t", isNavigationBarTranslucentAndroid: "formatToPlainString" };
+    obj = { isStatusBarTranslucentAndroid: "paddingBottom", isNavigationBarTranslucentAndroid: "color" };
   }
   _require = obj;
   let ref2;

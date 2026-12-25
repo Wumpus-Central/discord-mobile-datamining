@@ -1,19 +1,36 @@
 // _runtime/metro/16758__.js
-import _mod16727 from "16727__.js";
-import element from "../16759_element.js";
-import getOwnPropertyDescriptor from "16726__.js";
+import _mod16749 from "16749__.js";
+import _mod16750 from "16750__.js";
+import _mod16757 from "16757__.js";
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16727(
-    () =>
-      7 !==
-      Object.defineProperty(element("div"), "a", {
-        get() {
-          return 7;
-        },
-      }).a,
-  );
-}
-
-export default tmp2;
+export default (arg0, arg1) => {
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16750(toString)) {
+      const tmp4 = _mod16757(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
+      }
+      tmpResult = _mod16749;
+    }
+  }
+  const valueOf = arg0.valueOf;
+  if (_mod16750(valueOf)) {
+    const tmp8 = _mod16757(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+    tmp5Result = _mod16749;
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16750(toString2)) {
+      const tmp10 = _mod16757(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+      tmp5Result2 = _mod16749;
+    }
+  }
+  throw new TypeError("Can't convert object to primitive value");
+};

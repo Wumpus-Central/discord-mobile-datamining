@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 1024,
   height: 1024,
   scales: [1],
-  hash: "7bb2601441fb930627b88284ebc28012",
-  name: "defaultAvatar6",
+  hash: "34e1dc2f2706bcc8a14663faf86f9d17",
+  name: "defaultAvatar5",
   type: "png",
 });

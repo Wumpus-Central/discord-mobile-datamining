@@ -19,142 +19,25 @@ export () => {
   const setCurrentPurchaseError = iAPContext.setCurrentPurchaseError;
   ({ connected, products, promotedProductsIOS, subscriptions, purchaseHistory, availablePurchases, initConnectionError } = iAPContext);
   asyncGeneratorStep(async (arg0) => {
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_3 = tmp5;
-            closure_2 = tmp2;
-            let skus;
-            skus = closure_0.skus;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else if (1 === tmp5) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else {
-            dependencyMap = closure_3;
-            const obj6 = { skus };
-            c4 = 2;
-            c5 = 1;
-            const obj7 = { value: closure_0(currentPurchaseError[3]).getProducts(obj6), done: false };
-            return obj7;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          dependencyMap(value);
-          c5 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp15) {
-        c5 = tmp;
-        throw tmp15;
-      }
-    }
+    dependencyMap = closure_3;
+    await closure_0(currentPurchaseError[3]).getProducts({ skus });
+    dependencyMap(value);
+    await "JSON";
+    closure_2 = tmp2;
+    skus = closure_0.skus;
+    return "formatToPlainString";
   });
   items = [setProducts];
   _require = undefined;
   let obj = require("10480__.js");
   const tmp4 = setProducts;
   asyncGeneratorStep(async (arg0) => {
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_3 = tmp5;
-            closure_2 = tmp2;
-            let skus;
-            skus = closure_0.skus;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else if (1 === tmp5) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else {
-            dependencyMap = c4;
-            const obj6 = { skus };
-            c4 = 2;
-            c5 = 1;
-            const obj7 = { value: closure_0(currentPurchaseError[3]).getSubscriptions(obj6), done: false };
-            return obj7;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          dependencyMap(value);
-          c5 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp15) {
-        c5 = tmp;
-        throw tmp15;
-      }
-    }
+    await closure_0(currentPurchaseError[3]).getSubscriptions({ skus });
+    dependencyMap(value);
+    await "JSON";
+    closure_2 = tmp2;
+    skus = closure_0.skus;
+    return "formatToPlainString";
   });
   const items1 = [setSubscriptions];
   const tmp5 = setProducts(function(arg0) {
@@ -260,7 +143,7 @@ export () => {
             ({ purchase: closure_129_0, isConsumable: closure_129_1, developerPayloadAndroid: closure_129_2 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "c0003a72b8ff1b39e6b2cebe0eda12b2",
-  name: "conjure-home-flappy",
+  hash: "5ad6d1ca16caf444b7764486db181c90",
+  name: "conjure-home-trivia",
   type: "svg",
 });

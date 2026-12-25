@@ -329,7 +329,7 @@ function handleCatchall(items, value, value, abortEarly, value2, inst, arg6) {
                   if (undefined === dependencyMap) {
                     if (!issues.issues.length) {
                       const issues1 = exports.issues;
-                      const obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373295 };
+                      const obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373324 };
                       const items1 = [closure_0];
                       obj.path = items1;
                       issues1.push(obj);
@@ -375,7 +375,7 @@ function handleCatchall(items, value, value, abortEarly, value2, inst, arg6) {
                 tmp5 = length;
                 if (!runResult.issues.length) {
                   let issues1 = iter.issues;
-                  let obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373295 };
+                  let obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373324 };
                   let items2 = [tmp6];
                   obj.path = items2;
                   let arr4 = issues1.push(obj);
@@ -2430,7 +2430,7 @@ if (self2) {
                       if (undefined === optin) {
                         if (!issues.issues.length) {
                           const issues1 = iter.issues;
-                          const obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373295 };
+                          const obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373324 };
                           const items1 = [iter];
                           obj.path = items1;
                           issues1.push(obj);
@@ -2464,7 +2464,7 @@ if (self2) {
                   if (undefined === optin) {
                     if (!runResult.issues.length) {
                       let issues1 = iter.issues;
-                      let obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373295 };
+                      let obj = { code: "invalid_type", expected: "nonoptional", input: "t", path: 7373324 };
                       let items1 = [iter];
                       obj.path = items1;
                       issues1.push(obj);
@@ -4511,7 +4511,7 @@ if (self2) {
           throw error;
         } else {
           const _Object = Object;
-          let obj = { value: inst._zod, enumerable: false };
+          const obj = { value: inst._zod, enumerable: false };
           return Object.defineProperty(
             asyncGeneratorStep(async function () {
               const self = this;
@@ -4519,119 +4519,70 @@ if (self2) {
               c5 = 0;
               c6 = 0;
               const iter = (async (arg0) => {
-                if (c6 === 2) {
-                  c6 = 3;
-                  throw new TypeError("Generator functions may not be called on executing generators");
-                } else if (tmp4 === 3) {
+                if (1 === tmp5) {
                   if (arg0 === 1) {
+                    c6 = 3;
                     throw value;
                   } else if (arg0 === 2) {
-                    const obj2 = { value, done: true };
-                    return obj2;
+                    c6 = 3;
+                    return { value, done: true };
+                  } else if (self._def.input) {
+                    c5 = 2;
+                    c6 = 1;
+                    return { value: _self(11103).parseAsync(self._def.input, closure_130_0), done: false };
                   } else {
-                    return { value: "JSON", done: null };
+                    let tmp12 = closure_130_0;
+                  }
+                } else if (2 === tmp5) {
+                  if (arg0 === 1) {
+                    c6 = 3;
+                    throw value;
+                  } else {
+                    tmp12 = value;
+                    if (arg0 === 2) {
+                      c6 = 3;
+                      return { value, done: true };
+                    }
                   }
                 } else {
-                  try {
-                    c6 = 2;
-                    if (0 === c5) {
-                      if (arg0 === 1) {
-                        c6 = 3;
-                        throw value;
-                      } else if (arg0 === 2) {
-                        c6 = 3;
-                        const obj3 = { value, done: true };
-                        return obj3;
-                      } else {
-                        closure_4 = self;
-                        closure_3 = self;
-                        closure_2 = tmp2;
-                        closure_130_0 = closure_1;
-                        closure_130_1 = undefined;
-                        closure_130_2 = undefined;
-                        c5 = 1;
-                        c6 = 1;
-                        return { value: "formatToPlainString", done: null };
-                      }
+                  if (3 === tmp5) {
+                    if (arg0 === 1) {
+                      c6 = 3;
+                      throw value;
+                    } else if (arg0 === 2) {
+                      c6 = 3;
+                      return { value, done: true };
                     } else {
-                      if (1 === tmp5) {
-                        if (arg0 === 1) {
-                          c6 = 3;
-                          throw value;
-                        } else if (arg0 === 2) {
-                          c6 = 3;
-                          const obj4 = { value, done: true };
-                          return obj4;
-                        } else if (self._def.input) {
-                          c5 = 2;
-                          c6 = 1;
-                          const obj5 = { value: _self(11103).parseAsync(self._def.input, closure_130_0), done: false };
-                          return obj5;
-                        } else {
-                          let tmp12 = closure_130_0;
-                        }
-                      } else if (2 === tmp5) {
-                        if (arg0 === 1) {
-                          c6 = 3;
-                          throw value;
-                        } else {
-                          tmp12 = value;
-                          if (arg0 === 2) {
-                            c6 = 3;
-                            const obj6 = { value, done: true };
-                            return obj6;
-                          }
-                        }
+                      closure_130_2 = value;
+                      if (self._def.output) {
+                        c5 = 4;
+                        c6 = 1;
+                        return { value: _self(11103).parseAsync(self._def.output, closure_130_2), done: false };
                       } else {
-                        if (3 === tmp5) {
-                          if (arg0 === 1) {
-                            c6 = 3;
-                            throw value;
-                          } else if (arg0 === 2) {
-                            c6 = 3;
-                            const obj7 = { value, done: true };
-                            return obj7;
-                          } else {
-                            closure_130_2 = value;
-                            if (self._def.output) {
-                              c5 = 4;
-                              c6 = 1;
-                              const obj8 = {
-                                value: _self(11103).parseAsync(self._def.output, closure_130_2),
-                                done: false,
-                              };
-                              return obj8;
-                            } else {
-                              let tmp6 = closure_130_2;
-                            }
-                          }
-                        } else if (arg0 === 1) {
-                          c6 = 3;
-                          throw value;
-                        } else {
-                          tmp6 = value;
-                          if (arg0 === 2) {
-                            c6 = 3;
-                            const obj = { value, done: true };
-                            return obj;
-                          }
-                        }
-                        c6 = 3;
-                        const obj9 = { value: tmp6, done: true };
-                        return obj9;
+                        let tmp6 = closure_130_2;
                       }
-                      closure_130_1 = tmp12;
-                      const _Reflect = Reflect;
-                      c5 = 3;
-                      c6 = 1;
-                      const obj10 = { value: Reflect.apply(closure_131_0, closure_4, closure_130_1), done: false };
-                      return obj10;
                     }
-                  } catch (tmp26) {
-                    c6 = tmp;
-                    throw tmp26;
+                  } else if (arg0 === 1) {
+                    c6 = 3;
+                    throw value;
+                  } else {
+                    tmp6 = value;
+                    if (arg0 === 2) {
+                      c6 = 3;
+                      return { value, done: true };
+                    }
                   }
+                  c6 = 3;
+                  return { value: tmp6, done: true };
                 }
+                closure_130_1 = tmp12;
+                const _Reflect = Reflect;
+                await Reflect.apply(closure_131_0, closure_4, closure_130_1);
+                closure_4 = self;
+                closure_3 = self;
+                closure_2 = tmp2;
+                closure_130_0 = closure_1;
+                return "formatToPlainString";
               })();
               iter.next();
               return iter;

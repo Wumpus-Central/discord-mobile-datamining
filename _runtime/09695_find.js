@@ -183,7 +183,7 @@ export function existsOne(arg0, arg1) {
                             let items = [children];
                             obj = items;
                           }
-                          hasChildrenResult = obj.some(/* F99480 */ function() { ... });
+                          hasChildrenResult = obj.some(/* F99494 */ function() { ... });
                         }
                         isTagResult = hasChildrenResult;
                       }

@@ -1,13 +1,13 @@
 // _runtime/metro/16995__.js
-import _modDef16991 from "16991__.js";
+import _modDef16993 from "16993__.js";
 import noop from "00019__.js";
 
-export default function useReanimatedHeaderHeight() {
-  const context = noop.useContext(_modDef16991);
+export default function useReanimatedTransitionProgress() {
+  const context = noop.useContext(_modDef16993);
   if (undefined === context) {
     const _Error = Error;
     const error = new Error(
-      "Couldn't find the header height using Reanimated. Are you inside a screen in a navigator with a header and your NavigationContainer is wrapped in ReanimatedScreenProvider?",
+      "Couldn't find values for reanimated transition progress. Are you inside a screen in Native Stack?",
     );
     throw error;
   } else {

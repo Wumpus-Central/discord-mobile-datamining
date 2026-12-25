@@ -196,14 +196,14 @@ let closure_5 = async function _prefetchOnAppStart(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c9 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
+          const obj7 = { value, done: true };
+          return obj7;
         } else {
           closure_132_1 = value;
           c8 = 2;
           c9 = 1;
-          const obj9 = { value: closure_133_0(closure_133_1[2]).resolveBlobBody(closure_132_1), done: false };
-          return obj9;
+          const obj8 = { value: closure_133_0(closure_133_1[2]).resolveBlobBody(closure_132_1), done: false };
+          return obj8;
         }
       } else {
         if (2 === tmp8) {
@@ -212,8 +212,8 @@ let closure_5 = async function _prefetchOnAppStart(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c9 = 3;
-            const obj10 = { value, done: true };
-            return obj10;
+            const obj9 = { value, done: true };
+            return obj9;
           } else {
             closure_132_1 = value;
             closure_132_2 = closure_133_0(closure_133_1[3]).buildNitroRequest(closure_132_0, closure_132_1);
@@ -334,7 +334,7 @@ let closure_5 = async function _prefetchOnAppStart(arg0) {
               const error = new Error('prefetchOnAppStart requires a "prefetchKey" (header or init.prefetchKey)');
               throw error;
             }
-            const obj11 = closure_133_0(closure_133_1[3]);
+            const obj10 = closure_133_0(closure_133_1[3]);
           }
         } else if (3 === tmp8) {
           c7 = 0;
@@ -347,12 +347,12 @@ let closure_5 = async function _prefetchOnAppStart(arg0) {
         }
         c9 = 3;
       }
-    } catch (tmp122) {
-      closure_6 = tmp122;
+    } catch (tmp117) {
+      closure_6 = tmp117;
       if (tmp4 === c7) {
         c9 = tmp2;
-        throw tmp122;
-      } else if (tmp === tmp124) {
+        throw tmp117;
+      } else if (tmp === tmp119) {
         c8 = tmp2;
       } else {
         c8 = tmp5;

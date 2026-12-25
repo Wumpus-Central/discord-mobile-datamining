@@ -1,5 +1,5 @@
 // _runtime/00078_pointsDiffer.js
-let closure_0 = { x: "t", y: "formatToPlainString" };
+let closure_0 = { x: "paddingBottom", y: "color" };
 
 export default function pointsDiffer(arg0, arg1) {
   let point = arg0;
