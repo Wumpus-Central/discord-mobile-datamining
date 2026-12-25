@@ -77,8 +77,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18737).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18737);
+          const result = applyArgumentsResult(18738).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18738);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;

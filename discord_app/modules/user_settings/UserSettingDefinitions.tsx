@@ -17,7 +17,7 @@ export function defineProtoSetting(
   arg4,
 ) {
   let getSetting = textAndImages;
-  let f90980 = activityRestrictedGuildIds;
+  let f90993 = activityRestrictedGuildIds;
   closure_3 = explicitContentToProto;
   let obj = arg4;
   if (arg4 === undefined) {
@@ -36,11 +36,11 @@ export function defineProtoSetting(
   getSetting = function getSetting() {
     let tmp3;
     if (UserSettingsProtoStore.settings[getSetting] != null) {
-      tmp3 = tmp2[f90980];
+      tmp3 = tmp2[f90993];
     }
     return explicitContentFromProto(tmp3);
   };
-  f90980 = (favorites) => {
+  f90993 = (favorites) => {
     closure_0 = favorites;
     const PreloadedUserSettingsActionCreators = getSetting(
       explicitContentFromProto[3],
@@ -48,7 +48,7 @@ export function defineProtoSetting(
     return PreloadedUserSettingsActionCreators.updateAsync(
       closure_0,
       async (arg0) => {
-        arg0[f90980] = closure_3(closure_0, arg0[f90980]);
+        arg0[f90993] = closure_3(closure_0, arg0[f90993]);
       },
       INFREQUENT_USER_ACTION,
     );
@@ -60,7 +60,7 @@ export function defineProtoSetting(
       if (typeof fn === "function") {
         tmp2 = fn(getSetting());
       }
-      return f90987(tmp2);
+      return f91000(tmp2);
     },
     useSetting() {
       items = [UserSettingsProtoStore];
@@ -121,7 +121,7 @@ export function wrapSettingWithSelectiveSyncing(UserSettingDefinitions, text, an
       if (typeof fn === "function") {
         tmp2 = fn(getSetting());
       }
-      return f90987(tmp2);
+      return f91000(tmp2);
     },
   };
 }
@@ -135,9 +135,9 @@ export function wrapSettingWithOverride(UserSettingDefinitions, animateEmoji, ar
     }
     return setting;
   }
-  const f90987 = (arg0) => {
+  const f91000 = (arg0) => {
     const obj2 = { type: "USER_SETTINGS_OVERRIDE_CLEAR", settings: null };
-    items = [f90987];
+    items = [f91000];
     obj2.settings = items;
     DispatcherDefault.dispatch(obj2);
     return getSetting.updateSetting(arg0);
@@ -157,7 +157,7 @@ export function wrapSettingWithOverride(UserSettingDefinitions, animateEmoji, ar
       if (typeof fn === "function") {
         tmp2 = fn(getSetting());
       }
-      return f90987(tmp2);
+      return f91000(tmp2);
     },
   };
 }

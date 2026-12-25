@@ -1001,8 +1001,8 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "AnalyticEvents",
-          removedBotPermissions: false,
+          previewCoverImage: "code",
+          removedBotPermissions: null,
         };
       }
       return obj;

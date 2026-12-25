@@ -198,8 +198,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(17278).use2FARemoveDisableReason,
-  usePredicate: fn(17190).useIsTOTPEnabled,
+  useDescription: fn(17279).use2FARemoveDisableReason,
+  usePredicate: fn(17191).useIsTOTPEnabled,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

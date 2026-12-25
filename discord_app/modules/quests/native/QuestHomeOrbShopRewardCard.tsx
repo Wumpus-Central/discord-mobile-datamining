@@ -61,7 +61,7 @@ export default function QuestHomeOrbShopRewardCard(product) {
     const obj2 = { children: null };
     const obj3 = { style: tmp5.assetTile, children: null };
     const obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
-    obj3.children = closure_6(stateFromStores(17628), obj4);
+    obj3.children = closure_6(stateFromStores(17629), obj4);
     const items3 = [closure_6(closure_4, obj3)];
     const obj5 = { product, collectibleProductState: null, hidePrice: true };
     items3[1] = closure_6(stateFromStores(9747), obj5);

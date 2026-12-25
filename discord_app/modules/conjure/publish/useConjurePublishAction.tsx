@@ -826,7 +826,7 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
           closure_134_9 = undefined;
           c10 = 1;
           c11 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {
@@ -1089,15 +1089,15 @@ let closure_33 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f144923 = requestConsent;
+                f144966 = requestConsent;
                 if (requestConsent == null) {
-                  f144923 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f144966 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 setPreparingPublish(closure_0, true);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f144923(closure_0), done: false };
+                const obj4 = { value: f144966(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_21(closure_133_0, closure_133_4);

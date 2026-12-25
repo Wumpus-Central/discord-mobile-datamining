@@ -51,8 +51,8 @@ function ExternalPipViewVideoUser(userId) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
   }
   obj2.avatarURI = avatarURL;
-  const tmp7 = channelId(20408);
-  ({ gradientStops, backgroundColor } = channelId(20408)(obj2));
+  const tmp7 = channelId(20409);
+  ({ gradientStops, backgroundColor } = channelId(20409)(obj2));
   const items2 = [tmp.user, backgroundColor];
   const obj5 = {
     style: noop.useMemo(() => {

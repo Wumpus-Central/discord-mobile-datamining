@@ -93,10 +93,10 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(16403).useConfig({
+  const dismissOnNavigation = navigateToPremium(16404).useConfig({
     location: "UserProfileDismissibleUpsells",
   }).dismissOnNavigation;
-  let obj = navigateToPremium(16403);
+  let obj = navigateToPremium(16404);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () =>

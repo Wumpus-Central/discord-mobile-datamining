@@ -17,13 +17,13 @@ import DisplayedInviteStore from "../../../../stores/native/DisplayedInviteStore
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const RegistrationUIStore = fn(18685);
+const RegistrationUIStore = fn(18686);
 ({
   setRegistrationErrors: closure_11,
   updateRegistrationOptions: closure_12,
   useRegistrationUIStore: map1,
 } = RegistrationUIStore);
-const RegistrationConstants = fn(18686);
+const RegistrationConstants = fn(18687);
 ({ RegisterTransitionSteps: closure_14, RegistrationTransitionActionTypes: closure_15 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
@@ -150,7 +150,7 @@ export default function RegisterAccountInformation() {
   };
   const tmp3 = useWideAuthViewDefault();
   const tmp4 = closure_19(tmp3);
-  context = noop.useContext(context(18682).TrackRegistrationContext);
+  context = noop.useContext(context(18683).TrackRegistrationContext);
   let tmp8 = closure_13((submitting) => submitting.submitting);
   const tmp7 = closure_13((registrationOptions) => registrationOptions.registrationOptions);
   [tmp10, importDefault] = noop.useState(false);
@@ -169,7 +169,7 @@ export default function RegisterAccountInformation() {
   });
   let obj3 = context(504);
   const ref = noop.useRef(null);
-  const passwordRegistrationStep = context(18706).usePasswordRegistrationStep();
+  const passwordRegistrationStep = context(18707).usePasswordRegistrationStep();
   ({
     password,
     validatePassword: _slicedToArray,
@@ -177,8 +177,8 @@ export default function RegisterAccountInformation() {
     passwordScore,
     preventSubmitPassword,
   } = passwordRegistrationStep);
-  let obj4 = context(18706);
-  const usernameRegistrationStep = context(18708).useUsernameRegistrationStep(AuthStates.REGISTER_ACCOUNT_INFORMATION);
+  let obj4 = context(18707);
+  const usernameRegistrationStep = context(18709).useUsernameRegistrationStep(AuthStates.REGISTER_ACCOUNT_INFORMATION);
   ({
     transitionToNextStepOrSubmit: noop,
     username,
@@ -195,11 +195,11 @@ export default function RegisterAccountInformation() {
     code = stateFromStores.code;
   }
   obj6.invite = code;
-  let obj5 = context(18708);
+  let obj5 = context(18709);
   const items2 = [ConsentStore];
   const stateFromStores1 = context(504).useStateFromStores(items2, () => result.getAuthenticationConsentRequired());
   const tmp5Result = context(504);
-  const result = context(18692).hasAllRegistrationFieldsCompleted(obj6, {
+  const result = context(18693).hasAllRegistrationFieldsCompleted(obj6, {
     isConsentRequired: true === stateFromStores1,
   });
   ConsentStore = result;
@@ -222,9 +222,9 @@ export default function RegisterAccountInformation() {
     return applyArgumentsResult;
   }
   let obj7 = { isConsentRequired: true === stateFromStores1 };
-  const tmp5Result3 = context(18692);
+  const tmp5Result3 = context(18693);
   const tmpResult = useAuthFlowBackHandlerDefault;
-  tmpResult(context(18684).getPreviousRegistrationTransitionStep(AuthStates.REGISTER_ACCOUNT_INFORMATION));
+  tmpResult(context(18685).getPreviousRegistrationTransitionStep(AuthStates.REGISTER_ACCOUNT_INFORMATION));
   useInitialRegistrationStepDefault(AuthStates.REGISTER_ACCOUNT_INFORMATION);
   const items3 = [context];
   const effect = noop.useEffect(() => {
@@ -237,7 +237,7 @@ export default function RegisterAccountInformation() {
     }
   }, []);
   let obj8 = { headerText: null, children: null };
-  const tmp5Result4 = context(18684);
+  const tmp5Result4 = context(18685);
   const intl2 = tmp5(1114).intl;
   obj8.headerText = intl2.string(context(1114).t.jec90v);
   const obj9 = {
@@ -250,7 +250,7 @@ export default function RegisterAccountInformation() {
   const items4 = [
     closure_17(closure_6, {
       style: tmp4.container,
-      children: closure_17(context(18709).RegisterUsernameInput, {
+      children: closure_17(context(18710).RegisterUsernameInput, {
         username,
         setUsername,
         onSubmitEditing: callback,
@@ -276,7 +276,7 @@ export default function RegisterAccountInformation() {
     str = "done";
   }
   obj12.returnKeyType = str;
-  obj11.children = closure_17(context(18710).RegisterPasswordInput, obj12);
+  obj11.children = closure_17(context(18711).RegisterPasswordInput, obj12);
   items4[1] = closure_17(_modDef1662.View, obj11);
   const obj13 = { style: tmp4.button };
   const merged2 = Object.assign(obj2);

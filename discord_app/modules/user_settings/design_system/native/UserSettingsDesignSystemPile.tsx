@@ -69,7 +69,7 @@ export default function UserSettingsDesignSystemPile() {
       const obj3 = { size: children, names, totalCount: size(1421).DEFAULT_AVATARS.length, children: null };
       const DEFAULT_AVATARS = size(1421).DEFAULT_AVATARS;
       obj3.children = DEFAULT_AVATARS.map((source, index) => closure_2_5(native.Avatar, { source, size }, index));
-      items[1] = closure_5(size(15996).AvatarPile, obj3);
+      items[1] = closure_5(size(15997).AvatarPile, obj3);
       obj.children = items;
       return closure_6(size(5924).Stack, obj, children);
     }),
@@ -83,7 +83,7 @@ export default function UserSettingsDesignSystemPile() {
       const obj3 = { size: children, names, totalCount: size(1421).DEFAULT_AVATARS.length, children: null };
       const DEFAULT_AVATARS = size(1421).DEFAULT_AVATARS;
       obj3.children = DEFAULT_AVATARS.map((source, index) => closure_2_5(native.Avatar, { source, size }, index));
-      items[1] = closure_5(size(15996).AvatarPile, obj3);
+      items[1] = closure_5(size(15997).AvatarPile, obj3);
       obj.children = items;
       return closure_6(size(5924).Stack, obj, children);
     }),
@@ -97,7 +97,7 @@ export default function UserSettingsDesignSystemPile() {
       const obj3 = { size: children, names, totalCount: 9500, children: null };
       const DEFAULT_AVATARS = size(1421).DEFAULT_AVATARS;
       obj3.children = DEFAULT_AVATARS.map((source, index) => closure_2_5(native.Avatar, { source, size }, index));
-      items[1] = closure_5(size(15996).AvatarPile, obj3);
+      items[1] = closure_5(size(15997).AvatarPile, obj3);
       obj.children = items;
       return closure_6(size(5924).Stack, obj, children);
     }),
@@ -111,7 +111,7 @@ export default function UserSettingsDesignSystemPile() {
       const obj3 = { size: children, names, totalCount: 9500, children: null };
       const DEFAULT_AVATARS = size(1421).DEFAULT_AVATARS;
       obj3.children = DEFAULT_AVATARS.map((source, index) => closure_2_5(native.Avatar, { source, size }, index));
-      items[1] = closure_5(size(15996).AvatarPile, obj3);
+      items[1] = closure_5(size(15997).AvatarPile, obj3);
       obj.children = items;
       return closure_6(size(5924).Stack, obj, children);
     }),
@@ -126,7 +126,7 @@ export default function UserSettingsDesignSystemPile() {
       const DEFAULT_AVATARS = size(1421).DEFAULT_AVATARS;
       const substr = DEFAULT_AVATARS.slice(0, 2);
       obj3.children = substr.map((source, index) => closure_2_5(native.Avatar, { source, size }, index));
-      items[1] = closure_5(size(16000).AvatarDuoPile, obj3);
+      items[1] = closure_5(size(16001).AvatarDuoPile, obj3);
       obj.children = items;
       return closure_6(size(5924).Stack, obj, children);
     }),
@@ -141,7 +141,7 @@ export default function UserSettingsDesignSystemPile() {
       const DEFAULT_AVATARS = size(1421).DEFAULT_AVATARS;
       const substr = DEFAULT_AVATARS.slice(0, 2);
       obj3.children = substr.map((source, index) => closure_2_5(native.Avatar, { source, size }, index));
-      items[1] = closure_5(size(16000).AvatarDuoPile, obj3);
+      items[1] = closure_5(size(16001).AvatarDuoPile, obj3);
       obj.children = items;
       return closure_6(size(5924).Stack, obj, children);
     }),

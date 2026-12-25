@@ -510,7 +510,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             let body;
             state = 1;
             nonce = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp8) {

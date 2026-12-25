@@ -1,9 +1,9 @@
 // discord_app/modules/badges/native/BadgeDirectoryNuxCoachmark.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import BadgeArtImageDefault from "BadgeArtImage.tsx";
-import _modDef16337 from "../../../../discord_assets/assets/mana/asset-library/generated/GameTimeTier9SmallBadge.svg.js";
-import _modDef16338 from "../../../../discord_assets/assets/mana/asset-library/generated/StreamingTier10SmallBadge.svg.js";
-import _modDef16339 from "../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8SmallBadge.svg.js";
+import _modDef16338 from "../../../../discord_assets/assets/mana/asset-library/generated/GameTimeTier9SmallBadge.svg.js";
+import _modDef16339 from "../../../../discord_assets/assets/mana/asset-library/generated/StreamingTier10SmallBadge.svg.js";
+import _modDef16340 from "../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8SmallBadge.svg.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -14,13 +14,13 @@ function NoProgressGraphic() {
   obj.style = items;
   const obj2 = { url: null, height: 44 };
   const tmp = closure_9();
-  obj2.url = _modDef16337;
+  obj2.url = _modDef16338;
   const items1 = [timestampProducer(BadgeArtImageDefault, obj2), ,];
   const obj3 = { url: null, height: 72 };
-  obj3.url = _modDef16338;
+  obj3.url = _modDef16339;
   items1[1] = timestampProducer(BadgeArtImageDefault, obj3);
   const obj4 = { url: null, height: 44 };
-  obj4.url = _modDef16339;
+  obj4.url = _modDef16340;
   items1[2] = timestampProducer(BadgeArtImageDefault, obj4);
   obj.children = items1;
   return metroImportDefault(View, obj);
@@ -34,9 +34,9 @@ function ProgressGraphic(badgeIconUrls) {
   if ("fallback" === badgeDirectoryNuxGraphicLayout.type) {
     const obj2 = { style: tmp.graphicRow, children: null };
     items = [
-      closure_6(tmp2(16340).GameDiversityTier9LargeBadge, { width: 42, height: 42 }),
-      closure_6(tmp2(16344).GameDiversityTier10LargeBadge, { width: 60, height: 60 }),
-      closure_6(tmp2(16348).GameDiversityTier8LargeBadge, { width: 42, height: 42 }),
+      closure_6(tmp2(16341).GameDiversityTier9LargeBadge, { width: 42, height: 42 }),
+      closure_6(tmp2(16345).GameDiversityTier10LargeBadge, { width: 60, height: 60 }),
+      closure_6(tmp2(16349).GameDiversityTier8LargeBadge, { width: 42, height: 42 }),
     ];
     obj2.children = items;
     return closure_7(View, obj2);

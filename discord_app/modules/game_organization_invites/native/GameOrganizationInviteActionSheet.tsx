@@ -72,7 +72,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15891).useLinkedGameOrganization(guildId).data;
+  const data = guildId(15892).useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;

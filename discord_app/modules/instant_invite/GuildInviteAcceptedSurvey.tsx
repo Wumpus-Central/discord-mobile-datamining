@@ -46,7 +46,7 @@ let closure_6 = async function _fireGuildInviteAcceptedSurvey(arg0) {
           let member;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {

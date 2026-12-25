@@ -5,7 +5,7 @@ import native from "../../../../design/void/native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import _modDef14270 from "../../../../../_runtime/metro/14270__.js";
-import _modDef15687 from "../../../../../_runtime/metro/15687__.js";
+import _modDef15688 from "../../../../../_runtime/metro/15688__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -60,7 +60,7 @@ export default function TouchableUploadAvatar(onSelectAvatar) {
   }
   const tmp = closure_6();
   if (!showPendingAvatar) {
-    let tmp3 = _modDef15687;
+    let tmp3 = _modDef15688;
   } else {
     tmp3 = avatarSource;
   }

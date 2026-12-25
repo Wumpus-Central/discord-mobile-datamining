@@ -144,7 +144,7 @@ export default function UserProfilePrimaryGuildEditButton(containerRef) {
     }
     function handleOpenSelectPrimaryGuild() {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(17084, dependencyMap.paths),
+        asyncRequireImpl(17085, dependencyMap.paths),
         "UserPrimaryGuildListBottomSheet",
         {
           availableGuilds: userAvailableGuildsWithTags,

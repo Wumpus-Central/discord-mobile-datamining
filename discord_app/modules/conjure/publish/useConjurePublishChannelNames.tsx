@@ -402,7 +402,7 @@ export function readConjurePublishChannelRenames(arg0) {
       return { renames: null, blocked: null };
     }
   }
-  return { renames: "formatToPlainString", blocked: null };
+  return { renames: "formatToPlainString", blocked: true };
 }
 export function clearInvalidConjurePublishChannelEdits(arg0) {
   _require = arg0;
@@ -602,13 +602,13 @@ export function useConjurePublishChannelEditState(arg0) {
   if (0 === Object.keys(tmp).length) {
     return { changed: false, blocked: false };
   } else {
-    let result = tmp2(19556).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
-    const tmp2Result = tmp2(19556);
+    let result = tmp2(19557).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
+    const tmp2Result = tmp2(19557);
     let views;
     if (stateFromStores1 != null) {
       views = stateFromStores1.views;
     }
-    const result1 = tmp2(19557).conjureViewPlacementForMissingViews(views);
+    const result1 = tmp2(19558).conjureViewPlacementForMissingViews(views);
     let mapped;
     if (result1 != null) {
       const appChannels = result1.dropped.appChannels;

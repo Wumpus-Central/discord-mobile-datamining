@@ -135,7 +135,7 @@ function DraftPublishPrompt(ref) {
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const FetchState = fn(5324).FetchState;
-const GuildRoleSubscriptionsTierScenes = fn(17826).GuildRoleSubscriptionsTierScenes;
+const GuildRoleSubscriptionsTierScenes = fn(17827).GuildRoleSubscriptionsTierScenes;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);

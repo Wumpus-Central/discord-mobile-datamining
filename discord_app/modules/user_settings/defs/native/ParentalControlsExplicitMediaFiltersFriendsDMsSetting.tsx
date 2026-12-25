@@ -31,7 +31,7 @@ const pressable = SettingBuilders.createPressable({
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
       const intl = selectedTeenId(1114).intl;
-      const obj = selectedTeenId(17338);
+      const obj = selectedTeenId(17339);
       const stringResult = intl.string(selectedTeenId(1114).t.GYpoAq);
       const obj3 = { title: stringResult, subtitle: null, handlePress: null, currentValue: null, excluded: null };
       const intl2 = selectedTeenId(1114).intl;
@@ -44,8 +44,8 @@ const pressable = SettingBuilders.createPressable({
       obj3.currentValue = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentFriendDm;
       items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
       obj3.excluded = items;
-      const result = selectedTeenId(17344).handleSensitiveMediaFilterPress(obj3);
-      const obj2 = selectedTeenId(17344);
+      const result = selectedTeenId(17345).handleSensitiveMediaFilterPress(obj3);
+      const obj2 = selectedTeenId(17345);
     }
   },
   unsearchable: true,

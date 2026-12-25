@@ -148,7 +148,7 @@ let closure_12 = noop.memo(function JoinRequestActionSheetHeader(user) {
   user = user.user;
   ({ displayProfile, joinRequest } = user);
   const tmp3 = joinRequest(9076)();
-  const tmp4 = joinRequest(16219)(ACTION_SHEET_MAX_WIDTH);
+  const tmp4 = joinRequest(16220)(ACTION_SHEET_MAX_WIDTH);
   ({ primaryColor, secondaryColor, theme } = joinRequest(9074)({ user, displayProfile }));
   const tmp5 = joinRequest(9074)({ user, displayProfile });
   const tmp6 = user;
@@ -180,9 +180,9 @@ let closure_12 = noop.memo(function JoinRequestActionSheetHeader(user) {
     obj7.containerStyle = items3;
     const obj9 = { style: tmp3.primaryInfo, children: null };
     const obj10 = { user, displayProfile, badgeContainerBackground: containerBackground, isPreviewingChanges: false };
-    const items4 = [closure_8(tmp6(16327).PrimaryInfo, obj10)];
+    const items4 = [closure_8(tmp6(16328).PrimaryInfo, obj10)];
     const obj11 = { user };
-    items4[1] = closure_8(joinRequest(16433), obj11);
+    items4[1] = closure_8(joinRequest(16434), obj11);
     obj9.children = items4;
     obj7.children = closure_9(View, obj9);
     items2[1] = closure_8(joinRequest(15225), obj7);
@@ -544,7 +544,7 @@ export default noop.memo(function JoinRequestActionSheetContent(displayProfile) 
   obj6.children = mapped;
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
-  items1[4] = closure_8(memo(19498), {
+  items1[4] = closure_8(memo(19499), {
     guildId: joinRequest.guildId,
     userId: joinRequest.userId,
     selectedJoinRequestId: joinRequest.joinRequestId,

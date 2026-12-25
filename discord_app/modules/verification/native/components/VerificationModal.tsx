@@ -10,7 +10,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 function PhoneThenEmailInterstitial(navigation) {
   navigation = navigation.navigation;
-  const obj = { Illustration: navigation(20886).VerifyPhone, title: null, body: null, children: null };
+  const obj = { Illustration: navigation(20887).VerifyPhone, title: null, body: null, children: null };
   const intl = navigation(1114).intl;
   obj.title = intl.string(navigation(1114).t.KLnLIP);
   const intl2 = navigation(1114).intl;
@@ -35,7 +35,7 @@ function PhoneThenEmailInterstitial(navigation) {
   };
   obj2.children = jsx(navigation(5939).Button, { text: null, onPress: null });
   obj.children = <View style={closure_12().button}>{null}</View>;
-  return jsx(navigation(1189).EmptyState, { Illustration: navigation(20886).VerifyPhone, title: null, body: null, children: null });
+  return jsx(navigation(1189).EmptyState, { Illustration: navigation(20887).VerifyPhone, title: null, body: null, children: null });
 }
 const View = fn(17).View;
 const Constants = fn(1071);
@@ -108,7 +108,7 @@ export default function VerificationModal() {
         return closure_1_11(stateFromStores(8095).HeaderActionButton, obj);
       };
       obj8.render = function render() {
-        return closure_1_11(closure_1_1(20890), {});
+        return closure_1_11(closure_1_1(20891), {});
       };
       obj[constants.OVERVIEW] = obj8;
       const obj11 = { impressionName: stateFromStores(1267).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
@@ -172,9 +172,9 @@ export default function VerificationModal() {
             onVerified(arg0) {
               closure_0 = arg0;
               let obj = { hideUnverifiedBanner: true, onSubmit: null, onSuccess: null };
-              closure_2 = closure_1_3(/* F149852 */ function() { ... });
+              closure_2 = closure_1_3(/* F149899 */ function() { ... });
               obj.onSubmit = function onSubmit() { ... };
-              closure_1 = closure_1_3(/* F149854 */ function() { ... });
+              closure_1 = closure_1_3(/* F149901 */ function() { ... });
               obj.onSuccess = function onSuccess() { ... };
               closure_0.push(constants.VERIFY_PASSWORD, obj);
             }
@@ -265,7 +265,7 @@ export default function VerificationModal() {
         return closure_1_11(stateFromStores(8095).HeaderActionButton, obj);
       };
       obj8.render = function render() {
-        return closure_1_11(closure_1_1(20890), {});
+        return closure_1_11(closure_1_1(20891), {});
       };
       obj[constants.OVERVIEW] = obj8;
       const obj11 = { impressionName: stateFromStores(1267).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
@@ -329,9 +329,9 @@ export default function VerificationModal() {
             onVerified(arg0) {
               closure_0 = arg0;
               let obj = { hideUnverifiedBanner: true, onSubmit: null, onSuccess: null };
-              closure_2 = closure_1_3(/* F149852 */ function() { ... });
+              closure_2 = closure_1_3(/* F149899 */ function() { ... });
               obj.onSubmit = function onSubmit() { ... };
-              closure_1 = closure_1_3(/* F149854 */ function() { ... });
+              closure_1 = closure_1_3(/* F149901 */ function() { ... });
               obj.onSuccess = function onSuccess() { ... };
               closure_0.push(constants.VERIFY_PASSWORD, obj);
             }

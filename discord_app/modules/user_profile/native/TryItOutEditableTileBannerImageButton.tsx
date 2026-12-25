@@ -60,7 +60,7 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   };
   const obj4 = user(9081);
   const obj5 = { userId: user.id, image: tryItOutAvatar };
-  obj6.accessibilityValue = user(17061).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
+  obj6.accessibilityValue = user(17062).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
   obj6.onPress = user.onPress;
   return (
     <tmp4

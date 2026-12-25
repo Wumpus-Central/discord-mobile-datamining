@@ -1,5 +1,4 @@
 // discord_app/modules/auth/native/images/flags.tsx
-import _mod18057 from "../../../../../_runtime/metro/18057__.js";
 import _mod18058 from "../../../../../_runtime/metro/18058__.js";
 import _mod18059 from "../../../../../_runtime/metro/18059__.js";
 import _mod18060 from "../../../../../_runtime/metro/18060__.js";
@@ -30,40 +29,41 @@ import _mod18084 from "../../../../../_runtime/metro/18084__.js";
 import _mod18085 from "../../../../../_runtime/metro/18085__.js";
 import _mod18086 from "../../../../../_runtime/metro/18086__.js";
 import _mod18087 from "../../../../../_runtime/metro/18087__.js";
+import _mod18088 from "../../../../../_runtime/metro/18088__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
 export const flags = {
-  bg: _mod18057,
-  cs: _mod18058,
-  da: _mod18059,
-  de: _mod18060,
-  el: _mod18061,
-  "en-GB": _mod18062,
-  "en-US": _mod18063,
-  "es-ES": _mod18064,
-  "es-419": _mod18065,
-  fi: _mod18066,
-  fr: _mod18067,
-  hi: _mod18068,
-  hr: _mod18069,
-  hu: _mod18070,
-  it: _mod18071,
-  ja: _mod18072,
-  ko: _mod18073,
-  lt: _mod18074,
-  nl: _mod18075,
-  no: _mod18076,
-  pl: _mod18077,
-  "pt-BR": _mod18078,
-  ro: _mod18079,
-  ru: _mod18080,
-  "sv-SE": _mod18081,
-  th: _mod18082,
-  tr: _mod18083,
-  uk: _mod18084,
-  vi: _mod18085,
-  "zh-CN": _mod18086,
-  "zh-TW": _mod18087,
+  bg: _mod18058,
+  cs: _mod18059,
+  da: _mod18060,
+  de: _mod18061,
+  el: _mod18062,
+  "en-GB": _mod18063,
+  "en-US": _mod18064,
+  "es-ES": _mod18065,
+  "es-419": _mod18066,
+  fi: _mod18067,
+  fr: _mod18068,
+  hi: _mod18069,
+  hr: _mod18070,
+  hu: _mod18071,
+  it: _mod18072,
+  ja: _mod18073,
+  ko: _mod18074,
+  lt: _mod18075,
+  nl: _mod18076,
+  no: _mod18077,
+  pl: _mod18078,
+  "pt-BR": _mod18079,
+  ro: _mod18080,
+  ru: _mod18081,
+  "sv-SE": _mod18082,
+  th: _mod18083,
+  tr: _mod18084,
+  uk: _mod18085,
+  vi: _mod18086,
+  "zh-CN": _mod18087,
+  "zh-TW": _mod18088,
 };

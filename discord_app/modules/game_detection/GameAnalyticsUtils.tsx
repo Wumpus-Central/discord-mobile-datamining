@@ -22,10 +22,10 @@ export function getRunningGameAnalytics(streamApplication) {
     return {
       gameName: "t",
       gameId: "code",
-      exe: "theme",
-      distributor: "useSharedValue",
+      exe: "join",
+      distributor: "version",
       sku: "fileFinishedImporting",
-      gameMetadata: "Button",
+      gameMetadata: "Error",
       rawExePath: "AnalyticEvents",
     };
   } else {

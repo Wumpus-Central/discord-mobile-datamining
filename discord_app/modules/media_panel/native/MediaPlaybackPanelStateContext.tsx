@@ -17,7 +17,7 @@ const obj = {
   wrapperOffset: null,
 };
 let ReanimatedHelperTypes = fn(7609);
-obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(16965).MediaPlaybackPanelModes.PIP);
+obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(16966).MediaPlaybackPanelModes.PIP);
 obj.setMode = function setMode() {
   const error = new Error("MediaPlaybackPanelModes.Provider.setMode: not called within a context provider");
   throw error;

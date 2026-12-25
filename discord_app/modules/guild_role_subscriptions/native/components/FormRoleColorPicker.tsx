@@ -25,7 +25,7 @@ export default function FormRoleColorPicker(color) {
   const onChange = color.onChange;
   items = [color, onChange];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19094, dependencyMap.paths), "RoleColorPicker", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19095, dependencyMap.paths), "RoleColorPicker", {
       color,
       onSelect: onChange,
     });
@@ -34,7 +34,7 @@ export default function FormRoleColorPicker(color) {
   const tmp = closure_6();
   obj.leading = jsx(onChange(12983), { color, style: tmp.rowColorBlock, onSelect: callback });
   const obj2 = { color, style: tmp.rowColorBlock, onSelect: callback };
-  const tmp3 = onChange(15813);
+  const tmp3 = onChange(15814);
   obj.label = color(1089).int2hex(color);
   obj.disabled = flag;
   obj.onPress = callback;

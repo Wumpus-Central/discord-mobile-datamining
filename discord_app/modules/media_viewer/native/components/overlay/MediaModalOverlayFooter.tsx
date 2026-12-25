@@ -20,7 +20,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
 let obj2 = {
-  drawerContainer: { overflow: "hidden", backgroundColor: "code" },
+  drawerContainer: { overflow: "hidden", backgroundColor: "color" },
   drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 },
   drawerHeader: { backgroundColor: "useEffect" },
   messagePreviewContainer: { marginLeft: 6 },

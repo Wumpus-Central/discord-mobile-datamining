@@ -1,6 +1,8 @@
 // discord_app/modules/conjure/managed_copy/useConjureCopyBarState.tsx
 import util from "../../../intl/index.native.tsx";
 import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
+import conjureManagedCopyConnection from "conjureManagedCopyConnection.tsx";
+import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ConjureManagedCopyStore from "ConjureManagedCopyStore.tsx";
 
@@ -12,7 +14,7 @@ const result = size.fileFinishedImporting("modules/conjure/managed_copy/useConju
 
 export default function useConjureCopyBarState(projectId) {
   _require = projectId;
-  items = [ConjureManagedCopyStore];
+  items = [manualPublish];
   const items1 = [projectId];
   const stateFromStores = require("initialize").useStateFromStores(
     items,
@@ -22,120 +24,159 @@ export default function useConjureCopyBarState(projectId) {
   let obj = require("initialize");
   const conjureCopyLastSync = require("useConjureManagedCopy").useConjureCopyLastSync(projectId);
   lastSync = conjureCopyLastSync.lastSync;
-  const manualPublish = conjureCopyLastSync.manualPublish;
-  const items2 = [stateFromStores, lastSync, manualPublish];
-  return manualPublish.useMemo(() => {
+  const checking = conjureCopyLastSync.checking;
+  const manualCheckedAtMs = conjureCopyLastSync.manualCheckedAtMs;
+  manualPublish = conjureCopyLastSync.manualPublish;
+  const tmp3 = checking(
+    manualCheckedAtMs.useState(() => Date.now()),
+    2,
+  );
+  const first = tmp3[0];
+  closure_7 = tmp3[1];
+  let status;
+  if (lastSync != null) {
+    status = lastSync.status;
+  }
+  closure_8 = tmp6;
+  const items2 = [manualCheckedAtMs];
+  const effect = obj3.useEffect(() => {
+    if (null != manualCheckedAtMs) {
+      const _setInterval = setInterval;
+      const interval = setInterval(() => closure_1_7(Date.now()), 30000);
+      return () => clearInterval(closure_0);
+    }
+  }, items2);
+  const items3 = [projectId];
+  const onCheckNow = obj3.useCallback(() => {
+    conjureManagedCopyConnection.checkConjureCopySync(closure_0);
+  }, items3);
+  const items4 = [
+    stateFromStores,
+    lastSync,
+    "updating" === status,
+    checking,
+    manualPublish,
+    manualCheckedAtMs,
+    first,
+    onCheckNow,
+  ];
+  return manualCheckedAtMs.useMemo(() => {
     if (null == stateFromStores) {
       return null;
     } else {
       const sourceName = stateFromStores.sourceName;
       if (stateFromStores.updatesPaused) {
-        const obj2 = { tone: "neutral", title: null, subtitle: null, action: null };
-        const intl11 = util.intl;
-        obj2.title = intl11.string(_modDef4499.afXzZ1);
+        const obj2 = { tone: "neutral", title: null, subtitle: null, action: null, checking: false, onCheckNow: null };
+        const intl12 = util.intl;
+        obj2.title = intl12.string(_modDef4499.afXzZ1);
         if (null != sourceName) {
-          const intl13 = util.intl;
+          const intl14 = util.intl;
           const obj3 = { name: sourceName };
-          let formatToPlainStringResult = intl13.formatToPlainString(_modDef4499["+lAaTT"], obj3);
+          let formatToPlainStringResult = intl14.formatToPlainString(_modDef4499["+lAaTT"], obj3);
         } else {
-          const intl12 = util.intl;
-          formatToPlainStringResult = intl12.string(_modDef4499["O/blcf"]);
+          const intl13 = util.intl;
+          formatToPlainStringResult = intl13.string(_modDef4499["O/blcf"]);
         }
         obj2.subtitle = formatToPlainStringResult;
-        return obj2;
       } else {
-        let status;
-        if (lastSync != null) {
-          status = lastSync.status;
-        }
-        if ("held" === status) {
-          const obj4 = { tone: "warning", title: null, subtitle: null, action: null };
-          const intl8 = util.intl;
-          obj4.title = intl8.string(_modDef4499["VzGvA/"]);
-          const obj5 = { label: null, prompt: null };
-          const intl9 = util.intl;
-          obj5.label = intl9.string(_modDef4499.tIYcrF);
-          const intl10 = util.intl;
-          obj5.prompt = intl10.string(_modDef4499.setC1f);
-          obj4.action = obj5;
-          return obj4;
-        } else if (manualPublish) {
-          return null;
-        } else {
-          let status1;
-          if (lastSync != null) {
-            status1 = lastSync.status;
-          }
-          if ("failed" === status1) {
-            const obj6 = { tone: "critical", title: null, subtitle: null, action: null };
-            const intl5 = util.intl;
-            obj6.title = intl5.string(_modDef4499.H6hbWW);
-            const obj7 = { label: null, prompt: null };
-            const intl6 = util.intl;
-            obj7.label = intl6.string(_modDef4499.sQQL6V);
-            const intl7 = util.intl;
-            obj7.prompt = intl7.string(_modDef4499.WpSU8x);
-            obj6.action = obj7;
-            return obj6;
-          } else {
-            let lastUpdatedAtMs;
+        if (!closure_8) {
+          if (!checking) {
+            let status;
             if (lastSync != null) {
-              lastUpdatedAtMs = lastSync.lastUpdatedAtMs;
+              status = lastSync.status;
             }
-            if (lastUpdatedAtMs == null) {
-              let status2;
-              if (lastSync != null) {
-                status2 = lastSync.status;
-              }
-              let atMs = null;
-              if ("updated" === status2) {
-                atMs = lastSync.atMs;
-              }
-              lastUpdatedAtMs = atMs;
-            }
-            if (null != lastUpdatedAtMs) {
-              const _Date = Date;
-              const date = new Date(lastUpdatedAtMs);
-              let status3;
-              if (lastSync != null) {
-                status3 = lastSync.status;
-              }
-              let str4 = "neutral";
-              if ("updated" === status3) {
-                str4 = "positive";
-              }
-              const obj8 = { tone: str4, title: null, subtitle: null, action: null };
-              const intl3 = util.intl;
-              obj8.title = intl3.string(_modDef4499["5/M5Gm"]);
-              const intl4 = util.intl;
-              const obj9 = {
-                time: date.toLocaleString(util.intl.currentLocale, {
-                  month: "short",
-                  day: "numeric",
-                  hour: "numeric",
-                  minute: "2-digit",
-                }),
+            if ("held" === status) {
+              const obj4 = {
+                tone: "warning",
+                title: null,
+                subtitle: null,
+                action: null,
+                checking: false,
+                onCheckNow: null,
               };
-              obj8.subtitle = intl4.formatToPlainString(_modDef4499.c2b5Fe, obj9);
-              return obj8;
+              const intl7 = util.intl;
+              obj4.title = intl7.string(_modDef4499["VzGvA/"]);
+              const obj5 = { label: null, prompt: null };
+              const intl8 = util.intl;
+              obj5.label = intl8.string(_modDef4499.tIYcrF);
+              const intl9 = util.intl;
+              obj5.prompt = intl9.string(_modDef4499.setC1f);
+              obj4.action = obj5;
+              let tmp48 = obj4;
             } else {
-              const obj10 = { tone: "neutral", title: null, subtitle: null, action: null };
-              const intl14 = util.intl;
-              obj10.title = intl14.string(_modDef4499["5/M5Gm"]);
-              if (null != sourceName) {
-                const intl2 = util.intl;
-                const obj = { name: sourceName };
-                let formatToPlainStringResult1 = intl2.formatToPlainString(_modDef4499["F/Sm+O"], obj);
-              } else {
-                const intl = util.intl;
-                formatToPlainStringResult1 = intl.string(_modDef4499.uXeVun);
+              tmp48 = null;
+              if (!manualPublish) {
+                let status1;
+                if (lastSync != null) {
+                  status1 = lastSync.status;
+                }
+                if ("failed" === status1) {
+                  const obj6 = {
+                    tone: "critical",
+                    title: null,
+                    subtitle: null,
+                    action: null,
+                    checking: false,
+                    onCheckNow: null,
+                  };
+                  const intl4 = util.intl;
+                  obj6.title = intl4.string(_modDef4499.H6hbWW);
+                  const obj7 = { label: null, prompt: null };
+                  const intl5 = util.intl;
+                  obj7.label = intl5.string(_modDef4499.sQQL6V);
+                  const intl6 = util.intl;
+                  obj7.prompt = intl6.string(_modDef4499.WpSU8x);
+                  obj6.action = obj7;
+                  let obj8 = obj6;
+                } else {
+                  obj8 = {
+                    tone: "neutral",
+                    title: null,
+                    subtitle: null,
+                    action: null,
+                    checking: false,
+                    onCheckNow: null,
+                  };
+                  const intl15 = util.intl;
+                  obj8.title = intl15.string(_modDef4499["5/M5Gm"]);
+                  if (null == manualCheckedAtMs) {
+                    obj8.subtitle = null;
+                    obj8.onCheckNow = onCheckNow;
+                  } else {
+                    const _Math = Math;
+                    const _Math2 = Math;
+                    const _Math3 = Math;
+                    const rounded = Math.floor(
+                      Math.max(0, Math.max(first, manualCheckedAtMs) - manualCheckedAtMs) / 60000,
+                    );
+                    if (rounded < 1) {
+                      const intl3 = util.intl;
+                      let stringResult = intl3.string(_modDef4499["6VNsHS"]);
+                    } else if (rounded >= 60) {
+                      const _Math4 = Math;
+                      const rounded1 = Math.floor(rounded / 60);
+                      const intl = util.intl;
+                      const obj = { hours: rounded1 };
+                      stringResult = intl.formatToPlainString(_modDef4499.KctnEC, obj);
+                    }
+                    const intl2 = util.intl;
+                    const obj9 = { minutes: rounded };
+                    stringResult = intl2.formatToPlainString(_modDef4499.N3QD6W, obj9);
+                  }
+                }
               }
-              obj10.subtitle = formatToPlainStringResult1;
-              return obj10;
             }
+            return tmp48;
           }
         }
+        const obj10 = { tone: "neutral", title: null, subtitle: null, action: null, checking: true, onCheckNow: null };
+        const intl10 = util.intl;
+        obj10.title = intl10.string(_modDef4499["5/M5Gm"]);
+        const intl11 = util.intl;
+        const tmp57 = _modDef4499;
+        obj10.subtitle = intl11.string(closure_8 ? tmp57.FbHw7C : tmp57.pNteZ7);
+        obj10.onCheckNow = onCheckNow;
       }
     }
-  }, items2);
+  }, items4);
 }

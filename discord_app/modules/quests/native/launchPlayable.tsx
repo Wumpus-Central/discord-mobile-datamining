@@ -141,8 +141,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           closure_0(8025).leaveFrame(frame.id);
                           const obj5 = closure_0(8025);
                         }
-                        closure_129_5.id = closure_0(17821).recordPlayableLaunch(closure_129_0, closure_129_2);
-                        const obj6 = closure_0(17821);
+                        closure_129_5.id = closure_0(17822).recordPlayableLaunch(closure_129_0, closure_129_2);
+                        const obj6 = closure_0(17822);
                         const obj13 = { applicationId: closure_129_0.applicationId, surface, analyticsContext: null };
                         const obj14 = { isStart: true, analyticsLocations: closure_129_1 };
                         obj13.analyticsContext = obj14;
@@ -186,8 +186,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 isPendingLaunchResult = c7.isPendingLaunch(closure_1_5.id);
               }
               if (isPendingLaunchResult) {
-                const result = closure_0(17821).completePlayableLaunch(closure_1_5.id, { success: false });
-                const obj = closure_0(17821);
+                const result = closure_0(17822).completePlayableLaunch(closure_1_5.id, { success: false });
+                const obj = closure_0(17822);
               }
               closure_1_5.id = null;
               let tmp7 = null != c6;

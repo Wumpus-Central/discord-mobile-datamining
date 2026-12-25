@@ -30,7 +30,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   const isVerifiedTeen = dismissOnce(6052).useIsVerifiedTeen();
   let obj = dismissOnce(6052);
-  dismissOnce = dismissOnce(17229).useDismissOnce(markAsDismissed.markAsDismissed);
+  dismissOnce = dismissOnce(17230).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,8 +82,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(17229);
-  obj5.source = tmp14(17230);
+  let obj2 = dismissOnce(17230);
+  obj5.source = tmp14(17231);
   obj5.style = tmp.illustration;
   obj4.illustration = closure_8(tmp14(6121), obj5);
   const intl2 = tmp2(1114).intl;

@@ -55,7 +55,7 @@ export default function GuildHomeChannelRow(selected) {
   obj2.name = intl2.string(tmp5(1114).t.VbpLyU);
   obj2.mode = DEFAULT;
   obj.name = jsx(tmp5(13800).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp5(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(16447).SignPostIcon });
+  obj.icon = jsx(tmp5(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(16448).SignPostIcon });
   return (
     <tmp7
       onPress={callback}

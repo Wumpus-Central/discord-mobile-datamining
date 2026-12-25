@@ -206,7 +206,7 @@ function StatusText(status) {
   let obj3 = { style: animatedStyle, children: null };
   const obj4 = { onLayout: callback, children: null };
   if ("self-joined" === status.kind) {
-    let tmp59Result = closure_11(tmp32(19247).DockYouTitle, {});
+    let tmp59Result = closure_11(tmp32(19248).DockYouTitle, {});
   } else if (null != status.userId) {
     const obj5 = { userId: status.userId, dimmed: null, ringing: null };
     let tmp62 = "left" === status.kind;
@@ -225,9 +225,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj5.ringing = ringing;
-    tmp59Result = closure_11(tmp32(19247).DockUserTitle, obj5);
+    tmp59Result = closure_11(tmp32(19248).DockUserTitle, obj5);
   } else {
-    tmp59Result = closure_11(tmp32(19247).DockChannelTitle, {});
+    tmp59Result = closure_11(tmp32(19248).DockChannelTitle, {});
   }
   obj4.children = tmp59Result;
   const items7 = [closure_11(c5, obj4)];
@@ -597,10 +597,10 @@ function StatusLayer(exit) {
   if (tmp3) {
     if (null != status.transfer) {
       let obj4 = { glyph: status.transfer.glyph };
-      let tmp34Result = tmp34(items6(19250).TransferMomentIcon, obj4);
+      let tmp34Result = tmp34(items6(19251).TransferMomentIcon, obj4);
     } else {
       let obj5 = { size: "xs", color: tmp35(575).colors.ICON_VOICE_CONNECTED, accessible: false };
-      tmp34Result = tmp34(items6(19272).ArrowLargeRightIcon, obj5);
+      tmp34Result = tmp34(items6(19273).ArrowLargeRightIcon, obj5);
     }
     let obj6 = { children: null };
     items6 = [tmp34Result];
@@ -617,10 +617,10 @@ function StatusLayer(exit) {
       }
       obj8.dimmed = tmp37;
       obj8.entered = tmp14[0];
-      let tmp34Result3 = tmp34(items6(19247).DockFace, obj8);
+      let tmp34Result3 = tmp34(items6(19248).DockFace, obj8);
     } else {
       const obj9 = { streaming: status.streaming };
-      tmp34Result3 = tmp34(items6(19247).DockChannelIcon, obj9);
+      tmp34Result3 = tmp34(items6(19248).DockChannelIcon, obj9);
     }
     obj3.children = tmp34Result3;
     const items7 = [tmp34(_modDef1662.View, obj3)];
@@ -660,7 +660,7 @@ function getStatusItemKey(status) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(19246);
+const VoicePanelDockStatusStore = fn(19247);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
 const VoicePanelDockConstants = fn(12141);
 ({ DOCK_TILE_RADIUS, DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);

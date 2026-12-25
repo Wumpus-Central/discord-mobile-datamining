@@ -75,7 +75,7 @@ let closure_15 = async function _launchFrame(arg0) {
             closure_130_17 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -445,7 +445,7 @@ let closure_20 = async function _refreshProxyTicket(arg0) {
           closure_130_4 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

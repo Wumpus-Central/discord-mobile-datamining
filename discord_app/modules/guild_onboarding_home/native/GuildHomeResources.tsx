@@ -5,8 +5,8 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import MessageActionCreatorsDefault from "../../../actions/MessageActionCreators.tsx";
 import GuildOnboardingHomeActionCreators from "../GuildOnboardingHomeActionCreators.tsx";
 import useResourceChannelsDefault from "../useResourceChannels.tsx";
-import _modDef19481 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
-import _modDef19482 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
+import _modDef19482 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
+import _modDef19483 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";
@@ -44,7 +44,7 @@ function ResourceChannelRow(channelId) {
   }
   const obj6 = channelId(9201);
   let flag = channelId(12947).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19483)(firstResult);
+  const tmp11 = stateFromStores(19484)(firstResult);
   const tmp12 =
     null != stateFromStores &&
     null == stateFromStores2.first() &&
@@ -171,11 +171,11 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19481 }, 3: null };
-let obj2 = { uri: _modDef19481 };
-obj[2] = { uri: _modDef19481 };
-let obj3 = { uri: _modDef19481 };
-obj[3] = { uri: _modDef19482 };
+let obj = { 1: null, 2: { uri: _modDef19482 }, 3: null };
+let obj2 = { uri: _modDef19482 };
+obj[2] = { uri: _modDef19482 };
+let obj3 = { uri: _modDef19482 };
+obj[3] = { uri: _modDef19483 };
 const createStyles = fn(5398);
 let obj6 = {
   container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" },
@@ -187,7 +187,7 @@ let obj6 = {
   emptyStateImage: null,
   icon: null,
 };
-let obj4 = { uri: _modDef19482 };
+let obj4 = { uri: _modDef19483 };
 obj6.channelContainer = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   marginBottom: 8,

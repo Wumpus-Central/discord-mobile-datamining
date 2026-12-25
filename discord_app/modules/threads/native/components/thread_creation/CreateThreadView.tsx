@@ -123,8 +123,8 @@ function CreateThreadViewInner(screenIndex) {
                 current(null);
                 c5 = 1;
                 if (null == parentMessageId.parentMessageId) {
-                  current(closure_0(19908).makeEmptyTitleError());
-                  const obj8 = closure_0(19908);
+                  current(closure_0(19909).makeEmptyTitleError());
+                  const obj8 = closure_0(19909);
                   closure_0(5991).dismissKeyboard();
                   tmp60.current = false;
                   c5 = 0;
@@ -147,8 +147,8 @@ function CreateThreadViewInner(screenIndex) {
                 code = body.code;
               }
               if (code === constants.AUTOMOD_TITLE_BLOCKED) {
-                current(closure_0(19908).makeAutomodViolationError(closure_130_0.body, closure_0));
-                const obj5 = closure_0(19908);
+                current(closure_0(19909).makeAutomodViolationError(closure_130_0.body, closure_0));
+                const obj5 = closure_0(19909);
                 closure_0(5991).dismissKeyboard();
                 const obj6 = closure_0(5991);
               } else {
@@ -170,8 +170,8 @@ function CreateThreadViewInner(screenIndex) {
                   tmp23 = null != name;
                 }
                 if (tmp23) {
-                  current(closure_0(19908).makeApiNameRequiredError());
-                  const obj3 = closure_0(19908);
+                  current(closure_0(19909).makeApiNameRequiredError());
+                  const obj3 = closure_0(19909);
                   closure_0(5991).dismissKeyboard();
                   const obj4 = closure_0(5991);
                 }
@@ -247,7 +247,7 @@ function CreateThreadViewInner(screenIndex) {
       style: tmp.threadIconContainer,
       children: closure_13(require("ThreadIcon").ThreadIcon, { size: "lg" }),
     }),
-    closure_13(parentChannel(19907), {
+    closure_13(parentChannel(19908), {
       ref: ref1,
       chatInputRef: ref,
       threadSettingsDraft,
@@ -298,7 +298,7 @@ function CreateThreadViewInner(screenIndex) {
     const obj15 = { style: tmp.border };
     const items8 = [closure_13(closure_6, obj15)];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(tmp2(19909).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(tmp2(19910).ThreadCreationStarterMessage, obj16);
     obj14.children = items8;
     tmp21Result = closure_14(closure_6, obj14);
   }

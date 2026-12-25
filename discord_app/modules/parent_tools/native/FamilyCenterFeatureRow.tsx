@@ -11,7 +11,7 @@ import _modDef10955 from "../../../../_runtime/metro/10955__.js";
 import useAgeSpecificText from "../hooks/useAgeSpecificText.tsx";
 import _modDef13797 from "../../../../_runtime/metro/13797__.js";
 import QrCodeIcon from "../../../design/components/Icon/native/redesign/generated/QrCodeIcon.tsx";
-import _modDef17407 from "../../../../_runtime/metro/17407__.js";
+import _modDef17408 from "../../../../_runtime/metro/17408__.js";
 import ChatCheckIcon from "../../../design/components/Icon/native/redesign/generated/ChatCheckIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -48,7 +48,7 @@ export default function FamilyCenterFeatureRows() {
     intl5.string(_modDef2935["+pi4Yt"]),
     intl6.string(_modDef2935["1xPTwE"]),
   );
-  obj4.icon = _modDef17407;
+  obj4.icon = _modDef17408;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
   obj4.header = intl7.string(_modDef2935["001l3m"]);

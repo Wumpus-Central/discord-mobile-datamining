@@ -140,7 +140,7 @@ function VoicePanelDockSlotDock(micLive) {
       const items12 = [StyleSheet.absoluteFill, animatedStyle];
       obj5.style = items12;
       obj5.onLayout = callback;
-      obj5.children = React5(tmp(19222), { isInSlot: true });
+      obj5.children = React5(tmp(19223), { isInSlot: true });
       items11[1] = React5(tmp(1662).View, obj5);
       const obj6 = { style: null, pointerEvents: "none", children: null };
       const items13 = [StyleSheet.absoluteFill];

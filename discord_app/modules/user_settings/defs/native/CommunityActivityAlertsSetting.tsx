@@ -41,7 +41,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3395["5g09KR"]);
 };
-obj4.parent = fn(18121).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
+obj4.parent = fn(18122).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/CommunityActivityAlertsSetting.tsx");

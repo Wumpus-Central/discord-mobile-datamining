@@ -51,7 +51,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (_location === 1) {

@@ -159,7 +159,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp10) {
         if (arg0 === 1) {

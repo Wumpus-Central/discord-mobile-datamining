@@ -158,7 +158,7 @@ let closure_23 = async function _getNextOnboardingStep() {
           let transitionStep2;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -504,7 +504,7 @@ let items = [
       return tmp;
     },
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15714).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15715).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -561,7 +561,7 @@ let obj4 = {
     return tmp2;
   },
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15714).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15715).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
   shouldShowStep: fn(10926).hasDeferredInvite,

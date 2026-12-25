@@ -9,7 +9,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let DismissibleBadgeUtils = fn(17232);
+let DismissibleBadgeUtils = fn(17233);
 let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
   fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
   function useCanShowLaunchBadge() {
@@ -17,7 +17,7 @@ let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
       .enabled;
   },
 );
-DismissibleBadgeUtils = fn(17232);
+DismissibleBadgeUtils = fn(17233);
 let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
   fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
   function useCanShowNewPresetsBadge() {
@@ -32,7 +32,7 @@ const route = SettingBuilders.createRoute({
     return intl.string(_modDef4501["pT+BVM"]);
   },
   parent: null,
-  IconComponent: fn(17989).ChatDotsIcon,
+  IconComponent: fn(17990).ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
     const DismissibleContent = dismissible_content.DismissibleContent;
@@ -48,7 +48,7 @@ const route = SettingBuilders.createRoute({
     );
   },
   usePreNavigationAction() {
-    enabled = enabled(17988).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    enabled = enabled(17989).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     closure_1 = tmp;
     const tmp2 = closure_6();

@@ -227,7 +227,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
           let body;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -332,7 +332,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
           ({ gameOrganizationId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -375,11 +375,11 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
         c6 = 3;
         return { value: "JSON", done: null };
       }
-    } catch (tmp28) {
-      closure_3 = tmp28;
+    } catch (tmp21) {
+      closure_3 = tmp21;
       if (tmp4 === c4) {
         c6 = tmp2;
-        throw tmp28;
+        throw tmp21;
       } else {
         c5 = tmp;
       }

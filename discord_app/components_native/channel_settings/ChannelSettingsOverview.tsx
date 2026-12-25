@@ -127,7 +127,7 @@ const ChannelRecord = fn(5253);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(5268).isGuildNSFW;
-let closure_25 = fn(20150).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(20151).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -900,7 +900,7 @@ prototype["renderSlowmode"] = function renderSlowmode() {
       obj2.maxValue = length.length - 1;
       obj2.onChange = self.handleSlowmodeChange;
       obj2.formatValue = formatSlowmodeCooldown;
-      obj.children = closure_1_47(tmp8(15979).TableSliderRow, obj2);
+      obj.children = closure_1_47(tmp8(15980).TableSliderRow, obj2);
       items.push(closure_1_47(tmp8(7113).TableRowGroup, obj, "slowmode-section"));
       return items;
     } else {
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(20156).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(20157).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1405,7 +1405,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(7022).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5259).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(20160).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(20161).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
@@ -1768,7 +1768,7 @@ prototype["renderCategory"] = function renderCategory() {
         const obj = self(6022);
       }
       const obj2 = {
-        icon: closure_47(tmp7(18898).FolderPlusIcon, {}),
+        icon: closure_47(tmp7(18899).FolderPlusIcon, {}),
         label: null,
         trailing: null,
         arrow: null,

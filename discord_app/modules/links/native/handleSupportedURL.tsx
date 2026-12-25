@@ -59,7 +59,7 @@ const NativePermissionTypes = fn(6747).NativePermissionTypes;
 let closure_22 = fn(12846).OAUTH2_AUTHORIZE_MODAL_KEY;
 let closure_23 = fn(8519).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_24 = fn(6151).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15677).SHARE_SCREEN_MODAL_KEY;
+const SHARE_SCREEN_MODAL_KEY = fn(15678).SHARE_SCREEN_MODAL_KEY;
 const MobileUserSettings = fn(8660).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
@@ -237,7 +237,12 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       require("DiceRollActionCreators").startDiceRoll(channelId2, diceCount, diceSides);
-      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
+      let obj25 = {
+        guildId: guildId2,
+        channelId: channelId2,
+        messageId: "t",
+        navigationSettings: "<string:297402369>",
+      };
       let obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[33])(obj25);
@@ -407,7 +412,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15688, dependencyMap.paths),
+                    asyncRequireImpl(15689, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -756,7 +761,7 @@ export default function handleSupportedURL(payload) {
                       closure_134_12 = undefined;
                       c9 = 1;
                       c10 = 1;
-                      return { value: "formatToPlainString", done: null };
+                      return { value: "formatToPlainString", done: true };
                     }
                     break;
                   case 1:

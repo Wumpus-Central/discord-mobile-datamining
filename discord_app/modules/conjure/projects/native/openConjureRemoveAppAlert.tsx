@@ -260,8 +260,8 @@ function ConjureDeleteProjectInServerAlert(arg0) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: null };
       }
@@ -274,22 +274,22 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c3 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             importDefault(null);
-            const obj2 = tmp3(7986);
+            const obj5 = tmp3(7986);
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = {
+            const obj4 = {
               value: tmp3(7986)
                 .deleteProject(id.id)
                 .catch(() => null),
               done: false,
             };
-            return obj5;
+            return obj4;
           }
         } else if (arg0 === 1) {
           c3 = 3;
@@ -316,9 +316,9 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             return { value: "JSON", done: null };
           }
         }
-      } catch (tmp29) {
+      } catch (tmp23) {
         c3 = tmp;
-        throw tmp29;
+        throw tmp23;
       }
     }
   };

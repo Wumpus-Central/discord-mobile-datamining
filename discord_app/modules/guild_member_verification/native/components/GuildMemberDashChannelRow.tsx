@@ -39,7 +39,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   const tmp = closure_8();
   const id = guild.id;
-  let num = id(18956).useSubmittedGuildJoinRequestTotal({ guildId: id });
+  let num = id(18957).useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
   }
@@ -69,7 +69,7 @@ export default function GuildMemberDashChannelRow(arg0) {
     icon: null,
     channelInfo: null,
   };
-  let obj = id(18956);
+  let obj = id(18957);
   const intl = tmp2(1114).intl;
   obj2.accessibilityLabel = intl.string(id(1114).t["9Oq93m"]);
   obj2.accessibilityState = { selected };

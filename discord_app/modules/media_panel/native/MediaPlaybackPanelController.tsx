@@ -7,7 +7,7 @@ import EmbeddedActivitiesStore from "../../activities/EmbeddedActivitiesStore.ts
 import VoicePanelStore from "../../voice_panel/VoicePanelStore.tsx";
 
 const require = fn;
-const MediaPlaybackPanelModes = fn(16965).MediaPlaybackPanelModes;
+const MediaPlaybackPanelModes = fn(16966).MediaPlaybackPanelModes;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const MorphablePanelModes = fn(12118).MorphablePanelModes;
 const jsx = fn(21).jsx;

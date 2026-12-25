@@ -94,8 +94,8 @@ prototype["rosterChanged"] = function rosterChanged(keyHolders, installedUsers, 
       const merged = Object.assign(detail.detail, {
         commit_ms: "t",
         commit_callback_ms: "code",
-        ready_ms: "scales",
-        execute_received_ms: "values",
+        ready_ms: "floor",
+        execute_received_ms: "warn",
         execute_answered_ms: "fileFinishedImporting",
       });
     }

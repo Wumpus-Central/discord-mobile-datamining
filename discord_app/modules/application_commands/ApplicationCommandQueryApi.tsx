@@ -195,7 +195,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "layout", command: "fileBytes", section: "rejectWithError" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -246,7 +246,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "layout", command: "fileBytes", section: "rejectWithError" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "paddingBottom", application: "color" };
   }, items);
 }
 export { useCommandsForApplication };

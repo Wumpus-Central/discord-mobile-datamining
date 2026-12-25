@@ -4,7 +4,7 @@ import CapGuildViewStore from "CapGuildViewStore.tsx";
 const SearchTypes = fn(1071).SearchTypes;
 let obj = {
   identity: {
-    id: fn(21472).CAP_GUILD_ID,
+    id: fn(21473).CAP_GUILD_ID,
     aliases: [],
     getGuildRecord() {
       const model = CapGuildViewStore.getModel();

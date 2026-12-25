@@ -102,7 +102,7 @@ export function GuildRolesAndChannelsRow(guild) {
   const tmp2Result = tmp2(13800);
   obj5.icon = jsx(guild(13800).BaseChannelIcon, {
     mode: SELECTED,
-    IconComponent: guild(16449).ChannelListMagnifyingGlassIcon,
+    IconComponent: guild(16450).ChannelListMagnifyingGlassIcon,
   });
   obj5.channelInfo = tmp11;
   return (

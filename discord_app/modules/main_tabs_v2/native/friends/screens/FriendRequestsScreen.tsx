@@ -131,9 +131,9 @@ export default function FriendRequestsScreen() {
   first = tmp9[0];
   dependencyMap = tmp11;
   let obj2 = analyticsLocations(563);
-  gameRelationshipsByType = analyticsLocations(16331).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
-  let obj3 = analyticsLocations(16331);
-  gameRelationshipsByType1 = analyticsLocations(16331).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
+  gameRelationshipsByType = analyticsLocations(16332).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
+  let obj3 = analyticsLocations(16332);
+  gameRelationshipsByType1 = analyticsLocations(16332).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
   const items3 = [gameRelationshipsByType, gameRelationshipsByType1];
   const memo = gameRelationshipsByType1.useMemo(() => {
     set = new Set();
@@ -155,7 +155,7 @@ export default function FriendRequestsScreen() {
   pendingOutgoingIds = memo1.pendingOutgoingIds;
   spamIds = memo1.spamIds;
   const ignoredUserIds = memo1.ignoredUserIds;
-  let obj4 = analyticsLocations(16331);
+  let obj4 = analyticsLocations(16332);
   const items5 = [ignoredUserIds];
   const items6 = [
     ignoredUserIds,
@@ -407,7 +407,7 @@ export default function FriendRequestsScreen() {
       stringResult = intl4.string(tmp4(1114).t["yvzX/Z"]);
     }
     const obj17 = { title: stringResult, illustration: null, disableBackgroundOverlay: true };
-    WumpusCouchSpotIllustration = tmp4(17701).WumpusCouchSpotIllustration;
+    WumpusCouchSpotIllustration = tmp4(17702).WumpusCouchSpotIllustration;
     obj17.illustration = WumpusCouchSpotIllustration;
     obj16.children = tmp32(tmp2(12428), obj17);
     tmp32(tmp33, obj16);

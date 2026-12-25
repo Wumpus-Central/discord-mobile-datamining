@@ -51,7 +51,23 @@ export function useConjureCopyLastSync(projectId) {
     () => ConjureManagedCopyStore.getLastSync(closure_0),
     items1,
   );
-  const obj2 = { lastSync: stateFromStores, manualPublish: null };
+  const obj2 = { lastSync: stateFromStores, checking: null, manualCheckedAtMs: null, manualPublish: null };
+  const obj = require("initialize");
+  const items2 = [ConjureManagedCopyStore];
+  const items3 = [projectId];
+  obj2.checking = require("initialize").useStateFromStores(
+    items2,
+    () => ConjureManagedCopyStore.isCheckingSync(closure_0),
+    items3,
+  );
+  const obj3 = require("initialize");
+  const items4 = [ConjureManagedCopyStore];
+  const items5 = [projectId];
+  obj2.manualCheckedAtMs = require("initialize").useStateFromStores(
+    items4,
+    () => ConjureManagedCopyStore.getManualCheckedAtMs(closure_0),
+    items5,
+  );
   let status;
   if (stateFromStores != null) {
     status = stateFromStores.status;

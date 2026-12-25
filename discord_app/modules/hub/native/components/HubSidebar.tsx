@@ -83,7 +83,7 @@ export default function HubSidebar(guild) {
     }
     return tmp2;
   });
-  guild(18953);
+  guild(18954);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -92,10 +92,10 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: null };
     const obj5 = { guild };
-    const items4 = [closure_7(stateFromStores(18954), obj5), , ,];
+    const items4 = [closure_7(stateFromStores(18955), obj5), , ,];
     const obj6 = {
       active: stateFromStores1,
-      IconComponent: tmp(18237).CompassIcon,
+      IconComponent: tmp(18238).CompassIcon,
       label: null,
       handleItemClick: null,
       unreadCount: null,

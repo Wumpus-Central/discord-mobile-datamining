@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/GameDiversityTier8LargeBadge.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef16349 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-1x.png.js";
-import _modDef16350 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-2x.png.js";
-import _modDef16351 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-3x.png.js";
+import _modDef16350 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-1x.png.js";
+import _modDef16351 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-2x.png.js";
+import _modDef16352 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8LargeBadge-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class GameDiversityTier8LargeBadge {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16349 }, 3: null };
-let obj2 = { uri: _modDef16349 };
-obj[2] = { uri: _modDef16350 };
-const obj3 = { uri: _modDef16350 };
-obj[3] = { uri: _modDef16351 };
+let obj = { 1: null, 2: { uri: _modDef16350 }, 3: null };
+let obj2 = { uri: _modDef16350 };
+obj[2] = { uri: _modDef16351 };
+const obj3 = { uri: _modDef16351 };
+obj[3] = { uri: _modDef16352 };
 GameDiversityTier8LargeBadge.asset = { kind: "illustration", width: 156, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

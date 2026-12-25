@@ -89,14 +89,14 @@ const obj3 = {
 };
 obj.experiments = {
   headerTitle: "Experiment Overrides",
-  Icon: fn(18227).BeakerIcon,
+  Icon: fn(18228).BeakerIcon,
   render() {
     return jsx(DevToolsExperimentsScreen.default, {});
   },
 };
 const obj4 = {
   headerTitle: "Experiment Overrides",
-  Icon: fn(18227).BeakerIcon,
+  Icon: fn(18228).BeakerIcon,
   render() {
     return jsx(DevToolsExperimentsScreen.default, {});
   },
@@ -165,14 +165,14 @@ const obj8 = {
 };
 obj.designSystems = {
   headerTitle: "Design Systems",
-  Icon: fn(17885).PaintPaletteIcon,
+  Icon: fn(17886).PaintPaletteIcon,
   render() {
     return jsx(UserSettingsDesignSystemsScreen.default, {});
   },
 };
 const obj9 = {
   headerTitle: "Design Systems",
-  Icon: fn(17885).PaintPaletteIcon,
+  Icon: fn(17886).PaintPaletteIcon,
   render() {
     return jsx(UserSettingsDesignSystemsScreen.default, {});
   },
@@ -319,14 +319,14 @@ const obj19 = {
 };
 obj.toggles = {
   headerTitle: "Toggles (Design, Reporting, etc)",
-  Icon: fn(17980).EyeDropperIcon,
+  Icon: fn(17981).EyeDropperIcon,
   render() {
     return jsx(DevToolsTogglesScreen.default, {});
   },
 };
 const obj20 = {
   headerTitle: "Toggles (Design, Reporting, etc)",
-  Icon: fn(17980).EyeDropperIcon,
+  Icon: fn(17981).EyeDropperIcon,
   render() {
     return jsx(DevToolsTogglesScreen.default, {});
   },
@@ -389,14 +389,14 @@ const obj24 = {
 };
 obj.actionSheets = {
   headerTitle: "Action Sheets",
-  Icon: fn(18237).CompassIcon,
+  Icon: fn(18238).CompassIcon,
   render() {
     return jsx(DevToolsActionSheetsScreen.default, {});
   },
 };
 const obj25 = {
   headerTitle: "Action Sheets",
-  Icon: fn(18237).CompassIcon,
+  Icon: fn(18238).CompassIcon,
   render() {
     return jsx(DevToolsActionSheetsScreen.default, {});
   },
@@ -446,7 +446,7 @@ const obj28 = {
 };
 obj29.displayNameEffectsBenchmark = {
   headerTitle: "Display Name Effects Benchmark",
-  Icon: fn(17885).PaintPaletteIcon,
+  Icon: fn(17886).PaintPaletteIcon,
   render() {
     return jsx(DevToolsDisplayNameEffectsBenchmarkScreen.default, {});
   },

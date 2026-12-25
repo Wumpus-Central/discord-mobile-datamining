@@ -79,9 +79,9 @@ function GroupDMInviteManagement(channelId) {
             v3 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp17) {
+        } catch (tmp13) {
           v3 = tmp;
-          throw tmp17;
+          throw tmp13;
         }
       }
     };

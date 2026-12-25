@@ -83,7 +83,7 @@ let obj = {
   [USER_INTERACTION]: fn(6961).ChatIcon,
   [USER_CALLED]: fn(13088).PhoneIcon,
   [USER_ADD]: fn(6119).FriendsIcon,
-  [GUILD_ADD]: fn(15596).ServerGridIcon,
+  [GUILD_ADD]: fn(15597).ServerGridIcon,
   [GUILD_INTERACTION]: fn(6963).ThreadIcon,
   [PURCHASES]: fn(8260).CreditCardIcon,
   [TOTAL_VOICE_MINUTES]: fn(6143).ClockIcon,

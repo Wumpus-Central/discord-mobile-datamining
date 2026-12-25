@@ -8,7 +8,7 @@ import RelationshipStore from "../../../../stores/RelationshipStore.tsx";
 import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
-let closure_5 = fn(21129).LINK_GAME_ORGANIZATION_CHANNEL_ACTION_SHEET_KEY;
+let closure_5 = fn(21130).LINK_GAME_ORGANIZATION_CHANNEL_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -52,7 +52,7 @@ export default function LinkGameOrganizationChannelActionSheet(selectedValue) {
     hasIcons: true,
     children: null,
   };
-  const obj5 = { value: channels(21145).NEW_CHANNEL_OPTION_VALUE, label: null, subLabel: null, disabled: null };
+  const obj5 = { value: channels(21146).NEW_CHANNEL_OPTION_VALUE, label: null, subLabel: null, disabled: null };
   const intl = channels(1114).intl;
   obj5.label = intl.string(selectedValue(2771)["1GilEt"]);
   let stringResult;

@@ -1090,7 +1090,7 @@ let obj17 = {
               } else {
                 dependencyMap = 1;
                 c4 = 1;
-                const obj6 = { value: tmp2(15658)(closure_0), done: false };
+                const obj6 = { value: tmp2(15659)(closure_0), done: false };
                 return obj6;
               }
             }
@@ -1771,16 +1771,16 @@ let obj17 = {
                       num4 = 0;
                     }
                     obj4.hasStickers = num4 > 0;
-                    let result = closure_0(15665).fireMessageSendSurvey(obj4);
-                    const obj15 = closure_0(15665);
+                    let result = closure_0(15666).fireMessageSendSurvey(obj4);
+                    const obj15 = closure_0(15666);
                   }
-                  id(15659).donateSentMessage(content, channelId);
+                  id(15660).donateSentMessage(content, channelId);
                   let obj5 = { sendAnalytics: null, poll: null };
                   let obj7 = { duration: tmp, queueSize: length };
                   obj5.sendAnalytics = obj7;
                   obj5.poll = poll;
                   obj17.receiveMessage(channelId, ok.body, true, obj5);
-                  const obj18 = id(15659);
+                  const obj18 = id(15660);
                   request = request.getRequest(id(11).cast(channelId));
                   if (null != request) {
                     ({ guildId, userId, applicationStatus } = request);
@@ -2060,7 +2060,7 @@ let obj17 = {
                           let someResult = overrideProperties.state === constants.LOADED;
                           if (someResult) {
                             const attachments = overrideProperties.message.attachments;
-                            someResult = attachments.some(/* F149874 */ function() { ... });
+                            someResult = attachments.some(/* F149921 */ function() { ... });
                           }
                           const obj5 = {};
                           const obj = id(length[38]);

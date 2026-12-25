@@ -285,9 +285,9 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: "Select a guild channel first",
-          scrollPosition: "critical",
-          focusTargetId: null,
+          animated: "M3 13H2v1h1v-1ZM2 14H1v1h1v-1Z",
+          scrollPosition: null,
+          focusTargetId: "100%",
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -365,8 +365,8 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "&Aacute;",
-        selectedChannelId: "absolute",
+        messageChannel: "&Acirc;",
+        selectedChannelId: "Blur view overrides for designers to test with",
         tapLinkData: null,
       };
       channel = applyArgumentsResult.props.channel;

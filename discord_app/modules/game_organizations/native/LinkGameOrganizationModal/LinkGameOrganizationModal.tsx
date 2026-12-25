@@ -120,8 +120,8 @@ function LinkGameOrganizationStepModal(game) {
   obj3.headerBackTitle = intl.string(game(gameOrganizations[16]).t["13/7kX"]);
   return callback(game(gameOrganizations[14]).StepModal, obj3);
 }
-const LinkGameOrganizationStep = fn(21129).LinkGameOrganizationStep;
-const LinkGameOrganizationModalConstants = fn(21132);
+const LinkGameOrganizationStep = fn(21130).LinkGameOrganizationStep;
+const LinkGameOrganizationModalConstants = fn(21133);
 ({ LinkGameOrganizationScenes: closure_6, closeLinkGameOrganizationModal: metroImportDefault } =
   LinkGameOrganizationModalConstants);
 const jsx = fn(21).jsx;

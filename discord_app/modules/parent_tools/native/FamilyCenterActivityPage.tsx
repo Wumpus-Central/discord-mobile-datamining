@@ -6,12 +6,12 @@ import useShowParentAgeLockoutDefault from "../hooks/useShowParentAgeLockout.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const FamilyCenterDataConfirmationDefault = tmp2(13085);
-const FamilyCenterLockedParentDefault = tmp2(17392);
-const FamilyCenterParentalConsentNoticeDefault = tmp2(17394);
-const FamilyCenterParentVerificationNoticeDefault = tmp2(17396);
-const FamilyCenterActivityBannerDefault = tmp2(17397);
-const FamilyCenterFeatureRowDefault = tmp2(17406);
-const FamilyCenterActivityCardDefault = tmp2(17410);
+const FamilyCenterLockedParentDefault = tmp2(17393);
+const FamilyCenterParentalConsentNoticeDefault = tmp2(17395);
+const FamilyCenterParentVerificationNoticeDefault = tmp2(17397);
+const FamilyCenterActivityBannerDefault = tmp2(17398);
+const FamilyCenterFeatureRowDefault = tmp2(17407);
+const FamilyCenterActivityCardDefault = tmp2(17411);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);

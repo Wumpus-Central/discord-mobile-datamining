@@ -23,7 +23,7 @@ function ChannelRow(channel) {
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(6022)(channel);
   items = [onChannelSelected, channel];
-  const channelIconComponentOrDefault = channel(17865).getChannelIconComponentOrDefault(channel, guild);
+  const channelIconComponentOrDefault = channel(17866).getChannelIconComponentOrDefault(channel, guild);
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onChannelSelected(channel);

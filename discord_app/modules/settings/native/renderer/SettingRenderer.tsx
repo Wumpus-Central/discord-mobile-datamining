@@ -609,8 +609,8 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   ({ variant, useTrailing, useIsDisabled, useDescription, start, end, IconComponent } = arg0);
   let trailing;
   ({ setting, useTitle } = arg0);
-  let highlightSettingItem = trailing(17201).useHighlightSettingItem(setting);
-  let obj = trailing(17201);
+  let highlightSettingItem = trailing(17202).useHighlightSettingItem(setting);
+  let obj = trailing(17202);
   items = [LocaleStore];
   const stateFromStores = trailing(504).useStateFromStores(items, () => callback.locale);
   trailing = undefined;

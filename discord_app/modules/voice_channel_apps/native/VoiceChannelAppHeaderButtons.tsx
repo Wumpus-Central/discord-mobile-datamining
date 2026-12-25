@@ -14,16 +14,16 @@ const result = size.fileFinishedImporting("modules/voice_channel_apps/native/Voi
 export default function VoiceChannelAppHeaderButtons(arg0) {
   ({ channel, inCall } = arg0);
   let id;
-  const voiceChannelAppAvailable = id(20506).useVoiceChannelAppAvailable(channel, inCall);
-  const obj = id(20506);
-  const voiceChannelAppOpen = id(20506).useVoiceChannelAppOpen(channel, inCall);
-  const obj2 = id(20506);
-  const voiceChannelAppVisible = id(20506).useVoiceChannelAppVisible(channel);
+  const voiceChannelAppAvailable = id(20507).useVoiceChannelAppAvailable(channel, inCall);
+  const obj = id(20507);
+  const voiceChannelAppOpen = id(20507).useVoiceChannelAppOpen(channel, inCall);
+  const obj2 = id(20507);
+  const voiceChannelAppVisible = id(20507).useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
     const obj4 = {
-      icon: importDefault(voiceChannelAppVisible ? 18447 : 6925),
+      icon: importDefault(voiceChannelAppVisible ? 18448 : 6925),
       accessibilityLabel: null,
       onPress: null,
     };

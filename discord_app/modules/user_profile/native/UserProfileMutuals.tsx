@@ -92,7 +92,7 @@ export default function UserProfileMutuals(user) {
           ),
         ),
       };
-      items = [closure_6(tmp2(15996).AvatarPile, obj4)];
+      items = [closure_6(tmp2(15997).AvatarPile, obj4)];
       const obj5 = { variant, color, children: tmp5(12327)(mutualFriends.length) };
       items[1] = closure_6(tmp2(5925).Text, obj5);
       obj3.children = items;

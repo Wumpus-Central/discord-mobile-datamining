@@ -8,7 +8,7 @@ import SortedGuildStore from "../../../../stores/SortedGuildStore.tsx";
 import UserSettingSearchStore from "../../UserSettingSearchStore.tsx";
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18600);
+const UserSettingsSafetySelectedGuildStore = fn(18601);
 ({
   getSelectedGuildId: closure_6,
   GUILD_SELECT_ALL_SERVERS_OPTION_ID: metroImportDefault,
@@ -52,7 +52,7 @@ const guildSelector = SettingBuilders.createGuildSelector({
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   onPress: function onGuildSelectPress() {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(18601, dependencyMap.paths),
+      asyncRequireImpl(18602, dependencyMap.paths),
       "SettingsPrivacyAndSafetyGuildSelectActionSheet",
     );
   },

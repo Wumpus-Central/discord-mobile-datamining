@@ -2083,7 +2083,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "[object Uint8Array]",
+      allowEmptyQueries: null,
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;

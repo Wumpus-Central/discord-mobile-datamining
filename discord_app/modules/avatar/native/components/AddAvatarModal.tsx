@@ -69,7 +69,7 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15736);
+              const obj = tmp2(15737);
               obj11.description = tmp2(9081).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(9081);
@@ -154,7 +154,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(15737), {
+    closure_9(selectedAvatar(15738), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -181,7 +181,7 @@ function AddAvatarScreen() {
   obj5.children = items3;
   const items4 = [
     closure_10(View, obj5),
-    closure_9(selectedAvatar(15727), { onAvatarSelect: tmp4[1], selectedAvatar }),
+    closure_9(selectedAvatar(15728), { onAvatarSelect: tmp4[1], selectedAvatar }),
   ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };

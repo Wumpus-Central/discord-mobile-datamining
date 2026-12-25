@@ -636,7 +636,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15563).ConjureSocketHeartbeat(
+    const conjureSocketHeartbeat = new tmp28(15564).ConjureSocketHeartbeat(
       () => conjureWebSocket.sendPing(),
       () => {
         value = map.get(closure_0);
@@ -891,13 +891,13 @@ const merged11 = Object.assign(fn(11298).publishScheduleFrameHandlers);
 const merged12 = Object.assign(fn(11024).remixFrameHandlers);
 const merged13 = Object.assign(fn(11169).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15558).appBuildRequestStepHandlers);
+const merged14 = Object.assign(fn(15559).appBuildRequestStepHandlers);
 const merged15 = Object.assign(fn(8055).chatStepHandlers);
 const merged16 = Object.assign(fn(8059).debugStepHandlers);
 const merged17 = Object.assign(fn(8067).previewStepHandlers);
-const merged18 = Object.assign(fn(15559).projectStepHandlers);
+const merged18 = Object.assign(fn(15560).projectStepHandlers);
 const merged19 = Object.assign(fn(11044).publishStepHandlers);
-const merged20 = Object.assign(fn(15560).usageStepHandlers);
+const merged20 = Object.assign(fn(15561).usageStepHandlers);
 const set2 = new Set([
   "hello",
   "preview_bot_ready",

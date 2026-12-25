@@ -4,7 +4,7 @@ import MessageRecord from "../../../../records/MessageRecord.tsx";
 
 require = fn;
 let closure_3 = fn(9307).EMBED_TYPES_WITHOUT_DESCRIPTION;
-fn(20005).CachedSearchResultParser;
+fn(20006).CachedSearchResultParser;
 const prototype = function SearchResultMessageParser(queryString, lineClamp) {
   const tmp4 = new prototype(tmp3, tmp2, tmp, new.target, new.target);
   _require = tmp4;
@@ -19,9 +19,9 @@ const prototype = function SearchResultMessageParser(queryString, lineClamp) {
     } else {
       const str4 = content.replace(/(\r\n|\n|\r)/gm, " ");
       const _Set = Set;
-      set = new Set(set(20006).analyze(tokenizedQueryContent));
+      set = new Set(set(20007).analyze(tokenizedQueryContent));
       const parts = str4.split(/(\W+)/g);
-      const found = parts.find((item) => set(20006).shouldHighlight(item, set));
+      const found = parts.find((item) => set(20007).shouldHighlight(item, set));
       if (null == found) {
         return null;
       } else {
@@ -41,7 +41,7 @@ const prototype = function SearchResultMessageParser(queryString, lineClamp) {
           return "" + str2 + str4.substring(bound);
         }
       }
-      const obj = set(20006);
+      const obj = set(20007);
     }
   };
   tmp4.getSearchResults = function getSearchResults(content) {

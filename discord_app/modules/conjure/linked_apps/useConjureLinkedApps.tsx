@@ -79,7 +79,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const effect1 = obj.useEffect(() => {
     closure_10.current = current;
   }, items3);
-  const obj2 = require("initialize");
+  let obj2 = require("initialize");
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(
@@ -236,8 +236,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
           return { value: "JSON", done: null };
         }
@@ -250,8 +250,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
               throw value;
             } else if (arg0 === 2) {
               c6 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              const obj3 = { value, done: true };
+              return obj3;
             } else {
               closure_2 = tmp7;
               closure_130_0 = closure_0;
@@ -259,10 +259,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
               closure_1_7(false);
               closure_1_8(false);
               c4 = 1;
-              const obj5 = { build };
+              const obj4 = { build };
               c5 = 2;
               c6 = 1;
-              const obj6 = { value: closure_0(first[6]).linkConjureApp(closure_0, closure_0, obj5), done: false };
+              const obj6 = { value: closure_0(first[6]).linkConjureApp(closure_0, closure_0, obj4), done: false };
               return obj6;
             }
           } else if (1 === tmp7) {
@@ -300,10 +300,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c6 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp32) {
+        } catch (tmp23) {
           if (tmp4 === c4) {
             c6 = tmp2;
-            throw tmp32;
+            throw tmp23;
           } else {
             c5 = tmp;
           }
@@ -416,8 +416,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
           return { value: "JSON", done: null };
         }
@@ -430,8 +430,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
               throw value;
             } else if (arg0 === 2) {
               c6 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              const obj3 = { value, done: true };
+              return obj3;
             } else {
               closure_3 = tmp3;
               closure_2 = tmp7;
@@ -440,10 +440,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
               closure_1_7(false);
               closure_1_8(false);
               c4 = 1;
-              const obj5 = { build };
+              const obj4 = { build };
               v2 = 2;
               c6 = 1;
-              const obj6 = { value: closure_0(first[6]).linkConjureApp(closure_0, closure_0, obj5), done: false };
+              const obj6 = { value: closure_0(first[6]).linkConjureApp(closure_0, closure_0, obj4), done: false };
               return obj6;
             }
           } else if (1 === tmp7) {
@@ -481,10 +481,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c6 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp32) {
+        } catch (tmp23) {
           if (tmp4 === c4) {
             c6 = tmp2;
-            throw tmp32;
+            throw tmp23;
           } else {
             v2 = tmp;
           }

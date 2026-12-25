@@ -123,7 +123,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const obj9 = quest(5432);
   const isQuestAccessSuspended = quest(9931).useIsQuestAccessSuspended();
   const obj10 = quest(9931);
-  trackQuestContentClickedWithImpression = quest(17625).useTrackQuestContentClickedWithImpression();
+  trackQuestContentClickedWithImpression = quest(17626).useTrackQuestContentClickedWithImpression();
   const items3 = [quest.id, trackQuestContentClickedWithImpression];
   const callback1 = noop.useCallback(() => {
     trackQuestContentClickedWithImpression({

@@ -67,7 +67,7 @@ export default noop.memo(function QuestDockPlayableBody() {
               setRestingQuestDockMode(constants.COLLAPSED);
               v1 = 1;
               v3 = 1;
-              const obj6 = { value: v1(17820)(questDockPlayable, analyticsLocations, tmp11), done: false };
+              const obj6 = { value: v1(17821)(questDockPlayable, analyticsLocations, tmp11), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {

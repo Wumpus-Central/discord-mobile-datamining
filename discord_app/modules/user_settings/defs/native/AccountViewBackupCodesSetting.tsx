@@ -13,7 +13,7 @@ const route = SettingBuilders.createRoute({
     return intl.string(util.t.xZEzbu);
   },
   parent: fn(8660).MobileUserSettings.ACCOUNT,
-  usePredicate: fn(17190).useIs2FAEnabled,
+  usePredicate: fn(17191).useIs2FAEnabled,
   usePreNavigationAction: function useOnViewBackups() {
     return noop.useCallback((arg0) => {
       closure_0 = arg0;
@@ -45,7 +45,7 @@ const route = SettingBuilders.createRoute({
             const intl4 = onSuccess(1114).intl;
             obj.actionText = intl4.string(onSuccess(1114).t.geKm7t);
             obj.confirmColor = onSuccess(1189).ButtonColors.BRAND;
-            closure_2_1(17281)(obj);
+            closure_2_1(17282)(obj);
           });
         },
         onSuccess,
@@ -63,7 +63,7 @@ const route = SettingBuilders.createRoute({
       let intl3 = closure_0(1114).intl;
       obj.actionText = intl3.string(closure_0(1114).t.PDTjLN);
       obj.confirmColor = closure_0(1189).ButtonColors.BRAND;
-      closure_1(17281)(obj);
+      closure_1(17282)(obj);
       return false;
     }, []);
   },

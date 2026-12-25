@@ -115,12 +115,12 @@ function UserResult(user) {
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "b63b6f9abb7f18acd9ab7b5aa815e5e1",
-    style: "ru.messages.b63b6f9abb7f18acd9ab7b5aa815e5e1.compiled.messages",
+    streaming: "2533b1115f71d05b5b824eb37e148fb4",
+    style: "nl.messages.2533b1115f71d05b5b824eb37e148fb4.compiled.messages",
     size: "jsona",
-    animate: "result",
+    animate: "addEventListener",
     typing: null,
-    autoStatusCutout: "\u{1F63E}",
+    autoStatusCutout: "None Yearly",
   };
   let tmp19 = null;
   if (!user.isSystemUser()) {
@@ -202,7 +202,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17946)(channel, { unread });
+  obj4.lastMessage = channel(17947)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

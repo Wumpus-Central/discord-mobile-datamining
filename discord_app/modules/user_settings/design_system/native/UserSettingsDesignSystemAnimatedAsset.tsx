@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(18493, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(18494, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -315,10 +315,10 @@ let closure_13 = {
 };
 let closure_14 = {
   "Asset's own": "color",
-  "1/1": 1749158476,
-  "16/9": -1006632101,
-  "4/3": 1358955151,
-  "9/16": 1359038656,
+  "1/1": "16/9",
+  "16/9": "STEP_FRIEND_LIST",
+  "4/3": "@braintree/extended-promise",
+  "9/16": "clearOutgoingAck",
 };
 let items = [
   "Asset default",
@@ -334,10 +334,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "color",
-  Transparent: null,
-  "Opaque #5865f2": null,
-  "Translucent #5865f280": null,
-  "Translucent red #ff000080": null,
+  Transparent: false,
+  "Opaque #5865f2": false,
+  "Translucent #5865f280": false,
+  "Translucent red #ff000080": false,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5398);

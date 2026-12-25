@@ -26,7 +26,7 @@ export default function MobileSurvey() {
         }
         const obj3 = { type: "survey", promotion_id: tmp.id };
         AnalyticsUtilsDefault.track(constants.OPEN_MODAL, obj3);
-        stateFromStores(18369).surveySeen(tmp.key);
+        stateFromStores(18370).surveySeen(tmp.key);
         const _HermesInternal = HermesInternal;
         combined = "mobile-survey-" + tmp.key;
         const obj5 = stateFromStores(5847);
@@ -38,7 +38,7 @@ export default function MobileSurvey() {
         obj8.icon = closure_1_6(stateFromStores(15164).WindowLaunchIcon, obj9);
         obj8.onPress = function onPress() {
           LinkingDefault.openURL(combined.url);
-          stateFromStores(18369).surveyHide(combined.key, false);
+          stateFromStores(18370).surveyHide(combined.key, false);
         };
         items = [closure_1_6(stateFromStores(5851).AlertActionButton, obj8)];
         if (null != tmp.secondary_cta) {
@@ -50,7 +50,7 @@ export default function MobileSurvey() {
             variant: "secondary",
             text: secondary_cta,
             onPress() {
-              return stateFromStores(18369).surveyHide(combined.key, true);
+              return stateFromStores(18370).surveyHide(combined.key, true);
             },
           };
           items[1] = closure_1_6(tmp23, obj16);
@@ -63,7 +63,7 @@ export default function MobileSurvey() {
         }
         const intl = stateFromStores(1114).intl;
         secondary_cta = intl.string(stateFromStores(1114).t.f3Pet9);
-        const obj4 = stateFromStores(18369);
+        const obj4 = stateFromStores(18370);
       }
     }
   }, items1);

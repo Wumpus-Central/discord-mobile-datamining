@@ -4,7 +4,7 @@ import FavoritesGuildChannelList from "FavoritesGuildChannelList.tsx";
 import FavoriteStore from "FavoriteStore.tsx";
 
 require = fn;
-let closure_3 = fn(19075).createFavoritesGuildChannelRecord;
+let closure_3 = fn(19076).createFavoritesGuildChannelRecord;
 const FavoritesConstants = fn(5597);
 ({ FAVORITES_GUILD_RECORD: closure_4, FAVORITES_RAW_GUILD_ID } = FavoritesConstants);
 const SearchTypes = fn(1071).SearchTypes;

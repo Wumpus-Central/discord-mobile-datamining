@@ -62,20 +62,20 @@ import _modDef14830 from "../../../../_runtime/metro/14830__.js";
 import _modDef15121 from "../../../../_runtime/metro/15121__.js";
 import _modDef15148 from "../../../../_runtime/metro/15148__.js";
 import _modDef15165 from "../../../../_runtime/metro/15165__.js";
-import _modDef16448 from "../../../../_runtime/metro/16448__.js";
-import _modDef16450 from "../../../../_runtime/metro/16450__.js";
-import _modDef17494 from "../../../../_runtime/metro/17494__.js";
-import _modDef17670 from "../../../../_runtime/metro/17670__.js";
-import _modDef17829 from "../../../../_runtime/metro/17829__.js";
-import _modDef18829 from "../../../../_runtime/metro/18829__.js";
-import _modDef19208 from "../../../../_runtime/metro/19208__.js";
-import _modDef19210 from "../../../../_runtime/metro/19210__.js";
-import _modDef19273 from "../../../../_runtime/metro/19273__.js";
-import _modDef21491 from "../../../../_runtime/metro/21491__.js";
+import _modDef16449 from "../../../../_runtime/metro/16449__.js";
+import _modDef16451 from "../../../../_runtime/metro/16451__.js";
+import _modDef17495 from "../../../../_runtime/metro/17495__.js";
+import _modDef17671 from "../../../../_runtime/metro/17671__.js";
+import _modDef17830 from "../../../../_runtime/metro/17830__.js";
+import _modDef18830 from "../../../../_runtime/metro/18830__.js";
+import _modDef19209 from "../../../../_runtime/metro/19209__.js";
+import _modDef19211 from "../../../../_runtime/metro/19211__.js";
+import _modDef19274 from "../../../../_runtime/metro/19274__.js";
 import _modDef21492 from "../../../../_runtime/metro/21492__.js";
 import _modDef21493 from "../../../../_runtime/metro/21493__.js";
 import _modDef21494 from "../../../../_runtime/metro/21494__.js";
 import _modDef21495 from "../../../../_runtime/metro/21495__.js";
+import _modDef21496 from "../../../../_runtime/metro/21496__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_icons.tsx");
@@ -86,25 +86,25 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   ArrowAngleLeftUpIcon: _modDef12600,
   ArrowAngleRightUpIcon: _modDef9283,
   ArrowLargeLeftIcon: _modDef7055,
-  ArrowLargeRightIcon: _modDef19273,
+  ArrowLargeRightIcon: _modDef19274,
   AttachmentIcon: _modDef10263,
   BellZIcon: _modDef12058,
   BoostGemIcon: _modDef10344,
-  ChannelListMagnifyingGlassIcon: _modDef16450,
+  ChannelListMagnifyingGlassIcon: _modDef16451,
   CheckmarkLargeIcon: _modDef7046,
   ChatXIcon: _modDef13910,
   CheckmarkSmallIcon: _modDef7802,
   ChevronSmallDownIcon: _modDef13429,
   ChevronSmallRightIcon: _modDef7036,
-  CircleErrorIcon: _modDef21491,
-  CircleInformationIcon: _modDef21492,
-  CircleQuestionIcon: _modDef17670,
-  ClipsIcon: _modDef17494,
+  CircleErrorIcon: _modDef21492,
+  CircleInformationIcon: _modDef21493,
+  CircleQuestionIcon: _modDef17671,
+  ClipsIcon: _modDef17495,
   ClockWarningIcon: _modDef13020,
-  ConnectionAverageIcon: _modDef21493,
-  ConnectionBadIcon: _modDef21494,
-  ConnectionFineIcon: _modDef19210,
-  ConnectionUnknownIcon: _modDef19208,
+  ConnectionAverageIcon: _modDef21494,
+  ConnectionBadIcon: _modDef21495,
+  ConnectionFineIcon: _modDef19211,
+  ConnectionUnknownIcon: _modDef19209,
   DownloadIcon: _modDef6137,
   EyeIcon: _modDef7152,
   EyeSlashIcon: _modDef7150,
@@ -113,7 +113,7 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   GroupIcon: _modDef6926,
   HandRequestSpeakIcon: _modDef12079,
   HomeIcon: _modDef15148,
-  ImageBrokenIcon: _modDef21495,
+  ImageBrokenIcon: _modDef21496,
   ImageIcon: _modDef6944,
   ImageWarningIcon: _modDef6945,
   LinkIcon: _modDef6131,
@@ -140,14 +140,14 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   RobotIcon: _modDef12610,
   ScreenIcon: _modDef9787,
   ShieldIcon: _modDef11336,
-  SignPostIcon: _modDef16448,
+  SignPostIcon: _modDef16449,
   SlashBoxIcon: _modDef12707,
-  SpotifyNeutralIcon: _modDef18829,
+  SpotifyNeutralIcon: _modDef18830,
   StageIcon: _modDef6929,
   StickerIcon: _modDef11406,
   SuperReactionIcon: _modDef10342,
   ThreadIcon: _modDef6922,
-  TicketIcon: _modDef17829,
+  TicketIcon: _modDef17830,
   TopicsIcon: _modDef12718,
   UserCheckIcon: _modDef8823,
   UserCircleIcon: _modDef10885,

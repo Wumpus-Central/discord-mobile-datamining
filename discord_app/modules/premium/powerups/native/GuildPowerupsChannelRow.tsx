@@ -127,7 +127,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   obj5.mode = DEFAULT;
   obj4.name = closure_5(tmp14(13800).BaseChannelName, obj5);
   const tmp3Result = dismissNewBadgeIfShown(13800);
-  obj4.icon = closure_5(tmp14(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18964).BoostTier2Icon });
+  obj4.icon = closure_5(tmp14(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18965).BoostTier2Icon });
   if (tmp6Result.showNewBadgeOnRow) {
     let tmp16Result = closure_5(tmp14(13744).NewBadge, {});
   } else {

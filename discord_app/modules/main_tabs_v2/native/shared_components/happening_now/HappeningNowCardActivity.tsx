@@ -8,8 +8,8 @@ import ActivityTypes from "../../../../../../discord_common/js/shared/shared-con
 import ExperimentalJoinStreamAbstractUI from "../../../../../design/components/mana-assets/native/generated/ExperimentalJoinStreamAbstractUI.native.tsx";
 import useFetchStreamPreviewDefault from "../../../../go_live/useFetchStreamPreview.tsx";
 import useLiveStageData from "useLiveStageData.tsx";
-import _modDef18822 from "../../../../../../_runtime/metro/18822__.js";
 import _modDef18823 from "../../../../../../_runtime/metro/18823__.js";
+import _modDef18824 from "../../../../../../_runtime/metro/18824__.js";
 import HappeningNowAvatarStack from "HappeningNowAvatarStack.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import StageInstanceStore from "../../../../stage_channels/StageInstanceStore.tsx";
@@ -148,7 +148,7 @@ function IconOrPreview(arg0) {
         if (type === tmp28(5787).ActivityTypes.LISTENING) {
           const intl3 = tmp28(1114).intl;
           stringResult = intl3.string(tmp28(1114).t.kUEnxN);
-        } else if (tmp2(16192)(activity)) {
+        } else if (tmp2(16193)(activity)) {
           const intl2 = tmp28(1114).intl;
           stringResult = intl2.string(tmp28(1114).t.T0uYK9);
         } else {
@@ -180,7 +180,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18832);
+      tmp2Result4 = tmp2(18833);
     }
   }
 }
@@ -219,7 +219,7 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17924);
+const HappeningNowConstants = fn(17925);
 ({
   HAPPENING_NOW_CONTENT_HEIGHT,
   HappeningNowCardTrackingType: closure_8,
@@ -230,7 +230,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18822, _modDef18823];
+let items = [_modDef18823, _modDef18824];
 const createStyles = fn(5398);
 let obj = {
   content: { flexShrink: 1, gap: 2 },

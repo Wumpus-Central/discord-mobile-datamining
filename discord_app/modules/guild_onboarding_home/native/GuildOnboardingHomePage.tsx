@@ -85,14 +85,14 @@ function GuildOnboardingHomePage(guildId) {
   } else {
     let obj3 = { guildId, scrollValue: sharedValue, children: null };
     const obj4 = { guildId, hideDescription: tmp5 };
-    const items3 = [closure_9(tmp4(19467), obj4)];
+    const items3 = [closure_9(tmp4(19468), obj4)];
     if (tmp5) {
       let obj5 = { children: null };
       const obj6 = { guildId };
-      const items4 = [closure_9(tmp4(19472), obj6), ,];
+      const items4 = [closure_9(tmp4(19473), obj6), ,];
       const obj7 = { guildId };
-      items4[1] = closure_9(tmp4(19476), obj7);
-      tmp4 = tmp4(19477);
+      items4[1] = closure_9(tmp4(19477), obj7);
+      tmp4 = tmp4(19478);
       const obj8 = { guildId };
       tmp = closure_9(tmp4, obj8);
       items4[2] = tmp;
@@ -100,12 +100,12 @@ function GuildOnboardingHomePage(guildId) {
       let tmp12Result = closure_11(closure_10, obj5);
     } else {
       const obj9 = { guildId };
-      tmp12Result = closure_9(tmp4(19480), obj9);
+      tmp12Result = closure_9(tmp4(19481), obj9);
     }
     items3[1] = tmp12Result;
     obj3.children = items3;
-    closure_11(tmp4(19466), obj3);
-    const tmp4Result = tmp4(19466);
+    closure_11(tmp4(19467), obj3);
+    const tmp4Result = tmp4(19467);
   }
   let obj2 = guildId(504);
 }

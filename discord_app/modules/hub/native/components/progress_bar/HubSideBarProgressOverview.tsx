@@ -44,7 +44,7 @@ export default function HubSidebarProgressOverview(guild) {
       subtitle: formatToPlainStringResult,
       percentComplete: bound,
     };
-    return jsx(tmp(15918).GuildProgressOverviewView, {
+    return jsx(tmp(15919).GuildProgressOverviewView, {
       onPress: function handlePress() {
         ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14123, dependencyMap.paths), React3, {
           guild,

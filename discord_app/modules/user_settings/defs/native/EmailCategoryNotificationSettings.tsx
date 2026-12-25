@@ -185,7 +185,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               parent: EMAIL_NOTIFICATIONS,
               variant: "danger",
               useIsDisabled: useMarketingEmailsDisabled,
-              onPress: tmp6(18130).updateMarketingEmailSettings,
+              onPress: tmp6(18131).updateMarketingEmailSettings,
             };
             obj.unsubscribeFromAllMarketing = tmp6(12313).createPressable(obj13);
             return obj;
@@ -200,7 +200,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
   }
 }
 const MobileUserSettings = fn(8660).MobileUserSettings;
-const EmailSettingsConstants = fn(18131);
+const EmailSettingsConstants = fn(18132);
 const EmailCategories = EmailSettingsConstants.EmailCategories;
 ({ EmailCategoriesList: closure_6, MarketingEmailCategories: metroImportDefault } = EmailSettingsConstants);
 const dependencyMap = {

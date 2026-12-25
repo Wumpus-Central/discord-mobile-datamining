@@ -26,7 +26,7 @@ export default function DefaultMemberPermissionsSheet(guildId) {
       permissions: tmp(8486).getRequiredPermissions(guildId.defaultMemberPermissions),
       granted: true,
     };
-    obj2.children = jsx(tmp(21067).PermissionItems, {
+    obj2.children = jsx(tmp(21068).PermissionItems, {
       guild: stateFromStores,
       permissions: tmp(8486).getRequiredPermissions(guildId.defaultMemberPermissions),
       granted: true,

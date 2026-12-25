@@ -56,7 +56,7 @@ const merged = Object.assign(fn(12857).INCLUDE_ICONS);
 obj.name = fn(9065).TagIcon;
 obj.description = fn(6138).CircleInformationIcon;
 obj.icon = fn(6977).ImageIcon;
-obj.cover = fn(18089).ImageTextIcon;
+obj.cover = fn(18090).ImageTextIcon;
 obj.permission = fn(11335).ShieldIcon;
 let items = [
   {

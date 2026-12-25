@@ -15,12 +15,12 @@ import ChannelStore from "../../../../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 
 const _modDef1662 = tmp7(1662);
-const ChannelDetailsSearchBarDefault = tmp7(19933);
-const SearchScreenLayoutDefault = tmp7(19943);
-const ChannelDetailsNavigationBarDefault = tmp7(20064);
-const ChannelNameHeaderDefault = tmp7(20066);
-const ChannelDetailsLinkedLobbyDefault = tmp7(20068);
-const ChannelDetailsTopicDefault = tmp7(20069);
+const ChannelDetailsSearchBarDefault = tmp7(19934);
+const SearchScreenLayoutDefault = tmp7(19944);
+const ChannelDetailsNavigationBarDefault = tmp7(20065);
+const ChannelNameHeaderDefault = tmp7(20067);
+const ChannelDetailsLinkedLobbyDefault = tmp7(20069);
+const ChannelDetailsTopicDefault = tmp7(20070);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
@@ -112,10 +112,10 @@ export default noop.memo(function ChannelDetails(channelId) {
   let obj2 = require("initialize");
   const channelDetailsSearchContext = obj(12390).useChannelDetailsSearchContext(channelId, guild_id);
   const objResult = obj(12390);
-  const searchSuggestionsGesture = obj(19932).useSearchSuggestionsGesture(channelDetailsSearchContext);
+  const searchSuggestionsGesture = obj(19933).useSearchSuggestionsGesture(channelDetailsSearchContext);
   let tmp7 = importDefault;
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
-  const objResult7 = obj(19932);
+  const objResult7 = obj(19933);
   const tmp9 = nativeStackNavigation(channelId);
   closure_6 = tmp9;
   const tmp10 = ref(channelId);
@@ -332,7 +332,7 @@ export default noop.memo(function ChannelDetails(channelId) {
       const obj14 = { channel: stateFromStores };
       const items14 = [tmp33(ChannelNameHeaderDefault, obj14), , ,];
       const obj15 = { channel: stateFromStores };
-      items14[1] = tmp33(obj(20067).PinotChannelDetailsLabel, obj15);
+      items14[1] = tmp33(obj(20068).PinotChannelDetailsLabel, obj15);
       const obj16 = { channel: stateFromStores, containerStyle: tmp.linkedLobby };
       items14[2] = tmp33(ChannelDetailsLinkedLobbyDefault, obj16);
       let tmp33Result5 = null;
@@ -358,7 +358,7 @@ export default noop.memo(function ChannelDetails(channelId) {
     obj6.children = sharedValue(c4, tmp37);
     obj6 = tmp33(obj(7189).GestureDetector, obj6);
     obj5.children = obj6;
-    obj5 = tmp33(obj(19932).SearchSuggestionsProvider, obj5);
+    obj5 = tmp33(obj(19933).SearchSuggestionsProvider, obj5);
     obj3.children = obj5;
     top(obj(7834).AnalyticsLocationProvider, obj3);
   }

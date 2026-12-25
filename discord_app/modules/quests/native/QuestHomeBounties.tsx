@@ -85,9 +85,9 @@ export default noop.memo(function QuestHomeBounties(arg0) {
       let tmp9 = obtainableOrbRewards > 0;
       if (tmp9) {
         tmp9 =
-          orbShopProducts.length >= tmp(17614).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+          orbShopProducts.length >= tmp(17615).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
         const tmp10 =
-          orbShopProducts.length >= tmp(17614).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+          orbShopProducts.length >= tmp(17615).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
       }
       let tmp11 = null;
       if (tmp9) {

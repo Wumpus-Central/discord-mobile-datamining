@@ -121,7 +121,7 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "\u0447\u0435\u0440\u0435\u0437 %s",
+    shouldShowThread: "[vandaag om] LT",
   });
   return metroImportDefault(_modDef1662.View, obj2);
 }

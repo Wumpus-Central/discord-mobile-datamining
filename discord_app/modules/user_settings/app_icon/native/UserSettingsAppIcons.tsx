@@ -62,7 +62,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             c7 = 2;
             c8 = 1;
             const obj6 = {
-              value: stateFromStores(17038).ensureHexagonCampaignEnrollment(constants.APP_ICON),
+              value: stateFromStores(17039).ensureHexagonCampaignEnrollment(constants.APP_ICON),
               done: false,
             };
             return obj6;
@@ -82,7 +82,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             const obj7 = { value, done: true };
             return obj7;
           } else if (value) {
-            const tmp51 = stateFromStores(17038);
+            const tmp51 = stateFromStores(17039);
             dependencyMap = tmp51;
             closure_1 = tmp51.saveHexagonCampaignPreviousAppIcon;
             c7 = 3;
@@ -132,15 +132,15 @@ export default noop.memo(function UserSettingsAppIcons() {
           return obj16;
         } else {
           if (value) {
-            const result = stateFromStores(17038).markHexagonCampaignPerkApplied(constants.APP_ICON);
-            const obj = stateFromStores(17038);
+            const result = stateFromStores(17039).markHexagonCampaignPerkApplied(constants.APP_ICON);
+            const obj = stateFromStores(17039);
             const obj17 = { perks: null, content: null, contentSurface: null };
             items = [constants.APP_ICON];
             obj17.perks = items;
             obj17.content = stateFromStores(6274).QuestContent.APP_ICON_SETTINGS;
-            obj17.contentSurface = stateFromStores(17039).HexagonCampaignContentSurface.APP_ICON_PICKER;
-            const result1 = stateFromStores(17039).trackHexagonCampaignPerkAction(obj17);
-            const obj2 = stateFromStores(17039);
+            obj17.contentSurface = stateFromStores(17040).HexagonCampaignContentSurface.APP_ICON_PICKER;
+            const result1 = stateFromStores(17040).trackHexagonCampaignPerkAction(obj17);
+            const obj2 = stateFromStores(17040);
           }
           c5 = 0;
           closure_132_7(null);

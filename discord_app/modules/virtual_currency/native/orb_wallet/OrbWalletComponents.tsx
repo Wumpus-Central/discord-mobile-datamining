@@ -16,7 +16,7 @@ import _modDef13605 from "../../../../../_runtime/metro/13605__.js";
 import _modDef15058 from "../../../../../_runtime/metro/15058__.js";
 import VirtualCurrencyAnalyticsUtil from "../../VirtualCurrencyAnalyticsUtil.tsx";
 import OrbWalletUtils from "OrbWalletUtils.native.tsx";
-import _modDef17525 from "../../../../../discord_assets/assets/orbs/balance_widget_card_asset.png.js";
+import _modDef17526 from "../../../../../discord_assets/assets/orbs/balance_widget_card_asset.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -39,9 +39,9 @@ function OrbWalletPremiumHeaderInlineText(arg0) {
   return refs(React4, obj);
 }
 function OrbWalletNitroUpsellTag() {
-  orbWalletAnalyticsPage = orbWalletAnalyticsPage(17522).useOrbWalletAnalyticsPage();
-  let obj = orbWalletAnalyticsPage(17522);
-  openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(17522).useOpenNitroCheckoutFromOrbWallet(
+  orbWalletAnalyticsPage = orbWalletAnalyticsPage(17523).useOrbWalletAnalyticsPage();
+  let obj = orbWalletAnalyticsPage(17523);
+  openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(17523).useOpenNitroCheckoutFromOrbWallet(
     openNitroCheckoutFromOrbWallet(7861).ORB_WALLET_HEADER_NITRO_UPSELL_CTA,
   );
   items = [orbWalletAnalyticsPage, openNitroCheckoutFromOrbWallet];
@@ -149,7 +149,7 @@ export function OrbBalanceHeader(arg0) {
   const obj = { style: tmp.header, children: null };
   const obj2 = { style: tmp.headerAssetSlot, importantForAccessibility: "no-hide-descendants", children: null };
   const obj3 = { source: null, style: null, resizeMode: "contain" };
-  const obj4 = { uri: _modDef17525 };
+  const obj4 = { uri: _modDef17526 };
   obj3.source = obj4;
   obj3.style = tmp.headerAsset;
   obj2.children = refs(FastImageDefault, obj3);
@@ -282,8 +282,8 @@ export function OrbChallengesCard(title) {
 }
 export function OrbWalletFooter() {
   const tmp = closure_13();
-  orbWalletAnalyticsPage = orbWalletAnalyticsPage(17522).useOrbWalletAnalyticsPage();
-  let obj = orbWalletAnalyticsPage(17522);
+  orbWalletAnalyticsPage = orbWalletAnalyticsPage(17523).useOrbWalletAnalyticsPage();
+  let obj = orbWalletAnalyticsPage(17523);
   const totalRedeemed = orbWalletAnalyticsPage(9752).useFetchVirtualCurrencyTotalRedeemed().totalRedeemed;
   items = [orbWalletAnalyticsPage];
   const items1 = [orbWalletAnalyticsPage];

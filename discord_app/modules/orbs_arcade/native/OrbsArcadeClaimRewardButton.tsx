@@ -66,15 +66,15 @@ export default function OrbsArcadeClaimRewardButton(game) {
               let orbsArcadeClaimableRewards;
               let gameState;
               closure_128_3 = undefined;
-              orbsArcadeClaimableRewards = tmp5(17631).getOrbsArcadeClaimableRewards(
+              orbsArcadeClaimableRewards = tmp5(17632).getOrbsArcadeClaimableRewards(
                 game.rewards,
                 gameStateForGame.getGameStateForGame(game.id),
               );
               dependencyMap = 1;
-              const obj6 = tmp5(17631);
+              const obj6 = tmp5(17632);
               c3 = 2;
               c4 = 1;
-              const obj4 = { value: tmp5(17636).claimOrbsArcadeRewards(game.id), done: false };
+              const obj4 = { value: tmp5(17637).claimOrbsArcadeRewards(game.id), done: false };
               return obj4;
             }
           } else if (1 === tmp8) {
@@ -106,11 +106,11 @@ export default function OrbsArcadeClaimRewardButton(game) {
                 showOrbsArcadeClaimRewardsError();
               }
               if (closure_128_3.length > 0) {
-                const result = tmp5(17651).openOrbsArcadeRewardsCollectedModal(
+                const result = tmp5(17652).openOrbsArcadeRewardsCollectedModal(
                   closure_128_3,
                   closure_128_0.entitlements,
                 );
-                const obj = tmp5(17651);
+                const obj = tmp5(17652);
               }
             }
             c4 = 3;

@@ -76,7 +76,7 @@ export function conjureProjectMoreSections(project) {
     };
     const intl19 = tmp10(1114).intl;
     entry1.label = intl19.string(removeTarget(4499)["XWU+XF"]);
-    entry1.IconComponent = tmp10(19538).ExperimentalDirectSelectIcon;
+    entry1.IconComponent = tmp10(19539).ExperimentalDirectSelectIcon;
     ({ active: obj20.value, busy: obj20.disabled } = annotate);
     let stringResult;
     if (annotate.busy) {
@@ -182,7 +182,7 @@ export function conjureProjectMoreSections(project) {
     const obj10 = { kind: "action", key: "debug", label: null, IconComponent: null, onPress: null };
     const intl12 = tmp10(1114).intl;
     obj10.label = intl12.string(tmp24(4499)["Q4FN+H"]);
-    obj10.IconComponent = tmp10(18405).BugIcon;
+    obj10.IconComponent = tmp10(18406).BugIcon;
     obj10.onPress = onDebug;
     items3.push(obj10);
   }
@@ -212,8 +212,8 @@ export function conjureProjectMoreSections(project) {
     };
     items4.push(obj12);
   }
-  tmp10Result = project(19540);
-  const result = project(19536).conjureAdminUnpublishTarget(project, removeTarget);
+  tmp10Result = project(19541);
+  const result = project(19537).conjureAdminUnpublishTarget(project, removeTarget);
   c5 = result;
   if (null != result) {
     const obj13 = {

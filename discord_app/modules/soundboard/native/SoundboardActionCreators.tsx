@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardA
 
 export function openSoundboardSoundPickerActionSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(19283, dependencyMap.paths),
+    asyncRequireImpl(19284, dependencyMap.paths),
     "SoundboardSoundPickerActionSheet",
     arg0,
   );
@@ -19,7 +19,7 @@ export function showSoundboardSoundPickerActionSheet(arg0) {
   const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
   ComponentDispatch.dispatch(ComponentActions.TOGGLE_CALL_CONTROL_DRAWER);
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(19283, dependencyMap.paths),
+    asyncRequireImpl(19284, dependencyMap.paths),
     "SoundboardSoundPickerActionSheet",
     arg0,
   );

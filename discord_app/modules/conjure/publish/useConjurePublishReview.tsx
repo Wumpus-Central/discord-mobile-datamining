@@ -19,7 +19,7 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19559);
+const useConjureViewPlacementDefault = tmp(19560);
 require = fn;
 const isProjectOwner = fn(5552).isProjectOwner;
 const Constants = fn(1071);
@@ -47,163 +47,110 @@ export default function useConjurePublishReview(id, arg1) {
   closure_14 = undefined;
   closure_15 = undefined;
   closure_16 = async function _save(arg0) {
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
+    if (1 === tmp7) {
       if (arg0 === 1) {
+        c6 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        c6 = 3;
+        return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_1 = tmp7;
-            closure_129_0 = undefined;
-            closure_129_1 = undefined;
-            ({ publishing: closure_129_0, skipInvalidName } = user);
-            if (skipInvalidName === undefined) {
-              skipInvalidName = false;
+        if (!closure_130_5) {
+          closure_129_2 = null == closure_130_9;
+          closure_130_6(true);
+          c4 = 1;
+          let tmp41 = closure_130_7;
+          if (closure_130_7) {
+            let changed = closure_129_2;
+            if (closure_129_2) {
+              changed = closure_130_8 !== closure_130_0.name;
             }
-            closure_129_1 = skipInvalidName;
-            closure_129_2 = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            if (!changed) {
+              changed = closure_130_2.changed;
+            }
+            tmp41 = changed;
           }
-        } else {
-          if (1 === tmp7) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
+          if (tmp41) {
+            let id = closure_130_0.id;
+            const merged = Object.assign(closure_130_2.changes);
+            if (closure_129_2) {
+              let obj9 = { name: closure_130_8 };
             } else {
-              if (!closure_130_5) {
-                closure_129_2 = null == closure_130_9;
-                closure_130_6(true);
-                c4 = 1;
-                let tmp41 = closure_130_7;
-                if (closure_130_7) {
-                  let changed = closure_129_2;
-                  if (closure_129_2) {
-                    changed = closure_130_8 !== closure_130_0.name;
-                  }
-                  if (!changed) {
-                    changed = closure_130_2.changed;
-                  }
-                  tmp41 = changed;
-                }
-                if (tmp41) {
-                  let id = closure_130_0.id;
-                  const obj6 = {};
-                  const merged = Object.assign(closure_130_2.changes);
-                  if (closure_129_2) {
-                    const obj8 = { name: closure_130_8 };
-                    let obj9 = obj8;
-                  } else {
-                    obj9 = {};
-                  }
-                  const merged1 = Object.assign(obj9);
-                  id = user(tmp3[23]).updateProjectSettings(id, obj6);
-                  c5 = 4;
-                  c6 = 1;
-                  const obj7 = user(tmp3[23]);
-                }
-              }
-              c6 = 3;
-              return { value: false, done: true };
+              obj9 = {};
             }
-          } else if (2 === tmp7) {
-            c4 = 0;
-            closure_130_6(false);
-            throw closure_3;
-          } else {
-            if (3 === tmp7) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                closure_130_6(false);
-                c6 = 3;
-                const obj10 = { value, done: true };
-                return obj10;
-              } else if (value) {
-                let tmp13 = closure_129_0;
-                if (closure_129_0) {
-                  tmp13 = null != closure_130_12;
-                }
-                if (tmp13) {
-                  c5 = 5;
-                  c6 = 1;
-                  const obj11 = {
-                    value: user(tmp3[23]).approveConjureBotPermissions(closure_130_0.id, closure_130_12),
-                    done: false,
-                  };
-                  return obj11;
-                }
-              } else {
-                const _Error = Error;
-                const error = new Error("Saving who can make a copy failed");
-                throw error;
-              }
-            } else if (4 === tmp7) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                closure_130_6(false);
-                c6 = 3;
-                const obj12 = { value, done: true };
-                return obj12;
-              }
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              closure_130_6(false);
-              c6 = 3;
-              const obj = { value, done: true };
-              return obj;
-            }
-            c4 = 0;
-            closure_130_6(false);
-            c6 = 3;
-            return { value: true, done: true };
+            const merged1 = Object.assign(obj9);
+            id = user(tmp3[23]).updateProjectSettings(id, {});
+            c5 = 4;
+            c6 = 1;
+            user(tmp3[23]);
           }
-          c5 = 3;
-          c6 = 1;
-          const obj13 = { value: closure_130_3.save(), done: false };
-          return obj13;
         }
-      } catch (tmp64) {
-        closure_3 = tmp64;
-        if (tmp4 === c4) {
-          c6 = tmp2;
-          throw tmp64;
-        } else {
-          c5 = tmp;
-        }
+        c6 = 3;
+        return { value: false, done: true };
       }
+    } else if (2 === tmp7) {
+      c4 = 0;
+      closure_130_6(false);
+      throw closure_3;
+    } else {
+      if (3 === tmp7) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          closure_130_6(false);
+          c6 = 3;
+          return { value, done: true };
+        } else if (value) {
+          let tmp13 = closure_129_0;
+          if (closure_129_0) {
+            tmp13 = null != closure_130_12;
+          }
+          if (tmp13) {
+            c5 = 5;
+            c6 = 1;
+            return {
+              value: user(tmp3[23]).approveConjureBotPermissions(closure_130_0.id, closure_130_12),
+              done: false,
+            };
+          }
+        } else {
+          const _Error = Error;
+          const error = new Error("Saving who can make a copy failed");
+          throw error;
+        }
+      } else if (4 === tmp7) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          closure_130_6(false);
+          c6 = 3;
+          return { value, done: true };
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 0;
+        closure_130_6(false);
+        c6 = 3;
+        return { value, done: true };
+      }
+      c4 = 0;
+      closure_130_6(false);
+      c6 = 3;
+      return { value: true, done: true };
     }
+    await closure_130_3.save();
+    ({ publishing: closure_129_0, skipInvalidName } = user);
+    if (skipInvalidName === undefined) {
+      skipInvalidName = false;
+    }
+    closure_129_1 = skipInvalidName;
+    return "formatToPlainString";
   };
   const tmp3 = useConjureAppIdentityDraftDefault(id.id);
   dependencyMap = tmp3;
@@ -316,8 +263,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19557).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19557);
+    length = tmp4(19558).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19558);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;
@@ -328,7 +275,7 @@ export default function useConjurePublishReview(id, arg1) {
     }
   }
   closure_15 = tmp30;
-  let obj5 = { asFirstPublish: flag };
+  const obj5 = { asFirstPublish: flag };
   const tmp4Result14 = require("initialize");
   const items10 = [closure_7, tmp22];
   const items11 = [tmp30];
@@ -376,7 +323,7 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp4Result17 = require("initialize");
   const items14 = [c9];
   const stateFromStores5 = require("initialize").useStateFromStores(items14, () => _undefined.getCurrentUser());
-  let obj6 = {
+  const obj6 = {
     projectId: id.id,
     reason: result2,
     placesViewsAsFirstPublish: flag,
@@ -404,7 +351,7 @@ export default function useConjurePublishReview(id, arg1) {
   if (canCreatePrivate) {
     tmp34 = null;
     if (null == tmp27) {
-      let obj7 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
+      const obj7 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
       tmp34 = obj7;
     }
   }
@@ -417,7 +364,7 @@ export default function useConjurePublishReview(id, arg1) {
       if (tmp27.createdAppChannels.length > 0) {
         ({ createdAppChannels: obj18.channels, setAppChannelPrivate: obj18.setPrivate } = tmp27);
         tmp35 = { channels: null, setPrivate: null };
-        let obj8 = { channels: null, setPrivate: null };
+        const obj8 = { channels: null, setPrivate: null };
       }
     }
   }
@@ -440,7 +387,7 @@ export default function useConjurePublishReview(id, arg1) {
   } else {
     tmp36 = null;
     if (null != stateFromStores4) {
-      let obj10 = { type: "server", guild: stateFromStores4 };
+      const obj10 = { type: "server", guild: stateFromStores4 };
       tmp36 = obj10;
     }
   }

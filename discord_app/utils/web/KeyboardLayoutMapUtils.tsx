@@ -1,7 +1,7 @@
 // discord_app/utils/web/KeyboardLayoutMapUtils.tsx
 import LoggerDefault from "../../modules/debug/Logger.tsx";
 import Storage2 from "../../../discord_common/js/packages/storage/Storage.tsx";
-import keyCodeDefault from "../../../_runtime/16546_keyCode.js";
+import keyCodeDefault from "../../../_runtime/16547_keyCode.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import DeveloperOptionsStore from "../../stores/DeveloperOptionsStore.tsx";
@@ -52,17 +52,17 @@ let closure_12 = async function _syncKeyboardLayoutMap() {
         } else {
           closure_1 = tmp3;
           closure_128_0 = undefined;
-          const _navigator = navigator;
+          const _navigator2 = navigator;
           getLayoutMap = undefined;
-          if (keyboard != null) {
-            getLayoutMap = keyboard.getLayoutMap;
+          if (keyboard2 != null) {
+            getLayoutMap = keyboard2.getLayoutMap;
           }
           if (null != getLayoutMap) {
             c3 = 1;
-            const _navigator2 = navigator;
+            const _navigator = navigator;
             c4 = 2;
             c5 = 1;
-            const obj4 = { value: keyboard2.getLayoutMap(), done: false };
+            const obj4 = { value: keyboard.getLayoutMap(), done: false };
             return obj4;
           }
         }

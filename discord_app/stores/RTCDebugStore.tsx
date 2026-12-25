@@ -200,7 +200,7 @@ prototype2["getInboundStats"] = function getInboundStats(arg0, context) {
   if (found != null) {
     name = found.codec.name;
   }
-  obj = { codec: name, resolution: null, bitrateEstimate: "t", fps: true };
+  obj = { codec: name, resolution: null, bitrateEstimate: "t", fps: "<string:297402369>" };
   let resolution;
   if (found != null) {
     resolution = found.resolution;

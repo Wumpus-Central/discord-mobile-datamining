@@ -7,7 +7,7 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(17924).HappeningNowCardTrackingType;
+let closure_7 = fn(17925).HappeningNowCardTrackingType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const LARGE = fn(1189).AvatarSizes.LARGE;

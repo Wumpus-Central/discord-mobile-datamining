@@ -262,7 +262,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6876);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20531), obj10);
+    obj9.children = closure_25(tmp2(20532), obj10);
     const items7 = [closure_25(tmp2(6876), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6876);
@@ -597,7 +597,7 @@ function VoicePanelPreJoinTransitions() {
   const context = noop.useContext(guildId(12116));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(19304)(channelId);
+  const tmp2 = guildId(19305)(channelId);
   dependencyMap = tmp2;
   items = [
     SortedVoiceStateStore,
@@ -647,7 +647,7 @@ function VoicePanelPreJoinTransitions() {
       }
     },
     items1,
-    channelId(20547).areVoicePanelPreJoinContentPropsEqual,
+    channelId(20548).areVoicePanelPreJoinContentPropsEqual,
   );
   return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
 }
@@ -656,7 +656,7 @@ const MODE_CHANGE_PHYSICS = fn(12117).MODE_CHANGE_PHYSICS;
 const EDGE_GUTTER = fn(12120).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(16173).VoiceChannelWarningSurfaces;
+const constants4 = fn(16174).VoiceChannelWarningSurfaces;
 const Features = fn(5602).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);

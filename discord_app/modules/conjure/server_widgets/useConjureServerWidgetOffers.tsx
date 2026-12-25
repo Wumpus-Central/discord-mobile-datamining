@@ -169,12 +169,12 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                     }
                     c6 = 3;
                   }
-                } catch (tmp38) {
-                  closure_3 = tmp38;
+                } catch (tmp36) {
+                  closure_3 = tmp36;
                   if (tmp4 === c4) {
                     c6 = tmp2;
-                    throw tmp38;
-                  } else if (tmp === tmp40) {
+                    throw tmp36;
+                  } else if (tmp === tmp38) {
                     c5 = tmp;
                   } else {
                     c5 = tmp5;

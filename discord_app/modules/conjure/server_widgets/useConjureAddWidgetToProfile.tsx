@@ -166,7 +166,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                 if ("guild" !== tmp2.install_scope) {
                   c2 = 2;
                   c3 = 1;
-                  const obj4 = { value: tmp2(16362).addOwnConjureWidgetToProfile(application_id), done: false };
+                  const obj4 = { value: tmp2(16363).addOwnConjureWidgetToProfile(application_id), done: false };
                   return obj4;
                 } else {
                   const promise = new Promise((arg0) => c2(closure_1_0, closure_1, id.id, arg0));
@@ -176,7 +176,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                   return obj6;
                 }
               }
-              obj9 = tmp2(16362);
+              obj9 = tmp2(16363);
             }
           } else {
             if (1 === tmp5) {

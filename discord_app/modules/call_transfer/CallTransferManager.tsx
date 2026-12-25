@@ -348,7 +348,7 @@ class CallTransferManager extends tmp4 {
               let stream_key;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {

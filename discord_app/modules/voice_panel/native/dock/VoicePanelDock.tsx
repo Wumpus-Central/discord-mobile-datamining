@@ -1037,14 +1037,14 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   if (null != dockedSessionId) {
     const obj8 = { children: null };
     const obj9 = { channelId, onPress: callback1 };
-    const items25 = [tmp74(tmp5(19250).CallTransferRemoteControlsButton, obj9)];
+    const items25 = [tmp74(tmp5(19251).CallTransferRemoteControlsButton, obj9)];
     const obj10 = { channelId, sessionId: dockedSessionId };
-    items25[1] = tmp74(tmp5(19250).CallTransferButton, obj10);
+    items25[1] = tmp74(tmp5(19251).CallTransferButton, obj10);
     obj8.children = items25;
     let tmp74Result = closure_20(closure_19, obj8);
   } else {
     const obj11 = { measureGlowOffset };
-    tmp74Result = tmp74(tmp2(19274), obj11);
+    tmp74Result = tmp74(tmp2(19275), obj11);
   }
   items24[1] = tmp74Result;
   obj6.children = items24;

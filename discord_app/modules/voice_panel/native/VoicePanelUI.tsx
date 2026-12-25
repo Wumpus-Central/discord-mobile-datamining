@@ -36,16 +36,16 @@ const module_1662 = _mod1662;
 
 const closeVoicePanelsDefault = tmp2(10110);
 const calculateVoicePanelHeaderSpecsDefault = tmp2(12123);
-const useControlsLockDefault = tmp2(20482);
-const useControlsHoverGestureDefault = tmp2(20488);
-const VoicePanelHeaderDefault = tmp2(20489);
-const VoicePanelCardViewDefault = tmp2(20510);
-const VoicePanelPreJoinContentDefault = tmp2(20543);
-const VoicePanelVoiceChannelAppDefault = tmp2(20548);
-const VoicePanelSystemUIManagerDefault = tmp2(20551);
-const VoicePanelAccessibilityViewDefault = tmp2(20552);
-const VoicePanelDismissableContentDefault = tmp2(20553);
-const VoicePanelControlsDefault = tmp2(20574);
+const useControlsLockDefault = tmp2(20483);
+const useControlsHoverGestureDefault = tmp2(20489);
+const VoicePanelHeaderDefault = tmp2(20490);
+const VoicePanelCardViewDefault = tmp2(20511);
+const VoicePanelPreJoinContentDefault = tmp2(20544);
+const VoicePanelVoiceChannelAppDefault = tmp2(20549);
+const VoicePanelSystemUIManagerDefault = tmp2(20552);
+const VoicePanelAccessibilityViewDefault = tmp2(20553);
+const VoicePanelDismissableContentDefault = tmp2(20554);
+const VoicePanelControlsDefault = tmp2(20575);
 require = fn;
 function NOOP() {}
 function log() {
@@ -2795,12 +2795,12 @@ export default noop.memo(function VoicePanelUI() {
     let tmp109Result = tmp111;
     if (isDockEnabled) {
       const obj23 = { children: tmp111 };
-      tmp109Result = closure_18(tmp13(20484).VoicePanelContentWithDock, obj23);
+      tmp109Result = closure_18(tmp13(20485).VoicePanelContentWithDock, obj23);
     }
     obj22.children = tmp109Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 20555 : 20565), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20556 : 20566), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
     tmp109Result3 = closure_18(tmp2, obj25);

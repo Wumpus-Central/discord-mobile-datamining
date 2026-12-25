@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: null,
     selectionColor: "code",
-    textContentType: "GameOrganizationCantJoinReasons",
-    accessibilityLabel: "next",
-    accessibilityHint: "r",
-    maxLength: "getUserIsAdmin",
-    returnKeyType: "ti",
-    required: "A",
-    autoCorrect: "bob",
-    "aria-invalid": "GESTURE",
+    textContentType: false,
+    accessibilityLabel: false,
+    accessibilityHint: false,
+    maxLength: false,
+    returnKeyType: false,
+    required: false,
+    autoCorrect: false,
+    "aria-invalid": false,
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

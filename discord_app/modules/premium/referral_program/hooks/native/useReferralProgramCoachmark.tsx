@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
-import _modDef20124 from "../../../../../../_runtime/metro/20124__.js";
+import _modDef20125 from "../../../../../../_runtime/metro/20125__.js";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -12,8 +12,8 @@ require = fn;
 function ReferralProgramCoachmarkImg() {
   const tmp = closure_9();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
-  const obj2 = { source: _modDef20124, style: tmp.coachmarkImage };
-  obj.children = jsx(FastImageDefault, { source: _modDef20124, style: tmp.coachmarkImage });
+  const obj2 = { source: _modDef20125, style: tmp.coachmarkImage };
+  obj.children = jsx(FastImageDefault, { source: _modDef20125, style: tmp.coachmarkImage });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 const View = fn(17).View;

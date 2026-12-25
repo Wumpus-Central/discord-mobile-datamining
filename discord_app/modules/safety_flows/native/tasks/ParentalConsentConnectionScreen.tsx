@@ -197,7 +197,7 @@ export default function ParentalConsentConnectionScreen() {
     obj2.title = intl.string(_modDef3363.dMMSA0);
     const intl2 = util.intl;
     obj2.body = intl2.format(_modDef3363["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(17403, dependencyMap.paths), closure_9, obj2);
+    obj.openLazy(asyncRequireImpl(17404, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = {
     title: null,

@@ -51,7 +51,7 @@ function ProfilePreviewBanner(user) {
   }
   const obj2 = { user, guildId, analyticsLocations, showRemoveBanner: null };
   const obj = user(504);
-  const tmpResult3 = guildId(17013);
+  const tmpResult3 = guildId(17014);
   obj2.showRemoveBanner = user(8909).showRemoveBanner(pendingBanner, banner);
   const tmp4Result = user(8909);
   const intl = tmp4(1114).intl;
@@ -81,7 +81,7 @@ function ProfilePreviewBanner(user) {
   obj4.onPressEdit = tmpResult1Result;
   obj4.editButtonAccessibilityLabel = stringResult;
   obj4.editDisabled = disabled;
-  obj3.children = closure_20(guildId(17021), obj4);
+  obj3.children = closure_20(guildId(17022), obj4);
   return closure_20(user(7834).AnalyticsLocationProvider, obj3);
 }
 function ProfilePreviewFrame(user) {
@@ -93,10 +93,10 @@ function ProfilePreviewFrame(user) {
   }
   const tmp = closure_24();
   const tmp4 = guildId(9076)();
-  const tmp5 = guildId(17023)();
+  const tmp5 = guildId(17024)();
   const customStatusActivity = user(9077).useCustomStatusActivity();
   const obj = user(9077);
-  const tmp9 = guildId(17024)(user.id, displayProfile);
+  const tmp9 = guildId(17025)(user.id, displayProfile);
   let pendingBadges = tmp9.pendingBadges;
   const tmp8 = guildId(9082)(displayProfile);
   const themeContext = user(5431).useThemeContext();
@@ -149,7 +149,7 @@ function ProfilePreviewFrame(user) {
   items3[2] = { paddingTop: num };
   items3[3] = tmp.previewContent;
   obj8.style = items3;
-  const obj9 = { style: null, children: closure_20(guildId(17027), { user, guildId, disabled, disableStatus: false, statusStyle: obj4, isUserProfileEditingRefresh: true, hideEditButton: hideEditButtons }) };
+  const obj9 = { style: null, children: closure_20(guildId(17028), { user, guildId, disabled, disableStatus: false, statusStyle: obj4, isUserProfileEditingRefresh: true, hideEditButton: hideEditButtons }) };
   const items4 = [, , , ];
   ({ avatarBackground: arr5[0], avatarPosition: arr5[1] } = tmp4);
   items4[2] = tmp5.avatarContainer;
@@ -189,20 +189,20 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
   let sharedValue1;
   let handleHeaderLayout;
   let id1;
-  field(17031)();
-  field(17033)(field(8912)().fetchPurchasesError);
+  field(17032)();
+  field(17034)(field(8912)().fetchPurchasesError);
   let tmp5 = closure_24();
-  const tmp6 = field(17023)();
+  const tmp6 = field(17024)();
   const insets = field(7518)({ includeKeyboardHeight: true }).insets;
   let obj = currentUser(5431);
   const token = currentUser(5916).useToken(field(575).colors.BACKGROUND_BASE_LOWEST);
   field = id1.useField("subsection");
   dependencyMap = tmp10;
   let obj2 = currentUser(5916);
-  const userProfileEditorV2Route = currentUser(17034).useUserProfileEditorV2Route();
+  const userProfileEditorV2Route = currentUser(17035).useUserProfileEditorV2Route();
   const route = userProfileEditorV2Route.route;
   let tmp51Result6 = userProfileEditorV2Route.navModel.isVisible && !field(7159)();
-  const obj3 = currentUser(17034);
+  const obj3 = currentUser(17035);
   if (tmp51Result6) {
     const _Math = Math;
     let bottom = Math.max(tmp14, insets.bottom);
@@ -211,13 +211,13 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
   }
   const sum = PX_16 + bottom;
   const tmp13 = id(sharedValue1.useState(0), 2);
-  ({ hasGuilds, handleSelectMainProfile, handleSelectGuild } = field(17036)());
-  const tmp18 = field(17036)();
+  ({ hasGuilds, handleSelectMainProfile, handleSelectGuild } = field(17037)());
+  const tmp18 = field(17037)();
   const tmpResult3 = field(7861);
-  const tmp21 = field(17037)();
+  const tmp21 = field(17038)();
   handleSubmit = tmp21.handleSubmit;
   const tmp22 = handleSubmit2(tmp21, route);
-  const tmp23 = field(17042)();
+  const tmp23 = field(17043)();
   ({ guild, handleSubmit: handleSubmit2 } = tmp23);
   const tmp24 = handleSubmit2(tmp23, handleSubmit);
   const tmpResult = field(7834);
@@ -275,13 +275,13 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
     num = height;
   }
   const tmp34 = field(9074)({ user: currentUser, displayProfile: tmp33, pendingThemeColors: stateFromStores.pendingThemeColors });
-  const tmp36 = field(16219)(width);
+  const tmp36 = field(16220)(width);
   const animatedRef = currentUser(1662).useAnimatedRef();
   const tmp7Result6 = currentUser(1662);
   const sharedValue = currentUser(1662).useSharedValue(0);
   const tmp7Result7 = currentUser(1662);
   sharedValue1 = currentUser(1662).useSharedValue(0);
-  const tmp40 = field(17044)(sharedValue, animatedRef);
+  const tmp40 = field(17045)(sharedValue, animatedRef);
   handleHeaderLayout = tmp40.handleHeaderLayout;
   const measureTabsY = tmp40.measureTabsY;
   const items4 = [handleHeaderLayout, sharedValue1];
@@ -293,7 +293,7 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
   }, items4);
   const tmp7Result8 = currentUser(1662);
   id1 = undefined;
-  ({ isCosmeticSheetOpen, previewAndContentStyle, previewFrameStyle, previewBackgroundStyle, profileSelectorStyle } = field(17045)({ containerWidth: width, headerTranslateY, previewTop: sharedValue1, scrollPosition: sharedValue }));
+  ({ isCosmeticSheetOpen, previewAndContentStyle, previewFrameStyle, previewBackgroundStyle, profileSelectorStyle } = field(17046)({ containerWidth: width, headerTranslateY, previewTop: sharedValue1, scrollPosition: sharedValue }));
   if (guild != null) {
     id1 = guild.id;
   }
@@ -323,18 +323,18 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
     }
   }, items7);
   const obj6 = { hasUnsavedChanges, onSave: callback, isSubmitting: tmp22.isSubmitting || tmp24.isSubmitting, shouldBlockExit: tmp22.isWaitingForHexagonCampaignEnrollment, getReturnSection: callback2 };
-  const tmp42 = field(17045)({ containerWidth: width, headerTranslateY, previewTop: sharedValue1, scrollPosition: sharedValue });
-  ({ saveAndClose, guardUnsavedChanges } = field(17046)({ hasUnsavedChanges, onSave: callback, isSubmitting: tmp22.isSubmitting || tmp24.isSubmitting, shouldBlockExit: tmp22.isWaitingForHexagonCampaignEnrollment, getReturnSection: callback2 }));
+  const tmp42 = field(17046)({ containerWidth: width, headerTranslateY, previewTop: sharedValue1, scrollPosition: sharedValue });
+  ({ saveAndClose, guardUnsavedChanges } = field(17047)({ hasUnsavedChanges, onSave: callback, isSubmitting: tmp22.isSubmitting || tmp24.isSubmitting, shouldBlockExit: tmp22.isWaitingForHexagonCampaignEnrollment, getReturnSection: callback2 }));
   const obj7 = { onSave: saveAndClose, saveButtonDisabled: null, isSubmitting: null, showTitleAndBackButton: true, backgroundColor: null };
   let hasInvalidWidgetChanges = !hasUnsavedChanges;
-  const tmp47 = field(17046)({ hasUnsavedChanges, onSave: callback, isSubmitting: tmp22.isSubmitting || tmp24.isSubmitting, shouldBlockExit: tmp22.isWaitingForHexagonCampaignEnrollment, getReturnSection: callback2 });
+  const tmp47 = field(17047)({ hasUnsavedChanges, onSave: callback, isSubmitting: tmp22.isSubmitting || tmp24.isSubmitting, shouldBlockExit: tmp22.isWaitingForHexagonCampaignEnrollment, getReturnSection: callback2 });
   if (hasUnsavedChanges) {
     hasInvalidWidgetChanges = stateFromStoresObject.hasInvalidWidgetChanges;
   }
   obj7.saveButtonDisabled = hasInvalidWidgetChanges;
   obj7.isSubmitting = tmp22.isSubmitting || tmp24.isSubmitting;
   obj7.backgroundColor = token;
-  field(17047)(obj7);
+  field(17048)(obj7);
   let str = id;
   ({ theme, primaryColor, secondaryColor } = tmp34);
   if (id == null) {
@@ -344,7 +344,7 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
   const obj8 = { value: tmpResult(field === constants.GUILD ? tmpResult3.USER_SETTINGS_GUILD_PROFILE : tmpResult3.USER_SETTINGS_USER_PROFILE).analyticsLocations, children: null };
   const obj9 = { ref, style: tmp5.container, onLayout, children: null };
   const obj10 = { theme, primaryColor, secondaryColor, children: null };
-  const obj11 = { style: null, children: closure_20(field(16222), { gradientHeight: num, bannerHeight: tmp36, style: { top: "auto", height: num } }) };
+  const obj11 = { style: null, children: closure_20(field(16223), { gradientHeight: num, bannerHeight: tmp36, style: { top: "auto", height: num } }) };
   const items8 = [tmp5.previewBackground, previewBackgroundStyle];
   obj11.style = items8;
   const items9 = [closure_20(field(1662).View, obj11), , ];
@@ -362,7 +362,7 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
     const obj17 = { children: null };
     const obj18 = { style: tmp5.profileSelector, children: null };
     const obj19 = { guild: tmp30, onBeforeOpen: guardUnsavedChanges, onSelectMainProfile: handleSelectMainProfile, onSelectGuild: handleSelectGuild };
-    obj18.children = closure_20(tmp(17051), obj19);
+    obj18.children = closure_20(tmp(17052), obj19);
     obj17.children = closure_20(tmp52, obj18);
     obj16.children = closure_20(tmp7(14989).DisableCustomTheme, obj17);
     tmp51Result = closure_20(tmp7(5431).ThemeContextProvider, obj16);
@@ -380,12 +380,12 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
     }
     if (tmp51Result4) {
       const obj21 = { guildId: id, editingDisabled: isDisabled };
-      tmp51Result4 = closure_20(tmp(17054), obj21, combined);
+      tmp51Result4 = closure_20(tmp(17055), obj21, combined);
     }
     let tmp51Result5 = tmp51Result4;
   } else {
     const obj22 = { tab: route.tab, editingDisabled: isDisabled, scrollPosition: sharedValue, scrollViewRef: animatedRef, tabsAnchorRef, measureTabsY, tabsTranslateY, handleTabsBarLayout };
-    tmp51Result5 = closure_20(tmp(17077), obj22, combined);
+    tmp51Result5 = closure_20(tmp(17078), obj22, combined);
   }
   items14[1] = tmp51Result5;
   obj20.children = items14;
@@ -394,7 +394,7 @@ function ProfileCustomizationSettingScreenV2Body(currentUser) {
   items9[1] = closure_21(closure_23, obj13);
   if (tmp51Result6) {
     const obj23 = { currentUser, onHeightChange: tmp13[1] };
-    tmp51Result6 = closure_20(tmp(17100), obj23);
+    tmp51Result6 = closure_20(tmp(17101), obj23);
   }
   items9[2] = tmp51Result6;
   obj10.children = items9;

@@ -5,6 +5,9 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
+const set = new Set();
+const map3 = new Map();
+const map4 = new Map();
 const Store = initializeDefault.Store;
 class ConjureManagedCopyStore extends Store {}
 const prototype = ConjureManagedCopyStore.prototype;
@@ -22,8 +25,18 @@ prototype["getLastSync"] = function getLastSync(arg0) {
   }
   return value;
 };
+prototype["isCheckingSync"] = function isCheckingSync(projectId) {
+  return set.has(projectId);
+};
+prototype["getManualCheckedAtMs"] = function getManualCheckedAtMs(arg0) {
+  value = map3.get(arg0);
+  if (value == null) {
+    value = null;
+  }
+  return value;
+};
 prototype["getDownstreamUpdates"] = function getDownstreamUpdates(fn) {
-  value = map2.get(fn);
+  value = map4.get(fn);
   if (value == null) {
     value = null;
   }
@@ -32,7 +45,7 @@ prototype["getDownstreamUpdates"] = function getDownstreamUpdates(fn) {
 const conjureManagedCopyStore = new ConjureManagedCopyStore(DispatcherDefault, {
   CONJURE_COPY_STATE_SET: function handleCopyStateSet(arg0) {
     ({ projectId, event } = arg0);
-    map2.delete(projectId);
+    map4.delete(projectId);
     const obj = {
       sourceProjectId: event.source_project_id,
       sourceName: null,
@@ -54,77 +67,91 @@ const conjureManagedCopyStore = new ConjureManagedCopyStore(DispatcherDefault, {
   },
   CONJURE_COPY_SYNC_SET: function handleCopySyncSet(arg0) {
     ({ projectId, event } = arg0);
+    const hasItem = set.has(projectId);
     const at = event.at;
-    let tmp = null;
+    let tmp3 = null;
+    value = map2.get(projectId);
     if (null != at) {
       const _Date = Date;
       const parsed = Date.parse(at);
       const _Number = Number;
-      let tmp4 = null;
+      let tmp6 = null;
       if (!Number.isNaN(parsed)) {
-        tmp4 = parsed;
+        tmp6 = parsed;
       }
-      tmp = tmp4;
+      tmp3 = tmp6;
     }
-    value = map1.get(projectId);
-    let lastUpdatedAtMs;
-    if (value != null) {
-      lastUpdatedAtMs = value.lastUpdatedAtMs;
-    }
-    if (lastUpdatedAtMs == null) {
-      lastUpdatedAtMs = null;
-    }
-    const last_updated_at = event.last_updated_at;
-    let tmp7 = null;
-    if (null != last_updated_at) {
-      const _Date2 = Date;
-      const parsed1 = Date.parse(last_updated_at);
-      const _Number2 = Number;
-      let tmp10 = null;
-      if (!Number.isNaN(parsed1)) {
-        tmp10 = parsed1;
+    if ("updating" !== event.status) {
+      set.delete(projectId);
+      let tmp8 = !hasItem;
+      if (hasItem) {
+        let tmp9 = "current" !== event.status;
+        if (tmp9) {
+          tmp9 = "updated" !== event.status;
+        }
+        tmp8 = tmp9;
       }
-      tmp7 = tmp10;
-    }
-    if (tmp7 == null) {
-      if ("updated" === event.status) {
-        lastUpdatedAtMs = tmp;
+      if (!tmp8) {
+        tmp8 = null == tmp3;
       }
-      tmp7 = lastUpdatedAtMs;
+      if (!tmp8) {
+        tmp8 = event.at === value;
+      }
+      if (!tmp8) {
+        const _Date2 = Date;
+        const result = map3.set(projectId, Date.now());
+      }
     }
-    const obj2 = { status: event.status, atMs: tmp, lastUpdatedAtMs: tmp7, message: null };
+    const result1 = map2.set(projectId, event.at);
+    const obj3 = { status: event.status, atMs: tmp3, message: null };
     let message = event.message;
     if (message == null) {
       message = null;
     }
-    obj2.message = message;
-    const result = map1.set(projectId, obj2);
+    obj3.message = message;
+    const result2 = map1.set(projectId, obj3);
+  },
+  CONJURE_COPY_SYNC_CHECK_REQUEST: function handleCopySyncCheckRequest(projectId) {
+    projectId = projectId.projectId;
+    const hasItem = set.has(projectId);
+    let flag = !hasItem;
+    if (!hasItem) {
+      set.add(projectId);
+      flag = true;
+    }
+    return flag;
+  },
+  CONJURE_COPY_SYNC_CHECK_UNANSWERED: function handleCopySyncCheckUnanswered(projectId) {
+    return set.delete(projectId.projectId);
   },
   CONJURE_DOWNSTREAM_UPDATES_SET: function handleDownstreamUpdatesSet(arg0) {
     ({ projectId, event } = arg0);
     map.delete(projectId);
     map1.delete(projectId);
+    map2.delete(projectId);
+    set.delete(projectId);
+    map3.delete(projectId);
     const obj = { enabled: event.enabled, pending: false, error: null };
     let error = event.error;
     if (error == null) {
       error = null;
     }
     obj.error = error;
-    const result = map2.set(projectId, obj);
+    const result = map4.set(projectId, obj);
   },
   CONJURE_DOWNSTREAM_UPDATES_REQUEST: function handleDownstreamUpdatesRequest(projectId) {
     projectId = projectId.projectId;
-    let flag = null != map2.get(projectId);
+    let flag = null != map4.get(projectId);
     if (flag) {
       const obj2 = { enabled: projectId.enabled, pending: true, error: null };
-      const result = map2.set(projectId, obj2);
+      const result = map4.set(projectId, obj2);
       flag = true;
     }
     return flag;
   },
   CONJURE_DOWNSTREAM_UPDATES_UNANSWERED: function handleDownstreamUpdatesUnanswered(projectId) {
     projectId = projectId.projectId;
-    value = map2.get(projectId);
+    value = map4.get(projectId);
     let pending;
     if (value != null) {
       pending = value.pending;
@@ -132,7 +159,7 @@ const conjureManagedCopyStore = new ConjureManagedCopyStore(DispatcherDefault, {
     let flag = true === pending;
     if (flag) {
       const obj2 = { enabled: projectId.enabled, pending: false, error: null };
-      const result = map2.set(projectId, obj2);
+      const result = map4.set(projectId, obj2);
       flag = true;
     }
     return flag;

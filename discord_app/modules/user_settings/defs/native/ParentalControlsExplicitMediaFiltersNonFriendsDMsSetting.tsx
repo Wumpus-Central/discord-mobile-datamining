@@ -24,7 +24,7 @@ function onObscuredContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
     const intl = selectedTeenId(1114).intl;
-    const obj = selectedTeenId(17338);
+    const obj = selectedTeenId(17339);
     const stringResult = intl.string(selectedTeenId(1114).t.GYpoAq);
     const obj3 = { title: stringResult, subtitle: null, excluded: null, handlePress: null, currentValue: null };
     const intl2 = selectedTeenId(1114).intl;
@@ -37,8 +37,8 @@ function onObscuredContentNonFriendsDmOnPress() {
       });
     };
     obj3.currentValue = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentNonFriendDm;
-    let result = selectedTeenId(17344).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(17344);
+    let result = selectedTeenId(17345).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(17345);
   }
 }
 const SettingBuilders = fn(12313);

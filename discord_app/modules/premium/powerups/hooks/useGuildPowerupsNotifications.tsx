@@ -200,7 +200,7 @@ function useGuildPowerupsNotificationIndicator(guildId, stateFromStores1, lastBo
   items1[5] = entitlements;
   return noop.useMemo(() => {
     if (null == closure_1) {
-      return { indicator: "formatToPlainString", showUnread: null };
+      return { indicator: "formatToPlainString", showUnread: true };
     } else {
       const _Object = Object;
       items = [];
@@ -249,7 +249,7 @@ function useGuildPowerupsNotificationIndicator(guildId, stateFromStores1, lastBo
               let obj3 = obj;
             }
           }
-          obj3 = { indicator: "formatToPlainString", showUnread: null };
+          obj3 = { indicator: "formatToPlainString", showUnread: true };
         }
         return obj3;
       }

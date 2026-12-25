@@ -418,8 +418,8 @@ export const previewFrameHandlers = {
       return applyArgumentsResult;
     })(projectId, projectId.ws, arg0).catch(() => {});
   },
-  control_abort(arg0, projectId) {
-    ConjurePlatformUtilsDefault.abortPreviewControl(projectId.projectId);
+  control_abort(id, projectId) {
+    ConjurePlatformUtilsDefault.abortPreviewControl(projectId.projectId, id.id);
   },
   control_claim(id, projectId) {
     const conjurePreviewClaim = conjurePreviewClaims.resolveConjurePreviewClaim(projectId.projectId, id.id);

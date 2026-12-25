@@ -9,8 +9,8 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const useAutomodRulesList = fn(20917).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20919);
+const useAutomodRulesList = fn(20918).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20920);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } =
   GuildSettingsAutomodRuleStore);
 const MAX_RULE_NAME_LENGTH = fn(13030).MAX_RULE_NAME_LENGTH;

@@ -169,9 +169,9 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       c0 = 3;
                       const obj6 = { value: tmp5, done: true };
                       return obj6;
-                    } catch (tmp13) {
+                    } catch (tmp9) {
                       c0 = tmp;
-                      throw tmp13;
+                      throw tmp9;
                     }
                   }
                 });
@@ -357,7 +357,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
         const obj = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: channelId(19778).renderDescription(description.description),
+          children: channelId(19779).renderDescription(description.description),
         };
         items = [closure_2_20(channelId(5925).Text, obj)];
         let tmp5Result = null;
@@ -369,7 +369,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(19778);
+        const obj2 = channelId(19779);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
         const tmp6Result = channelId(1383);
         const obj4 = {
@@ -389,7 +389,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           onValueChange: null,
         };
         const tmp10 = channelId(1383).isAndroid() || undefined;
-        obj5.savedValue = channelId(20176).getChannelPermissionOverwriteValue(
+        obj5.savedValue = channelId(20177).getChannelPermissionOverwriteValue(
           permissionOverwrites.permissionOverwrites[overwriteId],
           flag,
         );

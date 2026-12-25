@@ -70,14 +70,14 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
   const tmp6Result = analyticsLocations(10274)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
-  const eclairAnnouncementCopy = markAsDismissed(20324).getEclairAnnouncementCopy(
-    markAsDismissed(20325).EclairAnnouncementVariant.UPSELL,
+  const eclairAnnouncementCopy = markAsDismissed(20325).getEclairAnnouncementCopy(
+    markAsDismissed(20326).EclairAnnouncementVariant.UPSELL,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items5 = [
-    closure_8(markAsDismissed(20318).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_8(markAsDismissed(20319).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
     closure_8(markAsDismissed(7038).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items5;
