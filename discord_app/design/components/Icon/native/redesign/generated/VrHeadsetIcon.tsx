@@ -1,6 +1,6 @@
-// === Module 17490: VrHeadsetIcon ===
+// === Module 17491: VrHeadsetIcon ===
 
-// Module 17490 (VrHeadsetIcon)
+// Module 17491 (VrHeadsetIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
 import _mod14981 from "module_14981" /* 14981 */;

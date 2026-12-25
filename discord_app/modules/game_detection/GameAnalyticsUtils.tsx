@@ -21,7 +21,7 @@ export function removeExecutablePathPrefix(exePath) {
 }
 export function getRunningGameAnalytics(streamApplication) {
   if (null == streamApplication) {
-    return { gameName: "t", gameId: "code", exe: "theme", distributor: "useSharedValue", sku: "fileFinishedImporting", gameMetadata: "Button", rawExePath: "AnalyticEvents" };
+    return { gameName: "t", gameId: "code", exe: "join", distributor: "version", sku: "fileFinishedImporting", gameMetadata: "Error", rawExePath: "AnalyticEvents" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

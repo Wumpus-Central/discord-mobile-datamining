@@ -1,6 +1,6 @@
-// === Module 16982: AppContainer ===
+// === Module 16983: AppContainer ===
 
-// Module 16982 (AppContainer)
+// Module 16983 (AppContainer)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -25,16 +25,16 @@ import StartupProfiler from "StartupProfiler" /* 12368 */;
 import WebViewContext from "WebViewContext" /* 14769 */;
 import MemoryRouter from "MemoryRouter" /* 14992 */;
 import RouteManagerDefault from "RouteManager" /* 14998 */;
-import DiscordGestureHandlerRootViewDefault from "DiscordGestureHandlerRootView" /* 16983 */;
-import MainNavigationLoggerDefault from "MainNavigationLogger" /* 16986 */;
-import ReanimatedScreenProvider from "ReanimatedScreenProvider" /* 16988 */;
-import RootThemeContextProvider from "RootThemeContextProvider" /* 16996 */;
-import AccessibilityPreferencesContextProviderDefault from "AccessibilityPreferencesContextProvider" /* 16998 */;
-import ErrorBoundaryDefault from "ErrorBoundary" /* 16999 */;
-import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 17000 */;
-import ThemedStatusBarDefault from "ThemedStatusBar" /* 17002 */;
-import SafeAreaProvider from "SafeAreaProvider" /* 17003 */;
-import DevToolsLazyDefault from "DevToolsLazy" /* 17004 */;
+import DiscordGestureHandlerRootViewDefault from "DiscordGestureHandlerRootView" /* 16984 */;
+import MainNavigationLoggerDefault from "MainNavigationLogger" /* 16987 */;
+import ReanimatedScreenProvider from "ReanimatedScreenProvider" /* 16989 */;
+import RootThemeContextProvider from "RootThemeContextProvider" /* 16997 */;
+import AccessibilityPreferencesContextProviderDefault from "AccessibilityPreferencesContextProvider" /* 16999 */;
+import ErrorBoundaryDefault from "ErrorBoundary" /* 17000 */;
+import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 17001 */;
+import ThemedStatusBarDefault from "ThemedStatusBar" /* 17003 */;
+import SafeAreaProvider from "SafeAreaProvider" /* 17004 */;
+import DevToolsLazyDefault from "DevToolsLazy" /* 17005 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -207,7 +207,7 @@ let result = module_1662.configureReanimatedLogger({ level: fn(1662).ReanimatedL
 try {
   fn(5853).enableFreeze();
   let obj6 = fn(5853);
-  let obj8 = { useTrackNavigatorScreenImpression: fn(16985).useTrackNavigatorScreenImpression };
+  let obj8 = { useTrackNavigatorScreenImpression: fn(16986).useTrackNavigatorScreenImpression };
   fn(7571).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = { code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})" };
@@ -215,7 +215,7 @@ try {
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
-    const requestGatewaySocket = appEntryKey(16987).useRequestGatewaySocket("AppContainer:" + appEntryKey);
+    const requestGatewaySocket = appEntryKey(16988).useRequestGatewaySocket("AppContainer:" + appEntryKey);
     const effect = noop.useEffect(() => {
       if (!c23) {
         items = [closure_24, RNScreensTurboModule.RNScreensTurboModule];
@@ -247,8 +247,8 @@ try {
       }
       const obj = appEntryKey(1383);
     }, []);
-    let obj = appEntryKey(16987);
-    const riveAppStatePlaybackExperiment = appEntryKey(18678).useRiveAppStatePlaybackExperiment("AppContainer");
+    let obj = appEntryKey(16988);
+    const riveAppStatePlaybackExperiment = appEntryKey(18679).useRiveAppStatePlaybackExperiment("AppContainer");
     closure_129_0 = riveAppStatePlaybackExperiment;
     items = [riveAppStatePlaybackExperiment];
     const memo = noop.useMemo(() => {

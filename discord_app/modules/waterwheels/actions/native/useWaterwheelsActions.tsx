@@ -1,6 +1,6 @@
-// === Module 19047: useWaterwheelsActions ===
+// === Module 19048: useWaterwheelsActions ===
 
-// Module 19047 (useWaterwheelsActions)
+// Module 19048 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import openPrivacySettingsDefault from "openPrivacySettings" /* 6762 */;
@@ -11,8 +11,8 @@ import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9194 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9205 */;
 import GameActionCreators from "GameActionCreators" /* 9576 */;
 import NotificationUtilsDefault from "NotificationUtils" /* 13849 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 19038 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19048 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 19039 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19049 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;

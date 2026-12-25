@@ -58,7 +58,7 @@ let closure_22 = async function _getApplication(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -232,7 +232,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -357,7 +357,7 @@ let closure_25 = async function _search(arg0) {
           closure_131_18 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -509,7 +509,7 @@ let closure_26 = async function _fetchCollections() {
           closure_129_7 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {

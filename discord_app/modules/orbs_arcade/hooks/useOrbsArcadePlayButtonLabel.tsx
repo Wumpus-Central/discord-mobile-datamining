@@ -1,7 +1,7 @@
-// === Module 17655: useOrbsArcadePlayButtonLabel ===
+// === Module 17656: useOrbsArcadePlayButtonLabel ===
 
-// Module 17655 (useOrbsArcadePlayButtonLabel)
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17630 */;
+// Module 17656 (useOrbsArcadePlayButtonLabel)
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17631 */;
 
 const require = globalThis.__r;
 

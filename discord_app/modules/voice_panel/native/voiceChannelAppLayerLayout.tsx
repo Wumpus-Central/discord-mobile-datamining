@@ -1,6 +1,6 @@
-// === Module 20549: voiceChannelAppLayerLayout ===
+// === Module 20550: voiceChannelAppLayerLayout ===
 
-// Module 20549 (voiceChannelAppLayerLayout)
+// Module 20550 (voiceChannelAppLayerLayout)
 import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12123 */;
 
 const items = [{ code: "(function getVoiceChannelAppLayerInsets_voiceChannelAppLayerLayoutTsx1({safeArea:safeArea,edgeGutter:edgeGutter,controlsHeight:controlsHeight,keyboardHeight:keyboardHeight}){let[calculateVoicePanelHeaderSpecs,EDGE_GUTTER]=this.__closure;const{height:top}=calculateVoicePanelHeaderSpecs(safeArea,edgeGutter);const aboveControls=controlsHeight+Math.max(safeArea.bottom,EDGE_GUTTER);return{top:top,bottom:Math.max(aboveControls,keyboardHeight)};})" }, calculateVoicePanelHeaderSpecsDefault, fn(12120).EDGE_GUTTER];

@@ -1,6 +1,6 @@
-// === Module 18940: GuildMFAWarning ===
+// === Module 18941: GuildMFAWarning ===
 
-// Module 18940 (GuildMFAWarning)
+// Module 18941 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
-import _modDef18941 from "module_18941" /* 18941 */;
+import _modDef18942 from "module_18942" /* 18942 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -90,7 +90,7 @@ const result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildMFA
 export default function GuildMFAWarning() {
   const tmp = closure_7();
   const obj = { accessibilityRole: "button", style: tmp.MFAWarning, onPress: handlePress, children: null };
-  const obj2 = { style: tmp.MFAWarningIcon, source: _modDef18941 };
+  const obj2 = { style: tmp.MFAWarningIcon, source: _modDef18942 };
   items = [hasOwnProperty(FastImageDefault, obj2), ];
   const obj3 = { variant: "body-xs/medium", color: "text-default", children: null };
   const intl = util.intl;

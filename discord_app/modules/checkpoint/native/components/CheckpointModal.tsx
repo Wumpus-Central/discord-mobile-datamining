@@ -78,7 +78,7 @@ function CheckpointAvailableModal(source) {
     items = [obj3];
     obj2.components = items;
     const tmp2 = new MessageRecord(obj2);
-    const obj7 = { message: tmp2, source: "checkpoint", customSendHandler: null };
+    let obj7 = { message: tmp2, source: "checkpoint", customSendHandler: null };
     closure_1 = asyncGeneratorStep(async (arg0, arg1, arg2) => {
       closure_0 = arg0;
       const withMessage = arg1;
@@ -87,24 +87,95 @@ function CheckpointAvailableModal(source) {
       c8 = 0;
       c6 = 0;
       const iter = (async (arg0, value, arg2) => {
-        closure_5 = tmp3;
-        closure_4 = tmp44;
-        closure_132_0 = closure_0;
-        const withMessage2 = withMessage.withMessage;
-        closure_132_2 = dependencyMap;
-        await "formatToPlainString";
-        closure_132_2(true);
-        c3 = withMessage2;
-        if (withMessage2 == null) {
-          c3 = "";
+        if (c8 === 2) {
+          c8 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp6 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            obj3 = { value, done: true };
+            return obj3;
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c8 = 2;
+            if (0 === c7) {
+              if (arg0 === 1) {
+                c8 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c8 = 3;
+                const obj5 = { value, done: true };
+                return obj5;
+              } else {
+                closure_5 = tmp3;
+                closure_4 = tmp44;
+                let withMessage2;
+                closure_132_2 = undefined;
+                closure_132_0 = closure_0;
+                withMessage2 = withMessage.withMessage;
+                closure_132_2 = dependencyMap;
+                c7 = 1;
+                c8 = 1;
+                return { value: "formatToPlainString", done: true };
+              }
+            } else if (1 === tmp7) {
+              if (arg0 === 1) {
+                c8 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c8 = 3;
+                const obj7 = { value, done: true };
+                return obj7;
+              } else {
+                closure_132_2(true);
+                c6 = 1;
+                c3 = withMessage2;
+                if (withMessage2 == null) {
+                  c3 = "";
+                }
+                c7 = 3;
+                c8 = 1;
+                const obj8 = { value: closure_0(13121).sendCheckpointCard(closure_132_0, c3, closure_133_0), done: false };
+                return obj8;
+              }
+            } else if (2 === tmp7) {
+              c6 = 0;
+              closure_132_2(false);
+              const intl = closure_0(1114).intl;
+              closure_0(6115).presentError(intl.string(closure_0(1114).t.fEptJP));
+              c8 = 3;
+              const obj9 = { value: undefined, done: true };
+              return obj9;
+            } else if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 0;
+              c8 = 3;
+              const obj10 = { value, done: true };
+              return obj10;
+            } else {
+              const result = closure_0(13111).trackCheckpoint2026CardShared(closure_133_0);
+              c6 = 0;
+              const obj = closure_0(13111);
+              closure_0(9219).closeForwardModal();
+              c8 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp43) {
+            if (tmp4 === c6) {
+              c8 = tmp2;
+              throw tmp43;
+            } else {
+              c7 = tmp;
+            }
+            tmp44 = c6;
+          }
         }
-        await closure_0(13121).sendCheckpointCard(closure_132_0, c3, closure_133_0);
-        const result = closure_0(13111).trackCheckpoint2026CardShared(closure_133_0);
-        closure_0(9219).closeForwardModal();
-        await "JSON";
-        closure_132_2(false);
-        const intl = closure_0(1114).intl;
-        closure_0(6115).presentError(intl.string(closure_0(1114).t.fEptJP));
       })();
       iter.next();
       return iter;
@@ -229,7 +300,7 @@ function CheckpointAvailableModal(source) {
       if (isCharacterExiting) {
         EXIT = tmp4(6708).CheckpointCharacterStage.EXIT;
       }
-      const obj8 = { stage: EXIT, layout: str, characterBottomInset: sum, hiddenBy: STATS, isActive: null, onExitPlaying: null, style: null, children: null };
+      let obj8 = { stage: EXIT, layout: str, characterBottomInset: sum, hiddenBy: STATS, isActive: null, onExitPlaying: null, style: null, children: null };
       let tmp62 = tmp22;
       if (!tmp22) {
         tmp62 = tmp57Result;
@@ -238,7 +309,7 @@ function CheckpointAvailableModal(source) {
       obj8.onExitPlaying = tmp56.handleExitPlaying;
       obj8.style = tmp10.layer;
       if (tmp57Result) {
-        const obj9 = { layout: str, onCharacterBottomInsetChange: tmp46 };
+        let obj9 = { layout: str, onCharacterBottomInsetChange: tmp46 };
         tmp57Result = closure_20(tmp(13344), obj9);
       }
       obj8.children = tmp57Result;
@@ -246,7 +317,7 @@ function CheckpointAvailableModal(source) {
       const tmpResult11 = tmp(13164);
     }
     const items4 = [stateFromStores1, , , , , , ];
-    const obj10 = { visible: tmp22, enter: exit, exit, hiddenScale, style: tmp10.layer, children: null };
+    let obj10 = { visible: tmp22, enter: exit, exit, hiddenScale, style: tmp10.layer, children: null };
     const tmpResult1Result = tmp(13161)(tmp(13162));
     let prop;
     const tmpResult12 = tmp(13165);

@@ -1,6 +1,6 @@
-// === Module 18103: ShowSpoilersSetting ===
+// === Module 18104: ShowSpoilersSetting ===
 
-// Module 18103 (ShowSpoilersSetting)
+// Module 18104 (ShowSpoilersSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import noop from "module_19" /* 19 */;

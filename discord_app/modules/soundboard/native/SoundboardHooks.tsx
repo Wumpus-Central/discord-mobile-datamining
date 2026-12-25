@@ -1,6 +1,6 @@
-// === Module 19292: SoundboardHooks ===
+// === Module 19293: SoundboardHooks ===
 
-// Module 19292 (SoundboardHooks)
+// Module 19293 (SoundboardHooks)
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
-const SoundboardStyleConstants = fn(19285);
+const SoundboardStyleConstants = fn(19286);
 ({ SOUNDS_PER_ROW: closure_6, SOUND_ROW_PADDING: metroImportDefault } = SoundboardStyleConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardHooks.tsx");

@@ -1,6 +1,6 @@
-// === Module 15900: GameOrganizationInviteRow ===
+// === Module 15901: GameOrganizationInviteRow ===
 
-// Module 15900 (GameOrganizationInviteRow)
+// Module 15901 (GameOrganizationInviteRow)
 import native from "native" /* 1189 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import TableRow from "TableRow" /* 7022 */;

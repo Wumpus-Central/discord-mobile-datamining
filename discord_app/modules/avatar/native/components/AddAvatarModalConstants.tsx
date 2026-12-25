@@ -1,6 +1,6 @@
-// === Module 15739: AddAvatarModalConstants ===
+// === Module 15740: AddAvatarModalConstants ===
 
-// Module 15739 (AddAvatarModalConstants)
+// Module 15740 (AddAvatarModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/avatar/native/components/AddAvatarModalConstants.tsx");

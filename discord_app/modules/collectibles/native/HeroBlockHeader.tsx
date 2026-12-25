@@ -1,6 +1,6 @@
-// === Module 18521: HeroBlockHeader ===
+// === Module 18522: HeroBlockHeader ===
 
-// Module 18521 (HeroBlockHeader)
+// Module 18522 (HeroBlockHeader)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import QuestContent from "QuestContent" /* 6276 */;
@@ -176,9 +176,9 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(18522);
+      let tmp3Result = tmp3(18523);
     } else {
-      tmp3Result = tmp3(18523);
+      tmp3Result = tmp3(18524);
     }
     tmpResult = tmp(5405);
   }

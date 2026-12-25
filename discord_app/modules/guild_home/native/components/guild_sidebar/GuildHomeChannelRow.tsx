@@ -1,6 +1,6 @@
-// === Module 18948: GuildHomeChannelRow ===
+// === Module 18949: GuildHomeChannelRow ===
 
-// Module 18948 (GuildHomeChannelRow)
+// Module 18949 (GuildHomeChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13800 */;
@@ -42,6 +42,6 @@ export default function GuildHomeChannelRow(selected) {
   obj2.name = intl2.string(tmp5(1114).t.VbpLyU);
   obj2.mode = DEFAULT;
   obj.name = jsx(tmp5(13800).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp5(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(16447).SignPostIcon });
+  obj.icon = jsx(tmp5(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(16448).SignPostIcon });
   return <tmp7 onPress={callback} style={closure_7().container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} />;
 };

@@ -1,6 +1,6 @@
-// === Module 18463: UserSettingsDesignSystemModal ===
+// === Module 18464: UserSettingsDesignSystemModal ===
 
-// Module 18463 (UserSettingsDesignSystemModal)
+// Module 18464 (UserSettingsDesignSystemModal)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
@@ -13,7 +13,7 @@ import Modal from "Modal" /* 12629 */;
 import ModalFooter from "ModalFooter" /* 12793 */;
 import StepModal from "StepModal" /* 12821 */;
 import ModalActionButton from "ModalActionButton" /* 14305 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15995 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15996 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

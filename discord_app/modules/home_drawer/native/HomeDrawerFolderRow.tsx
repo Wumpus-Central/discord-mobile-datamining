@@ -1,6 +1,6 @@
-// === Module 19108: HomeDrawerFolderRow ===
+// === Module 19109: HomeDrawerFolderRow ===
 
-// Module 19108 (HomeDrawerFolderRow)
+// Module 19109 (HomeDrawerFolderRow)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import BellSlashIcon2 from "BellSlashIcon" /* 11352 */;
@@ -221,7 +221,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16461).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16462).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

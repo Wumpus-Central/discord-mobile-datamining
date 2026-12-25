@@ -1,9 +1,9 @@
-// === Module 18561: useCollectiblesShopSearchProducts ===
+// === Module 18562: useCollectiblesShopSearchProducts ===
 
-// Module 18561 (useCollectiblesShopSearchProducts)
+// Module 18562 (useCollectiblesShopSearchProducts)
 import useCollectiblesShopProducts from "useCollectiblesShopProducts" /* 9774 */;
-import useBadBundleFilter from "useBadBundleFilter" /* 17618 */;
-import useAndroidUnsyncedFilter from "useAndroidUnsyncedFilter" /* 17619 */;
+import useBadBundleFilter from "useBadBundleFilter" /* 17619 */;
+import useAndroidUnsyncedFilter from "useAndroidUnsyncedFilter" /* 17620 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

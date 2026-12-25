@@ -1,7 +1,7 @@
-// === Module 20630: MediaPlaybackPanelController ===
+// === Module 20631: MediaPlaybackPanelController ===
 
-// Module 20630 (MediaPlaybackPanelController)
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16964 */;
+// Module 20631 (MediaPlaybackPanelController)
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16965 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -9,7 +9,7 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 
 const require = fn;
-const MediaPlaybackPanelModes = fn(16965).MediaPlaybackPanelModes;
+const MediaPlaybackPanelModes = fn(16966).MediaPlaybackPanelModes;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const MorphablePanelModes = fn(12118).MorphablePanelModes;
 const jsx = fn(21).jsx;

@@ -1,14 +1,14 @@
-// === Module 17148: useHexagonCampaignNewFontBadge ===
+// === Module 17149: useHexagonCampaignNewFontBadge ===
 
-// Module 17148 (useHexagonCampaignNewFontBadge)
+// Module 17149 (useHexagonCampaignNewFontBadge)
 import initialize from "initialize" /* 504 */;
 import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5427 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 17038 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17039 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17039 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17040 */;
 import noop from "module_19" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 17149 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16821 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 17150 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16822 */;
 
 const require = globalThis.__r;
 

@@ -265,7 +265,7 @@ let closure_12 = async function _startFrame(arg0) {
           let frameParticipantId;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

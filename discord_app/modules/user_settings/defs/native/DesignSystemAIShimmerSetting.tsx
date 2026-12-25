@@ -1,6 +1,6 @@
-// === Module 18498: DesignSystemAIShimmerSetting ===
+// === Module 18499: DesignSystemAIShimmerSetting ===
 
-// Module 18498 (DesignSystemAIShimmerSetting)
+// Module 18499 (DesignSystemAIShimmerSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

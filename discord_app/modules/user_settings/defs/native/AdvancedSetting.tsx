@@ -1,6 +1,6 @@
-// === Module 18171: AdvancedSetting ===
+// === Module 18172: AdvancedSetting ===
 
-// Module 18171 (AdvancedSetting)
+// Module 18172 (AdvancedSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import SettingsIcon from "SettingsIcon" /* 10948 */;

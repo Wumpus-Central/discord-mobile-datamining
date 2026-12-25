@@ -1,6 +1,6 @@
-// === Module 17089: CustomizeBadgesSheet ===
+// === Module 17090: CustomizeBadgesSheet ===
 
-// Module 17089 (CustomizeBadgesSheet)
+// Module 17090 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -28,8 +28,8 @@ import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
 import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14399 */;
 import BadgeUtils from "BadgeUtils" /* 14401 */;
 import useReorderAutoScroll from "useReorderAutoScroll" /* 15435 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16397 */;
-import BadgeGrid from "BadgeGrid" /* 17090 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16398 */;
+import BadgeGrid from "BadgeGrid" /* 17091 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -148,7 +148,7 @@ let size = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDef
 obj10.indicator = size;
 obj10.iconHidden = { opacity: 0.3 };
 let closure_18 = createStyles.createStyles(obj10);
-let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17090).BADGE_GRID_COLUMNS, fn(17090).BADGE_GRID_GAP];
+let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17091).BADGE_GRID_COLUMNS, fn(17091).BADGE_GRID_GAP];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -376,7 +376,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__initData = tmp23;
     const animatedReaction = tmp2(1662).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
     const DRAG_AND_DROP_MOVE = tmp2(5836).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
-    let items4 = [items15, orderShared, tileSize, tmp2(17090).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17090).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16397).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5836).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
+    let items4 = [items15, orderShared, tileSize, tmp2(17091).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17091).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16398).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5836).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;

@@ -1,6 +1,6 @@
-// === Module 16892: validateOpenInviteDialog ===
+// === Module 16893: validateOpenInviteDialog ===
 
-// Module 16892 (validateOpenInviteDialog)
+// Module 16893 (validateOpenInviteDialog)
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5586 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7956 */;

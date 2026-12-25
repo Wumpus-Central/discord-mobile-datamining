@@ -1,6 +1,6 @@
-// === Module 16105: createLab ===
+// === Module 16106: createLab ===
 
-// Module 16105 (createLab)
+// Module 16106 (createLab)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/discord_labs/createLab.tsx");

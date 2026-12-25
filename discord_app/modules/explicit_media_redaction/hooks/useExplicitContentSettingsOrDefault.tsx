@@ -1,6 +1,6 @@
-// === Module 17343: useExplicitContentSettingsOrDefault ===
+// === Module 17344: useExplicitContentSettingsOrDefault ===
 
-// Module 17343 (useExplicitContentSettingsOrDefault)
+// Module 17344 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8511 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8515 */;

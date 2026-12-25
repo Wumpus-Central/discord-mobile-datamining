@@ -1,6 +1,6 @@
-// === Module 17758: QuestBottomSheetConsoleConnect ===
+// === Module 17759: QuestBottomSheetConsoleConnect ===
 
-// Module 17758 (QuestBottomSheetConsoleConnect)
+// Module 17759 (QuestBottomSheetConsoleConnect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -85,7 +85,7 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   quest = quest.quest;
   ({ step: importDefault, sourceQuestContent: dependencyMap } = quest);
   function openQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17709, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17710, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
   }
   const xboxAndPlaystationAccounts = quest(9931).useConnectedAccounts().xboxAndPlaystationAccounts;
   let obj = quest(9931);

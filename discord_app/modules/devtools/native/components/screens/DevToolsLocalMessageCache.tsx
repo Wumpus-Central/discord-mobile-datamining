@@ -1,6 +1,6 @@
-// === Module 18230: DevToolsLocalMessageCache ===
+// === Module 18231: DevToolsLocalMessageCache ===
 
-// Module 18230 (DevToolsLocalMessageCache)
+// Module 18231 (DevToolsLocalMessageCache)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

@@ -1,12 +1,12 @@
-// === Module 17329: SettingsScreenNotices ===
+// === Module 17330: SettingsScreenNotices ===
 
-// Module 17329 (SettingsScreenNotices)
+// Module 17330 (SettingsScreenNotices)
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
-import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 17330 */;
-import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 17340 */;
+import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 17331 */;
+import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 17341 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -22,8 +22,8 @@ const obj5 = { SENSITIVE_CONTENT_FILTERS: null, CONTENT_AND_SOCIAL: null, DATA_A
 const obj4 = { marginTop: nativeDefault.space.PX_16 };
 let items = [{ order: 100, predicate: fn(8585).isParentallyControlled, Component: FamilyCenterSettingsNoticeDefault }, , , ];
 const obj6 = { order: 100, predicate: fn(8585).isParentallyControlled, Component: FamilyCenterSettingsNoticeDefault };
-items[1] = { order: 150, predicate: fn(17331).shouldShowAgeNoticeUnconfirmedNotice, Component: fn(17331).ContentFiltersUnconfirmedNotice };
-const obj7 = { order: 150, predicate: fn(17331).shouldShowAgeNoticeUnconfirmedNotice, Component: fn(17331).ContentFiltersUnconfirmedNotice };
+items[1] = { order: 150, predicate: fn(17332).shouldShowAgeNoticeUnconfirmedNotice, Component: fn(17332).ContentFiltersUnconfirmedNotice };
+const obj7 = { order: 150, predicate: fn(17332).shouldShowAgeNoticeUnconfirmedNotice, Component: fn(17332).ContentFiltersUnconfirmedNotice };
 items[2] = {
   order: 200,
   predicate() {
@@ -58,7 +58,7 @@ items[3] = {
     }
     return false === nsfwAllowed;
   },
-  Component: fn(17341).SensitiveContentFiltersTeenNotice
+  Component: fn(17342).SensitiveContentFiltersTeenNotice
 };
 obj5.SENSITIVE_CONTENT_FILTERS = items;
 const obj9 = {
@@ -71,7 +71,7 @@ const obj9 = {
     }
     return false === nsfwAllowed;
   },
-  Component: fn(17341).SensitiveContentFiltersTeenNotice
+  Component: fn(17342).SensitiveContentFiltersTeenNotice
 };
 const items1 = [{ order: 100, predicate: fn(8585).isParentallyControlled, Component: FamilyCenterSettingsNoticeDefault }, ];
 const obj10 = { order: 100, predicate: fn(8585).isParentallyControlled, Component: FamilyCenterSettingsNoticeDefault };

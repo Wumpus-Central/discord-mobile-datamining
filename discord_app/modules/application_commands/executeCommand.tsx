@@ -105,7 +105,7 @@ let closure_21 = async function _executeCommand(arg0) {
             closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp4) {

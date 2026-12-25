@@ -1,6 +1,6 @@
-// === Module 20835: MobileGiftIntentCardManager ===
+// === Module 20836: MobileGiftIntentCardManager ===
 
-// Module 20835 (MobileGiftIntentCardManager)
+// Module 20836 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Timers from "Timers" /* 5246 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10811 */;
@@ -9,7 +9,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8826 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20836 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20837 */;
 
 require = fn;
 const PremiumConstants = fn(1394);

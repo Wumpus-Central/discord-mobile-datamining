@@ -1,6 +1,6 @@
-// === Module 15679: AddFriendModal ===
+// === Module 15680: AddFriendModal ===
 
-// Module 15679 (AddFriendModal)
+// Module 15680 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

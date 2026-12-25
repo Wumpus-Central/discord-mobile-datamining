@@ -1,6 +1,6 @@
-// === Module 18951: NewMemberActionsProgress ===
+// === Module 18952: NewMemberActionsProgress ===
 
-// Module 18951 (NewMemberActionsProgress)
+// Module 18952 (NewMemberActionsProgress)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import noop from "module_19" /* 19 */;

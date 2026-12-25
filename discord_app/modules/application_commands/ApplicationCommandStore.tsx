@@ -135,7 +135,7 @@ function handleUpdateOptionStates(channelId) {
           }
         }
       } else {
-        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "bottom", length: "opacity" };
+        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "JSON" };
         if (tmp.activeOptionName === tmp9) {
           tmp.activeOptionName = null;
         }

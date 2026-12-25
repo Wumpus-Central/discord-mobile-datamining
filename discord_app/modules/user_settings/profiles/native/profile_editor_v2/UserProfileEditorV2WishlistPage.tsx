@@ -1,6 +1,6 @@
-// === Module 17098: UserProfileEditorV2WishlistPage ===
+// === Module 17099: UserProfileEditorV2WishlistPage ===
 
-// Module 17098 (UserProfileEditorV2WishlistPage)
+// Module 17099 (UserProfileEditorV2WishlistPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -34,10 +34,10 @@ function WishlistContent(userId) {
     let obj2 = { containerWidth: width, sidePadding: 0 };
     tmp5 = obj2;
   }
-  const tmp4 = editingDisabled(16244);
-  ({ cardWidth: c4, rowWidth } = editingDisabled(16244)(tmp5));
+  const tmp4 = editingDisabled(16245);
+  ({ cardWidth: c4, rowWidth } = editingDisabled(16245)(tmp5));
   let WishlistEmptyState = _require;
-  const tmp4Result = editingDisabled(16244)(tmp5);
+  const tmp4Result = editingDisabled(16245)(tmp5);
   items = [wishlist];
   let items1 = [userId];
   stateFromStores = require("initialize").useStateFromStores(items, () => UserProfileStore.getFirstWishlistId(closure_0), items1);
@@ -87,7 +87,7 @@ function WishlistContent(userId) {
       obj2.productLines = tmp3;
       const result = UserProfileAnalyticsUtils.trackUserProfileWishlistAction(obj2);
       const obj4 = { wishlistId: stateFromStores, analyticsLocations, isUserProfileEditingRefresh: true };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16424, dependencyMap.paths), "EditWishlistActionSheet", obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16425, dependencyMap.paths), "EditWishlistActionSheet", obj4);
     }
   }, items4);
   _require = analyticsLocations(function*(arg0) {
@@ -205,7 +205,7 @@ function WishlistContent(userId) {
     }
   }
   if (0 === memo.length) {
-    WishlistEmptyState = WishlistEmptyState(16416).WishlistEmptyState;
+    WishlistEmptyState = WishlistEmptyState(16417).WishlistEmptyState;
     obj = {};
     closure_12(WishlistEmptyState, obj);
   } else {

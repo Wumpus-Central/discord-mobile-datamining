@@ -1,6 +1,6 @@
-// === Module 18687: Welcome ===
+// === Module 18688: Welcome ===
 
-// Module 18687 (Welcome)
+// Module 18688 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,10 +15,10 @@ import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9955 */;
 import GuildInviteIconDefault from "GuildInviteIcon" /* 14115 */;
 import _modDef15351 from "module_15351" /* 15351 */;
-import _mod15687 from "module_15687" /* 15687 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18684 */;
+import _mod15688 from "module_15688" /* 15688 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18685 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18688 */;
+import AgeGateStore from "AgeGateStore" /* 18689 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6231 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15687 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15688 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {

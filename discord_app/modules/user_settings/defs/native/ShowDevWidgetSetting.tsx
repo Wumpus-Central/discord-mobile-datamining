@@ -1,8 +1,8 @@
-// === Module 18219: ShowDevWidgetSetting ===
+// === Module 18220: ShowDevWidgetSetting ===
 
-// Module 18219 (ShowDevWidgetSetting)
+// Module 18220 (ShowDevWidgetSetting)
 import initialize from "initialize" /* 504 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 18220 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 18221 */;
 import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9938 */;
 
 require = fn;
@@ -12,7 +12,7 @@ const toggle = SettingBuilders.createToggle({
     return "Show Dev Tools Widget";
   },
   parent: null,
-  IconComponent: fn(18221).StaffBadgeIcon,
+  IconComponent: fn(18222).StaffBadgeIcon,
   onValueChange: function handleShowDevWidgetSettingToggle(showDevWidget) {
     const result = DevToolsActionCreators.updateDevToolsSettings({ showDevWidget });
   },

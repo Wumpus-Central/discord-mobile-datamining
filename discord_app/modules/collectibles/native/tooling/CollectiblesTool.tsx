@@ -1,6 +1,6 @@
-// === Module 18374: CollectiblesTool ===
+// === Module 18375: CollectiblesTool ===
 
-// Module 18374 (CollectiblesTool)
+// Module 18375 (CollectiblesTool)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import BaseTextButton from "BaseTextButton" /* 5940 */;

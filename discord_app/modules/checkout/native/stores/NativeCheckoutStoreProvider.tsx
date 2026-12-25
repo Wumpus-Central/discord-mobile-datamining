@@ -103,7 +103,7 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
   ({ skuIds, paymentGateway } = isGift);
   _require = paymentGateway;
   isGift = isGift.isGift;
-  let onOrderCreated = isGift.onOrderCreated;
+  const onOrderCreated = isGift.onOrderCreated;
   const activeSubscription = isGift.activeSubscription;
   const defaultPlans = isGift.defaultPlans;
   const onOrderRetryCancellation = isGift.onOrderRetryCancellation;
@@ -153,82 +153,22 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
     };
   }, []);
   activeSubscription(function*(paymentGateway) {
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (paymentGateway === 1) {
-        throw value;
-      } else if (paymentGateway === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c4 = 2;
-        if (0 === c3) {
-          if (paymentGateway === 1) {
-            c4 = 3;
-            throw value;
-          } else if (paymentGateway === 2) {
-            c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            onOrderCreated = tmp5;
-            isGift = tmp2;
-            closure_129_0 = undefined;
-            closure_129_1 = undefined;
-            ({ orderLineItems: closure_129_0, subscriptionFacet: closure_129_1 } = paymentGateway);
-            closure_129_2 = undefined;
-            c3 = 1;
-            c4 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else if (1 === tmp5) {
-          if (paymentGateway === 1) {
-            c4 = 3;
-            throw value;
-          } else if (paymentGateway === 2) {
-            c4 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            let country;
-            const obj5 = { orderLineItems: closure_129_0, paymentGateway, isGift, subscriptionFacet: closure_129_1, externalGatewayFacet, countryCode: null };
-            if (country != null) {
-              country = country.country;
-            }
-            obj5.countryCode = country;
-            c3 = 2;
-            c4 = 1;
-            const obj7 = { value: paymentGateway(onOrderCreated[13]).createOrder(obj5), done: false };
-            return obj7;
-          }
-        } else if (paymentGateway === 1) {
-          c4 = 3;
-          throw value;
-        } else if (paymentGateway === 2) {
-          c4 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          closure_129_2 = value;
-          _undefined(closure_129_2);
-          if (null != onOrderCreated) {
-            onOrderCreated(closure_129_2);
-          }
-          closure_1_10(false);
-          c4 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp23) {
-        c4 = tmp;
-        throw tmp23;
-      }
+    const obj5 = { orderLineItems: closure_129_0, paymentGateway, isGift, subscriptionFacet: closure_129_1, externalGatewayFacet, countryCode: null };
+    if (country != null) {
+      country = country.country;
     }
+    obj5.countryCode = country;
+    yield paymentGateway(onOrderCreated[13]).createOrder(obj5);
+    closure_129_2 = value;
+    _undefined(closure_129_2);
+    if (null != onOrderCreated) {
+      onOrderCreated(closure_129_2);
+    }
+    closure_1_10(false);
+    yield "JSON";
+    isGift = tmp2;
+    ({ orderLineItems: closure_129_0, subscriptionFacet: closure_129_1 } = paymentGateway);
+    return "formatToPlainString";
   });
   items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, tmp4];
   callback = obj.useCallback(function() {
@@ -320,7 +260,7 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
     let tmp19 = tmp20;
   } else {
     let obj3 = { checkoutInitParameters: null, order: null, paymentGateway: null, onOrderRetryCancellation: null, orderRequired: null, initialSubscriptionFacet: null, checkoutAnalyticsFields: null, analyticsInitialStep: null, children: null };
-    let obj4 = { skuIds, isGift, activeSubscription, referralTrialOfferId: null };
+    const obj4 = { skuIds, isGift, activeSubscription, referralTrialOfferId: null };
     obj3.checkoutInitParameters = obj4;
     obj3.order = tmp7;
     obj3.paymentGateway = paymentGateway;

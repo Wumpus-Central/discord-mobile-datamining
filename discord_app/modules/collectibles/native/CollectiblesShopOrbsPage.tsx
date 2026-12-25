@@ -1,9 +1,9 @@
-// === Module 18566: CollectiblesShopOrbsPage ===
+// === Module 18567: CollectiblesShopOrbsPage ===
 
-// Module 18566 (CollectiblesShopOrbsPage)
+// Module 18567 (CollectiblesShopOrbsPage)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8924 */;
-import ShopBlockItemDefault from "ShopBlockItem" /* 18519 */;
+import ShopBlockItemDefault from "ShopBlockItem" /* 18520 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
 

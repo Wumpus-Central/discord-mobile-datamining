@@ -251,7 +251,7 @@ let closure_18 = async function _restorePurchases(arg0) {
             closure_132_3 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 15585: useMarketablePowerupPerks ===
+// === Module 15586: useMarketablePowerupPerks ===
 
-// Module 15585 (useMarketablePowerupPerks)
+// Module 15586 (useMarketablePowerupPerks)
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8699 */;
 

@@ -1,11 +1,11 @@
-// === Module 17862: EmojiIcon ===
+// === Module 17863: EmojiIcon ===
 
-// Module 17862 (EmojiIcon)
+// Module 17863 (EmojiIcon)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import EmojiDefault from "Emoji" /* 7798 */;
 import _modDef11565 from "module_11565" /* 11565 */;
-import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17863 */;
+import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17864 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 17881: SidechainCompressionSetting ===
+// === Module 17882: SidechainCompressionSetting ===
 
-// Module 17881 (SidechainCompressionSetting)
+// Module 17882 (SidechainCompressionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;

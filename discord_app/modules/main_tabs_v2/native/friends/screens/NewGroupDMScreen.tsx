@@ -1,6 +1,6 @@
-// === Module 20092: NewGroupDMScreen ===
+// === Module 20093: NewGroupDMScreen ===
 
-// Module 20092 (NewGroupDMScreen)
+// Module 20093 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,12 +8,12 @@ import ToastUtils from "ToastUtils" /* 6115 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
 import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12651 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20091 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20092 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16195 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16196 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -84,7 +84,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
           closure_131_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {

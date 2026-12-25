@@ -1,6 +1,6 @@
-// === Module 17480: AuthorizedAppPermissionsSetting ===
+// === Module 17481: AuthorizedAppPermissionsSetting ===
 
-// Module 17480 (AuthorizedAppPermissionsSetting)
+// Module 17481 (AuthorizedAppPermissionsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

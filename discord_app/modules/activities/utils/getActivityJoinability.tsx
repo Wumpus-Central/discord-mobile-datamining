@@ -1,6 +1,6 @@
-// === Module 16301: getActivityJoinability ===
+// === Module 16302: getActivityJoinability ===
 
-// Module 16301 (getActivityJoinability)
+// Module 16302 (getActivityJoinability)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import hasFlagDefault from "hasFlag" /* 9571 */;

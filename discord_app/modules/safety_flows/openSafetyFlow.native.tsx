@@ -1,6 +1,6 @@
-// === Module 21436: openSafetyFlow ===
+// === Module 21437: openSafetyFlow ===
 
-// Module 21436 (openSafetyFlow)
+// Module 21437 (openSafetyFlow)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 
@@ -43,7 +43,7 @@ let closure_6 = async function _openSafetyFlow() {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {

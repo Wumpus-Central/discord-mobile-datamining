@@ -1,6 +1,6 @@
-// === Module 17441: ? ===
+// === Module 17442: ? ===
 
-// Module 17441
+// Module 17442
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WizardHatAndBookSpotIllustration-3x.png.js");

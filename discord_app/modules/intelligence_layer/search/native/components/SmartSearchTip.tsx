@@ -1,6 +1,6 @@
-// === Module 20002: SmartSearchTip ===
+// === Module 20003: SmartSearchTip ===
 
-// Module 20002 (SmartSearchTip)
+// Module 20003 (SmartSearchTip)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;
@@ -62,7 +62,7 @@ export default noop.memo(function SmartSearchTip(children) {
       const obj = { user, size: native.AvatarSizes.XSMALL_20, guildId };
       return hasOwnProperty(native.Avatar, obj, user.id);
     });
-    tmp4Result = closure_5(tmp5(15996).AvatarPile, obj6);
+    tmp4Result = closure_5(tmp5(15997).AvatarPile, obj6);
   }
   items2[1] = tmp4Result;
   obj2.children = items2;

@@ -1,6 +1,6 @@
-// === Module 16839: NotificationTokenManager ===
+// === Module 16840: NotificationTokenManager ===
 
-// Module 16839 (NotificationTokenManager)
+// Module 16840 (NotificationTokenManager)
 import _mod17 from "module_17" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,12 +11,12 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import PushNotificationDefault from "PushNotification" /* 13837 */;
 import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13843 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16840 */;
-import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16846 */;
-import NativeNotifSettingsModuleDefault from "NativeNotifSettingsModule" /* 16847 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16841 */;
+import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16847 */;
+import NativeNotifSettingsModuleDefault from "NativeNotifSettingsModule" /* 16848 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import MultiAccountStore from "MultiAccountStore" /* 13844 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15819 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15820 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
@@ -100,8 +100,8 @@ const prototype = NotificationTokenManager.prototype;
 prototype["_initialize"] = function _initialize() {
   const self = this;
   if (obj.isAndroid()) {
-    self._denylistUnsubscribe = tmp(16843).initializeClientNotifDenylist();
-    const tmpResult = tmp(16843);
+    self._denylistUnsubscribe = tmp(16844).initializeClientNotifDenylist();
+    const tmpResult = tmp(16844);
   }
   if (null != self.token) {
     self.handleToken(self.token);

@@ -1,6 +1,6 @@
-// === Module 18600: UserSettingsSafetySelectedGuildStore ===
+// === Module 18601: UserSettingsSafetySelectedGuildStore ===
 
-// Module 18600 (UserSettingsSafetySelectedGuildStore)
+// Module 18601 (UserSettingsSafetySelectedGuildStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

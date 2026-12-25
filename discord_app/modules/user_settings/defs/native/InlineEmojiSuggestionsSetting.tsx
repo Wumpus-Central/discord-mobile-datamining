@@ -1,6 +1,6 @@
-// === Module 18104: InlineEmojiSuggestionsSetting ===
+// === Module 18105: InlineEmojiSuggestionsSetting ===
 
-// Module 18104 (InlineEmojiSuggestionsSetting)
+// Module 18105 (InlineEmojiSuggestionsSetting)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

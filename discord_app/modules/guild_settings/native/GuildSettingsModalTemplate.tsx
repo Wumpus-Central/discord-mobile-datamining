@@ -1,6 +1,6 @@
-// === Module 21169: GuildSettingsModalTemplate ===
+// === Module 21170: GuildSettingsModalTemplate ===
 
-// Module 21169 (GuildSettingsModalTemplate)
+// Module 21170 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5851 */;
@@ -17,7 +17,7 @@ import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import HeaderActionButton from "HeaderActionButton" /* 8095 */;
 import native from "native" /* 9364 */;
 import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12755 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21170 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21171 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -467,7 +467,7 @@ let closure_14 = noop.memo(function TemplateControls(arg0) {
   };
   const tmp = _slicedToArray(noop.useState(false), 2);
   _slicedToArray = tmp[1];
-  const tmp3 = guildTemplate(21171)(guildTemplate.code);
+  const tmp3 = guildTemplate(21172)(guildTemplate.code);
   noop = tmp3;
   let obj = { spacing: guildTemplate(575).space.PX_12, children: null };
   let obj2 = { label: null, children: null };

@@ -1,14 +1,14 @@
-// === Module 17351: GoreMediaFiltersGuildsSetting ===
+// === Module 17352: GoreMediaFiltersGuildsSetting ===
 
-// Module 17351 (GoreMediaFiltersGuildsSetting)
+// Module 17352 (GoreMediaFiltersGuildsSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8515 */;
 import useUserIsTeen from "useUserIsTeen" /* 8516 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17343 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17344 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17344 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17345 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

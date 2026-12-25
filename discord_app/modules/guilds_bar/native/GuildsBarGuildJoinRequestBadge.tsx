@@ -1,13 +1,13 @@
-// === Module 19102: GuildsBarGuildJoinRequestBadge ===
+// === Module 19103: GuildsBarGuildJoinRequestBadge ===
 
-// Module 19102 (GuildsBarGuildJoinRequestBadge)
+// Module 19103 (GuildsBarGuildJoinRequestBadge)
 import nativeDefault from "native" /* 575 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import _modDef13742 from "module_13742" /* 13742 */;
-import _modDef19103 from "module_19103" /* 19103 */;
 import _modDef19104 from "module_19104" /* 19104 */;
 import _modDef19105 from "module_19105" /* 19105 */;
+import _modDef19106 from "module_19106" /* 19106 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,11 +27,11 @@ export default function GuildsBarGuildJoinRequestBadge(joinRequestState) {
   joinRequestState = joinRequestState.joinRequestState;
   const tmp = closure_5();
   if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED === joinRequestState) {
-    let tmp4 = _modDef19103;
+    let tmp4 = _modDef19104;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED === joinRequestState) {
-    tmp4 = _modDef19104;
-  } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.STARTED === joinRequestState) {
     tmp4 = _modDef19105;
+  } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.STARTED === joinRequestState) {
+    tmp4 = _modDef19106;
   } else {
     tmp4 = null;
     if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED === joinRequestState) {

@@ -1,6 +1,6 @@
-// === Module 20460: useTransitionToConnectedActivityInVoice ===
+// === Module 20461: useTransitionToConnectedActivityInVoice ===
 
-// Module 20460 (useTransitionToConnectedActivityInVoice)
+// Module 20461 (useTransitionToConnectedActivityInVoice)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -64,7 +64,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 closure_129_3 = undefined;
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "formatToPlainString", done: true };
               }
             } else {
               if (1 === tmp5) {

@@ -1,6 +1,6 @@
-// === Module 17716: openVideoQuestModal ===
+// === Module 17717: openVideoQuestModal ===
 
-// Module 17716 (openVideoQuestModal)
+// Module 17717 (openVideoQuestModal)
 import v1All from "v1" /* 1273 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 10102 */;
 import QuestStore from "QuestStore" /* 9898 */;
@@ -23,7 +23,7 @@ export default function openVideoQuestModal(questId) {
       }
     }
     if (null == completedAt) {
-      sourceQuestContent(17707)();
+      sourceQuestContent(17708)();
     }
   }
   const v4Result = v1All.v4();
@@ -39,6 +39,6 @@ export default function openVideoQuestModal(questId) {
     },
     sourceQuestContent
   };
-  const tmp8 = questId(2128)(17717, dependencyMap.paths);
+  const tmp8 = questId(2128)(17718, dependencyMap.paths);
   return obj3.pushLazy(tmp8, obj4, questId(10102).getVideoQuestModalKey(questId));
 };

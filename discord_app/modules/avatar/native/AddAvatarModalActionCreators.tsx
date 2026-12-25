@@ -1,6 +1,6 @@
-// === Module 15738: AddAvatarModalActionCreators ===
+// === Module 15739: AddAvatarModalActionCreators ===
 
-// Module 15738 (AddAvatarModalActionCreators)
+// Module 15739 (AddAvatarModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -10,7 +10,7 @@ import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8904 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8909 */;
 import NUFActionCreators from "NUFActionCreators" /* 14155 */;
-import AddAvatarModalConstants from "AddAvatarModalConstants" /* 15739 */;
+import AddAvatarModalConstants from "AddAvatarModalConstants" /* 15740 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,5 +60,5 @@ export function showSkipAvatarModal(arg0) {
   AlertActionCreatorsDefault.show(obj3);
 }
 export function openAddAvatarModal() {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15740, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15741, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
 }

@@ -1,12 +1,12 @@
-// === Module 19918: conjureBackgroundFramePlatform ===
+// === Module 19919: conjureBackgroundFramePlatform ===
 
-// Module 19918 (conjureBackgroundFramePlatform)
+// Module 19919 (conjureBackgroundFramePlatform)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 12851 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19919 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19920 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19920 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19921 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;

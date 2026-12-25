@@ -1,6 +1,6 @@
-// === Module 20221: MessageRequestsNavigator ===
+// === Module 20222: MessageRequestsNavigator ===
 
-// Module 20221 (MessageRequestsNavigator)
+// Module 20222 (MessageRequestsNavigator)
 import nativeDefault from "native" /* 575 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10902 */;
@@ -52,7 +52,7 @@ export default function MessageRequestsNavigator() {
   let merged = Object.assign(getNavigationModalPresentationDefault());
   obj4.options = obj5;
   obj4.getComponent = function getComponent() {
-    return closure_0(20222).default;
+    return closure_0(20223).default;
   };
   items = [closure_4(Screen, obj4), , ];
   const obj6 = { name: "spam", options: null, getComponent: null };
@@ -62,7 +62,7 @@ export default function MessageRequestsNavigator() {
   let merged1 = Object.assign(getNavigationModalPresentationDefault());
   obj6.options = obj7;
   obj6.getComponent = function getComponent() {
-    return closure_0(20244).default;
+    return closure_0(20245).default;
   };
   items[1] = closure_4(closure_6.Screen, obj6);
   const obj8 = { name: "preview", options: null, getComponent: null };
@@ -72,7 +72,7 @@ export default function MessageRequestsNavigator() {
   const merged2 = Object.assign(getNavigationModalPresentationDefault());
   obj8.options = obj9;
   obj8.getComponent = function getComponent() {
-    return closure_0(20245).default;
+    return closure_0(20246).default;
   };
   items[2] = closure_4(closure_6.Screen, obj8);
   obj3.children = items;

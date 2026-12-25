@@ -1,6 +1,6 @@
-// === Module 17921: SettingsAppearanceMessagesHeaderItem ===
+// === Module 17922: SettingsAppearanceMessagesHeaderItem ===
 
-// Module 17921 (SettingsAppearanceMessagesHeaderItem)
+// Module 17922 (SettingsAppearanceMessagesHeaderItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

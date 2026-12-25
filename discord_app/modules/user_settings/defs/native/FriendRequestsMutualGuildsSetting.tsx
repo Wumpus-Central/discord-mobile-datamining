@@ -1,11 +1,11 @@
-// === Module 17499: FriendRequestsMutualGuildsSetting ===
+// === Module 17500: FriendRequestsMutualGuildsSetting ===
 
-// Module 17499 (FriendRequestsMutualGuildsSetting)
+// Module 17500 (FriendRequestsMutualGuildsSetting)
 import util from "util" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

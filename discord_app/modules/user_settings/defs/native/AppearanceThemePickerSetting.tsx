@@ -1,6 +1,6 @@
-// === Module 17890: AppearanceThemePickerSetting ===
+// === Module 17891: AppearanceThemePickerSetting ===
 
-// Module 17890 (AppearanceThemePickerSetting)
+// Module 17891 (AppearanceThemePickerSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -17,7 +17,7 @@ const route = SettingBuilders.createRoute({
     items = [ThemeStore];
     return !initialize.useStateFromStores(items, () => sameAsDeviceThemeEnabled.isSameAsDeviceThemeEnabled());
   },
-  useTrailing: fn(17884).useAppearanceSettingTrailing,
+  useTrailing: fn(17885).useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE_THEME_PICKER,
     getComponent() {

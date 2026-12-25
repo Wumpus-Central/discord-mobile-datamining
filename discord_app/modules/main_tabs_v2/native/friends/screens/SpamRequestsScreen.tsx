@@ -1,6 +1,6 @@
-// === Module 20112: SpamRequestsScreen ===
+// === Module 20113: SpamRequestsScreen ===
 
-// Module 20112 (SpamRequestsScreen)
+// Module 20113 (SpamRequestsScreen)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

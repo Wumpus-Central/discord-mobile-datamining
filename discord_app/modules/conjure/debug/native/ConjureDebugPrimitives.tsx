@@ -1,12 +1,12 @@
-// === Module 19892: ConjureDebugPrimitives ===
+// === Module 19893: ConjureDebugPrimitives ===
 
-// Module 19892 (ConjureDebugPrimitives)
+// Module 19893 (ConjureDebugPrimitives)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19890 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19891 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

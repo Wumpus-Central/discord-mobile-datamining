@@ -1,12 +1,12 @@
-// === Module 16962: FramesManager ===
+// === Module 16963: FramesManager ===
 
-// Module 16962 (FramesManager)
+// Module 16963 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import leaveFrame from "leaveFrame" /* 8025 */;
 import closeFramePopoutDefault from "closeFramePopout" /* 14285 */;
-import isShareSurfaceDefault from "isShareSurface" /* 16857 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16963 */;
+import isShareSurfaceDefault from "isShareSurface" /* 16858 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16964 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
@@ -24,22 +24,22 @@ const prototype = function FramesManager() {
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16875).trackFrameSessionStart(applicationId, analyticsContext);
-        const obj = applyArgumentsResult(16875);
+        const result = applyArgumentsResult(16876).trackFrameSessionStart(applicationId, analyticsContext);
+        const obj = applyArgumentsResult(16876);
       }
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16875).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
-        const obj = applyArgumentsResult(16875);
+        const result = applyArgumentsResult(16876).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        const obj = applyArgumentsResult(16876);
       }
     },
     FRAME_STOP(arg0) {
       ({ applicationId, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        applyArgumentsResult(16875).trackFrameSessionEnd(applicationId);
-        const obj = applyArgumentsResult(16875);
+        applyArgumentsResult(16876).trackFrameSessionEnd(applicationId);
+        const obj = applyArgumentsResult(16876);
       }
     },
     VOICE_CHANNEL_SELECT(arg0) {

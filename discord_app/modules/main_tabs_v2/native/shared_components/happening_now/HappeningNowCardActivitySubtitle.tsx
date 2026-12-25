@@ -1,13 +1,13 @@
-// === Module 18827: HappeningNowCardActivitySubtitle ===
+// === Module 18828: HappeningNowCardActivitySubtitle ===
 
-// Module 18827 (HappeningNowCardActivitySubtitle)
+// Module 18828 (HappeningNowCardActivitySubtitle)
 import util from "util" /* 1114 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import isStreamingDefault from "isStreaming" /* 9094 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9458 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10845 */;
-import HappeningNowCard from "HappeningNowCard" /* 17925 */;
+import HappeningNowCard from "HappeningNowCard" /* 17926 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
     const obj3 = { channel: stateFromStores };
     tmp8 = getChannelA11yLabelDefault(obj3);
   }
-  obj2.children = jsx(voiceState(17925).HappeningNowCardSubtitle, { lineClamp: 1, accessibilityLabel: tmp8, children: useChannelNameDefault(stateFromStores) });
+  obj2.children = jsx(voiceState(17926).HappeningNowCardSubtitle, { lineClamp: 1, accessibilityLabel: tmp8, children: useChannelNameDefault(stateFromStores) });
   return <View style={tmp.cardDetails}>{null}</View>;
 }
 export function HappeningNowActivityCardSubtitle(activity) {

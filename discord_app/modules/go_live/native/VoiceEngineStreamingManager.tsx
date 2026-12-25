@@ -1,6 +1,6 @@
-// === Module 16003: VoiceEngineStreamingManager ===
+// === Module 16004: VoiceEngineStreamingManager ===
 
-// Module 16003 (VoiceEngineStreamingManager)
+// Module 16004 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,7 +14,7 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import StreamActionCreators from "StreamActionCreators" /* 12517 */;
 import useScreenshareUtils from "useScreenshareUtils" /* 12740 */;
 import PushNotificationDefault from "PushNotification" /* 13837 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16004 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16005 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

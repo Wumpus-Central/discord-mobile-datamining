@@ -1,6 +1,6 @@
-// === Module 16440: UserProfileContactButtons ===
+// === Module 16441: UserProfileContactButtons ===
 
-// Module 16440 (UserProfileContactButtons)
+// Module 16441 (UserProfileContactButtons)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
@@ -47,8 +47,8 @@ function FriendRequestButton(user) {
   dependencyMap = { location: newestAnalyticsLocation };
   let obj = user(9095);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(16331).useGameFriendsForUser(user.id);
-  const tmp3Result = user(16331);
+  const gameFriendsForUser = user(16332).useGameFriendsForUser(user.id);
+  const tmp3Result = user(16332);
   items = [RelationshipStore];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
@@ -61,7 +61,7 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(16441).UserClockIcon;
+          let UserPlusIcon = tmp3(16442).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(6124).UserPlusIcon;
         }

@@ -1,15 +1,15 @@
-// === Module 19702: ConjureActivityBox ===
+// === Module 19703: ConjureActivityBox ===
 
-// Module 19702 (ConjureActivityBox)
+// Module 19703 (ConjureActivityBox)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import WarningIcon from "WarningIcon" /* 8273 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19665 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19703 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19666 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19704 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const ConjureNativeStepImagesDefault = tmp5(19750);
+const ConjureNativeStepImagesDefault = tmp5(19751);
 require = fn;
 function TurnStatusLine(epoch) {
   ({ projectId: require, tree, turnActive } = epoch);
@@ -257,10 +257,10 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { activityBox: { marginLeft: -fn(19672).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
-let obj3 = { marginLeft: -fn(19672).RAIL_INDENT };
-obj2.activityDetail = { paddingLeft: fn(19672).RAIL_INDENT };
-let obj4 = { paddingLeft: fn(19672).RAIL_INDENT };
+let obj2 = { activityBox: { marginLeft: -fn(19673).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
+let obj3 = { marginLeft: -fn(19673).RAIL_INDENT };
+obj2.activityDetail = { paddingLeft: fn(19673).RAIL_INDENT };
+let obj4 = { paddingLeft: fn(19673).RAIL_INDENT };
 obj2.stepDetail = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 let obj5 = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 obj2.stepLine = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

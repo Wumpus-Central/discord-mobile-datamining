@@ -1,16 +1,16 @@
-// === Module 17796: QuestDockBlurredHeaderPlaceholder ===
+// === Module 17797: QuestDockBlurredHeaderPlaceholder ===
 
-// Module 17796 (QuestDockBlurredHeaderPlaceholder)
+// Module 17797 (QuestDockBlurredHeaderPlaceholder)
 import _modDef1662 from "module_1662" /* 1662 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import thumbHashToRGBA from "thumbHashToRGBA" /* 17797 */;
+import thumbHashToRGBA from "thumbHashToRGBA" /* 17798 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
-const QuestDockConstants = fn(17679);
+const QuestDockConstants = fn(17680);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);

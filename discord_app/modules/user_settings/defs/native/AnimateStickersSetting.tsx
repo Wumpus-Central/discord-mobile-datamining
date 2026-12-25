@@ -1,6 +1,6 @@
-// === Module 18053: AnimateStickersSetting ===
+// === Module 18054: AnimateStickersSetting ===
 
-// Module 18053 (AnimateStickersSetting)
+// Module 18054 (AnimateStickersSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import noop from "module_19" /* 19 */;

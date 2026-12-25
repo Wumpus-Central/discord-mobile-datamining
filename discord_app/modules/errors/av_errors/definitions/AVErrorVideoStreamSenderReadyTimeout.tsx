@@ -1,6 +1,6 @@
-// === Module 21420: AVErrorVideoStreamSenderReadyTimeout ===
+// === Module 21421: AVErrorVideoStreamSenderReadyTimeout ===
 
-// Module 21420 (AVErrorVideoStreamSenderReadyTimeout)
+// Module 21421 (AVErrorVideoStreamSenderReadyTimeout)
 import AVError from "AVError" /* 5811 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VideoStreamStore from "VideoStreamStore" /* 10132 */;

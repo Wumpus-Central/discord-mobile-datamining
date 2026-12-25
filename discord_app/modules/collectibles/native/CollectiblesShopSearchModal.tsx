@@ -1,8 +1,8 @@
-// === Module 18548: CollectiblesShopSearchModal ===
+// === Module 18549: CollectiblesShopSearchModal ===
 
-// Module 18548 (CollectiblesShopSearchModal)
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18547 */;
-import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18549 */;
+// Module 18549 (CollectiblesShopSearchModal)
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18548 */;
+import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18550 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/collectibles/native/Collectib
 
 export default function _default(shopSessionId) {
   let isMobileShopSearchEnabled;
-  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18546).useIsMobileShopSearchEnabled("collectibles_shop_search_screen", { autoTrackExposure: false });
+  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18547).useIsMobileShopSearchEnabled("collectibles_shop_search_screen", { autoTrackExposure: false });
   items = [isMobileShopSearchEnabled];
   const effect = noop.useEffect(() => {
     if (!isMobileShopSearchEnabled) {

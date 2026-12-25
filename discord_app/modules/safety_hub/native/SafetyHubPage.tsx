@@ -1,6 +1,6 @@
-// === Module 17249: SafetyHubPage ===
+// === Module 17250: SafetyHubPage ===
 
-// Module 17249 (SafetyHubPage)
+// Module 17250 (SafetyHubPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,8 +16,8 @@ import InlineNotice from "InlineNotice" /* 8272 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8417 */;
 import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13049 */;
 import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13051 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 17250 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 17251 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 17251 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 17252 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SafetyHubStore from "SafetyHubStore" /* 8241 */;
@@ -212,7 +212,7 @@ export default function SafetyHubPage(visible) {
   const effect = noop.useEffect(() => {
     if (visible) {
       if (null != safetyHubFetchError) {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17253, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17254, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     ActionSheetActionCreatorsDefault.hideActionSheet("SafetyHubErrorActionSheet");

@@ -1,9 +1,9 @@
-// === Module 17932: SameAsDeviceThemeSetting ===
+// === Module 17933: SameAsDeviceThemeSetting ===
 
-// Module 17932 (SameAsDeviceThemeSetting)
+// Module 17933 (SameAsDeviceThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17774 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17775 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 20456: panel/LeaveActivityButton ===
+// === Module 20457: panel/LeaveActivityButton ===
 
-// Module 20456 (panel/LeaveActivityButton)
+// Module 20457 (panel/LeaveActivityButton)
 import leaveFrame from "leaveFrame" /* 8025 */;
-import LeaveActivityButton from "LeaveActivityButton" /* 20275 */;
+import LeaveActivityButton from "LeaveActivityButton" /* 20276 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

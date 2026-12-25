@@ -1,6 +1,6 @@
-// === Module 16848: VoiceNotificationManager ===
+// === Module 16849: VoiceNotificationManager ===
 
-// Module 16848 (VoiceNotificationManager)
+// Module 16849 (VoiceNotificationManager)
 import nativeDefault from "native" /* 575 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11515 */;
 import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14952 */;
@@ -29,7 +29,7 @@ class VoiceNotificationManager {
     obj = Object.create(new.target.prototype);
     closure_0 = obj;
     obj.voiceServiceHandlerId = 9000;
-    obj.state = { channelId: "Symbol", connectionState: "default", selfMute: false, deafened: true, isPushToTalk: "/assets/modules/qualtrics", embeddedActivity: null, isStreaming: "dcffd9c87ae7ab3ce679217e163666fb" };
+    obj.state = { channelId: "Symbol", connectionState: "default", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=", embeddedActivity: null, isStreaming: "ff9b05913555195cb66e3740fadbdfda" };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
       state = RTCConnectionStore.getState();
@@ -182,7 +182,7 @@ class VoiceNotificationManager {
           obj.icon = stringResult1;
           obj.color = callIcon;
           const obj5 = obj2(6022);
-          obj.acquireWifiLock = obj2(16849).shouldAcquireCallWifiLock();
+          obj.acquireWifiLock = obj2(16850).shouldAcquireCallWifiLock();
           intl3 = tmp23(1114).intl;
           stringResult1 = intl3.string(obj2(1114).t["6vrfgt"]);
           obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
@@ -191,7 +191,7 @@ class VoiceNotificationManager {
           tmp16 = tmp16(11515);
           updateServiceHandler = tmp16.updateServiceHandler;
           updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-          const tmp23Result = obj2(16849);
+          const tmp23Result = obj2(16850);
         } else {
           obj2 = ForegroundServiceManagerDefault;
           obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);
@@ -247,7 +247,7 @@ prototype["getCallIcon"] = function getCallIcon(channel) {
 };
 obj2 = Object.create(VoiceNotificationManager.prototype);
 obj2.voiceServiceHandlerId = 9000;
-obj2.state = { channelId: "Symbol", connectionState: "default", selfMute: false, deafened: true, isPushToTalk: "/assets/modules/qualtrics", embeddedActivity: null, isStreaming: "dcffd9c87ae7ab3ce679217e163666fb" };
+obj2.state = { channelId: "Symbol", connectionState: "default", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=", embeddedActivity: null, isStreaming: "ff9b05913555195cb66e3740fadbdfda" };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();
   state = RTCConnectionStore.getState();
@@ -400,7 +400,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       obj.icon = stringResult1;
       obj.color = callIcon;
       const obj5 = obj2(6022);
-      obj.acquireWifiLock = obj2(16849).shouldAcquireCallWifiLock();
+      obj.acquireWifiLock = obj2(16850).shouldAcquireCallWifiLock();
       intl3 = tmp23(1114).intl;
       stringResult1 = intl3.string(obj2(1114).t["6vrfgt"]);
       obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
@@ -409,7 +409,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       tmp16 = tmp16(11515);
       updateServiceHandler = tmp16.updateServiceHandler;
       updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-      const tmp23Result = obj2(16849);
+      const tmp23Result = obj2(16850);
     } else {
       obj2 = ForegroundServiceManagerDefault;
       obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);

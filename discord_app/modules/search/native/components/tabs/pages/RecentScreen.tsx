@@ -1,6 +1,6 @@
-// === Module 19949: RecentScreen ===
+// === Module 19950: RecentScreen ===
 
-// Module 19949 (RecentScreen)
+// Module 19950 (RecentScreen)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
@@ -11,13 +11,13 @@ import SmartSearchUtils from "SmartSearchUtils" /* 12394 */;
 import SearchUtils from "SearchUtils" /* 12399 */;
 import TrackingDefault from "Tracking" /* 12413 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12422 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17344 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17345 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8481 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12424 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19950 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19951 */;
 import SearchQueryStore from "SearchQueryStore" /* 12406 */;
 
 require = fn;

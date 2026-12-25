@@ -1,14 +1,14 @@
-// === Module 19958: MediaGridPlaceholder ===
+// === Module 19959: MediaGridPlaceholder ===
 
-// Module 19958 (MediaGridPlaceholder)
+// Module 19959 (MediaGridPlaceholder)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 12391 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19957 */;
-import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19959 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19958 */;
+import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19960 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 18197: LogoutSetting ===
+// === Module 18198: LogoutSetting ===
 
-// Module 18197 (LogoutSetting)
+// Module 18198 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;

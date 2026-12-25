@@ -1,17 +1,17 @@
-// === Module 17790: QuestDockBountyIllustration ===
+// === Module 17791: QuestDockBountyIllustration ===
 
-// Module 17790 (QuestDockBountyIllustration)
+// Module 17791 (QuestDockBountyIllustration)
 import initialize from "initialize" /* 504 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import QuestDockHooks from "QuestDockHooks" /* 17676 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17791 */;
-import _modDef17792 from "module_17792" /* 17792 */;
+import QuestDockHooks from "QuestDockHooks" /* 17677 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17792 */;
+import _modDef17793 from "module_17793" /* 17793 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const View = fn(17).View;
-const QuestDockConstants = fn(17679);
+const QuestDockConstants = fn(17680);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT, QUEST_DOCK_COLLAPSED_HEIGHT } = QuestDockConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -31,7 +31,7 @@ export default noop.memo(function QuestDockBountyIllustration() {
   const isQuestDockExpanded = QuestDockHooks.useIsQuestDockExpanded();
   const obj4 = { source: null, style: null, resizeMode: "contain", enableAnimation: null, paused: null, accessible: false };
   const obj5 = { uri: null };
-  obj5.uri = _modDef17792;
+  obj5.uri = _modDef17793;
   obj4.source = obj5;
   obj4.style = tmp.fill;
   obj4.enableAnimation = !stateFromStores;

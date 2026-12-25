@@ -1,6 +1,6 @@
-// === Module 15632: SubscribeModalSuccessAlert ===
+// === Module 15633: SubscribeModalSuccessAlert ===
 
-// Module 15632 (SubscribeModalSuccessAlert)
+// Module 15633 (SubscribeModalSuccessAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -11,8 +11,8 @@ import common_AlertDefault from "common/Alert" /* 5957 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6258 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15633 */;
-import _mod15634 from "module_15634" /* 15634 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15634 */;
+import _mod15635 from "module_15635" /* 15635 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -111,9 +111,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const tmp14 = LinearGradientDefault;
   const tmp15 = FastImageDefault;
   if (tmp2Result.isThemeLight(tmp9)) {
-    let tmp8Result = tmp8(15635);
+    let tmp8Result = tmp8(15636);
   } else {
-    tmp8Result = tmp8(15636);
+    tmp8Result = tmp8(15637);
   }
   obj6.source = tmp8Result;
   obj5.children = closure_8(tmp15, obj6);

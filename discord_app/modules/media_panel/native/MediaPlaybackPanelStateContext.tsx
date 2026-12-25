@@ -1,11 +1,11 @@
-// === Module 20631: MediaPlaybackPanelStateContext ===
+// === Module 20632: MediaPlaybackPanelStateContext ===
 
-// Module 20631 (MediaPlaybackPanelStateContext)
+// Module 20632 (MediaPlaybackPanelStateContext)
 import noop from "module_19" /* 19 */;
 
 const obj = { mode: null, setMode: null, morphablePanelMode: null, wrapperDimensions: null, useReducedMotion: null, pipState: null, pipAvoidanceSpecs: null, dismissToPipGestureRef: null, dismissPanel: null, scrollPosition: null, canShowPIP: null, lockScrolling: null, wrapperOffset: null };
 let ReanimatedHelperTypes = fn(7609);
-obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(16965).MediaPlaybackPanelModes.PIP);
+obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(16966).MediaPlaybackPanelModes.PIP);
 obj.setMode = function setMode() {
   const error = new Error("MediaPlaybackPanelModes.Provider.setMode: not called within a context provider");
   throw error;

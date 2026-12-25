@@ -1,6 +1,6 @@
-// === Module 17876: SoundboardVolumeSetting ===
+// === Module 17877: SoundboardVolumeSetting ===
 
-// Module 17876 (SoundboardVolumeSetting)
+// Module 17877 (SoundboardVolumeSetting)
 import util from "util" /* 1114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

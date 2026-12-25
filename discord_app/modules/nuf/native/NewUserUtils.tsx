@@ -1,6 +1,6 @@
-// === Module 15709: NewUserUtils ===
+// === Module 15710: NewUserUtils ===
 
-// Module 15709 (NewUserUtils)
+// Module 15710 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -11,12 +11,12 @@ import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 918
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10926 */;
 import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14133 */;
 import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14243 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15708 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15711 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15713 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15715 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15709 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15712 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15714 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15716 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15710 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15711 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
 import NewUserStore from "NewUserStore" /* 5979 */;
@@ -160,7 +160,7 @@ let closure_23 = async function _getNextOnboardingStep() {
           let transitionStep2;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -489,7 +489,7 @@ let items = [
       return tmp;
     }
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15714).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15715).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -546,7 +546,7 @@ let obj4 = {
     return tmp2;
   }
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15714).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15715).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
   shouldShowStep: fn(10926).hasDeferredInvite,

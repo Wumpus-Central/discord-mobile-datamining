@@ -1,6 +1,6 @@
-// === Module 18649: go_live/GoLiveNotificationUtils ===
+// === Module 18650: go_live/GoLiveNotificationUtils ===
 
-// Module 18649 (go_live/GoLiveNotificationUtils)
+// Module 18650 (go_live/GoLiveNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

@@ -1,6 +1,6 @@
-// === Module 19445: NavigationTTIRegionDebugState ===
+// === Module 19446: NavigationTTIRegionDebugState ===
 
-// Module 19445 (NavigationTTIRegionDebugState)
+// Module 19446 (NavigationTTIRegionDebugState)
 import size from "module_2" /* 2 */;
 
 const set = new Set();

@@ -1,9 +1,9 @@
-// === Module 19386: PaintbrushThinIcon ===
+// === Module 19387: PaintbrushThinIcon ===
 
-// Module 19386 (PaintbrushThinIcon)
+// Module 19387 (PaintbrushThinIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod19387 from "module_19387" /* 19387 */;
+import _mod19388 from "module_19388" /* 19388 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PaintbrushThinIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19387, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19388, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

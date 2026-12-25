@@ -578,41 +578,85 @@ class ChatInput {
         handleToggleKeyboard: null
       };
       closure_0 = isMobileRTCV2Enabled(function*(arg0) {
-        closure_1 = tmp2;
-        ({ url: closure_129_0, width: closure_129_1, height: closure_129_2, type: closure_129_3 } = closure_0.nativeEvent);
-        yield "formatToPlainString";
-        if (1 === tmp5) {
+        if (c4 === 2) {
+          c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp4 === 3) {
           if (arg0 === 1) {
-            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
-            return { value, done: true };
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            if (closure_1_20.state.current.focused) {
-              if (closure_1_20.props.current.canUpload) {
-                c3 = 2;
-                c4 = 1;
-                return { value: closure_0(6746).getImageDimensionsIfMissing(closure_129_0, closure_129_1, closure_129_2), done: false };
-              }
-            }
-            c4 = 3;
+            return { value: "JSON", done: null };
           }
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 !== 2) {
-          closure_129_4 = value;
-          const obj8 = { channelId: closure_1_20.props.current.channel.id, file: null, draftType: null };
-          const size = { uri: closure_129_0, originalUri: closure_129_0, width: closure_129_4.width, height: closure_129_4.height, mimeType: closure_129_3, platform: closure_0(6735).UploadPlatform.REACT_NATIVE, id: null };
-          size.id = closure_0(1273).v4();
-          obj8.file = size;
-          obj8.draftType = ChannelMessage.ChannelMessage;
-          screenIndex(10184).addFile(obj8);
-          closure_0(1273);
-          screenIndex(10184);
+        } else {
+          try {
+            c4 = 2;
+            if (0 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                const obj4 = { value, done: true };
+                return obj4;
+              } else {
+                closure_2 = tmp5;
+                closure_1 = tmp2;
+                closure_129_0 = undefined;
+                closure_129_1 = undefined;
+                closure_129_2 = undefined;
+                closure_129_3 = undefined;
+                ({ url: closure_129_0, width: closure_129_1, height: closure_129_2, type: closure_129_3 } = closure_0.nativeEvent);
+                closure_129_4 = undefined;
+                c3 = 1;
+                c4 = 1;
+                return { value: "formatToPlainString", done: true };
+              }
+            } else {
+              if (1 === tmp5) {
+                if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c4 = 3;
+                  const obj5 = { value, done: true };
+                  return obj5;
+                } else {
+                  if (closure_1_20.state.current.focused) {
+                    if (closure_1_20.props.current.canUpload) {
+                      c3 = 2;
+                      c4 = 1;
+                      const obj6 = { value: closure_0(6746).getImageDimensionsIfMissing(closure_129_0, closure_129_1, closure_129_2), done: false };
+                      return obj6;
+                    }
+                  }
+                  c4 = 3;
+                }
+              } else if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 !== 2) {
+                closure_129_4 = value;
+                const obj8 = { channelId: closure_1_20.props.current.channel.id, file: null, draftType: null };
+                const size = { uri: closure_129_0, originalUri: closure_129_0, width: closure_129_4.width, height: closure_129_4.height, mimeType: closure_129_3, platform: closure_0(6735).UploadPlatform.REACT_NATIVE, id: null };
+                const obj7 = screenIndex(10184);
+                size.id = closure_0(1273).v4();
+                obj8.file = size;
+                obj8.draftType = ChannelMessage.ChannelMessage;
+                obj7.addFile(obj8);
+                const obj10 = closure_0(1273);
+              }
+              c4 = 3;
+              const obj = { value, done: true };
+              return obj;
+            }
+          } catch (tmp16) {
+            c4 = tmp;
+            throw tmp16;
+          }
         }
-        return value;
       });
       obj.handlePasteImage = function handlePasteImage() {
         const self = this;

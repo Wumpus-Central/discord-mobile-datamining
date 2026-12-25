@@ -1,6 +1,6 @@
-// === Module 18908: useIsCurrentUserEligibleForPowerupUpsells ===
+// === Module 18909: useIsCurrentUserEligibleForPowerupUpsells ===
 
-// Module 18908 (useIsCurrentUserEligibleForPowerupUpsells)
+// Module 18909 (useIsCurrentUserEligibleForPowerupUpsells)
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import UserStore from "UserStore" /* 1392 */;

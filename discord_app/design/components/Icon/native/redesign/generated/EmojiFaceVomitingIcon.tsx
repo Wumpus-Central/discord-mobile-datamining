@@ -1,9 +1,9 @@
-// === Module 18005: EmojiFaceVomitingIcon ===
+// === Module 18006: EmojiFaceVomitingIcon ===
 
-// Module 18005 (EmojiFaceVomitingIcon)
+// Module 18006 (EmojiFaceVomitingIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod18006 from "module_18006" /* 18006 */;
+import _mod18007 from "module_18007" /* 18007 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiFaceVomitingIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18006, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18007, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

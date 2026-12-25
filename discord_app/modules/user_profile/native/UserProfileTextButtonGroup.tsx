@@ -1,6 +1,6 @@
-// === Module 16260: UserProfileTextButtonGroup ===
+// === Module 16261: UserProfileTextButtonGroup ===
 
-// Module 16260 (UserProfileTextButtonGroup)
+// Module 16261 (UserProfileTextButtonGroup)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import noop from "module_19" /* 19 */;
 

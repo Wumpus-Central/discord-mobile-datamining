@@ -1,6 +1,6 @@
-// === Module 17359: StaffOnlyFindYourFriendsDeletionSetting ===
+// === Module 17360: StaffOnlyFindYourFriendsDeletionSetting ===
 
-// Module 17359 (StaffOnlyFindYourFriendsDeletionSetting)
+// Module 17360 (StaffOnlyFindYourFriendsDeletionSetting)
 import _mod5314 from "module_5314" /* 5314 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

@@ -1,15 +1,15 @@
-// === Module 17079: UserProfileEditorV2MainPage ===
+// === Module 17080: UserProfileEditorV2MainPage ===
 
-// Module 17079 (UserProfileEditorV2MainPage)
+// Module 17080 (UserProfileEditorV2MainPage)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8904 */;
 import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11956 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17024 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17080 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17081 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17082 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17087 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17025 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17081 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17082 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17083 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17088 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10645 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
@@ -199,8 +199,8 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const stateFromStores1 = user(504).useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
   const obj3 = user(504);
-  const canEditNickname = user(15890).useGuildActionSheetPermissions(guild).canEditNickname;
-  const obj4 = user(15890);
+  const canEditNickname = user(15891).useGuildActionSheetPermissions(guild).canEditNickname;
+  const obj4 = user(15891);
   const obj6 = { style: tmp.fields, children: null };
   const result = id(2183).canUsePremiumGuildMemberProfile(user);
   const obj7 = { inputRef: nameRef, label: null, errorMessage: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, disabled: null };
@@ -222,7 +222,7 @@ function GuildProfileFields(user) {
   obj7.onChange = function onChange(nickname) {
     return UserProfileSettingsActionCreators.setPendingChanges({ guildId: id, nickname });
   };
-  const tmp13 = id(17081);
+  const tmp13 = id(17082);
   obj7.placeholder = id(5598).getName(user);
   obj7.maxLength = maxLength;
   let tmp15 = !canEditNickname;
@@ -269,7 +269,7 @@ function GuildProfileFields(user) {
   obj8.placeholder = str2;
   obj8.maxLength = maxLength2;
   obj8.disabled = disabled;
-  items2[1] = closure_15(id(17081), obj8);
+  items2[1] = closure_15(id(17082), obj8);
   let tmp12Result = null;
   if (result) {
     const obj9 = { inputRef: bioRef, label: null, errorMessage: null, description: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, numberOfLines: 5, disabled: null };
@@ -309,8 +309,8 @@ function GuildProfileFields(user) {
     obj9.placeholder = str4;
     obj9.maxLength = bioMaxLength;
     obj9.disabled = disabled;
-    tmp12Result = closure_15(tmp8(17081), obj9);
-    const tmp8Result4 = tmp8(17081);
+    tmp12Result = closure_15(tmp8(17082), obj9);
+    const tmp8Result4 = tmp8(17082);
   }
   items2[2] = tmp12Result;
   obj6.children = items2;
@@ -385,5 +385,5 @@ export default function UserProfileEditorV2MainPage(arg0) {
     }
     return tmp14;
   }
-  tmp6 = stateFromStores1(17093)(stateFromStores1);
+  tmp6 = stateFromStores1(17094)(stateFromStores1);
 };

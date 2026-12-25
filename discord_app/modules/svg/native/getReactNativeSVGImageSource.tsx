@@ -1,6 +1,6 @@
-// === Module 15999: getReactNativeSVGImageSource ===
+// === Module 16000: getReactNativeSVGImageSource ===
 
-// Module 15999 (getReactNativeSVGImageSource)
+// Module 16000 (getReactNativeSVGImageSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/svg/native/getReactNativeSVGImageSource.tsx");

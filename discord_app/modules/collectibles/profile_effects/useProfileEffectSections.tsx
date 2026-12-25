@@ -1,6 +1,6 @@
-// === Module 17075: useProfileEffectSections ===
+// === Module 17076: useProfileEffectSections ===
 
-// Module 17075 (useProfileEffectSections)
+// Module 17076 (useProfileEffectSections)
 import util from "util" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
 import _slicedToArray from "module_32" /* 32 */;

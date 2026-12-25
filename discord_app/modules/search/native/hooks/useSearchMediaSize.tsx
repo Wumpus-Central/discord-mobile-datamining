@@ -1,6 +1,6 @@
-// === Module 19956: useSearchMediaSize ===
+// === Module 19957: useSearchMediaSize ===
 
-// Module 19956 (useSearchMediaSize)
+// Module 19957 (useSearchMediaSize)
 import SearchConstants from "SearchConstants" /* 9307 */;
 import size from "module_2" /* 2 */;
 

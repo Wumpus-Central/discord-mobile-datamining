@@ -1,6 +1,6 @@
-// === Module 17050: useNotificationsTabBadge ===
+// === Module 17051: useNotificationsTabBadge ===
 
-// Module 17050 (useNotificationsTabBadge)
+// Module 17051 (useNotificationsTabBadge)
 import noop from "module_19" /* 19 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9291 */;
 

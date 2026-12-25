@@ -1,6 +1,6 @@
-// === Module 19806: useConjurePublishScheduleProposal ===
+// === Module 19807: useConjurePublishScheduleProposal ===
 
-// Module 19806 (useConjurePublishScheduleProposal)
+// Module 19807 (useConjurePublishScheduleProposal)
 import _modDef4499 from "module_4499" /* 4499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

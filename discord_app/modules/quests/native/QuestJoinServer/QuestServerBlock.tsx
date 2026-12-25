@@ -1,6 +1,6 @@
-// === Module 17751: QuestServerBlock ===
+// === Module 17752: QuestServerBlock ===
 
-// Module 17751 (QuestServerBlock)
+// Module 17752 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
@@ -124,7 +124,7 @@ export default function QuestServerBlock(profile) {
   dependencyMap = undefined;
   items = [profile];
   const memo = noop.useMemo(() => GuildRecordUtils.fromGuildProfile(profile), items);
-  const QuestJoinServerBannerExperiment = profile(17752).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17753).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {

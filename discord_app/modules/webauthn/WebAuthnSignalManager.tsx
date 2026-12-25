@@ -1,6 +1,6 @@
-// === Module 21399: WebAuthnSignalManager ===
+// === Module 21400: WebAuthnSignalManager ===
 
-// Module 21399 (WebAuthnSignalManager)
+// Module 21400 (WebAuthnSignalManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

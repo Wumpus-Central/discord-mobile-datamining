@@ -1,6 +1,6 @@
-// === Module 18511: ShopHomeSortType ===
+// === Module 18512: ShopHomeSortType ===
 
-// Module 18511 (ShopHomeSortType)
+// Module 18512 (ShopHomeSortType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ShopHomeSortType.tsx");

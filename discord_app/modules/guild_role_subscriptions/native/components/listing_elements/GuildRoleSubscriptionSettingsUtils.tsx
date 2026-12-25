@@ -1,6 +1,6 @@
-// === Module 19455: GuildRoleSubscriptionSettingsUtils ===
+// === Module 19456: GuildRoleSubscriptionSettingsUtils ===
 
-// Module 19455 (GuildRoleSubscriptionSettingsUtils)
+// Module 19456 (GuildRoleSubscriptionSettingsUtils)
 import StoreUtils from "StoreUtils" /* 6155 */;
 import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5324 */;
 

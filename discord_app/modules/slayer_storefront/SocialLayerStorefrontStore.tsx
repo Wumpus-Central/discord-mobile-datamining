@@ -403,7 +403,7 @@ obj = {
       const merged7 = Object.assign(obj12);
       obj12 = obj8;
     } else {
-      obj = { state: "error", fetchedAt: null, storefront: "Date" };
+      obj = { state: "error", fetchedAt: null, storefront: "t" };
       const _Date = Date;
       obj.fetchedAt = Date.now();
       if (null != guildId) {

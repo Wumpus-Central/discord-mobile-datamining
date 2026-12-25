@@ -1,6 +1,6 @@
-// === Module 19074: FavoritesGuildChannelList ===
+// === Module 19075: FavoritesGuildChannelList ===
 
-// Module 19074 (FavoritesGuildChannelList)
+// Module 19075 (FavoritesGuildChannelList)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ChannelListState from "ChannelListState" /* 9993 */;
 import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11016 */;
@@ -591,7 +591,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
 }
 const ChannelRecord = fn(5253);
 ({ THREAD_CHANNEL_TYPES: closure_8, isGuildReadableType: closure_9, isVoiceChannel: closure_10 } = ChannelRecord);
-let closure_19 = fn(19075).createFavoritesGuildChannelRecord;
+let closure_19 = fn(19076).createFavoritesGuildChannelRecord;
 const FavoritesConstants = fn(5597);
 ({ FAVORITES_RAW_GUILD_ID: closure_20, MAX_FAVORITE_CHANNELS: closure_21 } = FavoritesConstants);
 const constants = fn(9999).ChannelListChannelNoticeRow;

@@ -1,6 +1,6 @@
-// === Module 17184: GuildIdentitySettingsUtils ===
+// === Module 17185: GuildIdentitySettingsUtils ===
 
-// Module 17184 (GuildIdentitySettingsUtils)
+// Module 17185 (GuildIdentitySettingsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_identity/GuildIdentitySettingsUtils.tsx");

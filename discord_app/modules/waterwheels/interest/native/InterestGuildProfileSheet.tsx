@@ -1,6 +1,6 @@
-// === Module 15756: InterestGuildProfileSheet ===
+// === Module 15757: InterestGuildProfileSheet ===
 
-// Module 15756 (InterestGuildProfileSheet)
+// Module 15757 (InterestGuildProfileSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -11,7 +11,7 @@ import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9580 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15759 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15760 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -66,7 +66,7 @@ export default function InterestGuildProfileSheet(guildId) {
   }
   obj6.footerHeight = sum;
   obj6.safeAreaBottom = bottom;
-  interestGuildProfileSheetLayout = guildId(15757).getInterestGuildProfileSheetLayout(obj6);
+  interestGuildProfileSheetLayout = guildId(15758).getInterestGuildProfileSheetLayout(obj6);
   closure_12 = c9(bottom, interestGuildProfileSheetLayout.reservedBottom);
   onLayout = noop.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.layout.height);

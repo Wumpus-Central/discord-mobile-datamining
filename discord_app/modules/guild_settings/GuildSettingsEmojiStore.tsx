@@ -1,10 +1,10 @@
-// === Module 20987: GuildSettingsEmojiStore ===
+// === Module 20988: GuildSettingsEmojiStore ===
 
-// Module 20987 (GuildSettingsEmojiStore)
+// Module 20988 (GuildSettingsEmojiStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import EmojiRecord from "EmojiRecord" /* 20988 */;
+import EmojiRecord from "EmojiRecord" /* 20989 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import priv from "priv" /* 1460 */;
 

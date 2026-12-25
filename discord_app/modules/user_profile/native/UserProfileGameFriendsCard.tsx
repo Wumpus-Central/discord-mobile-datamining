@@ -1,6 +1,6 @@
-// === Module 16404: UserProfileGameFriendsCard ===
+// === Module 16405: UserProfileGameFriendsCard ===
 
-// Module 16404 (UserProfileGameFriendsCard)
+// Module 16405 (UserProfileGameFriendsCard)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
 import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14081 */;
 import noop from "module_19" /* 19 */;

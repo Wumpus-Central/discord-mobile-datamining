@@ -1,6 +1,6 @@
-// === Module 20694: background_sync/BackgroundSync ===
+// === Module 20695: background_sync/BackgroundSync ===
 
-// Module 20694 (background_sync/BackgroundSync)
+// Module 20695 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
@@ -76,7 +76,7 @@ let closure_17 = async function _backgroundSync(arg0) {
             closure_130_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {

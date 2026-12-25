@@ -1,6 +1,6 @@
-// === Module 19158: UnreadBars ===
+// === Module 19159: UnreadBars ===
 
-// Module 19158 (UnreadBars)
+// Module 19159 (UnreadBars)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

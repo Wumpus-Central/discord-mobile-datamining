@@ -1,6 +1,6 @@
-// === Module 17410: FamilyCenterActivityCard ===
+// === Module 17411: FamilyCenterActivityCard ===
 
-// Module 17410 (FamilyCenterActivityCard)
+// Module 17411 (FamilyCenterActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,13 +14,13 @@ import _modDef10551 from "module_10551" /* 10551 */;
 import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
 import useAgeSpecificText from "useAgeSpecificText" /* 13086 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import _modDef17411 from "module_17411" /* 17411 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17413 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17414 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17416 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17417 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17420 */;
-import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17427 */;
+import _modDef17412 from "module_17412" /* 17412 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17414 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17415 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17417 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17418 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17421 */;
+import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17428 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ function FamilyCenterActivityCardPrefaceText() {
   let tmp14 = null;
   const ageSpecificText1 = obj6.useAgeSpecificText(intl3.string(_modDef2935.n6LOrh), intl4.string(_modDef2935.JNLpDZ));
   if (!tmp4) {
-    const obj8 = { color: tmp.icon.color, source: _modDef17411, style: tmp.icon };
+    const obj8 = { color: tmp.icon.color, source: _modDef17412, style: tmp.icon };
     tmp14 = React5(native.Icon, obj8);
   }
   items = [tmp14, , ];

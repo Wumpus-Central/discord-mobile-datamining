@@ -1,6 +1,6 @@
-// === Module 17622: BountiesBannerBackground ===
+// === Module 17623: BountiesBannerBackground ===
 
-// Module 17622 (BountiesBannerBackground)
+// Module 17623 (BountiesBannerBackground)
 import initialize from "initialize" /* 504 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import common_Video from "common/Video" /* 9144 */;

@@ -1,7 +1,7 @@
-// === Module 20772: HolidayEventsConfig ===
+// === Module 20773: HolidayEventsConfig ===
 
-// Module 20772 (HolidayEventsConfig)
-import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20773 */;
+// Module 20773 (HolidayEventsConfig)
+import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20774 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/holidays/HolidayEventsConfig.tsx");

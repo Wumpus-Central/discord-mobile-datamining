@@ -1,6 +1,6 @@
-// === Module 16842: NotifTypes ===
+// === Module 16843: NotifTypes ===
 
-// Module 16842 (NotifTypes)
+// Module 16843 (NotifTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/NotifTypes.tsx");

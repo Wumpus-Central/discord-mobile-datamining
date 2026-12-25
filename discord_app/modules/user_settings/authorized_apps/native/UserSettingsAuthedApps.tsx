@@ -1,6 +1,6 @@
-// === Module 17476: UserSettingsAuthedApps ===
+// === Module 17477: UserSettingsAuthedApps ===
 
-// Module 17476 (UserSettingsAuthedApps)
+// Module 17477 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

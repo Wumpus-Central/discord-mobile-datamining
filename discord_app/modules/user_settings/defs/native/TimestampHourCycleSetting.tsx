@@ -1,6 +1,6 @@
-// === Module 18106: TimestampHourCycleSetting ===
+// === Module 18107: TimestampHourCycleSetting ===
 
-// Module 18106 (TimestampHourCycleSetting)
+// Module 18107 (TimestampHourCycleSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -39,7 +39,7 @@ const radio = SettingBuilders.createRadio({
       return items;
     }, []);
   },
-  usePredicate: fn(16471).supportsSystemDateFormatter
+  usePredicate: fn(16472).supportsSystemDateFormatter
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/TimestampHourCycleSetting.tsx");

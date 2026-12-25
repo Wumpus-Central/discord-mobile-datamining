@@ -1,13 +1,13 @@
-// === Module 16950: MobileVoiceOverlayLifecycleManager ===
+// === Module 16951: MobileVoiceOverlayLifecycleManager ===
 
-// Module 16950 (MobileVoiceOverlayLifecycleManager)
+// Module 16951 (MobileVoiceOverlayLifecycleManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6269 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11515 */;
 import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14889 */;
-import NativeMobileVoiceOverlayModuleDefault from "NativeMobileVoiceOverlayModule" /* 16957 */;
+import NativeMobileVoiceOverlayModuleDefault from "NativeMobileVoiceOverlayModule" /* 16958 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -24,14 +24,14 @@ require = fn;
 const GUILD_VOCAL_CHANNELS_KEY = fn(5329).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-fn(16951);
 fn(16952);
 fn(16953);
 fn(16954);
+fn(16955);
 fn(8096);
 fn(15105);
-fn(16955);
 fn(16956);
+fn(16957);
 const registerAsset = fn(8442);
 let items = [VoiceStateStore, RTCConnectionStore, MediaEngineStore];
 const constants3 = { DISABLED: 0, [0]: "DISABLED", NOT_SHOWING: 1, [1]: "NOT_SHOWING", WAITING_FOR_SERVICE: 2, [2]: "WAITING_FOR_SERVICE", SHOWING: 3, [3]: "SHOWING" };

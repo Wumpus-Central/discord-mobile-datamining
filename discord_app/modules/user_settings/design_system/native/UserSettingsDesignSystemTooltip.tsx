@@ -1,6 +1,6 @@
-// === Module 18454: UserSettingsDesignSystemTooltip ===
+// === Module 18455: UserSettingsDesignSystemTooltip ===
 
-// Module 18454 (UserSettingsDesignSystemTooltip)
+// Module 18455 (UserSettingsDesignSystemTooltip)
 import Text_Text from "Text/Text" /* 5925 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
 import LayerScope from "LayerScope" /* 7826 */;

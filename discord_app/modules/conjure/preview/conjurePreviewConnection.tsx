@@ -11,7 +11,7 @@ import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11056 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15549 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15556 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15557 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -408,8 +408,8 @@ export const previewFrameHandlers = {
 
     });
   },
-  control_abort(arg0, projectId) {
-    ConjurePlatformUtilsDefault.abortPreviewControl(projectId.projectId);
+  control_abort(id, projectId) {
+    ConjurePlatformUtilsDefault.abortPreviewControl(projectId.projectId, id.id);
   },
   control_claim(id, projectId) {
     const conjurePreviewClaim = conjurePreviewClaims.resolveConjurePreviewClaim(projectId.projectId, id.id);

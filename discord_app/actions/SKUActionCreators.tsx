@@ -291,27 +291,90 @@ let closure_10 = async function _fetchPublishedSKU(arg0) {
     }
   })();
 };
-let closure_11 = async function _fetchTestSKUsForApplication() {
-  closure_2 = tmp2;
-  closure_130_0 = closure_0;
-  let flag = closure_1;
-  if (closure_1 === undefined) {
-    flag = true;
-  }
-  closure_130_1 = flag;
-  await "formatToPlainString";
-  if (!obj12.isTestModeForApplication(closure_130_0)) {
-    if (closure_130_1) {
-      const _Error = Error;
-      const error = new Error("this should only be used in test mode");
-      throw error;
+let closure_11 = async function _fetchTestSKUsForApplication(arg0) {
+  if (c5 === 2) {
+    c5 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c5 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_3 = tmp5;
+          closure_2 = tmp2;
+          closure_130_1 = undefined;
+          closure_130_0 = closure_0;
+          let flag = closure_1;
+          if (closure_1 === undefined) {
+            flag = true;
+          }
+          closure_130_1 = flag;
+          let body;
+          c4 = 1;
+          c5 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          if (!obj12.isTestModeForApplication(closure_130_0)) {
+            if (closure_130_1) {
+              const _Error = Error;
+              const error = new Error("this should only be used in test mode");
+              throw error;
+            }
+          }
+          obj12 = closure_131_0(closure_131_2[8]);
+          const obj6 = { url: closure_131_7.APPLICATION_SKUS(closure_130_0), rejectWithError: null };
+          const obj5 = closure_131_0(closure_131_2[5]);
+          obj6.rejectWithError = closure_131_0(closure_131_2[6]).rejectWithMigratedError();
+          c4 = 2;
+          c5 = 1;
+          const obj8 = { value: obj5.httpGetWithCountryCodeQuery(obj6), done: false };
+          return obj8;
+        }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        const obj9 = { value, done: true };
+        return obj9;
+      } else {
+        body = value.body;
+        const obj10 = { type: "SKUS_FETCH_SUCCESS", skus: body };
+        closure_131_1(closure_131_2[4]).dispatch(obj10);
+        c5 = 3;
+        const obj11 = { value: body, done: true };
+        return obj11;
+      }
+    } catch (tmp28) {
+      c5 = tmp;
+      throw tmp28;
     }
   }
-  const obj6 = { url: closure_131_7.APPLICATION_SKUS(closure_130_0), rejectWithError: closure_131_0(closure_131_2[6]).rejectWithMigratedError() };
-  await closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery(obj6);
-  const body = value.body;
-  closure_131_1(closure_131_2[4]).dispatch({ type: "SKUS_FETCH_SUCCESS", skus: body });
-  return body;
 };
 let closure_12 = async function _previewPurchaseSku(arg0) {
   if (c6 === 2) {
@@ -353,7 +416,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -690,11 +753,11 @@ let closure_16 = async function _purchaseSKU() {
             billingError = new closure_136_0(closure_136_2[10]).BillingError(closure_135_19);
           }
           closure_135_18 = billingError;
-          let tmp121 = closure_135_18.code !== closure_136_0(closure_136_2[11]).ErrorCodes.CONFIRMATION_REQUIRED;
-          if (tmp121) {
-            tmp121 = closure_135_18.code !== closure_136_0(closure_136_2[11]).ErrorCodes.AUTHENTICATION_REQUIRED;
+          let tmp118 = closure_135_18.code !== closure_136_0(closure_136_2[11]).ErrorCodes.CONFIRMATION_REQUIRED;
+          if (tmp118) {
+            tmp118 = closure_135_18.code !== closure_136_0(closure_136_2[11]).ErrorCodes.AUTHENTICATION_REQUIRED;
           }
-          if (!tmp121) {
+          if (!tmp118) {
             const obj12 = { type: "SKU_PURCHASE_AWAIT_CONFIRMATION", skuId: closure_135_1, isGift: closure_135_6 };
             closure_136_1(closure_136_2[4]).dispatch(obj12);
             const obj16 = closure_136_1(closure_136_2[4]);
@@ -840,11 +903,11 @@ let closure_16 = async function _purchaseSKU() {
             closure_135_14.country_code = closure_135_9;
           }
         }
-      } catch (tmp157) {
-        closure_10 = tmp157;
+      } catch (tmp154) {
+        closure_10 = tmp154;
         if (tmp4 === c9) {
           c12 = tmp2;
-          throw tmp157;
+          throw tmp154;
         } else {
           c11 = tmp;
         }

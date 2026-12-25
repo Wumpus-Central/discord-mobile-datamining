@@ -1,6 +1,6 @@
-// === Module 17095: UserProfileWidgetEditingHeader ===
+// === Module 17096: UserProfileWidgetEditingHeader ===
 
-// Module 17095 (UserProfileWidgetEditingHeader)
+// Module 17096 (UserProfileWidgetEditingHeader)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -38,7 +38,7 @@ export default function UserProfileWidgetEditingHeader() {
   obj5.onPress = function onPress() {
     const result = UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId: stateFromStores, action: constants.PRESS_ADD_WIDGET });
     const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16380, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16381, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
   };
   items1[1] = closure_7(stateFromStores(5939).Button, obj5);
   const obj7 = { ref, size: "sm", variant: "secondary", icon: null, accessibilityLabel: null, disabled: null, onPress: null };
@@ -48,7 +48,7 @@ export default function UserProfileWidgetEditingHeader() {
   obj7.accessibilityLabel = intl3.string(stateFromStores(1114).t.tm1WHd);
   obj7.disabled = obj2.useBoardWidgets(stateFromStores).length < 2;
   obj7.onPress = function onPress() {
-    return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17096, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", { returnFocusRef: ref });
+    return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17097, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", { returnFocusRef: ref });
   };
   items1[2] = closure_7(stateFromStores(8275).IconButton, obj7);
   obj3.children = items1;

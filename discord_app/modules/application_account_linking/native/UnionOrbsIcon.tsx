@@ -1,10 +1,10 @@
-// === Module 20339: UnionOrbsIcon ===
+// === Module 20340: UnionOrbsIcon ===
 
-// Module 20339 (UnionOrbsIcon)
+// Module 20340 (UnionOrbsIcon)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import _modDef18540 from "module_18540" /* 18540 */;
+import _modDef18541 from "module_18541" /* 18541 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ export function UnionOrbsIcon() {
   const obj = { direction: "horizontal", align: "center", spacing: 4, style: tmp.container, children: null };
   items = [React4(View, { style: tmp.dot }), , ];
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef18540 };
+  const obj4 = { uri: _modDef18541 };
   obj3.source = obj4;
   obj3.style = tmp.orb;
   items[1] = React4(FastImageDefault, obj3);

@@ -1,10 +1,10 @@
-// === Module 17006: SettingHookHarness ===
+// === Module 17007: SettingHookHarness ===
 
-// Module 17006 (SettingHookHarness)
+// Module 17007 (SettingHookHarness)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import SettingBlocklistStore from "SettingBlocklistStore" /* 17007 */;
+import SettingBlocklistStore from "SettingBlocklistStore" /* 17008 */;
 
 const require = fn;
 const NodeType = fn(12314).NodeType;

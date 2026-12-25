@@ -1,6 +1,6 @@
-// === Module 16383: UserProfileWidgetsBoardEditNotice ===
+// === Module 16384: UserProfileWidgetsBoardEditNotice ===
 
-// Module 16383 (UserProfileWidgetsBoardEditNotice)
+// Module 16384 (UserProfileWidgetsBoardEditNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;

@@ -1,13 +1,13 @@
-// === Module 18225: DevToolsAnalyticsScreen ===
+// === Module 18226: DevToolsAnalyticsScreen ===
 
-// Module 18225 (DevToolsAnalyticsScreen)
+// Module 18226 (DevToolsAnalyticsScreen)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import AnalyticsLogStore from "AnalyticsLogStore" /* 16824 */;
+import AnalyticsLogStore from "AnalyticsLogStore" /* 16825 */;
 
 require = fn;
 function CommonProperty(arg0) {
@@ -180,10 +180,10 @@ export default function DevToolsAnalyticsScreen() {
   const str2 = str.toLowerCase();
   const items2 = [closure_8(trimmed(7879).TableSwitchRow, { icon: closure_8(trimmed(13620).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp5[1] }), ];
   const obj4 = { icon: closure_8(trimmed(13620).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp5[1] };
-  items2[1] = closure_8(trimmed(7022).TableRow, { arrow: true, variant: "danger", icon: closure_8(trimmed(6141).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(18220).clearAnalyticsLog });
+  items2[1] = closure_8(trimmed(7022).TableRow, { arrow: true, variant: "danger", icon: closure_8(trimmed(6141).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(18221).clearAnalyticsLog });
   obj3.children = items2;
   const items3 = [closure_9(trimmed(7113).TableRowGroup, obj3), , ];
-  const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(6141).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(18220).clearAnalyticsLog };
+  const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(6141).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(18221).clearAnalyticsLog };
   items3[1] = closure_8(View, { style: tmp.searchFieldContainer, children: closure_8(trimmed(7586).SearchBar, { placeholder: "Search by event name", onChange: tmp8 }) });
   if (0 === loggedEvents.length) {
     let tmp11Result = closure_8(tmp2(7022).TableRow, { label: "No events logged." });

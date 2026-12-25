@@ -458,6 +458,19 @@ prototype["sendDownstreamUpdates"] = function sendDownstreamUpdates(enabled) {
   const error = new Error("WebSocket not open");
   throw error;
 };
+prototype["sendCheckCopySync"] = function sendCheckCopySync() {
+  const self = this;
+  if (null != this.socket) {
+    const _WebSocket = WebSocket;
+    if (self.socket.readyState === WebSocket.OPEN) {
+      const socket = self.socket;
+      const _JSON = JSON;
+      socket.send(JSON.stringify({ type: "check_copy_sync" }));
+    }
+  }
+  const error = new Error("WebSocket not open");
+  throw error;
+};
 prototype["sendHostAccess"] = function sendHostAccess(arg0) {
   const self = this;
   if (null != this.socket) {

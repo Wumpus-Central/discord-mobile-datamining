@@ -80,127 +80,55 @@ export default noop.memo(function VoiceMessageButton(disabled) {
   closure_9 = noop.useRef(null);
   const tmp13 = useChatWidthDefault();
   _require = sharedValue(function*(arg0) {
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c4 = 2;
-        if (0 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else {
-            closure_2 = tmp5;
-            closure_1 = tmp2;
-            closure_129_0 = undefined;
-            closure_129_1 = undefined;
-            ({ isCancelling: closure_129_0, cancelReason } = closure_0);
-            if (cancelReason === undefined) {
-              cancelReason = c0(13040).VoiceMessageRecordingResult.CANCELLED_USER_REQUESTED;
-            }
-            closure_129_1 = cancelReason;
-            closure_129_2 = undefined;
-            let data;
-            let startTimeMillis;
-            let channel2;
-            closure_129_6 = undefined;
-            let pendingReply2;
-            let sendMessageOptionsForReply;
-            c3 = 1;
-            c4 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else if (1 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            c3 = 2;
-            c4 = 1;
-            const obj8 = { value: c0(13718).endAudioRecording(), done: false };
-            return obj8;
-          }
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 3;
-          const obj9 = { value, done: true };
-          return obj9;
-        } else {
-          closure_129_2 = value;
-          data = closure_129_2.data;
-          startTimeMillis = closure_129_2.startTimeMillis;
-          closure_1_6(false);
-          if (closure_129_0) {
-            closure_1_9.current = closure_129_1;
-            let result = c0(13718).emitVoiceMessageRecorded(closure_129_1, data.durationSecs, startTimeMillis);
-            c4 = 3;
-            const obj10 = { value: undefined, done: true };
-            return obj10;
-          } else if (data.durationSecs < closure_2_19 / 1000) {
-            const result1 = c0(13718).emitVoiceMessageRecorded(c0(13040).VoiceMessageRecordingResult.CANCELLED_DURATION, data.durationSecs, startTimeMillis);
-            _undefined();
-            c4 = 3;
-            const obj11 = { value: undefined, done: true };
-            return obj11;
-          } else {
-            const result2 = c0(13718).emitVoiceMessageRecorded(c0(13040).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
-            channel2 = channel.getChannel(closure_1);
-            if (null != channel2) {
-              const obj13 = { uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(6735).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform };
-              const cloudUpload = new c0(6733).CloudUpload(obj13, channel2.id);
-              items = [cloudUpload];
-              closure_129_6 = items;
-              pendingReply2 = pendingReply.getPendingReply(closure_1);
-              sendMessageOptionsForReply = tmp2(6228).getSendMessageOptionsForReply(pendingReply2);
-              const obj15 = tmp2(6228);
-              const id = channel2.id;
-              const obj16 = { content: "", tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
-              const obj17 = { flags: constants2.IS_VOICE_MESSAGE, location: constants3.VOICE_MESSAGE, attachmentsToUpload: closure_129_6, scheduledTimestamp: null, onAttachmentUploadError: null };
-              const scheduledMessage = callback.getScheduledMessage(closure_1);
-              let scheduledTimestamp;
-              if (scheduledMessage != null) {
-                scheduledTimestamp = scheduledMessage.scheduledTimestamp;
-              }
-              obj17.scheduledTimestamp = scheduledTimestamp;
-              obj17.onAttachmentUploadError = function onAttachmentUploadError(file, code, reason) {
-                const obj = closure_0(closure_2[25]);
-                const result = obj.handleUploadMessageAttachmentsErrors({ file, guildId: guildId.getGuildId(), analyticsLocations: [], code, reason });
-              };
-              const merged = Object.assign(sendMessageOptionsForReply);
-              obj15.sendMessage(id, obj16, undefined, obj17);
-              const obj14 = tmp2(6228);
-              c0(12565).deletePendingReply(closure_1);
-              let obj = c0(12565);
-            }
-            c4 = 3;
-            return { value: "JSON", done: null };
-          }
-        }
-      } catch (tmp47) {
-        c4 = tmp;
-        throw tmp47;
-      }
+    yield c0(13718).endAudioRecording();
+    closure_129_2 = value;
+    const data = closure_129_2.data;
+    const startTimeMillis = closure_129_2.startTimeMillis;
+    closure_1_6(false);
+    if (closure_129_0) {
+      closure_1_9.current = closure_129_1;
+      let result = c0(13718).emitVoiceMessageRecorded(closure_129_1, data.durationSecs, startTimeMillis);
     }
+    if (data.durationSecs < closure_2_19 / 1000) {
+      const result1 = c0(13718).emitVoiceMessageRecorded(c0(13040).VoiceMessageRecordingResult.CANCELLED_DURATION, data.durationSecs, startTimeMillis);
+      _undefined();
+    }
+    const result2 = c0(13718).emitVoiceMessageRecorded(c0(13040).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
+    const channel2 = channel.getChannel(closure_1);
+    if (null != channel2) {
+      const cloudUpload = new c0(6733).CloudUpload({ uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(6735).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform }, channel2.id);
+      items = [cloudUpload];
+      closure_129_6 = items;
+      const pendingReply2 = pendingReply.getPendingReply(closure_1);
+      const sendMessageOptionsForReply = tmp2(6228).getSendMessageOptionsForReply(pendingReply2);
+      { uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(6735).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform };
+      const id = channel2.id;
+      const obj17 = { flags: constants2.IS_VOICE_MESSAGE, location: constants3.VOICE_MESSAGE, attachmentsToUpload: closure_129_6, scheduledTimestamp: null, onAttachmentUploadError: null };
+      const scheduledMessage = callback.getScheduledMessage(closure_1);
+      let scheduledTimestamp;
+      if (scheduledMessage != null) {
+        scheduledTimestamp = scheduledMessage.scheduledTimestamp;
+      }
+      obj17.scheduledTimestamp = scheduledTimestamp;
+      obj17.onAttachmentUploadError = function onAttachmentUploadError(file, code, reason) {
+        const obj = closure_0(closure_2[25]);
+        const result = obj.handleUploadMessageAttachmentsErrors({ file, guildId: guildId.getGuildId(), analyticsLocations: [], code, reason });
+      };
+      const merged = Object.assign(sendMessageOptionsForReply);
+      tmp2(6228).sendMessage(id, { content: "", tts: false, invalidEmojis: [], validNonShortcutEmojis: [] }, undefined, obj17);
+      tmp2(6228);
+      c0(12565).deletePendingReply(closure_1);
+      c0(12565);
+      tmp2(6228);
+    }
+    yield "JSON";
+    closure_1 = tmp2;
+    ({ isCancelling: closure_129_0, cancelReason } = closure_0);
+    if (cancelReason === undefined) {
+      cancelReason = c0(13040).VoiceMessageRecordingResult.CANCELLED_USER_REQUESTED;
+    }
+    closure_129_1 = cancelReason;
+    return "formatToPlainString";
   });
   let items2 = [channelId, tmp8[2]];
   const callback = noop.useCallback(function() {

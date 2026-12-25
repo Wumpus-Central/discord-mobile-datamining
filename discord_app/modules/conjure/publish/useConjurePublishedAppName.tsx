@@ -1,6 +1,6 @@
-// === Module 19689: useConjurePublishedAppName ===
+// === Module 19690: useConjurePublishedAppName ===
 
-// Module 19689 (useConjurePublishedAppName)
+// Module 19690 (useConjurePublishedAppName)
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

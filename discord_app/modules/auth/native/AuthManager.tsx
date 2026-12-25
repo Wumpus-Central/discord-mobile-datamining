@@ -1,12 +1,12 @@
-// === Module 18736: AuthManager ===
+// === Module 18737: AuthManager ===
 
-// Module 18736 (AuthManager)
+// Module 18737 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import transitionToGuild from "transitionToGuild" /* 9206 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13843 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15659 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15711 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15660 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15712 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 
@@ -79,8 +79,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18737).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18737);
+          const result = applyArgumentsResult(18738).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18738);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;

@@ -1,6 +1,6 @@
-// === Module 19591: useMediaKeyboardConfig ===
+// === Module 19592: useMediaKeyboardConfig ===
 
-// Module 19591 (useMediaKeyboardConfig)
+// Module 19592 (useMediaKeyboardConfig)
 import Server from "Server" /* 2126 */;
 import useUploadDisabledDefault from "useUploadDisabled" /* 13694 */;
 import noop from "module_19" /* 19 */;

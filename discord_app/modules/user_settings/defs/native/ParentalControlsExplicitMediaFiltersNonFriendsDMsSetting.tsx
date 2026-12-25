@@ -1,10 +1,10 @@
-// === Module 18631: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting ===
+// === Module 18632: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting ===
 
-// Module 18631 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
+// Module 18632 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
 import util from "util" /* 1114 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17338 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17339 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
 
 require = fn;
@@ -25,7 +25,7 @@ function onObscuredContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
     const intl = selectedTeenId(1114).intl;
-    const obj = selectedTeenId(17338);
+    const obj = selectedTeenId(17339);
     const stringResult = intl.string(selectedTeenId(1114).t.GYpoAq);
     const obj3 = { title: stringResult, subtitle: null, excluded: null, handlePress: null, currentValue: null };
     const intl2 = selectedTeenId(1114).intl;
@@ -36,8 +36,8 @@ function onObscuredContentNonFriendsDmOnPress() {
       const result = FamilyCenterControlledSettingsUtils.updateExplicitContentSetting(selectedTeenId, { explicitContentNonFriendDm });
     };
     obj3.currentValue = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentNonFriendDm;
-    let result = selectedTeenId(17344).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(17344);
+    let result = selectedTeenId(17345).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(17345);
   }
 }
 const SettingBuilders = fn(12313);

@@ -1,6 +1,6 @@
-// === Module 17465: ConnectedAppsScreen ===
+// === Module 17466: ConnectedAppsScreen ===
 
-// Module 17465 (ConnectedAppsScreen)
+// Module 17466 (ConnectedAppsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -8,10 +8,10 @@ import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import Card from "Card" /* 7024 */;
-import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 16407 */;
-import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 17466 */;
-import ConnectedAccountDefault from "ConnectedAccount" /* 17467 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17476 */;
+import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 16408 */;
+import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 17467 */;
+import ConnectedAccountDefault from "ConnectedAccount" /* 17468 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17477 */;
 import noop from "module_19" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -101,7 +101,7 @@ function ConnectionsSection(onAdd) {
                     accessibilityLabel: accessibilityLabel.name,
                     onPress() {
                       closure_1(8091)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
-                      const result = type(17475).trackEmptyStateCardClicked({ platformType: type });
+                      const result = type(17476).trackEmptyStateCardClicked({ platformType: type });
                     },
                     children: null
                   };
@@ -156,9 +156,9 @@ let result = size.fileFinishedImporting("modules/user_settings/connected_apps/na
 
 export default function ConnectedAppsScreen() {
   const tmp = closure_14();
-  const authorizedApps = apps(17476).useAuthorizedApps();
+  const authorizedApps = apps(17477).useAuthorizedApps();
   apps = authorizedApps.apps;
-  let obj = apps(17476);
+  let obj = apps(17477);
   const stackNavigation = apps(1509).useStackNavigation();
   items = [stackNavigation];
   const callback = noop.useCallback(() => {
@@ -176,10 +176,10 @@ export default function ConnectedAppsScreen() {
   items1[1] = { paddingBottom: stackNavigation(1637)().bottom + stackNavigation(575).space.PX_24 };
   obj3.contentContainerStyle = items1;
   const obj5 = { children: null };
-  const items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(17476).AuthorizedAppsHeader, {})];
+  const items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(17477).AuthorizedAppsHeader, {})];
   obj5.children = items2;
   obj3.ListHeaderComponent = closure_12(closure_13, obj5);
-  obj3.ListEmptyComponent = closure_11(apps(17476).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
+  obj3.ListEmptyComponent = closure_11(apps(17477).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
   obj3.data = apps;
   obj3.renderItem = function renderItem(app) {
     const index = app.index;

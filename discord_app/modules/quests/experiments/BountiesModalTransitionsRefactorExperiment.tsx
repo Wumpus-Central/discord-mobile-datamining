@@ -1,6 +1,6 @@
-// === Module 17549: BountiesModalTransitionsRefactorExperiment ===
+// === Module 17550: BountiesModalTransitionsRefactorExperiment ===
 
-// Module 17549 (BountiesModalTransitionsRefactorExperiment)
+// Module 17550 (BountiesModalTransitionsRefactorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

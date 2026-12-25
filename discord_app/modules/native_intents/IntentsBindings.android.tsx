@@ -1,6 +1,6 @@
-// === Module 21433: IntentsBindings ===
+// === Module 21434: IntentsBindings ===
 
-// Module 21433 (IntentsBindings)
+// Module 21434 (IntentsBindings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_intents/IntentsBindings.android.tsx");

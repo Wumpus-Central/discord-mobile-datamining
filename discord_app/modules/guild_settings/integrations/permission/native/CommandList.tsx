@@ -1,8 +1,8 @@
-// === Module 21068: CommandList ===
+// === Module 21069: CommandList ===
 
-// Module 21068 (CommandList)
+// Module 21069 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20982 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20983 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -18,7 +18,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(21069).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(21070).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -76,7 +76,7 @@ export default function CommandList(onPressCommand) {
       closure_4(TableRowGroup(5924).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(21069);
+  let obj2 = onPressCommand(21070);
   let intl = TableRowGroup(1114).intl;
   const string = intl.string;
   const t = TableRowGroup(1114).t;

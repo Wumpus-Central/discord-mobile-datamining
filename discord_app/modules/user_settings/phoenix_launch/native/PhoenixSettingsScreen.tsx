@@ -1,11 +1,11 @@
-// === Module 18398: PhoenixSettingsScreen ===
+// === Module 18399: PhoenixSettingsScreen ===
 
-// Module 18398 (PhoenixSettingsScreen)
+// Module 18399 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
-import switchToPhoenix from "switchToPhoenix" /* 18399 */;
+import switchToPhoenix from "switchToPhoenix" /* 18400 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

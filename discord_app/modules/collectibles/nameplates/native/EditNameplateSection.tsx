@@ -1,11 +1,11 @@
-// === Module 17059: EditNameplateSection ===
+// === Module 17060: EditNameplateSection ===
 
-// Module 17059 (EditNameplateSection)
+// Module 17060 (EditNameplateSection)
 import utils from "utils" /* 2118 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 15301 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15302 */;
-import useNameplateSections from "useNameplateSections" /* 17058 */;
+import useNameplateSections from "useNameplateSections" /* 17059 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

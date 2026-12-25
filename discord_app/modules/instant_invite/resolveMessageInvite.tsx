@@ -1,6 +1,6 @@
-// === Module 20805: resolveMessageInvite ===
+// === Module 20806: resolveMessageInvite ===
 
-// Module 20805 (resolveMessageInvite)
+// Module 20806 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 6025 */;
@@ -940,7 +940,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f124638 = () => {
+  const f124672 = () => {
     signal = signal.signal;
     if (signal != null) {
       const removed = signal.removeEventListener("abort", closure_3);
@@ -966,7 +966,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f124638();
+    f124672();
     set1.delete(retry);
     let tmp4 = 0 === set1.size;
     if (tmp4) {

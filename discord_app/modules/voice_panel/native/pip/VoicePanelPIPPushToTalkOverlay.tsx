@@ -1,13 +1,13 @@
-// === Module 20571: VoicePanelPIPPushToTalkOverlay ===
+// === Module 20572: VoicePanelPIPPushToTalkOverlay ===
 
-// Module 20571 (VoicePanelPIPPushToTalkOverlay)
+// Module 20572 (VoicePanelPIPPushToTalkOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12104 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import usePushToTalkAccessibilityActionsDefault from "usePushToTalkAccessibilityActions" /* 20572 */;
+import usePushToTalkAccessibilityActionsDefault from "usePushToTalkAccessibilityActions" /* 20573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -15,7 +15,7 @@ import module_1662_mod from "module_1662" /* 1662 */;
 
 const require = globalThis.__r;
 
-const _modDef20573 = tmp4(20573);
+const _modDef20574 = tmp4(20574);
 require = fn;
 const PUSH_TO_TALK_PIP_PHYSICS = fn(12117).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
@@ -263,7 +263,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   obj8.onAccessibilityAction = callback2;
   obj8.onAccessibilityTap = callback1;
   const tmpResult2 = require("module_1662");
-  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef20573, disableColor: true });
+  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef20574, disableColor: true });
   obj7.children = closure_7(NativeView, obj8);
   items14[1] = closure_7(require("LegacyBaseButton").GestureDetector, obj7);
   obj5.children = items14;

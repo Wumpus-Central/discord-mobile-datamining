@@ -1,10 +1,10 @@
-// === Module 21403: ReferralMessageManager ===
+// === Module 21404: ReferralMessageManager ===
 
-// Module 21403 (ReferralMessageManager)
+// Module 21404 (ReferralMessageManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import UserOfferActionCreators from "UserOfferActionCreators" /* 8810 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20806 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20807 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import UserOfferStore from "UserOfferStore" /* 6221 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

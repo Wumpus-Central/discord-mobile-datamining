@@ -22,10 +22,10 @@ import isOptInEnabled from "isOptInEnabled" /* 9294 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 10063 */;
 import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11372 */;
 import isChannelFocused from "isChannelFocused" /* 11373 */;
-import OverlaySupported from "OverlaySupported" /* 16456 */;
-import OverlayVisibility from "OverlayVisibility" /* 16457 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16458 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16460 */;
+import OverlaySupported from "OverlaySupported" /* 16457 */;
+import OverlayVisibility from "OverlayVisibility" /* 16458 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16459 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16461 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -1939,14 +1939,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16459, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16460, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16459, dependencyMap.paths);
+          const promise = asyncRequireImpl(16460, dependencyMap.paths);
         }
       }
     });
@@ -3274,7 +3274,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "auto.browser.web_worker.onunhandledrejection", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "xxs", isExplicitUserAction: null, trackAnalytics: false });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3661,7 +3661,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: 4001, trackAnalytics: null });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: 8, trackAnalytics: 152 });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

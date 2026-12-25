@@ -1,6 +1,6 @@
-// === Module 20203: ChannelSettingsChangeDefaultForumLayout ===
+// === Module 20204: ChannelSettingsChangeDefaultForumLayout ===
 
-// Module 20203 (ChannelSettingsChangeDefaultForumLayout)
+// Module 20204 (ChannelSettingsChangeDefaultForumLayout)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;

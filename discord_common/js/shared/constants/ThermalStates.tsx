@@ -1,6 +1,6 @@
-// === Module 16863: ThermalStates ===
+// === Module 16864: ThermalStates ===
 
-// Module 16863 (ThermalStates)
+// Module 16864 (ThermalStates)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/constants/ThermalStates.tsx");

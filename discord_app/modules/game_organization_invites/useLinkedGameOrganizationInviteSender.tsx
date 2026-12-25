@@ -1,6 +1,6 @@
-// === Module 15897: useLinkedGameOrganizationInviteSender ===
+// === Module 15898: useLinkedGameOrganizationInviteSender ===
 
-// Module 15897 (useLinkedGameOrganizationInviteSender)
+// Module 15898 (useLinkedGameOrganizationInviteSender)
 import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12677 */;
 import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12689 */;
 import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12693 */;

@@ -1,6 +1,6 @@
-// === Module 19085: GuildsBarConstants ===
+// === Module 19086: GuildsBarConstants ===
 
-// Module 19085 (GuildsBarConstants)
+// Module 19086 (GuildsBarConstants)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import size from "module_2" /* 2 */;

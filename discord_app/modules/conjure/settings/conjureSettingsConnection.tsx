@@ -295,8 +295,8 @@ let closure_13 = async function _submitProjectSettings(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj6 = { value, done: true };
+            return obj6;
           } else {
             closure_3 = tmp4;
             closure_2 = tmp8;
@@ -307,11 +307,13 @@ let closure_13 = async function _submitProjectSettings(arg0) {
             closure_130_4 = undefined;
             closure_130_5 = undefined;
             let settings;
-            const obj5 = { method: "PUT", json };
+            closure_130_7 = undefined;
+            closure_130_8 = undefined;
+            const obj7 = { method: "PUT", json };
             c5 = 1;
             c6 = 1;
-            const obj7 = { value: conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/settings", obj5), done: false };
-            return obj7;
+            const obj9 = { value: conjureWorkerFetch.fetchConjureWorker(closure_0, "/agent/settings", obj7), done: false };
+            return obj9;
           }
         } else {
           if (1 === tmp8) {
@@ -320,8 +322,8 @@ let closure_13 = async function _submitProjectSettings(arg0) {
               throw value;
             } else if (arg0 === 2) {
               c6 = 3;
-              const obj8 = { value, done: true };
-              return obj8;
+              const obj10 = { value, done: true };
+              return obj10;
             } else {
               closure_130_2 = value;
               if (closure_130_2.ok) {
@@ -329,15 +331,15 @@ let closure_13 = async function _submitProjectSettings(arg0) {
                 c4 = 1;
                 c5 = 5;
                 c6 = 1;
-                const obj9 = { value: closure_130_2.json(), done: false };
-                return obj9;
+                const obj11 = { value: closure_130_2.json(), done: false };
+                return obj11;
               } else {
                 closure_130_3 = null;
                 c4 = 2;
                 c5 = 4;
                 c6 = 1;
-                const obj10 = { value: closure_130_2.text(), done: false };
-                return obj10;
+                const obj12 = { value: closure_130_2.text(), done: false };
+                return obj12;
               }
             }
           } else {
@@ -352,8 +354,8 @@ let closure_13 = async function _submitProjectSettings(arg0) {
               } else if (arg0 === 2) {
                 c4 = 0;
                 c6 = 3;
-                const obj11 = { value, done: true };
-                return obj11;
+                const obj13 = { value, done: true };
+                return obj13;
               } else {
                 closure_130_4 = value.trim();
                 let tmp12 = "" !== closure_130_4;
@@ -382,37 +384,50 @@ let closure_13 = async function _submitProjectSettings(arg0) {
             }
             closure_131_6(closure_130_0);
             settings = closure_131_4.getSettings(closure_130_0);
-            let tmp27 = null != settings;
-            if (tmp27) {
-              tmp27 = null != closure_130_1.values;
-            }
-            if (tmp27) {
-              const obj13 = { type: "CONJURE_SETTINGS_SET", projectId: closure_130_0, settings: null };
-              const obj14 = {};
+            if (null != settings) {
+              closure_130_7 = closure_131_0(closure_131_2[7]).mergeSubmittedSecretStates(settings.schema, settings.secrets, closure_130_1.secrets);
+              if (null != closure_130_1.secrets) {
+                let connections = closure_131_0(closure_131_2[7]).mergeSubmittedConnections(settings.connections, closure_130_7);
+                const obj4 = closure_131_0(closure_131_2[7]);
+              } else {
+                connections = settings.connections;
+              }
+              closure_130_8 = connections;
+              const obj3 = closure_131_0(closure_131_2[7]);
+              let obj14 = { type: "CONJURE_SETTINGS_SET", projectId: closure_130_0, settings: null };
+              const obj15 = {};
               const merged = Object.assign(settings);
-              const obj3 = closure_131_1(closure_131_2[2]);
-              obj14.values = closure_131_0(closure_131_2[7]).mergeSubmittedSettingValues(settings.values, closure_130_1.values);
-              obj13.settings = obj14;
-              obj3.dispatch(obj13);
-              const obj6 = closure_131_0(closure_131_2[7]);
+              const obj5 = closure_131_1(closure_131_2[2]);
+              obj15.values = closure_131_0(closure_131_2[7]).mergeSubmittedSettingValues(settings.values, closure_130_1.values);
+              obj15.secrets = closure_130_7;
+              if (undefined !== closure_130_8) {
+                const obj16 = { connections: closure_130_8 };
+                let obj17 = obj16;
+              } else {
+                obj17 = {};
+              }
+              const merged1 = Object.assign(obj17);
+              obj14.settings = obj15;
+              obj14 = obj5.dispatch(obj14);
+              const obj8 = closure_131_0(closure_131_2[7]);
             }
             let rebuild_required;
             if (closure_130_5 != null) {
               rebuild_required = closure_130_5.rebuild_required;
             }
-            const obj15 = { rebuildRequired: true === rebuild_required };
+            const obj18 = { rebuildRequired: true === rebuild_required };
             c6 = 3;
-            const obj16 = { value: obj15, done: true };
-            return obj16;
+            const obj20 = { value: obj18, done: true };
+            return obj20;
           }
           const conjureSettingsSaveError = new closure_131_0(closure_131_2[6]).ConjureSettingsSaveError(closure_130_2.status, closure_130_3);
           throw conjureSettingsSaveError;
         }
-      } catch (tmp65) {
+      } catch (tmp82) {
         if (tmp5 === c4) {
           c6 = tmp3;
-          throw tmp65;
-        } else if (tmp2 === tmp66) {
+          throw tmp82;
+        } else if (tmp2 === tmp83) {
           c5 = tmp;
         } else {
           c5 = tmp3;

@@ -1,6 +1,6 @@
-// === Module 20467: PanelSizeUtils ===
+// === Module 20468: PanelSizeUtils ===
 
-// Module 20467 (PanelSizeUtils)
+// Module 20468 (PanelSizeUtils)
 import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import size from "module_2" /* 2 */;
 

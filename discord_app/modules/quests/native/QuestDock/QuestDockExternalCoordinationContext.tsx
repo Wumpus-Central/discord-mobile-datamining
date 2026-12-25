@@ -1,6 +1,6 @@
-// === Module 17683: QuestDockExternalCoordinationContext ===
+// === Module 17684: QuestDockExternalCoordinationContext ===
 
-// Module 17683 (QuestDockExternalCoordinationContext)
+// Module 17684 (QuestDockExternalCoordinationContext)
 import DurationsDefault from "Durations" /* 1088 */;
 import QuestActionCreators from "QuestActionCreators" /* 9934 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ require = fn;
 const QuestConstants = fn(6271);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-let closure_5 = fn(17679).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
+let closure_5 = fn(17680).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
 const jsx = fn(21).jsx;
 ({ CLOSED: metroImportDefault, COLLAPSED: closure_8, EXPANDED: closure_9, SOFT_DISMISSED: closure_10 } = QuestDockMode);
 const SECOND = DurationsDefault.Millis.SECOND;

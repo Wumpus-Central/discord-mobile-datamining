@@ -1,6 +1,6 @@
-// === Module 18570: CollectiblesShopViewAllCategoryItemsSetting ===
+// === Module 18571: CollectiblesShopViewAllCategoryItemsSetting ===
 
-// Module 18570 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 18571 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14433 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

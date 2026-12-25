@@ -1,6 +1,6 @@
-// === Module 18184: ChangeLogModal ===
+// === Module 18185: ChangeLogModal ===
 
-// Module 18184 (ChangeLogModal)
+// Module 18185 (ChangeLogModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
@@ -12,7 +12,7 @@ import openMediaModal from "openMediaModal" /* 9105 */;
 import common_VideoDefault from "common/Video" /* 9144 */;
 import _modDef11673 from "module_11673" /* 11673 */;
 import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
-import _modDef18185 from "module_18185" /* 18185 */;
+import _modDef18186 from "module_18186" /* 18186 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -274,7 +274,7 @@ prototype["renderVideo"] = function renderVideo() {
             },
         useLocalHTML: true
       };
-      items = [closure_7(_modDef18185, obj4), ];
+      items = [closure_7(_modDef18186, obj4), ];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };

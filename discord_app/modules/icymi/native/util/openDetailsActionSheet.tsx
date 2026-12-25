@@ -1,6 +1,6 @@
-// === Module 19399: openDetailsActionSheet ===
+// === Module 19400: openDetailsActionSheet ===
 
-// Module 19399 (openDetailsActionSheet)
+// Module 19400 (openDetailsActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
@@ -13,5 +13,5 @@ export function openDetailsActionSheet(arg0) {
   ({ guildId, channelId } = arg0);
   ICYMIActionCreatorsDefault.itemInteracted(id, type, "overflow_menu");
   ICYMIActionCreatorsDefault.feedItemActioned({ itemId: id, itemType: type, actionParameters: { actionGestureType: "press", actionTargetElement: "overflow_menu_button", actionIntentType: "open", actionDestinationType: null } });
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19365, dependencyMap.paths), "ItemDetailsActionSheet", { guildId, channelId, id });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19366, dependencyMap.paths), "ItemDetailsActionSheet", { guildId, channelId, id });
 }

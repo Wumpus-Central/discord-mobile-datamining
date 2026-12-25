@@ -1,9 +1,9 @@
-// === Module 15704: RedesignNewUserManager ===
+// === Module 15705: RedesignNewUserManager ===
 
-// Module 15704 (RedesignNewUserManager)
+// Module 15705 (RedesignNewUserManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15705 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15706 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;

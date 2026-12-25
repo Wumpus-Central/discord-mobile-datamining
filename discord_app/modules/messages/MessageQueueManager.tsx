@@ -1,6 +1,6 @@
-// === Module 20807: MessageQueueManager ===
+// === Module 20808: MessageQueueManager ===
 
-// Module 20807 (MessageQueueManager)
+// Module 20808 (MessageQueueManager)
 import MessageQueueDefault from "MessageQueue" /* 6730 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 

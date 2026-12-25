@@ -1,6 +1,6 @@
-// === Module 20824: AppStoreConsentReinstatement ===
+// === Module 20825: AppStoreConsentReinstatement ===
 
-// Module 20824 (AppStoreConsentReinstatement)
+// Module 20825 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8396 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

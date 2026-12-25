@@ -1,6 +1,6 @@
-// === Module 19665: ConjureNativeStatusLine ===
+// === Module 19666: ConjureNativeStatusLine ===
 
-// Module 19665 (ConjureNativeStatusLine)
+// Module 19666 (ConjureNativeStatusLine)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import MagicWandIcon from "MagicWandIcon" /* 11146 */;

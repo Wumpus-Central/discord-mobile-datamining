@@ -1,6 +1,6 @@
-// === Module 20260: SuspendedUserPage ===
+// === Module 20261: SuspendedUserPage ===
 
-// Module 20260 (SuspendedUserPage)
+// Module 20261 (SuspendedUserPage)
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,7 +11,7 @@ import LinkingDefault from "Linking" /* 6113 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
 import _modDef8096 from "module_8096" /* 8096 */;
 import IconButton from "IconButton" /* 8275 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 17249 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 17250 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8241 */;
 

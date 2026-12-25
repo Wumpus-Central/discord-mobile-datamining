@@ -1,6 +1,6 @@
-// === Module 18593: ManageSponsoredContentScreen ===
+// === Module 18594: ManageSponsoredContentScreen ===
 
-// Module 18593 (ManageSponsoredContentScreen)
+// Module 18594 (ManageSponsoredContentScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;

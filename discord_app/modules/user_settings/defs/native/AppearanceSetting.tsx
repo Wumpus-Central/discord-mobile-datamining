@@ -1,6 +1,6 @@
-// === Module 17884: AppearanceSetting ===
+// === Module 17885: AppearanceSetting ===
 
-// Module 17884 (AppearanceSetting)
+// Module 17885 (AppearanceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
@@ -46,7 +46,7 @@ const route = SettingBuilders.createRoute({
     return intl.string(util.t["iHH+ky"]);
   },
   parent: null,
-  IconComponent: fn(17885).PaintPaletteIcon,
+  IconComponent: fn(17886).PaintPaletteIcon,
   useTrailing: useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE,

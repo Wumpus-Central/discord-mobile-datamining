@@ -1,6 +1,6 @@
-// === Module 17934: useSyncedModeThemeName ===
+// === Module 17935: useSyncedModeThemeName ===
 
-// Module 17934 (useSyncedModeThemeName)
+// Module 17935 (useSyncedModeThemeName)
 import util from "util" /* 1114 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import _modDef3299 from "module_3299" /* 3299 */;

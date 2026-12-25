@@ -1,6 +1,6 @@
-// === Module 18621: DoubleTapEmojiSetting ===
+// === Module 18622: DoubleTapEmojiSetting ===
 
-// Module 18621 (DoubleTapEmojiSetting)
+// Module 18622 (DoubleTapEmojiSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;

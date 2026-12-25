@@ -1,6 +1,6 @@
-// === Module 19981: SearchMediaImage ===
+// === Module 19982: SearchMediaImage ===
 
-// Module 19981 (SearchMediaImage)
+// Module 19982 (SearchMediaImage)
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8851 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 9111 */;

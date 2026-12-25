@@ -1,10 +1,10 @@
-// === Module 19558: useConjurePublishChannelNames ===
+// === Module 19559: useConjurePublishChannelNames ===
 
-// Module 19558 (useConjurePublishChannelNames)
+// Module 19559 (useConjurePublishChannelNames)
 import conjureAppInServer from "conjureAppInServer" /* 8026 */;
 import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15157 */;
-import conjurePublishChanges from "conjurePublishChanges" /* 19556 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19557 */;
+import conjurePublishChanges from "conjurePublishChanges" /* 19557 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19558 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -12,7 +12,7 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19554 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19555 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 
 const require = globalThis.__r;
@@ -374,7 +374,7 @@ export function readConjurePublishChannelRenames(arg0) {
       return { renames: null, blocked: null };
     }
   }
-  return { renames: "formatToPlainString", blocked: null };
+  return { renames: "formatToPlainString", blocked: true };
 }
 export function clearInvalidConjurePublishChannelEdits(arg0) {
   _require = arg0;
@@ -551,13 +551,13 @@ export function useConjurePublishChannelEditState(arg0) {
   if (0 === Object.keys(tmp).length) {
     return { changed: false, blocked: false };
   } else {
-    let result = tmp2(19556).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
-    const tmp2Result = tmp2(19556);
+    let result = tmp2(19557).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
+    const tmp2Result = tmp2(19557);
     let views;
     if (stateFromStores1 != null) {
       views = stateFromStores1.views;
     }
-    const result1 = tmp2(19557).conjureViewPlacementForMissingViews(views);
+    const result1 = tmp2(19558).conjureViewPlacementForMissingViews(views);
     let mapped;
     if (result1 != null) {
       const appChannels = result1.dropped.appChannels;

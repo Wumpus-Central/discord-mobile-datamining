@@ -1,6 +1,6 @@
-// === Module 21020: SoundboardSoundEditModalRootScreen ===
+// === Module 21021: SoundboardSoundEditModalRootScreen ===
 
-// Module 21020 (SoundboardSoundEditModalRootScreen)
+// Module 21021 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
 import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -254,7 +254,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj5.localSource = tmp77;
                 obj5.durationMs = first4;
                 obj5.trim = first5;
-                ref.current = emojiId(21015).createSoundboardSound(obj5);
+                ref.current = emojiId(21016).createSoundboardSound(obj5);
                 v4 = 3;
                 c7 = 1;
                 const obj8 = { value: ref.current, done: false };

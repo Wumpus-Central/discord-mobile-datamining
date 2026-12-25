@@ -1,13 +1,13 @@
-// === Module 15737: TouchableUploadAvatar ===
+// === Module 15738: TouchableUploadAvatar ===
 
-// Module 15737 (TouchableUploadAvatar)
+// Module 15738 (TouchableUploadAvatar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
 import _modDef14270 from "module_14270" /* 14270 */;
-import _modDef15687 from "module_15687" /* 15687 */;
+import _modDef15688 from "module_15688" /* 15688 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export default function TouchableUploadAvatar(onSelectAvatar) {
   }
   const tmp = closure_6();
   if (!showPendingAvatar) {
-    let tmp3 = _modDef15687;
+    let tmp3 = _modDef15688;
   } else {
     tmp3 = avatarSource;
   }

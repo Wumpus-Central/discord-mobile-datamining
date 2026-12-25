@@ -1,6 +1,6 @@
-// === Module 20167: ChannelSettingsPermissionsStore ===
+// === Module 20168: ChannelSettingsPermissionsStore ===
 
-// Module 20167 (ChannelSettingsPermissionsStore)
+// Module 20168 (ChannelSettingsPermissionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;

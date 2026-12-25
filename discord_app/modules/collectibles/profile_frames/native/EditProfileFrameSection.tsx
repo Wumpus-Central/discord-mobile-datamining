@@ -1,12 +1,12 @@
-// === Module 17170: EditProfileFrameSection ===
+// === Module 17171: EditProfileFrameSection ===
 
-// Module 17170 (EditProfileFrameSection)
+// Module 17171 (EditProfileFrameSection)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9042 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 15301 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15302 */;
-import useProfileFrameSections from "useProfileFrameSections" /* 17169 */;
+import useProfileFrameSections from "useProfileFrameSections" /* 17170 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

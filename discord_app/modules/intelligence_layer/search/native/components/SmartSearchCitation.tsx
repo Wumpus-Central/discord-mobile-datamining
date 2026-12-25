@@ -1,7 +1,7 @@
-// === Module 20003: SmartSearchCitation ===
+// === Module 20004: SmartSearchCitation ===
 
-// Module 20003 (SmartSearchCitation)
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20004 */;
+// Module 20004 (SmartSearchCitation)
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20005 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

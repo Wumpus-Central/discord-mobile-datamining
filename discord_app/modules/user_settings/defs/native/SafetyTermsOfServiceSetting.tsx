@@ -1,6 +1,6 @@
-// === Module 18606: SafetyTermsOfServiceSetting ===
+// === Module 18607: SafetyTermsOfServiceSetting ===
 
-// Module 18606 (SafetyTermsOfServiceSetting)
+// Module 18607 (SafetyTermsOfServiceSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import LinkingDefault from "Linking" /* 6113 */;

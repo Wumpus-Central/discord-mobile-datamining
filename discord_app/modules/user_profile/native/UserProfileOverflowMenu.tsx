@@ -1,6 +1,6 @@
-// === Module 16228: UserProfileOverflowMenu ===
+// === Module 16229: UserProfileOverflowMenu ===
 
-// Module 16228 (UserProfileOverflowMenu)
+// Module 16229 (UserProfileOverflowMenu)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -13,11 +13,11 @@ import CallActionCreatorsDefault from "CallActionCreators" /* 8195 */;
 import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12635 */;
 import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12672 */;
 import getApplicationInstallURL from "getApplicationInstallURL" /* 13597 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 16229 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16239 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16243 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 16246 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16253 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 16230 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16240 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16244 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 16247 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16254 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -344,7 +344,7 @@ export default function UserProfileOverflowMenu(user) {
         label: stringResult,
         action() {
               trackUserProfileAction({ action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations });
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16250, dependencyMap.paths), { userId: id, showUserProfile: callback1 });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16251, dependencyMap.paths), { userId: id, showUserProfile: callback1 });
               const obj = { action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations };
               const obj3 = { userId: id, showUserProfile: callback1 };
               ActionSheetActionCreatorsDefault.hideActionSheet();

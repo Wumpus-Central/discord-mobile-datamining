@@ -1,6 +1,6 @@
-// === Module 16330: UserProfileGameFriendActionSheet ===
+// === Module 16331: UserProfileGameFriendActionSheet ===
 
-// Module 16330 (UserProfileGameFriendActionSheet)
+// Module 16331 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14072 */;

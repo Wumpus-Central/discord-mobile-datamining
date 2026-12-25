@@ -8,15 +8,24 @@ import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8047 */;
 const require = globalThis.__r;
 
 require = fn;
+const map = new Map();
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyConnection.tsx");
+let result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyConnection.tsx");
 
 export const managedCopyFrameHandlers = {
   copy_state(event, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_COPY_STATE_SET", projectId: projectId.projectId, event });
   },
   copy_sync(event, projectId) {
-    DispatcherDefault.dispatch({ type: "CONJURE_COPY_SYNC_SET", projectId: projectId.projectId, event });
+    projectId = projectId.projectId;
+    value = map.get(projectId);
+    if (null != value) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value);
+      map.delete(projectId);
+    }
+    DispatcherDefault.dispatch({ type: "CONJURE_COPY_SYNC_SET", projectId, event });
+    const obj3 = { type: "CONJURE_COPY_SYNC_SET", projectId, event };
   },
   downstream_updates(event, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_DOWNSTREAM_UPDATES_SET", projectId: projectId.projectId, event });
@@ -30,6 +39,30 @@ export function setConjureDownstreamUpdates(projectId, enabled) {
     DispatcherDefault.dispatch(obj3);
   }
   return sendOnConjureSocketResult;
+}
+export function checkConjureCopySync(projectId) {
+  _require = projectId;
+  if (obj.sendOnConjureSocket(projectId, "copy sync check", (sendCheckCopySync) => sendCheckCopySync.sendCheckCopySync())) {
+    const obj3 = { type: "CONJURE_COPY_SYNC_CHECK_REQUEST", projectId };
+    DispatcherDefault.dispatch(obj3);
+    value = map.get(projectId);
+    if (null != value) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value);
+    }
+    const _setTimeout = setTimeout;
+    const result = map.set(projectId, setTimeout(() => {
+      map.delete(projectId);
+      if (ConjureManagedCopyStore.isCheckingSync(projectId)) {
+        const obj2 = { type: "CONJURE_COPY_SYNC_CHECK_UNANSWERED", projectId };
+        DispatcherDefault.dispatch(obj2);
+      }
+    }, 90000));
+    return true;
+  } else {
+    return false;
+  }
+  obj = require("conjureProjectSockets");
 }
 export function saveConjureDownstreamUpdates(projectId, enabled) {
   _require = projectId;

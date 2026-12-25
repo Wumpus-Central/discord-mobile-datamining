@@ -1,6 +1,6 @@
-// === Module 20616: VoicePanelVoiceControls ===
+// === Module 20617: VoicePanelVoiceControls ===
 
-// Module 20616 (VoicePanelVoiceControls)
+// Module 20617 (VoicePanelVoiceControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
@@ -15,11 +15,11 @@ import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14852 */;
 import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14868 */;
 import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14890 */;
 import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 15111 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19224 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20490 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20611 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20617 */;
-import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20627 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19225 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20491 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20612 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20618 */;
+import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20628 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import module_1662 from "module_1662" /* 1662 */;

@@ -1,6 +1,6 @@
-// === Module 21381: NativeNotificationsManager ===
+// === Module 21382: NativeNotificationsManager ===
 
-// Module 21381 (NativeNotificationsManager)
+// Module 21382 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PushNotificationDefault from "PushNotification" /* 13837 */;

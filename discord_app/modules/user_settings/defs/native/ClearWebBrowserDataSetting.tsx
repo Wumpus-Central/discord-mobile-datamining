@@ -1,6 +1,6 @@
-// === Module 18112: ClearWebBrowserDataSetting ===
+// === Module 18113: ClearWebBrowserDataSetting ===
 
-// Module 18112 (ClearWebBrowserDataSetting)
+// Module 18113 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

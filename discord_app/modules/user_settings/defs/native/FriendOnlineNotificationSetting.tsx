@@ -1,10 +1,10 @@
-// === Module 18151: FriendOnlineNotificationSetting ===
+// === Module 18152: FriendOnlineNotificationSetting ===
 
-// Module 18151 (FriendOnlineNotificationSetting)
+// Module 18152 (FriendOnlineNotificationSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 18152 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 18153 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

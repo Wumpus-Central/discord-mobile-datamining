@@ -42,14 +42,14 @@ let closure_8 = async function _trySpeculativelyOpenDatabaseAsync(arg0) {
         } else {
           closure_2 = tmp3;
           closure_1 = tmp7;
-          const tmp17 = databaseName(closure_0);
+          const tmp25 = databaseName(closure_0);
           const _HermesInternal = HermesInternal;
-          timestampProducer.verbose("speculatively opening " + tmp17);
+          timestampProducer.verbose("speculatively opening " + tmp25);
           c4 = 1;
           const Database = require("module_5278").Database;
           c5 = 2;
           c6 = 1;
-          const obj4 = { value: Database.open(tmp17), done: false };
+          const obj4 = { value: Database.open(tmp25), done: false };
           return obj4;
         }
       } else if (1 === tmp7) {
@@ -72,11 +72,11 @@ let closure_8 = async function _trySpeculativelyOpenDatabaseAsync(arg0) {
         const obj = { value, done: true };
         return obj;
       }
-    } catch (tmp22) {
-      closure_3 = tmp22;
+    } catch (tmp15) {
+      closure_3 = tmp15;
       if (tmp4 === c4) {
         c6 = tmp2;
-        throw tmp22;
+        throw tmp15;
       } else {
         c5 = tmp;
       }

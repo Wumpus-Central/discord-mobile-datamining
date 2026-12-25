@@ -1,13 +1,13 @@
-// === Module 18818: HappeningNowCardLiveStage ===
+// === Module 18819: HappeningNowCardLiveStage ===
 
-// Module 18818 (HappeningNowCardLiveStage)
+// Module 18819 (HappeningNowCardLiveStage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import HappeningNowCard from "HappeningNowCard" /* 17925 */;
-import useLiveStageData from "useLiveStageData" /* 18819 */;
+import HappeningNowCard from "HappeningNowCard" /* 17926 */;
+import useLiveStageData from "useLiveStageData" /* 18820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -176,7 +176,7 @@ function getUsersSubtitle(arg0) {
   }
 }
 const View = fn(17).View;
-const HappeningNowConstants = fn(17924);
+const HappeningNowConstants = fn(17925);
 ({ HappeningNowCardTrackingType: hasOwnProperty, HAPPENING_NOW_CONTENT_HEIGHT, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, HAPPENING_NOW_STAGE_PREVIEW_WIDTH } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

@@ -1,9 +1,9 @@
-// === Module 18088: ChatSetting ===
+// === Module 18089: ChatSetting ===
 
-// Module 18088 (ChatSetting)
+// Module 18089 (ChatSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import ImageTextIcon from "ImageTextIcon" /* 18089 */;
+import ImageTextIcon from "ImageTextIcon" /* 18090 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

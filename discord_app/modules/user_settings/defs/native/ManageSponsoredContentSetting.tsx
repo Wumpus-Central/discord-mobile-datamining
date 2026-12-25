@@ -1,6 +1,6 @@
-// === Module 18592: ManageSponsoredContentSetting ===
+// === Module 18593: ManageSponsoredContentSetting ===
 
-// Module 18592 (ManageSponsoredContentSetting)
+// Module 18593 (ManageSponsoredContentSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import _modDef2404 from "module_2404" /* 2404 */;

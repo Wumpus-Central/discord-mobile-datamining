@@ -1,10 +1,10 @@
-// === Module 20098: IncomingRequestRowActions ===
+// === Module 20099: IncomingRequestRowActions ===
 
-// Module 20098 (IncomingRequestRowActions)
+// Module 20099 (IncomingRequestRowActions)
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef15345 from "module_15345" /* 15345 */;
-import _modDef17449 from "module_17449" /* 17449 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18789 */;
+import _modDef17450 from "module_17450" /* 17450 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18790 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -248,8 +248,8 @@ export function IncomingRequestRowActions(user) {
   const tmp2Result6 = require("module_1662");
   const tmp39 = c6;
   const tmp40 = c4;
-  const items13 = [c5(require("IconButton").IconButton, { size: "sm", variant: "tertiary", icon: _modDef17449, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 }), ];
-  const obj9 = { size: "sm", variant: "tertiary", icon: _modDef17449, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 };
+  const items13 = [c5(require("IconButton").IconButton, { size: "sm", variant: "tertiary", icon: _modDef17450, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 }), ];
+  const obj9 = { size: "sm", variant: "tertiary", icon: _modDef17450, onPress: callback1, accessibilityLabel: ignoreRequestAccessibilityLabel, maxFontSizeMultiplier: 2 };
   items13[1] = c5(require("IconButton").IconButton, { size: "sm", variant: "active", icon: _modDef15345, onPress: callback, accessibilityLabel: acceptRequestAccessibilityLabel, maxFontSizeMultiplier: 2 });
   obj8.children = items13;
   obj7.children = c6(require("Stack/Stack").Stack, obj8);

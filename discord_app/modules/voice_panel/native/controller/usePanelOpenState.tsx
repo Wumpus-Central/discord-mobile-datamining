@@ -1,6 +1,6 @@
-// === Module 20479: usePanelOpenState ===
+// === Module 20480: usePanelOpenState ===
 
-// Module 20479 (usePanelOpenState)
+// Module 20480 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 12143 */;
 import _slicedToArray from "module_32" /* 32 */;

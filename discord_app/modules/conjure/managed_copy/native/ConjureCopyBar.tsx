@@ -1,8 +1,11 @@
-// === Module 19826: ConjureCopyBar ===
+// === Module 19827: ConjureCopyBar ===
 
-// Module 19826 (ConjureCopyBar)
+// Module 19827 (ConjureCopyBar)
 import nativeDefault from "native" /* 575 */;
+import util from "util" /* 1114 */;
+import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
 import InlineNotice from "InlineNotice" /* 8272 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11161 */;
 import RefreshIcon from "RefreshIcon" /* 12847 */;
@@ -15,68 +18,72 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { bar: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_12 }, icon: { alignSelf: "stretch", alignItems: "center", justifyContent: "center" }, label: null };
-let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_12 };
-obj2.label = { flex: 1, flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: nativeDefault.space.PX_8, rowGap: nativeDefault.space.PX_4 };
+let obj2 = { bar: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_12 }, icon: { alignSelf: "stretch", alignItems: "center", justifyContent: "center" }, label: { flex: 1, flexDirection: "column", alignItems: "flex-start" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/ConjureCopyBar.tsx");
 
-export default function ConjureCopyBar(canSend) {
-  ({ bar, onSendPrompt: require } = canSend);
+export default function ConjureCopyBar(arg0) {
+  ({ bar, canSend, onSendPrompt: require } = arg0);
   const tmp = closure_6();
   const action = bar.action;
   if ("warning" !== bar.tone) {
     if ("critical" !== bar.tone) {
       const obj2 = { style: tmp.bar, children: null };
       const obj3 = { style: tmp.icon, children: null };
-      if ("positive" === bar.tone) {
-        let ICON_SUBTLE = nativeDefault.colors.ICON_FEEDBACK_POSITIVE;
-      } else {
-        ICON_SUBTLE = nativeDefault.colors.ICON_SUBTLE;
-      }
-      const obj = { size: "md", color: ICON_SUBTLE };
-      obj3.children = React4(RefreshIcon.RefreshIcon, obj);
-      items = [React4(View, obj3), ];
-      const obj4 = { style: tmp.label, children: null };
-      let str = "text-default";
-      if ("positive" === bar.tone) {
-        str = "text-feedback-positive";
-      }
-      const obj5 = { variant: "body-sm/semibold", color: str, children: bar.title };
-      const items1 = [React4(Text_Text.Text, obj5), ];
-      let tmp10Result = null;
+      const obj4 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
+      obj3.children = React4(RefreshIcon.RefreshIcon, obj4);
+      items = [React4(View, obj3), , ];
+      const obj5 = { style: tmp.label, children: null };
+      const obj6 = { variant: "body-sm/semibold", color: "text-default", children: bar.title };
+      const items1 = [React4(Text_Text.Text, obj6), ];
+      let tmp11Result = null;
       if (null != bar.subtitle) {
-        const obj6 = { variant: "body-sm/normal", color: "text-muted", children: bar.subtitle };
-        tmp10Result = React4(Text_Text.Text, obj6);
+        const obj = { variant: "body-xs/normal", color: "text-muted", children: bar.subtitle };
+        tmp11Result = React4(Text_Text.Text, obj);
       }
-      items1[1] = tmp10Result;
-      obj4.children = items1;
-      items[1] = hasOwnProperty(View, obj4);
+      items1[1] = tmp11Result;
+      obj5.children = items1;
+      items[1] = hasOwnProperty(View, obj5);
+      let tmp11Result2 = null;
+      if (null != bar.onCheckNow) {
+        const obj7 = { size: "sm", variant: "secondary", text: null, loading: null, disabled: null, onPress: null };
+        const intl = util.intl;
+        obj7.text = intl.string(_modDef4499.LcB5xx);
+        obj7.loading = bar.checking;
+        let checking = !canSend;
+        if (canSend) {
+          checking = bar.checking;
+        }
+        obj7.disabled = checking;
+        obj7.onPress = bar.onCheckNow;
+        tmp11Result2 = React4(components_Button_Button.Button, obj7);
+      }
+      items[2] = tmp11Result2;
       obj2.children = items;
-      let tmp4Result = hasOwnProperty(ConjureNativeCardSurfaceDefault, obj2);
+      let tmp5Result = hasOwnProperty(ConjureNativeCardSurfaceDefault, obj2);
     }
-    return tmp4Result;
+    return tmp5Result;
   }
-  const obj7 = { type: bar.tone, role: null, message: null, action: null };
-  let str2 = "status";
+  const obj8 = { type: bar.tone, role: null, message: null, action: null };
+  let str = "status";
   if ("critical" === bar.tone) {
-    str2 = "alert";
+    str = "alert";
   }
-  obj7.role = str2;
-  obj7.message = bar.title;
-  let tmp5;
+  obj8.role = str;
+  obj8.message = bar.title;
+  let tmp6;
   if (null != action) {
-    if (canSend.canSend) {
-      const obj8 = {
+    if (canSend) {
+      const obj9 = {
         text: action.label,
         onPress() {
               return require(action.prompt);
             }
       };
-      tmp5 = obj8;
+      tmp6 = obj9;
     }
   }
-  obj7.action = tmp5;
-  tmp4Result = React4(InlineNotice.InlineNotice, obj7);
+  obj8.action = tmp6;
+  tmp5Result = React4(InlineNotice.InlineNotice, obj8);
 };

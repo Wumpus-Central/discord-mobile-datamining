@@ -1,6 +1,6 @@
-// === Module 18174: LaunchpadSetting ===
+// === Module 18175: LaunchpadSetting ===
 
-// Module 18174 (LaunchpadSetting)
+// Module 18175 (LaunchpadSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;

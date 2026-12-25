@@ -1,6 +1,6 @@
-// === Module 21167: InviteEmpty ===
+// === Module 21168: InviteEmpty ===
 
-// Module 21167 (InviteEmpty)
+// Module 21168 (InviteEmpty)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import _mod9440 from "module_9440" /* 9440 */;
@@ -19,7 +19,7 @@ export function getInviteEmptySource(theme) {
       return require("module_10997");
     },
     darker() {
-      return require("module_21168");
+      return require("module_21169");
     },
     light() {
       return require("module_10996");
@@ -33,7 +33,7 @@ export function useInviteEmptySource() {
       return require("module_10997");
     },
     darker() {
-      return require("module_21168");
+      return require("module_21169");
     },
     light() {
       return require("module_10996");
@@ -47,7 +47,7 @@ export function InviteEmpty(arg0) {
       return require("module_10997");
     },
     darker() {
-      return require("module_21168");
+      return require("module_21169");
     },
     light() {
       return require("module_10996");
@@ -59,7 +59,7 @@ export function InviteEmpty(arg0) {
       return require("module_10997");
     },
     darker() {
-      return require("module_21168");
+      return require("module_21169");
     },
     light() {
       return require("module_10996");

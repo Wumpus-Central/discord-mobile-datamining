@@ -1,6 +1,6 @@
-// === Module 16297: usePersonalizedVoiceChannelUsers ===
+// === Module 16298: usePersonalizedVoiceChannelUsers ===
 
-// Module 16297 (usePersonalizedVoiceChannelUsers)
+// Module 16298 (usePersonalizedVoiceChannelUsers)
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
 import ConsentStore from "ConsentStore" /* 6076 */;
 import UserStore from "UserStore" /* 1392 */;

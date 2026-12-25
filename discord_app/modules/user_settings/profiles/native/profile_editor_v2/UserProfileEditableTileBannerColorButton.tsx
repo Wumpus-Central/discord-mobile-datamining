@@ -1,6 +1,6 @@
-// === Module 17072: UserProfileEditableTileBannerColorButton ===
+// === Module 17073: UserProfileEditableTileBannerColorButton ===
 
-// Module 17072 (UserProfileEditableTileBannerColorButton)
+// Module 17073 (UserProfileEditableTileBannerColorButton)
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12981 */;
 import noop from "module_19" /* 19 */;
 

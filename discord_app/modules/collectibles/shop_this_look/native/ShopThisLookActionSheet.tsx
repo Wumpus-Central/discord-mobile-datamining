@@ -1,6 +1,6 @@
-// === Module 16240: ShopThisLookActionSheet ===
+// === Module 16241: ShopThisLookActionSheet ===
 
-// Module 16240 (ShopThisLookActionSheet)
+// Module 16241 (ShopThisLookActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -8,8 +8,8 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8535 */;
-import ShopThisLookUtils from "ShopThisLookUtils" /* 16241 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16243 */;
+import ShopThisLookUtils from "ShopThisLookUtils" /* 16242 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16244 */;
 import noop from "module_19" /* 19 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 9775 */;
 
@@ -155,8 +155,8 @@ export default function ShopThisLookActionSheet(arg0) {
   const equippedCollectibleSkuIds = require("useMaybeFetchEquippedCollectibleProducts").useEquippedCollectibleSkuIds(userId, guildId);
   let obj = require("useMaybeFetchEquippedCollectibleProducts");
   let obj2 = { maxWidth: ACTION_SHEET_MAX_WIDTH };
-  ({ cardWidth: c0, rowWidth, gap } = analyticsLocations(16244)({ maxWidth: ACTION_SHEET_MAX_WIDTH }));
-  const tmp2 = analyticsLocations(16244)({ maxWidth: ACTION_SHEET_MAX_WIDTH });
+  ({ cardWidth: c0, rowWidth, gap } = analyticsLocations(16245)({ maxWidth: ACTION_SHEET_MAX_WIDTH }));
+  const tmp2 = analyticsLocations(16245)({ maxWidth: ACTION_SHEET_MAX_WIDTH });
   analyticsLocations = analyticsLocations(7834)(analyticsLocations(7861).USER_PROFILE_OVERFLOW_MENU).analyticsLocations;
   items = [analyticsLocations];
   dependencyMap = noop.useCallback((initialProductSkuId) => {

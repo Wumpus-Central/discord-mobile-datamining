@@ -1,9 +1,9 @@
-// === Module 16368: AddWidgetButtonConfig ===
+// === Module 16369: AddWidgetButtonConfig ===
 
-// Module 16368 (AddWidgetButtonConfig)
+// Module 16369 (AddWidgetButtonConfig)
 import util from "util" /* 1114 */;
 import _modDef2737 from "module_2737" /* 2737 */;
-import SampleGameWidgetData from "SampleGameWidgetData" /* 16369 */;
+import SampleGameWidgetData from "SampleGameWidgetData" /* 16370 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 17788: QuestDockEnrolledHeader ===
+// === Module 17789: QuestDockEnrolledHeader ===
 
-// Module 17788 (QuestDockEnrolledHeader)
+// Module 17789 (QuestDockEnrolledHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9931 */;
 import QuestCopyHooks from "QuestCopyHooks" /* 15013 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17713 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17723 */;
-import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17754 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17714 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17724 */;
+import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17755 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ const jsxProd = fn(21);
 const PX_8 = nativeDefault.space.PX_8;
 let c7 = "heading-sm/semibold";
 let c8 = "body-sm/medium";
-let closure_9 = fn(17679).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
+let closure_9 = fn(17680).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
 const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles({ wrapper: { alignItems: "center", display: "flex", flexDirection: "row", flexGrow: 1, flexShrink: 1, gap: 8, justifyContent: "center", padding: PX_8 }, progressIndicatorWrapper: { flexGrow: 0, flexShrink: 0 }, copy: { flexGrow: 1, flexShrink: 1, minWidth: 0 } });
 const size = fn(2);

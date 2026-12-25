@@ -1,6 +1,6 @@
-// === Module 19409: ICYMIShareModal ===
+// === Module 19410: ICYMIShareModal ===
 
-// Module 19409 (ICYMIShareModal)
+// Module 19410 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(19410).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(19411).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {

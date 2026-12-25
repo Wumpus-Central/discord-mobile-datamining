@@ -1,6 +1,6 @@
-// === Module 15669: usePremiumTrialOfferCandidates ===
+// === Module 15670: usePremiumTrialOfferCandidates ===
 
-// Module 15669 (usePremiumTrialOfferCandidates)
+// Module 15670 (usePremiumTrialOfferCandidates)
 import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8809 */;
 import UserOfferStore from "UserOfferStore" /* 6221 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;

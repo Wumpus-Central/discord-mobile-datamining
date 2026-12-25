@@ -1,10 +1,10 @@
-// === Module 16401: UserProfileDismissibleUpsells ===
+// === Module 16402: UserProfileDismissibleUpsells ===
 
-// Module 16401 (UserProfileDismissibleUpsells)
+// Module 16402 (UserProfileDismissibleUpsells)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice" /* 16402 */;
+import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice" /* 16403 */;
 import noop from "module_19" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5237 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -90,8 +90,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(16403).useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
-  let obj = navigateToPremium(16403);
+  const dismissOnNavigation = navigateToPremium(16404).useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
+  let obj = navigateToPremium(16404);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () => shouldAutoDismissRef.hasLoaded(didDismissRef.getId()));

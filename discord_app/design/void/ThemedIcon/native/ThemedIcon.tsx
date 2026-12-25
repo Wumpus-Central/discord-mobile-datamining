@@ -1,6 +1,6 @@
-// === Module 16578: ThemedIcon ===
+// === Module 16579: ThemedIcon ===
 
-// Module 16578 (ThemedIcon)
+// Module 16579 (ThemedIcon)
 import useToken from "useToken" /* 5916 */;
 import IconDefault from "Icon" /* 5941 */;
 import noop from "module_19" /* 19 */;

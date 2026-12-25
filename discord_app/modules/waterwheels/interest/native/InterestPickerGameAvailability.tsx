@@ -1,6 +1,6 @@
-// === Module 15765: InterestPickerGameAvailability ===
+// === Module 15766: InterestPickerGameAvailability ===
 
-// Module 15765 (InterestPickerGameAvailability)
+// Module 15766 (InterestPickerGameAvailability)
 import utils from "utils" /* 7002 */;
 import size from "module_2" /* 2 */;
 

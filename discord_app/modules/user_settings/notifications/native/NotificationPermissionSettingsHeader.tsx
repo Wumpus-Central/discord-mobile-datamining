@@ -1,6 +1,6 @@
-// === Module 18118: NotificationPermissionSettingsHeader ===
+// === Module 18119: NotificationPermissionSettingsHeader ===
 
-// Module 18118 (NotificationPermissionSettingsHeader)
+// Module 18119 (NotificationPermissionSettingsHeader)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;

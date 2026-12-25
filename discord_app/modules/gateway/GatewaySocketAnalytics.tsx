@@ -1,6 +1,6 @@
-// === Module 16034: GatewaySocketAnalytics ===
+// === Module 16035: GatewaySocketAnalytics ===
 
-// Module 16034 (GatewaySocketAnalytics)
+// Module 16035 (GatewaySocketAnalytics)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

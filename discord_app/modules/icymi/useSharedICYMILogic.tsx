@@ -1,11 +1,11 @@
-// === Module 19392: useSharedICYMILogic ===
+// === Module 19393: useSharedICYMILogic ===
 
-// Module 19392 (useSharedICYMILogic)
+// Module 19393 (useSharedICYMILogic)
 import ICYMITypes from "ICYMITypes" /* 9182 */;
 import ICYMIUtils from "ICYMIUtils" /* 9188 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16826 */;
-import ICYMIStoreUtils from "ICYMIStoreUtils" /* 19390 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16827 */;
+import ICYMIStoreUtils from "ICYMIStoreUtils" /* 19391 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 9177 */;
@@ -13,7 +13,7 @@ import ICYMIStore from "ICYMIStore" /* 9177 */;
 const require = globalThis.__r;
 
 require = fn;
-const SCROLL_EVENT_THROTTLE_MS = fn(19358).SCROLL_EVENT_THROTTLE_MS;
+const SCROLL_EVENT_THROTTLE_MS = fn(19359).SCROLL_EVENT_THROTTLE_MS;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/icymi/useSharedICYMILogic.tsx");
 
@@ -155,7 +155,7 @@ export function useSharedICYMILogic(notificationItem) {
         return items;
       }), stateFromStores);
       const found = viewableItems.filter((item) => {
-        const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19391).NON_ELIGIBLE_SCROLL_ITEMS;
+        const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19392).NON_ELIGIBLE_SCROLL_ITEMS;
         return !NON_ELIGIBLE_SCROLL_ITEMS.has(item.item.data.kind);
       });
       const result1 = ICYMIActionCreatorsDefault.triggerItemsLongImpression(found.map((item) => {
@@ -184,7 +184,7 @@ export function useSharedICYMILogic(notificationItem) {
   const callback2 = allUnreadItemsHydrated.useCallback((viewableItems) => {
     viewableItems = viewableItems.viewableItems;
     const found = viewableItems.filter((item) => {
-      const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19391).NON_ELIGIBLE_SCROLL_ITEMS;
+      const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19392).NON_ELIGIBLE_SCROLL_ITEMS;
       return !NON_ELIGIBLE_SCROLL_ITEMS.has(item.item.data.kind);
     });
     closure_1(unreadItems[11]).startItemsDwell(found.map((item) => {

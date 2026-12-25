@@ -1,6 +1,6 @@
-// === Module 21166: GuildSettingsModalInstantInvites ===
+// === Module 21167: GuildSettingsModalInstantInvites ===
 
-// Module 21166 (GuildSettingsModalInstantInvites)
+// Module 21167 (GuildSettingsModalInstantInvites)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,7 +13,7 @@ import TableRowIcon from "TableRowIcon" /* 7034 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8713 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8715 */;
 import InstantInvite from "InstantInvite" /* 10909 */;
-import _modDef15617 from "module_15617" /* 15617 */;
+import _modDef15618 from "module_15618" /* 15618 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 11364 */;

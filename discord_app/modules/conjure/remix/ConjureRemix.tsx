@@ -285,7 +285,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

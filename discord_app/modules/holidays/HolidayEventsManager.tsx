@@ -1,11 +1,11 @@
-// === Module 20771: HolidayEventsManager ===
+// === Module 20772: HolidayEventsManager ===
 
-// Module 20771 (HolidayEventsManager)
+// Module 20772 (HolidayEventsManager)
 import getSoundsForPackDefault from "getSoundsForPack" /* 11393 */;
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20772 */;
-import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20774 */;
-import SoundpackActions from "SoundpackActions" /* 20775 */;
-import setIncomingRingtone from "setIncomingRingtone" /* 20776 */;
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20773 */;
+import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20775 */;
+import SoundpackActions from "SoundpackActions" /* 20776 */;
+import setIncomingRingtone from "setIncomingRingtone" /* 20777 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import SoundpackStore from "SoundpackStore" /* 11391 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

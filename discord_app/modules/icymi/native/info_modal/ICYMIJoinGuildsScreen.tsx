@@ -1,6 +1,6 @@
-// === Module 19389: ICYMIJoinGuildsScreen ===
+// === Module 19390: ICYMIJoinGuildsScreen ===
 
-// Module 19389 (ICYMIJoinGuildsScreen)
+// Module 19390 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -10,14 +10,14 @@ import FastestListDefault from "FastestList" /* 7591 */;
 import ClipViewDefault from "ClipView" /* 9033 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
 import ServerIcon from "ServerIcon" /* 10998 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16826 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19374 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16827 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19375 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19388 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19389 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -225,7 +225,7 @@ get_ActivityIndicator = fn(17);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createICYMIStyles = fn(19359);
+const createICYMIStyles = fn(19360);
 let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, position: "relative", flex: 1, marginHorizontal: margin.margin }, scrollContentContainer: null, footer: null, title: null, subtitle: null, separator: null, featuredServerContainer: null, featuredServerInnerContainer: null, buttonContainer: null, featuredServerTitle: null, guildIcon: null, bannerImage: null, emptyBanner: null, guildsScrollContainer: null, guildsColumn: null, selectedServersRowContainer: null, selectedServerIcon: null, noServerContainer: null, noServerExtraContainer: null, pressableUnderlayColor: null, guildIconBorder: null };
   const obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, position: "relative", flex: 1, marginHorizontal: margin.margin };
@@ -371,7 +371,7 @@ export default function ICYMIJoinGuildsScreen() {
             const obj8 = v3(9189);
             const recommendedGuilds = v3(9189).getRecommendedGuilds();
             const obj9 = v3(9189);
-            v3(5973).popWithKey(stateFromStoresArray(19374).ICYMI_INFO_MODAL_KEY);
+            v3(5973).popWithKey(stateFromStoresArray(19375).ICYMI_INFO_MODAL_KEY);
             dependencyMap = 3;
             const obj13 = { value: undefined, done: true };
             return obj13;
@@ -402,7 +402,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj19 = v3(9189);
           const recommendedGuilds1 = v3(9189).getRecommendedGuilds();
           const obj20 = v3(9189);
-          v3(5973).popWithKey(stateFromStoresArray(19374).ICYMI_INFO_MODAL_KEY);
+          v3(5973).popWithKey(stateFromStoresArray(19375).ICYMI_INFO_MODAL_KEY);
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }

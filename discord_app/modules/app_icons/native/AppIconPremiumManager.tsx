@@ -1,10 +1,10 @@
-// === Module 20684: AppIconPremiumManager ===
+// === Module 20685: AppIconPremiumManager ===
 
-// Module 20684 (AppIconPremiumManager)
+// Module 20685 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16821 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16822 */;
 import UserStore from "UserStore" /* 1392 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 

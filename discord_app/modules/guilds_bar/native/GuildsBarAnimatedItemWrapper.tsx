@@ -1,13 +1,13 @@
-// === Module 19097: GuildsBarAnimatedItemWrapper ===
+// === Module 19098: GuildsBarAnimatedItemWrapper ===
 
-// Module 19097 (GuildsBarAnimatedItemWrapper)
+// Module 19098 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 5431 */;
 import useToken from "useToken" /* 5916 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
-import usePressabilityDefault from "usePressability" /* 19098 */;
-import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 19099 */;
+import usePressabilityDefault from "usePressability" /* 19099 */;
+import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 19100 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -201,7 +201,7 @@ function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
   return React5(UnreadIndicator, { sharedId: sharedId.sharedId, id: sharedId.id, selected: sharedId.selected, transitionState, cleanUp }, arg0);
 }
 const IOS_POINTER_STYLE = fn(5948).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(19085);
+const GuildsBarConstants = fn(19086);
 ({ GUILD_ITEM_HIT_SLOP: hasOwnProperty, GUILD_ITEM_INSET_LEFT: closure_6, useGuildWrapperSize: metroImportDefault } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -330,7 +330,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   GuildsBarAnimatedItemWrapperTsx4.__workletHash = 1300086607522;
   GuildsBarAnimatedItemWrapperTsx4.__initData = tmp9;
   const animatedStyle = require("module_1662").useAnimatedStyle(GuildsBarAnimatedItemWrapperTsx4);
-  const enableHome = noop.useContext(tmp2(18768).HomeDrawerStateContext).enableHome;
+  const enableHome = noop.useContext(tmp2(18769).HomeDrawerStateContext).enableHome;
   const obj3 = require("module_1662");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];

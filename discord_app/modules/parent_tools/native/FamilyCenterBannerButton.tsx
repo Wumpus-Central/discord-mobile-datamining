@@ -1,6 +1,6 @@
-// === Module 17402: FamilyCenterBannerButton ===
+// === Module 17403: FamilyCenterBannerButton ===
 
-// Module 17402 (FamilyCenterBannerButton)
+// Module 17403 (FamilyCenterBannerButton)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
@@ -9,8 +9,8 @@ import _modDef2935 from "module_2935" /* 2935 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6754 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15789 */;
-import QrCodeIcon from "QrCodeIcon" /* 17405 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15790 */;
+import QrCodeIcon from "QrCodeIcon" /* 17406 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
@@ -64,7 +64,7 @@ function FamilyCenterTeenQRCodeButtonInner() {
       const obj2 = { action: React6.ShowQRCodeModal };
       AnalyticsUtilsDefault.track(AnalyticEvents.FAMILY_CENTER_ACTION, obj2);
       const obj4 = { linkCode: stateFromStores1, expiresAt: stateFromStores2, onRefresh: getLinkCode2 };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17403, dependencyMap.paths), metroImportDefault, obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17404, dependencyMap.paths), metroImportDefault, obj4);
     }
   }, items4);
   const obj8 = { direction: "horizontal", spacing: getLinkCode2(stateFromStores[9]).space.PX_8, style: tmp.container, children: null };

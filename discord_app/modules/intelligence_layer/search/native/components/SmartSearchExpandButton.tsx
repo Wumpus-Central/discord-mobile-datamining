@@ -1,6 +1,6 @@
-// === Module 20015: SmartSearchExpandButton ===
+// === Module 20016: SmartSearchExpandButton ===
 
-// Module 20015 (SmartSearchExpandButton)
+// Module 20016 (SmartSearchExpandButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef4723 from "module_4723" /* 4723 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
@@ -27,7 +27,7 @@ let result = size.fileFinishedImporting("modules/intelligence_layer/search/nativ
 
 export default noop.memo(function SmartSearchExpandButton(arg0) {
   ({ isCollapsed, onPress } = arg0);
-  const tmp3 = closure_10(onPress(20014).useSearchHostSurfaceColor());
+  const tmp3 = closure_10(onPress(20015).useSearchHostSurfaceColor());
   if (isCollapsed) {
     let ChevronSmallUpIcon = onPress(13428).ChevronSmallDownIcon;
   } else {
@@ -52,7 +52,7 @@ export default noop.memo(function SmartSearchExpandButton(arg0) {
   obj3.accessibilityLabel = intl.string(FKLBbW);
   obj3.onPress = callback;
   const items1 = [closure_7(closure_6, { style: tmp3.surface, pointerEvents: "none" }), ];
-  const obj = onPress(20014);
+  const obj = onPress(20015);
   const obj4 = { style: tmp3.surface, pointerEvents: "none" };
   items1[1] = closure_7(ChevronSmallUpIcon, { size: "sm", color: tmp11(575).colors.INTERACTIVE_ICON_DEFAULT });
   obj3.children = items1;

@@ -1,6 +1,6 @@
-// === Module 17882: AutomaticGainControlSetting ===
+// === Module 17883: AutomaticGainControlSetting ===
 
-// Module 17882 (AutomaticGainControlSetting)
+// Module 17883 (AutomaticGainControlSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

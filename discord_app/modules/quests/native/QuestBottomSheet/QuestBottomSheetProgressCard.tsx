@@ -1,6 +1,6 @@
-// === Module 17755: QuestBottomSheetProgressCard ===
+// === Module 17756: QuestBottomSheetProgressCard ===
 
-// Module 17755 (QuestBottomSheetProgressCard)
+// Module 17756 (QuestBottomSheetProgressCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
@@ -9,9 +9,9 @@ import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
 import Card from "Card" /* 7024 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9931 */;
 import AssetUtils from "AssetUtils" /* 10047 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17707 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17723 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17756 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17708 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17724 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17757 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -143,7 +143,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
     tmp7 = isQuestProgressing;
   }
   obj5.loading = !tmp7;
-  const items2 = [defaultRewardName(isQuestProgressing(17723), obj5), ];
+  const items2 = [defaultRewardName(isQuestProgressing(17724), obj5), ];
   let tmp18Result = null != memo;
   if (tmp18Result) {
     let obj6 = { style: tmp.instructionsText, variant: "body-sm/semibold", color: "text-subtle", children: memo };
@@ -177,7 +177,7 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   const memo2 = noop.useMemo(() => AssetUtils.getQuestAsset(quest, AssetUtils.QuestAssetType.QUEST_BAR_HERO_IMAGE), items2);
   const obj = quest(9931);
   let isHeroVideoSupportedResult = null != memo;
-  const obj2 = quest(17715);
+  const obj2 = quest(17716);
   const obj3 = { questId: quest.id, sourceQuestContent: quest.sourceQuestContent };
   if (isHeroVideoSupportedResult) {
     isHeroVideoSupportedResult = tmp2(9928).isHeroVideoSupported(memo.mimetype);
@@ -193,7 +193,7 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   } else {
     YsCuyF = tmp2(1114).t["74KqrR"];
   }
-  const watchTaskPressHandler = quest(17715).useWatchTaskPressHandler({ questId: quest.id, sourceQuestContent: quest.sourceQuestContent });
+  const watchTaskPressHandler = quest(17716).useWatchTaskPressHandler({ questId: quest.id, sourceQuestContent: quest.sourceQuestContent });
   let tmp12 = watchTaskPressHandler;
   if (tmp2Result2.useIsQuestAccessSuspended()) {
     tmp12 = openQuestAccessSuspendedBottomSheetDefault;

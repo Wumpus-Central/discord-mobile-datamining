@@ -1,21 +1,21 @@
-// === Module 17987: TypingIndicatorSetting ===
+// === Module 17988: TypingIndicatorSetting ===
 
-// Module 17987 (TypingIndicatorSetting)
+// Module 17988 (TypingIndicatorSetting)
 import util from "util" /* 1114 */;
 import _modDef4501 from "module_4501" /* 4501 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17231 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17988 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17232 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17989 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let DismissibleBadgeUtils = fn(17232);
+let DismissibleBadgeUtils = fn(17233);
 let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE, function useCanShowLaunchBadge() {
   return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
 });
-DismissibleBadgeUtils = fn(17232);
+DismissibleBadgeUtils = fn(17233);
 let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(fn(5234).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE, function useCanShowNewPresetsBadge() {
   return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
 });
@@ -26,14 +26,14 @@ const route = SettingBuilders.createRoute({
     return intl.string(_modDef4501["pT+BVM"]);
   },
   parent: null,
-  IconComponent: fn(17989).ChatDotsIcon,
+  IconComponent: fn(17990).ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
     const DismissibleContent = dismissible_content.DismissibleContent;
     return <tmp2 dismissibleContent={obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled ? DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE : DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE} newPremiumStyle />;
   },
   usePreNavigationAction() {
-    enabled = enabled(17988).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    enabled = enabled(17989).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     closure_1 = tmp;
     const tmp2 = closure_6();

@@ -1,12 +1,12 @@
-// === Module 19934: SearchScreenSearchBar ===
+// === Module 19935: SearchScreenSearchBar ===
 
-// Module 19934 (SearchScreenSearchBar)
+// Module 19935 (SearchScreenSearchBar)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import mergeProps from "mergeProps" /* 5534 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
-import layout_SearchBarDefault from "layout/SearchBar" /* 19935 */;
-import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 19937 */;
-import SearchFilterButtonDefault from "SearchFilterButton" /* 19942 */;
+import layout_SearchBarDefault from "layout/SearchBar" /* 19936 */;
+import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 19938 */;
+import SearchFilterButtonDefault from "SearchFilterButton" /* 19943 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20166: EasyChannelPermissionSettings ===
+// === Module 20167: EasyChannelPermissionSettings ===
 
-// Module 20166 (EasyChannelPermissionSettings)
+// Module 20167 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
@@ -11,7 +11,7 @@ import channel_permissions_ChannelPermissionsUtils from "channel_permissions/Cha
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20167 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20168 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

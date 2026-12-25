@@ -1,12 +1,12 @@
-// === Module 19034: WaterwheelsDiscoverPanel ===
+// === Module 19035: WaterwheelsDiscoverPanel ===
 
-// Module 19034 (WaterwheelsDiscoverPanel)
+// Module 19035 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
 import openUserSettings from "openUserSettings" /* 8443 */;
 import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9191 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15715 */;
-import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 19056 */;
-import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 19066 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15716 */;
+import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 19057 */;
+import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 19067 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -513,7 +513,7 @@ function WaterwheelsDiscoverFeed(enabled) {
         const obj2 = { key: text, content: null };
         const obj3 = { guildId: guildId.guildId, guildName: guildId.name, footerAction: null };
         let obj = dependencyMap(5834);
-        obj3.footerAction = closure_15(dependencyMap(19035).ServerActionButton, {
+        obj3.footerAction = closure_15(dependencyMap(19036).ServerActionButton, {
           server: guildId,
           fullWidth: true,
           onAction: function handleSheetAction(type, arg1) {
@@ -524,7 +524,7 @@ function WaterwheelsDiscoverFeed(enabled) {
             closure_0(type, arg1);
           }
         });
-        obj2.content = closure_15(closure_1(15756), obj3);
+        obj2.content = closure_15(closure_1(15757), obj3);
         obj.showActionSheet(obj2);
       })(guildId, (arg0, arg1) => callback2(closure_0, arg0, arg1));
     } catch (err) {
@@ -704,7 +704,7 @@ export default function WaterwheelsDiscoverPanel(style) {
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: null };
     const obj5 = {
-      onReset: tmp2(19050).retryWaterwheelsDiscover,
+      onReset: tmp2(19051).retryWaterwheelsDiscover,
       onError(arg0) {
           return gateReady(dependencyMap[38]).captureException(arg0, { tags: { feature: "waterwheels_discover" } });
         },
@@ -719,5 +719,5 @@ export default function WaterwheelsDiscoverPanel(style) {
     tmp7Result = closure_15(closure_7, obj4);
   }
   obj3.children = tmp7Result;
-  return closure_15(gateReady(18796), obj3);
+  return closure_15(gateReady(18797), obj3);
 };

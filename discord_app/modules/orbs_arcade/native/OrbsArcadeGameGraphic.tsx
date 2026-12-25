@@ -1,6 +1,6 @@
-// === Module 17659: OrbsArcadeGameGraphic ===
+// === Module 17660: OrbsArcadeGameGraphic ===
 
-// Module 17659 (OrbsArcadeGameGraphic)
+// Module 17660 (OrbsArcadeGameGraphic)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import AssetUtils from "AssetUtils" /* 10047 */;

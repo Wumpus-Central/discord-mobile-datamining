@@ -1,11 +1,11 @@
-// === Module 15915: GuildActionSheetGameProfileButton ===
+// === Module 15916: GuildActionSheetGameProfileButton ===
 
-// Module 15915 (GuildActionSheetGameProfileButton)
+// Module 15916 (GuildActionSheetGameProfileButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import _modDef8101 from "module_8101" /* 8101 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9600 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15913 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15914 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15914 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15915 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

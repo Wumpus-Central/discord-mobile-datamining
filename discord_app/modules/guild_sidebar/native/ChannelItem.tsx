@@ -1,6 +1,6 @@
-// === Module 18862: ChannelItem ===
+// === Module 18863: ChannelItem ===
 
-// Module 18862 (ChannelItem)
+// Module 18863 (ChannelItem)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -8,7 +8,7 @@ import FastImageDefault from "FastImage" /* 6121 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import BookCheckIcon2 from "BookCheckIcon" /* 6965 */;
 import BaseChannelItem from "BaseChannelItem" /* 13800 */;
-import _modDef18863 from "module_18863" /* 18863 */;
+import _modDef18864 from "module_18864" /* 18864 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
@@ -65,7 +65,7 @@ function ChannelIcon(arg0) {
       }
     }
     if (tmp2) {
-      let tmp12 = _modDef18863;
+      let tmp12 = _modDef18864;
       let BookCheckIcon = BookCheckIcon2.BookCheckIcon;
       let tmp9 = require;
     } else {
@@ -104,7 +104,7 @@ function DMChannelIcon(userId) {
   const items3 = [userId];
   const stateFromStoresObject = userId(504).useStateFromStoresObject(items2, () => ({ status: PresenceStore.getStatus(userId), isMobileOnline: PresenceStore.isMobileOnline(userId), isVROnline: PresenceStore.isVROnline(userId) }), items3);
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
-  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1189).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: "0d58e61e562c5031f46b78cbe36725ec" };
+  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1189).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: "text-feedback-warning" };
   const items4 = [tmp.avatarStatus, ];
   if (avatarStatusSelected) {
     avatarStatusSelected = tmp.avatarStatusSelected;

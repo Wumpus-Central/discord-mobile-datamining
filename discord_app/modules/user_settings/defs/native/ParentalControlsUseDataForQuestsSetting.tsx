@@ -1,10 +1,10 @@
-// === Module 18636: ParentalControlsUseDataForQuestsSetting ===
+// === Module 18637: ParentalControlsUseDataForQuestsSetting ===
 
-// Module 18636 (ParentalControlsUseDataForQuestsSetting)
+// Module 18637 (ParentalControlsUseDataForQuestsSetting)
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17335 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17339 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17336 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17340 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
 
 require = fn;

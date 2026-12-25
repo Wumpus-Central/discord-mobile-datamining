@@ -1,8 +1,8 @@
-// === Module 15726: RedesignAddAvatarModal ===
+// === Module 15727: RedesignAddAvatarModal ===
 
-// Module 15726 (RedesignAddAvatarModal)
+// Module 15727 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15738 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15739 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -83,7 +83,7 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15736);
+              const obj = tmp2(15737);
               obj11.description = tmp2(9081).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(9081);

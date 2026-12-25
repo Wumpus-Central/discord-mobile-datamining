@@ -1,6 +1,6 @@
-// === Module 19606: useConjureCollaboratorSettings ===
+// === Module 19607: useConjureCollaboratorSettings ===
 
-// Module 19606 (useConjureCollaboratorSettings)
+// Module 19607 (useConjureCollaboratorSettings)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -25,77 +25,122 @@ function existingRoleIds(arr, arr2) {
   }
 }
 let closure_10 = async function _saveRoleChange(arg0) {
-  closure_6 = tmp2;
-  closure_134_0 = closure_0;
-  closure_134_1 = closure_1;
-  ({ added: closure_134_2, removed: closure_134_3 } = closure_2);
-  await "formatToPlainString";
-  if (1 === tmp5) {
+  if (c9 === 2) {
+    c9 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
     if (arg0 === 1) {
-      c9 = 3;
       throw value;
     } else if (arg0 === 2) {
-      c9 = 3;
-      return { value, done: true };
+      const obj4 = { value, done: true };
+      return obj4;
     } else {
-      const project = closure_135_7.getProject(closure_134_0);
-      let prop;
-      if (project != null) {
-        prop = project.collaborator_role_ids;
-      }
-      closure_3 = prop;
-      if (prop == null) {
-        closure_3 = [];
-      }
-      closure_134_5 = closure_135_9(closure_3, closure_135_6.getSortedRoles(closure_134_1));
-      closure_4 = 0;
-      items = [];
-      closure_4 = HermesBuiltin.arraySpread(closure_134_5.filter((item) => !closure_1_3.includes(item)), closure_4);
-      closure_4 = HermesBuiltin.arraySpread(closure_134_2.filter((item) => !closure_1_5.includes(item)), closure_4);
-      closure_134_6 = items;
-      let flag = closure_134_6.length <= closure_135_0(closure_135_2[5]).MAX_PROJECT_COLLABORATOR_ROLES;
-      if (flag) {
-        let haveSameRoleIdsResult = null != project;
-        if (haveSameRoleIdsResult) {
-          const collaborator_role_ids = project.collaborator_role_ids;
-          closure_5 = collaborator_role_ids;
-          if (collaborator_role_ids == null) {
-            closure_5 = [];
-          }
-          haveSameRoleIdsResult = closure_135_0(closure_135_2[6]).haveSameRoleIds(closure_134_6, closure_5);
-          closure_135_0(closure_135_2[6]);
-        }
-        flag = true;
-        if (!haveSameRoleIdsResult) {
-          let obj7 = { collaborator_role_ids: closure_134_6.sort() };
-          let guild_id;
-          if (project != null) {
-            guild_id = project.guild_id;
-          }
-          if (null == guild_id) {
-            let obj9 = { guild_id: closure_134_1 };
-          } else {
-            obj9 = {};
-          }
-          const merged = Object.assign(obj9);
-          obj7 = closure_135_0(closure_135_2[7]).updateProjectSettings(closure_134_0, obj7);
-          c8 = 2;
-          c9 = 1;
-          closure_135_0(closure_135_2[7]);
-        }
-      }
+      return { value: "JSON", done: null };
     }
-  } else if (arg0 === 1) {
-    c9 = 3;
-    throw value;
   } else {
-    flag = true;
-    if (arg0 === 2) {
-      c9 = 3;
-      return { value, done: true };
+    try {
+      c9 = 2;
+      if (0 === c8) {
+        if (arg0 === 1) {
+          c9 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c9 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          closure_7 = tmp5;
+          closure_6 = tmp2;
+          closure_134_2 = undefined;
+          closure_134_3 = undefined;
+          closure_134_0 = closure_0;
+          closure_134_1 = closure_1;
+          ({ added: closure_134_2, removed: closure_134_3 } = closure_2);
+          let project;
+          closure_134_5 = undefined;
+          closure_134_6 = undefined;
+          c8 = 1;
+          c9 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else {
+        if (1 === tmp5) {
+          if (arg0 === 1) {
+            c9 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c9 = 3;
+            const obj6 = { value, done: true };
+            return obj6;
+          } else {
+            project = closure_135_7.getProject(closure_134_0);
+            let prop;
+            if (project != null) {
+              prop = project.collaborator_role_ids;
+            }
+            closure_3 = prop;
+            if (prop == null) {
+              closure_3 = [];
+            }
+            closure_134_5 = closure_135_9(closure_3, closure_135_6.getSortedRoles(closure_134_1));
+            closure_4 = 0;
+            items = [];
+            closure_4 = HermesBuiltin.arraySpread(closure_134_5.filter((item) => !closure_1_3.includes(item)), closure_4);
+            closure_4 = HermesBuiltin.arraySpread(closure_134_2.filter((item) => !closure_1_5.includes(item)), closure_4);
+            closure_134_6 = items;
+            let flag = closure_134_6.length <= closure_135_0(closure_135_2[5]).MAX_PROJECT_COLLABORATOR_ROLES;
+            if (flag) {
+              let haveSameRoleIdsResult = null != project;
+              if (haveSameRoleIdsResult) {
+                const collaborator_role_ids = project.collaborator_role_ids;
+                closure_5 = collaborator_role_ids;
+                if (collaborator_role_ids == null) {
+                  closure_5 = [];
+                }
+                haveSameRoleIdsResult = closure_135_0(closure_135_2[6]).haveSameRoleIds(closure_134_6, closure_5);
+                const obj2 = closure_135_0(closure_135_2[6]);
+              }
+              flag = true;
+              if (!haveSameRoleIdsResult) {
+                let obj7 = { collaborator_role_ids: closure_134_6.sort() };
+                let guild_id;
+                if (project != null) {
+                  guild_id = project.guild_id;
+                }
+                if (null == guild_id) {
+                  const obj8 = { guild_id: closure_134_1 };
+                  let obj9 = obj8;
+                } else {
+                  obj9 = {};
+                }
+                const merged = Object.assign(obj9);
+                obj7 = closure_135_0(closure_135_2[7]).updateProjectSettings(closure_134_0, obj7);
+                c8 = 2;
+                c9 = 1;
+                const obj3 = closure_135_0(closure_135_2[7]);
+              }
+            }
+          }
+        } else if (arg0 === 1) {
+          c9 = 3;
+          throw value;
+        } else {
+          flag = true;
+          if (arg0 === 2) {
+            c9 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
+        }
+        c9 = 3;
+        const obj10 = { value: flag, done: true };
+        return obj10;
+      }
+    } catch (tmp46) {
+      c9 = tmp;
+      throw tmp46;
     }
   }
-  return flag;
 };
 let set = new Set();
 const size = fn(2);

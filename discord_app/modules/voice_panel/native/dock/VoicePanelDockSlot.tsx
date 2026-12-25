@@ -1,6 +1,6 @@
-// === Module 19219: VoicePanelDockSlot ===
+// === Module 19220: VoicePanelDockSlot ===
 
-// Module 19219 (VoicePanelDockSlot)
+// Module 19220 (VoicePanelDockSlot)
 import _mod1662 from "module_1662" /* 1662 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
 import spring_spring from "spring/spring" /* 5936 */;
@@ -8,10 +8,10 @@ import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12149 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19220 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19307 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19221 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19308 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17677 */;
+import QuestDockStore from "QuestDockStore" /* 17678 */;
 
 const _modDef1662 = _mod1662;
 
@@ -142,7 +142,7 @@ function VoicePanelDockSlotDock(micLive) {
       const items12 = [StyleSheet.absoluteFill, animatedStyle];
       obj5.style = items12;
       obj5.onLayout = callback;
-      obj5.children = React5(tmp(19222), { isInSlot: true });
+      obj5.children = React5(tmp(19223), { isInSlot: true });
       items11[1] = React5(tmp(1662).View, obj5);
       const obj6 = { style: null, pointerEvents: "none", children: null };
       const items13 = [StyleSheet.absoluteFill, ];

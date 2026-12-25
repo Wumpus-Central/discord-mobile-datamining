@@ -1,10 +1,10 @@
-// === Module 19551: ConjurePublishHeaderButton ===
+// === Module 19552: ConjurePublishHeaderButton ===
 
-// Module 19551 (ConjurePublishHeaderButton)
+// Module 19552 (ConjurePublishHeaderButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19552 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19553 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 
@@ -33,12 +33,12 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const publishReviewStatus = project(19561).usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj = project(19561);
-  const conjurePublishStarting = project(19553).useConjurePublishStarting(project.id);
-  const obj2 = project(19553);
-  const conjurePublishChanges = project(19556).useConjurePublishChanges(project.id);
-  const obj3 = project(19556);
+  const publishReviewStatus = project(19562).usePublishReviewStatus((arg0) => arg0[project.id]);
+  const obj = project(19562);
+  const conjurePublishStarting = project(19554).useConjurePublishStarting(project.id);
+  const obj2 = project(19554);
+  const conjurePublishChanges = project(19557).useConjurePublishChanges(project.id);
+  const obj3 = project(19557);
   items = [ActionSheetStore];
   const stateFromStores = project(504).useStateFromStores(items, () => {
     key = key.getKey();
@@ -64,8 +64,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      listed = tmp3(19561).hasReviewableChanges(conjurePublishChanges);
-      const tmp3Result = tmp3(19561);
+      listed = tmp3(19562).hasReviewableChanges(conjurePublishChanges);
+      const tmp3Result = tmp3(19562);
     }
     let tmp15 = "primary" === variant || listed;
     if ("guild" !== project.install_scope) {

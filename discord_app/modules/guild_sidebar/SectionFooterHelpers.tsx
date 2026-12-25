@@ -1,6 +1,6 @@
-// === Module 18991: SectionFooterHelpers ===
+// === Module 18992: SectionFooterHelpers ===
 
-// Module 18991 (SectionFooterHelpers)
+// Module 18992 (SectionFooterHelpers)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import ChannelListState from "ChannelListState" /* 9993 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;

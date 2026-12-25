@@ -1,6 +1,6 @@
-// === Module 18960: useConjureProjects ===
+// === Module 18961: useConjureProjects ===
 
-// Module 18960 (useConjureProjects)
+// Module 18961 (useConjureProjects)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

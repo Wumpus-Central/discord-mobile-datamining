@@ -1,6 +1,6 @@
-// === Module 20379: shared/renderChannelBadge ===
+// === Module 20380: shared/renderChannelBadge ===
 
-// Module 20379 (shared/renderChannelBadge)
+// Module 20380 (shared/renderChannelBadge)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import NumberUtils from "NumberUtils" /* 2034 */;

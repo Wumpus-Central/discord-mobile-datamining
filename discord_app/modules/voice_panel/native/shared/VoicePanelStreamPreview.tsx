@@ -1,6 +1,6 @@
-// === Module 16304: VoicePanelStreamPreview ===
+// === Module 16305: VoicePanelStreamPreview ===
 
-// Module 16304 (VoicePanelStreamPreview)
+// Module 16305 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14977 */;

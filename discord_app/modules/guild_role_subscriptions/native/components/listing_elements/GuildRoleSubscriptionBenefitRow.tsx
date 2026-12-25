@@ -1,12 +1,12 @@
-// === Module 17864: GuildRoleSubscriptionBenefitRow ===
+// === Module 17865: GuildRoleSubscriptionBenefitRow ===
 
-// Module 17864 (GuildRoleSubscriptionBenefitRow)
+// Module 17865 (GuildRoleSubscriptionBenefitRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
-import EmojiIconDefault from "EmojiIcon" /* 17862 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17865 */;
+import EmojiIconDefault from "EmojiIcon" /* 17863 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17866 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -53,16 +53,16 @@ export function ChannelBenefitRow(benefit) {
   if (null != stateFromStores) {
     const obj3 = { style: tmp.channelTitle, children: null };
     const obj4 = { style: tmp.channelIcon, size: "xs", color: "interactive-text-default" };
-    const items2 = [tmp2(17865).renderChannelIcon(stateFromStores, obj4), ];
+    const items2 = [tmp2(17866).renderChannelIcon(stateFromStores, obj4), ];
     const obj5 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: tmp5 };
     items2[1] = closure_5(tmp2(5925).Text, obj5);
     obj3.children = items2;
     tmp7 = closure_6(View, obj3);
-    const tmp2Result = tmp2(17865);
+    const tmp2Result = tmp2(17866);
   }
   const obj6 = { emojiId: null, guildId: null, title: null, description: null };
   tmp5 = useChannelNameDefault(stateFromStores);
-  obj6.emojiId = benefit(17865).getBenefitEmojiId(benefit);
+  obj6.emojiId = benefit(17866).getBenefitEmojiId(benefit);
   obj6.guildId = benefit.guildId;
   obj6.title = tmp7;
   obj6.description = benefit.description;

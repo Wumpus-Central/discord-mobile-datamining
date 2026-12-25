@@ -1,6 +1,6 @@
-// === Module 21329: ChannelSelectorActionSheet ===
+// === Module 21330: ChannelSelectorActionSheet ===
 
-// Module 21329 (ChannelSelectorActionSheet)
+// Module 21330 (ChannelSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -25,7 +25,7 @@ function ChannelRow(channel) {
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(6022)(channel);
   items = [onChannelSelected, channel];
-  const channelIconComponentOrDefault = channel(17865).getChannelIconComponentOrDefault(channel, guild);
+  const channelIconComponentOrDefault = channel(17866).getChannelIconComponentOrDefault(channel, guild);
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onChannelSelected(channel);

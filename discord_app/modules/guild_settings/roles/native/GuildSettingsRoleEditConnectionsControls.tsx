@@ -1,6 +1,6 @@
-// === Module 21117: GuildSettingsRoleEditConnectionsControls ===
+// === Module 21118: GuildSettingsRoleEditConnectionsControls ===
 
-// Module 21117 (GuildSettingsRoleEditConnectionsControls)
+// Module 21118 (GuildSettingsRoleEditConnectionsControls)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,11 +16,11 @@ import TableRadioRow from "TableRadioRow" /* 7114 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
 import InlineNotice from "InlineNotice" /* 8272 */;
 import CirclePlusIcon from "CirclePlusIcon" /* 12432 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21104 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 21118 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21105 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 21119 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7796 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21086 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21087 */;
 
 require = fn;
 function HeaderSection(arg0) {
@@ -211,7 +211,7 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(21120, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(21121, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
@@ -356,7 +356,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
   const obj9 = {
     handleConnectionTapped(connectionType, applicationId) {
       items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "body", value: 297531586172107800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "rejectWithError", value: "ear_with_hearing_aid_light_skin_tone" };
       items.push(obj);
       if (AND === ConnectionsUtils.ConnectionConfigurationRuleOperator.AND) {
         if (0 === items.length) {

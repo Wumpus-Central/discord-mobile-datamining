@@ -1,6 +1,6 @@
-// === Module 17593: BountiesModalEndedCtaButtons ===
+// === Module 17594: BountiesModalEndedCtaButtons ===
 
-// Module 17593 (BountiesModalEndedCtaButtons)
+// Module 17594 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import QuestContent from "QuestContent" /* 6276 */;

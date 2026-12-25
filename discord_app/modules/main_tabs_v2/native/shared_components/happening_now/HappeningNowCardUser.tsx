@@ -1,6 +1,6 @@
-// === Module 18837: HappeningNowCardUser ===
+// === Module 18838: HappeningNowCardUser ===
 
-// Module 18837 (HappeningNowCardUser)
+// Module 18838 (HappeningNowCardUser)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import noop from "module_19" /* 19 */;
@@ -9,7 +9,7 @@ import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(17924).HappeningNowCardTrackingType;
+let closure_7 = fn(17925).HappeningNowCardTrackingType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const LARGE = fn(1189).AvatarSizes.LARGE;

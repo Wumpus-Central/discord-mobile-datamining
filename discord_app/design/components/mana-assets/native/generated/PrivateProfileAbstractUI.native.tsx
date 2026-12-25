@@ -1,10 +1,10 @@
-// === Module 19174: PrivateProfileAbstractUI ===
+// === Module 19175: PrivateProfileAbstractUI ===
 
-// Module 19174 (PrivateProfileAbstractUI)
+// Module 19175 (PrivateProfileAbstractUI)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef19175 from "module_19175" /* 19175 */;
 import _modDef19176 from "module_19176" /* 19176 */;
 import _modDef19177 from "module_19177" /* 19177 */;
+import _modDef19178 from "module_19178" /* 19178 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class PrivateProfileAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19175 }, 3: null };
-let obj2 = { uri: _modDef19175 };
-obj[2] = { uri: _modDef19176 };
-const obj3 = { uri: _modDef19176 };
-obj[3] = { uri: _modDef19177 };
+let obj = { 1: null, 2: { uri: _modDef19176 }, 3: null };
+let obj2 = { uri: _modDef19176 };
+obj[2] = { uri: _modDef19177 };
+const obj3 = { uri: _modDef19177 };
+obj[3] = { uri: _modDef19178 };
 PrivateProfileAbstractUI.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PrivateProfileAbstractUI.native.tsx");

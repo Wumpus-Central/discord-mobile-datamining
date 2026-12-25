@@ -1,9 +1,9 @@
-// === Module 18856: FavoritesGuildCategoryActionSheet ===
+// === Module 18857: FavoritesGuildCategoryActionSheet ===
 
-// Module 18856 (FavoritesGuildCategoryActionSheet)
+// Module 18857 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18857 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18858 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5596 */;
 

@@ -1,6 +1,6 @@
-// === Module 17051: ProfileCustomizationProfileSelector ===
+// === Module 17052: ProfileCustomizationProfileSelector ===
 
-// Module 17051 (ProfileCustomizationProfileSelector)
+// Module 17052 (ProfileCustomizationProfileSelector)
 import nativeDefault from "native" /* 575 */;
 import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5850 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-let closure_4 = fn(17052).PROFILE_SELECTOR_ACTION_SHEET_KEY;
+let closure_4 = fn(17053).PROFILE_SELECTOR_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 } };

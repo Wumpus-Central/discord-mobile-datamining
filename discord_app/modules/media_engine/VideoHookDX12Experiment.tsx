@@ -1,6 +1,6 @@
-// === Module 16490: VideoHookDX12Experiment ===
+// === Module 16491: VideoHookDX12Experiment ===
 
-// Module 16490 (VideoHookDX12Experiment)
+// Module 16491 (VideoHookDX12Experiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

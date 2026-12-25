@@ -1,6 +1,6 @@
-// === Module 16353: ConjureServerWidgetUpsell ===
+// === Module 16354: ConjureServerWidgetUpsell ===
 
-// Module 16353 (ConjureServerWidgetUpsell)
+// Module 16354 (ConjureServerWidgetUpsell)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -10,9 +10,9 @@ import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840
 import IconButton from "IconButton" /* 8275 */;
 import XLargeIcon from "XLargeIcon" /* 10851 */;
 import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15454 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16354 */;
-import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16364 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16365 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16355 */;
+import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16365 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16366 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function ServerWidgetUpsellCard(arg0) {
   ({ userId, widget } = arg0);
   let onDismiss;
   ({ guildId, cardStyle } = arg0);
-  const conjureServerWidgetUpsellDetails = widget(16354).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
+  const conjureServerWidgetUpsellDetails = widget(16355).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
   } else {
@@ -83,7 +83,7 @@ function ServerWidgetUpsellCard(arg0) {
     const obj2 = { userId, widget, cardStyle, rendererProps, previewHeader: null, footer: null };
     const obj3 = { applicationName: application.name, onDismiss, children: null };
     const obj4 = { guild, creator };
-    obj3.children = closure_4(widget(16364).ServerWidgetAttribution, obj4);
+    obj3.children = closure_4(widget(16365).ServerWidgetAttribution, obj4);
     obj2.previewHeader = closure_4(PreviewHeader, obj3);
     const obj5 = {
       variant: "server",
@@ -97,10 +97,10 @@ function ServerWidgetUpsellCard(arg0) {
     const intl = widget(1114).intl;
     obj6.children = intl.string(onDismiss(4499)["7RQEoP"]);
     obj5.children = closure_4(widget(5925).Text, obj6);
-    obj2.footer = closure_4(onDismiss(16364), obj5);
+    obj2.footer = closure_4(onDismiss(16365), obj5);
     return closure_4(tmp6, obj2);
   }
-  const obj = widget(16354);
+  const obj = widget(16355);
 }
 const View = fn(17).View;
 const CARD_PADDING = fn(7887).CARD_PADDING;

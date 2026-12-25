@@ -1,6 +1,6 @@
-// === Module 18473: UserSettingsDesignSystemBadge ===
+// === Module 18474: UserSettingsDesignSystemBadge ===
 
-// Module 18473 (UserSettingsDesignSystemBadge)
+// Module 18474 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

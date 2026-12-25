@@ -1,12 +1,12 @@
-// === Module 17420: FamilyCenterActivitySection ===
+// === Module 17421: FamilyCenterActivitySection ===
 
-// Module 17420 (FamilyCenterActivitySection)
+// Module 17421 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8582 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8585 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17415 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17416 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -78,14 +78,14 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterActivitySection(displayType) {
   displayType = displayType.displayType;
   let loadMoreButton = closure_13();
-  const actionsForDisplayType = displayType(17415).useActionsForDisplayType(displayType);
-  const obj = displayType(17415);
-  const actionTotalsForDisplayType = displayType(17415).useActionTotalsForDisplayType(displayType);
+  const actionsForDisplayType = displayType(17416).useActionsForDisplayType(displayType);
+  const obj = displayType(17416);
+  const actionTotalsForDisplayType = displayType(17416).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
     const intl = displayType(1114).intl;
     displayType(6115).presentFailedToast(intl.string(loadMore(2935).Wu8BK2));
   }, []);
-  const obj2 = displayType(17415);
+  const obj2 = displayType(17416);
   const familyCenterActions = displayType(13083).useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const tmp7 = _slicedToArray(noop.useState(closure_7), 2);
@@ -102,7 +102,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const formatToPlainStringResult = intl.formatToPlainString(loadMore(2935)["7dMmJY"], obj4);
     const obj5 = { style: loadMoreButton.container, children: null };
     const obj6 = { displayType };
-    const items1 = [closure_9(FamilyCenterActivitySectionHeader, obj6), substr.map((action) => closure_1_9(loadMore(17421), { action }, action.event_id)), ];
+    const items1 = [closure_9(FamilyCenterActivitySectionHeader, obj6), substr.map((action) => closure_1_9(loadMore(17422), { action }, action.event_id)), ];
     if (substr.length >= actionTotalsForDisplayType) {
       items1[2] = null;
       obj5.children = items1;

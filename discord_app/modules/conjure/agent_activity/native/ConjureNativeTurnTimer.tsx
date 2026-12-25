@@ -1,9 +1,9 @@
-// === Module 19820: ConjureNativeTurnTimer ===
+// === Module 19821: ConjureNativeTurnTimer ===
 
-// Module 19820 (ConjureNativeTurnTimer)
+// Module 19821 (ConjureNativeTurnTimer)
 import Text_Text from "Text/Text" /* 5925 */;
 import ConjureDuration from "ConjureDuration" /* 11134 */;
-import useConjureElapsedMs from "useConjureElapsedMs" /* 19821 */;
+import useConjureElapsedMs from "useConjureElapsedMs" /* 19822 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

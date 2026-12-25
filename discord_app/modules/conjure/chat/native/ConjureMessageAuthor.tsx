@@ -1,16 +1,16 @@
-// === Module 19674: ConjureMessageAuthor ===
+// === Module 19675: ConjureMessageAuthor ===
 
-// Module 19674 (ConjureMessageAuthor)
+// Module 19675 (ConjureMessageAuthor)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19665 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19675 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19676 */;
-import _modDef19679 from "module_19679" /* 19679 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19666 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19676 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19677 */;
+import _modDef19680 from "module_19680" /* 19680 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -61,7 +61,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);
 let obj2 = { header: { flexDirection: "row", alignItems: "baseline", gap: nativeDefault.space.PX_8 }, name: { flexShrink: 1 }, time: { flexShrink: 0 }, agentAvatar: null };
-let size = { width: fn(19665).MESSAGE_AVATAR_SIZE, height: fn(19665).MESSAGE_AVATAR_SIZE, borderRadius: fn(19665).MESSAGE_AVATAR_SIZE / 2 };
+let size = { width: fn(19666).MESSAGE_AVATAR_SIZE, height: fn(19666).MESSAGE_AVATAR_SIZE, borderRadius: fn(19666).MESSAGE_AVATAR_SIZE / 2 };
 obj2.agentAvatar = size;
 const metroImportDefault = createStyles.createStyles(obj2);
 size = fn(2);
@@ -132,7 +132,7 @@ export function ConjureAvatar() {
   }
   const obj2 = { source: null, style: null };
   const tmp3 = closure_7();
-  obj2.source = _modDef19679;
+  obj2.source = _modDef19680;
   items = [tmp3.agentAvatar, tmp5];
   obj2.style = items;
   return hasOwnProperty(FastImageDefault, obj2);

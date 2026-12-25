@@ -1,6 +1,6 @@
-// === Module 18472: DesignSystemBadgeSetting ===
+// === Module 18473: DesignSystemBadgeSetting ===
 
-// Module 18472 (DesignSystemBadgeSetting)
+// Module 18473 (DesignSystemBadgeSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

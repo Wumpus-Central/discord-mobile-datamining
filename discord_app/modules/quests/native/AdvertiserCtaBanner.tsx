@@ -1,6 +1,6 @@
-// === Module 17588: AdvertiserCtaBanner ===
+// === Module 17589: AdvertiserCtaBanner ===
 
-// Module 17588 (AdvertiserCtaBanner)
+// Module 17589 (AdvertiserCtaBanner)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;

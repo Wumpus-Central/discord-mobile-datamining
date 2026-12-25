@@ -1,6 +1,6 @@
-// === Module 19244: VoicePanelDockDragHandle ===
+// === Module 19245: VoicePanelDockDragHandle ===
 
-// Module 19244 (VoicePanelDockDragHandle)
+// Module 19245 (VoicePanelDockDragHandle)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;

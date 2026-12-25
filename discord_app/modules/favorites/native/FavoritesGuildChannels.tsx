@@ -1,22 +1,22 @@
-// === Module 19073: FavoritesGuildChannels ===
+// === Module 19074: FavoritesGuildChannels ===
 
-// Module 19073 (FavoritesGuildChannels)
+// Module 19074 (FavoritesGuildChannels)
 import useFontScale from "useFontScale" /* 5946 */;
 import useScaledRowHeightDefault from "useScaledRowHeight" /* 7585 */;
-import RedesignChannelList from "RedesignChannelList" /* 18849 */;
-import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18942 */;
-import useShouldRenderChannelList from "useShouldRenderChannelList" /* 19013 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19074 */;
-import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 19076 */;
+import RedesignChannelList from "RedesignChannelList" /* 18850 */;
+import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18943 */;
+import useShouldRenderChannelList from "useShouldRenderChannelList" /* 19014 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19075 */;
+import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 19077 */;
 import noop from "module_19" /* 19 */;
 
-const ChannelListPanelBackdropDefault = tmp2(18796);
-const ChannelListStickyHeaderDefault = tmp2(18878);
-const FavoritesGuildSuggestedChannelsDefault = tmp2(18942);
-const FavoritesGuildSuggestionsLoaderDefault = tmp2(19077);
-const FavoritesGuildSidebarHeaderDefault = tmp2(19082);
+const ChannelListPanelBackdropDefault = tmp2(18797);
+const ChannelListStickyHeaderDefault = tmp2(18879);
+const FavoritesGuildSuggestedChannelsDefault = tmp2(18943);
+const FavoritesGuildSuggestionsLoaderDefault = tmp2(19078);
+const FavoritesGuildSidebarHeaderDefault = tmp2(19083);
 require = fn;
-let closure_3 = fn(18943).useFavoritesGuildSuggestionCount;
+let closure_3 = fn(18944).useFavoritesGuildSuggestionCount;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
 const size = fn(2);

@@ -128,9 +128,9 @@ let closure_17 = async function _onCreateServer(arg0) {
         }
         c3 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp11) {
+      } catch (tmp8) {
         c3 = tmp;
-        throw tmp11;
+        throw tmp8;
       }
     }
   })();

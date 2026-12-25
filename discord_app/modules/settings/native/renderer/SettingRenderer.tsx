@@ -1,6 +1,6 @@
-// === Module 17198: SettingRenderer ===
+// === Module 17199: SettingRenderer ===
 
-// Module 17198 (SettingRenderer)
+// Module 17199 (SettingRenderer)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
@@ -19,15 +19,15 @@ import TableSwitchRow from "TableSwitchRow" /* 7879 */;
 import FormSwitch from "FormSwitch" /* 7880 */;
 import ClydeIcon from "ClydeIcon" /* 10767 */;
 import VolumeSliderDefault from "VolumeSlider" /* 14874 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17199 */;
-import useHighlightSettingItem from "useHighlightSettingItem" /* 17201 */;
-import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17202 */;
-import Tracking from "Tracking" /* 17203 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17200 */;
+import useHighlightSettingItem from "useHighlightSettingItem" /* 17202 */;
+import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17203 */;
+import Tracking from "Tracking" /* 17204 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17197 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17198 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 const GuildIconDefault = GuildIcon;
@@ -499,8 +499,8 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   ({ variant, useTrailing, useIsDisabled, useDescription, start, end, IconComponent } = arg0);
   let trailing;
   ({ setting, useTitle } = arg0);
-  let highlightSettingItem = trailing(17201).useHighlightSettingItem(setting);
-  let obj = trailing(17201);
+  let highlightSettingItem = trailing(17202).useHighlightSettingItem(setting);
+  let obj = trailing(17202);
   items = [LocaleStore];
   const stateFromStores = trailing(504).useStateFromStores(items, () => callback.locale);
   trailing = undefined;

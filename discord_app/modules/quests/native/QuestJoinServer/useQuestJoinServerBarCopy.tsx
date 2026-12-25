@@ -1,6 +1,6 @@
-// === Module 17754: useQuestJoinServerBarCopy ===
+// === Module 17755: useQuestJoinServerBarCopy ===
 
-// Module 17754 (useQuestJoinServerBarCopy)
+// Module 17755 (useQuestJoinServerBarCopy)
 import util from "util" /* 1114 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
 import QuestCopyHooks from "QuestCopyHooks" /* 15013 */;

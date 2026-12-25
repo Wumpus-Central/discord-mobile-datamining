@@ -1,6 +1,6 @@
-// === Module 20802: useGameOrganizationInviteFetch ===
+// === Module 20803: useGameOrganizationInviteFetch ===
 
-// Module 20802 (useGameOrganizationInviteFetch)
+// Module 20803 (useGameOrganizationInviteFetch)
 import DurationsDefault from "Durations" /* 1088 */;
 import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12640 */;
 import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12641 */;

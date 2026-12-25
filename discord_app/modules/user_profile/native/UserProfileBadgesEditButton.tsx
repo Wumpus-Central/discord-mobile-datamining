@@ -1,11 +1,11 @@
-// === Module 17087: UserProfileBadgesEditButton ===
+// === Module 17088: UserProfileBadgesEditButton ===
 
-// Module 17087 (UserProfileBadgesEditButton)
+// Module 17088 (UserProfileBadgesEditButton)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14399 */;
 import BadgeUtils from "BadgeUtils" /* 14401 */;
-import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 17088 */;
+import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 17089 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10645 */;

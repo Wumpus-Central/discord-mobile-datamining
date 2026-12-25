@@ -1,6 +1,6 @@
-// === Module 18798: MessagesEmptyState ===
+// === Module 18799: MessagesEmptyState ===
 
-// Module 18798 (MessagesEmptyState)
+// Module 18799 (MessagesEmptyState)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useNavigation from "useNavigation" /* 1509 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10162 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17685 */;
-import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18799 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17686 */;
+import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18800 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

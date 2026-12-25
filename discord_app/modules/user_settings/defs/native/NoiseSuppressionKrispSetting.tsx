@@ -1,6 +1,6 @@
-// === Module 17878: NoiseSuppressionKrispSetting ===
+// === Module 17879: NoiseSuppressionKrispSetting ===
 
-// Module 17878 (NoiseSuppressionKrispSetting)
+// Module 17879 (NoiseSuppressionKrispSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14891 */;

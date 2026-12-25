@@ -1,14 +1,14 @@
-// === Module 19480: GuildHomeResources ===
+// === Module 19481: GuildHomeResources ===
 
-// Module 19480 (GuildHomeResources)
+// Module 19481 (GuildHomeResources)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13738 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19474 */;
-import _modDef19481 from "module_19481" /* 19481 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19475 */;
 import _modDef19482 from "module_19482" /* 19482 */;
+import _modDef19483 from "module_19483" /* 19483 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -44,7 +44,7 @@ function ResourceChannelRow(channelId) {
   }
   const obj6 = channelId(9201);
   let flag = channelId(12947).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19483)(firstResult);
+  const tmp11 = stateFromStores(19484)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -145,14 +145,14 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19481 }, 3: null };
-let obj2 = { uri: _modDef19481 };
-obj[2] = { uri: _modDef19481 };
-let obj3 = { uri: _modDef19481 };
-obj[3] = { uri: _modDef19482 };
+let obj = { 1: null, 2: { uri: _modDef19482 }, 3: null };
+let obj2 = { uri: _modDef19482 };
+obj[2] = { uri: _modDef19482 };
+let obj3 = { uri: _modDef19482 };
+obj[3] = { uri: _modDef19483 };
 const createStyles = fn(5398);
 let obj6 = { container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" }, emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" }, channelContainer: null, messageContent: null, textContent: null, thumbnail: null, emptyStateImage: null, icon: null };
-let obj4 = { uri: _modDef19482 };
+let obj4 = { uri: _modDef19483 };
 obj6.channelContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "flex-start" };
 obj6.messageContent = { marginTop: 8 };
 obj6.textContent = { flex: 1 };

@@ -1,6 +1,6 @@
-// === Module 20051: NoSearchResultsScreen ===
+// === Module 20052: NoSearchResultsScreen ===
 
-// Module 20051 (NoSearchResultsScreen)
+// Module 20052 (NoSearchResultsScreen)
 import SmartSearchUtils from "SmartSearchUtils" /* 12394 */;
 import TrackingDefault from "Tracking" /* 12413 */;
 import noop from "module_19" /* 19 */;

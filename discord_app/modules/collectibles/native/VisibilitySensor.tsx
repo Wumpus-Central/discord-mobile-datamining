@@ -1,6 +1,6 @@
-// === Module 18532: VisibilitySensor ===
+// === Module 18533: VisibilitySensor ===
 
-// Module 18532 (VisibilitySensor)
+// Module 18533 (VisibilitySensor)
 import _mod17 from "module_17" /* 17 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import noop_mod from "module_19" /* 19 */;

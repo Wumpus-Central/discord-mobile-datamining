@@ -1,6 +1,6 @@
-// === Module 19126: useSubtitleStyles ===
+// === Module 19127: useSubtitleStyles ===
 
-// Module 19126 (useSubtitleStyles)
+// Module 19127 (useSubtitleStyles)
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 19039: DiscoverShortWindowLayout ===
+// === Module 19040: DiscoverShortWindowLayout ===
 
-// Module 19039 (DiscoverShortWindowLayout)
+// Module 19040 (DiscoverShortWindowLayout)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import size from "module_2" /* 2 */;
 

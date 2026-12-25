@@ -1,6 +1,6 @@
-// === Module 16469: WideBannerDismissibleContentVersion ===
+// === Module 16470: WideBannerDismissibleContentVersion ===
 
-// Module 16469 (WideBannerDismissibleContentVersion)
+// Module 16470 (WideBannerDismissibleContentVersion)
 import ShopBlockType from "ShopBlockType" /* 8554 */;
 import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8566 */;
 

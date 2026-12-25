@@ -1,6 +1,6 @@
-// === Module 18093: DisplayMediaUploadsSetting ===
+// === Module 18094: DisplayMediaUploadsSetting ===
 
-// Module 18093 (DisplayMediaUploadsSetting)
+// Module 18094 (DisplayMediaUploadsSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

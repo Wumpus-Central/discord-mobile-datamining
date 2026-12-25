@@ -1,6 +1,6 @@
-// === Module 20519: VoicePanelGridAlignmentSentry ===
+// === Module 20520: VoicePanelGridAlignmentSentry ===
 
-// Module 20519 (VoicePanelGridAlignmentSentry)
+// Module 20520 (VoicePanelGridAlignmentSentry)
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149922 */ function() { ... });
+                                              obj.measureInWindow(/* F149969 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

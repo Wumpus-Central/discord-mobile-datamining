@@ -1,12 +1,12 @@
-// === Module 18989: DMChannel ===
+// === Module 18990: DMChannel ===
 
-// Module 18989 (DMChannel)
+// Module 18990 (DMChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9458 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10880 */;
-import useCallA11yStateDefault from "useCallA11yState" /* 18778 */;
-import ChannelItemDefault from "ChannelItem" /* 18862 */;
+import useCallA11yStateDefault from "useCallA11yState" /* 18779 */;
+import ChannelItemDefault from "ChannelItem" /* 18863 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;

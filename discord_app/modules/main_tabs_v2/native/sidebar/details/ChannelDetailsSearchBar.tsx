@@ -1,6 +1,6 @@
-// === Module 19933: ChannelDetailsSearchBar ===
+// === Module 19934: ChannelDetailsSearchBar ===
 
-// Module 19933 (ChannelDetailsSearchBar)
+// Module 19934 (ChannelDetailsSearchBar)
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12422 */;
 import noop from "module_19" /* 19 */;
 import SearchQueryStore from "SearchQueryStore" /* 12406 */;

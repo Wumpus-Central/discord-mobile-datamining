@@ -1,6 +1,6 @@
-// === Module 18349: SimpleRequestOTPActionSheet ===
+// === Module 18350: SimpleRequestOTPActionSheet ===
 
-// Module 18349 (SimpleRequestOTPActionSheet)
+// Module 18350 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;

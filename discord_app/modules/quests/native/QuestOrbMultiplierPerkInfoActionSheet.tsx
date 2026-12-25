@@ -1,6 +1,6 @@
-// === Module 17762: QuestOrbMultiplierPerkInfoActionSheet ===
+// === Module 17763: QuestOrbMultiplierPerkInfoActionSheet ===
 
-// Module 17762 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 17763 (QuestOrbMultiplierPerkInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -149,6 +149,6 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   let obj3 = { visible: orbMultiplierEligibility === multiplier(10055).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(10055).QuestOrbMultiplierEligibilityType.UPSELL, children: null };
   const tmp4 = orbMultiplierEligibility === multiplier(10055).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(10055).QuestOrbMultiplierEligibilityType.UPSELL;
   obj3.children = closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result });
-  obj2.children = closure_8(orbMultiplierEligibility(17759), obj3);
+  obj2.children = closure_8(orbMultiplierEligibility(17760), obj3);
   return closure_8(multiplier(7818).BottomSheet, obj2);
 };

@@ -1,6 +1,6 @@
-// === Module 17235: handleOpenUnconfirmedAgeGroupSupportArticle ===
+// === Module 17236: handleOpenUnconfirmedAgeGroupSupportArticle ===
 
-// Module 17235 (handleOpenUnconfirmedAgeGroupSupportArticle)
+// Module 17236 (handleOpenUnconfirmedAgeGroupSupportArticle)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
 import LocationMetadataStore from "LocationMetadataStore" /* 10115 */;

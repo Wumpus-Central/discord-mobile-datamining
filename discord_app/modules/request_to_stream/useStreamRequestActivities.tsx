@@ -1,6 +1,6 @@
-// === Module 16291: useStreamRequestActivities ===
+// === Module 16292: useStreamRequestActivities ===
 
-// Module 16291 (useStreamRequestActivities)
+// Module 16292 (useStreamRequestActivities)
 import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9573 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

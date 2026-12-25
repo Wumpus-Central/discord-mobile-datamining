@@ -1,13 +1,13 @@
-// === Module 19306: VoicePanelDockPTTFloatingContent ===
+// === Module 19307: VoicePanelDockPTTFloatingContent ===
 
-// Module 19306 (VoicePanelDockPTTFloatingContent)
+// Module 19307 (VoicePanelDockPTTFloatingContent)
 import native from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import shared from "shared" /* 5405 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import MicrophoneIcon from "MicrophoneIcon" /* 13138 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16306 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16307 */;
 import noop from "module_19" /* 19 */;
 
 const nativeDefault = native;

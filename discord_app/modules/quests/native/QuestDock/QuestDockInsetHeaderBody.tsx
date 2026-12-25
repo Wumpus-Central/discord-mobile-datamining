@@ -1,6 +1,6 @@
-// === Module 17803: QuestDockInsetHeaderBody ===
+// === Module 17804: QuestDockInsetHeaderBody ===
 
-// Module 17803 (QuestDockInsetHeaderBody)
+// Module 17804 (QuestDockInsetHeaderBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -8,17 +8,17 @@ import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import QuestRewardTileDefault from "QuestRewardTile" /* 15009 */;
 import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15010 */;
-import QuestDockHooks from "QuestDockHooks" /* 17676 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17756 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17759 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17779 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17804 */;
+import QuestDockHooks from "QuestDockHooks" /* 17677 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17757 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17760 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17780 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17805 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const QuestsExperimentLocations = fn(6271).QuestsExperimentLocations;
-const QuestDockConstants = fn(17679);
+const QuestDockConstants = fn(17680);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
 ({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);

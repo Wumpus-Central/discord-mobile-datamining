@@ -1,6 +1,6 @@
-// === Module 17750: QuestJoinServerRewardTitle ===
+// === Module 17751: QuestJoinServerRewardTitle ===
 
-// Module 17750 (QuestJoinServerRewardTitle)
+// Module 17751 (QuestJoinServerRewardTitle)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

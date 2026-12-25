@@ -1,8 +1,8 @@
-// === Module 15872: GuildBadgeCat ===
+// === Module 15873: GuildBadgeCat ===
 
-// Module 15872 (GuildBadgeCat)
+// Module 15873 (GuildBadgeCat)
 import inlineStyles from "inlineStyles" /* 8278 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15846 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15847 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

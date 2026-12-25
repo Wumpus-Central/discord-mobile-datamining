@@ -1,6 +1,6 @@
-// === Module 17453: FamilyCenterModalCancel ===
+// === Module 17454: FamilyCenterModalCancel ===
 
-// Module 17453 (FamilyCenterModalCancel)
+// Module 17454 (FamilyCenterModalCancel)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
@@ -33,12 +33,12 @@ function FamilyCenterModalCancelScreen(otherUser) {
   const obj5 = { otherUser, iconSrc: null };
   const obj = otherUser(13083);
   obj5.iconSrc = cancelLinkRequest(8096);
-  const items1 = [closure_5(cancelLinkRequest(17448), obj5), , ];
+  const items1 = [closure_5(cancelLinkRequest(17449), obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: null };
   let intl = otherUser(1114).intl;
   obj6.children = intl.string(cancelLinkRequest(2935).HynllX);
   items1[1] = closure_5(otherUser(5925).Text, obj6);
-  items1[2] = closure_5(cancelLinkRequest(17413), { user: otherUser });
+  items1[2] = closure_5(cancelLinkRequest(17414), { user: otherUser });
   obj4.children = items1;
   obj3.children = closure_6(View, obj4);
   const items2 = [closure_5(otherUser(8219).ModalContent, obj3), ];

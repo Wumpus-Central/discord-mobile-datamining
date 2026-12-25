@@ -1,6 +1,6 @@
-// === Module 20886: generated/VerifyPhone ===
+// === Module 20887: generated/VerifyPhone ===
 
-// Module 20886 (generated/VerifyPhone)
+// Module 20887 (generated/VerifyPhone)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import _mod9440 from "module_9440" /* 9440 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getVerifyPhoneSource(theme) {
   return _mod9440.getIllustrationSource(theme, {
     dark() {
-      return require("module_20887");
-    },
-    darker() {
       return require("module_20888");
     },
-    light() {
+    darker() {
       return require("module_20889");
+    },
+    light() {
+      return require("module_20890");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useVerifyPhoneSource() {
   const obj = shared;
   return _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20887");
-    },
-    darker() {
       return require("module_20888");
     },
-    light() {
+    darker() {
       return require("module_20889");
+    },
+    light() {
+      return require("module_20890");
     }
   });
 }
@@ -44,25 +44,25 @@ export function VerifyPhone(arg0) {
   const obj = shared;
   const illustrationSource = _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20887");
-    },
-    darker() {
       return require("module_20888");
     },
-    light() {
+    darker() {
       return require("module_20889");
+    },
+    light() {
+      return require("module_20890");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20887");
-    },
-    darker() {
       return require("module_20888");
     },
-    light() {
+    darker() {
       return require("module_20889");
+    },
+    light() {
+      return require("module_20890");
     }
   };
   const merged = Object.assign(arg0);

@@ -1,6 +1,6 @@
-// === Module 16181: PIPSpeakerStore ===
+// === Module 16182: PIPSpeakerStore ===
 
-// Module 16181 (PIPSpeakerStore)
+// Module 16182 (PIPSpeakerStore)
 import initializeDefault from "initialize" /* 504 */;
 import throttleDefault from "throttle" /* 550 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

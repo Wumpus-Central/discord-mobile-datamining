@@ -1,6 +1,6 @@
-// === Module 19106: InvitesDisabledBadge ===
+// === Module 19107: InvitesDisabledBadge ===
 
-// Module 19106 (InvitesDisabledBadge)
+// Module 19107 (InvitesDisabledBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef14216 from "module_14216" /* 14216 */;

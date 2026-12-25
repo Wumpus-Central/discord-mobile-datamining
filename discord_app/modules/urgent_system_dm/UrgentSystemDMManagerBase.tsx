@@ -1,6 +1,6 @@
-// === Module 20873: UrgentSystemDMManagerBase ===
+// === Module 20874: UrgentSystemDMManagerBase ===
 
-// Module 20873 (UrgentSystemDMManagerBase)
+// Module 20874 (UrgentSystemDMManagerBase)
 import UserActionCreatorsAll from "UserActionCreators" /* 8037 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -50,7 +50,7 @@ function maybeClearUrgentMessage(channelId) {
     UserActionCreatorsAll.setFlag(UserFlags.HAS_UNREAD_URGENT_MESSAGES, false);
   }
 }
-const SYSTEM_USER = fn(20874).SYSTEM_USER;
+const SYSTEM_USER = fn(20875).SYSTEM_USER;
 const UserFlags = fn(1071).UserFlags;
 let c7 = false;
 const prototype = function UrgentSystemDMManagerBase(handleShowUrgentMessageAlert) {

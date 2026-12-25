@@ -1,12 +1,12 @@
-// === Module 19893: ConjureDebugWorkerTab ===
+// === Module 19894: ConjureDebugWorkerTab ===
 
-// Module 19893 (ConjureDebugWorkerTab)
+// Module 19894 (ConjureDebugWorkerTab)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19889 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19890 */;
-import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19894 */;
-import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19895 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19890 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19891 */;
+import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19895 */;
+import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19896 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -150,11 +150,11 @@ function RuntimeEnvBlock(env) {
   let obj = { children: null };
   const obj2 = { label: null, value: null };
   let intl = env(1114).intl;
-  let obj3 = { env: env(19889).debugEnvLabel(env) };
+  let obj3 = { env: env(19890).debugEnvLabel(env) };
   obj2.label = intl.formatToPlainString(_modDef4499["92gVTm"], obj3);
-  let obj4 = env(19889);
-  obj2.value = env(19890).formatCount(runtime.connections);
-  items = [closure_4(env(19894).DebugStatRow, obj2), ];
+  let obj4 = env(19890);
+  obj2.value = env(19891).formatCount(runtime.connections);
+  items = [closure_4(env(19895).DebugStatRow, obj2), ];
   const schedules = runtime.schedules;
   items[1] = schedules.map((id) => {
     const obj = { label: null, value: null, hint: null };
@@ -318,15 +318,15 @@ function StorageSection(status) {
     let tmp4 = limits;
     let items1 = items;
   } else {
-    let obj = { key: "preview", label: limits(19889).debugEnvLabel("preview"), metrics: tmp };
+    let obj = { key: "preview", label: limits(19890).debugEnvLabel("preview"), metrics: tmp };
     items1 = [obj, ];
     let obj5 = { key: "stable", label: null, metrics: null };
-    let obj2 = limits(19889);
-    obj5.label = limits(19889).debugEnvLabel("stable");
+    let obj2 = limits(19890);
+    obj5.label = limits(19890).debugEnvLabel("stable");
     obj5.metrics = stable;
     items1[1] = obj5;
     tmp4 = limits;
-    let obj4 = limits(19889);
+    let obj4 = limits(19890);
   }
   let obj6 = { title: null, children: null };
   let intl2 = tmp4(1114).intl;
@@ -367,7 +367,7 @@ function StorageSection(status) {
     }
     return tmp18Result;
   });
-  return closure_4(tmp4(19894).DebugSection, obj6);
+  return closure_4(tmp4(19895).DebugSection, obj6);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);

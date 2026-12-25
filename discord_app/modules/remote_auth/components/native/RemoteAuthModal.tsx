@@ -1,6 +1,6 @@
-// === Module 15688: RemoteAuthModal ===
+// === Module 15689: RemoteAuthModal ===
 
-// Module 15688 (RemoteAuthModal)
+// Module 15689 (RemoteAuthModal)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,9 +16,9 @@ import ButtonGroup from "ButtonGroup" /* 6257 */;
 import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6859 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
 import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14208 */;
-import _modDef15687 from "module_15687" /* 15687 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15689 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15693 */;
+import _modDef15688 from "module_15688" /* 15688 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15690 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15694 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -202,7 +202,7 @@ export default function RemoteAuth(arg0) {
   const obj2 = { style: null, source: null };
   const items1 = [tmp.logo, { marginTop: useSafeAreaInsetsDefault().top }];
   obj2.style = items1;
-  obj2.source = _modDef15687;
+  obj2.source = _modDef15688;
   items[1] = metroImportDefault(FastImageDefault, obj2);
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { skipEntering: true, children: null };

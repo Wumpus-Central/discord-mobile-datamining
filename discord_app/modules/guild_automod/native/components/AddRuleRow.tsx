@@ -1,10 +1,10 @@
-// === Module 20934: AddRuleRow ===
+// === Module 20935: AddRuleRow ===
 
-// Module 20934 (AddRuleRow)
+// Module 20935 (AddRuleRow)
 import util from "util" /* 1114 */;
 import TableRow from "TableRow" /* 7022 */;
 import CirclePlusIcon from "CirclePlusIcon" /* 12432 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20921 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20922 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20818: NotificationsManager ===
+// === Module 20819: NotificationsManager ===
 
-// Module 20818 (NotificationsManager)
+// Module 20819 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef2178 from "module_2178" /* 2178 */;
@@ -89,7 +89,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(20819, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20820, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {
@@ -296,7 +296,7 @@ class NotificationsManager extends tmp4 {
               ({ message: closure_129_0, optimistic: closure_129_1, isPushNotification: closure_129_2, sendMessageOptions: closure_129_3 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp5) {
@@ -397,7 +397,7 @@ class NotificationsManager extends tmp4 {
                 invite2 = invite.invite;
                 c4 = 1;
                 c5 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "formatToPlainString", done: true };
               }
             } else {
               if (1 === tmp5) {
@@ -484,95 +484,53 @@ class NotificationsManager extends tmp4 {
       c3 = 0;
       c4 = 0;
       const iter = (async (arg0) => {
-        if (c4 === 2) {
-          c4 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp4 === 3) {
+        if (1 === tmp5) {
           if (arg0 === 1) {
+            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            const obj2 = { value, done: true };
-            return obj2;
+            c4 = 3;
+            return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
-          }
-        } else {
-          try {
-            c4 = 2;
-            if (0 === c3) {
-              if (arg0 === 1) {
-                c4 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 3;
-                const obj3 = { value, done: true };
-                return obj3;
-              } else {
-                closure_2 = tmp5;
-                closure_1 = tmp2;
-                let relationship2;
-                relationship2 = relationship.relationship;
-                c3 = 1;
-                c4 = 1;
-                return { value: "formatToPlainString", done: null };
-              }
-            } else {
-              if (1 === tmp5) {
-                if (arg0 === 1) {
-                  c4 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 3;
-                  const obj4 = { value, done: true };
-                  return obj4;
-                } else {
-                  let tmp6 = relationship2.type === constants2.PENDING_OUTGOING;
-                  if (tmp6) {
-                    c3 = 2;
-                    c4 = 1;
-                    const obj5 = { value: closure_1_18(constants.FRIEND_REQUEST_SENT), done: false };
-                    return obj5;
-                  }
-                }
-              } else if (2 === tmp5) {
-                if (arg0 === 1) {
-                  c4 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 3;
-                  const obj6 = { value, done: true };
-                  return obj6;
-                } else {
-                  tmp6 = value;
-                  if (!value) {
-                    c3 = 3;
-                    c4 = 1;
-                    const obj7 = { value: closure_1_20(constants.FRIEND_REQUEST_SENT), done: false };
-                    return obj7;
-                  }
-                }
-              } else if (arg0 === 1) {
-                c4 = 3;
-                throw value;
-              } else {
-                tmp6 = value;
-                if (arg0 === 2) {
-                  c4 = 3;
-                  const obj = { value, done: true };
-                  return obj;
-                }
-              }
-              if (tmp6) {
-                closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
-              }
-              c4 = 3;
-              return { value: "JSON", done: null };
+            let tmp6 = relationship2.type === constants2.PENDING_OUTGOING;
+            if (tmp6) {
+              c3 = 2;
+              c4 = 1;
+              return { value: closure_1_18(constants.FRIEND_REQUEST_SENT), done: false };
             }
-          } catch (tmp19) {
-            c4 = tmp;
-            throw tmp19;
+          }
+        } else if (2 === tmp5) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            tmp6 = value;
+            if (!value) {
+              c3 = 3;
+              c4 = 1;
+              return { value: closure_1_20(constants.FRIEND_REQUEST_SENT), done: false };
+            }
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else {
+          tmp6 = value;
+          if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
           }
         }
+        if (tmp6) {
+          closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
+        }
+        await "JSON";
+        closure_1 = tmp2;
+        relationship2 = relationship.relationship;
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;
@@ -622,7 +580,7 @@ class NotificationsManager extends tmp4 {
               closure_129_2 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp5) {

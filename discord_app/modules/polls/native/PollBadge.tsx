@@ -1,6 +1,6 @@
-// === Module 19987: PollBadge ===
+// === Module 19988: PollBadge ===
 
-// Module 19987 (PollBadge)
+// Module 19988 (PollBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;

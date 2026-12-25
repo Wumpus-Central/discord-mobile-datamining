@@ -1,9 +1,9 @@
-// === Module 16386: useUserProfileActivityTabContent ===
+// === Module 16387: useUserProfileActivityTabContent ===
 
-// Module 16386 (useUserProfileActivityTabContent)
+// Module 16387 (useUserProfileActivityTabContent)
 import LoggerDefault from "Logger" /* 3 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9005 */;
-import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 16387 */;
+import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 16388 */;
 import noop from "module_19" /* 19 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9003 */;
 import PresenceStore from "PresenceStore" /* 5786 */;

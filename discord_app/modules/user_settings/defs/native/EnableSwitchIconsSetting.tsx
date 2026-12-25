@@ -1,6 +1,6 @@
-// === Module 18044: EnableSwitchIconsSetting ===
+// === Module 18045: EnableSwitchIconsSetting ===
 
-// Module 18044 (EnableSwitchIconsSetting)
+// Module 18045 (EnableSwitchIconsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -18,7 +18,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: fn(8660).MobileUserSettings.ACCESSIBILITY,
   useValue: useEnableSwitchIconsSettingValue,
-  onValueChange: fn(16831).setSwitchIconsEnabled,
+  onValueChange: fn(16832).setSwitchIconsEnabled,
   hasIcon: true
 });
 const size = fn(2);

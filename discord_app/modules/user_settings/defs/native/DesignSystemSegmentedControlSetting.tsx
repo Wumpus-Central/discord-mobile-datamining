@@ -1,6 +1,6 @@
-// === Module 18441: DesignSystemSegmentedControlSetting ===
+// === Module 18442: DesignSystemSegmentedControlSetting ===
 
-// Module 18441 (DesignSystemSegmentedControlSetting)
+// Module 18442 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

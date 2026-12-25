@@ -1,6 +1,6 @@
-// === Module 17883: AdvancedVoiceActivitySetting ===
+// === Module 17884: AdvancedVoiceActivitySetting ===
 
-// Module 17883 (AdvancedVoiceActivitySetting)
+// Module 17884 (AdvancedVoiceActivitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;

@@ -1,6 +1,6 @@
-// === Module 15912: GuildActionSheetTabItems ===
+// === Module 15913: GuildActionSheetTabItems ===
 
-// Module 15912 (GuildActionSheetTabItems)
+// Module 15913 (GuildActionSheetTabItems)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6258 */;
@@ -8,8 +8,8 @@ import NotificationSettingsModalActionCreatorsDefault from "NotificationSettings
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10926 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10929 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15913 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15914 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15914 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15915 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -25,9 +25,9 @@ let result = size.fileFinishedImporting("modules/guild_action_sheet/native/compo
 
 export default function GuildActionSheetTabItems(guild) {
   guild = guild.guild;
-  let canAccessSettings = guild(15890).useGuildActionSheetPermissions(guild).canAccessSettings;
+  let canAccessSettings = guild(15891).useGuildActionSheetPermissions(guild).canAccessSettings;
   const total = canAccessSettings(8695)(guild.id).total;
-  let obj = guild(15890);
+  let obj = guild(15891);
   items = [GuildChannelStore];
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
   let obj2 = guild(504);
@@ -109,7 +109,7 @@ export default function GuildActionSheetTabItems(guild) {
     canAccessSettings = closure_12(tmp(8275).IconButton, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(canAccessSettings(15915), { guild });
+  items2[4] = closure_12(canAccessSettings(15916), { guild });
   obj4.children = items2;
   return closure_13(guild(6257).ButtonGroup, obj4);
 };

@@ -1,6 +1,6 @@
-// === Module 18098: SaveCameraUploadsToDeviceSetting ===
+// === Module 18099: SaveCameraUploadsToDeviceSetting ===
 
-// Module 18098 (SaveCameraUploadsToDeviceSetting)
+// Module 18099 (SaveCameraUploadsToDeviceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5793 */;

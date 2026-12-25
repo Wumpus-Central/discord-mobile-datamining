@@ -1,6 +1,6 @@
-// === Module 19604: useConjureInviteGuildId ===
+// === Module 19605: useConjureInviteGuildId ===
 
-// Module 19604 (useConjureInviteGuildId)
+// Module 19605 (useConjureInviteGuildId)
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;

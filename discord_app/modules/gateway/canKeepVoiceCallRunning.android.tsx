@@ -1,6 +1,6 @@
-// === Module 16205: canKeepVoiceCallRunning ===
+// === Module 16206: canKeepVoiceCallRunning ===
 
-// Module 16205 (canKeepVoiceCallRunning)
+// Module 16206 (canKeepVoiceCallRunning)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;

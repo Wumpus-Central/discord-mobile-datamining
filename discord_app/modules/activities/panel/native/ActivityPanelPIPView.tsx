@@ -1,6 +1,6 @@
-// === Module 20430: ActivityPanelPIPView ===
+// === Module 20431: ActivityPanelPIPView ===
 
-// Module 20430 (ActivityPanelPIPView)
+// Module 20431 (ActivityPanelPIPView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -8,8 +8,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
 import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14737 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20428 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20433 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20429 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20434 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14790 */;
@@ -332,7 +332,7 @@ const View = fn(17).View;
 const ActivityPanelConstants = fn(5582);
 const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
 ({ ActivityPanelModes: closure_10, ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_11, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1 } = ActivityPanelConstants);
-let closure_14 = fn(20273).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(20274).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
 const PIP_WINDOW_OFFSET = fn(12118).PIP_WINDOW_OFFSET;
 const ActivityLayoutMode = fn(11197).ActivityLayoutMode;

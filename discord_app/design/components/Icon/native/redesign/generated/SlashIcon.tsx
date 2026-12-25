@@ -1,9 +1,9 @@
-// === Module 20178: SlashIcon ===
+// === Module 20179: SlashIcon ===
 
-// Module 20178 (SlashIcon)
+// Module 20179 (SlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod20179 from "module_20179" /* 20179 */;
+import _mod20180 from "module_20180" /* 20180 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20179, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20180, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 15628: GuildSubscriptionRemoval ===
+// === Module 15629: GuildSubscriptionRemoval ===
 
-// Module 15628 (GuildSubscriptionRemoval)
+// Module 15629 (GuildSubscriptionRemoval)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import _mod9440 from "module_9440" /* 9440 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getGuildSubscriptionRemovalSource(theme) {
   return _mod9440.getIllustrationSource(theme, {
     dark() {
-      return require("module_15629");
-    },
-    darker() {
       return require("module_15630");
     },
-    light() {
+    darker() {
       return require("module_15631");
+    },
+    light() {
+      return require("module_15632");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useGuildSubscriptionRemovalSource() {
   const obj = shared;
   return _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_15629");
-    },
-    darker() {
       return require("module_15630");
     },
-    light() {
+    darker() {
       return require("module_15631");
+    },
+    light() {
+      return require("module_15632");
     }
   });
 }
@@ -44,25 +44,25 @@ export function GuildSubscriptionRemoval(arg0) {
   const obj = shared;
   const illustrationSource = _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_15629");
-    },
-    darker() {
       return require("module_15630");
     },
-    light() {
+    darker() {
       return require("module_15631");
+    },
+    light() {
+      return require("module_15632");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_15629");
-    },
-    darker() {
       return require("module_15630");
     },
-    light() {
+    darker() {
       return require("module_15631");
+    },
+    light() {
+      return require("module_15632");
     }
   };
   const merged = Object.assign(arg0);

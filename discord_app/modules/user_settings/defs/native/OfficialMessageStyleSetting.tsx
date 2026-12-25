@@ -1,9 +1,9 @@
-// === Module 17961: OfficialMessageStyleSetting ===
+// === Module 17962: OfficialMessageStyleSetting ===
 
-// Module 17961 (OfficialMessageStyleSetting)
+// Module 17962 (OfficialMessageStyleSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16831 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16832 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

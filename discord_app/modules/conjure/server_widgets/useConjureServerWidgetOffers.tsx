@@ -1,11 +1,11 @@
-// === Module 16355: useConjureServerWidgetOffers ===
+// === Module 16356: useConjureServerWidgetOffers ===
 
-// Module 16355 (useConjureServerWidgetOffers)
+// Module 16356 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
 import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 11037 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16356 */;
-import useAddableWidgets from "useAddableWidgets" /* 16357 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16357 */;
+import useAddableWidgets from "useAddableWidgets" /* 16358 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
@@ -169,12 +169,12 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                     }
                     c6 = 3;
                   }
-                } catch (tmp38) {
-                  closure_3 = tmp38;
+                } catch (tmp36) {
+                  closure_3 = tmp36;
                   if (tmp4 === c4) {
                     c6 = tmp2;
-                    throw tmp38;
-                  } else if (tmp === tmp40) {
+                    throw tmp36;
+                  } else if (tmp === tmp38) {
                     c5 = tmp;
                   } else {
                     c5 = tmp5;

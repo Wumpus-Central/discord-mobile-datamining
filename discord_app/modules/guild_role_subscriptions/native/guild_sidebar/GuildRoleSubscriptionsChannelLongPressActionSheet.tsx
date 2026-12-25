@@ -1,6 +1,6 @@
-// === Module 18947: GuildRoleSubscriptionsChannelLongPressActionSheet ===
+// === Module 18948: GuildRoleSubscriptionsChannelLongPressActionSheet ===
 
-// Module 18947 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 18948 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -9,7 +9,7 @@ import ActionSheet from "ActionSheet" /* 7876 */;
 import Form from "Form" /* 8422 */;
 import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11341 */;
 import _modDef14276 from "module_14276" /* 14276 */;
-import _modDef18846 from "module_18846" /* 18846 */;
+import _modDef18847 from "module_18847" /* 18847 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -38,7 +38,7 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
   items = [closure_5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2), ];
   const obj5 = { leading: null, label: null, onPress: null };
   const obj4 = { disableColor: true, source: _modDef14276 };
-  obj5.leading = closure_5(native.Icon, { source: _modDef18846 });
+  obj5.leading = closure_5(native.Icon, { source: _modDef18847 });
   const obj7 = { text: null };
   const intl2 = util.intl;
   obj7.text = intl2.string(util.t.WqhZss);

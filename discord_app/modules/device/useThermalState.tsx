@@ -1,9 +1,9 @@
-// === Module 16862: useThermalState ===
+// === Module 16863: useThermalState ===
 
-// Module 16862 (useThermalState)
+// Module 16863 (useThermalState)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ThermalUtilsDefault from "ThermalUtils" /* 5818 */;
-import ThermalStates from "ThermalStates" /* 16863 */;
+import ThermalStates from "ThermalStates" /* 16864 */;
 import size from "module_2" /* 2 */;
 
 function _getThermalState(rawThermalState) {

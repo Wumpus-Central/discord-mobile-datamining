@@ -1,6 +1,6 @@
-// === Module 17515: defs/QuestHomeSetting ===
+// === Module 17516: defs/QuestHomeSetting ===
 
-// Module 17515 (defs/QuestHomeSetting)
+// Module 17516 (defs/QuestHomeSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import QuestContent from "QuestContent" /* 6276 */;

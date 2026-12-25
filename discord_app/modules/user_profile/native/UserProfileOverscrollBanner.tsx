@@ -1,6 +1,6 @@
-// === Module 16226: UserProfileOverscrollBanner ===
+// === Module 16227: UserProfileOverscrollBanner ===
 
-// Module 16226 (UserProfileOverscrollBanner)
+// Module 16227 (UserProfileOverscrollBanner)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import UserProfileBannerDefault from "UserProfileBanner" /* 9083 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10975 */;

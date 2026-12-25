@@ -1,6 +1,6 @@
-// === Module 20202: ChannelSettingsEditForumTag ===
+// === Module 20203: ChannelSettingsEditForumTag ===
 
-// Module 20202 (ChannelSettingsEditForumTag)
+// Module 20203 (ChannelSettingsEditForumTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;

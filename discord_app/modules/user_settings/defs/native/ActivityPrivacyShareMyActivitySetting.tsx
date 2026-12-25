@@ -1,6 +1,6 @@
-// === Module 18638: ActivityPrivacyShareMyActivitySetting ===
+// === Module 18639: ActivityPrivacyShareMyActivitySetting ===
 
-// Module 18638 (ActivityPrivacyShareMyActivitySetting)
+// Module 18639 (ActivityPrivacyShareMyActivitySetting)
 import util from "util" /* 1114 */;
 import _modDef3235 from "module_3235" /* 3235 */;
 import UserSettings from "UserSettings" /* 5226 */;

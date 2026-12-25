@@ -1,6 +1,6 @@
-// === Module 19854: createConjureProject ===
+// === Module 19855: createConjureProject ===
 
-// Module 19854 (createConjureProject)
+// Module 19855 (createConjureProject)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -37,7 +37,7 @@ let closure_5 = async function _createConjureProject(arg0) {
           closure_130_2 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

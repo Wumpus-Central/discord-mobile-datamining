@@ -1,6 +1,6 @@
-// === Module 19832: ConjureNativeQueuedBar ===
+// === Module 19833: ConjureNativeQueuedBar ===
 
-// Module 19832 (ConjureNativeQueuedBar)
+// Module 19833 (ConjureNativeQueuedBar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,7 +12,7 @@ import FileIcon from "FileIcon" /* 11188 */;
 import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12599 */;
 import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13428 */;
 import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14381 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19622 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19623 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

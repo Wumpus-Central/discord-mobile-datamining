@@ -1,6 +1,6 @@
-// === Module 18502: CollectiblesShopSetting ===
+// === Module 18503: CollectiblesShopSetting ===
 
-// Module 18502 (CollectiblesShopSetting)
+// Module 18503 (CollectiblesShopSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;

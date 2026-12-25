@@ -1,6 +1,6 @@
-// === Module 20089: NewMessageScreen ===
+// === Module 20090: NewMessageScreen ===
 
-// Module 20089 (NewMessageScreen)
+// Module 20090 (NewMessageScreen)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -25,9 +25,9 @@ import NewMessageUserListDefault from "NewMessageUserList" /* 12427 */;
 import NoResultsDefault from "NoResults" /* 12428 */;
 import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12646 */;
 import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12650 */;
-import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 20024 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 20090 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20091 */;
+import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 20025 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 20091 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20092 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -243,7 +243,7 @@ function ChatPreview(channelId) {
   const obj4 = { portal: null };
   const obj3 = { guildId, channelId, chatInputRef: noop.useRef(null), HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: channelId.tagListInputRef };
   obj4.portal = channelId(1383).isAndroid();
-  items2[1] = closure_17(channelId(19587).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19588).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
@@ -463,7 +463,7 @@ export default function NewMessageScreen(navigation) {
         return () => {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
           const obj = source_page(572);
-          obj2.channel = { id: navigation(8634).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" };
+          obj2.channel = { id: navigation(8634).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "JSON" };
           obj.dispatch(obj2);
         };
       }

@@ -1,6 +1,6 @@
-// === Module 19153: GuildsBarWaterwheelsButton ===
+// === Module 19154: GuildsBarWaterwheelsButton ===
 
-// Module 19153 (GuildsBarWaterwheelsButton)
+// Module 19154 (GuildsBarWaterwheelsButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,12 +8,12 @@ import _modDef2773 from "module_2773" /* 2773 */;
 import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15715 */;
-import CompassIcon from "CompassIcon" /* 18237 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19097 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19109 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19112 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19146 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15716 */;
+import CompassIcon from "CompassIcon" /* 18238 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19098 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19110 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19113 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19147 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 

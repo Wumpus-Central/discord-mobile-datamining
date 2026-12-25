@@ -11,6 +11,13 @@ const prototype = function PreviewFrameCallTimeout(c0, timeoutMs) {
 }.prototype;
 class prototype extends Error {
 }
+const prototype2 = function PreviewFrameCallStopped(c0) {
+  const tmp3 = new tmp("" + c0 + " was stopped before the preview frame took it", tmp2);
+  tmp3.name = "PreviewFrameCallStopped";
+  return tmp3;
+}.prototype;
+class prototype2 extends Error {
+}
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewCall.tsx");
 
 export function previewCallTypes(control) {
@@ -35,6 +42,7 @@ export function isResultEnvelope(parsed, acks, id) {
   return false;
 }
 export const PreviewFrameCallTimeout = prototype;
+export const PreviewFrameCallStopped = prototype2;
 export function controlAnswerTimeoutMs(timeoutMs) {
   timeoutMs = timeoutMs.timeoutMs;
   let num = 20000;

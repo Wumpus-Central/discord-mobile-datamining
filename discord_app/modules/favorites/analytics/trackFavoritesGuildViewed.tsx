@@ -1,6 +1,6 @@
-// === Module 20078: trackFavoritesGuildViewed ===
+// === Module 20079: trackFavoritesGuildViewed ===
 
-// Module 20078 (trackFavoritesGuildViewed)
+// Module 20079 (trackFavoritesGuildViewed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2117 */;
 import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 11013 */;

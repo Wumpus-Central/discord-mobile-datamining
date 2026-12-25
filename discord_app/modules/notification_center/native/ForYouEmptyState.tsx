@@ -1,9 +1,9 @@
-// === Module 19351: ForYouEmptyState ===
+// === Module 19352: ForYouEmptyState ===
 
-// Module 19351 (ForYouEmptyState)
+// Module 19352 (ForYouEmptyState)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import MailboxSpotIllustration from "MailboxSpotIllustration" /* 19352 */;
+import MailboxSpotIllustration from "MailboxSpotIllustration" /* 19353 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

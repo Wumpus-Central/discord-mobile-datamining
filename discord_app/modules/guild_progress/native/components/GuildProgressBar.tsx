@@ -1,6 +1,6 @@
-// === Module 15919: GuildProgressBar ===
+// === Module 15920: GuildProgressBar ===
 
-// Module 15919 (GuildProgressBar)
+// Module 15920 (GuildProgressBar)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import timingPresets from "timingPresets" /* 6861 */;

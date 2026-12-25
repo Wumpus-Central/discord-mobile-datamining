@@ -1,6 +1,6 @@
-// === Module 17030: SpinAnimation ===
+// === Module 17031: SpinAnimation ===
 
-// Module 17030 (SpinAnimation)
+// Module 17031 (SpinAnimation)
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import noop from "module_19" /* 19 */;

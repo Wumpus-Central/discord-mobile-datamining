@@ -1,6 +1,6 @@
-// === Module 18211: CacheActionsSetting ===
+// === Module 18212: CacheActionsSetting ===
 
-// Module 18211 (CacheActionsSetting)
+// Module 18212 (CacheActionsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -15,10 +15,10 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
 import FileIcon from "FileIcon" /* 11188 */;
 import FileUpIcon from "FileUpIcon" /* 12925 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18212 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 18213 */;
-import CacheActionCreators from "CacheActionCreators" /* 18216 */;
-import FileWarningIcon from "FileWarningIcon" /* 18217 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18213 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 18214 */;
+import CacheActionCreators from "CacheActionCreators" /* 18217 */;
+import FileWarningIcon from "FileWarningIcon" /* 18218 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
@@ -200,7 +200,7 @@ const pressable = SettingBuilders.createPressable({
     return intl.string(util.t.ZVZVwR);
   },
   parent: null,
-  IconComponent: fn(18217).FileWarningIcon,
+  IconComponent: fn(18218).FileWarningIcon,
   onPress: function handleCacheActionsPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: CacheActionsActionSheet }), CacheActionsActionSheet);
   },

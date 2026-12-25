@@ -1,10 +1,10 @@
-// === Module 18102: StickerAutocompleteSetting ===
+// === Module 18103: StickerAutocompleteSetting ===
 
-// Module 18102 (StickerAutocompleteSetting)
+// Module 18103 (StickerAutocompleteSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import UserSettingsText from "UserSettingsText" /* 18095 */;
+import UserSettingsText from "UserSettingsText" /* 18096 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

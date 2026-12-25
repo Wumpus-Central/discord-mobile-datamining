@@ -1,6 +1,6 @@
-// === Module 17028: useUploadAvatar ===
+// === Module 17029: useUploadAvatar ===
 
-// Module 17028 (useUploadAvatar)
+// Module 17029 (useUploadAvatar)
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -100,7 +100,7 @@ export default function useUploadAvatar(guildId) {
           }
           const obj10 = { imageUri: base64, description: null, originalMd5: null };
           tmp22 = tmp2;
-          const obj2 = tmp2(15736);
+          const obj2 = tmp2(15737);
           obj10.description = tmp2(9081).generateAvatarDescription();
           obj10.originalMd5 = originalMd5;
           closure_128_4 = obj2.createPendingImage(obj10);

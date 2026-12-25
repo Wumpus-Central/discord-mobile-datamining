@@ -1,6 +1,6 @@
-// === Module 18099: EmbedAndLinkPreviewsSetting ===
+// === Module 18100: EmbedAndLinkPreviewsSetting ===
 
-// Module 18099 (EmbedAndLinkPreviewsSetting)
+// Module 18100 (EmbedAndLinkPreviewsSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

@@ -1,6 +1,6 @@
-// === Module 19237: getChannelInfoSubtitle ===
+// === Module 19238: getChannelInfoSubtitle ===
 
-// Module 19237 (getChannelInfoSubtitle)
+// Module 19238 (getChannelInfoSubtitle)
 import util from "util" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import size from "module_2" /* 2 */;

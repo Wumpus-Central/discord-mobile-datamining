@@ -1,6 +1,6 @@
-// === Module 20340: HexagonCampaignExpiredPromoSheet ===
+// === Module 20341: HexagonCampaignExpiredPromoSheet ===
 
-// Module 20340 (HexagonCampaignExpiredPromoSheet)
+// Module 20341 (HexagonCampaignExpiredPromoSheet)
 import _modDef4883 from "module_4883" /* 4883 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -185,10 +185,10 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items2);
   noop = noop.useCallback(() => {
-    const obj = closure_0(17039);
+    const obj = closure_0(17040);
     const result = obj.trackHexagonCampaignContentClicked({ content: closure_0(6274).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9948).QuestContentCTA.LEARN_MORE });
     const obj2 = { content: closure_0(6274).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9948).QuestContentCTA.LEARN_MORE };
-    const result1 = closure_0(17157).openHexagonCampaignLearnMore();
+    const result1 = closure_0(17158).openHexagonCampaignLearnMore();
   }, []);
   let obj3 = { illustration: jsx(require("BundleAbstractUI").BundleAbstractUI, { accessible: false }), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;

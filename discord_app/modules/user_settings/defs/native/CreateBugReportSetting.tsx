@@ -1,6 +1,6 @@
-// === Module 18417: CreateBugReportSetting ===
+// === Module 18418: CreateBugReportSetting ===
 
-// Module 18417 (CreateBugReportSetting)
+// Module 18418 (CreateBugReportSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1366 */;
@@ -15,7 +15,7 @@ const toggle = SettingBuilders.createToggle({
     return intl.string(util.t.aIkGJD);
   },
   parent: null,
-  IconComponent: fn(18204).WrenchIcon,
+  IconComponent: fn(18205).WrenchIcon,
   onValueChange: function handleCreateBugReportSettingToggle(arg0) {
     const setDeveloperOptionSettings = DeveloperOptionsActionCreators.setDeveloperOptionSettings;
     if (arg0) {
@@ -38,7 +38,7 @@ const toggle = SettingBuilders.createToggle({
     }
     return stringResult;
   },
-  usePredicate: fn(18404).useBugReporterExperimentSettingPredicate
+  usePredicate: fn(18405).useBugReporterExperimentSettingPredicate
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/CreateBugReportSetting.tsx");

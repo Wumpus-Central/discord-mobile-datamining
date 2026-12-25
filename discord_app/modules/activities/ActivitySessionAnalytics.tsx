@@ -1,6 +1,6 @@
-// === Module 16875: ActivitySessionAnalytics ===
+// === Module 16876: ActivitySessionAnalytics ===
 
-// Module 16875 (ActivitySessionAnalytics)
+// Module 16876 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -22,7 +22,7 @@ import QuestStore from "QuestStore" /* 9898 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16876 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16877 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;

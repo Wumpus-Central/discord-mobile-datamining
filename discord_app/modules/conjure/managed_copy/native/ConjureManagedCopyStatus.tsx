@@ -27,13 +27,13 @@ export default function ConjureManagedCopyStatus(projectId) {
     return null;
   } else {
     const updatesPaused = tmp3.updatesPaused;
-    let tmp6 = updatesPaused;
+    let tmp7 = updatesPaused;
     if (!updatesPaused) {
-      tmp6 = manualPublish;
+      tmp7 = manualPublish;
     }
-    const result = conjureManagedCopyStatusText.conjureCopySourceLine(tmp3, tmp6);
+    const result = conjureManagedCopyStatusText.conjureCopySourceLine(tmp3, tmp7);
     if (!manualPublish) {
-      let conjureCopySyncLineResult = conjureManagedCopyStatusText.conjureCopySyncLine(lastSync, updatesPaused);
+      let conjureCopySyncLineResult = conjureManagedCopyStatusText.conjureCopySyncLine(lastSync, updatesPaused, tmp6);
       const tmp4Result2 = conjureManagedCopyStatusText;
     } else {
       conjureCopySyncLineResult = null;
@@ -45,7 +45,7 @@ export default function ConjureManagedCopyStatus(projectId) {
     items = [React3(Text_Text.Text, obj3), , ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: result };
     items[1] = React3(Text_Text.Text, obj4);
-    let tmp10Result = null;
+    let tmp11Result = null;
     if (null != conjureCopySyncLineResult) {
       if (updatesPaused) {
         let str = "text-muted";
@@ -57,9 +57,9 @@ export default function ConjureManagedCopyStatus(projectId) {
         str = "text-feedback-critical";
       }
       const obj5 = { variant: "body-sm/normal", color: str, children: conjureCopySyncLineResult };
-      tmp10Result = React3(Text_Text.Text, obj5);
+      tmp11Result = React3(Text_Text.Text, obj5);
     }
-    items[2] = tmp10Result;
+    items[2] = tmp11Result;
     obj2.children = items;
     return React4(Stack_Stack.Stack, obj2);
   }

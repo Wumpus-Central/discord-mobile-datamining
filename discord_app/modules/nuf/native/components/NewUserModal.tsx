@@ -1,10 +1,10 @@
-// === Module 15717: NewUserModal ===
+// === Module 15718: NewUserModal ===
 
-// Module 15717 (NewUserModal)
+// Module 15718 (NewUserModal)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import NewUserUtils from "NewUserUtils" /* 15709 */;
-import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 15719 */;
+import NewUserUtils from "NewUserUtils" /* 15710 */;
+import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 15720 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -106,14 +106,14 @@ export default function NewUserModal(arg0) {
     closure_5(Navigator.Screen, {
       name: "enable-notification",
       getComponent() {
-        return closure_0(15721).RedesignNotificationScreen;
+        return closure_0(15722).RedesignNotificationScreen;
       },
       initialParams: { onComplete }
     }),
     closure_5(Navigator.Screen, {
       name: "choose-avatar",
       getComponent() {
-        return closure_0(15726).default;
+        return closure_0(15727).default;
       },
       options() {
         return {
@@ -147,7 +147,7 @@ export default function NewUserModal(arg0) {
       name: "steam-contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15741).default;
+        return closure_0(15742).default;
       },
       initialParams: { onComplete }
     }),
@@ -155,7 +155,7 @@ export default function NewUserModal(arg0) {
       name: "interest-picker",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15746).default;
+        return closure_0(15747).default;
       },
       initialParams: { onComplete }
     }),
@@ -163,14 +163,14 @@ export default function NewUserModal(arg0) {
       name: "discoverability",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15779).default;
+        return closure_0(15780).default;
       },
       initialParams: { onComplete }
     }),
     closure_5(Navigator.Screen, {
       name: "connect-guardian",
       getComponent() {
-        return closure_0(15785).default;
+        return closure_0(15786).default;
       },
       initialParams: { onComplete }
     })

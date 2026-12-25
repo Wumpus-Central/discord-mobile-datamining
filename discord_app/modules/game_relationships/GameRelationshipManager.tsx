@@ -1,6 +1,6 @@
-// === Module 16974: GameRelationshipManager ===
+// === Module 16975: GameRelationshipManager ===
 
-// Module 16974 (GameRelationshipManager)
+// Module 16975 (GameRelationshipManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10018 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;

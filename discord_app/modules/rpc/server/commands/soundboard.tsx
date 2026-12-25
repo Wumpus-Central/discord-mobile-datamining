@@ -1,6 +1,6 @@
-// === Module 16923: soundboard ===
+// === Module 16924: soundboard ===
 
-// Module 16923 (soundboard)
+// Module 16924 (soundboard)
 import SoundboardActionCreators from "SoundboardActionCreators" /* 12292 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14756 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

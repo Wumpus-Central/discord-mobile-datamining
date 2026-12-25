@@ -1,18 +1,18 @@
-// === Module 20436: ActivityPanelHeader ===
+// === Module 20437: ActivityPanelHeader ===
 
-// Module 20436 (ActivityPanelHeader)
+// Module 20437 (ActivityPanelHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import native from "native" /* 5431 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20275 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20433 */;
-import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20437 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20438 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20442 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20443 */;
+import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20276 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20434 */;
+import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20438 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20439 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20443 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20444 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -228,7 +228,7 @@ export default noop.memo(function ActivityPanelHeader() {
   let wrapperDimensions;
   const tmp2 = closure_14();
   const headerContainer = tmp2;
-  const context = noop.useContext(wrapperDimensions(20428));
+  const context = noop.useContext(wrapperDimensions(20429));
   wrapperDimensions = context.wrapperDimensions;
   items = [tmp2.headerContainer, wrapperDimensions.isWindowLandscape];
   ({ setMode, wrapperOffset, pipState } = context);

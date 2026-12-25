@@ -1,7 +1,7 @@
-// === Module 21148: hasChannelLinkChoiceForEveryLobby ===
+// === Module 21149: hasChannelLinkChoiceForEveryLobby ===
 
-// Module 21148 (hasChannelLinkChoiceForEveryLobby)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21129 */;
+// Module 21149 (hasChannelLinkChoiceForEveryLobby)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21130 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = GameOrganizationsConstants.GameOrganizationChannelLinkType;

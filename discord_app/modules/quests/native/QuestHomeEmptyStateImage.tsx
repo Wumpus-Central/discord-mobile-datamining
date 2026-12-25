@@ -1,19 +1,19 @@
-// === Module 17604: QuestHomeEmptyStateImage ===
+// === Module 17605: QuestHomeEmptyStateImage ===
 
-// Module 17604 (QuestHomeEmptyStateImage)
+// Module 17605 (QuestHomeEmptyStateImage)
 import FastImageDefault from "FastImage" /* 6121 */;
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef17605 from "module_17605" /* 17605 */;
 import _modDef17606 from "module_17606" /* 17606 */;
+import _modDef17607 from "module_17607" /* 17607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17605 }, 3: null };
-const obj2 = { uri: _modDef17605 };
-obj[2] = { uri: _modDef17605 };
-const obj3 = { uri: _modDef17605 };
-obj[3] = { uri: _modDef17606 };
+let obj = { 1: null, 2: { uri: _modDef17606 }, 3: null };
+const obj2 = { uri: _modDef17606 };
+obj[2] = { uri: _modDef17606 };
+const obj3 = { uri: _modDef17606 };
+obj[3] = { uri: _modDef17607 };
 let closure_5 = { width: 375, height: 229 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestHomeEmptyStateImage.tsx");

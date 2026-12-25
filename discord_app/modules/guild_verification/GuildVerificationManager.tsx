@@ -1,6 +1,6 @@
-// === Module 20768: GuildVerificationManager ===
+// === Module 20769: GuildVerificationManager ===
 
-// Module 20768 (GuildVerificationManager)
+// Module 20769 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8178 */;

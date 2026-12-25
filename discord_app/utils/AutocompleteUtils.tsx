@@ -18,7 +18,7 @@ import GuildUtilsDefault from "GuildUtils" /* 6799 */;
 import isSoundValidDefault from "isSoundValid" /* 6909 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7935 */;
 import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12446 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15577 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15578 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
@@ -1948,7 +1948,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "[object Uint8Array]"
+      allowEmptyQueries: null
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;

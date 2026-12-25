@@ -19,7 +19,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
   const items1 = [stateFromStores];
   return noop.useMemo(() => {
     if (obj.isAndroid()) {
-      return { entering: "fileBytes", exiting: "AnalyticEvents", layout: "AnalyticEvents" };
+      return { entering: "layout", exiting: "fileBytes", layout: "rejectWithError" };
     } else {
       const ReduceMotion = _mod1662.ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
@@ -52,7 +52,7 @@ export function useTriggeredLayoutTransition() {
   if (tmp3) {
     layout = noop.useMemo(() => {
       if (obj.isAndroid()) {
-        return { entering: "fileBytes", exiting: "AnalyticEvents", layout: "AnalyticEvents" };
+        return { entering: "layout", exiting: "fileBytes", layout: "rejectWithError" };
       } else {
         const ReduceMotion = _mod1662.ReduceMotion;
         const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;

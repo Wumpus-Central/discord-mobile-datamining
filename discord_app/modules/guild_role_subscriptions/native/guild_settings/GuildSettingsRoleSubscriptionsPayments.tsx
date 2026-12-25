@@ -1,8 +1,8 @@
-// === Module 21350: GuildSettingsRoleSubscriptionsPayments ===
+// === Module 21351: GuildSettingsRoleSubscriptionsPayments ===
 
-// Module 21350 (GuildSettingsRoleSubscriptionsPayments)
+// Module 21351 (GuildSettingsRoleSubscriptionsPayments)
 import util from "util" /* 1114 */;
-import UnavailableNoticeDefault from "UnavailableNotice" /* 19449 */;
+import UnavailableNoticeDefault from "UnavailableNotice" /* 19450 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

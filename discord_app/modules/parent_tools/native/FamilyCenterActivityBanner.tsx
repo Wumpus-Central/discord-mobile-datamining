@@ -1,6 +1,6 @@
-// === Module 17397: FamilyCenterActivityBanner ===
+// === Module 17398: FamilyCenterActivityBanner ===
 
-// Module 17397 (FamilyCenterActivityBanner)
+// Module 17398 (FamilyCenterActivityBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
@@ -10,11 +10,11 @@ import assetHelpers from "assetHelpers" /* 7122 */;
 import useUserLinks from "useUserLinks" /* 8517 */;
 import useAgeSpecificText from "useAgeSpecificText" /* 13086 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import _modDef17398 from "module_17398" /* 17398 */;
 import _modDef17399 from "module_17399" /* 17399 */;
 import _modDef17400 from "module_17400" /* 17400 */;
 import _modDef17401 from "module_17401" /* 17401 */;
-import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 17402 */;
+import _modDef17402 from "module_17402" /* 17402 */;
+import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 17403 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -38,23 +38,23 @@ function FamilyCenterActivityBannerButton() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef17398 }, 3: null };
-let obj2 = { uri: _modDef17398 };
-obj[2] = { uri: _modDef17398 };
-let obj3 = { uri: _modDef17398 };
-obj[3] = { uri: _modDef17399 };
+let obj = { 1: null, 2: { uri: _modDef17399 }, 3: null };
+let obj2 = { uri: _modDef17399 };
+obj[2] = { uri: _modDef17399 };
+let obj3 = { uri: _modDef17399 };
+obj[3] = { uri: _modDef17400 };
 let obj5 = { 1: null, 2: null, 3: null };
-let obj4 = { uri: _modDef17399 };
-obj5[1] = { uri: _modDef17400 };
-const obj6 = { uri: _modDef17400 };
-obj5[2] = { uri: _modDef17400 };
-const obj7 = { uri: _modDef17400 };
-obj5[3] = { uri: _modDef17401 };
+let obj4 = { uri: _modDef17400 };
+obj5[1] = { uri: _modDef17401 };
+const obj6 = { uri: _modDef17401 };
+obj5[2] = { uri: _modDef17401 };
+const obj7 = { uri: _modDef17401 };
+obj5[3] = { uri: _modDef17402 };
 let createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
 createStyles = fn(5398);
 const obj11 = { container: null, art: null, header: null, description: null };
-const obj8 = { uri: _modDef17401 };
+const obj8 = { uri: _modDef17402 };
 obj11.container = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
 const obj12 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
 obj11.art = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };

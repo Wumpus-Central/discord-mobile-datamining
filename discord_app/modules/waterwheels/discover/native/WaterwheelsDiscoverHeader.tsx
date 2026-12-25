@@ -1,13 +1,13 @@
-// === Module 19060: WaterwheelsDiscoverHeader ===
+// === Module 19061: WaterwheelsDiscoverHeader ===
 
-// Module 19060 (WaterwheelsDiscoverHeader)
+// Module 19061 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2773 from "module_2773" /* 2773 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import GameControllerIcon from "GameControllerIcon" /* 8100 */;
 import useGameRecordsDefault from "useGameRecords" /* 15404 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19061 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19062 */;
 import noop from "module_19" /* 19 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9190 */;
 

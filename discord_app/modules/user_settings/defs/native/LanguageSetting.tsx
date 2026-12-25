@@ -1,6 +1,6 @@
-// === Module 18054: LanguageSetting ===
+// === Module 18055: LanguageSetting ===
 
-// Module 18054 (LanguageSetting)
+// Module 18055 (LanguageSetting)
 import util from "util" /* 1114 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 

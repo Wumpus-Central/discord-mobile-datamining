@@ -1,6 +1,6 @@
-// === Module 15673: VirtualCurrencyConstants ===
+// === Module 15674: VirtualCurrencyConstants ===
 
-// Module 15673 (VirtualCurrencyConstants)
+// Module 15674 (VirtualCurrencyConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/VirtualCurrencyConstants.tsx");

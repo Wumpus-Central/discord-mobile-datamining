@@ -1,12 +1,12 @@
-// === Module 17005: DevToolsNavigator ===
+// === Module 17006: DevToolsNavigator ===
 
-// Module 17005 (DevToolsNavigator)
+// Module 17006 (DevToolsNavigator)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import Types from "Types" /* 5975 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
-import SettingHookHarnessDefault from "SettingHookHarness" /* 17006 */;
-import DevToolsContentDefault from "DevToolsContent" /* 18410 */;
+import SettingHookHarnessDefault from "SettingHookHarness" /* 17007 */;
+import DevToolsContentDefault from "DevToolsContent" /* 18411 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -63,8 +63,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
   ,
 
   ];
-  let merged = Object.assign(tmp(18224).DevToolsScreens);
-  let merged1 = Object.assign(tmp(18224).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(18225).DevToolsScreens);
+  let merged1 = Object.assign(tmp(18225).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp, ] = item;

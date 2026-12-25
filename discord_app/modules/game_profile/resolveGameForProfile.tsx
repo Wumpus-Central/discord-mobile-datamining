@@ -1,6 +1,6 @@
-// === Module 16887: resolveGameForProfile ===
+// === Module 16888: resolveGameForProfile ===
 
-// Module 16887 (resolveGameForProfile)
+// Module 16888 (resolveGameForProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GameStore from "GameStore" /* 2149 */;
@@ -40,7 +40,7 @@ let closure_6 = async function _resolveGameForProfile(arg0) {
           let application2;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {

@@ -473,7 +473,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     obj12.label = intl10.string(tmp4(1114).t.KC26NR);
                     obj16 = obj12;
                   } else if (isAskToJoin) {
-                    const obj13 = { label: "formatToPlainString", disabled: null, footerLabel: 94359902547551030000000000000000000000000000000000000000000000000000 };
+                    const obj13 = { label: "formatToPlainString", disabled: null, footerLabel: false };
                     const intl9 = tmp4(1114).intl;
                     const obj14 = { username: message.author.globalName, appName: name_override };
                     obj13.footerLabel = intl9.formatToPlainString(tmp4(1114).t.gYVkSW, obj14);
@@ -487,7 +487,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                         obj16 = obj15;
                       }
                     }
-                    obj16 = { label: "formatToPlainString", disabled: null, footerLabel: 94359902547551030000000000000000000000000000000000000000000000000000 };
+                    obj16 = { label: "formatToPlainString", disabled: null, footerLabel: false };
                     const intl7 = tmp4(1114).intl;
                     obj16.footerLabel = intl7.string(tmp4(1114).t.OAB5TK);
                   }
@@ -615,7 +615,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               return null;
             }
           }
-          const obj20 = { displayType: obj.BLOCKED, headerText: null, subtitle: null, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: 0, iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "code", maxPartySize: "uint32", partyMemberAvatarURIs: "match", partySizeText: 1, platformIconKeys: "max_size", coverImageUrl: "scalar", detailsText: 4, title: "auto_broadcast" };
+          const obj20 = { displayType: obj.BLOCKED, headerText: null, subtitle: null, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: 0, iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "backgroundColor", maxPartySize: "DARK", partyMemberAvatarURIs: "message", partySizeText: null, platformIconKeys: null, coverImageUrl: null, detailsText: null, title: "y" };
           const intl = tmp4(1114).intl;
           obj20.headerText = intl.string(tmp4(1114).t.pkq6Vq);
           if (contentClassificationVisibility === tmp4(13435).ContentClassificationVisibility.BLOCK_UNDERAGE) {

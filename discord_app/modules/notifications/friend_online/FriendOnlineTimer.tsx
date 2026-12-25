@@ -1,13 +1,13 @@
-// === Module 21382: FriendOnlineTimer ===
+// === Module 21383: FriendOnlineTimer ===
 
-// Module 21382 (FriendOnlineTimer)
+// Module 21383 (FriendOnlineTimer)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21383 */;
+import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21384 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;

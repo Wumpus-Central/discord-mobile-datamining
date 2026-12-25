@@ -19,15 +19,15 @@ import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreato
 import getInviteURLDefault from "getInviteURL" /* 10925 */;
 import createNonce from "createNonce" /* 11025 */;
 import createMessage from "createMessage" /* 11217 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15652 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15659 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15653 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15660 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6230 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6231 */;
 import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6234 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15649 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15650 */;
 import PendingReplyStore from "PendingReplyStore" /* 12276 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8613 */;
 import StickersStore from "StickersStore" /* 6324 */;
@@ -1092,7 +1092,7 @@ let obj17 = {
               } else {
                 dependencyMap = 1;
                 c4 = 1;
-                const obj6 = { value: tmp2(15658)(closure_0), done: false };
+                const obj6 = { value: tmp2(15659)(closure_0), done: false };
                 return obj6;
               }
             }
@@ -1773,16 +1773,16 @@ let obj17 = {
                       num4 = 0;
                     }
                     obj4.hasStickers = num4 > 0;
-                    let result = closure_0(15665).fireMessageSendSurvey(obj4);
-                    const obj15 = closure_0(15665);
+                    let result = closure_0(15666).fireMessageSendSurvey(obj4);
+                    const obj15 = closure_0(15666);
                   }
-                  id(15659).donateSentMessage(content, channelId);
+                  id(15660).donateSentMessage(content, channelId);
                   let obj5 = { sendAnalytics: null, poll: null };
                   let obj7 = { duration: tmp, queueSize: length };
                   obj5.sendAnalytics = obj7;
                   obj5.poll = poll;
                   obj17.receiveMessage(channelId, ok.body, true, obj5);
-                  const obj18 = id(15659);
+                  const obj18 = id(15660);
                   request = request.getRequest(id(11).cast(channelId));
                   if (null != request) {
                     ({ guildId, userId, applicationStatus } = request);
@@ -2062,7 +2062,7 @@ let obj17 = {
                           let someResult = overrideProperties.state === constants.LOADED;
                           if (someResult) {
                             const attachments = overrideProperties.message.attachments;
-                            someResult = attachments.some(/* F149874 */ function() { ... });
+                            someResult = attachments.some(/* F149921 */ function() { ... });
                           }
                           const obj5 = {};
                           const obj = id(length[38]);

@@ -1,6 +1,6 @@
-// === Module 20727: TopEmojisDataManager ===
+// === Module 20728: TopEmojisDataManager ===
 
-// Module 20727 (TopEmojisDataManager)
+// Module 20728 (TopEmojisDataManager)
 import TopEmojisUtils from "TopEmojisUtils" /* 11544 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

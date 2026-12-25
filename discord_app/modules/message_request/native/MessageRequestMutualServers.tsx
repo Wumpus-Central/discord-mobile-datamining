@@ -1,6 +1,6 @@
-// === Module 20227: MessageRequestMutualServers ===
+// === Module 20228: MessageRequestMutualServers ===
 
-// Module 20227 (MessageRequestMutualServers)
+// Module 20228 (MessageRequestMutualServers)
 import GuildIconDefault from "GuildIcon" /* 6873 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ export default function MessageRequestMutualServers(textVariant) {
   }
   const suffix = textVariant.suffix;
   const tmp3 = closure_6();
-  const mutualGuildsForMessageRequests = iconSize(20228).useMutualGuildsForMessageRequests(userId);
+  const mutualGuildsForMessageRequests = iconSize(20229).useMutualGuildsForMessageRequests(userId);
   const substr = mutualGuildsForMessageRequests.slice(0, 3);
   if (mutualGuildsForMessageRequests.length > 0) {
     const intl2 = tmp4(1114).intl;

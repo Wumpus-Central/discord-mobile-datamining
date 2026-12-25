@@ -1,6 +1,6 @@
-// === Module 19608: conjureRoleDisplayColor ===
+// === Module 19609: conjureRoleDisplayColor ===
 
-// Module 19608 (conjureRoleDisplayColor)
+// Module 19609 (conjureRoleDisplayColor)
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

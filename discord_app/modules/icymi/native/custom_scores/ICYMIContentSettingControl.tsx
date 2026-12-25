@@ -1,16 +1,16 @@
-// === Module 19366: ICYMIContentSettingControl ===
+// === Module 19367: ICYMIContentSettingControl ===
 
-// Module 19366 (ICYMIContentSettingControl)
+// Module 19367 (ICYMIContentSettingControl)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import ICYMIUtils from "ICYMIUtils" /* 9188 */;
 import SegmentedControlState from "SegmentedControlState" /* 9482 */;
 import SegmentedControl from "SegmentedControl" /* 9483 */;
-import _modDef19367 from "module_19367" /* 19367 */;
 import _modDef19368 from "module_19368" /* 19368 */;
 import _modDef19369 from "module_19369" /* 19369 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19370 */;
+import _modDef19370 from "module_19370" /* 19370 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19371 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
@@ -25,7 +25,7 @@ function ContentSettingsControl(initialValue) {
   const obj = { label: null, id: "-1", icon: null, page: null };
   const intl = util.intl;
   obj.label = intl.string(util.t.rdt65I);
-  const obj2 = { source: _modDef19367, style: null };
+  const obj2 = { source: _modDef19368, style: null };
   items = [tmp.icon, ];
   let iconSelected = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.LESS) {
@@ -38,7 +38,7 @@ function ContentSettingsControl(initialValue) {
   const obj3 = { label: null, id: "0", icon: null, page: null };
   const intl2 = util.intl;
   obj3.label = intl2.string(util.t.SnrG00);
-  const obj4 = { source: _modDef19368, style: null };
+  const obj4 = { source: _modDef19369, style: null };
   const items2 = [tmp.icon, ];
   let iconSelected1 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.DEFAULT) {
@@ -51,7 +51,7 @@ function ContentSettingsControl(initialValue) {
   const obj5 = { label: null, id: "1", icon: null, page: null };
   const intl3 = util.intl;
   obj5.label = intl3.string(util.t.Rxe3jF);
-  const obj6 = { source: _modDef19369, style: null };
+  const obj6 = { source: _modDef19370, style: null };
   const items3 = [tmp.icon, ];
   let iconSelected2 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.MORE) {

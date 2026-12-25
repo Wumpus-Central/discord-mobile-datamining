@@ -1,6 +1,6 @@
-// === Module 18340: PremiumTrialOfferActionSheetContent ===
+// === Module 18341: PremiumTrialOfferActionSheetContent ===
 
-// Module 18340 (PremiumTrialOfferActionSheetContent)
+// Module 18341 (PremiumTrialOfferActionSheetContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
@@ -11,8 +11,8 @@ import FolderIcon from "FolderIcon" /* 6964 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8918 */;
 import UserIcon from "UserIcon" /* 11261 */;
 import ChatSmileIcon from "ChatSmileIcon" /* 15535 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18341 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 18345 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18342 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 18346 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

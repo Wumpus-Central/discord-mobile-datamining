@@ -1,6 +1,6 @@
-// === Module 17452: FamilyCenterModalDecline ===
+// === Module 17453: FamilyCenterModalDecline ===
 
-// Module 17452 (FamilyCenterModalDecline)
+// Module 17453 (FamilyCenterModalDecline)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
@@ -33,12 +33,12 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   const obj5 = { otherUser, iconSrc: null };
   const obj = otherUser(13083);
   obj5.iconSrc = declineLinkRequest(8096);
-  const items1 = [closure_5(declineLinkRequest(17448), obj5), , ];
+  const items1 = [closure_5(declineLinkRequest(17449), obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: null };
   let intl = otherUser(1114).intl;
   obj6.children = intl.string(declineLinkRequest(2935).teIRCR);
   items1[1] = closure_5(otherUser(5925).Text, obj6);
-  items1[2] = closure_5(declineLinkRequest(17413), { user: otherUser });
+  items1[2] = closure_5(declineLinkRequest(17414), { user: otherUser });
   obj4.children = items1;
   const items2 = [closure_6(View, obj4), ];
   const obj7 = { style: tmp.body, children: null };

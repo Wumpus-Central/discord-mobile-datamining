@@ -1,6 +1,6 @@
-// === Module 16390: UserProfileRecentActivityCard ===
+// === Module 16391: UserProfileRecentActivityCard ===
 
-// Module 16390 (UserProfileRecentActivityCard)
+// Module 16391 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -18,11 +18,11 @@ import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9005 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9600 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9609 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16265 */;
-import BadgesAll from "Badges" /* 16276 */;
-import TrendingType from "TrendingType" /* 16281 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16288 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16289 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16266 */;
+import BadgesAll from "Badges" /* 16277 */;
+import TrendingType from "TrendingType" /* 16282 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16289 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16290 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;

@@ -1,10 +1,10 @@
-// === Module 18165: AppIconsSetting ===
+// === Module 18166: AppIconsSetting ===
 
-// Module 18165 (AppIconsSetting)
+// Module 18166 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import AppIconUtils from "AppIconUtils" /* 14496 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18166 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18167 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

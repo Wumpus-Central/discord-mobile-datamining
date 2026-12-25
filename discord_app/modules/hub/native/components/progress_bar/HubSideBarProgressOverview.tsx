@@ -1,6 +1,6 @@
-// === Module 18954: HubSideBarProgressOverview ===
+// === Module 18955: HubSideBarProgressOverview ===
 
-// Module 18954 (HubSideBarProgressOverview)
+// Module 18955 (HubSideBarProgressOverview)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import noop from "module_19" /* 19 */;
@@ -43,7 +43,7 @@ export default function HubSidebarProgressOverview(guild) {
       subtitle: formatToPlainStringResult,
       percentComplete: bound
     };
-    return jsx(tmp(15918).GuildProgressOverviewView, {
+    return jsx(tmp(15919).GuildProgressOverviewView, {
       onPress: function handlePress() {
           ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14123, dependencyMap.paths), React3, { guild, analyticsSource: "Channels Sidebar" });
         },

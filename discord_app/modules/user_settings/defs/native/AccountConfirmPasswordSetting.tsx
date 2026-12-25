@@ -1,6 +1,6 @@
-// === Module 17262: AccountConfirmPasswordSetting ===
+// === Module 17263: AccountConfirmPasswordSetting ===
 
-// Module 17262 (AccountConfirmPasswordSetting)
+// Module 17263 (AccountConfirmPasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import UserSettingsConfirmPassword from "UserSettingsConfirmPassword" /* 7528 */;

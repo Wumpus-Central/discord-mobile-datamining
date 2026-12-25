@@ -1,6 +1,6 @@
-// === Module 17320: AccountIgnoredUsersSetting ===
+// === Module 17321: AccountIgnoredUsersSetting ===
 
-// Module 17320 (AccountIgnoredUsersSetting)
+// Module 17321 (AccountIgnoredUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

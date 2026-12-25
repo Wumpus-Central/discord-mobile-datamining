@@ -1,6 +1,6 @@
-// === Module 20084: useFriendRequestCounts ===
+// === Module 20085: useFriendRequestCounts ===
 
-// Module 20084 (useFriendRequestCounts)
+// Module 20085 (useFriendRequestCounts)
 import initialize from "initialize" /* 504 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10018 */;

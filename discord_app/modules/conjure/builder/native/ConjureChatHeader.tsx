@@ -1,6 +1,6 @@
-// === Module 19517: ConjureChatHeader ===
+// === Module 19518: ConjureChatHeader ===
 
-// Module 19517 (ConjureChatHeader)
+// Module 19518 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

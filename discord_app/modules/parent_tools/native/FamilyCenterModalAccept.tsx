@@ -1,6 +1,6 @@
-// === Module 17451: FamilyCenterModalAccept ===
+// === Module 17452: FamilyCenterModalAccept ===
 
-// Module 17451 (FamilyCenterModalAccept)
+// Module 17452 (FamilyCenterModalAccept)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
@@ -31,12 +31,12 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   const obj = otherUser(13083);
   obj5.iconSrc = acceptLinkRequest(6131);
   obj5.iconStyles = tmp.icon;
-  const items1 = [closure_5(acceptLinkRequest(17448), obj5), , ];
+  const items1 = [closure_5(acceptLinkRequest(17449), obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: null };
   let intl = otherUser(1114).intl;
   obj6.children = intl.string(acceptLinkRequest(2935).rlNJwZ);
   items1[1] = closure_5(otherUser(5925).Text, obj6);
-  items1[2] = closure_5(acceptLinkRequest(17413), { user: otherUser });
+  items1[2] = closure_5(acceptLinkRequest(17414), { user: otherUser });
   obj4.children = items1;
   const items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(13085), {}), ];
   const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: null };

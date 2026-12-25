@@ -1,12 +1,12 @@
-// === Module 18957: ConjureChannelRow ===
+// === Module 18958: ConjureChannelRow ===
 
-// Module 18957 (ConjureChannelRow)
+// Module 18958 (ConjureChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13800 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18958 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18962 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18959 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18963 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,11 +46,11 @@ export default function ConjureChannelRow(arg0) {
   }
   const intl = tmp7(1114).intl;
   const tmp5 = useConjureGuildUnreadSummaryDefault(id);
-  const result = tmp7(18959).isConjureStaffOnlyServer(guild);
+  const result = tmp7(18960).isConjureStaffOnlyServer(guild);
   const tmp3Result = _modDef4499;
   const stringResult = intl.string(result ? tmp3Result["4orqSc"] : tmp3Result.uk6jhJ);
   const obj = { onPress: callback, style: tmp.container, accessible: true, accessibilityRole: "button", accessibilityLabel: stringResult, accessibilityState: { selected }, mode: DEFAULT, unread: hasUnread, name: null, icon: null, channelInfo: null };
-  const tmp7Result = tmp7(18959);
+  const tmp7Result = tmp7(18960);
   obj.name = jsx(tmp7(13800).BaseChannelName, { name: stringResult, mode: DEFAULT });
   const tmp3Result2 = BaseChannelItemDefault;
   obj.icon = jsx(tmp7(13800).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(11146).MagicWandIcon });

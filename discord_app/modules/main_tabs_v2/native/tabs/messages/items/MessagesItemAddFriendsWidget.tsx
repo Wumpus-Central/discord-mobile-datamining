@@ -1,6 +1,6 @@
-// === Module 18845: MessagesItemAddFriendsWidget ===
+// === Module 18846: MessagesItemAddFriendsWidget ===
 
-// Module 18845 (MessagesItemAddFriendsWidget)
+// Module 18846 (MessagesItemAddFriendsWidget)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8164 */;
 import IconActionButtonDefault from "IconActionButton" /* 15126 */;
-import _modDef15680 from "module_15680" /* 15680 */;
-import _modDef18846 from "module_18846" /* 18846 */;
+import _modDef15681 from "module_15681" /* 15681 */;
+import _modDef18847 from "module_18847" /* 18847 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -260,12 +260,12 @@ export default noop.memo(function MessagesItemAddFriendsWidget() {
   obj2.children = metroImportDefault(Text_Text.Text, obj3);
   items = [metroImportDefault(Pressables.PressableHighlight, obj2), ];
   const obj4 = { style: tmp.actions, children: null };
-  const obj5 = { style: tmp.actionIcon, variant: "filled", source: _modDef15680, onPress: handleShare, accessibilityLabel: null };
+  const obj5 = { style: tmp.actionIcon, variant: "filled", source: _modDef15681, onPress: handleShare, accessibilityLabel: null };
   const intl3 = util.intl;
   obj5.accessibilityLabel = intl3.string(util.t.Ej3B3Y);
   const items1 = [metroImportDefault(IconActionButtonDefault, obj5), ];
   const obj6 = { style: tmp.actionIcon, variant: "filled", source: null, onPress: null, accessibilityLabel: null };
-  obj6.source = _modDef18846;
+  obj6.source = _modDef18847;
   obj6.onPress = handleLink;
   const intl4 = util.intl;
   obj6.accessibilityLabel = intl4.string(util.t.WqhZss);

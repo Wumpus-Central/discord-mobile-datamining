@@ -1,8 +1,8 @@
-// === Module 18111: SettingsWebBrowserScreen ===
+// === Module 18112: SettingsWebBrowserScreen ===
 
-// Module 18111 (SettingsWebBrowserScreen)
+// Module 18112 (SettingsWebBrowserScreen)
 import SettingBuilders from "SettingBuilders" /* 12313 */;
-import SettingLayoutDefault from "SettingLayout" /* 17195 */;
+import SettingLayoutDefault from "SettingLayout" /* 17196 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

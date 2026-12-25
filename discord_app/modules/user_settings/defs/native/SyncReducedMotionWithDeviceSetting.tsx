@@ -1,9 +1,9 @@
-// === Module 18050: SyncReducedMotionWithDeviceSetting ===
+// === Module 18051: SyncReducedMotionWithDeviceSetting ===
 
-// Module 18050 (SyncReducedMotionWithDeviceSetting)
+// Module 18051 (SyncReducedMotionWithDeviceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16831 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16832 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;

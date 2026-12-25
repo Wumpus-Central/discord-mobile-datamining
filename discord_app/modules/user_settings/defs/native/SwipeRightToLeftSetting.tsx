@@ -1,6 +1,6 @@
-// === Module 18107: SwipeRightToLeftSetting ===
+// === Module 18108: SwipeRightToLeftSetting ===
 
-// Module 18107 (SwipeRightToLeftSetting)
+// Module 18108 (SwipeRightToLeftSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;

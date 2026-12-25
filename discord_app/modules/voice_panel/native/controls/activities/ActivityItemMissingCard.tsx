@@ -1,6 +1,6 @@
-// === Module 20530: ActivityItemMissingCard ===
+// === Module 20531: ActivityItemMissingCard ===
 
-// Module 20530 (ActivityItemMissingCard)
+// Module 20531 (ActivityItemMissingCard)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -26,8 +26,8 @@ function ActivityItemEmptyCard(activity) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: null };
       }
@@ -40,13 +40,13 @@ function ActivityItemEmptyCard(activity) {
             throw value;
           } else if (arg0 === 2) {
             v3 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            const obj5 = { channelId, applicationId: application.id, launchId: activity.launchId, inputApplication: application, analyticsLocations };
+            const obj4 = { channelId, applicationId: application.id, launchId: activity.launchId, inputApplication: application, analyticsLocations };
             c1 = 1;
             v3 = 1;
-            const obj6 = { value: v3(closure_1_2[8]).maybeJoinEmbeddedActivity(obj5), done: false };
+            const obj6 = { value: v3(closure_1_2[8]).maybeJoinEmbeddedActivity(obj4), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -60,15 +60,15 @@ function ActivityItemEmptyCard(activity) {
           v3 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp11) {
+      } catch (tmp5) {
         v3 = tmp;
-        throw tmp11;
+        throw tmp5;
       }
     }
   }), items);
   let obj = { applicationId: activity.applicationId, size: width, names: ["embedded_background"] };
   const tmp = closure_8();
-  const obj2 = { activeOpacity: 0.7, onPress: callback, style: tmp.disabledActivity, children: null };
+  let obj2 = { activeOpacity: 0.7, onPress: callback, style: tmp.disabledActivity, children: null };
   const tmp5 = application(channelId[9])({ applicationId: activity.applicationId, size: width, names: ["embedded_background"] });
   const items1 = [closure_6(application(channelId[11]), { imageBackground: application(channelId[9])({ applicationId: activity.applicationId, size: width, names: ["embedded_background"] }), aspectRatio: width / height }), closure_6(application(channelId[12]), { channelId, applicationId: application.id, applicationName: application.name })];
   obj2.children = items1;

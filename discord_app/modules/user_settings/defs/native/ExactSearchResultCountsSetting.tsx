@@ -1,6 +1,6 @@
-// === Module 17951: ExactSearchResultCountsSetting ===
+// === Module 17952: ExactSearchResultCountsSetting ===
 
-// Module 17951 (ExactSearchResultCountsSetting)
+// Module 17952 (ExactSearchResultCountsSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

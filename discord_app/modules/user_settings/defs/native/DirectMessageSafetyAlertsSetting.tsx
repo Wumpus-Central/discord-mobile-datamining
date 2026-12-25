@@ -1,13 +1,13 @@
-// === Module 17352: DirectMessageSafetyAlertsSetting ===
+// === Module 17353: DirectMessageSafetyAlertsSetting ===
 
-// Module 17352 (DirectMessageSafetyAlertsSetting)
+// Module 17353 (DirectMessageSafetyAlertsSetting)
 import util from "util" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12169 */;
 import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12170 */;
 import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 12171 */;
 import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 13044 */;
-import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 17353 */;
+import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 17354 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

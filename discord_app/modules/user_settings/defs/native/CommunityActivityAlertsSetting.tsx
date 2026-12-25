@@ -1,6 +1,6 @@
-// === Module 18139: CommunityActivityAlertsSetting ===
+// === Module 18140: CommunityActivityAlertsSetting ===
 
-// Module 18139 (CommunityActivityAlertsSetting)
+// Module 18140 (CommunityActivityAlertsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
@@ -40,7 +40,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3395["5g09KR"]);
 };
-obj4.parent = fn(18121).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
+obj4.parent = fn(18122).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/CommunityActivityAlertsSetting.tsx");

@@ -1,6 +1,6 @@
-// === Module 16222: UserProfileFixedBackground ===
+// === Module 16223: UserProfileFixedBackground ===
 
-// Module 16222 (UserProfileFixedBackground)
+// Module 16223 (UserProfileFixedBackground)
 import native from "native" /* 5431 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useUserProfileColors from "useUserProfileColors" /* 8985 */;

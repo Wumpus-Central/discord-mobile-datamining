@@ -1,11 +1,11 @@
-// === Module 19447: NavigationTTIRegionDebugOverlay ===
+// === Module 19448: NavigationTTIRegionDebugOverlay ===
 
-// Module 19447 (NavigationTTIRegionDebugOverlay)
+// Module 19448 (NavigationTTIRegionDebugOverlay)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12697 */;
 import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12699 */;
-import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 19445 */;
+import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 19446 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
-// === Module 17933: LightModeThemeSetting ===
+// === Module 17934: LightModeThemeSetting ===
 
-// Module 17933 (LightModeThemeSetting)
+// Module 17934 (LightModeThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17934 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17935 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;

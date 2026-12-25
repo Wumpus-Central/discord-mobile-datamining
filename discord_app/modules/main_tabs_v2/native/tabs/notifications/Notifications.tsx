@@ -1,6 +1,6 @@
-// === Module 19308: notifications/Notifications ===
+// === Module 19309: notifications/Notifications ===
 
-// Module 19308 (notifications/Notifications)
+// Module 19309 (notifications/Notifications)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import native from "native" /* 5431 */;
@@ -15,12 +15,12 @@ import ThemedGradientDefault from "ThemedGradient" /* 10819 */;
 import useAppFrameDefault from "useAppFrame" /* 12491 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12702 */;
 import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14255 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18759 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19309 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19310 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19311 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19315 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 19316 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18760 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19310 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19311 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19312 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19316 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 19317 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -183,7 +183,7 @@ let closure_11 = noop.memo(function HeaderInner(nestedInLaunchPad) {
     const intl = tmp11(1114).intl;
     obj3.accessibilityLabel = intl.string(tmp11(1114).t["13/7kX"]);
     obj3.onPress = goBack;
-    obj3.children = closure_7(tmp11(17049).LeftBackIconWithBadge, {});
+    obj3.children = closure_7(tmp11(17050).LeftBackIconWithBadge, {});
     const items1 = [closure_7(tmp11(7031).PressableOpacity, obj3), , ];
     const obj4 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", style: tmp.headerText, maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: null };
     const intl2 = tmp11(1114).intl;

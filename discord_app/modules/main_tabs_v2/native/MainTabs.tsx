@@ -1,6 +1,6 @@
-// === Module 18739: MainTabs ===
+// === Module 18740: MainTabs ===
 
-// Module 18739 (MainTabs)
+// Module 18740 (MainTabs)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
@@ -8,8 +8,8 @@ import useToken from "useToken" /* 5916 */;
 import useActiveTheme from "useActiveTheme" /* 9303 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10819 */;
 import useAppFrameDefault from "useAppFrame" /* 12491 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18740 */;
-import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 20074 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18741 */;
+import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 20075 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

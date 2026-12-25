@@ -1,6 +1,6 @@
-// === Module 21274: ? ===
+// === Module 21275: ? ===
 
-// Module 21274
+// Module 21275
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StarKeySpotIllustration-1x.png.js");

@@ -1,6 +1,6 @@
-// === Module 16360: useIsWidgetLimitReached ===
+// === Module 16361: useIsWidgetLimitReached ===
 
-// Module 16360 (useIsWidgetLimitReached)
+// Module 16361 (useIsWidgetLimitReached)
 import initialize from "initialize" /* 504 */;
 import WidgetUtils from "WidgetUtils" /* 11032 */;
 import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15402 */;

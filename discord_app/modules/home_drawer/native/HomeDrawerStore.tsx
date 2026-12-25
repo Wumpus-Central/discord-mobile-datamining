@@ -1,10 +1,10 @@
-// === Module 18762: HomeDrawerStore ===
+// === Module 18763: HomeDrawerStore ===
 
-// Module 18762 (HomeDrawerStore)
+// Module 18763 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
 import _mod5314 from "module_5314" /* 5314 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18763 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18764 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 15744: SteamContactSyncUtils ===
+// === Module 15745: SteamContactSyncUtils ===
 
-// Module 15744 (SteamContactSyncUtils)
+// Module 15745 (SteamContactSyncUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;

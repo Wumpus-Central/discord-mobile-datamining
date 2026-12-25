@@ -1,6 +1,6 @@
-// === Module 18858: FavoritesGuildCategorySettingsModal ===
+// === Module 18859: FavoritesGuildCategorySettingsModal ===
 
-// Module 18858 (FavoritesGuildCategorySettingsModal)
+// Module 18859 (FavoritesGuildCategorySettingsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;

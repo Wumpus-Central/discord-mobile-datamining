@@ -1,6 +1,6 @@
-// === Module 18180: UploadDebugLogsSetting ===
+// === Module 18181: UploadDebugLogsSetting ===
 
-// Module 18180 (UploadDebugLogsSetting)
+// Module 18181 (UploadDebugLogsSetting)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DebugUploadManager from "DebugUploadManager" /* 11452 */;

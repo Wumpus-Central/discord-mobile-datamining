@@ -1,6 +1,6 @@
-// === Module 17068: useDisplayNameAfterSave ===
+// === Module 17069: useDisplayNameAfterSave ===
 
-// Module 17068 (useDisplayNameAfterSave)
+// Module 17069 (useDisplayNameAfterSave)
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

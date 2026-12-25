@@ -1,6 +1,6 @@
-// === Module 20066: ChannelNameHeader ===
+// === Module 20067: ChannelNameHeader ===
 
-// Module 20066 (ChannelNameHeader)
+// Module 20067 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef4435 from "module_4435" /* 4435 */;

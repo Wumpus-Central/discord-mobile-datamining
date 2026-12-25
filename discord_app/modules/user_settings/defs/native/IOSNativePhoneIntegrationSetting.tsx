@@ -1,13 +1,13 @@
-// === Module 18125: IOSNativePhoneIntegrationSetting ===
+// === Module 18126: IOSNativePhoneIntegrationSetting ===
 
-// Module 18125 (IOSNativePhoneIntegrationSetting)
+// Module 18126 (IOSNativePhoneIntegrationSetting)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18121 */;
-import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 18126 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
+import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 18127 */;
 import SettingBuilders_mod from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

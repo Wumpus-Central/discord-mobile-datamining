@@ -11,9 +11,9 @@ import conjurePublishConnection from "conjurePublishConnection" /* 11044 */;
 import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 11083 */;
 import conjureMediaTickets from "conjureMediaTickets" /* 11171 */;
 import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 11298 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15556 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15561 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15565 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15557 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15562 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15566 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -555,7 +555,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15563).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    const conjureSocketHeartbeat = new tmp28(15564).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       value = map.get(closure_0);
       if (null != value) {
         const ws = value.ws;
@@ -803,13 +803,13 @@ const merged11 = Object.assign(fn(11298).publishScheduleFrameHandlers);
 const merged12 = Object.assign(fn(11024).remixFrameHandlers);
 const merged13 = Object.assign(fn(11169).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15558).appBuildRequestStepHandlers);
+const merged14 = Object.assign(fn(15559).appBuildRequestStepHandlers);
 const merged15 = Object.assign(fn(8055).chatStepHandlers);
 const merged16 = Object.assign(fn(8059).debugStepHandlers);
 const merged17 = Object.assign(fn(8067).previewStepHandlers);
-const merged18 = Object.assign(fn(15559).projectStepHandlers);
+const merged18 = Object.assign(fn(15560).projectStepHandlers);
 const merged19 = Object.assign(fn(11044).publishStepHandlers);
-const merged20 = Object.assign(fn(15560).usageStepHandlers);
+const merged20 = Object.assign(fn(15561).usageStepHandlers);
 const set2 = new Set(["hello", "preview_bot_ready", "history", "capture_preview", "control_preview", "control_claim", "control_abort", "capture_claim", "preview_operation", "request_upstream_ticket", "host_approvals", "active_users"]);
 const set3 = new Set(["smart_context", "context_switch", "preview_add_bot_prompt"]);
 const map3 = new Map();

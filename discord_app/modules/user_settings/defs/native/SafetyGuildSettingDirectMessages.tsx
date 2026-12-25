@@ -1,17 +1,17 @@
-// === Module 18608: SafetyGuildSettingDirectMessages ===
+// === Module 18609: SafetyGuildSettingDirectMessages ===
 
-// Module 18608 (SafetyGuildSettingDirectMessages)
+// Module 18609 (SafetyGuildSettingDirectMessages)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import common_AlertDefault from "common/Alert" /* 5957 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18603 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18609 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18604 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18610 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18600);
+const UserSettingsSafetySelectedGuildStore = fn(18601);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
 let closure_6 = fn(12314).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
 const SettingBuilders = fn(12313);

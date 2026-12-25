@@ -1,6 +1,6 @@
-// === Module 16864: activityInstanceConnectedParticipants ===
+// === Module 16865: activityInstanceConnectedParticipants ===
 
-// Module 16864 (activityInstanceConnectedParticipants)
+// Module 16865 (activityInstanceConnectedParticipants)
 import transformUserDefault from "transformUser" /* 7960 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -12,7 +12,7 @@ const Constants = fn(6083);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 let obj = { [RPC_SCOPE_CONFIG.ANY]: items };
 items = [RPC_AUTHENTICATED_SCOPE];
-const CONTEXT_MENU_ICON_NAMES = fn(16865);
+const CONTEXT_MENU_ICON_NAMES = fn(16866);
 const rPCEvent = CONTEXT_MENU_ICON_NAMES.createRPCEvent(fn(1071).RPCEvents.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE, {
   scope: obj,
   handler() {

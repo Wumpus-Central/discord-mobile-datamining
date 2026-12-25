@@ -1,11 +1,11 @@
-// === Module 18159: UpcomingServerEventNotificationSetting ===
+// === Module 18160: UpcomingServerEventNotificationSetting ===
 
-// Module 18159 (UpcomingServerEventNotificationSetting)
+// Module 18160 (UpcomingServerEventNotificationSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 18160 */;
-import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 18161 */;
+import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 18161 */;
+import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 18162 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 21198: ChannelSetup ===
+// === Module 21199: ChannelSetup ===
 
-// Module 21198 (ChannelSetup)
+// Module 21199 (ChannelSetup)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import _mod9440 from "module_9440" /* 9440 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getChannelSetupSource(theme) {
   return _mod9440.getIllustrationSource(theme, {
     dark() {
-      return require("module_21199");
-    },
-    darker() {
       return require("module_21200");
     },
-    light() {
+    darker() {
       return require("module_21201");
+    },
+    light() {
+      return require("module_21202");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useChannelSetupSource() {
   const obj = shared;
   return _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_21199");
-    },
-    darker() {
       return require("module_21200");
     },
-    light() {
+    darker() {
       return require("module_21201");
+    },
+    light() {
+      return require("module_21202");
     }
   });
 }
@@ -44,25 +44,25 @@ export function ChannelSetup(arg0) {
   const obj = shared;
   const illustrationSource = _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_21199");
-    },
-    darker() {
       return require("module_21200");
     },
-    light() {
+    darker() {
       return require("module_21201");
+    },
+    light() {
+      return require("module_21202");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_21199");
-    },
-    darker() {
       return require("module_21200");
     },
-    light() {
+    darker() {
       return require("module_21201");
+    },
+    light() {
+      return require("module_21202");
     }
   };
   const merged = Object.assign(arg0);

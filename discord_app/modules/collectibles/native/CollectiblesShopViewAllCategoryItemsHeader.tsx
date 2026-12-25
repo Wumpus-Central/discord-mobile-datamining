@@ -1,6 +1,6 @@
-// === Module 18574: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 18575: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 18574 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18575 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import FastImageDefault from "FastImage" /* 6121 */;

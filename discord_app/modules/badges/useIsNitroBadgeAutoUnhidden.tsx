@@ -1,6 +1,6 @@
-// === Module 20138: useIsNitroBadgeAutoUnhidden ===
+// === Module 20139: useIsNitroBadgeAutoUnhidden ===
 
-// Module 20138 (useIsNitroBadgeAutoUnhidden)
+// Module 20139 (useIsNitroBadgeAutoUnhidden)
 import initialize from "initialize" /* 504 */;
 import BadgeId from "BadgeId" /* 8982 */;
 import UserStore from "UserStore" /* 1392 */;

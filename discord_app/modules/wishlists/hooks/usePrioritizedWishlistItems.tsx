@@ -1,6 +1,6 @@
-// === Module 16419: usePrioritizedWishlistItems ===
+// === Module 16420: usePrioritizedWishlistItems ===
 
-// Module 16419 (usePrioritizedWishlistItems)
+// Module 16420 (usePrioritizedWishlistItems)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

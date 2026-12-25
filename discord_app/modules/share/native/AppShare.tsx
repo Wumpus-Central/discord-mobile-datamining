@@ -1,6 +1,6 @@
-// === Module 21508: AppShare ===
+// === Module 21509: AppShare ===
 
-// Module 21508 (AppShare)
+// Module 21509 (AppShare)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
@@ -9,11 +9,11 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
 import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9210 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9955 */;
-import ShareFlowDefault from "ShareFlow" /* 15815 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16828 */;
-import AppContainerDefault from "AppContainer" /* 16982 */;
-import AppToastContainerDefault from "AppToastContainer" /* 20357 */;
-import ShareUnavailableScreenDefault from "ShareUnavailableScreen" /* 21509 */;
+import ShareFlowDefault from "ShareFlow" /* 15816 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16829 */;
+import AppContainerDefault from "AppContainer" /* 16983 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20358 */;
+import ShareUnavailableScreenDefault from "ShareUnavailableScreen" /* 21510 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -23,7 +23,7 @@ const require = globalThis.__r;
 require = fn;
 fn(17).BackHandler;
 const AnalyticsTrackingStore = fn(6236);
-const ShareStore = fn(16822);
+const ShareStore = fn(16823);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_8 = fn(13845).MultiAccountSwitchLocation;
 const jsxProd = fn(21);

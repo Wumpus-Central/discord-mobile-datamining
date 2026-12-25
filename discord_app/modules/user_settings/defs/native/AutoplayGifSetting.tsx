@@ -1,6 +1,6 @@
-// === Module 18051: AutoplayGifSetting ===
+// === Module 18052: AutoplayGifSetting ===
 
-// Module 18051 (AutoplayGifSetting)
+// Module 18052 (AutoplayGifSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

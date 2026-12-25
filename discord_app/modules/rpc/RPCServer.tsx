@@ -161,9 +161,9 @@ prototype["handleRequest"] = function handleRequest(socket, arg1) {
           c4 = 3;
           const obj7 = { value: closure_129_0, done: true };
           return obj7;
-        } catch (tmp11) {
+        } catch (tmp9) {
           c4 = tmp;
-          throw tmp11;
+          throw tmp9;
         }
       }
     })();

@@ -1,6 +1,6 @@
-// === Module 18478: UserSettingsDesignSystemFormPrimitives ===
+// === Module 18479: UserSettingsDesignSystemFormPrimitives ===
 
-// Module 18478 (UserSettingsDesignSystemFormPrimitives)
+// Module 18479 (UserSettingsDesignSystemFormPrimitives)
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
@@ -13,7 +13,7 @@ import TableSwitchRow from "TableSwitchRow" /* 7879 */;
 import Checkbox from "Checkbox" /* 12976 */;
 import VoiceXIcon from "VoiceXIcon" /* 13410 */;
 import Slider from "Slider" /* 14875 */;
-import TableSliderRow from "TableSliderRow" /* 15979 */;
+import TableSliderRow from "TableSliderRow" /* 15980 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

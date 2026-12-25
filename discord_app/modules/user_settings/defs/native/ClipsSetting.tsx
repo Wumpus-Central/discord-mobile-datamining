@@ -1,9 +1,9 @@
-// === Module 17492: ClipsSetting ===
+// === Module 17493: ClipsSetting ===
 
-// Module 17492 (ClipsSetting)
+// Module 17493 (ClipsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import ClipsIcon from "ClipsIcon" /* 17493 */;
+import ClipsIcon from "ClipsIcon" /* 17494 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

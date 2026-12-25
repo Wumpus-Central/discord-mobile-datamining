@@ -1,8 +1,8 @@
-// === Module 19979: GuildTextChannelRow ===
+// === Module 19980: GuildTextChannelRow ===
 
-// Module 19979 (GuildTextChannelRow)
+// Module 19980 (GuildTextChannelRow)
 import SearchUtils from "SearchUtils" /* 12399 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19967 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19968 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

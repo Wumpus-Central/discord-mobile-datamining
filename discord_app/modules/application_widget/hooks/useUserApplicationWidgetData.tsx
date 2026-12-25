@@ -1,6 +1,6 @@
-// === Module 19510: useUserApplicationWidgetData ===
+// === Module 19511: useUserApplicationWidgetData ===
 
-// Module 19510 (useUserApplicationWidgetData)
+// Module 19511 (useUserApplicationWidgetData)
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
 import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15469 */;

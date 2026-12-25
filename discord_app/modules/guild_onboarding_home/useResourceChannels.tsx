@@ -1,6 +1,6 @@
-// === Module 19474: useResourceChannels ===
+// === Module 19475: useResourceChannels ===
 
-// Module 19474 (useResourceChannels)
+// Module 19475 (useResourceChannels)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
 

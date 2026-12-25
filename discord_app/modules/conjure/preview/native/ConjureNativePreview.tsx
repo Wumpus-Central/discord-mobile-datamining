@@ -1,6 +1,6 @@
-// === Module 19576: ConjureNativePreview ===
+// === Module 19577: ConjureNativePreview ===
 
-// Module 19576 (ConjureNativePreview)
+// Module 19577 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -19,10 +19,10 @@ import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
 import restartFrames from "restartFrames" /* 15130 */;
 import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15454 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19577 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19578 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19584 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19585 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19578 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19579 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19585 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19586 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -621,7 +621,7 @@ function PreviewBot(projectId) {
     const items9 = [closure_24(tmp2(12105), obj9, stateFromStores.id), ];
     let tmp32Result = null;
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = closure_24(tmp4(19587).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = closure_24(tmp4(19588).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     obj7.children = items9;
@@ -632,7 +632,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19534);
+const conjureDesignFeedbackStore = fn(19535);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);

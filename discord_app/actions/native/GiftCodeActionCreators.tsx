@@ -65,7 +65,7 @@ let closure_7 = async function _redeemGiftCode(arg0) {
             closure_129_8 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

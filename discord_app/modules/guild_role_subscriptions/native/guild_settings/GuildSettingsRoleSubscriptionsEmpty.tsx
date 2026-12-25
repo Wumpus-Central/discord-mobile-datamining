@@ -1,9 +1,9 @@
-// === Module 21229: GuildSettingsRoleSubscriptionsEmpty ===
+// === Module 21230: GuildSettingsRoleSubscriptionsEmpty ===
 
-// Module 21229 (GuildSettingsRoleSubscriptionsEmpty)
+// Module 21230 (GuildSettingsRoleSubscriptionsEmpty)
 import useNavigation from "useNavigation" /* 1509 */;
-import PlaceholderDefault from "Placeholder" /* 21231 */;
-import GuildSettingsRoleSubscriptionWelcomeViewDefault from "GuildSettingsRoleSubscriptionWelcomeView" /* 21232 */;
+import PlaceholderDefault from "Placeholder" /* 21232 */;
+import GuildSettingsRoleSubscriptionWelcomeViewDefault from "GuildSettingsRoleSubscriptionWelcomeView" /* 21233 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

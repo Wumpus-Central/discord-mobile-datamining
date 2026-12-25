@@ -1,18 +1,18 @@
-// === Module 15818: ShareScreen ===
+// === Module 15819: ShareScreen ===
 
-// Module 15818 (ShareScreen)
+// Module 15819 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7031 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15820 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15822 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15826 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15821 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15823 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15827 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MultiAccountStore from "MultiAccountStore" /* 13844 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15819 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15820 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -315,7 +315,7 @@ function ShareScreenContent(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: null };
+                                      return { value: "formatToPlainString", done: true };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {

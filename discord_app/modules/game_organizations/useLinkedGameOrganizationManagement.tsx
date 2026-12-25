@@ -1,6 +1,6 @@
-// === Module 21163: useLinkedGameOrganizationManagement ===
+// === Module 21164: useLinkedGameOrganizationManagement ===
 
-// Module 21163 (useLinkedGameOrganizationManagement)
+// Module 21164 (useLinkedGameOrganizationManagement)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;

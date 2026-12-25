@@ -1,12 +1,12 @@
-// === Module 17486: UserSettingsSessions ===
+// === Module 17487: UserSettingsSessions ===
 
-// Module 17486 (UserSettingsSessions)
+// Module 17487 (UserSettingsSessions)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
 import _modDef14979 from "module_14979" /* 14979 */;
-import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 17487 */;
-import _modDef17488 from "module_17488" /* 17488 */;
+import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 17488 */;
 import _modDef17489 from "module_17489" /* 17489 */;
+import _modDef17490 from "module_17490" /* 17490 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -16,9 +16,9 @@ const _modDef8096 = tmp10(8096);
 require = fn;
 function UserSettingsSessions() {
   const tmp = closure_13();
-  let authSessions = otherSessions(17293).useAuthSessions();
+  let authSessions = otherSessions(17294).useAuthSessions();
   ({ currentSession, otherSessions } = authSessions);
-  const obj = otherSessions(17293);
+  const obj = otherSessions(17294);
   items = [UserStore];
   const stateFromStores = otherSessions(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   const obj2 = otherSessions(504);
@@ -128,11 +128,11 @@ function SessionInfo(session) {
         if ("ios" !== trimmed) {
           if ("android" !== trimmed) {
             if ("horizon os" === trimmed) {
-              const obj2 = { text: os, iconSource: _modDef14979, IconComponent: session(17490).VrHeadsetIcon };
+              const obj2 = { text: os, iconSource: _modDef14979, IconComponent: session(17491).VrHeadsetIcon };
               let tmp9 = session;
               let obj = obj2;
             } else {
-              obj = { text: os, iconSource: _modDef17489, IconComponent: session(9786).ScreenIcon };
+              obj = { text: os, iconSource: _modDef17490, IconComponent: session(9786).ScreenIcon };
               tmp9 = session;
             }
           }
@@ -144,8 +144,8 @@ function SessionInfo(session) {
       let formatDateResult = null;
       ({ text, iconSource, IconComponent } = obj);
       if (!current) {
-        formatDateResult = tmp9(17293).formatDate(session.approx_last_used_time);
-        const tmp9Result = tmp9(17293);
+        formatDateResult = tmp9(17294).formatDate(session.approx_last_used_time);
+        const tmp9Result = tmp9(17294);
       }
       items = [text, platform];
       const found = items.filter(tmp9(1258).isNotNullish);
@@ -209,7 +209,7 @@ function SessionInfo(session) {
   const obj19 = { text: null, iconSource: null, IconComponent: null };
   const intl = session(1114).intl;
   obj19.text = intl.string(session(1114).t.cDHCNY);
-  obj19.iconSource = _modDef17489;
+  obj19.iconSource = _modDef17490;
   obj19.IconComponent = session(9786).ScreenIcon;
   tmp9 = session;
   obj = obj19;
@@ -218,7 +218,7 @@ function UnknownLegacySessionsInfo() {
   _require = require("useNavigation").useNavigation();
   const obj2 = { icon: null, label: null, subLabel: null };
   const obj = require("useNavigation");
-  obj2.icon = closure_10(require("TableRow").TableRow.Icon, { source: _modDef17488 });
+  obj2.icon = closure_10(require("TableRow").TableRow.Icon, { source: _modDef17489 });
   const intl = require("util").intl;
   obj2.label = intl.string(require("util").t.iUa0sn);
   const intl2 = require("util").intl;

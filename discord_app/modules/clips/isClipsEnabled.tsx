@@ -1,7 +1,7 @@
-// === Module 16005: isClipsEnabled ===
+// === Module 16006: isClipsEnabled ===
 
-// Module 16005 (isClipsEnabled)
-import ClipsExperiment from "ClipsExperiment" /* 16006 */;
+// Module 16006 (isClipsEnabled)
+import ClipsExperiment from "ClipsExperiment" /* 16007 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
 
 require = fn;

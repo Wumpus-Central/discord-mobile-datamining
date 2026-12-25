@@ -1,6 +1,6 @@
-// === Module 17513: PremiumGuildBoostingSetting ===
+// === Module 17514: PremiumGuildBoostingSetting ===
 
-// Module 17513 (PremiumGuildBoostingSetting)
+// Module 17514 (PremiumGuildBoostingSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import BoostGemIcon from "BoostGemIcon" /* 10343 */;

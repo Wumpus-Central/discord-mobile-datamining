@@ -1,6 +1,6 @@
-// === Module 18105: TextAndMediaSyncSetting ===
+// === Module 18106: TextAndMediaSyncSetting ===
 
-// Module 18105 (TextAndMediaSyncSetting)
+// Module 18106 (TextAndMediaSyncSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5793 */;

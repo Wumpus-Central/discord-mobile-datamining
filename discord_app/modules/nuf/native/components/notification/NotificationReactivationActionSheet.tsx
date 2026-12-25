@@ -1,12 +1,12 @@
-// === Module 20819: NotificationReactivationActionSheet ===
+// === Module 20820: NotificationReactivationActionSheet ===
 
-// Module 20819 (NotificationReactivationActionSheet)
+// Module 20820 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13842 */;
-import _modDef20820 from "module_20820" /* 20820 */;
+import _modDef20821 from "module_20821" /* 20821 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -36,7 +36,7 @@ export default function NotificationReactivationActionSheet(location) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
   let obj = { illustration: null, title: null, description: null, actions: null };
-  let obj2 = { style: tmp.image, source: _modDef20820, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
+  let obj2 = { style: tmp.image, source: _modDef20821, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
   obj.illustration = closure_6(FastImageDefault, obj2);
   const intl = _location(1114).intl;
   obj.title = intl.string(_location(1114).t.a4bgO0);

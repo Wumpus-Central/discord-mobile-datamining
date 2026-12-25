@@ -1,6 +1,6 @@
-// === Module 15582: GuildBoostingMarketingPersistentCta ===
+// === Module 15583: GuildBoostingMarketingPersistentCta ===
 
-// Module 15582 (GuildBoostingMarketingPersistentCta)
+// Module 15583 (GuildBoostingMarketingPersistentCta)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

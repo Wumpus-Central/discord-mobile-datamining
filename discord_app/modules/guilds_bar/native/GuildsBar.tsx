@@ -1,14 +1,14 @@
-// === Module 19086: GuildsBar ===
+// === Module 19087: GuildsBar ===
 
-// Module 19086 (GuildsBar)
+// Module 19087 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6876 */;
 import FastListDefault from "FastList" /* 7608 */;
 import StartupProfilerDefault from "StartupProfiler" /* 12368 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18921 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19087 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19095 */;
-import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19163 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19164 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18922 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19088 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19096 */;
+import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19164 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19165 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

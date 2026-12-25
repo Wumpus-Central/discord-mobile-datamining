@@ -1,6 +1,6 @@
-// === Module 18181: UploadIntlDataSetting ===
+// === Module 18182: UploadIntlDataSetting ===
 
-// Module 18181 (UploadIntlDataSetting)
+// Module 18182 (UploadIntlDataSetting)
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
 import _mod1153 from "module_1153" /* 1153 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

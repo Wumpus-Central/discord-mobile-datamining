@@ -1,6 +1,6 @@
-// === Module 17628: QuestHomeOrbShopRewardCardAssetTile ===
+// === Module 17629: QuestHomeOrbShopRewardCardAssetTile ===
 
-// Module 17628 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 17629 (QuestHomeOrbShopRewardCardAssetTile)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;

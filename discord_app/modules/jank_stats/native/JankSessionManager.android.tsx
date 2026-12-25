@@ -1,14 +1,14 @@
-// === Module 20791: JankSessionManager ===
+// === Module 20792: JankSessionManager ===
 
-// Module 20791 (JankSessionManager)
+// Module 20792 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
 import scienceBatches from "scienceBatches" /* 1272 */;
 import clientLaunchId from "clientLaunchId" /* 1358 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18748 */;
-import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18754 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18755 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 20792 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20793 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18749 */;
+import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18755 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18756 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20793 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20794 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
@@ -58,8 +58,8 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
   const self = this;
   if (!this._isDelivering) {
     tmp._isDelivering = true;
-    const pendingReports = self(18754).getPendingReports();
-    let obj = self(18754);
+    const pendingReports = self(18755).getPendingReports();
+    let obj = self(18755);
     const nextPromise = pendingReports.then((result) => {
       if (0 !== result.length) {
         return scienceBatches.submitScienceEventGroups(result, (screens) => {

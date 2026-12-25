@@ -1,6 +1,6 @@
-// === Module 16445: ? ===
+// === Module 16446: ? ===
 
-// Module 16445
+// Module 16446
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/assets/mobile_wishlist_coachmark.png.js");

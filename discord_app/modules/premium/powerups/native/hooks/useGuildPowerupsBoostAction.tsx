@@ -1,6 +1,6 @@
-// === Module 18912: useGuildPowerupsBoostAction ===
+// === Module 18913: useGuildPowerupsBoostAction ===
 
-// Module 18912 (useGuildPowerupsBoostAction)
+// Module 18913 (useGuildPowerupsBoostAction)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13984 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

@@ -1,11 +1,11 @@
-// === Module 18905: GuildThemePreviewArt ===
+// === Module 18906: GuildThemePreviewArt ===
 
-// Module 18905 (GuildThemePreviewArt)
+// Module 18906 (GuildThemePreviewArt)
 import nativeDefault from "native" /* 575 */;
 import GuildThemePresets from "GuildThemePresets" /* 5540 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay" /* 18906 */;
+import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay" /* 18907 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

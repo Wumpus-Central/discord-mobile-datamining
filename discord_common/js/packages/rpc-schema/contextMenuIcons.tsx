@@ -1,6 +1,6 @@
-// === Module 16869: contextMenuIcons ===
+// === Module 16870: contextMenuIcons ===
 
-// Module 16869 (contextMenuIcons)
+// Module 16870 (contextMenuIcons)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/rpc-schema/contextMenuIcons.tsx");

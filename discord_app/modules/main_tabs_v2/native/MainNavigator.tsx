@@ -1,6 +1,6 @@
-// === Module 18679: MainNavigator ===
+// === Module 18680: MainNavigator ===
 
-// Module 18679 (MainNavigator)
+// Module 18680 (MainNavigator)
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
@@ -8,13 +8,13 @@ import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10902 */;
 import StartupProfiler from "StartupProfiler" /* 12368 */;
 import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14803 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15993 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18681 */;
-import AutoAnalytics from "AutoAnalytics" /* 20075 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20127 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 20361 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20392 */;
-import AppComponents from "AppComponents" /* 20394 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15994 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18682 */;
+import AutoAnalytics from "AutoAnalytics" /* 20076 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20128 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20362 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20393 */;
+import AppComponents from "AppComponents" /* 20395 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,7 +86,7 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(18680).StackNavigationAnimationSettings;
+let closure_7 = fn(18681).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);

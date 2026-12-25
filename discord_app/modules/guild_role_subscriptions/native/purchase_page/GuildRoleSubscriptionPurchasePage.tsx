@@ -1,6 +1,6 @@
-// === Module 19450: GuildRoleSubscriptionPurchasePage ===
+// === Module 19451: GuildRoleSubscriptionPurchasePage ===
 
-// Module 19450 (GuildRoleSubscriptionPurchasePage)
+// Module 19451 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5925 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import _modDef13916 from "module_13916" /* 13916 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19460 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19461 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,6 +1,6 @@
-// === Module 20574: VoicePanelControls ===
+// === Module 20575: VoicePanelControls ===
 
-// Module 20574 (VoicePanelControls)
+// Module 20575 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -17,21 +17,21 @@ import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpec
 import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13494 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
 import VoicePanelControlsUtils from "VoicePanelControlsUtils" /* 13733 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19229 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19304 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20463 */;
-import useControlsLockDefault from "useControlsLock" /* 20482 */;
-import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20552 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20575 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20577 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20581 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20582 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20583 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20586 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20611 */;
-import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20613 */;
-import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20614 */;
-import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20615 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19230 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19305 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20464 */;
+import useControlsLockDefault from "useControlsLock" /* 20483 */;
+import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20553 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20576 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20578 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20582 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20583 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20584 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20587 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20612 */;
+import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20614 */;
+import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20615 */;
+import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20616 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -323,7 +323,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(19229).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(19230).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "chat", source });
     }
@@ -333,7 +333,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(19229).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(19230).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "app_launcher", source });
     }

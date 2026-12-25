@@ -1,11 +1,11 @@
-// === Module 18133: EmailCategoryNotificationSettings ===
+// === Module 18134: EmailCategoryNotificationSettings ===
 
-// Module 18133 (EmailCategoryNotificationSettings)
+// Module 18134 (EmailCategoryNotificationSettings)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18130 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16177 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18131 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16178 */;
 
 require = fn;
 function useMarketingEmailsDisabled() {
@@ -176,7 +176,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               parent: EMAIL_NOTIFICATIONS,
               variant: "danger",
               useIsDisabled: useMarketingEmailsDisabled,
-              onPress: tmp6(18130).updateMarketingEmailSettings
+              onPress: tmp6(18131).updateMarketingEmailSettings
             };
             obj.unsubscribeFromAllMarketing = tmp6(12313).createPressable(obj13);
             return obj;
@@ -191,7 +191,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
   }
 }
 const MobileUserSettings = fn(8660).MobileUserSettings;
-const EmailSettingsConstants = fn(18131);
+const EmailSettingsConstants = fn(18132);
 const EmailCategories = EmailSettingsConstants.EmailCategories;
 ({ EmailCategoriesList: closure_6, MarketingEmailCategories: metroImportDefault } = EmailSettingsConstants);
 const dependencyMap = {

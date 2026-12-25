@@ -1,12 +1,12 @@
-// === Module 21060: showCommandPermissionLockoutAlert ===
+// === Module 21061: showCommandPermissionLockoutAlert ===
 
-// Module 21060 (showCommandPermissionLockoutAlert)
+// Module 21061 (showCommandPermissionLockoutAlert)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 21059 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 21060 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

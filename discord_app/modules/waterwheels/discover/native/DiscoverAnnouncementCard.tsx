@@ -1,10 +1,10 @@
-// === Module 19059: DiscoverAnnouncementCard ===
+// === Module 19060: DiscoverAnnouncementCard ===
 
-// Module 19059 (DiscoverAnnouncementCard)
+// Module 19060 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18782 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18783 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

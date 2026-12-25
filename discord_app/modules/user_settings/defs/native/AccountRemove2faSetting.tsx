@@ -1,10 +1,10 @@
-// === Module 17277: AccountRemove2faSetting ===
+// === Module 17278: AccountRemove2faSetting ===
 
-// Module 17277 (AccountRemove2faSetting)
+// Module 17278 (AccountRemove2faSetting)
 import util from "util" /* 1114 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import account_MFAUtils from "account/MFAUtils" /* 17278 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 17279 */;
+import account_MFAUtils from "account/MFAUtils" /* 17279 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 17280 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -200,8 +200,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(17278).use2FARemoveDisableReason,
-  usePredicate: fn(17190).useIsTOTPEnabled
+  useDescription: fn(17279).use2FARemoveDisableReason,
+  usePredicate: fn(17191).useIsTOTPEnabled
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

@@ -1,14 +1,14 @@
-// === Module 20262: PlayableGameHeader ===
+// === Module 20263: PlayableGameHeader ===
 
-// Module 20262 (PlayableGameHeader)
+// Module 20263 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
 import IconButton from "IconButton" /* 8275 */;
 import _mod9752 from "module_9752" /* 9752 */;
 import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10648 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17589 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20263 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17590 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20264 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

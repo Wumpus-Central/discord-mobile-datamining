@@ -1,16 +1,16 @@
-// === Module 21429: RequestToStreamManager ===
+// === Module 21430: RequestToStreamManager ===
 
-// Module 21429 (RequestToStreamManager)
+// Module 21430 (RequestToStreamManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import StreamActionCreatorsAll from "StreamActionCreators" /* 12517 */;
-import useStreamRequestActivities from "useStreamRequestActivities" /* 16291 */;
+import useStreamRequestActivities from "useStreamRequestActivities" /* 16292 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import MessageStore from "MessageStore" /* 6333 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 16263 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 16264 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;
-let closure_7 = fn(16294).STREAM_REQUEST_AUTO_WATCH_MAX_AGE;
+let closure_7 = fn(16295).STREAM_REQUEST_AUTO_WATCH_MAX_AGE;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
 class RequestToStreamManager extends tmp2 {
   constructor() {

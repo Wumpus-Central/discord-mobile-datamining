@@ -1,6 +1,6 @@
-// === Module 20395: FramePool ===
+// === Module 20396: FramePool ===
 
-// Module 20395 (FramePool)
+// Module 20396 (FramePool)
 import initialize from "initialize" /* 504 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
@@ -54,7 +54,7 @@ function PooledFrame(frame) {
     syncExternalStore = obj4;
   }
   obj3.presentation = syncExternalStore;
-  return jsx(proxyTicket(20396), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
+  return jsx(proxyTicket(20397), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
 }
 const View = fn(17).View;
 const FramesConstants = fn(5580);

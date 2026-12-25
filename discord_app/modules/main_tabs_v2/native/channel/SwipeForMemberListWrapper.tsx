@@ -1,6 +1,6 @@
-// === Module 19929: SwipeForMemberListWrapper ===
+// === Module 19930: SwipeForMemberListWrapper ===
 
-// Module 19929 (SwipeForMemberListWrapper)
+// Module 19930 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -15,9 +15,9 @@ import useThemeDefault from "useTheme" /* 6214 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10819 */;
 import useChatWidthDefault from "useChatWidth" /* 12348 */;
 import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14255 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18744 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18755 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19931 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18745 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18756 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 19932 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -470,9 +470,9 @@ export default function _default(channelId) {
   const tmp12Result15 = require("module_1662");
   let tmp63 = null;
   if (tmp12Result16.isJankScreenReportingEnabled()) {
-    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18750).getBaseScreenName, resolveClosedName: tmp12(18750).getBaseScreenName, onCoveringChange: callback2 };
-    tmp63 = navigation(tmp2(18753), obj4);
-    const tmp2Result = tmp2(18753);
+    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18751).getBaseScreenName, resolveClosedName: tmp12(18751).getBaseScreenName, onCoveringChange: callback2 };
+    tmp63 = navigation(tmp2(18754), obj4);
+    const tmp2Result = tmp2(18754);
   }
   const items30 = [tmp63, ];
   let obj5 = { gesture: memo2, children: null };

@@ -1,6 +1,6 @@
-// === Module 20207: SearchNavigatorPreviewHeader ===
+// === Module 20208: SearchNavigatorPreviewHeader ===
 
-// Module 20207 (SearchNavigatorPreviewHeader)
+// Module 20208 (SearchNavigatorPreviewHeader)
 import ChannelHeaderDefault from "ChannelHeader" /* 15144 */;
 import noop from "module_19" /* 19 */;
 

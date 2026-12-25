@@ -1,6 +1,6 @@
-// === Module 17127: UserProfileUpsellCardV2 ===
+// === Module 17128: UserProfileUpsellCardV2 ===
 
-// Module 17127 (UserProfileUpsellCardV2)
+// Module 17128 (UserProfileUpsellCardV2)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import Text_Text from "Text/Text" /* 5925 */;

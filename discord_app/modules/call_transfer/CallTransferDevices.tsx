@@ -1,8 +1,8 @@
-// === Module 19259: CallTransferDevices ===
+// === Module 19260: CallTransferDevices ===
 
-// Module 19259 (CallTransferDevices)
+// Module 19260 (CallTransferDevices)
 import _modDef3651 from "module_3651" /* 3651 */;
-import DeviceType from "DeviceType" /* 19260 */;
+import DeviceType from "DeviceType" /* 19261 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SessionsStore from "SessionsStore" /* 5589 */;
 import CallTransferStore from "CallTransferStore" /* 12144 */;

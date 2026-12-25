@@ -5,7 +5,7 @@ import useAndroidAndLegacyIOSPremiumTrialOfferCandidates from "useAndroidAndLega
 import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8803 */;
 import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8804 */;
 import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8805 */;
-import usePremiumTrialOfferCandidates from "usePremiumTrialOfferCandidates" /* 15669 */;
+import usePremiumTrialOfferCandidates from "usePremiumTrialOfferCandidates" /* 15670 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumTrialOffer.android.tsx");

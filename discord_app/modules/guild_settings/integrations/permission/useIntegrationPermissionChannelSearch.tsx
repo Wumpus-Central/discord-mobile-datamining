@@ -1,9 +1,9 @@
-// === Module 21063: useIntegrationPermissionChannelSearch ===
+// === Module 21064: useIntegrationPermissionChannelSearch ===
 
-// Module 21063 (useIntegrationPermissionChannelSearch)
+// Module 21064 (useIntegrationPermissionChannelSearch)
 import util from "util" /* 1114 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8485 */;
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 21064 */;
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 21065 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;

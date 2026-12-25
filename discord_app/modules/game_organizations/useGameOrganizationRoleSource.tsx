@@ -1,6 +1,6 @@
-// === Module 21099: useGameOrganizationRoleSource ===
+// === Module 21100: useGameOrganizationRoleSource ===
 
-// Module 21099 (useGameOrganizationRoleSource)
+// Module 21100 (useGameOrganizationRoleSource)
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 

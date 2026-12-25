@@ -1,8 +1,8 @@
-// === Module 15974: MessageRequestLottie ===
+// === Module 15975: MessageRequestLottie ===
 
-// Module 15974 (MessageRequestLottie)
+// Module 15975 (MessageRequestLottie)
 import LottieIcon from "LottieIcon" /* 10652 */;
-import _mod15975 from "module_15975" /* 15975 */;
+import _mod15976 from "module_15976" /* 15976 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function MessageRequestLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15975, animation: "all", ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15976, animation: "all", ref: ref.ref, layers, markers: items });
 }

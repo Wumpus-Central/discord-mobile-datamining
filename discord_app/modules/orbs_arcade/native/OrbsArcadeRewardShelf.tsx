@@ -1,23 +1,23 @@
-// === Module 17665: OrbsArcadeRewardShelf ===
+// === Module 17666: OrbsArcadeRewardShelf ===
 
-// Module 17665 (OrbsArcadeRewardShelf)
+// Module 17666 (OrbsArcadeRewardShelf)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useCountdownDefault from "useCountdown" /* 6215 */;
 import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9739 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17631 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17632 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17639 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17640 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17645 */;
-import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17648 */;
-import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17654 */;
-import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17666 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17632 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17640 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17641 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17646 */;
+import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17649 */;
+import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17655 */;
+import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17667 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17630 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17631 */;
 
 require = fn;
 function OrbsArcadeClaimableRewardsShelfContent(rewards) {

@@ -1,6 +1,6 @@
-// === Module 20748: shouldShowLogUploadForCategory ===
+// === Module 20749: shouldShowLogUploadForCategory ===
 
-// Module 20748 (shouldShowLogUploadForCategory)
+// Module 20749 (shouldShowLogUploadForCategory)
 import Constants from "Constants" /* 12530 */;
 import size from "module_2" /* 2 */;
 

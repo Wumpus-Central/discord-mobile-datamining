@@ -1,12 +1,12 @@
-// === Module 20484: VoicePanelDockSheet ===
+// === Module 20485: VoicePanelDockSheet ===
 
-// Module 20484 (VoicePanelDockSheet)
+// Module 20485 (VoicePanelDockSheet)
 import _mod1662 from "module_1662" /* 1662 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
-import VoicePanelDockDefault from "VoicePanelDock" /* 19222 */;
-import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20485 */;
+import VoicePanelDockDefault from "VoicePanelDock" /* 19223 */;
+import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20486 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;

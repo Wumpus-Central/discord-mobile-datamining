@@ -1,6 +1,6 @@
-// === Module 19302: VoicePanelDockPTTButton ===
+// === Module 19303: VoicePanelDockPTTButton ===
 
-// Module 19302 (VoicePanelDockPTTButton)
+// Module 19303 (VoicePanelDockPTTButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import spring_spring from "spring/spring" /* 5936 */;

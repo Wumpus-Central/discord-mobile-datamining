@@ -1,12 +1,12 @@
-// === Module 17607: QuestHomeBounties ===
+// === Module 17608: QuestHomeBounties ===
 
-// Module 17607 (QuestHomeBounties)
+// Module 17608 (QuestHomeBounties)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17608 */;
-import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 17621 */;
-import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 17626 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17609 */;
+import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 17622 */;
+import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 17627 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BountyStore from "BountyStore" /* 9933 */;
@@ -80,8 +80,8 @@ export default noop.memo(function QuestHomeBounties(arg0) {
     if (!tmpResult2.useStateFromStores(items4, () => questHomeBounties.length > 0 && questHomeBounties.every((id) => bountyCompleted.isBountyCompleted(id.id)), items5)) {
       let tmp9 = obtainableOrbRewards > 0;
       if (tmp9) {
-        tmp9 = orbShopProducts.length >= tmp(17614).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
-        const tmp10 = orbShopProducts.length >= tmp(17614).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+        tmp9 = orbShopProducts.length >= tmp(17615).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+        const tmp10 = orbShopProducts.length >= tmp(17615).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
       }
       let tmp11 = null;
       if (tmp9) {

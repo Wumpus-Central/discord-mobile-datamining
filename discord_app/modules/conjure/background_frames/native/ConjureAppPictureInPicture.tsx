@@ -1,6 +1,6 @@
-// === Module 20419: ConjureAppPictureInPicture ===
+// === Module 20420: ConjureAppPictureInPicture ===
 
-// Module 20419 (ConjureAppPictureInPicture)
+// Module 20420 (ConjureAppPictureInPicture)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -14,9 +14,9 @@ import XSmallBoldIcon from "XSmallBoldIcon" /* 12267 */;
 import FrameRenderTargetDefault from "FrameRenderTarget" /* 12849 */;
 import getConjureAppSoundButton from "getConjureAppSoundButton" /* 14281 */;
 import conjureFrameSound from "conjureFrameSound" /* 15124 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19915 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20417 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20420 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19916 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20418 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20421 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -185,7 +185,7 @@ let closure_13 = { mass: 0.25, damping: 40, stiffness: 300, overshootClamping: t
 let closure_14 = { mass: 0.4, damping: 22, stiffness: 220 };
 let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
-let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20273).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
+let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20274).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
 const createStyles = fn(5398);
 let obj3 = { window: null, content: null, mask: null, card: null, badge: null, badgeButton: null, soundButton: null, closeButton: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

@@ -1,6 +1,6 @@
-// === Module 19236: VoicePanelSettingsOverview ===
+// === Module 19237: VoicePanelSettingsOverview ===
 
-// Module 19236 (VoicePanelSettingsOverview)
+// Module 19237 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -26,9 +26,9 @@ import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9563 */;
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
 import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14864 */;
 import ShieldLockIcon from "ShieldLockIcon" /* 15080 */;
-import WrenchIcon from "WrenchIcon" /* 18204 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19234 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19237 */;
+import WrenchIcon from "WrenchIcon" /* 18205 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19235 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19238 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -250,7 +250,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19238, dependencyMap.paths), closure_17, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19239, dependencyMap.paths), closure_17, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

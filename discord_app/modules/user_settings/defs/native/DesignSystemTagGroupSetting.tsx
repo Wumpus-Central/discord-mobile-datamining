@@ -1,6 +1,6 @@
-// === Module 18470: DesignSystemTagGroupSetting ===
+// === Module 18471: DesignSystemTagGroupSetting ===
 
-// Module 18470 (DesignSystemTagGroupSetting)
+// Module 18471 (DesignSystemTagGroupSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

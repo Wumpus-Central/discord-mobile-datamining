@@ -1,12 +1,12 @@
-// === Module 17381: FamilyCenterSetting ===
+// === Module 17382: FamilyCenterSetting ===
 
-// Module 17381 (FamilyCenterSetting)
+// Module 17382 (FamilyCenterSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import WarningIcon from "WarningIcon" /* 8273 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17382 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17383 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17383 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17384 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
