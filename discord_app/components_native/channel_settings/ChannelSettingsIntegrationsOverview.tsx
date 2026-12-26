@@ -1,6 +1,6 @@
-// === Module 20182: ChannelSettingsIntegrationsOverview ===
+// === Module 20183: ChannelSettingsIntegrationsOverview ===
 
-// Module 20182 (ChannelSettingsIntegrationsOverview)
+// Module 20183 (ChannelSettingsIntegrationsOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,8 +10,8 @@ import TableRow from "TableRow" /* 7022 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import Form from "Form" /* 8422 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9412 */;
-import WebhookIcon from "WebhookIcon" /* 20063 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20183 */;
+import WebhookIcon from "WebhookIcon" /* 20064 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20184 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

@@ -1,6 +1,6 @@
-// === Module 20349: HexagonCampaignExpiringPromoSheet ===
+// === Module 20350: HexagonCampaignExpiringPromoSheet ===
 
-// Module 20349 (HexagonCampaignExpiringPromoSheet)
+// Module 20350 (HexagonCampaignExpiringPromoSheet)
 import Text_Text from "Text/Text" /* 5925 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;

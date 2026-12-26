@@ -1,8 +1,8 @@
-// === Module 19945: useSearchMessageResultsVisibility ===
+// === Module 19946: useSearchMessageResultsVisibility ===
 
-// Module 19945 (useSearchMessageResultsVisibility)
+// Module 19946 (useSearchMessageResultsVisibility)
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
-import useSearchResultsNavigationFocusedDefault from "useSearchResultsNavigationFocused" /* 19946 */;
+import useSearchResultsNavigationFocusedDefault from "useSearchResultsNavigationFocused" /* 19947 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 

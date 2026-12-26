@@ -1,14 +1,14 @@
-// === Module 20584: VoicePanelConsoleStatus ===
+// === Module 20585: VoicePanelConsoleStatus ===
 
-// Module 20584 (VoicePanelConsoleStatus)
+// Module 20585 (VoicePanelConsoleStatus)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20578 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20583 */;
-import useControlsTranslationDefault from "useControlsTranslation" /* 20585 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20579 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20584 */;
+import useControlsTranslationDefault from "useControlsTranslation" /* 20586 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

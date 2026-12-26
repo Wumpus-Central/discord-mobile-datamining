@@ -1,6 +1,6 @@
-// === Module 20094: AddFriendScreen ===
+// === Module 20095: AddFriendScreen ===
 
-// Module 20094 (AddFriendScreen)
+// Module 20095 (AddFriendScreen)
 import nativeDefault from "native" /* 575 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 14130 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 20819: NotificationsManager ===
+// === Module 20820: NotificationsManager ===
 
-// Module 20819 (NotificationsManager)
+// Module 20820 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef2178 from "module_2178" /* 2178 */;
@@ -89,7 +89,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(20820, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20821, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {

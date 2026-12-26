@@ -1,8 +1,8 @@
-// === Module 20641: ? ===
+// === Module 20642: ? ===
 
-// Module 20641
+// Module 20642
 import i18n from "i18n" /* 2036 */;
-import updateRulesDefault from "updateRules" /* 20642 */;
+import updateRulesDefault from "updateRules" /* 20643 */;
 import size from "module_2" /* 2 */;
 
 const updateRules = i18n.setUpdateRules(updateRulesDefault);

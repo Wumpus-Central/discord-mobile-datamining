@@ -1,6 +1,6 @@
-// === Module 20018: pages/ErrorScreen ===
+// === Module 20019: pages/ErrorScreen ===
 
-// Module 20018 (pages/ErrorScreen)
+// Module 20019 (pages/ErrorScreen)
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;

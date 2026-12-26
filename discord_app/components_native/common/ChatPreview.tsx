@@ -222,7 +222,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = applyArgumentsResult.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "M3 13H2v1h1v-1ZM2 14H1v1h1v-1Z", scrollPosition: null, focusTargetId: "100%" };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "ex", scrollPosition: "is", focusTargetId: "hm" };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (applyArgumentsResult.didPositionInitialScroll) {
@@ -292,7 +292,7 @@ class ChatPreviewBase extends PureComponent {
         },
         message: applyArgumentsResult.getMessage(data.messageId),
         messageChannel: "&Acirc;",
-        selectedChannelId: "Blur view overrides for designers to test with",
+        selectedChannelId: "absolute",
         tapLinkData: null
       };
       channel = applyArgumentsResult.props.channel;

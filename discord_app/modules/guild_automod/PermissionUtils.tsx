@@ -1,6 +1,6 @@
-// === Module 19778: guild_automod/PermissionUtils ===
+// === Module 19779: guild_automod/PermissionUtils ===
 
-// Module 19778 (guild_automod/PermissionUtils)
+// Module 19779 (guild_automod/PermissionUtils)
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

@@ -1,11 +1,11 @@
-// === Module 21034: GuildSettingsServerTagBadgeGrid ===
+// === Module 21035: GuildSettingsServerTagBadgeGrid ===
 
-// Module 21034 (GuildSettingsServerTagBadgeGrid)
+// Module 21035 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
 import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13927 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 21035 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 21036 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 21037 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 21036 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 21037 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 21038 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

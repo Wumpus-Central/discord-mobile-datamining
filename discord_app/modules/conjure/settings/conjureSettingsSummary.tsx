@@ -1,6 +1,6 @@
-// === Module 19632: conjureSettingsSummary ===
+// === Module 19633: conjureSettingsSummary ===
 
-// Module 19632 (conjureSettingsSummary)
+// Module 19633 (conjureSettingsSummary)
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 11165 */;
 import size from "module_2" /* 2 */;

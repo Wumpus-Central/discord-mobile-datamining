@@ -1,6 +1,6 @@
-// === Module 21027: SoundboardRecordingSession ===
+// === Module 21028: SoundboardRecordingSession ===
 
-// Module 21027 (SoundboardRecordingSession)
+// Module 21028 (SoundboardRecordingSession)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_1 = fn(13457).VOICE_RECORDING_MIN_DURATION_MILLIS;

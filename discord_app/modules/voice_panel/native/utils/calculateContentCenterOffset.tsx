@@ -1,6 +1,6 @@
-// === Module 20518: calculateContentCenterOffset ===
+// === Module 20519: calculateContentCenterOffset ===
 
-// Module 20518 (calculateContentCenterOffset)
+// Module 20519 (calculateContentCenterOffset)
 import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12120 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 20171: ChannelSettingsPermissionsOverview ===
+// === Module 20172: ChannelSettingsPermissionsOverview ===
 
-// Module 20171 (ChannelSettingsPermissionsOverview)
+// Module 20172 (ChannelSettingsPermissionsOverview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,7 +11,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10921 */;
 import RoleLabel from "RoleLabel" /* 11536 */;
 import CircleMinusIcon from "CircleMinusIcon" /* 17942 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20172 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20173 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

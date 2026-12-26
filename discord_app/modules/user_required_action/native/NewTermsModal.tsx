@@ -1,6 +1,6 @@
-// === Module 20893: NewTermsModal ===
+// === Module 20894: NewTermsModal ===
 
-// Module 20893 (NewTermsModal)
+// Module 20894 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

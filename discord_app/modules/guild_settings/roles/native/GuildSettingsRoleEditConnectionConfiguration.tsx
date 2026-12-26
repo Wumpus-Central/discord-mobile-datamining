@@ -1,6 +1,6 @@
-// === Module 21119: GuildSettingsRoleEditConnectionConfiguration ===
+// === Module 21120: GuildSettingsRoleEditConnectionConfiguration ===
 
-// Module 21119 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 21120 (GuildSettingsRoleEditConnectionConfiguration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,7 +14,7 @@ import XSmallIcon from "XSmallIcon" /* 7106 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
 import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12460 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 21120 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 21121 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -175,7 +175,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(21120).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(21121).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -183,9 +183,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(21120);
-  const tmpResult = metadataField(21120);
-  str1 = metadataField(21120).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(21121);
+  const tmpResult = metadataField(21121);
+  str1 = metadataField(21121).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -299,7 +299,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     };
     return onInputValueChange(metadataField(7879).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(21120).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(21121).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);

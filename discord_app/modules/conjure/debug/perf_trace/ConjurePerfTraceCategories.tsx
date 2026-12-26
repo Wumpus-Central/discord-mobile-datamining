@@ -1,8 +1,8 @@
-// === Module 19880: ConjurePerfTraceCategories ===
+// === Module 19881: ConjurePerfTraceCategories ===
 
-// Module 19880 (ConjurePerfTraceCategories)
-import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19881 */;
-import ConjurePerfTraceLaunchCategories from "ConjurePerfTraceLaunchCategories" /* 19882 */;
+// Module 19881 (ConjurePerfTraceCategories)
+import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19882 */;
+import ConjurePerfTraceLaunchCategories from "ConjurePerfTraceLaunchCategories" /* 19883 */;
 import size from "module_2" /* 2 */;
 
 const obj = { agent: ConjurePerfTraceAgentCategories.AGENT_CATEGORY_SET, launch: ConjurePerfTraceLaunchCategories.LAUNCH_CATEGORY_SET };

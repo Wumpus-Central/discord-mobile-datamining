@@ -1,6 +1,6 @@
-// === Module 21030: GuildSettingsModalServerTag ===
+// === Module 21031: GuildSettingsModalServerTag ===
 
-// Module 21030 (GuildSettingsModalServerTag)
+// Module 21031 (GuildSettingsModalServerTag)
 import nativeDefault from "native" /* 575 */;
 import Powerups from "Powerups" /* 8619 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9419 */;
@@ -392,7 +392,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           let tmp40 = obj15;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp32(tmp39(21031), obj20), tmp31Result2];
+          const items15 = [tmp32(tmp39(21032), obj20), tmp31Result2];
           obj15.children = items15;
           tmp40 = obj15;
         }

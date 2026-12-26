@@ -1,9 +1,9 @@
-// === Module 20379: UnreadBadge ===
+// === Module 20380: UnreadBadge ===
 
-// Module 20379 (UnreadBadge)
+// Module 20380 (UnreadBadge)
 import useFontScale from "useFontScale" /* 5946 */;
 import shared_components_Badge from "shared_components/Badge" /* 9298 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19975 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19976 */;
 import noop from "module_19" /* 19 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;

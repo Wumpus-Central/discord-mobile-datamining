@@ -1,6 +1,6 @@
-// === Module 20399: frames/getDefaultOrientationLockState ===
+// === Module 20400: frames/getDefaultOrientationLockState ===
 
-// Module 20399 (frames/getDefaultOrientationLockState)
+// Module 20400 (frames/getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getDefaultOrientationLockState from "getDefaultOrientationLockState" /* 14735 */;
 import size from "module_2" /* 2 */;

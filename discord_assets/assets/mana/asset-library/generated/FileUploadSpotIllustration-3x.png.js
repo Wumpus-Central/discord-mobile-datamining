@@ -1,6 +1,6 @@
-// === Module 20322: ? ===
+// === Module 20323: ? ===
 
-// Module 20322
+// Module 20323
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FileUploadSpotIllustration-3x.png.js");

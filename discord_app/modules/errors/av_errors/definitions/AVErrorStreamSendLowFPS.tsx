@@ -1,12 +1,12 @@
-// === Module 21414: AVErrorStreamSendLowFPS ===
+// === Module 21415: AVErrorStreamSendLowFPS ===
 
-// Module 21414 (AVErrorStreamSendLowFPS)
+// Module 21415 (AVErrorStreamSendLowFPS)
 import DurationsDefault from "Durations" /* 1088 */;
 import StreamQualityUtils from "StreamQualityUtils" /* 5803 */;
 import AVError from "AVError" /* 5811 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import AVErrorContext from "AVErrorContext" /* 21408 */;
-import AVErrorUtils from "AVErrorUtils" /* 21411 */;
+import AVErrorContext from "AVErrorContext" /* 21409 */;
+import AVErrorUtils from "AVErrorUtils" /* 21412 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;

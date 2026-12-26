@@ -1,6 +1,6 @@
-// === Module 21031: GuildSettingsServerTagUpsellCard ===
+// === Module 21032: GuildSettingsServerTagUpsellCard ===
 
-// Module 21031 (GuildSettingsServerTagUpsellCard)
+// Module 21032 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import Powerups from "Powerups" /* 8619 */;

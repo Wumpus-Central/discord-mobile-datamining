@@ -1,6 +1,6 @@
-// === Module 21345: FormPriceTier ===
+// === Module 21346: FormPriceTier ===
 
-// Module 21345 (FormPriceTier)
+// Module 21346 (FormPriceTier)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const RoleTierEditStore = fn(21306);
+const RoleTierEditStore = fn(21307);
 ({ LoadingState: c3, usePriceTiersAvailableInGuild: closure_4 } = RoleTierEditStore);
 const CurrencyCodes = fn(1071).CurrencyCodes;
 const jsx = fn(21).jsx;

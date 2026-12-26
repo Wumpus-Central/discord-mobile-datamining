@@ -207,7 +207,7 @@ function YouBarAvatarLarge(transitionState) {
     obj6.style = size2;
     obj5.children = closure_22(c6, obj6);
     const items8 = [closure_22(tmp35(9033), obj5), , , ];
-    const obj7 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: null, statusSizeOverride: null, cutout: null, statusStyle: "M3.00002 10V12H4.00002V13H12V12H13V10H3.00002Z" };
+    const obj7 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: null, statusSizeOverride: null, cutout: null, statusStyle: "body-sm/normal" };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
     }

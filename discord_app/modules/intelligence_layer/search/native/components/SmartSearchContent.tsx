@@ -1,10 +1,10 @@
-// === Module 20000: SmartSearchContent ===
+// === Module 20001: SmartSearchContent ===
 
-// Module 20000 (SmartSearchContent)
+// Module 20001 (SmartSearchContent)
 import SmartSearchTypes from "SmartSearchTypes" /* 12396 */;
-import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 20001 */;
-import SmartSearchResults from "SmartSearchResults" /* 20002 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 20012 */;
+import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 20002 */;
+import SmartSearchResults from "SmartSearchResults" /* 20003 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 20013 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

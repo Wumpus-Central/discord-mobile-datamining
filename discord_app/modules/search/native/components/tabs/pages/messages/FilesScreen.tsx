@@ -1,8 +1,8 @@
-// === Module 20037: FilesScreen ===
+// === Module 20038: FilesScreen ===
 
-// Module 20037 (FilesScreen)
+// Module 20038 (FilesScreen)
 import SearchPlatformUtils from "SearchPlatformUtils" /* 12391 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 20031 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 20032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

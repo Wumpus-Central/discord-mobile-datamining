@@ -1,6 +1,6 @@
-// === Module 21470: FavoritesPseudoGuild ===
+// === Module 21471: FavoritesPseudoGuild ===
 
-// Module 21470 (FavoritesPseudoGuild)
+// Module 21471 (FavoritesPseudoGuild)
 import util from "util" /* 1114 */;
 import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19075 */;
 import FavoriteStore from "FavoriteStore" /* 5596 */;

@@ -1,9 +1,9 @@
-// === Module 21132: LinkGameOrganizationModal ===
+// === Module 21133: LinkGameOrganizationModal ===
 
-// Module 21132 (LinkGameOrganizationModal)
+// Module 21133 (LinkGameOrganizationModal)
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21134 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21137 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21135 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21138 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -105,8 +105,8 @@ function LinkGameOrganizationStepModal(game) {
   obj3.headerBackTitle = intl.string(game(gameOrganizations[16]).t["13/7kX"]);
   return callback(game(gameOrganizations[14]).StepModal, obj3);
 }
-const LinkGameOrganizationStep = fn(21130).LinkGameOrganizationStep;
-const LinkGameOrganizationModalConstants = fn(21133);
+const LinkGameOrganizationStep = fn(21131).LinkGameOrganizationStep;
+const LinkGameOrganizationModalConstants = fn(21134);
 ({ LinkGameOrganizationScenes: closure_6, closeLinkGameOrganizationModal: metroImportDefault } = LinkGameOrganizationModalConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

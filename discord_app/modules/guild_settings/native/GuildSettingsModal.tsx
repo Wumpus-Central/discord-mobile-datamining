@@ -1,6 +1,6 @@
-// === Module 20894: GuildSettingsModal ===
+// === Module 20895: GuildSettingsModal ===
 
-// Module 20894 (GuildSettingsModal)
+// Module 20895 (GuildSettingsModal)
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef2771 from "module_2771" /* 2771 */;

@@ -1,13 +1,13 @@
-// === Module 19899: ConjureDebugGitSection ===
+// === Module 19900: ConjureDebugGitSection ===
 
-// Module 19899 (ConjureDebugGitSection)
+// Module 19900 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import AlertModal from "AlertModal" /* 5851 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19893 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19906 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19894 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19907 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ obj2.restartAgentRow = { flexDirection: "row", flexWrap: "wrap", alignItems: "ce
 obj2.clearAlarm = { flexShrink: 1 };
 obj2.disabled = { opacity: 0.5 };
 let closure_9 = createStyles.createStyles(obj2);
-let obj5 = { checkout: fn(6964).FolderIcon, edit: fn(10249).PencilIcon, remote: fn(15028).CloudIcon, commits: fn(19900).ListNumberedIcon, calendar: fn(9474).CalendarIcon, save: fn(19902).SaveIcon, objects: fn(10998).ServerIcon, download: fn(19904).CloudDownloadIcon, size: fn(12747).SpeedometerIcon, file: fn(11188).FileIcon };
+let obj5 = { checkout: fn(6964).FolderIcon, edit: fn(10249).PencilIcon, remote: fn(15028).CloudIcon, commits: fn(19901).ListNumberedIcon, calendar: fn(9474).CalendarIcon, save: fn(19903).SaveIcon, objects: fn(10998).ServerIcon, download: fn(19905).CloudDownloadIcon, size: fn(12747).SpeedometerIcon, file: fn(11188).FileIcon };
 let obj6 = { ok: null, warning: null, error: null, ahead: null, behind: null };
 let items = [fn(7850).CircleCheckIcon, nativeDefault.colors.ICON_FEEDBACK_POSITIVE];
 obj6.ok = items;

@@ -1,6 +1,6 @@
-// === Module 20391: LaunchPadNotificationCenter ===
+// === Module 20392: LaunchPadNotificationCenter ===
 
-// Module 20391 (LaunchPadNotificationCenter)
+// Module 20392 (LaunchPadNotificationCenter)
 import notifications_NotificationsDefault from "notifications/Notifications" /* 19309 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,21 +1,21 @@
-// === Module 20395: AppComponents ===
+// === Module 20396: AppComponents ===
 
-// Module 20395 (AppComponents)
+// Module 20396 (AppComponents)
 import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5408 */;
 import AlertModal from "AlertModal" /* 5851 */;
 import PortalKeyboard from "PortalKeyboard" /* 5997 */;
 import common_NotificationsDefault from "common/Notifications" /* 11362 */;
 import ContextMenuContainer from "ContextMenuContainer" /* 15982 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19588 */;
-import MainShared from "MainShared" /* 20277 */;
-import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 20296 */;
-import FramePoolDefault from "FramePool" /* 20396 */;
-import ExternalPipViewDefault from "ExternalPipView" /* 20404 */;
-import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 20414 */;
-import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 20423 */;
-import FramePanelContainerDefault from "FramePanelContainer" /* 20450 */;
-import VoicePanelContainerDefault from "VoicePanelContainer" /* 20459 */;
-import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20630 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19589 */;
+import MainShared from "MainShared" /* 20278 */;
+import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 20297 */;
+import FramePoolDefault from "FramePool" /* 20397 */;
+import ExternalPipViewDefault from "ExternalPipView" /* 20405 */;
+import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 20415 */;
+import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 20424 */;
+import FramePanelContainerDefault from "FramePanelContainer" /* 20451 */;
+import VoicePanelContainerDefault from "VoicePanelContainer" /* 20460 */;
+import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20631 */;
 import jsxProd from "jsxProd" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import AppFreezer_mod from "AppFreezer" /* 19429 */;

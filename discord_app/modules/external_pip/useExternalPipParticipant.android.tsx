@@ -1,8 +1,8 @@
-// === Module 20411: useExternalPipParticipant ===
+// === Module 20412: useExternalPipParticipant ===
 
-// Module 20411 (useExternalPipParticipant)
+// Module 20412 (useExternalPipParticipant)
 import participantHasVideo from "participantHasVideo" /* 12122 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20412 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20413 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import PIPSpeakerStore from "PIPSpeakerStore" /* 16182 */;
@@ -45,7 +45,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
 }
 const ParticipantTypes = fn(5592).ParticipantTypes;
 const VoicePanelModes = fn(12117).VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "isCertain" };
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "strictImplement" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");

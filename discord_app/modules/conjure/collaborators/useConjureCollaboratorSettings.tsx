@@ -1,6 +1,6 @@
-// === Module 19607: useConjureCollaboratorSettings ===
+// === Module 19608: useConjureCollaboratorSettings ===
 
-// Module 19607 (useConjureCollaboratorSettings)
+// Module 19608 (useConjureCollaboratorSettings)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

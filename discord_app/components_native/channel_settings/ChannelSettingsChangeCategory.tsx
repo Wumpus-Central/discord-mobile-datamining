@@ -1,6 +1,6 @@
-// === Module 20201: ChannelSettingsChangeCategory ===
+// === Module 20202: ChannelSettingsChangeCategory ===
 
-// Module 20201 (ChannelSettingsChangeCategory)
+// Module 20202 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

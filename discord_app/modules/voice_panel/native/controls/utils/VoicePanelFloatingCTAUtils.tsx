@@ -1,6 +1,6 @@
-// === Module 20464: VoicePanelFloatingCTAUtils ===
+// === Module 20465: VoicePanelFloatingCTAUtils ===
 
-// Module 20464 (VoicePanelFloatingCTAUtils)
+// Module 20465 (VoicePanelFloatingCTAUtils)
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -13,11 +13,11 @@ import speakOnStageDefault from "speakOnStage" /* 12080 */;
 import SoundboardIcon from "SoundboardIcon" /* 13972 */;
 import getDeviceSpecificString from "getDeviceSpecificString" /* 16465 */;
 import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19283 */;
-import GuildScheduledEventsNoticesActionCreators from "GuildScheduledEventsNoticesActionCreators" /* 20466 */;
+import GuildScheduledEventsNoticesActionCreators from "GuildScheduledEventsNoticesActionCreators" /* 20467 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import EventBannerStore from "EventBannerStore" /* 20465 */;
+import EventBannerStore from "EventBannerStore" /* 20466 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;

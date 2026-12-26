@@ -1,6 +1,6 @@
-// === Module 20761: FrecencyUserSettingsManager ===
+// === Module 20762: FrecencyUserSettingsManager ===
 
-// Module 20761 (FrecencyUserSettingsManager)
+// Module 20762 (FrecencyUserSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;

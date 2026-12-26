@@ -1,6 +1,6 @@
-// === Module 21025: SoundboardWaveformTrimFrame ===
+// === Module 21026: SoundboardWaveformTrimFrame ===
 
-// Module 21025 (SoundboardWaveformTrimFrame)
+// Module 21026 (SoundboardWaveformTrimFrame)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
@@ -55,7 +55,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const lg = nativeDefault.radii.lg;
-let closure_8 = 1 / fn(21017).WAVEFORM_BAR_COUNT;
+let closure_8 = 1 / fn(21018).WAVEFORM_BAR_COUNT;
 let items = [{ name: "increment" }, { name: "decrement" }];
 let items1 = [{ code: "(function getTrimWindowLimits_SoundboardWaveformTrimFrameTsx1(durationMs,maxLengthMs){let[MIN_TRIM_WINDOW_MS]=this.__closure;const maxLength=durationMs>0?Math.min(1,maxLengthMs/durationMs):1;return{minLength:Math.min(MIN_TRIM_WINDOW_MS/durationMs,maxLength),maxLength:maxLength};})" }, 500];
 let closure_129_0;

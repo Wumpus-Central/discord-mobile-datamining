@@ -1,6 +1,6 @@
-// === Module 20341: HexagonCampaignExpiredPromoSheet ===
+// === Module 20342: HexagonCampaignExpiredPromoSheet ===
 
-// Module 20341 (HexagonCampaignExpiredPromoSheet)
+// Module 20342 (HexagonCampaignExpiredPromoSheet)
 import _modDef4883 from "module_4883" /* 4883 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

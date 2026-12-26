@@ -1,6 +1,6 @@
-// === Module 20948: RuleActionRows ===
+// === Module 20949: RuleActionRows ===
 
-// Module 20948 (RuleActionRows)
+// Module 20949 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared_getNodeText from "shared/getNodeText" /* 5533 */;
@@ -8,7 +8,7 @@ import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import TableRow from "TableRow" /* 7022 */;
 import FormCheckbox from "FormCheckbox" /* 7041 */;
-import getActionInfo from "getActionInfo" /* 20928 */;
+import getActionInfo from "getActionInfo" /* 20929 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -80,7 +80,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20922).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20923).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };

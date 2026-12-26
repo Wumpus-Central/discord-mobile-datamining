@@ -1,6 +1,6 @@
-// === Module 19928: useAppChannelClosed ===
+// === Module 19929: useAppChannelClosed ===
 
-// Module 19928 (useAppChannelClosed)
+// Module 19929 (useAppChannelClosed)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

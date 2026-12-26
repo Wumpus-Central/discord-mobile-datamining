@@ -1,6 +1,6 @@
-// === Module 20958: AuditLogUtils ===
+// === Module 20959: AuditLogUtils ===
 
-// Module 20958 (AuditLogUtils)
+// Module 20959 (AuditLogUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import IntegerDefault from "Integer" /* 14 */;
@@ -15,8 +15,8 @@ import TimeUtils from "TimeUtils" /* 5606 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6848 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10928 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20921 */;
-import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20959 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20922 */;
+import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20960 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7634 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
@@ -26,7 +26,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20956 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20957 */;
 
 require = fn;
 function getPermissionChanges(oldValue, newValue) {
@@ -243,7 +243,7 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(20957).AuditLogChange;
+const AuditLogChange = fn(20958).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;

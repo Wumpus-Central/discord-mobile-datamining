@@ -592,7 +592,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    state1.setStateShallow({ dragSpecs: "paddingBottom", overSpecs: "color" });
+    state1.setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     value = gestureState.get();
     if (null != value.mode) {
       const obj11 = {};

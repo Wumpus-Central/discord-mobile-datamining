@@ -1,6 +1,6 @@
-// === Module 20880: VoiceChannelSettingsManager ===
+// === Module 20881: VoiceChannelSettingsManager ===
 
-// Module 20880 (VoiceChannelSettingsManager)
+// Module 20881 (VoiceChannelSettingsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import BitRateStore from "BitRateStore" /* 16484 */;

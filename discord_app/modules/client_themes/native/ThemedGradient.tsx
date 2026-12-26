@@ -3,6 +3,7 @@
 // Module 10819 (ThemedGradient)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
+import _modDef671 from "module_671" /* 671 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -208,34 +209,38 @@ function GuildThemePresetGradient(mixColorOverride) {
   return closure_6(GradientBase, obj2);
 }
 function CustomThemesGradient(arg0) {
-  ({ colors, gradientColorStops, absolute, wide, tall, mixAmount } = arg0);
-  ({ baseMix, gradientAngle, mix } = arg0);
+  ({ gradientColorStops, contrastColor } = arg0);
+  let reduced = contrastColor;
+  ({ absolute, wide, tall, mixAmount } = arg0);
+  ({ colors, baseMix, gradientAngle, mix } = arg0);
   if (mixAmount === undefined) {
     mixAmount = {};
   }
-  let reduced;
+  let items1;
+  reduced = undefined;
   ({ mixColorOverride, componentStyles, theme } = arg0);
   const tmp = closure_8();
+  let obj = { colors, mix, mixAmount, mixColorOverride, theme, baseMix };
+  closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
   closure_129_3 = undefined;
-  closure_129_0 = baseMix;
-  ({ width, height } = reduced(1503)());
-  if (mixAmount === undefined) {
-    mixAmount = {};
+  ({ colors: colors2, baseMix: closure_129_0, mixAmount: mixAmount2 } = obj);
+  ({ width, height } = items1(reduced[9])());
+  if (mixAmount2 === undefined) {
+    mixAmount2 = {};
   }
-  closure_129_1 = mixAmount;
-  closure_129_2 = mixColorOverride;
-  closure_129_3 = theme;
-  let mapped = colors;
-  if (mix) {
-    mapped = colors.map((item) => {
-      let obj = reduced;
-      let tmp2 = dependencyMap;
+  closure_129_1 = mixAmount2;
+  ({ mixColorOverride: closure_129_2, theme: closure_129_3 } = obj);
+  let mapped = colors2;
+  if (obj.mix) {
+    mapped = colors2.map((item) => {
+      let obj = items1;
+      let tmp2 = reduced;
       let num = c10;
-      let obj2 = reduced;
+      let obj2 = items1;
       const result = reduced / 100;
-      if (reduced === undefined) {
+      if (items1 === undefined) {
         obj2 = {};
       }
       if (null == tmp2) {
@@ -255,7 +260,7 @@ function CustomThemesGradient(arg0) {
         }
         tmp2 = new utils_ColorDefault(num3, num3, num3, tmp6);
       }
-      if (reduced === undefined) {
+      if (items1 === undefined) {
         obj = {};
       }
       let num4 = num;
@@ -283,17 +288,100 @@ function CustomThemesGradient(arg0) {
       return client_themes_ClientThemesUtils.colorToHex(mixColorsResult);
     });
   }
-  let arr2 = mapped;
+  let obj2 = mapped;
   if (1 === mapped.length) {
     items = [mapped[0], mapped[0]];
-    arr2 = items;
+    obj2 = items;
+  }
+  items1 = obj2;
+  let tmp2 = items1;
+  const tmp3 = reduced;
+  const tmp4 = items1(reduced[9])();
+  let arr3 = obj2;
+  if (tmp5) {
+    let obj3 = {};
+    const merged = Object.assign(obj);
+    obj3.mixAmount = { dark: 0.75, light: 0.83 };
+    closure_130_0 = undefined;
+    closure_130_1 = undefined;
+    closure_130_2 = undefined;
+    closure_130_3 = undefined;
+    ({ colors: colors3, baseMix: closure_130_0, mixAmount: mixAmount3, mix: mix2 } = obj3);
+    if (mixAmount3 === undefined) {
+      mixAmount3 = {};
+    }
+    closure_130_1 = mixAmount3;
+    ({ mixColorOverride: closure_130_2, theme: closure_130_3 } = obj3);
+    let mapped1 = colors3;
+    if (mix2) {
+      mapped1 = colors3.map((item) => {
+        let obj = items1;
+        let tmp2 = reduced;
+        let num = c10;
+        let obj2 = items1;
+        const result = reduced / 100;
+        if (items1 === undefined) {
+          obj2 = {};
+        }
+        if (null == tmp2) {
+          const diff = 1 - result;
+          let sum = num + 0.2 * diff;
+          const isThemeDarkResult = shared.isThemeDark(noop);
+          if (isThemeDarkResult) {
+            sum = num + 0.25 * diff;
+          }
+          let tmp6 = isThemeDarkResult ? obj2.dark : obj2.light;
+          if (tmp6 == null) {
+            tmp6 = sum;
+          }
+          let num3 = 255;
+          if (isThemeDarkResult) {
+            num3 = 0;
+          }
+          tmp2 = new utils_ColorDefault(num3, num3, num3, tmp6);
+        }
+        if (items1 === undefined) {
+          obj = {};
+        }
+        let num4 = num;
+        if (num === undefined) {
+          num4 = 0.3;
+        }
+        if (num === undefined) {
+          num = 0.2;
+        }
+        if (obj3.isThemeDark(noop)) {
+          if (null != obj.dark) {
+            num4 = 1 - obj.dark;
+          }
+          num = num4;
+        } else if (null != obj.light) {
+          num = 1 - obj.light;
+        }
+        obj3 = shared;
+        const tmp14Result = ColorUtils;
+        ({ r, g, b } = ColorUtils.hexToRgb(item));
+        const hexToRgbResult = ColorUtils.hexToRgb(item);
+        const tmp14Result3 = ColorUtils;
+        const tmp17 = new utils_ColorDefault(r, g, b, num);
+        const mixColorsResult = tmp14Result3.mixColors(tmp2, new utils_ColorDefault(r, g, b, num));
+        return client_themes_ClientThemesUtils.colorToHex(mixColorsResult);
+      });
+    }
+    let tmp9 = mapped1;
+    if (1 === mapped1.length) {
+      items1 = [mapped1[0], mapped1[0]];
+      tmp9 = items1;
+    }
+    items1 = tmp9;
+    arr3 = tmp9;
   }
   let result = (gradientAngle - 90) * Math.PI / 180;
   const cosResult = Math.cos(result);
   const sinResult = Math.sin(result);
   const point = { x: 0.6 - 0.7142857142857143 * cosResult, y: 0.5 - 0.7142857142857143 * sinResult };
   const point1 = { x: 0.6 + 0.7142857142857143 * cosResult, y: 0.5 + 0.7142857142857143 * sinResult };
-  reduced = arr2.reduce((arr, item) => {
+  reduced = arr3.reduce((arr, item) => {
     if (typeof item === "string") {
       if (regex.test(item)) {
         arr = arr.push(item);
@@ -301,7 +389,7 @@ function CustomThemesGradient(arg0) {
       }
     }
     try {
-      arr.push(reduced(dependencyMap[14])(item).hex("rgb"));
+      arr.push(items1(reduced[14])(item).hex("rgb"));
       return arr;
     } catch (err) {
     }
@@ -310,13 +398,13 @@ function CustomThemesGradient(arg0) {
     gradientColorStops = [];
   }
   if (gradientColorStops.length === reduced.length) {
-    let mapped1 = gradientColorStops.map((item) => item / 100);
+    let mapped2 = gradientColorStops.map((item) => item / 100);
   } else if (1 === reduced.length) {
-    mapped1 = [0, 1];
+    mapped2 = [0, 1];
   } else {
-    mapped1 = reduced.map((item, index) => index / (reduced.length - 1));
+    mapped2 = reduced.map((item, index) => index / (reduced.length - 1));
   }
-  const items1 = [reduced, arr2];
+  const items2 = [reduced, arr3];
   const effect = noop.useEffect(() => {
     if (reduced.length < 2) {
       const _Error = Error;
@@ -324,35 +412,35 @@ function CustomThemesGradient(arg0) {
       const obj2 = { extra: null };
       const obj3 = { gradientColors: null };
       const _JSON = JSON;
-      obj3.gradientColors = JSON.stringify(reduced);
+      obj3.gradientColors = JSON.stringify(items1);
       obj2.extra = obj3;
       SentryUtilsDefault.captureException(error, obj2);
     }
-  }, items1);
-  let tmp10Result = null;
+  }, items2);
+  let tmp15Result = null;
   if (reduced.length >= 2) {
-    let obj = { colors: reduced, locations: mapped1, start: point, end: point1, style: null };
+    const obj4 = { colors: reduced, locations: mapped2, start: point, end: point1, style: null };
     if (wide) {
-      let obj2 = { width };
-      wide = obj2;
+      const obj5 = { width };
+      wide = obj5;
     }
-    const items2 = [wide, , , , ];
+    const items3 = [wide, , , , ];
     if (tall) {
-      let obj3 = { height };
-      tall = obj3;
+      const obj6 = { height };
+      tall = obj6;
     }
-    items2[1] = tall;
-    items2[2] = tmp.linearGradient;
+    items3[1] = tall;
+    items3[2] = tmp.linearGradient;
     if (absolute) {
       absolute = tmp.absolute;
     }
-    items2[3] = absolute;
-    items2[4] = componentStyles;
-    obj.style = items2;
-    tmp10Result = closure_6(reduced(5952), obj);
-    const tmp2Result = reduced(5952);
+    items3[3] = absolute;
+    items3[4] = componentStyles;
+    obj4.style = items3;
+    tmp15Result = closure_6(tmp2(tmp3[10]), obj4);
+    const tmp2Result = tmp2(tmp3[10]);
   }
-  return tmp10Result;
+  return tmp15Result;
 }
 function ActiveGuildThemeGradient(arg0) {
   ({ activeGuildTheme, theme } = arg0);
@@ -544,7 +632,7 @@ export function validateColors(arr) {
       }
     }
     try {
-      arr.push(reduced(dependencyMap[14])(item).hex("rgb"));
+      arr.push(items1(reduced[14])(item).hex("rgb"));
       return arr;
     } catch (err) {
     }

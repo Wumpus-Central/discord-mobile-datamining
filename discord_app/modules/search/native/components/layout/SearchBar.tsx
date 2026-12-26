@@ -1,6 +1,6 @@
-// === Module 19936: layout/SearchBar ===
+// === Module 19937: layout/SearchBar ===
 
-// Module 19936 (layout/SearchBar)
+// Module 19937 (layout/SearchBar)
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import useChannelName from "useChannelName" /* 6022 */;

@@ -3,7 +3,7 @@
 // Module 12127 (VoicePanelPIPStateContext)
 import noop from "module_19" /* 19 */;
 
-let size = { id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "sku", showSecondaryPIP: null, scale: null };
+let size = { id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "yes", showSecondaryPIP: null, scale: "\u{1F9D8}\u{1F3FF}\u200D\u2642\uFE0F" };
 const ReanimatedHelperTypes = fn(7609);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);
 const context = noop.createContext(size);

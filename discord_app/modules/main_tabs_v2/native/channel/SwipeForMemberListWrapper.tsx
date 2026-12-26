@@ -1,6 +1,6 @@
-// === Module 19930: SwipeForMemberListWrapper ===
+// === Module 19931: SwipeForMemberListWrapper ===
 
-// Module 19930 (SwipeForMemberListWrapper)
+// Module 19931 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -17,7 +17,7 @@ import useChatWidthDefault from "useChatWidth" /* 12348 */;
 import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14255 */;
 import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18745 */;
 import getJankSurfaceName from "getJankSurfaceName" /* 18756 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19932 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 19933 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

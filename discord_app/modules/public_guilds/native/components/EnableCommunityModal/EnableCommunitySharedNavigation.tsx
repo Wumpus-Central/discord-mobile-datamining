@@ -1,7 +1,7 @@
-// === Module 21193: EnableCommunitySharedNavigation ===
+// === Module 21194: EnableCommunitySharedNavigation ===
 
-// Module 21193 (EnableCommunitySharedNavigation)
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21191 */;
+// Module 21194 (EnableCommunitySharedNavigation)
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21192 */;
 import noop from "module_19" /* 19 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
 

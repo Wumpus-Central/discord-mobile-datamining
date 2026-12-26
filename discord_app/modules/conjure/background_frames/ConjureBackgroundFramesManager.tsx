@@ -1,6 +1,6 @@
-// === Module 20713: ConjureBackgroundFramesManager ===
+// === Module 20714: ConjureBackgroundFramesManager ===
 
-// Module 20713 (ConjureBackgroundFramesManager)
+// Module 20714 (ConjureBackgroundFramesManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 

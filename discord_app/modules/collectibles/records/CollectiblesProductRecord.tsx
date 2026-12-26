@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "backgroundColor", items: "isArray", categorySkuId: "AnalyticEvents", categoryWillUnpublishAt: "code", isCategoryReward: "formatToPlainString", prices: "T", previewAssets: "backgroundColor", googleSkuIds: "unicodeVersion", eligibleOffers: "uri", variants: "t", bundledProducts: "AnalyticEvents", isFirstParty: "t" };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "code", items: false, categorySkuId: false, categoryWillUnpublishAt: false, isCategoryReward: false, prices: false, previewAssets: false, googleSkuIds: false, eligibleOffers: false, variants: false, bundledProducts: false, isFirstParty: false };
               let str;
               if (first != null) {
                 str = first.optionValue;

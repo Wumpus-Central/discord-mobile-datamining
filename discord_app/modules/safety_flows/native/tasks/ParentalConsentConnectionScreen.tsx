@@ -1,6 +1,6 @@
-// === Module 21451: ParentalConsentConnectionScreen ===
+// === Module 21452: ParentalConsentConnectionScreen ===
 
-// Module 21451 (ParentalConsentConnectionScreen)
+// Module 21452 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;

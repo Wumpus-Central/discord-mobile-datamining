@@ -1,6 +1,6 @@
-// === Module 21157: GameOrganizationCard ===
+// === Module 21158: GameOrganizationCard ===
 
-// Module 21157 (GameOrganizationCard)
+// Module 21158 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;

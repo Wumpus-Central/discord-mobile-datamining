@@ -1,8 +1,8 @@
-// === Module 20141: OrbWalletProfileIntroductionCoachmark ===
+// === Module 20142: OrbWalletProfileIntroductionCoachmark ===
 
-// Module 20141 (OrbWalletProfileIntroductionCoachmark)
+// Module 20142 (OrbWalletProfileIntroductionCoachmark)
 import util from "util" /* 1114 */;
-import _modDef20142 from "module_20142" /* 20142 */;
+import _modDef20143 from "module_20143" /* 20143 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default function OrbWalletProfileIntroductionCoachmark(visible) {
     const intl2 = util.intl;
     obj.description = intl2.string(util.t.YKJw4W);
     obj.visible = visible;
-    const obj2 = { type: "image", src: { uri: _modDef20142 }, aspectRatio: "16/9" };
+    const obj2 = { type: "image", src: { uri: _modDef20143 }, aspectRatio: "16/9" };
     obj.graphic = obj2;
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.USER_DISMISS);

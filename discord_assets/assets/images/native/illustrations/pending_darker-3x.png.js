@@ -1,6 +1,6 @@
-// === Module 20240: ? ===
+// === Module 20241: ? ===
 
-// Module 20240
+// Module 20241
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/pending_darker-3x.png.js");

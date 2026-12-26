@@ -1,6 +1,6 @@
-// === Module 20013: SuggestedSearchRow ===
+// === Module 20014: SuggestedSearchRow ===
 
-// Module 20013 (SuggestedSearchRow)
+// Module 20014 (SuggestedSearchRow)
 import nativeDefault from "native" /* 575 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12391 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;

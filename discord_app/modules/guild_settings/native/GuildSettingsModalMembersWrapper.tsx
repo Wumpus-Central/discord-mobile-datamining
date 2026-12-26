@@ -1,6 +1,6 @@
-// === Module 21173: GuildSettingsModalMembersWrapper ===
+// === Module 21174: GuildSettingsModalMembersWrapper ===
 
-// Module 21173 (GuildSettingsModalMembersWrapper)
+// Module 21174 (GuildSettingsModalMembersWrapper)
 import canReviewGuildMemberApplications from "canReviewGuildMemberApplications" /* 7934 */;
 import noop from "module_19" /* 19 */;
 

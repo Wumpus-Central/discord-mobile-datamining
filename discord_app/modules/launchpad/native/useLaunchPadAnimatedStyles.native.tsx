@@ -1,6 +1,6 @@
-// === Module 20365: useLaunchPadAnimatedStyles ===
+// === Module 20366: useLaunchPadAnimatedStyles ===
 
-// Module 20365 (useLaunchPadAnimatedStyles)
+// Module 20366 (useLaunchPadAnimatedStyles)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;

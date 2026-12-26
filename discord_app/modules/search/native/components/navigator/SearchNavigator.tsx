@@ -1,16 +1,16 @@
-// === Module 20213: SearchNavigator ===
+// === Module 20214: SearchNavigator ===
 
-// Module 20213 (SearchNavigator)
+// Module 20214 (SearchNavigator)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import TrackingDefault from "Tracking" /* 12413 */;
 import AppFrameContainerDefault from "AppFrameContainer" /* 12490 */;
 import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12493 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20208 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20209 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 let closure_4 = fn(9306).SearchEntrypointAnalyticsLocations;
-const SearchNavigatorScreens = fn(19953).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19954).SearchNavigatorScreens;
 const SearchTypes = fn(1071).SearchTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -46,7 +46,7 @@ export default noop.memo(function SearchNavigator(route) {
       name: SearchNavigatorScreens.SEARCH_TABS,
       options: { headerShown: false, fullScreenGestureEnabled: true },
       getComponent() {
-        return searchContext(20214).default;
+        return searchContext(20215).default;
       }
     }),
     closure_7(closure_9.Screen, {
@@ -65,7 +65,7 @@ export default noop.memo(function SearchNavigator(route) {
         return obj;
       },
       getComponent() {
-        return searchContext(20209).default;
+        return searchContext(20210).default;
       }
     }),
 
@@ -75,7 +75,7 @@ export default noop.memo(function SearchNavigator(route) {
     name: SearchNavigatorScreens.SEARCH_TABS,
     options: { headerShown: false, fullScreenGestureEnabled: true },
     getComponent() {
-      return searchContext(20214).default;
+      return searchContext(20215).default;
     }
   };
   const obj6 = {
@@ -94,7 +94,7 @@ export default noop.memo(function SearchNavigator(route) {
       return obj;
     },
     getComponent() {
-      return searchContext(20209).default;
+      return searchContext(20210).default;
     }
   };
   const tmp3 = AppFrameContainerDefault;

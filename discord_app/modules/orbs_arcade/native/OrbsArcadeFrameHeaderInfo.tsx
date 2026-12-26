@@ -1,6 +1,6 @@
-// === Module 20275: OrbsArcadeFrameHeaderInfo ===
+// === Module 20276: OrbsArcadeFrameHeaderInfo ===
 
-// Module 20275 (OrbsArcadeFrameHeaderInfo)
+// Module 20276 (OrbsArcadeFrameHeaderInfo)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

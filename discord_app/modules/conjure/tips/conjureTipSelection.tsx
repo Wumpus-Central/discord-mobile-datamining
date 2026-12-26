@@ -1,6 +1,6 @@
-// === Module 19659: conjureTipSelection ===
+// === Module 19660: conjureTipSelection ===
 
-// Module 19659 (conjureTipSelection)
+// Module 19660 (conjureTipSelection)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/tips/conjureTipSelection.tsx");

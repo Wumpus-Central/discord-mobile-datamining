@@ -1,6 +1,6 @@
-// === Module 21331: GuildRoleSubscriptionBenefitModalHeader ===
+// === Module 21332: GuildRoleSubscriptionBenefitModalHeader ===
 
-// Module 21331 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21332 (GuildRoleSubscriptionBenefitModalHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

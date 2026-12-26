@@ -1,6 +1,6 @@
-// === Module 20816: NewUserManager ===
+// === Module 20817: NewUserManager ===
 
-// Module 20816 (NewUserManager)
+// Module 20817 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import NUFActionCreators from "NUFActionCreators" /* 14155 */;

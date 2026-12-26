@@ -1,10 +1,10 @@
-// === Module 21386: ContentInventoryManager ===
+// === Module 21387: ContentInventoryManager ===
 
-// Module 21386 (ContentInventoryManager)
+// Module 21387 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16116 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 21387 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 21388 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;

@@ -1,6 +1,6 @@
-// === Module 20548: VoicePanelPreJoinUtils ===
+// === Module 20549: VoicePanelPreJoinUtils ===
 
-// Module 20548 (VoicePanelPreJoinUtils)
+// Module 20549 (VoicePanelPreJoinUtils)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import size from "module_2" /* 2 */;
 

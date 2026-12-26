@@ -1,9 +1,9 @@
-// === Module 19940: CalendarMinusIcon ===
+// === Module 19941: CalendarMinusIcon ===
 
-// Module 19940 (CalendarMinusIcon)
+// Module 19941 (CalendarMinusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod19941 from "module_19941" /* 19941 */;
+import _mod19942 from "module_19942" /* 19942 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CalendarMinusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19941, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19942, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

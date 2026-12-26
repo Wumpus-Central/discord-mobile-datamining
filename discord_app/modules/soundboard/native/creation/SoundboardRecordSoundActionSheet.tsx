@@ -1,12 +1,12 @@
-// === Module 21018: SoundboardRecordSoundActionSheet ===
+// === Module 21019: SoundboardRecordSoundActionSheet ===
 
-// Module 21018 (SoundboardRecordSoundActionSheet)
+// Module 21019 (SoundboardRecordSoundActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import VoiceMessageUtils from "VoiceMessageUtils" /* 13718 */;
-import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 21027 */;
+import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 21028 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -425,7 +425,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const obj7 = { style: tmp.pill, children: null };
   if ("idle" !== tmp5) {
     const obj8 = { isRecording: tmp23, initialAnimation: sharedValue, recording: null, leftAccessory: null };
-    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(21027).MAX_RECORDING_SECONDS };
+    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(21028).MAX_RECORDING_SECONDS };
     obj8.recording = obj9;
     const obj10 = { style: tmp.trashButton, children: null };
     const obj11 = { icon: tmp2(6142), variant: null, size: "sm", maxFontSizeMultiplier: 2, accessibilityLabel: null, onPress: null };
@@ -447,7 +447,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     const obj12 = { style: tmp.idlePill, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl3 = tmp9(1114).intl;
-    const obj14 = { maxSeconds: tmp9(21027).MAX_RECORDING_SECONDS };
+    const obj14 = { maxSeconds: tmp9(21028).MAX_RECORDING_SECONDS };
     obj13.children = intl3.formatToPlainString(tmp9(1114).t.TYmU48, obj14);
     obj12.children = tmp26(tmp9(5925).Text, obj13);
     tmp26Result2 = tmp26(tmp28, obj12);

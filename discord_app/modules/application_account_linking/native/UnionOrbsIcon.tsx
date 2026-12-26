@@ -1,6 +1,6 @@
-// === Module 20340: UnionOrbsIcon ===
+// === Module 20341: UnionOrbsIcon ===
 
-// Module 20340 (UnionOrbsIcon)
+// Module 20341 (UnionOrbsIcon)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import FastImageDefault from "FastImage" /* 6121 */;

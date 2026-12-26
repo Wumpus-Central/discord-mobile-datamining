@@ -1,12 +1,12 @@
-// === Module 20744: feedback/FeedbackManager ===
+// === Module 20745: feedback/FeedbackManager ===
 
-// Module 20744 (feedback/FeedbackManager)
+// Module 20745 (feedback/FeedbackManager)
 import apply from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import FeedbackConfig from "FeedbackConfig" /* 20746 */;
+import FeedbackConfig from "FeedbackConfig" /* 20747 */;
 import HotspotStore from "hotspot/HotspotStore" /* 7893 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20745 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20746 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;

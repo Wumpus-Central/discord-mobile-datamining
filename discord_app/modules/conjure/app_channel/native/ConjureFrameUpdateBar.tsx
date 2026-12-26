@@ -1,6 +1,6 @@
-// === Module 19923: ConjureFrameUpdateBar ===
+// === Module 19925: ConjureFrameUpdateBar ===
 
-// Module 19923 (ConjureFrameUpdateBar)
+// Module 19925 (ConjureFrameUpdateBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -37,7 +37,7 @@ class ConjureFrameUpdateBarContent {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(19912).useConjureFrameUpdateAvailable;
+let closure_6 = fn(19913).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);

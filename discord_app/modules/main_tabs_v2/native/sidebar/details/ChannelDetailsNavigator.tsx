@@ -1,12 +1,12 @@
-// === Module 20147: ChannelDetailsNavigator ===
+// === Module 20148: ChannelDetailsNavigator ===
 
-// Module 20147 (ChannelDetailsNavigator)
+// Module 20148 (ChannelDetailsNavigator)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
 import navigateToThreadCreation from "navigateToThreadCreation" /* 11946 */;
 import _modDef14270 from "module_14270" /* 14270 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 20148 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 20149 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -40,7 +40,7 @@ function CreateThreadHeaderButton(channel) {
 const View = fn(17).View;
 const constants = fn(10883).ChannelDetailsNavigatorScreens;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SearchNavigatorScreens = fn(19953).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19954).SearchNavigatorScreens;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = Object.freeze({});

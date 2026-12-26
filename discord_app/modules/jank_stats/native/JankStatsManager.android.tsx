@@ -1,9 +1,9 @@
-// === Module 20796: JankStatsManager ===
+// === Module 20797: JankStatsManager ===
 
-// Module 20796 (JankStatsManager)
+// Module 20797 (JankStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9955 */;
-import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20797 */;
+import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20798 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;

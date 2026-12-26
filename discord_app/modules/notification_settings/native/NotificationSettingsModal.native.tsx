@@ -1,6 +1,6 @@
-// === Module 21365: NotificationSettingsModal ===
+// === Module 21366: NotificationSettingsModal ===
 
-// Module 21365 (NotificationSettingsModal)
+// Module 21366 (NotificationSettingsModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -35,7 +35,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7778 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20883 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20884 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -505,7 +505,7 @@ export default function NotificationSettingsModal() {
     obj4.title = intl2.string(util.t.s7vIQT);
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.render = function render(guildId, navigation) {
-      return closure_1_29(closure_1_1(21366), { guildId: guildId.guildId, navigation });
+      return closure_1_29(closure_1_1(21367), { guildId: guildId.guildId, navigation });
     };
     obj[constants.ADD_OVERRIDE] = obj4;
     const obj6 = { headerLeft: null, title: null, render: null };

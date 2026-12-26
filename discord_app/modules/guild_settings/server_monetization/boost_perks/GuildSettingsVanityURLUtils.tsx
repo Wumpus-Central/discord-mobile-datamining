@@ -1,6 +1,6 @@
-// === Module 20899: GuildSettingsVanityURLUtils ===
+// === Module 20900: GuildSettingsVanityURLUtils ===
 
-// Module 20899 (GuildSettingsVanityURLUtils)
+// Module 20900 (GuildSettingsVanityURLUtils)
 import util from "util" /* 1114 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// === Module 20367: LaunchPadPullTab ===
+// === Module 20368: LaunchPadPullTab ===
 
-// Module 20367 (LaunchPadPullTab)
+// Module 20368 (LaunchPadPullTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13494 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19507 */;
-import showLaunchPadDefault from "showLaunchPad" /* 20280 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20368 */;
+import showLaunchPadDefault from "showLaunchPad" /* 20281 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20369 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

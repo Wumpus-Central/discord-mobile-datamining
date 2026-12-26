@@ -1,6 +1,6 @@
-// === Module 21388: OrbsArcadeFetchManager ===
+// === Module 21389: OrbsArcadeFetchManager ===
 
-// Module 21388 (OrbsArcadeFetchManager)
+// Module 21389 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17632 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;

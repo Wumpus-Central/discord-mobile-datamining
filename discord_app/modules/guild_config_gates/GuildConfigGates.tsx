@@ -1,9 +1,9 @@
-// === Module 21122: GuildConfigGates ===
+// === Module 21123: GuildConfigGates ===
 
-// Module 21122 (GuildConfigGates)
+// Module 21123 (GuildConfigGates)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildConfigGatesStore from "GuildConfigGatesStore" /* 21123 */;
+import GuildConfigGatesStore from "GuildConfigGatesStore" /* 21124 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;

@@ -1,6 +1,6 @@
-// === Module 20544: VoicePanelPreJoinContent ===
+// === Module 20545: VoicePanelPreJoinContent ===
 
-// Module 20544 (VoicePanelPreJoinContent)
+// Module 20545 (VoicePanelPreJoinContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -20,8 +20,8 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 12143 */;
 import StreamActionCreators from "StreamActionCreators" /* 12517 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
-import useControlsLockDefault from "useControlsLock" /* 20483 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20534 */;
+import useControlsLockDefault from "useControlsLock" /* 20484 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20535 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -235,7 +235,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6876);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20532), obj10);
+    obj9.children = closure_25(tmp2(20533), obj10);
     const items7 = [closure_25(tmp2(6876), obj9), ];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6876);
@@ -585,7 +585,7 @@ function VoicePanelPreJoinTransitions() {
       };
       return obj;
     }
-  }, items1, channelId(20548).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(20549).areVoicePanelPreJoinContentPropsEqual);
   return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
 }
 const StyleSheet = fn(17).StyleSheet;

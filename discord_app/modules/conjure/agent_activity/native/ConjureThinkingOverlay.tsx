@@ -1,10 +1,10 @@
-// === Module 19816: ConjureThinkingOverlay ===
+// === Module 19817: ConjureThinkingOverlay ===
 
-// Module 19816 (ConjureThinkingOverlay)
+// Module 19817 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11287 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19817 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19818 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 

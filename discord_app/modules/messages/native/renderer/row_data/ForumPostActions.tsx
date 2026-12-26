@@ -26,7 +26,7 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: true, displayName: "jumpNone" };
+        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: true, displayName: "block" };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
         const obj6 = emojiId(str2[10]);
@@ -46,7 +46,7 @@ export function createDefaultReaction(arg0) {
       if (emojiName == null) {
         str = "";
       }
-      const obj = { id: "t", name: emojiName, animated: null, src: emojiId(str2[13]).getURL(emojiName), displayName: "t" };
+      const obj = { id: "t", name: emojiName, animated: null, src: emojiId(str2[13]).getURL(emojiName), displayName: true };
       let obj2 = emojiId(str2[13]);
       const obj9 = {
         expensive() {

@@ -1,13 +1,13 @@
-// === Module 20995: EmojiEmptyIllustration ===
+// === Module 20996: EmojiEmptyIllustration ===
 
-// Module 20995 (EmojiEmptyIllustration)
+// Module 20996 (EmojiEmptyIllustration)
 import noop from "module_19" /* 19 */;
-import "module_20996";
 import "module_20997";
 import "module_20998";
 import "module_20999";
 import "module_21000";
-import metadata from "module_21001" /* 21001 */;
+import "module_21001";
+import metadata from "module_21002" /* 21002 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;

@@ -1,6 +1,6 @@
-// === Module 20612: useShowConnectedControls ===
+// === Module 20613: useShowConnectedControls ===
 
-// Module 20612 (useShowConnectedControls)
+// Module 20613 (useShowConnectedControls)
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19305 */;

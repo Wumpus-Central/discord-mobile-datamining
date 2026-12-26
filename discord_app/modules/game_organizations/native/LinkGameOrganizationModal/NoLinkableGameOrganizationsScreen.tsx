@@ -1,6 +1,6 @@
-// === Module 21134: NoLinkableGameOrganizationsScreen ===
+// === Module 21135: NoLinkableGameOrganizationsScreen ===
 
-// Module 21134 (NoLinkableGameOrganizationsScreen)
+// Module 21135 (NoLinkableGameOrganizationsScreen)
 import util from "util" /* 1114 */;
 import _modDef2771 from "module_2771" /* 2771 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
@@ -8,11 +8,11 @@ import ModalScreen from "ModalScreen" /* 8217 */;
 import ModalContent from "ModalContent" /* 8219 */;
 import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12783 */;
 import ModalFooter from "ModalFooter" /* 12793 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21135 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21136 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const onPress = fn(21133).closeLinkGameOrganizationModal;
+const onPress = fn(21134).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);

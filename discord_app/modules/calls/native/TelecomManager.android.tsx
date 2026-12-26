@@ -1,6 +1,6 @@
-// === Module 20870: TelecomManager ===
+// === Module 20871: TelecomManager ===
 
-// Module 20870 (TelecomManager)
+// Module 20871 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
@@ -11,7 +11,7 @@ import SoundUtils from "SoundUtils" /* 11390 */;
 import useHasVideoPermission from "useHasVideoPermission" /* 12739 */;
 import useScreenshareUtils from "useScreenshareUtils" /* 12740 */;
 import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16960 */;
-import NativeTelecomModuleDefault from "NativeTelecomModule" /* 20871 */;
+import NativeTelecomModuleDefault from "NativeTelecomModule" /* 20872 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SoundpackStore from "SoundpackStore" /* 11391 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
@@ -360,9 +360,9 @@ prototype["reportIncomingCall"] = function reportIncomingCall(channelId) {
       const obj3 = { guildId };
       tmp19 = obj3;
     }
-    const obj4 = self(20871);
-    const reportIncomingCallResult = self(20871).reportIncomingCall(channelId, channelName, tmp19);
-    self(20871).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
+    const obj4 = self(20872);
+    const reportIncomingCallResult = self(20872).reportIncomingCall(channelId, channelName, tmp19);
+    self(20872).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
       if (!result) {
         obj.warn("Failed to report incoming call: resolved false");
         self.clearCall(closure_0);
@@ -371,7 +371,7 @@ prototype["reportIncomingCall"] = function reportIncomingCall(channelId) {
       obj.warn("Failed to report incoming call:", error);
       self.clearCall(closure_0);
     });
-    const nextPromise = self(20871).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
+    const nextPromise = self(20872).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
       if (!result) {
         obj.warn("Failed to report incoming call: resolved false");
         self.clearCall(closure_0);
@@ -385,7 +385,7 @@ prototype["cancelIncomingCall"] = function cancelIncomingCall(channelId) {
   const self = this;
   closure_0 = channelId;
   obj.info("Cancelling incoming call:", channelId);
-  obj = self(20871);
+  obj = self(20872);
   const cancelIncomingCallResult = obj.cancelIncomingCall(channelId);
   return obj.cancelIncomingCall(channelId).then(() => {
     self.clearCall(closure_0);
@@ -805,7 +805,7 @@ prototype["startCall"] = function startCall(arg0) {
 prototype["endCall"] = function endCall(channelId) {
   const self = this;
   obj.info("Ending call:", channelId.channelId);
-  obj = self(20871);
+  obj = self(20872);
   const endCallResult = obj.endCall(channelId.channelId);
   return obj.endCall(channelId.channelId).then((result) => {
     self.clearCall(channelId.channelId);
@@ -958,7 +958,7 @@ prototype["handleScreenShareStoreChange"] = function handleScreenShareStoreChang
           const result = self.clearPendingScreenShareOffSync();
           if (tmp3) {
             obj.info("Syncing Discord -> Call Bar screen share state: true");
-            obj = self(20871);
+            obj = self(20872);
             obj.setScreenShareState(self.currentCall.channelId, true, true);
           } else {
             let channelId = self.currentCall.channelId;

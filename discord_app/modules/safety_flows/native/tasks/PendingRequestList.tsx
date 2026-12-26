@@ -1,6 +1,6 @@
-// === Module 21454: PendingRequestList ===
+// === Module 21455: PendingRequestList ===
 
-// Module 21454 (PendingRequestList)
+// Module 21455 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2935 from "module_2935" /* 2935 */;

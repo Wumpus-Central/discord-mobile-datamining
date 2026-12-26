@@ -1,13 +1,13 @@
-// === Module 20604: VoicePanelScreenshareButton ===
+// === Module 20605: VoicePanelScreenshareButton ===
 
-// Module 20604 (VoicePanelScreenshareButton)
+// Module 20605 (VoicePanelScreenshareButton)
 import util from "util" /* 1114 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19227 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20589 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20590 */;
-import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20605 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20590 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20591 */;
+import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20606 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

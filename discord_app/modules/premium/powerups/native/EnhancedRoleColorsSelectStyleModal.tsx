@@ -1,6 +1,6 @@
-// === Module 21111: EnhancedRoleColorsSelectStyleModal ===
+// === Module 21112: EnhancedRoleColorsSelectStyleModal ===
 
-// Module 21111 (EnhancedRoleColorsSelectStyleModal)
+// Module 21112 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1114 */;
@@ -15,10 +15,10 @@ import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import RowGeneratorDefault from "RowGenerator" /* 8590 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8647 */;
 import _modDef12069 from "module_12069" /* 12069 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21086 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21087 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21089 */;
-import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 21112 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21087 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21088 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21090 */;
+import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 21113 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

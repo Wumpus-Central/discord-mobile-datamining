@@ -68,7 +68,7 @@ prototype["rosterChanged"] = function rosterChanged(keyHolders, installedUsers, 
       detail.removalTransition = undefined;
       detail.readdedAfterRemoval = true;
       const _Object = Object;
-      const merged = Object.assign(detail.detail, { commit_ms: "t", commit_callback_ms: "code", ready_ms: "floor", execute_received_ms: "warn", execute_answered_ms: "fileFinishedImporting" });
+      const merged = Object.assign(detail.detail, { commit_ms: "t", commit_callback_ms: "code", ready_ms: "unsafe_rawColors", execute_received_ms: "values", execute_answered_ms: "fileFinishedImporting" });
     }
   });
   self.installed = installedUsers;

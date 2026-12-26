@@ -1,9 +1,9 @@
-// === Module 20630: MediaPlaybackPanelContainer ===
+// === Module 20631: MediaPlaybackPanelContainer ===
 
-// Module 20630 (MediaPlaybackPanelContainer)
+// Module 20631 (MediaPlaybackPanelContainer)
 import MediaPlayerManager from "MediaPlayerManager" /* 16965 */;
-import MediaPlaybackPanelControllerDefault from "MediaPlaybackPanelController" /* 20631 */;
-import MediaPlaybackPanelUIDefault from "MediaPlaybackPanelUI" /* 20633 */;
+import MediaPlaybackPanelControllerDefault from "MediaPlaybackPanelController" /* 20632 */;
+import MediaPlaybackPanelUIDefault from "MediaPlaybackPanelUI" /* 20634 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20877: FavoriteManager ===
+// === Module 20878: FavoriteManager ===
 
-// Module 20877 (FavoriteManager)
+// Module 20878 (FavoriteManager)
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 11001 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

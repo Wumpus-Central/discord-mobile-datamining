@@ -1,6 +1,6 @@
-// === Module 20853: MessageRemindersNotificationManager ===
+// === Module 20854: MessageRemindersNotificationManager ===
 
-// Module 20853 (MessageRemindersNotificationManager)
+// Module 20854 (MessageRemindersNotificationManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SavedMessagesStore from "SavedMessagesStore" /* 12039 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

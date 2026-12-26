@@ -1,13 +1,13 @@
-// === Module 21342: GuildRoleSubscriptionTierDesignModal ===
+// === Module 21343: GuildRoleSubscriptionTierDesignModal ===
 
-// Module 21342 (GuildRoleSubscriptionTierDesignModal)
+// Module 21343 (GuildRoleSubscriptionTierDesignModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useToken from "useToken" /* 5916 */;
 import RoleIconUtils from "RoleIconUtils" /* 7867 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17848 */;
 import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17860 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21309 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21310 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ function MemberPreviews(role) {
   return refs(View, obj5);
 }
 function Content() {
-  const tmp3 = role(21307)();
+  const tmp3 = role(21308)();
   const editStateContext = require("EditStateContextProvider").useEditStateContext();
   ({ editStateId, guildId } = editStateContext);
   const obj = require("EditStateContextProvider");
@@ -79,13 +79,13 @@ function Content() {
     return closure_0({ icon: icon.uri, unicodeEmoji: "t" });
   };
   obj9.disabled = roleSubscriptionSettingsDisabled;
-  items3[1] = closure_9(role(21308), obj9);
+  items3[1] = closure_9(role(21309), obj9);
   obj7.children = items3;
   items2[1] = closure_10(View, obj7);
   const obj10 = { title: null, hasIcons: true, children: null };
   const intl3 = tmp4(1114).intl;
   obj10.title = intl3.string(require("util").t["W7hH+z"]);
-  obj10.children = closure_9(role(21343), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled });
+  obj10.children = closure_9(role(21344), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled });
   items2[2] = closure_9(require("TableRowGroup").TableRowGroup, obj10);
   obj6.children = items2;
   return closure_10(View, obj6);

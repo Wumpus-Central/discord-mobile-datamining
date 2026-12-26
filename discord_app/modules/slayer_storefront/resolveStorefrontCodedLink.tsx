@@ -1,6 +1,6 @@
-// === Module 20804: resolveStorefrontCodedLink ===
+// === Module 20805: resolveStorefrontCodedLink ===
 
-// Module 20804 (resolveStorefrontCodedLink)
+// Module 20805 (resolveStorefrontCodedLink)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SKUStore from "SKUStore" /* 6794 */;

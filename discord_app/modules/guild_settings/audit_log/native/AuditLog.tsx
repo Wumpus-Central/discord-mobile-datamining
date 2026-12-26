@@ -1,6 +1,6 @@
-// === Module 20968: AuditLog ===
+// === Module 20969: AuditLog ===
 
-// Module 20968 (AuditLog)
+// Module 20969 (AuditLog)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -15,7 +15,7 @@ import PlatformsDefault from "Platforms" /* 7643 */;
 import EmojiDefault from "Emoji" /* 7798 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
 import AppliedForumTag from "AppliedForumTag" /* 11908 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20958 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20959 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -574,7 +574,7 @@ prototype["render"] = function render() {
   obj4.border = str3;
   obj4.onPress = onHeaderClick;
   const obj5 = { style: tmp.rowContainer, children: null };
-  const items2 = [closure_14(user(20962), { action: log.action }), , , ];
+  const items2 = [closure_14(user(20963), { action: log.action }), , , ];
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
   const intl = tmp10(1114).intl;
   obj7.accessibilityLabel = intl.string(tmp10(1114).t.iXAna6);

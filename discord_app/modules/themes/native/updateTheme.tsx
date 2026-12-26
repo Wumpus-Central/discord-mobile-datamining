@@ -1,6 +1,6 @@
-// === Module 20361: updateTheme ===
+// === Module 20362: updateTheme ===
 
-// Module 20361 (updateTheme)
+// Module 20362 (updateTheme)
 import NativeThemeModuleDefault from "NativeThemeModule" /* 16834 */;
 import size from "module_2" /* 2 */;
 

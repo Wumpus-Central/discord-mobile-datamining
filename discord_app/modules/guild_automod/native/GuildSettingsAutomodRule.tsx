@@ -1,18 +1,18 @@
-// === Module 20936: GuildSettingsAutomodRule ===
+// === Module 20937: GuildSettingsAutomodRule ===
 
-// Module 20936 (GuildSettingsAutomodRule)
+// Module 20937 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20921 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useAutomodRulesList = fn(20918).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20920);
+const useAutomodRulesList = fn(20919).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20921);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } = GuildSettingsAutomodRuleStore);
 const MAX_RULE_NAME_LENGTH = fn(13030).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);

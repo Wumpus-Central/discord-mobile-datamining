@@ -1,6 +1,6 @@
-// === Module 21347: GuildRoleSubscriptionGroupSetupModal ===
+// === Module 21348: GuildRoleSubscriptionGroupSetupModal ===
 
-// Module 21347 (GuildRoleSubscriptionGroupSetupModal)
+// Module 21348 (GuildRoleSubscriptionGroupSetupModal)
 import util from "util" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
@@ -295,7 +295,7 @@ class GuildRoleSubscriptionGroupSetupModal {
     return closure_11(tmp3(tmp4[13]).EditStateContextProvider, obj1);
   }
 }
-const useRoleTierEditStore = fn(21306).useRoleTierEditStore;
+const useRoleTierEditStore = fn(21307).useRoleTierEditStore;
 const GuildRoleSubscriptionsConstants = fn(17827);
 ({ GuildRoleSubscriptionsTierScenes: closure_8, GUILD_ROLE_SUBSCRIPTION_GROUP_SETUP_KEY: closure_9 } = GuildRoleSubscriptionsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;

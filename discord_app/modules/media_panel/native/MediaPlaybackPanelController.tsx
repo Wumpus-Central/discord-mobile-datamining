@@ -1,6 +1,6 @@
-// === Module 20631: MediaPlaybackPanelController ===
+// === Module 20632: MediaPlaybackPanelController ===
 
-// Module 20631 (MediaPlaybackPanelController)
+// Module 20632 (MediaPlaybackPanelController)
 import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16965 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

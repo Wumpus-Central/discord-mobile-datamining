@@ -1,6 +1,6 @@
-// === Module 20393: ParentalConsentWarningBanner ===
+// === Module 20394: ParentalConsentWarningBanner ===
 
-// Module 20393 (ParentalConsentWarningBanner)
+// Module 20394 (ParentalConsentWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5925 */;

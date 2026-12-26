@@ -1,6 +1,6 @@
-// === Module 19950: RecentScreen ===
+// === Module 19951: RecentScreen ===
 
-// Module 19950 (RecentScreen)
+// Module 19951 (RecentScreen)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
@@ -17,7 +17,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8481 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12424 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19951 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19952 */;
 import SearchQueryStore from "SearchQueryStore" /* 12406 */;
 
 require = fn;

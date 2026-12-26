@@ -1,6 +1,6 @@
-// === Module 20575: VoicePanelControls ===
+// === Module 20576: VoicePanelControls ===
 
-// Module 20575 (VoicePanelControls)
+// Module 20576 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -19,19 +19,19 @@ import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
 import VoicePanelControlsUtils from "VoicePanelControlsUtils" /* 13733 */;
 import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19230 */;
 import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19305 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20464 */;
-import useControlsLockDefault from "useControlsLock" /* 20483 */;
-import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20553 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20576 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20578 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20582 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20583 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20584 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20587 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20612 */;
-import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20614 */;
-import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20615 */;
-import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20616 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20465 */;
+import useControlsLockDefault from "useControlsLock" /* 20484 */;
+import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20554 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20577 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20579 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20583 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20584 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20585 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20588 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20613 */;
+import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20615 */;
+import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20616 */;
+import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20617 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;

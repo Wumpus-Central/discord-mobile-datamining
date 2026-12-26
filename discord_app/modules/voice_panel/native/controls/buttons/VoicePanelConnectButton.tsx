@@ -1,6 +1,6 @@
-// === Module 20591: VoicePanelConnectButton ===
+// === Module 20592: VoicePanelConnectButton ===
 
-// Module 20591 (VoicePanelConnectButton)
+// Module 20592 (VoicePanelConnectButton)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -41,7 +41,7 @@ export default function ConnectButton(props) {
       const items2 = [stringResult, tmp.connectText];
       const tmp2ResultResult = tmp2(19264)(channelId, noop.useCallback(() => _undefined(true), []));
       element.children = noop.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2);
-      return jsx(tmp2(20590), { onPress: tmp2(19264)(channelId, noop.useCallback(() => _undefined(true), [])), props: props.props, accessibilityLabel: stringResult, style: tmp.connectButton, children: null });
+      return jsx(tmp2(20591), { onPress: tmp2(19264)(channelId, noop.useCallback(() => _undefined(true), [])), props: props.props, accessibilityLabel: stringResult, style: tmp.connectButton, children: null });
     }
     const intl = tmp4(1114).intl;
     let isGuildStageVoiceResult;

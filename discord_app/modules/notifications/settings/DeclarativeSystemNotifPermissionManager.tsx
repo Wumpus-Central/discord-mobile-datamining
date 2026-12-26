@@ -1,6 +1,6 @@
-// === Module 20719: DeclarativeSystemNotifPermissionManager ===
+// === Module 20720: DeclarativeSystemNotifPermissionManager ===
 
-// Module 20719 (DeclarativeSystemNotifPermissionManager)
+// Module 20720 (DeclarativeSystemNotifPermissionManager)
 import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18661 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 

@@ -1,6 +1,6 @@
-// === Module 20618: VoicePanelVoiceControlsButtons ===
+// === Module 20619: VoicePanelVoiceControlsButtons ===
 
-// Module 20618 (VoicePanelVoiceControlsButtons)
+// Module 20619 (VoicePanelVoiceControlsButtons)
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
@@ -34,8 +34,8 @@ import useInviteMembersCallback from "useInviteMembersCallback" /* 19226 */;
 import _modDef19242 from "module_19242" /* 19242 */;
 import _modDef19243 from "module_19243" /* 19243 */;
 import useSoundboardConfigDefault from "useSoundboardConfig" /* 19281 */;
-import useHideSelfVideoDefault from "useHideSelfVideo" /* 20621 */;
-import ChannelCallUtils from "ChannelCallUtils" /* 20622 */;
+import useHideSelfVideoDefault from "useHideSelfVideo" /* 20622 */;
+import ChannelCallUtils from "ChannelCallUtils" /* 20623 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -214,7 +214,7 @@ function toggleDeaf() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, PlatformTypes: closure_15 } = Constants);
-let closure_16 = fn(20619).SelfStreamAndVideoAlertType;
+let closure_16 = fn(20620).SelfStreamAndVideoAlertType;
 const MediaEngineContextTypes = fn(5602).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
@@ -396,7 +396,7 @@ export function HideSelfVideo() {
       if (!paths) {
         if (!VIDEO) {
           VIDEO = constants.VIDEO;
-          const f141356 = () => f141356(!VIDEO);
+          const f141363 = () => f141363(!VIDEO);
           const obj2 = {
             importer() {
                   return VIDEO(paths[17])(paths[16], paths.paths).then((result) => {

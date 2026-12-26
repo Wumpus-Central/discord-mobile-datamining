@@ -1,6 +1,6 @@
-// === Module 20074: FavoritesEmptyState ===
+// === Module 20075: FavoritesEmptyState ===
 
-// Module 20074 (FavoritesEmptyState)
+// Module 20075 (FavoritesEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;

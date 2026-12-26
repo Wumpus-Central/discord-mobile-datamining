@@ -1,6 +1,6 @@
-// === Module 20460: VoicePanelController ===
+// === Module 20461: VoicePanelController ===
 
-// Module 20460 (VoicePanelController)
+// Module 20461 (VoicePanelController)
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
@@ -25,12 +25,12 @@ import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12
 import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12127 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 12143 */;
 import VideoSlashIcon from "VideoSlashIcon" /* 16317 */;
-import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20426 */;
-import trackActivityThermalStateNoticeShown from "trackActivityThermalStateNoticeShown" /* 20463 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20464 */;
-import useVoicePanelDockMorphStateDefault from "useVoicePanelDockMorphState" /* 20469 */;
-import useIsVoicePanelParticipantFocusable from "useIsVoicePanelParticipantFocusable" /* 20471 */;
-import useVoicePanelParticipantsDefault from "useVoicePanelParticipants" /* 20473 */;
+import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20427 */;
+import trackActivityThermalStateNoticeShown from "trackActivityThermalStateNoticeShown" /* 20464 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20465 */;
+import useVoicePanelDockMorphStateDefault from "useVoicePanelDockMorphState" /* 20470 */;
+import useIsVoicePanelParticipantFocusable from "useIsVoicePanelParticipantFocusable" /* 20472 */;
+import useVoicePanelParticipantsDefault from "useVoicePanelParticipants" /* 20474 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -246,17 +246,17 @@ export default function VoicePanelController(channelId) {
   sharedValue3 = tmp(1662).useSharedValue({});
   let obj4 = {};
   const tmpResult47 = tmp(1662);
-  const maxPanelWidth = tmp(20468).getMaxPanelWidth({ windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right });
+  const maxPanelWidth = tmp(20469).getMaxPanelWidth({ windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right });
   let obj5 = { windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right };
-  const tmpResult48 = tmp(20468);
+  const tmpResult48 = tmp(20469);
   if (first3) {
     let obj6 = { drawerHeight: null, drawerWidth: null, drawerX: 0, drawerY: 0, pipX: -1, pipY: -1, animated: false, mode: null };
     ({ height: obj18.drawerHeight, width: obj18.drawerWidth } = size);
     obj6.mode = tmp19.PIP;
     let obj7 = obj6;
   } else {
-    obj7 = { drawerHeight: size.height, drawerWidth: maxPanelWidth, drawerX: tmp(20468).getPanelX(size.width, maxPanelWidth), drawerY: size.height, pipX: -1, pipY: -1, animated: true, mode: tmp19.PANEL };
-    const tmpResult50 = tmp(20468);
+    obj7 = { drawerHeight: size.height, drawerWidth: maxPanelWidth, drawerX: tmp(20469).getPanelX(size.width, maxPanelWidth), drawerY: size.height, pipX: -1, pipY: -1, animated: true, mode: tmp19.PANEL };
+    const tmpResult50 = tmp(20469);
   }
   sharedValue4 = tmp(1662).useSharedValue(obj7);
   const tmpResult49 = tmp(1662);
@@ -862,7 +862,7 @@ export default function VoicePanelController(channelId) {
       obj2 = cheapWorkletShallowEqual;
       tmp6 = tmp2;
     }, items43);
-    const tmp135 = tmp8(20471)(guildId, channelId, stateFromStores1);
+    const tmp135 = tmp8(20472)(guildId, channelId, stateFromStores1);
     closure_134_7 = tmp135;
     const items44 = [stateFromStores1, tmp135, callback8];
     const effect4 = obj2.useEffect(() => {
@@ -1395,11 +1395,11 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx19.__initData = tmp197;
     const derivedValue1 = tmp(1662).useDerivedValue(VoicePanelControllerTsx19);
     const obj11 = { mode: sharedValue1, controlsSpecs: tmp57Result, safeArea: sharedValue3, windowDimensions: sharedValue2, dockHeight: derivedValue1 };
-    const tmp201 = tmp8(20474)(obj11);
+    const tmp201 = tmp8(20475)(obj11);
     pipAvoidanceSpecs = tmp201;
     const tmpResult76 = tmp(1662);
     const obj12 = { channelId, connected: isConnected, focusedId: stateFromStores1, layoutManager: first5, mode: first6, windowDimensions: sharedValue2, pipAvoidanceSpecs: tmp201, safeArea: sharedValue3 };
-    const controllerPIPState = tmp(20475).useControllerPIPState(obj12);
+    const controllerPIPState = tmp(20476).useControllerPIPState(obj12);
     closure_140_0 = channelId;
     closure_140_1 = first6;
     closure_140_2 = obj2.useRef(null);
@@ -1494,7 +1494,7 @@ export default function VoicePanelController(channelId) {
       batchedStoreListener.attach("thermal-state-reactions-" + batchedStoreListener);
       return () => batchedStoreListener.detach();
     }, items67);
-    const tmpResult77 = tmp(20475);
+    const tmpResult77 = tmp(20476);
     const items68 = [callback13, sharedValue7, controllerPIPState.id];
     _require = undefined;
     importDefault = undefined;
@@ -1617,7 +1617,7 @@ export default function VoicePanelController(channelId) {
       channelId({ mode: constants2.FLOATING_DEFAULT });
     }, items77);
     const obj13 = { onTransition: callback12 };
-    tmp8(20461)(obj13);
+    tmp8(20462)(obj13);
     closure_146_0 = callback5;
     closure_146_1 = obj2.useRef(false);
     closure_146_2 = obj2.useRef(0);
@@ -1683,9 +1683,9 @@ export default function VoicePanelController(channelId) {
         }
       }
     }, items83);
-    tmp8(20480)(channelId, sharedValue1, callback7, sharedValue);
-    tmp8(20481)(first2, sharedValue1, callback7);
-    tmp8(20428)();
+    tmp8(20481)(channelId, sharedValue1, callback7, sharedValue);
+    tmp8(20482)(first2, sharedValue1, callback7);
+    tmp8(20429)();
     closure_147_0 = isConnected;
     closure_147_1 = first6;
     closure_147_2 = stateFromStores1;

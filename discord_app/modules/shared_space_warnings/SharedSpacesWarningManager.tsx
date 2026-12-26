@@ -1,9 +1,9 @@
-// === Module 20858: SharedSpacesWarningManager ===
+// === Module 20859: SharedSpacesWarningManager ===
 
-// Module 20858 (SharedSpacesWarningManager)
+// Module 20859 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 16173 */;
-import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20859 */;
+import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20860 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

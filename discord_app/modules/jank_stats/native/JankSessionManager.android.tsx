@@ -1,14 +1,14 @@
-// === Module 20792: JankSessionManager ===
+// === Module 20793: JankSessionManager ===
 
-// Module 20792 (JankSessionManager)
+// Module 20793 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
 import scienceBatches from "scienceBatches" /* 1272 */;
 import clientLaunchId from "clientLaunchId" /* 1358 */;
 import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18749 */;
 import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18755 */;
 import getJankSurfaceName from "getJankSurfaceName" /* 18756 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 20793 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20794 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20794 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20795 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 

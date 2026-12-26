@@ -1,6 +1,6 @@
-// === Module 20685: AppIconPremiumManager ===
+// === Module 20686: AppIconPremiumManager ===
 
-// Module 20685 (AppIconPremiumManager)
+// Module 20686 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

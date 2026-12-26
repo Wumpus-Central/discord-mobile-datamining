@@ -1,6 +1,6 @@
-// === Module 20084: FriendsScreen ===
+// === Module 20085: FriendsScreen ===
 
-// Module 20084 (FriendsScreen)
+// Module 20085 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;

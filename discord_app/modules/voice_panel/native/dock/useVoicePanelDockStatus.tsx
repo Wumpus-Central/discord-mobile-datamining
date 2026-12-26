@@ -1,6 +1,6 @@
-// === Module 20486: useVoicePanelDockStatus ===
+// === Module 20487: useVoicePanelDockStatus ===
 
-// Module 20486 (useVoicePanelDockStatus)
+// Module 20487 (useVoicePanelDockStatus)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;

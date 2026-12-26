@@ -1,6 +1,6 @@
-// === Module 20474: usePIPAvoidanceSpecs ===
+// === Module 20475: usePIPAvoidanceSpecs ===
 
-// Module 20474 (usePIPAvoidanceSpecs)
+// Module 20475 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5916 */;
@@ -11,9 +11,9 @@ import MorphablePanelConstants from "MorphablePanelConstants" /* 12118 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
 import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12123 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19507 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20279 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20416 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20417 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20280 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20417 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20418 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;

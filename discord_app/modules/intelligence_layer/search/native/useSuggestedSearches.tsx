@@ -1,6 +1,6 @@
-// === Module 19955: useSuggestedSearches ===
+// === Module 19956: useSuggestedSearches ===
 
-// Module 19955 (useSuggestedSearches)
+// Module 19956 (useSuggestedSearches)
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12421 */;
 import noop from "module_19" /* 19 */;

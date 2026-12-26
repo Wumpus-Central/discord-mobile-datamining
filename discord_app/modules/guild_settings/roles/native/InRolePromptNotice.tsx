@@ -1,13 +1,13 @@
-// === Module 21113: InRolePromptNotice ===
+// === Module 21114: InRolePromptNotice ===
 
-// Module 21113 (InRolePromptNotice)
+// Module 21114 (InRolePromptNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import _modDef12991 from "module_12991" /* 12991 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 21114 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 21115 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

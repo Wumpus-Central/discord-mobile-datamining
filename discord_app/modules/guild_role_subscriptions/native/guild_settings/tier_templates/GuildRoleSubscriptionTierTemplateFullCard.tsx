@@ -1,12 +1,12 @@
-// === Module 21357: GuildRoleSubscriptionTierTemplateFullCard ===
+// === Module 21358: GuildRoleSubscriptionTierTemplateFullCard ===
 
-// Module 21357 (GuildRoleSubscriptionTierTemplateFullCard)
+// Module 21358 (GuildRoleSubscriptionTierTemplateFullCard)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17858 */;
 import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18865 */;
-import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 21360 */;
+import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 21361 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

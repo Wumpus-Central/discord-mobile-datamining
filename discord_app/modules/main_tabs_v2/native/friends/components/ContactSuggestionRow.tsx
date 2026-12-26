@@ -1,6 +1,6 @@
-// === Module 20100: ContactSuggestionRow ===
+// === Module 20101: ContactSuggestionRow ===
 
-// Module 20100 (ContactSuggestionRow)
+// Module 20101 (ContactSuggestionRow)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18790 */;

@@ -1,6 +1,6 @@
-// === Module 20654: useCaptchaModalEffects ===
+// === Module 20655: useCaptchaModalEffects ===
 
-// Module 20654 (useCaptchaModalEffects)
+// Module 20655 (useCaptchaModalEffects)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
 

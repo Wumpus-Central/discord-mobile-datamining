@@ -1,6 +1,6 @@
-// === Module 20595: ScreenXIcon ===
+// === Module 20596: ScreenXIcon ===
 
-// Module 20595 (ScreenXIcon)
+// Module 20596 (ScreenXIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
 import _mod12751 from "module_12751" /* 12751 */;

@@ -1,8 +1,8 @@
-// === Module 20012: SuggestedSearchList ===
+// === Module 20013: SuggestedSearchList ===
 
-// Module 20012 (SuggestedSearchList)
+// Module 20013 (SuggestedSearchList)
 import nativeDefault from "native" /* 575 */;
-import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 20013 */;
+import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 20014 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

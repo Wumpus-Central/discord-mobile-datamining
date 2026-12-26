@@ -1,6 +1,6 @@
-// === Module 19860: ConjureProjectList ===
+// === Module 19861: ConjureProjectList ===
 
-// Module 19860 (ConjureProjectList)
+// Module 19861 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
@@ -20,11 +20,11 @@ import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14381 */;
 import filterConjureProjectsByName from "filterConjureProjectsByName" /* 15045 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19507 */;
 import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19513 */;
-import useConjureNativeHomeCreateDefault from "useConjureNativeHomeCreate" /* 19851 */;
-import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19861 */;
-import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19862 */;
-import useConjureServerProjectsDefault from "useConjureServerProjects" /* 19864 */;
-import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19867 */;
+import useConjureNativeHomeCreateDefault from "useConjureNativeHomeCreate" /* 19852 */;
+import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19862 */;
+import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19863 */;
+import useConjureServerProjectsDefault from "useConjureServerProjects" /* 19865 */;
+import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19868 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -642,9 +642,9 @@ export default function ConjureProjectList(guildId) {
           str3 = "work";
         }
         const obj8 = { variant: str3 };
-        tmp82Result = tmp82(tmp9(19869), obj8);
+        tmp82Result = tmp82(tmp9(19870), obj8);
         tmp85 = tmp82;
-        const tmp9Result = tmp9(19869);
+        const tmp9Result = tmp9(19870);
       }
       const items23 = [tmp82Result, , , , ];
       const obj9 = { style: null, children: null };
@@ -725,7 +725,7 @@ export default function ConjureProjectList(guildId) {
       items30[1] = tmp85Result9;
       obj12.children = items30;
       const items31 = [ref1(sharedValue, obj12), , , , ];
-      const obj29 = { title: tmp(19864).conjureHomeYourProjectsTitle(guildId, name), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
+      const obj29 = { title: tmp(19865).conjureHomeYourProjectsTitle(guildId, name), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
       items31[1] = tmp85(first2, obj29);
       const obj31 = { title: null, projects: null, onOpen: null, onMore: null, onShowLess: null };
       const intl8 = tmp(1114).intl;
@@ -749,10 +749,10 @@ export default function ConjureProjectList(guildId) {
           tmp96 = callback10;
         }
         obj34.onCopyPrompt = tmp96;
-        items32[1] = tmp85(tmp9(19870), obj34);
+        items32[1] = tmp85(tmp9(19871), obj34);
         obj32.children = items32;
         tmp80Result = tmp80(tmp81, obj32);
-        const tmp9Result4 = tmp9(19870);
+        const tmp9Result4 = tmp9(19871);
       }
       items31[4] = tmp80Result;
       obj10.children = items31;
@@ -812,7 +812,7 @@ export default function ConjureProjectList(guildId) {
           tmp85Result12 = tmp85(tmp(5925).Text, obj44);
         }
         const items39 = [tmp85Result12, ];
-        let obj45 = { projectId: tmp(19852).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, ref: ref2, onFocusChange: tmp61, placeholder: null, stackedAccessory: null };
+        let obj45 = { projectId: tmp(19853).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, ref: ref2, onFocusChange: tmp61, placeholder: null, stackedAccessory: null };
         let intl10 = tmp(1114).intl;
         let string2 = intl10.string;
         tmp9(4499);
@@ -828,14 +828,14 @@ export default function ConjureProjectList(guildId) {
         tmp8 = tmp85(string2, obj47);
         obj46.children = tmp8;
         obj45.stackedAccessory = tmp85(tmp81, obj46);
-        obj45 = tmp85(tmp9(19828), obj45);
+        obj45 = tmp85(tmp9(19829), obj45);
         items39[1] = obj45;
         tmp9Result6.children = items39;
         tmp80(first1, tmp9Result6);
         const tmp104 = result ? tmp9Result6.KIRJEJ : tmp9Result6.EuZPev;
-        const tmp9Result5 = tmp9(19828);
+        const tmp9Result5 = tmp9(19829);
       }
-      const tmpResult20 = tmp(19864);
+      const tmpResult20 = tmp(19865);
     }
   }
   let tmp71 = tmp48;

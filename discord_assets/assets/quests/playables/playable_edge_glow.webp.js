@@ -1,6 +1,6 @@
-// === Module 20269: ? ===
+// === Module 20270: ? ===
 
-// Module 20269
+// Module 20270
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/playables/playable_edge_glow.webp.js");

@@ -1,6 +1,6 @@
-// === Module 21511: executeHeadlessTask ===
+// === Module 21512: executeHeadlessTask ===
 
-// Module 21511 (executeHeadlessTask)
+// Module 21512 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
@@ -367,7 +367,7 @@ let closure_10 = async function _executeHeadlessTask() {
   })();
 };
 const AppState = fn(17).AppState;
-const NativeAppStartup = fn(20640);
+const NativeAppStartup = fn(20641);
 ({ initHeadlessTask: metroImportDefault, applicationReady: closure_8 } = NativeAppStartup);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

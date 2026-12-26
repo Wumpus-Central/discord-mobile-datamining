@@ -1,9 +1,9 @@
-// === Module 21148: canCreateNewChannelForLobby ===
+// === Module 21149: canCreateNewChannelForLobby ===
 
-// Module 21148 (canCreateNewChannelForLobby)
+// Module 21149 (canCreateNewChannelForLobby)
 import _slicedToArray from "module_32" /* 32 */;
 
-const constants = fn(21130).GameOrganizationChannelLinkType;
+const constants = fn(21131).GameOrganizationChannelLinkType;
 const MAX_GUILD_CHANNELS = fn(5256).MAX_GUILD_CHANNELS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/canCreateNewChannelForLobby.tsx");

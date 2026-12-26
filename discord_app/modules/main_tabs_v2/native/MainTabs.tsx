@@ -9,7 +9,7 @@ import useActiveTheme from "useActiveTheme" /* 9303 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10819 */;
 import useAppFrameDefault from "useAppFrame" /* 12491 */;
 import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18741 */;
-import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 20075 */;
+import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 20076 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20588: VoicePanelMicButton ===
+// === Module 20589: VoicePanelMicButton ===
 
-// Module 20588 (VoicePanelMicButton)
+// Module 20589 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5836 */;

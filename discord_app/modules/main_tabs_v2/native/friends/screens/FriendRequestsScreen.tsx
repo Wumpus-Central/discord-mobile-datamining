@@ -1,12 +1,12 @@
-// === Module 20110: FriendRequestsScreen ===
+// === Module 20111: FriendRequestsScreen ===
 
-// Module 20110 (FriendRequestsScreen)
+// Module 20111 (FriendRequestsScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import useAlertStore from "useAlertStore" /* 5847 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19320 */;
-import getPendingRelationshipIds from "getPendingRelationshipIds" /* 20112 */;
+import getPendingRelationshipIds from "getPendingRelationshipIds" /* 20113 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9291 */;

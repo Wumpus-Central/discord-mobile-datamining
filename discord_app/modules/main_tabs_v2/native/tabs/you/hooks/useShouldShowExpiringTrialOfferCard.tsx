@@ -1,6 +1,6 @@
-// === Module 20143: useShouldShowExpiringTrialOfferCard ===
+// === Module 20144: useShouldShowExpiringTrialOfferCard ===
 
-// Module 20143 (useShouldShowExpiringTrialOfferCard)
+// Module 20144 (useShouldShowExpiringTrialOfferCard)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import useCountdownDefault from "useCountdown" /* 6215 */;

@@ -1,8 +1,8 @@
-// === Module 21398: ForwardGuildBreadcrumbManager ===
+// === Module 21399: ForwardGuildBreadcrumbManager ===
 
-// Module 21398 (ForwardGuildBreadcrumbManager)
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20807 */;
-import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21399 */;
+// Module 21399 (ForwardGuildBreadcrumbManager)
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20808 */;
+import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21400 */;
 import BasicGuildStore from "BasicGuildStore" /* 8641 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

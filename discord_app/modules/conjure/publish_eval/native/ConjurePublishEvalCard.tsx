@@ -1,6 +1,6 @@
-// === Module 19823: ConjurePublishEvalCard ===
+// === Module 19824: ConjurePublishEvalCard ===
 
-// Module 19823 (ConjurePublishEvalCard)
+// Module 19824 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -46,7 +46,7 @@ function ScoreRow(dimension) {
   const obj2 = { style: tmp.scoreRow, children: null };
   items = [closure_6(dimension(5925).Text, { variant: "body-sm/medium", color: "text-default", children: result }), ];
   const obj3 = { style: tmp.stars, accessibilityRole: "radiogroup", accessibilityLabel: result, children: null };
-  const prop = dimension(19824).CONJURE_PUBLISH_RATINGS;
+  const prop = dimension(19825).CONJURE_PUBLISH_RATINGS;
   obj3.children = prop.map((score) => timestampProducer(ScoreStar, { dimension, score, value, disabled, onChange }, score));
   items[1] = closure_6(closure_5, obj3);
   obj2.children = items;

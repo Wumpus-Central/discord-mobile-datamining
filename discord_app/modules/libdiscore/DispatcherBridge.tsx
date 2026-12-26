@@ -1,6 +1,6 @@
-// === Module 21505: DispatcherBridge ===
+// === Module 21506: DispatcherBridge ===
 
-// Module 21505 (DispatcherBridge)
+// Module 21506 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import libdiscoreExperiments from "libdiscoreExperiments" /* 5274 */;

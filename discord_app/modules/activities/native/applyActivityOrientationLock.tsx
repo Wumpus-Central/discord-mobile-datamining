@@ -1,6 +1,6 @@
-// === Module 20426: applyActivityOrientationLock ===
+// === Module 20427: applyActivityOrientationLock ===
 
-// Module 20426 (applyActivityOrientationLock)
+// Module 20427 (applyActivityOrientationLock)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import applyOrientationLock from "applyOrientationLock" /* 15023 */;
 import size from "module_2" /* 2 */;

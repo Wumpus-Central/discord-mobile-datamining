@@ -1,6 +1,6 @@
-// === Module 21110: RoleGradientPickerActionSheet ===
+// === Module 21111: RoleGradientPickerActionSheet ===
 
-// Module 21110 (RoleGradientPickerActionSheet)
+// Module 21111 (RoleGradientPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12981 */;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const EnhancedRoleColorConstants = fn(21089);
+const EnhancedRoleColorConstants = fn(21090);
 ({ DEFAULT_GRADIENT_ROLE_COLORS: metroImportDefault, GRADIENT_PRESETS: closure_8 } = EnhancedRoleColorConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

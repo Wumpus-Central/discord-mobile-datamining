@@ -1,6 +1,6 @@
-// === Module 21363: GuildSettingsModalOfficialMessages ===
+// === Module 21364: GuildSettingsModalOfficialMessages ===
 
-// Module 21363 (GuildSettingsModalOfficialMessages)
+// Module 21364 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;

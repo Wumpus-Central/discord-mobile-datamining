@@ -1,6 +1,6 @@
-// === Module 20265: PlayableFrameBanner ===
+// === Module 20266: PlayableFrameBanner ===
 
-// Module 20265 (PlayableFrameBanner)
+// Module 20266 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,8 +1,8 @@
-// === Module 20118: YouSettingsCoachmark ===
+// === Module 20119: YouSettingsCoachmark ===
 
-// Module 20118 (YouSettingsCoachmark)
+// Module 20119 (YouSettingsCoachmark)
 import useCoachmark from "useCoachmark" /* 11984 */;
-import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 20119 */;
+import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 20120 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/YouSettingsCoachmark.tsx");

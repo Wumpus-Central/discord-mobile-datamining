@@ -1,6 +1,6 @@
-// === Module 20768: GuildPowerupsManager ===
+// === Module 20769: GuildPowerupsManager ===
 
-// Module 20768 (GuildPowerupsManager)
+// Module 20769 (GuildPowerupsManager)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
 import GameServerExperiment2 from "GameServerExperiment" /* 7943 */;

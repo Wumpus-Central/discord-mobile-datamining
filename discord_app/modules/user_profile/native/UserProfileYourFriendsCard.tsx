@@ -1,6 +1,6 @@
-// === Module 20146: UserProfileYourFriendsCard ===
+// === Module 20147: UserProfileYourFriendsCard ===
 
-// Module 20146 (UserProfileYourFriendsCard)
+// Module 20147 (UserProfileYourFriendsCard)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _slicedToArray from "module_32" /* 32 */;

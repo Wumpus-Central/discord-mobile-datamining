@@ -1,6 +1,6 @@
-// === Module 21466: QuestProgressManager ===
+// === Module 21467: QuestProgressManager ===
 
-// Module 21466 (QuestProgressManager)
+// Module 21467 (QuestProgressManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6103 */;
@@ -24,7 +24,7 @@ import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
 import QuestStore from "QuestStore" /* 9898 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20445 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20446 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20130: YouScreenUserProfileContent ===
+// === Module 20131: YouScreenUserProfileContent ===
 
-// Module 20130 (YouScreenUserProfileContent)
+// Module 20131 (YouScreenUserProfileContent)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
@@ -26,12 +26,12 @@ import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16417 */;
 import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16426 */;
 import BalanceWidgetMenu from "BalanceWidgetMenu" /* 18352 */;
 import showYouAccountActionSheet from "showYouAccountActionSheet" /* 19180 */;
-import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 20138 */;
-import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 20139 */;
-import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 20140 */;
-import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 20141 */;
-import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 20144 */;
-import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 20146 */;
+import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 20139 */;
+import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 20140 */;
+import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 20141 */;
+import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 20142 */;
+import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 20145 */;
+import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 20147 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;

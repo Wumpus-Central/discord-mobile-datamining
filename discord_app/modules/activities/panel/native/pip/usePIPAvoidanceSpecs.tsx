@@ -1,13 +1,13 @@
-// === Module 20415: pip/usePIPAvoidanceSpecs ===
+// === Module 20416: pip/usePIPAvoidanceSpecs ===
 
-// Module 20415 (pip/usePIPAvoidanceSpecs)
+// Module 20416 (pip/usePIPAvoidanceSpecs)
 import _mod1662 from "module_1662" /* 1662 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10150 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19507 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20279 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20416 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20417 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20280 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20417 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20418 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { code: "(function usePIPAvoidanceSpecsTsx1(){let[keyboardHeight,workletSafeAreaBottom,screenName]=this.__closure;return{keyboardHeight:keyboardHeight.get(),safeAreaBottom:workletSafeAreaBottom,screenName:screenName.get()};})" };

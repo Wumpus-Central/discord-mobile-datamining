@@ -1,6 +1,6 @@
-// === Module 21329: FormChannelPicker ===
+// === Module 21330: FormChannelPicker ===
 
-// Module 21329 (FormChannelPicker)
+// Module 21330 (FormChannelPicker)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
@@ -43,7 +43,7 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(21330, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(21331, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
   return jsx(channelId(7022).TableRow, { icon: jsx(channelId(7022).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null });
 };
