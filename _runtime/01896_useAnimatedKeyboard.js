@@ -13,7 +13,7 @@ let closure_5 = { code: "(function pnpm_useAnimatedKeyboardTs2(state,height){let
 export function useAnimatedKeyboard() {
   let obj = c0;
   if (c0 === undefined) {
-    obj = { isStatusBarTranslucentAndroid: "paddingBottom", isNavigationBarTranslucentAndroid: "color" };
+    obj = { isStatusBarTranslucentAndroid: "t", isNavigationBarTranslucentAndroid: "formatToPlainString" };
   }
   _require = obj;
   let ref2;

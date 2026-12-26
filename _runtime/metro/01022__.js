@@ -50,8 +50,8 @@ export (client, activeSpan, finalTimeout) => {
   }
 }
 export (client, c4) => {
-  const f83966 = (activeSpan) => {
-    const data = c4(f83966[2]).spanToJSON(activeSpan).data;
+  const f83971 = (activeSpan) => {
+    const data = c4(f83971[2]).spanToJSON(activeSpan).data;
     let prop;
     if (null !== data) {
       if (undefined !== data) {
@@ -60,8 +60,8 @@ export (client, c4) => {
     }
     return true === prop;
   };
-  const f83967 = () => {
-    const debug = c4(f83966[2]).debug;
+  const f83972 = () => {
+    const debug = c4(f83971[2]).debug;
     debug.log("Not sampling transaction as route has been seen before. Pass ignoreEmptyBackNavigationTransactions = false to disable this feature.");
   };
   if (client) {
