@@ -6,9 +6,9 @@ let size = {
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "sku",
+  containerHeight: "yes",
   showSecondaryPIP: null,
-  scale: null,
+  scale: "\u{1F9D8}\u{1F3FF}\u200D\u2642\uFE0F",
 };
 const ReanimatedHelperTypes = fn(7609);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);

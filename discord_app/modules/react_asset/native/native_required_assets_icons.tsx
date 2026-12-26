@@ -71,11 +71,11 @@ import _modDef18830 from "../../../../_runtime/metro/18830__.js";
 import _modDef19209 from "../../../../_runtime/metro/19209__.js";
 import _modDef19211 from "../../../../_runtime/metro/19211__.js";
 import _modDef19274 from "../../../../_runtime/metro/19274__.js";
-import _modDef21492 from "../../../../_runtime/metro/21492__.js";
 import _modDef21493 from "../../../../_runtime/metro/21493__.js";
 import _modDef21494 from "../../../../_runtime/metro/21494__.js";
 import _modDef21495 from "../../../../_runtime/metro/21495__.js";
 import _modDef21496 from "../../../../_runtime/metro/21496__.js";
+import _modDef21497 from "../../../../_runtime/metro/21497__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_icons.tsx");
@@ -96,13 +96,13 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   CheckmarkSmallIcon: _modDef7802,
   ChevronSmallDownIcon: _modDef13429,
   ChevronSmallRightIcon: _modDef7036,
-  CircleErrorIcon: _modDef21492,
-  CircleInformationIcon: _modDef21493,
+  CircleErrorIcon: _modDef21493,
+  CircleInformationIcon: _modDef21494,
   CircleQuestionIcon: _modDef17671,
   ClipsIcon: _modDef17495,
   ClockWarningIcon: _modDef13020,
-  ConnectionAverageIcon: _modDef21494,
-  ConnectionBadIcon: _modDef21495,
+  ConnectionAverageIcon: _modDef21495,
+  ConnectionBadIcon: _modDef21496,
   ConnectionFineIcon: _modDef19211,
   ConnectionUnknownIcon: _modDef19209,
   DownloadIcon: _modDef6137,
@@ -113,7 +113,7 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   GroupIcon: _modDef6926,
   HandRequestSpeakIcon: _modDef12079,
   HomeIcon: _modDef15148,
-  ImageBrokenIcon: _modDef21496,
+  ImageBrokenIcon: _modDef21497,
   ImageIcon: _modDef6944,
   ImageWarningIcon: _modDef6945,
   LinkIcon: _modDef6131,

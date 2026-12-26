@@ -184,9 +184,9 @@ function PreviewItem(overState) {
           id: -1,
           parentId: "formatToPlainString",
           name: "t",
-          color: "round",
-          expanded: 16318465,
-          children: 17891330,
+          color: "backgroundColor",
+          expanded: "<string:1090519339>",
+          children: "When uploaded directly to Discord",
         };
         items = [tmp2];
         element.children = items;
@@ -510,7 +510,7 @@ export default noop.memo(function GuildsBarDragPreview() {
             dragRegion: 24,
             windowSize: 24,
             dropComplete: null,
-            listInsets: "579bfc60bdd93580f90ccebe4dc03bbf",
+            listInsets: "964ceb6798f932043a2351717bacaa2a",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;

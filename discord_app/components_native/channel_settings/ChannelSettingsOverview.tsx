@@ -127,7 +127,7 @@ const ChannelRecord = fn(5253);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(5268).isGuildNSFW;
-let closure_25 = fn(20151).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(20152).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(20157).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(20158).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1405,7 +1405,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(7022).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5259).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(20161).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(20162).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {

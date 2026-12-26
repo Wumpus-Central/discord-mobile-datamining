@@ -74,10 +74,10 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95594 */ function() { ... }).catch(/* F95595 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95599 */ function() { ... }).catch(/* F95600 */ function() { ... });
                 }).then((result) => {
                   closure_0 = result;
-                  return new Promise(/* F143822 */ function() { ... });
+                  return new Promise(/* F143829 */ function() { ... });
                 });
                 let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
@@ -88,7 +88,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95594 */ function() { ... }).catch(/* F95595 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95599 */ function() { ... }).catch(/* F95600 */ function() { ... });
                 });
               }
             }
@@ -139,10 +139,10 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95594 */ function() { ... }).catch(/* F95595 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95599 */ function() { ... }).catch(/* F95600 */ function() { ... });
                 }).then((result) => {
                   closure_0 = result;
-                  return new Promise(/* F143822 */ function() { ... });
+                  return new Promise(/* F143829 */ function() { ... });
                 });
                 let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
@@ -153,7 +153,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95594 */ function() { ... }).catch(/* F95595 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95599 */ function() { ... }).catch(/* F95600 */ function() { ... });
                 });
               }
             }

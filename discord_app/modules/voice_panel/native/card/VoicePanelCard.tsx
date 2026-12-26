@@ -1244,7 +1244,7 @@ function AnimatedWrapper(arg0) {
       }
     };
   } else if (isSelf) {
-    const tmp6Result21 = tmp6(20493);
+    const tmp6Result21 = tmp6(20494);
   }
   obj4.onDoubleTap = fn;
   let fn2;
@@ -1381,7 +1381,7 @@ const VoicePanelConstants = fn(12117);
   VoicePanelCardItemType: closure_17,
 } = VoicePanelConstants);
 const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20413).VoicePanelPIPModes;
+let VoicePanelPIPModes = fn(20414).VoicePanelPIPModes;
 const EDGE_GUTTER = fn(12120).EDGE_GUTTER;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
 const ParticipantTypes = fn(5592).ParticipantTypes;
@@ -2064,13 +2064,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
   if (item.type === closure_17.CTA) {
     const id3 = item.id;
     if (closure_13.NO_VIDEO_PARTICIPANTS === id3) {
-      let tmp41Result = isSelf(tmp(20523), {});
+      let tmp41Result = isSelf(tmp(20524), {});
       let tmp39 = isSelf;
     } else if (closure_13.CALLER_DISCONNECTED === id3) {
-      tmp41Result = isSelf(tmp(20524), {});
+      tmp41Result = isSelf(tmp(20525), {});
       tmp39 = isSelf;
     } else if (closure_13.NO_STAGE_SPEAKERS === id3) {
-      tmp41Result = isSelf(tmp(20525), {});
+      tmp41Result = isSelf(tmp(20526), {});
       tmp39 = isSelf;
     }
     const obj4 = {
@@ -2089,7 +2089,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
     let tmp39Result = null != tmp6;
     if (tmp39Result) {
       const obj5 = { isRinging: tmp9, participant: tmp6, label: null, layout: null };
-      const tmpResult3 = tmp(20537);
+      const tmpResult3 = tmp(20538);
       let userNick;
       if (tmp4Result13.isStableParticipantWithUser(tmp6)) {
         userNick = tmp6.userNick;
@@ -2097,10 +2097,10 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       obj5.label = userNick;
       obj5.layout = callback;
       tmp39Result = tmp39(tmpResult3, obj5);
-      tmp4Result13 = tmp4(20493);
+      tmp4Result13 = tmp4(20494);
     }
     items7[1] = tmp39Result;
-    let result = tmp4(20493).isStableParticipantWithUser(tmp6);
+    let result = tmp4(20494).isStableParticipantWithUser(tmp6);
     if (result) {
       const obj6 = { speakingOrPlayingSoundboard: sharedValue2, id, userId: tmp6.user.id, isSelf, layout: callback };
       result = tmp39(closure_47, obj6);
@@ -2142,13 +2142,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
               }
               obj7.focusOnReady = isCall;
               obj7.layout = callback;
-              let tmp43Result = tmp43(tmp(20513), obj7);
-              const tmpResult4 = tmp(20513);
+              let tmp43Result = tmp43(tmp(20514), obj7);
+              const tmpResult4 = tmp(20514);
             }
             const obj8 = { avError: tmpResultResult, userId: user.id, style: null };
             user = StyleSheet.absoluteFill;
             obj8.style = user;
-            tmp43Result = isSelf(tmp(20526), obj8);
+            tmp43Result = isSelf(tmp(20527), obj8);
             tmp43 = isSelf;
           }
         }
@@ -2195,7 +2195,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       tmp39 = isSelf;
     } else if (ParticipantTypes.ACTIVITY === type2) {
       const obj12 = { sharedVisible: sharedValue1, applicationId: tmp6.applicationId, layout: callback };
-      tmp41Result = isSelf(tmp(20527), obj12, tmp6.id);
+      tmp41Result = isSelf(tmp(20528), obj12, tmp6.id);
       tmp39 = isSelf;
     }
   }

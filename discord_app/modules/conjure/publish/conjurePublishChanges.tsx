@@ -1001,7 +1001,7 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "code",
+          previewCoverImage: "backgroundColor",
           removedBotPermissions: null,
         };
       }

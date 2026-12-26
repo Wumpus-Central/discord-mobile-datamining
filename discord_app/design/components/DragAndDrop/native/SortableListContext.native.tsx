@@ -6,7 +6,7 @@ const obj = {
   gap: 0,
   gestureState: "y",
   dragRegion: "backgroundColor",
-  dragSource: "radii",
+  dragSource: "window",
   dropTarget: "toString",
   isScrolling: "t",
   scrollPosition: "AnalyticEvents",

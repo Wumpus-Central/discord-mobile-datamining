@@ -524,7 +524,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     obj11.disabled = message.author.id === id1;
                     obj16 = obj11;
                   } else if (isInParty) {
-                    const obj12 = { label: null, disabled: true, footerLabel: "Array" };
+                    const obj12 = { label: null, disabled: true, footerLabel: "Boolean" };
                     const intl10 = tmp4(1114).intl;
                     obj12.label = intl10.string(tmp4(1114).t.KC26NR);
                     obj16 = obj12;
@@ -721,7 +721,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
             iconSrc: null,
             isPlatformSupported: "t",
             isSpotifyParty: "backgroundColor",
-            maxPartySize: "DARK",
+            maxPartySize: "match",
             partyMemberAvatarURIs: "message",
             partySizeText: null,
             platformIconKeys: null,

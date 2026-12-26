@@ -46,10 +46,10 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
     children: apps.map((integrationId) => {
       closure_0 = integrationId;
       ({ application, integration } = integrationId);
-      const integrationHasBotResult = guildId(20985).integrationHasBot(application, integration);
+      const integrationHasBotResult = guildId(20986).integrationHasBot(application, integration);
       const hasItem = set.has(application.id);
-      const obj = guildId(20985);
-      const result = guildId(20985).integrationHasCommands(application, integration, closure_2);
+      const obj = guildId(20986);
+      const result = guildId(20986).integrationHasCommands(application, integration, closure_2);
       let tmp6;
       if (closure_5 != null) {
         tmp6 = closure_5(application);
@@ -70,8 +70,8 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
         name = application.name;
       }
       const obj7 = { label: name, subLabel: null, icon: null, trailing: null, arrow: true, onPress: null };
-      const obj2 = guildId(20985);
-      obj7.subLabel = guildId(20985).getIntegrationAddedLabel(integration);
+      const obj2 = guildId(20986);
+      obj7.subLabel = guildId(20986).getIntegrationAddedLabel(integration);
       obj7.icon = tmp6;
       if (!integrationHasBotResult) {
         obj7.trailing = tmp16Result;
@@ -90,7 +90,7 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       let tmp9Result3 = null;
       if (hasItem) {
         const obj10 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result3 = closure_1_4(guildId(20063).WebhookIcon, obj10);
+        tmp9Result3 = closure_1_4(guildId(20064).WebhookIcon, obj10);
       }
       items1[1] = tmp9Result3;
       let tmp9Result4 = null;
@@ -100,7 +100,7 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       }
       items1[2] = tmp9Result4;
       obj8.children = items1;
-      const tmpResult = guildId(20985);
+      const tmpResult = guildId(20986);
       tmp16Result = closure_1_5(guildId(5924).Stack, obj8);
     }),
   });

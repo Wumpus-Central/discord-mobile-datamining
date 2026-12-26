@@ -197,7 +197,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     overState: "y",
     config: memo1,
     label: null,
-    expandedChildren: "\u{1F469}\u200D\u{1F37C}",
+    expandedChildren: "\u{1F647}\u200D\u2640\uFE0F",
     children: true,
   };
   const tmpResult2 = require("useCoachmark");

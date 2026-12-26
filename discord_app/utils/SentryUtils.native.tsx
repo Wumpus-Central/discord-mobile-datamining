@@ -223,7 +223,7 @@ export default {
                   event_id: timestamp.event_id,
                   timestamp: result,
                   level: formatted,
-                  tags: null,
+                  tags: "(function GuildFeedBannerTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})",
                 };
                 const origin = timestamp.origin;
                 let tmp3 = typeof origin === "string";

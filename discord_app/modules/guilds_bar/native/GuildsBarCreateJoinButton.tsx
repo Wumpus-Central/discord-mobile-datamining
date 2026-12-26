@@ -152,8 +152,8 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
     overState: "y",
     config: memo,
     label: null,
-    expandedChildren: false,
-    children: null,
+    expandedChildren: null,
+    children: false,
   };
   const intl = util.intl;
   obj4.label = intl.string(util.t.l5WIbf);
@@ -171,8 +171,8 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
     overState: "y",
     config: memo,
     label: null,
-    expandedChildren: false,
-    children: null,
+    expandedChildren: null,
+    children: false,
   });
   return <View style={tmp.stretch}>{null}</View>;
 });

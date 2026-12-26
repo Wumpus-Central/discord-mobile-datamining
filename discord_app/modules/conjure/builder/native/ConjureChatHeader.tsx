@@ -3,7 +3,6 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import ArrowLargeLeftIcon from "../../../../design/components/Icon/native/redesign/generated/ArrowLargeLeftIcon.tsx";
-import ClientThemesOverrides from "../../../client_themes/native/ClientThemesOverrides.tsx";
 import AnimatedPressableOpacityDefault from "../../shared/native/AnimatedPressableOpacity.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -44,10 +43,8 @@ const result = size.fileFinishedImporting("modules/conjure/builder/native/Conjur
 export default function ConjureChatHeader(arg0) {
   ({ title, actions, onBack } = arg0);
   const tmp = closure_7(useSafeAreaInsetsDefault().top);
-  const obj2 = { style: null, children: null };
-  items = [tmp.header, ClientThemesOverrides.useGradientTop()];
-  obj2.style = items;
-  const obj3 = {
+  const obj = { style: tmp.header, children: null };
+  const obj2 = {
     style: tmp.back,
     onPress: onBack,
     accessibilityRole: "button",
@@ -55,14 +52,14 @@ export default function ConjureChatHeader(arg0) {
     children: null,
   };
   const intl = util.intl;
-  obj3.accessibilityLabel = intl.string(util.t["13/7kX"]);
+  obj2.accessibilityLabel = intl.string(util.t["13/7kX"]);
   const tmp2 = AnimatedPressableOpacityDefault;
-  obj3.children = React4(ArrowLargeLeftIcon.ArrowLargeLeftIcon, {
+  obj2.children = React4(ArrowLargeLeftIcon.ArrowLargeLeftIcon, {
     size: "md",
     color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT,
   });
-  const items1 = [React4(tmp2, obj3), title, actions];
-  obj2.children = items1;
-  return hasOwnProperty(View, obj2);
+  items = [React4(tmp2, obj2), title, actions];
+  obj.children = items;
+  return hasOwnProperty(View, obj);
 }
 export const CONJURE_EDITOR_HEADER_HEIGHT = PX_48;

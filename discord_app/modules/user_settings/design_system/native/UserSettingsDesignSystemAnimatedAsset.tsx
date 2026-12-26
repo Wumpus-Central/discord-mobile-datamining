@@ -316,9 +316,9 @@ let closure_13 = {
 let closure_14 = {
   "Asset's own": "color",
   "1/1": "16/9",
-  "16/9": "STEP_FRIEND_LIST",
-  "4/3": "@braintree/extended-promise",
-  "9/16": "clearOutgoingAck",
+  "16/9": "KEYBOARD_STATE",
+  "4/3": "aria-disabled",
+  "9/16": "setAudioSSRC",
 };
 let items = [
   "Asset default",
@@ -334,10 +334,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "color",
-  Transparent: false,
-  "Opaque #5865f2": false,
-  "Translucent #5865f280": false,
-  "Translucent red #ff000080": false,
+  Transparent: 1107707542,
+  "Opaque #5865f2": 109171,
+  "Translucent #5865f280": 89229,
+  "Translucent red #ff000080": -24227583,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5398);

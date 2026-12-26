@@ -224,7 +224,7 @@ const createStyles = fn(5398);
 let closure_15 = createStyles.createStyles({
   wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH },
 });
-let closure_17 = { beforeItem: "paddingBottom", afterItem: "color" };
+let closure_17 = { beforeItem: "t", afterItem: "formatToPlainString" };
 let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "t" };
 let closure_20 = {
   code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})",

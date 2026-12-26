@@ -48,7 +48,7 @@ class MarkupText {
     tmp3 = closure_0;
     tmp4 = closure_2;
     if (closure_3.useContext(closure_0(closure_2[10]).SpoilerHiddenContext)) {
-      obj = { style: null, onPress: "backgroundColor", onLongPress: "DARK", accessibilityRole: "message" };
+      obj = { style: null, onPress: "backgroundColor", onLongPress: "match", accessibilityRole: "message" };
       items = [,];
       items[0] = merged.style;
       tmp5 = closure_14;

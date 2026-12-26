@@ -275,14 +275,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19614).thinkingLabel(obj3);
-  const tmp2Result = projectId(19614);
+  const thinkingLabelResult = projectId(19615).thinkingLabel(obj3);
+  const tmp2Result = projectId(19615);
   const tmp12 = useConjureRetryCountdownDefault(retry);
-  const thinkingLabelTextResult = projectId(19614).thinkingLabelText(thinkingLabelResult, retry, tmp12);
+  const thinkingLabelTextResult = projectId(19615).thinkingLabelText(thinkingLabelResult, retry, tmp12);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19614).runesUsedLabels(projectUsage);
-    const tmp2Result5 = tmp2(19614);
+    runesUsedLabelsResult = tmp2(19615).runesUsedLabels(projectUsage);
+    const tmp2Result5 = tmp2(19615);
   }
   let tmp15 = null != activity;
   if (tmp15) {
@@ -345,7 +345,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       return closure_9(View, obj4);
     }
   }
-  const tmp21 = thinkingLabelResult === projectId(19614).RECALLING_LINES[0];
+  const tmp21 = thinkingLabelResult === projectId(19615).RECALLING_LINES[0];
   let tmp22 = thinking;
   if (!thinking) {
     tmp22 = tmp21;
@@ -378,8 +378,8 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj12.accessibilityState = tmp24;
   if (tmp23) {
     if (null != retry) {
-      let retrySpokenLineResult = tmp2(19614).retrySpokenLine(retry);
-      const tmp2Result6 = tmp2(19614);
+      let retrySpokenLineResult = tmp2(19615).retrySpokenLine(retry);
+      const tmp2Result6 = tmp2(19615);
     }
     obj12.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
@@ -397,5 +397,5 @@ export default function ConjureNativeStatusStrip(projectId) {
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;
   }
-  const tmp2Result4 = projectId(19614);
+  const tmp2Result4 = projectId(19615);
 }

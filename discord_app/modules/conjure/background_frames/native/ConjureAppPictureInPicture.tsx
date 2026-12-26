@@ -204,7 +204,7 @@ let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
 let presentation = {
   layoutMode: FrameLayoutModes.PIP,
-  portraitSafeAreasConfig: fn(20274).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
+  portraitSafeAreasConfig: fn(20275).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
 };
 const createStyles = fn(5398);
 let obj3 = {

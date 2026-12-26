@@ -52,8 +52,8 @@ function NameplateUser(arg0) {
       size: native.AvatarSizes.NORMAL,
       avatarDecoration,
       animate: !stateFromStores,
-      autoStatusCutout: null,
-      "aria-hidden": "\u{1F6B4}\u200D\u2640\uFE0F",
+      autoStatusCutout: false,
+      "aria-hidden": false,
     };
     return timestampProducer(native.Avatar, obj);
   }, items1);

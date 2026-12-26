@@ -237,7 +237,7 @@ function YouBarAvatarLarge(transitionState) {
       status: null,
       statusSizeOverride: null,
       cutout: null,
-      statusStyle: "M3.00002 10V12H4.00002V13H12V12H13V10H3.00002Z",
+      statusStyle: "body-sm/normal",
     };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;

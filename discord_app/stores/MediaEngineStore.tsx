@@ -1960,7 +1960,7 @@ const inputDevices = {
     name: "No Input Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "",
+    hardwareId: "userId",
     containerId: "bottom",
   },
 };
@@ -1972,7 +1972,7 @@ const outputDevices = {
     name: "No Output Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "version",
+    hardwareId: "View",
     containerId: "getId",
   },
 };

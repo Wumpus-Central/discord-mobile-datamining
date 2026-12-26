@@ -1495,7 +1495,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result76 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "secret", hasBailedAst: null };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "\uFEFF", hasBailedAst: "\u2022" };
     const tmp14Result70 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

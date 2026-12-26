@@ -25,7 +25,7 @@ export default function NoFillQuestDock(noFillDecision) {
       accessibilityElementsHidden: "no-hide-descendants",
       importantForAccessibility: "none",
       pointerEvents: null,
-      style: "CLIENT_AUTHORIZATION_INVALID",
+      style: "DATA_COLLECTOR_KOUNT_ERROR",
     };
     items = [tmp.placeholder];
     const obj3 = { bottom: youBarTotalHeight - 1 };
@@ -37,7 +37,7 @@ export default function NoFillQuestDock(noFillDecision) {
         accessibilityElementsHidden="no-hide-descendants"
         importantForAccessibility="none"
         pointerEvents={null}
-        style="CLIENT_AUTHORIZATION_INVALID"
+        style="DATA_COLLECTOR_KOUNT_ERROR"
       />
     );
   } else {

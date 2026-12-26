@@ -46,7 +46,7 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(21330, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(21331, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
   return jsx(channelId(7022).TableRow, {
     icon: jsx(channelId(7022).TableRow.Icon, { IconComponent: TextIcon }),

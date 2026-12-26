@@ -32,7 +32,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FrameSurfaceState.tsx");
 
 export function FrameSurfaceExplanation(icon) {
-  ({ heading, description, error, action } = icon);
+  ({ heading, description, descriptionColor } = icon);
+  if (descriptionColor === undefined) {
+    descriptionColor = "text-muted";
+  }
+  ({ error, action } = icon);
   const tmp = closure_5();
   const obj = { style: tmp.container, children: null };
   items = [icon.icon, , , ,];
@@ -44,7 +48,7 @@ export function FrameSurfaceExplanation(icon) {
   items[1] = tmp4;
   let tmp8 = null;
   if (null != description) {
-    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: description };
+    const obj3 = { variant: "body-sm/normal", color: descriptionColor, children: description };
     tmp8 = React3(Text_Text.Text, obj3);
   }
   items[2] = tmp8;

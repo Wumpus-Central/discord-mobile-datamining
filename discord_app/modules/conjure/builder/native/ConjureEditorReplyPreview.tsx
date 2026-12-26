@@ -13,7 +13,7 @@ function ReplyBubble(onPress) {
   const summary = onPress.summary;
   const tmp = closure_7();
   items = [summary.text];
-  const conjureMentionNames = summary(19598).useConjureMentionNames(summary.text);
+  const conjureMentionNames = summary(19599).useConjureMentionNames(summary.text);
   const effect = noop.useEffect(() => {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(conjureMentions.withConjureMentionNames(summary.text), "polite");

@@ -42,13 +42,7 @@ export function useCardLayout() {
     num = 2;
   }
   if (num < 2) {
-    const obj2 = {
-      columns: num,
-      cardWidth: "isArray",
-      rowWidth: "backgroundColor",
-      ref: callback,
-      onLayout: callback1,
-    };
+    const obj2 = { columns: num, cardWidth: "isArray", rowWidth: "fileBytes", ref: callback, onLayout: callback1 };
     return obj2;
   } else {
     let num2 = 2;

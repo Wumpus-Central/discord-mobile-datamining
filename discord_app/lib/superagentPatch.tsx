@@ -23,7 +23,7 @@ let closure_6 = [
   "https://cdn.discordapp.com/bad-domains/hashes.json",
 ];
 _createForOfIteratorHelperDefault.parse[""] = JSON.parse;
-const idGenerator = new fn(20644).IdGenerator();
+const idGenerator = new fn(20645).IdGenerator();
 const re8 = /\/api(\/v\d+)?\/science/;
 const ApexExperiment = fn(1456);
 let obj2 = {
@@ -72,7 +72,7 @@ HTTPUtils.setRequestPatch({
         const result = promise.set("Authorization", _default.getToken());
       }
       const tmpResult = tmp(1289);
-      const result1 = tmp(20645).updateDynamicSuperProperties();
+      const result1 = tmp(20646).updateDynamicSuperProperties();
       const superPropertiesBase64 = _default4.getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         const result2 = promise.set("X-Super-Properties", superPropertiesBase64);
@@ -143,13 +143,13 @@ HTTPUtils.setRequestPatch({
         if (tmp26) {
           const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
         }
-        const trafficContextHeaderValue = tmp(20647).getTrafficContextHeaderValue();
+        const trafficContextHeaderValue = tmp(20648).getTrafficContextHeaderValue();
         let tmp29 = null != trafficContextHeaderValue;
         if (tmp29) {
           tmp29 = "" !== trafficContextHeaderValue;
         }
         if (tmp29) {
-          const result10 = promise.set(tmp(20647).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+          const result10 = promise.set(tmp(20648).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
         }
         if (_default2.isTracingRequests) {
           const currentUser = _default3.getCurrentUser();
@@ -183,10 +183,10 @@ HTTPUtils.setRequestPatch({
             }
           } catch (err) {}
         }
-        const tmpResult4 = tmp(20647);
+        const tmpResult4 = tmp(20648);
       }
       promise.unset("X-Installation-ID");
-      const tmpResult3 = tmp(20645);
+      const tmpResult3 = tmp(20646);
     }
     importAll = (function shouldTrackHttpRequest(url) {
       return !isAnalyticsEndpoint(url);
@@ -291,7 +291,7 @@ HTTPUtils.setRequestPatch({
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        items = [statusCode(2128)(20652, dependencyMap.paths), statusCode(2128)(6159, dependencyMap.paths)];
+        items = [statusCode(2128)(20653, dependencyMap.paths), statusCode(2128)(6159, dependencyMap.paths)];
         const allPromises = Promise.all(items);
         const nextPromise = Promise.all(items).then((result) => {
           const iter = result[Symbol.iterator]();
@@ -444,11 +444,11 @@ HTTPUtils.setRequestPatch({
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            tmp7(2128)(20664, dependencyMap.paths).then((openRestrictedHoursModal) => {
+            tmp7(2128)(20665, dependencyMap.paths).then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
             flag = false;
-            const promise = tmp7(2128)(20664, dependencyMap.paths);
+            const promise = tmp7(2128)(20665, dependencyMap.paths);
           }
         }
         flag = 400 === statusCode.statusCode;
@@ -465,7 +465,7 @@ HTTPUtils.setRequestPatch({
           flag = false;
         }
       }
-      tmp7Result = tmp7(20663);
+      tmp7Result = tmp7(20664);
     }
     obj = statusCode(8199);
   },

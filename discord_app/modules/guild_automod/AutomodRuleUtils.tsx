@@ -8,7 +8,7 @@ import AutomodActionUtils from "AutomodActionUtils.tsx";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const getRuleCountByTriggerType = fn(20918).getRuleCountByTriggerType;
+const getRuleCountByTriggerType = fn(20919).getRuleCountByTriggerType;
 const Constants = fn(13030);
 ({
   AutomodTriggerType: closure_4,

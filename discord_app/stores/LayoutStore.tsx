@@ -22,7 +22,7 @@ obj[OverlayWidgets.GUILDS] = {
   dragAnywhere: false,
   layoutPolicy: fn(16093).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "entries" },
+    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "Error" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -35,7 +35,7 @@ let obj2 = {
   dragAnywhere: false,
   layoutPolicy: fn(16093).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "entries" },
+    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "Error" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -48,7 +48,7 @@ obj[OverlayWidgets.TEXT] = {
   dragAnywhere: false,
   layoutPolicy: fn(16093).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.26, top: 0.05, bottom: "code", right: "marginTop" },
+    anchor: { left: 0.26, top: 0.05, bottom: "backgroundColor", right: "raw" },
     size: { width: 0.565, height: 0.65 },
     pinned: true,
     minSize: { width: 430, height: 300 },
@@ -61,7 +61,7 @@ let obj3 = {
   dragAnywhere: false,
   layoutPolicy: fn(16093).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.26, top: 0.05, bottom: "code", right: "marginTop" },
+    anchor: { left: 0.26, top: 0.05, bottom: "backgroundColor", right: "raw" },
     size: { width: 0.565, height: 0.65 },
     pinned: true,
     minSize: { width: 430, height: 300 },

@@ -34,7 +34,7 @@ class VoiceNotificationManager {
       deafened: true,
       isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=",
       embeddedActivity: null,
-      isStreaming: "ff9b05913555195cb66e3740fadbdfda",
+      isStreaming: "dd7d2ea40711bf804f4996875bb218b5",
     };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
@@ -278,7 +278,7 @@ obj2.state = {
   deafened: true,
   isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=",
   embeddedActivity: null,
-  isStreaming: "ff9b05913555195cb66e3740fadbdfda",
+  isStreaming: "dd7d2ea40711bf804f4996875bb218b5",
 };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();

@@ -67,7 +67,7 @@ export default function ConnectButton(props) {
           }),
         items2,
       );
-      return jsx(tmp2(20590), {
+      return jsx(tmp2(20591), {
         onPress: tmp2(19264)(
           channelId,
           noop.useCallback(() => _undefined(true), []),

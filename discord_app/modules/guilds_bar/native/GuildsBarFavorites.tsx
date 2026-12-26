@@ -64,10 +64,10 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: "string",
-    externalChildren: "string.escape",
-    expandedChildren: "number",
-    children: "keyword",
+    label: 122,
+    externalChildren: null,
+    expandedChildren: "ced54d2b1068855a4a9d8181be71ee66",
+    children: "img_discord_nitro_logo_left",
   };
   const tmp5 = useGuildsBarBottomRightBadgeDefault({ mentionCount: badge });
   let intl = util.intl;
@@ -88,9 +88,9 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: "string",
-    externalChildren: "string.escape",
-    expandedChildren: "number",
-    children: "keyword",
+    label: 122,
+    externalChildren: null,
+    expandedChildren: "ced54d2b1068855a4a9d8181be71ee66",
+    children: "img_discord_nitro_logo_left",
   });
 });

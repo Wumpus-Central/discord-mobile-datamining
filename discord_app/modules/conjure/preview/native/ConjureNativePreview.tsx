@@ -665,7 +665,7 @@ function PreviewBot(projectId) {
     const items9 = [closure_24(tmp2(12105), obj9, stateFromStores.id)];
     let tmp32Result = null;
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = closure_24(tmp4(19588).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = closure_24(tmp4(19589).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     obj7.children = items9;

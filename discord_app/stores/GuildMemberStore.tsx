@@ -91,8 +91,8 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
       colorString: null,
       colorStrings: null,
       colorRoleId: "backgroundColor",
-      hoistRoleId: "name",
-      iconRoleId: "accessibilityLabel",
+      hoistRoleId: "flexDirection",
+      iconRoleId: "Button",
       highestRoleId: "t",
     };
   } else {

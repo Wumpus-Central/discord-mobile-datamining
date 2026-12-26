@@ -237,12 +237,7 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       require("DiceRollActionCreators").startDiceRoll(channelId2, diceCount, diceSides);
-      let obj25 = {
-        guildId: guildId2,
-        channelId: channelId2,
-        messageId: "t",
-        navigationSettings: "<string:297402369>",
-      };
+      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
       let obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[33])(obj25);

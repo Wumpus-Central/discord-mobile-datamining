@@ -791,9 +791,9 @@ export default function ConjureProjectList(guildId) {
           str3 = "work";
         }
         const obj8 = { variant: str3 };
-        tmp82Result = tmp82(tmp9(19869), obj8);
+        tmp82Result = tmp82(tmp9(19870), obj8);
         tmp85 = tmp82;
-        const tmp9Result = tmp9(19869);
+        const tmp9Result = tmp9(19870);
       }
       const items23 = [tmp82Result, , , ,];
       const obj9 = { style: null, children: null };
@@ -893,7 +893,7 @@ export default function ConjureProjectList(guildId) {
       obj12.children = items30;
       const items31 = [ref1(sharedValue, obj12), , , ,];
       const obj29 = {
-        title: tmp(19864).conjureHomeYourProjectsTitle(guildId, name),
+        title: tmp(19865).conjureHomeYourProjectsTitle(guildId, name),
         titleLineClamp: 1,
         projects: memo,
         onOpen: callback7,
@@ -929,10 +929,10 @@ export default function ConjureProjectList(guildId) {
           tmp96 = callback10;
         }
         obj34.onCopyPrompt = tmp96;
-        items32[1] = tmp85(tmp9(19870), obj34);
+        items32[1] = tmp85(tmp9(19871), obj34);
         obj32.children = items32;
         tmp80Result = tmp80(tmp81, obj32);
-        const tmp9Result4 = tmp9(19870);
+        const tmp9Result4 = tmp9(19871);
       }
       items31[4] = tmp80Result;
       obj10.children = items31;
@@ -1009,7 +1009,7 @@ export default function ConjureProjectList(guildId) {
         }
         const items39 = [tmp85Result12];
         let obj45 = {
-          projectId: tmp(19852).CONJURE_HOME_DRAFT_KEY,
+          projectId: tmp(19853).CONJURE_HOME_DRAFT_KEY,
           canSend: true,
           running: false,
           onSendFiles: handleSend,
@@ -1039,14 +1039,14 @@ export default function ConjureProjectList(guildId) {
         tmp8 = tmp85(string2, obj47);
         obj46.children = tmp8;
         obj45.stackedAccessory = tmp85(tmp81, obj46);
-        obj45 = tmp85(tmp9(19828), obj45);
+        obj45 = tmp85(tmp9(19829), obj45);
         items39[1] = obj45;
         tmp9Result6.children = items39;
         tmp80(first1, tmp9Result6);
         const tmp104 = result ? tmp9Result6.KIRJEJ : tmp9Result6.EuZPev;
-        const tmp9Result5 = tmp9(19828);
+        const tmp9Result5 = tmp9(19829);
       }
-      const tmpResult20 = tmp(19864);
+      const tmpResult20 = tmp(19865);
     }
   }
   let tmp71 = tmp48;

@@ -7,9 +7,9 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../../../stores/ChannelStore.tsx";
 
 const NativeViewDefault = tmp(6876);
-const VoicePanelAnimatedButtonWrapperDefault = tmp(20590);
-const useSoundboardCoachmarkDefault = tmp(20598);
-const SoundboardButtonCoachmarkDefault = tmp(20599);
+const VoicePanelAnimatedButtonWrapperDefault = tmp(20591);
+const useSoundboardCoachmarkDefault = tmp(20599);
+const SoundboardButtonCoachmarkDefault = tmp(20600);
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
@@ -35,8 +35,8 @@ export default function SoundboardButton(wrapperSpecs) {
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_9();
   let tmp20Result = channelId;
-  const voicePanelButtonStyles = channelId(20589).useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(20589);
+  const voicePanelButtonStyles = channelId(20590).useVoicePanelButtonStyles(wrapperSpecs);
+  const obj2 = channelId(20590);
   ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(
     channelId,
     channelId(19281).SoundboardButtonLocation.VOICE_PANEL_CONTROLS,

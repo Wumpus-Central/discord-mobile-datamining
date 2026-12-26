@@ -262,7 +262,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6876);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20532), obj10);
+    obj9.children = closure_25(tmp2(20533), obj10);
     const items7 = [closure_25(tmp2(6876), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6876);
@@ -647,7 +647,7 @@ function VoicePanelPreJoinTransitions() {
       }
     },
     items1,
-    channelId(20548).areVoicePanelPreJoinContentPropsEqual,
+    channelId(20549).areVoicePanelPreJoinContentPropsEqual,
   );
   return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
 }

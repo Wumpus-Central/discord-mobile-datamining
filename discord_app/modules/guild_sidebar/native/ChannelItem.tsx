@@ -118,7 +118,7 @@ function DMChannelIcon(userId) {
     status,
     isMobileOnline,
     isVROnline,
-    statusStyle: "text-feedback-warning",
+    statusStyle: "7e87039ca280115f9b6a52cb6bc7dc5e",
   };
   const items4 = [tmp.avatarStatus];
   if (avatarStatusSelected) {

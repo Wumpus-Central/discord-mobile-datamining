@@ -19,7 +19,7 @@ function orderify(scene, arg1) {
   }
   return obj2;
 }
-const RoleTierEditStore = fn(21306);
+const RoleTierEditStore = fn(21307);
 ({ useCurrentTierEditScene: hasOwnProperty, useResetTierEditState: closure_6 } = RoleTierEditStore);
 let closure_7 = fn(17827).GuildRoleSubscriptionsTierScenes;
 const jsxProd = fn(21);

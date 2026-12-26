@@ -30,7 +30,7 @@ const require = globalThis.__r;
 require = fn;
 function WidgetCategoryEmptyState(tabName) {
   const tmp = closure_9();
-  const obj = { style: tmp.emptyState, children: null };
+  const obj = { style: tmp.categoryEmptyState, children: null };
   const obj2 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: null };
   const intl = util.intl;
   obj2.children = intl.formatToPlainString(util.t.mcdIFp, { tabName: tabName.tabName });
@@ -150,18 +150,34 @@ const jsxProd = fn(21);
 const UserProfileWidgetAddActionSheet = "UserProfileWidgetAddActionSheet";
 const createStyles = fn(5398);
 let obj2 = {
-  container: { flex: 1, gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 },
-  tabs: null,
+  container: { flex: 1, paddingTop: nativeDefault.space.PX_8, marginHorizontal: -nativeDefault.space.PX_16 },
   list: null,
-  emptyState: null,
+  categoryEmptyState: null,
+  widgetLimitState: null,
   emptyStateText: null,
 };
-let obj3 = { flex: 1, gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 };
-obj2.tabs = { marginHorizontal: -nativeDefault.space.PX_16 };
-let obj4 = { marginHorizontal: -nativeDefault.space.PX_16 };
-obj2.list = { gap: nativeDefault.space.PX_12 };
-let obj5 = { gap: nativeDefault.space.PX_12 };
-obj2.emptyState = { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16 };
+let obj3 = { flex: 1, paddingTop: nativeDefault.space.PX_8, marginHorizontal: -nativeDefault.space.PX_16 };
+obj2.list = {
+  gap: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
+  paddingTop: nativeDefault.space.PX_16,
+};
+let obj4 = {
+  gap: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
+  paddingTop: nativeDefault.space.PX_16,
+};
+obj2.categoryEmptyState = {
+  paddingHorizontal: nativeDefault.space.PX_32,
+  paddingTop: nativeDefault.space.PX_40,
+  paddingBottom: nativeDefault.space.PX_24,
+};
+let obj5 = {
+  paddingHorizontal: nativeDefault.space.PX_32,
+  paddingTop: nativeDefault.space.PX_40,
+  paddingBottom: nativeDefault.space.PX_24,
+};
+obj2.widgetLimitState = { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.emptyStateText = { textAlign: "center" };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -247,7 +263,7 @@ export default function UserProfileWidgetAddActionSheet() {
   obj11.title = intl5.string(util.t["grUgR+"]);
   obj10.header = timestampProducer(BottomSheetTitleHeader.BottomSheetTitleHeader, obj11);
   if (tmp4) {
-    const obj12 = { style: tmp.emptyState, children: null };
+    const obj12 = { style: tmp.widgetLimitState, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: null };
     const intl6 = util.intl;
     const obj14 = { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH };
@@ -256,7 +272,7 @@ export default function UserProfileWidgetAddActionSheet() {
     let tmp18Result = timestampProducer(View, obj12);
   } else {
     const obj15 = { style: tmp.container, onLayout: callback, children: null };
-    const obj16 = { style: tmp.tabs, children: null };
+    const obj16 = { children: null };
     const obj17 = { state: segmentedControlState };
     obj16.children = timestampProducer(Tabs_Tabs.Tabs, obj17);
     const items5 = [timestampProducer(View, obj16)];

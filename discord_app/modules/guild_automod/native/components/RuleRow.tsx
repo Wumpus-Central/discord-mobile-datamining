@@ -73,23 +73,23 @@ export default function RuleRow(triggerType) {
   const obj = triggerType(5916);
   const token1 = triggerType(5916).useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_COLOR);
   const obj2 = triggerType(5916);
-  const ruleInfo = triggerType(20930).getRuleInfo(triggerType, rule);
+  const ruleInfo = triggerType(20931).getRuleInfo(triggerType, rule);
   if (null == ruleInfo) {
     return null;
   } else {
     ({ headerText, headerSubtext, icon, descriptionText } = ruleInfo);
     if (null != rule) {
-      const ruleActionsInOrder = tmp2(20925).getRuleActionsInOrder(rule);
+      const ruleActionsInOrder = tmp2(20926).getRuleActionsInOrder(rule);
       let mapped = ruleActionsInOrder.map((actionType) =>
         hasOwnProperty(ActionPill, { actionType: actionType.type, action: actionType, triggerType }, actionType.type),
       );
-      const tmp2Result = tmp2(20925);
+      const tmp2Result = tmp2(20926);
     } else {
-      const availableActionTypes = tmp2(20922).getAvailableActionTypes(triggerType);
+      const availableActionTypes = tmp2(20923).getAvailableActionTypes(triggerType);
       mapped = availableActionTypes.map((actionType) =>
         hasOwnProperty(ActionPill, { actionType, triggerType }, actionType),
       );
-      const tmp2Result2 = tmp2(20922);
+      const tmp2Result2 = tmp2(20923);
     }
     let tmp7 = null;
     if (mapped.length > 0) {
@@ -145,5 +145,5 @@ export default function RuleRow(triggerType) {
       return closure_5(tmp2(7022).TableRow, obj11);
     }
   }
-  const obj3 = triggerType(20930);
+  const obj3 = triggerType(20931);
 }

@@ -8,7 +8,7 @@ import getLinkGameOrganizationSteps from "../../../getLinkGameOrganizationSteps.
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const LinkGameOrganizationStep = fn(21130).LinkGameOrganizationStep;
+const LinkGameOrganizationStep = fn(21131).LinkGameOrganizationStep;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);

@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const AgeGateSource = fn(1096).AgeGateSource;
-const AgeGate = fn(20676).ExistingUserAgeGateScreens;
+const AgeGate = fn(20677).ExistingUserAgeGateScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/DateOfBirthGateModal.tsx");
@@ -47,7 +47,7 @@ export default function DateOfBirthGateModal(source) {
         }
         let obj2 = { onSuccess: fn, onClose: null, source: null };
         obj = source(1383);
-        obj2.onClose = source(20677).onGateClose;
+        obj2.onClose = source(20678).onGateClose;
         obj2.source = tmp;
         return jsx(ExistingUserAgeGateDefault, { onSuccess: fn, onClose: null, source: null });
       }
@@ -108,7 +108,7 @@ export default function DateOfBirthGateModal(source) {
     };
     obj6.headerLeft = NavigatorHeader.getHeaderBackButton(fn);
     obj6.render = function render() {
-      const obj = { onClose: source(20677).onGateClose };
+      const obj = { onClose: source(20678).onGateClose };
       return closure_1_6(closure_1_1(7897), obj);
     };
     obj2[NSFWGateGuild.NSFWGateGuild] = obj6;

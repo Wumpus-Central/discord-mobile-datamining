@@ -118,9 +118,9 @@ function UserResult(user) {
     streaming: "2533b1115f71d05b5b824eb37e148fb4",
     style: "nl.messages.2533b1115f71d05b5b824eb37e148fb4.compiled.messages",
     size: "jsona",
-    animate: "addEventListener",
-    typing: null,
-    autoStatusCutout: "None Yearly",
+    animate: "elf",
+    typing: "header",
+    autoStatusCutout: "t",
   };
   let tmp19 = null;
   if (!user.isSystemUser()) {

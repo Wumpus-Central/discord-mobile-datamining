@@ -138,7 +138,7 @@ export default function useSteamContactSync(current) {
                                   }
                                 }
                                 set.delete(userId);
-                                v2(/* F149875 */ function() { ... });
+                                v2(/* F149882 */ function() { ... });
                                 c5 = 3;
                                 return { value: 0, done: true };
                               } else {
@@ -170,7 +170,7 @@ export default function useSteamContactSync(current) {
                                 const _Set = Set;
                                 set = new Set(closure_130_0.sentIds);
                                 closure_1_6(set);
-                                v2(/* F149876 */ function() { ... });
+                                v2(/* F149883 */ function() { ... });
                                 c3 = 0;
                               } else {
                                 c3 = 0;

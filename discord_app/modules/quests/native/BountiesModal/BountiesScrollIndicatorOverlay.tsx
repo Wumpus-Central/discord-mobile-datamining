@@ -71,7 +71,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
             if (closure_1_0) {
               num = closure_2_9;
             }
-            let timeout = setTimeout(/* F148919 */ function() { ... }, num);
+            let timeout = setTimeout(/* F148926 */ function() { ... }, num);
           }, num);
         }, num);
       }, closure_1_9);

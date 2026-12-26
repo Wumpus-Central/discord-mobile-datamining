@@ -496,7 +496,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     const obj9 = {
       waveform: tmp6[0],
       durationMillis: tmp7[0],
-      maxDurationMillis: 1000 * tmp9(21027).MAX_RECORDING_SECONDS,
+      maxDurationMillis: 1000 * tmp9(21028).MAX_RECORDING_SECONDS,
     };
     obj8.recording = obj9;
     const obj10 = { style: tmp.trashButton, children: null };
@@ -526,7 +526,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     const obj12 = { style: tmp.idlePill, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl3 = tmp9(1114).intl;
-    const obj14 = { maxSeconds: tmp9(21027).MAX_RECORDING_SECONDS };
+    const obj14 = { maxSeconds: tmp9(21028).MAX_RECORDING_SECONDS };
     obj13.children = intl3.formatToPlainString(tmp9(1114).t.TYmU48, obj14);
     obj12.children = tmp26(tmp9(5925).Text, obj13);
     tmp26Result2 = tmp26(tmp28, obj12);
