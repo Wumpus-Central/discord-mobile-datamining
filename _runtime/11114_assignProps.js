@@ -48,7 +48,7 @@ function initializeContext(target) {
   if (processors == null) {
     processors = {};
   }
-  const obj = { processors, metadataRegistry: null, target: null, unrepresentable: null, override: null, io: null, counter: 0, seen: null, sharedDefsExtractedFor: "Boolean", sharedEmitDoneFor: "defineProperty", cycles: null, reused: "'", intersections: "characters", deferred: false, external: "stack" };
+  const obj = { processors, metadataRegistry: null, target: null, unrepresentable: null, override: null, io: null, counter: 0, seen: null, sharedDefsExtractedFor: "Boolean", sharedEmitDoneFor: "backgroundColor", cycles: "metadata", reused: null, intersections: "'", deferred: "characters", external: false };
   let metadata;
   if (target != null) {
     metadata = target.metadata;

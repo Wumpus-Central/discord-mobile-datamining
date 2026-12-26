@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_automod/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "7508dd06eca0e95324ea1e11c69f1b63",
-  name: "ic_emoji_zipper_24px",
+  hash: "0110722316a0218f2757526a82d0fe2d",
+  name: "ChannelListPlusIcon",
   type: "png",
 });
