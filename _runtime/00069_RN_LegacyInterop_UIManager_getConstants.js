@@ -18,7 +18,7 @@ if (RN$discordUiManagerOptimization == null) {
 let closure_9 = tmp2;
 c0 = false;
 c1 = null;
-const f81415 = () => {};
+const f81417 = () => {};
 dependencyMap = {};
 let obj = {};
 const merged = Object.assign({
@@ -79,7 +79,7 @@ const merged1 = Object.assign({
   },
   getDefaultEventTypes() {
     if (React5) {
-      if (typeof f81415 === "function") {
+      if (typeof f81417 === "function") {
         if (!closure_138_0) {
           closure_138_1 = _null(70)(React5)();
           closure_138_0 = true;

@@ -83,8 +83,8 @@ export function VirtualDetector(children) {
             methods: tmp2.gesture.detectorCallbacks,
             viewRef: "Array",
             userSelect: "useDisplayNameStylesFont-native",
-            touchAction: "GAME_PROFILE_SET_PENDING_RETURN",
-            enableContextMenu: null,
+            touchAction: "body-md/semibold",
+            enableContextMenu: "text-overlay-light",
           };
           ({
             userSelect: obj.userSelect,

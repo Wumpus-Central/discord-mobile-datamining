@@ -97,7 +97,7 @@ function toNativeHorizontalOffset(state, offsetWithOffsetPosition, contentSize) 
 function StateProvider(children) {
   return <redux.Provider value={_slicedToArray(frozen.useState(() => {
     if (typeof createAnimatedValue === "function") {
-      const obj = { animatedScrollY: null, columnWrapperStyle: "Date", containerLayoutTriggers: "t", contextNum: 0, listeners: "isArray", mapViewabilityAmountCallbacks: "0", mapViewabilityAmountValues: "123456", mapViewabilityCallbacks: "1234567890", mapViewabilityConfigStates: "apex_launch_latch", mapViewabilityValues: "app_launch", pendingContainerIds: "APPLICATION_DIRECTORY_FETCH_APPLICATION", positionListeners: null, scrollAxisGap: "Wumpus", state: "0", values: "Wumpus", viewRefs: "c1f86b313385cb97985f1b118851c28c" };
+      const obj = { animatedScrollY: null, columnWrapperStyle: "Date", containerLayoutTriggers: "t", contextNum: 0, listeners: "isArray", mapViewabilityAmountCallbacks: "0", mapViewabilityAmountValues: "123456", mapViewabilityCallbacks: "1234567890", mapViewabilityConfigStates: "apex_launch_latch", mapViewabilityValues: "app_launch", pendingContainerIds: true, positionListeners: "heading-lg/medium", scrollAxisGap: null, state: "text-default", values: null, viewRefs: "Wumpus" };
       value = new Animated.Animated.Value(0);
       obj.animatedScrollY = value;
       const _Map = Map;
@@ -3878,7 +3878,7 @@ function rearmBootstrapInitialScroll(context, scroll) {
                                           if (bootstrap1) {
                                             if (undefined === bootstrap1.frameHandle) {
                                               const _requestAnimationFrame = requestAnimationFrame;
-                                              bootstrap1.frameHandle = requestAnimationFrame(/* F109816 */ function() { ... });
+                                              bootstrap1.frameHandle = requestAnimationFrame(/* F109819 */ function() { ... });
                                             }
                                           }
                                         }
@@ -4460,7 +4460,7 @@ function retargetActiveInitialScrollAtEnd(context) {
                                       state = tmp9.state;
                                       state.preservedEndAnchorCorrection = obj4;
                                       const _requestAnimationFrame = requestAnimationFrame;
-                                      const animationFrame = requestAnimationFrame(/* F109817 */ function() { ... });
+                                      const animationFrame = requestAnimationFrame(/* F109820 */ function() { ... });
                                     }
                                   }
                                   state3.preservedEndAnchorCorrection = undefined;
@@ -6974,7 +6974,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                             if (closure_1_4[iter.order]) {
                               return 1;
                             } else {
-                              const findIndexResult = items.findIndex(/* F149617 */ function() { ... });
+                              const findIndexResult = items.findIndex(/* F149631 */ function() { ... });
                               if (-1 !== findIndexResult) {
                                 const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                 if (typeof assign === "function") {
@@ -8504,7 +8504,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                             if (closure_1_4[iter.order]) {
                               return 1;
                             } else {
-                              const findIndexResult = items.findIndex(/* F149617 */ function() { ... });
+                              const findIndexResult = items.findIndex(/* F149631 */ function() { ... });
                               if (-1 !== findIndexResult) {
                                 const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                 if (typeof assign === "function") {
@@ -10990,11 +10990,11 @@ function doInitialAllocateContainers(context) {
                                 }
                                 function assignFromPool(found, items, arg2) {
                                   if (closure_0) {
-                                    assignMatching(found, items, /* F148771 */ function() { ... });
+                                    assignMatching(found, items, /* F148784 */ function() { ... });
                                   }
-                                  assignMatching(found, items, /* F148772 */ function() { ... });
+                                  assignMatching(found, items, /* F148785 */ function() { ... });
                                   if (arg2) {
-                                    assignMatching(found, items, /* F148773 */ function() { ... });
+                                    assignMatching(found, items, /* F148786 */ function() { ... });
                                   }
                                 }
                                 assignFromPool(found, items, true);
@@ -12478,7 +12478,7 @@ function doInitialAllocateContainers(context) {
                                   if (closure_1_4[iter.order]) {
                                     return 1;
                                   } else {
-                                    const findIndexResult = items.findIndex(/* F149617 */ function() { ... });
+                                    const findIndexResult = items.findIndex(/* F149631 */ function() { ... });
                                     if (-1 !== findIndexResult) {
                                       const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                       if (typeof assign === "function") {
@@ -13049,7 +13049,7 @@ frozen.memo(function DebugView2() {
   let first;
   const context = frozen.useContext(closure_17);
   const context1 = frozen.useContext(closure_17);
-  let f109863 = context1;
+  let f109866 = context1;
   if (1 === items.length) {
     first = items[0];
   } else {
@@ -13101,7 +13101,7 @@ frozen.memo(function DebugView2() {
     };
   }, items1);
   const get = memo.get;
-  const tmp6 = _slicedToArray(f109863(first[6]).useSyncExternalStore(memo.subscribe, get, get), 7);
+  const tmp6 = _slicedToArray(f109866(first[6]).useSyncExternalStore(memo.subscribe, get, get), 7);
   const first1 = tmp6[0];
   let num = 0;
   if (undefined !== first1) {
@@ -13119,15 +13119,15 @@ frozen.memo(function DebugView2() {
   if (undefined !== tmp6[3]) {
     num4 = tmp10;
   }
-  const obj2 = f109863(first[6]);
+  const obj2 = f109866(first[6]);
   const tmp12 = undefined !== tmp6[6] && tmp6[6];
   _slicedToArray(noop.useReducer((arg0) => arg0 + 1, 0), 2)[1];
-  f109863 = () => {
-    f109863();
+  f109866 = () => {
+    f109866();
   };
   const items2 = [100];
   const effect = noop.useEffect(() => {
-    const interval = setInterval(f109863, 100);
+    const interval = setInterval(f109866, 100);
     return () => clearInterval(closure_0);
   }, items2);
   ({ createElement, createElement: createElement2 } = frozen);
@@ -13876,7 +13876,7 @@ let closure_121 = memo(function Container2(id) {
   const callback = num6.useCallback((arg0) => {
     current = onLayoutChange.current;
     closure_1 = measureInLayoutEffect;
-    let f145734;
+    let f145745;
     const itemKey = current.itemKey;
     current.didLayout = true;
     let size = arg0;
@@ -13891,7 +13891,7 @@ let closure_121 = memo(function Container2(id) {
     }
     const sizesKnown = measureInLayoutEffect.state.sizesKnown;
     value = sizesKnown.get(itemKey);
-    f145734 = () => {
+    f145745 = () => {
 
     };
     if (!closure_27) {
@@ -13905,7 +13905,7 @@ let closure_121 = memo(function Container2(id) {
           const call = measure.call;
           const fn = (arg0, arg1, width, height) => {
             size = { height, width };
-            if (typeof f145734 === "function") {
+            if (typeof f145745 === "function") {
               current.lastSize = size;
               const obj = { containerId, itemKey, size };
               items = [obj];
@@ -13978,10 +13978,10 @@ let closure_121 = memo(function Container2(id) {
     const layoutEffect2 = obj3.useLayoutEffect(() => {
       current = measureInLayoutEffect;
       if (measureInLayoutEffect) {
-        current = f109909.current;
+        current = f109912.current;
       }
       if (current) {
-        const current2 = f109909.current;
+        const current2 = f109912.current;
         current2.measure((x, y, width, height) => {
           const size = { height, width, x, y };
           onLayoutChange(size, true);
@@ -14485,10 +14485,10 @@ function LayoutView(onLayoutChange) {
     const layoutEffect = noop.useLayoutEffect(() => {
       current = measureInLayoutEffect;
       if (measureInLayoutEffect) {
-        current = f109909.current;
+        current = f109912.current;
       }
       if (current) {
-        const current2 = f109909.current;
+        const current2 = f109912.current;
         current2.measure((x, y, width, height) => {
           const size = { height, width, x, y };
           onLayoutChange(size, true);
@@ -16185,7 +16185,7 @@ let items = [
                               if (closure_1_4[iter.order]) {
                                 return 1;
                               } else {
-                                const findIndexResult = items.findIndex(/* F149617 */ function() { ... });
+                                const findIndexResult = items.findIndex(/* F149631 */ function() { ... });
                                 if (-1 !== findIndexResult) {
                                   const containerIndex = array(arr.splice(findIndexResult, 1), 1)[0].containerIndex;
                                   if (typeof assign === "function") {
@@ -16862,7 +16862,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
   }
   const alignItemsAtEnd = recycleItems.alignItemsAtEnd;
   let anchoredEndSpace = recycleItems.anchoredEndSpace;
-  f109909 = anchoredEndSpace;
+  f109912 = anchoredEndSpace;
   const alwaysRender = recycleItems.alwaysRender;
   measureInLayoutEffect = alwaysRender;
   ({ columnWrapperStyle, contentInset, data, contentContainerStyle } = recycleItems);
@@ -17162,8 +17162,8 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         items[8] = finishCalculateItemsInView;
         const memo = snapToIndices.useMemo(() => {
           let anchorIndex;
-          if (null != f109909) {
-            anchorIndex = f109909.anchorIndex;
+          if (null != f109912) {
+            anchorIndex = f109912.anchorIndex;
           }
           let tmp5 = (function getAlwaysRenderIndices(measureInLayoutEffect, onLayoutProp, fn, anchorIndex) {
             let bound;
@@ -17302,7 +17302,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                 str16 = initialMode;
               }
               let result = values.set("adaptiveRender", str16);
-              const obj15 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: null, containerItemMetadata: null, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: 16777216, idCache: 113, idsInView: 7430400, indexByKey: 1644167168, initialScroll: 28930, initialScrollSession: 23134208, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: 0, lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: 33554432, minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1902182400, positions: 6, props: 32562497, queuedCalculateItemsInView: 10965504, queuedFullDrawDistancePrewarm: 1359053464, refScroller: 17955514, scroll: 2161, scrollAdjustHandler: 551440896, scrollForNextCalculateItemsInView: 124884315, scrollHistory: 1090519040, scrollLength: 81848, scrollPending: -1744787630, scrollPrev: -1118764670, scrollPrevTime: 1895895546, scrollProcessingEnabled: 8, scrollTime: 1591776082, sizes: -778087787, sizesKnown: -1789749919, startBuffered: 1389727701, startNoBuffer: -711731816, startReachedSnapshot: 1221958482, stickyContainerPool: 30162504, stickyContainers: 30501888, timeoutAdaptiveRender: 30235392, timeouts: 30446592, totalSize: 17813248, viewabilityConfigCallbackPairs: 17591296 };
+              const obj15 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: null, containerItemMetadata: null, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: 16777216, idCache: 113, idsInView: 7430400, indexByKey: 1644167168, initialScroll: 28930, initialScrollSession: 23134208, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: 0, lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: 33554432, minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1365311488, positions: -28204682, props: -1245818437, queuedCalculateItemsInView: 16913985, queuedFullDrawDistancePrewarm: 16077056, refScroller: 177885442, scroll: 32021313, scrollAdjustHandler: -392281856, scrollForNextCalculateItemsInView: -1606352895, scrollHistory: 1090519528, scrollLength: 124042, scrollPending: 25801537, scrollPrev: -1059831552, scrollPrevTime: 21037057, scrollProcessingEnabled: 1090519490, scrollTime: 92203, sizes: 31173185, sizesKnown: -438681344, startBuffered: 809566209, startNoBuffer: 1090519438, startReachedSnapshot: 101873, stickyContainerPool: 2388481, stickyContainers: 2359296, timeoutAdaptiveRender: 1912733696, timeouts: 0, totalSize: 1, viewabilityConfigCallbackPairs: -569884414 };
               const _Map = Map;
               map = new Map();
               obj15.containerItemKeys = map;
@@ -18445,11 +18445,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                   }
                                   function assignFromPool(found, items, arg2) {
                                     if (closure_0) {
-                                      assignMatching(found, items, /* F148771 */ function() { ... });
+                                      assignMatching(found, items, /* F148784 */ function() { ... });
                                     }
-                                    assignMatching(found, items, /* F148772 */ function() { ... });
+                                    assignMatching(found, items, /* F148785 */ function() { ... });
                                     if (arg2) {
-                                      assignMatching(found, items, /* F148773 */ function() { ... });
+                                      assignMatching(found, items, /* F148786 */ function() { ... });
                                     }
                                   }
                                   assignFromPool(found, items, true);
@@ -19013,7 +19013,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           current.didDataChange = true;
           current.previousData = current.props.data;
         }
-        f109909 = snapToIndices.useRef(null);
+        f109912 = snapToIndices.useRef(null);
         measureInLayoutEffect = snapToIndices.useRef(0);
         snapToIndices.useRef(null);
         onLayoutChange = function clearTimeoutRef() {
@@ -19052,7 +19052,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                 items = [];
                 HermesBuiltin.arraySpread(onLayoutProp.current, 0);
                 HermesBuiltin.apply(items, undefined);
-                f109909.current = null;
+                f109912.current = null;
                 onLayoutProp.current = null;
               }
             }, arg1 - (timestamp - measureInLayoutEffect.current));
@@ -19064,7 +19064,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         if (scrollEventThrottle) {
           fn2 = onScroll;
           if (onScroll) {
-            fn2 = (nativeEvent) => onLayoutProp(f109909, measureInLayoutEffect, { nativeEvent: nativeEvent.nativeEvent });
+            fn2 = (nativeEvent) => onLayoutProp(f109912, measureInLayoutEffect, { nativeEvent: nativeEvent.nativeEvent });
           }
         }
         let tmp156 = !isFirst;
@@ -19084,7 +19084,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           tmp156 = anchorIndex1 !== anchorIndex2;
         }
         closure_33 = tmp156;
-        const obj22 = { adaptiveRender: experimental_adaptiveRender, alignItemsAtEnd: tmp8, alignItemsAtEndPaddingEnabled: tmp15, alwaysRender, alwaysRenderIndicesArr: null, alwaysRenderIndicesSet: null, anchoredEndSpace: null, animatedProps: null, contentContainerAlignItems: null, contentInset: null, contentInsetEndAdjustment: "getId", data: false, dataKey: false, dataVersion: false, drawDistance: false, estimatedItemSize: false, getFixedItemSize: false, getItemType: false, horizontal: "beers", itemsAreEqual: "champagne_glass", keyExtractor: "clinking_glass", maintainScrollAtEnd: true, maintainScrollAtEndThreshold: true, maintainVisibleContentPosition: true, numColumns: true, onEndReached: true, onEndReachedThreshold: true, onFirstVisibleItemChanged: "wine_glass", onItemSizeChanged: "color", onLoad: "Button", onMomentumScrollEnd: "flexDirection", onScroll: "toLowerCase", onScrollBeginDrag: "scales", onStartReached: "code", onStartReachedThreshold: -372773901763737020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, onStickyHeaderChange: 10148394111412489000000000000000000000000000000000000000000000000000000000000000000000, overrideItemLayout: -0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002372001107966115, positionComponentInternal: -0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010516991239747655, recycleItems: 9958679464206024000000000000000000000000000000000000000000000000000000000000000000000, renderItem: -0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000012861078927324867, rtl: -76196472876600130000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, snapToIndices: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000017292174495311276, stickyHeaderIndicesArr: null, stickyHeaderIndicesSet: null, stickyPositionComponentInternal: null, stylePaddingBottom: null, stylePaddingLeft: "yo_yo", stylePaddingRight: "ping_pong", stylePaddingTop: "table_tennis", useWindowScroll: "badminton" };
+        const obj22 = { adaptiveRender: experimental_adaptiveRender, alignItemsAtEnd: tmp8, alignItemsAtEndPaddingEnabled: tmp15, alwaysRender, alwaysRenderIndicesArr: null, alwaysRenderIndicesSet: null, anchoredEndSpace: null, animatedProps: null, contentContainerAlignItems: null, contentInset: null, contentInsetEndAdjustment: "getId", data: false, dataKey: false, dataVersion: false, drawDistance: false, estimatedItemSize: false, getFixedItemSize: false, getItemType: false, horizontal: "beers", itemsAreEqual: "champagne_glass", keyExtractor: "clinking_glass", maintainScrollAtEnd: true, maintainScrollAtEndThreshold: true, maintainVisibleContentPosition: true, numColumns: true, onEndReached: true, onEndReachedThreshold: true, onFirstVisibleItemChanged: "wine_glass", onItemSizeChanged: "color", onLoad: "__workletHash", onMomentumScrollEnd: "flexDirection", onScroll: "title", onScrollBeginDrag: "scales", onStartReached: "code", onStartReachedThreshold: "<string:2626507424>", onStickyHeaderChange: "<string:2018611942>", overrideItemLayout: "<string:2498449832>", positionComponentInternal: "<string:609880401>", recycleItems: "<string:2754351180>", renderItem: "<string:3273033820>", rtl: "<string:224608524>", snapToIndices: "<string:4178744075>", stickyHeaderIndicesArr: "<string:1378266900>", stickyHeaderIndicesSet: true, stickyPositionComponentInternal: true, stylePaddingBottom: true, stylePaddingLeft: true, stylePaddingRight: true, stylePaddingTop: true, useWindowScroll: true };
         ({ arr: obj24.alwaysRenderIndicesArr, set: obj24.alwaysRenderIndicesSet } = memo);
         obj22.anchoredEndSpace = anchoredEndSpace;
         obj22.animatedProps = animatedPropsInternal;
@@ -19098,7 +19098,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         const items3 = [getFixedItemSize];
         obj22.getFixedItemSize = snapToIndices.useMemo(() => {
           let fn;
-          if (f109909) {
+          if (f109912) {
             fn = (arg0, arg1, arg2) => {
               let tmp;
               if (undefined !== arg0) {
@@ -19114,7 +19114,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         const items4 = [getItemType];
         obj22.getItemType = snapToIndices.useMemo(() => {
           let fn;
-          if (f109909) {
+          if (f109912) {
             fn = (arg0, arg1, arg2) => {
               let tmp;
               if (undefined !== arg0) {
@@ -19129,11 +19129,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         }, items4);
         obj22.horizontal = horizontal;
         obj22.itemsAreEqual = itemsAreEqual;
-        f109909 = finishCalculateItemsInView;
+        f109912 = finishCalculateItemsInView;
         const items5 = [finishCalculateItemsInView];
         obj22.keyExtractor = snapToIndices.useMemo(() => {
           let fn;
-          if (f109909) {
+          if (f109912) {
             fn = (arg0, arg1, arg2) => {
               let tmp;
               if (undefined !== arg0) {
@@ -19543,7 +19543,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                                   if (bootstrap1) {
                                                     if (undefined === bootstrap1.frameHandle) {
                                                       const _requestAnimationFrame = requestAnimationFrame;
-                                                      bootstrap1.frameHandle = requestAnimationFrame(/* F109816 */ function() { ... });
+                                                      bootstrap1.frameHandle = requestAnimationFrame(/* F109819 */ function() { ... });
                                                     }
                                                   }
                                                 }
@@ -21321,11 +21321,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                         }
                                         function assignFromPool(found, items, arg2) {
                                           if (closure_0) {
-                                            assignMatching(found, items, /* F148771 */ function() { ... });
+                                            assignMatching(found, items, /* F148784 */ function() { ... });
                                           }
-                                          assignMatching(found, items, /* F148772 */ function() { ... });
+                                          assignMatching(found, items, /* F148785 */ function() { ... });
                                           if (arg2) {
-                                            assignMatching(found, items, /* F148773 */ function() { ... });
+                                            assignMatching(found, items, /* F148786 */ function() { ... });
                                           }
                                         }
                                         assignFromPool(found, items, true);
@@ -21934,7 +21934,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                                                             state = tmp9.state;
                                                             state.preservedEndAnchorCorrection = obj4;
                                                             const _requestAnimationFrame = requestAnimationFrame;
-                                                            const animationFrame = requestAnimationFrame(/* F109817 */ function() { ... });
+                                                            const animationFrame = requestAnimationFrame(/* F109820 */ function() { ... });
                                                           }
                                                         }
                                                         state3.preservedEndAnchorCorrection = undefined;
@@ -21988,11 +21988,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           onLayoutProp: onLayout,
           ref
         };
-        f109909 = undefined;
+        f109912 = undefined;
         measureInLayoutEffect = undefined;
         onLayoutProp = undefined;
         onLayoutChange = undefined;
-        ({ ref: f109909, measureInLayoutEffect } = obj25);
+        ({ ref: f109912, measureInLayoutEffect } = obj25);
         if (measureInLayoutEffect === undefined) {
           measureInLayoutEffect = true;
         }
@@ -22011,10 +22011,10 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
           const layoutEffect4 = snapToIndices.useLayoutEffect(() => {
             current = measureInLayoutEffect;
             if (measureInLayoutEffect) {
-              current = f109909.current;
+              current = f109912.current;
             }
             if (current) {
-              const current2 = f109909.current;
+              const current2 = f109912.current;
               current2.measure((x, y, width, height) => {
                 const size = { height, width, x, y };
                 onLayoutChange(size, true);
@@ -23186,11 +23186,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
                               }
                               function assignFromPool(found, items, arg2) {
                                 if (closure_0) {
-                                  assignMatching(found, items, /* F148771 */ function() { ... });
+                                  assignMatching(found, items, /* F148784 */ function() { ... });
                                 }
-                                assignMatching(found, items, /* F148772 */ function() { ... });
+                                assignMatching(found, items, /* F148785 */ function() { ... });
                                 if (arg2) {
-                                  assignMatching(found, items, /* F148773 */ function() { ... });
+                                  assignMatching(found, items, /* F148786 */ function() { ... });
                                 }
                               }
                               assignFromPool(found, items, true);
@@ -23744,12 +23744,12 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
             tmp8.scrollForNextCalculateItemsInView = undefined;
           }
         }, items22);
-        f109909 = () => {
+        f109912 = () => {
           if (!closure_27) {
             doInitialAllocateContainers(context);
           }
         };
-        const state1 = snapToIndices.useState(() => f109922());
+        const state1 = snapToIndices.useState(() => f109925());
         const imperativeHandle = snapToIndices.useImperativeHandle(arg1, () => {
           closure_0 = context;
           closure_1 = closure_21;
@@ -25007,8 +25007,8 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, arg1) {
         const obj26 = {};
         const memo4 = snapToIndices.useMemo(() => {
           let length;
-          if (null != f109909) {
-            length = f109909.length;
+          if (null != f109912) {
+            length = f109912.length;
           }
           if (length) {
             if (horizontal) {
@@ -25405,7 +25405,7 @@ export function useViewability(arg0, arg1) {
   closure_1 = arg1;
   const context = frozen.useContext(closure_17);
   const context1 = noop.useContext(closure_115);
-  let f109920 = () => {
+  let f109923 = () => {
     if (context1) {
       let str = "";
       if (null != closure_1) {
@@ -25414,11 +25414,11 @@ export function useViewability(arg0, arg1) {
       const mapViewabilityValues = context.mapViewabilityValues;
       value = mapViewabilityValues.get(context1.containerId + str);
       if (value) {
-        f109920(value);
+        f109923(value);
       }
     }
   };
-  state = noop.useState(() => f109922());
+  state = noop.useState(() => f109925());
   items = [context, arg0, arg1, context1];
   const effect = noop.useEffect(() => {
     if (context1) {
@@ -25427,8 +25427,8 @@ export function useViewability(arg0, arg1) {
         str = closure_1;
       }
       const sum = context1.containerId + str;
-      f109920 = sum;
-      const result = context.mapViewabilityCallbacks.set(sum, f109920);
+      f109923 = sum;
+      const result = context.mapViewabilityCallbacks.set(sum, f109923);
       return () => {
         context.mapViewabilityCallbacks.delete(sum);
       };
@@ -25438,16 +25438,16 @@ export function useViewability(arg0, arg1) {
 export function useViewabilityAmount(arg0) {
   const context = frozen.useContext(closure_17);
   const context1 = noop.useContext(closure_115);
-  const f109922 = () => {
+  const f109925 = () => {
     if (context1) {
       const mapViewabilityAmountValues = context.mapViewabilityAmountValues;
       value = mapViewabilityAmountValues.get(context1.containerId);
       if (value) {
-        f109922(value);
+        f109925(value);
       }
     }
   };
-  state = noop.useState(() => f109922());
+  state = noop.useState(() => f109925());
   items = [context, arg0, context1];
   const effect = noop.useEffect(() => {
     if (context1) {
