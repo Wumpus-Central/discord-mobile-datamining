@@ -98,7 +98,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_13(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "2533b1115f71d05b5b824eb37e148fb4", style: "nl.messages.2533b1115f71d05b5b824eb37e148fb4.compiled.messages", size: "jsona", animate: "elf", typing: "header", autoStatusCutout: "t" };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "2533b1115f71d05b5b824eb37e148fb4", style: "nl.messages.2533b1115f71d05b5b824eb37e148fb4.compiled.messages", size: "jsona", animate: "set", typing: null, autoStatusCutout: "None Yearly" };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;

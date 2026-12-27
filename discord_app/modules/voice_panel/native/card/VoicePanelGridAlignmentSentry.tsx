@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F149976 */ function() { ... });
+                                              obj.measureInWindow(/* F149991 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

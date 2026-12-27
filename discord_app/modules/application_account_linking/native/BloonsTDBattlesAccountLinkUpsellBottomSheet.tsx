@@ -31,7 +31,7 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
       const obj4 = { align: "flex-start", direction: "vertical", spacing: 24, style: accountLinkBottomSheetStyles.content, children: null };
       const obj5 = { game: getOrFetchApplication, size: tmp(7844).GameIconSizes.LARGE };
       const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(20341).UnionOrbsIcon, {}), ];
-      const obj6 = { guildId: "Array", user: stateFromStores, size: "default", "aria-label": "app" };
+      const obj6 = { guildId: "Array", user: stateFromStores, size: "default", "aria-label": "\uFEFF" };
       obj6.size = tmp(15998).AvatarSizes.XXLARGE;
       let username;
       if (stateFromStores != null) {

@@ -20,7 +20,203 @@ function measure(arg0) {
     }, () => closure_0(closure_2_4));
   });
 }
-let closure_6 = async function _openConjureNativeImages(arg0) {
+function openConjureNativeImageUris() {
+  const self = this;
+  const apply = closure_7.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_7 = async function _openConjureNativeImageUris(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      let obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          let obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_4 = tmp5;
+          closure_3 = tmp2;
+          closure_131_2 = undefined;
+          closure_131_3 = undefined;
+          closure_131_0 = closure_0;
+          closure_131_1 = closure_1;
+          let obj4 = closure_2;
+          if (closure_2 === undefined) {
+            obj4 = {};
+          }
+          let flag = obj4.shareable;
+          if (flag === undefined) {
+            flag = true;
+          }
+          closure_131_2 = flag;
+          let flag2 = obj4.disableDownload;
+          if (flag2 === undefined) {
+            flag2 = false;
+          }
+          closure_131_3 = flag2;
+          closure_131_4 = undefined;
+          c5 = 1;
+          c6 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else {
+        if (1 === tmp5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            let obj5 = { value, done: true };
+            return obj5;
+          } else if (0 !== closure_131_0.length) {
+            c5 = 2;
+            c6 = 1;
+            let obj6 = {
+              value: Promise.all(closure_131_0.map((() => {
+                          closure_0 = closure_1_2(function*(arg0, arg1) {
+                            if (c6 === 2) {
+                              c6 = 3;
+                              throw new TypeError("Generator functions may not be called on executing generators");
+                            } else if (tmp4 === 3) {
+                              if (arg0 === 1) {
+                                throw value;
+                              } else if (arg0 === 2) {
+                                const obj2 = { value, done: true };
+                                return obj2;
+                              } else {
+                                return { value: "JSON", done: null };
+                              }
+                            } else {
+                              try {
+                                c6 = 2;
+                                if (0 === c5) {
+                                  if (arg0 === 1) {
+                                    c6 = 3;
+                                    throw value;
+                                  } else if (arg0 === 2) {
+                                    c6 = 3;
+                                    const obj3 = { value, done: true };
+                                    return obj3;
+                                  } else {
+                                    closure_4 = tmp5;
+                                    const disableDownload = tmp2;
+                                    closure_131_0 = undefined;
+                                    closure_131_1 = undefined;
+                                    closure_131_2 = undefined;
+                                    ({ uri: closure_131_0, alt: closure_131_1 } = closure_0);
+                                    closure_131_2 = closure_1;
+                                    closure_131_3 = undefined;
+                                    c5 = 1;
+                                    c6 = 1;
+                                    return { value: "formatToPlainString", done: true };
+                                  }
+                                } else if (1 === tmp5) {
+                                  if (arg0 === 1) {
+                                    c6 = 3;
+                                    throw value;
+                                  } else if (arg0 === 2) {
+                                    c6 = 3;
+                                    const obj4 = { value, done: true };
+                                    return obj4;
+                                  } else {
+                                    closure_131_3 = (function normalizeUri(str) {
+                                      let combined = str;
+                                      if (str.startsWith("/")) {
+                                        const _HermesInternal = HermesInternal;
+                                        combined = "file://" + str;
+                                      }
+                                      return combined;
+                                    })(closure_131_0);
+                                    const obj5 = { uri: closure_131_3, mediaIndex: closure_131_2 };
+                                    c5 = 2;
+                                    c6 = 1;
+                                    const obj6 = { value: closure_2_5(closure_131_3), done: false };
+                                    return obj6;
+                                  }
+                                } else if (arg0 === 1) {
+                                  c6 = 3;
+                                  throw value;
+                                } else if (arg0 === 2) {
+                                  c6 = 3;
+                                  const obj7 = { value, done: true };
+                                  return obj7;
+                                } else {
+                                  const merged = Object.assign(value);
+                                  obj5.accessoryType = "embed";
+                                  obj5.description = closure_131_1;
+                                  obj5.disableDownload = disableDownload;
+                                  c6 = 3;
+                                  const obj = { value: obj5, done: true };
+                                  return obj;
+                                }
+                              } catch (tmp24) {
+                                c6 = tmp;
+                                throw tmp24;
+                              }
+                            }
+                          });
+                          return function() {
+                            const self = this;
+                            const apply = closure_0.apply;
+                            if (typeof apply === "unknown") {
+                              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                            } else {
+                              applyArgumentsResult = apply(self, arguments);
+                            }
+                            return applyArgumentsResult;
+                          };
+                        })())),
+              done: false
+            };
+            return obj6;
+          } else {
+            c6 = 3;
+          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 !== 2) {
+          closure_131_4 = value;
+          let obj7 = { initialSources: closure_131_4, initialIndex: null, analyticsSource: "ConjureChat", shareable: null, disableDownload: null, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
+          const _Math = Math;
+          obj7.initialIndex = Math.max(0, closure_131_1);
+          obj7.shareable = closure_131_2;
+          obj7.disableDownload = closure_131_3;
+          closure_132_0(closure_132_1[2]).openMediaModal(obj7);
+          let obj = closure_132_0(closure_132_1[2]);
+        }
+        c6 = 3;
+        const obj8 = { value, done: true };
+        return obj8;
+      }
+    } catch (tmp23) {
+      c6 = tmp;
+      throw tmp23;
+    }
+  }
+};
+let closure_8 = async function _openConjureNativeImages(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -42,7 +238,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          let obj3 = { value, done: true };
+          const obj3 = { value, done: true };
           return obj3;
         } else {
           closure_4 = tmp3;
@@ -51,13 +247,13 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
           closure_131_1 = closure_2;
           closure_131_2 = undefined;
           c5 = 1;
-          c6 = 2;
+          c6 = 3;
           c7 = 1;
           let obj4 = {
             value: Promise.all(dependencyMap.map((() => {
-                      closure_0 = closure_1_2(function*(arg0, arg1) {
-                        if (c6 === 2) {
-                          c6 = 3;
+                      closure_0 = closure_1_2(function*(arg0) {
+                        if (c5 === 2) {
+                          c5 = 3;
                           throw new TypeError("Generator functions may not be called on executing generators");
                         } else if (tmp4 === 3) {
                           if (arg0 === 1) {
@@ -70,77 +266,57 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
                           }
                         } else {
                           try {
-                            c6 = 2;
-                            if (0 === c5) {
+                            c5 = 2;
+                            if (0 === c4) {
                               if (arg0 === 1) {
-                                c6 = 3;
+                                c5 = 3;
                                 throw value;
                               } else if (arg0 === 2) {
-                                c6 = 3;
-                                const obj3 = { value, done: true };
-                                return obj3;
+                                c5 = 3;
+                                const obj4 = { value, done: true };
+                                return obj4;
                               } else {
-                                closure_4 = tmp5;
-                                closure_3 = tmp2;
-                                closure_131_0 = undefined;
-                                closure_131_1 = undefined;
-                                closure_131_2 = undefined;
-                                ({ id: closure_131_0, alt: closure_131_1 } = closure_0);
-                                closure_131_2 = closure_1;
-                                closure_131_3 = undefined;
+                                closure_3 = tmp5;
+                                closure_2 = tmp2;
+                                closure_130_0 = undefined;
+                                closure_130_1 = undefined;
+                                ({ id: closure_130_0, alt: closure_130_1 } = closure_0);
+                                c4 = 1;
                                 c5 = 1;
-                                c6 = 1;
                                 return { value: "formatToPlainString", done: true };
                               }
                             } else if (1 === tmp5) {
                               if (arg0 === 1) {
-                                c6 = 3;
-                                throw value;
-                              } else if (arg0 === 2) {
-                                c6 = 3;
-                                const obj4 = { value, done: true };
-                                return obj4;
-                              } else {
-                                c5 = 2;
-                                c6 = 1;
-                                const obj5 = { value: closure_0(closure_2_1[2]).getAttachmentUrl(closure_0, closure_131_0), done: false };
-                                return obj5;
-                              }
-                            } else if (2 === tmp5) {
-                              if (arg0 === 1) {
-                                c6 = 3;
-                                throw value;
-                              } else if (arg0 === 2) {
-                                c6 = 3;
-                                const obj7 = { value, done: true };
-                                return obj7;
-                              } else {
-                                closure_131_3 = value;
-                                const obj8 = { uri: closure_131_3, mediaIndex: closure_131_2 };
                                 c5 = 3;
-                                c6 = 1;
-                                const obj9 = { value: closure_2_5(closure_131_3), done: false };
-                                return obj9;
+                                throw value;
+                              } else if (arg0 === 2) {
+                                c5 = 3;
+                                const obj5 = { value, done: true };
+                                return obj5;
+                              } else {
+                                value = {};
+                                c4 = 2;
+                                c5 = 1;
+                                const obj6 = { value: closure_0(closure_2_1[3]).getAttachmentUrl(closure_0, closure_130_0), done: false };
+                                return obj6;
                               }
                             } else if (arg0 === 1) {
-                              c6 = 3;
+                              c5 = 3;
                               throw value;
                             } else if (arg0 === 2) {
-                              c6 = 3;
-                              const obj10 = { value, done: true };
-                              return obj10;
+                              c5 = 3;
+                              const obj7 = { value, done: true };
+                              return obj7;
                             } else {
-                              const merged = Object.assign(value);
-                              obj8.accessoryType = "embed";
-                              obj8.description = closure_131_1;
-                              obj8.disableDownload = false;
-                              c6 = 3;
-                              const obj = { value: obj8, done: true };
+                              value.uri = value;
+                              value.alt = closure_130_1;
+                              c5 = 3;
+                              const obj = { value, done: true };
                               return obj;
                             }
-                          } catch (tmp27) {
-                            c6 = tmp;
-                            throw tmp27;
+                          } catch (tmp17) {
+                            c5 = tmp;
+                            throw tmp17;
                           }
                         }
                       });
@@ -163,28 +339,38 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
         c5 = 0;
         c7 = 3;
         return { value: "JSON", done: null };
+      } else if (2 === tmp7) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          let obj5 = { value, done: true };
+          return obj5;
+        } else {
+          c7 = 3;
+          return { value: "JSON", done: null };
+        }
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
       } else if (arg0 === 2) {
         c5 = 0;
         c7 = 3;
-        let obj5 = { value, done: true };
-        return obj5;
+        let obj6 = { value, done: true };
+        return obj6;
       } else {
         closure_131_2 = value;
         c5 = 0;
-        const obj6 = { initialSources: closure_131_2, initialIndex: null, analyticsSource: "ConjureChat", shareable: true, disableDownload: false, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
-        const _Math = Math;
-        obj6.initialIndex = Math.max(0, closure_131_1);
-        closure_132_0(closure_132_1[3]).openMediaModal(obj6);
-        c7 = 3;
-        return { value: "JSON", done: null };
+        c6 = 2;
+        c7 = 1;
+        let obj = { value: closure_132_6(closure_131_2, closure_131_1), done: false };
+        return obj;
       }
-    } catch (tmp18) {
+    } catch (tmp16) {
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp18;
+        throw tmp16;
       } else {
         c6 = tmp;
       }
@@ -196,9 +382,10 @@ let closure_4 = { width: 1280, height: 800 };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/openConjureNativeImages.tsx");
 
+export { openConjureNativeImageUris };
 export function openConjureNativeImages() {
   const self = this;
-  const apply = closure_6.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
