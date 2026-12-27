@@ -316,9 +316,9 @@ let closure_13 = {
 let closure_14 = {
   "Asset's own": "color",
   "1/1": "16/9",
-  "16/9": "KEYBOARD_STATE",
-  "4/3": "aria-disabled",
-  "9/16": "setAudioSSRC",
+  "16/9": "\u2754",
+  "4/3": "rat",
+  "9/16": "handleEmbeddedActivitiesUpdated",
 };
 let items = [
   "Asset default",
@@ -334,10 +334,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "color",
-  Transparent: 1107707542,
-  "Opaque #5865f2": 109171,
-  "Translucent #5865f280": 89229,
-  "Translucent red #ff000080": -24227583,
+  Transparent: null,
+  "Opaque #5865f2": null,
+  "Translucent #5865f280": null,
+  "Translucent red #ff000080": null,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5398);

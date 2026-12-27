@@ -1960,8 +1960,8 @@ const inputDevices = {
     name: "No Input Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "userId",
-    containerId: "bottom",
+    hardwareId: "isArray",
+    containerId: "fileBytes",
   },
 };
 const outputDevices = {
@@ -1972,7 +1972,7 @@ const outputDevices = {
     name: "No Output Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "View",
+    hardwareId: "unicodeVersion",
     containerId: "getId",
   },
 };
@@ -1984,8 +1984,8 @@ let dependencyMap = {
     name: "No Video Devices",
     disabled: true,
     guid: "code",
-    hardwareId: "width",
-    containerId: "AnalyticEvents",
+    hardwareId: "getId",
+    containerId: "construct",
   },
 };
 const timeout = new fn(5246).Timeout();

@@ -758,7 +758,7 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F148646 */ function() { ... });
+                              someResult = assets.some(/* F148659 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
@@ -1132,7 +1132,7 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F148646 */ function() { ... });
+                              someResult = assets.some(/* F148659 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }

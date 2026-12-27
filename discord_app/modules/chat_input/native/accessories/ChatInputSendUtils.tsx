@@ -344,13 +344,7 @@ export function chatInputHandleSendText(text) {
             let intl2 = util.intl;
             obj3.confirmText = intl2.string(util.t.KJnHq3);
             obj3.onConfirm = function onConfirm() {
-              const obj = {
-                text,
-                parsedMessage,
-                tts: "backgroundColor",
-                source: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006091834534440252,
-                params,
-              };
+              const obj = { text, parsedMessage, tts: "backgroundColor", source: "<string:16777555>", params };
               chatInputSendMessage(obj);
             };
             let intl3 = util.intl;
@@ -377,7 +371,7 @@ export function chatInputHandleSendText(text) {
           tmp19 = require;
           tmp20 = dependencyMap;
         }
-        const obj7 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "t", params };
+        const obj7 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: 1929445377, params };
         chatInputSendMessage(obj7);
       }
     }

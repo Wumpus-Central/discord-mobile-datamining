@@ -63,7 +63,7 @@ let closure_9 = {
   selectedParticipantId: "defineProperty",
   selectedParticipantSpeaking: 0,
   selectedParticipantStreamId: null,
-  selectedParticipantUserId: "strictImplement",
+  selectedParticipantUserId: "deaf_woman_tone4",
 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);

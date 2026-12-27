@@ -29,7 +29,7 @@ export function createDefaultReaction(arg0) {
           name: "Array",
           animated: customGuildEmoji.animated,
           src: true,
-          displayName: "block",
+          displayName: "1f3fc",
         };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
@@ -59,7 +59,7 @@ export function createDefaultReaction(arg0) {
         name: emojiName,
         animated: null,
         src: emojiId(str2[13]).getURL(emojiName),
-        displayName: true,
+        displayName: "t",
       };
       let obj2 = emojiId(str2[13]);
       const obj9 = {

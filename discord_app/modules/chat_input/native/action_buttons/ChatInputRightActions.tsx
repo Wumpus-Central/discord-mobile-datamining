@@ -121,7 +121,7 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "unwrap",
+    shouldShowThread: "couple_with_heart_person_person_tone1_tone3",
   });
   return metroImportDefault(_modDef1662.View, obj2);
 }

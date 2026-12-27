@@ -79,19 +79,19 @@ function StageAudienceActionSheetContent(channel) {
       items.push({ type: "toggle" });
     }
     if (length.length > 0) {
-      const obj2 = { type: "header", label: null };
-      const intl2 = channel(length2[10]).intl;
-      const obj3 = { numHands: length.length };
-      obj2.label = intl2.formatToPlainString(channel(length2[10]).t["5z7q5a"], obj3);
-      items.push(obj2);
+      const obj = { type: "header", label: null };
+      const intl = channel(length2[10]).intl;
+      const obj2 = { numHands: length.length };
+      obj.label = intl.formatToPlainString(channel(length2[10]).t["5z7q5a"], obj2);
+      items.push(obj);
       const item = length.forEach((participant, index) =>
         items.push({ type: "request", participant, start: 0 === index, end: index === length.length - 1 }),
       );
     }
-    const obj = { type: "header", label: null };
-    const intl = channel(length2[10]).intl;
-    obj.label = intl.formatToPlainString(channel(length2[10]).t.vUrsZ9, { audienceSize: length2.length });
-    items.push(obj);
+    const obj3 = { type: "header", label: null };
+    const intl2 = channel(length2[10]).intl;
+    obj3.label = intl2.formatToPlainString(channel(length2[10]).t.vUrsZ9, { audienceSize: length2.length });
+    items.push(obj3);
     if (0 === length2.length) {
       items.push({ type: "empty" });
     }

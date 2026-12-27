@@ -95,7 +95,7 @@ class YouBarButtonIcon {
         left: size2 - badgeSize + num3,
         top: size2 - badgeSize + num4,
         right: "backgroundColor",
-        bottom: "flexDirection",
+        bottom: "exports",
         padding: "Button",
         minWidth: "t",
       };

@@ -235,7 +235,7 @@ function useMediaShareActions(source) {
             message: stateFromStores,
             source: "media-viewer",
             initialSelectedDestinations: "t",
-            forwardOptions: "Connection Entrypoint URL",
+            forwardOptions: "Application ID",
           };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
@@ -248,7 +248,7 @@ function useMediaShareActions(source) {
           message: stateFromStores,
           source: "media-viewer",
           initialSelectedDestinations: "t",
-          forwardOptions: "Connection Entrypoint URL",
+          forwardOptions: "Application ID",
         };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];

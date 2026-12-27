@@ -2199,15 +2199,14 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       tmp39 = isSelf;
     }
   }
-  const obj13 = {
+  tmp41Result = isSelf(closure_42, {
     isRinging: tmp9,
     avatarURI: "Array",
-    avatarDecoration: "color",
+    avatarDecoration: "code",
     layout: callback,
     layoutPhysics: memo,
     channelId,
-  };
-  tmp41Result = isSelf(closure_42, obj13);
+  });
   tmp39 = isSelf;
   const tmp4Result12 = require("../../../../../_runtime/metro/01662__.js");
 });

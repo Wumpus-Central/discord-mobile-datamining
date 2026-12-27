@@ -507,8 +507,8 @@ export default function NewMessageScreen(navigation) {
           const obj = source_page(572);
           obj2.channel = {
             id: navigation(8634).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID,
-            guild_id: "t",
-            parent_id: "AnalyticEvents",
+            guild_id: "isArray",
+            parent_id: "code",
           };
           obj.dispatch(obj2);
         };

@@ -721,13 +721,13 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
             iconSrc: null,
             isPlatformSupported: "t",
             isSpotifyParty: "backgroundColor",
-            maxPartySize: "match",
-            partyMemberAvatarURIs: "message",
+            maxPartySize: "add",
+            partyMemberAvatarURIs: "Object",
             partySizeText: null,
             platformIconKeys: null,
-            coverImageUrl: null,
-            detailsText: null,
-            title: "y",
+            coverImageUrl: "engineering",
+            detailsText: "auto",
+            title: "stripIfInteger",
           };
           const intl = tmp4(1114).intl;
           obj20.headerText = intl.string(tmp4(1114).t.pkq6Vq);

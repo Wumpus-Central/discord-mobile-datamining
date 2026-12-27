@@ -64,9 +64,9 @@ export function createEmptyEditInfo() {
     cleanupFuncs: [],
     errorCallbacks: [],
     loaded: false,
-    loading: "color",
-    triggeredMigrations: true,
-    offlineEditDataVersion: true,
+    loading: "code",
+    triggeredMigrations: "<string:4187443457>",
+    offlineEditDataVersion: "ZodIPv6",
   };
   return obj;
 }

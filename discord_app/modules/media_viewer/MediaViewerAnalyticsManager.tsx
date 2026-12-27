@@ -27,8 +27,8 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "code",
-  source: false,
-  incrementableActions: 553217,
+  source: "IFRAME_MOUNT",
+  incrementableActions: "shadowDatabases",
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

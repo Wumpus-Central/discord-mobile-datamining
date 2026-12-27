@@ -332,8 +332,8 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       sku_id: skuId,
       guild_id: true,
       application_id: true,
-      cta_type: "block",
-      location_stack: false,
+      cta_type: "1f3fc",
+      location_stack: "1f3fb",
     };
     let applicationId;
     if (stateFromStores != null) {
