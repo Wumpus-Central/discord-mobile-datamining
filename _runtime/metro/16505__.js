@@ -1,15 +1,22 @@
 // === Module 16505: ? ===
 
 // Module 16505
-import _mod16497 from "module_16497" /* 16497 */;
+import _mod16506 from "module_16506" /* 16506 */;
 
 
-export default (str, arg1) => {
-  str = str.trim();
-  const tmpResult = _mod16497(str.replace(/^[=v]+/, ""), arg1);
-  let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
+export default (arg0, arg1) => {
+  if (arg0 instanceof _mod16506) {
+    return arg0;
+  } else {
+    try {
+      const tmp8 = new _mod16506(arg0, arg1);
+      return tmp8;
+    } catch (tmp10) {
+      if (tmp) {
+        throw tmp10;
+      } else {
+        return null;
+      }
+    }
   }
-  return version;
 };

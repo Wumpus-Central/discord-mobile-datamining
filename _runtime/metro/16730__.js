@@ -1,21 +1,9 @@
 // === Module 16730: ? ===
 
 // Module 16730
-import _mod16728 from "module_16728" /* 16728 */;
-import _mod16731 from "module_16731" /* 16731 */;
-import _mod16733 from "module_16733" /* 16733 */;
+import _mod16796 from "module_16796" /* 16796 */;
+import module_16731 from "module_16731" /* 16731 */;
 
-let fn = Object;
-let closure_3 = _mod16731("".split);
-if (_mod16728(() => !Object("z").propertyIsEnumerable(0))) {
-  fn = (arg0) => {
-    if ("String" === _mod16733(arg0)) {
-      let tmp2 = closure_3(arg0, "");
-    } else {
-      tmp2 = Object(arg0);
-    }
-    return tmp2;
-  };
-}
-
-export default fn;
+const obj = { target: "Object", stat: true, arity: 2, forced: null };
+obj.forced = Object.assign !== _mod16796;
+module_16731(obj, { assign: _mod16796 });

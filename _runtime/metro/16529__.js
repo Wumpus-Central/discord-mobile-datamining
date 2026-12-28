@@ -1,14 +1,7 @@
 // === Module 16529: ? ===
 
 // Module 16529
-import _mod16527 from "module_16527" /* 16527 */;
+import _mod16520 from "module_16520" /* 16520 */;
 
 
-export default (arg0, arg1, arg2) => {
-  try {
-    const tmp7 = new _mod16527(arg1, arg2);
-    return tmp7.test(arg0);
-  } catch (err) {
-    return false;
-  }
-};
+export default (arg0, arg1, arg2) => 0 !== _mod16520(arg0, arg1, arg2);

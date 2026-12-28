@@ -1,10 +1,14 @@
 // === Module 16512: ? ===
 
 // Module 16512
-import _mod16498 from "module_16498" /* 16498 */;
+import _mod16505 from "module_16505" /* 16505 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16498(arg0, arg2);
-  return obj.compare(new _mod16498(arg1, arg2));
+export default (arg0, arg1) => {
+  const tmp = _mod16505(arg0, arg1);
+  let version = null;
+  if (tmp) {
+    version = tmp.version;
+  }
+  return version;
 };

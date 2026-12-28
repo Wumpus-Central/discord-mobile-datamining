@@ -1,8 +1,9 @@
 // === Module 11129: ? ===
 
 // Module 11129
-import _mod11100 from "module_11100" /* 11100 */;
-import _mod11118 from "module_11118" /* 11118 */;
+import sourceShape from "sourceShape" /* 11103 */;
+import _mod11119 from "module_11119" /* 11119 */;
+import _mod11128 from "module_11128" /* 11128 */;
 
 const self = this;
 let self2 = this;
@@ -55,23 +56,85 @@ if (self2) {
       };
     }
     const _Object3 = Object;
-    exports.string = function string(zodLazy) {
-      return closure_3._coercedString(closure_4.ZodString, zodLazy);
+    exports.input = function input(arg0) {
+      return _mod11128.visit(arg0, {
+        pipe(_zod) {
+          const def = _zod._zod.def;
+          const traits = def.in._zod.traits;
+          if (traits.has("$ZodTransform")) {
+            ({ out, checks } = def);
+            let length;
+            if (checks != null) {
+              length = checks.length;
+            }
+            let cloneResult = out;
+            if (length) {
+              const def2 = out._zod.def;
+              let checks1 = def2.checks;
+              if (checks1 == null) {
+                checks1 = [];
+              }
+              const obj = { checks: null };
+              items = [];
+              HermesBuiltin.arraySpread(checks, HermesBuiltin.arraySpread(checks1, 0));
+              obj.checks = items;
+              cloneResult = sourceShape.clone(out, sourceShape.mergeDefs(def2, obj), { parent: true });
+            }
+            let _in = cloneResult;
+          } else {
+            _in = def.in;
+          }
+          return _in;
+        },
+        default(_zod, arg1) {
+          let optionalResult = _zod;
+          if (arg1) {
+            optionalResult = closure_1_5.optional(_zod._zod.def.innerType);
+          }
+          return optionalResult;
+        },
+        catch(_zod, arg1) {
+          let innerType = _zod;
+          if (arg1) {
+            innerType = _zod._zod.def.innerType;
+          }
+          return innerType;
+        }
+      });
     };
-    exports.number = function number(zodLazy) {
-      return closure_3._coercedNumber(closure_4.ZodNumber, zodLazy);
+    exports.output = function output(arg0) {
+      return _mod11128.visit(arg0, {
+        pipe(_zod) {
+          ({ out, checks } = _zod._zod.def);
+          let length;
+          if (checks != null) {
+            length = checks.length;
+          }
+          let cloneResult = out;
+          if (length) {
+            const def = out._zod.def;
+            let checks1 = def.checks;
+            if (checks1 == null) {
+              checks1 = [];
+            }
+            const obj = { checks: null };
+            items = [];
+            HermesBuiltin.arraySpread(checks, HermesBuiltin.arraySpread(checks1, 0));
+            obj.checks = items;
+            cloneResult = sourceShape.clone(out, sourceShape.mergeDefs(def, obj), { parent: true });
+          }
+          return cloneResult;
+        },
+        prefault(_zod, arg1) {
+          let innerType = _zod;
+          if (arg1) {
+            innerType = _zod._zod.def.innerType;
+          }
+          return innerType;
+        }
+      });
     };
-    exports.boolean = function boolean(zodLazy) {
-      return closure_3._coercedBoolean(closure_4.ZodBoolean, zodLazy);
-    };
-    exports.bigint = function bigint(zodLazy) {
-      return closure_3._coercedBigint(closure_4.ZodBigInt, zodLazy);
-    };
-    exports.date = function date(zodLazy) {
-      return closure_3._coercedDate(closure_4.ZodDate, zodLazy);
-    };
-    let closure_3 = fn(_mod11100);
-    let closure_4 = fn(_mod11118);
+    let closure_5 = fn(_mod11119);
     (() => {
       let tmp = exports;
       const ownPropertyNames = Object.getOwnPropertyNames(exports);
