@@ -1,6 +1,6 @@
-// === Module 19366: ItemDetailsActionSheet ===
+// === Module 19374: ItemDetailsActionSheet ===
 
-// Module 19366 (ItemDetailsActionSheet)
+// Module 19374 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -10,13 +10,13 @@ import TableRow from "TableRow" /* 7022 */;
 import useDesignToggleDefault from "useDesignToggle" /* 7052 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
-import ICYMIUtils from "ICYMIUtils" /* 9188 */;
-import ActionSheetIconHeader from "ActionSheetIconHeader" /* 12028 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19367 */;
+import ICYMIUtils from "ICYMIUtils" /* 9189 */;
+import ActionSheetIconHeader from "ActionSheetIconHeader" /* 12029 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19375 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ICYMIStore from "ICYMIStore" /* 9177 */;
+import ICYMIStore from "ICYMIStore" /* 9178 */;
 
 const GuildIconDefault = GuildIcon;
 

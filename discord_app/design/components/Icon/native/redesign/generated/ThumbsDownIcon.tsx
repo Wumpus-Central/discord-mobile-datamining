@@ -1,9 +1,9 @@
-// === Module 12497: ThumbsDownIcon ===
+// === Module 12499: ThumbsDownIcon ===
 
-// Module 12497 (ThumbsDownIcon)
+// Module 12499 (ThumbsDownIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod12498 from "module_12498" /* 12498 */;
+import _mod12500 from "module_12500" /* 12500 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThumbsDownIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12498, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12500, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

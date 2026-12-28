@@ -1,13 +1,13 @@
-// === Module 20577: useDrawerToggle ===
+// === Module 20582: useDrawerToggle ===
 
-// Module 20577 (useDrawerToggle)
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19230 */;
+// Module 20582 (useDrawerToggle)
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19238 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(12117).VoicePanelControlsModes;
 let closure_5 = { code: "(function useDrawerToggleTsx1(){let[controlsSpecs,workletVoicePanelControlsModesDrawer]=this.__closure;return controlsSpecs.get().mode===workletVoicePanelControlsModesDrawer;})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/useDrawerToggle.tsx");

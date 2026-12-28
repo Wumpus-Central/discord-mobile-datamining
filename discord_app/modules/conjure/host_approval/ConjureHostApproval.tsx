@@ -1,6 +1,6 @@
-// === Module 8062: ConjureHostApproval ===
+// === Module 8064: ConjureHostApproval ===
 
-// Module 8062 (ConjureHostApproval)
+// Module 8064 (ConjureHostApproval)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
@@ -37,7 +37,7 @@ const hostAccessStore = new HostAccessStore(DispatcherDefault, {
     if (value == null) {
       value = closure_4;
     }
-    const f95959 = (id) => id.id;
+    const f96047 = (id) => id.id;
     const tmp = value.length === asks.length && value.every((item, index) => o(item) === o(allowedHosts[index]));
     let flag = !tmp;
     if (!tmp) {

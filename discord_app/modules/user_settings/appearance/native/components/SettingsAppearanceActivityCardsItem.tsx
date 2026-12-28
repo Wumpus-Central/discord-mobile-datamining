@@ -1,8 +1,8 @@
-// === Module 17923: SettingsAppearanceActivityCardsItem ===
+// === Module 17931: SettingsAppearanceActivityCardsItem ===
 
-// Module 17923 (SettingsAppearanceActivityCardsItem)
+// Module 17931 (SettingsAppearanceActivityCardsItem)
 import nativeDefault from "native" /* 575 */;
-import SettingsAppearanceActivityCardItemDefault from "SettingsAppearanceActivityCardItem" /* 17924 */;
+import SettingsAppearanceActivityCardItemDefault from "SettingsAppearanceActivityCardItem" /* 17932 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

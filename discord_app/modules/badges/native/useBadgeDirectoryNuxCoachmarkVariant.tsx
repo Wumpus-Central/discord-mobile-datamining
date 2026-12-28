@@ -1,7 +1,7 @@
-// === Module 16333: useBadgeDirectoryNuxCoachmarkVariant ===
+// === Module 16341: useBadgeDirectoryNuxCoachmarkVariant ===
 
-// Module 16333 (useBadgeDirectoryNuxCoachmarkVariant)
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 16334 */;
+// Module 16341 (useBadgeDirectoryNuxCoachmarkVariant)
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 16342 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

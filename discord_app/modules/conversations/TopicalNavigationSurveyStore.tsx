@@ -1,6 +1,6 @@
-// === Module 12486: TopicalNavigationSurveyStore ===
+// === Module 12488: TopicalNavigationSurveyStore ===
 
-// Module 12486 (TopicalNavigationSurveyStore)
+// Module 12488 (TopicalNavigationSurveyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

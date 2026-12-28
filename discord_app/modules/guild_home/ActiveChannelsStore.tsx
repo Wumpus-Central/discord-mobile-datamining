@@ -1,6 +1,6 @@
-// === Module 16131: ActiveChannelsStore ===
+// === Module 16138: ActiveChannelsStore ===
 
-// Module 16131 (ActiveChannelsStore)
+// Module 16138 (ActiveChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;

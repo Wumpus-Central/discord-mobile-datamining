@@ -1,19 +1,19 @@
-// === Module 17880: NoiseSuppressionSetting ===
+// === Module 17888: NoiseSuppressionSetting ===
 
-// Module 17880 (NoiseSuppressionSetting)
+// Module 17888 (NoiseSuppressionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14891 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14897 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
-const SettingBuilders = fn(12313);
+const SettingBuilders = fn(12315);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.t8Qhib);
   },
-  parent: fn(8660).MobileUserSettings.VOICE,
+  parent: fn(8661).MobileUserSettings.VOICE,
   useValue: function useNoiseSuppressionSettingValue() {
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => noiseSuppression.getNoiseSuppression());

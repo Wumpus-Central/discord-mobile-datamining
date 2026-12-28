@@ -1,6 +1,6 @@
-// === Module 18542: ? ===
+// === Module 18550: ? ===
 
-// Module 18542
+// Module 18550
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/orb_coachmark_asset_2x_animated.png.js");

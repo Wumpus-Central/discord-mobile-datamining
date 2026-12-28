@@ -1,9 +1,9 @@
-// === Module 16330: UserCheckIcon ===
+// === Module 16338: UserCheckIcon ===
 
-// Module 16330 (UserCheckIcon)
+// Module 16338 (UserCheckIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod8823 from "module_8823" /* 8823 */;
+import _mod8824 from "module_8824" /* 8824 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserCheckIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8823, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8824, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

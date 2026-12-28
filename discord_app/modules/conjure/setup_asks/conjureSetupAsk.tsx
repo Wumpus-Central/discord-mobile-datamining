@@ -1,13 +1,13 @@
-// === Module 19630: conjureSetupAsk ===
+// === Module 19643: conjureSetupAsk ===
 
-// Module 19630 (conjureSetupAsk)
+// Module 19643 (conjureSetupAsk)
 import conjureChatTurns from "conjureChatTurns" /* 7979 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11165 */;
-import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19629 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19631 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11166 */;
+import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19642 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19644 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8052 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8054 */;
 
 const require = globalThis.__r;
 
@@ -200,7 +200,7 @@ export function useConjureSetupAskBar(projectId, memo) {
               obj5.query = obj7;
               c3 = 2;
               c4 = 1;
-              const obj9 = { value: projectId(11170).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5), done: false };
+              const obj9 = { value: projectId(11171).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5), done: false };
               return obj9;
             }
           }
@@ -210,8 +210,8 @@ export function useConjureSetupAskBar(projectId, memo) {
             const obj10 = { text: null, variant: "critical" };
             const intl2 = projectId(1114).intl;
             obj10.text = intl2.string(tmp3(4499).FFdCVj);
-            tmp3(8070).showToast(obj10);
-            const obj6 = tmp3(8070);
+            tmp3(8072).showToast(obj10);
+            const obj6 = tmp3(8072);
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -224,9 +224,9 @@ export function useConjureSetupAskBar(projectId, memo) {
               const obj12 = { text: null, variant: "success" };
               const intl = projectId(1114).intl;
               obj12.text = intl.string(tmp3(4499)["XXvWV+"]);
-              tmp3(8070).showToast(obj12);
+              tmp3(8072).showToast(obj12);
               dependencyMap = 0;
-              const obj3 = tmp3(8070);
+              const obj3 = tmp3(8072);
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;

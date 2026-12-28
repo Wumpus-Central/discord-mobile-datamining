@@ -1,6 +1,6 @@
-// === Module 14886: canChannelUseSoundboard ===
+// === Module 14892: canChannelUseSoundboard ===
 
-// Module 14886 (canChannelUseSoundboard)
+// Module 14892 (canChannelUseSoundboard)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;

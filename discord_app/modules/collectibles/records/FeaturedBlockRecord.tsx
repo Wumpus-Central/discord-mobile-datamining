@@ -1,9 +1,9 @@
-// === Module 8557: FeaturedBlockRecord ===
+// === Module 8558: FeaturedBlockRecord ===
 
-// Module 8557 (FeaturedBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8554 */;
-import FeaturedCategorySubblockRecord from "FeaturedCategorySubblockRecord" /* 8558 */;
-import FeaturedSubblockType from "FeaturedSubblockType" /* 8559 */;
+// Module 8558 (FeaturedBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8555 */;
+import FeaturedCategorySubblockRecord from "FeaturedCategorySubblockRecord" /* 8559 */;
+import FeaturedSubblockType from "FeaturedSubblockType" /* 8560 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = FeaturedCategorySubblockRecord.FeaturedCategorySubblockRecord;

@@ -1,9 +1,9 @@
-// === Module 20079: trackGuildViewedClickstream ===
+// === Module 20084: trackGuildViewedClickstream ===
 
-// Module 20079 (trackGuildViewedClickstream)
+// Module 20084 (trackGuildViewedClickstream)
 import Constants from "Constants" /* 1071 */;
 import RouteUtils from "RouteUtils" /* 5570 */;
-import Clickstream from "Clickstream" /* 8472 */;
+import Clickstream from "Clickstream" /* 8473 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

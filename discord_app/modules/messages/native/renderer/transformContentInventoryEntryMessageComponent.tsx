@@ -1,6 +1,6 @@
-// === Module 8881: transformContentInventoryEntryMessageComponent ===
+// === Module 8882: transformContentInventoryEntryMessageComponent ===
 
-// Module 8881 (transformContentInventoryEntryMessageComponent)
+// Module 8882 (transformContentInventoryEntryMessageComponent)
 import _mod17 from "module_17" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
@@ -10,17 +10,17 @@ import ColorUtils from "ColorUtils" /* 5395 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import _modDef6925 from "module_6925" /* 6925 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7970 */;
-import _modDef8101 from "module_8101" /* 8101 */;
-import _modDef8393 from "module_8393" /* 8393 */;
-import _modDef8842 from "module_8842" /* 8842 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8882 */;
-import useAvatarColor from "useAvatarColor" /* 8883 */;
-import useHeroColors from "useHeroColors" /* 8884 */;
-import utils from "utils" /* 8886 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8887 */;
-import _modDef8888 from "module_8888" /* 8888 */;
-import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8889 */;
-import _modDef8890 from "module_8890" /* 8890 */;
+import _modDef8102 from "module_8102" /* 8102 */;
+import _modDef8394 from "module_8394" /* 8394 */;
+import _modDef8843 from "module_8843" /* 8843 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8883 */;
+import useAvatarColor from "useAvatarColor" /* 8884 */;
+import useHeroColors from "useHeroColors" /* 8885 */;
+import utils from "utils" /* 8887 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8888 */;
+import _modDef8889 from "module_8889" /* 8889 */;
+import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8890 */;
+import _modDef8891 from "module_8891" /* 8891 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -47,13 +47,13 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           iconURL = application.getIconURL(ImageSizes.LARGE);
         }
         if (iconURL == null) {
-          iconURL = Image.resolveAssetSource(_modDef8393).uri;
+          iconURL = Image.resolveAssetSource(_modDef8394).uri;
         }
         let tmp47 = assetImage;
         if (assetImage == null) {
           tmp47 = iconURL;
         }
-        if (tmp47 === Image.resolveAssetSource(_modDef8393).uri) {
+        if (tmp47 === Image.resolveAssetSource(_modDef8394).uri) {
           let tmp49 = items;
         } else {
           if (tmpResult29.hasFetchedColors(tmp47)) {
@@ -88,7 +88,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const obj3 = { text: sum };
             items2.push(obj3);
           }
-          const obj4 = { imageUrl: tmp47, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp49, platformIconUrl: Image.resolveAssetSource(_modDef8888).uri };
+          const obj4 = { imageUrl: tmp47, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp49, platformIconUrl: Image.resolveAssetSource(_modDef8889).uri };
           tmp51 = obj4;
           const obj34 = /\w+ (\d+), \w+ (\d+)/;
         }
@@ -115,9 +115,9 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
               const items4 = [];
               const intl = util.intl;
               const obj5 = { count };
-              const obj6 = { badgeUrl: Image.resolveAssetSource(_modDef8842).uri, text: intl.formatToPlainString(util.t.HtifnG, obj5) };
+              const obj6 = { badgeUrl: Image.resolveAssetSource(_modDef8843).uri, text: intl.formatToPlainString(util.t.HtifnG, obj5) };
               items4.push(obj6);
-              const obj7 = { imageUrl: image_url, title: contentInventoryEntry.extra.artist.name, subtitles: items4, gradientColors: items3, platformIconUrl: Image.resolveAssetSource(_modDef8890).uri };
+              const obj7 = { imageUrl: image_url, title: contentInventoryEntry.extra.artist.name, subtitles: items4, gradientColors: items3, platformIconUrl: Image.resolveAssetSource(_modDef8891).uri };
               tmp32 = obj7;
               const formatToPlainStringResult1 = intl.formatToPlainString(util.t.HtifnG, obj5);
             }
@@ -136,7 +136,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           if ("" !== media.image_url) {
             let uri2 = media.image_url;
           } else {
-            uri2 = Image.resolveAssetSource(_modDef8393).uri;
+            uri2 = Image.resolveAssetSource(_modDef8394).uri;
           }
           ({ title, media_type } = media);
           if (media_type === ContentInventoryListenedMediaType.ContentInventoryListenedMediaType.PODCAST) {
@@ -154,7 +154,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
               parent_title = title;
             }
           }
-          if (uri2 === Image.resolveAssetSource(_modDef8393).uri) {
+          if (uri2 === Image.resolveAssetSource(_modDef8394).uri) {
             let uri3 = items;
           } else {
             if (tmpResult38.hasFetchedColors(uri2)) {
@@ -180,7 +180,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             }
             obj8.subtitles = items6;
             obj8.gradientColors = uri3;
-            uri3 = Image.resolveAssetSource(_modDef8890).uri;
+            uri3 = Image.resolveAssetSource(_modDef8891).uri;
             obj8.platformIconUrl = uri3;
           }
         }
@@ -191,9 +191,9 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
         if (null != application1) {
           let uri = application1.getIconURL(ImageSizes.LARGE);
           if (uri == null) {
-            uri = Image.resolveAssetSource(_modDef8393).uri;
+            uri = Image.resolveAssetSource(_modDef8394).uri;
           }
-          if (uri === Image.resolveAssetSource(_modDef8393).uri) {
+          if (uri === Image.resolveAssetSource(_modDef8394).uri) {
             let tmp7 = items;
           } else {
             if (tmpResult42.hasFetchedColors(uri)) {
@@ -257,9 +257,9 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
   if (null != application2) {
     let game_name = application2.getIconURL(ImageSizes.LARGE);
     if (game_name == tmp56) {
-      game_name = Image.resolveAssetSource(_modDef8393).uri;
+      game_name = Image.resolveAssetSource(_modDef8394).uri;
     }
-    if (game_name === Image.resolveAssetSource(_modDef8393).uri) {
+    if (game_name === Image.resolveAssetSource(_modDef8394).uri) {
       let tmp62 = items;
     } else {
       if (tmpResult49.hasFetchedColors(game_name)) {
@@ -288,14 +288,14 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           const _HermesInternal2 = HermesInternal;
           const obj19 = { badgeUrl: null, text: null };
           const combined = "" + intl2.string(util.t["/50eHi"]) + " - " + intl3.formatToPlainString(util.t.C0AxoR, obj18);
-          obj19.badgeUrl = Image.resolveAssetSource(_modDef8842).uri;
+          obj19.badgeUrl = Image.resolveAssetSource(_modDef8843).uri;
           obj19.text = combined;
           items10.push(obj19);
           const stringResult = intl2.string(util.t["/50eHi"]);
         }
         const tmpResult54 = utils;
       } else {
-        const obj20 = { badgeUrl: Image.resolveAssetSource(_modDef8101).uri };
+        const obj20 = { badgeUrl: Image.resolveAssetSource(_modDef8102).uri };
         const timestamp2 = message.timestamp;
         const time1 = timestamp2.getTime();
         const obj21 = {};

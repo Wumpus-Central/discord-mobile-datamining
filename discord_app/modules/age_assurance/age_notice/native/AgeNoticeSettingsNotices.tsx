@@ -1,19 +1,19 @@
-// === Module 17333: AgeNoticeSettingsNotices ===
+// === Module 17341: AgeNoticeSettingsNotices ===
 
-// Module 17333 (AgeNoticeSettingsNotices)
+// Module 17341 (AgeNoticeSettingsNotices)
 import nativeDefault from "native" /* 575 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
 import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6072 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
-import useUserIsTeen from "useUserIsTeen" /* 8516 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17195 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17224 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17236 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17334 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
+import useUserIsTeen from "useUserIsTeen" /* 8517 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17203 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17232 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17244 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17342 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17343 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -33,7 +33,7 @@ function TeenNotice(noticeType) {
   const obj2 = { type: "info", message: null, role: "status" };
   const intl = noticeType(1114).intl;
   obj2.message = intl.format(noticeType.message, { handleOnAgeGatedContentHook: callback });
-  obj.children = jsx(noticeType(8272).InlineNotice, { type: "info", message: null, role: "status" });
+  obj.children = jsx(noticeType(8273).InlineNotice, { type: "info", message: null, role: "status" });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsTeenNotice {
@@ -75,7 +75,7 @@ function UnconfirmedNotice(noticeType) {
   obj3.text = intl2.string(AGE_CONFIRMATION_NOTICE(1114).t.FDSSia);
   obj3.onPress = callback1;
   obj2.action = obj3;
-  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8272).InlineNotice, { type: "info", message: null, role: "status", action: null });
+  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8273).InlineNotice, { type: "info", message: null, role: "status", action: null });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsUnconfirmedNotice {
@@ -86,7 +86,7 @@ class MessageRequestsUnconfirmedNotice {
 }
 const View = fn(17).View;
 let closure_6 = fn(6071).AGE_NOTICE_SETTINGS_LOCATION;
-const Constants = fn(8186);
+const Constants = fn(8187);
 ({ SafetySettingsNoticeAction: metroImportDefault, SafetySettingsNoticeType: closure_8 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

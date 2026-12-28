@@ -1,6 +1,6 @@
-// === Module 14518: IconButton/IconButton ===
+// === Module 14522: IconButton/IconButton ===
 
-// Module 14518 (IconButton/IconButton)
+// Module 14522 (IconButton/IconButton)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

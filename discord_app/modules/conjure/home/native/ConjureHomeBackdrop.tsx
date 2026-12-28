@@ -1,11 +1,11 @@
-// === Module 19857: ConjureHomeBackdrop ===
+// === Module 19863: ConjureHomeBackdrop ===
 
-// Module 19857 (ConjureHomeBackdrop)
+// Module 19863 (ConjureHomeBackdrop)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useTheme from "useTheme" /* 6214 */;
-import inlineStyles from "inlineStyles" /* 8278 */;
+import inlineStyles from "inlineStyles" /* 8279 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

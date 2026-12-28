@@ -1,6 +1,6 @@
-// === Module 15297: UserProfileCosmeticSheetKeys ===
+// === Module 15305: UserProfileCosmeticSheetKeys ===
 
-// Module 15297 (UserProfileCosmeticSheetKeys)
+// Module 15305 (UserProfileCosmeticSheetKeys)
 import size from "module_2" /* 2 */;
 
 const items = ["EditAvatarDecorationActionSheetV2"];

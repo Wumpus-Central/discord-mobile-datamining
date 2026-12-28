@@ -1,6 +1,6 @@
-// === Module 19125: VoiceSubtitle ===
+// === Module 19133: VoiceSubtitle ===
 
-// Module 19125 (VoiceSubtitle)
+// Module 19133 (VoiceSubtitle)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;

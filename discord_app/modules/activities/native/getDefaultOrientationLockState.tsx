@@ -1,6 +1,6 @@
-// === Module 14735: getDefaultOrientationLockState ===
+// === Module 14739: getDefaultOrientationLockState ===
 
-// Module 14735 (getDefaultOrientationLockState)
+// Module 14739 (getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;

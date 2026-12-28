@@ -1,19 +1,19 @@
-// === Module 17674: QuestHooks ===
+// === Module 17682: QuestHooks ===
 
-// Module 17674 (QuestHooks)
+// Module 17682 (QuestHooks)
 import QuestTypes from "QuestTypes" /* 6274 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
-import AssetUtils from "AssetUtils" /* 10047 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17706 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import AssetUtils from "AssetUtils" /* 10048 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17714 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import BountyStore from "BountyStore" /* 9933 */;
-import QuestStore from "QuestStore" /* 9898 */;
-import PlayableStore from "PlayableStore" /* 17675 */;
+import BountyStore from "BountyStore" /* 9934 */;
+import QuestStore from "QuestStore" /* 9899 */;
+import PlayableStore from "PlayableStore" /* 17683 */;
 
 const require = globalThis.__r;
 
@@ -31,8 +31,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9942).isDismissed(questDockQuest.userStatus, tmp(6274).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9942);
+    isDismissedResult = tmp(9943).isDismissed(questDockQuest.userStatus, tmp(6274).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9943);
   }
   let claimedAt;
   if (questDockQuest != null) {

@@ -1,6 +1,6 @@
-// === Module 11347: MarkChannelUnreadExperiment ===
+// === Module 11348: MarkChannelUnreadExperiment ===
 
-// Module 11347 (MarkChannelUnreadExperiment)
+// Module 11348 (MarkChannelUnreadExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

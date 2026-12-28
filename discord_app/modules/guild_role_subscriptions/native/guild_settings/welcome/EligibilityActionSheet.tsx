@@ -1,9 +1,9 @@
-// === Module 21239: EligibilityActionSheet ===
+// === Module 21245: EligibilityActionSheet ===
 
-// Module 21239 (EligibilityActionSheet)
+// Module 21245 (EligibilityActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21240 */;
-import EligibilityChecklistDefault from "EligibilityChecklist" /* 21244 */;
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21246 */;
+import EligibilityChecklistDefault from "EligibilityChecklist" /* 21250 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -25,9 +25,9 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
       onEnableMFAClick() {
         closure_1_1(5834).hideActionSheet(closure_1_7);
         const obj = closure_1_1(5834);
-        closure_1_1(9447).close();
-        const obj2 = closure_1_1(9447);
-        onRequireModeratorMFAClick(8443).openUserSettings({ screen: constants.ACCOUNT });
+        closure_1_1(9448).close();
+        const obj2 = closure_1_1(9448);
+        onRequireModeratorMFAClick(8444).openUserSettings({ screen: constants.ACCOUNT });
       },
       onRequireModeratorMFAClick() {
         ActionSheetActionCreatorsDefault.hideActionSheet(EligibilityActionSheet);

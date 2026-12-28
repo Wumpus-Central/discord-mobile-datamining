@@ -1,19 +1,19 @@
-// === Module 14826: RequestToSpeakActionSheet ===
+// === Module 14832: RequestToSpeakActionSheet ===
 
-// Module 14826 (RequestToSpeakActionSheet)
+// Module 14832 (RequestToSpeakActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakState" /* 6015 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6248 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8185 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
-const _modDef14831 = tmp4(14831);
+const _modDef14837 = tmp4(14837);
 require = fn;
 function ManageSelfSpeakerRow(channel) {
   channel = channel.channel;
@@ -36,9 +36,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    let MicrophoneArrowRightIcon = tmp(14827).GroupArrowDownIcon;
+    let MicrophoneArrowRightIcon = tmp(14833).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(14829).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14835).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -58,7 +58,7 @@ function ManageSelfSpeakerRow(channel) {
     trailing: null
   };
   const tmp5Result = useAudienceRequestToSpeakStateDefault(stateFromStores, id);
-  obj2.trailing = closure_9(channel(1189).Icon, { source: _modDef14831 });
+  obj2.trailing = closure_9(channel(1189).Icon, { source: _modDef14837 });
   return closure_9(channel(7022).TableRow, obj2);
 }
 const View = fn(17).View;
@@ -129,7 +129,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     };
     const obj9 = { hasIcons: true, children: null };
     const obj10 = { channel: stateFromStores };
-    const items2 = [closure_9(tmp(14832).RequestToSpeakSwitchRow, obj10), ];
+    const items2 = [closure_9(tmp(14838).RequestToSpeakSwitchRow, obj10), ];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     obj9.children = items2;
@@ -150,13 +150,13 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj16 = { channel: stateFromStores, height: null };
     const _Math = Math;
     obj16.height = Math.max(first1 - first - 8, 0);
-    items4[1] = closure_9(tmp3(14837), obj16);
+    items4[1] = closure_9(tmp3(14843), obj16);
     obj7.children = items4;
     obj6.children = closure_10(tmp(5924).Stack, obj7);
     obj5.children = closure_9(tmp(7161).BottomSheetScrollView, obj6);
     obj4.children = closure_9(tmp(7818).BottomSheet, obj5);
     tmp14 = closure_9(tmp(7834).AnalyticsLocationProvider, obj4);
-    const tmp3Result = tmp3(14837);
+    const tmp3Result = tmp3(14843);
   }
   return tmp14;
 };

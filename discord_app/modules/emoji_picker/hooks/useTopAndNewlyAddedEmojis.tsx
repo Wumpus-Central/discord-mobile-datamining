@@ -1,6 +1,6 @@
-// === Module 11548: useTopAndNewlyAddedEmojis ===
+// === Module 11549: useTopAndNewlyAddedEmojis ===
 
-// Module 11548 (useTopAndNewlyAddedEmojis)
+// Module 11549 (useTopAndNewlyAddedEmojis)
 import EmojiStore from "EmojiStore" /* 6283 */;
 
 const require = globalThis.__r;

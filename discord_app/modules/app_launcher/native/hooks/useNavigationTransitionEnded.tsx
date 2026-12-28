@@ -1,6 +1,6 @@
-// === Module 13593: useNavigationTransitionEnded ===
+// === Module 13595: useNavigationTransitionEnded ===
 
-// Module 13593 (useNavigationTransitionEnded)
+// Module 13595 (useNavigationTransitionEnded)
 import Link from "Link" /* 1510 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

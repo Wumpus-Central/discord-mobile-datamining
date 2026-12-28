@@ -1,9 +1,9 @@
-// === Module 18254: RecordPlayerIcon ===
+// === Module 18262: RecordPlayerIcon ===
 
-// Module 18254 (RecordPlayerIcon)
+// Module 18262 (RecordPlayerIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod18255 from "module_18255" /* 18255 */;
+import _mod18263 from "module_18263" /* 18263 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RecordPlayerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18255, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18263, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

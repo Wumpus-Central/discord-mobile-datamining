@@ -1,9 +1,9 @@
-// === Module 8249: GoogleWalletActionCreators ===
+// === Module 8250: GoogleWalletActionCreators ===
 
-// Module 8249 (GoogleWalletActionCreators)
+// Module 8250 (GoogleWalletActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8214 */;
-import NativeDigitalCredentialModuleDefault from "NativeDigitalCredentialModule" /* 8250 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8215 */;
+import NativeDigitalCredentialModuleDefault from "NativeDigitalCredentialModule" /* 8251 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

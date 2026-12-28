@@ -1,6 +1,6 @@
-// === Module 21124: GuildConfigGatesStore ===
+// === Module 21130: GuildConfigGatesStore ===
 
-// Module 21124 (GuildConfigGatesStore)
+// Module 21130 (GuildConfigGatesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

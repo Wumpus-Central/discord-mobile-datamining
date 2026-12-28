@@ -1,6 +1,6 @@
-// === Module 18853: RedesignCategory ===
+// === Module 18861: RedesignCategory ===
 
-// Module 18853 (RedesignCategory)
+// Module 18861 (RedesignCategory)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -8,13 +8,13 @@ import useChannelNameDefault from "useChannelName" /* 6022 */;
 import CircleXIcon from "CircleXIcon" /* 7145 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7780 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10880 */;
-import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 12455 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14289 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18854 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18855 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
+import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 12457 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14293 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18862 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18863 */;
 import noop from "module_19" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9996 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9997 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 
@@ -58,7 +58,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(14250).PlusMediumIcon;
+    Icon = trailingAction(14252).PlusMediumIcon;
   }
   if (null == trailingAction) {
     const items1 = [tmp35Result, , ];
@@ -260,7 +260,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(13428).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
+  obj7.icon = closure_12(channel(13430).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
   obj7.accessibilityState = { expanded: !collapsed2 };
   return renderCategoryItem(obj7);
 }
@@ -284,7 +284,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(13428).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
+  obj3.icon = closure_12(tmp2(13430).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
   obj3.accessibilityState = { expanded: !collapsed };
   return renderCategoryItem(obj3);
 }

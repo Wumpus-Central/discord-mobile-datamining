@@ -1,6 +1,6 @@
-// === Module 15067: useGuildProfileGames ===
+// === Module 15073: useGuildProfileGames ===
 
-// Module 15067 (useGuildProfileGames)
+// Module 15073 (useGuildProfileGames)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
 import GameRecord from "GameRecord" /* 2150 */;

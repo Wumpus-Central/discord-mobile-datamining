@@ -1,9 +1,9 @@
-// === Module 17895: ThemeMidnightIcon ===
+// === Module 17903: ThemeMidnightIcon ===
 
-// Module 17895 (ThemeMidnightIcon)
+// Module 17903 (ThemeMidnightIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod17896 from "module_17896" /* 17896 */;
+import _mod17904 from "module_17904" /* 17904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThemeMidnightIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17896, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17904, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,13 +1,13 @@
-// === Module 20456: FramePanelFocusedView ===
+// === Module 20461: FramePanelFocusedView ===
 
-// Module 20456 (FramePanelFocusedView)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12849 */;
-import FrameStackLevel from "FrameStackLevel" /* 12853 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19925 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20437 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20453 */;
-import FramePanelHeaderDefault from "FramePanelHeader" /* 20457 */;
+// Module 20461 (FramePanelFocusedView)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12851 */;
+import FrameStackLevel from "FrameStackLevel" /* 12855 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19931 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20442 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20458 */;
+import FramePanelHeaderDefault from "FramePanelHeader" /* 20462 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 

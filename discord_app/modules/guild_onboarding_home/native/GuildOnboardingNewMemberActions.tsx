@@ -1,9 +1,9 @@
-// === Module 19478: GuildOnboardingNewMemberActions ===
+// === Module 19486: GuildOnboardingNewMemberActions ===
 
-// Module 19478 (GuildOnboardingNewMemberActions)
+// Module 19486 (GuildOnboardingNewMemberActions)
 import nativeDefault from "native" /* 575 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13738 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13740 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -11,7 +11,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8470 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8471 */;
 
 require = fn;
 function MemberActionRow(icon) {

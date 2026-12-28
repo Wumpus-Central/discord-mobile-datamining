@@ -1,10 +1,10 @@
-// === Module 16882: commands/confirmModal ===
+// === Module 16890: commands/confirmModal ===
 
-// Module 16882 (commands/confirmModal)
+// Module 16890 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 6083 */;
-import createSocketGateDefault from "createSocketGate" /* 16883 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16866 */;
+import createSocketGateDefault from "createSocketGate" /* 16891 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16874 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;
@@ -18,9 +18,9 @@ obj[RPCCommands.SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(R
     ({ title: dependencyMap, body: closure_2, confirm_text: closure_3, cancel_text: closure_4 } = args);
     c5 = undefined;
     c6 = undefined;
-    const result = type(16857).validateEmbeddedAppFeedbackFrame(socket);
+    const result = type(16865).validateEmbeddedAppFeedbackFrame(socket);
     ({ iframeId: c5, frame } = result);
-    let obj = type(16857);
+    let obj = type(16865);
     if (obj2.isEmbeddedAppFrameVisible(frame)) {
       const tryAcquireResult = body.tryAcquire(socket);
       c6 = tryAcquireResult;
@@ -64,7 +64,7 @@ obj[RPCCommands.SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(R
     } else {
       return "confirm" === type ? { confirmed: false } : { acknowledged: false };
     }
-    obj2 = type(16884);
+    obj2 = type(16892);
   }
 });
 let result = size.fileFinishedImporting("modules/rpc/server/commands/confirmModal.tsx");

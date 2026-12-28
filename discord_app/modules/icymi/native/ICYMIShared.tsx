@@ -1,6 +1,6 @@
-// === Module 19399: ICYMIShared ===
+// === Module 19407: ICYMIShared ===
 
-// Module 19399 (ICYMIShared)
+// Module 19407 (ICYMIShared)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -14,13 +14,13 @@ import GuildIcon from "GuildIcon" /* 6873 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
 import safeTransitionToDefault from "safeTransitionTo" /* 7902 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import ClipView from "ClipView" /* 9033 */;
-import ICYMIUtils from "ICYMIUtils" /* 9188 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19400 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import ClipView from "ClipView" /* 9034 */;
+import ICYMIUtils from "ICYMIUtils" /* 9189 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9190 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19408 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8457 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8458 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -150,7 +150,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsObjectTypes: closure_11, AnalyticsPages: closure_12, DEFAULT_ROLE_COLOR_HEX: map1, MAX_MESSAGES_FOR_JUMP: closure_14, MessageFlags: closure_15, Permissions: closure_16, Routes: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createICYMIStyles = fn(19360);
+const createICYMIStyles = fn(19368);
 const nativeID2 = createICYMIStyles.createICYMIStyles((paddingBottom) => {
   let num = 0;
   if (obj.isAndroid()) {

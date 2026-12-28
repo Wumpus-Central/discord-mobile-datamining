@@ -1,6 +1,6 @@
-// === Module 20092: useOnMessageSend ===
+// === Module 20097: useOnMessageSend ===
 
-// Module 20092 (useOnMessageSend)
+// Module 20097 (useOnMessageSend)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import noop from "module_19" /* 19 */;
 

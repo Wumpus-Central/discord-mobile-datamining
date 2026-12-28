@@ -1,7 +1,7 @@
-// === Module 17073: UserProfileEditableTileBannerColorButton ===
+// === Module 17081: UserProfileEditableTileBannerColorButton ===
 
-// Module 17073 (UserProfileEditableTileBannerColorButton)
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12981 */;
+// Module 17081 (UserProfileEditableTileBannerColorButton)
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

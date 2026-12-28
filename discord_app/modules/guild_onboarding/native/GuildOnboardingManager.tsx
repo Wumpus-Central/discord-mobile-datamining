@@ -1,6 +1,6 @@
-// === Module 20768: GuildOnboardingManager ===
+// === Module 20773: GuildOnboardingManager ===
 
-// Module 20768 (GuildOnboardingManager)
+// Module 20773 (GuildOnboardingManager)
 import doGuildOnboardingDefault from "doGuildOnboarding" /* 7630 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

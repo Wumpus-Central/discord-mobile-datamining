@@ -1,15 +1,15 @@
-// === Module 19581: ConjureNativeControlOverlay ===
+// === Module 19597: ConjureNativeControlOverlay ===
 
-// Module 19581 (ConjureNativeControlOverlay)
+// Module 19597 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import _modDef4499 from "module_4499" /* 4499 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import springPresets from "springPresets" /* 5942 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import useConjureControlBar from "useConjureControlBar" /* 19582 */;
+import useConjureControlBar from "useConjureControlBar" /* 19598 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5398);
 let obj2 = { root: { flex: 1 }, content: { flex: 1 }, block: null, border: null, glow: null, barArea: null, bar: null, title: null, actions: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -37,22 +37,23 @@ const rect = { position: "absolute", top: 0, left: 0, right: 0, flexDirection: "
 obj2.bar = rect;
 obj2.title = { flexGrow: 1, flexShrink: 1 };
 obj2.actions = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-let closure_9 = createStyles.createStyles(obj2);
-let closure_10 = { code: "(function ConjureNativeControlOverlayTsx1(){let[shown,barHeight]=this.__closure;return{height:Math.max(0,shown.get())*barHeight.get()};})" };
-let closure_11 = { code: "(function ConjureNativeControlOverlayTsx2(){let[shown,barHeight]=this.__closure;return{transform:[{translateY:(shown.get()-1)*barHeight.get()}]};})" };
-let closure_12 = { code: "(function ConjureNativeControlOverlayTsx3(){let[pulse]=this.__closure;return{opacity:pulse.get()};})" };
+let closure_10 = createStyles.createStyles(obj2);
+let closure_11 = { code: "(function ConjureNativeControlOverlayTsx1(){let[shown,barHeight]=this.__closure;return{height:Math.max(0,shown.get())*barHeight.get()};})" };
+let closure_12 = { code: "(function ConjureNativeControlOverlayTsx2(){let[shown,barHeight]=this.__closure;return{transform:[{translateY:(shown.get()-1)*barHeight.get()}]};})" };
+let closure_13 = { code: "(function ConjureNativeControlOverlayTsx3(){let[pulse]=this.__closure;return{opacity:pulse.get()};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/native/ConjureNativeControlOverlay.tsx");
 
 export default function ConjureNativeControlOverlay(arg0) {
   ({ projectId, visible } = arg0);
   _require = undefined;
-  dependencyMap = undefined;
+  let stateFromStores1;
+  noop = undefined;
   let sharedValue;
   let sharedValue1;
   let sharedValue2;
   ({ active, children } = arg0);
-  const tmp = closure_9();
+  const tmp = closure_10();
   const conjureControlPhase = require("useConjureControlBar").useConjureControlPhase(active);
   _require = conjureControlPhase;
   let obj = require("useConjureControlBar");
@@ -61,20 +62,23 @@ export default function ConjureNativeControlOverlay(arg0) {
   let obj2 = require("useConjureControlBar");
   const conjureControlTuning = require("conjurePreviewControlLease").useConjureControlTuning(projectId);
   let obj3 = require("conjurePreviewControlLease");
-  items = [sharedValue2];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => sharedValue2.useReducedMotion);
+  items = [sharedValue1];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => sharedValue1.useReducedMotion);
   importDefault = stateFromStores;
-  let tmp8 = visible;
-  if (visible) {
-    tmp8 = "controlling" === conjureControlPhase;
-  }
-  dependencyMap = tmp8;
   let obj4 = require("initialize");
+  const items1 = [sharedValue2];
+  stateFromStores1 = require("initialize").useStateFromStores(items1, () => "active" === sharedValue2.getState(), []);
+  let tmp9 = visible;
+  if (visible) {
+    tmp9 = "controlling" === conjureControlPhase;
+  }
+  noop = tmp9;
+  const obj5 = require("initialize");
   sharedValue = require("module_1662").useSharedValue(0);
   const tmp2Result = require("module_1662");
   sharedValue1 = require("module_1662").useSharedValue(0);
-  const items1 = [sharedValue1, conjureControlPhase, stateFromStores];
-  const effect = sharedValue.useEffect(() => {
+  const items2 = [sharedValue1, conjureControlPhase, stateFromStores];
+  const effect = noop.useEffect(() => {
     if ("controlling" === c0) {
       let num5 = 1;
       if (!c1) {
@@ -95,31 +99,33 @@ export default function ConjureNativeControlOverlay(arg0) {
     } else {
       const result2 = sharedValue1.set(0);
     }
-  }, items1);
+  }, items2);
   const tmp2Result6 = require("module_1662");
   sharedValue2 = require("module_1662").useSharedValue(0.5);
-  const items2 = [tmp8, sharedValue2, stateFromStores];
-  const effect1 = sharedValue.useEffect(() => {
-    if (closure_2) {
-      if (!c1) {
-        const result = sharedValue2.set(0.2);
-        const obj = _mod1662;
-        const obj3 = { duration: 1200, easing: null };
-        const Easing = _mod1662.Easing;
-        obj3.easing = Easing.inOut(_mod1662.Easing.ease);
-        const result1 = sharedValue2.set(obj.withRepeat(timing_timing.withTiming(0.7, obj3), -1, true));
-        const fn = () => c0(closure_2[9]).cancelAnimation(sharedValue2);
+  const items3 = [stateFromStores1, tmp9, sharedValue2, stateFromStores];
+  const effect1 = noop.useEffect(() => {
+    if (closure_3) {
+      if (stateFromStores1) {
+        if (!c1) {
+          const result = sharedValue2.set(0.2);
+          const obj = _mod1662;
+          const obj3 = { duration: 1200, easing: null };
+          const Easing = _mod1662.Easing;
+          obj3.easing = Easing.inOut(_mod1662.Easing.ease);
+          const result1 = sharedValue2.set(obj.withRepeat(timing_timing.withTiming(0.7, obj3), -1, true));
+          const fn = () => c0(stateFromStores1[10]).cancelAnimation(sharedValue2);
+        }
+        return fn;
       }
-      return fn;
     }
     _mod1662.cancelAnimation(sharedValue2);
     const result2 = sharedValue2.set(0.5);
-  }, items2);
+  }, items3);
   const tmp2Result7 = require("module_1662");
-  const items3 = [closure_10, sharedValue1, sharedValue];
+  const items4 = [closure_11, sharedValue1, sharedValue];
   _require = undefined;
   importDefault = undefined;
-  [tmp14, tmp15, tmp16] = items3;
+  [tmp15, tmp16, tmp17] = items4;
   class ConjureNativeControlOverlayTsx1 {
     constructor() {
       obj = { height: null };
@@ -128,16 +134,16 @@ export default function ConjureNativeControlOverlay(arg0) {
       return obj;
     }
   }
-  const items4 = [tmp15, tmp16];
-  ConjureNativeControlOverlayTsx1.__closure = items4;
+  const items5 = [tmp16, tmp17];
+  ConjureNativeControlOverlayTsx1.__closure = items5;
   ConjureNativeControlOverlayTsx1.__workletHash = 2210719149660;
-  ConjureNativeControlOverlayTsx1.__initData = tmp14;
+  ConjureNativeControlOverlayTsx1.__initData = tmp15;
   const animatedStyle = require("module_1662").useAnimatedStyle(ConjureNativeControlOverlayTsx1);
   const tmp2Result8 = require("module_1662");
-  const items5 = [closure_11, sharedValue1, sharedValue];
+  const items6 = [closure_12, sharedValue1, sharedValue];
   _require = undefined;
   importDefault = undefined;
-  [tmp18, tmp19, tmp20] = items5;
+  [tmp19, tmp20, tmp21] = items6;
   class ConjureNativeControlOverlayTsx2 {
     constructor() {
       obj = { transform: null };
@@ -150,113 +156,113 @@ export default function ConjureNativeControlOverlay(arg0) {
       return obj;
     }
   }
-  const items6 = [tmp19, tmp20];
-  ConjureNativeControlOverlayTsx2.__closure = items6;
+  const items7 = [tmp20, tmp21];
+  ConjureNativeControlOverlayTsx2.__closure = items7;
   ConjureNativeControlOverlayTsx2.__workletHash = 12257928691075;
-  ConjureNativeControlOverlayTsx2.__initData = tmp18;
+  ConjureNativeControlOverlayTsx2.__initData = tmp19;
   const animatedStyle1 = require("module_1662").useAnimatedStyle(ConjureNativeControlOverlayTsx2);
   const tmp2Result9 = require("module_1662");
-  const items7 = [closure_12, sharedValue2];
+  const items8 = [closure_13, sharedValue2];
   _require = undefined;
-  [tmp22, tmp23] = items7;
+  [tmp23, tmp24] = items8;
   class ConjureNativeControlOverlayTsx3 {
     constructor() {
       obj = { opacity: closure_0.get() };
       return obj;
     }
   }
-  const items8 = [tmp23];
-  ConjureNativeControlOverlayTsx3.__closure = items8;
+  const items9 = [tmp24];
+  ConjureNativeControlOverlayTsx3.__closure = items9;
   ConjureNativeControlOverlayTsx3.__workletHash = 14753805314992;
-  ConjureNativeControlOverlayTsx3.__initData = tmp22;
+  ConjureNativeControlOverlayTsx3.__initData = tmp23;
   const animatedStyle2 = require("module_1662").useAnimatedStyle(ConjureNativeControlOverlayTsx3);
-  const intl = tmp2(1114).intl;
-  const tmp26 = _modDef4499;
-  if (tmp8) {
+  const intl = tmp2(tmp3[14]).intl;
+  const tmp27 = require("module_4499");
+  if (tmp9) {
     if (conjureControlTuning) {
-      let prop = tmp26["VJW/5P"];
+      let prop = tmp27["VJW/5P"];
     } else {
-      prop = tmp26["+hD2Iz"];
+      prop = tmp27["+hD2Iz"];
     }
   } else {
-    const stringResult = intl.string(tmp26["h+i1r9"]);
-    const obj5 = { style: tmp.root, children: null };
-    let tmp46Result4 = null;
+    const stringResult = intl.string(tmp27["h+i1r9"]);
+    const obj6 = { style: tmp.root, children: null };
+    let tmp47Result4 = null;
     if (visible) {
-      tmp46Result4 = null;
+      tmp47Result4 = null;
       if ("idle" !== conjureControlPhase) {
-        const obj6 = { style: null, children: null };
-        const items9 = [tmp.barArea, animatedStyle];
-        obj6.style = items9;
-        const obj7 = { style: null, onLayout: null, accessibilityLiveRegion: "polite", children: null };
-        const items10 = [tmp.bar, animatedStyle1];
+        const obj7 = { style: null, children: null };
+        const items10 = [tmp.barArea, animatedStyle];
         obj7.style = items10;
-        obj7.onLayout = function onLayout(nativeEvent) {
+        const obj8 = { style: null, onLayout: null, accessibilityLiveRegion: "polite", children: null };
+        const items11 = [tmp.bar, animatedStyle1];
+        obj8.style = items11;
+        obj8.onLayout = function onLayout(nativeEvent) {
           return sharedValue.set(nativeEvent.nativeEvent.layout.height);
         };
-        if (tmp8) {
-          let tmp46Result = closure_6(tmp2(15937).AILoader, { size: 12, color: "text-overlay-light" });
+        if (tmp9) {
+          let tmp47Result = closure_7(tmp2(tmp3[16]).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
-          const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(18467).SparklesIcon, obj8);
+          const obj9 = { size: "sm", color: tmp26(tmp3[6]).colors.TEXT_OVERLAY_LIGHT };
+          tmp47Result = closure_7(tmp2(tmp3[17]).SparklesIcon, obj9);
         }
-        const items11 = [tmp46Result, , ];
-        const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: null, children: null };
+        const items12 = [tmp47Result, , ];
+        const obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: null, children: null };
         let combined = stringResult;
-        if (tmp8) {
-          const intl2 = tmp2(1114).intl;
+        if (tmp9) {
+          const intl2 = tmp2(tmp3[14]).intl;
           const _HermesInternal = HermesInternal;
-          combined = "" + stringResult + ". " + intl2.string(tmp25(4499).fg1sor);
+          combined = "" + stringResult + ". " + intl2.string(tmp26(tmp3[15]).fg1sor);
         }
-        obj9.accessibilityLabel = combined;
-        obj9.children = stringResult;
-        items11[1] = closure_6(tmp2(5925).Text, obj9);
-        let tmp46Result3 = null;
-        if (tmp8) {
-          tmp46Result3 = null;
+        obj10.accessibilityLabel = combined;
+        obj10.children = stringResult;
+        items12[1] = closure_7(tmp2(tmp3[18]).Text, obj10);
+        let tmp47Result3 = null;
+        if (tmp9) {
+          tmp47Result3 = null;
           if (null != stop) {
-            const obj10 = { style: tmp.actions, children: null };
-            const obj11 = { variant: "primary-overlay", size: "sm", text: null, loading: null, onPress: null };
-            const intl3 = tmp2(1114).intl;
-            obj11.text = intl3.string(tmp25(4499).oU59sU);
-            obj11.loading = stopping;
-            obj11.onPress = stop;
-            obj10.children = closure_6(tmp2(5939).Button, obj11);
-            tmp46Result3 = closure_6(tmp34, obj10);
+            const obj11 = { style: tmp.actions, children: null };
+            const obj12 = { variant: "primary-overlay", size: "sm", text: null, loading: null, onPress: null };
+            const intl3 = tmp2(tmp3[14]).intl;
+            obj12.text = intl3.string(tmp26(tmp3[15]).oU59sU);
+            obj12.loading = stopping;
+            obj12.onPress = stop;
+            obj11.children = closure_7(tmp2(tmp3[19]).Button, obj12);
+            tmp47Result3 = closure_7(tmp35, obj11);
           }
         }
-        items11[2] = tmp46Result3;
-        obj7.children = items11;
-        obj6.children = closure_7(tmp25(1662).View, obj7);
-        tmp46Result4 = closure_6(tmp25(1662).View, obj6);
+        items12[2] = tmp47Result3;
+        obj8.children = items12;
+        obj7.children = closure_8(tmp26(tmp3[10]).View, obj8);
+        tmp47Result4 = closure_7(tmp26(tmp3[10]).View, obj7);
       }
     }
-    const items12 = [tmp46Result4, , ];
-    const obj12 = { style: tmp.content, children: null };
-    const items13 = [children, ];
-    let tmp41 = null;
-    if (tmp8) {
-      const obj13 = { style: tmp.block, pointerEvents: "box-only" };
-      tmp41 = closure_6(tmp34, obj13);
+    const items13 = [tmp47Result4, , ];
+    const obj13 = { style: tmp.content, children: null };
+    const items14 = [children, ];
+    let tmp42 = null;
+    if (tmp9) {
+      const obj14 = { style: tmp.block, pointerEvents: "box-only" };
+      tmp42 = closure_7(tmp35, obj14);
     }
-    items13[1] = tmp41;
-    obj12.children = items13;
-    items12[1] = closure_7(sharedValue1, obj12);
-    let tmp33Result = null;
-    if (tmp8) {
-      const obj14 = { children: null };
-      const obj15 = { style: null, pointerEvents: "none" };
-      const items14 = [tmp.glow, animatedStyle2];
-      obj15.style = items14;
-      const items15 = [closure_6(tmp25(1662).View, obj15), ];
-      const obj16 = { style: tmp.border, pointerEvents: "none" };
-      items15[1] = closure_6(tmp34, obj16);
-      obj14.children = items15;
-      tmp33Result = closure_7(closure_8, obj14);
+    items14[1] = tmp42;
+    obj13.children = items14;
+    items13[1] = closure_8(sharedValue, obj13);
+    let tmp34Result = null;
+    if (tmp9) {
+      const obj15 = { children: null };
+      const obj16 = { style: null, pointerEvents: "none" };
+      const items15 = [tmp.glow, animatedStyle2];
+      obj16.style = items15;
+      const items16 = [closure_7(tmp26(tmp3[10]).View, obj16), ];
+      const obj17 = { style: tmp.border, pointerEvents: "none" };
+      items16[1] = closure_7(tmp35, obj17);
+      obj15.children = items16;
+      tmp34Result = closure_8(closure_9, obj15);
     }
-    items12[2] = tmp33Result;
-    obj5.children = items12;
-    return closure_7(sharedValue1, obj5);
+    items13[2] = tmp34Result;
+    obj6.children = items13;
+    return closure_8(sharedValue, obj6);
   }
   const tmp2Result10 = require("module_1662");
 };

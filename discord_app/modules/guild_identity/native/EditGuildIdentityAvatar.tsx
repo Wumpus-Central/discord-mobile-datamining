@@ -1,9 +1,9 @@
-// === Module 17186: EditGuildIdentityAvatar ===
+// === Module 17194: EditGuildIdentityAvatar ===
 
-// Module 17186 (EditGuildIdentityAvatar)
+// Module 17194 (EditGuildIdentityAvatar)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;

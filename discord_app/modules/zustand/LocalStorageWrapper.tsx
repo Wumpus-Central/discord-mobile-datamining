@@ -1,6 +1,6 @@
-// === Module 9902: LocalStorageWrapper ===
+// === Module 9903: LocalStorageWrapper ===
 
-// Module 9902 (LocalStorageWrapper)
+// Module 9903 (LocalStorageWrapper)
 import Storage2 from "Storage" /* 510 */;
 import size from "module_2" /* 2 */;
 

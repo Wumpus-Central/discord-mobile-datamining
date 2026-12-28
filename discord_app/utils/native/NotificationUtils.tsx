@@ -1,16 +1,16 @@
-// === Module 13849: NotificationUtils ===
+// === Module 13851: NotificationUtils ===
 
-// Module 13849 (NotificationUtils)
+// Module 13851 (NotificationUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
-import SoundUtils from "SoundUtils" /* 11390 */;
-import PushNotificationDefault from "PushNotification" /* 13837 */;
+import SoundUtils from "SoundUtils" /* 11391 */;
+import PushNotificationDefault from "PushNotification" /* 13839 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const PermissionStateType = fn(13836).PermissionStateType;
+const PermissionStateType = fn(13838).PermissionStateType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/native/NotificationUtils.tsx");

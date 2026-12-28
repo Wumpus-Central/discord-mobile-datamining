@@ -1,9 +1,9 @@
-// === Module 9831: PromotionRecord ===
+// === Module 9832: PromotionRecord ===
 
-// Module 9831 (PromotionRecord)
+// Module 9832 (PromotionRecord)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import Record from "Record" /* 1412 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9832 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9833 */;
 
 require = fn;
 let PromotionRecord;

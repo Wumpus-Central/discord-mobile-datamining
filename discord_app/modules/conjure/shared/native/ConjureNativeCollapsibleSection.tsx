@@ -1,6 +1,6 @@
-// === Module 19755: ConjureNativeCollapsibleSection ===
+// === Module 19760: ConjureNativeCollapsibleSection ===
 
-// Module 19755 (ConjureNativeCollapsibleSection)
+// Module 19760 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -270,7 +270,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
     obj.accessibilityState = obj10;
     obj.onPress = callback1;
     obj.children = tmp27Result;
-    let tmp29Result4 = tmp29(obj10(9364).PressableScale, obj);
+    let tmp29Result4 = tmp29(obj10(9365).PressableScale, obj);
   } else {
     const obj11 = { style: obj.header, children: tmp27Result };
     tmp29Result4 = tmp29(tmp30, obj11);

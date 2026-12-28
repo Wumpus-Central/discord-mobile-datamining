@@ -1,16 +1,16 @@
-// === Module 20676: AgeAssuranceGateModal ===
+// === Module 20681: AgeAssuranceGateModal ===
 
-// Module 20676 (AgeAssuranceGateModal)
+// Module 20681 (AgeAssuranceGateModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6073 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20678 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20683 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;
 const AgeGateSource = fn(1096).AgeGateSource;
-let closure_6 = fn(20677).ExistingUserAgeGateScreens;
+let closure_6 = fn(20682).ExistingUserAgeGateScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_gate/native/components/AgeAssuranceGateModal.tsx");

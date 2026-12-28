@@ -1,14 +1,15 @@
-// === Module 14312: useConjureChannelProject ===
+// === Module 14316: useConjureChannelProject ===
 
-// Module 14312 (useConjureChannelProject)
+// Module 14316 (useConjureChannelProject)
+import useEditableConjureProject from "useEditableConjureProject" /* 14055 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
+import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
-let require = fn;
+require = fn;
 const isProjectOwner = fn(5552).isProjectOwner;
-const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
 
@@ -22,74 +23,25 @@ export default function useConjureChannelProject(guild_id) {
   if (guild_id == null) {
     guild_id = null;
   }
-  let obj = require("ConjureUtils");
-  items = [GuildStore, PermissionStore];
-  const items1 = [guild_id];
-  stateFromStores = require("initialize").useStateFromStores(items, () => {
-    let guild = null;
-    if (null != guild_id) {
-      guild = GuildStore.getGuild(tmp);
-    }
-    let canResult = null != guild;
-    if (canResult) {
-      canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
-    }
-    return canResult;
-  }, items1);
-  const tmpResult = require("initialize");
-  const items2 = [stateFromStoresArray];
-  const items3 = [guild_id];
-  stateFromStoresArray = require("initialize").useStateFromStoresArray(items2, () => {
-    if (null != guild_id) {
-      const selfMember = GuildMemberStore.getSelfMember(tmp);
-      let roles;
-      if (selfMember != null) {
-        roles = selfMember.roles;
-      }
-      if (roles == null) {
-        roles = [];
-      }
-      items = roles;
-    } else {
-      items = [];
-    }
-    return items;
-  }, items3);
-  const tmpResult3 = require("initialize");
-  const items4 = [ConjureProjectStore];
-  const items5 = [conjureChannelAppIdResult, stateFromStores, stateFromStoresArray, guild_id];
-  return require("initialize").useStateFromStores(items4, () => {
-    if (null == result1) {
+  const obj = require("ConjureUtils");
+  items = [ConjureProjectStore, GuildStore, GuildMemberStore, PermissionStore, UserStore, require("ApexExperiment").ApexExperimentStore];
+  const items1 = [conjureChannelAppIdResult, guild_id];
+  return require("initialize").useStateFromStores(items, () => {
+    if (null == conjureChannelAppIdResult) {
       return null;
     } else {
       const result = ConjureProjectStore.findProjectByApplicationId(tmp);
       if (null != result) {
         if (!isProjectOwner(result)) {
-          result1 = null;
-          if (null != guild_id) {
-            result1 = guild_id(stateFromStores[7]).castGuildIdAsEveryoneGuildRoleId(guild_id);
-            const obj = guild_id(stateFromStores[7]);
-          }
-          let prop = result.collaborator_role_ids;
-          if (prop == null) {
-            prop = [];
-          }
-          let tmp7 = null;
+          let tmp6 = null;
           if (result.guild_id === guild_id) {
-            tmp7 = null;
-            if (obj2.isProjectGuildCollaborationEnabled(result)) {
-              if (stateFromStores) {
-                tmp7 = result;
-              } else {
-                tmp7 = null;
-              }
-            }
-            obj2 = conjureChannelAppIdResult(stateFromStores[8]);
+            useEditableConjureProject;
+            tmp6 = null;
           }
-          return tmp7;
         }
+        return tmp6;
       }
-      return result;
+      tmp6 = result;
     }
-  }, items5);
+  }, items1);
 };

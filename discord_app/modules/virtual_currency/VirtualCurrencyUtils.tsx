@@ -1,6 +1,6 @@
-// === Module 10039: VirtualCurrencyUtils ===
+// === Module 10040: VirtualCurrencyUtils ===
 
-// Module 10039 (VirtualCurrencyUtils)
+// Module 10040 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;

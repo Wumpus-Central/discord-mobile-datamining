@@ -1,19 +1,19 @@
-// === Module 18050: EnableReducedMotionSetting ===
+// === Module 18058: EnableReducedMotionSetting ===
 
-// Module 18050 (EnableReducedMotionSetting)
+// Module 18058 (EnableReducedMotionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16832 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16840 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
-const SettingBuilders = fn(12313);
+const SettingBuilders = fn(12315);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.e3TR1b);
   },
-  parent: fn(8660).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8661).MobileUserSettings.ACCESSIBILITY,
   useValue: function useReducedMotionSettingValue() {
     items = [AccessibilityStore];
     return initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);

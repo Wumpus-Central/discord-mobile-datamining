@@ -1,8 +1,8 @@
-// === Module 12373: VoiceMessagePlaybackSpeed ===
+// === Module 12375: VoiceMessagePlaybackSpeed ===
 
-// Module 12373 (VoiceMessagePlaybackSpeed)
-import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 12374 */;
-import MobileVoiceMessagePlaybackSpeedExperiment2 from "MobileVoiceMessagePlaybackSpeedExperiment" /* 12375 */;
+// Module 12375 (VoiceMessagePlaybackSpeed)
+import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 12376 */;
+import MobileVoiceMessagePlaybackSpeedExperiment2 from "MobileVoiceMessagePlaybackSpeedExperiment" /* 12377 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_messages/native/VoiceMessagePlaybackSpeed.tsx");

@@ -1,23 +1,23 @@
-// === Module 20062: SearchAutocompleteStore ===
+// === Module 20067: SearchAutocompleteStore ===
 
-// Module 20062 (SearchAutocompleteStore)
+// Module 20067 (SearchAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1415 from "module_1415" /* 1415 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6269 */;
 import GuildUtilsDefault from "GuildUtils" /* 6799 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9230 */;
-import SearchUtils from "SearchUtils" /* 12399 */;
-import SearchTokens from "SearchTokens" /* 12400 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12403 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9231 */;
+import SearchUtils from "SearchUtils" /* 12401 */;
+import SearchTokens from "SearchTokens" /* 12402 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12405 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import StreamerModeStore from "StreamerModeStore" /* 5599 */;
 import UserStore from "UserStore" /* 1392 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12402 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12404 */;
 
 const SearchTokensDefault = SearchTokens;
 

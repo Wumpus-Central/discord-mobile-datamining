@@ -1,9 +1,9 @@
-// === Module 13604: ShopIcon ===
+// === Module 13606: ShopIcon ===
 
-// Module 13604 (ShopIcon)
+// Module 13606 (ShopIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod13605 from "module_13605" /* 13605 */;
+import _mod13607 from "module_13607" /* 13607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ShopIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13605, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13607, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

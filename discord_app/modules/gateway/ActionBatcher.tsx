@@ -1,6 +1,6 @@
-// === Module 16037: ActionBatcher ===
+// === Module 16044: ActionBatcher ===
 
-// Module 16037 (ActionBatcher)
+// Module 16044 (ActionBatcher)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

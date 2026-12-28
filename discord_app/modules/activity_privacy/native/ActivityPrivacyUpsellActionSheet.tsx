@@ -1,7 +1,7 @@
-// === Module 18641: ActivityPrivacyUpsellActionSheet ===
+// === Module 18649: ActivityPrivacyUpsellActionSheet ===
 
-// Module 18641 (ActivityPrivacyUpsellActionSheet)
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17369 */;
+// Module 18649 (ActivityPrivacyUpsellActionSheet)
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17377 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,11 +12,11 @@ let result = size.fileFinishedImporting("modules/activity_privacy/native/Activit
 export default function ActivityPrivacyUpsellActionSheet(direction) {
   direction = direction.direction;
   const affectedGuildIds = direction.affectedGuildIds;
-  const upsellStrings = direction(17369).getUpsellStrings(direction === direction(17369).ChangeDirection.RESTRICTING, direction.settingName);
+  const upsellStrings = direction(17377).getUpsellStrings(direction === direction(17377).ChangeDirection.RESTRICTING, direction.settingName);
   items = [direction, affectedGuildIds];
   ({ title, subtitle, confirmText, toastContent } = upsellStrings);
   const onConfirm = noop.useCallback(() => {
     const result = ActivityPrivacyUpsellUtils.applyBulkGuildRestrictionChange(direction, affectedGuildIds);
   }, items);
-  return jsx(affectedGuildIds(17371), { direction, affectedGuildIds, title, subtitle, confirmText, toastContent, onConfirm });
+  return jsx(affectedGuildIds(17379), { direction, affectedGuildIds, title, subtitle, confirmText, toastContent, onConfirm });
 };

@@ -1,6 +1,6 @@
-// === Module 14423: BadgeUnlockColorUtils ===
+// === Module 14427: BadgeUnlockColorUtils ===
 
-// Module 14423 (BadgeUnlockColorUtils)
+// Module 14427 (BadgeUnlockColorUtils)
 import ColorUtils from "ColorUtils" /* 5395 */;
 import size from "module_2" /* 2 */;
 

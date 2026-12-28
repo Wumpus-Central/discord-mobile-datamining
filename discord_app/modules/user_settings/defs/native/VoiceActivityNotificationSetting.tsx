@@ -1,13 +1,13 @@
-// === Module 18151: VoiceActivityNotificationSetting ===
+// === Module 18159: VoiceActivityNotificationSetting ===
 
-// Module 18151 (VoiceActivityNotificationSetting)
+// Module 18159 (VoiceActivityNotificationSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import NotificationConstants from "NotificationConstants" /* 5343 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,6 +1,6 @@
-// === Module 20161: useVoiceChannelApp ===
+// === Module 20166: useVoiceChannelApp ===
 
-// Module 20161 (useVoiceChannelApp)
+// Module 20166 (useVoiceChannelApp)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

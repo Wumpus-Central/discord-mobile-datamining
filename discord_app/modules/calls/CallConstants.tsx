@@ -12,16 +12,16 @@ export const ContextMenuTileTypes = { STREAM: "STREAM", USER: "USER", ACTIVITY: 
 export const ParticipantSelectionTypes = { NONE: "NONE", AUTO: "AUTO" };
 export const VoicePlatforms = { DESKTOP: 0, [0]: "DESKTOP", MOBILE: 1, [1]: "MOBILE", XBOX: 2, [2]: "XBOX", PLAYSTATION: 3, [3]: "PLAYSTATION", QUEST: 4, [4]: "QUEST" };
 export const CallMenuEntrypoint = { CONTEXT_MENU: "Context Menu", THREE_DOT: "Three-Dot", CARET: "Caret", OTHER_BUTTON: "Other Button" };
-export function isStreamParticipant(selectedParticipant) {
+export function isStreamParticipant(stateFromStores) {
   let type;
-  if (selectedParticipant != null) {
-    type = selectedParticipant.type;
+  if (stateFromStores != null) {
+    type = stateFromStores.type;
   }
   let tmp3 = type === obj.STREAM;
   if (!tmp3) {
     let type1;
-    if (selectedParticipant != null) {
-      type1 = selectedParticipant.type;
+    if (stateFromStores != null) {
+      type1 = stateFromStores.type;
     }
     tmp3 = type1 === tmp2.HIDDEN_STREAM;
   }

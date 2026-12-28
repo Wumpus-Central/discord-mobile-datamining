@@ -1,20 +1,20 @@
-// === Module 17700: QuestDisclosureModal ===
+// === Module 17708: QuestDisclosureModal ===
 
-// Module 17700 (QuestDisclosureModal)
+// Module 17708 (QuestDisclosureModal)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
 import useMountEffect from "useMountEffect" /* 5934 */;
 import Navigator from "Navigator" /* 7534 */;
-import HeaderActionButton from "HeaderActionButton" /* 8095 */;
-import _modDef8096 from "module_8096" /* 8096 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17699 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17701 */;
+import HeaderActionButton from "HeaderActionButton" /* 8096 */;
+import _modDef8097 from "module_8097" /* 8097 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17707 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17709 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {
   const obj = {
-    source: _modDef8096,
+    source: _modDef8097,
     onPress: function onClose() {
       return QuestDisclosureModalActionCreatorsDefault.hideModal();
     },
@@ -23,7 +23,7 @@ function CloseButton() {
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
   return jsx(HeaderActionButton.HeaderActionButton, {
-    source: _modDef8096,
+    source: _modDef8097,
     onPress: function onClose() {
       return QuestDisclosureModalActionCreatorsDefault.hideModal();
     },

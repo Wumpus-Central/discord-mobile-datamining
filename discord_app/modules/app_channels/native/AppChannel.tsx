@@ -1,6 +1,6 @@
-// === Module 19912: AppChannel ===
+// === Module 19918: AppChannel ===
 
-// Module 19912 (AppChannel)
+// Module 19918 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -9,16 +9,16 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 */;
-import useActiveTheme from "useActiveTheme" /* 9303 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9310 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11306 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
-import useChannelContentGate from "useChannelContentGate" /* 12106 */;
-import InsetFrame from "InsetFrame" /* 19505 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19580 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19914 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19930 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
+import useActiveTheme from "useActiveTheme" /* 9304 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9311 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11307 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11378 */;
+import useChannelContentGate from "useChannelContentGate" /* 12108 */;
+import InsetFrame from "InsetFrame" /* 19513 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19596 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19920 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19935 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -206,24 +206,25 @@ function ClosedAppChannel(arg0) {
   obj14.action = metroImportDefault(components_Button_Button.Button, obj15);
   return metroImportDefault(FrameSurfaceState.FrameSurfaceExplanation, obj14);
 }
-function AppChannel(arg0) {
-  ({ applicationId, channel } = arg0);
+function AppChannel(isActive) {
+  ({ applicationId, channel } = isActive);
+  isActive = isActive.isActive;
   items = [, ];
   ({ id: arr[0], guild_id: arr[1] } = channel);
   const memo = noop.useMemo(() => ({ type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id }), items);
-  if (tmp2.isClosed) {
-    const obj2 = { applicationId, onLaunch: tmp3 };
-    let tmp4Result = closure_7(ClosedAppChannel, obj2);
+  if (tmp3.isClosed) {
+    const obj2 = { applicationId, onLaunch: tmp4 };
+    let tmp5Result = closure_7(ClosedAppChannel, obj2);
   } else {
     const obj3 = {};
-    const merged = Object.assign(arg0);
+    const merged = Object.assign(isActive);
     obj3.surface = memo;
-    tmp4Result = closure_7(OpenAppChannel, obj3);
+    tmp5Result = closure_7(OpenAppChannel, obj3);
   }
-  return tmp4Result;
+  return tmp5Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19913).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19919).useConjureFrameUpdateAvailable;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
@@ -268,7 +269,7 @@ export default function ConnectedAppChannel(channel) {
     obj2.description = intl2.string(util.t.E94mJf);
     result = metroImportDefault(AppChannelMessage, obj2);
   } else {
-    const obj3 = { applicationId: application_id, channel };
+    const obj3 = { applicationId: application_id, channel, isActive: channel.isActive };
     result = metroImportDefault(AppChannel, obj3);
   }
   return result;

@@ -1,12 +1,12 @@
-// === Module 8479: ApplicationCommandStore ===
+// === Module 8480: ApplicationCommandStore ===
 
-// Module 8479 (ApplicationCommandStore)
+// Module 8480 (ApplicationCommandStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8485 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8481 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;

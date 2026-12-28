@@ -1,12 +1,12 @@
-// === Module 15727: RedesignAddAvatarModal ===
+// === Module 15734: RedesignAddAvatarModal ===
 
-// Module 15727 (RedesignAddAvatarModal)
+// Module 15734 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15739 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15746 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 
 const require = globalThis.__r;
 
@@ -83,23 +83,23 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15737);
-              obj11.description = tmp2(9081).generateAvatarDescription();
+              const obj = tmp2(15744);
+              obj11.description = tmp2(9082).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(9081);
+              const obj3 = tmp2(9082);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8904).setPendingChanges(obj12);
-            const obj4 = tmp2(8904);
+            tmp2(8905).setPendingChanges(obj12);
+            const obj4 = tmp2(8905);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8909).announcePendingAvatarChange(str);
+            const result = tmp2(8910).announcePendingAvatarChange(str);
             closure_129_3(undefined);
             c3 = 3;
-            const obj6 = tmp2(8909);
+            const obj6 = tmp2(8910);
           }
           closure_129_1(true);
         }

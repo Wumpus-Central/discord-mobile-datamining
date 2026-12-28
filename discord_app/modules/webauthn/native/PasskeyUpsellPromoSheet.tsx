@@ -1,10 +1,10 @@
-// === Module 18330: PasskeyUpsellPromoSheet ===
+// === Module 18338: PasskeyUpsellPromoSheet ===
 
-// Module 18330 (PasskeyUpsellPromoSheet)
+// Module 18338 (PasskeyUpsellPromoSheet)
 import FastImageDefault from "FastImage" /* 6121 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7495 */;
-import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18329 */;
-import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18332 */;
+import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18337 */;
+import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18340 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/PasskeyUpsellPromoSheet.tsx");
 
 export default function PasswordlessUpsellPromoSheet() {
-  let obj = { source: require("module_18331"), style: { height: 190, width: 220, resizeMode: "contain" } };
+  let obj = { source: require("module_18339"), style: { height: 190, width: 220, resizeMode: "contain" } };
   _require = noop.useRef(false);
   let obj2 = { illustration: closure_6(FastImageDefault, obj), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;
@@ -56,7 +56,7 @@ export default function PasswordlessUpsellPromoSheet() {
               const intl = ref(1114).intl;
               obj3.name = intl.string(ref(1114).t["8H5RmH"]);
               obj2.params = obj3;
-              ref(8443).openUserSettings(obj2);
+              ref(8444).openUserSettings(obj2);
             }
         };
         NativeCeremoniesDefault.registerPasskey(obj4).catch(() => {

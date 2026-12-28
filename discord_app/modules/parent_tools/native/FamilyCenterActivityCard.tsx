@@ -1,6 +1,6 @@
-// === Module 17411: FamilyCenterActivityCard ===
+// === Module 17419: FamilyCenterActivityCard ===
 
-// Module 17411 (FamilyCenterActivityCard)
+// Module 17419 (FamilyCenterActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,19 +8,19 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useUserLinks from "useUserLinks" /* 8517 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8585 */;
-import _modDef10551 from "module_10551" /* 10551 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13086 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import _modDef17412 from "module_17412" /* 17412 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17414 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17415 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17417 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17418 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17421 */;
-import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17428 */;
+import useUserLinks from "useUserLinks" /* 8518 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8586 */;
+import _modDef10552 from "module_10552" /* 10552 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13049 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13088 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13089 */;
+import _modDef17420 from "module_17420" /* 17420 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17422 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17423 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17425 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17426 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17429 */;
+import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17436 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ function FamilyCenterActivityCardPrefaceText() {
   let tmp14 = null;
   const ageSpecificText1 = obj6.useAgeSpecificText(intl3.string(_modDef2935.n6LOrh), intl4.string(_modDef2935.JNLpDZ));
   if (!tmp4) {
-    const obj8 = { color: tmp.icon.color, source: _modDef17412, style: tmp.icon };
+    const obj8 = { color: tmp.icon.color, source: _modDef17420, style: tmp.icon };
     tmp14 = React5(native.Icon, obj8);
   }
   items = [tmp14, , ];
@@ -69,7 +69,7 @@ function FamilyCenterActivityCardPrefaceText() {
   };
   const stringResult = intl3.string(_modDef2935.n6LOrh);
   const tmp2Result = TouchableHitBoxDefault;
-  obj10.children = React5(native.Icon, { color: tmp.icon.color, source: _modDef10551, size: native.Icon.Sizes.EXTRA_SMALL, style: tmp.icon });
+  obj10.children = React5(native.Icon, { color: tmp.icon.color, source: _modDef10552, size: native.Icon.Sizes.EXTRA_SMALL, style: tmp.icon });
   items[2] = React5(tmp2Result, obj10);
   obj7.children = items;
   return React6(View, obj7);
@@ -181,8 +181,8 @@ class FamilyCenterActivityCardAccountSelect {
             });
           };
           obj2.selectedItem = tmp.id;
-          obj.openLazy(asyncRequireImpl(9374, dependencyMap.paths), FamilyCenterTeenAccountSelect, obj2);
-          const tmp5 = asyncRequireImpl(9374, dependencyMap.paths);
+          obj.openLazy(asyncRequireImpl(9375, dependencyMap.paths), FamilyCenterTeenAccountSelect, obj2);
+          const tmp5 = asyncRequireImpl(9375, dependencyMap.paths);
         }
       };
       tmp12 = closure_15;
@@ -204,7 +204,7 @@ class FamilyCenterActivityCardAccountSelect {
   }
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8519);
+const FamilyCenterConstants = fn(8520);
 ({ FamilyCenterAction: hasOwnProperty, TeenActionDisplayType: closure_6 } = FamilyCenterConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -299,7 +299,7 @@ export default function FamilyCenterActivityCard() {
   if (undefined === selectedTeenUser) {
     return null;
   } else {
-    const sortedActivityTypeConfigs = tmp2(8585).getSortedActivityTypeConfigs();
+    const sortedActivityTypeConfigs = tmp2(8586).getSortedActivityTypeConfigs();
     const obj2 = { style: tmp.card, children: null };
     const obj3 = { style: tmp.preface, children: closure_8(FamilyCenterActivityCardPrefaceText, {}) };
     items = [closure_8(View, obj3), , ];

@@ -1,6 +1,6 @@
-// === Module 19582: useConjureControlBar ===
+// === Module 19598: useConjureControlBar ===
 
-// Module 19582 (useConjureControlBar)
+// Module 19598 (useConjureControlBar)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7978 */;
@@ -8,7 +8,7 @@ import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 const require = globalThis.__r;
 
 const require = fn;
-const interruptTurn = fn(8038).interruptTurn;
+const interruptTurn = fn(8040).interruptTurn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/useConjureControlBar.tsx");
 

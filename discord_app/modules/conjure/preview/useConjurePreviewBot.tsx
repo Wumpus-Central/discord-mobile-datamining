@@ -1,17 +1,17 @@
-// === Module 19514: useConjurePreviewBot ===
+// === Module 19522: useConjurePreviewBot ===
 
-// Module 19514 (useConjurePreviewBot)
+// Module 19522 (useConjurePreviewBot)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11074 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15562 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11075 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15569 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 8250: NativeDigitalCredentialModule ===
+// === Module 8251: NativeDigitalCredentialModule ===
 
-// Module 8250 (NativeDigitalCredentialModule)
+// Module 8251 (NativeDigitalCredentialModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

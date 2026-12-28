@@ -1,12 +1,12 @@
-// === Module 19576: ConjurePublishChangesSheet ===
+// === Module 19592: ConjurePublishChangesSheet ===
 
-// Module 19576 (ConjurePublishChangesSheet)
+// Module 19592 (ConjurePublishChangesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19562 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19578 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -49,12 +49,12 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(12857).INCLUDE_ICONS);
-obj.name = fn(9065).TagIcon;
+const merged = Object.assign(fn(12859).INCLUDE_ICONS);
+obj.name = fn(9066).TagIcon;
 obj.description = fn(6138).CircleInformationIcon;
 obj.icon = fn(6977).ImageIcon;
-obj.cover = fn(18090).ImageTextIcon;
-obj.permission = fn(11335).ShieldIcon;
+obj.cover = fn(18098).ImageTextIcon;
+obj.permission = fn(11336).ShieldIcon;
 let items = [
   {
     group: "added",

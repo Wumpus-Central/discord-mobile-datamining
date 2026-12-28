@@ -1,6 +1,6 @@
-// === Module 20201: useUnlinkLinkedLobbyBody ===
+// === Module 20206: useUnlinkLinkedLobbyBody ===
 
-// Module 20201 (useUnlinkLinkedLobbyBody)
+// Module 20206 (useUnlinkLinkedLobbyBody)
 import _modDef2771 from "module_2771" /* 2771 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

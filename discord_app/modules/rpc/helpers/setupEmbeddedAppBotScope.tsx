@@ -1,6 +1,6 @@
-// === Module 14757: setupEmbeddedAppBotScope ===
+// === Module 14761: setupEmbeddedAppBotScope ===
 
-// Module 14757 (setupEmbeddedAppBotScope)
+// Module 14761 (setupEmbeddedAppBotScope)
 import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

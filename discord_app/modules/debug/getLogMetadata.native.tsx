@@ -1,6 +1,6 @@
-// === Module 11459: getLogMetadata ===
+// === Module 11460: getLogMetadata ===
 
-// Module 11459 (getLogMetadata)
+// Module 11460 (getLogMetadata)
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;

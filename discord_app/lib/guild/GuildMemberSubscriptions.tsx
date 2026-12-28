@@ -1,6 +1,6 @@
-// === Module 15573: GuildMemberSubscriptions ===
+// === Module 15580: GuildMemberSubscriptions ===
 
-// Module 15573 (GuildMemberSubscriptions)
+// Module 15580 (GuildMemberSubscriptions)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;

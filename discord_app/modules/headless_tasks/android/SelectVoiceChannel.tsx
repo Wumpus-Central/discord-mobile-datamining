@@ -1,10 +1,10 @@
-// === Module 21523: SelectVoiceChannel ===
+// === Module 21529: SelectVoiceChannel ===
 
-// Module 21523 (SelectVoiceChannel)
+// Module 21529 (SelectVoiceChannel)
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21516 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21522 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 

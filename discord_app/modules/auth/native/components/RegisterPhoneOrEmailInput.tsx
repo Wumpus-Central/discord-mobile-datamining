@@ -1,13 +1,13 @@
-// === Module 18702: RegisterPhoneOrEmailInput ===
+// === Module 18710: RegisterPhoneOrEmailInput ===
 
-// Module 18702 (RegisterPhoneOrEmailInput)
+// Module 18710 (RegisterPhoneOrEmailInput)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7509 */;
 import noop from "module_19" /* 19 */;
 import PhoneStore from "PhoneStore" /* 7489 */;
 
 require = fn;
-const RegistrationUIStore = fn(18686);
+const RegistrationUIStore = fn(18694);
 ({ setRegistrationErrors: hasOwnProperty, useRegistrationUIStore: closure_6 } = RegistrationUIStore);
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -1,8 +1,8 @@
-// === Module 16924: soundboard ===
+// === Module 16932: soundboard ===
 
-// Module 16924 (soundboard)
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12292 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14756 */;
+// Module 16932 (soundboard)
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12294 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14760 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -73,7 +73,7 @@ obj4.handler = function handler(args) {
             closure_128_3 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(12292).maybeFetchSoundboardSounds(), done: false };
+            const obj5 = { value: tmp2(12294).maybeFetchSoundboardSounds(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -86,14 +86,14 @@ obj4.handler = function handler(args) {
         } else {
           currentUser2 = currentUser.getCurrentUser();
           sound2 = sound.getSound(closure_129_0, closure_129_1);
-          closure_128_2 = tmp5(14884)();
+          closure_128_2 = tmp5(14890)();
           let result = null != sound2;
           if (result) {
             result = null != currentUser2;
           }
           if (result) {
-            result = tmp2(14879).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
-            const obj = tmp2(14879);
+            result = tmp2(14885).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
+            const obj = tmp2(14885);
           }
           closure_128_3 = result;
           if (null == closure_128_2) {
@@ -101,11 +101,11 @@ obj4.handler = function handler(args) {
             const tmp52 = new tmp5(7962)(obj8, "Invalid Channel.");
             throw tmp52;
           } else if (closure_128_3) {
-            if (tmp5(14886)(closure_128_2)) {
+            if (tmp5(14892)(closure_128_2)) {
               if (null != sound2) {
                 items = [tmp5(7861).RPC];
-                tmp2(14879).playSound(sound2, closure_128_2.id, items);
-                const obj4 = tmp2(14879);
+                tmp2(14885).playSound(sound2, closure_128_2.id, items);
+                const obj4 = tmp2(14885);
               }
               c3 = 3;
               return { value: "JSON", done: null };

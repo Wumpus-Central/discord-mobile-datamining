@@ -1,6 +1,6 @@
-// === Module 10994: RolePill ===
+// === Module 10995: RolePill ===
 
-// Module 10994 (RolePill)
+// Module 10995 (RolePill)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;

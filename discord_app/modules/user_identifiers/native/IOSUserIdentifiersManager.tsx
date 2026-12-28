@@ -1,6 +1,6 @@
-// === Module 20787: IOSUserIdentifiersManager ===
+// === Module 20792: IOSUserIdentifiersManager ===
 
-// Module 20787 (IOSUserIdentifiersManager)
+// Module 20792 (IOSUserIdentifiersManager)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

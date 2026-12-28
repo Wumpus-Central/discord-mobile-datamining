@@ -1,7 +1,7 @@
-// === Module 15291: HeadlessCollectiblesPurchaseRunner ===
+// === Module 15299: HeadlessCollectiblesPurchaseRunner ===
 
-// Module 15291 (HeadlessCollectiblesPurchaseRunner)
-import useHandleBuyNowDefault from "useHandleBuyNow" /* 15292 */;
+// Module 15299 (HeadlessCollectiblesPurchaseRunner)
+import useHandleBuyNowDefault from "useHandleBuyNow" /* 15300 */;
 import noop from "module_19" /* 19 */;
 
 const useNativeCheckoutStore = fn(6189).useNativeCheckoutStore;

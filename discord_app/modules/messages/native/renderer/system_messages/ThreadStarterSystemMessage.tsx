@@ -1,13 +1,13 @@
-// === Module 8710: ThreadStarterSystemMessage ===
+// === Module 8711: ThreadStarterSystemMessage ===
 
-// Module 8710 (ThreadStarterSystemMessage)
+// Module 8711 (ThreadStarterSystemMessage)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8613 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8614 */;
 
 require = fn;
-const ReferencedMessageState = fn(8613).ReferencedMessageState;
+const ReferencedMessageState = fn(8614).ReferencedMessageState;
 const MessageTypes = fn(1071).MessageTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ThreadStarterSystemMessage.tsx");

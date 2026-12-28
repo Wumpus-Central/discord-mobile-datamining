@@ -1,19 +1,19 @@
-// === Module 8027: UserProfileStore ===
+// === Module 8029: UserProfileStore ===
 
-// Module 8027 (UserProfileStore)
+// Module 8029 (UserProfileStore)
 import applyDefault from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import Timers from "Timers" /* 5246 */;
-import WidgetType from "WidgetType" /* 8028 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8029 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8032 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 8033 */;
-import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 8034 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8035 */;
+import WidgetType from "WidgetType" /* 8030 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8034 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 8035 */;
+import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 8036 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8037 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

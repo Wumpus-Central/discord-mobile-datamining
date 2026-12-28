@@ -1,6 +1,6 @@
-// === Module 19716: ? ===
+// === Module 19721: ? ===
 
-// Module 19716
+// Module 19721
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FrogIllocon-2x.png.js");

@@ -1,9 +1,9 @@
-// === Module 10085: StarOutlineIcon ===
+// === Module 10086: StarOutlineIcon ===
 
-// Module 10085 (StarOutlineIcon)
+// Module 10086 (StarOutlineIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod10086 from "module_10086" /* 10086 */;
+import _mod10087 from "module_10087" /* 10087 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StarOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10086, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10087, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

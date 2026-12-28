@@ -1,8 +1,8 @@
-// === Module 15495: InAppReportsShareWithParentElement ===
+// === Module 15503: InAppReportsShareWithParentElement ===
 
-// Module 15495 (InAppReportsShareWithParentElement)
-import FamilyCenterActionCreators from "FamilyCenterActionCreators" /* 8521 */;
-import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 15493 */;
+// Module 15503 (InAppReportsShareWithParentElement)
+import FamilyCenterActionCreators from "FamilyCenterActionCreators" /* 8522 */;
+import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 15501 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -46,7 +46,7 @@ export default function _default(parents) {
     }
     obj3.parent3 = username3;
     obj.disabledTitle = intl.formatToPlainString(parents(1114).t.BlAMme, obj3);
-    obj.icon = jsx(parents(12876).ShareIcon, {});
+    obj.icon = jsx(parents(12878).ShareIcon, {});
     const intl2 = tmp15(1114).intl;
     obj.description = intl2.string(parents(1114).t["5l/hlt"]);
     obj.disabled = tmp[0];

@@ -1,9 +1,9 @@
-// === Module 12939: ForumChannelStore ===
+// === Module 12941: ForumChannelStore ===
 
-// Module 12939 (ForumChannelStore)
+// Module 12941 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8460 */;
-import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8461 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8461 */;
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8462 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;

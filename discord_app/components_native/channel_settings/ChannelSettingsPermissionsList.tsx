@@ -1,6 +1,6 @@
-// === Module 20175: ChannelSettingsPermissionsList ===
+// === Module 20180: ChannelSettingsPermissionsList ===
 
-// Module 20175 (ChannelSettingsPermissionsList)
+// Module 20180 (ChannelSettingsPermissionsList)
 import nativeDefault from "native" /* 575 */;
 import Server from "Server" /* 2126 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6797 */;

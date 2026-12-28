@@ -1,24 +1,24 @@
-// === Module 17653: OrbsArcadeRewardsCollectedModal ===
+// === Module 17661: OrbsArcadeRewardsCollectedModal ===
 
-// Module 17653 (OrbsArcadeRewardsCollectedModal)
+// Module 17661 (OrbsArcadeRewardsCollectedModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8569 */;
-import useShopProductItems from "useShopProductItems" /* 8908 */;
-import useCurrentUser from "useCurrentUser" /* 8926 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9030 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
-import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9738 */;
-import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 10633 */;
-import useHandleUseNow from "useHandleUseNow" /* 10635 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12290 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17646 */;
-import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 17652 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8570 */;
+import useShopProductItems from "useShopProductItems" /* 8909 */;
+import useCurrentUser from "useCurrentUser" /* 8927 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9031 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
+import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9739 */;
+import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 10634 */;
+import useHandleUseNow from "useHandleUseNow" /* 10636 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12292 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17641 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17654 */;
+import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 17660 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -255,11 +255,11 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
     const items3 = [closure_10(tmp4(5952), obj7), ];
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: null };
     const obj8 = { style: tmp.header, children: null };
-    const obj9 = { variant: "tertiary", icon: tmp4(10852), accessibilityLabel: null, onPress: null };
+    const obj9 = { variant: "tertiary", icon: tmp4(10853), accessibilityLabel: null, onPress: null };
     const intl3 = tmp2(1114).intl;
     obj9.accessibilityLabel = intl3.string(tmp2(1114).t.cpT0Cq);
-    obj9.onPress = tmp2(17652).closeOrbsArcadeRewardsCollectedModal;
-    obj8.children = closure_10(tmp2(8275).IconButton, obj9);
+    obj9.onPress = tmp2(17660).closeOrbsArcadeRewardsCollectedModal;
+    obj8.children = closure_10(tmp2(8276).IconButton, obj9);
     const items4 = [closure_10(closure_6, obj8), , ];
     const obj10 = { style: tmp.pager, ref, onLayout, children: null };
     let tmp28Result = null;
@@ -319,7 +319,7 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
       tmp28Result4 = closure_10(tmp27, obj13);
     }
     const items5 = [tmp28Result4, ];
-    if (tmp13.type === tmp2(17633).OrbsArcadeRewardType.COLLECTIBLE) {
+    if (tmp13.type === tmp2(17641).OrbsArcadeRewardType.COLLECTIBLE) {
       const obj16 = { reward: tmp13 };
       let tmp28Result5 = closure_10(CollectibleRewardPrimaryAction, obj16, tmp13.id);
     } else {

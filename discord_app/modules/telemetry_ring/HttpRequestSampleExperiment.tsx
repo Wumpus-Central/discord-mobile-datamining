@@ -1,6 +1,6 @@
-// === Module 20651: HttpRequestSampleExperiment ===
+// === Module 20656: HttpRequestSampleExperiment ===
 
-// Module 20651 (HttpRequestSampleExperiment)
+// Module 20656 (HttpRequestSampleExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 20271: PlayableFrameImpressionTracker ===
+// === Module 20276: PlayableFrameImpressionTracker ===
 
-// Module 20271 (PlayableFrameImpressionTracker)
+// Module 20276 (PlayableFrameImpressionTracker)
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17675 */;
+import PlayableStore from "PlayableStore" /* 17683 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -30,7 +30,7 @@ export default function PlayableFrameImpressionTracker(frameId) {
           return dependencyMap;
         }
     };
-    tmp4 = jsx(tmp(15016).QuestContentImpressionTrackerNative, {
+    tmp4 = jsx(tmp(15022).QuestContentImpressionTrackerNative, {
       adContentId: stateFromStores.id,
       adCreativeType: tmp(6278).AdCreativeType.PLAYABLE,
       questContent: tmp(6274).QuestContent.PLAYABLE_SHEET_MOBILE,

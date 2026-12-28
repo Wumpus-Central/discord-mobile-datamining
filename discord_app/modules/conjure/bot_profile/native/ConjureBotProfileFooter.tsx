@@ -1,12 +1,12 @@
-// === Module 16212: ConjureBotProfileFooter ===
+// === Module 16220: ConjureBotProfileFooter ===
 
-// Module 16212 (ConjureBotProfileFooter)
+// Module 16220 (ConjureBotProfileFooter)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11327 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12877 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11328 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12879 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;

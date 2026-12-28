@@ -1,8 +1,8 @@
-// === Module 13403: useCanDM ===
+// === Module 13405: useCanDM ===
 
-// Module 13403 (useCanDM)
+// Module 13405 (useCanDM)
 import UserSettings from "UserSettings" /* 5226 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10018 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

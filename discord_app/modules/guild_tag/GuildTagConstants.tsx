@@ -1,8 +1,8 @@
-// === Module 8618: GuildTagConstants ===
+// === Module 8619: GuildTagConstants ===
 
-// Module 8618 (GuildTagConstants)
+// Module 8619 (GuildTagConstants)
 import Constants from "Constants" /* 1071 */;
-import Powerups from "Powerups" /* 8619 */;
+import Powerups from "Powerups" /* 8620 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

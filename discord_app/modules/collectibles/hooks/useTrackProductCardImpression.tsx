@@ -1,10 +1,10 @@
-// === Module 18529: useTrackProductCardImpression ===
+// === Module 18537: useTrackProductCardImpression ===
 
-// Module 18529 (useTrackProductCardImpression)
+// Module 18537 (useTrackProductCardImpression)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 
 const require = globalThis.__r;
 

@@ -1,8 +1,8 @@
-// === Module 10777: UnifiedGiftModalDetailsScreen ===
+// === Module 10778: UnifiedGiftModalDetailsScreen ===
 
-// Module 10777 (UnifiedGiftModalDetailsScreen)
+// Module 10778 (UnifiedGiftModalDetailsScreen)
 import nativeDefault from "native" /* 575 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10776 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10777 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

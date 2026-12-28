@@ -1,8 +1,8 @@
-// === Module 16326: UserProfileEditNote ===
+// === Module 16334: UserProfileEditNote ===
 
-// Module 16326 (UserProfileEditNote)
+// Module 16334 (UserProfileEditNote)
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 16327 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 16335 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -91,7 +91,7 @@ export default function UserProfileEditNote(userId) {
         if (closure_5 == null) {
           str = "";
         }
-        closure_1_1(15236)({
+        closure_1_1(15244)({
           hasUnsavedChanges: str !== closure_6,
           onReset() {
             let str = closure_1_5;

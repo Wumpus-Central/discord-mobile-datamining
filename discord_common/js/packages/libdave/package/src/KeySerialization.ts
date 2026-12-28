@@ -1,11 +1,11 @@
-// === Module 9543: KeySerialization ===
+// === Module 9544: KeySerialization ===
 
-// Module 9543 (KeySerialization)
-import _modDef9544 from "module_9544" /* 9544 */;
+// Module 9544 (KeySerialization)
+import _modDef9545 from "module_9545" /* 9545 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdave/package/src/KeySerialization.ts");
 
 export function serializeKey(uint8Array) {
-  return _modDef9544.fromByteArray(uint8Array);
+  return _modDef9545.fromByteArray(uint8Array);
 }

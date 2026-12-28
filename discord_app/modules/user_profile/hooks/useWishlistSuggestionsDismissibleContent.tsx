@@ -1,10 +1,10 @@
-// === Module 16427: useWishlistSuggestionsDismissibleContent ===
+// === Module 16435: useWishlistSuggestionsDismissibleContent ===
 
-// Module 16427 (useWishlistSuggestionsDismissibleContent)
+// Module 16435 (useWishlistSuggestionsDismissibleContent)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
 
 const require = fn;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;

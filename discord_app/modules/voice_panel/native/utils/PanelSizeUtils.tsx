@@ -1,7 +1,7 @@
-// === Module 20469: PanelSizeUtils ===
+// === Module 20474: PanelSizeUtils ===
 
-// Module 20469 (PanelSizeUtils)
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+// Module 20474 (PanelSizeUtils)
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getMaxPanelWidth_PanelSizeUtilsTsx1({windowWidth:windowWidth,connected:connected,safeAreaLeft:safeAreaLeft,safeAreaRight:safeAreaRight}){let[VOICE_PANEL_DRAWER_MAX_WIDTH]=this.__closure;return Math.min(windowWidth,connected?windowWidth:Math.min(VOICE_PANEL_DRAWER_MAX_WIDTH,windowWidth-safeAreaLeft-safeAreaRight));})" }, VoicePanelConstants.VOICE_PANEL_DRAWER_MAX_WIDTH];

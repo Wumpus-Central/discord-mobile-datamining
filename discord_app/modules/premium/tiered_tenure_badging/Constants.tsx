@@ -1,6 +1,6 @@
-// === Module 9099: Constants ===
+// === Module 9100: Constants ===
 
-// Module 9099 (Constants)
+// Module 9100 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/Constants.tsx");

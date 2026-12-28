@@ -1,16 +1,16 @@
-// === Module 20077: AutoAnalytics ===
+// === Module 20082: AutoAnalytics ===
 
-// Module 20077 (AutoAnalytics)
+// Module 20082 (AutoAnalytics)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8467 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8471 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 20078 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 20079 */;
-import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 20080 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 20081 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8468 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8472 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 20083 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 20084 */;
+import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 20085 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 20086 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;

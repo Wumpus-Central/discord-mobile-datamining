@@ -1,6 +1,6 @@
-// === Module 19030: ? ===
+// === Module 19038: ? ===
 
-// Module 19030
+// Module 19038
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MiniaturesSpotIllustration-2x.png.js");

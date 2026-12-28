@@ -1,9 +1,9 @@
-// === Module 13628: CommandDetailsOverflowMenu ===
+// === Module 13630: CommandDetailsOverflowMenu ===
 
-// Module 13628 (CommandDetailsOverflowMenu)
+// Module 13630 (CommandDetailsOverflowMenu)
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import _modDef8090 from "module_8090" /* 8090 */;
+import _modDef8091 from "module_8091" /* 8091 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,30 +23,30 @@ export default function CommandDetailsOverflowMenu(commandId) {
         ClipboardUtils.copy(commandId);
         ToastUtils.presentIdCopied();
       };
-      obj.IconComponent = tmp(11910).IdIcon;
+      obj.IconComponent = tmp(11911).IdIcon;
       items = [obj];
       const obj2 = {
         items,
         children(ref) {
               const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8090 };
+              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8091 };
               const merged1 = Object.assign(merged);
               const intl = commandId(1114).intl;
               obj.accessibilityLabel = intl.string(commandId(1114).t.PdRCRg);
               obj.maxFontSizeMultiplier = 1.5;
-              return jsx(commandId(8275).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8090 });
+              return jsx(commandId(8276).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8091 });
             }
       };
-      return jsx(tmp(10250).ContextMenu, {
+      return jsx(tmp(10251).ContextMenu, {
         items,
         children(ref) {
               const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8090 };
+              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8091 };
               const merged1 = Object.assign(merged);
               const intl = commandId(1114).intl;
               obj.accessibilityLabel = intl.string(commandId(1114).t.PdRCRg);
               obj.maxFontSizeMultiplier = 1.5;
-              return jsx(commandId(8275).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8090 });
+              return jsx(commandId(8276).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef8091 });
             }
       });
     }

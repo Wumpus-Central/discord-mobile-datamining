@@ -1,12 +1,12 @@
-// === Module 18947: GuildRoleSubscriptionsRow ===
+// === Module 18955: GuildRoleSubscriptionsRow ===
 
-// Module 18947 (GuildRoleSubscriptionsRow)
+// Module 18955 (GuildRoleSubscriptionsRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13800 */;
-import _modDef14276 from "module_14276" /* 14276 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13802 */;
+import _modDef14278 from "module_14278" /* 14278 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,14 +29,14 @@ export default function GuildRoleSubscriptionsRow(selected) {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
   }, items);
   const callback1 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18948, dependencyMap.paths), c1, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18956, dependencyMap.paths), c1, {
       guildId: id,
       onClose() {
         c1(dependencyMap[8]).hideActionSheet(closure_1_1);
       }
     });
   }, items1);
-  const ChannelModes = id(13800).ChannelModes;
+  const ChannelModes = id(13802).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp6 = tmp4;
@@ -54,7 +54,7 @@ export default function GuildRoleSubscriptionsRow(selected) {
   const intl2 = tmp6(1114).intl;
   obj2.name = intl2.string(tmp6(1114).t["KzCF/6"]);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp6(13800).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp6(13800).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef14276 });
+  obj.name = jsx(tmp6(13802).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp6(13802).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef14278 });
   return <tmp8 onPress={callback} onLongPress={callback1} style={closure_7().container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} />;
 };

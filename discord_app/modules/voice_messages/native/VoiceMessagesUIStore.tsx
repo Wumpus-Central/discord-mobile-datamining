@@ -1,11 +1,11 @@
-// === Module 13456: VoiceMessagesUIStore ===
+// === Module 13458: VoiceMessagesUIStore ===
 
-// Module 13456 (VoiceMessagesUIStore)
+// Module 13458 (VoiceMessagesUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import springPresets from "springPresets" /* 5942 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13457 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13459 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 ({ VoiceMessageAnimationState: c2, WAVEFORM_WAVE_MAX_VALUE: c3 } = VoiceMessageConstants);
 let obj = module_560.create(() => {
-  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "String", showVoiceMessagesTooltip: "2026-06-quest-home-layout-visual-tweaks", savedVoiceMessageUploadData: "user", isVoiceMessageButtonMounted: null, isUsingHoldGesture: null };
+  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "String", showVoiceMessagesTooltip: "(function ChannelCallModalTsx1(){let[width]=this.__closure;return[0,-width];})", savedVoiceMessageUploadData: "(function ChannelCallModalTsx2(){let[scheduleOnRN,dismissKeyboard]=this.__closure;scheduleOnRN(dismissKeyboard);})", isVoiceMessageButtonMounted: "(function ChannelCallModalTsx3(){let[voiceChatDrawerStoreState]=this.__closure;return voiceChatDrawerStoreState;})", isUsingHoldGesture: "(function ChannelCallModalTsx4(){let[translateX,width]=this.__closure;translateX.set(-width);})" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
   obj.voiceMessageAnimationState = _mod1662.makeMutable(items);

@@ -1,6 +1,6 @@
-// === Module 12736: startAuthorizationNoHook ===
+// === Module 12738: startAuthorizationNoHook ===
 
-// Module 12736 (startAuthorizationNoHook)
+// Module 12738 (startAuthorizationNoHook)
 import LinkingDefault from "Linking" /* 6113 */;
 import useAuthorizationApp from "useAuthorizationApp" /* 7839 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

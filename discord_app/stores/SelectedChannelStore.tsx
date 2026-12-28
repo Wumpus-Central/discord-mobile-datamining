@@ -9,7 +9,7 @@ import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15575 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15582 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -417,9 +417,9 @@ prototype["getCurrentlySelectedChannelId"] = function getCurrentlySelectedChanne
   }
   return tmp;
 };
-prototype["getLastSelectedChannelId"] = function getLastSelectedChannelId(arg0) {
-  if (null != arg0) {
-    let tmp = dependencyMap[arg0];
+prototype["getLastSelectedChannelId"] = function getLastSelectedChannelId(guildIdForGenericRedirect) {
+  if (null != guildIdForGenericRedirect) {
+    let tmp = dependencyMap[guildIdForGenericRedirect];
   } else {
     tmp = c5;
   }

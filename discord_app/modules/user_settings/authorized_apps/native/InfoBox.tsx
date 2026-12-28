@@ -1,6 +1,6 @@
-// === Module 12298: InfoBox ===
+// === Module 12300: InfoBox ===
 
-// Module 12298 (InfoBox)
+// Module 12300 (InfoBox)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;

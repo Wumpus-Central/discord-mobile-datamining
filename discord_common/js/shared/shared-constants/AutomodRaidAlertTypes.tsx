@@ -1,6 +1,6 @@
-// === Module 8712: AutomodRaidAlertTypes ===
+// === Module 8713: AutomodRaidAlertTypes ===
 
-// Module 8712 (AutomodRaidAlertTypes)
+// Module 8713 (AutomodRaidAlertTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodRaidAlertTypes.tsx");

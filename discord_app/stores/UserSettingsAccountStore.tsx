@@ -1,6 +1,6 @@
-// === Module 8444: UserSettingsAccountStore ===
+// === Module 8445: UserSettingsAccountStore ===
 
-// Module 8444 (UserSettingsAccountStore)
+// Module 8445 (UserSettingsAccountStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserStore from "UserStore" /* 1392 */;

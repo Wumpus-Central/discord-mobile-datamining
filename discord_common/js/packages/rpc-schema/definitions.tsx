@@ -1,6 +1,6 @@
-// === Module 16867: definitions ===
+// === Module 16875: definitions ===
 
-// Module 16867 (definitions)
+// Module 16875 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2154 */;
@@ -9,14 +9,14 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8112 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10843 */;
-import ActivityPlatform from "ActivityPlatform" /* 14755 */;
-import ThermalStates from "ThermalStates" /* 16864 */;
-import SKUTypes from "SKUTypes" /* 16868 */;
-import discord_common_helpers from "discord_common/helpers" /* 16869 */;
-import contextMenuIcons from "contextMenuIcons" /* 16870 */;
-import Constants from "Constants" /* 11197 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10844 */;
+import ActivityPlatform from "ActivityPlatform" /* 14759 */;
+import ThermalStates from "ThermalStates" /* 16872 */;
+import SKUTypes from "SKUTypes" /* 16876 */;
+import discord_common_helpers from "discord_common/helpers" /* 16877 */;
+import contextMenuIcons from "contextMenuIcons" /* 16878 */;
+import Constants from "Constants" /* 11198 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {
@@ -2682,7 +2682,7 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "colors", response: "Math" },
+  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "colors", response: "apply" },
   [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: {
     embeddedAppSDK: true,
     request(string) {

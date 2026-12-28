@@ -1,9 +1,9 @@
-// === Module 20671: ManagerRegistry ===
+// === Module 20676: ManagerRegistry ===
 
-// Module 20671 (ManagerRegistry)
+// Module 20676 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21470 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21475 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21476 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21481 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

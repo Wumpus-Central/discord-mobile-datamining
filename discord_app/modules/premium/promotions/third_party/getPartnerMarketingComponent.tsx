@@ -1,10 +1,10 @@
-// === Module 10566: getPartnerMarketingComponent ===
+// === Module 10567: getPartnerMarketingComponent ===
 
-// Module 10566 (getPartnerMarketingComponent)
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9833 */;
+// Module 10567 (getPartnerMarketingComponent)
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9834 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
-import PromotionsStore from "PromotionsStore" /* 9830 */;
+import PromotionsStore from "PromotionsStore" /* 9831 */;
 
 const require = globalThis.__r;
 

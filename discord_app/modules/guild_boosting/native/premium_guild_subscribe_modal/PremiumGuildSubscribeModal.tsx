@@ -46,11 +46,11 @@ export default function PremiumGuildSubscribeModal(arg0) {
           headerLeft: NavigatorHeader.getHeaderCloseButton(BoostingActionCreators.closeApplyBoostModal),
           headerRight: function renderSettingsButton() {
                 if (obj.isThemeDark(theme.theme)) {
-                  let tmp4Result = guildBoostSlots(15580);
+                  let tmp4Result = guildBoostSlots(15587);
                 } else {
-                  tmp4Result = guildBoostSlots(15581);
+                  tmp4Result = guildBoostSlots(15588);
                 }
-                let obj2 = { source: tmp4Result, IconComponent: guildId(10948).SettingsIcon, accessibilityLabel: null, accessibilityHint: null, onPress: null };
+                let obj2 = { source: tmp4Result, IconComponent: guildId(10949).SettingsIcon, accessibilityLabel: null, accessibilityHint: null, onPress: null };
                 const intl = guildId(1114).intl;
                 obj2.accessibilityLabel = intl.string(guildId(1114).t["3D5yo/"]);
                 const intl2 = guildId(1114).intl;
@@ -61,9 +61,9 @@ export default function PremiumGuildSubscribeModal(arg0) {
                   const obj2 = { destinationPane: constants.GUILD_BOOSTING };
                   closure_1_0(6258).closeApplyBoostModal();
                   const obj3 = closure_1_0(6258);
-                  closure_1_0(8443).openUserSettings({ screen: constants.GUILD_BOOSTING });
+                  closure_1_0(8444).openUserSettings({ screen: constants.GUILD_BOOSTING });
                 };
-                return closure_1_8(guildId(8095).HeaderActionButton, obj2);
+                return closure_1_8(guildId(8096).HeaderActionButton, obj2);
               },
           headerTitle(children) {
                 children = children.children;
@@ -80,7 +80,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
               },
           render(arg0) {
                 const merged = Object.assign(arg0);
-                return closure_1_8(guildBoostSlots(15582), {});
+                return closure_1_8(guildBoostSlots(15589), {});
               }
         };
         obj5[constants.OVERVIEW] = obj7;
@@ -90,7 +90,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
         obj8.headerTitle = intl.string(util.t.VJEVbu);
         obj8.render = function render(arg0) {
           const merged = Object.assign(arg0);
-          return closure_1_8(guildBoostSlots(15617), {});
+          return closure_1_8(guildBoostSlots(15624), {});
         };
         obj5[constants.CONFIRMATION] = obj8;
         obj4.screens = obj5;

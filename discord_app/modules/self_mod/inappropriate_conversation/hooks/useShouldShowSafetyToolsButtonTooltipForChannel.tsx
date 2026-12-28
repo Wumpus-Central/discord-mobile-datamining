@@ -1,12 +1,12 @@
-// === Module 12207: useShouldShowSafetyToolsButtonTooltipForChannel ===
+// === Module 12209: useShouldShowSafetyToolsButtonTooltipForChannel ===
 
-// Module 12207 (useShouldShowSafetyToolsButtonTooltipForChannel)
+// Module 12209 (useShouldShowSafetyToolsButtonTooltipForChannel)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10882 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12167 */;
-import useInappropriateConversationSafetyToolsWarningForChannel from "useInappropriateConversationSafetyToolsWarningForChannel" /* 12208 */;
-import useShouldShowInitialSafetyToolsButtonTooltip from "useShouldShowInitialSafetyToolsButtonTooltip" /* 12209 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 12210 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12169 */;
+import useInappropriateConversationSafetyToolsWarningForChannel from "useInappropriateConversationSafetyToolsWarningForChannel" /* 12210 */;
+import useShouldShowInitialSafetyToolsButtonTooltip from "useShouldShowInitialSafetyToolsButtonTooltip" /* 12211 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 12212 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

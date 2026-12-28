@@ -1,6 +1,6 @@
-// === Module 16478: ClipsDefaultSettingsUtils ===
+// === Module 16486: ClipsDefaultSettingsUtils ===
 
-// Module 16478 (ClipsDefaultSettingsUtils)
+// Module 16486 (ClipsDefaultSettingsUtils)
 import ClipsConstants from "ClipsConstants" /* 6739 */;
 import size from "module_2" /* 2 */;
 

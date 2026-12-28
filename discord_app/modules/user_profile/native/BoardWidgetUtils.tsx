@@ -1,10 +1,10 @@
-// === Module 15480: BoardWidgetUtils ===
+// === Module 15488: BoardWidgetUtils ===
 
-// Module 15480 (BoardWidgetUtils)
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8029 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8032 */;
-import WidgetUtils from "WidgetUtils" /* 11032 */;
+// Module 15488 (BoardWidgetUtils)
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8034 */;
+import WidgetUtils from "WidgetUtils" /* 11033 */;
 import size from "module_2" /* 2 */;
 
 function isBoardWidget(widget) {

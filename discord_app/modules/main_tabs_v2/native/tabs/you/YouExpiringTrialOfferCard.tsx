@@ -1,15 +1,15 @@
-// === Module 20145: YouExpiringTrialOfferCard ===
+// === Module 20150: YouExpiringTrialOfferCard ===
 
-// Module 20145 (YouExpiringTrialOfferCard)
+// Module 20150 (YouExpiringTrialOfferCard)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useCountdownDefault from "useCountdown" /* 6215 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 20146 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 20151 */;
 import noop from "module_19" /* 19 */;
-import NoticeStore from "NoticeStore" /* 16160 */;
+import NoticeStore from "NoticeStore" /* 16168 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -49,7 +49,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = useCountdownDefault(num, closure_15);
-  shouldShowExpiringTrialOfferCard = navigateToPremium(20144).useShouldShowExpiringTrialOfferCard();
+  shouldShowExpiringTrialOfferCard = navigateToPremium(20149).useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {
     let tmp = shouldShowExpiringTrialOfferCard;
@@ -164,5 +164,5 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
   } else {
     return null;
   }
-  const tmp4Result = navigateToPremium(20144);
+  const tmp4Result = navigateToPremium(20149);
 };

@@ -1,6 +1,6 @@
-// === Module 15509: deferJoinActivityInChannel ===
+// === Module 15517: deferJoinActivityInChannel ===
 
-// Module 15509 (deferJoinActivityInChannel)
+// Module 15517 (deferJoinActivityInChannel)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

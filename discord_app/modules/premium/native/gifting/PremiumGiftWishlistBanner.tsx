@@ -1,10 +1,10 @@
-// === Module 10747: PremiumGiftWishlistBanner ===
+// === Module 10748: PremiumGiftWishlistBanner ===
 
-// Module 10747 (PremiumGiftWishlistBanner)
+// Module 10748 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10752 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10753 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ const PremiumConstants = fn(1394);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, SKUProductLines: closure_11 } = Constants);
 let closure_12 = fn(1073).CollectiblesMobileShopScreen;
-const UserProfileSections = fn(8981).UserProfileSections;
+const UserProfileSections = fn(8982).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;

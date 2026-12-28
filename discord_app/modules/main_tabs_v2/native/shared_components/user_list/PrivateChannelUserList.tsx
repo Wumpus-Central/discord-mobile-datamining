@@ -1,12 +1,12 @@
-// === Module 13659: PrivateChannelUserList ===
+// === Module 13661: PrivateChannelUserList ===
 
-// Module 13659 (PrivateChannelUserList)
+// Module 13661 (PrivateChannelUserList)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8918 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13661 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13663 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

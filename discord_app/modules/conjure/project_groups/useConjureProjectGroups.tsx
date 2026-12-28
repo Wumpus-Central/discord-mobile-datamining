@@ -1,8 +1,8 @@
-// === Module 15043: useConjureProjectGroups ===
+// === Module 15049: useConjureProjectGroups ===
 
-// Module 15043 (useConjureProjectGroups)
-import conjureProjectGroups from "conjureProjectGroups" /* 15044 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 15045 */;
+// Module 15049 (useConjureProjectGroups)
+import conjureProjectGroups from "conjureProjectGroups" /* 15050 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 15051 */;
 import noop from "module_19" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import UserStore from "UserStore" /* 1392 */;

@@ -1,11 +1,11 @@
-// === Module 15722: RedesignNotificationModal ===
+// === Module 15729: RedesignNotificationModal ===
 
-// Module 15722 (RedesignNotificationModal)
+// Module 15729 (RedesignNotificationModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13842 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13843 */;
-import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 14138 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13844 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13845 */;
+import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 14140 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,8 +46,8 @@ class RedesignNotificationModal {
   }
 }
 const View = fn(17).View;
-const PermissionStateType = fn(13836).PermissionStateType;
-const NotificationPermissionConstants = fn(13841);
+const PermissionStateType = fn(13838).PermissionStateType;
+const NotificationPermissionConstants = fn(13843);
 ({ EventActionLocation: closure_6, EventActionType: metroImportDefault } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;

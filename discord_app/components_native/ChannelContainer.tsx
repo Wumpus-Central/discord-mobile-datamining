@@ -1,12 +1,12 @@
-// === Module 11361: ChannelContainer ===
+// === Module 11362: ChannelContainer ===
 
-// Module 11361 (ChannelContainer)
+// Module 11362 (ChannelContainer)
 import initialize from "initialize" /* 504 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
-import common_NotificationsDefault from "common/Notifications" /* 11362 */;
-import useChannelStylesShared from "useChannelStylesShared" /* 12082 */;
+import common_NotificationsDefault from "common/Notifications" /* 11363 */;
+import useChannelStylesShared from "useChannelStylesShared" /* 12084 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -51,7 +51,7 @@ export function ChannelContainer(children) {
   ({ channel, isStageChannel } = stateFromStoresObject);
   let tmp5 = !isStageChannel;
   if (isStageChannel) {
-    tmp5 = channelId(10161)(stateFromStoresObject.voiceChannelId);
+    tmp5 = channelId(10162)(stateFromStoresObject.voiceChannelId);
   }
   const items1 = [LurkingStore];
   let isPrivateResult = null != channel;
@@ -104,13 +104,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(channelId(12083), obj4);
+      tmp15 = closure_10(channelId(12085), obj4);
     }
   }
   const items3 = [tmp15, children.children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(channelId(12103), obj5);
+    tmp5 = closure_10(channelId(12105), obj5);
   }
   items3[2] = tmp5;
   obj3.children = items3;

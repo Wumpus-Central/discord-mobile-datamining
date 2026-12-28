@@ -1,10 +1,10 @@
-// === Module 12150: useSafeAreaInsetsSharedValue ===
+// === Module 12152: useSafeAreaInsetsSharedValue ===
 
-// Module 12150 (useSafeAreaInsetsSharedValue)
+// Module 12152 (useSafeAreaInsetsSharedValue)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
 import AppEntryKey from "AppEntryKey" /* 1650 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 12151 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12123 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 12153 */;
 import module_1662_mod from "module_1662" /* 1662 */;
 import useSafeAreaInsets_mod from "useSafeAreaInsets" /* 1637 */;
 import size from "module_2" /* 2 */;

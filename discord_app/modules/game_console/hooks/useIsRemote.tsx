@@ -1,6 +1,6 @@
-// === Module 10160: useIsRemote ===
+// === Module 10161: useIsRemote ===
 
-// Module 10160 (useIsRemote)
+// Module 10161 (useIsRemote)
 import initialize from "initialize" /* 504 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
 

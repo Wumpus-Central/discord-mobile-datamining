@@ -1,6 +1,6 @@
-// === Module 11934: DeviceConstants ===
+// === Module 11935: DeviceConstants ===
 
-// Module 11934 (DeviceConstants)
+// Module 11935 (DeviceConstants)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ VIDEO: "ALAssetTypeVideo", PHOTO: "ALAssetTypePhoto" });

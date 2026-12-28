@@ -1,8 +1,8 @@
-// === Module 8032: UserProfileClipsGalleryWidgetTypes ===
+// === Module 8034: UserProfileClipsGalleryWidgetTypes ===
 
-// Module 8032 (UserProfileClipsGalleryWidgetTypes)
+// Module 8034 (UserProfileClipsGalleryWidgetTypes)
 import _modDef1348 from "module_1348" /* 1348 */;
-import WidgetType from "WidgetType" /* 8028 */;
+import WidgetType from "WidgetType" /* 8030 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {

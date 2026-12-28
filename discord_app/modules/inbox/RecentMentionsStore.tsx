@@ -1,6 +1,6 @@
-// === Module 9289: RecentMentionsStore ===
+// === Module 9290: RecentMentionsStore ===
 
-// Module 9289 (RecentMentionsStore)
+// Module 9290 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -9,7 +9,7 @@ import AgeGateUtils from "AgeGateUtils" /* 6068 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
 import isMessageMentioned from "isMessageMentioned" /* 6716 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9290 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9291 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

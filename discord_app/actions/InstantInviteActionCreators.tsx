@@ -1,6 +1,6 @@
-// === Module 8164: InstantInviteActionCreators ===
+// === Module 8165: InstantInviteActionCreators ===
 
-// Module 8164 (InstantInviteActionCreators)
+// Module 8165 (InstantInviteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -15,11 +15,11 @@ import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6159 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
 import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6802 */;
 import showNSFWGuildJoinGate from "showNSFWGuildJoinGate" /* 7896 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 8178 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12280 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 14213 */;
-import generateDynamicLinkDefault from "generateDynamicLink" /* 15518 */;
-import ProtocolUtilsDefault from "ProtocolUtils" /* 15520 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 8179 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12282 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14215 */;
+import generateDynamicLinkDefault from "generateDynamicLink" /* 15526 */;
+import ProtocolUtilsDefault from "ProtocolUtils" /* 15528 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
@@ -28,7 +28,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import InstantInviteStore from "InstantInviteStore" /* 8165 */;
+import InstantInviteStore from "InstantInviteStore" /* 8166 */;
 import InviteStore from "InviteStore" /* 6024 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -552,13 +552,13 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F96136 */ function() { ... });
+                      let nextPromise = resolved.then(/* F96226 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[40]).dispatch(obj2);
                       let invite = closure_2_21.getInvite(closure_1_0);
                       let tmp4Result = closure_2_1(closure_2_3[40]);
-                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F96137 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F96227 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -652,7 +652,7 @@ export default {
       tmp(572).dispatch(obj2);
       dependencyMap = InviteStore.getInvite(code);
       const tmpResult = tmp(572);
-      return tmp(15510)(code, arg1, arg2).then((result) => {
+      return tmp(15518)(code, arg1, arg2).then((result) => {
         ({ invite, code, cancelled, status, rateLimitedLocally } = result);
         if (cancelled) {
           if (closure_2_21.getInvite(code) === closure_3) {
@@ -1925,27 +1925,27 @@ export default {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        obj(15515).onOpenHubInvite(flags);
-        const obj6 = obj(15515);
+        obj(15523).onOpenHubInvite(flags);
+        const obj6 = obj(15523);
       }
     }
     let num = flags.flags;
     if (num == null) {
       num = 0;
     }
-    let hasFlagResult = dMFromUserId(1410).hasFlag(num, dMFromUserId(8178).GuildInviteFlags.IS_GUEST_INVITE);
+    let hasFlagResult = dMFromUserId(1410).hasFlag(num, dMFromUserId(8179).GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
-      hasFlagResult = tmp6(1410).hasFlag(num, tmp6(8178).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      hasFlagResult = tmp6(1410).hasFlag(num, tmp6(8179).GuildInviteFlags.IS_APPLICATION_BYPASS);
       const tmp6Result = tmp6(1410);
     }
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(15516).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(15516);
+            const result1 = tmp6(15524).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(15524);
           }
-          tmp6Result3 = tmp6(15516);
+          tmp6Result3 = tmp6(15524);
         }
       }
     }
@@ -2409,9 +2409,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(15518).generateAttemptId();
+    const attemptId = tmp18(15526).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(15518);
+    const tmp18Result = tmp18(15526);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }

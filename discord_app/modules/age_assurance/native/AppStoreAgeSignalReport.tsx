@@ -1,9 +1,9 @@
-// === Module 8396: AppStoreAgeSignalReport ===
+// === Module 8397: AppStoreAgeSignalReport ===
 
-// Module 8396 (AppStoreAgeSignalReport)
+// Module 8397 (AppStoreAgeSignalReport)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8248 */;
-import AppStoreAgeAssurance from "AppStoreAgeAssurance" /* 8397 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8249 */;
+import AppStoreAgeAssurance from "AppStoreAgeAssurance" /* 8398 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
@@ -615,13 +615,13 @@ export function resumeAppStoreAgeSignalReport() {
     c7 = null;
     let tmp6 = null != UserStore.getCurrentUser();
     if (tmp6) {
-      let result = connection(8248).isAppStoreAgeSignalSupported();
+      let result = connection(8249).isAppStoreAgeSignalSupported();
       if (result) {
         result = tmp3(6065).shouldCollectAppStoreSignal();
         const tmp3Result = tmp3(6065);
       }
       tmp6 = result;
-      let obj = connection(8248);
+      let obj = connection(8249);
       tmp3 = connection;
     }
     if (tmp6) {

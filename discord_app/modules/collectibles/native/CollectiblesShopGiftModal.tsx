@@ -1,17 +1,17 @@
-// === Module 14336: CollectiblesShopGiftModal ===
+// === Module 14340: CollectiblesShopGiftModal ===
 
-// Module 14336 (CollectiblesShopGiftModal)
+// Module 14340 (CollectiblesShopGiftModal)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import Navigator from "Navigator" /* 7534 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
-import generated_NoResults from "generated/NoResults" /* 11994 */;
-import openGiftModal from "openGiftModal" /* 14335 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14338 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14341 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
+import generated_NoResults from "generated/NoResults" /* 11995 */;
+import openGiftModal from "openGiftModal" /* 14339 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14342 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14345 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 
 require = fn;
 function CollectiblesShopGiftModalContent(product) {
@@ -115,14 +115,14 @@ export default function CollectiblesShopGiftModal(skuId) {
   let skuId1;
   ({ lockedRecipientUser, giftingOrigin } = skuId);
   const effect = noop.useEffect(() => {
-    const badge = skuId(9102).fetchBadge(skuId(8982).BadgeId.GIFTING);
+    const badge = skuId(9103).fetchBadge(skuId(8983).BadgeId.GIFTING);
   }, []);
   items = [CollectiblesCategoryStore];
   const items1 = [skuId];
   const stateFromStores = skuId(504).useStateFromStores(items, () => CollectiblesCategoryStore.getProduct(skuId), items1);
   const obj = skuId(504);
   const items2 = [];
-  const obj2 = skuId(9774);
+  const obj2 = skuId(9775);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const tmp5 = skuId1;
   const tmp6 = skuId1(7834);
@@ -143,8 +143,8 @@ export default function CollectiblesShopGiftModal(skuId) {
       const obj6 = { onDismiss: onGiftModalDismiss, title: null };
       const intl = tmp2(1114).intl;
       obj6.title = intl.string(tmp2(1114).t["JCFN/y"]);
-      tmp15Result = jsx(tmp5(10774), { onDismiss: onGiftModalDismiss, title: null });
-      const tmp5Result = tmp5(10774);
+      tmp15Result = jsx(tmp5(10775), { onDismiss: onGiftModalDismiss, title: null });
+      const tmp5Result = tmp5(10775);
     }
     tmp2Result = tmp2(2196);
   }

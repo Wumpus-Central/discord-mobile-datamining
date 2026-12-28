@@ -1,6 +1,6 @@
-// === Module 14768: useEmbeddedAppCSP ===
+// === Module 14772: useEmbeddedAppCSP ===
 
-// Module 14768 (useEmbeddedAppCSP)
+// Module 14772 (useEmbeddedAppCSP)
 import getURLForApplication from "getURLForApplication" /* 5583 */;
 import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8010 */;
 import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8011 */;

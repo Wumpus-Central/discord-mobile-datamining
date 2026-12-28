@@ -1,6 +1,6 @@
-// === Module 13737: getNextResourceChannel ===
+// === Module 13739: getNextResourceChannel ===
 
-// Module 13737 (getNextResourceChannel)
+// Module 13739 (getNextResourceChannel)
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
 
 const require = globalThis.__r;

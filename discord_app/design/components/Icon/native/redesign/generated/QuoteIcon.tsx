@@ -1,9 +1,9 @@
-// === Module 15423: QuoteIcon ===
+// === Module 15431: QuoteIcon ===
 
-// Module 15423 (QuoteIcon)
+// Module 15431 (QuoteIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod15424 from "module_15424" /* 15424 */;
+import _mod15432 from "module_15432" /* 15432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function QuoteIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15424, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15432, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

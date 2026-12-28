@@ -1,9 +1,9 @@
-// === Module 21436: NavigationTTIDispatcherManager ===
+// === Module 21442: NavigationTTIDispatcherManager ===
 
-// Module 21436 (NavigationTTIDispatcherManager)
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12697 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13451 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19438 */;
+// Module 21442 (NavigationTTIDispatcherManager)
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12699 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13453 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19446 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;

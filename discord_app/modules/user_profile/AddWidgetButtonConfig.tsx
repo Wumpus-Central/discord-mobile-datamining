@@ -1,15 +1,15 @@
-// === Module 16369: AddWidgetButtonConfig ===
+// === Module 16377: AddWidgetButtonConfig ===
 
-// Module 16369 (AddWidgetButtonConfig)
+// Module 16377 (AddWidgetButtonConfig)
 import util from "util" /* 1114 */;
 import _modDef2737 from "module_2737" /* 2737 */;
-import SampleGameWidgetData from "SampleGameWidgetData" /* 16370 */;
+import SampleGameWidgetData from "SampleGameWidgetData" /* 16378 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;
-const WIDGET_TITLES_BY_TYPE = fn(8030).WIDGET_TITLES_BY_TYPE;
+const WIDGET_TITLES_BY_TYPE = fn(8032).WIDGET_TITLES_BY_TYPE;
 const dependencyMap = {
-  [fn(8028).WidgetType.FAVORITE_GAMES]: {
+  [fn(8030).WidgetType.FAVORITE_GAMES]: {
     placeholder() {
       return { variant: "details", applicationId: SampleGameWidgetData.SampleGameIds.LEAGUE_OF_LEGENDS };
     },
@@ -18,7 +18,7 @@ const dependencyMap = {
       return intl.string(util.t.xJtdIm);
     }
   },
-  [fn(8028).WidgetType.CURRENT_GAMES]: {
+  [fn(8030).WidgetType.CURRENT_GAMES]: {
     placeholder() {
       return { variant: "details", applicationId: SampleGameWidgetData.SampleGameIds.VALORANT };
     },
@@ -27,7 +27,7 @@ const dependencyMap = {
       return intl.string(util.t.Ae8tRi);
     }
   },
-  [fn(8028).WidgetType.PLAYED_GAMES]: {
+  [fn(8030).WidgetType.PLAYED_GAMES]: {
     placeholder() {
       const obj = { variant: "grid", applicationIds: null };
       items = [SampleGameWidgetData.SampleGameIds.PEAK, SampleGameWidgetData.SampleGameIds.BATTLEFIELD_6, SampleGameWidgetData.SampleGameIds.REPO, SampleGameWidgetData.SampleGameIds.BALDURS_GATE_3];
@@ -39,7 +39,7 @@ const dependencyMap = {
       return intl.string(util.t["pBR+4j"]);
     }
   },
-  [fn(8028).WidgetType.WANT_TO_PLAY_GAMES]: {
+  [fn(8030).WidgetType.WANT_TO_PLAY_GAMES]: {
     placeholder() {
       const obj = { variant: "grid", applicationIds: null };
       items = [SampleGameWidgetData.SampleGameIds.MARVEL_RIVALS, SampleGameWidgetData.SampleGameIds.WORLD_OF_WARCRAFT, SampleGameWidgetData.SampleGameIds.RUST, SampleGameWidgetData.SampleGameIds.SILKSONG];
@@ -51,7 +51,7 @@ const dependencyMap = {
       return intl.string(util.t.NtoBi1);
     }
   },
-  [fn(8028).WidgetType.APPLICATION]: {
+  [fn(8030).WidgetType.APPLICATION]: {
     placeholder(applicationId) {
       return { variant: "application-widget", applicationId: applicationId.applicationId };
     },
@@ -68,7 +68,7 @@ const dependencyMap = {
       return intl.formatToPlainString(util.t.KfGahB, { applicationName });
     }
   },
-  [fn(8028).WidgetType.CLIPS_GALLERY]: {
+  [fn(8030).WidgetType.CLIPS_GALLERY]: {
     placeholder() {
       return { variant: "clips-gallery" };
     },

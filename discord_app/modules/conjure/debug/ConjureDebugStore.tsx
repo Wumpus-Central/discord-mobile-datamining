@@ -1,10 +1,10 @@
-// === Module 8039: ConjureDebugStore ===
+// === Module 8041: ConjureDebugStore ===
 
-// Module 8039 (ConjureDebugStore)
+// Module 8041 (ConjureDebugStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 8040 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
+import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 8042 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8043 */;
 
 require = fn;
 let closure_2 = { pending: false, info: null, error: null, observedAt: null };

@@ -1,12 +1,12 @@
-// === Module 18503: CollectiblesShopSetting ===
+// === Module 18511: CollectiblesShopSetting ===
 
-// Module 18503 (CollectiblesShopSetting)
+// Module 18511 (CollectiblesShopSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
-import ShopIcon from "ShopIcon" /* 13604 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
+import ShopIcon from "ShopIcon" /* 13606 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// === Module 20053: NoSearchResultsScreen ===
+// === Module 20058: NoSearchResultsScreen ===
 
-// Module 20053 (NoSearchResultsScreen)
-import SmartSearchUtils from "SmartSearchUtils" /* 12394 */;
-import TrackingDefault from "Tracking" /* 12413 */;
+// Module 20058 (NoSearchResultsScreen)
+import SmartSearchUtils from "SmartSearchUtils" /* 12396 */;
+import TrackingDefault from "Tracking" /* 12415 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12406 */;
+import SearchQueryStore from "SearchQueryStore" /* 12408 */;
 
 require = fn;
 const jsx = fn(21).jsx;

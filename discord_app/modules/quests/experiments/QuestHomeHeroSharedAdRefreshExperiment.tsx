@@ -1,6 +1,6 @@
-// === Module 10065: QuestHomeHeroSharedAdRefreshExperiment ===
+// === Module 10066: QuestHomeHeroSharedAdRefreshExperiment ===
 
-// Module 10065 (QuestHomeHeroSharedAdRefreshExperiment)
+// Module 10066 (QuestHomeHeroSharedAdRefreshExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

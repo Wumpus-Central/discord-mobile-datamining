@@ -1,8 +1,8 @@
-// === Module 15023: applyOrientationLock ===
+// === Module 15029: applyOrientationLock ===
 
-// Module 15023 (applyOrientationLock)
-import DeviceOrientation from "DeviceOrientation" /* 9174 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10126 */;
+// Module 15029 (applyOrientationLock)
+import DeviceOrientation from "DeviceOrientation" /* 9175 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10127 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/device/native/applyOrientationLock.tsx");

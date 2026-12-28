@@ -1,13 +1,13 @@
-// === Module 16951: MobileVoiceOverlayLifecycleManager ===
+// === Module 16959: MobileVoiceOverlayLifecycleManager ===
 
-// Module 16951 (MobileVoiceOverlayLifecycleManager)
+// Module 16959 (MobileVoiceOverlayLifecycleManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6269 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11515 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14889 */;
-import NativeMobileVoiceOverlayModuleDefault from "NativeMobileVoiceOverlayModule" /* 16958 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11516 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14895 */;
+import NativeMobileVoiceOverlayModuleDefault from "NativeMobileVoiceOverlayModule" /* 16966 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -17,22 +17,22 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SpeakingStore from "SpeakingStore" /* 6246 */;
 import UserStore from "UserStore" /* 1392 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14866 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14872 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 require = fn;
 const GUILD_VOCAL_CHANNELS_KEY = fn(5329).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-fn(16952);
-fn(16953);
-fn(16954);
-fn(16955);
-fn(8096);
-fn(15105);
-fn(16956);
-fn(16957);
-const registerAsset = fn(8442);
+fn(16960);
+fn(16961);
+fn(16962);
+fn(16963);
+fn(8097);
+fn(15111);
+fn(16964);
+fn(16965);
+const registerAsset = fn(8443);
 let items = [VoiceStateStore, RTCConnectionStore, MediaEngineStore];
 const constants3 = { DISABLED: 0, [0]: "DISABLED", NOT_SHOWING: 1, [1]: "NOT_SHOWING", WAITING_FOR_SERVICE: 2, [2]: "WAITING_FOR_SERVICE", SHOWING: 3, [3]: "SHOWING" };
 let obj = { useSpeaker: null, mute: null, disconnectFromVoice: null, getInvite: null, switchChannels: null, openDiscord: null, inviteLinkCopied: null, channelSelect: null, closeWindow: null, searchChannels: null, noResults: null };

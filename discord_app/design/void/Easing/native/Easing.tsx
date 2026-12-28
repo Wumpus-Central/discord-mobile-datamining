@@ -1,6 +1,6 @@
-// === Module 15930: Easing/Easing ===
+// === Module 15937: Easing/Easing ===
 
-// Module 15930 (Easing/Easing)
+// Module 15937 (Easing/Easing)
 import _mod1662 from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;
 

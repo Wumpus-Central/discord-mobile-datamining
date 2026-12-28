@@ -1,6 +1,6 @@
-// === Module 19437: VisibleChannelScreenStore ===
+// === Module 19445: VisibleChannelScreenStore ===
 
-// Module 19437 (VisibleChannelScreenStore)
+// Module 19445 (VisibleChannelScreenStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

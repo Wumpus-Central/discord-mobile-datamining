@@ -1,9 +1,9 @@
-// === Module 20597: VoicePanelVideoButton ===
+// === Module 20602: VoicePanelVideoButton ===
 
-// Module 20597 (VoicePanelVideoButton)
+// Module 20602 (VoicePanelVideoButton)
 import CameraRive from "CameraRive" /* 5501 */;
-import VideoIcon from "VideoIcon" /* 11403 */;
-import VideoSlashIcon2 from "VideoSlashIcon" /* 16317 */;
+import VideoIcon from "VideoIcon" /* 11404 */;
+import VideoSlashIcon2 from "VideoSlashIcon" /* 16325 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,8 +34,8 @@ export default function VideoButton(arg0) {
   let isVideoEnabled;
   let color;
   ({ props, wrapperSpecs } = arg0);
-  const voicePanelButtonStyles = isVideoEnabled(20590).useVoicePanelButtonStyles(wrapperSpecs);
-  const tmp5 = color(19228)(noop.useContext(color(12116)).channelId, "VoicePanelVideoButton");
+  const voicePanelButtonStyles = isVideoEnabled(20595).useVoicePanelButtonStyles(wrapperSpecs);
+  const tmp5 = color(19236)(noop.useContext(color(12118)).channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
   ({ videoSupported, videoBlocked } = tmp5);
   if (videoSupported) {
@@ -67,11 +67,11 @@ export default function VideoButton(arg0) {
     element.style = isVideoEnabled ? voicePanelButtonStyles.iconBgSelected : voicePanelButtonStyles.iconBg;
     if (videoBlocked) {
       const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-      memo = jsx(tmp3(15166).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
+      memo = jsx(tmp3(15174).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
     }
     element.children = memo;
-    return jsx(tmp(20591), { onPress: tmp6, disabled: null, props: null, accessibilityLabel: null, style: null, children: null });
+    return jsx(tmp(20596), { onPress: tmp6, disabled: null, props: null, accessibilityLabel: null, style: null, children: null });
   }
-  const obj2 = isVideoEnabled(20590);
+  const obj2 = isVideoEnabled(20595);
   tmp = color;
 };

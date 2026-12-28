@@ -1,8 +1,8 @@
-// === Module 17319: BlockedUserRowV2 ===
+// === Module 17327: BlockedUserRowV2 ===
 
-// Module 17319 (BlockedUserRowV2)
+// Module 17327 (BlockedUserRowV2)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -38,7 +38,7 @@ function BlockedUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(17320).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(17328).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {

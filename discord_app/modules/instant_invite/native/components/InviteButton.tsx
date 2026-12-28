@@ -1,6 +1,6 @@
-// === Module 10992: InviteButton ===
+// === Module 10993: InviteButton ===
 
-// Module 10992 (InviteButton)
+// Module 10993 (InviteButton)
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import noop from "module_19" /* 19 */;

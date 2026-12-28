@@ -1,8 +1,8 @@
-// === Module 19593: useMediaKeyboardConfig ===
+// === Module 19609: useMediaKeyboardConfig ===
 
-// Module 19593 (useMediaKeyboardConfig)
+// Module 19609 (useMediaKeyboardConfig)
 import Server from "Server" /* 2126 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13694 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13696 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,11 +16,11 @@ export default function useMediaKeyboardConfig(arg0) {
   ({ channel, context } = arg0);
   MediaKeyboardTarget = undefined;
   let mediaKeyboardDraftType;
-  const tmp4 = context(8629).useCanPostPollsInChannel(channel) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp4 = context(8630).useCanPostPollsInChannel(channel) && context.target !== MediaKeyboardTarget.COMMAND;
   importDefault = tmp4;
   const tmp5 = useUploadDisabledDefault(channel);
   dependencyMap = tmp5;
-  let obj = context(8629);
+  let obj = context(8630);
   let canStartThread = context(7946).useCanStartThread(channel);
   if (canStartThread) {
     const GUILD_THREADS_ONLY = mediaKeyboardDraftType.GUILD_THREADS_ONLY;
@@ -33,10 +33,10 @@ export default function useMediaKeyboardConfig(arg0) {
     canStartThread = !tmp;
   }
   const tmp2Result = context(7946);
-  const tmp8 = context(11236).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp8 = context(11237).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result3 = context(11236);
-  mediaKeyboardDraftType = context(11920).getMediaKeyboardDraftType(context.target);
+  const tmp2Result3 = context(11237);
+  mediaKeyboardDraftType = context(11921).getMediaKeyboardDraftType(context.target);
   items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(() => {
     const target = context.target;

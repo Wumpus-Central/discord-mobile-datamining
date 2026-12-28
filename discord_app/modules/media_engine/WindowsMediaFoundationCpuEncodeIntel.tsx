@@ -1,6 +1,6 @@
-// === Module 16544: WindowsMediaFoundationCpuEncodeIntel ===
+// === Module 16552: WindowsMediaFoundationCpuEncodeIntel ===
 
-// Module 16544 (WindowsMediaFoundationCpuEncodeIntel)
+// Module 16552 (WindowsMediaFoundationCpuEncodeIntel)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

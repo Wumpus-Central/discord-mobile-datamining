@@ -1,9 +1,9 @@
-// === Module 20646: updateDynamicSuperProperties ===
+// === Module 20651: updateDynamicSuperProperties ===
 
-// Module 20646 (updateDynamicSuperProperties)
+// Module 20651 (updateDynamicSuperProperties)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6237 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 10063 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10064 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/analytics/updateDynamicSuperProperties.tsx");

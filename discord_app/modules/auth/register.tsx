@@ -1,6 +1,6 @@
-// === Module 18696: auth/register ===
+// === Module 18704: auth/register ===
 
-// Module 18696 (auth/register)
+// Module 18704 (auth/register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
@@ -8,9 +8,9 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
 import APIErrorDefault from "APIError" /* 6079 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6159 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18697 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 18698 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18699 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18705 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 18706 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18707 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -124,7 +124,7 @@ let closure_12 = async function _registerPhone(arg0) {
             phone2 = phone.phone;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -278,7 +278,7 @@ function registerFull(giftCodeSKUId) {
     }
   });
 }
-const ParentalConsentStore = fn(15711);
+const ParentalConsentStore = fn(15718);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, AnalyticsSections: metroImportDefault, Endpoints: closure_8 } = Constants);
 const AgeGateConstants = fn(1096);

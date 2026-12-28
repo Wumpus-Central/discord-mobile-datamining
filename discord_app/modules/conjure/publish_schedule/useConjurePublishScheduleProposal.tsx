@@ -1,6 +1,6 @@
-// === Module 19808: useConjurePublishScheduleProposal ===
+// === Module 19813: useConjurePublishScheduleProposal ===
 
-// Module 19808 (useConjurePublishScheduleProposal)
+// Module 19813 (useConjurePublishScheduleProposal)
 import _modDef4499 from "module_4499" /* 4499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -103,9 +103,9 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   let formatToPlainStringResult = null;
   if (trigger.next_run_at > _slicedToArray(noop.useState(() => Date.now()), 1)[0]) {
     let intl = tmp(1114).intl;
-    const obj2 = { time: tmp(11300).formatPublishScheduleTime(trigger.next_run_at) };
+    const obj2 = { time: tmp(11301).formatPublishScheduleTime(trigger.next_run_at) };
     formatToPlainStringResult = intl.formatToPlainString(_modDef4499.orZDqY, obj2);
-    const tmpResult = tmp(11300);
+    const tmpResult = tmp(11301);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };
   const tmp4 = _slicedToArray(noop.useState("idle"), 2);

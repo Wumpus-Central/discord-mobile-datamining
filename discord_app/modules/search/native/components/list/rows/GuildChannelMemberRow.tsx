@@ -1,7 +1,7 @@
-// === Module 19995: GuildChannelMemberRow ===
+// === Module 20000: GuildChannelMemberRow ===
 
-// Module 19995 (GuildChannelMemberRow)
-import UserRowDefault from "UserRow" /* 10822 */;
+// Module 20000 (GuildChannelMemberRow)
+import UserRowDefault from "UserRow" /* 10823 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

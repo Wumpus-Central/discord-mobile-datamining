@@ -1,10 +1,10 @@
-// === Module 10658: BalanceWidgetPillButton ===
+// === Module 10659: BalanceWidgetPillButton ===
 
-// Module 10658 (BalanceWidgetPillButton)
+// Module 10659 (BalanceWidgetPillButton)
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import _modDef8960 from "module_8960" /* 8960 */;
-import IndicatorDot from "IndicatorDot" /* 9016 */;
+import _modDef8961 from "module_8961" /* 8961 */;
+import IndicatorDot from "IndicatorDot" /* 9017 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 9612: ThirdPartyGameApplicationWebsiteCategory ===
+// === Module 9613: ThirdPartyGameApplicationWebsiteCategory ===
 
-// Module 9612 (ThirdPartyGameApplicationWebsiteCategory)
+// Module 9613 (ThirdPartyGameApplicationWebsiteCategory)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ThirdPartyGameApplicationWebsiteCategory.tsx");

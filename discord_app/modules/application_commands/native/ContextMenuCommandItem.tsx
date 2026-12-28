@@ -1,12 +1,12 @@
-// === Module 20219: ContextMenuCommandItem ===
+// === Module 20224: ContextMenuCommandItem ===
 
-// Module 20219 (ContextMenuCommandItem)
+// Module 20224 (ContextMenuCommandItem)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import TableRow from "TableRow" /* 7022 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13689 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13691 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,7 +44,7 @@ export default function ContextMenuCommandItem(item) {
   }, items);
   const tmp = closure_6();
   const tmp5 = item;
-  const applicationCommandsIconSource = item(13689).getApplicationCommandsIconSource(section);
+  const applicationCommandsIconSource = item(13691).getApplicationCommandsIconSource(section);
   const obj2 = { accessibilityLabel: memo, onPress, label: item.displayName, icon: null, trailing: null, start: null, end: null };
   let tmp8Result = null != applicationCommandsIconSource;
   if (tmp8Result) {

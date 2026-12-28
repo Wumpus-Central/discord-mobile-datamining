@@ -1,10 +1,10 @@
-// === Module 21254: CoinsAndBagSpotIllustration ===
+// === Module 21260: CoinsAndBagSpotIllustration ===
 
-// Module 21254 (CoinsAndBagSpotIllustration)
+// Module 21260 (CoinsAndBagSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef21255 from "module_21255" /* 21255 */;
-import _modDef21256 from "module_21256" /* 21256 */;
-import _modDef21257 from "module_21257" /* 21257 */;
+import _modDef21261 from "module_21261" /* 21261 */;
+import _modDef21262 from "module_21262" /* 21262 */;
+import _modDef21263 from "module_21263" /* 21263 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class CoinsAndBagSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21255 }, 3: null };
-let obj2 = { uri: _modDef21255 };
-obj[2] = { uri: _modDef21256 };
-const obj3 = { uri: _modDef21256 };
-obj[3] = { uri: _modDef21257 };
+let obj = { 1: null, 2: { uri: _modDef21261 }, 3: null };
+let obj2 = { uri: _modDef21261 };
+obj[2] = { uri: _modDef21262 };
+const obj3 = { uri: _modDef21262 };
+obj[3] = { uri: _modDef21263 };
 CoinsAndBagSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CoinsAndBagSpotIllustration.native.tsx");

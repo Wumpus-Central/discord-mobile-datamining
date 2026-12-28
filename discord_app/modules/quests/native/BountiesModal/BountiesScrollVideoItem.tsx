@@ -1,15 +1,15 @@
-// === Module 17555: BountiesScrollVideoItem ===
+// === Module 17563: BountiesScrollVideoItem ===
 
-// Module 17555 (BountiesScrollVideoItem)
+// Module 17563 (BountiesScrollVideoItem)
 import QuestContent from "QuestContent" /* 6276 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15016 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17556 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15022 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17564 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9754 */;
-import BountyStore from "BountyStore" /* 9933 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9755 */;
+import BountyStore from "BountyStore" /* 9934 */;
 
 require = fn;
 function BountiesScrollVideoItemInner(bounty) {
@@ -310,7 +310,7 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(15016).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(15022).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
     adCreativeType: bounty(6278).AdCreativeType.BOUNTY,
     questContent: bounty(6276).QuestContent.VIDEO_MODAL_MOBILE,

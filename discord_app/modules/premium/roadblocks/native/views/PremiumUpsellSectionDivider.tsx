@@ -1,10 +1,10 @@
-// === Module 11570: PremiumUpsellSectionDivider ===
+// === Module 11571: PremiumUpsellSectionDivider ===
 
-// Module 11570 (PremiumUpsellSectionDivider)
+// Module 11571 (PremiumUpsellSectionDivider)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11571 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11572 */;
 import noop from "module_19" /* 19 */;
 
 const LockIcon2 = LockIcon(6985);

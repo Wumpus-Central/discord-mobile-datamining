@@ -1,6 +1,6 @@
-// === Module 12650: GroupDMNitroCapExperiment ===
+// === Module 12652: GroupDMNitroCapExperiment ===
 
-// Module 12650 (GroupDMNitroCapExperiment)
+// Module 12652 (GroupDMNitroCapExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1457 */;
 
 const size = fn(2);

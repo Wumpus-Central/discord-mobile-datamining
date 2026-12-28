@@ -1,20 +1,20 @@
-// === Module 21126: GuildSettingsModalVanityURL ===
+// === Module 21132: GuildSettingsModalVanityURL ===
 
-// Module 21126 (GuildSettingsModalVanityURL)
+// Module 21132 (GuildSettingsModalVanityURL)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import TextInput from "TextInput" /* 7135 */;
-import HeaderActionButton from "HeaderActionButton" /* 8095 */;
-import getInviteURLDefault from "getInviteURL" /* 10925 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20900 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 21128 */;
-import _modDef21129 from "module_21129" /* 21129 */;
+import HeaderActionButton from "HeaderActionButton" /* 8096 */;
+import getInviteURLDefault from "getInviteURL" /* 10926 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20905 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 21134 */;
+import _modDef21135 from "module_21135" /* 21135 */;
 import noop from "module_19" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 21127 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 21133 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 
 require = fn;
 const View = fn(17).View;
@@ -183,7 +183,7 @@ prototype["render"] = function render() {
     obj5.children = items1;
     const items3 = [React6(View, obj5), ];
     const obj12 = { style: styles.center, children: null };
-    const obj13 = { source: _modDef21129, style: styles.image, resizeMode: "contain" };
+    const obj13 = { source: _modDef21135, style: styles.image, resizeMode: "contain" };
     obj12.children = React5(FastImageDefault, obj13);
     items3[1] = React5(View, obj12);
     obj4.children = items3;

@@ -1,19 +1,19 @@
-// === Module 17006: DevToolsNavigator ===
+// === Module 17014: DevToolsNavigator ===
 
-// Module 17006 (DevToolsNavigator)
+// Module 17014 (DevToolsNavigator)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import Types from "Types" /* 5975 */;
-import HeaderShared from "HeaderShared" /* 9285 */;
-import SettingHookHarnessDefault from "SettingHookHarness" /* 17007 */;
-import DevToolsContentDefault from "DevToolsContent" /* 18411 */;
+import HeaderShared from "HeaderShared" /* 9286 */;
+import SettingHookHarnessDefault from "SettingHookHarness" /* 17015 */;
+import DevToolsContentDefault from "DevToolsContent" /* 18419 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const NativeStackNavigator = fn(10892);
+const NativeStackNavigator = fn(10893);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
   let str = screenKey.screenKey;
@@ -50,7 +50,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
         return {
           headerTitle() {
             const obj = { style: { flexDirection: "row" }, children: null };
-            items = [closure_1_4(closure_1_0(13023).HammerIcon, { size: "sm" }), ];
+            items = [closure_1_4(closure_1_0(13025).HammerIcon, { size: "sm" }), ];
             const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
             items[1] = closure_1_4(closure_1_0(5925).Text, obj2);
             obj.children = items;
@@ -63,8 +63,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
   ,
 
   ];
-  let merged = Object.assign(tmp(18225).DevToolsScreens);
-  let merged1 = Object.assign(tmp(18225).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(18233).DevToolsScreens);
+  let merged1 = Object.assign(tmp(18233).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp, ] = item;
@@ -88,7 +88,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
       return {
         headerTitle() {
           const obj = { style: { flexDirection: "row" }, children: null };
-          items = [closure_1_4(closure_1_0(13023).HammerIcon, { size: "sm" }), ];
+          items = [closure_1_4(closure_1_0(13025).HammerIcon, { size: "sm" }), ];
           const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
           items[1] = closure_1_4(closure_1_0(5925).Text, obj2);
           obj.children = items;

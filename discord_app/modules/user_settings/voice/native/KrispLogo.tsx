@@ -1,6 +1,6 @@
-// === Module 14895: KrispLogo ===
+// === Module 14901: KrispLogo ===
 
-// Module 14895 (KrispLogo)
+// Module 14901 (KrispLogo)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,8 +8,8 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import _modDef14896 from "module_14896" /* 14896 */;
-import _modDef14897 from "module_14897" /* 14897 */;
+import _modDef14902 from "module_14902" /* 14902 */;
+import _modDef14903 from "module_14903" /* 14903 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -39,10 +39,10 @@ export default function KrispLogo() {
   items = [ThemeStore];
   const stateFromStores = initialize.useStateFromStores(items, () => theme.theme);
   if (obj2.isThemeLight(stateFromStores)) {
-    let tmp4Result = _modDef14896;
+    let tmp4Result = _modDef14902;
     let tmp6 = importDefault;
   } else {
-    tmp4Result = _modDef14897;
+    tmp4Result = _modDef14903;
     tmp6 = importDefault;
   }
   const obj3 = { style: closure_12.detailsView, children: null };

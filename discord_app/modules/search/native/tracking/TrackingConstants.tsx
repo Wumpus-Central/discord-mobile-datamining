@@ -1,7 +1,7 @@
-// === Module 9306: TrackingConstants ===
+// === Module 9307: TrackingConstants ===
 
-// Module 9306 (TrackingConstants)
-import SearchConstants from "SearchConstants" /* 9307 */;
+// Module 9307 (TrackingConstants)
+import SearchConstants from "SearchConstants" /* 9308 */;
 import size from "module_2" /* 2 */;
 
 ({ SearchHistoryItemTypes, SearchTabs } = SearchConstants);

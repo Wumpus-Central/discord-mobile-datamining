@@ -1,7 +1,7 @@
-// === Module 15792: ActivateDeviceModal ===
+// === Module 15799: ActivateDeviceModal ===
 
-// Module 15792 (ActivateDeviceModal)
-import _modDef8096 from "module_8096" /* 8096 */;
+// Module 15799 (ActivateDeviceModal)
+import _modDef8097 from "module_8097" /* 8097 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -25,16 +25,16 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         headerLeft() {
-          const obj = { source: _modDef8096, onPress: onClose, accessibilityLabel: null };
+          const obj = { source: _modDef8097, onPress: onClose, accessibilityLabel: null };
           const intl = userCode(1114).intl;
           obj.accessibilityLabel = intl.string(userCode(1114).t.cpT0Cq);
-          return jsx(userCode(8095).HeaderActionButton, { source: _modDef8096, onPress: onClose, accessibilityLabel: null });
+          return jsx(userCode(8096).HeaderActionButton, { source: _modDef8097, onPress: onClose, accessibilityLabel: null });
         },
         headerRight() {
           return null;
         },
         render() {
-          return jsx(userCode(15793).ActivateDevice, { onClose, prefilledUserCode });
+          return jsx(userCode(15800).ActivateDevice, { onClose, prefilledUserCode });
         }
       }
     };

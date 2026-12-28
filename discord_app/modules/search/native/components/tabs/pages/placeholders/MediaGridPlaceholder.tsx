@@ -1,21 +1,21 @@
-// === Module 19960: MediaGridPlaceholder ===
+// === Module 19965: MediaGridPlaceholder ===
 
-// Module 19960 (MediaGridPlaceholder)
+// Module 19965 (MediaGridPlaceholder)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12391 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19959 */;
-import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19961 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12393 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19964 */;
+import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19966 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9307);
+const SearchConstants = fn(9308);
 ({ MEDIA_NUM_COLUMNS: hasOwnProperty, MEDIA_ITEM_GAP_WIDTH: closure_6, SEARCH_LIST_SECTION_TOP_PADDING, SEARCH_LIST_HORIZONTAL_PADDING } = SearchConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

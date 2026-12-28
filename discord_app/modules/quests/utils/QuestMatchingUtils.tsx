@@ -1,11 +1,11 @@
-// === Module 10105: QuestMatchingUtils ===
+// === Module 10106: QuestMatchingUtils ===
 
-// Module 10105 (QuestMatchingUtils)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8112 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9905 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9943 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
-import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 10106 */;
+// Module 10106 (QuestMatchingUtils)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9906 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9944 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 10107 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7975 */;

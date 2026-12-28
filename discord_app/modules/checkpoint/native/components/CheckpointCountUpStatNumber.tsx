@@ -1,7 +1,7 @@
-// === Module 13376: CheckpointCountUpStatNumber ===
+// === Module 13378: CheckpointCountUpStatNumber ===
 
-// Module 13376 (CheckpointCountUpStatNumber)
-import CheckpointStatNumber from "CheckpointStatNumber" /* 13347 */;
+// Module 13378 (CheckpointCountUpStatNumber)
+import CheckpointStatNumber from "CheckpointStatNumber" /* 13349 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -54,7 +54,7 @@ export default function CheckpointCountUpStatNumber(start) {
     }
   }, items1);
   const tmp4 = _slicedToArray(closure_6(num), 2);
-  const result = size(13377).formatCheckpointStatNumber(end);
+  const result = size(13379).formatCheckpointStatNumber(end);
   importDefault = result;
   const items2 = [result, size];
   const obj2 = {
@@ -65,8 +65,8 @@ export default function CheckpointCountUpStatNumber(start) {
     children: null
   };
   const obj3 = { value: null, size: null };
-  const tmpResult = size(13377);
-  obj3.value = size(13377).formatCheckpointStatNumber(end);
+  const tmpResult = size(13379);
+  obj3.value = size(13379).formatCheckpointStatNumber(end);
   obj3.size = size;
   obj2.children = <tmp8 value={null} size={null} />;
   return <View style={closure_5(() => {

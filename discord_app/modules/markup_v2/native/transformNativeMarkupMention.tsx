@@ -1,11 +1,11 @@
-// === Module 8779: transformNativeMarkupMention ===
+// === Module 8780: transformNativeMarkupMention ===
 
-// Module 8779 (transformNativeMarkupMention)
+// Module 8780 (transformNativeMarkupMention)
 import MarkupTypes from "MarkupTypes" /* 5959 */;
 import MarkupRules from "MarkupRules" /* 6894 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6902 */;
 import PlatformMarkupRules from "PlatformMarkupRules" /* 6919 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8780 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8781 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");

@@ -1,13 +1,13 @@
-// === Module 9080: useProfileFrame ===
+// === Module 9081: useProfileFrame ===
 
-// Module 9080 (useProfileFrame)
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
+// Module 9081 (useProfileFrame)
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8541 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isProfileFrameRecord = fn(8531).isProfileFrameRecord;
+const isProfileFrameRecord = fn(8532).isProfileFrameRecord;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/hooks/useProfileFrame.tsx");
 

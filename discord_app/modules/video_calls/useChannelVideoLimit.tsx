@@ -1,6 +1,6 @@
-// === Module 9504: useChannelVideoLimit ===
+// === Module 9505: useChannelVideoLimit ===
 
-// Module 9504 (useChannelVideoLimit)
+// Module 9505 (useChannelVideoLimit)
 import GuildStore from "GuildStore" /* 5262 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
 

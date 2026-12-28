@@ -1,6 +1,6 @@
-// === Module 21079: GuildSettingsModalLobbiesLinked ===
+// === Module 21085: GuildSettingsModalLobbiesLinked ===
 
-// Module 21079 (GuildSettingsModalLobbiesLinked)
+// Module 21085 (GuildSettingsModalLobbiesLinked)
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

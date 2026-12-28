@@ -1,6 +1,6 @@
-// === Module 18856: openFavoritesGuildCategoryActionSheet ===
+// === Module 18864: openFavoritesGuildCategoryActionSheet ===
 
-// Module 18856 (openFavoritesGuildCategoryActionSheet)
+// Module 18864 (openFavoritesGuildCategoryActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
 
@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/openFavorite
 
 export default function openFavoritesGuildCategoryActionSheet(categoryId) {
   const combined = "FavoritesGuildCategoryLongPress-" + categoryId;
-  ActionSheetActionCreatorsDefault.openLazy(combined(2128)(18857, dependencyMap.paths), combined, {
+  ActionSheetActionCreatorsDefault.openLazy(combined(2128)(18865, dependencyMap.paths), combined, {
     categoryId,
     onClose() {
       ActionSheetActionCreatorsDefault.hideActionSheet(combined);

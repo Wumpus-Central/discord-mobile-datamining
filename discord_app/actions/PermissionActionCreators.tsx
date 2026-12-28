@@ -1,6 +1,6 @@
-// === Module 20288: PermissionActionCreators ===
+// === Module 20293: PermissionActionCreators ===
 
-// Module 20288 (PermissionActionCreators)
+// Module 20293 (PermissionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

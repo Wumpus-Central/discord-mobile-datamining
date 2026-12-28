@@ -1,11 +1,11 @@
-// === Module 8695: useGuildPowerupsBoostCount ===
+// === Module 8696: useGuildPowerupsBoostCount ===
 
-// Module 8695 (useGuildPowerupsBoostCount)
+// Module 8696 (useGuildPowerupsBoostCount)
 import GameServerExperiment from "GameServerExperiment" /* 7943 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8696 */;
+import GameServerStore from "GameServerStore" /* 8697 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8699 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
 
 const require = globalThis.__r;
 

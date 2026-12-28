@@ -1,10 +1,10 @@
-// === Module 12503: ConversationPreviewMessage ===
+// === Module 12505: ConversationPreviewMessage ===
 
-// Module 12503 (ConversationPreviewMessage)
+// Module 12505 (ConversationPreviewMessage)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import RowGeneratorDefault from "RowGenerator" /* 8590 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8878 */;
+import RowGeneratorDefault from "RowGenerator" /* 8591 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

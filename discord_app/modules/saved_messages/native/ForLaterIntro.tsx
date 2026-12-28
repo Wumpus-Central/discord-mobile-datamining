@@ -1,6 +1,6 @@
-// === Module 12060: ForLaterIntro ===
+// === Module 12061: ForLaterIntro ===
 
-// Module 12060 (ForLaterIntro)
+// Module 12061 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -8,11 +8,11 @@ import FastImageDefault from "FastImage" /* 6121 */;
 import ClockIcon from "ClockIcon" /* 6143 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7888 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 12035 */;
-import BookmarkIcon from "BookmarkIcon" /* 12047 */;
-import ReminderWatchSpotIllustration from "ReminderWatchSpotIllustration" /* 12061 */;
-import BookmarksSpotIllustration2 from "BookmarksSpotIllustration" /* 12065 */;
-import _modDef12069 from "module_12069" /* 12069 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 12036 */;
+import BookmarkIcon from "BookmarkIcon" /* 12048 */;
+import ReminderWatchSpotIllustration from "ReminderWatchSpotIllustration" /* 12062 */;
+import BookmarksSpotIllustration2 from "BookmarksSpotIllustration" /* 12066 */;
+import _modDef12070 from "module_12070" /* 12070 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -24,7 +24,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj2 = { style: tmp.messages, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef12069 };
+  const obj4 = { uri: _modDef12070 };
   obj3.source = obj4;
   obj3.style = tmp.avatar;
   items = [hasOwnProperty(FastImageDefault, obj3), ];

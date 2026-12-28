@@ -1,22 +1,22 @@
-// === Module 15710: NewUserUtils ===
+// === Module 15717: NewUserUtils ===
 
-// Module 15710 (NewUserUtils)
+// Module 15717 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Link from "Link" /* 1510 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9187 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10926 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14133 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14243 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15709 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15712 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15714 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15716 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9188 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14135 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14245 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15716 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15719 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15721 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15723 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15711 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15718 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
 import NewUserStore from "NewUserStore" /* 5979 */;
@@ -160,7 +160,7 @@ let closure_23 = async function _getNextOnboardingStep() {
           let transitionStep2;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -249,12 +249,12 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(14156).NewUserTypes;
-const NotificationPermissionConstants = fn(13841);
+const NewUserTypes = fn(14158).NewUserTypes;
+const NotificationPermissionConstants = fn(13843);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(14128).ContactPermissions;
+const ContactPermissions = fn(14130).ContactPermissions;
 let closure_14 = fn(6747).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
@@ -489,7 +489,7 @@ let items = [
       return tmp;
     }
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15715).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15722).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -546,10 +546,10 @@ let obj4 = {
     return tmp2;
   }
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15715).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15722).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
-  shouldShowStep: fn(10926).hasDeferredInvite,
+  shouldShowStep: fn(10927).hasDeferredInvite,
   transitionStep() {
     DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
   }

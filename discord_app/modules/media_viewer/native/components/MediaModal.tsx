@@ -1,30 +1,30 @@
-// === Module 9134: MediaModal ===
+// === Module 9135: MediaModal ===
 
-// Module 9134 (MediaModal)
+// Module 9135 (MediaModal)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9111 */;
-import MediaModalPortal from "MediaModalPortal" /* 9114 */;
-import MediaModalTiktok from "MediaModalTiktok" /* 9141 */;
-import MediaModalWebVideoFile from "MediaModalWebVideoFile" /* 9143 */;
-import common_Video from "common/Video" /* 9144 */;
-import MediaModalOverlayDefault from "MediaModalOverlay" /* 15184 */;
-import MediaModalYoutubeDefault from "MediaModalYoutube" /* 15203 */;
-import MediaModalWebEmbedDefault from "MediaModalWebEmbed" /* 15205 */;
-import MediaModalVideoDefault from "MediaModalVideo" /* 15210 */;
-import MediaModalImageDefault from "MediaModalImage" /* 15214 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
+import MediaModalPortal from "MediaModalPortal" /* 9115 */;
+import MediaModalTiktok from "MediaModalTiktok" /* 9142 */;
+import MediaModalWebVideoFile from "MediaModalWebVideoFile" /* 9144 */;
+import common_Video from "common/Video" /* 9145 */;
+import MediaModalOverlayDefault from "MediaModalOverlay" /* 15192 */;
+import MediaModalYoutubeDefault from "MediaModalYoutube" /* 15211 */;
+import MediaModalWebEmbedDefault from "MediaModalWebEmbed" /* 15213 */;
+import MediaModalVideoDefault from "MediaModalVideo" /* 15218 */;
+import MediaModalImageDefault from "MediaModalImage" /* 15222 */;
 import noop from "module_19" /* 19 */;
-import AppFreezeStore from "AppFreezeStore" /* 9135 */;
+import AppFreezeStore from "AppFreezeStore" /* 9136 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 
 const MediaModalPortalDefault = MediaModalPortal;
 const MediaModalTiktokDefault = MediaModalTiktok;
 const MediaModalWebVideoFileDefault = MediaModalWebVideoFile;
 
-const useVideoControls = obj(9108);
+const useVideoControls = obj(9109);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Modal: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
@@ -183,7 +183,7 @@ export default function MediaModal(originLayout) {
         const result = HapticUtils.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
         const tmp2Result = HapticUtils;
         const obj2 = { source: selectedMediaSource, disableDownload, shareable: tmp };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9176, dependencyMap.paths), "MediaShareActionSheet", obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9177, dependencyMap.paths), "MediaShareActionSheet", obj2);
       }
     }
   }, items5);

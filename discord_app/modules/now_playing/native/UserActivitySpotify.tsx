@@ -1,11 +1,11 @@
-// === Module 12722: UserActivitySpotify ===
+// === Module 12724: UserActivitySpotify ===
 
-// Module 12722 (UserActivitySpotify)
+// Module 12724 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
-import _modDef8890 from "module_8890" /* 8890 */;
-import SpotifyUtils from "SpotifyUtils" /* 11245 */;
+import _modDef8891 from "module_8891" /* 8891 */;
+import SpotifyUtils from "SpotifyUtils" /* 11246 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -84,7 +84,7 @@ let closure_14 = async function _openUrl(arg0) {
           closure_131_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -403,7 +403,7 @@ export function SpotifyPlayButton(activity) {
     }
   };
   let obj = { style: activity.style, children: null };
-  let obj2 = { icon: closure_9(activity(5939).Button.Icon, { source: _modDef8890 }), text: null, size: "sm", onPress: null, grow: true };
+  let obj2 = { icon: closure_9(activity(5939).Button.Icon, { source: _modDef8891 }), text: null, size: "sm", onPress: null, grow: true };
   const intl = activity(1114).intl;
   obj2.text = intl.formatToPlainString(activity(1114).t.LEgD7t, { platform: activity.name });
   obj2.onPress = function handlePress() {

@@ -1,20 +1,20 @@
-// === Module 9898: QuestStore ===
+// === Module 9899: QuestStore ===
 
-// Module 9898 (QuestStore)
+// Module 9899 (QuestStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9903 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9904 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9905 */;
-import getQuestLogger from "getQuestLogger" /* 9906 */;
-import QuestServerUtils from "QuestServerUtils" /* 9907 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9915 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9905 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9906 */;
+import getQuestLogger from "getQuestLogger" /* 9907 */;
+import QuestServerUtils from "QuestServerUtils" /* 9908 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9916 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9899 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9900 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9900 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9901 */;
 
 require = fn;
 function initializeState() {
@@ -429,11 +429,11 @@ const questStore = new QuestStore(DispatcherDefault, {
       let tmp9 = nextResult;
       let result = map.set(nextResult.id, nextResult);
       let tmp13 = mapped;
-      let obj5 = mapped(9905);
+      let obj5 = mapped(9906);
       let result1 = map1.set(nextResult.id, obj5.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
       if (targetedContent.includes(mapped(6274).QuestContent.QUEST_BAR)) {
-        let tmp13Result = tmp13(9906);
+        let tmp13Result = tmp13(9907);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp13Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -455,7 +455,7 @@ const questStore = new QuestStore(DispatcherDefault, {
     for (const item10132 of values) {
       if (!map.has(item10132.id)) {
         let result3 = map.set(item10132.id, item10132);
-        let obj10 = mapped(9905);
+        let obj10 = mapped(9906);
         let result4 = map1.set(item10132.id, obj10.isQuestExpired(item10132));
       }
       continue;

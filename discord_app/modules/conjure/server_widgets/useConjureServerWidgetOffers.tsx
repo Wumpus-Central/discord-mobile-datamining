@@ -1,17 +1,17 @@
-// === Module 16356: useConjureServerWidgetOffers ===
+// === Module 16364: useConjureServerWidgetOffers ===
 
-// Module 16356 (useConjureServerWidgetOffers)
+// Module 16364 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 11037 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16357 */;
-import useAddableWidgets from "useAddableWidgets" /* 16358 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 11038 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16365 */;
+import useAddableWidgets from "useAddableWidgets" /* 16366 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11038 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11039 */;
 
 const require = globalThis.__r;
 
@@ -91,7 +91,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                       closure_129_0 = undefined;
                       if (dependencyMap()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "useEffect" }, done: true };
+                        const obj5 = { value: { v: "isArray" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -144,7 +144,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "useEffect" }, done: true };
+                        const obj11 = { value: { v: "isArray" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

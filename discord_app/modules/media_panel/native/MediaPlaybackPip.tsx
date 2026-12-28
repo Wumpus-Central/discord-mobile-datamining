@@ -1,16 +1,16 @@
-// === Module 20635: MediaPlaybackPip ===
+// === Module 20640: MediaPlaybackPip ===
 
-// Module 20635 (MediaPlaybackPip)
+// Module 20640 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import safeTransitionToDefault from "safeTransitionTo" /* 7902 */;
-import PlayIcon2 from "PlayIcon" /* 8142 */;
-import PauseIcon from "PauseIcon" /* 9121 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16965 */;
-import CircularProgress from "CircularProgress" /* 20636 */;
+import PlayIcon2 from "PlayIcon" /* 8143 */;
+import PauseIcon from "PauseIcon" /* 9122 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16973 */;
+import CircularProgress from "CircularProgress" /* 20641 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -90,7 +90,7 @@ function MediaInfo(message) {
           if (contentMessage.attachments.length > 0) {
             str2 = "";
             if (null != activeMediaPlayerSource.attachmentIndex) {
-              str2 = tmp4(9112)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
+              str2 = tmp4(9113)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
             }
           }
         }
@@ -117,7 +117,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: null };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          const items3 = [closure_15(tmp2(20639).Marquee, obj7), ];
+          const items3 = [closure_15(tmp2(20644).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: null, style: null };
           const items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           obj8.colors = items4;
@@ -221,7 +221,7 @@ get_ActivityIndicator = fn(17);
 ({ Easing: hasOwnProperty, StyleSheet, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, MessageFlags: map1, Routes: closure_14 } = Constants);
-const SquarePIPReferenceDimensions = fn(20414).SquarePIPReferenceDimensions;
+const SquarePIPReferenceDimensions = fn(20419).SquarePIPReferenceDimensions;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
 const createStyles = fn(5398);

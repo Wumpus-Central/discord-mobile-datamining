@@ -1,6 +1,6 @@
-// === Module 9006: PlatformType ===
+// === Module 9007: PlatformType ===
 
-// Module 9006 (PlatformType)
+// Module 9007 (PlatformType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PlatformType.tsx");

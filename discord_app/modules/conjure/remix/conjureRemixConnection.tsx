@@ -1,6 +1,6 @@
-// === Module 11024: conjureRemixConnection ===
+// === Module 11025: conjureRemixConnection ===
 
-// Module 11024 (conjureRemixConnection)
+// Module 11025 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
@@ -52,7 +52,7 @@ let closure_5 = async function _acceptRemix(arg0) {
           closure_131_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -269,7 +269,7 @@ export const remixFrameHandlers = {
     })(ws.ws, id.id, id.project_id);
   },
   remix_state(pending, projectId) {
-    DispatcherDefault.dispatch({ type: "CONJURE_REMIX_STATE_SET", projectId: projectId.projectId, pending: pending.pending, failed: pending.failed, stage: pending.stage });
+    DispatcherDefault.dispatch({ type: "CONJURE_REMIX_STATE_SET", projectId: projectId.projectId, pending: pending.pending, failed: pending.failed, stage: pending.stage, sourceLive: pending.source_live });
   }
 };
 export function acceptRemix() {

@@ -1,6 +1,6 @@
-// === Module 18936: AccountLinkBanner ===
+// === Module 18944: AccountLinkBanner ===
 
-// Module 18936 (AccountLinkBanner)
+// Module 18944 (AccountLinkBanner)
 import nativeDefault from "native" /* 575 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;

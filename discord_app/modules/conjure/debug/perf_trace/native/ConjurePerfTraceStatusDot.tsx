@@ -1,8 +1,8 @@
-// === Module 19885: ConjurePerfTraceStatusDot ===
+// === Module 19891: ConjurePerfTraceStatusDot ===
 
-// Module 19885 (ConjurePerfTraceStatusDot)
+// Module 19891 (ConjurePerfTraceStatusDot)
 import nativeDefault from "native" /* 575 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19877 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19883 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

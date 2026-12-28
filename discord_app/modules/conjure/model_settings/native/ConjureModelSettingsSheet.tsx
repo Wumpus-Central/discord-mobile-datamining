@@ -1,18 +1,16 @@
-// === Module 11312: ConjureModelSettingsSheet ===
+// === Module 11313: ConjureModelSettingsSheet ===
 
-// Module 11312 (ConjureModelSettingsSheet)
+// Module 11313 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet from "ActionSheet" /* 7876 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8066 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7984 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8068 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11314 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11315 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8048 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8050 */;
 
 require = fn;
 class ConjureModelSettingsContent {
@@ -68,13 +66,32 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/native/ConjureModelSettingsSheet.tsx");
 
 export default function ConjureModelSettingsSheet(projectId) {
-  const obj = { header: null, children: null };
-  const obj2 = { title: null };
-  const intl = util.intl;
-  obj2.title = intl.string(_modDef4499["3E7Yc0"]);
-  obj.header = React5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
-  obj.children = React5(View, { children: React5(ConjureModelSettingsContent, { projectId: projectId.projectId }) });
-  return React5(ActionSheet.ActionSheet, obj);
+  projectId = projectId.projectId;
+  items = [projectId];
+  const conjureAgentHiddenMode = projectId(7984).useConjureAgentHiddenMode(projectId);
+  const callback = noop.useCallback((arg0) => conjureAgentHiddenMessages.setConjureAgentHiddenMode(projectId, arg0), items);
+  const obj2 = { header: null, children: null };
+  const obj3 = { title: null };
+  const intl = projectId(1114).intl;
+  obj3.title = intl.string(_modDef4499["3E7Yc0"]);
+  obj2.header = closure_8(projectId(7817).BottomSheetTitleHeader, obj3);
+  const obj4 = { children: null };
+  const obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: null };
+  const items1 = [closure_8(ConjureModelSettingsContent, { projectId }), ];
+  const obj6 = { hasIcons: false, children: null };
+  const obj7 = { label: null, subLabel: null, value: null, onValueChange: null };
+  const intl2 = projectId(1114).intl;
+  obj7.label = intl2.string(_modDef4499["GXR2+3"]);
+  const intl3 = projectId(1114).intl;
+  obj7.subLabel = intl3.string(_modDef4499["6iSAlk"]);
+  obj7.value = conjureAgentHiddenMode;
+  obj7.onValueChange = callback;
+  obj6.children = closure_8(projectId(7879).TableSwitchRow, obj7);
+  items1[1] = closure_8(projectId(7113).TableRowGroup, obj6);
+  obj5.children = items1;
+  obj4.children = closure_9(projectId(5924).Stack, obj5);
+  obj2.children = closure_8(View, obj4);
+  return closure_8(projectId(7876).ActionSheet, obj2);
 };
 export const CONJURE_MODEL_SETTINGS_SHEET_KEY = "ConjureModelSettingsSheet";
 export { ConjureModelSettingsContent };

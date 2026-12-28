@@ -1,6 +1,6 @@
-// === Module 14832: StageAudienceActionSheet ===
+// === Module 14838: StageAudienceActionSheet ===
 
-// Module 14832 (StageAudienceActionSheet)
+// Module 14838 (StageAudienceActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4629 from "module_4629" /* 4629 */;
@@ -10,9 +10,9 @@ import TableRowGroup from "TableRowGroup" /* 7113 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import TableSwitchRow from "TableSwitchRow" /* 7879 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8185 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14833 */;
-import useStageSummaryDefault from "useStageSummary" /* 14836 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14839 */;
+import useStageSummaryDefault from "useStageSummary" /* 14842 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -72,7 +72,7 @@ function StageAudienceActionSheetContent(channel) {
   const sortedRequestToSpeakParticipants = channel(6255).useSortedRequestToSpeakParticipants(channel.id);
   closure_129_1 = sortedRequestToSpeakParticipants;
   let obj3 = channel(6255);
-  const throttledStageAudience = channel(14834).useThrottledStageAudience(channel.id);
+  const throttledStageAudience = channel(14840).useThrottledStageAudience(channel.id);
   closure_129_2 = throttledStageAudience;
   items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = noop.useMemo(() => {
@@ -81,17 +81,17 @@ function StageAudienceActionSheetContent(channel) {
       items.push({ type: "toggle" });
     }
     if (length.length > 0) {
-      const obj = { type: "header", label: null };
-      const intl = channel(length2[10]).intl;
-      const obj2 = { numHands: length.length };
-      obj.label = intl.formatToPlainString(channel(length2[10]).t["5z7q5a"], obj2);
-      items.push(obj);
+      const obj2 = { type: "header", label: null };
+      const intl2 = channel(length2[10]).intl;
+      const obj3 = { numHands: length.length };
+      obj2.label = intl2.formatToPlainString(channel(length2[10]).t["5z7q5a"], obj3);
+      items.push(obj2);
       const item = length.forEach((participant, index) => items.push({ type: "request", participant, start: 0 === index, end: index === length.length - 1 }));
     }
-    const obj3 = { type: "header", label: null };
-    const intl2 = channel(length2[10]).intl;
-    obj3.label = intl2.formatToPlainString(channel(length2[10]).t.vUrsZ9, { audienceSize: length2.length });
-    items.push(obj3);
+    const obj = { type: "header", label: null };
+    const intl = channel(length2[10]).intl;
+    obj.label = intl.formatToPlainString(channel(length2[10]).t.vUrsZ9, { audienceSize: length2.length });
+    items.push(obj);
     if (0 === length2.length) {
       items.push({ type: "empty" });
     }

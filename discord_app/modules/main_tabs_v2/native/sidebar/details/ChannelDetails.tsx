@@ -1,34 +1,34 @@
-// === Module 19933: ChannelDetails ===
+// === Module 19938: ChannelDetails ===
 
-// Module 19933 (ChannelDetails)
+// Module 19938 (ChannelDetails)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12391 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12422 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12435 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12393 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12424 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12437 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12406 */;
+import SearchQueryStore from "SearchQueryStore" /* 12408 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;
 
 const _modDef1662 = tmp7(1662);
-const ChannelDetailsSearchBarDefault = tmp7(19935);
-const SearchScreenLayoutDefault = tmp7(19945);
-const ChannelDetailsNavigationBarDefault = tmp7(20066);
-const ChannelNameHeaderDefault = tmp7(20068);
-const ChannelDetailsLinkedLobbyDefault = tmp7(20070);
-const ChannelDetailsTopicDefault = tmp7(20071);
+const ChannelDetailsSearchBarDefault = tmp7(19940);
+const SearchScreenLayoutDefault = tmp7(19950);
+const ChannelDetailsNavigationBarDefault = tmp7(20071);
+const ChannelNameHeaderDefault = tmp7(20073);
+const ChannelDetailsLinkedLobbyDefault = tmp7(20075);
+const ChannelDetailsTopicDefault = tmp7(20076);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const ChannelDetailsStore = fn(9305);
+const ChannelDetailsStore = fn(9306);
 ({ deleteChannelDetailsSearchState: metroImportDefault, useChannelDetailsSearchActiveSource: closure_8, useIsChannelDetailsSearchActive: closure_9 } = ChannelDetailsStore);
-const ChannelDetailsConstants = fn(10883);
+const ChannelDetailsConstants = fn(10884);
 ({ SPRING_CHANNEL_HEADER: closure_10, CHANNEL_DETAILS_TOP_MARGIN } = ChannelDetailsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
@@ -98,12 +98,12 @@ export default noop.memo(function ChannelDetails(channelId) {
     }
   }, items1);
   let obj2 = require("initialize");
-  const channelDetailsSearchContext = obj(12390).useChannelDetailsSearchContext(channelId, guild_id);
-  const objResult = obj(12390);
-  const searchSuggestionsGesture = obj(19934).useSearchSuggestionsGesture(channelDetailsSearchContext);
+  const channelDetailsSearchContext = obj(12392).useChannelDetailsSearchContext(channelId, guild_id);
+  const objResult = obj(12392);
+  const searchSuggestionsGesture = obj(19939).useSearchSuggestionsGesture(channelDetailsSearchContext);
   let tmp7 = importDefault;
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
-  const objResult7 = obj(19934);
+  const objResult7 = obj(19939);
   const tmp9 = nativeStackNavigation(channelId);
   closure_6 = tmp9;
   const tmp10 = ref(channelId);
@@ -111,7 +111,7 @@ export default noop.memo(function ChannelDetails(channelId) {
   ref = noop.useRef(null);
   const tmp8 = useAnalyticsLocationsDefault;
   nativeStackNavigation = obj(1509).useNativeStackNavigation();
-  context = noop.useContext(obj(13866).SwipeForMemberListContext);
+  context = noop.useContext(obj(13868).SwipeForMemberListContext);
   const objResult8 = obj(1509);
   const isScreenReaderEnabled = obj(5908).useIsScreenReaderEnabled();
   let isAndroidResult = useIsWindowLargeDefault();
@@ -233,10 +233,10 @@ export default noop.memo(function ChannelDetails(channelId) {
   }, items8);
   const items9 = [channelId, channelDetailsSearchContext];
   const effect4 = obj4.useEffect(() => () => {
-    const result = c1(12435).clearAllSearchMesssages();
+    const result = c1(12437).clearAllSearchMesssages();
     closure_7(_undefined);
-    const obj = c1(12435);
-    c1(12422).deleteSearchQuery(closure_1_5);
+    const obj = c1(12437);
+    c1(12424).deleteSearchQuery(closure_1_5);
   }, items9);
   const items10 = [channelId, nativeStackNavigation];
   const effect5 = obj4.useEffect(() => {
@@ -303,7 +303,7 @@ export default noop.memo(function ChannelDetails(channelId) {
       const obj14 = { channel: stateFromStores };
       const items14 = [tmp33(ChannelNameHeaderDefault, obj14), , , ];
       const obj15 = { channel: stateFromStores };
-      items14[1] = tmp33(obj(20069).PinotChannelDetailsLabel, obj15);
+      items14[1] = tmp33(obj(20074).PinotChannelDetailsLabel, obj15);
       const obj16 = { channel: stateFromStores, containerStyle: tmp.linkedLobby };
       items14[2] = tmp33(ChannelDetailsLinkedLobbyDefault, obj16);
       let tmp33Result5 = null;
@@ -329,7 +329,7 @@ export default noop.memo(function ChannelDetails(channelId) {
     obj6.children = sharedValue(c4, tmp37);
     obj6 = tmp33(obj(7189).GestureDetector, obj6);
     obj5.children = obj6;
-    obj5 = tmp33(obj(19934).SearchSuggestionsProvider, obj5);
+    obj5 = tmp33(obj(19939).SearchSuggestionsProvider, obj5);
     obj3.children = obj5;
     top(obj(7834).AnalyticsLocationProvider, obj3);
   }

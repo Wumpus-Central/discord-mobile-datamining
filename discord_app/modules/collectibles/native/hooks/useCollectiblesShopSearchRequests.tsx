@@ -1,9 +1,9 @@
-// === Module 18556: useCollectiblesShopSearchRequests ===
+// === Module 18564: useCollectiblesShopSearchRequests ===
 
-// Module 18556 (useCollectiblesShopSearchRequests)
-import useFilterState2 from "useFilterState" /* 18551 */;
-import usePageState2 from "usePageState" /* 18552 */;
-import useTrackCollectiblesSearchQuery from "useTrackCollectiblesSearchQuery" /* 18557 */;
+// Module 18564 (useCollectiblesShopSearchRequests)
+import useFilterState2 from "useFilterState" /* 18559 */;
+import usePageState2 from "usePageState" /* 18560 */;
+import useTrackCollectiblesSearchQuery from "useTrackCollectiblesSearchQuery" /* 18565 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,7 +29,7 @@ export function useCollectiblesShopSearchRequests() {
   const filterStateSubscription = useFilterState2.useFilterStateSubscription(false);
   const effect1 = noop.useEffect(() => {
     let resultsRequestId = null;
-    let usePageState = resultsRequestId(18552).usePageState;
+    let usePageState = resultsRequestId(18560).usePageState;
     return usePageState.subscribe((resultsRequestId) => {
       if (null != resultsRequestId.resultsRequestId) {
         if (resultsRequestId.resultsRequestId !== resultsRequestId.latestRequestId) {

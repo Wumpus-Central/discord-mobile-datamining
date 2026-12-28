@@ -1,6 +1,6 @@
-// === Module 19849: conjureHomeInspirationEntries ===
+// === Module 19855: conjureHomeInspirationEntries ===
 
-// Module 19849 (conjureHomeInspirationEntries)
+// Module 19855 (conjureHomeInspirationEntries)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;

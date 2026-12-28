@@ -1,13 +1,13 @@
-// === Module 8526: CollectiblesProductRecord ===
+// === Module 8527: CollectiblesProductRecord ===
 
-// Module 8526 (CollectiblesProductRecord)
+// Module 8527 (CollectiblesProductRecord)
 import getPricesFromServerDefault from "getPricesFromServer" /* 2179 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8527 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8533 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8528 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8534 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8528);
+const CollectiblesItemRecord = fn(8529);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "colors", items: -1982229514, categorySkuId: 1368688465, categoryWillUnpublishAt: -598636070, isCategoryReward: -1812311661, prices: 1371266385, previewAssets: -279843153, googleSkuIds: 1008619923, eligibleOffers: 1379475537, variants: -1143175802, bundledProducts: 1385417809, isFirstParty: 126783181 };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "colors", items: "soccer_ball", categorySkuId: "actual_football", categoryWillUnpublishAt: "getOutputVolume", isCategoryReward: "LURKING_GUILD", prices: "baseball", previewAssets: "postponeRender", googleSkuIds: "GifAutoPlay", eligibleOffers: "tennis", variants: "extraChildStyle", bundledProducts: "Gt", isFirstParty: "rugby_football" };
               let str;
               if (first != null) {
                 str = first.optionValue;

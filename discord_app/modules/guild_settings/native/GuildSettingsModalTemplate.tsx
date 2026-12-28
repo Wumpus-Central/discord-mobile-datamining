@@ -1,6 +1,6 @@
-// === Module 21171: GuildSettingsModalTemplate ===
+// === Module 21177: GuildSettingsModalTemplate ===
 
-// Module 21171 (GuildSettingsModalTemplate)
+// Module 21177 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5851 */;
@@ -14,16 +14,16 @@ import Input from "Input" /* 7136 */;
 import CircleXIcon2 from "CircleXIcon" /* 7145 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import HeaderActionButton from "HeaderActionButton" /* 8095 */;
-import native from "native" /* 9364 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12755 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21172 */;
+import HeaderActionButton from "HeaderActionButton" /* 8096 */;
+import native from "native" /* 9365 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12757 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21178 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const SceneLoadingIndicator = Text(7574);
-const Form = Text(8422);
+const Form = Text(8423);
 require = fn;
 function TemplateForm(guildId) {
   guildId = guildId.guildId;
@@ -191,7 +191,7 @@ function TemplateForm(guildId) {
                 closure_1_7(null);
                 closure_1_9(true);
                 c3 = 1;
-                const obj2 = guildTemplate(12755);
+                const obj2 = guildTemplate(12757);
                 c4 = 2;
                 c5 = 1;
                 const obj5 = { value: obj2.updateGuildTemplate(closure_0, tmp7.code, str, str2), done: false };
@@ -467,7 +467,7 @@ let closure_14 = noop.memo(function TemplateControls(arg0) {
   };
   const tmp = _slicedToArray(noop.useState(false), 2);
   _slicedToArray = tmp[1];
-  const tmp3 = guildTemplate(21173)(guildTemplate.code);
+  const tmp3 = guildTemplate(21179)(guildTemplate.code);
   noop = tmp3;
   let obj = { spacing: guildTemplate(575).space.PX_12, children: null };
   let obj2 = { label: null, children: null };

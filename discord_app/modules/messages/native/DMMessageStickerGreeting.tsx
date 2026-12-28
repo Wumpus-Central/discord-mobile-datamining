@@ -1,9 +1,9 @@
-// === Module 13726: DMMessageStickerGreeting ===
+// === Module 13728: DMMessageStickerGreeting ===
 
-// Module 13726 (DMMessageStickerGreeting)
+// Module 13728 (DMMessageStickerGreeting)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
-import StickersActionCreators from "StickersActionCreators" /* 11662 */;
+import StickersActionCreators from "StickersActionCreators" /* 11663 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -15,7 +15,7 @@ const require = globalThis.__r;
 
 const _modDef1662 = tmp5(1662);
 const LinearGradientDefault = tmp5(5952);
-const StickerDefault = tmp5(11442);
+const StickerDefault = tmp5(11443);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -60,8 +60,8 @@ export default function DMMessageStickerGreeting(channel) {
   }
   const intl2 = Text(1114).intl;
   const formatToPlainStringResult = intl2.formatToPlainString(Text(1114).t.m0zYbV, { username: name });
-  const showConvoStarterInDM = Text(13728).useShowConvoStarterInDM(channel);
-  const TextResult = Text(13728);
+  const showConvoStarterInDM = Text(13730).useShowConvoStarterInDM(channel);
+  const TextResult = Text(13730);
   const items2 = [c7];
   const items3 = [showConvoStarterInDM];
   const stateFromStores2 = Text(504).useStateFromStores(items2, () => {
@@ -247,7 +247,7 @@ export default function DMMessageStickerGreeting(channel) {
   const TextResult4 = Text(5916);
   const items10 = [Text(5395).hexWithOpacity(token, 0), token];
   const TextResult5 = Text(5395);
-  const shouldAnimateSticker = Text(11661).useShouldAnimateSticker(false);
+  const shouldAnimateSticker = Text(11662).useShouldAnimateSticker(false);
   if (!showConvoStarterInDM) {
     return null;
   } else {
@@ -294,5 +294,5 @@ export default function DMMessageStickerGreeting(channel) {
     obj5.children = items11;
     closure_11(_modDef1662.View, obj5);
   }
-  const TextResult6 = Text(11661);
+  const TextResult6 = Text(11662);
 };

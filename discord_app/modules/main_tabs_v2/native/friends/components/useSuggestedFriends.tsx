@@ -1,13 +1,13 @@
-// === Module 18792: useSuggestedFriends ===
+// === Module 18800: useSuggestedFriends ===
 
-// Module 18792 (useSuggestedFriends)
+// Module 18800 (useSuggestedFriends)
 import applyDefault from "apply" /* 12 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 10020 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
 
 const require = fn;
-const SuggestedFriendSource = fn(14150).SuggestedFriendSource;
+const SuggestedFriendSource = fn(14152).SuggestedFriendSource;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/components/useSuggestedFriends.tsx");
 

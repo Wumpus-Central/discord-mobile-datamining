@@ -1,18 +1,18 @@
-// === Module 17502: PremiumSetting ===
+// === Module 17510: PremiumSetting ===
 
-// Module 17502 (PremiumSetting)
+// Module 17510 (PremiumSetting)
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10458 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10487 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17503 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10459 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10488 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17511 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12313);
+const SettingBuilders = fn(12315);
 const route = SettingBuilders.createRoute({
   useTitle: function getPremiumSettingTitle() {
     const currentUser = UserStore.getCurrentUser();
@@ -28,7 +28,7 @@ const route = SettingBuilders.createRoute({
     return stringResult;
   },
   parent: null,
-  IconComponent: fn(8918).NitroWheelIcon,
+  IconComponent: fn(8919).NitroWheelIcon,
   usePreNavigationAction: function useCanNavigateToPaymentSetting() {
     return noop.useCallback(() => {
       const isPaymentsBlocked = BlockedPaymentsCountryExperiment.getIsPaymentsBlocked();

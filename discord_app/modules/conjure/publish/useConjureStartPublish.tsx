@@ -1,6 +1,6 @@
-// === Module 19553: useConjureStartPublish ===
+// === Module 19569: useConjureStartPublish ===
 
-// Module 19553 (useConjureStartPublish)
+// Module 19569 (useConjureStartPublish)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -83,12 +83,12 @@ let closure_9 = async function _startConjurePublish() {
               let tmp5 = (function reviewBlocked(id, busy) {
                 let approvalPendingResult = true === busy.busy;
                 if (!approvalPendingResult) {
-                  approvalPendingResult = projectId(11074).approvalPending(id);
-                  const obj = projectId(11074);
+                  approvalPendingResult = projectId(11075).approvalPending(id);
+                  const obj = projectId(11075);
                 }
                 if (!approvalPendingResult) {
-                  approvalPendingResult = projectId(11074).isConjureProjectPublishing(id);
-                  const obj2 = projectId(11074);
+                  approvalPendingResult = projectId(11075).isConjureProjectPublishing(id);
+                  const obj2 = projectId(11075);
                 }
                 return approvalPendingResult;
               })(projectId, publishOptions);

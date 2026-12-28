@@ -1,8 +1,8 @@
-// === Module 15885: GuildBadgeSnail ===
+// === Module 15892: GuildBadgeSnail ===
 
-// Module 15885 (GuildBadgeSnail)
-import inlineStyles from "inlineStyles" /* 8278 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15847 */;
+// Module 15892 (GuildBadgeSnail)
+import inlineStyles from "inlineStyles" /* 8279 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15854 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

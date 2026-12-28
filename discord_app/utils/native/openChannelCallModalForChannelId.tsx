@@ -1,8 +1,8 @@
-// === Module 11241: openChannelCallModalForChannelId ===
+// === Module 11242: openChannelCallModalForChannelId ===
 
-// Module 11241 (openChannelCallModalForChannelId)
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8179 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
+// Module 11242 (openChannelCallModalForChannelId)
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;

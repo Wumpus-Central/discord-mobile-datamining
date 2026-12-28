@@ -1,14 +1,14 @@
-// === Module 8672: UserJoinSystemMessage ===
+// === Module 8673: UserJoinSystemMessage ===
 
-// Module 8672 (UserJoinSystemMessage)
+// Module 8673 (UserJoinSystemMessage)
 import util from "util" /* 1114 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8673 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8680 */;
-import transformSticker from "transformSticker" /* 8681 */;
-import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8684 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8674 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8681 */;
+import transformSticker from "transformSticker" /* 8682 */;
+import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8685 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

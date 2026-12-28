@@ -1,6 +1,6 @@
-// === Module 15469: useApplicationWidgetConfigs ===
+// === Module 15477: useApplicationWidgetConfigs ===
 
-// Module 15469 (useApplicationWidgetConfigs)
+// Module 15477 (useApplicationWidgetConfigs)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
 import noop from "module_19" /* 19 */;

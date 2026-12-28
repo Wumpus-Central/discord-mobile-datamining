@@ -1,14 +1,14 @@
-// === Module 10258: ChatItem ===
+// === Module 10259: ChatItem ===
 
-// Module 10258 (ChatItem)
+// Module 10259 (ChatItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8878 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10259 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10260 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10261 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10260 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10261 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10262 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -41,7 +41,7 @@ function DCDChatItem(message) {
 }
 const View = fn(17).View;
 const MessageTypes = fn(1071).MessageTypes;
-const RowGeneratorConstants = fn(8591);
+const RowGeneratorConstants = fn(8592);
 ({ RowType: closure_8, Changeset: closure_9 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -195,6 +195,6 @@ export default function _default(rowGenerator) {
   }
   const tmp3 = onLayout(messageSizeCacheRef.useState(0), 2);
 };
-export const DCDMessageView = fn(10260).default;
-export const DCDSystemMessageView = fn(10261).default;
-export const DCDAutoModerationSystemMessageView = fn(10259).default;
+export const DCDMessageView = fn(10261).default;
+export const DCDSystemMessageView = fn(10262).default;
+export const DCDAutoModerationSystemMessageView = fn(10260).default;

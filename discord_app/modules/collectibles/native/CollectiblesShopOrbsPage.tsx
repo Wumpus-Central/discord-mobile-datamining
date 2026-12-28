@@ -1,11 +1,11 @@
-// === Module 18567: CollectiblesShopOrbsPage ===
+// === Module 18575: CollectiblesShopOrbsPage ===
 
-// Module 18567 (CollectiblesShopOrbsPage)
+// Module 18575 (CollectiblesShopOrbsPage)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8924 */;
-import ShopBlockItemDefault from "ShopBlockItem" /* 18520 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8925 */;
+import ShopBlockItemDefault from "ShopBlockItem" /* 18528 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 
 require = fn;
 const View = fn(17).View;

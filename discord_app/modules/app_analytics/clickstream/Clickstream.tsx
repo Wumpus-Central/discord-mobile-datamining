@@ -1,10 +1,10 @@
-// === Module 8472: Clickstream ===
+// === Module 8473: Clickstream ===
 
-// Module 8472 (Clickstream)
+// Module 8473 (Clickstream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ClickstreamExperiment from "ClickstreamExperiment" /* 8473 */;
-import ClickstreamEvents from "ClickstreamEvents" /* 8474 */;
+import ClickstreamExperiment from "ClickstreamExperiment" /* 8474 */;
+import ClickstreamEvents from "ClickstreamEvents" /* 8475 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

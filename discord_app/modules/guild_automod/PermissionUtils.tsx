@@ -1,13 +1,13 @@
-// === Module 19779: guild_automod/PermissionUtils ===
+// === Module 19784: guild_automod/PermissionUtils ===
 
-// Module 19779 (guild_automod/PermissionUtils)
+// Module 19784 (guild_automod/PermissionUtils)
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const AutomodTriggerType = fn(13030).AutomodTriggerType;
+const AutomodTriggerType = fn(13032).AutomodTriggerType;
 const Constants = fn(1071);
 ({ GuildFeatures: hasOwnProperty, Permissions: closure_6 } = Constants);
 const size = fn(2);

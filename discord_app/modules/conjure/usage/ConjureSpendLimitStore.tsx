@@ -1,6 +1,6 @@
-// === Module 8053: ConjureSpendLimitStore ===
+// === Module 8055: ConjureSpendLimitStore ===
 
-// Module 8053 (ConjureSpendLimitStore)
+// Module 8055 (ConjureSpendLimitStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

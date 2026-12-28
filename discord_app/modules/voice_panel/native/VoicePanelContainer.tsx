@@ -1,14 +1,14 @@
-// === Module 20460: VoicePanelContainer ===
+// === Module 20465: VoicePanelContainer ===
 
-// Module 20460 (VoicePanelContainer)
+// Module 20465 (VoicePanelContainer)
 import _mod5314 from "module_5314" /* 5314 */;
 import native from "native" /* 5431 */;
-import CallTransferDock from "CallTransferDock" /* 19251 */;
-import VoicePanelControllerDefault from "VoicePanelController" /* 20461 */;
-import VoicePanelUIDefault from "VoicePanelUI" /* 20483 */;
+import CallTransferDock from "CallTransferDock" /* 19259 */;
+import VoicePanelControllerDefault from "VoicePanelController" /* 20466 */;
+import VoicePanelUIDefault from "VoicePanelUI" /* 20488 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelStore from "VoicePanelStore" /* 8181 */;
+import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 
 require = fn;
 function VoicePanel(arg0) {

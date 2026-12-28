@@ -1,6 +1,6 @@
-// === Module 11193: conjureShortLinks ===
+// === Module 11194: conjureShortLinks ===
 
-// Module 11193 (conjureShortLinks)
+// Module 11194 (conjureShortLinks)
 import size from "module_2" /* 2 */;
 
 const re0 = /(`[^`]*`|\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)|<[^>\s]+>)/g;

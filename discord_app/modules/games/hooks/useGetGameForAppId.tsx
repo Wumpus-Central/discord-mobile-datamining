@@ -1,9 +1,9 @@
-// === Module 9574: useGetGameForAppId ===
+// === Module 9575: useGetGameForAppId ===
 
-// Module 9574 (useGetGameForAppId)
+// Module 9575 (useGetGameForAppId)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
-import useGame from "useGame" /* 9575 */;
+import useGame from "useGame" /* 9576 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GameStore from "GameStore" /* 2149 */;

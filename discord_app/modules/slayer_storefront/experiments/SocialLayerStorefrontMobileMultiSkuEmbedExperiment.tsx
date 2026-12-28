@@ -1,6 +1,6 @@
-// === Module 12357: SocialLayerStorefrontMobileMultiSkuEmbedExperiment ===
+// === Module 12359: SocialLayerStorefrontMobileMultiSkuEmbedExperiment ===
 
-// Module 12357 (SocialLayerStorefrontMobileMultiSkuEmbedExperiment)
+// Module 12359 (SocialLayerStorefrontMobileMultiSkuEmbedExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

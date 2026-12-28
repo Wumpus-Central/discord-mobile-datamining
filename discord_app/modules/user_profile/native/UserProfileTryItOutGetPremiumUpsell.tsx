@@ -1,10 +1,10 @@
-// === Module 17136: UserProfileTryItOutGetPremiumUpsell ===
+// === Module 17144: UserProfileTryItOutGetPremiumUpsell ===
 
-// Module 17136 (UserProfileTryItOutGetPremiumUpsell)
+// Module 17144 (UserProfileTryItOutGetPremiumUpsell)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17127 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17135 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 13650: AppLauncherBooleanOption ===
+// === Module 13652: AppLauncherBooleanOption ===
 
-// Module 13650 (AppLauncherBooleanOption)
+// Module 13652 (AppLauncherBooleanOption)
 import nativeDefault from "native" /* 575 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
 import FormCheckbox from "FormCheckbox" /* 7041 */;
-import Form from "Form" /* 8422 */;
+import Form from "Form" /* 8423 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

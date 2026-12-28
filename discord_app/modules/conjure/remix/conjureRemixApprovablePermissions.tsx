@@ -1,8 +1,8 @@
-// === Module 11028: conjureRemixApprovablePermissions ===
+// === Module 11029: conjureRemixApprovablePermissions ===
 
-// Module 11028 (conjureRemixApprovablePermissions)
+// Module 11029 (conjureRemixApprovablePermissions)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

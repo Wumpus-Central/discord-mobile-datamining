@@ -1,6 +1,6 @@
-// === Module 11400: MessagePreviewText ===
+// === Module 11401: MessagePreviewText ===
 
-// Module 11400 (MessagePreviewText)
+// Module 11401 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
@@ -9,13 +9,13 @@ import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useMessageAuthor from "useMessageAuthor" /* 6711 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9308 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11401 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11402 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11421 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 11424 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11425 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9309 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11402 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11403 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11422 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 11425 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11426 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -133,7 +133,7 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(11383);
+const InAppNotificationConstants = fn(11384);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);

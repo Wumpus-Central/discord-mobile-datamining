@@ -1,9 +1,9 @@
-// === Module 8696: GameServerStore ===
+// === Module 8697: GameServerStore ===
 
-// Module 8696 (GameServerStore)
+// Module 8697 (GameServerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8698 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8699 */;
 
 function handleGameServerInstanceCreated(arg0) {
   ({ guildId, gameServer } = arg0);

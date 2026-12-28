@@ -1,20 +1,20 @@
-// === Module 19119: HomeDrawerGuildRow ===
+// === Module 19127: HomeDrawerGuildRow ===
 
-// Module 19119 (HomeDrawerGuildRow)
+// Module 19127 (HomeDrawerGuildRow)
 import Text_Text from "Text/Text" /* 5925 */;
 import useChannelName from "useChannelName" /* 6022 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11352 */;
-import BellZIcon from "BellZIcon" /* 12057 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 19124 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 19125 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 19126 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 19128 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 19129 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11353 */;
+import BellZIcon from "BellZIcon" /* 12058 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 19132 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 19133 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 19134 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 19136 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 19137 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16462).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16470).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

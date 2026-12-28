@@ -1,6 +1,6 @@
-// === Module 8051: ConjureRemixStore ===
+// === Module 8053: ConjureRemixStore ===
 
-// Module 8051 (ConjureRemixStore)
+// Module 8053 (ConjureRemixStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -9,8 +9,9 @@ const map1 = new Map();
 const map2 = new Map();
 const set = new Set();
 const set1 = new Set();
+const map3 = new Map();
 let items = [];
-let closure_6 = items;
+let closure_7 = items;
 const Store = initializeDefault.Store;
 class ConjureRemixStore extends Store {
 }
@@ -35,22 +36,26 @@ prototype["getSetupStage"] = function getSetupStage(projectId) {
 prototype["isSetupCompleted"] = function isSetupCompleted(projectId) {
   return set1.has(projectId);
 };
+prototype["getSourceLive"] = function getSourceLive(projectId) {
+  return map3.get(projectId);
+};
 prototype["isStarting"] = function isStarting(projectId) {
   return set.has(projectId);
 };
 prototype["getOfferedCopyWidgetApplicationIds"] = function getOfferedCopyWidgetApplicationIds() {
-  return closure_6;
+  return closure_7;
 };
 const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
   CONJURE_REMIX_STATE_SET: function handleRemixStateSet(pending) {
-    ({ projectId, failed, stage } = pending);
+    ({ projectId, failed, stage, sourceLive } = pending);
     if (pending.pending) {
       set1.delete(projectId);
-      let tmp14 = null == failed;
-      if (tmp14) {
-        tmp14 = null !== map.get(projectId);
+      map3.delete(projectId);
+      let tmp20 = null == failed;
+      if (tmp20) {
+        tmp20 = null !== map.get(projectId);
       }
-      if (tmp14) {
+      if (tmp20) {
         const _Date = Date;
         const result = map2.set(projectId, Date.now());
       }
@@ -67,31 +72,38 @@ const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
     } else {
       map2.delete(projectId);
       map1.delete(projectId);
+      value = map3.get(projectId);
+      if (null != sourceLive) {
+        const result3 = map3.set(projectId, sourceLive);
+      } else {
+        map3.delete(projectId);
+      }
       const hasItem = set1.has(projectId);
       set1.add(projectId);
-      return map.delete(projectId) || tmp || !hasItem;
+      return map.delete(projectId) || tmp || !hasItem || value !== sourceLive;
     }
   },
   CONJURE_REMIX_STARTING_SET: function handleRemixStartingSet(projectId) {
     projectId = projectId.projectId;
     if (projectId.starting) {
       set1.delete(projectId);
+      map3.delete(projectId);
       const hasItem = set.has(projectId);
       let flag = !hasItem;
       if (!hasItem) {
         set.add(projectId);
         flag = true;
       }
-      let deleteResult1 = flag;
+      let deleteResult2 = flag;
     } else {
-      deleteResult1 = set.delete(projectId);
+      deleteResult2 = set.delete(projectId);
     }
-    return deleteResult1;
+    return deleteResult2;
   },
   CONJURE_COPY_WIDGET_OFFER_SET: function handleCopyWidgetOfferSet(applicationId) {
     applicationId = applicationId.applicationId;
     const offered = applicationId.offered;
-    const tmp = closure_6.includes(applicationId) !== offered;
+    const tmp = closure_7.includes(applicationId) !== offered;
     if (!tmp) {
       return tmp;
     } else {
@@ -102,13 +114,16 @@ const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
       } else {
         found = arr.filter((item) => item !== applicationId);
       }
-      closure_6 = found;
+      closure_7 = found;
     }
   },
   LOGOUT: function handleLogout() {
-    let tmp = closure_6.length > 0;
+    let tmp = closure_7.length > 0;
     if (!tmp) {
       tmp = set1.size > 0;
+    }
+    if (!tmp) {
+      tmp = map3.size > 0;
     }
     if (!tmp) {
       tmp = map1.size > 0;
@@ -119,8 +134,9 @@ const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
     if (!tmp) {
       tmp = set.size > 0;
     }
-    closure_6 = items;
+    closure_7 = items;
     set1.clear();
+    map3.clear();
     map1.clear();
     map.clear();
     map2.clear();

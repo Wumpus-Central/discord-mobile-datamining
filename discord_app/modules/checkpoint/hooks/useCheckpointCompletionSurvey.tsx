@@ -1,6 +1,6 @@
-// === Module 13145: useCheckpointCompletionSurvey ===
+// === Module 13147: useCheckpointCompletionSurvey ===
 
-// Module 13145 (useCheckpointCompletionSurvey)
+// Module 13147 (useCheckpointCompletionSurvey)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import QualtricsActionCreators from "QualtricsActionCreators" /* 5764 */;
 import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;

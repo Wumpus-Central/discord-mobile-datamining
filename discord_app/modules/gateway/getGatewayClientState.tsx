@@ -1,10 +1,10 @@
-// === Module 16058: getGatewayClientState ===
+// === Module 16065: getGatewayClientState ===
 
-// Module 16058 (getGatewayClientState)
-import isCacheEnabled from "isCacheEnabled" /* 10009 */;
-import GuildVersionsDefault from "GuildVersions" /* 10013 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 10014 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10016 */;
+// Module 16065 (getGatewayClientState)
+import isCacheEnabled from "isCacheEnabled" /* 10010 */;
+import GuildVersionsDefault from "GuildVersions" /* 10014 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 10015 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10017 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

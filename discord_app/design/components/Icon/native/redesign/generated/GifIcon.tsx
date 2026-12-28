@@ -1,9 +1,9 @@
-// === Module 11655: GifIcon ===
+// === Module 11656: GifIcon ===
 
-// Module 11655 (GifIcon)
+// Module 11656 (GifIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod8836 from "module_8836" /* 8836 */;
+import _mod8837 from "module_8837" /* 8837 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GifIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8836, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8837, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

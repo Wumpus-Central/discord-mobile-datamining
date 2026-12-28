@@ -1,17 +1,17 @@
-// === Module 16302: getActivityJoinability ===
+// === Module 16310: getActivityJoinability ===
 
-// Module 16302 (getActivityJoinability)
+// Module 16310 (getActivityJoinability)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import hasFlagDefault from "hasFlag" /* 9571 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10157 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11202 */;
-import getPartySize from "getPartySize" /* 12726 */;
-import isPartyFull from "isPartyFull" /* 12728 */;
-import getIsInParty from "getIsInParty" /* 12729 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12733 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14733 */;
-import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 15373 */;
+import hasFlagDefault from "hasFlag" /* 9572 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10158 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11203 */;
+import getPartySize from "getPartySize" /* 12728 */;
+import isPartyFull from "isPartyFull" /* 12730 */;
+import getIsInParty from "getIsInParty" /* 12731 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12735 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14737 */;
+import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 15381 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

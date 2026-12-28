@@ -1,18 +1,18 @@
-// === Module 19205: YouBarNotificationsButton ===
+// === Module 19213: YouBarNotificationsButton ===
 
-// Module 19205 (YouBarNotificationsButton)
+// Module 19213 (YouBarNotificationsButton)
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19113 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19121 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12039 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12040 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17683);
+const YouBarConstants = fn(17691);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

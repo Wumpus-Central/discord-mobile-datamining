@@ -1,9 +1,9 @@
-// === Module 20553: VoicePanelSystemUIManager ===
+// === Module 20558: VoicePanelSystemUIManager ===
 
-// Module 20553 (VoicePanelSystemUIManager)
+// Module 20558 (VoicePanelSystemUIManager)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10138 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10139 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -11,8 +11,8 @@ import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(12117).VoicePanelModes;
-const VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
+const VoicePanelModes = fn(12119).VoicePanelModes;
+const VoicePanelControlsModes = fn(12117).VoicePanelControlsModes;
 const ParticipantTypes = fn(5592).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
@@ -160,7 +160,7 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   let tmp25 = null;
   if (tmp6[0]) {
     const obj2 = { hidden: !tmp5, barStyle: "light-content" };
-    tmp25 = closure_9(tmp(10136), obj2);
+    tmp25 = closure_9(tmp(10137), obj2);
   }
   const obj3 = { children: null };
   const items6 = [tmp25, closure_9(HomeIndicatorDefault, { prefersHidden: tmp8, prefersDeferringSystemGestures: tmp9[0] })];

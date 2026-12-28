@@ -1,6 +1,6 @@
-// === Module 21474: CapGuildConstants ===
+// === Module 21480: CapGuildConstants ===
 
-// Module 21474 (CapGuildConstants)
+// Module 21480 (CapGuildConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/cap/entrypoints/CapGuildConstants.tsx");

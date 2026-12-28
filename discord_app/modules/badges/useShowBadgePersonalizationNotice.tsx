@@ -1,8 +1,8 @@
-// === Module 14408: useShowBadgePersonalizationNotice ===
+// === Module 14412: useShowBadgePersonalizationNotice ===
 
-// Module 14408 (useShowBadgePersonalizationNotice)
+// Module 14412 (useShowBadgePersonalizationNotice)
 import initialize from "initialize" /* 504 */;
-import BadgeUtils from "BadgeUtils" /* 14401 */;
+import BadgeUtils from "BadgeUtils" /* 14405 */;
 import ConsentStore from "ConsentStore" /* 6076 */;
 
 require = fn;

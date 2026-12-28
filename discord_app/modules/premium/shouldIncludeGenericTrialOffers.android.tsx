@@ -1,7 +1,7 @@
-// === Module 15669: shouldIncludeGenericTrialOffers ===
+// === Module 15676: shouldIncludeGenericTrialOffers ===
 
-// Module 15669 (shouldIncludeGenericTrialOffers)
-import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8804 */;
+// Module 15676 (shouldIncludeGenericTrialOffers)
+import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8805 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/shouldIncludeGenericTrialOffers.android.tsx");

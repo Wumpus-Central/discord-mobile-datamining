@@ -1,6 +1,6 @@
-// === Module 15004: QuestHomeBountiesFeatureGateExperiment ===
+// === Module 15010: QuestHomeBountiesFeatureGateExperiment ===
 
-// Module 15004 (QuestHomeBountiesFeatureGateExperiment)
+// Module 15010 (QuestHomeBountiesFeatureGateExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

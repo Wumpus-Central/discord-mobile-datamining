@@ -1,9 +1,9 @@
-// === Module 15274: useShopGiftIconMarketing ===
+// === Module 15282: useShopGiftIconMarketing ===
 
-// Module 15274 (useShopGiftIconMarketing)
+// Module 15282 (useShopGiftIconMarketing)
 import StringUtils from "StringUtils" /* 2162 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9834 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10619 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10620 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useShopGiftIconMarketing.tsx");

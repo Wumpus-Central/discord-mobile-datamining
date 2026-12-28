@@ -1,6 +1,6 @@
-// === Module 15934: MenuGroup ===
+// === Module 15941: MenuGroup ===
 
-// Module 15934 (MenuGroup)
+// Module 15941 (MenuGroup)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

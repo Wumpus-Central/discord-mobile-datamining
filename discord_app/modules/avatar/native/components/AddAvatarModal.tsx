@@ -1,6 +1,6 @@
-// === Module 15741: AddAvatarModal ===
+// === Module 15748: AddAvatarModal ===
 
-// Module 15741 (AddAvatarModal)
+// Module 15748 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,15 +10,15 @@ import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import Navigator from "Navigator" /* 7534 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9081 */;
-import VideoBackground from "VideoBackground" /* 9085 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 15728 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15737 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15739 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9082 */;
+import VideoBackground from "VideoBackground" /* 9086 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 15735 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15744 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15746 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import TextStyles from "TextStyles" /* 6010 */;
 
 require = fn;
@@ -71,23 +71,23 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15737);
-              obj11.description = tmp2(9081).generateAvatarDescription();
+              const obj = tmp2(15744);
+              obj11.description = tmp2(9082).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(9081);
+              const obj3 = tmp2(9082);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8904).setPendingChanges(obj12);
-            const obj4 = tmp2(8904);
+            tmp2(8905).setPendingChanges(obj12);
+            const obj4 = tmp2(8905);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8909).announcePendingAvatarChange(str);
+            const result = tmp2(8910).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(8909);
+            const obj6 = tmp2(8910);
           }
           closure_129_0(true);
         }
@@ -150,7 +150,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(15738), {
+    closure_9(selectedAvatar(15745), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -176,7 +176,7 @@ function AddAvatarScreen() {
   obj10.children = closure_9(native.LegacyText, obj11);
   items3[2] = closure_9(View, obj10);
   obj5.children = items3;
-  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15728), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15735), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;
@@ -203,7 +203,7 @@ class AddAvatarModal {
           obj.onPress = function onPress() {
             return closure_1_0(dependencyMap[25]).showSkipAvatarModal();
           };
-          return closure_1_9(closure_1_0(8095).HeaderActionButton, obj);
+          return closure_1_9(closure_1_0(8096).HeaderActionButton, obj);
         },
         headerLeft() {
           return null;

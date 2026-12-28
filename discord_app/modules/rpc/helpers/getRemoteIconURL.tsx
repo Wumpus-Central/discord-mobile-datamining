@@ -1,6 +1,6 @@
-// === Module 14761: getRemoteIconURL ===
+// === Module 14765: getRemoteIconURL ===
 
-// Module 14761 (getRemoteIconURL)
+// Module 14765 (getRemoteIconURL)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/getRemoteIconURL.tsx");

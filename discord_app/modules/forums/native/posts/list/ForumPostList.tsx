@@ -1,11 +1,11 @@
-// === Module 12962: ForumPostList ===
+// === Module 12964: ForumPostList ===
 
-// Module 12962 (ForumPostList)
-import ForumTagHooks from "ForumTagHooks" /* 11506 */;
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12941 */;
-import ForumPostAppliedTags from "ForumPostAppliedTags" /* 12951 */;
-import ForumPostListBodyDefault from "ForumPostListBody" /* 12963 */;
-import ForumPostListFooterDefault from "ForumPostListFooter" /* 12968 */;
+// Module 12964 (ForumPostList)
+import ForumTagHooks from "ForumTagHooks" /* 11507 */;
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12943 */;
+import ForumPostAppliedTags from "ForumPostAppliedTags" /* 12953 */;
+import ForumPostListBodyDefault from "ForumPostListBody" /* 12965 */;
+import ForumPostListFooterDefault from "ForumPostListFooter" /* 12970 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

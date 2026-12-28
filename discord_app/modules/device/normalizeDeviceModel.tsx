@@ -1,6 +1,6 @@
-// === Module 19263: normalizeDeviceModel ===
+// === Module 19271: normalizeDeviceModel ===
 
-// Module 19263 (normalizeDeviceModel)
+// Module 19271 (normalizeDeviceModel)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["system product name", "system manufacturer", "to be filled by oem", "default string", "not applicable", "none", "unknown", "oem"]);

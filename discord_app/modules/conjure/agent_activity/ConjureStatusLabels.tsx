@@ -1,9 +1,9 @@
-// === Module 19615: ConjureStatusLabels ===
+// === Module 19622: ConjureStatusLabels ===
 
-// Module 19615 (ConjureStatusLabels)
+// Module 19622 (ConjureStatusLabels)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8043 */;
 
 require = fn;
 function thinkingLabel(retry) {
@@ -122,7 +122,7 @@ const result = size.fileFinishedImporting("modules/conjure/agent_activity/Conjur
 export const INDICATOR_PASS_MS = 1000;
 export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
-export function isPublishLineSwitch(line, text) {
+export function isPublishLineSwitch(line, children) {
   const intl = util.intl;
   let tmp4 = line === intl.string(_modDef4499.xCdlEF);
   if (!tmp4) {
@@ -138,18 +138,18 @@ export function isPublishLineSwitch(line, text) {
     tmp4 = line === intl4.string(_modDef4499.ygxMYI);
   }
   const intl5 = util.intl;
-  let tmp5 = text === intl5.string(_modDef4499.xCdlEF);
+  let tmp5 = children === intl5.string(_modDef4499.xCdlEF);
   if (!tmp5) {
     const intl6 = util.intl;
-    tmp5 = text === intl6.string(_modDef4499["igiq+L"]);
+    tmp5 = children === intl6.string(_modDef4499["igiq+L"]);
   }
   if (!tmp5) {
     const intl7 = util.intl;
-    tmp5 = text === intl7.string(_modDef4499.Rhx0rn);
+    tmp5 = children === intl7.string(_modDef4499.Rhx0rn);
   }
   if (!tmp5) {
     const intl8 = util.intl;
-    tmp5 = text === intl8.string(_modDef4499.ygxMYI);
+    tmp5 = children === intl8.string(_modDef4499.ygxMYI);
   }
   return tmp4 !== tmp5;
 }

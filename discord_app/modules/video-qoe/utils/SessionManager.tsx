@@ -1,6 +1,6 @@
-// === Module 17730: SessionManager ===
+// === Module 17738: SessionManager ===
 
-// Module 17730 (SessionManager)
+// Module 17738 (SessionManager)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video-qoe/utils/SessionManager.tsx");

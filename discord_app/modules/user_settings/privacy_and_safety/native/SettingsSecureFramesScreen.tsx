@@ -1,12 +1,12 @@
-// === Module 18579: SettingsSecureFramesScreen ===
+// === Module 18587: SettingsSecureFramesScreen ===
 
-// Module 18579 (SettingsSecureFramesScreen)
+// Module 18587 (SettingsSecureFramesScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import UserActionCreators from "UserActionCreators" /* 8037 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9545 */;
+import UserActionCreators from "UserActionCreators" /* 8039 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

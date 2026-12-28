@@ -1,12 +1,12 @@
-// === Module 12930: LegacyCommands ===
+// === Module 12932: LegacyCommands ===
 
-// Module 12930 (LegacyCommands)
+// Module 12932 (LegacyCommands)
 import UserSettings from "UserSettings" /* 5226 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8631 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10179 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8632 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10180 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import MessageStore from "MessageStore" /* 6333 */;

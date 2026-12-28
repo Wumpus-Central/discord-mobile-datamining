@@ -1,6 +1,6 @@
-// === Module 21475: ManagerRegistryShared ===
+// === Module 21481: ManagerRegistryShared ===
 
-// Module 21475 (ManagerRegistryShared)
+// Module 21481 (ManagerRegistryShared)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 17044: useTabSelectedGuildId ===
+// === Module 17052: useTabSelectedGuildId ===
 
-// Module 17044 (useTabSelectedGuildId)
+// Module 17052 (useTabSelectedGuildId)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;

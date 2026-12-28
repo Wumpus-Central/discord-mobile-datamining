@@ -1,6 +1,6 @@
-// === Module 9077: userSettingToActivity ===
+// === Module 9078: userSettingToActivity ===
 
-// Module 9077 (userSettingToActivity)
+// Module 9078 (userSettingToActivity)
 import _mod19 from "module_19" /* 19 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;

@@ -1,6 +1,6 @@
-// === Module 8394: GoogleWalletVerificationScreen ===
+// === Module 8395: GoogleWalletVerificationScreen ===
 
-// Module 8394 (GoogleWalletVerificationScreen)
+// Module 8395 (GoogleWalletVerificationScreen)
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

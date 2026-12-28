@@ -1,6 +1,6 @@
-// === Module 11136: conjureSaveTimeout ===
+// === Module 11137: conjureSaveTimeout ===
 
-// Module 11136 (conjureSaveTimeout)
+// Module 11137 (conjureSaveTimeout)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function answered() {
@@ -61,7 +61,7 @@ let closure_3 = async function _awaitConjureSaveAnswer(arg0) {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 10012: GuildsRequiringChannelSync ===
+// === Module 10013: GuildsRequiringChannelSync ===
 
-// Module 10012 (GuildsRequiringChannelSync)
+// Module 10013 (GuildsRequiringChannelSync)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

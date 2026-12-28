@@ -1,24 +1,28 @@
-// === Module 14318: useConjureAppProject ===
+// === Module 14322: useConjureAppProject ===
 
-// Module 14318 (useConjureAppProject)
+// Module 14322 (useConjureAppProject)
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14319 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14055 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14323 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let ConjureProjectStore = fn(5552);
-({ canRemixProject: closure_4, isProjectOwner: hasOwnProperty } = ConjureProjectStore);
-let ConjureProjectStore = ConjureProjectStore_mod;
+const canRemixProject = fn(5552).canRemixProject;
+const ConjureAppHoverCard = "ConjureAppHoverCard";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppProject.tsx");
 
 export default function useConjureAppProject(arg0, guildId, arg2) {
   _require = arg0;
   importDefault = arg2;
-  const tmp4 = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId, location: "ConjureAppHoverCard" }) && null != guildId;
+  const tmp4 = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId, location: ConjureAppHoverCard }) && null != guildId;
   dependencyMap = tmp4;
   items = [arg2, arg0];
   const effect = project.useEffect(() => {
@@ -32,7 +36,8 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
     }
   }, items);
   let obj = require("ConjureGuildExperiment");
-  const items1 = [ConjureProjectStore];
+  const obj2 = { guildId, location: ConjureAppHoverCard };
+  const items1 = [ConjureProjectStore, isUnavailable, canEdit, closure_6, UserStore, require("ApexExperiment").ApexExperimentStore];
   const items2 = [arg0];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items1, () => {
     let tmp2 = null;
@@ -43,29 +48,31 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
       }
       tmp2 = project;
     }
-    const obj = { project: tmp2, isUnavailable: null };
+    const obj = { project: tmp2, canEdit: useEditableConjureProject.canEditConjureProject(tmp2, ConjureAppHoverCard, { autoTrackExposure: false }), isUnavailable: null };
     let result = null != closure_0;
     if (result) {
       result = ConjureActionCreators.isConjureProjectUnavailable(closure_0);
+      const tmp5Result = ConjureActionCreators;
     }
     obj.isUnavailable = result;
     return obj;
   }, items2);
   project = stateFromStoresObject.project;
-  const isUnavailable = stateFromStoresObject.isUnavailable;
+  canEdit = stateFromStoresObject.canEdit;
+  isUnavailable = stateFromStoresObject.isUnavailable;
   const tmp7 = useConjureOpensExternalAppDefault(arg0);
-  closure_5 = tmp7;
-  const items3 = [project, tmp4, tmp7, arg0, isUnavailable];
+  closure_6 = tmp7;
+  const items3 = [project, tmp4, tmp7, canEdit, arg0, isUnavailable];
   return project.useMemo(() => {
     const obj = { project, remixProject: null, editProject: null, isSettled: null };
     let tmp2 = null;
     if (closure_2) {
       tmp2 = null;
-      if (!closure_5) {
+      if (!closure_6) {
         tmp2 = null;
         if (null != project) {
           tmp2 = null;
-          if (React4(project)) {
+          if (canRemixProject(project)) {
             tmp2 = project;
           }
         }
@@ -73,11 +80,8 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
     }
     obj.remixProject = tmp2;
     let tmp5 = null;
-    if (null != project) {
-      tmp5 = null;
-      if (hasOwnProperty(project)) {
-        tmp5 = project;
-      }
+    if (canEdit) {
+      tmp5 = project;
     }
     obj.editProject = tmp5;
     obj.isSettled = null == closure_0 || null != project || isUnavailable;

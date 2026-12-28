@@ -1,6 +1,6 @@
-// === Module 16163: GuildFriendshipStore ===
+// === Module 16171: GuildFriendshipStore ===
 
-// Module 16163 (GuildFriendshipStore)
+// Module 16171 (GuildFriendshipStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;

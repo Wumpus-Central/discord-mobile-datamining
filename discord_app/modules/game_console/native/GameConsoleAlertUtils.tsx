@@ -1,16 +1,16 @@
-// === Module 14916: game_console/GameConsoleAlertUtils ===
+// === Module 14922: game_console/GameConsoleAlertUtils ===
 
-// Module 14916 (game_console/GameConsoleAlertUtils)
+// Module 14922 (game_console/GameConsoleAlertUtils)
 import util from "util" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8091 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_4 = fn(8111).GAME_CONSOLE_ALERT_MODAL_LOCATION;
+let closure_4 = fn(8112).GAME_CONSOLE_ALERT_MODAL_LOCATION;
 const Constants = fn(1071);
 ({ InputModes: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
@@ -55,7 +55,7 @@ export default {
     ({ title, body, errorCodeMessage } = reconnectPlatformType);
     const obj2 = { title, body: null, onConfirm: null, isDismissable: false };
     let obj = actions_AlertActionCreatorsDefault;
-    obj2.body = jsx(reconnectPlatformType(14917).SelfDismissibleAlertBody, { body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
+    obj2.body = jsx(reconnectPlatformType(14923).SelfDismissibleAlertBody, { body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
     obj2.onConfirm = function handleConfirm() {
       if (null != reconnectPlatformType) {
         const obj = { platformType: tmp, location: _location };

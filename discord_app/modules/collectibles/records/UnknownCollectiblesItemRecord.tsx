@@ -1,6 +1,6 @@
-// === Module 8532: UnknownCollectiblesItemRecord ===
+// === Module 8533: UnknownCollectiblesItemRecord ===
 
-// Module 8532 (UnknownCollectiblesItemRecord)
+// Module 8533 (UnknownCollectiblesItemRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2120 */;
 

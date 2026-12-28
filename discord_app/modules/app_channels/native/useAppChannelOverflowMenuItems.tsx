@@ -1,16 +1,16 @@
-// === Module 15127: useAppChannelOverflowMenuItems ===
+// === Module 15132: useAppChannelOverflowMenuItems ===
 
-// Module 15127 (useAppChannelOverflowMenuItems)
+// Module 15132 (useAppChannelOverflowMenuItems)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import ShieldIcon from "ShieldIcon" /* 11335 */;
-import FlagIcon from "FlagIcon" /* 11628 */;
-import RefreshIcon from "RefreshIcon" /* 12847 */;
-import DoorExitIcon from "DoorExitIcon" /* 14282 */;
-import closeFrameDefault from "closeFrame" /* 14284 */;
-import restartFrames from "restartFrames" /* 15130 */;
+import ShieldIcon from "ShieldIcon" /* 11336 */;
+import FlagIcon from "FlagIcon" /* 11629 */;
+import RefreshIcon from "RefreshIcon" /* 12849 */;
+import closeFrameDefault from "closeFrame" /* 14287 */;
+import restartFrames from "restartFrames" /* 15135 */;
+import StopIcon from "StopIcon" /* 15141 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,16 +23,16 @@ function useAppChannelAppActions(channel) {
   items = [, ];
   ({ id: arr[0], guild_id: arr[1] } = channel);
   const memo = bot.useMemo(() => ({ type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id }), items);
-  const tmp5 = application_id(15123)(application_id, memo);
+  const tmp5 = application_id(14286)(application_id, memo);
   dependencyMap = tmp5;
   const appChannelApplication = require("useAppChannelApplication").useAppChannelApplication(channel);
   bot = undefined;
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp8 = application_id(15128)(application_id);
+  const tmp8 = application_id(15133)(application_id);
   closure_4 = tmp8;
-  const tmp9 = application_id(15129)(application_id).length > 0;
+  const tmp9 = application_id(15134)(application_id).length > 0;
   closure_5 = tmp9;
   const items1 = [application_id, bot, channel, tmp8, tmp5, tmp9];
   return bot.useMemo(() => {
@@ -48,19 +48,19 @@ function useAppChannelAppActions(channel) {
     if (null != tmp2) {
       fn = () => restartFrames.restartFrame(closure_0, { refresh: true });
     }
-    const obj = { reload: fn, close: null, devicePermissions: null, appInfo: null, report: null };
+    const obj = { reload: fn, stop: null, devicePermissions: null, appInfo: null, report: null };
     let fn2 = null;
     if (null != tmp2) {
       fn2 = () => closeFrameDefault(user.id);
     }
-    obj.close = fn2;
+    obj.stop = fn2;
     let fn3 = null;
     if (null != application_id) {
       fn3 = null;
       if (null != appName) {
         fn3 = null;
         if (closure_5) {
-          fn3 = () => application_id(15131)({ applicationId, appName });
+          fn3 = () => application_id(15136)({ applicationId, appName });
         }
       }
     }
@@ -75,7 +75,7 @@ function useAppChannelAppActions(channel) {
     obj.appInfo = fn4;
     let fn5 = null;
     if (null != application_id) {
-      fn5 = () => application_id(15134)(applicationId, closure_0, "app_channel_header_mobile");
+      fn5 = () => application_id(15139)(applicationId, closure_0, "app_channel_header_mobile");
     }
     obj.report = fn5;
     return obj;
@@ -88,11 +88,11 @@ const result = size.fileFinishedImporting("modules/app_channels/native/useAppCha
 export default function useAppChannelOverflowMenuItems(channel) {
   const tmp = useAppChannelAppActions(channel);
   const reload = tmp.reload;
-  const close = tmp.close;
+  const stop = tmp.stop;
   const devicePermissions = tmp.devicePermissions;
   const appInfo = tmp.appInfo;
   const report = tmp.report;
-  items = [reload, close, devicePermissions, appInfo, report];
+  items = [reload, stop, devicePermissions, appInfo, report];
   return appInfo.useMemo(() => {
     if (null == report) {
       return [];
@@ -100,40 +100,40 @@ export default function useAppChannelOverflowMenuItems(channel) {
       items = [];
       if (null != reload) {
         const obj2 = { label: null, IconComponent: null, action: null };
-        const intl4 = util.intl;
-        obj2.label = intl4.string(util.t.kHie4V);
+        const intl3 = util.intl;
+        obj2.label = intl3.string(util.t.kHie4V);
         obj2.IconComponent = RefreshIcon.RefreshIcon;
-        obj2.action = tmp26;
+        obj2.action = tmp19;
         items.push(obj2);
       }
-      if (null != close) {
-        const obj = { label: null, IconComponent: null, action: null };
-        const intl = util.intl;
-        obj.label = intl.string(util.t.VkMnR2);
-        obj.IconComponent = DoorExitIcon.DoorExitIcon;
-        obj.action = tmp2;
-        items.push(obj);
+      if (null != stop) {
+        const obj3 = { label: null, IconComponent: null, action: null };
+        const intl4 = util.intl;
+        obj3.label = intl4.string(util.t.wP5B4S);
+        obj3.IconComponent = StopIcon.StopIcon;
+        obj3.action = tmp2;
+        items.push(obj3);
       }
       const items1 = [];
       if (null != devicePermissions) {
-        const obj3 = { label: null, IconComponent: null, action: null };
-        const intl2 = util.intl;
-        obj3.label = intl2.string(_modDef4499.wum6n2);
-        obj3.IconComponent = ShieldIcon.ShieldIcon;
-        obj3.action = tmp10;
-        items1.push(obj3);
+        const obj = { label: null, IconComponent: null, action: null };
+        const intl = util.intl;
+        obj.label = intl.string(_modDef4499.wum6n2);
+        obj.IconComponent = ShieldIcon.ShieldIcon;
+        obj.action = tmp3;
+        items1.push(obj);
       }
       if (null != appInfo) {
         const obj4 = { label: null, IconComponent: null, action: null };
         const intl5 = util.intl;
         obj4.label = intl5.string(util.t.Sh2z9g);
         obj4.IconComponent = CircleInformationIcon.CircleInformationIcon;
-        obj4.action = tmp18;
+        obj4.action = tmp11;
         items1.push(obj4);
       }
       const obj5 = { label: null, IconComponent: null, variant: "destructive", action: null };
-      const intl3 = util.intl;
-      obj5.label = intl3.string(util.t.NgA5vp);
+      const intl2 = util.intl;
+      obj5.label = intl2.string(util.t.NgA5vp);
       obj5.IconComponent = FlagIcon.FlagIcon;
       obj5.action = tmp;
       items1.push(obj5);

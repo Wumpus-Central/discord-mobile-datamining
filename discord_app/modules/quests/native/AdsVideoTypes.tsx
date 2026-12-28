@@ -1,6 +1,6 @@
-// === Module 17556: AdsVideoTypes ===
+// === Module 17564: AdsVideoTypes ===
 
-// Module 17556 (AdsVideoTypes)
+// Module 17564 (AdsVideoTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/AdsVideoTypes.tsx");

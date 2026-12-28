@@ -1,6 +1,6 @@
-// === Module 10958: StackOrSideBySide ===
+// === Module 10959: StackOrSideBySide ===
 
-// Module 10958 (StackOrSideBySide)
+// Module 10959 (StackOrSideBySide)
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;
 import noop from "module_19" /* 19 */;
 

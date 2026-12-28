@@ -1,6 +1,6 @@
-// === Module 9566: useIsEmptyRTCConnection ===
+// === Module 9567: useIsEmptyRTCConnection ===
 
-// Module 9566 (useIsEmptyRTCConnection)
+// Module 9567 (useIsEmptyRTCConnection)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

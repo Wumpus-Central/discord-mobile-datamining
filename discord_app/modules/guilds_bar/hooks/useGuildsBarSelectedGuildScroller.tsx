@@ -1,6 +1,6 @@
-// === Module 19163: useGuildsBarSelectedGuildScroller ===
+// === Module 19171: useGuildsBarSelectedGuildScroller ===
 
-// Module 19163 (useGuildsBarSelectedGuildScroller)
+// Module 19171 (useGuildsBarSelectedGuildScroller)
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 

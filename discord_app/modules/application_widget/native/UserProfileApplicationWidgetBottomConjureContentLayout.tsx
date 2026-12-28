@@ -1,12 +1,12 @@
-// === Module 15466: UserProfileApplicationWidgetBottomConjureContentLayout ===
+// === Module 15474: UserProfileApplicationWidgetBottomConjureContentLayout ===
 
-// Module 15466 (UserProfileApplicationWidgetBottomConjureContentLayout)
+// Module 15474 (UserProfileApplicationWidgetBottomConjureContentLayout)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8156 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11089 */;
-import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15457 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15458 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11090 */;
+import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15465 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15466 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,10 +41,10 @@ function ConjureContentItem(showSkeletons) {
   c8 = undefined;
   const tmp = c8();
   let obj = dependencyMap;
-  closure_5 = fields(15456).useEmojiOverflowStyle("body-sm/normal");
-  let obj2 = fields(15456);
-  closure_6 = fields(15456).useEmojiOverflowStyle("body-xs/normal");
-  items = [fields(11089).ResolvedValueType.STRING];
+  closure_5 = fields(15464).useEmojiOverflowStyle("body-sm/normal");
+  let obj2 = fields(15464);
+  closure_6 = fields(15464).useEmojiOverflowStyle("body-xs/normal");
+  items = [fields(11090).ResolvedValueType.STRING];
   let iter = resolveFieldValue(fields.url, items);
   value = undefined;
   if (iter != null) {
@@ -53,18 +53,18 @@ function ConjureContentItem(showSkeletons) {
   c7 = value;
   let isSafeConjureItemUrlResult = !disableInteraction;
   if (!disableInteraction) {
-    isSafeConjureItemUrlResult = tmp2(11089).isSafeConjureItemUrl(value);
-    const tmp2Result = tmp2(11089);
+    isSafeConjureItemUrlResult = tmp2(11090).isSafeConjureItemUrl(value);
+    const tmp2Result = tmp2(11090);
   }
   c8 = isSafeConjureItemUrlResult;
   let fieldValue = null;
   if (slots.has("thumbnail")) {
-    const items1 = [tmp2(11089).ResolvedValueType.MEDIA];
+    const items1 = [tmp2(11090).ResolvedValueType.MEDIA];
     fieldValue = resolveFieldValue(fields.thumbnail, items1);
   }
-  const items2 = [fields(11089).ResolvedValueType.NUMBER];
+  const items2 = [fields(11090).ResolvedValueType.NUMBER];
   const iter2 = resolveFieldValue(fields.current, items2);
-  const items3 = [fields(11089).ResolvedValueType.NUMBER];
+  const items3 = [fields(11090).ResolvedValueType.NUMBER];
   const iter3 = resolveFieldValue(fields.max, items3);
   let isFiniteResult = null != iter2;
   if (isFiniteResult) {
@@ -80,14 +80,14 @@ function ConjureContentItem(showSkeletons) {
       if (Number.isFinite(iter3.value)) {
         num = 0;
         if (iter3.value > 0) {
-          num = tmp2(11089).resolveProgressPercentage(iter2, iter3);
-          let tmp2Result2 = tmp2(11089);
+          num = tmp2(11090).resolveProgressPercentage(iter2, iter3);
+          let tmp2Result2 = tmp2(11090);
         }
       }
     }
   }
-  const tmp9 = layout === fields(11095).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
-  const tmp10 = layout === fields(11095).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
+  const tmp9 = layout === fields(11096).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
+  const tmp10 = layout === fields(11096).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
   if (tmp10) {
     let singleThumbnail = tmp.gridThumbnail;
   } else if (tmp9) {
@@ -348,7 +348,7 @@ function ConjureContentItem(showSkeletons) {
     const tmp19 = resolveFieldValue(6121);
   } else if (showSkeletons) {
     const obj16 = { style: singleThumbnail };
-    tmp11 = closure_5(tmp2(15457).ImageSkeleton, obj16);
+    tmp11 = closure_5(tmp2(15465).ImageSkeleton, obj16);
   } else if (tmp10) {
     const obj17 = { style: tmp.gridThumbnailSpacer };
     tmp11 = closure_5(showSkeletons, obj17);

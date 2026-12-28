@@ -1,6 +1,6 @@
-// === Module 8484: FriendsSidebarTracking ===
+// === Module 8485: FriendsSidebarTracking ===
 
-// Module 8484 (FriendsSidebarTracking)
+// Module 8485 (FriendsSidebarTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

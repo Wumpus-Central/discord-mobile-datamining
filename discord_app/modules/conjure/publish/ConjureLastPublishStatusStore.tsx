@@ -1,6 +1,6 @@
-// === Module 8050: ConjureLastPublishStatusStore ===
+// === Module 8052: ConjureLastPublishStatusStore ===
 
-// Module 8050 (ConjureLastPublishStatusStore)
+// Module 8052 (ConjureLastPublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

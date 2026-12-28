@@ -1,6 +1,6 @@
-// === Module 8163: getOnClick ===
+// === Module 8164: getOnClick ===
 
-// Module 8163 (getOnClick)
+// Module 8164 (getOnClick)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
@@ -13,13 +13,13 @@ import conjureProjectLink from "conjureProjectLink" /* 6048 */;
 import openURLDefault from "openURL" /* 6109 */;
 import QuestContent from "QuestContent" /* 6276 */;
 import safeTransitionTo from "safeTransitionTo" /* 7902 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8164 */;
-import QuestUtils from "QuestUtils" /* 9928 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10753 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11196 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12615 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13440 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15523 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8165 */;
+import QuestUtils from "QuestUtils" /* 9929 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10754 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11197 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12617 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13442 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15531 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -75,7 +75,7 @@ let closure_20 = async function _openInviteModal() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "backgroundColor", invite_instance_id };
+            const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "JSON", invite_instance_id };
             c3 = 1;
             c2 = 1;
             const obj6 = { value: DispatcherDefault.dispatch(obj5), done: false };
@@ -311,7 +311,7 @@ export default function getOnClick(url) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "layout", skuId: "fileBytes" };
+            result = { applicationId: "t", skuId: "formatToPlainString" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -324,7 +324,7 @@ export default function getOnClick(url) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "t" };
+      result = { applicationId: code, skuId: "isArray" };
     };
   }
   if (null != findCodedLinkResult) {
@@ -407,7 +407,7 @@ export default function getOnClick(url) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15522, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15530, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(url, analyticsLocations);
         });
         return true;
@@ -494,7 +494,7 @@ export default function getOnClick(url) {
           return true;
         };
       }
-      tmp2Result = tmp2(9923);
+      tmp2Result = tmp2(9924);
     }
   }
   if (null != findCodedLinkResult) {
@@ -622,7 +622,7 @@ export default function getOnClick(url) {
         return true;
       };
     }
-    tmp2Result6 = tmp2(8879);
+    tmp2Result6 = tmp2(8880);
   }
   const tmp2Result5 = require("LinkUtils");
 };

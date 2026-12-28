@@ -1,6 +1,6 @@
-// === Module 15542: ApplicationDetails ===
+// === Module 15550: ApplicationDetails ===
 
-// Module 15542 (ApplicationDetails)
+// Module 15550 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,13 +10,13 @@ import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import LinkIcon from "LinkIcon" /* 6130 */;
 import ClockIcon from "ClockIcon" /* 6143 */;
 import LockIcon from "LockIcon" /* 6985 */;
-import disclosures from "disclosures" /* 8078 */;
-import Utils from "Utils" /* 8080 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9421 */;
-import ShieldIcon from "ShieldIcon" /* 11335 */;
-import RobotIcon from "RobotIcon" /* 12609 */;
-import HammerIcon from "HammerIcon" /* 13023 */;
-import EmbedIcon from "EmbedIcon" /* 15543 */;
+import disclosures from "disclosures" /* 8079 */;
+import Utils from "Utils" /* 8081 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9422 */;
+import ShieldIcon from "ShieldIcon" /* 11336 */;
+import RobotIcon from "RobotIcon" /* 12611 */;
+import HammerIcon from "HammerIcon" /* 13025 */;
+import EmbedIcon from "EmbedIcon" /* 15551 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

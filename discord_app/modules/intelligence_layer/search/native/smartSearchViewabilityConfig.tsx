@@ -1,10 +1,10 @@
-// === Module 20050: smartSearchViewabilityConfig ===
+// === Module 20055: smartSearchViewabilityConfig ===
 
-// Module 20050 (smartSearchViewabilityConfig)
-import SearchConstants from "SearchConstants" /* 9307 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12393 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12421 */;
+// Module 20055 (smartSearchViewabilityConfig)
+import SearchConstants from "SearchConstants" /* 9308 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12395 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12416 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12423 */;
 import size from "module_2" /* 2 */;
 
 const SearchListItemTypes = SearchConstants.SearchListItemTypes;

@@ -1,6 +1,6 @@
-// === Module 12726: getPartySize ===
+// === Module 12728: getPartySize ===
 
-// Module 12726 (getPartySize)
+// Module 12728 (getPartySize)
 import _slicedToArray from "module_32" /* 32 */;
 
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 14639: OutboundPromotionClaimAlert ===
+// === Module 14643: OutboundPromotionClaimAlert ===
 
-// Module 14639 (OutboundPromotionClaimAlert)
+// Module 14643 (OutboundPromotionClaimAlert)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import PromotionUtils from "PromotionUtils" /* 9893 */;
+import PromotionUtils from "PromotionUtils" /* 9894 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,7 +1,7 @@
-// === Module 19550: conjurePreviewOpenDestination ===
+// === Module 19566: conjurePreviewOpenDestination ===
 
-// Module 19550 (conjurePreviewOpenDestination)
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15157 */;
+// Module 19566 (conjurePreviewOpenDestination)
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15164 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -105,7 +105,7 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo2) {
                   let tmp3 = item.id === id.id;
                   if (!tmp3) {
                     const channelName = item(6022).computeChannelName(tmp2, stateFromStores, appChannel);
-                    tmp3 = channelName === closure_1(15157)(tmp);
+                    tmp3 = channelName === closure_1(15164)(tmp);
                     const obj = item(6022);
                   }
                   return tmp3;

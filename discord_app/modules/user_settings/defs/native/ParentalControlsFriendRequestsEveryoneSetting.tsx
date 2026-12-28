@@ -1,26 +1,26 @@
-// === Module 18628: ParentalControlsFriendRequestsEveryoneSetting ===
+// === Module 18636: ParentalControlsFriendRequestsEveryoneSetting ===
 
-// Module 18628 (ParentalControlsFriendRequestsEveryoneSetting)
+// Module 18636 (ParentalControlsFriendRequestsEveryoneSetting)
 import util from "util" /* 1114 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17336 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17340 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17344 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17348 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AllFriendSourceFlags: closure_4, FriendSourceFlags: hasOwnProperty } = Constants);
-const SettingBuilders = fn(12313);
+const SettingBuilders = fn(12315);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.mGr3CX);
   },
-  parent: fn(8660).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8661).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsEveryoneSettingValue() {
-    const selectedTeenId = controlledSetting(8584).useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17336).ParentalControlledFriendSourceFlags;
+    const selectedTeenId = controlledSetting(8585).useSelectedTeenId();
+    const ParentalControlledFriendSourceFlags = controlledSetting(17344).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(controlledSetting), items).all;

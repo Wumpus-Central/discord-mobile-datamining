@@ -1,6 +1,6 @@
-// === Module 8952: TooltipConstants ===
+// === Module 8953: TooltipConstants ===
 
-// Module 8952 (TooltipConstants)
+// Module 8953 (TooltipConstants)
 import spring_spring from "spring/spring" /* 5936 */;
 import size from "module_2" /* 2 */;
 

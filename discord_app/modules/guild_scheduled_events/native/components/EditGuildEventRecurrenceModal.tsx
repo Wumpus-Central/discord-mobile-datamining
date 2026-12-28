@@ -1,17 +1,17 @@
-// === Module 9351: EditGuildEventRecurrenceModal ===
+// === Module 9352: EditGuildEventRecurrenceModal ===
 
-// Module 9351 (EditGuildEventRecurrenceModal)
+// Module 9352 (EditGuildEventRecurrenceModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useEventExceptionDefault from "useEventException" /* 9346 */;
-import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9352 */;
-import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9353 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9355 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9360 */;
-import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9361 */;
-import GuildEventScheduleDefault from "GuildEventSchedule" /* 9362 */;
+import useEventExceptionDefault from "useEventException" /* 9347 */;
+import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9353 */;
+import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9354 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9361 */;
+import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9362 */;
+import GuildEventScheduleDefault from "GuildEventSchedule" /* 9363 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -106,10 +106,10 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
   const tmp2 = useSafeAreaInsetsDefault();
-  const baseScheduleForRecurrence = guildEvent(9342).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj = guildEvent(9342);
-  const scheduleForRecurrenceWithException = guildEvent(9342).getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
-  let obj2 = guildEvent(9342);
+  const baseScheduleForRecurrence = guildEvent(9343).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
+  let obj = guildEvent(9343);
+  const scheduleForRecurrenceWithException = guildEvent(9343).getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
+  let obj2 = guildEvent(9343);
   [c5, c6] = noop.useState(scheduleForRecurrenceWithException);
   [first, closure_8] = noop.useState(null);
   const tmp9 = _slicedToArray(LazyAPIPromiseDefault(() => {

@@ -1,15 +1,15 @@
-// === Module 16857: validateEmbeddedAppFrame ===
+// === Module 16865: validateEmbeddedAppFrame ===
 
-// Module 16857 (validateEmbeddedAppFrame)
+// Module 16865 (validateEmbeddedAppFrame)
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7955 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7956 */;
 import RPCErrorDefault from "RPCError" /* 7962 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import RPCHelpers from "RPCHelpers" /* 14759 */;
-import isShareSurfaceDefault from "isShareSurface" /* 16858 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15553 */;
+import RPCHelpers from "RPCHelpers" /* 14763 */;
+import isShareSurfaceDefault from "isShareSurface" /* 16866 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15560 */;
 
 require = fn;
 function validateEmbeddedAppFrame(socket) {

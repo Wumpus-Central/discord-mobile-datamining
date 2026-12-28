@@ -1,8 +1,8 @@
-// === Module 17505: PremiumTabBadgeCopy ===
+// === Module 17513: PremiumTabBadgeCopy ===
 
-// Module 17505 (PremiumTabBadgeCopy)
+// Module 17513 (PremiumTabBadgeCopy)
 import util from "util" /* 1114 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9889 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9890 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/promotions/PremiumTabBadgeCopy.tsx");

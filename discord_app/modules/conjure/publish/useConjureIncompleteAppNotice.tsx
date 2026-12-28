@@ -1,6 +1,6 @@
-// === Module 19619: useConjureIncompleteAppNotice ===
+// === Module 19632: useConjureIncompleteAppNotice ===
 
-// Module 19619 (useConjureIncompleteAppNotice)
+// Module 19632 (useConjureIncompleteAppNotice)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/conjure/publish/useConjureInc
 export default function useConjureIncompleteAppNotice(projectId) {
   _require = projectId;
   const conjureMoveSettlingState = require("conjureMoveSettling").useConjureMoveSettlingState(projectId);
-  const tmp5 = guildId(11074)(projectId);
+  const tmp5 = guildId(11075)(projectId);
   guildId = undefined;
   if (tmp5 != null) {
     guildId = tmp5.guildId;

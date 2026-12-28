@@ -1,16 +1,16 @@
-// === Module 9944: QuestUtmStore ===
+// === Module 9945: QuestUtmStore ===
 
-// Module 9944 (QuestUtmStore)
+// Module 9945 (QuestUtmStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
-const obj = module_560.create((arg0) => {
+let obj = module_560.create((arg0) => {
   state = arg0;
-  return {
+  obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "backgroundColor",
-    utmCampaignCurrent: "test",
-    utmContentCurrent: "replace",
+    utmMediumCurrent: "code",
+    utmCampaignCurrent: "position",
+    utmContentCurrent: "flex",
     setUtmCurrentContext(utmSourceCurrent) {
       return state({ utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent });
     },
@@ -18,6 +18,7 @@ const obj = module_560.create((arg0) => {
       return state.getState();
     }
   };
+  return obj;
 });
 const result = size.fileFinishedImporting("modules/quests/QuestUtmStore.tsx");
 

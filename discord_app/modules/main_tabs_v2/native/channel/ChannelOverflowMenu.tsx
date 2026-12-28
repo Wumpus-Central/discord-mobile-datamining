@@ -1,16 +1,19 @@
-// === Module 15125: ChannelOverflowMenu ===
+// === Module 15130: ChannelOverflowMenu ===
 
-// Module 15125 (ChannelOverflowMenu)
+// Module 15130 (ChannelOverflowMenu)
 import util from "util" /* 1114 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8089 */;
-import ContextMenu from "ContextMenu" /* 10250 */;
-import IconActionButtonDefault from "IconActionButton" /* 15126 */;
-import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15127 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8090 */;
+import IconActionButtonDefault from "IconActionButton" /* 15131 */;
+import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15132 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function ChannelOverflowMenuButton(items) {
-  return jsx(ContextMenu.ContextMenu, {
+  let flag = items.noMargin;
+  if (flag === undefined) {
+    flag = true;
+  }
+  return jsx(flag(10251).ContextMenu, {
     items: items.items,
     children(onPress) {
       onPress = onPress.onPress;
@@ -24,7 +27,7 @@ function ChannelOverflowMenuButton(items) {
         }
         return tmpResult;
       };
-      obj.noMargin = true;
+      obj.noMargin = flag;
       obj.IconComponent = MoreHorizontalIcon.MoreHorizontalIcon;
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.PdRCRg);
@@ -32,20 +35,24 @@ function ChannelOverflowMenuButton(items) {
     }
   });
 }
-function AppChannelOverflowMenu(channel) {
-  return <ChannelOverflowMenuButton items={useAppChannelOverflowMenuItemsDefault(channel.channel)} />;
+function AppChannelOverflowMenu(arg0) {
+  ({ channel, noMargin } = arg0);
+  return <ChannelOverflowMenuButton items={useAppChannelOverflowMenuItemsDefault(channel)} noMargin={noMargin} />;
 }
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/ChannelOverflowMenu.tsx");
 
-export default function ChannelOverflowMenu(channel) {
-  channel = channel.channel;
+export default function ChannelOverflowMenu(arg0) {
+  ({ channel, noMargin } = arg0);
+  if (noMargin === undefined) {
+    noMargin = true;
+  }
   let tmp = null;
   if (channel.type === ChannelTypes.GUILD_APP) {
-    const obj = { channel };
-    tmp = <AppChannelOverflowMenu channel={channel} />;
+    const obj = { channel, noMargin };
+    tmp = <AppChannelOverflowMenu channel={channel} noMargin={noMargin} />;
   }
   return tmp;
 };

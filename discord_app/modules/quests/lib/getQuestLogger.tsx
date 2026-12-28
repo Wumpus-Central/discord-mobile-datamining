@@ -1,6 +1,6 @@
-// === Module 9906: getQuestLogger ===
+// === Module 9907: getQuestLogger ===
 
-// Module 9906 (getQuestLogger)
+// Module 9907 (getQuestLogger)
 import LoggerDefault from "Logger" /* 3 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 

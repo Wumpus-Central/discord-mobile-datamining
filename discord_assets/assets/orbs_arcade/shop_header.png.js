@@ -1,6 +1,6 @@
-// === Module 18527: ? ===
+// === Module 18535: ? ===
 
-// Module 18527
+// Module 18535
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs_arcade/shop_header.png.js");

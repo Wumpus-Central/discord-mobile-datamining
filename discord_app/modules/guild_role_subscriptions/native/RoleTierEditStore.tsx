@@ -1,9 +1,9 @@
-// === Module 21307: RoleTierEditStore ===
+// === Module 21313: RoleTierEditStore ===
 
-// Module 21307 (RoleTierEditStore)
+// Module 21313 (RoleTierEditStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5314 from "module_5314" /* 5314 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17834 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17842 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

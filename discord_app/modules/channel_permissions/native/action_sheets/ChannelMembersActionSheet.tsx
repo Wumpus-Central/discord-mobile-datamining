@@ -1,6 +1,6 @@
-// === Module 12667: ChannelMembersActionSheet ===
+// === Module 12669: ChannelMembersActionSheet ===
 
-// Module 12667 (ChannelMembersActionSheet)
+// Module 12669 (ChannelMembersActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,16 +12,16 @@ import Pressables from "Pressables" /* 7031 */;
 import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import InlineNotice from "InlineNotice" /* 8272 */;
-import RowButton from "RowButton" /* 8424 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9401 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9430 */;
-import SettingsIcon from "SettingsIcon" /* 10948 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11337 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12666 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12668 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12669 */;
+import InlineNotice from "InlineNotice" /* 8273 */;
+import RowButton from "RowButton" /* 8425 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9431 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11338 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12668 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12670 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12671 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

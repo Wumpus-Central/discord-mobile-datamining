@@ -1,8 +1,8 @@
-// === Module 19554: publishConjureChanges ===
+// === Module 19570: publishConjureChanges ===
 
-// Module 19554 (publishConjureChanges)
+// Module 19570 (publishConjureChanges)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19555 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19571 */;
 
 const require = fn;
 function setConjurePublishStarting(arg0, arg1) {
@@ -64,7 +64,7 @@ let closure_8 = async function _publishConjureChanges(arg0) {
           closure_137_10 = undefined;
           c13 = 1;
           c14 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp9) {

@@ -1,15 +1,15 @@
-// === Module 9611: useGameProfileStoreWebsites ===
+// === Module 9612: useGameProfileStoreWebsites ===
 
-// Module 9611 (useGameProfileStoreWebsites)
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9612 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9614 */;
+// Module 9612 (useGameProfileStoreWebsites)
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9613 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9615 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const set = new Set(["1402418703554842694", "356877880938070016"]);
-let items = [fn(9612).ThirdPartyGameApplicationWebsiteCategory.EPICGAMES, fn(9612).ThirdPartyGameApplicationWebsiteCategory.STEAM, fn(9612).ThirdPartyGameApplicationWebsiteCategory.ROBLOX, fn(9612).ThirdPartyGameApplicationWebsiteCategory.BATTLENET, fn(9612).ThirdPartyGameApplicationWebsiteCategory.RIOT, fn(9612).ThirdPartyGameApplicationWebsiteCategory.MINECRAFT];
+let items = [fn(9613).ThirdPartyGameApplicationWebsiteCategory.EPICGAMES, fn(9613).ThirdPartyGameApplicationWebsiteCategory.STEAM, fn(9613).ThirdPartyGameApplicationWebsiteCategory.ROBLOX, fn(9613).ThirdPartyGameApplicationWebsiteCategory.BATTLENET, fn(9613).ThirdPartyGameApplicationWebsiteCategory.RIOT, fn(9613).ThirdPartyGameApplicationWebsiteCategory.MINECRAFT];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileStoreWebsites.tsx");
 
@@ -66,7 +66,7 @@ export function useGameProfileStoreWebsites(data) {
           someResult = steamReleaseStatus === SteamReleaseStatus.SteamReleaseStatus.RETIRED_ABANDONED;
         }
         if (!someResult) {
-          someResult = found.some((category) => category.category === steamWebsiteUrl(9612).ThirdPartyGameApplicationWebsiteCategory.STEAM);
+          someResult = found.some((category) => category.category === steamWebsiteUrl(9613).ThirdPartyGameApplicationWebsiteCategory.STEAM);
         }
         if (!someResult) {
           const obj = { category: ThirdPartyGameApplicationWebsiteCategory.ThirdPartyGameApplicationWebsiteCategory.STEAM, url: steamWebsiteUrl };
@@ -74,9 +74,9 @@ export function useGameProfileStoreWebsites(data) {
         }
         const sorted = found.sort((category, category2) => {
           let num = -1;
-          if (category.category !== steamWebsiteUrl(9612).ThirdPartyGameApplicationWebsiteCategory.STEAM) {
+          if (category.category !== steamWebsiteUrl(9613).ThirdPartyGameApplicationWebsiteCategory.STEAM) {
             let num2 = 0;
-            if (category2.category === steamWebsiteUrl(9612).ThirdPartyGameApplicationWebsiteCategory.STEAM) {
+            if (category2.category === steamWebsiteUrl(9613).ThirdPartyGameApplicationWebsiteCategory.STEAM) {
               num2 = 1;
             }
             num = num2;

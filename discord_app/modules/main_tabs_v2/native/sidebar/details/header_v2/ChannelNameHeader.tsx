@@ -1,6 +1,6 @@
-// === Module 20068: ChannelNameHeader ===
+// === Module 20073: ChannelNameHeader ===
 
-// Module 20068 (ChannelNameHeader)
+// Module 20073 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef4435 from "module_4435" /* 4435 */;
@@ -9,7 +9,7 @@ import transitionToChannel from "transitionToChannel" /* 5965 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import ChannelUtils from "ChannelUtils" /* 6013 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10256 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

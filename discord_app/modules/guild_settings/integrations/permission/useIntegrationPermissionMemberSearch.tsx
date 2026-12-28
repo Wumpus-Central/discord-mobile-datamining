@@ -1,8 +1,8 @@
-// === Module 21067: useIntegrationPermissionMemberSearch ===
+// === Module 21073: useIntegrationPermissionMemberSearch ===
 
-// Module 21067 (useIntegrationPermissionMemberSearch)
+// Module 21073 (useIntegrationPermissionMemberSearch)
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 21066 */;
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 21072 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

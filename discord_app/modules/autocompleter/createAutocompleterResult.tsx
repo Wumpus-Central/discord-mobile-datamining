@@ -1,6 +1,6 @@
-// === Module 9237: AutocompleterConstants ===
+// === Module 9238: AutocompleterConstants ===
 
-// Module 9237 (AutocompleterConstants)
+// Module 9238 (AutocompleterConstants)
 import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6795 */;
 import size from "module_2" /* 2 */;
 

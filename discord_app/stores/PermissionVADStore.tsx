@@ -1,6 +1,6 @@
-// === Module 16824: PermissionVADStore ===
+// === Module 16832: PermissionVADStore ===
 
-// Module 16824 (PermissionVADStore)
+// Module 16832 (PermissionVADStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

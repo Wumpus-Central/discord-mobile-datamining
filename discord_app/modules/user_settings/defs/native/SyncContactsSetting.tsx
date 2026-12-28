@@ -1,21 +1,21 @@
-// === Module 17361: SyncContactsSetting ===
+// === Module 17369: SyncContactsSetting ===
 
-// Module 17361 (SyncContactsSetting)
+// Module 17369 (SyncContactsSetting)
 import util from "util" /* 1114 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14130 */;
-import ContactSyncSettings from "ContactSyncSettings" /* 17362 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14132 */;
+import ContactSyncSettings from "ContactSyncSettings" /* 17370 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const PlatformTypes = fn(1071).PlatformTypes;
-const SettingBuilders = fn(12313);
+const SettingBuilders = fn(12315);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.uSvEy7);
   },
-  parent: fn(8660).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8661).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useContactSyncSettingValue() {
     const contactSyncAccount = ContactSyncUtils.useContactSyncAccount();
     return ContactSyncUtils.isContactSyncEnabled(contactSyncAccount);

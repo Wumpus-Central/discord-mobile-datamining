@@ -1,19 +1,19 @@
-// === Module 21510: AppShare ===
+// === Module 21516: AppShare ===
 
-// Module 21510 (AppShare)
+// Module 21516 (AppShare)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6761 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9210 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9955 */;
-import ShareFlowDefault from "ShareFlow" /* 15816 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16829 */;
-import AppContainerDefault from "AppContainer" /* 16983 */;
-import AppToastContainerDefault from "AppToastContainer" /* 20359 */;
-import ShareUnavailableScreenDefault from "ShareUnavailableScreen" /* 21511 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9211 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
+import ShareFlowDefault from "ShareFlow" /* 15823 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16837 */;
+import AppContainerDefault from "AppContainer" /* 16991 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20364 */;
+import ShareUnavailableScreenDefault from "ShareUnavailableScreen" /* 21517 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -23,9 +23,9 @@ const require = globalThis.__r;
 require = fn;
 fn(17).BackHandler;
 const AnalyticsTrackingStore = fn(6236);
-const ShareStore = fn(16823);
+const ShareStore = fn(16831);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13845).MultiAccountSwitchLocation;
+let closure_8 = fn(13847).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -62,8 +62,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13848);
-        closure_0(13848).switchAccount(targetUserId, false, constants.SHARE_EXTENSION).then(() => {
+        const obj = closure_0(13850);
+        closure_0(13850).switchAccount(targetUserId, false, constants.SHARE_EXTENSION).then(() => {
           closure_1_3(true);
         });
       }, 18);

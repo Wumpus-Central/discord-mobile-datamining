@@ -1,13 +1,13 @@
-// === Module 9734: useTrackShopCardClick ===
+// === Module 9735: useTrackShopCardClick ===
 
-// Module 9734 (useTrackShopCardClick)
+// Module 9735 (useTrackShopCardClick)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8535 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useSelectedVariantIndex = fn(9735).useSelectedVariantIndex;
+const useSelectedVariantIndex = fn(9736).useSelectedVariantIndex;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useTrackShopCardClick.tsx");

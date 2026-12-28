@@ -1,8 +1,8 @@
-// === Module 8277: MethodPathIcon ===
+// === Module 8278: MethodPathIcon ===
 
-// Module 8277 (MethodPathIcon)
+// Module 8278 (MethodPathIcon)
 import nativeDefault from "native" /* 575 */;
-import inlineStyles from "inlineStyles" /* 8278 */;
+import inlineStyles from "inlineStyles" /* 8279 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

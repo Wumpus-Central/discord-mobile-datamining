@@ -1,6 +1,6 @@
-// === Module 9081: RecentAvatarUtils ===
+// === Module 9082: RecentAvatarUtils ===
 
-// Module 9081 (RecentAvatarUtils)
+// Module 9082 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

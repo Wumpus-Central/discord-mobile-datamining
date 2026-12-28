@@ -1,10 +1,10 @@
-// === Module 12352: useLoadMessageContentEntries ===
+// === Module 12354: useLoadMessageContentEntries ===
 
-// Module 12352 (useLoadMessageContentEntries)
+// Module 12354 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2126 */;
-import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8881 */;
-import useAvatarColor from "useAvatarColor" /* 8883 */;
+import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8882 */;
+import useAvatarColor from "useAvatarColor" /* 8884 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

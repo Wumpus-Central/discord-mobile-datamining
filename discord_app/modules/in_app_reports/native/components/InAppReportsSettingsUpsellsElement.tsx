@@ -1,13 +1,13 @@
-// === Module 15499: InAppReportsSettingsUpsellsElement ===
+// === Module 15507: InAppReportsSettingsUpsellsElement ===
 
-// Module 15499 (InAppReportsSettingsUpsellsElement)
+// Module 15507 (InAppReportsSettingsUpsellsElement)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8500 */;
-import SettingsIcon from "SettingsIcon" /* 10948 */;
-import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 15493 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8501 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 15501 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

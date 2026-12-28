@@ -1,18 +1,18 @@
-// === Module 19898: ConjureDebugAgentTab ===
+// === Module 19904: ConjureDebugAgentTab ===
 
-// Module 19898 (ConjureDebugAgentTab)
+// Module 19904 (ConjureDebugAgentTab)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19891 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19892 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19894 */;
-import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19897 */;
-import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 19899 */;
-import ConjureDebugGitSection from "ConjureDebugGitSection" /* 19900 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8043 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19897 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19898 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19900 */;
+import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19903 */;
+import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 19905 */;
+import ConjureDebugGitSection from "ConjureDebugGitSection" /* 19906 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

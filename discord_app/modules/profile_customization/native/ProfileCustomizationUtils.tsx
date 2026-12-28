@@ -1,9 +1,9 @@
-// === Module 9084: profile_customization/ProfileCustomizationUtils ===
+// === Module 9085: profile_customization/ProfileCustomizationUtils ===
 
-// Module 9084 (profile_customization/ProfileCustomizationUtils)
+// Module 9085 (profile_customization/ProfileCustomizationUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import VideoBackground from "VideoBackground" /* 9085 */;
+import VideoBackground from "VideoBackground" /* 9086 */;
 import size from "module_2" /* 2 */;
 
 function useUserProfileBannerBackgroundColor(arg0) {

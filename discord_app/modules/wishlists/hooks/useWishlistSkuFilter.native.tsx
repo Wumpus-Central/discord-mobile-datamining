@@ -1,6 +1,6 @@
-// === Module 10751: useWishlistSkuFilter ===
+// === Module 10752: useWishlistSkuFilter ===
 
-// Module 10751 (useWishlistSkuFilter)
+// Module 10752 (useWishlistSkuFilter)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

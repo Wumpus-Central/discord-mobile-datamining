@@ -1,10 +1,10 @@
-// === Module 8268: AgeVerificationSpotIllustration ===
+// === Module 8269: AgeVerificationSpotIllustration ===
 
-// Module 8268 (AgeVerificationSpotIllustration)
+// Module 8269 (AgeVerificationSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef8269 from "module_8269" /* 8269 */;
 import _modDef8270 from "module_8270" /* 8270 */;
 import _modDef8271 from "module_8271" /* 8271 */;
+import _modDef8272 from "module_8272" /* 8272 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AgeVerificationSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef8269 }, 3: null };
-let obj2 = { uri: _modDef8269 };
-obj[2] = { uri: _modDef8270 };
-const obj3 = { uri: _modDef8270 };
-obj[3] = { uri: _modDef8271 };
+let obj = { 1: null, 2: { uri: _modDef8270 }, 3: null };
+let obj2 = { uri: _modDef8270 };
+obj[2] = { uri: _modDef8271 };
+const obj3 = { uri: _modDef8271 };
+obj[3] = { uri: _modDef8272 };
 AgeVerificationSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AgeVerificationSpotIllustration.native.tsx");

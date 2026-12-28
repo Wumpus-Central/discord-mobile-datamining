@@ -1,6 +1,6 @@
-// === Module 8094: XboxLinkConstants ===
+// === Module 8095: XboxLinkConstants ===
 
-// Module 8094 (XboxLinkConstants)
+// Module 8095 (XboxLinkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/xbox/XboxLinkConstants.tsx");

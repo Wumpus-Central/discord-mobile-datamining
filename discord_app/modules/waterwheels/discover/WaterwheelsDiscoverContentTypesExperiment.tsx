@@ -1,6 +1,6 @@
-// === Module 9191: WaterwheelsDiscoverContentTypesExperiment ===
+// === Module 9192: WaterwheelsDiscoverContentTypesExperiment ===
 
-// Module 9191 (WaterwheelsDiscoverContentTypesExperiment)
+// Module 9192 (WaterwheelsDiscoverContentTypesExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const announcement = "announcement";

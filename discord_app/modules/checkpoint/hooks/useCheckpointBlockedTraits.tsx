@@ -1,10 +1,10 @@
-// === Module 13160: useCheckpointBlockedTraits ===
+// === Module 13162: useCheckpointBlockedTraits ===
 
-// Module 13160 (useCheckpointBlockedTraits)
+// Module 13162 (useCheckpointBlockedTraits)
 import initialize from "initialize" /* 504 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
 import UserStore from "UserStore" /* 1392 */;
-import CheckpointStore from "CheckpointStore" /* 13113 */;
+import CheckpointStore from "CheckpointStore" /* 13115 */;
 
 require = fn;
 const size = fn(2);

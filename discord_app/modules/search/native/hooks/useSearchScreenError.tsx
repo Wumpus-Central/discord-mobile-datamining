@@ -1,17 +1,17 @@
-// === Module 20021: useSearchScreenError ===
+// === Module 20026: useSearchScreenError ===
 
-// Module 20021 (useSearchScreenError)
+// Module 20026 (useSearchScreenError)
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import SearchUtils from "SearchUtils" /* 12399 */;
+import SearchUtils from "SearchUtils" /* 12401 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8481 */;
-import SearchQueryStore from "SearchQueryStore" /* 12406 */;
+import SearchMessageStore from "SearchMessageStore" /* 8482 */;
+import SearchQueryStore from "SearchQueryStore" /* 12408 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(9307).SEARCH_MESSAGE_TAB_SENTINEL;
+let closure_6 = fn(9308).SEARCH_MESSAGE_TAB_SENTINEL;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/hooks/useSearchScreenError.tsx");
 

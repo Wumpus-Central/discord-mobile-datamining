@@ -1,8 +1,8 @@
-// === Module 8203: useCanRing ===
+// === Module 8204: useCanRing ===
 
-// Module 8203 (useCanRing)
+// Module 8204 (useCanRing)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8204 */;
+import CallStore from "CallStore" /* 8205 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

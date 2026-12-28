@@ -1,6 +1,6 @@
-// === Module 20299: RobloxConnectionCoachmark ===
+// === Module 20304: RobloxConnectionCoachmark ===
 
-// Module 20299 (RobloxConnectionCoachmark)
+// Module 20304 (RobloxConnectionCoachmark)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -12,13 +12,13 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import PlatformsDefault from "Platforms" /* 7643 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8091 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16147 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16154 */;
 
 require = fn;
 function RobloxIcon(theme) {
@@ -87,7 +87,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const obj5 = { justify: "center", align: "center", direction: "horizontal", children: null };
   items = [closure_13(RobloxIcon, { theme: obj.useThemeContext().theme }), , ];
   let obj3 = { title: null, leading: closure_13(markAsDismissed(7877).ActionSheetCloseButton, { onPress: handleCancel }) };
-  items[1] = closure_13(markAsDismissed(8089).MoreHorizontalIcon, { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false });
+  items[1] = closure_13(markAsDismissed(8090).MoreHorizontalIcon, { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false });
   items[2] = closure_13(UserIcon, {});
   obj5.children = items;
   const items1 = [closure_14(markAsDismissed(5924).Stack, obj5), , ];
@@ -107,7 +107,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const intl3 = markAsDismissed(1114).intl;
   obj11.text = intl3.string(markAsDismissed(1114).t.ItuabN);
   const obj6 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  obj11.icon = closure_13(markAsDismissed(15164).WindowLaunchIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+  obj11.icon = closure_13(markAsDismissed(15172).WindowLaunchIcon, { size: "sm", color: nativeDefault.colors.WHITE });
   obj11.onPress = function handleConnect() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     if (markAsDismissed != null) {
@@ -132,7 +132,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
 };
 export function useShouldShowRobloxConnectionCoachmark() {
   items = [LocalAppDetectionStore];
-  stateFromStores = stateFromStores(504).useStateFromStores(items, () => appInstalled.isAppInstalled(stateFromStores(16148).DetectableAppNames.ROBLOX));
+  stateFromStores = stateFromStores(504).useStateFromStores(items, () => appInstalled.isAppInstalled(stateFromStores(16155).DetectableAppNames.ROBLOX));
   const tmp2 = hasRoloxAccount(noop.useState(false), 2);
   const first = tmp2[0];
   dependencyMap = tmp2[1];

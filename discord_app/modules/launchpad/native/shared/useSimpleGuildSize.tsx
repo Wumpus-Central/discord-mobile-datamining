@@ -1,6 +1,6 @@
-// === Module 20376: useSimpleGuildSize ===
+// === Module 20381: useSimpleGuildSize ===
 
-// Module 20376 (useSimpleGuildSize)
+// Module 20381 (useSimpleGuildSize)
 import noop from "module_19" /* 19 */;
 
 let size = fn(2);

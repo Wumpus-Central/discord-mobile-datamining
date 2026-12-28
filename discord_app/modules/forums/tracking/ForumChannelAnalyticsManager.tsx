@@ -1,6 +1,6 @@
-// === Module 8460: ForumChannelAnalyticsManager ===
+// === Module 8461: ForumChannelAnalyticsManager ===
 
-// Module 8460 (ForumChannelAnalyticsManager)
+// Module 8461 (ForumChannelAnalyticsManager)
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 const obj2 = Object.create(function ForumChannelAnalyticsManager() {
@@ -45,8 +45,8 @@ const obj2 = Object.create(function ForumChannelAnalyticsManager() {
     let tmp5Result;
     if (null != channel) {
       const layouts = obj.layouts;
-      tmp5Result = obj2(8461)(channel, layouts.get(id));
-      const tmp5 = obj2(8461);
+      tmp5Result = obj2(8462)(channel, layouts.get(id));
+      const tmp5 = obj2(8462);
     }
     return tmp5Result;
   };
@@ -104,8 +104,8 @@ obj2.getLayoutAnalytics = function getLayoutAnalytics(id) {
   let tmp5Result;
   if (null != channel) {
     const layouts = obj.layouts;
-    tmp5Result = obj2(8461)(channel, layouts.get(id));
-    const tmp5 = obj2(8461);
+    tmp5Result = obj2(8462)(channel, layouts.get(id));
+    const tmp5 = obj2(8462);
   }
   return tmp5Result;
 };

@@ -1,13 +1,13 @@
-// === Module 17312: BlockedIllustration ===
+// === Module 17320: BlockedIllustration ===
 
-// Module 17312 (BlockedIllustration)
+// Module 17320 (BlockedIllustration)
 import noop from "module_19" /* 19 */;
-import "module_17313";
-import "module_17314";
-import "module_17315";
-import "module_17316";
-import "module_17317";
-import metadata from "module_17318" /* 17318 */;
+import "module_17321";
+import "module_17322";
+import "module_17323";
+import "module_17324";
+import "module_17325";
+import metadata from "module_17326" /* 17326 */;
 
 const jsx = fn(21).jsx;
 let obj = { dark: null, darker: null, light: null };
@@ -34,7 +34,7 @@ export function BlockedIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6121);
-  obj2.source = metadata(9440).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9441).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 433;
   obj2.height = 231.5;
   return <tmp />;

@@ -1,8 +1,8 @@
-// === Module 19558: conjureViewPlacement ===
+// === Module 19574: conjureViewPlacement ===
 
-// Module 19558 (conjureViewPlacement)
+// Module 19574 (conjureViewPlacement)
 import ConjureViewsTypes from "ConjureViewsTypes" /* 8001 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15157 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15164 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 16300: UserProfileActivityButtons ===
+// === Module 16308: UserProfileActivityButtons ===
 
-// Module 16300 (UserProfileActivityButtons)
+// Module 16308 (UserProfileActivityButtons)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,14 +12,14 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8091 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8179 */;
-import isStreamingDefault from "isStreaming" /* 9094 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11196 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 16301 */;
-import getActivityJoinability from "getActivityJoinability" /* 16302 */;
-import getStreamURLDefault from "getStreamURL" /* 16303 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
+import isStreamingDefault from "isStreaming" /* 9095 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11197 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 16309 */;
+import getActivityJoinability from "getActivityJoinability" /* 16310 */;
+import getStreamURLDefault from "getStreamURL" /* 16311 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -158,20 +158,20 @@ export function PlayOnSpotifyButton(arg0) {
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
   let tmp4 = null;
-  if (sync_id(10845)(activity)) {
+  if (sync_id(10846)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       let obj = { text: null, icon: null, variant: "secondary", onPress: null };
       const intl = util.intl;
       const obj2 = { platform: activity.name };
       obj.text = intl.formatToPlainString(util.t.LEgD7t, obj2);
-      const obj3 = { size: native.Icon.Sizes.SMALL, source: sync_id(8890), disableColor: true, style: tmp.icon };
-      obj.icon = jsx(native.Icon, { size: native.Icon.Sizes.SMALL, source: sync_id(8890), disableColor: true, style: tmp.icon });
+      const obj3 = { size: native.Icon.Sizes.SMALL, source: sync_id(8891), disableColor: true, style: tmp.icon };
+      obj.icon = jsx(native.Icon, { size: native.Icon.Sizes.SMALL, source: sync_id(8891), disableColor: true, style: tmp.icon });
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12722).attributeInstall();
-          const obj = v3(12722);
+          v3(12724).attributeInstall();
+          const obj = v3(12724);
           closure_1_1(6113).openURL(constants.APP_STORE);
         });
         await "JSON";

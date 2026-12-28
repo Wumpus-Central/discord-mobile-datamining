@@ -1,9 +1,9 @@
-// === Module 13908: ChatInputGuardAutomodUserProfileQuarantine ===
+// === Module 13910: ChatInputGuardAutomodUserProfileQuarantine ===
 
-// Module 13908 (ChatInputGuardAutomodUserProfileQuarantine)
+// Module 13910 (ChatInputGuardAutomodUserProfileQuarantine)
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 13029 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13892 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 13031 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13894 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -50,7 +50,7 @@ export default noop.memo(function ChatInputGuardAutomodUserProfileQuarantine(gui
   }
   const obj3 = { type: "simple-action", actionOnPress: callback, actionLabel: stringResult, icon: null, message: null };
   const obj2 = guildId(5336);
-  obj3.icon = jsx(guildId(13909).ChatXIcon, {});
+  obj3.icon = jsx(guildId(13911).ChatXIcon, {});
   obj3.message = stringResult1;
   return jsx(ChatInputGuardDefault, { type: "simple-action", actionOnPress: callback, actionLabel: stringResult, icon: null, message: null });
 });

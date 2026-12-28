@@ -1,8 +1,8 @@
-// === Module 9345: useEventSchedule ===
+// === Module 9346: useEventSchedule ===
 
-// Module 9345 (useEventSchedule)
-import ScheduleUtils from "ScheduleUtils" /* 9342 */;
-import useEventException from "useEventException" /* 9346 */;
+// Module 9346 (useEventSchedule)
+import ScheduleUtils from "ScheduleUtils" /* 9343 */;
+import useEventException from "useEventException" /* 9347 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 
 const require = globalThis.__r;
@@ -47,8 +47,8 @@ export function useEventScheduleById(guildEventId, recurrenceId) {
   let stateFromStores = require("initialize").useStateFromStores(items, () => GuildScheduledEventStore.getGuildScheduledEvent(closure_0));
   let tmp5 = null;
   if (recurrenceId == null) {
-    nextRecurrenceIdInEvent = tmp2(9342).getNextRecurrenceIdInEvent(stateFromStores);
-    const tmp2Result = tmp2(9342);
+    nextRecurrenceIdInEvent = tmp2(9343).getNextRecurrenceIdInEvent(stateFromStores);
+    const tmp2Result = tmp2(9343);
   }
   useEventExceptionDefault;
   if (stateFromStores != tmp5) {
@@ -59,9 +59,9 @@ export function useEventScheduleById(guildEventId, recurrenceId) {
   } else {
     if (tmp5 != stateFromStores.recurrence_rule) {
       if (tmp5 != nextRecurrenceIdInEvent) {
-        const baseScheduleForRecurrence = tmp2(9342).getBaseScheduleForRecurrence(nextRecurrenceIdInEvent, stateFromStores);
-        const tmp2Result3 = tmp2(9342);
-        const scheduleForRecurrenceWithException = tmp2(9342).getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp7);
+        const baseScheduleForRecurrence = tmp2(9343).getBaseScheduleForRecurrence(nextRecurrenceIdInEvent, stateFromStores);
+        const tmp2Result3 = tmp2(9343);
+        const scheduleForRecurrenceWithException = tmp2(9343).getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp7);
         ({ startDate, endDate } = scheduleForRecurrenceWithException);
         let obj2 = { startTime: startDate.toDate(), endTime: null };
         let toDateResult;
@@ -69,7 +69,7 @@ export function useEventScheduleById(guildEventId, recurrenceId) {
           toDateResult = endDate.toDate();
         }
         obj2.endTime = toDateResult;
-        const tmp2Result4 = tmp2(9342);
+        const tmp2Result4 = tmp2(9343);
       }
     }
     const obj3 = { startTime: null, endTime: null };

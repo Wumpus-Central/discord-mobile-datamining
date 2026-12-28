@@ -1,12 +1,12 @@
-// === Module 12426: SearchPeopleTabStore ===
+// === Module 12428: SearchPeopleTabStore ===
 
-// Module 12426 (SearchPeopleTabStore)
+// Module 12428 (SearchPeopleTabStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import useUserListData from "useUserListData" /* 10810 */;
-import NewMessageUserList from "NewMessageUserList" /* 12427 */;
+import useUserListData from "useUserListData" /* 10811 */;
+import NewMessageUserList from "NewMessageUserList" /* 12429 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import FrecencyStore from "FrecencyStore" /* 6332 */;
 
@@ -50,7 +50,7 @@ prototype["search"] = function search(str) {
       items = [];
     } else {
       const values = applyDefault.chain(ChannelStore.getMutablePrivateChannels()).values();
-      const found = values.filter(trimmed1(12427).filterGroupDMs);
+      const found = values.filter(trimmed1(12429).filterGroupDMs);
       const mapped = found.map((id) => {
         items = [id, NewMessageUserList.matchGroupDM(id, trimmed1), FrecencyStore.getScoreWithoutFetchingLatest(id.id)];
         return items;

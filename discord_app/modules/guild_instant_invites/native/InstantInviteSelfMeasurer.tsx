@@ -1,7 +1,7 @@
-// === Module 20167: InstantInviteSelfMeasurer ===
+// === Module 20172: InstantInviteSelfMeasurer ===
 
-// Module 20167 (InstantInviteSelfMeasurer)
-import InstantInvite from "InstantInvite" /* 10909 */;
+// Module 20172 (InstantInviteSelfMeasurer)
+import InstantInvite from "InstantInvite" /* 10910 */;
 import noop from "module_19" /* 19 */;
 
 const InstantInviteDefault = InstantInvite;

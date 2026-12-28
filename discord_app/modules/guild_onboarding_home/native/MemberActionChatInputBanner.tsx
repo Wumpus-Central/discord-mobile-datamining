@@ -1,6 +1,6 @@
-// === Module 13740: MemberActionChatInputBanner ===
+// === Module 13742: MemberActionChatInputBanner ===
 
-// Module 13740 (MemberActionChatInputBanner)
+// Module 13742 (MemberActionChatInputBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -11,10 +11,10 @@ import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
 import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7937 */;
-import _modDef12767 from "module_12767" /* 12767 */;
-import _modDef13739 from "module_13739" /* 13739 */;
-import MemberActionUtils from "MemberActionUtils" /* 13741 */;
-import _modDef13742 from "module_13742" /* 13742 */;
+import _modDef12769 from "module_12769" /* 12769 */;
+import _modDef13741 from "module_13741" /* 13741 */;
+import MemberActionUtils from "MemberActionUtils" /* 13743 */;
+import _modDef13744 from "module_13744" /* 13744 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -48,7 +48,7 @@ function ChannelActionEmoji(emoji) {
   emoji = emoji.emoji;
   let id;
   const tmp = closure_15();
-  const obj = { style: tmp.emojiPlaceholder, children: closure_12(id(1189).Icon, { size: id(1189).Icon.Sizes.REFRESH_SMALL_16, source: _modDef12767 }) };
+  const obj = { style: tmp.emojiPlaceholder, children: closure_12(id(1189).Icon, { size: id(1189).Icon.Sizes.REFRESH_SMALL_16, source: _modDef12769 }) };
   const tmp6 = closure_12(View, obj);
   id = undefined;
   if (emoji != null) {
@@ -57,7 +57,7 @@ function ChannelActionEmoji(emoji) {
   if (emoji != null) {
     const name = emoji.name;
   }
-  const obj2 = { size: id(1189).Icon.Sizes.REFRESH_SMALL_16, source: _modDef12767 };
+  const obj2 = { size: id(1189).Icon.Sizes.REFRESH_SMALL_16, source: _modDef12769 };
   items = [EmojiStore];
   const items1 = [id];
   const stateFromStores = id(563).useStateFromStores(items, () => {
@@ -265,7 +265,7 @@ function MemberActionChatInputBanner(channel) {
         items[1] = state(View, obj3);
         let tmp6Result = c3;
         if (c3) {
-          const obj6 = { disableColor: true, size: native.Icon.Sizes.MEDIUM, source: _modDef13742 };
+          const obj6 = { disableColor: true, size: native.Icon.Sizes.MEDIUM, source: _modDef13744 };
           tmp6Result = application_id(native.Icon, obj6);
         }
         items[2] = tmp6Result;
@@ -312,7 +312,7 @@ function MemberActionChatInputBanner(channel) {
             obj3.children = items1;
             items[1] = state(View, obj3);
             const obj7 = { style: _undefined.circle, children: null };
-            const obj8 = { size: native.Icon.Sizes.REFRESH_SMALL_16, style: _undefined.icon, source: _modDef13739 };
+            const obj8 = { size: native.Icon.Sizes.REFRESH_SMALL_16, style: _undefined.icon, source: _modDef13741 };
             obj7.children = application_id(native.Icon, obj8);
             items[2] = application_id(View, obj7);
             obj.children = items;

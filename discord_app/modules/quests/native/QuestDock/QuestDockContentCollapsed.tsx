@@ -1,15 +1,15 @@
-// === Module 17784: QuestDockContentCollapsed ===
+// === Module 17792: QuestDockContentCollapsed ===
 
-// Module 17784 (QuestDockContentCollapsed)
+// Module 17792 (QuestDockContentCollapsed)
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17681 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17689 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
 
 require = fn;
-let closure_4 = fn(17680).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(17688).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
 const COLLAPSED = fn(6271).QuestDockMode.COLLAPSED;
 const createStyles = fn(5398);

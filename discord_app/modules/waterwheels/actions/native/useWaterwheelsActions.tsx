@@ -1,25 +1,25 @@
-// === Module 19048: useWaterwheelsActions ===
+// === Module 19056: useWaterwheelsActions ===
 
-// Module 19048 (useWaterwheelsActions)
+// Module 19056 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import openPrivacySettingsDefault from "openPrivacySettings" /* 6762 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8091 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9193 */;
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9194 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9205 */;
-import GameActionCreators from "GameActionCreators" /* 9576 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13849 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 19039 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19049 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9194 */;
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9195 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9206 */;
+import GameActionCreators from "GameActionCreators" /* 9577 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13851 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 19047 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19057 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13836 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13838 */;
 
 require = fn;
 function openErrorToast(text) {
@@ -2111,7 +2111,7 @@ export function useWaterwheelsActions() {
         return intl.string(closure_1_1(2773)["rdTp+3"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
-      return runGuarded(() => type(8156).handleClick({ href: type.value.url }), () => {
+      return runGuarded(() => type(8157).handleClick({ href: type.value.url }), () => {
         const intl = type(1114).intl;
         return intl.string(closure_1_1(2773)["4a9Wgk"]);
       });

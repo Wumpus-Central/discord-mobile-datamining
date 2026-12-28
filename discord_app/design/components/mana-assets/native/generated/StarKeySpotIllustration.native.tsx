@@ -1,10 +1,10 @@
-// === Module 21275: StarKeySpotIllustration ===
+// === Module 21281: StarKeySpotIllustration ===
 
-// Module 21275 (StarKeySpotIllustration)
+// Module 21281 (StarKeySpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef21276 from "module_21276" /* 21276 */;
-import _modDef21277 from "module_21277" /* 21277 */;
-import _modDef21278 from "module_21278" /* 21278 */;
+import _modDef21282 from "module_21282" /* 21282 */;
+import _modDef21283 from "module_21283" /* 21283 */;
+import _modDef21284 from "module_21284" /* 21284 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class StarKeySpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21276 }, 3: null };
-let obj2 = { uri: _modDef21276 };
-obj[2] = { uri: _modDef21277 };
-const obj3 = { uri: _modDef21277 };
-obj[3] = { uri: _modDef21278 };
+let obj = { 1: null, 2: { uri: _modDef21282 }, 3: null };
+let obj2 = { uri: _modDef21282 };
+obj[2] = { uri: _modDef21283 };
+const obj3 = { uri: _modDef21283 };
+obj[3] = { uri: _modDef21284 };
 StarKeySpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StarKeySpotIllustration.native.tsx");

@@ -1,10 +1,10 @@
-// === Module 12329: getUserProfileEmbedProfileFrame ===
+// === Module 12331: getUserProfileEmbedProfileFrame ===
 
-// Module 12329 (getUserProfileEmbedProfileFrame)
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
+// Module 12331 (getUserProfileEmbedProfileFrame)
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8541 */;
 
-const isProfileFrameRecord = fn(8531).isProfileFrameRecord;
+const isProfileFrameRecord = fn(8532).isProfileFrameRecord;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/getUserProfileEmbedProfileFrame.tsx");
 

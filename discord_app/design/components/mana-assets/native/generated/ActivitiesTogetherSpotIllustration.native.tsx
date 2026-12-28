@@ -1,10 +1,10 @@
-// === Module 18800: ActivitiesTogetherSpotIllustration ===
+// === Module 18808: ActivitiesTogetherSpotIllustration ===
 
-// Module 18800 (ActivitiesTogetherSpotIllustration)
+// Module 18808 (ActivitiesTogetherSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef18801 from "module_18801" /* 18801 */;
-import _modDef18802 from "module_18802" /* 18802 */;
-import _modDef18803 from "module_18803" /* 18803 */;
+import _modDef18809 from "module_18809" /* 18809 */;
+import _modDef18810 from "module_18810" /* 18810 */;
+import _modDef18811 from "module_18811" /* 18811 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class ActivitiesTogetherSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18801 }, 3: null };
-let obj2 = { uri: _modDef18801 };
-obj[2] = { uri: _modDef18802 };
-const obj3 = { uri: _modDef18802 };
-obj[3] = { uri: _modDef18803 };
+let obj = { 1: null, 2: { uri: _modDef18809 }, 3: null };
+let obj2 = { uri: _modDef18809 };
+obj[2] = { uri: _modDef18810 };
+const obj3 = { uri: _modDef18810 };
+obj[3] = { uri: _modDef18811 };
 ActivitiesTogetherSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ActivitiesTogetherSpotIllustration.native.tsx");

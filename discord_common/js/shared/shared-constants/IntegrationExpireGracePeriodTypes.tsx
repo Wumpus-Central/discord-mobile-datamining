@@ -1,6 +1,6 @@
-// === Module 21042: IntegrationExpireGracePeriodTypes ===
+// === Module 21047: IntegrationExpireGracePeriodTypes ===
 
-// Module 21042 (IntegrationExpireGracePeriodTypes)
+// Module 21047 (IntegrationExpireGracePeriodTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/IntegrationExpireGracePeriodTypes.tsx");

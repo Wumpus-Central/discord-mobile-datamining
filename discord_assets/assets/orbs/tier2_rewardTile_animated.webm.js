@@ -1,6 +1,6 @@
-// === Module 10049: ? ===
+// === Module 10050: ? ===
 
-// Module 10049
+// Module 10050
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/tier2_rewardTile_animated.webm.js");

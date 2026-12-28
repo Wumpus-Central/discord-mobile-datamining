@@ -1,8 +1,8 @@
-// === Module 12669: ChannelDetailsUtils ===
+// === Module 12671: ChannelDetailsUtils ===
 
-// Module 12669 (ChannelDetailsUtils)
+// Module 12671 (ChannelDetailsUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10883 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
 import size from "module_2" /* 2 */;
 
 const ChannelDetailsButtonTypes = ChannelDetailsConstants.ChannelDetailsButtonTypes;

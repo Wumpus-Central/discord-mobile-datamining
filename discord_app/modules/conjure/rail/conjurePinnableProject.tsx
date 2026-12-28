@@ -1,6 +1,6 @@
-// === Module 11181: conjurePinnableProject ===
+// === Module 11182: conjurePinnableProject ===
 
-// Module 11181 (conjurePinnableProject)
+// Module 11182 (conjurePinnableProject)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 

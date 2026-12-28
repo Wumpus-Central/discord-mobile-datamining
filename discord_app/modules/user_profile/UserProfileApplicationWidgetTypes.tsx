@@ -1,7 +1,7 @@
-// === Module 8031: UserProfileApplicationWidgetTypes ===
+// === Module 8033: UserProfileApplicationWidgetTypes ===
 
-// Module 8031 (UserProfileApplicationWidgetTypes)
-import WidgetType from "WidgetType" /* 8028 */;
+// Module 8033 (UserProfileApplicationWidgetTypes)
+import WidgetType from "WidgetType" /* 8030 */;
 import size from "module_2" /* 2 */;
 
 let ApplicationWidget;

@@ -1,6 +1,6 @@
-// === Module 11083: conjurePublishEvalConnection ===
+// === Module 11084: conjurePublishEvalConnection ===
 
-// Module 11083 (conjurePublishEvalConnection)
+// Module 11084 (conjurePublishEvalConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1273 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;

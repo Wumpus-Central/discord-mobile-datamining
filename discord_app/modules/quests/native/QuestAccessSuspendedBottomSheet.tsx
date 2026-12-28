@@ -1,9 +1,9 @@
-// === Module 17709: QuestAccessSuspendedBottomSheet ===
+// === Module 17717: QuestAccessSuspendedBottomSheet ===
 
-// Module 17709 (QuestAccessSuspendedBottomSheet)
+// Module 17717 (QuestAccessSuspendedBottomSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import openAccountStanding from "openAccountStanding" /* 13070 */;
-import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17708 */;
+import openAccountStanding from "openAccountStanding" /* 13072 */;
+import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17716 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -43,5 +43,5 @@ export default function QuestAccessSuspendedBottomSheet(onClose) {
   obj2.text = intl3.string(onClose(1114).t.hvVgAZ);
   obj2.onPress = callback;
   obj.actions = jsx(onClose(5939).Button, { grow: true, size: "lg", variant: "primary", text: null, onPress: null });
-  return jsx(onClose(11007).PromoSheet, { title: null, description: null, actions: null });
+  return jsx(onClose(11008).PromoSheet, { title: null, description: null, actions: null });
 };

@@ -1,10 +1,10 @@
-// === Module 13592: AppLauncherApplicationViewScreen ===
+// === Module 13594: AppLauncherApplicationViewScreen ===
 
-// Module 13592 (AppLauncherApplicationViewScreen)
+// Module 13594 (AppLauncherApplicationViewScreen)
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
-import AppLauncherContext from "AppLauncherContext" /* 12708 */;
+import AppLauncherContext from "AppLauncherContext" /* 12710 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10167 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
 
 const require = globalThis.__r;
 

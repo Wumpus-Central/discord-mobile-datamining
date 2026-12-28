@@ -1,6 +1,6 @@
-// === Module 13211: ? ===
+// === Module 13213: ? ===
 
-// Module 13211
+// Module 13213
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_07_anxious_textureAtlas.webp.js");

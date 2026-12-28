@@ -1,14 +1,14 @@
-// === Module 19466: GuildOnboardingHomePage ===
+// === Module 19474: GuildOnboardingHomePage ===
 
-// Module 19466 (GuildOnboardingHomePage)
+// Module 19474 (GuildOnboardingHomePage)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13738 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13740 */;
 import noop from "module_19" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8470 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8471 */;
 
 require = fn;
 function GuildOnboardingHomePage(guildId) {
@@ -85,14 +85,14 @@ function GuildOnboardingHomePage(guildId) {
   } else {
     let obj3 = { guildId, scrollValue: sharedValue, children: null };
     const obj4 = { guildId, hideDescription: tmp5 };
-    const items3 = [closure_9(tmp4(19468), obj4), ];
+    const items3 = [closure_9(tmp4(19476), obj4), ];
     if (tmp5) {
       let obj5 = { children: null };
       const obj6 = { guildId };
-      const items4 = [closure_9(tmp4(19473), obj6), , ];
+      const items4 = [closure_9(tmp4(19481), obj6), , ];
       const obj7 = { guildId };
-      items4[1] = closure_9(tmp4(19477), obj7);
-      tmp4 = tmp4(19478);
+      items4[1] = closure_9(tmp4(19485), obj7);
+      tmp4 = tmp4(19486);
       const obj8 = { guildId };
       tmp = closure_9(tmp4, obj8);
       items4[2] = tmp;
@@ -100,12 +100,12 @@ function GuildOnboardingHomePage(guildId) {
       let tmp12Result = closure_11(closure_10, obj5);
     } else {
       const obj9 = { guildId };
-      tmp12Result = closure_9(tmp4(19481), obj9);
+      tmp12Result = closure_9(tmp4(19489), obj9);
     }
     items3[1] = tmp12Result;
     obj3.children = items3;
-    closure_11(tmp4(19467), obj3);
-    const tmp4Result = tmp4(19467);
+    closure_11(tmp4(19475), obj3);
+    const tmp4Result = tmp4(19475);
   }
   let obj2 = guildId(504);
 }

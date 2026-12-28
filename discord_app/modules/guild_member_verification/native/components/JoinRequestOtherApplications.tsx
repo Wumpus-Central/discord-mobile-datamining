@@ -1,13 +1,13 @@
-// === Module 19499: JoinRequestOtherApplications ===
+// === Module 19507: JoinRequestOtherApplications ===
 
-// Module 19499 (JoinRequestOtherApplications)
+// Module 19507 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import CircleXIcon from "CircleXIcon" /* 7145 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19496 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19504 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

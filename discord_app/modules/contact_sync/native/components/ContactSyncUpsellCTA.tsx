@@ -1,14 +1,14 @@
-// === Module 15683: ContactSyncUpsellCTA ===
+// === Module 15690: ContactSyncUpsellCTA ===
 
-// Module 15683 (ContactSyncUpsellCTA)
+// Module 15690 (ContactSyncUpsellCTA)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14126 */;
-import _modDef15684 from "module_15684" /* 15684 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14128 */;
+import _modDef15691 from "module_15691" /* 15691 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const dismissUpsellCTA = fn(14129).dismissUpsellCTA;
+const dismissUpsellCTA = fn(14131).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
@@ -49,7 +49,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7873).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15684,
+    iconSource: _modDef15691,
     title: null,
     subtitle: null
   };
@@ -59,7 +59,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
   obj.title = intl.string(location(1114).t.T6Rfd9);
   const intl2 = location(1114).intl;
   obj.subtitle = intl2.string(location(1114).t.c6KIpg);
-  return jsx(location(8422).FormCTA, {
+  return jsx(location(8423).FormCTA, {
     onPress: function handleOpen() {
       const obj2 = { type: constants2.CONTACT_SYNC_MODAL, location: null };
       let str = location;
@@ -87,7 +87,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7873).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15684,
+    iconSource: _modDef15691,
     title: null,
     subtitle: null
   });

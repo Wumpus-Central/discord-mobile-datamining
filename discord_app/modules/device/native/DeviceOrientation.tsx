@@ -1,11 +1,11 @@
-// === Module 9174: DeviceOrientation ===
+// === Module 9175: DeviceOrientation ===
 
-// Module 9174 (DeviceOrientation)
+// Module 9175 (DeviceOrientation)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import noop from "module_19" /* 19 */;
-import get_ActivityIndicator_mod from "module_9175" /* 9175 */;
+import get_ActivityIndicator_mod from "module_9176" /* 9176 */;
 
 require = fn;
 function handleOrientationChange(initialOrientation) {
@@ -268,15 +268,15 @@ const listener = AppState.addEventListener("change", function applyLockStateOnAp
       get_ActivityIndicator.ignoreAutoRotate(true);
       c10 = false;
       if ("LANDSCAPE" === orientationLock) {
-        obj4(9175).lockToLandscapeLeft();
+        obj4(9176).lockToLandscapeLeft();
         obj4 = ReactBatchUpdates;
         obj4.batchUpdates(() => {
           obj3.setState({ orientationLock: "LANDSCAPE" });
         });
-        const obj4Result = obj4(9175);
+        const obj4Result = obj4(9176);
       } else {
-        obj4(9175).lockToPortrait();
-        const obj = obj4(9175);
+        obj4(9176).lockToPortrait();
+        const obj = obj4(9176);
         ReactBatchUpdates.batchUpdates(() => {
           obj3.setState({ orientationLock: "PORTRAIT" });
         });

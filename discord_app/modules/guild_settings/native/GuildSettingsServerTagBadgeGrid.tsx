@@ -1,17 +1,17 @@
-// === Module 21035: GuildSettingsServerTagBadgeGrid ===
+// === Module 21040: GuildSettingsServerTagBadgeGrid ===
 
-// Module 21035 (GuildSettingsServerTagBadgeGrid)
+// Module 21040 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13927 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 21036 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 21037 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 21038 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13929 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 21041 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 21042 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 21043 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildTagBadgeSize = fn(8618).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8619).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -52,7 +52,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
         children: null
       };
       size = { badge: badge.kind, width: GuildTagBadgeSize.SIZE_32, height: GuildTagBadgeSize.SIZE_32 };
-      obj.children = closure_1_7(guildId(15845).GuildBadge, size);
+      obj.children = closure_1_7(guildId(15852).GuildBadge, size);
       return closure_1_7(GuildSettingsServerTagPickerCellDefault, obj, badge.kind);
     })
   });
@@ -67,7 +67,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     const substr = lockedBadges.slice(0, 10);
     obj5.children = substr.map((badge) => {
       size = { badge: badge.kind, width: 21, height: 21 };
-      return closure_1_7(guildId(15845).GuildBadge, size, badge.kind);
+      return closure_1_7(guildId(15852).GuildBadge, size, badge.kind);
     });
     const items2 = [closure_7(closure_5, obj5), , ];
     const obj6 = { variant: "body-md/medium", color: "text-subtle", style: tmp.upsellText, children: null };

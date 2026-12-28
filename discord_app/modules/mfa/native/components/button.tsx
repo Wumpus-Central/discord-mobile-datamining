@@ -1,6 +1,6 @@
-// === Module 18322: button ===
+// === Module 18330: button ===
 
-// Module 18322 (button)
+// Module 18330 (button)
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import noop from "module_19" /* 19 */;
 

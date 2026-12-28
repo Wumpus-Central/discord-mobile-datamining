@@ -1,6 +1,6 @@
-// === Module 11683: openStickersPremiumUpsellAlert ===
+// === Module 11684: openStickersPremiumUpsellAlert ===
 
-// Module 11683 (openStickersPremiumUpsellAlert)
+// Module 11684 (openStickersPremiumUpsellAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6156 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7914 */;

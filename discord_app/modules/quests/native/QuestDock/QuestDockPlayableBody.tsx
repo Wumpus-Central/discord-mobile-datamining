@@ -1,10 +1,10 @@
-// === Module 17820: QuestDockPlayableBody ===
+// === Module 17828: QuestDockPlayableBody ===
 
-// Module 17820 (QuestDockPlayableBody)
+// Module 17828 (QuestDockPlayableBody)
 import QuestTypes from "QuestTypes" /* 6274 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10074 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -53,12 +53,12 @@ export default noop.memo(function QuestDockPlayableBody() {
             return obj3;
           } else {
             const tmp11 = getQuestImpressionId();
-            const obj4 = { type: v3(10038).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6278).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9948).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6274).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6274).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
-            v3(9936).captureAdUserAction(obj4);
+            const obj4 = { type: v3(10039).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6278).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9949).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6274).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6274).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
+            v3(9937).captureAdUserAction(obj4);
             setRestingQuestDockMode(constants.COLLAPSED);
             v1 = 1;
             v3 = 1;
-            const obj6 = { value: v1(17821)(questDockPlayable, analyticsLocations, tmp11), done: false };
+            const obj6 = { value: v1(17829)(questDockPlayable, analyticsLocations, tmp11), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

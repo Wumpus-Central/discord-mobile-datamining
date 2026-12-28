@@ -40,11 +40,11 @@ export function getFrameIntentForSurface(type) {
     return obj3.INLINE;
   }
 }
-export function makeFrameId(applicationId, type) {
+export function makeFrameId(application_id, type) {
   type = type.type;
   if (EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN === type) {
     const _HermesInternal9 = HermesInternal;
-    const combined = "main:" + applicationId;
+    const combined = "main:" + application_id;
     const shareModalId = type.shareModalId;
     let combined1 = combined;
     if (null != shareModalId) {
@@ -54,7 +54,7 @@ export function makeFrameId(applicationId, type) {
     return combined1;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO === type) {
     const _HermesInternal7 = HermesInternal;
-    const combined2 = "demo:" + applicationId;
+    const combined2 = "demo:" + application_id;
     const instanceKey3 = type.instanceKey;
     let combined3 = combined2;
     if (null != instanceKey3) {
@@ -64,7 +64,7 @@ export function makeFrameId(applicationId, type) {
     return combined3;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL === type) {
     const _HermesInternal5 = HermesInternal;
-    const combined4 = "app-channel:" + applicationId + ":" + type.channelId;
+    const combined4 = "app-channel:" + application_id + ":" + type.channelId;
     let instanceKey2 = type.shareModalId;
     if (instanceKey2 == null) {
       instanceKey2 = type.instanceKey;
@@ -77,7 +77,7 @@ export function makeFrameId(applicationId, type) {
     return combined5;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL === type) {
     const _HermesInternal3 = HermesInternal;
-    const combined6 = "voice-channel:" + applicationId + ":" + type.channelId;
+    const combined6 = "voice-channel:" + application_id + ":" + type.channelId;
     const instanceKey = type.instanceKey;
     let combined7 = combined6;
     if (null != instanceKey) {
@@ -87,7 +87,7 @@ export function makeFrameId(applicationId, type) {
     return combined7;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
     const _HermesInternal = HermesInternal;
-    const combined8 = "overlay:" + applicationId;
+    const combined8 = "overlay:" + application_id;
     const ticketChannelId = type.ticketChannelId;
     let combined9 = combined8;
     if (null != ticketChannelId) {

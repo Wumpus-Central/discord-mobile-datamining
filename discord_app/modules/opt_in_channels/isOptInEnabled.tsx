@@ -1,6 +1,6 @@
-// === Module 9294: isOptInEnabled ===
+// === Module 9295: isOptInEnabled ===
 
-// Module 9294 (isOptInEnabled)
+// Module 9295 (isOptInEnabled)
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;

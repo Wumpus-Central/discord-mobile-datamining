@@ -1,6 +1,6 @@
-// === Module 11320: useConjureRemixFlow ===
+// === Module 11321: useConjureRemixFlow ===
 
-// Module 11320 (useConjureRemixFlow)
+// Module 11321 (useConjureRemixFlow)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
@@ -11,7 +11,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 8051 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 8053 */;
 
 require = fn;
 function progressSubtitle(arg0, guildId, server) {
@@ -479,20 +479,22 @@ export default function useConjureRemixFlow(remix) {
             closure_131_13 = undefined;
             closure_131_14 = undefined;
             closure_131_15 = undefined;
+            closure_131_16 = undefined;
             let projectId;
             let guildId;
-            closure_131_18 = undefined;
             closure_131_19 = undefined;
             closure_131_20 = undefined;
             closure_131_21 = undefined;
             closure_131_22 = undefined;
             closure_131_23 = undefined;
+            closure_131_24 = undefined;
+            closure_131_25 = undefined;
             closure_131_7 = function sameAccount() {
               return AuthenticationStore.getId() === closure_1_5;
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -502,17 +504,17 @@ export default function useConjureRemixFlow(remix) {
             c8 = 3;
             let obj4 = { value, done: true };
             return obj4;
-          } else if (tmp229.current) {
+          } else if (tmp256.current) {
             c8 = 3;
             return { value: null, done: true };
           } else {
-            tmp229.current = true;
+            tmp256.current = true;
             id = AuthenticationStore.getId();
             closure_131_6 = function isMounted() {
               return closure_1_4.current;
             };
             c6 = 1;
-            closure_131_24 = function updatePhase(arg0) {
+            closure_131_26 = function updatePhase(arg0) {
               if (typeof closure_1_6 === "function") {
                 if (closure_4.current) {
                   closure_3(arg0);
@@ -521,8 +523,8 @@ export default function useConjureRemixFlow(remix) {
                 throw new TypeError("Trying to call a non-function");
               }
             };
-            closure_131_25 = function setStep(step, guildId, server, arg3) {
-              const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_11, guildId, server), steps: closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_11, server, closure_1_12), step, undefined) };
+            closure_131_27 = function setStep(step, guildId, server, arg3) {
+              const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_12, guildId, server), steps: closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_12, server, closure_1_13), step, undefined) };
               if (typeof closure_1_6 === "function") {
                 if (closure_4.current) {
                   closure_3(obj);
@@ -532,9 +534,9 @@ export default function useConjureRemixFlow(remix) {
               }
               const obj2 = closure_0(handoffDelayMs[16]);
             };
-            closure_131_26 = function finishAndHandoff(arg0, arg1, arg2, arg3) {
+            closure_131_28 = function finishAndHandoff(arg0, arg1, arg2, arg3) {
               const self = this;
-              const apply = closure_27.apply;
+              const apply = closure_29.apply;
               if (typeof apply === "unknown") {
                 let applyArgumentsResult = HermesBuiltin.applyArguments(self);
               } else {
@@ -542,7 +544,7 @@ export default function useConjureRemixFlow(remix) {
               }
               return applyArgumentsResult;
             };
-            closure_131_27 = function _finishAndHandoff() {
+            closure_131_29 = function _finishAndHandoff() {
               const self = this;
               const tmp = closure_4(function*(arg0, arg1, arg2, arg3) {
                 if (c8 === 2) {
@@ -573,7 +575,7 @@ export default function useConjureRemixFlow(remix) {
                         closure_133_0 = closure_0;
                         closure_133_1 = closure_1;
                         closure_133_2 = closure_3;
-                        closure_2_25(3, closure_1, closure_2);
+                        closure_2_27(3, closure_1, closure_2);
                         if (closure_2_6()) {
                           if (closure_2_7()) {
                             let num7 = closure_2;
@@ -591,7 +593,7 @@ export default function useConjureRemixFlow(remix) {
                                             if (arg0 <= 0) {
                                               let resolved = Promise.resolve();
                                             } else {
-                                              resolved = new Promise(/* F149986 */ function() { ... });
+                                              resolved = new Promise(/* F150158 */ function() { ... });
                                             }
                                             return resolved;
                                           })(num7),
@@ -624,7 +626,7 @@ export default function useConjureRemixFlow(remix) {
                   }
                 }
               });
-              closure_27 = tmp;
+              closure_29 = tmp;
               const apply = tmp.apply;
               if (typeof apply === "unknown") {
                 let applyArgumentsResult = HermesBuiltin.applyArguments(self);
@@ -634,28 +636,30 @@ export default function useConjureRemixFlow(remix) {
               return applyArgumentsResult;
             };
             closure_131_8 = closure_131_2.trim();
-            const obj34 = closure_0(handoffDelayMs[15]);
-            closure_131_9 = obj34.conjureCopyKeepsUpdates(closure_131_0, closure_131_1, closure_131_4, closure_131_3);
-            closure_131_10 = closure_0(handoffDelayMs[10]).conjureCopyChangesType(closure_131_0, closure_131_1);
+            const obj35 = closure_0(handoffDelayMs[15]);
+            closure_131_9 = obj35.conjureCopyKeepsUpdates(closure_131_0, closure_131_1, closure_131_4, closure_131_3);
+            const obj36 = closure_0(handoffDelayMs[15]);
+            closure_131_10 = obj36.conjureCopyAutoPublishes(closure_131_0, closure_131_1, closure_131_4, closure_131_3);
+            closure_131_11 = closure_0(handoffDelayMs[10]).conjureCopyChangesType(closure_131_0, closure_131_1);
             let str = "copy";
-            if (!closure_131_9) {
+            if (!closure_131_10) {
               let str2 = "customize";
-              if (closure_131_10) {
+              if (closure_131_11) {
                 str2 = "convert";
               }
               str = str2;
             }
-            closure_131_11 = str;
-            let hasProfileWidgetResult = "copy" === closure_131_11;
+            closure_131_12 = str;
+            let hasProfileWidgetResult = "copy" === closure_131_12;
             if (hasProfileWidgetResult) {
               hasProfileWidgetResult = null == closure_131_1;
             }
             if (hasProfileWidgetResult) {
               hasProfileWidgetResult = closure_0(handoffDelayMs[12]).hasProfileWidget(closure_131_0);
-              const obj36 = closure_0(handoffDelayMs[12]);
+              const obj38 = closure_0(handoffDelayMs[12]);
             }
-            closure_131_12 = hasProfileWidgetResult;
-            let tmp205 = null;
+            closure_131_13 = hasProfileWidgetResult;
+            let tmp232 = null;
             if (null != closure_131_1) {
               const guild = GuildStore.getGuild(closure_131_1);
               let name;
@@ -666,13 +670,13 @@ export default function useConjureRemixFlow(remix) {
               if (name == null) {
                 c1 = null;
               }
-              tmp205 = c1;
+              tmp232 = c1;
             }
-            closure_131_13 = tmp205;
+            closure_131_14 = tmp232;
             const intl2 = closure_0(handoffDelayMs[8]).intl;
             let obj5 = { projectName: closure_131_8 };
-            closure_131_14 = intl2.formatToPlainString(onComplete(handoffDelayMs[9]).lDV3VN, obj5);
-            closure_131_25(0, closure_131_1, closure_131_13);
+            closure_131_15 = intl2.formatToPlainString(onComplete(handoffDelayMs[9]).lDV3VN, obj5);
+            closure_131_27(0, closure_131_1, closure_131_14);
             let confirmResult = closure_131_1;
             if (closure_131_9) {
               const obj7 = { name: closure_131_8, copy: true };
@@ -683,35 +687,35 @@ export default function useConjureRemixFlow(remix) {
             confirmResult = closure_0.confirm(confirmResult, obj8);
             c7 = 3;
             c8 = 1;
-            const obj35 = closure_0(handoffDelayMs[10]);
+            const obj37 = closure_0(handoffDelayMs[10]);
           }
         } else if (2 === tmp8) {
           c6 = 0;
-          tmp229.current = false;
-          throw tmp229;
+          tmp256.current = false;
+          throw tmp256;
         } else if (3 === tmp8) {
           if (arg0 === 1) {
             c8 = 3;
             throw value;
           } else if (arg0 === 2) {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
             const obj9 = { value, done: true };
             return obj9;
           } else {
-            closure_131_15 = value;
+            closure_131_16 = value;
             if (closure_131_7()) {
-              if (null == tmp254) {
-                closure_131_24({ kind: "form" });
+              if (null == tmp277) {
+                closure_131_26({ kind: "form" });
                 c6 = 0;
-                tmp229.current = false;
+                tmp256.current = false;
                 c8 = 3;
                 return { value: null, done: true };
-              } else if (closure_131_15.ok) {
-                projectId = closure_131_15.projectId;
-                guildId = closure_131_15.guildId;
-                let tmp128 = null;
+              } else if (closure_131_16.ok) {
+                projectId = closure_131_16.projectId;
+                guildId = closure_131_16.guildId;
+                let tmp148 = null;
                 if (null != guildId) {
                   const guild1 = GuildStore.getGuild(guildId);
                   let name1;
@@ -722,29 +726,29 @@ export default function useConjureRemixFlow(remix) {
                   if (name1 == null) {
                     c2 = null;
                   }
-                  tmp128 = c2;
+                  tmp148 = c2;
                 }
-                closure_131_18 = tmp128;
-                const obj30 = closure_0(handoffDelayMs[15]);
-                closure_131_19 = obj30.sendConjureCopyFirstMessage(closure_131_0, projectId, closure_131_1, closure_131_3);
-                let tmp144 = closure_131_9;
-                if (!closure_131_9) {
-                  tmp144 = null == guildId;
+                closure_131_19 = tmp148;
+                const obj31 = closure_0(handoffDelayMs[15]);
+                closure_131_20 = obj31.sendConjureCopyFirstMessage(closure_131_0, projectId, closure_131_1, closure_131_3);
+                let tmp164 = closure_131_10;
+                if (!closure_131_10) {
+                  tmp164 = null == guildId;
                 }
-                if (!tmp144) {
+                if (!tmp164) {
                   const result = closure_0(handoffDelayMs[17]).allowConjureRemixPermissions(projectId, closure_131_0.id);
-                  const obj31 = closure_0(handoffDelayMs[17]);
+                  const obj32 = closure_0(handoffDelayMs[17]);
                 }
-                closure_131_25(1, guildId, closure_131_18);
+                closure_131_27(1, guildId, closure_131_19);
                 c7 = 4;
                 c8 = 1;
                 const obj11 = {
                   value: waitForRemixSetup(projectId, (arg0) => {
                                 if ("preparing" === arg0) {
                                   const intl = closure_0(handoffDelayMs[8]).intl;
-                                  const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_11, closure_1_17, closure_1_18), steps: null };
+                                  const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_12, closure_1_18, closure_1_19), steps: null };
                                   const stringResult = intl.string(onComplete(handoffDelayMs[9]).rwUuys);
-                                  obj.steps = closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_11, closure_1_18, closure_1_12), 1, stringResult);
+                                  obj.steps = closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_12, closure_1_19, closure_1_13), 1, stringResult);
                                   if (typeof closure_1_6 === "function") {
                                     if (closure_4.current) {
                                       closure_3(obj);
@@ -759,18 +763,18 @@ export default function useConjureRemixFlow(remix) {
                 };
                 return obj11;
               } else {
-                closure_131_24({ kind: "form" });
+                closure_131_26({ kind: "form" });
                 c6 = 0;
-                tmp229.current = false;
+                tmp256.current = false;
                 c8 = 3;
-                const obj12 = { value: closure_131_15, done: true };
+                const obj12 = { value: closure_131_16, done: true };
                 return obj12;
               }
             } else {
               c6 = 0;
-              tmp229.current = false;
+              tmp256.current = false;
               c8 = 3;
-              const obj13 = { value: tmp254, done: true };
+              const obj13 = { value: tmp277, done: true };
               return obj13;
             }
           }
@@ -780,112 +784,126 @@ export default function useConjureRemixFlow(remix) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
             const obj14 = { value, done: true };
             return obj14;
           } else {
-            closure_131_20 = value;
+            closure_131_21 = value;
             if (closure_131_7()) {
-              if (closure_131_20.ok) {
+              if (closure_131_21.ok) {
                 if (tmp60) {
-                  closure_0(handoffDelayMs[18]).watchConjureMoveTurn(projectId, closure_131_19);
+                  closure_0(handoffDelayMs[18]).watchConjureMoveTurn(projectId, closure_131_20);
                   const obj21 = closure_0(handoffDelayMs[18]);
                 }
-                if ("copy" !== closure_131_11) {
-                  c7 = 5;
-                  c8 = 1;
-                  const obj15 = { value: closure_131_26(projectId, guildId, closure_131_18, null), done: false };
-                  return obj15;
-                } else {
-                  closure_131_25(2, guildId, closure_131_18);
-                  if (null != guildId) {
-                    const obj23 = closure_0(handoffDelayMs[17]);
-                    const obj17 = {
-                      onPreviewWaiting(arg0) {
-                                        let num = 2;
-                                        if (arg0) {
-                                          num = 1;
-                                        }
-                                        let stringResult;
-                                        if (arg0) {
-                                          const intl = closure_0(handoffDelayMs[8]).intl;
-                                          stringResult = intl.string(onComplete(handoffDelayMs[9]).rwUuys);
-                                        }
-                                        const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_11, closure_1_17, closure_1_18), steps: closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_11, closure_1_18, closure_1_12), num, stringResult) };
-                                        if (typeof closure_1_6 === "function") {
-                                          if (closure_4.current) {
-                                            closure_3(obj);
+                let tmp99 = null != guildId;
+                if (tmp99) {
+                  tmp99 = false === sourceLive.getSourceLive(projectId);
+                }
+                closure_131_22 = tmp99;
+                if ("copy" === closure_131_12) {
+                  if (!closure_131_22) {
+                    closure_131_27(2, guildId, closure_131_19);
+                    if (null != guildId) {
+                      const obj23 = closure_0(handoffDelayMs[17]);
+                      const obj15 = {
+                        onPreviewWaiting(arg0) {
+                                            let num = 2;
+                                            if (arg0) {
+                                              num = 1;
+                                            }
+                                            let stringResult;
+                                            if (arg0) {
+                                              const intl = closure_0(handoffDelayMs[8]).intl;
+                                              stringResult = intl.string(onComplete(handoffDelayMs[9]).rwUuys);
+                                            }
+                                            const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_12, closure_1_18, closure_1_19), steps: closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_12, closure_1_19, closure_1_13), num, stringResult) };
+                                            if (typeof closure_1_6 === "function") {
+                                              if (closure_4.current) {
+                                                closure_3(obj);
+                                              }
+                                            } else {
+                                              throw new TypeError("Trying to call a non-function");
+                                            }
+                                            const obj2 = closure_0(handoffDelayMs[16]);
+                                          },
+                        onConsentWaiting(arg0) {
+                                            let stringResult;
+                                            if (arg0) {
+                                              const intl = closure_0(handoffDelayMs[8]).intl;
+                                              stringResult = intl.string(onComplete(handoffDelayMs[9]).JZWWkt);
+                                            }
+                                            const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_12, closure_1_18, closure_1_19), steps: closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_12, closure_1_19, closure_1_13), 2, stringResult) };
+                                            if (typeof closure_1_6 === "function") {
+                                              if (closure_4.current) {
+                                                closure_3(obj);
+                                              }
+                                            } else {
+                                              throw new TypeError("Trying to call a non-function");
+                                            }
+                                            const obj2 = closure_0(handoffDelayMs[16]);
                                           }
-                                        } else {
-                                          throw new TypeError("Trying to call a non-function");
-                                        }
-                                        const obj2 = closure_0(handoffDelayMs[16]);
-                                      },
-                      onConsentWaiting(arg0) {
-                                        let stringResult;
-                                        if (arg0) {
-                                          const intl = closure_0(handoffDelayMs[8]).intl;
-                                          stringResult = intl.string(onComplete(handoffDelayMs[9]).JZWWkt);
-                                        }
-                                        const obj = { kind: "running", title, subtitle: progressSubtitle(closure_1_11, closure_1_17, closure_1_18), steps: closure_0(handoffDelayMs[16]).buildConjureProgressSteps(stepLabels(closure_1_11, closure_1_18, closure_1_12), 2, stringResult) };
-                                        if (typeof closure_1_6 === "function") {
-                                          if (closure_4.current) {
-                                            closure_3(obj);
-                                          }
-                                        } else {
-                                          throw new TypeError("Trying to call a non-function");
-                                        }
-                                        const obj2 = closure_0(handoffDelayMs[16]);
-                                      }
-                    };
-                    c7 = 6;
-                    c8 = 1;
-                    const obj19 = { value: obj23.publishConjureCopy(projectId, guildId, closure_131_0.id, obj17), done: false };
-                    return obj19;
-                  } else {
-                    c7 = 7;
-                    c8 = 1;
-                    const obj20 = {
-                      value: (function preparePersonalCopyLive(projectId, arg1, id) {
-                                        const self = this;
-                                        const apply = closure_1_15.apply;
-                                        if (typeof apply === "unknown") {
-                                          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                                        } else {
-                                          applyArgumentsResult = apply(self, arguments);
-                                        }
-                                        return applyArgumentsResult;
-                                      })(projectId, closure_131_0, id),
-                      done: false
-                    };
-                    return obj20;
+                      };
+                      c7 = 6;
+                      c8 = 1;
+                      const obj17 = { value: obj23.publishConjureCopy(projectId, guildId, closure_131_0.id, obj15), done: false };
+                      return obj17;
+                    } else {
+                      c7 = 7;
+                      c8 = 1;
+                      const obj19 = {
+                        value: (function preparePersonalCopyLive(projectId, arg1, id) {
+                                            const self = this;
+                                            const apply = title.apply;
+                                            if (typeof apply === "unknown") {
+                                              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                                            } else {
+                                              applyArgumentsResult = apply(self, arguments);
+                                            }
+                                            return applyArgumentsResult;
+                                          })(projectId, closure_131_0, id),
+                        done: false
+                      };
+                      return obj19;
+                    }
                   }
                 }
+                let tmp124 = closure_131_22;
+                if (closure_131_22) {
+                  tmp124 = closure_131_10;
+                }
+                if (tmp124) {
+                  const result1 = closure_0(handoffDelayMs[17]).allowConjureRemixPermissions(projectId, closure_131_0.id);
+                  const obj26 = closure_0(handoffDelayMs[17]);
+                }
+                c7 = 5;
+                c8 = 1;
+                const obj20 = { value: closure_131_28(projectId, guildId, closure_131_19, null), done: false };
+                return obj20;
               } else {
                 if (tmp60) {
-                  const result1 = closure_0(handoffDelayMs[18]).cancelConjureMoveSettling(projectId);
+                  const result2 = closure_0(handoffDelayMs[18]).cancelConjureMoveSettling(projectId);
                   const obj16 = closure_0(handoffDelayMs[18]);
                 }
-                const obj22 = { kind: "failed", projectId, guildId, title: closure_131_14, subtitle: progressSubtitle(closure_131_11, guildId, closure_131_18), steps: null, error: null };
+                const obj22 = { kind: "failed", projectId, guildId, title: closure_131_15, subtitle: progressSubtitle(closure_131_12, guildId, closure_131_19), steps: null, error: null };
                 const obj18 = closure_0(handoffDelayMs[16]);
-                obj22.steps = obj18.buildConjureProgressSteps(stepLabels(closure_131_11, closure_131_18, closure_131_12), 1, undefined, 1);
+                obj22.steps = obj18.buildConjureProgressSteps(stepLabels(closure_131_12, closure_131_19, closure_131_13), 1, undefined, 1);
                 let intl = closure_0(handoffDelayMs[8]).intl;
-                const obj24 = { reason: closure_131_20.reason };
+                const obj24 = { reason: closure_131_21.reason };
                 obj22.error = intl.formatToPlainString(onComplete(handoffDelayMs[9]).Up6Ssw, obj24);
-                closure_131_24(obj22);
+                closure_131_26(obj22);
                 c6 = 0;
-                tmp229.current = false;
+                tmp256.current = false;
                 c8 = 3;
-                const obj25 = { value: closure_131_15, done: true };
+                const obj25 = { value: closure_131_16, done: true };
                 return obj25;
               }
             } else {
               c6 = 0;
-              tmp229.current = false;
+              tmp256.current = false;
               c8 = 3;
-              const obj26 = { value: closure_131_15, done: true };
-              return obj26;
+              const obj27 = { value: closure_131_16, done: true };
+              return obj27;
             }
           }
         } else if (5 === tmp8) {
@@ -894,16 +912,16 @@ export default function useConjureRemixFlow(remix) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj27 = { value, done: true };
-            return obj27;
+            const obj28 = { value, done: true };
+            return obj28;
           } else {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj28 = { value: closure_131_15, done: true };
-            return obj28;
+            const obj29 = { value: closure_131_16, done: true };
+            return obj29;
           }
         } else if (6 === tmp8) {
           if (arg0 === 1) {
@@ -911,29 +929,29 @@ export default function useConjureRemixFlow(remix) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj29 = { value, done: true };
-            return obj29;
+            const obj30 = { value, done: true };
+            return obj30;
           } else {
-            closure_131_21 = value;
+            closure_131_23 = value;
             if (closure_131_7()) {
               let conjureCopyDestination = null;
-              if (null != closure_131_21) {
-                conjureCopyDestination = closure_0(handoffDelayMs[17]).resolveConjureCopyDestination(projectId, guildId, closure_131_21.appChannelId);
+              if (null != closure_131_23) {
+                conjureCopyDestination = closure_0(handoffDelayMs[17]).resolveConjureCopyDestination(projectId, guildId, closure_131_23.appChannelId);
                 const obj10 = closure_0(handoffDelayMs[17]);
               }
-              closure_131_22 = conjureCopyDestination;
+              closure_131_24 = conjureCopyDestination;
               c7 = 8;
               c8 = 1;
-              const obj32 = { value: closure_131_26(projectId, guildId, closure_131_18, closure_131_22), done: false };
-              return obj32;
+              const obj33 = { value: closure_131_28(projectId, guildId, closure_131_19, closure_131_24), done: false };
+              return obj33;
             } else {
               c6 = 0;
-              tmp229.current = false;
+              tmp256.current = false;
               c8 = 3;
-              const obj33 = { value: closure_131_15, done: true };
-              return obj33;
+              const obj34 = { value: closure_131_16, done: true };
+              return obj34;
             }
           }
         } else if (7 === tmp8) {
@@ -942,22 +960,22 @@ export default function useConjureRemixFlow(remix) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj37 = { value, done: true };
-            return obj37;
+            const obj39 = { value, done: true };
+            return obj39;
           } else if (closure_131_7()) {
-            closure_131_23 = closure_0(handoffDelayMs[17]).resolveConjureCopyDestination(projectId, null);
+            closure_131_25 = closure_0(handoffDelayMs[17]).resolveConjureCopyDestination(projectId, null);
             c7 = 9;
             c8 = 1;
-            const obj38 = { value: closure_131_26(projectId, null, null, closure_131_23), done: false };
-            return obj38;
+            const obj40 = { value: closure_131_28(projectId, null, null, closure_131_25), done: false };
+            return obj40;
           } else {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj39 = { value: closure_131_15, done: true };
-            return obj39;
+            const obj41 = { value: closure_131_16, done: true };
+            return obj41;
           }
         } else if (8 === tmp8) {
           if (arg0 === 1) {
@@ -965,37 +983,37 @@ export default function useConjureRemixFlow(remix) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj40 = { value, done: true };
-            return obj40;
+            const obj42 = { value, done: true };
+            return obj42;
           } else {
             c6 = 0;
-            tmp229.current = false;
+            tmp256.current = false;
             c8 = 3;
-            const obj41 = { value: closure_131_15, done: true };
-            return obj41;
+            const obj43 = { value: closure_131_16, done: true };
+            return obj43;
           }
         } else if (arg0 === 1) {
           c8 = 3;
           throw value;
         } else if (arg0 === 2) {
           c6 = 0;
-          tmp229.current = false;
+          tmp256.current = false;
           c8 = 3;
-          const obj42 = { value, done: true };
-          return obj42;
+          const obj44 = { value, done: true };
+          return obj44;
         } else {
           c6 = 0;
-          tmp229.current = false;
+          tmp256.current = false;
           c8 = 3;
-          let obj = { value: closure_131_15, done: true };
+          let obj = { value: closure_131_16, done: true };
           return obj;
         }
-      } catch (tmp229) {
+      } catch (tmp256) {
         if (tmp4 === c6) {
           c8 = tmp2;
-          throw tmp229;
+          throw tmp256;
         } else {
           c7 = tmp;
         }

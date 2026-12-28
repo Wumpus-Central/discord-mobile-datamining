@@ -1,19 +1,19 @@
-// === Module 20096: AddFriendsScreen ===
+// === Module 20101: AddFriendsScreen ===
 
-// Module 20096 (AddFriendsScreen)
+// Module 20101 (AddFriendsScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8164 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14126 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14130 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 20099 */;
-import ContactSuggestionRow from "ContactSuggestionRow" /* 20101 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8165 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14128 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14132 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 20104 */;
+import ContactSuggestionRow from "ContactSuggestionRow" /* 20106 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10018 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -59,10 +59,10 @@ function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const Sections = fn(14150).Sections;
+const Sections = fn(14152).Sections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14, RelationshipTypes: closure_15 } = Constants);
-const ContactPermissions = fn(14128).ContactPermissions;
+const ContactPermissions = fn(14130).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = { FIND_FRIENDS: 0, [0]: "FIND_FRIENDS", INCOMING_FRIEND_REQUESTS: 1, [1]: "INCOMING_FRIEND_REQUESTS", INCOMING_GAME_FRIEND_REQUESTS: 2, [2]: "INCOMING_GAME_FRIEND_REQUESTS", CONTACT_SUGGESTIONS: 3, [3]: "CONTACT_SUGGESTIONS" };

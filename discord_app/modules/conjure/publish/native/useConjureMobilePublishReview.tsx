@@ -1,9 +1,9 @@
-// === Module 19564: useConjureMobilePublishReview ===
+// === Module 19580: useConjureMobilePublishReview ===
 
-// Module 19564 (useConjureMobilePublishReview)
-import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19565 */;
-import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19568 */;
-import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19569 */;
+// Module 19580 (useConjureMobilePublishReview)
+import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19581 */;
+import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19584 */;
+import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19585 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

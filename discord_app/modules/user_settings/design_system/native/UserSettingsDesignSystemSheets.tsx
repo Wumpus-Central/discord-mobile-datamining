@@ -1,6 +1,6 @@
-// === Module 18476: UserSettingsDesignSystemSheets ===
+// === Module 18484: UserSettingsDesignSystemSheets ===
 
-// Module 18476 (UserSettingsDesignSystemSheets)
+// Module 18484 (UserSettingsDesignSystemSheets)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef5149 from "module_5149" /* 5149 */;
@@ -13,8 +13,8 @@ import TextInput from "TextInput" /* 7135 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
 import ActionSheetRow from "ActionSheetRow" /* 7878 */;
-import PromoSheet from "PromoSheet" /* 11007 */;
-import _modDef18477 from "module_18477" /* 18477 */;
+import PromoSheet from "PromoSheet" /* 11008 */;
+import _modDef18485 from "module_18485" /* 18485 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -91,7 +91,7 @@ function DemoActionSheet() {
   let tmp14Result = first;
   if (first) {
     const obj2 = { onPress: NOOP, label: tmp12 };
-    tmp14Result = React5(tmp15(9382).ActionSheetHeaderPressableText, obj2);
+    tmp14Result = React5(tmp15(9383).ActionSheetHeaderPressableText, obj2);
   }
   obj.leading = tmp14Result;
   let tmp14Result2 = tmp2;
@@ -152,7 +152,7 @@ function DemoPromoSheet() {
   const obj2 = { graphic: null, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: null };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = React5(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18477 };
+  obj3.src = { uri: _modDef18485 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return React5(PromoSheet.PromoSheet, obj2);

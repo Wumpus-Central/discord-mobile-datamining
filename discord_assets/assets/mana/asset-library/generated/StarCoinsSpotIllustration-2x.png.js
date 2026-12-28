@@ -1,6 +1,6 @@
-// === Module 21281: ? ===
+// === Module 21287: ? ===
 
-// Module 21281
+// Module 21287
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StarCoinsSpotIllustration-2x.png.js");

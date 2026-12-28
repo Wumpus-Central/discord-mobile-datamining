@@ -1,6 +1,6 @@
-// === Module 11369: NotificationTextUtils ===
+// === Module 11370: NotificationTextUtils ===
 
-// Module 11369 (NotificationTextUtils)
+// Module 11370 (NotificationTextUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
@@ -15,19 +15,19 @@ import AgeGateUtils from "AgeGateUtils" /* 6068 */;
 import isMessageMentioned from "isMessageMentioned" /* 6716 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
 import isForwardMessage from "isForwardMessage" /* 6793 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8673 */;
-import MessageParserDefault from "MessageParser" /* 8830 */;
-import IsolateString from "IsolateString" /* 8834 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 9112 */;
-import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 11371 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11372 */;
-import isChannelFocused from "isChannelFocused" /* 11373 */;
-import FocusModeUtils from "FocusModeUtils" /* 11378 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8674 */;
+import MessageParserDefault from "MessageParser" /* 8831 */;
+import IsolateString from "IsolateString" /* 8835 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 9113 */;
+import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 11372 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11373 */;
+import isChannelFocused from "isChannelFocused" /* 11374 */;
+import FocusModeUtils from "FocusModeUtils" /* 11379 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
-import VoicePanelStore from "VoicePanelStore" /* 8181 */;
+import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
@@ -38,7 +38,7 @@ import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import UserStore from "UserStore" /* 1392 */;
-import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 11370 */;
+import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 11371 */;
 
 const isForwardMessageDefault = isForwardMessage;
 

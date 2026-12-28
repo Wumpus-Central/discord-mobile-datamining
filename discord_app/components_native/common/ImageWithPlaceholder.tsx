@@ -1,9 +1,9 @@
-// === Module 9721: ImageWithPlaceholder ===
+// === Module 9722: ImageWithPlaceholder ===
 
-// Module 9721 (ImageWithPlaceholder)
+// Module 9722 (ImageWithPlaceholder)
 import jsxProd from "jsxProd" /* 21 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ImageWithThumbhashPlaceholderNativeComponentDefault from "ImageWithThumbhashPlaceholderNativeComponent" /* 9722 */;
+import ImageWithThumbhashPlaceholderNativeComponentDefault from "ImageWithThumbhashPlaceholderNativeComponent" /* 9723 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;

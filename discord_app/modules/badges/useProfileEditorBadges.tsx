@@ -1,9 +1,9 @@
-// === Module 17025: useProfileEditorBadges ===
+// === Module 17033: useProfileEditorBadges ===
 
-// Module 17025 (useProfileEditorBadges)
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16398 */;
+// Module 17033 (useProfileEditorBadges)
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16406 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
 
 const require = globalThis.__r;
 

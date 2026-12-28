@@ -1,6 +1,6 @@
-// === Module 10349: useDiscountedPremiumPlan ===
+// === Module 10350: useDiscountedPremiumPlan ===
 
-// Module 10349 (useDiscountedPremiumPlan)
+// Module 10350 (useDiscountedPremiumPlan)
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6204 */;
 

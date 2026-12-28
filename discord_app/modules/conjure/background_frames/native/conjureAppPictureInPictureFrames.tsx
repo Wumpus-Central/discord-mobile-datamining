@@ -1,21 +1,21 @@
-// === Module 19923: conjureAppPictureInPictureFrames ===
+// === Module 19929: conjureAppPictureInPictureFrames ===
 
-// Module 19923 (conjureAppPictureInPictureFrames)
+// Module 19929 (conjureAppPictureInPictureFrames)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8024 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
-import closeFrameDefault from "closeFrame" /* 14284 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19919 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19922 */;
-import isLeftBuilderPreviewFrameDefault from "isLeftBuilderPreviewFrame" /* 19924 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8026 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import closeFrameDefault from "closeFrame" /* 14287 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19925 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19928 */;
+import isLeftBuilderPreviewFrameDefault from "isLeftBuilderPreviewFrame" /* 19930 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15553 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15560 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;

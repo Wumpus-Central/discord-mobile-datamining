@@ -1,10 +1,10 @@
-// === Module 11329: publishConjureCopy ===
+// === Module 11330: publishConjureCopy ===
 
-// Module 11329 (publishConjureCopy)
+// Module 11330 (publishConjureCopy)
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import openConjureDestination from "openConjureDestination" /* 11029 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11085 */;
-import pickPrimaryRemixDestination from "pickPrimaryRemixDestination" /* 11330 */;
+import openConjureDestination from "openConjureDestination" /* 11030 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11086 */;
+import pickPrimaryRemixDestination from "pickPrimaryRemixDestination" /* 11331 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;

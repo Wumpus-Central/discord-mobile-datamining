@@ -1,18 +1,18 @@
-// === Module 12380: useScrollHandlers ===
+// === Module 12382: useScrollHandlers ===
 
-// Module 12380 (useScrollHandlers)
+// Module 12382 (useScrollHandlers)
 import LoggerDefault from "Logger" /* 3 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10033 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12008 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12010 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12347 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12009 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12011 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12349 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useChatBottomManagerUIStore = fn(10140);
+const useChatBottomManagerUIStore = fn(10141);
 ({ updateIsAtBottom: closure_4, updateShouldShowJumpToPresentButton: hasOwnProperty } = useChatBottomManagerUIStore);
 let closure_6 = new LoggerDefault("useScrollHandlers");
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 10493: PremiumActivatedAlert ===
+// === Module 10494: PremiumActivatedAlert ===
 
-// Module 10493 (PremiumActivatedAlert)
+// Module 10494 (PremiumActivatedAlert)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
@@ -8,15 +8,15 @@ import shared from "shared" /* 5405 */;
 import common_AlertDefault from "common/Alert" /* 5957 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import _modDef8814 from "module_8814" /* 8814 */;
-import PremiumImages4 from "PremiumImages" /* 10355 */;
-import PremiumImage from "PremiumImage" /* 10356 */;
-import _modDef10494 from "module_10494" /* 10494 */;
+import _modDef8815 from "module_8815" /* 8815 */;
+import PremiumImages4 from "PremiumImages" /* 10356 */;
+import PremiumImage from "PremiumImage" /* 10357 */;
 import _modDef10495 from "module_10495" /* 10495 */;
 import _modDef10496 from "module_10496" /* 10496 */;
 import _modDef10497 from "module_10497" /* 10497 */;
 import _modDef10498 from "module_10498" /* 10498 */;
-import ShineAnimationDefault from "ShineAnimation" /* 10499 */;
+import _modDef10499 from "module_10499" /* 10499 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10500 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -130,7 +130,7 @@ export default function PremiumActivatedAlert(onClose) {
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    boostHeaderBackground = _modDef10494;
+    boostHeaderBackground = _modDef10495;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
@@ -143,16 +143,16 @@ export default function PremiumActivatedAlert(onClose) {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tier1Logo = _modDef10495;
+          tier1Logo = _modDef10496;
         }
       }
     }
-    tier1Logo = _modDef8814;
+    tier1Logo = _modDef8815;
   }
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10498, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10499, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result4 = FastImageDefault;
   }
@@ -185,9 +185,9 @@ export default function PremiumActivatedAlert(onClose) {
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result6 = _modDef10496;
+        let tmp4Result6 = _modDef10497;
       } else {
-        tmp4Result6 = _modDef10497;
+        tmp4Result6 = _modDef10498;
       }
       let boostActivated = tmp4Result6;
       tmp7Result5 = shared;

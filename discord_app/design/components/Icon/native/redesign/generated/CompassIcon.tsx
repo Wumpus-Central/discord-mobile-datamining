@@ -1,9 +1,9 @@
-// === Module 18238: CompassIcon ===
+// === Module 18246: CompassIcon ===
 
-// Module 18238 (CompassIcon)
+// Module 18246 (CompassIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod18239 from "module_18239" /* 18239 */;
+import _mod18247 from "module_18247" /* 18247 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CompassIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18239, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18247, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,11 +1,11 @@
-// === Module 17245: AccountStandingSetting ===
+// === Module 17253: AccountStandingSetting ===
 
-// Module 17245 (AccountStandingSetting)
+// Module 17253 (AccountStandingSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useAccountStandingStatusLabel from "useAccountStandingStatusLabel" /* 17246 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import useAccountStandingStatusLabel from "useAccountStandingStatusLabel" /* 17254 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

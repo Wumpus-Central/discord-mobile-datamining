@@ -1,9 +1,9 @@
-// === Module 9001: DisplayProfile ===
+// === Module 9002: DisplayProfile ===
 
-// Module 9001 (DisplayProfile)
+// Module 9002 (DisplayProfile)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8909 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8910 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

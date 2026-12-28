@@ -1,11 +1,11 @@
-// === Module 8525: CollectiblesCategoryRecord ===
+// === Module 8526: CollectiblesCategoryRecord ===
 
-// Module 8525 (CollectiblesCategoryRecord)
+// Module 8526 (CollectiblesCategoryRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8535 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8526 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8533 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8527 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8534 */;
 
 require = fn;
 const prototype = function CollectiblesCategoryRecord(products) {

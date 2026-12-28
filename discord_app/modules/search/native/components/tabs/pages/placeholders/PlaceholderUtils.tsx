@@ -1,6 +1,6 @@
-// === Module 20037: PlaceholderUtils ===
+// === Module 20042: PlaceholderUtils ===
 
-// Module 20037 (PlaceholderUtils)
+// Module 20042 (PlaceholderUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/placeholders/PlaceholderUtils.tsx");

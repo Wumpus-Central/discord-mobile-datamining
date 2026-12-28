@@ -1,6 +1,6 @@
-// === Module 10333: PurchaseSurveyActions ===
+// === Module 10334: PurchaseSurveyActions ===
 
-// Module 10333 (PurchaseSurveyActions)
+// Module 10334 (PurchaseSurveyActions)
 import QualtricsActionCreators from "QualtricsActionCreators" /* 5764 */;
 import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

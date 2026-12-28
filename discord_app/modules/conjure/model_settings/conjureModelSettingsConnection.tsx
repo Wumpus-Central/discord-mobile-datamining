@@ -1,6 +1,6 @@
-// === Module 8066: conjureModelSettingsConnection ===
+// === Module 8068: conjureModelSettingsConnection ===
 
-// Module 8066 (conjureModelSettingsConnection)
+// Module 8068 (conjureModelSettingsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import size from "module_2" /* 2 */;

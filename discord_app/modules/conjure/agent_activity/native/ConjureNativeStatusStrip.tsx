@@ -1,14 +1,14 @@
-// === Module 19820: ConjureNativeStatusStrip ===
+// === Module 19825: ConjureNativeStatusStrip ===
 
-// Module 19820 (ConjureNativeStatusStrip)
+// Module 19825 (ConjureNativeStatusStrip)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
-import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19614 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19615 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19821 */;
-import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19822 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
+import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19621 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19622 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19826 */;
+import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19827 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
@@ -17,17 +17,17 @@ require = fn;
 function ThinkingIndicator(line) {
   line = line.line;
   const rotating = line.rotating;
-  ({ immediate, retrying } = line);
-  text = undefined;
+  ({ immediate, retrying, paused } = line);
+  let children;
   noop = undefined;
-  let ref2;
   let ref;
-  closure_7 = undefined;
   closure_8 = undefined;
+  closure_9 = undefined;
   const tmp = closure_10();
-  [text] = noop.useState(line);
-  _slicedToArray = tmp4;
-  const tmp5 = _slicedToArray(noop.useState(retrying), 2);
+  const tmp2 = children(noop.useState(line), 2);
+  children = tmp2[0];
+  noop = tmp4;
+  const tmp5 = children(noop.useState(retrying), 2);
   const first1 = tmp5[0];
   if (first1 !== retrying) {
     tmp5[1](retrying);
@@ -39,39 +39,40 @@ function ThinkingIndicator(line) {
     immediate = first1;
   }
   if (!immediate) {
-    immediate = line(text[8]).isPublishLineSwitch(line, text);
-    const obj2 = line(text[8]);
+    immediate = line(paused[8]).isPublishLineSwitch(line, children);
+    const obj2 = line(paused[8]);
   }
   if (immediate) {
-    immediate = text !== line;
+    immediate = children !== line;
   }
   if (immediate) {
     tmp4(line);
   }
-  noop = obj.useRef(line);
-  ref2 = obj.useRef(text);
+  obj.useRef(line);
+  noop.useRef(children);
   ref = obj.useRef(null);
   items = [line];
   const effect = obj.useEffect(() => {
-    closure_4.current = line;
+    closure_5.current = line;
   }, items);
-  const items1 = [text];
+  const items1 = [children];
   const effect1 = obj.useEffect(() => {
-    closure_5.current = current;
+    closure_6.current = current;
   }, items1);
-  closure_7 = obj.useRef(rotating);
-  closure_8 = obj.useRef(0);
+  closure_8 = obj.useRef(rotating);
+  closure_9 = obj.useRef(0);
   const items2 = [rotating];
   const effect2 = obj.useEffect(() => {
-    closure_7.current = rotating;
+    closure_8.current = rotating;
     let isRecallingLineResult = !rotating;
     if (!rotating) {
       isRecallingLineResult = ConjureStatusLabels.isRecallingLine(ref2.current);
     }
     if (isRecallingLineResult) {
-      closure_3(ref.current);
+      closure_4(ref.current);
     }
   }, items2);
+  const items3 = [paused];
   const effect3 = obj.useEffect(() => {
     function beat() {
       if (ref4.current) {
@@ -80,11 +81,11 @@ function ThinkingIndicator(line) {
           num = ref.current + 1;
         }
         ref.current = num;
-        obj = line(first[8]);
-        closure_1_3(line(first[8]).recallingLine(ref.current));
-        const tmp8Result = line(first[8]);
+        obj = line(paused[8]);
+        closure_1_4(line(paused[8]).recallingLine(ref.current));
+        const tmp8Result = line(paused[8]);
       } else if (ref.current !== ref2.current) {
-        closure_1_3(tmp.current);
+        closure_1_4(tmp.current);
       } else {
         const current = ref3.current;
         if (current != null) {
@@ -92,47 +93,54 @@ function ThinkingIndicator(line) {
         }
       }
     }
-    closure_0 = null;
-    const timeout = setTimeout(() => {
-      beat();
-      const interval = setInterval(beat, AI_LOADER_CYCLE_MS);
-    }, line(first[8]).INDICATOR_PASS_STAGGER_MS);
-    return () => {
-      clearTimeout(closure_2);
-      if (null != closure_0) {
-        const _clearInterval = clearInterval;
-        clearInterval(closure_0);
-      }
-    };
-  }, []);
+    if (!beat) {
+      closure_0 = null;
+      const _setTimeout = setTimeout;
+      const timeout = setTimeout(() => {
+        beat();
+        const interval = setInterval(beat, AI_LOADER_CYCLE_MS);
+      }, line(paused[8]).INDICATOR_PASS_STAGGER_MS);
+      return () => {
+        clearTimeout(closure_1);
+        if (null != closure_0) {
+          const _clearInterval = clearInterval;
+          clearInterval(closure_0);
+        }
+      };
+    }
+  }, items3);
   const obj3 = { style: tmp.indicator, children: null };
-  const items3 = [closure_8(line(text[9]).AILoader, { size: 10, color: "text-subtle" }), ];
-  const obj4 = { style: tmp.label, accessibilityElementsHidden: null, importantForAccessibility: null, children: null };
-  let tmp21 = rotating;
-  if (!rotating) {
-    tmp21 = retrying;
+  let tmp18 = null;
+  if (!paused) {
+    tmp18 = closure_8(line(paused[9]).AILoader, { size: 10, color: "text-subtle" });
   }
-  obj4.accessibilityElementsHidden = tmp21;
+  const items4 = [tmp18, ];
+  const obj4 = { style: tmp.label, accessibilityElementsHidden: null, importantForAccessibility: null, children: null };
+  let tmp23 = rotating;
+  if (!rotating) {
+    tmp23 = retrying;
+  }
+  obj4.accessibilityElementsHidden = tmp23;
   if (rotating) {
     let str = "no-hide-descendants";
   } else {
     str = "auto";
   }
   obj4.importantForAccessibility = str;
-  if (retrying) {
-    const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: text };
-    let tmp18Result = tmp18(tmp19(tmp20[10]).Text, obj5);
-  } else {
-    const obj6 = { ref, text, variant: "body-xs/medium", color: "text-subtle", duration: tmp19(tmp20[8]).INDICATOR_PASS_MS, delay: null };
-    tmp18Result = tmp18(tmp19(tmp20[11]).AIShimmer, obj6);
+  if (!retrying) {
+    if (!paused) {
+      const obj5 = { ref, text: children, variant: "body-xs/medium", color: "text-subtle", duration: line(paused[8]).INDICATOR_PASS_MS, delay: null };
+      let tmp22Result = tmp22(line(paused[11]).AIShimmer, obj5);
+    }
+    obj4.children = tmp22Result;
+    items4[1] = tmp22(tmp17, obj4);
+    obj3.children = items4;
+    return closure_9(tmp17, obj3);
   }
-  obj4.children = tmp18Result;
-  items3[1] = closure_8(ref2, obj4);
-  obj3.children = items3;
-  return closure_9(ref2, obj3);
+  tmp22Result = tmp22(line(paused[10]).Text, { variant: "body-xs/medium", color: "text-subtle", children });
 }
 const View = fn(17).View;
-const AI_LOADER_CYCLE_MS = fn(15938).AI_LOADER_CYCLE_MS;
+const AI_LOADER_CYCLE_MS = fn(15945).AI_LOADER_CYCLE_MS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -164,8 +172,10 @@ export default function ConjureNativeStatusStrip(projectId) {
   if (flag2 === undefined) {
     flag2 = false;
   }
-  ({ activity, projectUsage, connLabel, controlling, thinkingOpen } = projectId);
-  ({ connFailed, onToggleThinking } = projectId);
+  ({ activity, projectUsage, connLabel, controlling, thinkingOpen, paused, connFailed, onToggleThinking } = projectId);
+  if (paused === undefined) {
+    paused = false;
+  }
   const tmp = closure_10();
   items = [ConjurePublishStatusStore];
   const items1 = [projectId];
@@ -207,14 +217,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19615).thinkingLabel(obj3);
-  const tmp2Result = projectId(19615);
+  const thinkingLabelResult = projectId(19622).thinkingLabel(obj3);
+  const tmp2Result = projectId(19622);
   const tmp12 = useConjureRetryCountdownDefault(retry);
-  const thinkingLabelTextResult = projectId(19615).thinkingLabelText(thinkingLabelResult, retry, tmp12);
+  const thinkingLabelTextResult = projectId(19622).thinkingLabelText(thinkingLabelResult, retry, tmp12);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19615).runesUsedLabels(projectUsage);
-    const tmp2Result5 = tmp2(19615);
+    runesUsedLabelsResult = tmp2(19622).runesUsedLabels(projectUsage);
+    const tmp2Result5 = tmp2(19622);
   }
   let tmp15 = null != activity;
   if (tmp15) {
@@ -239,8 +249,11 @@ export default function ConjureNativeStatusStrip(projectId) {
       const items4 = [closure_8(View, obj6), ];
       let tmp19Result = null;
       if (null != remixStartedAt) {
-        const obj7 = { startedAt: remixStartedAt, variant: "body-xs/medium" };
-        tmp19Result = closure_8(ConjureNativeTurnTimerDefault, obj7);
+        tmp19Result = null;
+        if (!paused) {
+          const obj7 = { startedAt: remixStartedAt, variant: "body-xs/medium" };
+          tmp19Result = closure_8(ConjureNativeTurnTimerDefault, obj7);
+        }
       }
       items4[1] = tmp19Result;
       obj5.children = items4;
@@ -270,7 +283,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       return closure_9(View, obj4);
     }
   }
-  const tmp21 = thinkingLabelResult === projectId(19615).RECALLING_LINES[0];
+  const tmp21 = thinkingLabelResult === projectId(19622).RECALLING_LINES[0];
   let tmp22 = thinking;
   if (!thinking) {
     tmp22 = tmp21;
@@ -293,8 +306,8 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj12.accessibilityState = tmp24;
   if (tmp23) {
     if (null != retry) {
-      let retrySpokenLineResult = tmp2(19615).retrySpokenLine(retry);
-      const tmp2Result6 = tmp2(19615);
+      let retrySpokenLineResult = tmp2(19622).retrySpokenLine(retry);
+      const tmp2Result6 = tmp2(19622);
     }
     obj12.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
@@ -305,12 +318,12 @@ export default function ConjureNativeStatusStrip(projectId) {
     obj12.accessibilityHint = stringResult;
     obj12.disabled = !thinking;
     obj12.onPress = onToggleThinking;
-    const obj14 = { line: thinkingLabelTextResult, rotating: tmp21, immediate: flag, retrying: tmp23 };
+    const obj14 = { line: thinkingLabelTextResult, rotating: tmp21, immediate: flag, retrying: tmp23, paused };
     obj12.children = closure_8(ThinkingIndicator, obj14);
     tmp19Result4 = closure_8(tmp2(7031).PressableOpacity, obj12);
   }
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;
   }
-  const tmp2Result4 = projectId(19615);
+  const tmp2Result4 = projectId(19622);
 };

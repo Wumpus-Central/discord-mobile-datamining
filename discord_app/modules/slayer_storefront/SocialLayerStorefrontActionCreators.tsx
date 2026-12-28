@@ -1,11 +1,11 @@
-// === Module 10626: SocialLayerStorefrontActionCreators ===
+// === Module 10627: SocialLayerStorefrontActionCreators ===
 
-// Module 10626 (SocialLayerStorefrontActionCreators)
+// Module 10627 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8931 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8932 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ let closure_13 = async function _fetchSocialLayerStorefront2(arg0) {
           closure_132_17 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -306,7 +306,7 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
           let storefront_metadata;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

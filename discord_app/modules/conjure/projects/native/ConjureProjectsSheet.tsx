@@ -1,6 +1,6 @@
-// === Module 15046: ConjureProjectsSheet ===
+// === Module 15052: ConjureProjectsSheet ===
 
-// Module 15046 (ConjureProjectsSheet)
+// Module 15052 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -13,13 +13,13 @@ import Search_SearchBar from "Search/SearchBar" /* 7586 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet from "ActionSheet" /* 7876 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import IconButton from "IconButton" /* 8275 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9924 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 11303 */;
-import _modDef11340 from "module_11340" /* 11340 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15047 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15050 */;
+import IconButton from "IconButton" /* 8276 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9925 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11270 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 11304 */;
+import _modDef11341 from "module_11341" /* 11341 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15053 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15056 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -54,7 +54,7 @@ export default function ConjureProjectsSheet() {
   obj.title = intl.string(_modDef4499.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
-    const obj2 = { icon: _modDef11340, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj2 = { icon: _modDef11341, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
     obj2.accessibilityLabel = intl2.string(_modDef4499.qCBh6V);
     obj2.onPress = confirmPin;

@@ -1,8 +1,8 @@
-// === Module 20873: ThreadManager ===
+// === Module 20878: ThreadManager ===
 
-// Module 20873 (ThreadManager)
+// Module 20878 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9319 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

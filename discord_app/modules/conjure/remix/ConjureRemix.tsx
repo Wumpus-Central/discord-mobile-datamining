@@ -1,6 +1,6 @@
-// === Module 11023: ConjureRemix ===
+// === Module 11024: ConjureRemix ===
 
-// Module 11023 (ConjureRemix)
+// Module 11024 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7994 */;
@@ -39,7 +39,7 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
                     if (closure_8 == null) {
-                      const obj2 = c0(11024);
+                      const obj2 = c0(11025);
                       let tmp;
                       if (null != closure_1_3) {
                         const obj = { share_ticket: tmp7 };
@@ -219,7 +219,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     }
   };
 }
-const ConjureConnectionStore = fn(8038);
+const ConjureConnectionStore = fn(8040);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();
@@ -285,7 +285,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

@@ -1,13 +1,13 @@
-// === Module 9083: UserProfileBanner ===
+// === Module 9084: UserProfileBanner ===
 
-// Module 9083 (UserProfileBanner)
+// Module 9084 (UserProfileBanner)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import Pressables from "Pressables" /* 7031 */;
-import GifTagDefault from "GifTag" /* 8760 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9084 */;
-import BannerDefault from "Banner" /* 9091 */;
+import GifTagDefault from "GifTag" /* 8761 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
+import BannerDefault from "Banner" /* 9092 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

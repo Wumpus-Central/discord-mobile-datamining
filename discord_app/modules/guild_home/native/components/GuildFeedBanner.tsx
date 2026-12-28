@@ -1,14 +1,14 @@
-// === Module 19468: GuildFeedBanner ===
+// === Module 19476: GuildFeedBanner ===
 
-// Module 19468 (GuildFeedBanner)
+// Module 19476 (GuildFeedBanner)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import timingPresets from "timingPresets" /* 6861 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15909 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15916 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15908 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15915 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 require = fn;
@@ -136,13 +136,13 @@ function GuildFeedBanner(guild) {
                   const obj2 = { text: null, icon: null };
                   const intl = _undefined(1114).intl;
                   obj2.text = intl.string(_undefined(1114).t.O8lDI2);
-                  obj2.icon = _undefined(12242).ExperimentalWebIcon;
+                  obj2.icon = _undefined(12244).ExperimentalWebIcon;
                   sharedValue(6116).open("DISCOVERABLE_GUILD_HEADER_PUBLIC_INFO", obj2);
                 },
           children: null
         };
         const obj17 = { size: "custom", color: tmp8(575).colors.BADGE_INVERTED_BACKGROUND, secondaryColor: tmp8(575).colors.BADGE_INVERTED_TEXT, style: tmp.publicIcon };
-        const items12 = [closure_9(tmp2(9591).ExperimentalWebBadgeIcon, obj17), ];
+        const items12 = [closure_9(tmp2(9592).ExperimentalWebBadgeIcon, obj17), ];
         const obj18 = { variant: "body-xs/medium", color: "text-default", children: null };
         let intl = tmp2(1114).intl;
         obj18.children = intl.string(tmp2(1114).t["B/vjCu"]);
@@ -180,16 +180,16 @@ function GuildFeedBanner(guild) {
     return closure_10(View, obj3);
   } else {
     if (tmp2Result4.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(19471);
+      let tmp8Result2 = tmp8(19479);
     } else {
-      tmp8Result2 = tmp8(19472);
+      tmp8Result2 = tmp8(19480);
     }
     tmp2Result4 = tmp2(5405);
   }
-  tmp15 = sharedValue(19470)();
+  tmp15 = sharedValue(19478)();
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(19469);
+const GuildFeedConstants = fn(19477);
 ({ GUILD_FEED_MIN_BANNER_HEIGHT: metroImportDefault, GUILD_FEED_CARD_MARGIN_HORIZONTAL } = GuildFeedConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);

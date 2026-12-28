@@ -1,11 +1,11 @@
-// === Module 10057: QuestCopyUtils ===
+// === Module 10058: QuestCopyUtils ===
 
-// Module 10057 (QuestCopyUtils)
+// Module 10058 (QuestCopyUtils)
 import util from "util" /* 1114 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import captureAdUserAction from "captureAdUserAction" /* 9936 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10038 */;
+import captureAdUserAction from "captureAdUserAction" /* 9937 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
 import size from "module_2" /* 2 */;
 

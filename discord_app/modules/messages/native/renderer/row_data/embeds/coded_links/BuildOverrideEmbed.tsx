@@ -1,19 +1,19 @@
-// === Module 15352: BuildOverrideEmbed ===
+// === Module 15360: BuildOverrideEmbed ===
 
-// Module 15352 (BuildOverrideEmbed)
+// Module 15360 (BuildOverrideEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
 import Constants from "Constants" /* 6037 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8594 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8620 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 12269 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12769 */;
-import _modDef12884 from "module_12884" /* 12884 */;
-import _modDef12885 from "module_12885" /* 12885 */;
-import _modDef15351 from "module_15351" /* 15351 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 15353 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8595 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 12271 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12771 */;
+import _modDef12886 from "module_12886" /* 12886 */;
+import _modDef12887 from "module_12887" /* 12887 */;
+import _modDef15359 from "module_15359" /* 15359 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 15361 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -90,7 +90,7 @@ export function createBuildOverrideEmbed(code, theme) {
               obj3.titleColor = colors.titleColor;
               obj3.subtitle = id;
               obj3.subtitleColor = colors.subtitleColor;
-              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef15351).uri;
+              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef15359).uri;
               let str2 = "primary";
               if (tmp10) {
                 str2 = "destructive";
@@ -135,9 +135,9 @@ export function createBuildOverrideEmbed(code, theme) {
     }
     obj5.subtitleColor = subtitleColor;
     if (tmp20Result.isThemeDark(theme)) {
-      let tmpResult2 = _modDef12884;
+      let tmpResult2 = _modDef12886;
     } else {
-      tmpResult2 = _modDef12885;
+      tmpResult2 = _modDef12887;
     }
     obj5.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
     obj5.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

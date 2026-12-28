@@ -1,12 +1,12 @@
-// === Module 8408: AppStoreAgeSignalAttestation ===
+// === Module 8409: AppStoreAgeSignalAttestation ===
 
-// Module 8408 (AppStoreAgeSignalAttestation)
+// Module 8409 (AppStoreAgeSignalAttestation)
 import Storage3 from "Storage" /* 510 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import TimeUtils from "TimeUtils" /* 5606 */;
-import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8409 */;
-import NativeAppAttestModuleDefault from "NativeAppAttestModule" /* 8410 */;
-import NativePlayIntegrityModuleDefault from "NativePlayIntegrityModule" /* 8411 */;
+import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8410 */;
+import NativeAppAttestModuleDefault from "NativeAppAttestModule" /* 8411 */;
+import NativePlayIntegrityModuleDefault from "NativePlayIntegrityModule" /* 8412 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 

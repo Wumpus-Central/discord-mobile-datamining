@@ -1,6 +1,6 @@
-// === Module 20135: ? ===
+// === Module 20140: ? ===
 
-// Module 20135
+// Module 20140
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DisplayNameLockeAbstractUI-2x.png.js");

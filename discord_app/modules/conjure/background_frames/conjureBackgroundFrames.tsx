@@ -1,15 +1,15 @@
-// === Module 19918: conjureBackgroundFrames ===
+// === Module 19924: conjureBackgroundFrames ===
 
-// Module 19918 (conjureBackgroundFrames)
+// Module 19924 (conjureBackgroundFrames)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import leaveFrame from "leaveFrame" /* 8025 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11327 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16859 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19919 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 19921 */;
+import leaveFrame from "leaveFrame" /* 8027 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11328 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16867 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19925 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 19927 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

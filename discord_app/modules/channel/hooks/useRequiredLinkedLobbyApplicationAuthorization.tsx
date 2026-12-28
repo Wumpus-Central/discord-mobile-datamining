@@ -1,6 +1,6 @@
-// === Module 13881: useRequiredLinkedLobbyApplicationAuthorization ===
+// === Module 13883: useRequiredLinkedLobbyApplicationAuthorization ===
 
-// Module 13881 (useRequiredLinkedLobbyApplicationAuthorization)
+// Module 13883 (useRequiredLinkedLobbyApplicationAuthorization)
 import _mod19 from "module_19" /* 19 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7774 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;

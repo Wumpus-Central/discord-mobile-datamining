@@ -1,6 +1,6 @@
-// === Module 8060: ConjurePerfTraceLayout ===
+// === Module 8062: ConjurePerfTraceLayout ===
 
-// Module 8060 (ConjurePerfTraceLayout)
+// Module 8062 (ConjurePerfTraceLayout)
 import _slicedToArray from "module_32" /* 32 */;
 
 let require = fn;
@@ -468,7 +468,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f95928 = (depth) => {
+  const f96016 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -480,7 +480,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95945(children);
+      tmp = f96033(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -509,7 +509,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95945(children);
+      tmp = f96033(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -544,12 +544,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f95944 = () => true;
+  const f96032 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95945(children);
+      tmp = f96033(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -565,12 +565,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f95945 = (depth) => depth.depth > 0;
+  const f96033 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f95945(children);
+      tmp = f96033(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -649,29 +649,29 @@ export function perfSpanSelfTimes(ended_at, sharedTime) {
     HermesBuiltin.arraySpread(items1.flatMap(subtree), 1);
     return items;
   }
-  function share(trailing, arg1, arg2) {
+  function share(paused, arg1, arg2) {
     let length;
     let sum1;
-    closure_0 = trailing;
+    closure_0 = paused;
     closure_1 = arg1;
     closure_2 = arg2;
-    function line(trailing) {
+    function line(paused) {
       value = undefined;
-      if (trailing !== closure_0) {
-        if (null != trailing.parent) {
-          value = map.get(trailing.parent);
+      if (paused !== closure_0) {
+        if (null != paused.parent) {
+          value = map.get(paused.parent);
         }
       }
       if (null == value) {
-        items = [trailing];
+        items = [paused];
         let items1 = items;
       } else {
         items1 = [];
-        items1[HermesBuiltin.arraySpread(line(value), 0)] = trailing;
+        items1[HermesBuiltin.arraySpread(line(value), 0)] = paused;
       }
       return items1;
     }
-    const arr = line(trailing);
+    const arr = line(paused);
     map = new Map(arr.map((id) => {
       items = [id.id, id];
       return items;

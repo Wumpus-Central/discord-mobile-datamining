@@ -1,6 +1,6 @@
-// === Module 19067: WaterwheelsDiscoverStatus ===
+// === Module 19075: WaterwheelsDiscoverStatus ===
 
-// Module 19067 (WaterwheelsDiscoverStatus)
+// Module 19075 (WaterwheelsDiscoverStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

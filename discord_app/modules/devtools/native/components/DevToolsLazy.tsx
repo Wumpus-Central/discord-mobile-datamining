@@ -1,12 +1,12 @@
-// === Module 17005: DevToolsLazy ===
+// === Module 17013: DevToolsLazy ===
 
-// Module 17005 (DevToolsLazy)
+// Module 17013 (DevToolsLazy)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10034 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10035 */;
 import noop from "module_19" /* 19 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9939 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9938 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9939 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -17,7 +17,7 @@ let items = [
     eventName: "keyCommandShowDevTools",
     discoverabilityTitle: "Open DevTools Panel",
     onKeyCommand() {
-      asyncRequireImpl(17006, dependencyMap.paths).then((navigateToDevTools) => {
+      asyncRequireImpl(17014, dependencyMap.paths).then((navigateToDevTools) => {
         navigateToDevTools.navigateToDevTools();
       });
       return true;
@@ -49,7 +49,7 @@ export default function DevToolsLazy() {
   const keyCommands = stateFromStores(5920).useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18673).default, {});
+      return jsx(tmp(18681).default, {});
     }
   }
   return null;

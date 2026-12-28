@@ -1,9 +1,9 @@
-// === Module 11994: generated/NoResults ===
+// === Module 11995: generated/NoResults ===
 
-// Module 11994 (generated/NoResults)
+// Module 11995 (generated/NoResults)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import _mod9440 from "module_9440" /* 9440 */;
+import _mod9441 from "module_9441" /* 9441 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,55 +14,55 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/NoResults.tsx");
 
 export function getNoResultsSource(theme) {
-  return _mod9440.getIllustrationSource(theme, {
+  return _mod9441.getIllustrationSource(theme, {
     dark() {
-      return require("module_11995");
-    },
-    darker() {
       return require("module_11996");
     },
-    light() {
+    darker() {
       return require("module_11997");
+    },
+    light() {
+      return require("module_11998");
     }
   });
 }
 export function useNoResultsSource() {
   const obj = shared;
-  return _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9441.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_11995");
-    },
-    darker() {
       return require("module_11996");
     },
-    light() {
+    darker() {
       return require("module_11997");
+    },
+    light() {
+      return require("module_11998");
     }
   });
 }
 export function NoResults(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9440.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9441.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_11995");
-    },
-    darker() {
       return require("module_11996");
     },
-    light() {
+    darker() {
       return require("module_11997");
+    },
+    light() {
+      return require("module_11998");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_11995");
-    },
-    darker() {
       return require("module_11996");
     },
-    light() {
+    darker() {
       return require("module_11997");
+    },
+    light() {
+      return require("module_11998");
     }
   };
   const merged = Object.assign(arg0);

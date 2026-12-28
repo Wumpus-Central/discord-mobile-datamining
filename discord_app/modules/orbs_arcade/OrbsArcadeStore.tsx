@@ -1,15 +1,15 @@
-// === Module 17631: OrbsArcadeStore ===
+// === Module 17639: OrbsArcadeStore ===
 
-// Module 17631 (OrbsArcadeStore)
+// Module 17639 (OrbsArcadeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17632 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17640 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17641 */;
 import _slicedToArray from "module_32" /* 32 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9754 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9755 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
-const orbs_arcade_game_state = tmp(17634);
+const orbs_arcade_game_state = tmp(17642);
 require = fn;
 function handleBalanceChange(balance) {
   balance = balance.balance;

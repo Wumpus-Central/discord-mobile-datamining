@@ -1,11 +1,11 @@
-// === Module 13345: useCheckpointHasUserStats ===
+// === Module 13347: useCheckpointHasUserStats ===
 
-// Module 13345 (useCheckpointHasUserStats)
+// Module 13347 (useCheckpointHasUserStats)
 import initialize from "initialize" /* 504 */;
-import CheckpointStore from "CheckpointStore" /* 13113 */;
+import CheckpointStore from "CheckpointStore" /* 13115 */;
 
 require = fn;
-const CheckpointFetchStates = fn(13113).CheckpointFetchStates;
+const CheckpointFetchStates = fn(13115).CheckpointFetchStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useCheckpointHasUserStats.tsx");
 

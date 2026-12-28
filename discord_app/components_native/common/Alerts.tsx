@@ -1,6 +1,6 @@
-// === Module 20285: Alerts ===
+// === Module 20290: Alerts ===
 
-// Module 20285 (Alerts)
+// Module 20290 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -9,12 +9,12 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import OverlayViewDefault from "OverlayView" /* 5852 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6868 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20286 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20291 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16194 */;
-import PermissionVADStore from "PermissionVADStore" /* 16824 */;
-import AlertStore from "AlertStore" /* 12385 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16202 */;
+import PermissionVADStore from "PermissionVADStore" /* 16832 */;
+import AlertStore from "AlertStore" /* 12387 */;
 
 const require = globalThis.__r;
 
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
+let closure_23 = Object.freeze({ renderAlert: "tag", renderKey: "code", props: "default" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
+        return { renderAlert: "tag", renderKey: "code", props: "default" };
       }
     }
   });

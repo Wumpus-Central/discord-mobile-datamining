@@ -1,13 +1,14 @@
-// === Module 11321: conjureCopyPlan ===
+// === Module 11322: conjureCopyPlan ===
 
-// Module 11321 (conjureCopyPlan)
+// Module 11322 (conjureCopyPlan)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
-import ConjureRemix from "ConjureRemix" /* 11023 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11322 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 11323 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 11324 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureRemix from "ConjureRemix" /* 11024 */;
+import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11063 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11323 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 11324 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 11325 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -96,6 +97,64 @@ export function conjureCopyKeepsUpdates(project, id, arg2, arg3) {
     tmp = !ConjureRemix.conjureCopyChangesType(project, id);
   }
   return tmp;
+}
+export function conjureCopyAutoPublishes(project, id, arg2, arg3, arg4) {
+  let str = arg3;
+  if (arg3 === undefined) {
+    str = "";
+  }
+  let isConjureProjectLiveResult = arg4;
+  if (arg4 === undefined) {
+    isConjureProjectLiveResult = useIsConjureProjectLive.isConjureProjectLive(project);
+  }
+  if (str === undefined) {
+    str = "";
+  }
+  let tmp4 = arg2;
+  if (arg2) {
+    tmp4 = "" === str.trim();
+  }
+  if (tmp4) {
+    tmp4 = !ConjureRemix.conjureCopyChangesType(project, id);
+  }
+  let tmp7 = tmp4;
+  if (tmp7) {
+    tmp7 = null == id || isConjureProjectLiveResult;
+    const tmp9 = null == id || isConjureProjectLiveResult;
+  }
+  return tmp7;
+}
+export function conjureCopySubmitLabel(hasChanges) {
+  let flag = hasChanges.hasChanges;
+  ({ autoPublishes, keepsUpdates, serverId, changesType } = hasChanges);
+  if (flag === undefined) {
+    flag = false;
+  }
+  let tmp = dependencyMap;
+  const intl = util.intl;
+  const string = intl.string;
+  if (autoPublishes) {
+    if (null != serverId) {
+      tmp = _modDef4499;
+      let HC4Z7C = tmp.eayJhs;
+    } else {
+      HC4Z7C = _modDef4499.HC4Z7C;
+    }
+    string(HC4Z7C);
+  } else {
+    if (keepsUpdates) {
+      let stringResult1 = string(_modDef4499.XWgAfc);
+    } else {
+      if (changesType) {
+        if (!flag) {
+          let v9GD0lR = _modDef4499["9GD0lR"];
+        }
+        stringResult1 = string(v9GD0lR);
+      }
+      v9GD0lR = _modDef4499["xMU5+Y"];
+    }
+    return stringResult1;
+  }
 }
 export function sendConjureCopyFirstMessage(name, id, id, arg3) {
   let str = arg3;

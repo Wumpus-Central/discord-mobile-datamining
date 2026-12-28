@@ -1,13 +1,13 @@
-// === Module 8802: usePremiumDiscountOffer ===
+// === Module 8803: usePremiumDiscountOffer ===
 
-// Module 8802 (usePremiumDiscountOffer)
+// Module 8803 (usePremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8803 */;
-import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8804 */;
-import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8805 */;
-import useAndroidAndLegacyIOSPremiumDiscountOffer from "useAndroidAndLegacyIOSPremiumDiscountOffer" /* 8806 */;
-import usePremiumDiscountOfferCandidates from "usePremiumDiscountOfferCandidates" /* 8808 */;
+import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8804 */;
+import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8805 */;
+import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8806 */;
+import useAndroidAndLegacyIOSPremiumDiscountOffer from "useAndroidAndLegacyIOSPremiumDiscountOffer" /* 8807 */;
+import usePremiumDiscountOfferCandidates from "usePremiumDiscountOfferCandidates" /* 8809 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

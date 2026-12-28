@@ -1,6 +1,6 @@
-// === Module 8476: DraftActionCreators ===
+// === Module 8477: DraftActionCreators ===
 
-// Module 8476 (DraftActionCreators)
+// Module 8477 (DraftActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

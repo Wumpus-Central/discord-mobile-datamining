@@ -1,6 +1,6 @@
-// === Module 9396: CreateChannelModal ===
+// === Module 9397: CreateChannelModal ===
 
-// Module 9396 (CreateChannelModal)
+// Module 9397 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -13,10 +13,10 @@ import useInitialValueDefault from "useInitialValue" /* 6884 */;
 import TableRow from "TableRow" /* 7022 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import FormRadio from "FormRadio" /* 7115 */;
-import HeaderActionButton from "HeaderActionButton" /* 8095 */;
-import Form from "Form" /* 8422 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9404 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9407 */;
+import HeaderActionButton from "HeaderActionButton" /* 8096 */;
+import Form from "Form" /* 8423 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9405 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9408 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -719,7 +719,7 @@ let isGuildOwner = fn(5268).isGuildOwner;
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;
 ({ GuildFeatures: closure_15, Permissions: closure_16, AnalyticEvents: closure_17, HelpdeskArticles: closure_18 } = Constants);
-const RowType = fn(8188).RowType;
+const RowType = fn(8189).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_20, Fragment: closure_21, jsxs: closure_22 } = jsxProd);
 const createStyles = fn(5398);

@@ -1,6 +1,6 @@
-// === Module 21084: GuildSettingsRolesManager ===
+// === Module 21090: GuildSettingsRolesManager ===
 
-// Module 21084 (GuildSettingsRolesManager)
+// Module 21090 (GuildSettingsRolesManager)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

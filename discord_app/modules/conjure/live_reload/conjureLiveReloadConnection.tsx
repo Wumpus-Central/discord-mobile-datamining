@@ -1,6 +1,6 @@
-// === Module 8064: conjureLiveReloadConnection ===
+// === Module 8066: conjureLiveReloadConnection ===
 
-// Module 8064 (conjureLiveReloadConnection)
+// Module 8066 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import size from "module_2" /* 2 */;

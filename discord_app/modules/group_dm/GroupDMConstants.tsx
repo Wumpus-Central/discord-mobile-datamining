@@ -1,6 +1,6 @@
-// === Module 12647: GroupDMConstants ===
+// === Module 12649: GroupDMConstants ===
 
-// Module 12647 (GroupDMConstants)
+// Module 12649 (GroupDMConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/group_dm/GroupDMConstants.tsx");

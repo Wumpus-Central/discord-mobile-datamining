@@ -1,6 +1,6 @@
-// === Module 17604: QuestHomeEmptyState ===
+// === Module 17612: QuestHomeEmptyState ===
 
-// Module 17604 (QuestHomeEmptyState)
+// Module 17612 (QuestHomeEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -9,7 +9,7 @@ import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17605 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17613 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

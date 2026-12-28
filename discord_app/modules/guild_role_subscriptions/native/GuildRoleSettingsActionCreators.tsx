@@ -1,8 +1,8 @@
-// === Module 21315: GuildRoleSettingsActionCreators ===
+// === Module 21321: GuildRoleSettingsActionCreators ===
 
-// Module 21315 (GuildRoleSettingsActionCreators)
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21307 */;
+// Module 21321 (GuildRoleSettingsActionCreators)
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21313 */;
 
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const size = fn(2);

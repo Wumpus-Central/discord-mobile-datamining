@@ -1,10 +1,10 @@
-// === Module 12569: LongPressMessageChatItemPreview ===
+// === Module 12571: LongPressMessageChatItemPreview ===
 
-// Module 12569 (LongPressMessageChatItemPreview)
+// Module 12571 (LongPressMessageChatItemPreview)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RowGeneratorDefault from "RowGenerator" /* 8590 */;
-import ChatItemDefault from "ChatItem" /* 10258 */;
+import RowGeneratorDefault from "RowGenerator" /* 8591 */;
+import ChatItemDefault from "ChatItem" /* 10259 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

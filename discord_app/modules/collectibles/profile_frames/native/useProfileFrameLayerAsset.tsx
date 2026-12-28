@@ -1,6 +1,6 @@
-// === Module 9055: useProfileFrameLayerAsset ===
+// === Module 9056: useProfileFrameLayerAsset ===
 
-// Module 9055 (useProfileFrameLayerAsset)
+// Module 9056 (useProfileFrameLayerAsset)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

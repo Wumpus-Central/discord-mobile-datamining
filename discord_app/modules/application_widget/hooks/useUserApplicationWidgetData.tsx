@@ -1,14 +1,14 @@
-// === Module 19511: useUserApplicationWidgetData ===
+// === Module 19519: useUserApplicationWidgetData ===
 
-// Module 19511 (useUserApplicationWidgetData)
+// Module 19519 (useUserApplicationWidgetData)
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
-import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15469 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
+import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15477 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 8021 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 
 const require = globalThis.__r;

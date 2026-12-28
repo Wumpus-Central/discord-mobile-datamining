@@ -1,20 +1,20 @@
-// === Module 8068: ConjurePreviewActionCreators ===
+// === Module 8070: ConjurePreviewActionCreators ===
 
-// Module 8068 (ConjurePreviewActionCreators)
+// Module 8070 (ConjurePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import leaveFrame from "leaveFrame" /* 8025 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15556 */;
+import leaveFrame from "leaveFrame" /* 8027 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15563 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 8069 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 8071 */;
 
 require = fn;
-function leaveConjureBuilderPreviewFrames(projectId) {
-  const project = ConjureProjectStore.getProject(projectId);
+function leaveConjureBuilderPreviewFrames(c1) {
+  const project = ConjureProjectStore.getProject(c1);
   let prop;
   if (project != null) {
     prop = project.preview_application_id;
@@ -78,16 +78,16 @@ export function setBuilderPreviewMobile(enabled) {
 export function setBuilderPreviewLandscape(landscape) {
   DispatcherDefault.dispatch({ type: "CONJURE_BUILDER_PREVIEW_LANDSCAPE_SET", landscape });
 }
-export function pauseConjurePreview(projectId, id) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true });
-  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true };
+export function pauseConjurePreview(c1, id) {
+  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: true });
+  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: true };
   leaveFrame.leaveFrame(id);
-  leaveConjureBuilderPreviewFrames(projectId);
+  leaveConjureBuilderPreviewFrames(importDefault);
 }
 export { leaveConjureBuilderPreviewFrames };
-export function resumeConjurePreview(projectId) {
-  if (ConjurePreviewPauseStore.isPaused(projectId)) {
-    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: false };
+export function resumeConjurePreview(c1) {
+  if (ConjurePreviewPauseStore.isPaused(importDefault)) {
+    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: false };
     DispatcherDefault.dispatch(obj2);
   }
 }

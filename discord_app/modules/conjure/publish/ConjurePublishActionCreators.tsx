@@ -1,11 +1,11 @@
-// === Module 11056: ConjurePublishActionCreators ===
+// === Module 11057: ConjurePublishActionCreators ===
 
-// Module 11056 (ConjurePublishActionCreators)
+// Module 11057 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8056 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -58,7 +58,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -257,7 +257,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
             closure_131_11 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

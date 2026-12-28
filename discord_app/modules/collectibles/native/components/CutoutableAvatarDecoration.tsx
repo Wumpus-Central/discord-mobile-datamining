@@ -1,6 +1,6 @@
-// === Module 9032: CutoutableAvatarDecoration ===
+// === Module 9033: CutoutableAvatarDecoration ===
 
-// Module 9032 (CutoutableAvatarDecoration)
+// Module 9033 (CutoutableAvatarDecoration)
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

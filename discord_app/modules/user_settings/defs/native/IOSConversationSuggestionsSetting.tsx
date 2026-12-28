@@ -1,6 +1,6 @@
-// === Module 17367: IOSConversationSuggestionsSetting ===
+// === Module 17375: IOSConversationSuggestionsSetting ===
 
-// Module 17367 (IOSConversationSuggestionsSetting)
+// Module 17375 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -11,13 +11,13 @@ require = fn;
 const identity = fn(1261);
 let closure_4 = identity.createWithEqualityFn(() => ({ isEnabled: true }));
 fn(17).NativeModules.IntentsHandler;
-const SettingBuilders = fn(12313);
+const SettingBuilders = fn(12315);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.J8foZq);
   },
-  parent: fn(8660).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8661).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useIOSConversationSuggestionsSettingValue() {
     const effect = noop.useEffect(() => {
       conversationSuggestionsEnabled = conversationSuggestionsEnabled.getConversationSuggestionsEnabled();

@@ -1,6 +1,6 @@
-// === Module 10483: StorekitIAPQueue ===
+// === Module 10484: StorekitIAPQueue ===
 
-// Module 10483 (StorekitIAPQueue)
+// Module 10484 (StorekitIAPQueue)
 import utils_PriceUtils from "utils/PriceUtils" /* 6194 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

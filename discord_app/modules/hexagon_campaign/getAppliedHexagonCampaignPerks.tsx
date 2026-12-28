@@ -1,6 +1,6 @@
-// === Module 20344: getAppliedHexagonCampaignPerks ===
+// === Module 20349: getAppliedHexagonCampaignPerks ===
 
-// Module 20344 (getAppliedHexagonCampaignPerks)
+// Module 20349 (getAppliedHexagonCampaignPerks)
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import ThemeStore from "ThemeStore" /* 1194 */;

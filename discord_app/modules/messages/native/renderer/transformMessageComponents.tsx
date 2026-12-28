@@ -1,13 +1,13 @@
-// === Module 8862: transformMessageComponents ===
+// === Module 8863: transformMessageComponents ===
 
-// Module 8862 (transformMessageComponents)
+// Module 8863 (transformMessageComponents)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8857 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8878 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8858 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import priv from "priv" /* 1460 */;
 
@@ -15,8 +15,8 @@ const util = tmp4(1114);
 const FlagUtils = tmp4(1410);
 const AgeVerificationUtils = tmp4(6052);
 const MediaTypes = tmp4(6345);
-const sanitizeMediaDimension = tmp4(8856);
-const ExplicitMediaUtils = tmp4(8877);
+const sanitizeMediaDimension = tmp4(8857);
+const ExplicitMediaUtils = tmp4(8878);
 require = fn;
 function transformToRowGeneratedComponent(message, accessory) {
   _require = message;
@@ -598,7 +598,7 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
 const CheckpointVersions = fn(6338).CheckpointVersions;
-let closure_7 = fn(8863).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+let closure_7 = fn(8864).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
 const importDefaultResult1 = new priv(obj);
@@ -606,7 +606,7 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/transformMessageComponents.tsx");
 
 export default function transformMessageComponents(message, arr) {
-  const obj = { type: "textDisplayComponent", parserState: obj3(8767).getInitialParserStateFromMessage(message.message, closure_7) };
+  const obj = { type: "textDisplayComponent", parserState: obj3(8768).getInitialParserStateFromMessage(message.message, closure_7) };
   obj3 = {};
   const merged = Object.assign(message);
   obj3.markdownConfigs = { textDisplayComponent: obj };

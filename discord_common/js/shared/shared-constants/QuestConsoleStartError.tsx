@@ -1,6 +1,6 @@
-// === Module 10107: QuestConsoleStartError ===
+// === Module 10108: QuestConsoleStartError ===
 
-// Module 10107 (QuestConsoleStartError)
+// Module 10108 (QuestConsoleStartError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestConsoleStartError.tsx");

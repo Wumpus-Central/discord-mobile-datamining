@@ -1,10 +1,10 @@
-// === Module 9016: IndicatorDot ===
+// === Module 9017: IndicatorDot ===
 
-// Module 9016 (IndicatorDot)
+// Module 9017 (IndicatorDot)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import IndicatorDotShared from "IndicatorDotShared" /* 9017 */;
+import IndicatorDotShared from "IndicatorDotShared" /* 9018 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

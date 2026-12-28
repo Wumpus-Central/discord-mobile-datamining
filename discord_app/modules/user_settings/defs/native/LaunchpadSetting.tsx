@@ -1,13 +1,13 @@
-// === Module 18175: LaunchpadSetting ===
+// === Module 18183: LaunchpadSetting ===
 
-// Module 18175 (LaunchpadSetting)
+// Module 18183 (LaunchpadSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12309 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 12310 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12311 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 12312 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const LaunchPadTypes = LaunchPadConstants.LaunchPadTypes;

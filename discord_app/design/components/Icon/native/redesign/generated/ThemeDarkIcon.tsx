@@ -1,9 +1,9 @@
-// === Module 12071: ThemeDarkIcon ===
+// === Module 12072: ThemeDarkIcon ===
 
-// Module 12071 (ThemeDarkIcon)
+// Module 12072 (ThemeDarkIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod12072 from "module_12072" /* 12072 */;
+import _mod12073 from "module_12073" /* 12073 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThemeDarkIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12072, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12073, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

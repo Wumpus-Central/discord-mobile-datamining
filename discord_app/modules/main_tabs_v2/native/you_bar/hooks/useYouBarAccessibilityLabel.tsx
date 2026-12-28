@@ -1,12 +1,12 @@
-// === Module 19179: useYouBarAccessibilityLabel ===
+// === Module 19187: useYouBarAccessibilityLabel ===
 
-// Module 19179 (useYouBarAccessibilityLabel)
+// Module 19187 (useYouBarAccessibilityLabel)
 import util from "util" /* 1114 */;
 import UserUtils from "UserUtils" /* 5598 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10831 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10832 */;
-import isGameActivityDefault from "isGameActivity" /* 10839 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10842 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
+import isGameActivityDefault from "isGameActivity" /* 10840 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

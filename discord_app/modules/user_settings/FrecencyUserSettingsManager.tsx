@@ -1,13 +1,13 @@
-// === Module 20762: FrecencyUserSettingsManager ===
+// === Module 20767: FrecencyUserSettingsManager ===
 
-// Module 20762 (FrecencyUserSettingsManager)
+// Module 20767 (FrecencyUserSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10169 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10168 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6323 */;

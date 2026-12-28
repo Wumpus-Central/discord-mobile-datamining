@@ -1,6 +1,6 @@
-// === Module 13724: ChatInputScrimGradient ===
+// === Module 13726: ChatInputScrimGradient ===
 
-// Module 13724 (ChatInputScrimGradient)
+// Module 13726 (ChatInputScrimGradient)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;

@@ -17,8 +17,8 @@ import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScor
 import GuildUtilsDefault from "GuildUtils" /* 6799 */;
 import isSoundValidDefault from "isSoundValid" /* 6909 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7935 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12446 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15578 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12448 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15585 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
@@ -1948,7 +1948,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: null
+      allowEmptyQueries: "Arabic"
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;
@@ -2113,7 +2113,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11663);
+              obj2 = flag(11664);
             }
           });
         });

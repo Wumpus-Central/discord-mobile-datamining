@@ -1,6 +1,6 @@
-// === Module 21174: GuildSettingsModalMembersWrapper ===
+// === Module 21180: GuildSettingsModalMembersWrapper ===
 
-// Module 21174 (GuildSettingsModalMembersWrapper)
+// Module 21180 (GuildSettingsModalMembersWrapper)
 import canReviewGuildMemberApplications from "canReviewGuildMemberApplications" /* 7934 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,5 +11,5 @@ const result = size.fileFinishedImporting("modules/guild_settings/native/GuildSe
 
 export default noop.memo(function GuildSettingsModalMembersWrapper(guildId) {
   guildId = guildId.guildId;
-  return jsx(importDefault(canReviewGuildMemberApplications.useCanReviewGuildMemberApplications(guildId) ? 19486 : 19488), { guildId });
+  return jsx(importDefault(canReviewGuildMemberApplications.useCanReviewGuildMemberApplications(guildId) ? 19494 : 19496), { guildId });
 });

@@ -1,9 +1,9 @@
-// === Module 20328: EclairUpsellPromoSheet ===
+// === Module 20333: EclairUpsellPromoSheet ===
 
-// Module 20328 (EclairUpsellPromoSheet)
+// Module 20333 (EclairUpsellPromoSheet)
 import nativeDefault from "native" /* 575 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20326 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20331 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -54,8 +54,8 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   }, items1);
   let obj = markAsDismissed(5934);
   const items2 = [analyticsLocations(7861).ECLAIR_UPSELL];
-  const tmp6 = analyticsLocations(10274);
-  ({ loading, onPress } = analyticsLocations(10274)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2));
+  const tmp6 = analyticsLocations(10275);
+  ({ loading, onPress } = analyticsLocations(10275)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2));
   const items3 = [onPress];
   const items4 = [callback];
   const callback2 = noop.useCallback(() => {
@@ -65,12 +65,12 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   const callback3 = noop.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
-  const tmp6Result = analyticsLocations(10274)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
-  const eclairAnnouncementCopy = markAsDismissed(20326).getEclairAnnouncementCopy(markAsDismissed(20327).EclairAnnouncementVariant.UPSELL);
+  const tmp6Result = analyticsLocations(10275)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
+  const eclairAnnouncementCopy = markAsDismissed(20331).getEclairAnnouncementCopy(markAsDismissed(20332).EclairAnnouncementVariant.UPSELL);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
-  const items5 = [closure_8(markAsDismissed(20320).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7038).Badge, { type: "beta", variant: "primary" })];
+  const items5 = [closure_8(markAsDismissed(20325).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7038).Badge, { type: "beta", variant: "primary" })];
   obj4.children = items5;
   obj3.illustration = closure_9(callback, obj4);
   obj3.title = title;
@@ -85,5 +85,5 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   }
   obj5.onPress = tmp12;
   obj3.actions = closure_8(markAsDismissed(5939).Button, obj5);
-  return closure_8(markAsDismissed(11007).PromoSheet, obj3);
+  return closure_8(markAsDismissed(11008).PromoSheet, obj3);
 };

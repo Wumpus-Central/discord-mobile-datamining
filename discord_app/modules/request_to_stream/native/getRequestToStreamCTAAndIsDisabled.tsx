@@ -1,11 +1,11 @@
-// === Module 15381: getRequestToStreamCTAAndIsDisabled ===
+// === Module 15389: getRequestToStreamCTAAndIsDisabled ===
 
-// Module 15381 (getRequestToStreamCTAAndIsDisabled)
+// Module 15389 (getRequestToStreamCTAAndIsDisabled)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import _modDef3587 from "module_3587" /* 3587 */;
-import isInviteActive from "isInviteActive" /* 12724 */;
-import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12738 */;
+import isInviteActive from "isInviteActive" /* 12726 */;
+import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12740 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

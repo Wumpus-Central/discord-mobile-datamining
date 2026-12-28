@@ -1,6 +1,6 @@
-// === Module 12758: AcceptGuildTemplate ===
+// === Module 12760: AcceptGuildTemplate ===
 
-// Module 12758 (AcceptGuildTemplate)
+// Module 12760 (AcceptGuildTemplate)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -10,13 +10,13 @@ import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5307 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
-import FormDividerDefault from "FormDivider" /* 8428 */;
-import _modDef9377 from "module_9377" /* 9377 */;
-import RolePillDefault from "RolePill" /* 10994 */;
-import InvalidLink from "InvalidLink" /* 12759 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12761 */;
-import _modDef12766 from "module_12766" /* 12766 */;
-import _modDef12767 from "module_12767" /* 12767 */;
+import FormDividerDefault from "FormDivider" /* 8429 */;
+import _modDef9378 from "module_9378" /* 9378 */;
+import RolePillDefault from "RolePill" /* 10995 */;
+import InvalidLink from "InvalidLink" /* 12761 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12763 */;
+import _modDef12768 from "module_12768" /* 12768 */;
+import _modDef12769 from "module_12769" /* 12769 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 6010 */;
 
@@ -141,11 +141,11 @@ function Channels(channels) {
       items[1] = channelCategoryIcon;
       const type = children.type;
       if (isGuildVocalChannelType(type)) {
-        let tmp10Result = _modDef9377;
+        let tmp10Result = _modDef9378;
       } else if (type === constants2.GUILD_CATEGORY) {
-        tmp10Result = _modDef12766;
+        tmp10Result = _modDef12768;
       } else {
-        tmp10Result = _modDef12767;
+        tmp10Result = _modDef12769;
       }
       obj2.source = tmp10Result;
       const items1 = [closure_2_11(native.Icon, obj2), ];

@@ -1,6 +1,6 @@
-// === Module 11461: BundleUpdater ===
+// === Module 11462: BundleUpdater ===
 
-// Module 11461 (BundleUpdater)
+// Module 11462 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

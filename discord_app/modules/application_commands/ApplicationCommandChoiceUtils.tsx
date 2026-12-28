@@ -1,7 +1,7 @@
-// === Module 11211: ApplicationCommandChoiceUtils ===
+// === Module 11212: ApplicationCommandChoiceUtils ===
 
-// Module 11211 (ApplicationCommandChoiceUtils)
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8478 */;
+// Module 11212 (ApplicationCommandChoiceUtils)
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8479 */;
 
 const ApplicationCommandConstants = fn(6895);
 ({ FALSE_OPTION_NAME: closure_1, TRUE_OPTION_NAME: c2 } = ApplicationCommandConstants);

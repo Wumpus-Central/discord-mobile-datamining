@@ -1,10 +1,10 @@
-// === Module 16308: useUserProfileActivity ===
+// === Module 16316: useUserProfileActivity ===
 
-// Module 16308 (useUserProfileActivity)
+// Module 16316 (useUserProfileActivity)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 5602 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16309 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9003 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16317 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9004 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
 import size from "module_2" /* 2 */;
@@ -57,8 +57,8 @@ export default function useUserProfileActivity(arg0) {
               tmp6 = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(9004).isMatchingListeningActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(9004);
+                  result = userProfileLiveActivities(9005).isMatchingListeningActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(9005);
                 }
                 return result;
               });
@@ -69,8 +69,8 @@ export default function useUserProfileActivity(arg0) {
               result = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(9004).isMatchingWatchActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(9004);
+                  result = userProfileLiveActivities(9005).isMatchingWatchActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(9005);
                 }
                 return result;
               });

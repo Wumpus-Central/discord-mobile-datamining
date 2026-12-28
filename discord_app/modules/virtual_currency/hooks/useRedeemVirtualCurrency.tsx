@@ -1,6 +1,6 @@
-// === Module 9757: useRedeemVirtualCurrency ===
+// === Module 9758: useRedeemVirtualCurrency ===
 
-// Module 9757 (useRedeemVirtualCurrency)
+// Module 9758 (useRedeemVirtualCurrency)
 import util from "util" /* 1114 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

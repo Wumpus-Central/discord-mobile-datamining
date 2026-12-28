@@ -1,18 +1,18 @@
-// === Module 13636: AppLauncherCommandOption ===
+// === Module 13638: AppLauncherCommandOption ===
 
-// Module 13636 (AppLauncherCommandOption)
+// Module 13638 (AppLauncherCommandOption)
 import nativeDefault from "native" /* 575 */;
 import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6796 */;
-import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13637 */;
-import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13643 */;
-import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13645 */;
-import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13648 */;
-import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13650 */;
-import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13651 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13653 */;
-import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13656 */;
-import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13657 */;
-import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13663 */;
+import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13639 */;
+import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13645 */;
+import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13647 */;
+import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13650 */;
+import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13652 */;
+import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13653 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13655 */;
+import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13658 */;
+import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13659 */;
+import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13665 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

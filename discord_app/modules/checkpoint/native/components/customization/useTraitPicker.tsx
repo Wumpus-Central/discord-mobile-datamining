@@ -1,10 +1,10 @@
-// === Module 13420: useTraitPicker ===
+// === Module 13422: useTraitPicker ===
 
-// Module 13420 (useTraitPicker)
-import CheckpointActionCreators from "CheckpointActionCreators" /* 13121 */;
-import useTraitPickerSelection from "useTraitPickerSelection" /* 13421 */;
-import useTraitPickerOptions from "useTraitPickerOptions" /* 13422 */;
-import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 13423 */;
+// Module 13422 (useTraitPicker)
+import CheckpointActionCreators from "CheckpointActionCreators" /* 13123 */;
+import useTraitPickerSelection from "useTraitPickerSelection" /* 13423 */;
+import useTraitPickerOptions from "useTraitPickerOptions" /* 13424 */;
+import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 13425 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

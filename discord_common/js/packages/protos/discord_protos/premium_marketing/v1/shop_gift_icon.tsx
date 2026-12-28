@@ -1,9 +1,9 @@
-// === Module 9879: shop_gift_icon ===
+// === Module 9880: shop_gift_icon ===
 
-// Module 9879 (shop_gift_icon)
+// Module 9880 (shop_gift_icon)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9837 */;
-import gradient from "gradient" /* 9847 */;
+import localized_string from "localized_string" /* 9838 */;
+import gradient from "gradient" /* 9848 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

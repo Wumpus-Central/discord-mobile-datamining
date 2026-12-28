@@ -1,11 +1,11 @@
-// === Module 9098: BadgeIdResolution ===
+// === Module 9099: BadgeIdResolution ===
 
-// Module 9098 (BadgeIdResolution)
-import Constants from "Constants" /* 8981 */;
-import BadgeId from "BadgeId" /* 8982 */;
-import Constants2 from "Constants" /* 9099 */;
-import LegacyBadgeIdMap from "LegacyBadgeIdMap" /* 9100 */;
-import types from "types" /* 9101 */;
+// Module 9099 (BadgeIdResolution)
+import Constants from "Constants" /* 8982 */;
+import BadgeId from "BadgeId" /* 8983 */;
+import Constants2 from "Constants" /* 9100 */;
+import LegacyBadgeIdMap from "LegacyBadgeIdMap" /* 9101 */;
+import types from "types" /* 9102 */;
 import size from "module_2" /* 2 */;
 
 const getBadgeName = Constants.getBadgeName;

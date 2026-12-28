@@ -1,14 +1,14 @@
-// === Module 8631: ReactionActionCreators ===
+// === Module 8632: ReactionActionCreators ===
 
-// Module 8631 (ReactionActionCreators)
+// Module 8632 (ReactionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import EmojiUtils from "EmojiUtils" /* 5348 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8448 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8632 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8449 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -136,7 +136,7 @@ let closure_15 = async function _getReactors(arg0) {
           closure_129_8 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -252,7 +252,7 @@ let closure_17 = async function _addReaction(arg0) {
           closure_133_9 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -675,7 +675,7 @@ let closure_23 = async function _removeReaction(arg0) {
           closure_130_7 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {

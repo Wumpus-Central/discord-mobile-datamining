@@ -1,12 +1,12 @@
-// === Module 11005: FavoritesGuildUpsellSheet ===
+// === Module 11006: FavoritesGuildUpsellSheet ===
 
-// Module 11005 (FavoritesGuildUpsellSheet)
+// Module 11006 (FavoritesGuildUpsellSheet)
 import router_utils from "router_utils" /* 1100 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
-import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 11006 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 11013 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 11007 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 11014 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,18 +20,18 @@ let result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuild
 export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
-    FREE_FAVORITE_LIMIT = analyticsLocations(11003).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(11004).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = noop.useCallback(() => {
-    closure_1(5834).hideActionSheet(analyticsLocations(11004).FAVORITES_UPSELL_SHEET_KEY);
+    closure_1(5834).hideActionSheet(analyticsLocations(11005).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
   let obj = { title: null, description: null, illustration: null, actions: null };
   const intl = analyticsLocations(1114).intl;
   obj.title = intl.string(_modDef4077.hINqUs);
   const intl2 = analyticsLocations(1114).intl;
   obj.description = intl2.formatToPlainString(_modDef4077.D7S0Zo, { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS });
-  obj.illustration = closure_6(analyticsLocations(11009).FavoritesSpotIllustration, {});
+  obj.illustration = closure_6(analyticsLocations(11010).FavoritesSpotIllustration, {});
   const obj3 = { children: null };
   const obj4 = { size: "lg", variant: "primary", text: null, onPress: null };
   const intl3 = analyticsLocations(1114).intl;
@@ -53,5 +53,5 @@ export default function FavoritesGuildUpsellSheet(limit) {
   items[1] = closure_6(analyticsLocations(5939).Button, obj5);
   obj3.children = items;
   obj.actions = closure_7(analyticsLocations(6257).ButtonGroup, obj3);
-  return closure_6(analyticsLocations(11007).PromoSheet, obj);
+  return closure_6(analyticsLocations(11008).PromoSheet, obj);
 };

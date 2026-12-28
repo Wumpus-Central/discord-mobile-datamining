@@ -1,6 +1,6 @@
-// === Module 21351: GuildRoleSubscriptionTierTemplateSelectedActionSheet ===
+// === Module 21357: GuildRoleSubscriptionTierTemplateSelectedActionSheet ===
 
-// Module 21351 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
+// Module 21357 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

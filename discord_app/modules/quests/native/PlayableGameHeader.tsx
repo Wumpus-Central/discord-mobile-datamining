@@ -1,14 +1,14 @@
-// === Module 20264: PlayableGameHeader ===
+// === Module 20269: PlayableGameHeader ===
 
-// Module 20264 (PlayableGameHeader)
+// Module 20269 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
-import IconButton from "IconButton" /* 8275 */;
-import _mod9752 from "module_9752" /* 9752 */;
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10648 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17590 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20265 */;
+import IconButton from "IconButton" /* 8276 */;
+import _mod9753 from "module_9753" /* 9753 */;
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10649 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17598 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20270 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function PlayableGameHeader(playable) {
   const obj2 = { style: tmp.header, children: null };
   const obj3 = { style: tmp.info, children: null };
   const obj4 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: React4(BountiesModalTimerDefault, { isCompleted: isClaimed, totalSeconds: playable.rewardTimerSeconds, remainingSeconds }) };
-  items = [React4(View, obj4), React4(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance: _mod9752.useFetchVirtualCurrencyBalance().balance })];
+  items = [React4(View, obj4), React4(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance: _mod9753.useFetchVirtualCurrencyBalance().balance })];
   obj3.children = items;
   const items1 = [hasOwnProperty(View, obj3), ];
   const obj6 = { size: "sm", variant: "secondary-overlay", icon: null, accessibilityLabel: null, onPress: null };

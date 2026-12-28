@@ -1,15 +1,15 @@
-// === Module 19228: useVoicePanelVideoToggle ===
+// === Module 19236: useVoicePanelVideoToggle ===
 
-// Module 19228 (useVoicePanelVideoToggle)
+// Module 19236 (useVoicePanelVideoToggle)
 import util from "util" /* 1114 */;
 import useAlertStore from "useAlertStore" /* 5847 */;
 import StreamPermissionUtils from "StreamPermissionUtils" /* 6011 */;
-import CallsUtils from "CallsUtils" /* 9501 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10164 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15143 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19229 */;
+import CallsUtils from "CallsUtils" /* 9502 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10165 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15150 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19237 */;
 import noop from "module_19" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10141 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

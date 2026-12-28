@@ -1,6 +1,6 @@
-// === Module 8587: InAppReportsTextLineElement ===
+// === Module 8588: InAppReportsTextLineElement ===
 
-// Module 8587 (InAppReportsTextLineElement)
+// Module 8588 (InAppReportsTextLineElement)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;

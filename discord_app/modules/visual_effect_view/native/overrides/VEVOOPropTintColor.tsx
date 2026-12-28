@@ -1,13 +1,13 @@
-// === Module 18677: VEVOOPropTintColor ===
+// === Module 18685: VEVOOPropTintColor ===
 
-// Module 18677 (VEVOOPropTintColor)
+// Module 18685 (VEVOOPropTintColor)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import FormSwitch from "FormSwitch" /* 7880 */;
-import Form from "Form" /* 8422 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12981 */;
-import VEVOO from "VEVOO" /* 18674 */;
+import Form from "Form" /* 8423 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
+import VEVOO from "VEVOO" /* 18682 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -120,7 +120,7 @@ export default noop.memo(function VEVOOPropTintColor() {
     }
   };
   const ref = noop.useRef(first1);
-  obj7.subLabel = closure_8(backgroundColor(18676), {
+  obj7.subLabel = closure_8(backgroundColor(18684), {
     disabled: !tmp7,
     initialValue: noop.useRef(first1),
     onValueChange(arg0) {

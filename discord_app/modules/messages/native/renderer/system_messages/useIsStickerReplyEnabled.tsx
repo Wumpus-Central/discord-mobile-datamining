@@ -1,6 +1,6 @@
-// === Module 8680: useIsStickerReplyEnabled ===
+// === Module 8681: useIsStickerReplyEnabled ===
 
-// Module 8680 (useIsStickerReplyEnabled)
+// Module 8681 (useIsStickerReplyEnabled)
 import ThreadHooks from "ThreadHooks" /* 7946 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

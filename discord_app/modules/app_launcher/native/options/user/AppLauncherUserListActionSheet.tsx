@@ -1,6 +1,6 @@
-// === Module 13658: AppLauncherUserListActionSheet ===
+// === Module 13660: AppLauncherUserListActionSheet ===
 
-// Module 13658 (AppLauncherUserListActionSheet)
+// Module 13660 (AppLauncherUserListActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRow from "TableRow" /* 7022 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ function EmptyStateWithSnowflakeQuery(onPressRow) {
   };
   items = [onPressRow.query];
   obj.data = items;
-  return jsx(onPressRow(13640).AppLauncherList, {
+  return jsx(onPressRow(13642).AppLauncherList, {
     contentContainerStyle: closure_6().emptyState,
     data: null,
     renderItem(label) {

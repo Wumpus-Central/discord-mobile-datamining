@@ -1,8 +1,8 @@
-// === Module 9355: EditGuildEventUtils ===
+// === Module 9356: EditGuildEventUtils ===
 
-// Module 9355 (EditGuildEventUtils)
-import ScheduleUtils from "ScheduleUtils" /* 9342 */;
-import EntityUtils from "EntityUtils" /* 9356 */;
+// Module 9356 (EditGuildEventUtils)
+import ScheduleUtils from "ScheduleUtils" /* 9343 */;
+import EntityUtils from "EntityUtils" /* 9357 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 8748: SyntaxHighlighter ===
+// === Module 8749: SyntaxHighlighter ===
 
-// Module 8748 (SyntaxHighlighter)
+// Module 8749 (SyntaxHighlighter)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function encode(arg0) {

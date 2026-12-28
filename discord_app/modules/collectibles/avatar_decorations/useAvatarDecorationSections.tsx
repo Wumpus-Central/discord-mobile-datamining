@@ -1,11 +1,11 @@
-// === Module 8896: useAvatarDecorationSections ===
+// === Module 8897: useAvatarDecorationSections ===
 
-// Module 8896 (useAvatarDecorationSections)
+// Module 8897 (useAvatarDecorationSections)
 import util from "util" /* 1114 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8541 */;
 
 require = fn;
 const useMemo = fn(19).useMemo;
@@ -30,7 +30,7 @@ export default function useAvatarDecorationSections() {
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
   let obj2 = stateFromStores(563);
-  return first(8897)(useMemo(() => {
+  return first(8898)(useMemo(() => {
     let obj = CollectiblesUtils;
     const avatarDecorations = obj.getAvatarDecorations(stateFromStores, first);
     const reduced = avatarDecorations.reduce((premium_purchase, skuId) => {
