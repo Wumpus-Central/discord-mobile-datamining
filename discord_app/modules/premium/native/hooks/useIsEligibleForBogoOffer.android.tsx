@@ -21,11 +21,11 @@ export function useIsEligibleForBogoOffer() {
   const obj2 = forceUpdate(504);
   const premiumTrialOffer = forceUpdate(6218).usePremiumTrialOffer();
   const obj4 = forceUpdate(6218);
-  const premiumDiscountOffer = forceUpdate(10454).usePremiumDiscountOffer();
-  const obj5 = forceUpdate(10454);
-  const isPaymentsBlocked = forceUpdate(10458).useIsPaymentsBlocked();
-  const obj6 = forceUpdate(10458);
-  forceUpdate = forceUpdate(10688).useForceUpdate();
+  const premiumDiscountOffer = forceUpdate(10455).usePremiumDiscountOffer();
+  const obj5 = forceUpdate(10455);
+  const isPaymentsBlocked = forceUpdate(10459).useIsPaymentsBlocked();
+  const obj6 = forceUpdate(10459);
+  forceUpdate = forceUpdate(10689).useForceUpdate();
   let valueOfResult = null;
   if (null != stateFromStores) {
     const endDate = stateFromStores.endDate;

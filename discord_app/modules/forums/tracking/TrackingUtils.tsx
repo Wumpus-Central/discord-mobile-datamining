@@ -84,7 +84,7 @@ function collectForumAnalyticsMetadata(sessionId) {
   }
   return tmp;
 }
-const DraftType = fn(8451).DraftType;
+const DraftType = fn(8452).DraftType;
 const Permissions = fn(1071).Permissions;
 const ChannelFlags = fn(5256).ChannelFlags;
 const constants = fn(1113).ThreadSortOrderReadableForAnalytics;

@@ -22,7 +22,7 @@ function hidePublishSheet() {
 function PublishSheetBody(project) {
   project = project.project;
   const publish = project.publish;
-  const tmp3 = publish(9068)();
+  const tmp3 = publish(9069)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -48,13 +48,13 @@ function PublishSheetBody(project) {
     tmp11 = "visible" === transitionState;
   }
   const obj2 = { open: tmp11, close: hidePublishSheet, placesViewsAsFirstPublish: null };
-  const tmpResult = publish(19564);
-  obj2.placesViewsAsFirstPublish = project(12856).conjurePlacesViewsAsFirstPublish(
+  const tmpResult = publish(19580);
+  obj2.placesViewsAsFirstPublish = project(12858).conjurePlacesViewsAsFirstPublish(
     project.install_scope,
     publish.status,
     stateFromStores,
   );
-  const tmp6Result = project(12856);
+  const tmp6Result = project(12858);
   ({ review, saveError, disabled, handlePublish, onConjureIcon } = tmpResult(
     project,
     publish,
@@ -124,7 +124,7 @@ function PublishSheetBody(project) {
   const stringResult = intl.string(NEPcoi);
   obj3.children = closure_8(View, {
     style: tmp4Result.content,
-    children: closure_8(publish(19570), { review, onConjureIcon }),
+    children: closure_8(publish(19586), { review, onConjureIcon }),
   });
   return closure_8(project(7876).ActionSheet, obj3);
 }

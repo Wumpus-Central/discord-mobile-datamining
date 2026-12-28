@@ -54,7 +54,7 @@ export default noop.memo(function MediaModalPortal(paused) {
       MediaPlayerManager.setLoopPlayback(tmp, true);
       return () => {
         loopPlayback.setLoopPlayback(portal, false);
-        muted(9116).unregisterView(portal);
+        muted(9117).unregisterView(portal);
         set.add(portal);
       };
     }

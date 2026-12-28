@@ -177,7 +177,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10167);
+let ApplicationCommandIndexStore = fn(10168);
 ({
   useContextIndexState: closure_6,
   useDiscoveryState: metroImportDefault,
@@ -188,14 +188,14 @@ let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 const BuiltInSectionId = fn(6895).BuiltInSectionId;
 const NOOP = fn(1071).NOOP;
 let items = [fn(2126).ApplicationCommandType.CHAT];
-let section = { id: "placeholder-section", type: fn(8487).ApplicationCommandSectionType.APPLICATION, name: "" };
+let section = { id: "placeholder-section", type: fn(8488).ApplicationCommandSectionType.APPLICATION, name: "" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryApi.tsx");
 
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "tag", command: "code", section: "default" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -246,7 +246,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "tag", command: "code", section: "default" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "layout", application: "fileBytes" };
+    return { command: "t", application: "formatToPlainString" };
   }, items);
 }
 export { useCommandsForApplication };

@@ -150,7 +150,7 @@ export function useShouldObscure(channel) {
   const RenderSpoilers = channel(5226).RenderSpoilers;
   const setting = RenderSpoilers.useSetting();
   const obj = channel(563);
-  const enabledHarmTypesBitmaskForChannelType = channel(8847).getEnabledHarmTypesBitmaskForChannelType(channel(8852).ContentHarmTypeChannel.GUILD);
+  const enabledHarmTypesBitmaskForChannelType = channel(8848).getEnabledHarmTypesBitmaskForChannelType(channel(8853).ContentHarmTypeChannel.GUILD);
   return getForumPostShouldObscure(channel.media, !computeGlobalSpoilerDisplayDefault(setting, stateFromStores), enabledHarmTypesBitmaskForChannelType);
 }
 export function getObscuredAlt(arg0) {

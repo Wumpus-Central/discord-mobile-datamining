@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: "installation",
-  notifCenterTabFocused: "2026-11-apex-launch-latch",
+  notifCenterActive: 2365,
+  notifCenterTabFocused: 2366,
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "installation",
-      notifCenterTabFocused: "2026-11-apex-launch-latch",
+      notifCenterActive: 2365,
+      notifCenterTabFocused: 2366,
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "installation",
-      notifCenterTabFocused: "2026-11-apex-launch-latch",
+      notifCenterActive: 2365,
+      notifCenterTabFocused: 2366,
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9293);
+        obj = id(9294);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "installation",
-      notifCenterTabFocused: "2026-11-apex-launch-latch",
+      notifCenterActive: 2365,
+      notifCenterTabFocused: 2366,
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

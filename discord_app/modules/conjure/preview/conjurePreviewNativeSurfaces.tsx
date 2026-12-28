@@ -64,14 +64,14 @@ function answerFor(cmd) {
           tmp3 = null;
         } else if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15552);
+          obj = obj(15559);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(11047).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(11048).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -86,7 +86,7 @@ function answerFor(cmd) {
           });
           obj4.result = obj5;
         }
-        objResult = obj(15552);
+        objResult = obj(15559);
       }
       obj2 = require("conjurePreviewSurface");
     }
@@ -275,8 +275,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "test" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "test" }),
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "DetermineComponentFrameRoot" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "DetermineComponentFrameRoot" }),
 };
 let closure_7 = {
   drain() {

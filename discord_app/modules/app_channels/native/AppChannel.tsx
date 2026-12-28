@@ -204,8 +204,9 @@ function ClosedAppChannel(arg0) {
   obj14.action = metroImportDefault(components_Button_Button.Button, obj15);
   return metroImportDefault(FrameSurfaceState.FrameSurfaceExplanation, obj14);
 }
-function AppChannel(arg0) {
-  ({ applicationId, channel } = arg0);
+function AppChannel(isActive) {
+  ({ applicationId, channel } = isActive);
+  isActive = isActive.isActive;
   items = [,];
   ({ id: arr[0], guild_id: arr[1] } = channel);
   const memo = noop.useMemo(
@@ -216,19 +217,19 @@ function AppChannel(arg0) {
     }),
     items,
   );
-  if (tmp2.isClosed) {
-    const obj2 = { applicationId, onLaunch: tmp3 };
-    let tmp4Result = closure_7(ClosedAppChannel, obj2);
+  if (tmp3.isClosed) {
+    const obj2 = { applicationId, onLaunch: tmp4 };
+    let tmp5Result = closure_7(ClosedAppChannel, obj2);
   } else {
     const obj3 = {};
-    const merged = Object.assign(arg0);
+    const merged = Object.assign(isActive);
     obj3.surface = memo;
-    tmp4Result = closure_7(OpenAppChannel, obj3);
+    tmp5Result = closure_7(OpenAppChannel, obj3);
   }
-  return tmp4Result;
+  return tmp5Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19913).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19919).useConjureFrameUpdateAvailable;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
@@ -273,7 +274,7 @@ export default function ConnectedAppChannel(channel) {
     obj2.description = intl2.string(util.t.E94mJf);
     result = metroImportDefault(AppChannelMessage, obj2);
   } else {
-    const obj3 = { applicationId: application_id, channel };
+    const obj3 = { applicationId: application_id, channel, isActive: channel.isActive };
     result = metroImportDefault(AppChannel, obj3);
   }
   return result;

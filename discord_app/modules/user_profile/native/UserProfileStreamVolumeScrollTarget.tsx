@@ -8,7 +8,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let StreamVolumeMovedStore = fn(16313);
+let StreamVolumeMovedStore = fn(16321);
 ({
   clearScrollToStreamVolume: closure_6,
   hideStreamVolumeCoachmark: metroImportDefault,

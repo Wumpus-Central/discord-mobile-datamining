@@ -1,5 +1,6 @@
 // discord_app/modules/conjure/home/native/openConjureHomeScreen.tsx
 import KeyboardManagerUtils from "../../../../utils/native/KeyboardManagerUtils.tsx";
+import ChannelConstants from "../../../channel/ChannelConstants.tsx";
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import ConjureGuildExperiment from "../../experiments/ConjureGuildExperiment.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
@@ -25,11 +26,62 @@ function openConjureHomeScreen(projectId, arg1) {
   }
   if (result) {
     const result1 = KeyboardManagerUtils.dismissGlobalKeyboard();
-    const tmpResult2 = KeyboardManagerUtils;
+    const tmpResult3 = KeyboardManagerUtils;
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
+    if (null != projectId) {
+      const rootNavigationRef1 = RootNavigationRef.getRootNavigationRef();
+      let rootState;
+      if (rootNavigationRef1 != null) {
+        const getRootState = rootNavigationRef1.getRootState;
+        if (getRootState != null) {
+          rootState = getRootState();
+        }
+      }
+      let found;
+      if (rootState != null) {
+        const routes1 = rootState.routes;
+        found = routes1.find((name) => "main" === name.name);
+      }
+      state = undefined;
+      if (found != null) {
+        state = found.state;
+      }
+      let tmp12;
+      if (state != null) {
+        ({ index, routes } = state);
+        if (index == null) {
+          index = 0;
+        }
+        tmp12 = routes[index];
+      }
+      let flag2 = false;
+      if (null != tmp12) {
+        flag2 = false;
+        if ("channel" === tmp12.name) {
+          const params = tmp12.params;
+          let channelId;
+          if (params != null) {
+            channelId = params.channelId;
+          }
+          let tmp15 = channelId === StaticChannelRoute.CONJURE_PROJECT;
+          if (tmp15) {
+            let subRouteId;
+            if (params != null) {
+              subRouteId = params.subRouteId;
+            }
+            tmp15 = subRouteId === projectId;
+          }
+          flag2 = tmp15;
+        }
+      }
+      if (flag2) {
+        rootNavigationRef.navigate("main", undefined, { pop: true });
+      }
+      const tmpResult4 = RootNavigationRef;
+    }
     const obj3 = { projectId, requestId: null };
-    const sum = c5 + 1;
-    c5 = sum;
+    const sum = c6 + 1;
+    c6 = sum;
     obj3.requestId = sum;
     if (null == projectId) {
       if (flag) {
@@ -37,20 +89,23 @@ function openConjureHomeScreen(projectId, arg1) {
         let obj8 = obj4;
       }
       const merged = Object.assign(obj8);
-      if (null == projectId) {
-        let obj5 = {};
-        const merged1 = Object.assign(obj5);
-        tmp9("conjure", obj3, { pop: true });
+      if (null != projectId) {
+        if (null != entryPoint) {
+          const obj5 = { entryPoint };
+          let obj7 = obj5;
+        }
+        const merged1 = Object.assign(obj7);
+        tmp17("conjure", obj3, { pop: true });
       }
-      const obj7 = { entryPoint };
-      obj5 = obj7;
+      obj7 = {};
     }
     obj8 = {};
   }
 }
 PostConnectionCallbackStore.addPostConnectionCallback;
+const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 openConjureHomeScreen = "openConjureHomeScreen";
-let c5 = 0;
+let c6 = 0;
 let result = size.fileFinishedImporting("modules/conjure/home/native/openConjureHomeScreen.tsx");
 
 export default openConjureHomeScreen;

@@ -66,6 +66,28 @@ export function isConjureProjectUnread(id) {
   }
   return tmp3;
 }
+export function useIsConjureProjectUnread(projectId) {
+  _require = projectId;
+  items = [ReadStateStore];
+  const items1 = [projectId];
+  return require("initialize").useStateFromStores(
+    items,
+    () => {
+      const mentionCount = ReadStateStore.getMentionCount(closure_0, ReadStateTypes.CONJURING_PROJECT);
+      const ackMessageIdResult = ReadStateStore.ackMessageId(closure_0, ReadStateTypes.CONJURING_PROJECT);
+      let tmp3 = mentionCount > 0;
+      if (!tmp3) {
+        let tmp5 = null != ackMessageIdResult;
+        if (tmp5) {
+          tmp5 = 0 !== SnowflakeUtilsDefault.getNonTimestampBits(ackMessageIdResult);
+        }
+        tmp3 = tmp5;
+      }
+      return tmp3;
+    },
+    items1,
+  );
+}
 export function getConjureProjectMentionCount(id) {
   return ReadStateStore.getMentionCount(id, ReadStateTypes.CONJURING_PROJECT);
 }
@@ -148,9 +170,9 @@ export function useAckConjureProjectOnLeave(arg0) {
     items,
   );
 }
-export function useAckConjureProjectWhileViewing(projectId, stateFromStores) {
+export function useAckConjureProjectWhileViewing(projectId, arg1) {
   _require = projectId;
-  closure_1 = stateFromStores;
+  closure_1 = arg1;
   items = [ReadStateStore];
   const items1 = [projectId];
   stateFromStores = require("initialize").useStateFromStores(
@@ -174,7 +196,7 @@ export function useAckConjureProjectWhileViewing(projectId, stateFromStores) {
     },
     items1,
   );
-  const items2 = [projectId, stateFromStores, stateFromStores];
+  const items2 = [projectId, stateFromStores, arg1];
   const effect = noop.useEffect(() => {
     let tmp2 = null != projectId;
     if (tmp2) {

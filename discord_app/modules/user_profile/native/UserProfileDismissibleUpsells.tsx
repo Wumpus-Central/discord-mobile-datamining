@@ -93,10 +93,10 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(16404).useConfig({
+  const dismissOnNavigation = navigateToPremium(16412).useConfig({
     location: "UserProfileDismissibleUpsells",
   }).dismissOnNavigation;
-  let obj = navigateToPremium(16404);
+  let obj = navigateToPremium(16412);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () =>
@@ -118,8 +118,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   didDismissRef = obj3.useRef(false);
   currentUser = closure_14();
   let obj2 = navigateToShop(504);
-  trackUserProfileAction = navigateToShop(9095).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmp3Result = navigateToShop(9095);
+  trackUserProfileAction = navigateToShop(9096).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const tmp3Result = navigateToShop(9096);
   const items2 = [currentUser];
   const stateFromStores1 = navigateToShop(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp3Result3 = navigateToShop(504);
@@ -235,13 +235,13 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         const tmp17Result4 = onPress(dismissOnNavigation, obj9);
       }
     };
-    tmp8 = onPress(tmp(11906), obj4);
-    const tmpResult = tmp(11906);
+    tmp8 = onPress(tmp(11907), obj4);
+    const tmpResult = tmp(11907);
   }
   return tmp8;
 }
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8981).TrackUserProfileActions;
+const TrackUserProfileActions = fn(8982).TrackUserProfileActions;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

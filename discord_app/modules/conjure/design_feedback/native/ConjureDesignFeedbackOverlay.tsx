@@ -90,7 +90,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     return () => {
       closure_1_9.current = false;
       if (ref.current) {
-        size(5834).hideActionSheet(projectId(19584).CONJURE_DESIGN_REMARK_SHEET_KEY);
+        size(5834).hideActionSheet(projectId(19600).CONJURE_DESIGN_REMARK_SHEET_KEY);
         const obj = size(5834);
       }
     };
@@ -98,9 +98,9 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
   const items1 = [projectId];
   const effect2 = noop.useEffect(
     () => () => {
-      const result = projectId(8070).inspectConjurePreviewPoint(
+      const result = projectId(8072).inspectConjurePreviewPoint(
         closure_1_0,
-        projectId(15548).CONJURE_INSPECT_CLEAR_POINT,
+        projectId(15556).CONJURE_INSPECT_CLEAR_POINT,
       );
     },
     items1,
@@ -145,7 +145,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
         point.y = Math.round(nativeEvent.nativeEvent.locationY);
         closure_4(point);
         closure_8(false);
-        const result = projectId(8070).inspectConjurePreviewPoint(point, point);
+        const result = projectId(8072).inspectConjurePreviewPoint(point, point);
         result.then((status) => {
           if (ref.current) {
             closure_4(null);
@@ -174,7 +174,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
             closure_8(true);
           }
         });
-        const obj2 = projectId(8070);
+        const obj2 = projectId(8072);
       }
     }
   }, items4);

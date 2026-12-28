@@ -8,7 +8,7 @@ import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx
 import ConjureNativeStatusLine from "../../agent_activity/native/ConjureNativeStatusLine.tsx";
 import ConjureMessageTime from "../ConjureMessageTime.tsx";
 import ConjureMessageActionSheet from "ConjureMessageActionSheet.tsx";
-import _modDef19681 from "../../../../../_runtime/metro/19681__.js";
+import _modDef19630 from "../../../../../_runtime/metro/19630__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -72,9 +72,9 @@ let obj2 = {
   agentAvatar: null,
 };
 let size = {
-  width: fn(19667).MESSAGE_AVATAR_SIZE,
-  height: fn(19667).MESSAGE_AVATAR_SIZE,
-  borderRadius: fn(19667).MESSAGE_AVATAR_SIZE / 2,
+  width: fn(19624).MESSAGE_AVATAR_SIZE,
+  height: fn(19624).MESSAGE_AVATAR_SIZE,
+  borderRadius: fn(19624).MESSAGE_AVATAR_SIZE / 2,
 };
 obj2.agentAvatar = size;
 const metroImportDefault = createStyles.createStyles(obj2);
@@ -85,8 +85,8 @@ export { ConjureMessageHeader };
 export function ConjureUserHeader(arg0) {
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  messageAuthorUser = messageAuthorUser(12366).useMessageAuthorUser(userId);
-  let obj = messageAuthorUser(12366);
+  messageAuthorUser = messageAuthorUser(12368).useMessageAuthorUser(userId);
+  let obj = messageAuthorUser(12368);
   const name = messageAuthorUser(5598).useName(messageAuthorUser);
   [][0] = messageAuthorUser;
   let tmp4 = null;
@@ -112,7 +112,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1189).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  messageAuthorUser = messageAuthorUser(12366).useMessageAuthorUser(size.userId);
+  messageAuthorUser = messageAuthorUser(12368).useMessageAuthorUser(size.userId);
   items = [messageAuthorUser];
   const callback = noop.useCallback(() => {
     if (null != messageAuthorUser) {
@@ -152,7 +152,7 @@ export function ConjureAvatar() {
   }
   const obj2 = { source: null, style: null };
   const tmp3 = closure_7();
-  obj2.source = _modDef19681;
+  obj2.source = _modDef19630;
   items = [tmp3.agentAvatar, tmp5];
   obj2.style = items;
   return hasOwnProperty(FastImageDefault, obj2);

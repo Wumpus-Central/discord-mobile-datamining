@@ -67,18 +67,18 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   obj6.text = intl2.string(onSelect(1114).t.XqMe3N);
   obj6.onPress = callback1;
   obj5.trailing = closure_7(onSelect(5939).Button, obj6);
-  obj4.header = closure_7(sharedValue(17970), obj5);
+  obj4.header = closure_7(sharedValue(17978), obj5);
   const obj7 = { style: tmp.body, children: null };
   const obj8 = { style: tmp.previewWrapper, children: null };
-  const tmp5 = sharedValue(17970);
+  const tmp5 = sharedValue(17978);
   obj8.children = closure_7(View, {
     style: tmp.preview,
-    children: closure_7(sharedValue(17978), { hue: sharedValue }),
+    children: closure_7(sharedValue(17986), { hue: sharedValue }),
   });
   const items1 = [closure_7(View, obj8)];
   const obj10 = {
     style: tmp.huePickerInset,
-    children: closure_7(sharedValue(12987), {
+    children: closure_7(sharedValue(12989), {
       hue: sharedValue,
       onPanFinalize: callback,
       saturation,

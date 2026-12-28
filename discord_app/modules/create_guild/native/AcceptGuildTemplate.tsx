@@ -9,12 +9,12 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import GuildRoleRecordUtilsAll from "../../../utils/GuildRoleRecordUtils.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
 import FormDividerDefault from "../../../design/void/Form/native/FormDivider.tsx";
-import _modDef9377 from "../../../../_runtime/metro/09377__.js";
+import _modDef9378 from "../../../../_runtime/metro/09378__.js";
 import RolePillDefault from "../../../components_native/common/RolePill.tsx";
 import InvalidLink from "../../../design/components/Illustration/native/redesign/generated/InvalidLink.tsx";
 import GuildIconUploaderDefault from "../../guild/native/GuildIconUploader.tsx";
-import _modDef12766 from "../../../../_runtime/metro/12766__.js";
-import _modDef12767 from "../../../../_runtime/metro/12767__.js";
+import _modDef12768 from "../../../../_runtime/metro/12768__.js";
+import _modDef12769 from "../../../../_runtime/metro/12769__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import TextStyles_mod from "../../rebrand/native/TextStyles.tsx";
 
@@ -195,11 +195,11 @@ function Channels(channels) {
         items[1] = channelCategoryIcon;
         const type = children.type;
         if (isGuildVocalChannelType(type)) {
-          let tmp10Result = _modDef9377;
+          let tmp10Result = _modDef9378;
         } else if (type === constants2.GUILD_CATEGORY) {
-          tmp10Result = _modDef12766;
+          tmp10Result = _modDef12768;
         } else {
-          tmp10Result = _modDef12767;
+          tmp10Result = _modDef12769;
         }
         obj2.source = tmp10Result;
         const items1 = [closure_2_11(native.Icon, obj2)];

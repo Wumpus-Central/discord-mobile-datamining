@@ -61,41 +61,103 @@ const prototype = function SoundboardManager() {
     }
   };
   closure_129_0 = asyncGeneratorStep(async (arg0) => {
-    closure_129_4 = false;
-    await closure_129_0.playWithListener();
-    if (2 === tmp7) {
-      c4 = 0;
-      closure_129_5 = closure_3;
-      logger.error("Failed to play sound", { error: closure_129_5 });
-      closure_129_4 = true;
-    } else if (arg0 === 1) {
+    if (c6 === 2) {
       c6 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 0;
-      c6 = 3;
-      return { value, done: true };
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
     } else {
-      closure_129_4 = value;
-      c4 = 0;
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_1 = tmp7;
+            closure_129_0 = undefined;
+            closure_129_1 = undefined;
+            closure_129_2 = undefined;
+            closure_129_3 = undefined;
+            ({
+              sound: closure_129_0,
+              soundKey: closure_129_1,
+              soundId: closure_129_2,
+              userId: closure_129_3,
+            } = applyArgumentsResult);
+            closure_129_4 = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else if (1 === tmp7) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            closure_129_4 = false;
+            c4 = 1;
+            c5 = 3;
+            c6 = 1;
+            const obj6 = { value: closure_129_0.playWithListener(), done: false };
+            return obj6;
+          }
+        } else {
+          if (2 === tmp7) {
+            c4 = 0;
+            closure_129_5 = closure_3;
+            const obj7 = { error: closure_129_5 };
+            logger.error("Failed to play sound", obj7);
+            closure_129_4 = true;
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c6 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            closure_129_4 = value;
+            c4 = 0;
+          }
+          let tmp17 = closure_129_4;
+          if (closure_129_4) {
+            tmp17 = !set2.has(closure_129_0);
+          }
+          if (tmp17) {
+            set.delete(closure_129_1);
+            const result = applyArgumentsResult(tmp3[6]).reportSoundFinishedPlaying(closure_129_2, closure_129_3);
+            const obj3 = applyArgumentsResult(tmp3[6]);
+          }
+          c6 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp34) {
+        closure_3 = tmp34;
+        if (tmp4 === c4) {
+          c6 = tmp2;
+          throw tmp34;
+        } else {
+          c5 = tmp;
+        }
+      }
     }
-    let tmp17 = closure_129_4;
-    if (closure_129_4) {
-      tmp17 = !set2.has(closure_129_0);
-    }
-    if (tmp17) {
-      set.delete(closure_129_1);
-      const result = applyArgumentsResult(tmp3[6]).reportSoundFinishedPlaying(closure_129_2, closure_129_3);
-      applyArgumentsResult(tmp3[6]);
-    }
-    await "JSON";
-    ({
-      sound: closure_129_0,
-      soundKey: closure_129_1,
-      soundId: closure_129_2,
-      userId: closure_129_3,
-    } = applyArgumentsResult);
-    return "formatToPlainString";
   });
   applyArgumentsResult._playSoundWithListener = function () {
     const self = this;

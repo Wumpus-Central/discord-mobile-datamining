@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
-import inlineStylesDefault from "../../../../../_runtime/08278_inlineStyles.js";
+import inlineStylesDefault from "../../../../../_runtime/08279_inlineStyles.js";
 import ConjureDitherDefault from "ConjureDither.android.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -68,13 +68,13 @@ const start = { x: 0.5, y: 0 };
 const end = { x: 0.5, y: 1 };
 const start2 = { x: 0, y: 0.5 };
 const end2 = { x: 1, y: 0.5 };
-let closure_22 = fn(16216).CELL - 2 * fn(16216).CORNER;
-let first = fn(16216).TILES[0];
-const combined = first.concat(fn(16216).TILES[1]);
+let closure_22 = fn(16224).CELL - 2 * fn(16224).CORNER;
+let first = fn(16224).TILES[0];
+const combined = first.concat(fn(16224).TILES[1]);
 const mapped = combined.map((item) => {
   ({ x, y } = item);
-  const sum = x + _undefined(16216).CORNER;
-  return "M" + sum + " " + y + _undefined(16216).CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
+  const sum = x + _undefined(16224).CORNER;
+  return "M" + sum + " " + y + _undefined(16224).CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
 });
 const d = mapped.join("");
 PlatformUtils = fn(1383);
@@ -532,17 +532,17 @@ export function ConjureProfileGlow(backgroundColor) {
   const tmp5Result = _slicedToArray(obj4.chroma, 3);
   const obj6 = { id: "glow", children: null };
   const items6 = [
-    React6(_undefined(8278).Stop, { offset: 0, stopColor: tmp9 }),
-    React6(_undefined(8278).Stop, { offset: 0.5, stopColor: tmp10 }),
-    React6(_undefined(8278).Stop, { offset: 1, stopColor: tmp11 }),
+    React6(_undefined(8279).Stop, { offset: 0, stopColor: tmp9 }),
+    React6(_undefined(8279).Stop, { offset: 0.5, stopColor: tmp10 }),
+    React6(_undefined(8279).Stop, { offset: 1, stopColor: tmp11 }),
   ];
   obj6.children = items6;
-  const items7 = [refs(_undefined(8278).LinearGradient, obj6), ,];
+  const items7 = [refs(_undefined(8279).LinearGradient, obj6), ,];
   const size1 = {
     id: "pixels",
     patternUnits: "userSpaceOnUse",
-    width: _undefined(16216).TILE,
-    height: _undefined(16216).TILE,
+    width: _undefined(16224).TILE,
+    height: _undefined(16224).TILE,
     children: null,
   };
   const obj7 = {
@@ -559,39 +559,39 @@ export function ConjureProfileGlow(backgroundColor) {
   }
   const obj8 = { children: null };
   obj7.strokeOpacity = num4;
-  obj7.strokeWidth = 2 * _undefined(16216).CORNER;
-  size1.children = React6(_undefined(8278).Path, obj7);
-  items7[1] = React6(_undefined(8278).Pattern, size1);
+  obj7.strokeWidth = 2 * _undefined(16224).CORNER;
+  size1.children = React6(_undefined(8279).Path, obj7);
+  items7[1] = React6(_undefined(8279).Pattern, size1);
   const obj9 = { id: "profileFade", x2: "0%", y2: "100%", children: null };
   const items8 = [
-    React6(_undefined(8278).Stop, { offset: 0, stopColor: backgroundColor }),
-    React6(_undefined(8278).Stop, { offset: 0.16, stopColor: backgroundColor, stopOpacity: 0.65 }),
-    React6(_undefined(8278).Stop, { offset: 1, stopColor: backgroundColor, stopOpacity: 0 }),
+    React6(_undefined(8279).Stop, { offset: 0, stopColor: backgroundColor }),
+    React6(_undefined(8279).Stop, { offset: 0.16, stopColor: backgroundColor, stopOpacity: 0.65 }),
+    React6(_undefined(8279).Stop, { offset: 1, stopColor: backgroundColor, stopOpacity: 0 }),
   ];
   obj9.children = items8;
-  items7[2] = refs(_undefined(8278).LinearGradient, obj9);
+  items7[2] = refs(_undefined(8279).LinearGradient, obj9);
   obj8.children = items7;
-  const items9 = [refs(_undefined(8278).Defs, obj8), , , ,];
+  const items9 = [refs(_undefined(8279).Defs, obj8), , , ,];
   const tmp16 = num;
   const tmp6Result2 = inlineStylesDefault;
   let isIOSResult = _undefined(1383).isIOS();
   if (isIOSResult) {
     const size2 = { width: "100%", height: "100%", fill: backgroundColor };
-    isIOSResult = React6(_undefined(8278).Rect, size2);
+    isIOSResult = React6(_undefined(8279).Rect, size2);
   }
   items9[1] = isIOSResult;
   let num5 = 0.2;
   if (stateFromStores1) {
     num5 = 0.3;
   }
-  items9[2] = React6(_undefined(8278).Rect, { width: "100%", height: "100%", fill: "url(#glow)", fillOpacity: num5 });
+  items9[2] = React6(_undefined(8279).Rect, { width: "100%", height: "100%", fill: "url(#glow)", fillOpacity: num5 });
   let tmp12Result = null;
   if (!stateFromStores) {
-    tmp12Result = React6(_undefined(8278).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
+    tmp12Result = React6(_undefined(8279).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
   }
   items9[3] = tmp12Result;
   const size3 = { width: "100%", height: `${100 / tmp16}%`, fill: "url(#profileFade)" };
-  items9[4] = React6(_undefined(8278).Rect, size3);
+  items9[4] = React6(_undefined(8279).Rect, size3);
   size.children = items9;
   obj5.children = refs(tmp6Result2, size);
   return React6(timestampProducer, obj5);

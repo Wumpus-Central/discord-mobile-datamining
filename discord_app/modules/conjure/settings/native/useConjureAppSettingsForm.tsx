@@ -100,7 +100,7 @@ function ConjureChannelSettingRow(def) {
   const items4 = [value];
   const memo = found.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items4);
   let obj2 = guildId(504);
-  const conjureChannelBotAccessWarning = guildId(11164).useConjureChannelBotAccessWarning(
+  const conjureChannelBotAccessWarning = guildId(11165).useConjureChannelBotAccessWarning(
     projectId,
     guildId,
     isPreview,
@@ -122,10 +122,10 @@ function ConjureChannelSettingRow(def) {
         const obj6 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(11174).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(11175).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp11Result = closure_14(guildId(5925).Text, obj6);
-        const tmp2Result3 = guildId(11174);
+        const tmp2Result3 = guildId(11175);
       }
       obj5.subLabel = tmp11Result;
       obj5.disabled = disabled;
@@ -198,7 +198,7 @@ function ConjurePickerSettingRow(def) {
   c5 = undefined;
   noop = undefined;
   ({ shortLinks, disabled, fallback } = def);
-  let tmp4 = def(11164)(guildId, def);
+  let tmp4 = def(11165)(guildId, def);
   items = [value];
   const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items);
   const tmp = closure_19();
@@ -210,21 +210,21 @@ function ConjurePickerSettingRow(def) {
   if ("channel" !== def.type) {
     tmp7 = closure_18;
   }
-  const conjureChannelBotAccessWarning = guildId(11164).useConjureChannelBotAccessWarning(
+  const conjureChannelBotAccessWarning = guildId(11165).useConjureChannelBotAccessWarning(
     projectId,
     tmp6,
     isPreview,
     tmp7,
   );
-  let obj = guildId(11164);
+  let obj = guildId(11165);
   let tmp9 = null;
   if ("user" === def.type) {
     tmp9 = guildId;
   }
-  const conjureMemberRequests = guildId(11140).useConjureMemberRequests(tmp9, memo);
+  const conjureMemberRequests = guildId(11141).useConjureMemberRequests(tmp9, memo);
   if (null != guildId) {
     if (null != tmp4) {
-      const withSavedPicksResult = guildId(11164).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
+      const withSavedPicksResult = guildId(11165).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
       c5 = withSavedPicksResult;
       noop = tmp18;
       if (true === def.multiple) {
@@ -249,10 +249,10 @@ function ConjurePickerSettingRow(def) {
         const obj5 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(11174).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(11175).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp15Result = closure_14(guildId(5925).Text, obj5);
-        const tmp5Result4 = guildId(11174);
+        const tmp5Result4 = guildId(11175);
       }
       const obj6 = { hasIcons: false, children: null };
       obj4.subLabel = tmp15Result;

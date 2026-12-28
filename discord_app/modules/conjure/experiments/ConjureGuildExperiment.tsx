@@ -126,8 +126,8 @@ export function hasConjureExperimentGuild(guildsArray, useConjureServerWidgetOff
 }
 export { isConjureGuildEnabledWithoutExposure };
 export { hasConjureGuildWithoutExposure };
-export function useHasConjureGuild(ConjureAppProfileActions, arg1) {
-  _require = ConjureAppProfileActions;
+export function useHasConjureGuild(_location, arg1) {
+  _require = _location;
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -137,7 +137,7 @@ export function useHasConjureGuild(ConjureAppProfileActions, arg1) {
     flag = true;
   }
   items = [GuildStore, require("ApexExperiment").ApexExperimentStore];
-  const items1 = [ConjureAppProfileActions, flag];
+  const items1 = [_location, flag];
   return require("initialize").useStateFromStores(
     items,
     () => {

@@ -35,9 +35,9 @@ export function registerConjurePausedPreview(arg0) {
     }
   };
 }
-export function useConjurePausedPreviewView(arg0) {
-  noop = arg0;
-  items = [arg0];
+export function useConjurePausedPreviewView(projectId) {
+  noop = projectId;
+  items = [projectId];
   const layoutEffect = noop.useLayoutEffect(() => {
     if (null != closure_0) {
       closure_0 = tmp;

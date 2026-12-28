@@ -6,7 +6,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(8982).BadgeId.ORB_VOID];
+let items = [fn(8983).BadgeId.ORB_VOID];
 const set = new Set(items);
 const createStyles = fn(5398);
 let obj2 = {
@@ -76,9 +76,9 @@ export default function BadgeTierGrid(badge) {
   if (tiers == null) {
     tiers = [];
   }
-  const tmp10 = isViewingOtherUser(11613);
+  const tmp10 = isViewingOtherUser(11614);
   const tmp9 = hasItem;
-  obj4.children = isViewingOtherUser(11613)(tiers, num).map((arr) =>
+  obj4.children = isViewingOtherUser(11614)(tiers, num).map((arr) =>
     React4(
       View,
       {
@@ -94,7 +94,7 @@ export default function BadgeTierGrid(badge) {
           if (complex_icon_static_url == null) {
             complex_icon_static_url = owned.complex_icon_static_url;
           }
-          const tierRowSubtitle = badge(14401).getTierRowSubtitle({
+          const tierRowSubtitle = badge(14405).getTierRowSubtitle({
             tier: owned,
             isUnlocked: owned,
             isViewingOtherUser,
@@ -126,8 +126,8 @@ export default function BadgeTierGrid(badge) {
             }
             items2[1] = dimmedIcon;
             obj4.style = items2;
-            tmp9Result = hasItem(isViewingOtherUser(14400), obj4);
-            const tmp11 = isViewingOtherUser(14400);
+            tmp9Result = hasItem(isViewingOtherUser(14404), obj4);
+            const tmp11 = isViewingOtherUser(14404);
           }
           const items3 = [tmp9Result, ,];
           let tmp13Result = null != owned.name;

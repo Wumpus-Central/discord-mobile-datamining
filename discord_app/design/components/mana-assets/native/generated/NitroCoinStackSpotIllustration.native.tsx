@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/NitroCoinStackSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef9744 from "../../../../../../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-1x.png.js";
-import _modDef9745 from "../../../../../../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-2x.png.js";
-import _modDef9746 from "../../../../../../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-3x.png.js";
+import _modDef9745 from "../../../../../../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-1x.png.js";
+import _modDef9746 from "../../../../../../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-2x.png.js";
+import _modDef9747 from "../../../../../../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class NitroCoinStackSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef9744 }, 3: null };
-let obj2 = { uri: _modDef9744 };
-obj[2] = { uri: _modDef9745 };
-const obj3 = { uri: _modDef9745 };
-obj[3] = { uri: _modDef9746 };
+let obj = { 1: null, 2: { uri: _modDef9745 }, 3: null };
+let obj2 = { uri: _modDef9745 };
+obj[2] = { uri: _modDef9746 };
+const obj3 = { uri: _modDef9746 };
+obj[3] = { uri: _modDef9747 };
 NitroCoinStackSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

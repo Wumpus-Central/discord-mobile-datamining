@@ -94,8 +94,8 @@ export function reset() {
       initiatedPurchaseFromNewFlow: false,
       isPaymentSuccess: false,
       mobileWebRedirectCheckoutStatus: str,
-      onPaymentSuccess: "Array",
-      onPaymentDismiss: "code",
+      onPaymentSuccess: "isArray",
+      onPaymentDismiss: "JSON",
     });
   });
 }

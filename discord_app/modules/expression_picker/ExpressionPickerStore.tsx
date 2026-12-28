@@ -53,8 +53,8 @@ export function closeExpressionPicker(arg0, arg1, toggle) {
   if (!tmp2) {
     if (null !== state.activeView) {
       if (null != toggle) {
-        const result = state(11547).setExpressionPickerCloseReason(toggle);
-        const obj = state(11547);
+        const result = state(11548).setExpressionPickerCloseReason(toggle);
+        const obj = state(11548);
       }
       state(1266).batchUpdates(() => {
         const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
@@ -178,7 +178,7 @@ export function setExpressionPickerView(activeView) {
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "t" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "isArray" }));
 }
 export function setSearchQuery(searchQuery) {
   _require = searchQuery;

@@ -74,7 +74,7 @@ function DiscoverabilityNameScene(onComplete) {
     name = "";
   }
   obj2.initialName = name;
-  obj.children = jsx(allowPhone(14148), { onNext: callback, loading: false, initialName: null });
+  obj.children = jsx(allowPhone(14150), { onNext: callback, loading: false, initialName: null });
   return <View style={tmp.container}>{null}</View>;
 }
 class RedesignDiscoverabilityModal {
@@ -157,7 +157,7 @@ class RedesignDiscoverabilityModal {
   }
 }
 const View = fn(17).View;
-const useContactSyncModalStore = fn(14127).useContactSyncModalStore;
+const useContactSyncModalStore = fn(14129).useContactSyncModalStore;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = {

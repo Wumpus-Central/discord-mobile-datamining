@@ -67,25 +67,29 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   if (flag2 === undefined) {
     flag2 = false;
   }
+  let flag3 = alwaysRespectKeyboard.hideSafeAreaBottom;
+  if (flag3 === undefined) {
+    flag3 = false;
+  }
   ({
     guildId,
-    HACK_fixModalInteraction: GatewayConnectionStore,
-    screenIndex: createChannelRecord,
-    secondaryTextFieldRef: ChannelStore,
-    setNoExtractUI: MessageStore,
+    HACK_fixModalInteraction: createChannelRecord,
+    screenIndex: ChannelStore,
+    secondaryTextFieldRef: MessageStore,
+    setNoExtractUI: ChannelTypes,
   } = alwaysRespectKeyboard);
   channel = undefined;
-  closure_11 = undefined;
+  closure_12 = undefined;
   let ref;
   let isResourceChannel;
-  c16 = undefined;
   c17 = undefined;
+  c18 = undefined;
   let onScroll;
   let onPressKey;
   let scrollToNewMessages;
   let onJumpToPresent;
-  let tmp = ref();
-  closure_8 = tmp;
+  let tmp = closure_12();
+  closure_9 = tmp;
   items = [channelId, flag];
   const effect = chatInputRef.useEffect(() => {
     if (!flag) {
@@ -110,14 +114,14 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   if (stateFromStores == null) {
     stateFromStores = null;
   }
-  const channelContentGate = flag(12106).useChannelContentGate(guildId, stateFromStores);
-  closure_11 = chatInputRef.useRef(channelId);
+  const channelContentGate = flag(12108).useChannelContentGate(guildId, stateFromStores);
+  closure_12 = chatInputRef.useRef(channelId);
   chatInputRef.useRef(null);
   ref = chatInputRef.useRef(null);
   channelId(6884)(() => new channelId(isActive[15])());
-  const tmp10 = channelId(12129)(channelId);
+  const tmp10 = channelId(12131)(channelId);
   isResourceChannel = tmp10;
-  let obj3 = flag(12106);
+  let obj3 = flag(12108);
   const items3 = [MessageStore];
   const items4 = [channelId, tmp10];
   const stateFromStoresObject = flag(504).useStateFromStoresObject(
@@ -133,14 +137,14 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       const hasMoreBefore = messages.hasMoreBefore;
       let tmp3 = !hasMoreBefore;
       if (!hasMoreBefore) {
-        tmp3 = !closure_15;
+        tmp3 = !closure_16;
       }
       obj.shouldRenderBegginingRow = tmp3;
       return obj;
     },
     items4,
   );
-  ({ shouldRenderPlaceholder: c16, shouldRenderBegginingRow: c17 } = stateFromStoresObject);
+  ({ shouldRenderPlaceholder: c17, shouldRenderBegginingRow: c18 } = stateFromStoresObject);
   onScroll = chatInputRef.useCallback((isFirstMessageVisible) => {
     const current = ref.current;
     if (current != null) {
@@ -176,7 +180,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   }, items8);
   const items9 = [channel.id];
   const effect2 = chatInputRef.useEffect(() => {
-    closure_11.current = channel.id;
+    closure_12.current = channel.id;
   }, items9);
   const effect3 = chatInputRef.useEffect(
     () => () => {
@@ -185,25 +189,25 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
     [],
   );
   let obj4 = { profile: null, children: null };
-  const tmp16 = channel;
+  const tmp16 = stateFromStores;
   const tmp3Result = flag(504);
-  obj4.profile = flag(12368).Profiles.ChatView;
-  let setInterstitial = stateFromStores;
-  const items10 = [stateFromStores(channelId(14104), { channelId, guildId }), ,];
+  obj4.profile = flag(12370).Profiles.ChatView;
+  let setInterstitial = closure_9;
+  const items10 = [closure_9(channelId(14106), { channelId, guildId }), ,];
   let setInterstitialResult = null;
   if (!flag2) {
-    setInterstitialResult = setInterstitial(tmp9(10819), { absolute: true });
+    setInterstitialResult = setInterstitial(tmp9(10820), { absolute: true });
   }
   items10[1] = setInterstitialResult;
   if (null != channelContentGate) {
-    let result = tmp3(12106).renderChannelContentGate(channelContentGate);
-    const tmp3Result2 = tmp3(12106);
+    let result = tmp3(12108).renderChannelContentGate(channelContentGate);
+    const tmp3Result2 = tmp3(12108);
     tmp9(9).setInterstitial(channelContentGate.kind);
     const tmp9Result = tmp9(9);
   } else {
     function renderMessagesWrapper() {
       const obj = {
-        style: closure_8.messages,
+        style: closure_9.messages,
         channelId,
         stickyHeader: React6(ChatViewStickyHeaderDefault, { channel, ref, scrollToNewMessages }),
         children: null,
@@ -219,7 +223,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
         onPressKey,
         onScroll,
         ref,
-        style: closure_8.chat,
+        style: closure_9.chat,
         visibleMessagesWindowHandler,
         children: null,
       };
@@ -236,7 +240,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
           onJumpToPresent,
         }),
       ];
-      const obj5 = { channelId, guildId: null, shouldRender: null };
+      const obj5 = { channelId, guildId: null, shouldRender: null, hideBotDmActions: null };
       const obj4 = {
         ref: chatInputRef,
         channel,
@@ -249,6 +253,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       const tmp9 = MessagesDefault;
       obj5.guildId = channel.getGuildId();
       obj5.shouldRender = shouldRender;
+      obj5.hideBotDmActions = "conjure-preview" === screenIndex;
       items[1] = React6(ChatBeginningRowDefault, obj5);
       obj3.children = items;
       const items1 = [refs(tmp9, obj3), , ,];
@@ -258,31 +263,34 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
         tmp7Result = React6(PortalKeyboardInlineComponentDefault, obj7);
       }
       items1[1] = tmp7Result;
-      let tmp7Result3 = null;
-      if (c16) {
-        const obj8 = { screenIndex };
-        tmp7Result3 = React6(ChatPlaceholderDefault, obj8);
-      }
-      items1[2] = tmp7Result3;
-      obj6 = PlatformUtils;
       let tmp7Result4 = null;
+      if (c17) {
+        const obj8 = { screenIndex };
+        tmp7Result4 = React6(ChatPlaceholderDefault, obj8);
+      }
+      items1[2] = tmp7Result4;
+      obj6 = PlatformUtils;
+      let tmp7Result5 = null;
       if (tmp14Result.isAndroid()) {
         const obj9 = { channelId, screenIndex, onJumpToPresent };
-        tmp7Result4 = React6(JumpToPresentButtonDefault, obj9);
+        tmp7Result5 = React6(JumpToPresentButtonDefault, obj9);
       }
-      const obj10 = { children: null };
-      items1[3] = tmp7Result4;
+      items1[3] = tmp7Result5;
       obj.children = items1;
-      const items2 = [
-        refs(tmp5, obj),
-        React6(ChannelSafeAreaBottomDefault, { channelId }),
-        React6(VoiceMessageOverlayDefault, { channelId }),
-      ];
-      obj10.children = items2;
-      return refs(closure_2_11, obj10);
+      const items2 = [refs(tmp5, obj), ,];
+      let tmp7Result6 = null;
+      if (!flag3) {
+        const obj10 = { channelId };
+        tmp7Result6 = React6(ChannelSafeAreaBottomDefault, obj10);
+      }
+      const obj11 = { children: null };
+      items2[1] = tmp7Result6;
+      items2[2] = React6(VoiceMessageOverlayDefault, { channelId });
+      obj11.children = items2;
+      return refs(closure_2_11, obj11);
     }
     if (channelIsLoading) {
-      if (!GatewayConnectionStore.isConnected()) {
+      if (!flag3.isConnected()) {
         result = renderMessagesWrapper();
       }
     }
@@ -298,12 +306,12 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       setInterstitial("EmptyState");
     } else if (channel.isDirectory()) {
       let obj6 = { channel, guildId };
-      setInterstitialResult2 = setInterstitial(tmp9(14118), obj6);
+      setInterstitialResult2 = setInterstitial(tmp9(14120), obj6);
       tmp9(9).setInterstitial("GuildDirectory");
       const tmp9Result3 = tmp9(9);
     } else if (channel.isForumLikeChannel()) {
       let obj7 = { channel };
-      setInterstitialResult2 = setInterstitial(tmp9(14258), obj7);
+      setInterstitialResult2 = setInterstitial(tmp9(14260), obj7);
       tmp9(9).setInterstitial("ForumChannel");
       const tmp9Result4 = tmp9(9);
     } else {
@@ -312,5 +320,5 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   }
   items10[2] = result;
   obj4.children = items10;
-  return tmp16(channelId(12368), obj4);
+  return tmp16(channelId(12370), obj4);
 });

@@ -8,11 +8,11 @@ let result = size.fileFinishedImporting("modules/user_profile/native/openUserCon
 export default function openUserContextMenuCommands(analyticsLocations) {
   analyticsLocations = analyticsLocations.analyticsLocations;
   ({ userId, selectedChannel, showUserProfile } = analyticsLocations);
-  const result = analyticsLocations(9096).trackUserProfileAction({
+  const result = analyticsLocations(9097).trackUserProfileAction({
     action: "PRESS_VIEW_APP_COMMANDS",
     analyticsLocations,
   });
-  const obj = analyticsLocations(9096);
+  const obj = analyticsLocations(9097);
   ActionSheetActionCreatorsDefault.hideAllActionSheets();
   const obj3 = analyticsLocations(5543);
   const result1 = obj3.navigateToContextMenuCommands({

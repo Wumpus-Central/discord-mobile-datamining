@@ -174,100 +174,55 @@ let closure_8 = async function _showAccountRemovalAlert(arg0) {
   }
 };
 let closure_9 = async function _handleDisableAccount() {
-  if (c6 === 2) {
-    c6 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp7 === 3) {
+  closure_2 = tmp3;
+  closure_1 = tmp5;
+  let flag = closure_0;
+  if (closure_0 === undefined) {
+    flag = false;
+  }
+  closure_129_0 = flag;
+  await "formatToPlainString";
+  if (1 === tmp8) {
     if (arg0 === 1) {
+      c6 = 3;
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+      c6 = 3;
+      return { value, done: true };
+    } else if (closure_130_7) {
+      c6 = 3;
     } else {
-      return { value: "JSON", done: null };
-    }
-  } else {
-    try {
-      c6 = 2;
-      if (0 === c5) {
-        if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c6 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_2 = tmp3;
-          closure_1 = tmp5;
-          closure_129_0 = undefined;
-          let flag = closure_0;
-          if (closure_0 === undefined) {
-            flag = false;
-          }
-          closure_129_0 = flag;
-          c5 = 1;
-          c6 = 1;
-          return { value: "formatToPlainString", done: true };
-        }
-      } else {
-        if (1 === tmp8) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else if (closure_130_7) {
-            c6 = 3;
+      closure_130_7 = true;
+      c4 = 1;
+      c5 = 3;
+      c6 = 1;
+      return {
+        value: (function showAccountRemovalAlert() {
+          const self = this;
+          const apply = closure_1_8.apply;
+          if (typeof apply === "unknown") {
+            let applyArgumentsResult = HermesBuiltin.applyArguments(self);
           } else {
-            closure_130_7 = true;
-            c4 = 1;
-            c5 = 3;
-            c6 = 1;
-            const obj5 = {
-              value: (function showAccountRemovalAlert() {
-                const self = this;
-                const apply = closure_1_8.apply;
-                if (typeof apply === "unknown") {
-                  let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                } else {
-                  applyArgumentsResult = apply(self, arguments);
-                }
-                return applyArgumentsResult;
-              })(closure_129_0),
-              done: false,
-            };
-            return obj5;
+            applyArgumentsResult = apply(self, arguments);
           }
-        } else if (2 === tmp8) {
-          c4 = 0;
-          closure_130_7 = false;
-          throw closure_3;
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 !== 2) {
-          c4 = 0;
-          closure_130_7 = false;
-        }
-        c4 = 0;
-        closure_130_7 = false;
-        c6 = 3;
-        const obj = { value, done: true };
-        return obj;
-      }
-    } catch (tmp18) {
-      closure_3 = tmp18;
-      if (tmp4 === c4) {
-        c6 = tmp2;
-        throw tmp18;
-      } else {
-        c5 = tmp;
-      }
+          return applyArgumentsResult;
+        })(closure_129_0),
+        done: false,
+      };
     }
+  } else if (2 === tmp8) {
+    c4 = 0;
+    closure_130_7 = false;
+    throw closure_3;
+  } else if (arg0 === 1) {
+    c6 = 3;
+    throw value;
+  } else if (arg0 !== 2) {
+    c4 = 0;
+    closure_130_7 = false;
   }
+  closure_130_7 = false;
+  return value;
 };
 let c7 = false;
 const size = fn(2);

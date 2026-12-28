@@ -7,9 +7,9 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/bot_profile/useConjureBotApplication.tsx");
 
-export default function useConjureBotApplication(autoTrackExposure, ConjureAppProfileActions) {
+export default function useConjureBotApplication(autoTrackExposure, _location) {
   _require = autoTrackExposure;
-  hasConjureGuild = require("ConjureGuildExperiment").useHasConjureGuild(ConjureAppProfileActions, {
+  hasConjureGuild = require("ConjureGuildExperiment").useHasConjureGuild(_location, {
     autoTrackExposure: autoTrackExposure.bot,
   });
   const obj = require("ConjureGuildExperiment");

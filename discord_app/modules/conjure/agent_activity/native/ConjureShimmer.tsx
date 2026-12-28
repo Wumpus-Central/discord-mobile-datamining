@@ -7,6 +7,7 @@ import _modDef7090 from "../../../../../_runtime/metro/07090__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
+import AppStateStore from "../../../../stores/native/AppStateStore.tsx";
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;
@@ -15,17 +16,17 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const locations = [0, 0.4, 0.5, 0.6, 1];
 const start = { x: 0, y: 0.5 };
 const end = { x: 1, y: 0.5 };
 const createStyles = fn(5398);
-let closure_13 = createStyles.createStyles({
+let closure_14 = createStyles.createStyles({
   root: { position: "relative" },
   band: { position: "absolute", top: 0, bottom: 0 },
   fill: { flex: 1 },
 });
-let closure_14 = {
+let closure_15 = {
   code: "(function ConjureShimmerTsx1(){let[bandWidth,progress,width]=this.__closure;return{transform:[{translateX:-bandWidth+progress.get()*(bandWidth+width)}]};})",
 };
 const size = fn(2);
@@ -40,37 +41,43 @@ export default function ConjureShimmer(epoch) {
   }
   importDefault = undefined;
   live = undefined;
-  let tmp = closure_13();
+  let tmp = closure_14();
   items = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   let obj = require("initialize");
   const tmp2 = _require;
-  [tmp6, c1] = live(noop.useState(0), 2);
-  const tmp5 = live(noop.useState(0), 2);
+  const items1 = [AppStateStore];
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => "active" === state.getState(), []);
+  let obj2 = require("initialize");
+  [tmp7, c1] = live(noop.useState(0), 2);
+  const tmp6 = live(noop.useState(0), 2);
   const sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(0);
   dependencyMap = sharedValue;
+  if (live) {
+    live = stateFromStores1;
+  }
   if (live) {
     live = !stateFromStores;
   }
   if (live) {
-    live = tmp6 > 0;
+    live = tmp7 > 0;
   }
-  const items1 = [live, num, sharedValue];
+  const items2 = [live, num, sharedValue];
   const effect = noop.useEffect(() => {
     if (live) {
       const result = _undefined2.set(0);
       const obj2 = _mod1662;
       const obj4 = { duration: 2000, easing: _mod1662.Easing.linear };
       const result1 = _undefined2.set(obj2.withRepeat(timing_timing.withTiming(1, obj4), -1, false));
-      const fn = () => c0(c2[7]).cancelAnimation(_undefined2);
+      const fn = () => c0(c2[8]).cancelAnimation(_undefined2);
     } else {
       _mod1662.cancelAnimation(_undefined2);
       const result2 = _undefined2.set(0);
     }
     return fn;
-  }, items1);
-  const items2 = [tint];
-  let result = 4 * tmp6;
+  }, items2);
+  const items3 = [tint];
+  let result = 4 * tmp7;
   const memo = noop.useMemo(() => {
     const obj = _modDef671(c0);
     const cssResult = obj.alpha(0).css();
@@ -80,13 +87,13 @@ export default function ConjureShimmer(epoch) {
     items[3] = cssResult;
     items[4] = cssResult;
     return items;
-  }, items2);
-  let obj3 = require("../../../../../_runtime/metro/01662__.js");
-  const items3 = [closure_14, result, sharedValue, tmp6];
+  }, items3);
+  let obj4 = require("../../../../../_runtime/metro/01662__.js");
+  const items4 = [closure_15, result, sharedValue, tmp7];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp11, tmp12, tmp13, tmp14] = items3;
+  [tmp12, tmp13, tmp14, tmp15] = items4;
   class ConjureShimmerTsx1 {
     constructor() {
       obj = { transform: null };
@@ -99,12 +106,12 @@ export default function ConjureShimmer(epoch) {
       return obj;
     }
   }
-  const items4 = [tmp12, tmp13, tmp14];
-  ConjureShimmerTsx1.__closure = items4;
+  const items5 = [tmp13, tmp14, tmp15];
+  ConjureShimmerTsx1.__closure = items5;
   ConjureShimmerTsx1.__workletHash = 6512928925171;
-  ConjureShimmerTsx1.__initData = tmp11;
+  ConjureShimmerTsx1.__initData = tmp12;
   const animatedStyle = tmp2(1662).useAnimatedStyle(ConjureShimmerTsx1);
-  let obj4 = {
+  const obj5 = {
     style: tmp.root,
     onLayout: noop.useCallback((nativeEvent) => {
       closure_0 = Math.round(nativeEvent.nativeEvent.layout.width);
@@ -118,32 +125,32 @@ export default function ConjureShimmer(epoch) {
     }, []),
     children: null,
   };
-  const items5 = [renderFace()];
-  let tmp18 = null;
+  const items6 = [renderFace()];
+  let tmp19 = null;
   if (live) {
-    const obj5 = {
+    const obj6 = {
       style: closure_5.absoluteFill,
       pointerEvents: "none",
       accessibilityElementsHidden: true,
       importantForAccessibility: "no-hide-descendants",
       children: null,
     };
-    const obj6 = { style: closure_5.absoluteFill, androidRenderingMode: "software", maskElement: null, children: null };
-    const obj7 = { children: renderFace() };
-    obj6.maskElement = closure_8(closure_6, obj7);
-    const obj8 = { style: null, children: null };
-    const items6 = [tmp.band, ,];
-    const obj9 = { width: result };
-    items6[1] = obj9;
-    items6[2] = animatedStyle;
-    obj8.style = items6;
-    const obj10 = { style: tmp.fill, start, end, colors: memo, locations };
-    obj8.children = closure_8(LinearGradientDefault, obj10);
-    obj6.children = closure_8(_modDef1662.View, obj8);
-    obj5.children = closure_8(_modDef7090, obj6);
-    tmp18 = closure_8(closure_6, obj5);
+    const obj7 = { style: closure_5.absoluteFill, androidRenderingMode: "software", maskElement: null, children: null };
+    const obj8 = { children: renderFace() };
+    obj7.maskElement = closure_9(closure_6, obj8);
+    const obj9 = { style: null, children: null };
+    const items7 = [tmp.band, ,];
+    const obj10 = { width: result };
+    items7[1] = obj10;
+    items7[2] = animatedStyle;
+    obj9.style = items7;
+    const obj11 = { style: tmp.fill, start, end, colors: memo, locations };
+    obj9.children = closure_9(LinearGradientDefault, obj11);
+    obj7.children = closure_9(_modDef1662.View, obj9);
+    obj6.children = closure_9(_modDef7090, obj7);
+    tmp19 = closure_9(closure_6, obj6);
   }
-  items5[1] = tmp18;
-  obj4.children = items5;
-  return closure_9(closure_6, obj4);
+  items6[1] = tmp19;
+  obj5.children = items6;
+  return closure_10(closure_6, obj5);
 }

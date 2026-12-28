@@ -73,15 +73,19 @@ let closure_24 = async function _getInitialURLs() {
           }
         }
       }
-      if (obj2.isAndroid()) {
-        c3 = 3;
-        return { value: closure_128_0, done: true };
-      } else {
-        c2 = 2;
-        c3 = 1;
-        return { value: closure_129_8.getInitialURL(), done: false };
+      if (!obj2.isAndroid()) {
+        let alreadyConsumed;
+        if (closure_128_1 != null) {
+          alreadyConsumed = closure_128_1.alreadyConsumed;
+        }
+        if (true !== alreadyConsumed) {
+          c2 = 2;
+          c3 = 1;
+          return { value: closure_129_8.getInitialURL(), done: false };
+        }
       }
-      obj2 = closure_129_0(closure_129_3[15]);
+      c3 = 3;
+      return { value: closure_128_0, done: true };
     }
   } else if (arg0 === 1) {
     c3 = 3;
@@ -379,20 +383,104 @@ let closure_37 = async function _initializeIntl(arg0) {
   c3 = 0;
   c4 = 0;
   let iter = (async (arg0) => {
-    await closure_130_0(closure_130_3[46]).preloadAllIntlMessageFiles();
-    await closure_130_0(closure_130_3[47]).waitForAllDefaultIntlMessagesLoaded();
-    if (log2) {
-      closure_130_1(closure_130_3[18]).markAndLog(closure_130_20, "\u{1F30E}", "i18n loaded");
-      closure_130_1(closure_130_3[18]);
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_2 = tmp5;
+            closure_1 = tmp2;
+            let log2;
+            log2 = log.log;
+            closure_129_1 = undefined;
+            c3 = 1;
+            c4 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else if (1 === tmp5) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj6 = { value, done: true };
+            return obj6;
+          } else {
+            c3 = 2;
+            c4 = 1;
+            const obj7 = { value: closure_130_0(closure_130_3[46]).preloadAllIntlMessageFiles(), done: false };
+            return obj7;
+          }
+        } else if (2 === tmp5) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
+          } else {
+            c3 = 3;
+            c4 = 1;
+            const obj10 = { value: closure_130_0(closure_130_3[47]).waitForAllDefaultIntlMessagesLoaded(), done: false };
+            return obj10;
+          }
+        } else if (3 === tmp5) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj11 = { value, done: true };
+            return obj11;
+          } else {
+            if (log2) {
+              closure_130_1(closure_130_3[18]).markAndLog(closure_130_20, "\u{1F30E}", "i18n loaded");
+              const obj2 = closure_130_1(closure_130_3[18]);
+            }
+            c3 = 4;
+            c4 = 1;
+            const obj12 = { value: closure_130_0(closure_130_3[49])(closure_130_3[48], closure_130_3.paths), done: false };
+            return obj12;
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          closure_129_1 = value.default;
+          closure_129_1();
+          closure_130_11(() => closure_1_1());
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp29) {
+        c4 = tmp;
+        throw tmp29;
+      }
     }
-    await closure_130_0(closure_130_3[49])(closure_130_3[48], closure_130_3.paths);
-    closure_129_1 = value.default;
-    closure_129_1();
-    closure_130_11(() => closure_1_1());
-    await "JSON";
-    closure_1 = tmp2;
-    log2 = log.log;
-    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -675,7 +763,7 @@ let closure_40 = async function _initializeApp() {
         (function initializeMobileLandscapeOrientation() {
           if (obj.isIOS()) {
             if (!tmpResult.isIpadOS()) {
-              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21486)).getIsMobileLandscapeEnabled;
+              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21492)).getIsMobileLandscapeEnabled;
               const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(1249)).default;
               const result = tmp(paths[44]).setLandscapeEnabledGetter(() => closure_0("mobile_landscape_orientation"));
               _default.addChangeListener(tmp(paths[44]).synchronizeDefaultOrientation);
@@ -712,11 +800,11 @@ let closure_40 = async function _initializeApp() {
         promise = new Promise((arg0) => {
           closure_0 = arg0;
           closure_0(paths[49])(paths[58], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[59]).computeInitialNavigationState(), 1)[0], async () => {
-            closure_0(16833).updateSaturation(closure_0(5399).default.saturation);
-            obj = closure_0(16833);
-            closure_0(20361).updateVisualRefresh(true);
-            const obj2 = closure_0(20361);
-            closure_0(20362).updateTheme(closure_0(1194).default.theme);
+            closure_0(16841).updateSaturation(closure_0(5399).default.saturation);
+            obj = closure_0(16841);
+            closure_0(20366).updateVisualRefresh(true);
+            const obj2 = closure_0(20366);
+            closure_0(20367).updateTheme(closure_0(1194).default.theme);
             closure_1_0();
           }));
         });
@@ -860,14 +948,14 @@ function initializeTokenStorage() {
   global();
   const obj5 = { storageHasToken: null != Storage3.get(closure_1_17), tokenManagerHasToken: null != TokenManagerAll.getToken() };
 }
-const module_20642 = fn(20642);
-const superagentPatch = fn(20644);
+const module_20647 = fn(20647);
+const superagentPatch = fn(20649);
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, NativeEventEmitter: metroImportDefault, Linking: closure_8, LogBox: closure_9, NativeModules: closure_10 } = get_ActivityIndicator);
-const logThirdPartyImportsDone = fn(20670);
+const logThirdPartyImportsDone = fn(20675);
 let closure_11 = fn(2200).subscribeToIntlLoadingSuccess;
 const AnalyticsTrackingStore = fn(6236);
-const ManagerRegistry = fn(20671);
+const ManagerRegistry = fn(20676);
 const Constants = fn(1071);
 ({ AppStates: closure_14, AnalyticEvents: closure_15, FIRST_RUN_DATE_KEY: closure_16, TOKEN_KEY: closure_17, STORAGE_SECURE_KEYS: closure_18, Platforms: closure_19 } = Constants);
 const loadImports = TTITrackerDefault.loadImports;
@@ -890,7 +978,7 @@ let closure_25 = new DeepLinkProcessorDefault(function handleLinkingEventURL(url
     const mapDeepLinkEventResult = DeepLinkEventMapping.mapDeepLinkEvent(url, closure_1, tmp8);
   });
 });
-const future = new fn(10170).Future();
+const future = new fn(10171).Future();
 let obj = { None: 0, [0]: "None", HeadlessRan: 1, [1]: "HeadlessRan", Full: 2, [2]: "Full" };
 const None = obj.None;
 let promise = new Promise((arg0) => {

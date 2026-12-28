@@ -12,7 +12,7 @@ export function showShareAccountSwitcher(arg0) {
   if (arg0 === undefined) {
     str = "main";
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15829, dependencyMap.paths), closure_3, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15836, dependencyMap.paths), closure_3, {
     appEntryKey: str,
   });
 }

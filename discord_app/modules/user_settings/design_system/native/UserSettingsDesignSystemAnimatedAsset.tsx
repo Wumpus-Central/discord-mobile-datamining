@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(18494, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(18502, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -313,13 +313,7 @@ let closure_13 = {
   "300 × 300": { width: 300, height: 300 },
   "340 × 120": { width: 340, height: 120 },
 };
-let closure_14 = {
-  "Asset's own": "color",
-  "1/1": "16/9",
-  "16/9": "\u2754",
-  "4/3": "rat",
-  "9/16": "handleEmbeddedActivitiesUpdated",
-};
+let closure_14 = { "Asset's own": "color", "1/1": "View", "16/9": "Error", "4/3": "round", "9/16": "tag" };
 let items = [
   "Asset default",
   "center",
@@ -334,10 +328,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "color",
-  Transparent: null,
-  "Opaque #5865f2": null,
-  "Translucent #5865f280": null,
-  "Translucent red #ff000080": null,
+  Transparent: "#5865f2",
+  "Opaque #5865f2": "isJsonRpcNotification",
+  "Translucent #5865f280": "Cache",
+  "Translucent red #ff000080": "EDGE_GUTTER",
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5398);

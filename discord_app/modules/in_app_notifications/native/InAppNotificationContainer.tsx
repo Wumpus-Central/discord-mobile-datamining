@@ -14,6 +14,7 @@ import ReminderNotificationDefault from "ReminderNotification.tsx";
 import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification.tsx";
 import MessageRequestNotificationDefault from "MessageRequestNotification.tsx";
 import StageSpeakInviteNotificationDefault from "../../stage_channels/native/components/StageSpeakInviteNotification.tsx";
+import ConjureTurnNotificationDefault from "../../conjure/chat/native/ConjureTurnNotification.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import NativeMenuStore from "../../native_menu/native/NativeMenuStore.tsx";
@@ -53,19 +54,22 @@ function NotificationWrapper(notification) {
           const obj9 = { notification };
           return jsx(MessageRequestNotificationDefault, { notification });
         } else if (application_id.STAGE_SPEAK_INVITE === type) {
-          obj = { notification };
+          const obj10 = { notification };
           return jsx(StageSpeakInviteNotificationDefault, { notification });
+        } else if (application_id.CONJURE_TURN === type) {
+          obj = { notification };
+          return jsx(ConjureTurnNotificationDefault, { notification });
         } else {
           return null;
         }
       }
     }
-    const obj10 = { notification };
+    const obj11 = { notification };
     return jsx(RestrictedHoursWarningNotificationDefault, { notification });
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(11383);
+const InAppNotificationConstants = fn(11384);
 ({
   DEFAULT_ANIMATION_TIMING: metroImportDefault,
   extrapolateConfig: closure_8,
@@ -134,8 +138,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(12081).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(12081);
+    isIOSResult = tmp2(12083).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(12083);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);

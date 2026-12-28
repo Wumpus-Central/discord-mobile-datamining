@@ -49,14 +49,14 @@ class StageChannelRaiseHandAck {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
                   const obj5 = { entryPoint: tmp3(6062).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(8209).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(8209);
+                  const result = v2(8210).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(8210);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;
                   v2 = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(8185).audienceAckRequestToSpeak(id, false), done: false };
+                  const obj6 = { value: tmp3(8186).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
                 obj9 = tmp3(6248);
@@ -74,8 +74,8 @@ class StageChannelRaiseHandAck {
             dependencyMap = 0;
             closure_128_3(false);
             if (null == key.getKey()) {
-              tmp29(8180).openStageChannel(closure_128_0);
-              const obj8 = tmp29(8180);
+              tmp29(8181).openStageChannel(closure_128_0);
+              const obj8 = tmp29(8181);
             }
           }
           dependencyMap = 0;

@@ -256,11 +256,11 @@ prototype["updateStageSpeaker"] = function updateStageSpeaker(id) {
   const stageSpeakerIds2 = self.stageSpeakerIds;
   stageSpeakerIds2.delete(id);
 };
-prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f91666) {
+prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f91741) {
   const self = this;
-  const userId = f91666;
+  const userId = f91741;
   let flag;
-  if (this.participants[f91666] != null) {
+  if (this.participants[f91741] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.USER) {
@@ -302,10 +302,10 @@ prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f916
   }
   return flag;
 };
-prototype["updateParticipantQuality"] = function updateParticipantQuality(f91672, maxResolution, maxFrameRate) {
+prototype["updateParticipantQuality"] = function updateParticipantQuality(f91747, maxResolution, maxFrameRate) {
   const self = this;
   let flag;
-  if (this.participants[f91672] != null) {
+  if (this.participants[f91747] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.STREAM) {

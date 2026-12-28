@@ -68,7 +68,7 @@ let closure_18 = async function _resolveGiftCode(arg0) {
           let body;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

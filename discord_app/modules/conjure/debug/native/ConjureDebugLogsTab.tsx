@@ -44,7 +44,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    let ChevronSmallRightIcon = tmp3(13428).ChevronSmallDownIcon;
+    let ChevronSmallRightIcon = tmp3(13430).ChevronSmallDownIcon;
     let tmp6 = tmp3;
   } else {
     ChevronSmallRightIcon = tmp3(7888).ChevronSmallRightIcon;
@@ -52,7 +52,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
   }
   const obj = { style: tmp.row, children: null };
   const obj2 = { style: tmp.rowHead, children: null };
-  let ts = tmp6(19879).formatClockTime(entry.ts);
+  let ts = tmp6(19885).formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
   }

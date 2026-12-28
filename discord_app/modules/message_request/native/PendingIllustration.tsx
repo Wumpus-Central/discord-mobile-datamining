@@ -1,10 +1,10 @@
 // discord_app/modules/message_request/native/PendingIllustration.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
-import "module_20238";
-import "module_20239";
-import "module_20240";
-import "module_20241";
-import "module_20242";
+import "module_20243";
+import "module_20244";
+import "module_20245";
+import "module_20246";
+import "module_20247";
 import metadata from "../../../../discord_assets/assets/images/native/illustrations/pending_light-3x.png.js";
 
 const jsx = fn(21).jsx;
@@ -32,7 +32,7 @@ export function PendingIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6121);
-  obj2.source = metadata(9440).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9441).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 414.5;
   obj2.height = 200;
   return <tmp />;

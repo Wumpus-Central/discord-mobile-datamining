@@ -34,11 +34,11 @@ function readConjureRemoveTarget(project) {
   if (null != guild) {
     let tmp5 = guild.id === project.guild_id;
     if (tmp5) {
-      tmp5 = "in_server" === found(8026).readConjureAppServerPresence(project);
-      const obj = found(8026);
+      tmp5 = "in_server" === found(8028).readConjureAppServerPresence(project);
+      const obj = found(8028);
     }
     if (tmp5) {
-      const result = found(8026).findConjureAppChannels(guild.id, project.application_id);
+      const result = found(8028).findConjureAppChannels(guild.id, project.application_id);
       found = result.filter((item) => PermissionStore.can(constants.MANAGE_CHANNELS, item));
       const obj5 = {
         projectName: project.name,
@@ -81,14 +81,14 @@ function readConjureRemoveTarget(project) {
       obj5.channelNames = found.map(channelName);
       const found1 = result.filter((item) => !found.includes(item));
       obj5.keptChannelNames = found1.map(channelName);
-      const obj2 = found(8026);
-      const tmp6Result = found(8026);
-      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(8026).conjureProductionBotUserId(project));
+      const obj2 = found(8028);
+      const tmp6Result = found(8028);
+      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(8028).conjureProductionBotUserId(project));
       let canRemoveConjureBotResult = null == project.preview_application_id;
       if (!canRemoveConjureBotResult) {
-        const tmp6Result5 = tmp6(8026);
-        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(8026).conjurePreviewBotUserId(project));
-        const tmp6Result6 = tmp6(8026);
+        const tmp6Result5 = tmp6(8028);
+        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(8028).conjurePreviewBotUserId(project));
+        const tmp6Result6 = tmp6(8028);
       }
       obj5.canRemovePreviewBot = canRemoveConjureBotResult;
       return obj5;

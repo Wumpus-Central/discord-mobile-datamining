@@ -3,9 +3,9 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
+import ConjureNativeStatusLine from "ConjureNativeStatusLine.tsx";
 import ConjureTodoState from "../ConjureTodoState.tsx";
 import ConjureTodoAgents from "../ConjureTodoAgents.tsx";
-import ConjureNativeStatusLine from "ConjureNativeStatusLine.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -158,8 +158,8 @@ export default function ConjureTodoList(announceProgress) {
   noop = undefined;
   const tmp = closure_8();
   dependencyMap = tmp;
-  let obj = agents(19628);
-  ({ completed, total } = agents(19628).todoProgress(todos));
+  let obj = agents(19641);
+  ({ completed, total } = agents(19641).todoProgress(todos));
   items = [agents];
   noop = noop.useMemo(() => {
     items = agents;
@@ -172,7 +172,7 @@ export default function ConjureTodoList(announceProgress) {
     return null;
   }
   const intl = agents(1114).intl;
-  const todoProgressResult = agents(19628).todoProgress(todos);
+  const todoProgressResult = agents(19641).todoProgress(todos);
   const intl2 = agents(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(flag2(4499)["P/I+JW"], { completed, total });
   let obj2 = { title: null, meta: null, showHeader: null, superseded: null, expanded: null, onToggleExpanded: null, children: null };
@@ -186,7 +186,7 @@ export default function ConjureTodoList(announceProgress) {
       str = "polite";
     }
   }
-  obj2.meta = closure_6(agents(19755).ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult });
+  obj2.meta = closure_6(agents(19760).ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult });
   obj2.showHeader = total > 0;
   obj2.superseded = flag3;
   obj2.expanded = flag4;
@@ -237,5 +237,5 @@ export default function ConjureTodoList(announceProgress) {
   items1[1] = tmp10Result;
   obj3.children = items1;
   obj2.children = closure_7(closure_5, obj3);
-  return closure_6(flag2(19755), obj2);
+  return closure_6(flag2(19760), obj2);
 };

@@ -960,14 +960,14 @@ function QuestDockQuestContentWithAssets(quest) {
   if (str2 === undefined) {
     str2 = "generic";
   }
-  const onImpression = quest(9931).useQuestBarImpressionSurvey(quest);
-  const obj = quest(9931);
-  const questDockAppThemedBackgroundColor = quest(17677).useQuestDockAppThemedBackgroundColor();
-  const obj2 = quest(17677);
-  const obj3 = quest(17674);
+  const onImpression = quest(9932).useQuestBarImpressionSurvey(quest);
+  const obj = quest(9932);
+  const questDockAppThemedBackgroundColor = quest(17685).useQuestDockAppThemedBackgroundColor();
+  const obj2 = quest(17685);
+  const obj3 = quest(17682);
   const userStatus = quest.userStatus;
   let enrolledAt;
-  const questGameLogotypeAssetUrl = quest(17674).useQuestGameLogotypeAssetUrl(quest);
+  const questGameLogotypeAssetUrl = quest(17682).useQuestGameLogotypeAssetUrl(quest);
   if (userStatus != null) {
     enrolledAt = userStatus.enrolledAt;
   }
@@ -977,8 +977,8 @@ function QuestDockQuestContentWithAssets(quest) {
   }
   let url = questGameLogotypeAssetUrl;
   if ("advertiser" === str) {
-    url = tmp(10047).getQuestAsset(quest, tmp(10047).QuestAssetType.GAME_TILE, ThemeTypes.DARK).url;
-    const tmpResult = tmp(10047);
+    url = tmp(10048).getQuestAsset(quest, tmp(10048).QuestAssetType.GAME_TILE, ThemeTypes.DARK).url;
+    const tmpResult = tmp(10048);
   }
   const obj5 = { quest, children: null };
   const obj6 = {
@@ -1012,18 +1012,18 @@ function QuestDockQuestContentWithAssets(quest) {
   obj6.backgroundColor = questDockAppThemedBackgroundColor;
   obj6.expandedHeight = expandedHeight;
   if (null != enrolledAt) {
-    let tmp10Result = closure_24(tmp12(17789), {});
+    let tmp10Result = closure_24(tmp12(17797), {});
     let tmp14 = tmp12;
   } else {
     obj7 = { squareAsset: str, rewardMessage: str2, orbCount: quest.orbCount };
-    tmp10Result = closure_24(tmp12(17790), obj7);
+    tmp10Result = closure_24(tmp12(17798), obj7);
     tmp14 = tmp12;
   }
   obj6.collapsedContent = tmp10Result;
-  obj6.expandedContent = closure_24(tmp14(null != enrolledAt ? 17800 : 17801), {});
+  obj6.expandedContent = closure_24(tmp14(null != enrolledAt ? 17808 : 17809), {});
   let tmp10Result2 = null;
   if (null == enrolledAt) {
-    tmp10Result2 = closure_24(tmp14(17806), {});
+    tmp10Result2 = closure_24(tmp14(17814), {});
   }
   obj6.backgroundContent = tmp10Result2;
   obj6.renderImpressionTracker = function renderImpressionTracker(arg0) {
@@ -1041,17 +1041,17 @@ function QuestDockQuestContentWithAssets(quest) {
     return set(QuestDockModeChangeTracker, { questId: quest.id, mode: mode.mode });
   };
   obj5.children = closure_24(QuestDockWithEntranceAnimation, obj6);
-  return closure_24(quest(17714).QuestDockQuestProvider, obj5);
+  return closure_24(quest(17722).QuestDockQuestProvider, obj5);
 }
 function QuestDockBountyContent(bounty) {
   bounty = bounty.bounty;
-  const bountyPreviewImageUrl = bounty(17677).useBountyPreviewImageUrl(bounty);
-  let obj = bounty(17677);
-  const questDockAppThemedBackgroundColor = bounty(17677).useQuestDockAppThemedBackgroundColor();
-  const obj2 = bounty(17677);
-  const questDockBountySmokeCollapsedPlaceholderUrl = bounty(17810).getQuestDockBountySmokeCollapsedPlaceholderUrl();
+  const bountyPreviewImageUrl = bounty(17685).useBountyPreviewImageUrl(bounty);
+  let obj = bounty(17685);
+  const questDockAppThemedBackgroundColor = bounty(17685).useQuestDockAppThemedBackgroundColor();
+  const obj2 = bounty(17685);
+  const questDockBountySmokeCollapsedPlaceholderUrl = bounty(17818).getQuestDockBountySmokeCollapsedPlaceholderUrl();
   const obj4 = { bounty, children: null };
-  const obj3 = bounty(17810);
+  const obj3 = bounty(17818);
   obj4.children = closure_24(QuestDockWithEntranceAnimation, {
     adCreativeId: bounty.id,
     adCreativeType: bounty(6278).AdCreativeType.BOUNTY,
@@ -1093,17 +1093,17 @@ function QuestDockBountyContent(bounty) {
       });
     },
   });
-  return closure_24(bounty(17714).QuestDockBountyProvider, obj4);
+  return closure_24(bounty(17722).QuestDockBountyProvider, obj4);
 }
 function QuestDockPlayableContent(playable) {
   playable = playable.playable;
-  const bountyPreviewImageUrl = playable(17677).useBountyPreviewImageUrl(playable);
-  let obj = playable(17677);
-  const questDockAppThemedBackgroundColor = playable(17677).useQuestDockAppThemedBackgroundColor();
-  const obj2 = playable(17677);
-  const questDockBountySmokeCollapsedPlaceholderUrl = playable(17810).getQuestDockBountySmokeCollapsedPlaceholderUrl();
+  const bountyPreviewImageUrl = playable(17685).useBountyPreviewImageUrl(playable);
+  let obj = playable(17685);
+  const questDockAppThemedBackgroundColor = playable(17685).useQuestDockAppThemedBackgroundColor();
+  const obj2 = playable(17685);
+  const questDockBountySmokeCollapsedPlaceholderUrl = playable(17818).getQuestDockBountySmokeCollapsedPlaceholderUrl();
   const obj4 = { playable, children: null };
-  const obj3 = playable(17810);
+  const obj3 = playable(17818);
   obj4.children = closure_24(QuestDockWithEntranceAnimation, {
     adCreativeId: playable.id,
     adCreativeType: playable(6278).AdCreativeType.PLAYABLE,
@@ -1145,7 +1145,7 @@ function QuestDockPlayableContent(playable) {
       });
     },
   });
-  return closure_24(playable(17714).QuestDockPlayableProvider, obj4);
+  return closure_24(playable(17722).QuestDockPlayableProvider, obj4);
 }
 let closure_3 = ["mode"];
 get_ActivityIndicator = fn(17);
@@ -1153,7 +1153,7 @@ get_ActivityIndicator = fn(17);
 const QuestConstants = fn(6271);
 const QuestDockMode = QuestConstants.QuestDockMode;
 const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-const QuestDockConstants = fn(17680);
+const QuestDockConstants = fn(17688);
 ({
   QUEST_DOCK_MODE_CHANGE_PHYSICS: closure_15,
   QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_16,

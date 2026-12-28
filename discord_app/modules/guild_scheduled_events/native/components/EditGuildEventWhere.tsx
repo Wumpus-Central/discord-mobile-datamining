@@ -124,7 +124,7 @@ export default function EditGuildEventWhere(guild) {
               const error1 = new Error(intl2.string(guild(1114).t.q91szp));
               throw error1;
             }
-            obj = guild(9356);
+            obj = guild(9357);
           }
           if (null == tmp) {
             if (entityType !== constants.EXTERNAL) {
@@ -162,7 +162,7 @@ export default function EditGuildEventWhere(guild) {
       entityType: guildEvent.entityType,
       onChange: function handleChangeEventEntityType(entityType) {
         _undefined(null);
-        const obj = { entityType, scheduledEndTime: "t" };
+        const obj = { entityType, scheduledEndTime: "isArray" };
         if (entityType === constants.EXTERNAL) {
           let obj2 = _modDef2178(guildEvent.scheduledStartTime);
           if (obj2 == null) {
@@ -183,7 +183,7 @@ export default function EditGuildEventWhere(guild) {
     entityType: guildEvent.entityType,
     onChange: function handleChangeEventEntityType(entityType) {
       _undefined(null);
-      const obj = { entityType, scheduledEndTime: "t" };
+      const obj = { entityType, scheduledEndTime: "isArray" };
       if (entityType === constants.EXTERNAL) {
         let obj2 = _modDef2178(guildEvent.scheduledStartTime);
         if (obj2 == null) {

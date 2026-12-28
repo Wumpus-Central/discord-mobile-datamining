@@ -460,9 +460,9 @@ prototype["getCurrentlySelectedChannelId"] = function getCurrentlySelectedChanne
   }
   return tmp;
 };
-prototype["getLastSelectedChannelId"] = function getLastSelectedChannelId(arg0) {
-  if (null != arg0) {
-    let tmp = dependencyMap[arg0];
+prototype["getLastSelectedChannelId"] = function getLastSelectedChannelId(guildIdForGenericRedirect) {
+  if (null != guildIdForGenericRedirect) {
+    let tmp = dependencyMap[guildIdForGenericRedirect];
   } else {
     tmp = c5;
   }

@@ -2083,7 +2083,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: null,
+      allowEmptyQueries: "Arabic",
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;
@@ -2261,7 +2261,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11663);
+              obj2 = flag(11664);
             }
           });
         });

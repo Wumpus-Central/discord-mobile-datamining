@@ -24,7 +24,7 @@ function getConjureAppPictureInPictureActions(id, c7, c8) {
   const obj3 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
   const intl2 = tmp(1114).intl;
   obj3.label = intl2.string(require("util").t.VkMnR2);
-  obj3.IconComponent = require("DoorExitIcon").DoorExitIcon;
+  obj3.IconComponent = require("XSmallIcon").XSmallIcon;
   obj3.onPress = function onPress() {
     return closeFrameDefault(id.id);
   };

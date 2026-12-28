@@ -108,7 +108,7 @@ export function activePreviewTarget(activeMode, frameSurface) {
   }
 }
 export { getPreviewTargetLabel };
-export function getPreviewTabLabel(mode, item) {
+export function getPreviewTabLabel(mode, previewTargetKeyResult) {
   if ("bot" === mode.mode) {
     const intl = util.intl;
     return intl.string(_modDef4499.gThNz6);
@@ -122,7 +122,7 @@ export function getPreviewTabLabel(mode, item) {
       if (mode.surface === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
         let appChannel = mode.appChannel;
         if (appChannel == null) {
-          appChannel = slugConjureChannelNameDefault(item);
+          appChannel = slugConjureChannelNameDefault(previewTargetKeyResult);
         }
         if ("" !== appChannel) {
           const _HermesInternal = HermesInternal;

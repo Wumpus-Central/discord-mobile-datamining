@@ -228,8 +228,8 @@ function DurationLabel(durationMillis) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(13456).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(13457);
+const useVoiceMessagesUIStore = fn(13458).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(13459);
 ({
   VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8,
   VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9,

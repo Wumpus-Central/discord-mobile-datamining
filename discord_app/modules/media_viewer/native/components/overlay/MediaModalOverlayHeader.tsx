@@ -21,7 +21,7 @@ const _modDef1662 = _mod1662;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const SHARE_PREPARING_MODAL_KEY = fn(9213).SHARE_PREPARING_MODAL_KEY;
+const SHARE_PREPARING_MODAL_KEY = fn(9214).SHARE_PREPARING_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -143,14 +143,14 @@ export function MediaModalOverlayHeader(arg0) {
           const obj = { accessibilityLabel: null, icon: null, ref: null };
           const intl = _undefined(1114).intl;
           obj.accessibilityLabel = intl.string(_undefined(1114).t.PdRCRg);
-          const tmp4 = _undefined2(9218);
+          const tmp4 = _undefined2(9219);
           if (obj2.isAndroid()) {
-            let tmp2Result = closure_1_6(_undefined(15193).MoreVerticalIcon, {
+            let tmp2Result = closure_1_6(_undefined(15201).MoreVerticalIcon, {
               size: "md",
               color: "interactive-text-active",
             });
           } else {
-            tmp2Result = closure_1_6(_undefined(8089).MoreHorizontalIcon, {
+            tmp2Result = closure_1_6(_undefined(8090).MoreHorizontalIcon, {
               size: "md",
               color: "interactive-text-active",
             });

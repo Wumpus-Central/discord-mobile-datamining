@@ -2,7 +2,7 @@
 import native from "../../../design/void/native.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ClientInfoUtilsAll from "../../../utils/native/ClientInfoUtils.tsx";
-import _modDef8890 from "../../../../_runtime/metro/08890__.js";
+import _modDef8891 from "../../../../_runtime/metro/08891__.js";
 import SpotifyUtils from "../../spotify/SpotifyUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -85,7 +85,7 @@ let closure_14 = async function _openUrl(arg0) {
           closure_131_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -414,7 +414,7 @@ export function SpotifyPlayButton(activity) {
   };
   let obj = { style: activity.style, children: null };
   let obj2 = {
-    icon: closure_9(activity(5939).Button.Icon, { source: _modDef8890 }),
+    icon: closure_9(activity(5939).Button.Icon, { source: _modDef8891 }),
     text: null,
     size: "sm",
     onPress: null,

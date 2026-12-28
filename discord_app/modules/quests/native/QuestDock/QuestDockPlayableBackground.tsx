@@ -13,8 +13,8 @@ function QuestDockBackgroundSmokeArt() {
   const stateFromStores = width(563).useStateFromStores(items, () => QuestDockStore.prevRestingQuestDockMode);
   const obj = width(563);
   const tmp5 = height;
-  const tmp7 = height(17808)(QuestDockMode.EXPANDED);
-  let size = width(17810).useSmokeArtSize();
+  const tmp7 = height(17816)(QuestDockMode.EXPANDED);
+  let size = width(17818).useSmokeArtSize();
   width = size.width;
   height = size.height;
   const items1 = [width, height];
@@ -24,21 +24,21 @@ function QuestDockBackgroundSmokeArt() {
     const items2 = [tmp.smokeArtWrapper, tmp8];
     obj3.style = items2;
     const obj4 = {
-      surface: tmp2(17810).QuestDockBountySmokeSurface.EXPANDED,
+      surface: tmp2(17818).QuestDockBountySmokeSurface.EXPANDED,
       paused: stateFromStores !== QuestDockMode.EXPANDED,
     };
-    obj3.children = jsx(tmp5(17810), {
-      surface: tmp2(17810).QuestDockBountySmokeSurface.EXPANDED,
+    obj3.children = jsx(tmp5(17818), {
+      surface: tmp2(17818).QuestDockBountySmokeSurface.EXPANDED,
       paused: stateFromStores !== QuestDockMode.EXPANDED,
     });
     tmp9 = <View style={null}>{null}</View>;
-    const tmp5Result = tmp5(17810);
+    const tmp5Result = tmp5(17818);
   }
   return tmp9;
 }
 const View = fn(17).View;
 const QuestDockMode = fn(6271).QuestDockMode;
-const expandedHeight = fn(17680).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
+const expandedHeight = fn(17688).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({ smokeArtWrapper: { position: "absolute", left: 0, bottom: 0 } });
@@ -48,10 +48,10 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestDock/Quest
 export default noop.memo(function QuestDockPlayableBackground(imageUrl) {
   let questDockPlayable;
   let token;
-  questDockPlayable = questDockPlayable(17714).useQuestDockPlayable();
+  questDockPlayable = questDockPlayable(17722).useQuestDockPlayable();
   items = [questDockPlayable.videoPreview];
   const memo = noop.useMemo(() => AssetUtils.getMimetype(questDockPlayable.videoPreview), items);
-  let obj = questDockPlayable(17714);
+  let obj = questDockPlayable(17722);
   token = questDockPlayable(5916).useToken(token(575).colors.BACKGROUND_BRAND);
   const items1 = [token];
   const memo1 = noop.useMemo(
@@ -69,12 +69,12 @@ export default noop.memo(function QuestDockPlayableBackground(imageUrl) {
     foregroundContent: null,
   };
   const obj2 = questDockPlayable(5916);
-  obj3.collapsedMediaMode = questDockPlayable(17807).QuestDockBackgroundCollapsedMediaMode.HIDDEN;
+  obj3.collapsedMediaMode = questDockPlayable(17815).QuestDockBackgroundCollapsedMediaMode.HIDDEN;
   obj3.gradientBaseColor = memo1;
   obj3.backdropColor = memo1;
   obj3.expandedHeight = expandedHeight;
   obj3.foregroundContent = <QuestDockBackgroundSmokeArt />;
-  return jsx(token(17807), {
+  return jsx(token(17815), {
     imageUrl: imageUrl.previewImageUrl,
     videoUrl: questDockPlayable.videoPreview,
     videoMimetype: memo,

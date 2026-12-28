@@ -1,10 +1,10 @@
 // discord_app/modules/integration_settings/native/WebhookEmptyIllustration.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
-import "module_20192";
-import "module_20193";
-import "module_20194";
-import "module_20195";
-import "module_20196";
+import "module_20197";
+import "module_20198";
+import "module_20199";
+import "module_20200";
+import "module_20201";
 import metadata from "../../../../discord_assets/assets/images/native/illustrations/webhook_empty_light-3x.png.js";
 
 const jsx = fn(21).jsx;
@@ -32,7 +32,7 @@ export function WebhookEmptyIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6121);
-  obj2.source = metadata(9440).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9441).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 292;
   obj2.height = 182;
   return <tmp />;

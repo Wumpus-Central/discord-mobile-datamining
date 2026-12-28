@@ -77,7 +77,7 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(11374);
+let NavigationHistoryStore = fn(11375);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
 const ChannelRecord = fn(5253);
@@ -398,11 +398,11 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
 });
 const results = [];
 let items = [
-  fn(9227).AutocompleterResultTypes.GUILD,
-  fn(9227).AutocompleterResultTypes.TEXT_CHANNEL,
-  fn(9227).AutocompleterResultTypes.GROUP_DM,
-  fn(9227).AutocompleterResultTypes.VOICE_CHANNEL,
-  fn(9227).AutocompleterResultTypes.USER,
+  fn(9228).AutocompleterResultTypes.GUILD,
+  fn(9228).AutocompleterResultTypes.TEXT_CHANNEL,
+  fn(9228).AutocompleterResultTypes.GROUP_DM,
+  fn(9228).AutocompleterResultTypes.VOICE_CHANNEL,
+  fn(9228).AutocompleterResultTypes.USER,
 ];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = {
@@ -892,14 +892,14 @@ export default noop.memo(function LaunchPad(arg0) {
       guildHistory: memo,
       visible,
     };
-    tmp59Result = closure_27(tmp43(20371), obj9);
+    tmp59Result = closure_27(tmp43(20376), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(20378).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(20383).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -932,13 +932,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(20378).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(20383).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(18411), {});
+    tmp59Result2 = closure_27(tmp43(18419), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(20391), {});
+    tmp59Result2 = closure_27(tmp43(20396), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(20392), {});
+    tmp59Result2 = closure_27(tmp43(20397), {});
   }
   tmp56 = str.trim().length > 0;
 });

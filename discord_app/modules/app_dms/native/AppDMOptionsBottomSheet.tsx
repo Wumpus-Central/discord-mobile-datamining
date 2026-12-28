@@ -33,6 +33,24 @@ export default function AppDMOptionsBottomSheet(userId) {
     }
     return AuthorizedAppsStore.getNewestTokenForApplication(id);
   });
+  let id;
+  let obj = userId(application[7]);
+  if (application != null) {
+    id = application.id;
+  }
+  let obj2 = {
+    applicationId: id,
+    projectId: null,
+    shouldFetch: true,
+    entryPoint: "bot_dm",
+    location: "AppDMOptionsBottomSheet",
+  };
+  let conjureProjectId;
+  if (application != null) {
+    conjureProjectId = application.conjureProjectId;
+  }
+  obj2.projectId = conjureProjectId;
+  const tmp5Result = channel(application[8])(obj2);
   const items1 = [channel.id, userId];
   const items2 = [application, stateFromStores];
   const callback = stateFromStores.useCallback(() => {
@@ -53,24 +71,31 @@ export default function AppDMOptionsBottomSheet(userId) {
     }
   }, items2);
   const effect = stateFromStores.useEffect(() => {
-    const response = channel(application[11]).fetch();
+    const response = channel(application[12]).fetch();
   }, []);
-  let obj2 = { startExpanded: true, backgroundStyles: tmp.sheet, children: null };
-  let obj3 = { style: tmp.content, children: null };
-  let obj4 = { hasIcons: false, children: null };
-  const obj5 = { label: null, onPress: null };
-  const intl = userId(application[15]).intl;
-  obj5.label = intl.string(userId(application[15]).t.iXAna6);
-  obj5.onPress = callback;
-  const items3 = [closure_7(userId(application[14]).TableRow, obj5)];
-  const obj6 = { label: null, onPress: null, disabled: null };
-  const intl2 = userId(application[15]).intl;
-  obj6.label = intl2.string(userId(application[15]).t.KUsDNI);
-  obj6.onPress = callback1;
-  obj6.disabled = null == stateFromStores;
-  items3[1] = closure_7(userId(application[14]).TableRow, obj6);
-  obj4.children = items3;
-  obj3.children = closure_8(userId(application[13]).TableRowGroup, obj4);
-  obj2.children = closure_7(View, obj3);
-  return closure_7(userId(application[12]).BottomSheet, obj2);
+  let obj3 = { startExpanded: true, backgroundStyles: tmp.sheet, children: null };
+  let obj4 = { style: tmp.content, children: null };
+  let tmp12Result = null;
+  if (null != tmp5Result) {
+    ({ label: obj5.label, onEdit: obj5.onPress } = tmp5Result);
+    tmp12Result = closure_7(tmp2(tmp3[15]).TableRow, { label: null, onPress: null });
+    const obj6 = { label: null, onPress: null };
+  }
+  const obj7 = { hasIcons: false, children: null };
+  const items3 = [tmp12Result, ,];
+  const obj8 = { label: null, onPress: null };
+  const intl = tmp2(tmp3[16]).intl;
+  obj8.label = intl.string(userId(application[16]).t.iXAna6);
+  obj8.onPress = callback;
+  items3[1] = closure_7(userId(application[15]).TableRow, obj8);
+  const obj15 = { label: null, onPress: null, disabled: null };
+  const intl2 = tmp2(tmp3[16]).intl;
+  obj15.label = intl2.string(userId(application[16]).t.KUsDNI);
+  obj15.onPress = callback1;
+  obj15.disabled = null == stateFromStores;
+  items3[2] = closure_7(userId(application[15]).TableRow, obj15);
+  obj7.children = items3;
+  obj4.children = closure_8(userId(application[14]).TableRowGroup, obj7);
+  obj3.children = closure_7(View, obj4);
+  return closure_7(userId(application[13]).BottomSheet, obj3);
 }

@@ -11,7 +11,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx");
 
 export function useSmartSearchRowViewability() {
-  const tmp = stateFromStores(19947)();
+  const tmp = stateFromStores(19952)();
   _require = tmp;
   items = [tmp];
   const effect = noop.useEffect(() => {
@@ -31,7 +31,7 @@ export function useSmartSearchRowViewability() {
   }, items2);
   const effect2 = noop.useEffect(
     () => () => {
-      stateFromStores(12421).setIsRowViewable(false, stateFromStores(12414));
+      stateFromStores(12423).setIsRowViewable(false, stateFromStores(12416));
     },
     [],
   );

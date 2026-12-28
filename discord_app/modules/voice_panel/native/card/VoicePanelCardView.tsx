@@ -391,16 +391,16 @@ function CardContentFreezer(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(12117);
+const VoicePanelConstants = fn(12119);
 ({
   LAYOUT_PHYSICS: closure_9,
   VoicePanelModes: closure_10,
   UI_SHOW_HIDE_PHYSICS,
   VOICE_PANEL_CHUNK_DIVISOR,
 } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(12115).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20414).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(12120).EDGE_GUTTER;
+let VoicePanelControlsModes = fn(12117).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20419).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(12122).EDGE_GUTTER;
 const isUserParticipant = fn(5592).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};

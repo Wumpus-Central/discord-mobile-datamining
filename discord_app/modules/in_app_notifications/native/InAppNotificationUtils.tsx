@@ -7,7 +7,7 @@ import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const REACTION_MILESTONE_COUNTS = fn(11383).REACTION_MILESTONE_COUNTS;
+const REACTION_MILESTONE_COUNTS = fn(11384).REACTION_MILESTONE_COUNTS;
 const Constants = fn(1071);
 ({
   AnalyticEvents: hasOwnProperty,
@@ -63,19 +63,21 @@ export function getNotificationDuration(ALERT) {
         if (constants3.BUG_REPORTER !== ALERT) {
           if (constants3.REACTION !== ALERT) {
             if (constants3.MESSAGE_REQUEST !== ALERT) {
-              if (constants3.ALERT === ALERT) {
-                return 30 * DurationsDefault.Millis.SECOND;
-              } else {
-                if (constants3.MESSAGE_REMINDER !== ALERT) {
-                  if (constants3.RESTRICTED_HOURS_WARNING !== ALERT) {
-                    if (constants3.STAGE_SPEAK_INVITE === ALERT) {
-                      return 15 * DurationsDefault.Millis.SECOND;
-                    } else if (constants3.RESTRICTED_SCHEDULE_UPDATED === ALERT) {
-                      return 7 * DurationsDefault.Millis.SECOND;
+              if (constants3.CONJURE_TURN !== ALERT) {
+                if (constants3.ALERT === ALERT) {
+                  return 30 * DurationsDefault.Millis.SECOND;
+                } else {
+                  if (constants3.MESSAGE_REMINDER !== ALERT) {
+                    if (constants3.RESTRICTED_HOURS_WARNING !== ALERT) {
+                      if (constants3.STAGE_SPEAK_INVITE === ALERT) {
+                        return 15 * DurationsDefault.Millis.SECOND;
+                      } else if (constants3.RESTRICTED_SCHEDULE_UPDATED === ALERT) {
+                        return 7 * DurationsDefault.Millis.SECOND;
+                      }
                     }
                   }
+                  return 10 * DurationsDefault.Millis.SECOND;
                 }
-                return 10 * DurationsDefault.Millis.SECOND;
               }
             }
           }

@@ -25,14 +25,14 @@ function CompactGameWidgetContent(userId) {
   let memo = noop.useMemo(() => WidgetUtils.getUniqueWidgetGames(widget), items);
   if (0 === memo.length) {
     const obj2 = { widgetType: widget.type };
-    let tmp10 = closure_7(widget(15446), obj2);
+    let tmp10 = closure_7(widget(15454), obj2);
   } else {
     tmp10 = null;
     if (userId.isMeasured) {
       let tmp3 = widget;
       let obj = dependencyMap;
       if (widgetShowsGameDetails(widget.type)) {
-        tmp3 = tmp3(15415);
+        tmp3 = tmp3(15423);
         obj = { userId, game: null, coverWidth: null, compact: true, disableInteraction: true };
         memo = memo[0];
         obj.game = memo;
@@ -48,8 +48,8 @@ function CompactGameWidgetContent(userId) {
           },
           disableInteraction: true,
         };
-        tmp2Result = closure_7(tmp3(15449), obj3);
-        const tmp3Result = tmp3(15449);
+        tmp2Result = closure_7(tmp3(15457), obj3);
+        const tmp3Result = tmp3(15457);
       }
     }
   }
@@ -86,7 +86,7 @@ function CompactApplicationWidget(widget) {
     const obj3 = { application: getOrFetchApplication };
     obj2.leadingIcon = closure_7(UserProfileApplicationWidgetIconDefault, obj3);
     const tmp11 = closure_7(UserProfileCardTitleDefault, obj2);
-    const tmp12 = surfaceConfigs[tmp(undefined, 11088).ApplicationWidgetConfigSurface.WIDGET_TOP];
+    const tmp12 = surfaceConfigs[tmp(undefined, 11089).ApplicationWidgetConfigSurface.WIDGET_TOP];
     const tmp4Result = UserProfileCardTitleDefault;
     let layout;
     if (tmp12 != null) {
@@ -101,8 +101,8 @@ function CompactApplicationWidget(widget) {
       compact: true,
       disableInteraction: true,
     };
-    const tmpResult = tmp(15454);
-    obj4.resolveFieldValue = tmp(11089).bindResolveFieldValue(resolutionContext);
+    const tmpResult = tmp(15462);
+    obj4.resolveFieldValue = tmp(11090).bindResolveFieldValue(resolutionContext);
     obj4.numberFormat = tmp6;
     let renderTopLayoutResult = tmpResult.renderTopLayout(obj4);
     if (renderTopLayoutResult == null) {
@@ -227,7 +227,7 @@ function ManaDragAndDropWidgetReorderActionSheet(currentUserId) {
   return closure_8(tmp3, obj);
 }
 const View = fn(17).View;
-const widgetShowsGameDetails = fn(8030).widgetShowsGameDetails;
+const widgetShowsGameDetails = fn(8032).widgetShowsGameDetails;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -252,12 +252,12 @@ export default function UserProfileWidgetReorderActionSheet(returnFocusRef) {
   items = [AuthenticationStore];
   const currentUserId = widgets(504).useStateFromStores(items, () => id.getId());
   const obj = widgets(504);
-  widgets = widgets(15479).useBoardWidgets(currentUserId);
+  widgets = widgets(15487).useBoardWidgets(currentUserId);
   const items1 = [widgets];
   const widgetKeys = noop.useMemo(() => widgets.map((getUniqueKey) => getUniqueKey.getUniqueKey()), items1);
-  const obj2 = widgets(15479);
+  const obj2 = widgets(15487);
   return closure_7(
-    widgets(15442).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet")
+    widgets(15450).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet")
       ? ManaDragAndDropWidgetReorderActionSheet
       : CustomDragAndDropWidgetReorderActionSheet,
     { currentUserId, widgets, widgetKeys, returnFocusRef: returnFocusRef.returnFocusRef },

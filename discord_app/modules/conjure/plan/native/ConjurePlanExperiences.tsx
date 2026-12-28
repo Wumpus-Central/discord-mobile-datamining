@@ -268,12 +268,12 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
-  frame: fn(8100).GameControllerIcon,
-  overlay_widget: fn(12840).WindowTopIcon,
-  user_widget: fn(10884).UserCircleIcon,
-  bot: fn(12609).RobotIcon,
-  commands: fn(12609).RobotIcon,
-  automod: fn(11335).ShieldIcon,
+  frame: fn(8101).GameControllerIcon,
+  overlay_widget: fn(12842).WindowTopIcon,
+  user_widget: fn(10885).UserCircleIcon,
+  bot: fn(12611).RobotIcon,
+  commands: fn(12611).RobotIcon,
+  automod: fn(11336).ShieldIcon,
 };
 const createStyles = fn(5398);
 let obj3 = {

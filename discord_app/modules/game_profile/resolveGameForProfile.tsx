@@ -38,7 +38,7 @@ let closure_6 = async function _resolveGameForProfile(arg0) {
           let application2;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp5) {

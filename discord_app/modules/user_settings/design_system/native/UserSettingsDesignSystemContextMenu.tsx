@@ -6,12 +6,12 @@ import components_Button_Button from "../../../../design/components/Button/nativ
 import _modDef6144 from "../../../../../_runtime/metro/06144__.js";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import _modDef7629 from "../../../../../_runtime/metro/07629__.js";
-import _modDef8652 from "../../../../../_runtime/metro/08652__.js";
-import _modDef12461 from "../../../../../_runtime/metro/12461__.js";
-import _modDef12466 from "../../../../../_runtime/metro/12466__.js";
-import _modDef14270 from "../../../../../_runtime/metro/14270__.js";
-import _modDef18448 from "../../../../../_runtime/metro/18448__.js";
-import _modDef18449 from "../../../../../_runtime/metro/18449__.js";
+import _modDef8653 from "../../../../../_runtime/metro/08653__.js";
+import _modDef12463 from "../../../../../_runtime/metro/12463__.js";
+import _modDef12468 from "../../../../../_runtime/metro/12468__.js";
+import _modDef14272 from "../../../../../_runtime/metro/14272__.js";
+import _modDef18456 from "../../../../../_runtime/metro/18456__.js";
+import _modDef18457 from "../../../../../_runtime/metro/18457__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -51,7 +51,7 @@ function DemoContextMenu(align) {
             IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "1f3fc",
+            action: "2026-09-declarative-notification-settings-redesign",
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -75,7 +75,7 @@ function DemoContextMenu(align) {
           IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "1f3fc",
+          action: "2026-09-declarative-notification-settings-redesign",
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -110,14 +110,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef14270,
+  _modDef14272,
   _modDef7629,
-  _modDef8652,
-  _modDef12466,
+  _modDef8653,
+  _modDef12468,
   _modDef6144,
-  _modDef18448,
-  _modDef18449,
-  _modDef12461,
+  _modDef18456,
+  _modDef18457,
+  _modDef12463,
 ];
 let closure_8 = [
   "Launch Probe!",

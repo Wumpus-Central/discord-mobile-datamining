@@ -140,7 +140,7 @@ function useMediaShareActions(source) {
                 dependencyMap = 1;
                 v2 = 2;
                 c3 = 1;
-                const obj5 = { value: tmp3(9208).copyImageToClipboard(sourceURI), done: false };
+                const obj5 = { value: tmp3(9209).copyImageToClipboard(sourceURI), done: false };
                 return obj5;
               }
               const obj6 = v2(5834);
@@ -150,7 +150,7 @@ function useMediaShareActions(source) {
               dependencyMap = 0;
               const intl = tmp3(1114).intl;
               tmp3(6115).presentFailedToast(intl.string(tmp3(1114).t.PTPbjx));
-              const MediaViewerAnalytics2 = tmp3(9107).MediaViewerAnalytics;
+              const MediaViewerAnalytics2 = tmp3(9108).MediaViewerAnalytics;
               const obj8 = { url: closure_128_8, success: false };
               const result = MediaViewerAnalytics2.trackMediaViewerImageCopied(obj8);
               const obj4 = tmp3(6115);
@@ -158,12 +158,12 @@ function useMediaShareActions(source) {
               c3 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              tmp3(9208).presentImageCopied();
-              const MediaViewerAnalytics = tmp3(9107).MediaViewerAnalytics;
+              tmp3(9209).presentImageCopied();
+              const MediaViewerAnalytics = tmp3(9108).MediaViewerAnalytics;
               const obj9 = { url: closure_128_8, success: true };
               const result1 = MediaViewerAnalytics.trackMediaViewerImageCopied(obj9);
               dependencyMap = 0;
-              const obj = tmp3(9208);
+              const obj = tmp3(9209);
             }
             dependencyMap = 0;
             c3 = 3;
@@ -235,7 +235,7 @@ function useMediaShareActions(source) {
             message: stateFromStores,
             source: "media-viewer",
             initialSelectedDestinations: "t",
-            forwardOptions: "Application ID",
+            forwardOptions: "Reward Configuration",
           };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
@@ -248,7 +248,7 @@ function useMediaShareActions(source) {
           message: stateFromStores,
           source: "media-viewer",
           initialSelectedDestinations: "t",
-          forwardOptions: "Application ID",
+          forwardOptions: "Reward Configuration",
         };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
@@ -279,7 +279,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12573, dependencyMap.paths), closure_12, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12575, dependencyMap.paths), closure_12, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;

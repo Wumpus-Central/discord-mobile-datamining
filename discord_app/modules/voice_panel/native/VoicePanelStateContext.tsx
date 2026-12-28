@@ -3,8 +3,8 @@ import VoicePanelCardLayoutManagerDefault from "card/VoicePanelCardLayoutManager
 import VoicePanelPIPHandoffDefault from "pip/VoicePanelPIPHandoff.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const VoicePanelModes = fn(12117).VoicePanelModes;
-const VoicePanelControlsConstants = fn(12115);
+const VoicePanelModes = fn(12119).VoicePanelModes;
+const VoicePanelControlsConstants = fn(12117);
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
@@ -66,12 +66,12 @@ const obj = {
   sheetExitProgress: null,
   showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101",
   showFloatingCTA: null,
-  streamOutputSinkStack: "\u{1F995}",
-  windowDimensions: 10,
-  wrapperDimensions: 305,
-  useReducedMotion: "/developers",
-  wrapperOffset: null,
-  pipHandoff: "/developers/teams",
+  streamOutputSinkStack: "\u{1F982}",
+  windowDimensions: 8,
+  wrapperDimensions: 300,
+  useReducedMotion: "72%",
+  wrapperOffset: "/developers",
+  pipHandoff: null,
 };
 let ReanimatedHelperTypes = fn(7609);
 obj.connected = ReanimatedHelperTypes.createFakeSharedValue(false);
@@ -121,7 +121,7 @@ obj.dockPressProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7609);
 obj.dockPressed = ReanimatedHelperTypes.createFakeSharedValue(false);
 obj.dockPTTMeasureHostRef = { current: null };
-obj.dismissToPIPGestureRef = { current: "useEffect" };
+obj.dismissToPIPGestureRef = { current: "isArray" };
 ReanimatedHelperTypes = fn(7609);
 obj.dragScrolling = ReanimatedHelperTypes.createFakeSharedValue(false);
 ReanimatedHelperTypes = fn(7609);
@@ -160,7 +160,7 @@ obj.layoutManager = new VoicePanelCardLayoutManagerDefault("invalid");
 ReanimatedHelperTypes = fn(7609);
 obj.mode = ReanimatedHelperTypes.createFakeSharedValue(VoicePanelModes.PANEL);
 ReanimatedHelperTypes = fn(7609);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12118).MorphablePanelModes.PANEL);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12120).MorphablePanelModes.PANEL);
 const obj2 = {
   mode: VoicePanelControlsModes.FLOATING_DEFAULT,
   locked: false,

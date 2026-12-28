@@ -47,15 +47,15 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  const allGuildProfileGames = id(15067).useAllGuildProfileGames(profile);
-  let obj = id(15067);
+  const allGuildProfileGames = id(15073).useAllGuildProfileGames(profile);
+  let obj = id(15073);
   const intl = id(1114).intl;
-  const obj2 = id(8911);
+  const obj2 = id(8912);
   items = [id];
   const str = intl.format(id(1114).t.vuAVo7, { serverName: profile.name });
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(9579, dependencyMap.paths), "GuildProfileActionSheet:" + id, { guildId: id });
+    obj.openLazy(asyncRequireImpl(9580, dependencyMap.paths), "GuildProfileActionSheet:" + id, { guildId: id });
   }, items);
   const obj3 = {
     ref: obj2.useBottomSheetRef().bottomSheetRef,

@@ -369,11 +369,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = {
-      accessibilityHint: "fileBytes",
-      accessibilityActions: "AnalyticEvents",
-      onAccessibilityAction: "AnalyticEvents",
-    };
+    obj = { accessibilityHint: "tag", accessibilityActions: "code", onAccessibilityAction: "default" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

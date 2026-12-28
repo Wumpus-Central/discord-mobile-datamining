@@ -245,14 +245,14 @@ let closure_21 = async function _loadEarlyCache(arg0) {
             let resolved = Promise.resolve({});
           } else {
             resolved = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: user_settings", async () =>
-              closure_1(9970).getAll(closure_1_0),
+              closure_1(9971).getAll(closure_1_0),
             );
           }
           if (null == closure_0) {
             let resolved1 = Promise.resolve([]);
           } else {
             resolved1 = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: read_states", async () =>
-              closure_1(9971).getAll(closure_1_0),
+              closure_1(9972).getAll(closure_1_0),
             );
           }
           if (null == closure_0) {
@@ -260,11 +260,11 @@ let closure_21 = async function _loadEarlyCache(arg0) {
             const _Promise5 = allResult.Promise;
           } else {
             resolveResult = AppStartPerformanceDefault.timeAsync("\u{1F4BE}", "cache: user_guild_settings", async () =>
-              closure_1(9972).getAll(closure_1_0),
+              closure_1(9973).getAll(closure_1_0),
             );
           }
-          timeRequireDefault("AllCacheStores", () => closure_1_0(9974));
-          timeRequireDefault("MobileAppDatabaseManager", () => closure_1_0(10004));
+          timeRequireDefault("AllCacheStores", () => closure_1_0(9975));
+          timeRequireDefault("MobileAppDatabaseManager", () => closure_1_0(10005));
           items = [
             result,
             measureAsyncResult,
@@ -542,7 +542,7 @@ let closure_23 = async function _loadInitialGuilds(arg0) {
                 const obj6 = {
                   value: TryLoad.tryLoadAsync(async () =>
                     closure_1(10).timeAsync("\u{1F4BE}", "cache: guilds", async () =>
-                      closure_2_1(10010).getAsync(closure_1_0),
+                      closure_2_1(10011).getAsync(closure_1_0),
                     ),
                   ),
                   done: false,
@@ -595,7 +595,7 @@ let closure_23 = async function _loadInitialGuilds(arg0) {
               c7 = 1;
               const obj13 = {
                 value: closure_133_0(closure_133_2[25]).tryLoadAsync(async () =>
-                  closure_1(10010).getOneAsync(closure_1_0, dependencyMap),
+                  closure_1(10011).getOneAsync(closure_1_0, dependencyMap),
                 ),
                 done: false,
               };
@@ -780,7 +780,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
                     let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync(
                       "\u{1F4BE}",
                       "cache: cache_version",
-                      async () => closure_2_1(10014).okAsync(closure_1_0),
+                      async () => closure_2_1(10015).okAsync(closure_1_0),
                     );
                     const obj = closure_2_1(initialGuildId[14]);
                   } else {
@@ -797,7 +797,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
                     let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync(
                       "\u{1F4BE}",
                       "cache: lazy guilds",
-                      async () => closure_2_1(10010).getAsync(closure_1_0),
+                      async () => closure_2_1(10011).getAsync(closure_1_0),
                     );
                     const obj = closure_2_1(initialGuildId[14]);
                   }
@@ -811,7 +811,7 @@ let closure_25 = async function _loadLateLazyCache(arg0) {
                   let timeAsyncResult = closure_2_1(initialGuildId[14]).timeAsync(
                     "\u{1F4BE}",
                     "cache: basic_channels",
-                    async () => closure_2_1(10008).getAsync(closure_1_0),
+                    async () => closure_2_1(10009).getAsync(closure_1_0),
                   );
                   const obj2 = closure_2_1(initialGuildId[14]);
                 } else {
@@ -1066,7 +1066,7 @@ function resumeFluxAndSocket(arg0) {
   const Emitter = initializeDefault.Emitter;
   Emitter.batched(() => {
     try {
-      f148495();
+      f148667();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         c2 = true;
@@ -1307,13 +1307,13 @@ prototype["loadCacheAsync"] = function loadCacheAsync(arg0, arg1) {
                 c5 = 1;
                 const obj11 = {
                   value: (function dontLoadLateLazyCache() {
-                    const f148495 = () => closure_1(_true[24]).dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
+                    const f148667 = () => closure_1(_true[24]).dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
                     const socket = closure_5.getSocket();
                     dependencyMap = false;
                     const Emitter = socket(504).Emitter;
                     Emitter.batched(() => {
                       try {
-                        f148495();
+                        f148667();
                         dispatcher = dispatcher.dispatcher;
                         if (dispatcher.hasStuffToDispatchNow()) {
                           c2 = true;

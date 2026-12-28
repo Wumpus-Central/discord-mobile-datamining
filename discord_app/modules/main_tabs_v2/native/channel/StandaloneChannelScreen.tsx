@@ -9,10 +9,10 @@ require = fn;
 function Header(channelId) {
   channelId = channelId.channelId;
   ({ screenIndex, guildId } = channelId);
-  const frame = channelId.frame;
+  ({ isNavigationScreen, frame } = channelId);
   ({ showCreateThread, onBackPress } = channelId);
   const backgroundStyle = channelId.backgroundStyle;
-  ({ isNavigationScreen, isBackEnabled, measureNavigationTTI, hideBottomBorder } = channelId);
+  ({ isBackEnabled, measureNavigationTTI, hideBottomBorder } = channelId);
   let tmp = closure_15();
   const headerWrapper = tmp;
   const top = guildId(frame[9])().top;
@@ -95,11 +95,11 @@ function Header(channelId) {
         return application_id(PressableNavigatorBackIcon.PressableNavigatorBackIcon, obj);
       },
     };
-    let tmp10Result3 = closure_12(tmp5(tmp3[15]).ContextMenu, obj3);
+    let tmp10Result3 = closure_12(tmp5(frame[15]).ContextMenu, obj3);
     let tmp10 = closure_12;
   } else {
     const obj4 = { onPress: onBackPress };
-    tmp10Result3 = closure_12(tmp5(tmp3[16]).PressableNavigatorBackIcon, obj4);
+    tmp10Result3 = closure_12(tmp5(frame[16]).PressableNavigatorBackIcon, obj4);
     tmp10 = closure_12;
   }
   let tmp10Result = null;
@@ -116,20 +116,26 @@ function Header(channelId) {
   let tmp10Result4 = null;
   if (!showCreateThread) {
     const obj7 = { channelId };
-    tmp10Result4 = tmp10(tmp5(tmp3[18]).PinotMemberNoticeHeaderArrow, obj7);
+    tmp10Result4 = tmp10(tmp5(frame[18]).PinotMemberNoticeHeaderArrow, obj7);
   }
   const obj8 = { children: null };
   const obj9 = { children: null };
   items6[1] = tmp10Result4;
   items6[2] = tmp10(guildId(frame[19]), { channelId, isNavigationScreen, screenIndex, showCreateThread });
-  items6[3] = tmp10(guildId(frame[20]), { containerStyle: tmp.actions, channelId, screenIndex, showCreateThread });
+  items6[3] = tmp10(guildId(frame[20]), {
+    containerStyle: tmp.actions,
+    channelId,
+    screenIndex,
+    isNavigationScreen,
+    showCreateThread,
+  });
   obj9.children = items6;
   items5[1] = closure_13(channelId(frame[17]).LayerScope, obj9);
   obj8.children = items5;
   const tmp11Result = closure_13(closure_14, obj8);
   if (measureNavigationTTI) {
     const obj11 = { name: "channel_header", tracking: "include", style: memo, children: tmp11Result };
-    let tmp10Result5 = tmp10(tmp5(tmp3[21]).NavTTIView, obj11);
+    let tmp10Result5 = tmp10(tmp5(frame[21]).NavTTIView, obj11);
   } else {
     const obj12 = { style: memo, children: tmp11Result };
     tmp10Result5 = tmp10(backgroundStyle, obj12);
@@ -141,7 +147,7 @@ function Header(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const MainTabsV2Constants = fn(9286);
+const MainTabsV2Constants = fn(9287);
 ({ ONYX_BORDER_WIDTH, MIN_HEADER_HEIGHT: closure_6 } = MainTabsV2Constants);
 const Constants = fn(1071);
 ({
@@ -431,7 +437,7 @@ export default noop.memo(function StandaloneChannelScreen(guildId) {
                   container = tmp.container;
                 }
                 const obj16 = { style: container, children: null };
-                const obj17 = { channel: stateFromStores };
+                const obj17 = { channel: stateFromStores, isActive };
                 obj16.children = onBackPress(tmp6(isNavigationScreen[41]), obj17);
                 items8[2] = onBackPress(showCreateThread, obj16);
                 obj13.children = items8;

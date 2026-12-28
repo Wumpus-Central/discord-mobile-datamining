@@ -11,8 +11,8 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import ConjurePreviewPauseStore from "ConjurePreviewPauseStore.tsx";
 
 require = fn;
-function leaveConjureBuilderPreviewFrames(projectId) {
-  const project = ConjureProjectStore.getProject(projectId);
+function leaveConjureBuilderPreviewFrames(c1) {
+  const project = ConjureProjectStore.getProject(c1);
   let prop;
   if (project != null) {
     prop = project.preview_application_id;
@@ -76,16 +76,16 @@ export function setBuilderPreviewMobile(enabled) {
 export function setBuilderPreviewLandscape(landscape) {
   DispatcherDefault.dispatch({ type: "CONJURE_BUILDER_PREVIEW_LANDSCAPE_SET", landscape });
 }
-export function pauseConjurePreview(projectId, id) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true });
-  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true };
+export function pauseConjurePreview(c1, id) {
+  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: true });
+  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: true };
   leaveFrame.leaveFrame(id);
-  leaveConjureBuilderPreviewFrames(projectId);
+  leaveConjureBuilderPreviewFrames(importDefault);
 }
 export { leaveConjureBuilderPreviewFrames };
-export function resumeConjurePreview(projectId) {
-  if (ConjurePreviewPauseStore.isPaused(projectId)) {
-    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: false };
+export function resumeConjurePreview(c1) {
+  if (ConjurePreviewPauseStore.isPaused(importDefault)) {
+    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: false };
     DispatcherDefault.dispatch(obj2);
   }
 }

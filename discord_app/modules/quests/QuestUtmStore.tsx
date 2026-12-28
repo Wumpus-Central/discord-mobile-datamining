@@ -2,13 +2,13 @@
 import 00560__ from "../../../_runtime/metro/00560__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
-const obj = module_560.create((arg0) => {
+let obj = module_560.create((arg0) => {
   state = arg0;
-  return {
+  obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "backgroundColor",
-    utmCampaignCurrent: "test",
-    utmContentCurrent: "replace",
+    utmMediumCurrent: "code",
+    utmCampaignCurrent: "position",
+    utmContentCurrent: "flex",
     setUtmCurrentContext(utmSourceCurrent) {
       return state({ utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent });
     },
@@ -16,6 +16,7 @@ const obj = module_560.create((arg0) => {
       return state.getState();
     }
   };
+  return obj;
 });
 const result = size.fileFinishedImporting("modules/quests/QuestUtmStore.tsx");
 

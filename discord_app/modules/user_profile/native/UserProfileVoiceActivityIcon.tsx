@@ -56,5 +56,5 @@ export default function UserProfileVoiceActivityIcon(channel) {
     }
   }
   const merged5 = Object.assign(merged);
-  return jsx(channel(9311).PhoneCallIcon, {});
+  return jsx(channel(9312).PhoneCallIcon, {});
 }

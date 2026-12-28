@@ -3,17 +3,18 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
+import GuildSettingsActionCreatorsDefault from "../../guild_settings/GuildSettingsActionCreators.tsx";
 import AutomodRuleUtils from "../AutomodRuleUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const useAutomodRulesList = fn(20919).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20921);
+const useAutomodRulesList = fn(20924).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20926);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } =
   GuildSettingsAutomodRuleStore);
-const MAX_RULE_NAME_LENGTH = fn(13030).MAX_RULE_NAME_LENGTH;
+const MAX_RULE_NAME_LENGTH = fn(13032).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = "automod-delete-rule";
@@ -31,12 +32,15 @@ export default function GuildSettingsAutomodRule(guildId) {
   let rulesByTriggerType;
   let hasChanges;
   let isLoading;
+  closure_12 = undefined;
+  let memo;
   let ref;
   closure_16 = undefined;
-  let callback;
-  let name;
+  closure_17 = undefined;
   let callback1;
-  const tmp = ref();
+  let name;
+  let callback2;
+  const tmp = memo();
   const navigation = guildId(rulesByTriggerType[9]).useNavigation();
   const tmp5 = hasChanges(guildId);
   rulesByTriggerType = tmp5.rulesByTriggerType;
@@ -51,14 +55,42 @@ export default function GuildSettingsAutomodRule(guildId) {
   const errorMessage = tmp7.errorMessage;
   const saveEditingRule = tmp7.saveEditingRule;
   const cancelEditingRule = tmp7.cancelEditingRule;
+  let applicationId = null;
+  if (null != editingRule) {
+    applicationId = null;
+    if (tmp2Result.isRuleApplicationFilter(editingRule)) {
+      applicationId = editingRule.triggerMetadata.applicationId;
+    }
+    tmp2Result = tmp2(tmp3[10]);
+  }
+  items = [cancelEditingRule];
+  const callback = editingRule.useCallback(() => {
+    cancelEditingRule();
+    GuildSettingsActionCreatorsDefault.close();
+  }, items);
+  const tmp11 = navigation(rulesByTriggerType[12])({
+    applicationId,
+    shouldFetch: null != applicationId,
+    entryPoint: "automod",
+    location: "GuildSettingsAutomodRule",
+    onBeforeOpen: callback,
+  });
+  closure_12 = tmp11;
   let obj = guildId(rulesByTriggerType[9]);
-  closure_12 = guildId(rulesByTriggerType[10]).useIsUndeletableMentionSpamRule(guildId, triggerType);
-  const DeveloperMode = guildId(rulesByTriggerType[11]).DeveloperMode;
+  let obj2 = {
+    applicationId,
+    shouldFetch: null != applicationId,
+    entryPoint: "automod",
+    location: "GuildSettingsAutomodRule",
+    onBeforeOpen: callback,
+  };
+  guildId(rulesByTriggerType[13]).useIsUndeletableMentionSpamRule(guildId, triggerType);
+  const DeveloperMode = tmp2(tmp3[14]).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  items = [rulesByTriggerType];
-  const memo = editingRule.useMemo(() => AutomodRuleUtils.getRulesFromTriggerTypeMap(rulesByTriggerType), items);
+  const items1 = [rulesByTriggerType];
+  memo = editingRule.useMemo(() => AutomodRuleUtils.getRulesFromTriggerTypeMap(rulesByTriggerType), items1);
   ref = editingRule.useRef(null);
-  const items1 = [errorMessage];
+  const items2 = [errorMessage];
   const effect = editingRule.useEffect(() => {
     if (null != errorMessage) {
       const current = ref.current;
@@ -66,26 +98,26 @@ export default function GuildSettingsAutomodRule(guildId) {
         current.scrollTo({ y: 0, animated: true });
       }
     }
-  }, items1);
-  const items2 = [cancelEditingRule];
-  const effect1 = editingRule.useEffect(() => cancelEditingRule, items2);
-  const tmp13 = removeRule(editingRule.useState(false), 2);
-  closure_15 = tmp13[1];
-  let tmp14 = null != editingRule;
-  if (tmp14) {
-    tmp14 = !tmp2(tmp3[12]).isBackendPersistedRule(editingRule);
-    const tmp2Result = tmp2(tmp3[12]);
+  }, items2);
+  const items3 = [cancelEditingRule];
+  const effect1 = editingRule.useEffect(() => cancelEditingRule, items3);
+  const tmp17 = removeRule(editingRule.useState(false), 2);
+  closure_16 = tmp17[1];
+  let tmp18 = null != editingRule;
+  if (tmp18) {
+    tmp18 = !tmp2(tmp3[10]).isBackendPersistedRule(editingRule);
+    const tmp2Result5 = tmp2(tmp3[10]);
   }
-  let tmp15 = hasChanges;
+  let tmp19 = hasChanges;
   if (!hasChanges) {
-    tmp15 = tmp14;
+    tmp19 = tmp18;
   }
-  if (tmp15) {
-    tmp15 = !tmp13[0];
+  if (tmp19) {
+    tmp19 = !tmp17[0];
   }
-  closure_16 = tmp15;
-  const items3 = [saveEditingRule, memo, updateRule, navigation];
-  callback = obj3.useCallback(
+  closure_17 = tmp19;
+  const items4 = [saveEditingRule, memo, updateRule, navigation];
+  callback1 = obj3.useCallback(
     updateRule(function* () {
       if (c3 === 2) {
         c3 = 3;
@@ -143,14 +175,14 @@ export default function GuildSettingsAutomodRule(guildId) {
         }
       }
     }),
-    items3,
+    items4,
   );
   name = undefined;
   if (editingRule != null) {
     name = editingRule.name;
   }
-  const items4 = [hasChanges, name];
-  callback1 = obj3.useCallback(() => {
+  const items5 = [hasChanges, name];
+  callback2 = obj3.useCallback(() => {
     if (hasChanges) {
       let _Promise1 = new _Promise((arg0) => {
         closure_0 = arg0;
@@ -162,41 +194,41 @@ export default function GuildSettingsAutomodRule(guildId) {
           onConfirm: null,
           onCloseCallback: null,
         };
-        const intl = guildId(rulesByTriggerType[14]).intl;
-        obj2.title = intl.string(guildId(rulesByTriggerType[14]).t.kknTmH);
-        const intl2 = guildId(rulesByTriggerType[14]).intl;
-        obj2.content = intl2.format(guildId(rulesByTriggerType[14]).t["ff/gx7"], { ruleName });
-        const intl3 = guildId(rulesByTriggerType[14]).intl;
-        obj2.confirmText = intl3.string(guildId(rulesByTriggerType[14]).t["cY+Oob"]);
+        const intl = guildId(rulesByTriggerType[16]).intl;
+        obj2.title = intl.string(guildId(rulesByTriggerType[16]).t.kknTmH);
+        const intl2 = guildId(rulesByTriggerType[16]).intl;
+        obj2.content = intl2.format(guildId(rulesByTriggerType[16]).t["ff/gx7"], { ruleName });
+        const intl3 = guildId(rulesByTriggerType[16]).intl;
+        obj2.confirmText = intl3.string(guildId(rulesByTriggerType[16]).t["cY+Oob"]);
         obj2.onConfirm = function onConfirm() {
           return closure_0(true);
         };
         obj2.onCloseCallback = function onCloseCallback() {
           return closure_0(false);
         };
-        guildId(rulesByTriggerType[13]).showConfirmModal(obj2);
+        guildId(rulesByTriggerType[15]).showConfirmModal(obj2);
       });
     } else {
       _Promise1 = _Promise.resolve(true);
     }
     return _Promise1;
-  }, items4);
-  const items5 = [navigation, isLoading, tmp15, callback, callback1, name];
+  }, items5);
+  const items6 = [navigation, isLoading, tmp19, callback1, callback2, name];
   const effect2 = obj3.useEffect(() => {
     if (isLoading) {
       let fn = () => null;
     } else {
-      fn = NavigatorHeader.getHeaderConditionalBackButton(callback1);
+      fn = NavigatorHeader.getHeaderConditionalBackButton(callback2);
     }
     const obj2 = { headerLeft: fn, headerRight: null, headerTitle: null };
     if (isLoading) {
-      let fn2 = () => saveEditingRule(guildId(rulesByTriggerType[15]).HeaderSubmittingIndicator, {});
-    } else if (closure_16) {
+      let fn2 = () => saveEditingRule(guildId(rulesByTriggerType[17]).HeaderSubmittingIndicator, {});
+    } else if (closure_17) {
       fn2 = () => {
         const obj = { onPress, text: null };
-        const intl = guildId(rulesByTriggerType[14]).intl;
-        obj.text = intl.string(guildId(rulesByTriggerType[14]).t["R3BPH+"]);
-        return saveEditingRule(guildId(rulesByTriggerType[16]).HeaderActionButton, obj);
+        const intl = guildId(rulesByTriggerType[16]).intl;
+        obj.text = intl.string(guildId(rulesByTriggerType[16]).t["R3BPH+"]);
+        return saveEditingRule(guildId(rulesByTriggerType[18]).HeaderActionButton, obj);
       };
     }
     obj2.headerRight = fn2;
@@ -206,37 +238,37 @@ export default function GuildSettingsAutomodRule(guildId) {
         str = "";
       }
       const obj = { title: str, subtitle: null };
-      const intl = guildId(rulesByTriggerType[14]).intl;
-      obj.subtitle = intl.string(guildId(rulesByTriggerType[14]).t.uRelgx);
-      return saveEditingRule(guildId(rulesByTriggerType[15]).NavigatorHeader, obj);
+      const intl = guildId(rulesByTriggerType[16]).intl;
+      obj.subtitle = intl.string(guildId(rulesByTriggerType[16]).t.uRelgx);
+      return saveEditingRule(guildId(rulesByTriggerType[17]).NavigatorHeader, obj);
     };
     navigation.setOptions(obj2);
-  }, items5);
-  let tmp27Result2 = null;
+  }, items6);
+  let tmp33Result2 = null;
   if (null != editingRule) {
-    tmp27Result2 = null;
+    tmp33Result2 = null;
     if (editingRule.triggerType === triggerType) {
       let obj4 = { ref, contentContainerStyle: guildId.contentContainerStyle, children: null };
-      let obj5 = { style: tmp.stack, spacing: navigation(tmp3[8]).space.PX_24, children: null };
-      let tmp29Result = null != errorMessage;
-      if (tmp29Result) {
+      let obj5 = { style: tmp.stack, spacing: tmp10(tmp3[8]).space.PX_24, children: null };
+      let tmp35Result = null != errorMessage;
+      if (tmp35Result) {
         let obj6 = {
           variant: "body-sm/normal",
           color: "text-feedback-critical",
           accessibilityLiveRegion: "polite",
           children: errorMessage,
         };
-        tmp29Result = tmp29(tmp2(tmp3[19]).Text, obj6);
+        tmp35Result = tmp35(tmp2(tmp3[21]).Text, obj6);
       }
-      const items6 = [tmp29Result, , , , , ,];
-      const result = tmp2(tmp3[12]).isRuleApplicationFilter(editingRule);
-      let tmp29Result3 = !result;
+      const items7 = [tmp35Result, , , , , , ,];
+      const result = tmp2(tmp3[10]).isRuleApplicationFilter(editingRule);
+      let tmp35Result4 = !result;
       if (!result) {
         const obj7 = { label: null, placeholder: null, maxLength: null, value: null, onChange: null };
-        let intl = tmp2(tmp3[14]).intl;
-        obj7.label = intl.string(tmp2(tmp3[14]).t.WVAHxF);
-        let intl2 = tmp2(tmp3[14]).intl;
-        obj7.placeholder = intl2.string(tmp2(tmp3[14]).t["5AO43K"]);
+        let intl = tmp2(tmp3[16]).intl;
+        obj7.label = intl.string(tmp2(tmp3[16]).t.WVAHxF);
+        let intl2 = tmp2(tmp3[16]).intl;
+        obj7.placeholder = intl2.string(tmp2(tmp3[16]).t["5AO43K"]);
         obj7.maxLength = errorMessage;
         obj7.value = editingRule.name;
         obj7.onChange = function onChange(name) {
@@ -247,17 +279,17 @@ export default function GuildSettingsAutomodRule(guildId) {
             setEditingRule(obj, true);
           }
         };
-        tmp29Result3 = tmp29(tmp2(tmp3[20]).TextInput, obj7);
+        tmp35Result4 = tmp35(tmp2(tmp3[22]).TextInput, obj7);
       }
       function handleChangeRule(id) {
         if (!isLoading) {
           setEditingRule(id, true);
         }
       }
-      items6[1] = tmp29Result3;
+      items7[1] = tmp35Result4;
       const obj8 = { label: null, value: null, onValueChange: null, start: true, end: true };
-      let intl3 = tmp2(tmp3[14]).intl;
-      obj8.label = intl3.string(tmp2(tmp3[14]).t.WrleYK);
+      let intl3 = tmp2(tmp3[16]).intl;
+      obj8.label = intl3.string(tmp2(tmp3[16]).t.WrleYK);
       obj8.value = editingRule.enabled;
       obj8.onValueChange = function onValueChange(enabled) {
         const obj = {};
@@ -267,47 +299,110 @@ export default function GuildSettingsAutomodRule(guildId) {
           setEditingRule(obj, true);
         }
       };
-      items6[2] = saveEditingRule(tmp2(tmp3[21]).TableSwitchRow, obj8);
+      items7[2] = saveEditingRule(tmp2(tmp3[23]).TableSwitchRow, obj8);
       const obj9 = {
         rule: editingRule,
         onChangeRule: handleChangeRule,
         onValidityChange(arg0) {
-          return closure_15(!arg0);
+          return closure_16(!arg0);
         },
       };
-      items6[3] = saveEditingRule(navigation(tmp3[22]), obj9);
+      items7[3] = saveEditingRule(tmp10(tmp3[24]), obj9);
       const obj10 = { rule: editingRule, onChangeRule: handleChangeRule };
-      items6[4] = saveEditingRule(navigation(tmp3[23]), obj10);
+      items7[4] = saveEditingRule(tmp10(tmp3[25]), obj10);
       const obj11 = { rule: editingRule, onChangeRule: handleChangeRule };
-      items6[5] = saveEditingRule(navigation(tmp3[24]), obj11);
-      let tmp27Result = !tmp14;
-      if (!tmp14) {
-        const obj12 = { variant: "danger", label: null, onPress: null, disabled: null };
-        let intl4 = tmp2(tmp3[14]).intl;
-        obj12.label = intl4.string(tmp2(tmp3[14]).t["92m/01"]);
-        obj12.onPress = function handleDeleteRule() {
+      items7[5] = saveEditingRule(tmp10(tmp3[26]), obj11);
+      let tmp35Result5 = null;
+      if (null != tmp11) {
+        const obj12 = { hasIcons: true, children: null };
+        const obj13 = { icon: null, label: null, trailing: null, onPress: null };
+        const obj14 = { IconComponent: tmp2(tmp3[30]).MagicWandIcon };
+        obj13.icon = tmp35(tmp2(tmp3[29]).TableRowIcon, obj14);
+        obj13.label = tmp11.label;
+        obj13.trailing = tmp35(tmp2(tmp3[31]).TableRowArrow, {});
+        obj13.onPress = updateRule(function* () {
+          if (c2 === 2) {
+            c2 = 3;
+            throw new TypeError("Generator functions may not be called on executing generators");
+          } else if (tmp3 === 3) {
+            if (arg0 === 1) {
+              throw value;
+            } else if (arg0 === 2) {
+              const obj2 = { value, done: true };
+              return obj2;
+            } else {
+              return { value: "JSON", done: null };
+            }
+          } else {
+            try {
+              c2 = 2;
+              if (0 === c1) {
+                if (arg0 === 1) {
+                  c2 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c2 = 3;
+                  const obj3 = { value, done: true };
+                  return obj3;
+                } else {
+                  closure_0 = tmp4;
+                  c1 = 1;
+                  c2 = 1;
+                  const obj4 = { value: callback2(), done: false };
+                  return obj4;
+                }
+              } else if (arg0 === 1) {
+                c2 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c2 = 3;
+                const obj = { value, done: true };
+                return obj;
+              } else {
+                if (value) {
+                  closure_128_12.onEdit();
+                }
+                c2 = 3;
+                return { value: "JSON", done: null };
+              }
+            } catch (tmp9) {
+              c2 = tmp;
+              throw tmp9;
+            }
+          }
+        });
+        obj12.children = tmp35(tmp2(tmp3[28]).TableRow, obj13);
+        tmp35Result5 = tmp35(tmp2(tmp3[27]).TableRowGroup, obj12);
+      }
+      items7[6] = tmp35Result5;
+      let tmp33Result = !tmp18;
+      if (!tmp18) {
+        const obj15 = { variant: "danger", label: null, onPress: null, disabled: null };
+        let intl4 = tmp2(tmp3[16]).intl;
+        obj15.label = intl4.string(tmp2(tmp3[16]).t["92m/01"]);
+        obj15.onPress = function handleDeleteRule() {
           if (null != editingRule) {
             const id = editingRule.id;
-            const showConfirmModal = guildId(rulesByTriggerType[13]).showConfirmModal;
-            const obj2 = { key: memo, title: null, content: null, confirmText: null, onConfirm: null };
-            const intl5 = guildId(rulesByTriggerType[14]).intl;
+            const showConfirmModal = guildId(rulesByTriggerType[15]).showConfirmModal;
+            const obj2 = { key, title: null, content: null, confirmText: null, onConfirm: null };
+            const intl5 = guildId(rulesByTriggerType[16]).intl;
             const string = intl5.string;
-            const t = guildId(rulesByTriggerType[14]).t;
-            if (closure_12) {
+            const t = guildId(rulesByTriggerType[16]).t;
+            if (key) {
               obj2.title = string(t.MmpqMC);
-              const intl3 = guildId(rulesByTriggerType[14]).intl;
-              obj2.content = intl3.string(guildId(rulesByTriggerType[14]).t.XMdBLw);
-              const intl4 = guildId(rulesByTriggerType[14]).intl;
-              obj2.confirmText = intl4.string(guildId(rulesByTriggerType[14]).t.BddRzS);
+              const intl3 = guildId(rulesByTriggerType[16]).intl;
+              obj2.content = intl3.string(guildId(rulesByTriggerType[16]).t.XMdBLw);
+              const intl4 = guildId(rulesByTriggerType[16]).intl;
+              obj2.confirmText = intl4.string(guildId(rulesByTriggerType[16]).t.BddRzS);
               obj2.onConfirm = function onConfirm() {};
               showConfirmModal(obj2);
             } else {
               obj2.title = string(t.Hy8XgL);
-              let intl = guildId(rulesByTriggerType[14]).intl;
+              let intl = guildId(rulesByTriggerType[16]).intl;
               let obj = { ruleName: editingRule.name };
-              obj2.content = intl.format(guildId(rulesByTriggerType[14]).t.hO7PgW, obj);
-              const intl2 = guildId(rulesByTriggerType[14]).intl;
-              obj2.confirmText = intl2.string(guildId(rulesByTriggerType[14]).t["cY+Oob"]);
+              obj2.content = intl.format(guildId(rulesByTriggerType[16]).t.hO7PgW, obj);
+              const intl2 = guildId(rulesByTriggerType[16]).intl;
+              obj2.confirmText = intl2.string(guildId(rulesByTriggerType[16]).t["cY+Oob"]);
               closure_0 = updateRule(function* () {
                 if (c6 === 2) {
                   c6 = 3;
@@ -338,7 +433,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                         let v0 = 1;
                         c5 = 2;
                         c6 = 1;
-                        const obj6 = { value: closure_0(13035).deleteAutomodRule(id, closure_0), done: false };
+                        const obj6 = { value: closure_0(13037).deleteAutomodRule(id, closure_0), done: false };
                         return obj6;
                       }
                     } else if (1 === tmp7) {
@@ -391,38 +486,38 @@ export default function GuildSettingsAutomodRule(guildId) {
               };
               showConfirmModal(obj2);
             }
-            const tmp24 = guildId(rulesByTriggerType[13]);
+            const tmp24 = guildId(rulesByTriggerType[15]);
           }
         };
-        obj12.disabled = isLoading;
-        const items7 = [tmp29(tmp2(tmp3[26]).TableRow, obj12)];
-        let tmp29Result4 = setting;
+        obj15.disabled = isLoading;
+        const items8 = [tmp35(tmp2(tmp3[28]).TableRow, obj15)];
+        let tmp35Result6 = setting;
         if (setting) {
-          const obj13 = { label: null, onPress: null };
-          let intl5 = tmp2(tmp3[14]).intl;
-          obj13.label = intl5.string(tmp2(tmp3[14]).t.F64hjn);
-          obj13.onPress = function handleCopyRuleId() {
+          const obj16 = { label: null, onPress: null };
+          let intl5 = tmp2(tmp3[16]).intl;
+          obj16.label = intl5.string(tmp2(tmp3[16]).t.F64hjn);
+          obj16.onPress = function handleCopyRuleId() {
             if (null != editingRule) {
               ClipboardUtils.copy(tmp.id);
               ToastUtils.presentIdCopied();
             }
           };
-          tmp29Result4 = tmp29(tmp2(tmp3[26]).TableRow, obj13);
+          tmp35Result6 = tmp35(tmp2(tmp3[28]).TableRow, obj16);
         }
-        const obj14 = { hasIcons: false, children: null };
-        items7[1] = tmp29Result4;
-        obj14.children = items7;
-        tmp27Result = tmp27(tmp2(tmp3[25]).TableRowGroup, obj14);
+        const obj17 = { hasIcons: false, children: null };
+        items8[1] = tmp35Result6;
+        obj17.children = items8;
+        tmp33Result = tmp33(tmp2(tmp3[27]).TableRowGroup, obj17);
       }
-      const obj15 = { children: null };
-      items6[6] = tmp27Result;
-      obj5.children = items6;
-      obj4.children = cancelEditingRule(tmp2(tmp3[18]).Stack, obj5);
-      const items8 = [saveEditingRule(tmp2(tmp3[17]).Form, obj4), saveEditingRule(tmp2(tmp3[31]).NavScrim, {})];
-      obj15.children = items8;
-      tmp27Result2 = tmp27(closure_12, obj15);
-      const tmp2Result2 = tmp2(tmp3[12]);
+      const obj18 = { children: null };
+      items7[7] = tmp33Result;
+      obj5.children = items7;
+      obj4.children = cancelEditingRule(tmp2(tmp3[20]).Stack, obj5);
+      const items9 = [saveEditingRule(tmp2(tmp3[19]).Form, obj4), saveEditingRule(tmp2(tmp3[36]).NavScrim, {})];
+      obj18.children = items9;
+      tmp33Result2 = tmp33(closure_12, obj18);
+      const tmp2Result6 = tmp2(tmp3[10]);
     }
   }
-  return tmp27Result2;
+  return tmp33Result2;
 }

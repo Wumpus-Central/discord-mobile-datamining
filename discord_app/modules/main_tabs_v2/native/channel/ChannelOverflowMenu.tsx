@@ -1,14 +1,17 @@
 // discord_app/modules/main_tabs_v2/native/channel/ChannelOverflowMenu.tsx
 import util from "../../../../intl/index.native.tsx";
 import MoreHorizontalIcon from "../../../../design/components/Icon/native/redesign/generated/MoreHorizontalIcon.tsx";
-import ContextMenu from "../../../../design/components/ContextMenu/native/ContextMenu.native.tsx";
 import IconActionButtonDefault from "../shared_components/IconActionButton.tsx";
 import useAppChannelOverflowMenuItemsDefault from "../../../app_channels/native/useAppChannelOverflowMenuItems.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function ChannelOverflowMenuButton(items) {
-  return jsx(ContextMenu.ContextMenu, {
+  let flag = items.noMargin;
+  if (flag === undefined) {
+    flag = true;
+  }
+  return jsx(flag(10251).ContextMenu, {
     items: items.items,
     children(onPress) {
       onPress = onPress.onPress;
@@ -22,7 +25,7 @@ function ChannelOverflowMenuButton(items) {
         }
         return tmpResult;
       };
-      obj.noMargin = true;
+      obj.noMargin = flag;
       obj.IconComponent = MoreHorizontalIcon.MoreHorizontalIcon;
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.PdRCRg);
@@ -30,20 +33,24 @@ function ChannelOverflowMenuButton(items) {
     },
   });
 }
-function AppChannelOverflowMenu(channel) {
-  return <ChannelOverflowMenuButton items={useAppChannelOverflowMenuItemsDefault(channel.channel)} />;
+function AppChannelOverflowMenu(arg0) {
+  ({ channel, noMargin } = arg0);
+  return <ChannelOverflowMenuButton items={useAppChannelOverflowMenuItemsDefault(channel)} noMargin={noMargin} />;
 }
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/ChannelOverflowMenu.tsx");
 
-export default function ChannelOverflowMenu(channel) {
-  channel = channel.channel;
+export default function ChannelOverflowMenu(arg0) {
+  ({ channel, noMargin } = arg0);
+  if (noMargin === undefined) {
+    noMargin = true;
+  }
   let tmp = null;
   if (channel.type === ChannelTypes.GUILD_APP) {
-    const obj = { channel };
-    tmp = <AppChannelOverflowMenu channel={channel} />;
+    const obj = { channel, noMargin };
+    tmp = <AppChannelOverflowMenu channel={channel} noMargin={noMargin} />;
   }
   return tmp;
 }

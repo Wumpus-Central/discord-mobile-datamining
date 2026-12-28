@@ -33,7 +33,7 @@ class UserProfileAvatar {
   }
 }
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8981).TrackUserProfileActions;
+const TrackUserProfileActions = fn(8982).TrackUserProfileActions;
 const AVATAR_SIZE_VARIANT = fn(7887).AVATAR_SIZE_VARIANT;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);

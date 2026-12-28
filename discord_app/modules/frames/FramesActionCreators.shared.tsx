@@ -75,7 +75,7 @@ let closure_15 = async function _launchFrame(arg0) {
             closure_130_17 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -385,7 +385,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(8025);
+    obj2 = obj2(8027);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -445,7 +445,7 @@ let closure_20 = async function _refreshProxyTicket(arg0) {
           closure_130_4 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

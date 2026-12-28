@@ -110,10 +110,10 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   const channel = voiceState.channel;
   const collapsed = voiceState.collapsed;
   const tmp = channel;
-  const tmp3 = closure_11(channel(9302)());
-  const obj = user(9514);
-  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(9514).useLocalSelfMuteDeaf());
-  const obj2 = user(9514);
+  const tmp3 = closure_11(channel(9303)());
+  const obj = user(9515);
+  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(9515).useLocalSelfMuteDeaf());
+  const obj2 = user(9515);
   items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(
@@ -164,7 +164,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(18869), obj7, user.id);
+  obj4.children = closure_6(tmp(18877), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

@@ -11,7 +11,7 @@ import _modDef6212 from "../../../../_runtime/metro/06212__.js";
 import PremiumPill from "../../user_settings/premium/native/PremiumPill.tsx";
 import PremiumImages from "PremiumImages.tsx";
 import PremiumImage from "PremiumImage.tsx";
-import _modDef10448 from "../../../../_runtime/metro/10448__.js";
+import _modDef10449 from "../../../../_runtime/metro/10449__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -128,7 +128,7 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     } else if (TIER_0.TIER_1 === premiumType) {
       tier1Wumpus = PremiumImages.PremiumImages.tier1Wumpus;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tier1Wumpus = _modDef10448;
+      tier1Wumpus = _modDef10449;
     }
     const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
     const items2 = [tmp.imgWumpus];
