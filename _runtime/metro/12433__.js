@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "80a1b67e775ddb8de80fde27e63a5302",
-  name: "CirclePlusIcon-secondary",
+  hash: "3ee579776b13459d07461b433997e652",
+  name: "ChevronLargeRightIcon",
   type: "png",
 });

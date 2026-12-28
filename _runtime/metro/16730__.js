@@ -1,19 +1,7 @@
 // _runtime/metro/16730__.js
-import _mod16728 from "16728__.js";
-import _mod16731 from "16731__.js";
-import _mod16733 from "16733__.js";
+import _mod16796 from "16796__.js";
+import 16731__ from "16731__.js";
 
-let fn = Object;
-let closure_3 = _mod16731("".split);
-if (_mod16728(() => !Object("z").propertyIsEnumerable(0))) {
-  fn = (arg0) => {
-    if ("String" === _mod16733(arg0)) {
-      let tmp2 = closure_3(arg0, "");
-    } else {
-      tmp2 = Object(arg0);
-    }
-    return tmp2;
-  };
-}
-
-export default fn;
+const obj = { target: "Object", stat: true, arity: 2, forced: null };
+obj.forced = Object.assign !== _mod16796;
+module_16731(obj, { assign: _mod16796 });

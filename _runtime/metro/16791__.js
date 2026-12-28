@@ -1,7 +1,11 @@
 // _runtime/metro/16791__.js
-import _mod17 from "00017__.js";
-import setupURLPolyfill_mod from "../16792_setupURLPolyfill.js";
+import _mod16739 from "16739__.js";
+import _mod16748 from "16748__.js";
+import all from "16758__.js";
 
-const Platform = _mod17.Platform;
-let setupURLPolyfill = setupURLPolyfill_mod;
-setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();
+let closure_0 = _mod16739(Function.toString);
+if (!all(_mod16748.inspectSource)) {
+  _mod16748.inspectSource = (arg0) => closure_0(arg0);
+}
+
+export default _mod16748.inspectSource;

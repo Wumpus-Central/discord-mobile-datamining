@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
   width: 20,
   height: 20,
   scales: [2, 3],
-  hash: "680bf4fd0485a160338f41e352ddc0a6",
-  name: "grid",
+  hash: "fa03ae7a5386d59bf063bb00d307a82a",
+  name: "ic_minimize",
   type: "png",
 });

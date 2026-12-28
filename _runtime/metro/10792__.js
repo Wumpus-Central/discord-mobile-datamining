@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/coffee",
   scales: [1],
-  hash: "8075c6facb9c9198780cce9738397495",
-  name: "coffee-action",
+  hash: "483f1103b0ab3279c254b272271fe931",
+  name: "coffee-loop",
   type: "lottiejson",
 });

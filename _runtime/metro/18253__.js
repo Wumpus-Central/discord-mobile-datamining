@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "fa8fba4f08666ddc130e1c29719257b7",
-  name: "PawPrintIcon",
+  hash: "86b0ae9df4171f2e8aa096878111249c",
+  name: "TeacupIcon",
   type: "png",
 });

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "b3429e38ab32663de7a271eafbda6e13",
-  name: "ChannelListMagnifyingGlassIcon",
+  hash: "3d5f9f8f212b24a0f18f5afb706f5f80",
+  name: "UserClockIcon",
   type: "png",
 });

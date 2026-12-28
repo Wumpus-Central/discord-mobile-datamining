@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/main_tabs_v2/native/images",
+  width: 64,
+  height: 64,
   scales: [2, 3],
-  hash: "61f54fa421372b06e27e1d3df341fc00",
-  name: "ic_upload",
+  hash: "675a8d479909319ced8e994820f0c189",
+  name: "screenshare",
   type: "png",
 });

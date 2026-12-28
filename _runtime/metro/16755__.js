@@ -1,12 +1,10 @@
 // _runtime/metro/16755__.js
-import _mod16750 from "16750__.js";
+import _mod16739 from "16739__.js";
 import _mod16756 from "16756__.js";
 
-export default (arg0) => {
-  if (_mod16750(arg0)) {
-    return arg0;
-  } else {
-    const tmp6 = new TypeError(_mod16756(arg0) + " is not a function");
-    throw tmp6;
-  }
-};
+let closure_2 = _mod16739({}.hasOwnProperty);
+
+export default Object.hasOwn ||
+  function hasOwn(arg0, arg1) {
+    return closure_2(_mod16756(arg0), arg1);
+  };

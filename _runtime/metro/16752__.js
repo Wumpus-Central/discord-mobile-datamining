@@ -1,20 +1,46 @@
 // _runtime/metro/16752__.js
-import _mod16724 from "16724__.js";
-import _mod16750 from "16750__.js";
+import _mod16732 from "16732__.js";
+import _mod16753 from "16753__.js";
 
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16724[arg0];
-    let tmp8;
-    if (_mod16750(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
+let tmp = _mod16732.process && _mod16732.process.versions;
+if (!tmp) {
+  tmp = _mod16732.Deno && _mod16732.Deno.version;
+  const tmp2 = _mod16732.Deno && _mod16732.Deno.version;
+}
+let str = tmp;
+if (tmp) {
+  str = tmp.v8;
+}
+let tmp3;
+if (str) {
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    let num3 = +parts[0] + parts[1];
   } else {
-    tmp3 = _mod16724[arg0];
-    if (tmp3) {
-      tmp3 = _mod16724[arg0][arg1];
-    }
+    num3 = 1;
   }
-  return tmp3;
-};
+  tmp3 = num3;
+  let tmp4 = parts;
+}
+let _module = !tmp3;
+if (!tmp3) {
+  _module = _mod16753;
+}
+if (_module) {
+  const match = _mod16753.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
+  }
+  _module = tmp8;
+  tmp4 = match;
+}
+if (_module) {
+  _module = _mod16753.match(/Chrome\/(\d+)/);
+  tmp4 = _module;
+}
+if (_module) {
+  tmp3 = +tmp4[1];
+}
+
+export default tmp3;

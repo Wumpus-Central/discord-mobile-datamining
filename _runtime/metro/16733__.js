@@ -1,7 +1,12 @@
 // _runtime/metro/16733__.js
-import _mod16731 from "16731__.js";
+import _mod16732 from "16732__.js";
 
-let closure_0 = _mod16731({}.toString);
-let closure_1 = _mod16731("".slice);
-
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export default (arg0, value) => {
+  try {
+    const obj = { value, configurable: true, writable: true };
+    defineProperty(_mod16732, arg0, obj);
+    return value;
+  } catch (err) {
+    _mod16732[tmp2] = tmp;
+  }
+};

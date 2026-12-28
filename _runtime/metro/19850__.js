@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "815a2fea57a68e478728272eae378873",
-  name: "conjure-home-featured-backdrop",
+  hash: "5ad6d1ca16caf444b7764486db181c90",
+  name: "conjure-home-trivia",
   type: "svg",
 });

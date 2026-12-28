@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "b257d44a90a2362cd1a14481bdf7249c",
-  name: "ExperimentalEpicIcon",
+  hash: "eb549ee942b74daf232ce014560f92c6",
+  name: "ExperimentalCommonIcon",
   type: "png",
 });

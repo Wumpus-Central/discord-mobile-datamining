@@ -1,6 +1,8 @@
 // _runtime/metro/16797__.js
-import _mod16798 from "16798__.js";
-import _mod16805 from "16805__.js";
+import _mod16775 from "16775__.js";
+import _mod16776 from "16776__.js";
 
-export const URL = _mod16798;
-export const URLSearchParams = _mod16805;
+export default Object.keys ||
+  function keys(arg0) {
+    return _mod16776(arg0, _mod16775);
+  };

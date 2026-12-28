@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "7f514c360fe5a7d11a0a5e9470d8501a",
-  name: "ic_raised_hand",
+  hash: "2b05b694fba9643d8f0981005b85363f",
+  name: "HandRequestSpeakListIcon",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/application_streaming",
+  width: 300,
+  height: 120,
   scales: [2, 3],
-  hash: "912599b20b4f4689d8c9b765ff8e94f3",
-  name: "VrHeadsetIcon",
+  hash: "af3947e9ef22aa54f0b32942d9a564e5",
+  name: "img_preview_not_available_dark",
   type: "png",
 });

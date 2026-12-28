@@ -1,9 +1,4 @@
 // _runtime/metro/16756__.js
+import _mod16742 from "16742__.js";
 
-export default (arg0) => {
-  try {
-    return String(arg0);
-  } catch (err) {
-    return "Object";
-  }
-};
+export default (arg0) => Object(_mod16742(arg0));

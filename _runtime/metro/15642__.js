@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
-  width: 251,
-  height: 120,
-  scales: [1, 2, 3],
-  hash: "ded9c31a2e9dd512048ecebbadd9fab8",
-  name: "audience_welcome",
-  type: "png",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/premium_payment_guild",
+  scales: [1],
+  hash: "03818b03424f6506e0d5e2e1aaabc1a3",
+  name: "index",
+  type: "lottiejson",
 });

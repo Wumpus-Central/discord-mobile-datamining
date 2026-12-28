@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 20,
   height: 20,
   scales: [2, 3],
-  hash: "cbb4b2cac7aba0cc1568ddad06f91c2f",
-  name: "ic_clock",
+  hash: "38706073b44603f808a714522a992e8a",
+  name: "ic_event_calendar",
   type: "png",
 });

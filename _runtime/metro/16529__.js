@@ -1,11 +1,4 @@
 // _runtime/metro/16529__.js
-import _mod16527 from "16527__.js";
+import _mod16520 from "16520__.js";
 
-export default (arg0, arg1, arg2) => {
-  try {
-    const tmp7 = new _mod16527(arg1, arg2);
-    return tmp7.test(arg0);
-  } catch (err) {
-    return false;
-  }
-};
+export default (arg0, arg1, arg2) => 0 !== _mod16520(arg0, arg1, arg2);

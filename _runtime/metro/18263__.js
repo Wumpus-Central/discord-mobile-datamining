@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "4aac4b9e524273cde97c71cf7da9357a",
-  name: "DoubleCheckmarkIcon",
+  hash: "88d061a76594f03187e4bf612ecd1256",
+  name: "RecordPlayerIcon",
   type: "png",
 });

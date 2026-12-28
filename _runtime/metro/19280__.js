@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0c80e190da09dbb25fd3ac991f01fe49",
-  name: "SoundboardNewIcon-secondary",
+  hash: "42581ae0891e2476f08825c1d150dde1",
+  name: "DpadIcon",
   type: "png",
 });

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 128,
   height: 128,
   scales: [1],
-  hash: "4f7f3fd75f7cb227a323174042fe4559",
-  name: "nameplate_avatar_placeholder_light_mode",
+  hash: "49529c4e356f18b005a2133ce9d0cf51",
+  name: "nameplate_avatar_placeholder_dark_mode",
   type: "png",
 });

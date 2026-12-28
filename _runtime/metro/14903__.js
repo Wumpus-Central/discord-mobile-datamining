@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native",
+  width: 66.5,
+  height: 30,
   scales: [2, 3],
-  hash: "db76c9ef21a10a502ae95ae16e345521",
-  name: "add",
+  hash: "25227cdfafb96a7492cd95573a90fdf1",
+  name: "krisp_logo_dark",
   type: "png",
 });
