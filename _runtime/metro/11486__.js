@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 32,
   scales: [2, 3],
-  hash: "b2b262da8e9da03733e525a860cacb6d",
-  name: "ic_file_small_spreadsheet",
+  hash: "a6d3496cc45758ee10535670840001ac",
+  name: "ic_file_small_unknown",
   type: "png",
 });

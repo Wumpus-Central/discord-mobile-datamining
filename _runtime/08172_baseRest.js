@@ -1,7 +1,7 @@
 // _runtime/08172_baseRest.js
 import identity from "00549_identity.js";
-import shortOut from "05672_shortOut.js";
-import overRest from "05676_overRest.js";
+import shortOut from "05673_shortOut.js";
+import overRest from "05677_overRest.js";
 
 export default function baseRest(arg0, arg1) {
   const tmp = shortOut;

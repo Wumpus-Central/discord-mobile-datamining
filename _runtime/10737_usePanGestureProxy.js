@@ -1,6 +1,6 @@
 // _runtime/10737_usePanGestureProxy.js
 import _mod19 from "metro/00019__.js";
-import LegacyBaseButton from "07189_LegacyBaseButton.js";
+import LegacyBaseButton from "07190_LegacyBaseButton.js";
 
 const useMemo = _mod19.useMemo;
 let closure_3 = { code: "(function pnpm_usePanGestureProxyTs1(e){let[userDefinedConflictGestures]=this.__closure;if(userDefinedConflictGestures.onBegin)userDefinedConflictGestures.onBegin(e);})" };
@@ -23,7 +23,7 @@ export (onConfigurePanGesture) => {
     const Gesture = LegacyBaseButton.Gesture;
     const withTestIdResult = Gesture.Pan().withTestId("rnrc-gesture-handler");
     c0 = withTestIdResult;
-    const obj = { onBegin: "tag", onStart: "code", onUpdate: "call", onEnd: "count", onFinalize: "color" };
+    const obj = { onBegin: "t", onStart: "code", onUpdate: "pointerEvents", onEnd: "useMemo", onFinalize: "_desired" };
     c1 = obj;
     withTestIdResult.onBegin = (onBegin) => {
       c1.onBegin = onBegin;

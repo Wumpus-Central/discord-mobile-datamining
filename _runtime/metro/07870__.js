@@ -1,29 +1,7 @@
 // _runtime/metro/07870__.js
-import _mod7871 from "07871__.js";
-import noop from "00019__.js";
+import _mod7872 from "07872__.js";
 
-function setString(arg0) {
-  closure_0 = arg0;
-  const Clipboard = _mod7871.Clipboard;
-  Clipboard.setString(arg0);
-  const item = set.forEach((fn) => fn(closure_0));
-}
-const set = new Set();
+const require = globalThis.__r;
 
-export () => {
-  state = noop.useState("");
-  [tmp2, require] = state;
-  const effect = noop.useEffect(() => {
-    const Clipboard = _mod7871.Clipboard;
-    const string = Clipboard.getString();
-    string.then(closure_1_0);
-  }, []);
-  const effect1 = noop.useEffect(() => {
-    set.add(require);
-    return () => {
-      set.delete(closure_1_0);
-    };
-  }, []);
-  items = [tmp2, setString];
-  return items;
-}
+export const useClipboard = require("07871__.js").useClipboard;
+export default _mod7872.Clipboard;

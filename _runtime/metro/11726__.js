@@ -1,13 +1,13 @@
 // _runtime/metro/11726__.js
-import _mod11710 from "11710__.js";
-import AbstractParserWithWordBoundaryChecking from "../11718_AbstractParserWithWordBoundaryChecking.js";
+import _mod11709 from "11709__.js";
+import AbstractParserWithWordBoundaryChecking from "../11717_AbstractParserWithWordBoundaryChecking.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 
-const ENTimeUnitAgoFormatParser = require;
+const ENTimeUnitLaterFormatParser = require;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -26,17 +26,20 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-const regExp = new RegExp("(" + _mod11710.TIME_UNITS_PATTERN + ")\\s{0,5}(?:ago|before|earlier)(?=\\W|$)", "i");
-const regExp1 = new RegExp(
-  "(" + _mod11710.TIME_UNITS_NO_ABBR_PATTERN + ")\\s{0,5}(?:ago|before|earlier)(?=\\W|$)",
+const regExp = new RegExp(
+  "(" + _mod11709.TIME_UNITS_PATTERN + ")\\s{0,5}(?:later|after|from now|henceforth|forward|out)(?=(?:\\W|$))",
   "i",
 );
-class ENTimeUnitAgoFormatParser {
+const regExp1 = new RegExp(
+  "(" + _mod11709.TIME_UNITS_NO_ABBR_PATTERN + ")\\s{0,5}(later|after|from now)(?=\\W|$)",
+  "i",
+);
+class ENTimeUnitLaterFormatParser {
   constructor(arg0) {
     self = this;
-    tmp = c2(this, ENTimeUnitAgoFormatParser);
+    tmp = c2(this, ENTimeUnitLaterFormatParser);
     tmp2 = closure_4;
-    obj = closure_4(ENTimeUnitAgoFormatParser);
+    obj = closure_4(ENTimeUnitLaterFormatParser);
     tmp3 = closure_3;
     if (hasOwnProperty()) {
       tmp5 = globalThis;
@@ -50,7 +53,7 @@ class ENTimeUnitAgoFormatParser {
     return tmp3Result;
   }
 }
-_inherits(ENTimeUnitAgoFormatParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+_inherits(ENTimeUnitLaterFormatParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
 const entry = {
   key: "innerPattern",
   value: function innerPattern() {
@@ -62,18 +65,15 @@ const items = [
   {
     key: "innerExtract",
     value: function innerExtract(reference, arg1) {
-      const parseDurationResult = ENTimeUnitAgoFormatParser(11710).parseDuration(arg1[1]);
+      const parseDurationResult = ENTimeUnitLaterFormatParser(11709).parseDuration(arg1[1]);
       let relativeFromReference = null;
       if (parseDurationResult) {
-        const ParsingComponents = ENTimeUnitAgoFormatParser(11714).ParsingComponents;
-        relativeFromReference = ParsingComponents.createRelativeFromReference(
-          reference.reference,
-          ENTimeUnitAgoFormatParser(11713).reverseDuration(parseDurationResult),
-        );
+        const ParsingComponents = ENTimeUnitLaterFormatParser(11713).ParsingComponents;
+        relativeFromReference = ParsingComponents.createRelativeFromReference(reference.reference, parseDurationResult);
       }
       return relativeFromReference;
     },
   },
 ];
 
-export default _createClass(ENTimeUnitAgoFormatParser, items);
+export default _createClass(ENTimeUnitLaterFormatParser, items);

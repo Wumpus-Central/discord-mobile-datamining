@@ -1,4 +1,6 @@
 // _runtime/metro/07475__.js
-import _modDef7476 from "07476__.js";
+import _mod17 from "00017__.js";
 
-export default _modDef7476;
+const StyleSheet = _mod17.StyleSheet;
+
+export const styles = StyleSheet.create({ container: {} });

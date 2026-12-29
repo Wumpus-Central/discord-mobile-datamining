@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/logos",
-  width: 106,
-  height: 26,
+  width: 51,
+  height: 12,
   scales: [2, 3],
-  hash: "cb40a06625eace58731dea1b5da68381",
-  name: "img_logo_nitro_dark",
+  hash: "762c9356acc18a559214b01d8cc7bf33",
+  name: "img_logo_nitro_small_light",
   type: "png",
 });

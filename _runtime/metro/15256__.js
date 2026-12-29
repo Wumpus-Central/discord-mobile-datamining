@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/badge",
-  width: 30,
-  height: 30,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "581374036ac67fb316291b50b3effd2f",
-  name: "ic_badge_nitro",
+  hash: "b7967e1c069a1d25ab22d1157c869621",
+  name: "MoreVerticalIcon",
   type: "png",
 });

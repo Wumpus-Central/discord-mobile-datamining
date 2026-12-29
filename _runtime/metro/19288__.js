@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0c80e190da09dbb25fd3ac991f01fe49",
-  name: "SoundboardNewIcon-secondary",
+  hash: "e3fb3af36398218081215857b83820e1",
+  name: "ExperimentalLaptopTransferIcon",
   type: "png",
 });

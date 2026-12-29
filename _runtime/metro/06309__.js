@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/emoji_terms",
   scales: [1],
-  hash: "b4c7cf53eb681d11276f6f7f79e25eed",
-  name: "emoji-terms-no",
+  hash: "e1b0b6236d2e19b0a4803147bd2002ce",
+  name: "emoji-terms-nl",
   type: "jsona",
 });

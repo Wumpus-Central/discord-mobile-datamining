@@ -1,11 +1,12 @@
 // _runtime/metro/16784__.js
-import _mod16757 from "16757__.js";
+import _mod16783 from "16783__.js";
 
-export default (arg0) => {
-  if (_mod16757(arg0)) {
-    return arg0;
-  } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
+export default (arg0, value) => {
+  try {
+    const obj = { value, configurable: true, writable: true };
+    defineProperty(_mod16783, arg0, obj);
+    return value;
+  } catch (err) {
+    _mod16783[tmp2] = tmp;
   }
 };

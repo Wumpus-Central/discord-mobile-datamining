@@ -1,6 +1,6 @@
 // _runtime/10736_ScrollViewGesture.js
 import _mod1662 from "metro/01662__.js";
-import LegacyBaseButton from "07189_LegacyBaseButton.js";
+import LegacyBaseButton from "07190_LegacyBaseButton.js";
 import DATA_LENGTH from "10718_DATA_LENGTH.js";
 import _mod10724 from "metro/10724__.js";
 import dealWithAnimation from "10734_dealWithAnimation.js";

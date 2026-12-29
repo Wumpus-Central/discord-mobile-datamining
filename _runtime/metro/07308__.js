@@ -1,0 +1,12 @@
+// _runtime/metro/07308__.js
+import ComposedGestureName from "../07252_ComposedGestureName.js";
+import _mod7306 from "07306__.js";
+
+require = arg1;
+const dependencyMap = arg6;
+
+export function useSimultaneousGestures() {
+  items = [...arguments];
+  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
+  return _mod7306.useComposedGesture.apply(items1);
+}

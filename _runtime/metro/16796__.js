@@ -1,40 +1,38 @@
 // _runtime/metro/16796__.js
-import _mod16735 from "16735__.js";
-import _mod16736 from "16736__.js";
-import _mod16738 from "16738__.js";
-import _mod16739 from "16739__.js";
-import _mod16756 from "16756__.js";
-import _mod16765 from "16765__.js";
-import _mod16785 from "16785__.js";
-import _mod16797 from "16797__.js";
+import withoutSetter from "../16797_withoutSetter.js";
+import _mod16808 from "16808__.js";
+import _mod16810 from "16810__.js";
+import _mod16813 from "16813__.js";
+import _mod16816 from "16816__.js";
+import _mod16817 from "16817__.js";
 
-let closure_4 = _mod16739([].concat);
-if (!assign) {
-  assign = function assign(arg0, arg1) {
-    const tmp = _mod16756(arg0);
-    const f = _mod16785.f;
-    for (let num = 1; length > num; num = num + 1) {
-      let tmp5 = _mod16738(arguments[num]);
-      if (f) {
-        let tmp8 = _mod16797(tmp5);
-        let arr = closure_4(tmp8, f(tmp5));
+let closure_3 = withoutSetter("toPrimitive");
+
+export default (arg0, arg1) => {
+  if (_mod16808(arg0)) {
+    if (!_mod16810(arg0)) {
+      let str = arg1;
+      const tmp4 = _mod16813(arg0, closure_3);
+      if (tmp4) {
+        if (undefined === str) {
+          str = "default";
+        }
+        const tmp5 = _mod16816(tmp4, arg0, str);
+        if (_mod16808(tmp5)) {
+          if (!_mod16810(tmp5)) {
+            const tmp9 = new TypeError("Can't convert object to primitive value");
+            throw tmp9;
+          }
+        }
+        return tmp5;
       } else {
-        arr = _mod16797(tmp5);
-      }
-      let length2 = arr.length;
-      for (let num2 = 0; length2 > num2; num2 = num2 + 1) {
-        let tmp9 = arr[num2];
-        let tmp12 = _mod16735;
-        if (tmp12) {
-          tmp12 = !_mod16765(tmp2, tmp5, tmp9);
+        let str2 = str;
+        if (undefined === str) {
+          str2 = "number";
         }
-        if (!tmp12) {
-          tmp[tmp9] = tmp5[tmp9];
-        }
+        return _mod16817(arg0, str2);
       }
     }
-    return tmp;
-  };
-}
-
-export default assign;
+  }
+  return arg0;
+};

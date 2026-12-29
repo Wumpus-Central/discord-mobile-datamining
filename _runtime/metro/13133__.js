@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "816d3367ed7ad398b85a9db798abd14c",
-  name: "EmojiSlightlySmilingFaceIcon",
+  httpServerLocation: "/assets/modules/safety_hub/images",
+  width: 350,
+  height: 350,
+  scales: [1],
+  hash: "7a8a46b7183aa288b337307e4c0a2421",
+  name: "video_light",
   type: "png",
 });

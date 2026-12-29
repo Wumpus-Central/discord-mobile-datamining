@@ -69,7 +69,7 @@ asyncGeneratorStep(async (arg0) => {
           forceRefresh = closure_0.forceRefresh;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (arg0 === 1) {
         c5 = 3;
@@ -282,7 +282,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
           closure_129_2 = undefined;
           c3 = 1;
           v3 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

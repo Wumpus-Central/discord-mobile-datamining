@@ -1,6 +1,6 @@
 // _runtime/metro/11759__.js
 import _possibleConstructorReturn from "00093__possibleConstructorReturn.js";
-import _mod11729 from "11729__.js";
+import _mod11731 from "11731__.js";
 import _classCallCheck_mod from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
@@ -41,12 +41,12 @@ if (!fn) {
     return tmp;
   };
 }
-class DEMergeDateRangeRefiner {
+class DEMergeDateTimeRefiner {
   constructor() {
     self = this;
-    tmp = closure_0(this, DEMergeDateRangeRefiner);
+    tmp = closure_0(this, DEMergeDateTimeRefiner);
     tmp2 = c2;
-    obj = c2(DEMergeDateRangeRefiner);
+    obj = c2(DEMergeDateTimeRefiner);
     tmp3 = closure_1;
     if (closure_3()) {
       tmp7 = globalThis;
@@ -61,14 +61,15 @@ class DEMergeDateRangeRefiner {
     return tmp3(self, constructResult);
   }
 }
-_classCallCheck = DEMergeDateRangeRefiner;
-_inherits(DEMergeDateRangeRefiner, fn(_mod11729).default);
+_classCallCheck = DEMergeDateTimeRefiner;
+_inherits(DEMergeDateTimeRefiner, fn(_mod11731).default);
 const entry = {
   key: "patternBetween",
   value: function patternBetween() {
-    return /^\s*(bis(?:\s*(?:am|zum))?|-)\s*$/i;
+    const regExp = new RegExp("^\\s*(T|um|am|,|-)?\\s*$");
+    return regExp;
   },
 };
 const items = [entry];
 
-export default _createClass(DEMergeDateRangeRefiner, items);
+export default _createClass(DEMergeDateTimeRefiner, items);

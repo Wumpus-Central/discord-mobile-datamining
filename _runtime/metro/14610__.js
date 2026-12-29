@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/guild_boosting",
-  width: 177.5,
-  height: 112,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 18,
+  height: 18,
   scales: [2, 3],
-  hash: "d63f711157bc9a870f14f2f22d76c3fb",
-  name: "guild_subscription_no_guilds_dark",
+  hash: "0b73baa146c1e8e06b259fb4eb1affa0",
+  name: "ic_check_18px",
   type: "png",
 });

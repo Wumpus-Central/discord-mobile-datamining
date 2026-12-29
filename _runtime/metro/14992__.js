@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_profile/native/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0e02f6accc59d44ac3827104886762f1",
-  name: "boost",
+  hash: "3a0a739d09631e39e6913327bffa2600",
+  name: "ic_volume",
   type: "png",
 });
