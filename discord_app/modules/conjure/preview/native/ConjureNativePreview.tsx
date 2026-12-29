@@ -645,7 +645,7 @@ function PreviewBot(projectId) {
     const intl3 = tmp7(1114).intl;
     obj4.text = intl3.string(tmp7(1114).t["5911Lb"]);
     obj4.onPress = callback;
-    obj3.children = closure_24(tmp7(5939).Button, obj4);
+    obj3.children = closure_24(tmp7(5940).Button, obj4);
     let tmp28Result = closure_24(StatusCard, obj3);
   } else if (null == stateFromStores) {
     const obj5 = { style: tmp.centered, children: closure_24(closure_6, {}) };
@@ -661,10 +661,10 @@ function PreviewBot(projectId) {
       disableGradient: true,
       hideSafeAreaBottom: true,
     };
-    const items8 = [closure_24(previewApplicationId(12107), obj7, stateFromStores.id)];
+    const items8 = [closure_24(previewApplicationId(12106), obj7, stateFromStores.id)];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_24(tmp7(19605).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_24(tmp7(19637).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -696,7 +696,7 @@ function PausedPreview(onResume) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19551);
+const conjureDesignFeedbackStore = fn(19536);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({
@@ -810,7 +810,7 @@ export default function ConjureNativePreview(projectId) {
         const intl3 = tmp2(1114).intl;
         obj5.text = intl3.string(_modDef4499.RGeB11);
         ({ onAddBot: obj3.onPress, loading: obj3.loading } = botInstall);
-        obj4.children = closure_24(tmp2(5939).Button, obj5);
+        obj4.children = closure_24(tmp2(5940).Button, obj5);
         return closure_24(StatusCard, obj4);
       }
     }
@@ -820,7 +820,7 @@ export default function ConjureNativePreview(projectId) {
       const obj7 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: null };
       const intl8 = tmp2(1114).intl;
       obj7.children = intl8.string(_modDef4499["+1Em5x"]);
-      items2[1] = closure_24(tmp2(5925).Text, obj7);
+      items2[1] = closure_24(tmp2(5926).Text, obj7);
       obj6.children = items2;
       return closure_25(closure_8, obj6);
     } else if ("frame" === mode) {

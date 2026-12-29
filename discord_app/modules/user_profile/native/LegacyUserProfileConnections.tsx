@@ -211,13 +211,13 @@ class ConnectedUserAccount {
             href: tmp,
             trusted: account.type !== constants.DOMAIN,
             onConfirm() {
-              account(5785).trackWithMetadata(constants.CONNECTED_ACCOUNT_VIEWED, {
+              account(5786).trackWithMetadata(constants.CONNECTED_ACCOUNT_VIEWED, {
                 platform_type: type.type,
                 other_user_id,
               });
-              const obj = account(5785);
+              const obj = account(5786);
               const obj2 = { platform_type: type.type, other_user_id };
-              userId(6113).openURL(platformUserUrl);
+              userId(6114).openURL(platformUserUrl);
             },
           };
           MaskedLinkUtils.handleClick(obj2);
@@ -402,7 +402,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, PlatformTypes: closure_11, ThemeTypes: closure_12 } = Constants);
-const MetadataFields = fn(7859).MetadataFields;
+const MetadataFields = fn(7860).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const createStyles = fn(5398);
@@ -547,8 +547,8 @@ export default function LegacyUserProfileConnections(user) {
         const intl = tmp(1114).intl;
         obj4.title = intl.string(tmp(1114).t.PHjkRE);
         obj4.children = mapped;
-        tmp10 = closure_14(stateFromStores(12483), obj4);
-        const tmp13 = stateFromStores(12483);
+        tmp10 = closure_14(stateFromStores(12559), obj4);
+        const tmp13 = stateFromStores(12559);
       }
       const obj5 = { children: null };
       const items6 = [tmp10];
@@ -556,10 +556,10 @@ export default function LegacyUserProfileConnections(user) {
       const intl2 = tmp(1114).intl;
       obj6.title = intl2.string(tmp(1114).t["3fe7U5"]);
       obj6.children = tmp8;
-      items6[1] = closure_14(stateFromStores(12483), obj6);
+      items6[1] = closure_14(stateFromStores(12559), obj6);
       obj5.children = items6;
       tmp17Result = closure_15(closure_16, obj5);
-      const tmp16 = stateFromStores(12483);
+      const tmp16 = stateFromStores(12559);
     }
   }
   return tmp17Result;

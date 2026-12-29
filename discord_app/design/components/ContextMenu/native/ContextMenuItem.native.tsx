@@ -280,7 +280,7 @@ export function ContextMenuItem(children) {
     }
     obj9.color = str3;
     obj9.children = subLabel;
-    tmp39Result = tmp39(tmp(5925).Text, obj9);
+    tmp39Result = tmp39(tmp(5926).Text, obj9);
   }
   items11[1] = tmp39Result;
   obj8.children = items11;

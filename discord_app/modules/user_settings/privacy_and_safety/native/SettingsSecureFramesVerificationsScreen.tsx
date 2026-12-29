@@ -25,11 +25,11 @@ function VerificationListItem(userId) {
   obj.subLabel = memo;
   obj.start = start;
   obj.end = end;
-  obj.trailing = jsx(userId(7031).PressableHighlight, {
+  obj.trailing = jsx(userId(7032).PressableHighlight, {
     onPress: callback,
-    children: jsx(userId(7106).XSmallIcon, {}),
+    children: jsx(userId(7107).XSmallIcon, {}),
   });
-  return jsx(userId(7022).TableRow, { label: null, subLabel: null, start: null, end: null, trailing: null });
+  return jsx(userId(7023).TableRow, { label: null, subLabel: null, start: null, end: null, trailing: null });
 }
 function SectionListItem(children) {
   const tmp = closure_7();
@@ -74,13 +74,13 @@ function ClearVerificationsListFooter(userId) {
   const obj2 = { variant: "body-md/semibold", color: "text-feedback-critical", children: null };
   const intl = userId(1114).intl;
   obj2.children = intl.string(userId(1114).t["2xL5lu"]);
-  obj.label = jsx(userId(5925).Text, { variant: "body-md/semibold", color: "text-feedback-critical", children: null });
+  obj.label = jsx(userId(5926).Text, { variant: "body-md/semibold", color: "text-feedback-critical", children: null });
   const obj3 = { variant: "body-xs/medium", color: "text-subtle", children: null };
   const intl2 = userId(1114).intl;
   obj3.children = intl2.string(userId(1114).t.kgAfXN);
-  obj.subLabel = jsx(userId(5925).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
+  obj.subLabel = jsx(userId(5926).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
   obj.onPress = callback;
-  return jsx(userId(7022).TableRow, { label: null, subLabel: null, onPress: null, start: true, end: true });
+  return jsx(userId(7023).TableRow, { label: null, subLabel: null, onPress: null, start: true, end: true });
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
@@ -99,14 +99,14 @@ let result = size.fileFinishedImporting(
 
 export default function SettingsSecureFramesVerificationsScreen() {
   const tmp = closure_7();
-  userId = userId(7529).useSettingNavigationRoute().params.userId;
-  let obj = userId(7529);
+  userId = userId(7530).useSettingNavigationRoute().params.userId;
+  let obj = userId(7530);
   const navigation = userId(1509).useNavigation();
   const obj2 = userId(1509);
   items = [UserStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => UserStore.getUser(userId));
   const obj3 = userId(504);
-  dependencyMap = navigation(5598).getFormattedName(stateFromStores, false);
+  dependencyMap = navigation(5599).getFormattedName(stateFromStores, false);
   const layoutEffect = secureFramesUserVerifiedKeys.useLayoutEffect(() => {
     let obj = { title: null, headerTitle: null };
     let intl = util.intl;
@@ -120,8 +120,8 @@ export default function SettingsSecureFramesVerificationsScreen() {
     };
     navigation.setOptions(obj);
   });
-  const obj4 = navigation(5598);
-  secureFramesUserVerifiedKeys = userId(18588).useSecureFramesUserVerifiedKeys(userId);
+  const obj4 = navigation(5599);
+  secureFramesUserVerifiedKeys = userId(18602).useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];
   const memo = secureFramesUserVerifiedKeys.useMemo(() => {
@@ -156,13 +156,13 @@ export default function SettingsSecureFramesVerificationsScreen() {
     contentContainerStyle: tmp.listContent,
     ListFooterComponent: null,
   };
-  const obj5 = userId(18588);
+  const obj5 = userId(18602);
   obj7.ListFooterComponent = (
     <View style={tmp.listFooter}>
       <ClearVerificationsListFooter userId={userId} />
     </View>
   );
-  obj6.children = jsx(userId(7792).FlashList, {
+  obj6.children = jsx(userId(7793).FlashList, {
     keyExtractor,
     getItemType,
     renderItem,

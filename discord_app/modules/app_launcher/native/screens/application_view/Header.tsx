@@ -105,8 +105,8 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    appLauncherIconSource = tmp(13514).getAppLauncherIconSource(application);
-    const tmpResult = tmp(13514);
+    appLauncherIconSource = tmp(13583).getAppLauncherIconSource(application);
+    const tmpResult = tmp(13583);
   }
   let obj = require("initialize");
   let str = require("useToken").useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
@@ -125,7 +125,7 @@ export default function Header(application) {
   const tmp6Result = useAvatarColorDefault(tmp7, str);
   if (null != appLauncherIconSource) {
     let obj2 = { iconSource: appLauncherIconSource, iconBorderRadius: xl, iconSize: 72 };
-    let tmp12 = closure_7(tmp5(13519), obj2);
+    let tmp12 = closure_7(tmp5(13588), obj2);
     let tmp13 = closure_7;
   } else {
     let obj3 = { style: tmp3.loadingIcon };
@@ -285,7 +285,7 @@ export default function Header(application) {
       const obj11 = {
         size: "sm",
         variant: "secondary-overlay",
-        icon: tmp5(6131),
+        icon: tmp5(6132),
         onPress() {
           AnalyticsUtilsDefault.track(AnalyticEvents.APP_LAUNCHER_APPLICATION_LINK_COPIED, {
             application_id: _undefined.id,
@@ -318,7 +318,7 @@ export default function Header(application) {
       obj11.accessibilityLabel = intl.string(tmp(1114).t.XWDihq);
       const items15 = [tmp13(tmp(8276).IconButton, obj11)];
       const obj12 = { application, onAddAppMenuClick };
-      items15[1] = tmp13(tmp5(13600), obj12);
+      items15[1] = tmp13(tmp5(13669), obj12);
       obj10.children = items15;
       tmp38Result = closure_8(tmp39, obj10);
     }

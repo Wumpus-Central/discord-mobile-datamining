@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import native from "../../../design/void/native.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import NativeViewDefault from "../../core/native/NativeView.tsx";
-import _modDef6925 from "../../../../_runtime/metro/06925__.js";
+import _modDef6926 from "../../../../_runtime/metro/06926__.js";
 import StageIcon from "../../../design/components/Icon/native/redesign/generated/StageIcon.tsx";
 import VoiceNormalIcon from "../../../design/components/Icon/native/redesign/generated/VoiceNormalIcon.tsx";
 import AppsIcon from "../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
@@ -13,9 +13,9 @@ import CalendarIcon from "../../../design/components/Icon/native/redesign/genera
 import ScreenIcon from "../../../design/components/Icon/native/redesign/generated/ScreenIcon.tsx";
 import VideoIcon from "../../../design/components/Icon/native/redesign/generated/VideoIcon.tsx";
 import useGuildsBarGuildMediaStateDefault from "../useGuildsBarGuildMediaState.tsx";
-import _modDef19142 from "../../../../_runtime/metro/19142__.js";
-import _modDef19143 from "../../../../_runtime/metro/19143__.js";
-import _modDef19144 from "../../../../_runtime/metro/19144__.js";
+import _modDef19165 from "../../../../_runtime/metro/19165__.js";
+import _modDef19166 from "../../../../_runtime/metro/19166__.js";
+import _modDef19167 from "../../../../_runtime/metro/19167__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -27,18 +27,18 @@ function getMediaIcon(activeEvent) {
     const obj3 = { icon: StageIcon.StageIcon, source: _modDef8442 };
     tmp6 = obj3;
   } else if (tmp3) {
-    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef19142 };
+    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef19165 };
     tmp6 = obj4;
   } else if (tmp2) {
-    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef19143 };
+    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef19166 };
     tmp6 = obj5;
   } else if (tmp) {
-    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef19144 };
+    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef19167 };
     tmp6 = obj6;
   } else {
     tmp6 = null;
     if (tmp5) {
-      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6925 };
+      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6926 };
       tmp6 = obj;
     }
   }

@@ -86,7 +86,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           items = [closure_2_0.applicationId];
                           c3 = 1;
                           c4 = 1;
-                          const obj8 = { value: tmp3(7835).fetchApplications(items, false), done: false };
+                          const obj8 = { value: tmp3(7836).fetchApplications(items, false), done: false };
                           return obj8;
                         }
                       }
@@ -141,8 +141,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           closure_0(8027).leaveFrame(frame.id);
                           const obj5 = closure_0(8027);
                         }
-                        closure_129_5.id = closure_0(17830).recordPlayableLaunch(closure_129_0, closure_129_2);
-                        const obj6 = closure_0(17830);
+                        closure_129_5.id = closure_0(17844).recordPlayableLaunch(closure_129_0, closure_129_2);
+                        const obj6 = closure_0(17844);
                         const obj13 = { applicationId: closure_129_0.applicationId, surface, analyticsContext: null };
                         const obj14 = { isStart: true, analyticsLocations: closure_129_1 };
                         obj13.analyticsContext = obj14;
@@ -159,7 +159,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                         const error = new Error("Application cannot launch a contextless frame");
                         throw error;
                       }
-                      obj4 = closure_0(13610);
+                      obj4 = closure_0(12230);
                     }
                   } catch (tmp69) {
                     if (tmp4 === dependencyMap) {
@@ -186,8 +186,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 isPendingLaunchResult = c7.isPendingLaunch(closure_1_5.id);
               }
               if (isPendingLaunchResult) {
-                const result = closure_0(17830).completePlayableLaunch(closure_1_5.id, { success: false });
-                const obj = closure_0(17830);
+                const result = closure_0(17844).completePlayableLaunch(closure_1_5.id, { success: false });
+                const obj = closure_0(17844);
               }
               closure_1_5.id = null;
               let tmp7 = null != c6;

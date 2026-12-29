@@ -126,12 +126,12 @@ export default noop.memo(function YouName(username) {
     };
     let humanizeStatusResult = gameMentionsAsPlainText;
     if (gameMentionsAsPlainText == null) {
-      humanizeStatusResult = tmp2(5598).humanizeStatus(stateFromStores);
-      const tmp2Result2 = tmp2(5598);
+      humanizeStatusResult = tmp2(5599).humanizeStatus(stateFromStores);
+      const tmp2Result2 = tmp2(5599);
     }
     const obj9 = { children: null };
     obj8.children = humanizeStatusResult;
-    items3[1] = closure_11(tmp2(5925).Text, obj8);
+    items3[1] = closure_11(tmp2(5926).Text, obj8);
     obj9.children = items3;
     tmp9Result = closure_12(closure_13, obj9);
   }

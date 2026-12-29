@@ -56,8 +56,8 @@ prototype["deliverPendingSessions"] = function deliverPendingSessions() {
   const self = this;
   if (!this._isDelivering) {
     tmp._isDelivering = true;
-    const pendingReports = self(18763).getPendingReports();
-    let obj = self(18763);
+    const pendingReports = self(18777).getPendingReports();
+    let obj = self(18777);
     const nextPromise = pendingReports.then((result) => {
       if (0 !== result.length) {
         return scienceBatches.submitScienceEventGroups(

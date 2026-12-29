@@ -14,8 +14,8 @@ import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
 import VoiceStateStore from "../../stores/VoiceStateStore.tsx";
 
 const HTTPUtils = obj(1289);
-const AppAnalyticsUtils = obj(5785);
-const useStageSpeakingForCurrentUser = obj(6248);
+const AppAnalyticsUtils = obj(5786);
+const useStageSpeakingForCurrentUser = obj(6249);
 const StageChannelUtils = obj(8188);
 require = fn;
 function audienceAckRequestToSpeak(channel, suppress) {

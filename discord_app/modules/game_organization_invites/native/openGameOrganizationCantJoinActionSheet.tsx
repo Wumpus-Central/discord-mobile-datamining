@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting(
 );
 
 export default function openGameOrganizationCantJoinActionSheet(code, reason) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12783, dependencyMap.paths), closure_3, { code, reason });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12859, dependencyMap.paths), closure_3, { code, reason });
 }

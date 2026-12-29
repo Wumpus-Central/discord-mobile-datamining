@@ -64,7 +64,7 @@ function GameProfileShopCarouselContent(trackAction) {
         maintainVisibleContentPosition,
       };
       obj3.children = jsx(
-        closeModal(7792).FlashList,
+        closeModal(7793).FlashList,
         {
           horizontal: true,
           renderScrollComponent: trackAction(9656),

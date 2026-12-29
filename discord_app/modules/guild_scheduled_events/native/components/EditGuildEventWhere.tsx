@@ -11,7 +11,7 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = fn(6036).isGuildScheduledEventActive;
+let closure_8 = fn(6037).isGuildScheduledEventActive;
 const GuildScheduledEventsConstants = fn(5255);
 ({ AGE_VERIFICATION_STAGE_CHANNEL_TYPES: closure_9, GuildScheduledEventEntityTypes: closure_10 } =
   GuildScheduledEventsConstants);

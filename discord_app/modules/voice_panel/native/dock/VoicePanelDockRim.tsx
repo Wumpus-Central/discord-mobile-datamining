@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDockRim.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ export default noop.memo(function VoicePanelDockRim(style) {
       end: { x: 1, y: 0.5 },
     }),
   };
-  obj3.children = jsx(tmp2(13871).VoicePanelDockRimLevel, {
+  obj3.children = jsx(tmp2(13939).VoicePanelDockRimLevel, {
     style: StyleSheet.absoluteFill,
     children: jsx(LinearGradientDefault, {
       style: StyleSheet.absoluteFill,

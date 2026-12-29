@@ -21,7 +21,7 @@ export default function ConnectedMFA() {
   ({ inContainer, isMultiAccount } = obj);
   const navigation = isMultiAccount(1509).useNavigation();
   if (inContainer) {
-    inContainer = navigation(7490)();
+    inContainer = navigation(7491)();
   }
   const obj2 = isMultiAccount(1509);
   items = [AuthenticationStore];
@@ -68,7 +68,7 @@ export default function ConnectedMFA() {
       tmp13 = obj4;
     }
     obj3.headerRightContainerStyle = tmp13;
-    return jsx(isMultiAccount(18323).MFAModal, obj3);
+    return jsx(isMultiAccount(18337).MFAModal, obj3);
   } else {
     const tmpResult2 = isMultiAccount(1363);
     tmp4(575).space;

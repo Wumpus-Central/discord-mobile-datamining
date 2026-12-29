@@ -333,6 +333,7 @@ let closure_14 = async function _relayControlRequest(arg0) {
       await v3(closure_1_2[5]).awaitConjurePreviewClaim(closure_2_0, user.id);
       return null != value;
     }),
+    (failed) => closure_1_1.sendControlAck(user.id, failed),
   );
   if (1 === tmp6) {
     c6 = 0;

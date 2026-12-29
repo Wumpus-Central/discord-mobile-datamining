@@ -10,10 +10,10 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
-const FastestListDefault = tmp2(7591);
+const FastestListDefault = tmp2(7592);
 const _modDef10997 = tmp2(10997);
 const _modDef10998 = tmp2(10998);
-const InstantInviteSelfMeasurerDefault = tmp2(20172);
+const InstantInviteSelfMeasurerDefault = tmp2(20197);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
@@ -142,7 +142,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }
   const obj8 = { style: tmp.content, children: null };
   tmp = closure_9;
-  const items8 = [closure_9(tmpResult(7574).SceneLoadingIndicator, {})];
+  const items8 = [closure_9(tmpResult(7575).SceneLoadingIndicator, {})];
   tmpResult = null;
   if (memo1.length > 0) {
     tmp2 = InstantInviteSelfMeasurerDefault;

@@ -179,7 +179,7 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(7861).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(7862).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
           analyticsLocation(10678).openGiftModal(obj2);
         },

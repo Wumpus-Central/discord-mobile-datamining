@@ -31,7 +31,7 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   const obj2 = { children: null };
   const obj = rewards(504);
   const items2 = [
-    closure_9(rewards(14071).Pile, {
+    closure_9(rewards(14139).Pile, {
       "aria-label": memo,
       shape: rewards(9034).CutoutShape.Circle,
       size: v50,
@@ -45,8 +45,8 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   const intl = rewards(1114).intl;
   obj5.children = intl.string(rewards(1114).t.DCCcdz);
   const items3 = [
-    closure_9(rewards(5925).Text, obj5),
-    closure_9(rewards(5925).Text, {
+    closure_9(rewards(5926).Text, obj5),
+    closure_9(rewards(5926).Text, {
       variant: "heading-xs/semibold",
       color: "text-subtle",
       lineClamp: 2,
@@ -160,8 +160,8 @@ let obj2 = {
 };
 let size = {
   marginLeft: "auto",
-  width: fn(5944).SMALL_BUTTON_HEIGHT,
-  height: fn(5944).SMALL_BUTTON_HEIGHT,
+  width: fn(5945).SMALL_BUTTON_HEIGHT,
+  height: fn(5945).SMALL_BUTTON_HEIGHT,
   alignItems: "center",
   justifyContent: "center",
 };

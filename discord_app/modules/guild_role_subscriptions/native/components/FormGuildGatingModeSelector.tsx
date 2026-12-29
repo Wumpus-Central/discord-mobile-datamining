@@ -24,7 +24,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   const onChange = isFullServerGating.onChange;
   const tmp = closure_8();
   dependencyMap = tmp;
-  const roleSubscriptionSettingsDisabled = isFullServerGating(21309).useRoleSubscriptionSettingsDisabled();
+  const roleSubscriptionSettingsDisabled = isFullServerGating(21331).useRoleSubscriptionSettingsDisabled();
   items = [onChange];
   const items1 = [onChange, isFullServerGating, tmp];
   const callback = noop.useCallback(() => {
@@ -62,8 +62,8 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
     onChange(true);
   }, items1);
   let obj3 = { icon: null, title: null, description: null, selected: null, onPress: null, disabled: null };
-  let obj = isFullServerGating(21309);
-  obj3.icon = isFullServerGating(6970).TextIcon;
+  let obj = isFullServerGating(21331);
+  obj3.icon = isFullServerGating(6971).TextIcon;
   let intl = isFullServerGating(1114).intl;
   obj3.title = intl.string(isFullServerGating(1114).t.rXqxhF);
   let intl2 = isFullServerGating(1114).intl;
@@ -71,10 +71,10 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   obj3.selected = !isFullServerGating;
   obj3.onPress = callback;
   obj3.disabled = roleSubscriptionSettingsDisabled;
-  const items2 = [closure_5(onChange(21311), obj3)];
+  const items2 = [closure_5(onChange(21333), obj3)];
   let obj4 = { icon: null, title: null, description: null, selected: null, onPress: null, disabled: null };
-  const tmp5 = onChange(21311);
-  obj4.icon = isFullServerGating(7504).KeyIcon;
+  const tmp5 = onChange(21333);
+  obj4.icon = isFullServerGating(7505).KeyIcon;
   let intl3 = isFullServerGating(1114).intl;
   obj4.title = intl3.string(isFullServerGating(1114).t.WzC9s6);
   const intl4 = isFullServerGating(1114).intl;
@@ -82,7 +82,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   obj4.selected = isFullServerGating;
   obj4.onPress = callback1;
   obj4.disabled = roleSubscriptionSettingsDisabled;
-  items2[1] = closure_5(onChange(21311), obj4);
+  items2[1] = closure_5(onChange(21333), obj4);
   obj2.children = items2;
   return closure_7(View, obj2);
 }

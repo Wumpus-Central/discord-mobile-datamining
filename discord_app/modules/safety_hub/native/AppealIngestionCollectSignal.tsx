@@ -68,14 +68,14 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
           formRow(572).dispatch({ type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput });
           const obj = formRow(572);
           const obj2 = { type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput };
-          formRow(5834).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+          formRow(5835).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
         },
         onClose() {
-          return formRow(5834).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+          return formRow(5835).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
         },
       };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(13066, dependencyMap.paths),
+        asyncRequireImpl(13138, dependencyMap.paths),
         "AppealIngestionFreeTextAppealReasonActionSheet",
         obj3,
       );
@@ -85,14 +85,14 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
   }
   const tmp = closure_8();
   const formRow = tmp;
-  dependencyMap = isDsaEligible(13050).useSafetyHubAppealSignal();
+  dependencyMap = isDsaEligible(13122).useSafetyHubAppealSignal();
   const intl = isDsaEligible(1114).intl;
-  let obj = isDsaEligible(13050);
+  let obj = isDsaEligible(13122);
   const intl2 = isDsaEligible(1114).intl;
   const stringResult = intl.string(isDsaEligible(1114).t["C5q+pW"]);
   let obj2 = { children: null };
   items = [
-    closure_6(isDsaEligible(13055).AppealIngestionModalHeader, {
+    closure_6(isDsaEligible(13127).AppealIngestionModalHeader, {
       headerText: stringResult,
       subHeaderText: intl2.string(isDsaEligible(1114).t.VEcRhw),
     }),
@@ -117,11 +117,11 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
   const obj7 = { variant: "body-sm/normal", children: null };
   const intl3 = isDsaEligible(1114).intl;
   obj7.children = intl3.format(isDsaEligible(1114).t["8k9GCW"], {});
-  obj6.children = closure_6(isDsaEligible(5925).Text, obj7);
+  obj6.children = closure_6(isDsaEligible(5926).Text, obj7);
   items1[1] = closure_6(handleAppealSignalSelect, obj6);
   obj4.children = items1;
   obj3.children = closure_7(isDsaEligible(8423).Form, obj4);
   items[1] = closure_6(handleAppealSignalSelect, obj3);
   obj2.children = items;
-  return closure_7(isDsaEligible(13055).AppealIngestionModalScreen, obj2);
+  return closure_7(isDsaEligible(13127).AppealIngestionModalScreen, obj2);
 }

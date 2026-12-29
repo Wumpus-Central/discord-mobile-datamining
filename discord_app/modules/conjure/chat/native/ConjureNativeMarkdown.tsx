@@ -39,7 +39,7 @@ class ConjureNativeMarkdown {
             obj.style = items;
             const obj3 = {
               style: list.marker,
-              children: closure_2_5(source(5925).Text, {
+              children: closure_2_5(source(5926).Text, {
                 variant: "body-md/normal",
                 color: "text-default",
                 children: children.marker,
@@ -52,7 +52,7 @@ class ConjureNativeMarkdown {
               color: "text-default",
               children: source(11176).parseConjureMarkup(children.text, true, obj2),
             };
-            obj5.children = closure_2_5(source(5925).Text, obj6);
+            obj5.children = closure_2_5(source(5926).Text, obj6);
             items1[1] = closure_2_5(View, obj5);
             obj.children = items1;
             return closure_2_6(View, obj, index);

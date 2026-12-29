@@ -25,9 +25,9 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   let obj = guild(504);
   const tmp5 = closure_4(stateFromStores);
-  const isAgeRestrictedServerSettingVisible = guild(12113).useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  let obj2 = guild(12113);
-  const restrictedServerSettingNotice = guild(12113).useRestrictedServerSettingNotice(stateFromStores);
+  const isAgeRestrictedServerSettingVisible = guild(12112).useIsAgeRestrictedServerSettingVisible(stateFromStores);
+  let obj2 = guild(12112);
+  const restrictedServerSettingNotice = guild(12112).useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
     const obj4 = { spacing: nativeDefault.space.PX_8, children: null };
@@ -43,8 +43,8 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     obj8.value = DEFAULT === constants4.AGE_RESTRICTED;
     obj8.onValueChange = tmp8;
     obj8.disabled = tmp5;
-    obj5.children = closure_12(tmp2(7879).TableSwitchRow, obj8);
-    const items1 = [closure_12(tmp2(7113).TableRowGroup, obj5, "filter-section")];
+    obj5.children = closure_12(tmp2(7880).TableSwitchRow, obj8);
+    const items1 = [closure_12(tmp2(7114).TableRowGroup, obj5, "filter-section")];
     let tmp12Result = null;
     if (null != restrictedServerSettingNotice) {
       const obj9 = { type: "info", message: restrictedServerSettingNotice, role: "none" };
@@ -52,7 +52,7 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     }
     items1[1] = tmp12Result;
     obj4.children = items1;
-    tmp10Result = closure_13(tmp2(5924).Stack, obj4);
+    tmp10Result = closure_13(tmp2(5925).Stack, obj4);
   }
   return tmp10Result;
 }
@@ -128,7 +128,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     return self.handleVerificationLevelChange(verificationLevel);
   };
   const features = guild.features;
-  const verificationLevelOptions = self(17364).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
+  const verificationLevelOptions = self(17412).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
   obj.children = verificationLevelOptions.map((item) => {
     ({ name, color, value } = item);
     ({ desc, disabled } = item);
@@ -151,7 +151,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     obj.disabled = tmp5;
     return application_id(TableRadioRow.TableRadioRow, obj, "level-" + value);
   });
-  return closure_12(self(7111).TableRadioGroup, obj, "level-section");
+  return closure_12(self(7112).TableRadioGroup, obj, "level-section");
 };
 prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter() {
   const self = this;
@@ -167,7 +167,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     return self.handleExplicitContentFilterChange(explicitContentFilter);
   };
   const features = guild.features;
-  const contentFilterOptions = self(17364).generateContentFilterOptions(features.has(constants.COMMUNITY));
+  const contentFilterOptions = self(17412).generateContentFilterOptions(features.has(constants.COMMUNITY));
   obj.children = contentFilterOptions.map((value) => {
     value = value.value;
     ({ name, desc, disabled } = value);
@@ -180,7 +180,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     obj.disabled = tmp2;
     return application_id(TableRadioRow.TableRadioRow, obj, "filter-" + value);
   });
-  return closure_12(self(7111).TableRadioGroup, obj, "filter-section");
+  return closure_12(self(7112).TableRadioGroup, obj, "filter-section");
 };
 prototype["render"] = function render() {
   const props = this.props;

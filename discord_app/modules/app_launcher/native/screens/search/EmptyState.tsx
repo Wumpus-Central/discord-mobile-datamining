@@ -21,7 +21,7 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const logAppLauncherEmptyStateView = flag(13514).useLogAppLauncherEmptyStateView(
+  const logAppLauncherEmptyStateView = flag(13583).useLogAppLauncherEmptyStateView(
     flag(11206).AppLauncherEmptyStateType.SEARCH_EMPTY,
     showsGenericMessage.query,
   );
@@ -50,7 +50,7 @@ export default function EmptyState(showsGenericMessage) {
     stringResult = string(t.LSNOYf);
   }
   obj4.children = stringResult;
-  obj3.children = jsx(flag(5925).Text, {
+  obj3.children = jsx(flag(5926).Text, {
     style: tmp.text,
     variant: "body-sm/medium",
     color: "text-default",

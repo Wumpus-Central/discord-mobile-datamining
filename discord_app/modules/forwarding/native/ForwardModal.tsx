@@ -256,7 +256,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5847).openAlert(
+                    closure_1_0(5848).openAlert(
                       "staff-to-non-staff-forward",
                       ref2(forwardOptions(9247), {
                         onConfirm() {

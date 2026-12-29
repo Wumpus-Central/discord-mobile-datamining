@@ -216,8 +216,8 @@ function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
     arg0,
   );
 }
-const IOS_POINTER_STYLE = fn(5948).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(19094);
+const IOS_POINTER_STYLE = fn(5949).IOS_POINTER_STYLE;
+const GuildsBarConstants = fn(19117);
 ({
   GUILD_ITEM_HIT_SLOP: hasOwnProperty,
   GUILD_ITEM_INSET_LEFT: closure_6,
@@ -397,7 +397,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   const animatedStyle = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(
     GuildsBarAnimatedItemWrapperTsx4,
   );
-  const enableHome = noop.useContext(tmp2(18777).HomeDrawerStateContext).enableHome;
+  const enableHome = noop.useContext(tmp2(18791).HomeDrawerStateContext).enableHome;
   const obj3 = require("../../../../_runtime/metro/01662__.js");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];
@@ -611,8 +611,8 @@ export default function GuildsBarAnimatedItemWrapper(id) {
       tmp41 = expandedChildren;
     }
     obj10.children = tmp41;
-    tmp29Result = tmp29(tmp4(6876), obj10);
-    const tmp4Result6 = tmp4(6876);
+    tmp29Result = tmp29(tmp4(6877), obj10);
+    const tmp4Result6 = tmp4(6877);
   }
   items14[1] = tmp29Result;
   obj9.children = items14;

@@ -74,7 +74,7 @@ function SortSection(analyticsContext) {
   analyticsContext = analyticsContext.analyticsContext;
   onSetSort = undefined;
   let POPULARITY;
-  obj = analyticsContext(18559);
+  obj = analyticsContext(18573);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();
@@ -148,7 +148,7 @@ function SortSection(analyticsContext) {
     obj.value = value;
     return closure_1_8(analyticsContext(_undefined[14]).TableRadioRow, obj, value);
   });
-  return closure_8(analyticsContext(7111).TableRadioGroup, obj2);
+  return closure_8(analyticsContext(7112).TableRadioGroup, obj2);
 }
 function ItemTypeRow(itemType) {
   itemType = itemType.itemType;

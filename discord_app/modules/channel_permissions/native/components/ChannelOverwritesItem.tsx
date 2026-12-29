@@ -59,8 +59,8 @@ function RemoveIcon(item) {
       prop = tmp.rowRemoveIconDisabled;
     }
     let obj2 = { style: prop };
-    obj.children = closure_7(item(7145).CircleXIcon, obj2);
-    tmp3Result = closure_7(item(7031).PressableOpacity, obj);
+    obj.children = closure_7(item(7146).CircleXIcon, obj2);
+    tmp3Result = closure_7(item(7032).PressableOpacity, obj);
   }
   return tmp3Result;
 }

@@ -80,14 +80,14 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
-  [USER_INTERACTION]: fn(6961).ChatIcon,
-  [USER_CALLED]: fn(13090).PhoneIcon,
-  [USER_ADD]: fn(6119).FriendsIcon,
-  [GUILD_ADD]: fn(15604).ServerGridIcon,
-  [GUILD_INTERACTION]: fn(6963).ThreadIcon,
+  [USER_INTERACTION]: fn(6962).ChatIcon,
+  [USER_CALLED]: fn(13162).PhoneIcon,
+  [USER_ADD]: fn(6120).FriendsIcon,
+  [GUILD_ADD]: fn(15656).ServerGridIcon,
+  [GUILD_INTERACTION]: fn(6964).ThreadIcon,
   [PURCHASES]: fn(8261).CreditCardIcon,
-  [TOTAL_VOICE_MINUTES]: fn(6143).ClockIcon,
-  [GIFTS]: fn(13092).GiftIcon,
+  [TOTAL_VOICE_MINUTES]: fn(6144).ClockIcon,
+  [GIFTS]: fn(13164).GiftIcon,
 };
 ({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } =
   fn(8520).TeenActionDisplayType);

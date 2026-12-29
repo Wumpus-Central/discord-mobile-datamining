@@ -110,7 +110,7 @@ function TypingIndicatorInner(channel) {
     }
   }, items3);
   const tmpResult = require("initialize");
-  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7861).CHAT_TYPING_INDICATOR).analyticsLocations;
+  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7862).CHAT_TYPING_INDICATOR).analyticsLocations;
   const items4 = [stateFromStoresObject, first, channel, analyticsLocations];
   const callback = noop.useCallback(() => {
     const config = stateFromStoresObject.config;
@@ -246,7 +246,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(13476), obj6);
+    let tmp32Result = closure_12(tmp4(13546), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -264,7 +264,7 @@ function TypingIndicatorInner(channel) {
       ellipsizeMode: "tail",
       children: tmp5Result,
     };
-    items14[1] = closure_12(tmp(5925).Text, obj8);
+    items14[1] = closure_12(tmp(5926).Text, obj8);
     obj7.children = items14;
     tmp32Result = closure_14(closure_13, obj7);
   }
@@ -273,7 +273,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: analyticsLocations.SendMessage };
-    tmp31Result4 = closure_12(tmp4(13480), obj9);
+    tmp31Result4 = closure_12(tmp4(13550), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;

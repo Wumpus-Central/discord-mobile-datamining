@@ -5,7 +5,7 @@ import ClientInfoUtils from "../../../../utils/native/ClientInfoUtils.tsx";
 
 require = fn;
 const constants = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 let obj = {
   useTitle: function useAppVersionSettingTitle() {
     const intl = util.intl;

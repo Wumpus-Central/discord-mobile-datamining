@@ -6,14 +6,14 @@ import _modDef3651 from "../CallTransfer.messages.js";
 import UserSettingsProtoActionCreators from "../../user_settings/UserSettingsProtoActionCreators.tsx";
 import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
-import _modDef6125 from "../../../../_runtime/metro/06125__.js";
-import _modDef6940 from "../../../../_runtime/metro/06940__.js";
+import _modDef6126 from "../../../../_runtime/metro/06126__.js";
+import _modDef6941 from "../../../../_runtime/metro/06941__.js";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import useStateFromSharedValueDefault from "../../reanimated/native/useStateFromSharedValue.tsx";
 import _modDef9315 from "../../../../_runtime/metro/09315__.js";
 import CallsUtils from "../../voice_calls/native/CallsUtils.tsx";
 import SoundboardActionCreators from "../../soundboard/SoundboardActionCreators.tsx";
-import _modDef13975 from "../../../../_runtime/metro/13975__.js";
+import _modDef14043 from "../../../../_runtime/metro/14043__.js";
 import useIsVoiceChannelFullDefault from "../../voice_calls/useIsVoiceChannelFull.tsx";
 import CallTransferActionCreators from "../CallTransferActionCreators.tsx";
 import useSoundboardConfig from "../../voice_panel/native/hooks/useSoundboardConfig.tsx";
@@ -48,8 +48,8 @@ function ToggleKey(pressed) {
 }
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
-const VoicePanelModes = fn(12119).VoicePanelModes;
-const VoicePanelDockConstants = fn(12143);
+const VoicePanelModes = fn(12118).VoicePanelModes;
+const VoicePanelDockConstants = fn(12142);
 ({ DOCK_TILE_SIZE, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -149,7 +149,7 @@ export function CallTransferRemoteControls(channel) {
   name = transferDevice.name;
   let intl = tmp2(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(_modDef3651.uWHJZf, { deviceName: name });
-  const context = noop.useContext(tmp6(12118));
+  const context = noop.useContext(tmp6(12117));
   ({ setMode: c9, safeArea, dockRowInset, isRemoteDrawerShown, dockSheetWidth } = context);
   let obj6 = noop;
   const tmp2Result = require("CallTransferDevices");
@@ -255,7 +255,7 @@ export function CallTransferRemoteControls(channel) {
   } else {
     if (!tmp9) {
       if (!flag5) {
-        MicrophoneSlashIcon = tmp2(13140).MicrophoneIcon;
+        MicrophoneSlashIcon = tmp2(13212).MicrophoneIcon;
       }
     }
     MicrophoneSlashIcon = tmp2(9523).MicrophoneSlashIcon;
@@ -304,7 +304,7 @@ export function CallTransferRemoteControls(channel) {
   } else if (flag) {
     HeadphonesIcon = tmp2(9519).HeadphonesSlashIcon;
   } else {
-    HeadphonesIcon = tmp2(13976).HeadphonesIcon;
+    HeadphonesIcon = tmp2(14044).HeadphonesIcon;
   }
   obj15.IconComponent = HeadphonesIcon;
   obj15.onPress = function toggleDeafen() {
@@ -337,7 +337,7 @@ export function CallTransferRemoteControls(channel) {
   const intl4 = tmp2(1114).intl;
   obj17.text = intl4.string(require("util").t.ABjMWI);
   obj17.collapseText = sharedValue;
-  obj17.icon = _modDef13975;
+  obj17.icon = _modDef14043;
   let tmp31 = !canChannelUseSoundboard;
   if (canChannelUseSoundboard) {
     tmp31 = tmp10;
@@ -398,7 +398,7 @@ export function CallTransferRemoteControls(channel) {
   const intl6 = tmp2(1114).intl;
   obj18.text = intl6.string(require("util").t["5KxXrK"]);
   obj18.collapseText = sharedValue;
-  obj18.icon = _modDef6940;
+  obj18.icon = _modDef6941;
   obj18.onPress = function openChat() {
     const ComponentDispatch = channel(_undefined2[48]).ComponentDispatch;
     ComponentDispatch.dispatch(name.VOICE_PANEL_OPEN_CHAT_TAB, {
@@ -418,7 +418,7 @@ export function CallTransferRemoteControls(channel) {
   const intl7 = tmp2(1114).intl;
   obj19.text = intl7.string(require("util").t["EE+P0H"]);
   obj19.collapseText = sharedValue;
-  obj19.icon = _modDef6125;
+  obj19.icon = _modDef6126;
   let tmp33 = !canInviteMembers;
   if (canInviteMembers) {
     tmp33 = tmp7;

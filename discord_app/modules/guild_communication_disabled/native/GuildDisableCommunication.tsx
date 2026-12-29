@@ -127,7 +127,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           } else {
             timestampProducer(true);
             c3 = 1;
-            const obj7 = tmp3(13006);
+            const obj7 = tmp3(13078);
             dependencyMap = 2;
             c4 = 1;
             const obj5 = {
@@ -146,7 +146,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           const obj6 = { text: null, variant: "critical" };
           const intl = user(1114).intl;
           obj6.text = intl.string(user(1114).t.fEptJP);
-          tmp3(6116).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
+          tmp3(6117).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
           closure_129_6(false);
           c4 = 3;
           const obj8 = { value: undefined, done: true };
@@ -157,8 +157,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
         } else if (arg0 !== 2) {
           c3 = 0;
           const intl2 = user(1114).intl;
-          const obj11 = tmp3(6116);
-          const name = tmp3(6021).getName(closure_129_1, null, closure_129_0);
+          const obj11 = tmp3(6117);
+          const name = tmp3(6022).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";
@@ -168,7 +168,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           obj.text = intl2.formatToPlainString(user(1114).t.O9C3Nt, obj9);
           obj11.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
           closure_129_2();
-          const obj12 = tmp3(6021);
+          const obj12 = tmp3(6022);
         }
         c3 = 0;
         c4 = 3;

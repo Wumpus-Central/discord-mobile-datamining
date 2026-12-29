@@ -43,17 +43,17 @@ export default function AddModerators(guildId) {
     const mapped = found.map((row) => {
       row = row.row;
       if (row.rowType === constants.ROLE) {
-        let moderatorOverwrite = guildId(6243).createModeratorOverwrite(
+        let moderatorOverwrite = guildId(6244).createModeratorOverwrite(
           row.id,
           guildId(2126).PermissionOverwriteType.ROLE,
         );
-        const obj2 = guildId(6243);
+        const obj2 = guildId(6244);
       } else {
-        moderatorOverwrite = guildId(6243).createModeratorOverwrite(
+        moderatorOverwrite = guildId(6244).createModeratorOverwrite(
           row.id,
           guildId(2126).PermissionOverwriteType.MEMBER,
         );
-        const obj = guildId(6243);
+        const obj = guildId(6244);
       }
       return moderatorOverwrite;
     });

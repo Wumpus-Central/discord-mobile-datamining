@@ -26,7 +26,7 @@ export default function TwoFASetupScan(totpSecret) {
     closure_1(true);
     ClipboardUtils.copy(totpSecret.replace(/[^a-zA-Z0-9]/g, ""));
   }, items);
-  const twoFASetupStyles = totpSecret(17278).useTwoFASetupStyles();
+  const twoFASetupStyles = totpSecret(17326).useTwoFASetupStyles();
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { style: null, children: null };
   const items1 = [,];
@@ -42,7 +42,7 @@ export default function TwoFASetupScan(totpSecret) {
   const intl2 = totpSecret(1114).intl;
   obj4.children = intl2.string(totpSecret(1114).t["UQR+Qy"]);
   items2[1] = closure_4(totpSecret(1189).LegacyText, obj4);
-  items2[2] = closure_4(totpSecret(5925).Text, {
+  items2[2] = closure_4(totpSecret(5926).Text, {
     variant: "body-md/semibold",
     style: { textAlign: "center" },
     children: totpSecret,
@@ -60,8 +60,8 @@ export default function TwoFASetupScan(totpSecret) {
   const obj7 = { children: null };
   obj6.children = stringResult;
   obj5.children = closure_4(totpSecret(1189).LegacyText, obj6);
-  items2[3] = closure_4(totpSecret(7031).PressableOpacity, obj5);
+  items2[3] = closure_4(totpSecret(7032).PressableOpacity, obj5);
   obj2.children = items2;
-  obj7.children = closure_5(totpSecret(7790).SafeAreaPaddingView, obj2);
-  return closure_4(totpSecret(17274).TwoFASetupModalScreen, obj7);
+  obj7.children = closure_5(totpSecret(7791).SafeAreaPaddingView, obj2);
+  return closure_4(totpSecret(17322).TwoFASetupModalScreen, obj7);
 }

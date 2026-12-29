@@ -13,6 +13,8 @@ export const FrameLayoutModes = { FOCUSED: 0, [0]: "FOCUSED", PIP: 1, [1]: "PIP"
 export const MAIN_SURFACE = obj;
 export const OVERLAY_SURFACE = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY };
 export const FRAME_HOST_STATE_MAX_AGE_MS = 5000;
+export const AUDIO_BACKGROUND_START_DELAY_MS = 1000;
+export const AUDIO_BACKGROUND_SILENCE_GRACE_MS = 15000;
 export const FrameIntent = obj3;
 export function getFrameIntentForSurface(type) {
   type = type.type;

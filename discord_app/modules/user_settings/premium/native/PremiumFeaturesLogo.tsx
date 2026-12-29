@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/premium/native/PremiumFeaturesLogo.tsx
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
-import _modDef6212 from "../../../../../_runtime/metro/06212__.js";
+import _modDef6213 from "../../../../../_runtime/metro/06213__.js";
 import _modDef10354 from "../../../../../_runtime/metro/10354__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -17,7 +17,7 @@ export default function PremiumFeaturesLogo(premiumType) {
     let tmp = importDefault;
   } else {
     tmp = importDefault;
-    tmp3 = _modDef6212;
+    tmp3 = _modDef6213;
   }
   const obj = {
     accessible: true,
@@ -27,7 +27,7 @@ export default function PremiumFeaturesLogo(premiumType) {
     resizeMode: "contain",
     source: null,
   };
-  const tmpResult = tmp(6121);
+  const tmpResult = tmp(6122);
   obj.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   obj.style = premiumType.style;
   obj.source = tmp3;

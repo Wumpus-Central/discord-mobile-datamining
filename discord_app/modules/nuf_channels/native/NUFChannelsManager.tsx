@@ -102,8 +102,8 @@ class NUFChannelsManager extends tmp2 {
       value = Storage.get(closure_1_11);
       let isNewUserResult = !value;
       if (!value) {
-        isNewUserResult = applyArgumentsResult(5598).isNewUser(currentUser.getCurrentUser());
-        const tmpResult = applyArgumentsResult(5598);
+        isNewUserResult = applyArgumentsResult(5599).isNewUser(currentUser.getCurrentUser());
+        const tmpResult = applyArgumentsResult(5599);
       }
       return isNewUserResult;
     };

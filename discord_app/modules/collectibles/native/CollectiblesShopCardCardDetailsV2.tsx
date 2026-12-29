@@ -1,7 +1,7 @@
 // discord_app/modules/collectibles/native/CollectiblesShopCardCardDetailsV2.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05953_LinearGradient.js";
 import CollectiblesUtils from "../CollectiblesUtils.tsx";
 import CollectiblesShopCardVariantsDefault from "CollectiblesShopCardVariants.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -100,7 +100,7 @@ const memoResult = noop.memo((arg0) => {
     };
     const intl6 = hasShopDiscount(1114).intl;
     obj7.children = intl6.string(hasShopDiscount(1114).t.BEjTij);
-    obj6.children = closure_8(hasShopDiscount(5925).Text, obj7);
+    obj6.children = closure_8(hasShopDiscount(5926).Text, obj7);
     return closure_8(View, obj6);
   } else if ("purchased" === collectibleProductState) {
     const obj8 = { style: styles.priceDescription, children: null };
@@ -113,7 +113,7 @@ const memoResult = noop.memo((arg0) => {
     };
     const intl5 = hasShopDiscount(1114).intl;
     obj9.children = intl5.string(hasShopDiscount(1114).t["6cfuDj"]);
-    obj8.children = closure_8(hasShopDiscount(5925).Text, obj9);
+    obj8.children = closure_8(hasShopDiscount(5926).Text, obj9);
     return closure_8(View, obj8);
   } else if ("nitroUpsell" === collectibleProductState) {
     const obj10 = { style: styles.priceDescription, children: null };
@@ -126,7 +126,7 @@ const memoResult = noop.memo((arg0) => {
     };
     const intl4 = hasShopDiscount(1114).intl;
     obj11.children = intl4.string(hasShopDiscount(1114).t.sEAnVH);
-    obj10.children = closure_8(hasShopDiscount(5925).Text, obj11);
+    obj10.children = closure_8(hasShopDiscount(5926).Text, obj11);
     return closure_8(View, obj10);
   } else if ("nitroClaim" === collectibleProductState) {
     const obj12 = { style: styles.priceDescription, children: null };
@@ -139,7 +139,7 @@ const memoResult = noop.memo((arg0) => {
     };
     const intl3 = hasShopDiscount(1114).intl;
     obj13.children = intl3.string(hasShopDiscount(1114).t.rt69oo);
-    obj12.children = closure_8(hasShopDiscount(5925).Text, obj13);
+    obj12.children = closure_8(hasShopDiscount(5926).Text, obj13);
     return closure_8(View, obj12);
   } else {
     if (isDisabled) {
@@ -153,7 +153,7 @@ const memoResult = noop.memo((arg0) => {
       };
       const intl2 = hasShopDiscount(1114).intl;
       obj15.children = intl2.string(hasShopDiscount(1114).t.wu4gyV);
-      obj14.children = closure_8(hasShopDiscount(5925).Text, obj15);
+      obj14.children = closure_8(hasShopDiscount(5926).Text, obj15);
       let tmp11Result = closure_8(View, obj14);
     } else {
       if (null != price) {
@@ -190,7 +190,7 @@ const memoResult = noop.memo((arg0) => {
           items4[1] = hasShopDiscount(1383).isAndroid() && styles.androidTextPadding;
           obj19.style = items4;
           obj19.children = price.amount;
-          items3[1] = closure_8(hasShopDiscount(5925).Text, obj19);
+          items3[1] = closure_8(hasShopDiscount(5926).Text, obj19);
           let tmp14Result = memo1 >= hasShopDiscount(8537).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
           if (tmp14Result) {
             const items5 = [, ,];
@@ -210,7 +210,7 @@ const memoResult = noop.memo((arg0) => {
             obj21.style = items5;
             const _HermesInternal = HermesInternal;
             obj21.children = "-" + memo1 + "%";
-            tmp14Result = closure_8(hasShopDiscount(5925).Text, obj21);
+            tmp14Result = closure_8(hasShopDiscount(5926).Text, obj21);
             tmpResult4 = hasShopDiscount(1383);
           }
           items3[2] = tmp14Result;
@@ -233,7 +233,7 @@ const memoResult = noop.memo((arg0) => {
         items7[1] = hasShopDiscount(1383).isAndroid() && styles.androidTextPadding;
         obj23.style = items7;
         obj23.children = formattedPriceForCollectiblesProduct;
-        items6[1] = closure_8(hasShopDiscount(5925).Text, obj23);
+        items6[1] = closure_8(hasShopDiscount(5926).Text, obj23);
         let tmp24Result = memo >= hasShopDiscount(8537).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
         if (tmp24Result) {
           const items8 = [, ,];
@@ -253,7 +253,7 @@ const memoResult = noop.memo((arg0) => {
           obj24.style = items8;
           const _HermesInternal2 = HermesInternal;
           obj24.children = "-" + memo + "%";
-          tmp24Result = closure_8(hasShopDiscount(5925).Text, obj24);
+          tmp24Result = closure_8(hasShopDiscount(5926).Text, obj24);
           tmpResult6 = hasShopDiscount(1383);
         }
         items6[2] = tmp24Result;
@@ -294,8 +294,8 @@ export default noop.memo(function CardDetailsV2(arg0) {
   const canUseShopDiscountsResult = PremiumUtilsDefault.canUseShopDiscounts(currentUser);
   const shopDiscountSource = isInImprovedMobileShopLoading(8537).getShopDiscountSource(currentUser);
   const obj3 = isInImprovedMobileShopLoading(8537);
-  const token = isInImprovedMobileShopLoading(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  const obj4 = isInImprovedMobileShopLoading(5916);
+  const token = isInImprovedMobileShopLoading(5917).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  const obj4 = isInImprovedMobileShopLoading(5917);
   const obj5 = isInImprovedMobileShopLoading(5395);
   const obj6 = isInImprovedMobileShopLoading(5395);
   const hexToRgbaStringResult = obj5.hexToRgbaString(isInImprovedMobileShopLoading(5395).hexWithOpacity(token, 0.9));
@@ -331,7 +331,7 @@ export default noop.memo(function CardDetailsV2(arg0) {
   obj12.colors = items2;
   const obj11 = isInImprovedMobileShopLoading(504);
   const items3 = [
-    closure_8(isInImprovedMobileShopLoading(5925).Text, {
+    closure_8(isInImprovedMobileShopLoading(5926).Text, {
       style: tmp.assetName,
       variant: "heading-xs/semibold",
       color: "mobile-text-heading-primary",

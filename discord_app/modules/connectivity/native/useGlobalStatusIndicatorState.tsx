@@ -4,9 +4,9 @@ import useVoiceStateForRemoteSessionDefault from "../../game_console/hooks/useVo
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import RTCConnectionStore from "../../../stores/RTCConnectionStore.tsx";
 
-const useMyCurrentStageChannelDefault = tmp4(14806);
+const useMyCurrentStageChannelDefault = tmp4(14865);
 const require = fn;
-const RTC_PANEL_HEIGHT = fn(14804).RTC_PANEL_HEIGHT;
+const RTC_PANEL_HEIGHT = fn(14863).RTC_PANEL_HEIGHT;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connectivity/native/useGlobalStatusIndicatorState.tsx");
@@ -43,7 +43,7 @@ export function useGlobalStatusIndicatorState() {
     items2,
   );
   const obj3 = stateFromStores(504);
-  let num = stateFromStores(14801).useGetStageRTCPanelHeight(stateFromStores);
+  let num = stateFromStores(14860).useGetStageRTCPanelHeight(stateFromStores);
   stateFromStores(5543);
   let tmp12 = null != tmp5;
   if (tmp12) {
@@ -54,8 +54,8 @@ export function useGlobalStatusIndicatorState() {
     tmp12 = tmp(9326).getVoiceChannelKey(channelId) !== tmp11;
     const tmpResult = tmp(9326);
   }
-  const obj4 = stateFromStores(14801);
-  let isVoicePanelShowing = stateFromStores(12077).useIsVoicePanelShowing();
+  const obj4 = stateFromStores(14860);
+  let isVoicePanelShowing = stateFromStores(12076).useIsVoicePanelShowing();
   const tmp14 = null != useMyCurrentStageChannelDefault();
   if (!isVoicePanelShowing) {
     let tmp15 = !tmp12;

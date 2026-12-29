@@ -7,7 +7,7 @@ import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
-import BottomSheetModal from "../../../../_runtime/07161_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07162_BottomSheetModal.js";
 import useKeyboardActionSheetHeightDefault from "../../action_sheet/native/useKeyboardActionSheetHeight.tsx";
 import useAppLauncherOnboardingContentDefault from "onboarding/hooks/useAppLauncherOnboardingContent.tsx";
 import completeAppLauncherOnboardingDefault from "onboarding/utils/completeAppLauncherOnboarding.tsx";
@@ -22,7 +22,7 @@ require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(13499).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13568).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -198,20 +198,20 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(12710).AppLauncherBottomSheetExpandReason.KEYBOARD;
-        } else if (arg2 === trackWithMetadata(7161).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(12710).AppLauncherBottomSheetExpandReason.GESTURE;
-        } else if (arg2 !== trackWithMetadata(7161).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(12710).AppLauncherBottomSheetExpandReason.OTHER;
+          let current = trackWithMetadata(12786).AppLauncherBottomSheetExpandReason.KEYBOARD;
+        } else if (arg2 === trackWithMetadata(7162).ANIMATION_SOURCE.GESTURE) {
+          current = trackWithMetadata(12786).AppLauncherBottomSheetExpandReason.GESTURE;
+        } else if (arg2 !== trackWithMetadata(7162).ANIMATION_SOURCE.USER) {
+          current = trackWithMetadata(12786).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }
-        trackWithMetadata = trackWithMetadata(5785).trackWithMetadata;
+        trackWithMetadata = trackWithMetadata(5786).trackWithMetadata;
         APP_LAUNCHER_EXPANDED = AnalyticEvents.APP_LAUNCHER_EXPANDED;
         const obj = { reason: current };
         trackWithMetadata(APP_LAUNCHER_EXPANDED, obj);
         ref1.current = undefined;
-        const trackWithMetadataResult = trackWithMetadata(5785);
+        const trackWithMetadataResult = trackWithMetadata(5786);
       }
     }
   }, items8);

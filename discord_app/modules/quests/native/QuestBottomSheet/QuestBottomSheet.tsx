@@ -124,11 +124,11 @@ function useEnrolledQuestContentProps(quest) {
   };
   const userStatus = quest.userStatus;
   let completedAt;
-  const hasWatchVideoOnMobileTasks = quest(17682).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks = quest(12194).useHasWatchVideoOnMobileTasks(quest.config);
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
-  const obj5 = quest(17682);
+  const obj5 = quest(12194);
   const xboxAndPlaystationAccounts = quest(9932).useConnectedAccounts().xboxAndPlaystationAccounts;
   closure_129_1 = xboxAndPlaystationAccounts;
   items = [quest, xboxAndPlaystationAccounts];
@@ -155,7 +155,7 @@ function useEnrolledQuestContentProps(quest) {
     tmp16 = !tmp9;
   }
   if (tmp16) {
-    tmp16 = first === tmp(6274).TaskPlatformScreen.CONSOLE;
+    tmp16 = first === tmp(6275).TaskPlatformScreen.CONSOLE;
   }
   if (!tmp16) {
     tmp16 = quest.initialStep === obj.CONSOLE_CONNECT;
@@ -221,11 +221,11 @@ function useEnrolledQuestContentProps(quest) {
     return items;
   }, items3);
   closure_129_13 = memo3;
-  tmp21 = 0 !== memo.length || null != completedAt || first !== quest(6274).TaskPlatformScreen.CONSOLE || first1;
-  const hasWatchVideoOnMobileTasks1 = quest(17682).useHasWatchVideoOnMobileTasks(quest.config);
+  tmp21 = 0 !== memo.length || null != completedAt || first !== quest(6275).TaskPlatformScreen.CONSOLE || first1;
+  const hasWatchVideoOnMobileTasks1 = quest(12194).useHasWatchVideoOnMobileTasks(quest.config);
   closure_129_14 = hasWatchVideoOnMobileTasks1;
-  const tmpResult10 = quest(17682);
-  const isMobileActivityQuest = quest(17682).useMobileActivityQuest(quest).isMobileActivityQuest;
+  const tmpResult10 = quest(12194);
+  const isMobileActivityQuest = quest(12194).useMobileActivityQuest(quest).isMobileActivityQuest;
   closure_129_15 = isMobileActivityQuest;
   const items4 = [tmp5Result[1], memo3, memo1, memo2, hasWatchVideoOnMobileTasks1, isMobileActivityQuest];
   const memo4 = noop.useMemo(() => {
@@ -266,7 +266,7 @@ function useEnrolledQuestContentProps(quest) {
   }
   obj6.onNext = onNext;
   items5[1] = obj6;
-  const tmpResult11 = quest(17682);
+  const tmpResult11 = quest(12194);
   closure_130_0 = quest;
   [tmp32, tmp33] = items5;
   const tmp5Result6 = _slicedToArray(items5, 2);
@@ -299,7 +299,7 @@ function useEnrolledQuestContentProps(quest) {
           const obj2 = { text: null, variant: "critical" };
           const intl = quest(1114).intl;
           obj2.text = intl.string(quest(1114).t.CKsXk3);
-          sourceQuestContent(6116).open("START_DEFIBRILLATOR_ERROR", obj2);
+          sourceQuestContent(6117).open("START_DEFIBRILLATOR_ERROR", obj2);
         })
         .finally(() => closure_1_3(false));
     }, items6),
@@ -307,7 +307,7 @@ function useEnrolledQuestContentProps(quest) {
   const tmp40 =
     null == completedAt1 &&
     !isQuestProgressing &&
-    tmp6[0] === quest(6274).TaskPlatformScreen.CONSOLE &&
+    tmp6[0] === quest(6275).TaskPlatformScreen.CONSOLE &&
     !hasWatchVideoOnMobileTasks;
   return {
     quest,
@@ -317,7 +317,7 @@ function useEnrolledQuestContentProps(quest) {
     showMicrophone:
       null == completedAt1 &&
       !isQuestProgressing &&
-      tmp6[0] === quest(6274).TaskPlatformScreen.CONSOLE &&
+      tmp6[0] === quest(6275).TaskPlatformScreen.CONSOLE &&
       !hasWatchVideoOnMobileTasks,
     handleTaskSelect(arg0) {
       if (arg0 === constants2.CONSOLE) {
@@ -333,20 +333,20 @@ function useEnrolledQuestContentProps(quest) {
       const tmp4Result = tmp4(9937);
       tmp4Result.captureAdUserAction({
         type: tmp4(10039).AdUserActionType.CLICK_INTERNAL,
-        adCreativeType: tmp4(6278).AdCreativeType.QUEST,
+        adCreativeType: tmp4(6279).AdCreativeType.QUEST,
         adCreativeId: quest.id,
         questContentCTA: DESELECT_PLATFORM,
-        surfaceId: tmp4(6274).QuestContent.QUEST_BOTTOM_SHEET,
+        surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET,
         sourceQuestContent,
         impressionId: closure_2(),
       });
       closure_3(arg0);
       const obj = {
         type: tmp4(10039).AdUserActionType.CLICK_INTERNAL,
-        adCreativeType: tmp4(6278).AdCreativeType.QUEST,
+        adCreativeType: tmp4(6279).AdCreativeType.QUEST,
         adCreativeId: quest.id,
         questContentCTA: DESELECT_PLATFORM,
-        surfaceId: tmp4(6274).QuestContent.QUEST_BOTTOM_SHEET,
+        surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET,
         sourceQuestContent,
         impressionId: closure_2(),
       };
@@ -506,7 +506,7 @@ function MicrophoneUnit(arg0) {
 }
 const useState = fn(19).useState;
 const View = fn(17).View;
-const QuestConstants = fn(6271);
+const QuestConstants = fn(6272);
 ({ QuestsExperimentLocations: closure_8, QuestTaskPlatform: closure_9 } = QuestConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);

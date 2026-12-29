@@ -34,7 +34,7 @@ function _toPropertyKey(obj) {
 }
 let c2 = "!!";
 let closure_3 = { enabledByProject: {}, upsellDismissed: false };
-const React = fn(5995).createZustandStore(() => closure_3);
+const React = fn(5996).createZustandStore(() => closure_3);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureAgentHiddenMessages.tsx");
 

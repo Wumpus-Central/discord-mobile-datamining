@@ -17,10 +17,10 @@ export default function ConjureInviteButton(projectId) {
   if (null != tmp3) {
     const obj = { variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null };
     const obj2 = { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    obj.icon = jsx(projectId(6124).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
+    obj.icon = jsx(projectId(6125).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
     obj.onPress = function onPress() {
       return ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(19531, dependencyMap.paths),
+        asyncRequireImpl(19563, dependencyMap.paths),
         "ConjureInviteSheet",
         { projectId, guildId },
       );

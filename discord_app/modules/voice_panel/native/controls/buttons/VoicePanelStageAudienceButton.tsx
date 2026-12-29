@@ -34,15 +34,15 @@ export default function StageAudienceButton(props) {
   props = props.props;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const voicePanelButtonStyles = channelId(20595).useVoicePanelButtonStyles(props.wrapperSpecs);
-  const obj = channelId(20595);
-  const canModerateRequestToSpeak = channelId(6243).useCanModerateRequestToSpeak(channelId);
-  const obj2 = channelId(6243);
+  const voicePanelButtonStyles = channelId(20618).useVoicePanelButtonStyles(props.wrapperSpecs);
+  const obj = channelId(20618);
+  const canModerateRequestToSpeak = channelId(6244).useCanModerateRequestToSpeak(channelId);
+  const obj2 = channelId(6244);
   let num = 0;
   if (canModerateRequestToSpeak) {
     num = obj3.useStageParticipantsCount(
       channelId,
-      channelId(6249).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY,
+      channelId(6250).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY,
     );
   }
   const element = {
@@ -53,7 +53,7 @@ export default function StageAudienceButton(props) {
     accessibilityLabel: null,
     children: null,
   };
-  obj3 = channelId(6255);
+  obj3 = channelId(6256);
   const intl = tmp4(1114).intl;
   if (num > 0) {
     const obj4 = { count: num };
@@ -87,7 +87,7 @@ export default function StageAudienceButton(props) {
     scaleToPixelDensity: true,
   };
   const tmpResult = VoicePanelAnimatedButtonWrapperDefault;
-  obj6.children = closure_4(channelId(6979).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
+  obj6.children = closure_4(channelId(6980).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
   items[1] = closure_4(NativeViewDefault, obj6);
   const obj8 = { style: tmp3.badge, pointerEvents: "none", children: null };
   const obj7 = { color: voicePanelButtonStyles.iconFill.color };

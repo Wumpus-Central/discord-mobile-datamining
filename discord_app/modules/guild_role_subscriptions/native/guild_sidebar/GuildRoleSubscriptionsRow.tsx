@@ -4,7 +4,7 @@ import router_utils from "../../../routing/router_utils.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import BaseChannelItemDefault from "../../../guild_sidebar/native/BaseChannelItem.tsx";
-import _modDef14278 from "../../../../../_runtime/metro/14278__.js";
+import _modDef14346 from "../../../../../_runtime/metro/14346__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -14,7 +14,7 @@ const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = {
   container: {
-    marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(5963).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: 8,
     borderRadius: nativeDefault.radii.md,
   },
@@ -35,14 +35,14 @@ export default function GuildRoleSubscriptionsRow(selected) {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
   }, items);
   const callback1 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18956, dependencyMap.paths), c1, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18970, dependencyMap.paths), c1, {
       guildId: id,
       onClose() {
         c1(dependencyMap[8]).hideActionSheet(closure_1_1);
       },
     });
   }, items1);
-  const ChannelModes = id(13802).ChannelModes;
+  const ChannelModes = id(13870).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp6 = tmp4;
@@ -70,8 +70,8 @@ export default function GuildRoleSubscriptionsRow(selected) {
   const intl2 = tmp6(1114).intl;
   obj2.name = intl2.string(tmp6(1114).t["KzCF/6"]);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp6(13802).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp6(13802).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef14278 });
+  obj.name = jsx(tmp6(13870).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp6(13870).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef14346 });
   return (
     <tmp8
       onPress={callback}

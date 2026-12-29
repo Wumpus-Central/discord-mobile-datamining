@@ -108,7 +108,7 @@ function ConjureChannelSettingRow(def) {
   );
   if (null != guildId) {
     if (null != stateFromStores) {
-      const result = guildId(7905).conjureSettingChannels(stateFromStores, def.channel_filter);
+      const result = guildId(7906).conjureSettingChannels(stateFromStores, def.channel_filter);
       c4 = result;
       closure_5 = tmp21;
       found = result.find((id) => id.id === value);
@@ -124,13 +124,13 @@ function ConjureChannelSettingRow(def) {
           color: "text-subtle",
           children: guildId(11175).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
-        tmp11Result = closure_14(guildId(5925).Text, obj6);
+        tmp11Result = closure_14(guildId(5926).Text, obj6);
         const tmp2Result3 = guildId(11175);
       }
       obj5.subLabel = tmp11Result;
       obj5.disabled = disabled;
       if (null != found) {
-        const tmp2Result4 = guildId(6022);
+        const tmp2Result4 = guildId(6023);
         let channelName = tmp2Result4.computeChannelName(found, UserStore, RelationshipStore, true);
       } else {
         let intl = guildId(1114).intl;
@@ -139,7 +139,7 @@ function ConjureChannelSettingRow(def) {
       }
       const obj7 = { hasIcons: false, children: null };
       const obj8 = { text: channelName };
-      obj5.trailing = closure_14(guildId(7037).TableRowTrailingText, obj8);
+      obj5.trailing = closure_14(guildId(7038).TableRowTrailingText, obj8);
       obj5.onPress = function onPress() {
         const obj2 = {
           header: { title: def.label },
@@ -171,8 +171,8 @@ function ConjureChannelSettingRow(def) {
         obj4.content = gesture(ChannelPickerActionSheetDefault, obj2);
         obj.showActionSheet(obj4);
       };
-      obj7.children = closure_14(guildId(7022).TableRow, obj5);
-      const items5 = [closure_14(guildId(7113).TableRowGroup, obj7)];
+      obj7.children = closure_14(guildId(7023).TableRow, obj5);
+      const items5 = [closure_14(guildId(7114).TableRowGroup, obj7)];
       let tmp11Result2 = null;
       if (null != conjureChannelBotAccessWarning) {
         const obj9 = {
@@ -180,7 +180,7 @@ function ConjureChannelSettingRow(def) {
           color: "text-feedback-warning",
           children: conjureChannelBotAccessWarning,
         };
-        tmp11Result2 = closure_14(guildId(5925).Text, obj9);
+        tmp11Result2 = closure_14(guildId(5926).Text, obj9);
       }
       items5[1] = tmp11Result2;
       obj4.children = items5;
@@ -251,14 +251,14 @@ function ConjurePickerSettingRow(def) {
           color: "text-subtle",
           children: guildId(11175).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
-        tmp15Result = closure_14(guildId(5925).Text, obj5);
+        tmp15Result = closure_14(guildId(5926).Text, obj5);
         const tmp5Result4 = guildId(11175);
       }
       const obj6 = { hasIcons: false, children: null };
       obj4.subLabel = tmp15Result;
       obj4.disabled = disabled;
       const obj7 = { text: formatToPlainStringResult };
-      obj4.trailing = closure_14(guildId(7037).TableRowTrailingText, obj7);
+      obj4.trailing = closure_14(guildId(7038).TableRowTrailingText, obj7);
       obj4.onPress = function onPress() {
         const obj2 = {
           guildId,
@@ -292,8 +292,8 @@ function ConjurePickerSettingRow(def) {
         obj3.content = gesture(ConjureGuildPickerSheetDefault, obj2);
         obj.showActionSheet(obj3);
       };
-      obj6.children = closure_14(guildId(7022).TableRow, obj4);
-      const items1 = [closure_14(guildId(7113).TableRowGroup, obj6)];
+      obj6.children = closure_14(guildId(7023).TableRow, obj4);
+      const items1 = [closure_14(guildId(7114).TableRowGroup, obj6)];
       let tmp15Result2 = null;
       if (null != conjureChannelBotAccessWarning) {
         const obj8 = {
@@ -301,7 +301,7 @@ function ConjurePickerSettingRow(def) {
           color: "text-feedback-warning",
           children: conjureChannelBotAccessWarning,
         };
-        tmp15Result2 = closure_14(guildId(5925).Text, obj8);
+        tmp15Result2 = closure_14(guildId(5926).Text, obj8);
       }
       items1[1] = tmp15Result2;
       obj3.children = items1;

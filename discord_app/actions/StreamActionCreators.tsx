@@ -217,7 +217,7 @@ let closure_21 = async function _notifyStreamStart(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_14, AppContext: closure_15, PopoutWindowKeys: closure_16 } = Constants);
-const StreamTypes = fn(5983).StreamTypes;
+const StreamTypes = fn(5984).StreamTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/StreamActionCreators.tsx");
 
@@ -390,15 +390,15 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12522)(closure_1_1);
+          closure_1(12598)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);
         closure_1(38)(null != channel, "Cannot join a null voice channel");
         const isInChannelResult = inChannel.isInChannel(channelId);
         if (!isInChannelResult) {
-          closure_0(6013).isChannelFull(channel, inChannel, GuildStore);
-          const obj = closure_0(6013);
+          closure_0(6014).isChannelFull(channel, inChannel, GuildStore);
+          const obj = closure_0(6014);
         }
       }
     };

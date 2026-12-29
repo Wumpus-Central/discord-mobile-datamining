@@ -427,11 +427,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(6115).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(6115);
+                const result = type(6116).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(6116);
               } else {
-                const result1 = type(6115).presentFriendRequestAcceptedToast();
-                obj = type(6115);
+                const result1 = type(6116).presentFriendRequestAcceptedToast();
+                obj = type(6116);
               }
             },
           });
@@ -589,11 +589,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
           if (null != closure_0) {
-            const result = type(6115).presentGameFriendRequestAcceptedToast();
-            const obj2 = type(6115);
+            const result = type(6116).presentGameFriendRequestAcceptedToast();
+            const obj2 = type(6116);
           } else {
-            const result1 = type(6115).presentFriendRequestAcceptedToast();
-            obj = type(6115);
+            const result1 = type(6116).presentFriendRequestAcceptedToast();
+            obj = type(6116);
           }
         },
       };
@@ -625,10 +625,10 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5977, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5978, dependencyMap.paths).then((result) =>
         result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5977, dependencyMap.paths);
+      const promise = asyncRequireImpl(5978, dependencyMap.paths);
     } else {
       tmp(user);
     }

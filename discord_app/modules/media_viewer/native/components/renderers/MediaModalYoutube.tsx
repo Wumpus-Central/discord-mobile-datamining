@@ -24,9 +24,9 @@ export default noop.memo(function MediaModalYoutube(visible) {
   [playerState, dependencyMap] = noop.useState(visible(9143).PlayerState.UNREADY);
   const tmp5 = _slicedToArray(noop.useState(undefined), 2);
   _slicedToArray = tmp5[1];
-  let tmp7 = playerState(6066)(playerState);
+  let tmp7 = playerState(6067)(playerState);
   noop = tmp7;
-  const tmp8 = playerState(6066)(visible);
+  const tmp8 = playerState(6067)(visible);
   closure_5 = tmp8;
   const ref = noop.useRef(null);
   const effect = noop.useEffect(() => {
@@ -165,7 +165,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
     if (playerState === tmp(9143).PlayerState.ERRORED) {
       if ("embed_not_allowed" === tmp5[0]) {
         let obj2 = { videoId: youtubeVideoIdFromURI.videoId };
-        return jsx(tmp6(15212), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp6(15266), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const isAndroidResult = tmp(1383).isAndroid();

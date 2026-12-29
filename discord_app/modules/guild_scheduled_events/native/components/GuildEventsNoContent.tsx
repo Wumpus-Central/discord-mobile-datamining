@@ -58,11 +58,11 @@ export default function GuildEventsNoContent(guild) {
   };
   const intl = guild(1114).intl;
   obj3.children = intl.string(guild(1114).t["WgZ+3D"]);
-  const items2 = [closure_7(guild(5925).Text, obj3), ,];
+  const items2 = [closure_7(guild(5926).Text, obj3), ,];
   const obj4 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: null };
   const intl2 = guild(1114).intl;
   obj4.children = intl2.string(guild(1114).t["v/S/PG"]);
-  items2[1] = closure_7(guild(5925).Text, obj4);
+  items2[1] = closure_7(guild(5926).Text, obj4);
   if (stateFromStores) {
     const obj5 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: null };
     const intl3 = tmp2(1114).intl;
@@ -73,7 +73,7 @@ export default function GuildEventsNoContent(guild) {
       },
     };
     obj5.children = intl3.format(tmp2(1114).t["K+DH2o"], obj6);
-    stateFromStores = closure_7(tmp2(5925).Text, obj5);
+    stateFromStores = closure_7(tmp2(5926).Text, obj5);
   }
   items2[2] = stateFromStores;
   obj2.children = items2;

@@ -6,7 +6,7 @@ import utils_AvatarUtils from "../../../../utils/native/AvatarUtils.tsx";
 import Constants from "../../../activities/Constants.tsx";
 import ColorUtils from "../../../../utils/ColorUtils.tsx";
 import NicknameUtilsDefault from "../../../../utils/NicknameUtils.tsx";
-import _modDef6925 from "../../../../../_runtime/metro/06925__.js";
+import _modDef6926 from "../../../../../_runtime/metro/06926__.js";
 import ApplicationAssetUtils from "../../../../utils/ApplicationAssetUtils.tsx";
 import _modDef8102 from "../../../../../_runtime/metro/08102__.js";
 import _modDef8394 from "../../../../../_runtime/metro/08394__.js";
@@ -235,7 +235,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           }
           if (null != tmp7) {
             const items8 = [];
-            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef6925).uri };
+            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef6926).uri };
             const timestamp = message.timestamp;
             const time = timestamp.getTime();
             const obj11 = {};

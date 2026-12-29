@@ -31,20 +31,20 @@ export default function AddModeratorsActionSheet(channel) {
         row = row.row;
         if (row.rowType === constants.ROLE) {
           closure_1 = closure_1 + 1;
-          let moderatorOverwrite = channel(6243).createModeratorOverwrite(
+          let moderatorOverwrite = channel(6244).createModeratorOverwrite(
             row.id,
             channel(2126).PermissionOverwriteType.ROLE,
             closure_0,
           );
-          const obj2 = channel(6243);
+          const obj2 = channel(6244);
         } else {
           closure_0 = closure_0 + 1;
-          moderatorOverwrite = channel(6243).createModeratorOverwrite(
+          moderatorOverwrite = channel(6244).createModeratorOverwrite(
             row.id,
             channel(2126).PermissionOverwriteType.MEMBER,
             closure_0,
           );
-          const obj = channel(6243);
+          const obj = channel(6244);
         }
         return moderatorOverwrite;
       });
@@ -84,7 +84,7 @@ export default function AddModeratorsActionSheet(channel) {
     }
     return GuildStore.getGuild(guildId);
   });
-  let str = pendingAdditions(6022)(channel, true);
+  let str = pendingAdditions(6023)(channel, true);
   if (str == null) {
     str = "";
   }
@@ -109,7 +109,7 @@ export default function AddModeratorsActionSheet(channel) {
       }
       const obj4 = { scrollable: true, header: null, startExpanded: true, children: null };
       obj2.trailing = <tmp13 {...obj7} />;
-      obj4.header = jsx(tmp4(7817).BottomSheetTitleHeader, obj2);
+      obj4.header = jsx(tmp4(7818).BottomSheetTitleHeader, obj2);
       const obj5 = { style: tmp.container, children: null };
       const obj6 = {
         inActionSheet: true,
@@ -128,7 +128,7 @@ export default function AddModeratorsActionSheet(channel) {
         setPendingAdditions: tmp2[1],
       });
       obj4.children = <View style={tmp.container}>{null}</View>;
-      return jsx(tmp4(7818).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
+      return jsx(tmp4(7819).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
     }
     obj7 = { size: "sm", disabled: tmp11, text: null, onPress: null };
     const intl = tmp4(1114).intl;

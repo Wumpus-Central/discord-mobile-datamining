@@ -178,7 +178,7 @@ export function deleteConjureProject(project, removeTarget) {
     obj3.onConfirm = function onConfirm() {
       const result = ConjureActionCreators.deleteProjectInBackground(project.id, () => {
         const intl = project(1114).intl;
-        return project(6115).presentError(intl.string(closure_1_1(4499)["0XDHob"]));
+        return project(6116).presentError(intl.string(closure_1_1(4499)["0XDHob"]));
       });
     };
     require("AlertModal").showConfirmModal(obj3);

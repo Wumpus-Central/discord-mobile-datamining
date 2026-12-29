@@ -108,7 +108,7 @@ export default function UserSettingsStartupTimings() {
             return obj6;
           } else {
             closure_128_0 = value;
-            closure_128_1 = tmp5(11458)(closure_128_0);
+            closure_128_1 = tmp5(11457)(closure_128_0);
             const obj7 = { message: closure_128_1 };
             tmp2(9212).showShareActionSheet(obj7, "Startup Timing");
             c3 = 3;
@@ -294,6 +294,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7792).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7793).FlashList, obj5);
   return closure_8(checked, obj4);
 }

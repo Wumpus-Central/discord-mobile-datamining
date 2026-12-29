@@ -48,7 +48,7 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
   const tmp = closure_7();
   dependencyMap = tmp;
   const tmp2 = params(5539)();
-  const accessibilityNativeStackOptions = navigation(7534).useAccessibilityNativeStackOptions();
+  const accessibilityNativeStackOptions = navigation(7535).useAccessibilityNativeStackOptions();
   const channelId = params.channelId;
   items = [channelId, tmp, navigation, accessibilityNativeStackOptions];
   const memo = accessibilityNativeStackOptions.useMemo(() => {

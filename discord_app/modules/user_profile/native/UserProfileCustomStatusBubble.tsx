@@ -214,7 +214,7 @@ let closure_15 = {
   statusBubblePaddingVertical: 7,
 };
 let closure_16 = {
-  [fn(7887).UserProfileThemeTypes.PREVIEW]: {
+  [fn(7888).UserProfileThemeTypes.PREVIEW]: {
     textVariant: "body-sm/normal",
     emojiOnlyEmojiSize: 26,
     textMinWidth: 53,

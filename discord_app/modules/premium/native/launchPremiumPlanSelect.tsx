@@ -69,7 +69,7 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
       onPaymentSuccess,
       onPaymentDismiss,
     };
-    const obj3 = flag2(5973);
+    const obj3 = flag2(5974);
     obj3.pushLazy(asyncRequireImpl(10453, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
     const tmp7 = asyncRequireImpl(10453, dependencyMap.paths);
   }

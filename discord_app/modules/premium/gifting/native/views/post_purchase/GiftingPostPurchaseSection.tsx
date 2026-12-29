@@ -8,8 +8,8 @@ import ProgressCircleDefault from "../../../../native/components/ProgressCircle.
 import useEaseInEaseOutLayoutAnimationsDefault from "../../../../../animations/native/useEaseInEaseOutLayoutAnimations.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
-const ChevronSmallDownIcon2 = ICON_SUBTLE(13430);
-const ChevronSmallUpIcon = ICON_SUBTLE(14385);
+const ChevronSmallDownIcon2 = ICON_SUBTLE(13500);
+const ChevronSmallUpIcon = ICON_SUBTLE(14449);
 require = fn;
 function ProgressRing(iconUrl) {
   iconUrl = iconUrl.iconUrl;

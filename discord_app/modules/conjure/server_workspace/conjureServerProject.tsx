@@ -18,9 +18,9 @@ export function conjureServerProjectGuildId(project) {
   }
   return result;
 }
-export function getConjureServerProjects(id) {
-  closure_0 = id;
-  items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedProjects(id)];
+export function getConjureServerProjects(item) {
+  closure_0 = item;
+  items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedProjects(item)];
   return items.filter((install_scope) => {
     install_scope = undefined;
     if (install_scope != null) {

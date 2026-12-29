@@ -173,7 +173,7 @@ function ClassificationDetail(classification) {
   let obj4 = {
     accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13047, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13119, dependencyMap.paths), {
         classificationId: id,
         source: React5.StandingTab,
       });

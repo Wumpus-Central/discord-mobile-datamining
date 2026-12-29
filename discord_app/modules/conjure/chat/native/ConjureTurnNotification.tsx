@@ -7,7 +7,7 @@ import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
 
 const require = fn;
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
-const lineClamp = fn(11384).NOTIFICATION_PREVIEW_LINE_CLAMP;
+const lineClamp = fn(11383).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureTurnNotification.tsx");

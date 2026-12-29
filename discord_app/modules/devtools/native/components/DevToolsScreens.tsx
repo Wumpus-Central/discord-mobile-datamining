@@ -34,7 +34,7 @@ const jsx = fn(21).jsx;
 const obj = {
   analytics: {
     headerTitle: "Analytics",
-    Icon: fn(6817).ClipboardListIcon,
+    Icon: fn(6818).ClipboardListIcon,
     render() {
       return jsx(DevToolsAnalyticsScreen.default, {});
     },
@@ -68,56 +68,56 @@ const obj = {
 };
 const obj2 = {
   headerTitle: "Analytics",
-  Icon: fn(6817).ClipboardListIcon,
+  Icon: fn(6818).ClipboardListIcon,
   render() {
     return jsx(DevToolsAnalyticsScreen.default, {});
   },
 };
 obj.buildOverride = {
   headerTitle: "Build Overrides",
-  Icon: fn(12849).RefreshIcon,
+  Icon: fn(12926).RefreshIcon,
   onPress() {
     const result = openBuildOverridesSettings.openBuildOverridesSettings();
   },
 };
 const obj3 = {
   headerTitle: "Build Overrides",
-  Icon: fn(12849).RefreshIcon,
+  Icon: fn(12926).RefreshIcon,
   onPress() {
     const result = openBuildOverridesSettings.openBuildOverridesSettings();
   },
 };
 obj.experiments = {
   headerTitle: "Experiment Overrides",
-  Icon: fn(18236).BeakerIcon,
+  Icon: fn(18250).BeakerIcon,
   render() {
     return jsx(DevToolsExperimentsScreen.default, {});
   },
 };
 const obj4 = {
   headerTitle: "Experiment Overrides",
-  Icon: fn(18236).BeakerIcon,
+  Icon: fn(18250).BeakerIcon,
   render() {
     return jsx(DevToolsExperimentsScreen.default, {});
   },
 };
 obj.loggingFlags = {
   headerTitle: "Logging Flags",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   render() {
     return jsx(DevToolsLoggingFlagsScreen.default, {});
   },
 };
 const obj5 = {
   headerTitle: "Logging Flags",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   render() {
     return jsx(DevToolsLoggingFlagsScreen.default, {});
   },
 };
 obj.cacheStats = {
   headerTitle: "Cache Stats",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   predicate() {
     return false;
   },
@@ -127,7 +127,7 @@ obj.cacheStats = {
 };
 const obj6 = {
   headerTitle: "Cache Stats",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   predicate() {
     return false;
   },
@@ -137,70 +137,70 @@ const obj6 = {
 };
 obj.generatedTestUsers = {
   headerTitle: "Generated Test Users",
-  Icon: fn(11262).UserIcon,
+  Icon: fn(11261).UserIcon,
   render() {
     return jsx(DevToolsGeneratedTestUsersScreen.default, {});
   },
 };
 const obj7 = {
   headerTitle: "Generated Test Users",
-  Icon: fn(11262).UserIcon,
+  Icon: fn(11261).UserIcon,
   render() {
     return jsx(DevToolsGeneratedTestUsersScreen.default, {});
   },
 };
 obj.dataStorage = {
   headerTitle: "Data Storage",
-  Icon: fn(12927).FileUpIcon,
+  Icon: fn(12999).FileUpIcon,
   render() {
     return jsx(DevToolsDataStorageScreen.default, {});
   },
 };
 const obj8 = {
   headerTitle: "Data Storage",
-  Icon: fn(12927).FileUpIcon,
+  Icon: fn(12999).FileUpIcon,
   render() {
     return jsx(DevToolsDataStorageScreen.default, {});
   },
 };
 obj.designSystems = {
   headerTitle: "Design Systems",
-  Icon: fn(17894).PaintPaletteIcon,
+  Icon: fn(17908).PaintPaletteIcon,
   render() {
     return jsx(UserSettingsDesignSystemsScreen.default, {});
   },
 };
 const obj9 = {
   headerTitle: "Design Systems",
-  Icon: fn(17894).PaintPaletteIcon,
+  Icon: fn(17908).PaintPaletteIcon,
   render() {
     return jsx(UserSettingsDesignSystemsScreen.default, {});
   },
 };
 obj.dismissibleContent = {
   headerTitle: "Dismissible Contents",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   render() {
     return jsx(DevToolsDismissableContentsScreen.default, {});
   },
 };
 const obj10 = {
   headerTitle: "Dismissible Contents",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   render() {
     return jsx(DevToolsDismissableContentsScreen.default, {});
   },
 };
 obj.gameCommunityUpsell = {
   headerTitle: "Game Community Upsell",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   render() {
     return jsx(GameCommunityUpsellDevTools.default, {});
   },
 };
 const obj11 = {
   headerTitle: "Game Community Upsell",
-  Icon: fn(15126).PaperIcon,
+  Icon: fn(15181).PaperIcon,
   render() {
     return jsx(GameCommunityUpsellDevTools.default, {});
   },
@@ -221,28 +221,28 @@ const obj12 = {
 };
 obj.otatest = {
   headerTitle: "OTA Test",
-  Icon: fn(6136).DownloadIcon,
+  Icon: fn(6137).DownloadIcon,
   render() {
     return jsx(DevToolsOTATestScreen.default, {});
   },
 };
 const obj13 = {
   headerTitle: "OTA Test",
-  Icon: fn(6136).DownloadIcon,
+  Icon: fn(6137).DownloadIcon,
   render() {
     return jsx(DevToolsOTATestScreen.default, {});
   },
 };
 obj.profiling = {
   headerTitle: "Profiling",
-  Icon: fn(12665).TimerIcon,
+  Icon: fn(12741).TimerIcon,
   render() {
     return jsx(DevToolsProfilingScreen.default, {});
   },
 };
 const obj14 = {
   headerTitle: "Profiling",
-  Icon: fn(12665).TimerIcon,
+  Icon: fn(12741).TimerIcon,
   render() {
     return jsx(DevToolsProfilingScreen.default, {});
   },
@@ -277,28 +277,28 @@ const obj16 = {
 };
 obj.revenuePlayground = {
   headerTitle: "Revenue Playground",
-  Icon: fn(13093).PiggyBankIcon,
+  Icon: fn(13165).PiggyBankIcon,
   render() {
     return jsx(DevToolsRevenuePlaygroundScreen.default, {});
   },
 };
 const obj17 = {
   headerTitle: "Revenue Playground",
-  Icon: fn(13093).PiggyBankIcon,
+  Icon: fn(13165).PiggyBankIcon,
   render() {
     return jsx(DevToolsRevenuePlaygroundScreen.default, {});
   },
 };
 obj.campaigns = {
   headerTitle: "Campaigns",
-  Icon: fn(13093).PiggyBankIcon,
+  Icon: fn(13165).PiggyBankIcon,
   render() {
     return jsx(DevToolsCampaignsScreen.default, {});
   },
 };
 const obj18 = {
   headerTitle: "Campaigns",
-  Icon: fn(13093).PiggyBankIcon,
+  Icon: fn(13165).PiggyBankIcon,
   render() {
     return jsx(DevToolsCampaignsScreen.default, {});
   },
@@ -319,112 +319,112 @@ const obj19 = {
 };
 obj.toggles = {
   headerTitle: "Toggles (Design, Reporting, etc)",
-  Icon: fn(17989).EyeDropperIcon,
+  Icon: fn(18003).EyeDropperIcon,
   render() {
     return jsx(DevToolsTogglesScreen.default, {});
   },
 };
 const obj20 = {
   headerTitle: "Toggles (Design, Reporting, etc)",
-  Icon: fn(17989).EyeDropperIcon,
+  Icon: fn(18003).EyeDropperIcon,
   render() {
     return jsx(DevToolsTogglesScreen.default, {});
   },
 };
 obj.components = {
   headerTitle: "Bot Components Testing",
-  Icon: fn(12611).RobotIcon,
+  Icon: fn(12687).RobotIcon,
   render() {
     return jsx(DevToolsComponentsTestingScreen.default, {});
   },
 };
 const obj21 = {
   headerTitle: "Bot Components Testing",
-  Icon: fn(12611).RobotIcon,
+  Icon: fn(12687).RobotIcon,
   render() {
     return jsx(DevToolsComponentsTestingScreen.default, {});
   },
 };
 obj.shop = {
   headerTitle: "Shop",
-  Icon: fn(13606).ShopIcon,
+  Icon: fn(13675).ShopIcon,
   render() {
     return jsx(DevToolsShopScreen.default, {});
   },
 };
 const obj22 = {
   headerTitle: "Shop",
-  Icon: fn(13606).ShopIcon,
+  Icon: fn(13675).ShopIcon,
   render() {
     return jsx(DevToolsShopScreen.default, {});
   },
 };
 obj.shopProductPreview = {
   headerTitle: "Collectibles Tool",
-  Icon: fn(13606).ShopIcon,
+  Icon: fn(13675).ShopIcon,
   render() {
     return jsx(CollectiblesTool.default, {});
   },
 };
 const obj23 = {
   headerTitle: "Collectibles Tool",
-  Icon: fn(13606).ShopIcon,
+  Icon: fn(13675).ShopIcon,
   render() {
     return jsx(CollectiblesTool.default, {});
   },
 };
 obj.slayerStorefront = {
   headerTitle: "Slayer Storefront",
-  Icon: fn(13606).ShopIcon,
+  Icon: fn(13675).ShopIcon,
   render() {
     return jsx(SlayerStorefrontDevTools.default, {});
   },
 };
 const obj24 = {
   headerTitle: "Slayer Storefront",
-  Icon: fn(13606).ShopIcon,
+  Icon: fn(13675).ShopIcon,
   render() {
     return jsx(SlayerStorefrontDevTools.default, {});
   },
 };
 obj.actionSheets = {
   headerTitle: "Action Sheets",
-  Icon: fn(18246).CompassIcon,
+  Icon: fn(18260).CompassIcon,
   render() {
     return jsx(DevToolsActionSheetsScreen.default, {});
   },
 };
 const obj25 = {
   headerTitle: "Action Sheets",
-  Icon: fn(18246).CompassIcon,
+  Icon: fn(18260).CompassIcon,
   render() {
     return jsx(DevToolsActionSheetsScreen.default, {});
   },
 };
 obj.accountLinking = {
   headerTitle: "Account Linking",
-  Icon: fn(6130).LinkIcon,
+  Icon: fn(6131).LinkIcon,
   render() {
     return jsx(DevToolsAccountLinkingScreen.default, {});
   },
 };
 const obj26 = {
   headerTitle: "Account Linking",
-  Icon: fn(6130).LinkIcon,
+  Icon: fn(6131).LinkIcon,
   render() {
     return jsx(DevToolsAccountLinkingScreen.default, {});
   },
 };
 obj.performanceTesting = {
   headerTitle: "Performance Testing",
-  Icon: fn(12749).SpeedometerIcon,
+  Icon: fn(12825).SpeedometerIcon,
   render() {
     return jsx(DevToolsPerformanceTestingScreen.default, {});
   },
 };
 const obj27 = {
   headerTitle: "Performance Testing",
-  Icon: fn(12749).SpeedometerIcon,
+  Icon: fn(12825).SpeedometerIcon,
   render() {
     return jsx(DevToolsPerformanceTestingScreen.default, {});
   },
@@ -446,7 +446,7 @@ const obj28 = {
 };
 obj29.displayNameEffectsBenchmark = {
   headerTitle: "Display Name Effects Benchmark",
-  Icon: fn(17894).PaintPaletteIcon,
+  Icon: fn(17908).PaintPaletteIcon,
   render() {
     return jsx(DevToolsDisplayNameEffectsBenchmarkScreen.default, {});
   },

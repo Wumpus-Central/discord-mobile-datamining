@@ -216,7 +216,7 @@ export default noop.memo((video) => {
   };
   items3[2] = closure_10(onScroll(8276).IconButton, obj10);
   obj7.children = items3;
-  items2[1] = closure_11(onScroll(7790).SafeAreaPaddingView, obj7);
+  items2[1] = closure_11(onScroll(7791).SafeAreaPaddingView, obj7);
   obj.children = items2;
   return closure_11(closure_4, obj);
 });

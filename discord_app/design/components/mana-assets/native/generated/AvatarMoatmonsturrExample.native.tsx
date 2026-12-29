@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/AvatarMoatmonsturrExample.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef21278 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-1x.png.js";
-import _modDef21279 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-2x.png.js";
-import _modDef21280 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-3x.png.js";
+import _modDef21300 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-1x.png.js";
+import _modDef21301 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-2x.png.js";
+import _modDef21302 from "../../../../../../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class AvatarMoatmonsturrExample {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21278 }, 3: null };
-let obj2 = { uri: _modDef21278 };
-obj[2] = { uri: _modDef21279 };
-const obj3 = { uri: _modDef21279 };
-obj[3] = { uri: _modDef21280 };
+let obj = { 1: null, 2: { uri: _modDef21300 }, 3: null };
+let obj2 = { uri: _modDef21300 };
+obj[2] = { uri: _modDef21301 };
+const obj3 = { uri: _modDef21301 };
+obj[3] = { uri: _modDef21302 };
 AvatarMoatmonsturrExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

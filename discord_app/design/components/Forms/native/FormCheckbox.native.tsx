@@ -5,7 +5,7 @@ import AccessibilityPreferencesContext from "../../../../../discord_common/js/pa
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import IconDefault from "../../../void/Icon/native/Icon.tsx";
 import springPresets from "../../../animation/reanimated/spring/springPresets.tsx";
-import _modDef7042 from "../../../../../_runtime/metro/07042__.js";
+import _modDef7043 from "../../../../../_runtime/metro/07043__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const module_1662 = _mod1662;
@@ -139,9 +139,9 @@ export function FormCheckbox(checked) {
   const obj2 = { style: null, children: null };
   const items4 = [tmp.checkbox, animatedStyle];
   obj2.style = items4;
-  const obj3 = { source: _modDef7042, size: IconDefault.Sizes.SMALL_20, style: null };
+  const obj3 = { source: _modDef7043, size: IconDefault.Sizes.SMALL_20, style: null };
   const items5 = [tmp.checkmark, animatedStyle1];
   obj3.style = items5;
-  obj2.children = <Icon source={_modDef7042} size={IconDefault.Sizes.SMALL_20} style={null} />;
+  obj2.children = <Icon source={_modDef7043} size={IconDefault.Sizes.SMALL_20} style={null} />;
   return jsx(module_1662.View, { style: null, children: null });
 }

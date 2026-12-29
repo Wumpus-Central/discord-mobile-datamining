@@ -98,27 +98,27 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     speakerVoiceStates = closure_19;
   }
   ({ id, guild_id } = channel);
-  const tmp3 = subtitle(6214)();
+  const tmp3 = subtitle(6215)();
   const tmp4 = subtitle(9303)();
   const tmp6 = closure_18(tmp4, channel(5405).isThemeLight(tmp3));
-  const tmp7 = subtitle(19981)();
+  const tmp7 = subtitle(20006)();
   let obj = channel(5405);
   const isConnectedToVoiceChannel = channel(10126).useIsConnectedToVoiceChannel(channel);
   let obj2 = channel(10126);
-  const baseChannelUnreadBadgeState = channel(19152).useBaseChannelUnreadBadgeState(
+  const baseChannelUnreadBadgeState = channel(19175).useBaseChannelUnreadBadgeState(
     channel,
     !isConnectedToVoiceChannel,
   );
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
-  let obj3 = channel(19152);
+  let obj3 = channel(19175);
   items = [UserGuildSettingsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () =>
     UserGuildSettingsStore.resolveUnreadSetting(channel),
   );
   let obj4 = channel(504);
-  const stageParticipantsCount = channel(6255).useStageParticipantsCount(
+  const stageParticipantsCount = channel(6256).useStageParticipantsCount(
     channel.id,
-    channel(6249).StageChannelParticipantNamedIndex.AUDIENCE,
+    channel(6250).StageChannelParticipantNamedIndex.AUDIENCE,
   );
   let userLimit = stageParticipantsCount + voiceStates.length;
   closure_129_0 = channel;
@@ -221,16 +221,16 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     () => openChannelLongPressActionSheet.openChannelLongPressActionSheet(channel.id),
     items2,
   );
-  const arr5 = subtitle(13523)(channel);
-  const obj5 = channel(6255);
-  const channelAccessibilityProps = channel(19980).getChannelAccessibilityProps({
+  const arr5 = subtitle(13592)(channel);
+  const obj5 = channel(6256);
+  const channelAccessibilityProps = channel(20005).getChannelAccessibilityProps({
     channel,
     unread,
     mentionCount,
     voiceStates,
     embeddedActivitiesCount: arr5.length,
   });
-  const obj8 = channel(19980);
+  const obj8 = channel(20005);
   const obj9 = { channel, unread, mentionCount, voiceStates, embeddedActivitiesCount: arr5.length };
   const items3 = [StageInstanceStore];
   const items4 = [channel.id];
@@ -242,21 +242,21 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   if (stateFromStores1 != null) {
     let topic = stateFromStores1.topic;
   }
-  const tmp15 = subtitle(6022)(channel, false);
+  const tmp15 = subtitle(6023)(channel, false);
   let arr8 = voiceStates;
   if (channel.isGuildStageVoice()) {
     arr8 = speakerVoiceStates;
   }
   const mapped = arr8.map((user) => user.user);
-  const tmp17 = subtitle(20388)();
+  const tmp17 = subtitle(20413)();
   const obj10 = channel(504);
-  const fontScale = channel(5946).useFontScale();
-  const tmp5Result = channel(5946);
+  const fontScale = channel(5947).useFontScale();
+  const tmp5Result = channel(5947);
   const items5 = [LocaleStore];
   const stateFromStores2 = channel(504).useStateFromStores(items5, () => locale.locale);
   const tmp5Result3 = channel(504);
   const items6 = [isConnectedToVoiceChannel, subtitle];
-  ({ isSubscriptionGated, needSubscriptionToAccess } = subtitle(6903)(channel.id));
+  ({ isSubscriptionGated, needSubscriptionToAccess } = subtitle(6904)(channel.id));
   const effect = noop.useEffect(() => {
     let tmp2 = null != subtitle && typeof subtitle !== "string";
     if (tmp2) {
@@ -267,7 +267,7 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
       messagePreviewASTCache.del(subtitle.text);
     }
   }, items6);
-  const tmp20 = subtitle(6903)(channel.id);
+  const tmp20 = subtitle(6904)(channel.id);
   const items7 = [tmp6.pressable];
   let num = 0;
   if (voiceStates.length > 0) {
@@ -293,12 +293,12 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
       needSubscriptionToAccess: null,
       showGuildBadgeIcon: true,
     };
-    const tmpResult2 = tmp(19980);
+    const tmpResult2 = tmp(20005);
     if (topic == null) {
       topic = subtitle;
     }
     const obj13 = { subtitle: topic, channelId: id, guildId: guild_id, connected: isConnectedToVoiceChannel };
-    obj12.subtitle = tmp5(20390).renderChannelSubtitle(obj13);
+    obj12.subtitle = tmp5(20415).renderChannelSubtitle(obj13);
     if (!unread) {
       unread = mentionCount > 0;
     }
@@ -306,16 +306,16 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     obj12.resolvedUnreadSetting = stateFromStores;
     obj12.mentionCount = mentionCount;
     const obj14 = { mentionCount, locale: stateFromStores2 };
-    obj12.mentionBadge = tmp(20386)(obj14);
+    obj12.mentionBadge = tmp(20411)(obj14);
     obj12.live = null != stateFromStores1;
     if (arr5.length > 0) {
       const obj15 = { embeddedApps: arr5, size: tmp7.joinVoiceButton.icon.gameSize };
-      let tmp32 = closure_14(tmp(18990), obj15);
+      let tmp32 = closure_14(tmp(19013), obj15);
       let tmp31 = closure_14;
     } else {
       tmp31 = closure_14;
       const obj16 = { channel, voiceStates };
-      tmp32 = closure_14(tmp5(13746).VocalChannelJoinButton, obj16);
+      tmp32 = closure_14(tmp5(13814).VocalChannelJoinButton, obj16);
     }
     obj12.end = tmp32;
     obj12.connected = isConnectedToVoiceChannel;
@@ -329,12 +329,12 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
       const items9 = [tmp6.voiceUsers, tmp7.voiceUsers.margin];
       obj17.style = items9;
       const obj18 = { users: mapped, max: 5, guildId: channel.guild_id, audienceCount: stageParticipantsCount };
-      obj17.children = tmp31(tmp(20394), obj18);
+      obj17.children = tmp31(tmp(20419), obj18);
       tmp31Result = tmp31(View, obj17);
     }
     items8[1] = tmp31Result;
     obj11.children = items8;
-    return tmpResult(closure_15(tmp5(7031).PressableHighlight, obj11));
+    return tmpResult(closure_15(tmp5(7032).PressableHighlight, obj11));
   } else {
     const intl = tmp5(1114).intl;
     const obj19 = { channelName: tmp15 };
@@ -360,7 +360,7 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     obj22.limit = userLimit;
     formatToPlainStringResult = intl2.formatToPlainString(tmp5(1114).t.rhh6Ev, obj22);
   }
-  tmpResult = subtitle(20384);
+  tmpResult = subtitle(20409);
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/launchpad/native/shared/VoiceOrStageChannel.tsx");

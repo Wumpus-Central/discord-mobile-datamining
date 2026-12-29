@@ -38,10 +38,10 @@ export default function handleAcceptEventInstantInvite(code) {
           guildScheduledEvent(8165).acceptInvite(obj3);
           const obj4 = guildScheduledEvent(8165);
         }
-        tmpResult = tmp(12514);
+        tmpResult = tmp(12590);
       }
     }
   }
-  obj = code(6035);
+  obj = code(6036);
   tmp = code;
 }

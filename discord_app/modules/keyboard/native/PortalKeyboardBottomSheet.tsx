@@ -6,7 +6,7 @@ import useColorThemeBackgroundDefault from "../../client_themes/native/useColorT
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useIsScreenReaderEnabled from "../../a11y/native/useIsScreenReaderEnabled.native.tsx";
 import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
-import BottomSheetModal from "../../../../_runtime/07161_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07162_BottomSheetModal.js";
 import native from "../../../design/components/experimental/native.tsx";
 import isChannelFocused from "../../panels/isChannelFocused.native.tsx";
 import useCustomKeyboardBottomSheetConfigDefault from "../../action_sheet/native/useCustomKeyboardBottomSheetConfig.tsx";
@@ -482,7 +482,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(11542), obj9);
+    tmp50Result = tmp50(tmp3(11541), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});

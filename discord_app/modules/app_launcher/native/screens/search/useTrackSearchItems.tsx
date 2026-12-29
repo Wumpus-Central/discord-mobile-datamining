@@ -44,8 +44,8 @@ export function useTrackSearchItems(callback3, memo1, current) {
               source,
             };
             obj2.properties = obj3;
-            closure_0(5932).trackImpression(obj2, false);
-            const obj = closure_0(5932);
+            closure_0(5933).trackImpression(obj2, false);
+            const obj = closure_0(5933);
           }
         }
       }

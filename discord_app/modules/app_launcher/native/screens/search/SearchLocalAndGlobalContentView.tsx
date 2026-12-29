@@ -37,14 +37,14 @@ function CommandRow(arg0) {
   let hasOptions;
   let onPressSend;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  const appLauncherIconSource = hasOptions(13514).getAppLauncherIconSource(application);
+  const appLauncherIconSource = hasOptions(13583).getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13519), obj2);
+    tmp4 = closure_10(onPressSend(13588), obj2);
   }
-  obj = hasOptions(13514);
-  const tmpResult = hasOptions(13571);
+  obj = hasOptions(13583);
+  const tmpResult = hasOptions(13640);
   const commandRowSend = tmpResult.useCommandRowSend({
     command,
     context,
@@ -97,8 +97,8 @@ function CommandRow(arg0) {
   obj4.onPress = onPress;
   obj4.accessibilityActions = memo;
   obj4.onAccessibilityAction = callback;
-  obj4.trailing = closure_10(onPressSend(13571), { hasOptions, sending: commandRowSend.sending, onPressSend });
-  return closure_10(hasOptions(7022).TableRow, obj4);
+  obj4.trailing = closure_10(onPressSend(13640), { hasOptions, sending: commandRowSend.sending, onPressSend });
+  return closure_10(hasOptions(7023).TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
   let flag = isFirstRow.isFirstRow;
@@ -189,7 +189,7 @@ function CommandsExpandableList(expandedOverride) {
 }
 const View = fn(17).View;
 const getSection = fn(10168).getSection;
-const FetchState = fn(13533).FetchState;
+const FetchState = fn(13602).FetchState;
 const AppLauncherNativeConstants = fn(1508);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;

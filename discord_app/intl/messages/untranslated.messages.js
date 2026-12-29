@@ -1,13 +1,13 @@
 // discord_app/intl/messages/untranslated.messages.js
 import AssetJsonUtils from "../../modules/asset_json/native/AssetJsonUtils.tsx";
-import _mod16622 from "../../../_runtime/metro/16622__.js";
+import _mod16673 from "../../../_runtime/metro/16673__.js";
 import module_1154_mod from "../../../_runtime/metro/01154__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 let module_1154 = module_1154_mod;
 const loader = module_1154.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod16622);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod16673);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

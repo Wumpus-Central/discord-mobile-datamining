@@ -128,10 +128,10 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
               value = map.get(result);
               if (null == value) {
                 const obj6 = { guildId: result, location: _location };
-                const result1 = nextExpiry(5790).isConjureGuildEnabled(obj6);
+                const result1 = nextExpiry(5791).isConjureGuildEnabled(obj6);
                 const result2 = map.set(result, result1);
                 value = result1;
-                const tmpResult2 = nextExpiry(5790);
+                const tmpResult2 = nextExpiry(5791);
               }
             }
             const obj2 = nextExpiry(5555);
@@ -143,7 +143,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
             return value;
           } else {
             const obj3 = { guildId: id, location: _location };
-            const result = nextExpiry(5790).isConjureGuildEnabled(obj3);
+            const result = nextExpiry(5791).isConjureGuildEnabled(obj3);
             const result1 = map.set(id, result);
             return result;
           }

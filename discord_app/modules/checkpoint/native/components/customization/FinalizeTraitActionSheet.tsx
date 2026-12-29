@@ -15,7 +15,7 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
   const obj2 = { title: null };
   const intl = onSelectOption(1114).intl;
   obj2.title = intl.string(_modDef3715.Zl5vPW);
-  obj.header = jsx(onSelectOption(7817).BottomSheetTitleHeader, { title: null });
+  obj.header = jsx(onSelectOption(7818).BottomSheetTitleHeader, { title: null });
   const obj3 = { hasIcons: false, accessibilityLabel: null, defaultValue: null, onChange: null, children: null };
   const intl2 = onSelectOption(1114).intl;
   obj3.accessibilityLabel = intl2.string(_modDef3715.Zl5vPW);
@@ -24,21 +24,21 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onSelectOption(arg0);
   };
-  const prop = onSelectOption(6706).FINALIZE_MORE_OPTIONS;
+  const prop = onSelectOption(6707).FINALIZE_MORE_OPTIONS;
   obj3.children = prop.map((value) => {
-    const obj = { value, label: onSelectOption(6706).getCustomizationOptionName(value) };
+    const obj = { value, label: onSelectOption(6707).getCustomizationOptionName(value) };
     return jsx(
-      onSelectOption(7114).TableRadioRow,
-      { value, label: onSelectOption(6706).getCustomizationOptionName(value) },
+      onSelectOption(7115).TableRadioRow,
+      { value, label: onSelectOption(6707).getCustomizationOptionName(value) },
       value,
     );
   });
-  obj.children = jsx(onSelectOption(7111).TableRadioGroup, {
+  obj.children = jsx(onSelectOption(7112).TableRadioGroup, {
     hasIcons: false,
     accessibilityLabel: null,
     defaultValue: null,
     onChange: null,
     children: null,
   });
-  return jsx(onSelectOption(7876).ActionSheet, { startExpanded: true, header: null, children: null });
+  return jsx(onSelectOption(7877).ActionSheet, { startExpanded: true, header: null, children: null });
 }

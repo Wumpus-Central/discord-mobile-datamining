@@ -16,7 +16,7 @@ require = fn;
 const Image = fn(17).Image;
 const getGuildAcronym = fn(5268).getGuildAcronym;
 const Permissions = fn(1071).Permissions;
-const InviteTypes = fn(6037).InviteTypes;
+const InviteTypes = fn(6038).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/VoiceChannelLinkEmbed.tsx",

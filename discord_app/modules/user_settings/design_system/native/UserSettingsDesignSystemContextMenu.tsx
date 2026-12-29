@@ -3,15 +3,15 @@ import apply from "../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import _modDef6144 from "../../../../../_runtime/metro/06144__.js";
+import _modDef6145 from "../../../../../_runtime/metro/06145__.js";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef7629 from "../../../../../_runtime/metro/07629__.js";
+import _modDef7630 from "../../../../../_runtime/metro/07630__.js";
 import _modDef8653 from "../../../../../_runtime/metro/08653__.js";
-import _modDef12463 from "../../../../../_runtime/metro/12463__.js";
-import _modDef12468 from "../../../../../_runtime/metro/12468__.js";
-import _modDef14272 from "../../../../../_runtime/metro/14272__.js";
-import _modDef18456 from "../../../../../_runtime/metro/18456__.js";
-import _modDef18457 from "../../../../../_runtime/metro/18457__.js";
+import _modDef12539 from "../../../../../_runtime/metro/12539__.js";
+import _modDef12544 from "../../../../../_runtime/metro/12544__.js";
+import _modDef14340 from "../../../../../_runtime/metro/14340__.js";
+import _modDef18470 from "../../../../../_runtime/metro/18470__.js";
+import _modDef18471 from "../../../../../_runtime/metro/18471__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -51,7 +51,7 @@ function DemoContextMenu(align) {
             IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "2026-09-declarative-notification-settings-redesign",
+            action: "jumpNone",
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -75,7 +75,7 @@ function DemoContextMenu(align) {
           IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "2026-09-declarative-notification-settings-redesign",
+          action: "jumpNone",
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -110,14 +110,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef14272,
-  _modDef7629,
+  _modDef14340,
+  _modDef7630,
   _modDef8653,
-  _modDef12468,
-  _modDef6144,
-  _modDef18456,
-  _modDef18457,
-  _modDef12463,
+  _modDef12544,
+  _modDef6145,
+  _modDef18470,
+  _modDef18471,
+  _modDef12539,
 ];
 let closure_8 = [
   "Launch Probe!",

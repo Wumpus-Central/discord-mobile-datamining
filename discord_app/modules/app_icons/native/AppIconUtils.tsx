@@ -129,7 +129,7 @@ let closure_15 = async function _setAppIcon(arg0) {
           closure_131_2 = flag;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

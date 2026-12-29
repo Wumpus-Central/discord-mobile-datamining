@@ -4,7 +4,7 @@ import native from "../../../../design/void/native.tsx";
 import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import _modDef7830 from "../../../../../_runtime/metro/07830__.js";
+import _modDef7831 from "../../../../../_runtime/metro/07831__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const _modDef1662 = _mod1662;
@@ -87,7 +87,7 @@ export default function StageSectionHeader(children) {
   items3[1] = tmp8Result;
   const obj6 = { style: tmp.collapseButton, children: null };
   const obj7 = { style: animatedStyle, children: null };
-  obj7.children = timestampProducer(native.Icon, { source: _modDef7830, style: tmp.collapseIcon });
+  obj7.children = timestampProducer(native.Icon, { source: _modDef7831, style: tmp.collapseIcon });
   obj6.children = timestampProducer(_modDef1662.View, obj7);
   items3[2] = timestampProducer(React4, obj6);
   obj3.children = items3;

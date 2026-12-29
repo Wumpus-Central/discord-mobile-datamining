@@ -121,10 +121,10 @@ function rebuild(arr, arg1, arg2, arg3) {
   content = "";
   items = [];
   const item = arr.forEach((content) => {
-    (function handleEmoji(emojiContext, type, f131815) {
-      if (null != f131815) {
+    (function handleEmoji(emojiContext, type, f132113) {
+      if (null != f132113) {
         if ("customEmoticon" === type.type) {
-          f131815(type.emoji, false);
+          f132113(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           const result = closure_1_1(5344).translateSurrogatesToInlineEmoji(type.content);
@@ -140,7 +140,7 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f131815(byId, tmp11);
+                    let tmp12 = f132113(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -155,7 +155,7 @@ function rebuild(arr, arg1, arg2, arg3) {
           const obj = closure_1_1(5344);
         }
       }
-    })(closure_0, content, f131815);
+    })(closure_0, content, f132113);
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -186,7 +186,7 @@ function rebuild(arr, arg1, arg2, arg3) {
     } else {
       const _Array = Array;
       if (content.content.constructor === Array) {
-        const tmp24 = rebuild(content.content, closure_0, closure_1, f131815);
+        const tmp24 = rebuild(content.content, closure_0, closure_1, f132113);
         const emoji = tmp24.emoji;
         for (const item10008 of emoji) {
           let obj = { position: null, length: null, id: null };
@@ -265,8 +265,8 @@ function createParserState(getGuildId, mentionGames) {
   }));
   if (null != guildId) {
     const tmp9Result3 = tmp9(12);
-    const found1 = tmp9(12)(guildId(6269).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
-    const tmp9Result1Result = tmp9(12)(guildId(6269).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
+    const found1 = tmp9(12)(guildId(6270).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
+    const tmp9Result1Result = tmp9(12)(guildId(6270).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
     const flatMapResult = found1.flatMap((item) =>
       GuildChannelStore.getChannels(guildId)[item].map((channel) => {
         channel = channel.channel;
@@ -398,10 +398,10 @@ function unparseWithMeta(content1, id, isNotification) {
   const item = translateSurrogatesToInlineEmoji(2077)
     .parserFor(omitResult)(content1, { inline: true, guild, channelId: id, isNotification })
     .forEach((content) => {
-      (function handleEmoji(emojiContext, type, f131815) {
-        if (null != f131815) {
+      (function handleEmoji(emojiContext, type, f132113) {
+        if (null != f132113) {
           if ("customEmoticon" === type.type) {
-            f131815(type.emoji, false);
+            f132113(type.emoji, false);
           }
           if ("emoticon" === type.type) {
             const result = closure_1_1(5344).translateSurrogatesToInlineEmoji(type.content);
@@ -417,7 +417,7 @@ function unparseWithMeta(content1, id, isNotification) {
                     }
                     if (byId) {
                       let tmp11 = type.isShortcut || false;
-                      let tmp12 = f131815(byId, tmp11);
+                      let tmp12 = f132113(byId, tmp11);
                     }
                     match = regex.exec(result);
                     if (null === match) {
@@ -432,7 +432,7 @@ function unparseWithMeta(content1, id, isNotification) {
             const obj = closure_1_1(5344);
           }
         }
-      })(closure_0, content, f131815);
+      })(closure_0, content, f132113);
       if (typeof content.content === "string") {
         const type = content.type;
         if ("emoji" === type) {
@@ -463,7 +463,7 @@ function unparseWithMeta(content1, id, isNotification) {
       } else {
         const _Array = Array;
         if (content.content.constructor === Array) {
-          const tmp24 = rebuild(content.content, closure_0, closure_1, f131815);
+          const tmp24 = rebuild(content.content, closure_0, closure_1, f132113);
           const emoji = tmp24.emoji;
           for (const item10008 of emoji) {
             let obj = { position: null, length: null, id: null };
@@ -481,7 +481,7 @@ function unparseWithMeta(content1, id, isNotification) {
 let closure_7 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ Permissions: closure_15, MARKDOWN_SPOILER_REGEXP, MARKDOWN_STATIC_ROUTE_NAME_REGEXP } = Constants);
-const GAME_MENTION_SENTINEL = fn(6896).GAME_MENTION_SENTINEL;
+const GAME_MENTION_SENTINEL = fn(6897).GAME_MENTION_SENTINEL;
 const EmojiIntention = fn(1395).EmojiIntention;
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();
@@ -994,7 +994,7 @@ obj12.parse = function parse(arg0, arg1, guild) {
 obj8.emoji = obj12;
 const obj13 = { match: null, parse: null };
 let t = t_mod;
-obj13.match = t.anyScopeRegex(fn(6907).soundmojiRawFormatRegex);
+obj13.match = t.anyScopeRegex(fn(6908).soundmojiRawFormatRegex);
 obj13.parse = function parse(arg0) {
   [, tmp, tmp2] = arg0;
   return { content: "<sound:" + tmp + ":" + tmp2 + ">" };
@@ -1105,10 +1105,10 @@ export default {
     closure_129_3 = "";
     closure_129_4 = [];
     const item = closure_23(obj.content, tmp).forEach((content) => {
-      (function handleEmoji(emojiContext, type, f131815) {
-        if (null != f131815) {
+      (function handleEmoji(emojiContext, type, f132113) {
+        if (null != f132113) {
           if ("customEmoticon" === type.type) {
-            f131815(type.emoji, false);
+            f132113(type.emoji, false);
           }
           if ("emoticon" === type.type) {
             const result = closure_1_1(5344).translateSurrogatesToInlineEmoji(type.content);
@@ -1124,7 +1124,7 @@ export default {
                     }
                     if (byId) {
                       let tmp11 = type.isShortcut || false;
-                      let tmp12 = f131815(byId, tmp11);
+                      let tmp12 = f132113(byId, tmp11);
                     }
                     match = regex.exec(result);
                     if (null === match) {
@@ -1139,7 +1139,7 @@ export default {
             const obj = closure_1_1(5344);
           }
         }
-      })(closure_0, content, f131815);
+      })(closure_0, content, f132113);
       if (typeof content.content === "string") {
         const type = content.type;
         if ("emoji" === type) {
@@ -1170,7 +1170,7 @@ export default {
       } else {
         const _Array = Array;
         if (content.content.constructor === Array) {
-          const tmp24 = rebuild(content.content, closure_0, closure_1, f131815);
+          const tmp24 = rebuild(content.content, closure_0, closure_1, f132113);
           const emoji = tmp24.emoji;
           for (const item10008 of emoji) {
             let obj = { position: null, length: null, id: null };
@@ -1201,10 +1201,10 @@ export function parseAndRebuild(arg0, arg1, arg2) {
   c3 = "";
   closure_4 = [];
   const item = closure_23(arg0, arg1).forEach((content) => {
-    (function handleEmoji(emojiContext, type, f131815) {
-      if (null != f131815) {
+    (function handleEmoji(emojiContext, type, f132113) {
+      if (null != f132113) {
         if ("customEmoticon" === type.type) {
-          f131815(type.emoji, false);
+          f132113(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           const result = closure_1_1(5344).translateSurrogatesToInlineEmoji(type.content);
@@ -1220,7 +1220,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f131815(byId, tmp11);
+                    let tmp12 = f132113(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -1235,7 +1235,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
           const obj = closure_1_1(5344);
         }
       }
-    })(closure_0, content, f131815);
+    })(closure_0, content, f132113);
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -1266,7 +1266,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
     } else {
       const _Array = Array;
       if (content.content.constructor === Array) {
-        const tmp24 = rebuild(content.content, closure_0, closure_1, f131815);
+        const tmp24 = rebuild(content.content, closure_0, closure_1, f132113);
         const emoji = tmp24.emoji;
         for (const item10008 of emoji) {
           let obj = { position: null, length: null, id: null };
@@ -1425,14 +1425,14 @@ export function parseMessageContentSegments(result1, parserState) {
       let obj = { source: source.source, sourceOffsets: items.slice(closure_2, closure_2 + 1), content: null };
       items = [source];
       closure_1 = UnicodeEmojisDefault.translateInlineEmojiToSurrogates;
-      const f131815 = () => {};
+      const f132113 = () => {};
       content = "";
       closure_4 = [];
       const item = items.forEach((content) => {
-        (function handleEmoji(emojiContext, type, f131815) {
-          if (null != f131815) {
+        (function handleEmoji(emojiContext, type, f132113) {
+          if (null != f132113) {
             if ("customEmoticon" === type.type) {
-              f131815(type.emoji, false);
+              f132113(type.emoji, false);
             }
             if ("emoticon" === type.type) {
               const result = closure_1_1(5344).translateSurrogatesToInlineEmoji(type.content);
@@ -1448,7 +1448,7 @@ export function parseMessageContentSegments(result1, parserState) {
                       }
                       if (byId) {
                         let tmp11 = type.isShortcut || false;
-                        let tmp12 = f131815(byId, tmp11);
+                        let tmp12 = f132113(byId, tmp11);
                       }
                       match = regex.exec(result);
                       if (null === match) {
@@ -1463,7 +1463,7 @@ export function parseMessageContentSegments(result1, parserState) {
               const obj = closure_1_1(5344);
             }
           }
-        })(closure_0, content, f131815);
+        })(closure_0, content, f132113);
         if (typeof content.content === "string") {
           const type = content.type;
           if ("emoji" === type) {
@@ -1494,7 +1494,7 @@ export function parseMessageContentSegments(result1, parserState) {
         } else {
           const _Array = Array;
           if (content.content.constructor === Array) {
-            const tmp24 = rebuild(content.content, closure_0, closure_1, f131815);
+            const tmp24 = rebuild(content.content, closure_0, closure_1, f132113);
             const emoji = tmp24.emoji;
             for (const item10008 of emoji) {
               let obj = { position: null, length: null, id: null };

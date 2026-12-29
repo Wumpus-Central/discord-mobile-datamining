@@ -312,7 +312,7 @@ function PollAnnouncementCard(message) {
     };
     const obj3 = { style: tmp.cardBody, children: null };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5925).Text, obj4), ,];
+    items = [closure_7(message(5926).Text, obj4), ,];
     const obj5 = { style: tmp.pollAnswers, children: null };
     const items1 = [
       substr.map((poll_media) => {
@@ -336,7 +336,7 @@ function PollAnnouncementCard(message) {
       const intl = tmp13(1114).intl;
       const obj6 = { count: diff };
       obj.children = intl.format(tmp13(1114).t["mv/nIa"], obj6);
-      tmp9Result = closure_7(tmp13(5925).Text, obj);
+      tmp9Result = closure_7(tmp13(5926).Text, obj);
     }
     items1[1] = tmp9Result;
     obj5.children = items1;
@@ -350,7 +350,7 @@ function PollAnnouncementCard(message) {
     obj9.createdAt = date;
     obj9.expiryLabel = message(9719).getPollExpiryLabel(poll);
     obj8.children = intl2.format(message(1114).t.t0FTsH, obj9);
-    obj7.children = closure_7(message(5925).Text, obj8);
+    obj7.children = closure_7(message(5926).Text, obj8);
     items[2] = closure_7(closure_4, obj7);
     obj3.children = items;
     obj2.children = closure_8(closure_4, obj3);

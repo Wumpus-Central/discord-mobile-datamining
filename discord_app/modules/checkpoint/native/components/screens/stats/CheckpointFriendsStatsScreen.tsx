@@ -7,7 +7,7 @@ import CheckpointStore from "../../../../CheckpointStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const CheckpointTransitionConstants = fn(13126);
+const CheckpointTransitionConstants = fn(13198);
 ({
   CHECKPOINT_FRIENDS_CONTENT_FADE_OUT: closure_8,
   CHECKPOINT_SIDEKICK_CONTENT_FADE_IN: closure_9,
@@ -41,7 +41,7 @@ obj2.wideContainer = {
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(13358).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(13430).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 obj2.wideScenePane = {
   width: "50%",
@@ -50,7 +50,7 @@ obj2.wideScenePane = {
   justifyContent: "center",
   paddingRight: PX_32,
 };
-obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6338).CHECKPOINT_NAV_HEIGHT };
+obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6339).CHECKPOINT_NAV_HEIGHT };
 obj2.wideTransition = { position: "absolute", top: 0, left: PX_32, right: 0, bottom: 0, justifyContent: "center" };
 let closure_15 = createStyles.createStyles(obj2);
 let size = fn(2);

@@ -1,10 +1,8 @@
 // discord_app/modules/conjure/preview/releaseConjurePreviewFrame.tsx
 import conjurePreviewSurface from "conjurePreviewSurface.tsx";
-import frameRunsInBackgroundDefault from "../../frames/frameRunsInBackground.tsx";
 import leaveFrame from "../../frames/leaveFrame.tsx";
-import UnsyncedUserSettingsStore from "../../user_settings/UnsyncedUserSettingsStore.tsx";
+import size from "../../../../_runtime/metro/00002__.js";
 
-require = fn;
 function cancelConjurePreviewFrameRelease(prop) {
   value = map.get(prop);
   if (null != value) {
@@ -15,18 +13,17 @@ function cancelConjurePreviewFrameRelease(prop) {
 }
 function releaseConjurePreviewFrame(prop) {
   cancelConjurePreviewFrameRelease(prop);
+  set.delete(prop);
   const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(prop);
-  for (const item10015 of conjureBuilderPreviewFrames) {
-    if (!frameRunsInBackgroundDefault(item10015, UnsyncedUserSettingsStore)) {
-      let obj2 = leaveFrame;
-      let leaveFrameResult = obj2.leaveFrame(item10015.id);
-    }
+  for (const item10016 of conjureBuilderPreviewFrames) {
+    let obj2 = leaveFrame;
+    let leaveFrameResult = obj2.leaveFrame(item10016.id);
     continue;
   }
 }
 const map = new Map();
-const map1 = new Map();
-const size = fn(2);
+let map1 = new Map();
+let set = new Set();
 let result = size.fileFinishedImporting("modules/conjure/preview/releaseConjurePreviewFrame.tsx");
 
 export default releaseConjurePreviewFrame;
@@ -41,6 +38,7 @@ export function acquireConjurePreviewFrameHold(previewAppId, current) {
     value = set;
   }
   value.add(current);
+  set.delete(previewAppId);
   const value2 = map.get(previewAppId);
   if (null != value2) {
     const _clearTimeout = clearTimeout;
@@ -48,7 +46,7 @@ export function acquireConjurePreviewFrameHold(previewAppId, current) {
     map.delete(previewAppId);
   }
 }
-export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
+export function releaseConjurePreviewFrameHold(previewAppId, c4, current) {
   let num = arg3;
   if (arg3 === undefined) {
     num = 30000;
@@ -57,10 +55,10 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
   if (null != value) {
     value.delete(current);
     if (0 === value.size) {
-      map1.delete(previewAppId);
+      obj.delete(previewAppId);
     }
   }
-  const value4 = map1.get(previewAppId);
+  const value4 = obj.get(previewAppId);
   let num3;
   if (value4 != null) {
     num3 = value4.size;
@@ -70,17 +68,18 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
   }
   if (0 === num3) {
     closure_0 = previewAppId;
-    closure_1 = c1;
+    closure_1 = c4;
     if (num === undefined) {
       num = 30000;
     }
-    const value5 = map.get(previewAppId);
+    map1 = undefined;
+    const value5 = num.get(previewAppId);
     if (null != value5) {
       const _clearTimeout = clearTimeout;
       clearTimeout(value5);
-      map.delete(previewAppId);
+      obj3.delete(previewAppId);
     }
-    const value6 = map1.get(previewAppId);
+    const value6 = obj.get(previewAppId);
     let num4;
     if (value6 != null) {
       num4 = value6.size;
@@ -89,10 +88,12 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
       num4 = 0;
     }
     if (num4 <= 0) {
+      const _Date = Date;
+      map1 = Date.now() + num;
       const _setTimeout = setTimeout;
-      const result = map.set(previewAppId, setTimeout(() => {
-        closure_2_4.delete(closure_1_0);
-        let value = closure_2_5.get(closure_1_0);
+      const result = obj3.set(previewAppId, setTimeout(() => {
+        closure_2_2.delete(closure_1_0);
+        let value = closure_2_3.get(closure_1_0);
         let num;
         if (value != null) {
           num = value.size;
@@ -101,32 +102,623 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
           num = 0;
         }
         if (num <= 0) {
+          if (!closure_2_4.has(closure_1_0)) {
+            let _Date = Date;
+            if (Date.now() - closure_1_3 > 100) {
+              closure_2_4.add(closure_1_0);
+              let num3 = closure_1_2;
+              num5 = undefined;
+              closure_0 = closure_1_0;
+              closure_1 = closure_1_1;
+              if (closure_1_2 === undefined) {
+                num3 = 30000;
+              }
+              num5 = num3;
+              closure_3 = undefined;
+              let value5 = closure_2_2.get(closure_1_0);
+              if (null != value5) {
+                let _clearTimeout = clearTimeout;
+                clearTimeout(value5);
+                closure_2_2.delete(closure_1_0);
+              }
+              let value6 = closure_2_3.get(closure_1_0);
+              let num4;
+              if (value6 != null) {
+                num4 = value6.size;
+              }
+              if (num4 == null) {
+                num4 = 0;
+              }
+              if (num4 <= 0) {
+                let _Date3 = Date;
+                closure_3 = Date.now() + num3;
+                let _setTimeout2 = setTimeout;
+                let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                  closure_2_2.delete(closure_1_0);
+                  let value = closure_2_3.get(closure_1_0);
+                  let num;
+                  if (value != null) {
+                    num = value.size;
+                  }
+                  if (num == null) {
+                    num = 0;
+                  }
+                  if (num <= 0) {
+                    if (!closure_2_4.has(closure_1_0)) {
+                      let _Date = Date;
+                      if (Date.now() - closure_1_3 > 100) {
+                        closure_2_4.add(closure_1_0);
+                        let num3 = closure_1_2;
+                        num5 = undefined;
+                        closure_0 = closure_1_0;
+                        closure_1 = closure_1_1;
+                        if (closure_1_2 === undefined) {
+                          num3 = 30000;
+                        }
+                        num5 = num3;
+                        closure_3 = undefined;
+                        let value5 = closure_2_2.get(closure_1_0);
+                        if (null != value5) {
+                          let _clearTimeout = clearTimeout;
+                          clearTimeout(value5);
+                          closure_2_2.delete(closure_1_0);
+                        }
+                        let value6 = closure_2_3.get(closure_1_0);
+                        let num4;
+                        if (value6 != null) {
+                          num4 = value6.size;
+                        }
+                        if (num4 == null) {
+                          num4 = 0;
+                        }
+                        if (num4 <= 0) {
+                          let _Date3 = Date;
+                          closure_3 = Date.now() + num3;
+                          let _setTimeout2 = setTimeout;
+                          let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                            closure_2_2.delete(closure_1_0);
+                            let value = closure_2_3.get(closure_1_0);
+                            let num;
+                            if (value != null) {
+                              num = value.size;
+                            }
+                            if (num == null) {
+                              num = 0;
+                            }
+                            if (num <= 0) {
+                              if (!closure_2_4.has(closure_1_0)) {
+                                let _Date = Date;
+                                if (Date.now() - closure_1_3 > 100) {
+                                  closure_2_4.add(closure_1_0);
+                                  let num3 = closure_1_2;
+                                  num5 = undefined;
+                                  closure_0 = closure_1_0;
+                                  closure_1 = closure_1_1;
+                                  if (closure_1_2 === undefined) {
+                                    num3 = 30000;
+                                  }
+                                  num5 = num3;
+                                  closure_3 = undefined;
+                                  let value5 = closure_2_2.get(closure_1_0);
+                                  if (null != value5) {
+                                    let _clearTimeout = clearTimeout;
+                                    clearTimeout(value5);
+                                    closure_2_2.delete(closure_1_0);
+                                  }
+                                  let value6 = closure_2_3.get(closure_1_0);
+                                  let num4;
+                                  if (value6 != null) {
+                                    num4 = value6.size;
+                                  }
+                                  if (num4 == null) {
+                                    num4 = 0;
+                                  }
+                                  if (num4 <= 0) {
+                                    let _Date3 = Date;
+                                    closure_3 = Date.now() + num3;
+                                    let _setTimeout2 = setTimeout;
+                                    let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                      closure_2_2.delete(closure_1_0);
+                                      let value = closure_2_3.get(closure_1_0);
+                                      let num;
+                                      if (value != null) {
+                                        num = value.size;
+                                      }
+                                      if (num == null) {
+                                        num = 0;
+                                      }
+                                      if (num <= 0) {
+                                        if (!closure_2_4.has(closure_1_0)) {
+                                          let _Date = Date;
+                                          if (Date.now() - closure_1_3 > 100) {
+                                            closure_2_4.add(closure_1_0);
+                                            let num3 = closure_1_2;
+                                            num5 = undefined;
+                                            closure_0 = closure_1_0;
+                                            closure_1 = closure_1_1;
+                                            if (closure_1_2 === undefined) {
+                                              num3 = 30000;
+                                            }
+                                            num5 = num3;
+                                            closure_3 = undefined;
+                                            let value5 = closure_2_2.get(closure_1_0);
+                                            if (null != value5) {
+                                              let _clearTimeout = clearTimeout;
+                                              clearTimeout(value5);
+                                              closure_2_2.delete(closure_1_0);
+                                            }
+                                            let value6 = closure_2_3.get(closure_1_0);
+                                            let num4;
+                                            if (value6 != null) {
+                                              num4 = value6.size;
+                                            }
+                                            if (num4 == null) {
+                                              num4 = 0;
+                                            }
+                                            if (num4 <= 0) {
+                                              let _Date3 = Date;
+                                              closure_3 = Date.now() + num3;
+                                              let _setTimeout2 = setTimeout;
+                                              let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                            }
+                                          }
+                                        }
+                                        if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                          num5 = closure_1_2;
+                                          closure_0 = closure_1_0;
+                                          closure_1 = closure_1_1;
+                                          if (closure_1_2 === undefined) {
+                                            num5 = 30000;
+                                          }
+                                          closure_3 = undefined;
+                                          let value7 = closure_2_2.get(closure_1_0);
+                                          if (null != value7) {
+                                            let _clearTimeout2 = clearTimeout;
+                                            clearTimeout(value7);
+                                            closure_2_2.delete(closure_1_0);
+                                          }
+                                          let value8 = closure_2_3.get(closure_1_0);
+                                          let num6;
+                                          if (value8 != null) {
+                                            num6 = value8.size;
+                                          }
+                                          if (num6 == null) {
+                                            num6 = 0;
+                                          }
+                                          if (num6 <= 0) {
+                                            let _Date2 = Date;
+                                            closure_3 = Date.now() + num5;
+                                            let _setTimeout = setTimeout;
+                                            let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                          }
+                                        } else {
+                                          closure_2_6(closure_1_0);
+                                        }
+                                        obj3 = closure_2_0(closure_2_1[0]);
+                                      }
+                                    }, num3));
+                                  }
+                                }
+                              }
+                              if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                num5 = closure_1_2;
+                                closure_0 = closure_1_0;
+                                closure_1 = closure_1_1;
+                                if (closure_1_2 === undefined) {
+                                  num5 = 30000;
+                                }
+                                closure_3 = undefined;
+                                let value7 = closure_2_2.get(closure_1_0);
+                                if (null != value7) {
+                                  let _clearTimeout2 = clearTimeout;
+                                  clearTimeout(value7);
+                                  closure_2_2.delete(closure_1_0);
+                                }
+                                let value8 = closure_2_3.get(closure_1_0);
+                                let num6;
+                                if (value8 != null) {
+                                  num6 = value8.size;
+                                }
+                                if (num6 == null) {
+                                  num6 = 0;
+                                }
+                                if (num6 <= 0) {
+                                  let _Date2 = Date;
+                                  closure_3 = Date.now() + num5;
+                                  let _setTimeout = setTimeout;
+                                  let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                    closure_2_2.delete(closure_1_0);
+                                    let value = closure_2_3.get(closure_1_0);
+                                    let num;
+                                    if (value != null) {
+                                      num = value.size;
+                                    }
+                                    if (num == null) {
+                                      num = 0;
+                                    }
+                                    if (num <= 0) {
+                                      if (!closure_2_4.has(closure_1_0)) {
+                                        let _Date = Date;
+                                        if (Date.now() - closure_1_3 > 100) {
+                                          closure_2_4.add(closure_1_0);
+                                          let num3 = closure_1_2;
+                                          num5 = undefined;
+                                          closure_0 = closure_1_0;
+                                          closure_1 = closure_1_1;
+                                          if (closure_1_2 === undefined) {
+                                            num3 = 30000;
+                                          }
+                                          num5 = num3;
+                                          closure_3 = undefined;
+                                          let value5 = closure_2_2.get(closure_1_0);
+                                          if (null != value5) {
+                                            let _clearTimeout = clearTimeout;
+                                            clearTimeout(value5);
+                                            closure_2_2.delete(closure_1_0);
+                                          }
+                                          let value6 = closure_2_3.get(closure_1_0);
+                                          let num4;
+                                          if (value6 != null) {
+                                            num4 = value6.size;
+                                          }
+                                          if (num4 == null) {
+                                            num4 = 0;
+                                          }
+                                          if (num4 <= 0) {
+                                            let _Date3 = Date;
+                                            closure_3 = Date.now() + num3;
+                                            let _setTimeout2 = setTimeout;
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                          }
+                                        }
+                                      }
+                                      if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                        num5 = closure_1_2;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num5 = 30000;
+                                        }
+                                        closure_3 = undefined;
+                                        let value7 = closure_2_2.get(closure_1_0);
+                                        if (null != value7) {
+                                          let _clearTimeout2 = clearTimeout;
+                                          clearTimeout(value7);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value8 = closure_2_3.get(closure_1_0);
+                                        let num6;
+                                        if (value8 != null) {
+                                          num6 = value8.size;
+                                        }
+                                        if (num6 == null) {
+                                          num6 = 0;
+                                        }
+                                        if (num6 <= 0) {
+                                          let _Date2 = Date;
+                                          closure_3 = Date.now() + num5;
+                                          let _setTimeout = setTimeout;
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                        }
+                                      } else {
+                                        closure_2_6(closure_1_0);
+                                      }
+                                      obj3 = closure_2_0(closure_2_1[0]);
+                                    }
+                                  }, num5));
+                                }
+                              } else {
+                                closure_2_6(closure_1_0);
+                              }
+                              obj3 = closure_2_0(closure_2_1[0]);
+                            }
+                          }, num3));
+                        }
+                      }
+                    }
+                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                      num5 = closure_1_2;
+                      closure_0 = closure_1_0;
+                      closure_1 = closure_1_1;
+                      if (closure_1_2 === undefined) {
+                        num5 = 30000;
+                      }
+                      closure_3 = undefined;
+                      let value7 = closure_2_2.get(closure_1_0);
+                      if (null != value7) {
+                        let _clearTimeout2 = clearTimeout;
+                        clearTimeout(value7);
+                        closure_2_2.delete(closure_1_0);
+                      }
+                      let value8 = closure_2_3.get(closure_1_0);
+                      let num6;
+                      if (value8 != null) {
+                        num6 = value8.size;
+                      }
+                      if (num6 == null) {
+                        num6 = 0;
+                      }
+                      if (num6 <= 0) {
+                        let _Date2 = Date;
+                        closure_3 = Date.now() + num5;
+                        let _setTimeout = setTimeout;
+                        let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                          closure_2_2.delete(closure_1_0);
+                          let value = closure_2_3.get(closure_1_0);
+                          let num;
+                          if (value != null) {
+                            num = value.size;
+                          }
+                          if (num == null) {
+                            num = 0;
+                          }
+                          if (num <= 0) {
+                            if (!closure_2_4.has(closure_1_0)) {
+                              let _Date = Date;
+                              if (Date.now() - closure_1_3 > 100) {
+                                closure_2_4.add(closure_1_0);
+                                let num3 = closure_1_2;
+                                num5 = undefined;
+                                closure_0 = closure_1_0;
+                                closure_1 = closure_1_1;
+                                if (closure_1_2 === undefined) {
+                                  num3 = 30000;
+                                }
+                                num5 = num3;
+                                closure_3 = undefined;
+                                let value5 = closure_2_2.get(closure_1_0);
+                                if (null != value5) {
+                                  let _clearTimeout = clearTimeout;
+                                  clearTimeout(value5);
+                                  closure_2_2.delete(closure_1_0);
+                                }
+                                let value6 = closure_2_3.get(closure_1_0);
+                                let num4;
+                                if (value6 != null) {
+                                  num4 = value6.size;
+                                }
+                                if (num4 == null) {
+                                  num4 = 0;
+                                }
+                                if (num4 <= 0) {
+                                  let _Date3 = Date;
+                                  closure_3 = Date.now() + num3;
+                                  let _setTimeout2 = setTimeout;
+                                  let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                    closure_2_2.delete(closure_1_0);
+                                    let value = closure_2_3.get(closure_1_0);
+                                    let num;
+                                    if (value != null) {
+                                      num = value.size;
+                                    }
+                                    if (num == null) {
+                                      num = 0;
+                                    }
+                                    if (num <= 0) {
+                                      if (!closure_2_4.has(closure_1_0)) {
+                                        let _Date = Date;
+                                        if (Date.now() - closure_1_3 > 100) {
+                                          closure_2_4.add(closure_1_0);
+                                          let num3 = closure_1_2;
+                                          num5 = undefined;
+                                          closure_0 = closure_1_0;
+                                          closure_1 = closure_1_1;
+                                          if (closure_1_2 === undefined) {
+                                            num3 = 30000;
+                                          }
+                                          num5 = num3;
+                                          closure_3 = undefined;
+                                          let value5 = closure_2_2.get(closure_1_0);
+                                          if (null != value5) {
+                                            let _clearTimeout = clearTimeout;
+                                            clearTimeout(value5);
+                                            closure_2_2.delete(closure_1_0);
+                                          }
+                                          let value6 = closure_2_3.get(closure_1_0);
+                                          let num4;
+                                          if (value6 != null) {
+                                            num4 = value6.size;
+                                          }
+                                          if (num4 == null) {
+                                            num4 = 0;
+                                          }
+                                          if (num4 <= 0) {
+                                            let _Date3 = Date;
+                                            closure_3 = Date.now() + num3;
+                                            let _setTimeout2 = setTimeout;
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                          }
+                                        }
+                                      }
+                                      if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                        num5 = closure_1_2;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num5 = 30000;
+                                        }
+                                        closure_3 = undefined;
+                                        let value7 = closure_2_2.get(closure_1_0);
+                                        if (null != value7) {
+                                          let _clearTimeout2 = clearTimeout;
+                                          clearTimeout(value7);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value8 = closure_2_3.get(closure_1_0);
+                                        let num6;
+                                        if (value8 != null) {
+                                          num6 = value8.size;
+                                        }
+                                        if (num6 == null) {
+                                          num6 = 0;
+                                        }
+                                        if (num6 <= 0) {
+                                          let _Date2 = Date;
+                                          closure_3 = Date.now() + num5;
+                                          let _setTimeout = setTimeout;
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                        }
+                                      } else {
+                                        closure_2_6(closure_1_0);
+                                      }
+                                      obj3 = closure_2_0(closure_2_1[0]);
+                                    }
+                                  }, num3));
+                                }
+                              }
+                            }
+                            if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                              num5 = closure_1_2;
+                              closure_0 = closure_1_0;
+                              closure_1 = closure_1_1;
+                              if (closure_1_2 === undefined) {
+                                num5 = 30000;
+                              }
+                              closure_3 = undefined;
+                              let value7 = closure_2_2.get(closure_1_0);
+                              if (null != value7) {
+                                let _clearTimeout2 = clearTimeout;
+                                clearTimeout(value7);
+                                closure_2_2.delete(closure_1_0);
+                              }
+                              let value8 = closure_2_3.get(closure_1_0);
+                              let num6;
+                              if (value8 != null) {
+                                num6 = value8.size;
+                              }
+                              if (num6 == null) {
+                                num6 = 0;
+                              }
+                              if (num6 <= 0) {
+                                let _Date2 = Date;
+                                closure_3 = Date.now() + num5;
+                                let _setTimeout = setTimeout;
+                                let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                  closure_2_2.delete(closure_1_0);
+                                  let value = closure_2_3.get(closure_1_0);
+                                  let num;
+                                  if (value != null) {
+                                    num = value.size;
+                                  }
+                                  if (num == null) {
+                                    num = 0;
+                                  }
+                                  if (num <= 0) {
+                                    if (!closure_2_4.has(closure_1_0)) {
+                                      let _Date = Date;
+                                      if (Date.now() - closure_1_3 > 100) {
+                                        closure_2_4.add(closure_1_0);
+                                        let num3 = closure_1_2;
+                                        num5 = undefined;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num3 = 30000;
+                                        }
+                                        num5 = num3;
+                                        closure_3 = undefined;
+                                        let value5 = closure_2_2.get(closure_1_0);
+                                        if (null != value5) {
+                                          let _clearTimeout = clearTimeout;
+                                          clearTimeout(value5);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value6 = closure_2_3.get(closure_1_0);
+                                        let num4;
+                                        if (value6 != null) {
+                                          num4 = value6.size;
+                                        }
+                                        if (num4 == null) {
+                                          num4 = 0;
+                                        }
+                                        if (num4 <= 0) {
+                                          let _Date3 = Date;
+                                          closure_3 = Date.now() + num3;
+                                          let _setTimeout2 = setTimeout;
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                        }
+                                      }
+                                    }
+                                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                      num5 = closure_1_2;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num5 = 30000;
+                                      }
+                                      closure_3 = undefined;
+                                      let value7 = closure_2_2.get(closure_1_0);
+                                      if (null != value7) {
+                                        let _clearTimeout2 = clearTimeout;
+                                        clearTimeout(value7);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value8 = closure_2_3.get(closure_1_0);
+                                      let num6;
+                                      if (value8 != null) {
+                                        num6 = value8.size;
+                                      }
+                                      if (num6 == null) {
+                                        num6 = 0;
+                                      }
+                                      if (num6 <= 0) {
+                                        let _Date2 = Date;
+                                        closure_3 = Date.now() + num5;
+                                        let _setTimeout = setTimeout;
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                      }
+                                    } else {
+                                      closure_2_6(closure_1_0);
+                                    }
+                                    obj3 = closure_2_0(closure_2_1[0]);
+                                  }
+                                }, num5));
+                              }
+                            } else {
+                              closure_2_6(closure_1_0);
+                            }
+                            obj3 = closure_2_0(closure_2_1[0]);
+                          }
+                        }, num5));
+                      }
+                    } else {
+                      closure_2_6(closure_1_0);
+                    }
+                    obj3 = closure_2_0(closure_2_1[0]);
+                  }
+                }, num3));
+              }
+            }
+          }
           if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-            num2 = closure_1_2;
+            num5 = closure_1_2;
             closure_0 = closure_1_0;
             closure_1 = closure_1_1;
             if (closure_1_2 === undefined) {
-              num2 = 30000;
+              num5 = 30000;
             }
-            let value3 = closure_2_4.get(closure_1_0);
-            if (null != value3) {
-              let _clearTimeout = clearTimeout;
-              clearTimeout(value3);
-              closure_2_4.delete(closure_1_0);
+            closure_3 = undefined;
+            let value7 = closure_2_2.get(closure_1_0);
+            if (null != value7) {
+              let _clearTimeout2 = clearTimeout;
+              clearTimeout(value7);
+              closure_2_2.delete(closure_1_0);
             }
-            let value4 = closure_2_5.get(closure_1_0);
-            let num3;
-            if (value4 != null) {
-              num3 = value4.size;
+            let value8 = closure_2_3.get(closure_1_0);
+            let num6;
+            if (value8 != null) {
+              num6 = value8.size;
             }
-            if (num3 == null) {
-              num3 = 0;
+            if (num6 == null) {
+              num6 = 0;
             }
-            if (num3 <= 0) {
+            if (num6 <= 0) {
+              let _Date2 = Date;
+              closure_3 = Date.now() + num5;
               let _setTimeout = setTimeout;
-              let result = closure_2_4.set(closure_1_0, setTimeout(() => {
-                closure_2_4.delete(closure_1_0);
-                let value = closure_2_5.get(closure_1_0);
+              let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                closure_2_2.delete(closure_1_0);
+                let value = closure_2_3.get(closure_1_0);
                 let num;
                 if (value != null) {
                   num = value.size;
@@ -135,32 +727,307 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
                   num = 0;
                 }
                 if (num <= 0) {
+                  if (!closure_2_4.has(closure_1_0)) {
+                    let _Date = Date;
+                    if (Date.now() - closure_1_3 > 100) {
+                      closure_2_4.add(closure_1_0);
+                      let num3 = closure_1_2;
+                      num5 = undefined;
+                      closure_0 = closure_1_0;
+                      closure_1 = closure_1_1;
+                      if (closure_1_2 === undefined) {
+                        num3 = 30000;
+                      }
+                      num5 = num3;
+                      closure_3 = undefined;
+                      let value5 = closure_2_2.get(closure_1_0);
+                      if (null != value5) {
+                        let _clearTimeout = clearTimeout;
+                        clearTimeout(value5);
+                        closure_2_2.delete(closure_1_0);
+                      }
+                      let value6 = closure_2_3.get(closure_1_0);
+                      let num4;
+                      if (value6 != null) {
+                        num4 = value6.size;
+                      }
+                      if (num4 == null) {
+                        num4 = 0;
+                      }
+                      if (num4 <= 0) {
+                        let _Date3 = Date;
+                        closure_3 = Date.now() + num3;
+                        let _setTimeout2 = setTimeout;
+                        let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                          closure_2_2.delete(closure_1_0);
+                          let value = closure_2_3.get(closure_1_0);
+                          let num;
+                          if (value != null) {
+                            num = value.size;
+                          }
+                          if (num == null) {
+                            num = 0;
+                          }
+                          if (num <= 0) {
+                            if (!closure_2_4.has(closure_1_0)) {
+                              let _Date = Date;
+                              if (Date.now() - closure_1_3 > 100) {
+                                closure_2_4.add(closure_1_0);
+                                let num3 = closure_1_2;
+                                num5 = undefined;
+                                closure_0 = closure_1_0;
+                                closure_1 = closure_1_1;
+                                if (closure_1_2 === undefined) {
+                                  num3 = 30000;
+                                }
+                                num5 = num3;
+                                closure_3 = undefined;
+                                let value5 = closure_2_2.get(closure_1_0);
+                                if (null != value5) {
+                                  let _clearTimeout = clearTimeout;
+                                  clearTimeout(value5);
+                                  closure_2_2.delete(closure_1_0);
+                                }
+                                let value6 = closure_2_3.get(closure_1_0);
+                                let num4;
+                                if (value6 != null) {
+                                  num4 = value6.size;
+                                }
+                                if (num4 == null) {
+                                  num4 = 0;
+                                }
+                                if (num4 <= 0) {
+                                  let _Date3 = Date;
+                                  closure_3 = Date.now() + num3;
+                                  let _setTimeout2 = setTimeout;
+                                  let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                    closure_2_2.delete(closure_1_0);
+                                    let value = closure_2_3.get(closure_1_0);
+                                    let num;
+                                    if (value != null) {
+                                      num = value.size;
+                                    }
+                                    if (num == null) {
+                                      num = 0;
+                                    }
+                                    if (num <= 0) {
+                                      if (!closure_2_4.has(closure_1_0)) {
+                                        let _Date = Date;
+                                        if (Date.now() - closure_1_3 > 100) {
+                                          closure_2_4.add(closure_1_0);
+                                          let num3 = closure_1_2;
+                                          num5 = undefined;
+                                          closure_0 = closure_1_0;
+                                          closure_1 = closure_1_1;
+                                          if (closure_1_2 === undefined) {
+                                            num3 = 30000;
+                                          }
+                                          num5 = num3;
+                                          closure_3 = undefined;
+                                          let value5 = closure_2_2.get(closure_1_0);
+                                          if (null != value5) {
+                                            let _clearTimeout = clearTimeout;
+                                            clearTimeout(value5);
+                                            closure_2_2.delete(closure_1_0);
+                                          }
+                                          let value6 = closure_2_3.get(closure_1_0);
+                                          let num4;
+                                          if (value6 != null) {
+                                            num4 = value6.size;
+                                          }
+                                          if (num4 == null) {
+                                            num4 = 0;
+                                          }
+                                          if (num4 <= 0) {
+                                            let _Date3 = Date;
+                                            closure_3 = Date.now() + num3;
+                                            let _setTimeout2 = setTimeout;
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                          }
+                                        }
+                                      }
+                                      if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                        num5 = closure_1_2;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num5 = 30000;
+                                        }
+                                        closure_3 = undefined;
+                                        let value7 = closure_2_2.get(closure_1_0);
+                                        if (null != value7) {
+                                          let _clearTimeout2 = clearTimeout;
+                                          clearTimeout(value7);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value8 = closure_2_3.get(closure_1_0);
+                                        let num6;
+                                        if (value8 != null) {
+                                          num6 = value8.size;
+                                        }
+                                        if (num6 == null) {
+                                          num6 = 0;
+                                        }
+                                        if (num6 <= 0) {
+                                          let _Date2 = Date;
+                                          closure_3 = Date.now() + num5;
+                                          let _setTimeout = setTimeout;
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                        }
+                                      } else {
+                                        closure_2_6(closure_1_0);
+                                      }
+                                      obj3 = closure_2_0(closure_2_1[0]);
+                                    }
+                                  }, num3));
+                                }
+                              }
+                            }
+                            if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                              num5 = closure_1_2;
+                              closure_0 = closure_1_0;
+                              closure_1 = closure_1_1;
+                              if (closure_1_2 === undefined) {
+                                num5 = 30000;
+                              }
+                              closure_3 = undefined;
+                              let value7 = closure_2_2.get(closure_1_0);
+                              if (null != value7) {
+                                let _clearTimeout2 = clearTimeout;
+                                clearTimeout(value7);
+                                closure_2_2.delete(closure_1_0);
+                              }
+                              let value8 = closure_2_3.get(closure_1_0);
+                              let num6;
+                              if (value8 != null) {
+                                num6 = value8.size;
+                              }
+                              if (num6 == null) {
+                                num6 = 0;
+                              }
+                              if (num6 <= 0) {
+                                let _Date2 = Date;
+                                closure_3 = Date.now() + num5;
+                                let _setTimeout = setTimeout;
+                                let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                  closure_2_2.delete(closure_1_0);
+                                  let value = closure_2_3.get(closure_1_0);
+                                  let num;
+                                  if (value != null) {
+                                    num = value.size;
+                                  }
+                                  if (num == null) {
+                                    num = 0;
+                                  }
+                                  if (num <= 0) {
+                                    if (!closure_2_4.has(closure_1_0)) {
+                                      let _Date = Date;
+                                      if (Date.now() - closure_1_3 > 100) {
+                                        closure_2_4.add(closure_1_0);
+                                        let num3 = closure_1_2;
+                                        num5 = undefined;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num3 = 30000;
+                                        }
+                                        num5 = num3;
+                                        closure_3 = undefined;
+                                        let value5 = closure_2_2.get(closure_1_0);
+                                        if (null != value5) {
+                                          let _clearTimeout = clearTimeout;
+                                          clearTimeout(value5);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value6 = closure_2_3.get(closure_1_0);
+                                        let num4;
+                                        if (value6 != null) {
+                                          num4 = value6.size;
+                                        }
+                                        if (num4 == null) {
+                                          num4 = 0;
+                                        }
+                                        if (num4 <= 0) {
+                                          let _Date3 = Date;
+                                          closure_3 = Date.now() + num3;
+                                          let _setTimeout2 = setTimeout;
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                        }
+                                      }
+                                    }
+                                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                      num5 = closure_1_2;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num5 = 30000;
+                                      }
+                                      closure_3 = undefined;
+                                      let value7 = closure_2_2.get(closure_1_0);
+                                      if (null != value7) {
+                                        let _clearTimeout2 = clearTimeout;
+                                        clearTimeout(value7);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value8 = closure_2_3.get(closure_1_0);
+                                      let num6;
+                                      if (value8 != null) {
+                                        num6 = value8.size;
+                                      }
+                                      if (num6 == null) {
+                                        num6 = 0;
+                                      }
+                                      if (num6 <= 0) {
+                                        let _Date2 = Date;
+                                        closure_3 = Date.now() + num5;
+                                        let _setTimeout = setTimeout;
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                      }
+                                    } else {
+                                      closure_2_6(closure_1_0);
+                                    }
+                                    obj3 = closure_2_0(closure_2_1[0]);
+                                  }
+                                }, num5));
+                              }
+                            } else {
+                              closure_2_6(closure_1_0);
+                            }
+                            obj3 = closure_2_0(closure_2_1[0]);
+                          }
+                        }, num3));
+                      }
+                    }
+                  }
                   if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-                    num2 = closure_1_2;
+                    num5 = closure_1_2;
                     closure_0 = closure_1_0;
                     closure_1 = closure_1_1;
                     if (closure_1_2 === undefined) {
-                      num2 = 30000;
+                      num5 = 30000;
                     }
-                    let value3 = closure_2_4.get(closure_1_0);
-                    if (null != value3) {
-                      let _clearTimeout = clearTimeout;
-                      clearTimeout(value3);
-                      closure_2_4.delete(closure_1_0);
+                    closure_3 = undefined;
+                    let value7 = closure_2_2.get(closure_1_0);
+                    if (null != value7) {
+                      let _clearTimeout2 = clearTimeout;
+                      clearTimeout(value7);
+                      closure_2_2.delete(closure_1_0);
                     }
-                    let value4 = closure_2_5.get(closure_1_0);
-                    let num3;
-                    if (value4 != null) {
-                      num3 = value4.size;
+                    let value8 = closure_2_3.get(closure_1_0);
+                    let num6;
+                    if (value8 != null) {
+                      num6 = value8.size;
                     }
-                    if (num3 == null) {
-                      num3 = 0;
+                    if (num6 == null) {
+                      num6 = 0;
                     }
-                    if (num3 <= 0) {
+                    if (num6 <= 0) {
+                      let _Date2 = Date;
+                      closure_3 = Date.now() + num5;
                       let _setTimeout = setTimeout;
-                      let result = closure_2_4.set(closure_1_0, setTimeout(() => {
-                        closure_2_4.delete(closure_1_0);
-                        let value = closure_2_5.get(closure_1_0);
+                      let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                        closure_2_2.delete(closure_1_0);
+                        let value = closure_2_3.get(closure_1_0);
                         let num;
                         if (value != null) {
                           num = value.size;
@@ -169,32 +1036,149 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
                           num = 0;
                         }
                         if (num <= 0) {
+                          if (!closure_2_4.has(closure_1_0)) {
+                            let _Date = Date;
+                            if (Date.now() - closure_1_3 > 100) {
+                              closure_2_4.add(closure_1_0);
+                              let num3 = closure_1_2;
+                              num5 = undefined;
+                              closure_0 = closure_1_0;
+                              closure_1 = closure_1_1;
+                              if (closure_1_2 === undefined) {
+                                num3 = 30000;
+                              }
+                              num5 = num3;
+                              closure_3 = undefined;
+                              let value5 = closure_2_2.get(closure_1_0);
+                              if (null != value5) {
+                                let _clearTimeout = clearTimeout;
+                                clearTimeout(value5);
+                                closure_2_2.delete(closure_1_0);
+                              }
+                              let value6 = closure_2_3.get(closure_1_0);
+                              let num4;
+                              if (value6 != null) {
+                                num4 = value6.size;
+                              }
+                              if (num4 == null) {
+                                num4 = 0;
+                              }
+                              if (num4 <= 0) {
+                                let _Date3 = Date;
+                                closure_3 = Date.now() + num3;
+                                let _setTimeout2 = setTimeout;
+                                let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                  closure_2_2.delete(closure_1_0);
+                                  let value = closure_2_3.get(closure_1_0);
+                                  let num;
+                                  if (value != null) {
+                                    num = value.size;
+                                  }
+                                  if (num == null) {
+                                    num = 0;
+                                  }
+                                  if (num <= 0) {
+                                    if (!closure_2_4.has(closure_1_0)) {
+                                      let _Date = Date;
+                                      if (Date.now() - closure_1_3 > 100) {
+                                        closure_2_4.add(closure_1_0);
+                                        let num3 = closure_1_2;
+                                        num5 = undefined;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num3 = 30000;
+                                        }
+                                        num5 = num3;
+                                        closure_3 = undefined;
+                                        let value5 = closure_2_2.get(closure_1_0);
+                                        if (null != value5) {
+                                          let _clearTimeout = clearTimeout;
+                                          clearTimeout(value5);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value6 = closure_2_3.get(closure_1_0);
+                                        let num4;
+                                        if (value6 != null) {
+                                          num4 = value6.size;
+                                        }
+                                        if (num4 == null) {
+                                          num4 = 0;
+                                        }
+                                        if (num4 <= 0) {
+                                          let _Date3 = Date;
+                                          closure_3 = Date.now() + num3;
+                                          let _setTimeout2 = setTimeout;
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                        }
+                                      }
+                                    }
+                                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                      num5 = closure_1_2;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num5 = 30000;
+                                      }
+                                      closure_3 = undefined;
+                                      let value7 = closure_2_2.get(closure_1_0);
+                                      if (null != value7) {
+                                        let _clearTimeout2 = clearTimeout;
+                                        clearTimeout(value7);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value8 = closure_2_3.get(closure_1_0);
+                                      let num6;
+                                      if (value8 != null) {
+                                        num6 = value8.size;
+                                      }
+                                      if (num6 == null) {
+                                        num6 = 0;
+                                      }
+                                      if (num6 <= 0) {
+                                        let _Date2 = Date;
+                                        closure_3 = Date.now() + num5;
+                                        let _setTimeout = setTimeout;
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                      }
+                                    } else {
+                                      closure_2_6(closure_1_0);
+                                    }
+                                    obj3 = closure_2_0(closure_2_1[0]);
+                                  }
+                                }, num3));
+                              }
+                            }
+                          }
                           if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-                            num2 = closure_1_2;
+                            num5 = closure_1_2;
                             closure_0 = closure_1_0;
                             closure_1 = closure_1_1;
                             if (closure_1_2 === undefined) {
-                              num2 = 30000;
+                              num5 = 30000;
                             }
-                            let value3 = closure_2_4.get(closure_1_0);
-                            if (null != value3) {
-                              let _clearTimeout = clearTimeout;
-                              clearTimeout(value3);
-                              closure_2_4.delete(closure_1_0);
+                            closure_3 = undefined;
+                            let value7 = closure_2_2.get(closure_1_0);
+                            if (null != value7) {
+                              let _clearTimeout2 = clearTimeout;
+                              clearTimeout(value7);
+                              closure_2_2.delete(closure_1_0);
                             }
-                            let value4 = closure_2_5.get(closure_1_0);
-                            let num3;
-                            if (value4 != null) {
-                              num3 = value4.size;
+                            let value8 = closure_2_3.get(closure_1_0);
+                            let num6;
+                            if (value8 != null) {
+                              num6 = value8.size;
                             }
-                            if (num3 == null) {
-                              num3 = 0;
+                            if (num6 == null) {
+                              num6 = 0;
                             }
-                            if (num3 <= 0) {
+                            if (num6 <= 0) {
+                              let _Date2 = Date;
+                              closure_3 = Date.now() + num5;
                               let _setTimeout = setTimeout;
-                              let result = closure_2_4.set(closure_1_0, setTimeout(() => {
-                                closure_2_4.delete(closure_1_0);
-                                let value = closure_2_5.get(closure_1_0);
+                              let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                closure_2_2.delete(closure_1_0);
+                                let value = closure_2_3.get(closure_1_0);
                                 let num;
                                 if (value != null) {
                                   num = value.size;
@@ -203,56 +1187,94 @@ export function releaseConjurePreviewFrameHold(previewAppId, c1, current) {
                                   num = 0;
                                 }
                                 if (num <= 0) {
+                                  if (!closure_2_4.has(closure_1_0)) {
+                                    let _Date = Date;
+                                    if (Date.now() - closure_1_3 > 100) {
+                                      closure_2_4.add(closure_1_0);
+                                      let num3 = closure_1_2;
+                                      num5 = undefined;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num3 = 30000;
+                                      }
+                                      num5 = num3;
+                                      closure_3 = undefined;
+                                      let value5 = closure_2_2.get(closure_1_0);
+                                      if (null != value5) {
+                                        let _clearTimeout = clearTimeout;
+                                        clearTimeout(value5);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value6 = closure_2_3.get(closure_1_0);
+                                      let num4;
+                                      if (value6 != null) {
+                                        num4 = value6.size;
+                                      }
+                                      if (num4 == null) {
+                                        num4 = 0;
+                                      }
+                                      if (num4 <= 0) {
+                                        let _Date3 = Date;
+                                        closure_3 = Date.now() + num3;
+                                        let _setTimeout2 = setTimeout;
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                      }
+                                    }
+                                  }
                                   if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-                                    num2 = closure_1_2;
+                                    num5 = closure_1_2;
                                     closure_0 = closure_1_0;
                                     closure_1 = closure_1_1;
                                     if (closure_1_2 === undefined) {
-                                      num2 = 30000;
+                                      num5 = 30000;
                                     }
-                                    let value3 = closure_2_4.get(closure_1_0);
-                                    if (null != value3) {
-                                      let _clearTimeout = clearTimeout;
-                                      clearTimeout(value3);
-                                      closure_2_4.delete(closure_1_0);
+                                    closure_3 = undefined;
+                                    let value7 = closure_2_2.get(closure_1_0);
+                                    if (null != value7) {
+                                      let _clearTimeout2 = clearTimeout;
+                                      clearTimeout(value7);
+                                      closure_2_2.delete(closure_1_0);
                                     }
-                                    let value4 = closure_2_5.get(closure_1_0);
-                                    let num3;
-                                    if (value4 != null) {
-                                      num3 = value4.size;
+                                    let value8 = closure_2_3.get(closure_1_0);
+                                    let num6;
+                                    if (value8 != null) {
+                                      num6 = value8.size;
                                     }
-                                    if (num3 == null) {
-                                      num3 = 0;
+                                    if (num6 == null) {
+                                      num6 = 0;
                                     }
-                                    if (num3 <= 0) {
+                                    if (num6 <= 0) {
+                                      let _Date2 = Date;
+                                      closure_3 = Date.now() + num5;
                                       let _setTimeout = setTimeout;
-                                      let result = closure_2_4.set(closure_1_0, setTimeout(/* F95941 */ function() { ... }, num2));
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
                                     }
                                   } else {
-                                    closure_2_7(closure_1_0);
+                                    closure_2_6(closure_1_0);
                                   }
-                                  obj3 = closure_2_0(closure_2_2[1]);
+                                  obj3 = closure_2_0(closure_2_1[0]);
                                 }
-                              }, num2));
+                              }, num5));
                             }
                           } else {
-                            closure_2_7(closure_1_0);
+                            closure_2_6(closure_1_0);
                           }
-                          obj3 = closure_2_0(closure_2_2[1]);
+                          obj3 = closure_2_0(closure_2_1[0]);
                         }
-                      }, num2));
+                      }, num5));
                     }
                   } else {
-                    closure_2_7(closure_1_0);
+                    closure_2_6(closure_1_0);
                   }
-                  obj3 = closure_2_0(closure_2_2[1]);
+                  obj3 = closure_2_0(closure_2_1[0]);
                 }
-              }, num2));
+              }, num5));
             }
           } else {
-            closure_2_7(closure_1_0);
+            closure_2_6(closure_1_0);
           }
-          obj3 = closure_2_0(closure_2_2[1]);
+          obj3 = closure_2_0(closure_2_1[0]);
         }
       }, num));
     }
@@ -265,11 +1287,12 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
   if (arg2 === undefined) {
     num = 30000;
   }
-  value = map.get(arg0);
+  map1 = undefined;
+  value = num.get(arg0);
   if (null != value) {
     const _clearTimeout = clearTimeout;
     clearTimeout(value);
-    map.delete(arg0);
+    obj.delete(arg0);
   }
   const value2 = map1.get(arg0);
   let num2;
@@ -280,10 +1303,12 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
     num2 = 0;
   }
   if (num2 <= 0) {
+    const _Date = Date;
+    map1 = Date.now() + num;
     const _setTimeout = setTimeout;
-    const result = map.set(arg0, setTimeout(() => {
-      closure_2_4.delete(closure_1_0);
-      let value = closure_2_5.get(closure_1_0);
+    const result = obj.set(arg0, setTimeout(() => {
+      closure_2_2.delete(closure_1_0);
+      let value = closure_2_3.get(closure_1_0);
       let num;
       if (value != null) {
         num = value.size;
@@ -292,32 +1317,623 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
         num = 0;
       }
       if (num <= 0) {
+        if (!closure_2_4.has(closure_1_0)) {
+          let _Date = Date;
+          if (Date.now() - closure_1_3 > 100) {
+            closure_2_4.add(closure_1_0);
+            let num3 = closure_1_2;
+            num5 = undefined;
+            closure_0 = closure_1_0;
+            closure_1 = closure_1_1;
+            if (closure_1_2 === undefined) {
+              num3 = 30000;
+            }
+            num5 = num3;
+            closure_3 = undefined;
+            let value5 = closure_2_2.get(closure_1_0);
+            if (null != value5) {
+              let _clearTimeout = clearTimeout;
+              clearTimeout(value5);
+              closure_2_2.delete(closure_1_0);
+            }
+            let value6 = closure_2_3.get(closure_1_0);
+            let num4;
+            if (value6 != null) {
+              num4 = value6.size;
+            }
+            if (num4 == null) {
+              num4 = 0;
+            }
+            if (num4 <= 0) {
+              let _Date3 = Date;
+              closure_3 = Date.now() + num3;
+              let _setTimeout2 = setTimeout;
+              let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                closure_2_2.delete(closure_1_0);
+                let value = closure_2_3.get(closure_1_0);
+                let num;
+                if (value != null) {
+                  num = value.size;
+                }
+                if (num == null) {
+                  num = 0;
+                }
+                if (num <= 0) {
+                  if (!closure_2_4.has(closure_1_0)) {
+                    let _Date = Date;
+                    if (Date.now() - closure_1_3 > 100) {
+                      closure_2_4.add(closure_1_0);
+                      let num3 = closure_1_2;
+                      num5 = undefined;
+                      closure_0 = closure_1_0;
+                      closure_1 = closure_1_1;
+                      if (closure_1_2 === undefined) {
+                        num3 = 30000;
+                      }
+                      num5 = num3;
+                      closure_3 = undefined;
+                      let value5 = closure_2_2.get(closure_1_0);
+                      if (null != value5) {
+                        let _clearTimeout = clearTimeout;
+                        clearTimeout(value5);
+                        closure_2_2.delete(closure_1_0);
+                      }
+                      let value6 = closure_2_3.get(closure_1_0);
+                      let num4;
+                      if (value6 != null) {
+                        num4 = value6.size;
+                      }
+                      if (num4 == null) {
+                        num4 = 0;
+                      }
+                      if (num4 <= 0) {
+                        let _Date3 = Date;
+                        closure_3 = Date.now() + num3;
+                        let _setTimeout2 = setTimeout;
+                        let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                          closure_2_2.delete(closure_1_0);
+                          let value = closure_2_3.get(closure_1_0);
+                          let num;
+                          if (value != null) {
+                            num = value.size;
+                          }
+                          if (num == null) {
+                            num = 0;
+                          }
+                          if (num <= 0) {
+                            if (!closure_2_4.has(closure_1_0)) {
+                              let _Date = Date;
+                              if (Date.now() - closure_1_3 > 100) {
+                                closure_2_4.add(closure_1_0);
+                                let num3 = closure_1_2;
+                                num5 = undefined;
+                                closure_0 = closure_1_0;
+                                closure_1 = closure_1_1;
+                                if (closure_1_2 === undefined) {
+                                  num3 = 30000;
+                                }
+                                num5 = num3;
+                                closure_3 = undefined;
+                                let value5 = closure_2_2.get(closure_1_0);
+                                if (null != value5) {
+                                  let _clearTimeout = clearTimeout;
+                                  clearTimeout(value5);
+                                  closure_2_2.delete(closure_1_0);
+                                }
+                                let value6 = closure_2_3.get(closure_1_0);
+                                let num4;
+                                if (value6 != null) {
+                                  num4 = value6.size;
+                                }
+                                if (num4 == null) {
+                                  num4 = 0;
+                                }
+                                if (num4 <= 0) {
+                                  let _Date3 = Date;
+                                  closure_3 = Date.now() + num3;
+                                  let _setTimeout2 = setTimeout;
+                                  let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                    closure_2_2.delete(closure_1_0);
+                                    let value = closure_2_3.get(closure_1_0);
+                                    let num;
+                                    if (value != null) {
+                                      num = value.size;
+                                    }
+                                    if (num == null) {
+                                      num = 0;
+                                    }
+                                    if (num <= 0) {
+                                      if (!closure_2_4.has(closure_1_0)) {
+                                        let _Date = Date;
+                                        if (Date.now() - closure_1_3 > 100) {
+                                          closure_2_4.add(closure_1_0);
+                                          let num3 = closure_1_2;
+                                          num5 = undefined;
+                                          closure_0 = closure_1_0;
+                                          closure_1 = closure_1_1;
+                                          if (closure_1_2 === undefined) {
+                                            num3 = 30000;
+                                          }
+                                          num5 = num3;
+                                          closure_3 = undefined;
+                                          let value5 = closure_2_2.get(closure_1_0);
+                                          if (null != value5) {
+                                            let _clearTimeout = clearTimeout;
+                                            clearTimeout(value5);
+                                            closure_2_2.delete(closure_1_0);
+                                          }
+                                          let value6 = closure_2_3.get(closure_1_0);
+                                          let num4;
+                                          if (value6 != null) {
+                                            num4 = value6.size;
+                                          }
+                                          if (num4 == null) {
+                                            num4 = 0;
+                                          }
+                                          if (num4 <= 0) {
+                                            let _Date3 = Date;
+                                            closure_3 = Date.now() + num3;
+                                            let _setTimeout2 = setTimeout;
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                          }
+                                        }
+                                      }
+                                      if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                        num5 = closure_1_2;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num5 = 30000;
+                                        }
+                                        closure_3 = undefined;
+                                        let value7 = closure_2_2.get(closure_1_0);
+                                        if (null != value7) {
+                                          let _clearTimeout2 = clearTimeout;
+                                          clearTimeout(value7);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value8 = closure_2_3.get(closure_1_0);
+                                        let num6;
+                                        if (value8 != null) {
+                                          num6 = value8.size;
+                                        }
+                                        if (num6 == null) {
+                                          num6 = 0;
+                                        }
+                                        if (num6 <= 0) {
+                                          let _Date2 = Date;
+                                          closure_3 = Date.now() + num5;
+                                          let _setTimeout = setTimeout;
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                        }
+                                      } else {
+                                        closure_2_6(closure_1_0);
+                                      }
+                                      obj3 = closure_2_0(closure_2_1[0]);
+                                    }
+                                  }, num3));
+                                }
+                              }
+                            }
+                            if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                              num5 = closure_1_2;
+                              closure_0 = closure_1_0;
+                              closure_1 = closure_1_1;
+                              if (closure_1_2 === undefined) {
+                                num5 = 30000;
+                              }
+                              closure_3 = undefined;
+                              let value7 = closure_2_2.get(closure_1_0);
+                              if (null != value7) {
+                                let _clearTimeout2 = clearTimeout;
+                                clearTimeout(value7);
+                                closure_2_2.delete(closure_1_0);
+                              }
+                              let value8 = closure_2_3.get(closure_1_0);
+                              let num6;
+                              if (value8 != null) {
+                                num6 = value8.size;
+                              }
+                              if (num6 == null) {
+                                num6 = 0;
+                              }
+                              if (num6 <= 0) {
+                                let _Date2 = Date;
+                                closure_3 = Date.now() + num5;
+                                let _setTimeout = setTimeout;
+                                let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                  closure_2_2.delete(closure_1_0);
+                                  let value = closure_2_3.get(closure_1_0);
+                                  let num;
+                                  if (value != null) {
+                                    num = value.size;
+                                  }
+                                  if (num == null) {
+                                    num = 0;
+                                  }
+                                  if (num <= 0) {
+                                    if (!closure_2_4.has(closure_1_0)) {
+                                      let _Date = Date;
+                                      if (Date.now() - closure_1_3 > 100) {
+                                        closure_2_4.add(closure_1_0);
+                                        let num3 = closure_1_2;
+                                        num5 = undefined;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num3 = 30000;
+                                        }
+                                        num5 = num3;
+                                        closure_3 = undefined;
+                                        let value5 = closure_2_2.get(closure_1_0);
+                                        if (null != value5) {
+                                          let _clearTimeout = clearTimeout;
+                                          clearTimeout(value5);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value6 = closure_2_3.get(closure_1_0);
+                                        let num4;
+                                        if (value6 != null) {
+                                          num4 = value6.size;
+                                        }
+                                        if (num4 == null) {
+                                          num4 = 0;
+                                        }
+                                        if (num4 <= 0) {
+                                          let _Date3 = Date;
+                                          closure_3 = Date.now() + num3;
+                                          let _setTimeout2 = setTimeout;
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                        }
+                                      }
+                                    }
+                                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                      num5 = closure_1_2;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num5 = 30000;
+                                      }
+                                      closure_3 = undefined;
+                                      let value7 = closure_2_2.get(closure_1_0);
+                                      if (null != value7) {
+                                        let _clearTimeout2 = clearTimeout;
+                                        clearTimeout(value7);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value8 = closure_2_3.get(closure_1_0);
+                                      let num6;
+                                      if (value8 != null) {
+                                        num6 = value8.size;
+                                      }
+                                      if (num6 == null) {
+                                        num6 = 0;
+                                      }
+                                      if (num6 <= 0) {
+                                        let _Date2 = Date;
+                                        closure_3 = Date.now() + num5;
+                                        let _setTimeout = setTimeout;
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                      }
+                                    } else {
+                                      closure_2_6(closure_1_0);
+                                    }
+                                    obj3 = closure_2_0(closure_2_1[0]);
+                                  }
+                                }, num5));
+                              }
+                            } else {
+                              closure_2_6(closure_1_0);
+                            }
+                            obj3 = closure_2_0(closure_2_1[0]);
+                          }
+                        }, num3));
+                      }
+                    }
+                  }
+                  if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                    num5 = closure_1_2;
+                    closure_0 = closure_1_0;
+                    closure_1 = closure_1_1;
+                    if (closure_1_2 === undefined) {
+                      num5 = 30000;
+                    }
+                    closure_3 = undefined;
+                    let value7 = closure_2_2.get(closure_1_0);
+                    if (null != value7) {
+                      let _clearTimeout2 = clearTimeout;
+                      clearTimeout(value7);
+                      closure_2_2.delete(closure_1_0);
+                    }
+                    let value8 = closure_2_3.get(closure_1_0);
+                    let num6;
+                    if (value8 != null) {
+                      num6 = value8.size;
+                    }
+                    if (num6 == null) {
+                      num6 = 0;
+                    }
+                    if (num6 <= 0) {
+                      let _Date2 = Date;
+                      closure_3 = Date.now() + num5;
+                      let _setTimeout = setTimeout;
+                      let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                        closure_2_2.delete(closure_1_0);
+                        let value = closure_2_3.get(closure_1_0);
+                        let num;
+                        if (value != null) {
+                          num = value.size;
+                        }
+                        if (num == null) {
+                          num = 0;
+                        }
+                        if (num <= 0) {
+                          if (!closure_2_4.has(closure_1_0)) {
+                            let _Date = Date;
+                            if (Date.now() - closure_1_3 > 100) {
+                              closure_2_4.add(closure_1_0);
+                              let num3 = closure_1_2;
+                              num5 = undefined;
+                              closure_0 = closure_1_0;
+                              closure_1 = closure_1_1;
+                              if (closure_1_2 === undefined) {
+                                num3 = 30000;
+                              }
+                              num5 = num3;
+                              closure_3 = undefined;
+                              let value5 = closure_2_2.get(closure_1_0);
+                              if (null != value5) {
+                                let _clearTimeout = clearTimeout;
+                                clearTimeout(value5);
+                                closure_2_2.delete(closure_1_0);
+                              }
+                              let value6 = closure_2_3.get(closure_1_0);
+                              let num4;
+                              if (value6 != null) {
+                                num4 = value6.size;
+                              }
+                              if (num4 == null) {
+                                num4 = 0;
+                              }
+                              if (num4 <= 0) {
+                                let _Date3 = Date;
+                                closure_3 = Date.now() + num3;
+                                let _setTimeout2 = setTimeout;
+                                let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                  closure_2_2.delete(closure_1_0);
+                                  let value = closure_2_3.get(closure_1_0);
+                                  let num;
+                                  if (value != null) {
+                                    num = value.size;
+                                  }
+                                  if (num == null) {
+                                    num = 0;
+                                  }
+                                  if (num <= 0) {
+                                    if (!closure_2_4.has(closure_1_0)) {
+                                      let _Date = Date;
+                                      if (Date.now() - closure_1_3 > 100) {
+                                        closure_2_4.add(closure_1_0);
+                                        let num3 = closure_1_2;
+                                        num5 = undefined;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num3 = 30000;
+                                        }
+                                        num5 = num3;
+                                        closure_3 = undefined;
+                                        let value5 = closure_2_2.get(closure_1_0);
+                                        if (null != value5) {
+                                          let _clearTimeout = clearTimeout;
+                                          clearTimeout(value5);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value6 = closure_2_3.get(closure_1_0);
+                                        let num4;
+                                        if (value6 != null) {
+                                          num4 = value6.size;
+                                        }
+                                        if (num4 == null) {
+                                          num4 = 0;
+                                        }
+                                        if (num4 <= 0) {
+                                          let _Date3 = Date;
+                                          closure_3 = Date.now() + num3;
+                                          let _setTimeout2 = setTimeout;
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                        }
+                                      }
+                                    }
+                                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                      num5 = closure_1_2;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num5 = 30000;
+                                      }
+                                      closure_3 = undefined;
+                                      let value7 = closure_2_2.get(closure_1_0);
+                                      if (null != value7) {
+                                        let _clearTimeout2 = clearTimeout;
+                                        clearTimeout(value7);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value8 = closure_2_3.get(closure_1_0);
+                                      let num6;
+                                      if (value8 != null) {
+                                        num6 = value8.size;
+                                      }
+                                      if (num6 == null) {
+                                        num6 = 0;
+                                      }
+                                      if (num6 <= 0) {
+                                        let _Date2 = Date;
+                                        closure_3 = Date.now() + num5;
+                                        let _setTimeout = setTimeout;
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                      }
+                                    } else {
+                                      closure_2_6(closure_1_0);
+                                    }
+                                    obj3 = closure_2_0(closure_2_1[0]);
+                                  }
+                                }, num3));
+                              }
+                            }
+                          }
+                          if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                            num5 = closure_1_2;
+                            closure_0 = closure_1_0;
+                            closure_1 = closure_1_1;
+                            if (closure_1_2 === undefined) {
+                              num5 = 30000;
+                            }
+                            closure_3 = undefined;
+                            let value7 = closure_2_2.get(closure_1_0);
+                            if (null != value7) {
+                              let _clearTimeout2 = clearTimeout;
+                              clearTimeout(value7);
+                              closure_2_2.delete(closure_1_0);
+                            }
+                            let value8 = closure_2_3.get(closure_1_0);
+                            let num6;
+                            if (value8 != null) {
+                              num6 = value8.size;
+                            }
+                            if (num6 == null) {
+                              num6 = 0;
+                            }
+                            if (num6 <= 0) {
+                              let _Date2 = Date;
+                              closure_3 = Date.now() + num5;
+                              let _setTimeout = setTimeout;
+                              let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                closure_2_2.delete(closure_1_0);
+                                let value = closure_2_3.get(closure_1_0);
+                                let num;
+                                if (value != null) {
+                                  num = value.size;
+                                }
+                                if (num == null) {
+                                  num = 0;
+                                }
+                                if (num <= 0) {
+                                  if (!closure_2_4.has(closure_1_0)) {
+                                    let _Date = Date;
+                                    if (Date.now() - closure_1_3 > 100) {
+                                      closure_2_4.add(closure_1_0);
+                                      let num3 = closure_1_2;
+                                      num5 = undefined;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num3 = 30000;
+                                      }
+                                      num5 = num3;
+                                      closure_3 = undefined;
+                                      let value5 = closure_2_2.get(closure_1_0);
+                                      if (null != value5) {
+                                        let _clearTimeout = clearTimeout;
+                                        clearTimeout(value5);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value6 = closure_2_3.get(closure_1_0);
+                                      let num4;
+                                      if (value6 != null) {
+                                        num4 = value6.size;
+                                      }
+                                      if (num4 == null) {
+                                        num4 = 0;
+                                      }
+                                      if (num4 <= 0) {
+                                        let _Date3 = Date;
+                                        closure_3 = Date.now() + num3;
+                                        let _setTimeout2 = setTimeout;
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                      }
+                                    }
+                                  }
+                                  if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                    num5 = closure_1_2;
+                                    closure_0 = closure_1_0;
+                                    closure_1 = closure_1_1;
+                                    if (closure_1_2 === undefined) {
+                                      num5 = 30000;
+                                    }
+                                    closure_3 = undefined;
+                                    let value7 = closure_2_2.get(closure_1_0);
+                                    if (null != value7) {
+                                      let _clearTimeout2 = clearTimeout;
+                                      clearTimeout(value7);
+                                      closure_2_2.delete(closure_1_0);
+                                    }
+                                    let value8 = closure_2_3.get(closure_1_0);
+                                    let num6;
+                                    if (value8 != null) {
+                                      num6 = value8.size;
+                                    }
+                                    if (num6 == null) {
+                                      num6 = 0;
+                                    }
+                                    if (num6 <= 0) {
+                                      let _Date2 = Date;
+                                      closure_3 = Date.now() + num5;
+                                      let _setTimeout = setTimeout;
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                    }
+                                  } else {
+                                    closure_2_6(closure_1_0);
+                                  }
+                                  obj3 = closure_2_0(closure_2_1[0]);
+                                }
+                              }, num5));
+                            }
+                          } else {
+                            closure_2_6(closure_1_0);
+                          }
+                          obj3 = closure_2_0(closure_2_1[0]);
+                        }
+                      }, num5));
+                    }
+                  } else {
+                    closure_2_6(closure_1_0);
+                  }
+                  obj3 = closure_2_0(closure_2_1[0]);
+                }
+              }, num3));
+            }
+          }
+        }
         if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-          num2 = closure_1_2;
+          num5 = closure_1_2;
           closure_0 = closure_1_0;
           closure_1 = closure_1_1;
           if (closure_1_2 === undefined) {
-            num2 = 30000;
+            num5 = 30000;
           }
-          let value3 = closure_2_4.get(closure_1_0);
-          if (null != value3) {
-            let _clearTimeout = clearTimeout;
-            clearTimeout(value3);
-            closure_2_4.delete(closure_1_0);
+          closure_3 = undefined;
+          let value7 = closure_2_2.get(closure_1_0);
+          if (null != value7) {
+            let _clearTimeout2 = clearTimeout;
+            clearTimeout(value7);
+            closure_2_2.delete(closure_1_0);
           }
-          let value4 = closure_2_5.get(closure_1_0);
-          let num3;
-          if (value4 != null) {
-            num3 = value4.size;
+          let value8 = closure_2_3.get(closure_1_0);
+          let num6;
+          if (value8 != null) {
+            num6 = value8.size;
           }
-          if (num3 == null) {
-            num3 = 0;
+          if (num6 == null) {
+            num6 = 0;
           }
-          if (num3 <= 0) {
+          if (num6 <= 0) {
+            let _Date2 = Date;
+            closure_3 = Date.now() + num5;
             let _setTimeout = setTimeout;
-            let result = closure_2_4.set(closure_1_0, setTimeout(() => {
-              closure_2_4.delete(closure_1_0);
-              let value = closure_2_5.get(closure_1_0);
+            let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+              closure_2_2.delete(closure_1_0);
+              let value = closure_2_3.get(closure_1_0);
               let num;
               if (value != null) {
                 num = value.size;
@@ -326,32 +1942,307 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                 num = 0;
               }
               if (num <= 0) {
+                if (!closure_2_4.has(closure_1_0)) {
+                  let _Date = Date;
+                  if (Date.now() - closure_1_3 > 100) {
+                    closure_2_4.add(closure_1_0);
+                    let num3 = closure_1_2;
+                    num5 = undefined;
+                    closure_0 = closure_1_0;
+                    closure_1 = closure_1_1;
+                    if (closure_1_2 === undefined) {
+                      num3 = 30000;
+                    }
+                    num5 = num3;
+                    closure_3 = undefined;
+                    let value5 = closure_2_2.get(closure_1_0);
+                    if (null != value5) {
+                      let _clearTimeout = clearTimeout;
+                      clearTimeout(value5);
+                      closure_2_2.delete(closure_1_0);
+                    }
+                    let value6 = closure_2_3.get(closure_1_0);
+                    let num4;
+                    if (value6 != null) {
+                      num4 = value6.size;
+                    }
+                    if (num4 == null) {
+                      num4 = 0;
+                    }
+                    if (num4 <= 0) {
+                      let _Date3 = Date;
+                      closure_3 = Date.now() + num3;
+                      let _setTimeout2 = setTimeout;
+                      let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                        closure_2_2.delete(closure_1_0);
+                        let value = closure_2_3.get(closure_1_0);
+                        let num;
+                        if (value != null) {
+                          num = value.size;
+                        }
+                        if (num == null) {
+                          num = 0;
+                        }
+                        if (num <= 0) {
+                          if (!closure_2_4.has(closure_1_0)) {
+                            let _Date = Date;
+                            if (Date.now() - closure_1_3 > 100) {
+                              closure_2_4.add(closure_1_0);
+                              let num3 = closure_1_2;
+                              num5 = undefined;
+                              closure_0 = closure_1_0;
+                              closure_1 = closure_1_1;
+                              if (closure_1_2 === undefined) {
+                                num3 = 30000;
+                              }
+                              num5 = num3;
+                              closure_3 = undefined;
+                              let value5 = closure_2_2.get(closure_1_0);
+                              if (null != value5) {
+                                let _clearTimeout = clearTimeout;
+                                clearTimeout(value5);
+                                closure_2_2.delete(closure_1_0);
+                              }
+                              let value6 = closure_2_3.get(closure_1_0);
+                              let num4;
+                              if (value6 != null) {
+                                num4 = value6.size;
+                              }
+                              if (num4 == null) {
+                                num4 = 0;
+                              }
+                              if (num4 <= 0) {
+                                let _Date3 = Date;
+                                closure_3 = Date.now() + num3;
+                                let _setTimeout2 = setTimeout;
+                                let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                  closure_2_2.delete(closure_1_0);
+                                  let value = closure_2_3.get(closure_1_0);
+                                  let num;
+                                  if (value != null) {
+                                    num = value.size;
+                                  }
+                                  if (num == null) {
+                                    num = 0;
+                                  }
+                                  if (num <= 0) {
+                                    if (!closure_2_4.has(closure_1_0)) {
+                                      let _Date = Date;
+                                      if (Date.now() - closure_1_3 > 100) {
+                                        closure_2_4.add(closure_1_0);
+                                        let num3 = closure_1_2;
+                                        num5 = undefined;
+                                        closure_0 = closure_1_0;
+                                        closure_1 = closure_1_1;
+                                        if (closure_1_2 === undefined) {
+                                          num3 = 30000;
+                                        }
+                                        num5 = num3;
+                                        closure_3 = undefined;
+                                        let value5 = closure_2_2.get(closure_1_0);
+                                        if (null != value5) {
+                                          let _clearTimeout = clearTimeout;
+                                          clearTimeout(value5);
+                                          closure_2_2.delete(closure_1_0);
+                                        }
+                                        let value6 = closure_2_3.get(closure_1_0);
+                                        let num4;
+                                        if (value6 != null) {
+                                          num4 = value6.size;
+                                        }
+                                        if (num4 == null) {
+                                          num4 = 0;
+                                        }
+                                        if (num4 <= 0) {
+                                          let _Date3 = Date;
+                                          closure_3 = Date.now() + num3;
+                                          let _setTimeout2 = setTimeout;
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                        }
+                                      }
+                                    }
+                                    if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                      num5 = closure_1_2;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num5 = 30000;
+                                      }
+                                      closure_3 = undefined;
+                                      let value7 = closure_2_2.get(closure_1_0);
+                                      if (null != value7) {
+                                        let _clearTimeout2 = clearTimeout;
+                                        clearTimeout(value7);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value8 = closure_2_3.get(closure_1_0);
+                                      let num6;
+                                      if (value8 != null) {
+                                        num6 = value8.size;
+                                      }
+                                      if (num6 == null) {
+                                        num6 = 0;
+                                      }
+                                      if (num6 <= 0) {
+                                        let _Date2 = Date;
+                                        closure_3 = Date.now() + num5;
+                                        let _setTimeout = setTimeout;
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                      }
+                                    } else {
+                                      closure_2_6(closure_1_0);
+                                    }
+                                    obj3 = closure_2_0(closure_2_1[0]);
+                                  }
+                                }, num3));
+                              }
+                            }
+                          }
+                          if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                            num5 = closure_1_2;
+                            closure_0 = closure_1_0;
+                            closure_1 = closure_1_1;
+                            if (closure_1_2 === undefined) {
+                              num5 = 30000;
+                            }
+                            closure_3 = undefined;
+                            let value7 = closure_2_2.get(closure_1_0);
+                            if (null != value7) {
+                              let _clearTimeout2 = clearTimeout;
+                              clearTimeout(value7);
+                              closure_2_2.delete(closure_1_0);
+                            }
+                            let value8 = closure_2_3.get(closure_1_0);
+                            let num6;
+                            if (value8 != null) {
+                              num6 = value8.size;
+                            }
+                            if (num6 == null) {
+                              num6 = 0;
+                            }
+                            if (num6 <= 0) {
+                              let _Date2 = Date;
+                              closure_3 = Date.now() + num5;
+                              let _setTimeout = setTimeout;
+                              let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                closure_2_2.delete(closure_1_0);
+                                let value = closure_2_3.get(closure_1_0);
+                                let num;
+                                if (value != null) {
+                                  num = value.size;
+                                }
+                                if (num == null) {
+                                  num = 0;
+                                }
+                                if (num <= 0) {
+                                  if (!closure_2_4.has(closure_1_0)) {
+                                    let _Date = Date;
+                                    if (Date.now() - closure_1_3 > 100) {
+                                      closure_2_4.add(closure_1_0);
+                                      let num3 = closure_1_2;
+                                      num5 = undefined;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num3 = 30000;
+                                      }
+                                      num5 = num3;
+                                      closure_3 = undefined;
+                                      let value5 = closure_2_2.get(closure_1_0);
+                                      if (null != value5) {
+                                        let _clearTimeout = clearTimeout;
+                                        clearTimeout(value5);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value6 = closure_2_3.get(closure_1_0);
+                                      let num4;
+                                      if (value6 != null) {
+                                        num4 = value6.size;
+                                      }
+                                      if (num4 == null) {
+                                        num4 = 0;
+                                      }
+                                      if (num4 <= 0) {
+                                        let _Date3 = Date;
+                                        closure_3 = Date.now() + num3;
+                                        let _setTimeout2 = setTimeout;
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                      }
+                                    }
+                                  }
+                                  if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                    num5 = closure_1_2;
+                                    closure_0 = closure_1_0;
+                                    closure_1 = closure_1_1;
+                                    if (closure_1_2 === undefined) {
+                                      num5 = 30000;
+                                    }
+                                    closure_3 = undefined;
+                                    let value7 = closure_2_2.get(closure_1_0);
+                                    if (null != value7) {
+                                      let _clearTimeout2 = clearTimeout;
+                                      clearTimeout(value7);
+                                      closure_2_2.delete(closure_1_0);
+                                    }
+                                    let value8 = closure_2_3.get(closure_1_0);
+                                    let num6;
+                                    if (value8 != null) {
+                                      num6 = value8.size;
+                                    }
+                                    if (num6 == null) {
+                                      num6 = 0;
+                                    }
+                                    if (num6 <= 0) {
+                                      let _Date2 = Date;
+                                      closure_3 = Date.now() + num5;
+                                      let _setTimeout = setTimeout;
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                    }
+                                  } else {
+                                    closure_2_6(closure_1_0);
+                                  }
+                                  obj3 = closure_2_0(closure_2_1[0]);
+                                }
+                              }, num5));
+                            }
+                          } else {
+                            closure_2_6(closure_1_0);
+                          }
+                          obj3 = closure_2_0(closure_2_1[0]);
+                        }
+                      }, num3));
+                    }
+                  }
+                }
                 if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-                  num2 = closure_1_2;
+                  num5 = closure_1_2;
                   closure_0 = closure_1_0;
                   closure_1 = closure_1_1;
                   if (closure_1_2 === undefined) {
-                    num2 = 30000;
+                    num5 = 30000;
                   }
-                  let value3 = closure_2_4.get(closure_1_0);
-                  if (null != value3) {
-                    let _clearTimeout = clearTimeout;
-                    clearTimeout(value3);
-                    closure_2_4.delete(closure_1_0);
+                  closure_3 = undefined;
+                  let value7 = closure_2_2.get(closure_1_0);
+                  if (null != value7) {
+                    let _clearTimeout2 = clearTimeout;
+                    clearTimeout(value7);
+                    closure_2_2.delete(closure_1_0);
                   }
-                  let value4 = closure_2_5.get(closure_1_0);
-                  let num3;
-                  if (value4 != null) {
-                    num3 = value4.size;
+                  let value8 = closure_2_3.get(closure_1_0);
+                  let num6;
+                  if (value8 != null) {
+                    num6 = value8.size;
                   }
-                  if (num3 == null) {
-                    num3 = 0;
+                  if (num6 == null) {
+                    num6 = 0;
                   }
-                  if (num3 <= 0) {
+                  if (num6 <= 0) {
+                    let _Date2 = Date;
+                    closure_3 = Date.now() + num5;
                     let _setTimeout = setTimeout;
-                    let result = closure_2_4.set(closure_1_0, setTimeout(() => {
-                      closure_2_4.delete(closure_1_0);
-                      let value = closure_2_5.get(closure_1_0);
+                    let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                      closure_2_2.delete(closure_1_0);
+                      let value = closure_2_3.get(closure_1_0);
                       let num;
                       if (value != null) {
                         num = value.size;
@@ -360,32 +2251,149 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                         num = 0;
                       }
                       if (num <= 0) {
+                        if (!closure_2_4.has(closure_1_0)) {
+                          let _Date = Date;
+                          if (Date.now() - closure_1_3 > 100) {
+                            closure_2_4.add(closure_1_0);
+                            let num3 = closure_1_2;
+                            num5 = undefined;
+                            closure_0 = closure_1_0;
+                            closure_1 = closure_1_1;
+                            if (closure_1_2 === undefined) {
+                              num3 = 30000;
+                            }
+                            num5 = num3;
+                            closure_3 = undefined;
+                            let value5 = closure_2_2.get(closure_1_0);
+                            if (null != value5) {
+                              let _clearTimeout = clearTimeout;
+                              clearTimeout(value5);
+                              closure_2_2.delete(closure_1_0);
+                            }
+                            let value6 = closure_2_3.get(closure_1_0);
+                            let num4;
+                            if (value6 != null) {
+                              num4 = value6.size;
+                            }
+                            if (num4 == null) {
+                              num4 = 0;
+                            }
+                            if (num4 <= 0) {
+                              let _Date3 = Date;
+                              closure_3 = Date.now() + num3;
+                              let _setTimeout2 = setTimeout;
+                              let result = closure_2_2.set(closure_1_0, setTimeout(() => {
+                                closure_2_2.delete(closure_1_0);
+                                let value = closure_2_3.get(closure_1_0);
+                                let num;
+                                if (value != null) {
+                                  num = value.size;
+                                }
+                                if (num == null) {
+                                  num = 0;
+                                }
+                                if (num <= 0) {
+                                  if (!closure_2_4.has(closure_1_0)) {
+                                    let _Date = Date;
+                                    if (Date.now() - closure_1_3 > 100) {
+                                      closure_2_4.add(closure_1_0);
+                                      let num3 = closure_1_2;
+                                      num5 = undefined;
+                                      closure_0 = closure_1_0;
+                                      closure_1 = closure_1_1;
+                                      if (closure_1_2 === undefined) {
+                                        num3 = 30000;
+                                      }
+                                      num5 = num3;
+                                      closure_3 = undefined;
+                                      let value5 = closure_2_2.get(closure_1_0);
+                                      if (null != value5) {
+                                        let _clearTimeout = clearTimeout;
+                                        clearTimeout(value5);
+                                        closure_2_2.delete(closure_1_0);
+                                      }
+                                      let value6 = closure_2_3.get(closure_1_0);
+                                      let num4;
+                                      if (value6 != null) {
+                                        num4 = value6.size;
+                                      }
+                                      if (num4 == null) {
+                                        num4 = 0;
+                                      }
+                                      if (num4 <= 0) {
+                                        let _Date3 = Date;
+                                        closure_3 = Date.now() + num3;
+                                        let _setTimeout2 = setTimeout;
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                      }
+                                    }
+                                  }
+                                  if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
+                                    num5 = closure_1_2;
+                                    closure_0 = closure_1_0;
+                                    closure_1 = closure_1_1;
+                                    if (closure_1_2 === undefined) {
+                                      num5 = 30000;
+                                    }
+                                    closure_3 = undefined;
+                                    let value7 = closure_2_2.get(closure_1_0);
+                                    if (null != value7) {
+                                      let _clearTimeout2 = clearTimeout;
+                                      clearTimeout(value7);
+                                      closure_2_2.delete(closure_1_0);
+                                    }
+                                    let value8 = closure_2_3.get(closure_1_0);
+                                    let num6;
+                                    if (value8 != null) {
+                                      num6 = value8.size;
+                                    }
+                                    if (num6 == null) {
+                                      num6 = 0;
+                                    }
+                                    if (num6 <= 0) {
+                                      let _Date2 = Date;
+                                      closure_3 = Date.now() + num5;
+                                      let _setTimeout = setTimeout;
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
+                                    }
+                                  } else {
+                                    closure_2_6(closure_1_0);
+                                  }
+                                  obj3 = closure_2_0(closure_2_1[0]);
+                                }
+                              }, num3));
+                            }
+                          }
+                        }
                         if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-                          num2 = closure_1_2;
+                          num5 = closure_1_2;
                           closure_0 = closure_1_0;
                           closure_1 = closure_1_1;
                           if (closure_1_2 === undefined) {
-                            num2 = 30000;
+                            num5 = 30000;
                           }
-                          let value3 = closure_2_4.get(closure_1_0);
-                          if (null != value3) {
-                            let _clearTimeout = clearTimeout;
-                            clearTimeout(value3);
-                            closure_2_4.delete(closure_1_0);
+                          closure_3 = undefined;
+                          let value7 = closure_2_2.get(closure_1_0);
+                          if (null != value7) {
+                            let _clearTimeout2 = clearTimeout;
+                            clearTimeout(value7);
+                            closure_2_2.delete(closure_1_0);
                           }
-                          let value4 = closure_2_5.get(closure_1_0);
-                          let num3;
-                          if (value4 != null) {
-                            num3 = value4.size;
+                          let value8 = closure_2_3.get(closure_1_0);
+                          let num6;
+                          if (value8 != null) {
+                            num6 = value8.size;
                           }
-                          if (num3 == null) {
-                            num3 = 0;
+                          if (num6 == null) {
+                            num6 = 0;
                           }
-                          if (num3 <= 0) {
+                          if (num6 <= 0) {
+                            let _Date2 = Date;
+                            closure_3 = Date.now() + num5;
                             let _setTimeout = setTimeout;
-                            let result = closure_2_4.set(closure_1_0, setTimeout(() => {
-                              closure_2_4.delete(closure_1_0);
-                              let value = closure_2_5.get(closure_1_0);
+                            let result1 = closure_2_2.set(closure_1_0, setTimeout(() => {
+                              closure_2_2.delete(closure_1_0);
+                              let value = closure_2_3.get(closure_1_0);
                               let num;
                               if (value != null) {
                                 num = value.size;
@@ -394,56 +2402,94 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                 num = 0;
                               }
                               if (num <= 0) {
+                                if (!closure_2_4.has(closure_1_0)) {
+                                  let _Date = Date;
+                                  if (Date.now() - closure_1_3 > 100) {
+                                    closure_2_4.add(closure_1_0);
+                                    let num3 = closure_1_2;
+                                    num5 = undefined;
+                                    closure_0 = closure_1_0;
+                                    closure_1 = closure_1_1;
+                                    if (closure_1_2 === undefined) {
+                                      num3 = 30000;
+                                    }
+                                    num5 = num3;
+                                    closure_3 = undefined;
+                                    let value5 = closure_2_2.get(closure_1_0);
+                                    if (null != value5) {
+                                      let _clearTimeout = clearTimeout;
+                                      clearTimeout(value5);
+                                      closure_2_2.delete(closure_1_0);
+                                    }
+                                    let value6 = closure_2_3.get(closure_1_0);
+                                    let num4;
+                                    if (value6 != null) {
+                                      num4 = value6.size;
+                                    }
+                                    if (num4 == null) {
+                                      num4 = 0;
+                                    }
+                                    if (num4 <= 0) {
+                                      let _Date3 = Date;
+                                      closure_3 = Date.now() + num3;
+                                      let _setTimeout2 = setTimeout;
+                                      let result = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num3));
+                                    }
+                                  }
+                                }
                                 if (obj3.conjureAgentNeedsPreview(closure_1_1)) {
-                                  num2 = closure_1_2;
+                                  num5 = closure_1_2;
                                   closure_0 = closure_1_0;
                                   closure_1 = closure_1_1;
                                   if (closure_1_2 === undefined) {
-                                    num2 = 30000;
+                                    num5 = 30000;
                                   }
-                                  let value3 = closure_2_4.get(closure_1_0);
-                                  if (null != value3) {
-                                    let _clearTimeout = clearTimeout;
-                                    clearTimeout(value3);
-                                    closure_2_4.delete(closure_1_0);
+                                  closure_3 = undefined;
+                                  let value7 = closure_2_2.get(closure_1_0);
+                                  if (null != value7) {
+                                    let _clearTimeout2 = clearTimeout;
+                                    clearTimeout(value7);
+                                    closure_2_2.delete(closure_1_0);
                                   }
-                                  let value4 = closure_2_5.get(closure_1_0);
-                                  let num3;
-                                  if (value4 != null) {
-                                    num3 = value4.size;
+                                  let value8 = closure_2_3.get(closure_1_0);
+                                  let num6;
+                                  if (value8 != null) {
+                                    num6 = value8.size;
                                   }
-                                  if (num3 == null) {
-                                    num3 = 0;
+                                  if (num6 == null) {
+                                    num6 = 0;
                                   }
-                                  if (num3 <= 0) {
+                                  if (num6 <= 0) {
+                                    let _Date2 = Date;
+                                    closure_3 = Date.now() + num5;
                                     let _setTimeout = setTimeout;
-                                    let result = closure_2_4.set(closure_1_0, setTimeout(/* F95941 */ function() { ... }, num2));
+                                    let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96100 */ function() { ... }, num5));
                                   }
                                 } else {
-                                  closure_2_7(closure_1_0);
+                                  closure_2_6(closure_1_0);
                                 }
-                                obj3 = closure_2_0(closure_2_2[1]);
+                                obj3 = closure_2_0(closure_2_1[0]);
                               }
-                            }, num2));
+                            }, num5));
                           }
                         } else {
-                          closure_2_7(closure_1_0);
+                          closure_2_6(closure_1_0);
                         }
-                        obj3 = closure_2_0(closure_2_2[1]);
+                        obj3 = closure_2_0(closure_2_1[0]);
                       }
-                    }, num2));
+                    }, num5));
                   }
                 } else {
-                  closure_2_7(closure_1_0);
+                  closure_2_6(closure_1_0);
                 }
-                obj3 = closure_2_0(closure_2_2[1]);
+                obj3 = closure_2_0(closure_2_1[0]);
               }
-            }, num2));
+            }, num5));
           }
         } else {
-          closure_2_7(closure_1_0);
+          closure_2_6(closure_1_0);
         }
-        obj3 = closure_2_0(closure_2_2[1]);
+        obj3 = closure_2_0(closure_2_1[0]);
       }
     }, num));
   }

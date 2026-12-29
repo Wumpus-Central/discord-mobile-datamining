@@ -76,7 +76,7 @@ export default function DeleteEventAlert(eventException) {
             const obj = { value, done: true };
             return obj;
           }
-          v1(5834).hideActionSheet();
+          v1(5835).hideActionSheet();
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }

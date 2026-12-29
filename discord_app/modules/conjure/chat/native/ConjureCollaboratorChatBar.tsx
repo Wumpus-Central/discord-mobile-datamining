@@ -19,7 +19,7 @@ let obj2 = {
     alignItems: "center",
     justifyContent: "space-between",
     gap: nativeDefault.space.PX_8,
-    paddingHorizontal: nativeDefault.space.PX_12,
+    paddingHorizontal: nativeDefault.space.PX_16,
     paddingVertical: nativeDefault.space.PX_8,
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: nativeDefault.colors.BORDER_SUBTLE,
@@ -34,7 +34,7 @@ let obj3 = {
   alignItems: "center",
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_8,
-  paddingHorizontal: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: nativeDefault.space.PX_8,
   borderBottomWidth: StyleSheet.hairlineWidth,
   borderBottomColor: nativeDefault.colors.BORDER_SUBTLE,
@@ -78,7 +78,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(19528)(projectId);
+  arr = arr(18983)(projectId);
   items = [ConjureProjectStore];
   const items1 = [projectId];
   dependencyMap = projectId(504).useStateFromStores(
@@ -94,10 +94,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
     items1,
   );
   let obj = projectId(504);
-  const conjureAgentHiddenMode = projectId(7984).useConjureAgentHiddenMode(projectId);
-  const obj2 = projectId(7984);
-  const conjureAgentHiddenUpsellDismissed = projectId(7984).useConjureAgentHiddenUpsellDismissed();
-  const obj3 = projectId(7984);
+  const conjureAgentHiddenMode = projectId(7985).useConjureAgentHiddenMode(projectId);
+  const obj2 = projectId(7985);
+  const conjureAgentHiddenUpsellDismissed = projectId(7985).useConjureAgentHiddenUpsellDismissed();
+  const obj3 = projectId(7985);
   const items2 = [AccessibilityStore];
   const stateFromStores = projectId(504).useStateFromStores(items2, () => useReducedMotion.useReducedMotion);
   if (0 !== arr.length) {
@@ -107,10 +107,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
         substr = arr.slice(0, 2);
       }
       mapped = arr.map((item) => projectId(closure_2[10]).getName(item));
-      const listSummaryLabel = tmp4(14073).getListSummaryLabel(mapped, arr.length);
+      const listSummaryLabel = tmp4(14141).getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
-      const tmp4Result = tmp4(14073);
+      const tmp4Result = tmp4(14141);
       const intl2 = tmp4(1114).intl;
       const obj6 = {
         users: listSummaryLabel,
@@ -191,11 +191,11 @@ export default function ConjureCollaboratorChatBar(projectId) {
       };
       const intl3 = tmp4(1114).intl;
       obj11.accessibilityLabel = intl3.string(tmp2(4499)["GXR2+3"]);
-      const items5 = [closure_7(tmp4(7880).FormSwitch, obj11)];
+      const items5 = [closure_7(tmp4(7881).FormSwitch, obj11)];
       const obj12 = {
         style: tmp.closeButton,
         hitSlop: 8,
-        onPress: tmp4(7984).dismissConjureAgentHiddenUpsell,
+        onPress: tmp4(7985).dismissConjureAgentHiddenUpsell,
         accessibilityRole: "button",
         accessibilityLabel: null,
         testID: "conjure-collaborator-chat-bar-dismiss",
@@ -204,7 +204,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
       const intl4 = tmp4(1114).intl;
       obj12.accessibilityLabel = intl4.string(tmp4(1114).t.WAI6xu);
       const obj13 = { size: "xs", color: tmp2(575).colors.ICON_MUTED };
-      obj12.children = closure_7(tmp4(7106).XSmallIcon, obj13);
+      obj12.children = closure_7(tmp4(7107).XSmallIcon, obj13);
       items5[1] = closure_7(substr, obj12);
       obj10.children = items5;
       items4[1] = closure_8(mapped, obj10);

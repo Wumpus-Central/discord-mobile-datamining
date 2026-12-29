@@ -41,28 +41,28 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
   const obj3 = { children: null };
   items = [
     closure_5(FastImageDefault, { source: imageSource, style: tmp.image }),
-    closure_5(markAsDismissed(7823).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose }),
+    closure_5(markAsDismissed(7824).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose }),
   ];
   obj3.children = items;
   obj2.header = closure_6(View, obj3);
   const obj5 = { style: tmp.content, children: null };
   const items1 = [
-    closure_5(markAsDismissed(5925).Text, {
+    closure_5(markAsDismissed(5926).Text, {
       accessibilityRole: "header",
       variant: "heading-xl/medium",
       color: "mobile-text-heading-primary",
       children: header,
     }),
     closure_5(markAsDismissed(1189).Spacer, { size: 12 }),
-    closure_5(markAsDismissed(5925).Text, {
+    closure_5(markAsDismissed(5926).Text, {
       style: tmp.description,
       variant: "body-sm/medium",
       color: "text-default",
       children: body,
     }),
-    closure_5(markAsDismissed(5939).Button, { variant: "primary", grow: true, onPress: onCTAPress, text: cta }),
+    closure_5(markAsDismissed(5940).Button, { variant: "primary", grow: true, onPress: onCTAPress, text: cta }),
   ];
   obj5.children = items1;
   obj2.children = closure_6(View, obj5);
-  return closure_5(markAsDismissed(7818).BottomSheet, obj2);
+  return closure_5(markAsDismissed(7819).BottomSheet, obj2);
 }

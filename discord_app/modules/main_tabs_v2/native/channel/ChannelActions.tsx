@@ -381,7 +381,7 @@ function WrappedChannelNavButtons(channelId) {
   ({ screenIndex, isNavigationScreen, showCreateThread } = channelId);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(6068);
+  channelId(6069);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;
@@ -444,7 +444,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(15145).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(15199).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

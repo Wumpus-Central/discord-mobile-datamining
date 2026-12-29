@@ -7,7 +7,7 @@ import BountiesMobileQuestBarExperiment2 from "../../experiments/BountiesMobileQ
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestsExperimentLocations = fn(6271).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6272).QuestsExperimentLocations;
 const jsx = fn(21).jsx;
 const redux = noop.createContext(null);
 const size = fn(2);
@@ -107,13 +107,13 @@ export function useBountyVideoEndAppStoreOverlay(bounty) {
                         trackingCtx = current(10098);
                         const result = trackingCtx.trackAppStoreOverlaySurfaceClickedForAdContent({
                           adContentId: appId.id,
-                          adCreativeType: current(6278).AdCreativeType.BOUNTY,
+                          adCreativeType: current(6279).AdCreativeType.BOUNTY,
                           trackingCtx,
                           overlaySurface,
                         });
                         const obj2 = {
                           adContentId: appId.id,
-                          adCreativeType: current(6278).AdCreativeType.BOUNTY,
+                          adCreativeType: current(6279).AdCreativeType.BOUNTY,
                           trackingCtx,
                           overlaySurface,
                         };
@@ -186,13 +186,13 @@ export function useBountyVideoEndAppStoreOverlay(bounty) {
                       trackingCtx = current(10098);
                       const result = trackingCtx.trackAppStoreOverlaySurfaceClickedForAdContent({
                         adContentId: appId.id,
-                        adCreativeType: current(6278).AdCreativeType.BOUNTY,
+                        adCreativeType: current(6279).AdCreativeType.BOUNTY,
                         trackingCtx,
                         overlaySurface,
                       });
                       const obj2 = {
                         adContentId: appId.id,
-                        adCreativeType: current(6278).AdCreativeType.BOUNTY,
+                        adCreativeType: current(6279).AdCreativeType.BOUNTY,
                         trackingCtx,
                         overlaySurface,
                       };

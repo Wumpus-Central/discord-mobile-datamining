@@ -33,8 +33,8 @@ export default function UserProfileCustomDragReorderActionSheet(returnFocusRef) 
   const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: null };
   const intl = returnFocusRef(1114).intl;
   obj3.children = intl.string(returnFocusRef(1114).t["S7X7/T"]);
-  const items2 = [closure_4(returnFocusRef(5925).Text, obj3), children];
+  const items2 = [closure_4(returnFocusRef(5926).Text, obj3), children];
   obj2.children = items2;
-  obj.children = closure_5(returnFocusRef(7161).BottomSheetScrollView, obj2);
-  return closure_4(returnFocusRef(7818).BottomSheet, obj);
+  obj.children = closure_5(returnFocusRef(7162).BottomSheetScrollView, obj2);
+  return closure_4(returnFocusRef(7819).BottomSheet, obj);
 }

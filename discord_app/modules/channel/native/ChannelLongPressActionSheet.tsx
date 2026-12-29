@@ -965,7 +965,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj44.IconComponent = tmp5(tmp2[76]).ChatIcon;
             obj44.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11359, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11358, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj44);
@@ -1177,11 +1177,11 @@ function ChannelLongPressActionSheetConnected(channel) {
                   str = "danger";
                 }
                 return closure_1_35(
-                  channel(7878).ActionSheetRow,
+                  channel(7879).ActionSheetRow,
                   {
                     variant: str,
                     label,
-                    icon: closure_1_35(channel(7878).ActionSheetRow.Icon, {
+                    icon: closure_1_35(channel(7879).ActionSheetRow.Icon, {
                       IconComponent,
                       style: iconStyle,
                       disableColor,

@@ -137,13 +137,13 @@ function FloatingNav(navigation) {
     const intl = tmp4(1114).intl;
     obj3.label = intl.string(tmp4(1114).t.qHmbyh);
     const items3 = [obj3];
-    let obj4 = { tab: tmp4(9635).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6979).GroupIcon, label: null };
+    let obj4 = { tab: tmp4(9635).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6980).GroupIcon, label: null };
     const intl2 = tmp4(1114).intl;
     obj4.label = intl2.string(tmp4(1114).t["3xFZEo"]);
     items3[1] = obj4;
     const obj5 = { style: tmp3.wrap, pointerEvents: "box-none", onLayout: navigation.onLayout, children: null };
     const obj6 = { colors: memo, style: tmp3.scrim, pointerEvents: "none" };
-    const items4 = [closure_7(tmp(5952), obj6)];
+    const items4 = [closure_7(tmp(5953), obj6)];
     const obj7 = { style: tmp3.pill, accessibilityRole: "tablist", children: null };
     const obj8 = {
       style: tmp3.pillBlur,
@@ -178,7 +178,7 @@ function FloatingNav(navigation) {
         );
       }),
     };
-    items7[1] = closure_7(tmp4(15045).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(15100).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;

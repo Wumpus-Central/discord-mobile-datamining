@@ -50,7 +50,7 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
     CTALabel: null,
     onCTAPress: null,
   });
-  return jsx(markAsDismissed(7818).BottomSheet, {
+  return jsx(markAsDismissed(7819).BottomSheet, {
     onDismiss() {
       let tmpResult;
       if (markAsDismissed != null) {

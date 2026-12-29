@@ -7,7 +7,7 @@ import VisibilitySensorDefault from "VisibilitySensor.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import CollectiblesCategoryStore from "../CollectiblesCategoryStore.tsx";
 
-const FastImageDefault = tmp12(6121);
+const FastImageDefault = tmp12(6122);
 require = fn;
 let closure_4 = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
@@ -52,14 +52,14 @@ export default function _default(subblock) {
     date = new Date(unpublishedAt);
   }
   let obj6 = {
-    onChange: subblock(18537).useTrackProductCardImpression(
+    onChange: subblock(18551).useTrackProductCardImpression(
       subblock.categoryStoreListingId,
       "mobile_home",
       "featured_block",
     ).handleCardVisibilityChange,
     children: null,
   };
-  let obj5 = subblock(18537);
+  let obj5 = subblock(18551);
   const obj7 = {
     accessibilityRole: "button",
     accessibilityLabel: null,
@@ -155,6 +155,6 @@ export default function _default(subblock) {
   }
   items1[1] = result;
   obj7.children = items1;
-  obj6.children = closure_8(subblock(7031).PressableOpacity, obj7);
+  obj6.children = closure_8(subblock(7032).PressableOpacity, obj7);
   return closure_7(tmp13, obj6);
 }

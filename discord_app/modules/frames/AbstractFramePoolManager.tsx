@@ -78,17 +78,29 @@ prototype["registerFrameTarget"] = function registerFrameTarget(id, target, leve
   const result1 = value.set(target, obj);
   self.reconcile(id);
 };
-prototype["updateFrameTargetState"] = function updateFrameTargetState(arg0, arg1, state) {
+prototype["updateFrameTargetState"] = function updateFrameTargetState(id, arg1, state) {
   const self = this;
   const targets = this.targets;
-  value = targets.get(arg0);
+  value = targets.get(id);
   let value2;
   if (value != null) {
     value2 = value.get(arg1);
   }
-  if (tmp3) {
-    value2.state = state;
-    self.emitChange();
+  if (null != value2) {
+    if (value2.state !== state) {
+      value2.state = state;
+      if (self.hasFrameEntry(id)) {
+        const pickWinnerResult = self.pickWinner(id);
+        let target;
+        if (pickWinnerResult != null) {
+          target = pickWinnerResult.target;
+        }
+        if (target === arg1) {
+          const result = self.onWinningTargetStateChange(id, pickWinnerResult.level);
+        }
+      }
+      self.emitChange();
+    }
   }
 };
 prototype["removeFrameTarget"] = function removeFrameTarget(id, arg1) {
@@ -135,6 +147,7 @@ prototype["getWinningTargetState"] = function getWinningTargetState(id) {
   }
   return tmp;
 };
+prototype["onWinningTargetStateChange"] = function onWinningTargetStateChange() {};
 prototype["clearTargets"] = function clearTargets(id) {
   const targets = this.targets;
   targets.delete(id);
@@ -243,3 +256,4 @@ prototype["evict"] = function evict(id) {
 };
 
 export default AbstractFramePoolManager;
+export const FRAME_POOL_BACKGROUND_TIMEOUT_MS = 300000;

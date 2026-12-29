@@ -43,7 +43,7 @@ export function GuildPowerupsBoostButton(guildId) {
       onAvailableSlotPress: tmp9,
       premiumGroupRole: UNSPECIFIED,
     };
-    tmp10 = jsx(tmp5(14037), {
+    tmp10 = jsx(tmp5(14105), {
       guild: stateFromStores,
       previousGuildSubscriptionSlot: memo,
       analyticsSection: AnalyticsSections.GUILD_POWERUPS_OVERVIEW_SIDEBAR,

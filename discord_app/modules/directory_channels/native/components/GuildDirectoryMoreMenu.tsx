@@ -33,7 +33,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     let obj2 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl2 = entry(1114).intl;
     obj2.label = intl2.string(entry(1114).t.KUxYWH);
-    obj2.IconComponent = entry(6141).TrashIcon;
+    obj2.IconComponent = entry(6142).TrashIcon;
     obj2.action = function handleRemove() {
       const obj2 = {
         title: null,
@@ -68,7 +68,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl3 = entry(1114).intl;
     obj3.label = intl3.string(entry(1114).t.Aen9eh);
-    obj3.IconComponent = entry(11629).FlagIcon;
+    obj3.IconComponent = entry(11628).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };

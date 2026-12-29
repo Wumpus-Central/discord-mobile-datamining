@@ -126,22 +126,22 @@ function VCButton(balance) {
     str = "primary";
   }
   obj3 = balance(9063);
-  color = balance(5945).useButtonTextColorStyles(str);
-  const tmp2Result = balance(5945);
+  color = balance(5946).useButtonTextColorStyles(str);
+  const tmp2Result = balance(5946);
   navigation = balance(1509).useNavigation();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(15283, dependencyMap.paths),
+      asyncRequireImpl(15337, dependencyMap.paths),
       {
         skuId: product.skuId,
         analyticsLocations,
         onCheckoutSuccess(arg0) {
           const collectiblesPurchases = balance(8524).fetchCollectiblesPurchases();
           const obj = balance(8524);
-          product(5973).popWithKey(ORB_CHECKOUT_MODAL);
+          product(5974).popWithKey(ORB_CHECKOUT_MODAL);
           if (product.skuId === constants.ORB_PROFILE_BADGE) {
             const obj3 = {
               modalKey,
@@ -150,8 +150,8 @@ function VCButton(balance) {
               },
               orbBalancePriorToPurchase,
             };
-            product(5973).pushLazy(balance(2128)(15290, dependencyMap.paths), obj3, modalKey);
-            const tmp4Result = product(5973);
+            product(5974).pushLazy(balance(2128)(15344, dependencyMap.paths), obj3, modalKey);
+            const tmp4Result = product(5974);
           } else {
             const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
             if (ALL.has(product.skuId)) {
@@ -163,7 +163,7 @@ function VCButton(balance) {
               };
               const first = arg0.entitlements[0];
               let flag;
-              const tmp4Result3 = product(5834);
+              const tmp4Result3 = product(5835);
               if (first != null) {
                 flag = first.consumed;
               }
@@ -173,18 +173,18 @@ function VCButton(balance) {
               obj4.consumed = flag;
               obj4.onPressExplorePerks = function onPressExplorePerks() {
                 navigation.navigate(constants2.PREMIUM);
-                product(5834).hideActionSheet();
+                product(5835).hideActionSheet();
               };
               obj4.onPressViewCredits = function onPressViewCredits() {
                 navigation.navigate(constants2.PREMIUM_MANAGE_PLAN);
-                product(5834).hideActionSheet();
+                product(5835).hideActionSheet();
               };
               tmp4Result3.openLazy(
-                balance(2128)(15291, dependencyMap.paths),
+                balance(2128)(15345, dependencyMap.paths),
                 "FractionalNitroCollectedActionSheet",
                 obj4,
               );
-              const tmp10 = balance(2128)(15291, dependencyMap.paths);
+              const tmp10 = balance(2128)(15345, dependencyMap.paths);
             } else {
               const obj5 = {
                 product,
@@ -197,7 +197,7 @@ function VCButton(balance) {
               const tmp4Result4 = product(10630);
             }
           }
-          const obj2 = product(5973);
+          const obj2 = product(5974);
         },
       },
       ORB_CHECKOUT_MODAL,
@@ -251,7 +251,7 @@ function VCButton(balance) {
       variant: str,
       grow: true,
     };
-    obj7.children = closure_14(tmp2(5940).BaseTextButton, obj8);
+    obj7.children = closure_14(tmp2(5941).BaseTextButton, obj8);
     return closure_14(color, obj7);
   }
   const tmp2Result2 = balance(1509);

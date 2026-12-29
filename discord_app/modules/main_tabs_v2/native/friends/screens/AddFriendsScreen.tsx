@@ -71,7 +71,7 @@ function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const Sections = fn(14152).Sections;
+const Sections = fn(14220).Sections;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_12,
@@ -79,7 +79,7 @@ const Constants = fn(1071);
   InstantInviteSources: closure_14,
   RelationshipTypes: closure_15,
 } = Constants);
-const ContactPermissions = fn(14130).ContactPermissions;
+const ContactPermissions = fn(14198).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = {
@@ -239,9 +239,9 @@ export default function AddFriendsScreen(navigation) {
     return applyDefault
       .unionBy(items1, items, (id) => id.id)
       .sort((arg0, arg1) => {
-        const name = source_page(5598).getName(arg0);
-        const obj = source_page(5598);
-        return name.localeCompare(source_page(5598).getName(arg1));
+        const name = source_page(5599).getName(arg0);
+        const obj = source_page(5599);
+        return name.localeCompare(source_page(5599).getName(arg1));
       });
   });
   let obj5 = navigation(analyticsLocations[27]);
@@ -280,9 +280,9 @@ export default function AddFriendsScreen(navigation) {
       return source_page(analyticsLocations[28])
         .unionBy(items1, items, (user) => user.user.id)
         .sort((user, user2) => {
-          const name = items1(5598).getName(user.user);
-          const obj = items1(5598);
-          return name.localeCompare(items1(5598).getName(user2.user));
+          const name = items1(5599).getName(user.user);
+          const obj = items1(5599);
+          return name.localeCompare(items1(5599).getName(user2.user));
         });
     },
     items4,

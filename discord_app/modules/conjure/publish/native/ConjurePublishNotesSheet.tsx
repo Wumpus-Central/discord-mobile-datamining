@@ -81,7 +81,7 @@ export default function ConjurePublishNotesSheet(guildId) {
     obj.showActionSheet(obj2);
   }, items1);
   const callback2 = pickChannel.useCallback(() => {
-    _undefined(5834).hideActionSheet(ConjurePublishNotesSheet);
+    _undefined(5835).hideActionSheet(ConjurePublishNotesSheet);
   }, []);
   const items2 = [trimmed, callback2, send];
   const callback3 = pickChannel.useCallback(
@@ -144,7 +144,7 @@ export default function ConjurePublishNotesSheet(guildId) {
   let obj2 = { title: null };
   let intl = guildId(1114).intl;
   obj2.title = intl.formatToPlainString(_modDef4499.lsYQII, { projectName });
-  obj.header = closure_10(guildId(7817).BottomSheetTitleHeader, obj2);
+  obj.header = closure_10(guildId(7818).BottomSheetTitleHeader, obj2);
   let obj3 = { style: tmp.container, children: null };
   let tmp14Result = null;
   if (channels.length > 0) {
@@ -180,12 +180,12 @@ export default function ConjurePublishNotesSheet(guildId) {
     obj5.value = str;
     obj5.onChange = callback;
     obj5.disabled = sending;
-    const items3 = [closure_10(tmp13(7620).TextArea, obj5)];
+    const items3 = [closure_10(tmp13(7621).TextArea, obj5)];
     const intl6 = tmp13(1114).intl;
     if (null != selectedChannel) {
       const _HermesInternal = HermesInternal;
-      let combined = "#" + tmp13(6022).computeChannelName(selectedChannel, callback2, trimmed);
-      const tmp13Result = tmp13(6022);
+      let combined = "#" + tmp13(6023).computeChannelName(selectedChannel, callback2, trimmed);
+      const tmp13Result = tmp13(6023);
     } else {
       const intl7 = tmp13(1114).intl;
       combined = intl7.string(tmp5(4499)["7CvxMC"]);
@@ -198,7 +198,7 @@ export default function ConjurePublishNotesSheet(guildId) {
     const obj7 = { variant: "body-md/medium", color: "text-subtle", children: null };
     obj6.onPick = fn;
     obj7.children = intl6.format(tmp5(4499)["1lVhj/"], obj6);
-    items3[1] = closure_10(tmp13(5925).Text, obj7);
+    items3[1] = closure_10(tmp13(5926).Text, obj7);
     obj4.children = items3;
     tmp14Result = closure_11(tmp15, obj4);
   }
@@ -208,18 +208,18 @@ export default function ConjurePublishNotesSheet(guildId) {
   const intl8 = tmp13(1114).intl;
   obj9.text = intl8.string(guildId(1114).t["ETE/oC"]);
   obj9.onPress = callback2;
-  const items5 = [closure_10(guildId(5939).Button, obj9)];
+  const items5 = [closure_10(guildId(5940).Button, obj9)];
   const obj10 = { variant: "primary", grow: true, text: null, loading: null, disabled: null, onPress: null };
   const intl9 = tmp13(1114).intl;
   obj10.text = intl9.string(_modDef4499["69aIG4"]);
   obj10.loading = sending;
   obj10.disabled = "" === trimmed || trimmed.length > maxNotesLength || null == selectedChannel || sending;
   obj10.onPress = callback3;
-  items5[1] = closure_10(guildId(5939).Button, obj10);
+  items5[1] = closure_10(guildId(5940).Button, obj10);
   obj8.children = items5;
   items4[1] = closure_11(markEdited, obj8);
   obj3.children = items4;
   obj.children = closure_11(markEdited, obj3);
-  return closure_10(guildId(7876).ActionSheet, obj);
+  return closure_10(guildId(7877).ActionSheet, obj);
 }
 export const CONJURE_PUBLISH_NOTES_SHEET_KEY = "ConjurePublishNotesSheet";

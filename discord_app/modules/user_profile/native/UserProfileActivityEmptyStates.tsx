@@ -120,9 +120,9 @@ const memoResult = noop.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   const tmp = closure_10();
-  name = name(6021).getName(guildId, channelId, user);
+  name = name(6022).getName(guildId, channelId, user);
   const intl = user(1114).intl;
-  let obj = name(6021);
+  let obj = name(6022);
   items = [user.id];
   let obj2 = {
     heading: intl.formatToPlainString(user(1114).t.sjSitP, { name }),
@@ -148,7 +148,7 @@ const memoResult = noop.memo(function UserProfileActivityEmptyOtherUser(user) {
   const intl2 = user(1114).intl;
   obj4.text = intl2.string(user(1114).t["g33r/P"]);
   obj4.onPress = callback;
-  obj3.children = closure_7(user(5939).Button, obj4);
+  obj3.children = closure_7(user(5940).Button, obj4);
   obj2.children = closure_7(View, obj3);
   return closure_7(EmptyState, obj2);
 });

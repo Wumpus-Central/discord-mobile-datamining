@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import GlobalUtils from "../../../utils/GlobalUtils.tsx";
 import GuildRoleUtils from "../../../utils/GuildRoleUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05953_LinearGradient.js";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import useRoleGradient from "../../premium/powerups/hooks/useRoleGradient.tsx";
 import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
@@ -238,8 +238,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7886), obj2);
-    const tmp7 = guildId(7886);
+    tmp4 = closure_9(guildId(7887), obj2);
+    const tmp7 = guildId(7887);
   }
   return tmp4;
 }

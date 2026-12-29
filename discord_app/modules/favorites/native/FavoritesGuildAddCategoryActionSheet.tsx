@@ -11,7 +11,7 @@ require = fn;
 function FavoritesGuildAddCategoryActionSheet() {
   const tmp = closure_9();
   [value, obj4.onChange] = noop.useState("");
-  const result = value(5601).isFavoritesGuildCategoryNameValid(value);
+  const result = value(5602).isFavoritesGuildCategoryNameValid(value);
   importDefault = result;
   items = [result, value];
   const callback = noop.useCallback(() => {
@@ -30,7 +30,7 @@ function FavoritesGuildAddCategoryActionSheet() {
   const obj3 = { title: null };
   const intl = value(1114).intl;
   obj3.title = intl.string(value(1114).t["ISN+NM"]);
-  obj2.header = closure_6(value(7817).BottomSheetTitleHeader, obj3);
+  obj2.header = closure_6(value(7818).BottomSheetTitleHeader, obj3);
   const obj4 = {
     label: null,
     placeholder: null,
@@ -49,17 +49,17 @@ function FavoritesGuildAddCategoryActionSheet() {
   obj4.value = value;
   obj4.maxLength = maxLength;
   obj4.onSubmitEditing = callback;
-  const items1 = [closure_6(value(7135).TextInput, obj4)];
+  const items1 = [closure_6(value(7136).TextInput, obj4)];
   const obj5 = { text: null, onPress: null, disabled: null };
   const intl4 = value(1114).intl;
   obj5.text = intl4.string(value(1114).t.CumH4u);
   obj5.onPress = callback;
   obj5.disabled = !result;
-  items1[1] = closure_6(value(5939).Button, obj5);
+  items1[1] = closure_6(value(5940).Button, obj5);
   obj2.children = items1;
-  return closure_7(value(7818).BottomSheet, obj2);
+  return closure_7(value(7819).BottomSheet, obj2);
 }
-const maxLength = fn(5597).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
+const maxLength = fn(5598).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 FavoritesGuildAddCategoryActionSheet = "FavoritesGuildAddCategoryActionSheet";

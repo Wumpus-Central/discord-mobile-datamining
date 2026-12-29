@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
 import NitroUpsellButtonDefault from "../../../premium/components/native/NitroUpsellButton.tsx";
 import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment.tsx";

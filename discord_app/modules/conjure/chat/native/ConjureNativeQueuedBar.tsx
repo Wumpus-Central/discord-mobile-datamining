@@ -393,7 +393,7 @@ obj2.header = {
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_8,
   paddingVertical: nativeDefault.space.PX_8,
-  paddingHorizontal: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
 };
 let obj4 = {
   flexDirection: "row",
@@ -401,7 +401,7 @@ let obj4 = {
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_8,
   paddingVertical: nativeDefault.space.PX_8,
-  paddingHorizontal: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
 };
 obj2.headerText = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
 obj2.subtitle = { flex: 1 };
@@ -413,7 +413,7 @@ obj2.row = {
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_8,
   paddingVertical: nativeDefault.space.PX_8,
-  paddingHorizontal: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
   borderTopWidth: 1,
   borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
 };
@@ -425,7 +425,7 @@ let obj6 = {
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_8,
   paddingVertical: nativeDefault.space.PX_8,
-  paddingHorizontal: nativeDefault.space.PX_12,
+  paddingHorizontal: nativeDefault.space.PX_16,
   borderTopWidth: 1,
   borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
 };
@@ -443,14 +443,14 @@ let obj10 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.spa
 obj2.sendNowButton = {
   paddingVertical: nativeDefault.space.PX_4,
   paddingHorizontal: nativeDefault.space.PX_6,
-  borderRadius: nativeDefault.radii.xs,
+  borderRadius: nativeDefault.radii.round,
 };
 let size = {
   alignItems: "center",
   justifyContent: "center",
   width: nativeDefault.space.PX_24,
   height: nativeDefault.space.PX_24,
-  borderRadius: nativeDefault.radii.xs,
+  borderRadius: nativeDefault.radii.round,
 };
 obj2.removeButton = size;
 let closure_11 = createStyles.createStyles(obj2);

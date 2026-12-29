@@ -151,50 +151,50 @@ export function ShopCategory(category) {
   let collectiblesAnalyticsContext;
   let isInImprovedMobileShopLoading;
   ({ index, isDarkTheme } = category);
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   const tmp3 = isInImprovedMobileShopLoading();
   dependencyMap = category(1509).useNavigation();
   const unpublishedAt = category.unpublishedAt;
   let obj = category(1509);
-  const filteredAndSortedProducts = category(17626).useFilteredAndSortedProducts({
+  const filteredAndSortedProducts = category(17674).useFilteredAndSortedProducts({
     products: category.products,
     bypassAndroidUnsyncedFilter: category.isOrbsExclusive,
   });
   const mobileBannerUrl = category.mobileBannerUrl;
-  let obj2 = category(17626);
+  let obj2 = category(17674);
   let obj3 = { products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
-  const collectiblesShopDeepLinkProps = category(18523).useCollectiblesShopDeepLinkProps({
+  const collectiblesShopDeepLinkProps = category(18537).useCollectiblesShopDeepLinkProps({
     products: filteredAndSortedProducts,
   });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
   const ref = unpublishedAt.useRef(null);
-  const obj4 = category(18523);
+  const obj4 = category(18537);
   items = [category.storeListingId];
-  const recyclingState = category(7792).useRecyclingState(null, items, () => {
+  const recyclingState = category(7793).useRecyclingState(null, items, () => {
     const current = ref.current;
     if (current != null) {
       current.scrollToOffset({ offset: 0, animated: false });
     }
   });
-  const obj6 = category(7792);
+  const obj6 = category(7793);
   let tmp9 = null != productIndex;
   if (tmp9) {
     tmp9 = productIndex > 0;
   }
-  const obj7 = category(18526);
+  const obj7 = category(18540);
   const scrollToInitialIndexOnce = obj7.useScrollToInitialIndexOnce({
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18526).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18540).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   });
   const obj8 = {
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18526).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18540).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   };
   collectiblesAnalyticsContext = category(8943).useCollectiblesAnalyticsContext();
@@ -276,16 +276,16 @@ export function ShopCategory(category) {
     const obj15 = { uri: mobileBannerUrl };
     obj14.source = obj15;
     obj14.style = tmp3.imageBackground;
-    tmp15Result = tmp15(tmp(6121), obj14);
+    tmp15Result = tmp15(tmp(6122), obj14);
   }
   const items4 = [tmp15Result];
   const obj13 = { radius: analyticsLocations(575).radii.lg };
   items4[1] = ref(filteredAndSortedProducts, {
     style: tmp3.viewAllIcon,
-    children: ref(category(7888).ChevronSmallRightIcon, { size: "sm", color: "white" }),
+    children: ref(category(7889).ChevronSmallRightIcon, { size: "sm", color: "white" }),
   });
   obj11.children = items4;
-  const items5 = [collectiblesAnalyticsContext(category(7031).PressableOpacity, obj11, category.storeListingId)];
+  const items5 = [collectiblesAnalyticsContext(category(7032).PressableOpacity, obj11, category.storeListingId)];
   const obj17 = {
     ref,
     horizontal: true,
@@ -311,7 +311,7 @@ export function ShopCategory(category) {
   obj17.ListFooterComponent = HeaderAndFooterSpacing;
   obj17.ItemSeparatorComponent = Spacing;
   obj17.initialScrollIndex = productIndex;
-  items5[1] = ref(category(7792).FlashList, obj17);
+  items5[1] = ref(category(7793).FlashList, obj17);
   obj10.children = items5;
   obj9.children = collectiblesAnalyticsContext(filteredAndSortedProducts, obj10);
   return ref(category(8943).CollectiblesAnalyticsProvider, obj9);

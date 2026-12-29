@@ -4,7 +4,7 @@ import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import usePreviousDefault from "../../../../hooks/usePrevious.tsx";
 import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import useIsActivityFocusedDefault from "../../../activities/useIsActivityFocused.tsx";
 import usePipPositionDefault from "usePipPosition.tsx";
 import PictureInPicture from "PictureInPicture.tsx";
@@ -158,7 +158,7 @@ function CameraPreview(arg0) {
     const obj9 = { gesture: tmp34, children: null };
     const obj10 = { style: closure_5.absoluteFill };
     obj9.children = closure_21(closure_6, obj10);
-    tmp37 = closure_21(tmp(7189).GestureDetector, obj9);
+    tmp37 = closure_21(tmp(7190).GestureDetector, obj9);
   }
   const items9 = [tmp37];
   const obj11 = { style: closure_5.absoluteFill, pointerEvents: "box-none", children: null };
@@ -219,7 +219,7 @@ const ChannelCallConstants = fn(10123);
   VoiceCallOverlayType: closure_17,
 } = ChannelCallConstants);
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const CallConstants = fn(5592);
+const CallConstants = fn(5593);
 ({ ParticipantTypes: closure_19, isStreamParticipant: closure_20 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, Fragment: closure_22, jsxs: closure_23 } = jsxProd);
@@ -312,8 +312,8 @@ export default function CameraPreviewContainer(channel) {
     tmp12 = stateFromStores1;
   }
   const obj3 = channel(504);
-  const isStreamFocused = channel(14790).useIsStreamFocused(channel.id);
-  const tmp4Result = channel(14790);
+  const isStreamFocused = channel(14849).useIsStreamFocused(channel.id);
+  const tmp4Result = channel(14849);
   const isViewingActivity = channel(10149).useIsViewingActivity({ channelId: channel.id });
   const obj4 = { channelId: channel.id };
   const tmp4Result7 = channel(10149);
@@ -473,7 +473,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  flag(14791)(channel);
+  flag(14850)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       let tmp25 = null;

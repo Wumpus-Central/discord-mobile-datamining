@@ -314,6 +314,6 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   obj4.renderItem = callback;
   obj4.data = memo;
   obj4.keyExtractor = keyExtractor;
-  obj3.children = closure_11(navigation(7792).AnimatedFlashList, obj4);
+  obj3.children = closure_11(navigation(7793).AnimatedFlashList, obj4);
   return closure_11(guildChannels, obj3);
 }

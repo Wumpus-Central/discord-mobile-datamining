@@ -14,7 +14,7 @@ function NoticeMessageList(children) {
   dependencyMap = tmp;
   obj = { style: tmp.stack, children: null };
   const items1 = [
-    closure_5(variant(5925).Text, { variant, color, children: children.intro }),
+    closure_5(variant(5926).Text, { variant, color, children: children.intro }),
     closure_5(View, {
       accessibilityRole: "list",
       style: tmp.stack,
@@ -43,7 +43,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
   critical: {
-    Icon: fn(7139).CircleErrorIcon,
+    Icon: fn(7140).CircleErrorIcon,
     iconColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL,
     background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
     border: nativeDefault.colors.INLINENOTICE_BORDER_CRITICAL,
@@ -54,7 +54,7 @@ let obj = {
   success: null,
 };
 let obj2 = {
-  Icon: fn(7139).CircleErrorIcon,
+  Icon: fn(7140).CircleErrorIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
   border: nativeDefault.colors.INLINENOTICE_BORDER_CRITICAL,
@@ -75,27 +75,27 @@ let obj3 = {
   typeLabel: _modDef2340["7vL/d/"],
 };
 obj.info = {
-  Icon: fn(6138).CircleInformationIcon,
+  Icon: fn(6139).CircleInformationIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_INFO,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
   border: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
   typeLabel: _modDef2340.BReS7U,
 };
 let obj4 = {
-  Icon: fn(6138).CircleInformationIcon,
+  Icon: fn(6139).CircleInformationIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_INFO,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
   border: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
   typeLabel: _modDef2340.BReS7U,
 };
 obj.success = {
-  Icon: fn(7850).CircleCheckIcon,
+  Icon: fn(7851).CircleCheckIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_POSITIVE,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
   border: nativeDefault.colors.INLINENOTICE_BORDER_POSITIVE,
   typeLabel: _modDef2340["1MXXPf"],
 };
-const TextVariantsFlat = fn(5926).TextVariantsFlat;
+const TextVariantsFlat = fn(5927).TextVariantsFlat;
 let found = TextVariantsFlat.find((name) => "body-sm/normal" === name.name);
 let lineHeight;
 if (found != null) {
@@ -143,7 +143,7 @@ let closure_9 = createStyles.createStyles((arg0, height) => {
 createStyles = fn(5398);
 let obj8 = { stack: null, listItem: null, listItemText: null };
 let obj5 = {
-  Icon: fn(7850).CircleCheckIcon,
+  Icon: fn(7851).CircleCheckIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_POSITIVE,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
   border: nativeDefault.colors.INLINENOTICE_BORDER_POSITIVE,

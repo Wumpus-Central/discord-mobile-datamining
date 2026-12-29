@@ -8,7 +8,7 @@ import FavoritesGuildAnalytics from "../analytics/FavoritesGuildAnalytics.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const MAX_FAVORITE_CHANNELS = fn(5597).MAX_FAVORITE_CHANNELS;
+const MAX_FAVORITE_CHANNELS = fn(5598).MAX_FAVORITE_CHANNELS;
 const FAVORITES = fn(1071).FAVORITES;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -22,7 +22,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = noop.useCallback(() => {
-    closure_1(5834).hideActionSheet(analyticsLocations(11005).FAVORITES_UPSELL_SHEET_KEY);
+    closure_1(5835).hideActionSheet(analyticsLocations(11005).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
   let obj = { title: null, description: null, illustration: null, actions: null };
   const intl = analyticsLocations(1114).intl;
@@ -45,7 +45,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
     };
     openPremiumModalDefault(obj);
   };
-  items = [closure_6(analyticsLocations(5939).Button, obj4)];
+  items = [closure_6(analyticsLocations(5940).Button, obj4)];
   const obj5 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = analyticsLocations(1114).intl;
   obj5.text = intl4.string(_modDef4077.PprSsy);
@@ -54,8 +54,8 @@ export default function FavoritesGuildUpsellSheet(limit) {
     const result = FavoritesGuildAnalytics.setNextFavoritesGuildViewSource("upsell_modal");
     router_utils.transitionToGuild(FAVORITES);
   };
-  items[1] = closure_6(analyticsLocations(5939).Button, obj5);
+  items[1] = closure_6(analyticsLocations(5940).Button, obj5);
   obj3.children = items;
-  obj.actions = closure_7(analyticsLocations(6257).ButtonGroup, obj3);
+  obj.actions = closure_7(analyticsLocations(6258).ButtonGroup, obj3);
   return closure_6(analyticsLocations(11008).PromoSheet, obj);
 }

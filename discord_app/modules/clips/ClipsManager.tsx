@@ -147,8 +147,8 @@ let closure_26 = async function _probeHardware() {
     videoEncoders: closure_131_6,
   };
 };
-const getSystemAnalyticsInfo = fn(5617).getSystemAnalyticsInfo;
-const ClipsConstants = fn(6739);
+const getSystemAnalyticsInfo = fn(5618).getSystemAnalyticsInfo;
+const ClipsConstants = fn(6740);
 ({
   CLIPS_HARDWARE_CLASSIFICATION_VERSION: closure_15,
   CLIPS_DEFAULT_SETTINGS_VERSION: closure_16,
@@ -158,8 +158,8 @@ const ClipsConstants = fn(6739);
 } = ClipsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, RTCConnectionStates: closure_21 } = Constants);
-const StreamTypes = fn(5983).StreamTypes;
-const Features = fn(5602).Features;
+const StreamTypes = fn(5984).StreamTypes;
+const Features = fn(5603).Features;
 class ClipsManager extends tmp4 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

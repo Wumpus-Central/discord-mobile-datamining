@@ -30,10 +30,10 @@ import RTCRegionStore from "../../stores/RTCRegionStore.tsx";
 import RTCConnection from "../../lib/RTCConnection.tsx";
 
 require = fn;
-const getSystemAnalyticsInfo = fn(5617).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5618).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_14, MediaEngineHookTypes: closure_15, RTCConnectionStates: closure_16 } = Constants);
-Constants = fn(5602);
+Constants = fn(5603);
 ({ ExperimentFlags: closure_17, MediaEngineContextTypes: closure_18 } = Constants);
 let closure_19 = 5 * DurationsDefault.Millis.SECOND;
 let closure_20 = {
@@ -516,10 +516,10 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj2 = {};
-            const merged = Object.assign(self(16009)(desktopSource1));
+            const merged = Object.assign(self(16061)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj.track(constants.SOUNDSHARE_ATTACHED, obj2);
-            const tmp6 = self(16009);
+            const tmp6 = self(16061);
           }
         });
       }
@@ -550,14 +550,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj = {};
-            const merged = Object.assign(self(16009)(desktopSource1));
+            const merged = Object.assign(self(16061)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj3.track(constants.SOUNDSHARE_TRANSMITTING, obj);
             if (null != hookError.getHookError(constants2.SOUND)) {
               self(572).dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               const tmp13Result = self(572);
             }
-            const tmp16 = self(16009);
+            const tmp16 = self(16061);
           }
         });
       }
@@ -632,8 +632,8 @@ prototype["initializeEvents"] = function initializeEvents() {
               }
               if (!isOwner) {
                 const result = map.set(combined, true);
-                c0(5764).fireSurveyAction(c0(5777).SurveyActionTypes.STREAM_WATCH_STARTED);
-                const obj3 = c0(5764);
+                c0(5765).fireSurveyAction(c0(5778).SurveyActionTypes.STREAM_WATCH_STARTED);
+                const obj3 = c0(5765);
               }
               const streamAnalyticsProperties = closure_1_1.getStreamAnalyticsProperties();
               const obj7 = {
@@ -663,8 +663,8 @@ prototype["initializeEvents"] = function initializeEvents() {
               obj7.num_viewers = closure_1_1.analyticsContext.numViewers;
               obj7.time_connected_to_first_frame_delivered = closure_1_1.getDuration();
               const obj4 = self(1259);
-              const obj6 = c0(5606);
-              obj7.time_total_to_first_frame = c0(5606).now() - closure_1_1.getCreatedTime();
+              const obj6 = c0(5607);
+              obj7.time_total_to_first_frame = c0(5607).now() - closure_1_1.getCreatedTime();
               let NumberResult = null;
               if (undefined !== remoteVideoStreamCreatedTimestamp.remoteVideoStreamCreatedTimestamp) {
                 NumberResult = null;
@@ -750,7 +750,7 @@ prototype["initializeEvents"] = function initializeEvents() {
               }
               obj7.time_remote_user_to_first_frame_decrypted = NumberResult6;
               obj4.track(constants.RECEIVER_FIRST_FRAME_DELIVERED, obj7);
-              const nowResult = c0(5606).now();
+              const nowResult = c0(5607).now();
             }
           },
         );
@@ -879,7 +879,7 @@ prototype["initializeEvents"] = function initializeEvents() {
       };
       let tmp4 = arg3;
       if (senderUserId === id) {
-        tmp4 = self(5805)("StreamRTCConnection", guildId, arg3, maxFrameRate);
+        tmp4 = self(5806)("StreamRTCConnection", guildId, arg3, maxFrameRate);
       }
       obj2.maxResolution = tmp4;
       obj2.maxFrameRate = maxFrameRate;

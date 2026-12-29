@@ -229,7 +229,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "t", message_id: "code", stage_instance_id: "add", guild_id: "Button", guild_scheduled_event_id: "_desired", user_id: "marginBottom", email_token: "exports", application_id: "application", entrypoint: "Error", widget_id: "spriteIndex" };
+  let obj2 = { channel_id: "t", message_id: "code", stage_instance_id: "onPress", guild_id: "", guild_scheduled_event_id: "fileFinishedImporting", user_id: "Icon", email_token: "AnalyticEvents", application_id: "AnalyticEvents", entrypoint: "AnalyticEvents", widget_id: "unicodeVersion" };
   obj.language = str;
   obj.breadcrumbs = arr.map((nodeRef) => nodeRef.nodeRef);
   obj.elements = arr.reduce((acc, item) => {
@@ -458,7 +458,7 @@ export function submitReport(language, name, arr) {
       }, {});
       let tmp14 = null;
       if (name.name === tmp4(8497).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "tag", message_id: "code", guild_id: "default" };
+        let obj2 = { channel_id: "t", message_id: "code", guild_id: "constructor" };
         obj4 = {};
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);
@@ -519,7 +519,7 @@ export function submitReport(language, name, arr) {
       nextPromise = HTTP.post(request1);
     }
     resolved = nextPromise.then((result) => {
-      QualtricsActionCreatorsDefault.fireSurveyAction(obj4(5777).SurveyActionTypes.REPORT_SUBMITTED);
+      QualtricsActionCreatorsDefault.fireSurveyAction(obj4(5778).SurveyActionTypes.REPORT_SUBMITTED);
       return result;
     });
   }

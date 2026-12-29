@@ -17,9 +17,9 @@ export function showSharePreparingModal(onCancel) {
           _true = true;
           const _clearTimeout = clearTimeout;
           clearTimeout(dependencyMap);
-          _true(5973).popWithKey(SHARE_PREPARING_MODAL_KEY);
+          _true(5974).popWithKey(SHARE_PREPARING_MODAL_KEY);
           onCancel();
-          const obj = _true(5973);
+          const obj = _true(5974);
         }
       },
     };
@@ -31,9 +31,9 @@ export function showSharePreparingModal(onCancel) {
             _true = true;
             const _clearTimeout = clearTimeout;
             clearTimeout(dependencyMap);
-            _true(5973).popWithKey(SHARE_PREPARING_MODAL_KEY);
+            _true(5974).popWithKey(SHARE_PREPARING_MODAL_KEY);
             onCancel();
-            const obj = _true(5973);
+            const obj = _true(5974);
           }
         },
       },
@@ -41,8 +41,8 @@ export function showSharePreparingModal(onCancel) {
       { animation: "fade", presentation: "transparentModal" },
     ).then(() => {
       if (_true) {
-        _true(5973).popWithKey(SHARE_PREPARING_MODAL_KEY);
-        const obj = _true(5973);
+        _true(5974).popWithKey(SHARE_PREPARING_MODAL_KEY);
+        const obj = _true(5974);
       }
     });
   }, 1000);

@@ -124,7 +124,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(7834)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)(analyticsSource).analyticsLocations;
   items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -142,7 +142,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged1 = Object.assign(merged);
   const items1 = [
     closure_7(analyticsSource(1189).Icon, {
-      source: analyticsLocations(15311),
+      source: analyticsLocations(15365),
       size: analyticsSource(1189).IconSizes.LARGE,
     }),
     ,
@@ -155,7 +155,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   };
   const intl = analyticsSource(1114).intl;
   obj3.children = intl.string(analyticsSource(1114).t.pWG4ze);
-  items1[1] = closure_7(analyticsSource(5925).Text, obj3);
+  items1[1] = closure_7(analyticsSource(5926).Text, obj3);
   items1[2] = closure_7(analyticsSource(8956).NewBadge, { style: tmp2.newIcon });
   obj.children = items1;
   return closure_8(EditCollectibleListItem, obj);

@@ -1,6 +1,6 @@
 // discord_app/design/components/Sheet/native/PromoSheet.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import useMeasuredLayoutDefault from "../../../../modules/screen/native/useMeasuredLayout.tsx";
 import _objectWithoutProperties from "../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -48,9 +48,9 @@ export function PromoSheet(actions) {
   actions = actions.actions;
   ({ title, children } = actions);
   const tmp = _objectWithoutProperties(actions, closure_3);
-  const token = gradientColor(5916).useToken(nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND);
-  let obj = gradientColor(5916);
-  const bottomSheetBottomInset = gradientColor(7818).useBottomSheetBottomInset();
+  const token = gradientColor(5917).useToken(nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND);
+  let obj = gradientColor(5917);
+  const bottomSheetBottomInset = gradientColor(7819).useBottomSheetBottomInset();
   const tmp7 = useMeasuredLayoutDefault();
   let num = tmp7.height;
   ({ ref, onLayout } = tmp7);
@@ -103,7 +103,7 @@ export function PromoSheet(actions) {
     obj5.style = tmp8Result.footerFade;
     const items3 = [closure_7(tmp4Result, obj5)];
     const obj6 = { style: tmp8Result.footer, children: null };
-    const items4 = [actions, closure_7(gradientColor(7575).NavScrim, {})];
+    const items4 = [actions, closure_7(gradientColor(7576).NavScrim, {})];
     obj6.children = items4;
     items3[1] = closure_8(View, obj6);
     obj4.children = items3;
@@ -125,7 +125,7 @@ export function PromoSheet(actions) {
   }
   const items5 = [tmp11Result, ,];
   const items6 = [
-    closure_7(gradientColor(5925).Heading, {
+    closure_7(gradientColor(5926).Heading, {
       variant: "heading-xl/semibold",
       color: "mobile-text-heading-primary",
       style: tmp8Result.title,
@@ -140,13 +140,13 @@ export function PromoSheet(actions) {
       style: tmp8Result.description,
       children: description,
     };
-    tmp11Result2 = closure_7(gradientColor(5925).Text, obj10);
+    tmp11Result2 = closure_7(gradientColor(5926).Text, obj10);
   }
   const obj11 = { spacing: 24, children: null };
   items6[1] = tmp11Result2;
-  items5[1] = closure_8(gradientColor(5924).Stack, { children: items6 });
+  items5[1] = closure_8(gradientColor(5925).Stack, { children: items6 });
   items5[2] = children;
   obj11.children = items5;
-  obj3.children = closure_8(gradientColor(5924).Stack, obj11);
-  return closure_7(gradientColor(7818).BottomSheet, obj3);
+  obj3.children = closure_8(gradientColor(5925).Stack, obj11);
+  return closure_7(gradientColor(7819).BottomSheet, obj3);
 }

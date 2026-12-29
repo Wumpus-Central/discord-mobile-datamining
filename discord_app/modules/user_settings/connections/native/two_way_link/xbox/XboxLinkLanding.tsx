@@ -26,7 +26,7 @@ export default function XboxLinkLanding() {
     const obj = { label: null, icon: null };
     const intl = navigation(1114).intl;
     obj.label = intl.string(navigation(1114).t.ihQXsb);
-    obj.icon = navigation(6991).VoiceNormalIcon;
+    obj.icon = navigation(6992).VoiceNormalIcon;
     items = [obj, , ,];
     const obj2 = { label: null, icon: null };
     const intl2 = navigation(1114).intl;
@@ -36,7 +36,7 @@ export default function XboxLinkLanding() {
     const obj3 = { label: null, icon: null };
     const intl3 = navigation(1114).intl;
     obj3.label = intl3.string(navigation(1114).t.xqVY3p);
-    obj3.icon = navigation(6979).GroupIcon;
+    obj3.icon = navigation(6980).GroupIcon;
     items[2] = obj3;
     const obj4 = { label: null, icon: null };
     const intl4 = navigation(1114).intl;

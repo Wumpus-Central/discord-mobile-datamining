@@ -75,8 +75,8 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14792).terminate();
-        const obj = closure_1_1(14792);
+        closure_1_1(14851).terminate();
+        const obj = closure_1_1(14851);
         closure_1_1(10137).setHidden(false);
         const obj2 = closure_1_1(10137);
         if (!obj3.isModalOpen(closure_1_31)) {
@@ -529,9 +529,9 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ChannelCallModalTsx9);
   let tmp66 = null;
   if (null != stateFromStores) {
-    const obj9 = { value: tmp12Result(tmp12(7861).CHANNEL_CALL).analyticsLocations, children: null };
+    const obj9 = { value: tmp12Result(tmp12(7862).CHANNEL_CALL).analyticsLocations, children: null };
     const obj10 = { gesture: null, children: null };
-    const Gesture = tmp(7189).Gesture;
+    const Gesture = tmp(7190).Gesture;
     obj10.gesture = Gesture.Exclusive(withRefResult, result1);
     const obj11 = { style: animatedStyle, children: null };
     const obj12 = { value: tmp65, children: null };
@@ -540,10 +540,10 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(11361).VoiceChatNavigationContext.Provider, obj12);
+    obj11.children = closure_16(tmp(11360).VoiceChatNavigationContext.Provider, obj12);
     obj10.children = closure_15(tmp12(1662).View, obj11);
-    obj9.children = closure_15(tmp(7189).GestureDetector, obj10);
-    tmp66 = closure_15(tmp(7834).AnalyticsLocationProvider, obj9);
+    obj9.children = closure_15(tmp(7190).GestureDetector, obj10);
+    tmp66 = closure_15(tmp(7835).AnalyticsLocationProvider, obj9);
   }
   return tmp66;
 });

@@ -7,7 +7,7 @@ const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, NOOP: closure_6 } = Constants);
-const NotificationPermissionConstants = fn(13843);
+const NotificationPermissionConstants = fn(13911);
 ({
   EventActionLocation: metroImportDefault,
   EventActionType: closure_8,
@@ -43,7 +43,7 @@ const result = size.fileFinishedImporting(
 
 export default function NotificationPermissionSettingsHeader() {
   const tmp = closure_13();
-  canSeePushNotificationNudge = canSeePushNotificationNudge(13844).useCanSeePushNotificationNudge();
+  canSeePushNotificationNudge = canSeePushNotificationNudge(13912).useCanSeePushNotificationNudge();
   items = [canSeePushNotificationNudge];
   const effect = noop.useEffect(() => {
     if (canSeePushNotificationNudge) {
@@ -58,26 +58,26 @@ export default function NotificationPermissionSettingsHeader() {
     const obj4 = { style: tmp.cardContent, children: null };
     const obj5 = { style: tmp.iconCircle, children: null };
     const obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    obj5.children = closure_11(tmp2(11353).BellSlashIcon, obj6);
+    obj5.children = closure_11(tmp2(11352).BellSlashIcon, obj6);
     const items1 = [closure_11(View, obj5), , ,];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: null };
     const intl = tmp2(1114).intl;
     obj7.children = intl.string(tmp2(1114).t.MUwOvc);
-    items1[1] = closure_11(tmp2(5925).Text, obj7);
+    items1[1] = closure_11(tmp2(5926).Text, obj7);
     const obj8 = { variant: "body-sm/medium", style: tmp.body, color: "text-muted", children: null };
     const intl2 = tmp2(1114).intl;
     obj8.children = intl2.string(tmp2(1114).t.G4uKoe);
-    items1[2] = closure_11(tmp2(5925).Text, obj8);
+    items1[2] = closure_11(tmp2(5926).Text, obj8);
     const obj9 = { style: { alignSelf: "stretch" }, children: null };
     const obj10 = { variant: "primary", text: null, onPress: null };
     const intl3 = tmp2(1114).intl;
     obj10.text = intl3.string(tmp2(1114).t["5xWOXv"]);
     obj10.onPress = tmp6;
-    obj9.children = closure_11(tmp2(5939).Button, obj10);
+    obj9.children = closure_11(tmp2(5940).Button, obj10);
     items1[3] = closure_11(View, obj9);
     obj4.children = items1;
     obj3.children = closure_12(View, obj4);
-    obj2.children = closure_11(tmp2(7024).Card, obj3);
+    obj2.children = closure_11(tmp2(7025).Card, obj3);
     tmp7 = closure_11(View, obj2);
   }
   return tmp7;

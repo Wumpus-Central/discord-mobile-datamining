@@ -1,8 +1,8 @@
 // discord_app/modules/app_channels/native/closeAndExitAppChannel.tsx
 import router_utils from "../../routing/router_utils.tsx";
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
-import useAppChannelClosed from "../useAppChannelClosed.tsx";
 import closeFrameDefault from "../../frames/closeFrame.tsx";
+import useAppChannelClosed from "../useAppChannelClosed.tsx";
 import getAppChannelExitDestinationDefault from "../getAppChannelExitDestination.tsx";
 import FramesStore from "../../frames/FramesStore.tsx";
 import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";

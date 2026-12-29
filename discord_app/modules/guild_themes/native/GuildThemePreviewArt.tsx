@@ -1,7 +1,7 @@
 // discord_app/modules/guild_themes/native/GuildThemePreviewArt.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import GuildThemePresets from "../GuildThemePresets.tsx";
-import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05953_LinearGradient.js";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
 import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

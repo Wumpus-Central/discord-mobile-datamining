@@ -562,8 +562,8 @@ function BountiesModalContentWithAppStore(arg0) {
   return closure_16(height(sharedValue[38]).BountyVideoEndAppStoreProvider, obj2);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6271).BOUNTY_ORB_AMOUNT;
-const BountiesModalConstants = fn(17556);
+const BOUNTY_ORB_AMOUNT = fn(6272).BOUNTY_ORB_AMOUNT;
+const BountiesModalConstants = fn(17604);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_9, getBountyVideoEndPeekTargetScale: closure_10 } =
   BountiesModalConstants);
 const Constants = fn(1071);

@@ -317,7 +317,7 @@ function CurrentUserVoiceSettings(channel) {
     if (stateFromStores) {
       let MicrophoneIcon = tmp2(9523).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(13140).MicrophoneIcon;
+      MicrophoneIcon = tmp2(13212).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;
@@ -325,11 +325,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7886).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7886).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7887).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7887).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7886), obj4);
-    const tmp6Result = trackUserProfileAction(7886);
+    closure_13(trackUserProfileAction(7887), obj4);
+    const tmp6Result = trackUserProfileAction(7887);
   }
   return tmp8;
 }
@@ -337,7 +337,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, VideoToggleState: closure_10 } = Constants);
 const Permissions = fn(1082).Permissions;
-const maxValue = fn(5602).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+const maxValue = fn(5603).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 const createStyles = fn(5398);

@@ -18,7 +18,7 @@ import MessageStore from "../../../../stores/MessageStore.tsx";
 require = fn;
 let closure_7 = fn(5403).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
-let maxLength = fn(11956).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+let maxLength = fn(11955).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);

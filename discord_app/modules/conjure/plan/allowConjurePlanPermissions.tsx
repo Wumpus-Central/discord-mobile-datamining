@@ -156,7 +156,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                             const str3 = bot_permissions.reduce((acc, item) => {
-                              const result = closure_2_0(19771).conjurePlanPermissionFlag(item);
+                              const result = closure_2_0(19809).conjurePlanPermissionFlag(item);
                               let addResult = acc;
                               if (null != result) {
                                 addResult = acc;
@@ -180,7 +180,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             return result;
                           }
-                          obj5 = closure_0(7989);
+                          obj5 = closure_0(7990);
                           tmp9 = closure_0;
                         }
                       }

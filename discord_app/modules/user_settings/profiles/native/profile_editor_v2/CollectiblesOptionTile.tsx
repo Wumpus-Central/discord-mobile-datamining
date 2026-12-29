@@ -119,7 +119,7 @@ export function CollectiblesOptionTile(onSelect) {
     obj4.style = items4;
     items3[1] = closure_5(View, obj4);
     obj3.children = items3;
-    const items5 = [closure_6(isSelected(7031).PressableHighlight, obj3)];
+    const items5 = [closure_6(isSelected(7032).PressableHighlight, obj3)];
     let tmp16Result = null;
     if (null != icon) {
       const obj5 = { style: tmp.badge, pointerEvents: "none", children: null };
@@ -133,7 +133,7 @@ export function CollectiblesOptionTile(onSelect) {
     obj2.children = items5;
     return closure_6(View, obj2);
   } else if ("locked" === badge) {
-    const obj8 = { icon: isSelected(6985).LockIcon, label: null };
+    const obj8 = { icon: isSelected(6986).LockIcon, label: null };
     const intl = isSelected(1114).intl;
     obj8.label = intl.string(isSelected(1114).t.Ac5fm1);
   } else if ("nitro" === badge) {

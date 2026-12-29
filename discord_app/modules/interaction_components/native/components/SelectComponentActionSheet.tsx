@@ -73,10 +73,10 @@ function SelectionHeader(renderIcon) {
     };
     const intl3 = tmp6(1114).intl;
     obj3.text = intl3.string(tmp6(1114).t.XqMe3N);
-    tmp5Result = closure_8(tmp6(5939).Button, obj3);
+    tmp5Result = closure_8(tmp6(5940).Button, obj3);
   }
   obj.trailing = tmp5Result;
-  const children = [closure_8(renderIcon(7817).BottomSheetTitleHeader, obj)];
+  const children = [closure_8(renderIcon(7818).BottomSheetTitleHeader, obj)];
   let tmp5Result4 = null;
   if (null != onQueryChange) {
     tmp5Result4 = null;
@@ -212,7 +212,7 @@ function SelectionOptionItem(item) {
   return React5(TableRow.TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_7 = fn(7819).ACTION_SHEET_START_HEIGHT_RATIO;
+let closure_7 = fn(7820).ACTION_SHEET_START_HEIGHT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

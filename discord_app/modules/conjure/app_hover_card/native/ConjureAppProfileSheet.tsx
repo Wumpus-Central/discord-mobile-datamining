@@ -4,8 +4,6 @@ import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/Actio
 import conjureSharedProjectSurfaces from "../../share/conjureSharedProjectSurfaces.tsx";
 import useConjureSharedProjectFrameDefault from "../../share/useConjureSharedProjectFrame.tsx";
 import openConjureAppProfileSheet from "openConjureAppProfileSheet.tsx";
-import useConjureProjectPeople from "../../projects/useConjureProjectPeople.tsx";
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import SelectedChannelStore from "../../../../stores/SelectedChannelStore.tsx";
 
@@ -26,6 +24,9 @@ function ReadyProfileSheetContent(arg0) {
   }
   const tmp5 = useConjureSharedProjectFrameDefault(shared.project, shared.application, { guildId, channelId });
   _require = tmp5;
+  const tmp = closure_8();
+  const conjureProjectPeople = require("useConjureProjectPeople").useConjureProjectPeople(shared.project);
+  ({ creator, originalCreator } = conjureProjectPeople);
   importDefault = noop.useRef(false);
   items = [tmp5];
   const effect = noop.useEffect(() => {
@@ -40,50 +41,48 @@ function ReadyProfileSheetContent(arg0) {
     }
   }, items);
   if (null != tmp5) {
-    let obj = {
-      style: tmp.state,
-      children: closure_6(require("ActivityIndicator/ActivityIndicator").ActivityIndicator, {}),
-    };
-    let tmp10 = closure_6(View, obj);
+    const obj2 = { style: tmp.state, children: closure_6(tmp6(6868).ActivityIndicator, {}) };
+    let tmp14Result = closure_6(View, obj2);
   } else {
-    const obj2 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: null };
-    const obj3 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    const items1 = [closure_6(tmp3(12844), obj3)];
-    const obj4 = {
+    const obj3 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: null };
+    const obj4 = { shared, guildId, channelId, ticket, onClose: hideSheet };
+    const items1 = [closure_6(tmp3(12921), obj4)];
+    const obj5 = {
       application: shared.application,
       coverURL: null,
       onCoverError,
       onClose: hideSheet,
       types: [],
       hasFullDescription: true,
+      originalCreator: null,
       actions: null,
       footer: null,
     };
-    const obj5 = { spacing: tmp3(575).space.PX_16, children: null };
-    const obj6 = { shared };
-    const items2 = [closure_6(require("ConjureRecipientFrame").ConjureShareIncludes, obj6)];
-    const obj7 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
-    items2[1] = closure_6(tmp3(12864), obj7);
-    obj5.children = items2;
-    obj4.actions = closure_7(require("Stack/Stack").Stack, obj5);
-    const obj8 = { project: shared.project, guildId };
-    obj4.footer = closure_6(Creator, obj8);
-    items1[1] = closure_6(tmp3(12840), obj4);
-    obj2.children = items1;
-    tmp10 = closure_7(View, obj2);
-    const tmp3Result = tmp3(12840);
+    let tmp17Result = null;
+    if (null != originalCreator) {
+      const obj6 = { originalCreator, guildId, onClose: hideSheet };
+      tmp17Result = closure_6(tmp6(12937).ConjureAppOriginalCreator, obj6);
+    }
+    obj5.originalCreator = tmp17Result;
+    const obj7 = { spacing: tmp3(575).space.PX_16, children: null };
+    const obj8 = { shared };
+    const items2 = [closure_6(tmp6(12921).ConjureShareIncludes, obj8)];
+    const obj9 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
+    items2[1] = closure_6(tmp3(12938), obj9);
+    obj7.children = items2;
+    obj5.actions = closure_7(tmp6(5925).Stack, obj7);
+    let tmp17Result2 = null;
+    if (null != creator) {
+      const obj10 = { creator, isCopy: null != originalCreator, guildId, onClose: hideSheet };
+      tmp17Result2 = closure_6(tmp3(12937), obj10);
+    }
+    obj5.footer = tmp17Result2;
+    items1[1] = closure_6(tmp3(12916), obj5);
+    obj3.children = items1;
+    tmp14Result = closure_7(View, obj3);
+    const tmp3Result = tmp3(12916);
   }
-  return tmp10;
-}
-function Creator(arg0) {
-  ({ project, guildId } = arg0);
-  const creator = useConjureProjectPeople.useConjureProjectPeople(project).creator;
-  let tmp2 = null;
-  if (null != creator) {
-    const obj2 = { creator, guildId, onClose: hideSheet };
-    tmp2 = timestampProducer(ConjureAppProfileCreatorDefault, obj2);
-  }
-  return tmp2;
+  return tmp14Result;
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

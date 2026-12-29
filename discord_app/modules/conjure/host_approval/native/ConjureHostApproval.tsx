@@ -123,7 +123,7 @@ export function ConjureAllowedHostsSetting(projectId) {
       intl = intl(1114).intl;
       stringResult = intl.string(_modDef4499.AweHIi);
       obj3.label = stringResult;
-      let mapped = closure_4(intl(7022).TableRow, obj3);
+      let mapped = closure_4(intl(7023).TableRow, obj3);
     } else {
       mapped = conjureAllowedHosts.map((label) => {
         closure_0 = label;
@@ -136,12 +136,12 @@ export function ConjureAllowedHostsSetting(projectId) {
         obj2.onPress = function onPress() {
           return ConjureHostApproval.removeAllowedHost(projectId, closure_0);
         };
-        obj.trailing = closure_1_4(projectId(5939).Button, obj2);
-        return closure_1_4(projectId(7022).TableRow, obj, label);
+        obj.trailing = closure_1_4(projectId(5940).Button, obj2);
+        return closure_1_4(projectId(7023).TableRow, obj, label);
       });
     }
     obj2.children = mapped;
-    closure_4(intl(7113).TableRowGroup, obj2);
+    closure_4(intl(7114).TableRowGroup, obj2);
   }
   let obj = projectId(8064);
 }

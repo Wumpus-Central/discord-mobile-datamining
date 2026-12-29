@@ -126,7 +126,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       helpArticle = coachmarkComponent.helpArticle;
     }
   }
-  const helpArticleLinkProps = markAsDismissed(14443).getHelpArticleLinkProps(helpArticle, "");
+  const helpArticleLinkProps = markAsDismissed(14507).getHelpArticleLinkProps(helpArticle, "");
   url = undefined;
   if (helpArticleLinkProps != null) {
     url = helpArticleLinkProps.url;
@@ -149,7 +149,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       obj5.source = obj6;
       obj5.style = tmp.imageShared;
       obj5.enableAnimation = !stateFromStores;
-      tmp23Result = closure_11(tmp11(6121), obj5);
+      tmp23Result = closure_11(tmp11(6122), obj5);
     }
     const items4 = [tmp23Result, , ,];
     if (enabled) {
@@ -167,7 +167,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       color: "mobile-text-heading-primary",
       children: coachmarkComponent.header,
     };
-    const items5 = [closure_11(markAsDismissed(5925).Heading, obj9)];
+    const items5 = [closure_11(markAsDismissed(5926).Heading, obj9)];
     const obj10 = { style: tmp.text, variant: "body-md/normal", color: "text-default", children: null };
     const items6 = [coachmarkComponent.body];
     let tmp24Result = null != helpArticleLinkProps;
@@ -180,25 +180,25 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
         onPress: tmp21,
         children: helpArticleLinkProps.linkText,
       };
-      const items7 = [" ", closure_11(markAsDismissed(5925).Text, obj12)];
+      const items7 = [" ", closure_11(markAsDismissed(5926).Text, obj12)];
       obj11.children = items7;
       tmp24Result = closure_13(closure_12, obj11);
     }
     items6[1] = tmp24Result;
     obj10.children = items6;
-    items5[1] = closure_13(markAsDismissed(5925).Text, obj10);
+    items5[1] = closure_13(markAsDismissed(5926).Text, obj10);
     obj8.children = items5;
     items4[2] = closure_13(closure_4, obj8);
     const obj13 = { grow: true, icon: null, text: null, onPress: null };
     const obj14 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj13.icon = closure_11(markAsDismissed(13092).GiftIcon, obj14);
+    obj13.icon = closure_11(markAsDismissed(13164).GiftIcon, obj14);
     const intl = markAsDismissed(1114).intl;
     obj13.text = intl.string(markAsDismissed(1114).t.Ve9Ge6);
     obj13.onPress = callback;
-    items4[3] = closure_11(markAsDismissed(5939).Button, obj13);
+    items4[3] = closure_11(markAsDismissed(5940).Button, obj13);
     obj4.children = items4;
     obj3.children = closure_13(closure_4, obj4);
-    tmp23Result2 = closure_11(markAsDismissed(7818).BottomSheet, obj3);
+    tmp23Result2 = closure_11(markAsDismissed(7819).BottomSheet, obj3);
   }
   return tmp23Result2;
 }

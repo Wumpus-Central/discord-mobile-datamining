@@ -2,7 +2,7 @@
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import EmojiDefault from "../../../emojis/native/Emoji.tsx";
-import _modDef11566 from "../../../../../_runtime/metro/11566__.js";
+import _modDef11565 from "../../../../../_runtime/metro/11565__.js";
 import useEmojiByIdOrName from "../../useEmojiByIdOrName.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -32,7 +32,7 @@ export default function EmojiIcon(size) {
       const obj2 = { resizeMode: "contain", style: null, source: null };
       size = { width: num, height: num };
       obj2.style = size;
-      obj2.source = _modDef11566;
+      obj2.source = _modDef11565;
       tmp4 = jsx(FastImageDefault, { resizeMode: "contain", style: null, source: null });
     }
     let tmp8Result = tmp4;

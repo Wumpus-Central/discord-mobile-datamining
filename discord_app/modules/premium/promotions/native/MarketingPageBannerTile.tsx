@@ -110,11 +110,11 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14443).useFormatStringWithCommonPremiumParams(
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14507).useFormatStringWithCommonPremiumParams(
     bannerFields.body,
   );
-  const tmp4Result = helpArticleLinkProps(14443);
-  helpArticleLinkProps = helpArticleLinkProps(14443).getHelpArticleLinkProps(
+  const tmp4Result = helpArticleLinkProps(14507);
+  helpArticleLinkProps = helpArticleLinkProps(14507).getHelpArticleLinkProps(
     bannerFields.helpArticle,
     bannerFields.helpArticleId,
   );
@@ -134,7 +134,7 @@ export default function MarketingPageBannerTile(bannerFields) {
   }
   const items2 = [
     tmp14Result,
-    closure_4(helpArticleLinkProps(5925).Text, {
+    closure_4(helpArticleLinkProps(5926).Text, {
       color: "mobile-text-heading-primary",
       variant: "body-lg/semibold",
       children: bannerFields.header,
@@ -154,11 +154,11 @@ export default function MarketingPageBannerTile(bannerFields) {
       },
       children: helpArticleLinkProps.linkText,
     };
-    tmp14Result3 = closure_4(tmp4(5925).Text, obj10);
+    tmp14Result3 = closure_4(tmp4(5926).Text, obj10);
   }
   items3[2] = tmp14Result3;
   obj9.children = items3;
-  items2[2] = closure_5(helpArticleLinkProps(5925).Text, obj9);
+  items2[2] = closure_5(helpArticleLinkProps(5926).Text, obj9);
   let tmp14Result4 = null != bannerFields.button;
   if (tmp14Result4) {
     const obj11 = { style: tmp.ctaButton, children: null };

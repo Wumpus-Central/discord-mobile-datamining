@@ -253,7 +253,7 @@ function ThemePicker(defaultIndex) {
   [tmp12, c13] = noop.useState(str);
   const tmp8Result = _slicedToArray(noop.useState(str), 2);
   closure_14 = tmp14;
-  const headerHeight = require("../../../../../_runtime/metro/07057__.js").useHeaderHeight();
+  const headerHeight = require("../../../../../_runtime/metro/07058__.js").useHeaderHeight();
   const tmp15 = useMeasuredLayoutDefault();
   const width = tmp15.width;
   let num = 0;
@@ -263,7 +263,7 @@ function ThemePicker(defaultIndex) {
   }
   const memo = obj2.useMemo(getSegmentedControlItems, []);
   const memo1 = obj2.useMemo(() => closure_21.findIndex((item) => item === theme.theme), []);
-  const tmp3Result = require("../../../../../_runtime/metro/07057__.js");
+  const tmp3Result = require("../../../../../_runtime/metro/07058__.js");
   items = [themeIndex];
   stateFromStores = require("useStateFromStores").useStateFromStores(items, () =>
     closure_0(_undefined2[26]).isThemeLight(first.systemTheme) ? activeIndex.LIGHT : activeIndex.DARK,
@@ -837,7 +837,7 @@ function ThemePicker(defaultIndex) {
           stringResult = intl.string(closure_0(1114).t.XAS5Pi);
         }
         obj.children = stringResult;
-        return obj4(closure_0(5925).Text, obj);
+        return obj4(closure_0(5926).Text, obj);
       },
       headerTitleAlign: "center",
       headerRight: null,
@@ -896,7 +896,7 @@ function ThemePicker(defaultIndex) {
       hasOnyxNux,
       onThemeSelected: callback4,
     };
-    let tmp62 = obj4(tmp6(17906), obj5);
+    let tmp62 = obj4(tmp6(17920), obj5);
     let tmp63 = obj4;
   } else {
     let tmp58;
@@ -917,7 +917,7 @@ function ThemePicker(defaultIndex) {
     obj9.style = items16;
     let intl = tmp3(1114).intl;
     obj9.children = intl.string(tmp3(1114).t.d5Gu9A);
-    items15[1] = obj4(tmp3(5925).Text, obj9);
+    items15[1] = obj4(tmp3(5926).Text, obj9);
     obj6.children = items15;
     tmp62 = first1(c6, obj6);
     tmp63 = obj4;
@@ -940,7 +940,7 @@ function ThemePicker(defaultIndex) {
     }
     _undefined(str);
   }, items17);
-  const memo3 = obj2.useMemo(tmp6(17916), []);
+  const memo3 = obj2.useMemo(tmp6(17930), []);
   const obj10 = {
     themes: mobileThemes,
     themeIndex,
@@ -955,8 +955,8 @@ function ThemePicker(defaultIndex) {
     result = isPreview;
   }
   if (result) {
-    result = tmp3(16471).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
-    const tmp3Result16 = tmp3(16471);
+    result = tmp3(16522).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
+    const tmp3Result16 = tmp3(16522);
   }
   obj10.isNitroLocked = result;
   const tmp63Result = tmp63(SettingsAppearanceChannelListDefault, obj10);
@@ -970,7 +970,7 @@ function ThemePicker(defaultIndex) {
   let tmp63Result2 = null;
   if ("nitro" === themeSelector) {
     const obj12 = { themes: mobileThemes, themeIndex, isDimmed: true };
-    tmp63Result2 = tmp63(tmp6(17937), obj12);
+    tmp63Result2 = tmp63(tmp6(17951), obj12);
   }
   const items19 = [tmp63Result2];
   const items20 = [tmp.container, ,];

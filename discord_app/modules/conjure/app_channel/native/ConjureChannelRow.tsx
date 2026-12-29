@@ -11,91 +11,93 @@ require = fn;
 const View = fn(17).View;
 const Routes = fn(1071).Routes;
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
-const jsx = fn(21).jsx;
+const jsxProd = fn(21);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
-const obj2 = {
+let obj2 = {
   container: {
-    marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(5963).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: nativeDefault.space.PX_8,
     borderRadius: nativeDefault.radii.md,
   },
-  badge: null,
+  trailing: null,
 };
-let obj3 = {
-  marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL,
+const obj3 = {
+  marginVertical: fn(5963).CHANNEL_MARGIN_VERTICAL,
   marginHorizontal: nativeDefault.space.PX_8,
   borderRadius: nativeDefault.radii.md,
 };
-obj2.badge = { paddingStart: nativeDefault.space.PX_4 };
-let closure_8 = createStyles.createStyles(obj2);
+obj2.trailing = {
+  flexDirection: "row",
+  alignItems: "center",
+  gap: nativeDefault.space.PX_6,
+  paddingStart: nativeDefault.space.PX_4,
+};
+let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/native/ConjureChannelRow.tsx");
 
 export default function ConjureChannelRow(arg0) {
   ({ guild, selected } = arg0);
-  const tmp = closure_8();
+  const tmp = closure_9();
   const id = guild.id;
   items = [id];
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.CONJURE_PROJECT));
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
-  if (true === selected) {
-    let DEFAULT = id(13802).ChannelModes.SELECTED;
-    let tmp7 = id;
-  } else {
-    const ChannelModes = id(13802).ChannelModes;
-    if (hasUnread) {
-      DEFAULT = ChannelModes.UNREAD_IMPORTANT;
-      tmp7 = tmp6;
-    } else {
-      DEFAULT = ChannelModes.DEFAULT;
-      tmp7 = tmp6;
-    }
-  }
-  const intl = tmp7(1114).intl;
   const tmp5 = useConjureGuildUnreadSummaryDefault(id);
-  const result = tmp7(18968).isConjureStaffOnlyServer(guild);
+  const conjureServerOtherActiveUsers = id(18982).useConjureServerOtherActiveUsers(id);
+  if (true === selected) {
+    let SELECTED = tmp6(13870).ChannelModes.SELECTED;
+  } else {
+    const ChannelModes = tmp6(13870).ChannelModes;
+    SELECTED = hasUnread ? ChannelModes.UNREAD_IMPORTANT : ChannelModes.DEFAULT;
+  }
+  const intl = tmp6(1114).intl;
+  const obj = id(18982);
+  const result = id(18984).isConjureStaffOnlyServer(guild);
   const tmp3Result = _modDef4499;
   const stringResult = intl.string(result ? tmp3Result["4orqSc"] : tmp3Result.uk6jhJ);
-  const obj = {
+  const tmp6Result = id(18984);
+  const result1 = id(18983).formatConjureActiveUsersAriaLabel(conjureServerOtherActiveUsers);
+  let combined = stringResult;
+  if (null != result1) {
+    const _HermesInternal = HermesInternal;
+    combined = "" + stringResult + ", " + result1;
+  }
+  const obj2 = {
     onPress: callback,
     style: tmp.container,
     accessible: true,
     accessibilityRole: "button",
-    accessibilityLabel: stringResult,
+    accessibilityLabel: combined,
     accessibilityState: { selected },
-    mode: DEFAULT,
+    mode: SELECTED,
     unread: hasUnread,
     name: null,
     icon: null,
     channelInfo: null,
   };
-  const tmp7Result = tmp7(18968);
-  obj.name = jsx(tmp7(13802).BaseChannelName, { name: stringResult, mode: DEFAULT });
+  const tmp6Result2 = id(18983);
+  obj2.name = closure_7(id(13870).BaseChannelName, { name: stringResult, mode: SELECTED });
   const tmp3Result2 = BaseChannelItemDefault;
-  obj.icon = jsx(tmp7(13802).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(11147).MagicWandIcon });
-  let tmp12Result = null;
-  if (badgeCount > 0) {
-    const obj3 = { style: tmp.badge, children: null };
-    const obj4 = { value: badgeCount };
-    obj3.children = jsx(ConjureNumberBadgeDefault, { value: badgeCount });
-    tmp12Result = <View style={tmp.badge}>{null}</View>;
+  obj2.icon = closure_7(id(13870).BaseChannelIcon, { mode: SELECTED, IconComponent: id(11147).MagicWandIcon });
+  if (conjureServerOtherActiveUsers.length > 0) {
+    const obj4 = { style: tmp.trailing, children: null };
+    const obj5 = { users: conjureServerOtherActiveUsers, guildId: id, size: "sm", maxAvatars: 3, accessible: false };
+    const items1 = [closure_7(tmp6(18987).ConjureBouncingAvatarPile, obj5)];
+    let tmp13Result = null;
+    if (badgeCount > 0) {
+      const obj6 = { value: badgeCount };
+      tmp13Result = closure_7(ConjureNumberBadgeDefault, obj6);
+    }
+    items1[1] = tmp13Result;
+    obj4.children = items1;
+    let tmp16Result = closure_8(View, obj4);
+  } else {
+    tmp16Result = null;
   }
-  obj.channelInfo = tmp12Result;
-  return (
-    <tmp3Result2
-      onPress={callback}
-      style={tmp.container}
-      accessible
-      accessibilityRole="button"
-      accessibilityLabel={stringResult}
-      accessibilityState={{ selected }}
-      mode={DEFAULT}
-      unread={hasUnread}
-      name={null}
-      icon={null}
-      channelInfo={null}
-    />
-  );
+  obj2.channelInfo = tmp16Result;
+  return closure_7(tmp3Result2, obj2);
 }

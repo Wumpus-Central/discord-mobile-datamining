@@ -21,9 +21,9 @@ let result = size.fileFinishedImporting("modules/user_profile/native/UserProfile
 export default function UserProfileUpsellButton(analyticsObject) {
   analyticsObject = analyticsObject.analyticsObject;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   const tmp = closure_10();
-  let label = analyticsObject(6217).useNitroTrialCtaOverride();
+  let label = analyticsObject(6218).useNitroTrialCtaOverride();
   items = [analyticsLocations, analyticsObject];
   const effect = noop.useEffect(() => {
     const obj2 = {
@@ -56,7 +56,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
   }
   obj2.text = label;
   obj2.icon = jsx(analyticsObject(8919).NitroWheelIcon, { color: "white", size: "sm", style: tmp.nitroWheel });
-  return jsx(analyticsObject(5939).Button, {
+  return jsx(analyticsObject(5940).Button, {
     onPress() {
       const obj2 = {
         initialUpsellKey: constants2.CUSTOM_PROFILES,

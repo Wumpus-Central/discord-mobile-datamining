@@ -3,10 +3,10 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import _modDef3715 from "../../Checkpoint2026.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import GuildsBarAnimatedItemWrapperDefault from "../../../guilds_bar/native/GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../../home_drawer/native/HomeDrawerShared.tsx";
-import _modDef19154 from "../../../../../_runtime/metro/19154__.js";
+import _modDef19177 from "../../../../../_runtime/metro/19177__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildsBarDnDStore from "../../../guilds_bar/native/GuildsBarDnDStore.tsx";
 
@@ -23,9 +23,9 @@ function ExpandedChildren() {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6338).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6339).CHECKPOINT_PRIMARY;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(19094).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(19117).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -172,7 +172,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     const intl2 = util.intl;
     obj.description = intl2.string(_modDef3715.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef19154, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef19177, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
@@ -196,9 +196,9 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     styles: memo,
     overState: "y",
     config: memo1,
-    label: "people_with_bunny_ears_light_skin_tone_medium_dark_skin_tone",
-    expandedChildren: -450687736,
-    children: 289471706,
+    label: null,
+    expandedChildren: "\u{1F444}",
+    children: 6,
   };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1114).intl;

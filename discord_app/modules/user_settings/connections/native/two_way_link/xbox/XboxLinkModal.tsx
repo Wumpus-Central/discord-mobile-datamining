@@ -119,7 +119,7 @@ export default function XboxLinkModal(startAtSignIn) {
   const obj2 = { onStateChange: accountLinkStepTracking, screens: memo, initialRouteName: tmp6, headerBackTitle: null };
   const intl = tmp(1114).intl;
   obj2.headerBackTitle = intl.string(flag(1114).t["13/7kX"]);
-  return jsx(flag(7534).Navigator, {
+  return jsx(flag(7535).Navigator, {
     onStateChange: accountLinkStepTracking,
     screens: memo,
     initialRouteName: tmp6,

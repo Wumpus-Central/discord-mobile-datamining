@@ -37,7 +37,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
   c9 = undefined;
   let onReady;
   const tmp2 = onReady();
-  const surfaceDirectRendererExperiment = resizeMode(5726).useSurfaceDirectRendererExperiment(userId, {
+  const surfaceDirectRendererExperiment = resizeMode(5727).useSurfaceDirectRendererExperiment(userId, {
     location: "VideoRenderer",
   });
   let tmp6 = first1(noop.useState(0), 2);
@@ -52,10 +52,10 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
   const tmp13 = first1(noop.useState(0), 2);
   const first3 = tmp13[0];
   closure_8 = tmp15;
-  let obj = resizeMode(5726);
+  let obj = resizeMode(5727);
   [tmp17, c9] = first1(noop.useState(true), 2);
-  width(14692)({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, paused, loading: tmp17 });
-  onReady = width(14694)({ streamId, userId, videoSpinnerContext, paused, loading: tmp17, streamKey }).onReady;
+  width(14756)({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, paused, loading: tmp17 });
+  onReady = width(14758)({ streamId, userId, videoSpinnerContext, paused, loading: tmp17, streamKey }).onReady;
   noop.useRef(null);
   const ref1 = noop.useRef(null);
   ref = noop.useRef({ width: 0, height: 0 });
@@ -219,7 +219,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
   }, items9);
   if (tmp17) {
     const obj3 = { animate: true, style: tmp2.spinner };
-    tmp35 = closure_8(tmp18(14696), obj3);
+    tmp35 = closure_8(tmp18(14760), obj3);
   }
   const tmp37 = store === resizeMode(9175).OrientationType.PORTRAIT;
   const obj2 = resizeMode(9175);
@@ -244,10 +244,10 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
       onReady: callback1,
       style: memo2,
     };
-    const items11 = [closure_8(tmp18(14699), obj7), tmp35];
+    const items11 = [closure_8(tmp18(14763), obj7), tmp35];
     obj6.children = items11;
     obj5.children = c9(first2, obj6);
-    const items12 = [closure_8(tmp18(14697), obj5)];
+    const items12 = [closure_8(tmp18(14761), obj5)];
     const obj8 = { style: memo5, children: null };
     let tmp56 = null;
     if (!tmp17) {
@@ -267,7 +267,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
     items12[1] = closure_8(first2, obj8);
     obj4.children = items12;
     let tmp43Result1 = c9(tmp52, obj4);
-    const tmp18Result = tmp18(14697);
+    const tmp18Result = tmp18(14761);
   } else if (flag) {
     const obj9 = {
       ref,
@@ -292,7 +292,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
       onReady: callback1,
       style: memo1,
     };
-    const items13 = [closure_8(tmp18(14699), obj12)];
+    const items13 = [closure_8(tmp18(14763), obj12)];
     let tmp48 = null;
     if (tmp37) {
       let renderTagResult1;
@@ -328,7 +328,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
       onReady: callback1,
       style: memo1,
     };
-    const items17 = [closure_8(tmp18(14699), obj15), tmp35];
+    const items17 = [closure_8(tmp18(14763), obj15), tmp35];
     obj14.children = items17;
     tmp43Result1 = c9(first2, obj14);
   }

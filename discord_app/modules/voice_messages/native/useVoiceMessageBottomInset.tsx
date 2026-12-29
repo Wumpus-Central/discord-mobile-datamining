@@ -1,4 +1,5 @@
 // discord_app/modules/voice_messages/native/useVoiceMessageBottomInset.tsx
+import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import useKeyboardAnimatedValueDefault from "../../keyboard/native/useKeyboardAnimatedValue.tsx";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
@@ -20,15 +21,19 @@ export default function useVoiceMessageBottomInset() {
     includeKeyboardHeight: true,
   }).insets;
   const tmp = useKeyboardAnimatedValueDefault(insets.bottom);
-  const channelDockHeight = require("VoicePanelDockLayout").useChannelDockHeight();
-  _require = channelDockHeight;
-  const obj = require("VoicePanelDockLayout");
-  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(channelDockHeight);
-  items = [sharedValue, channelDockHeight];
+  const obj = require("ConjureConnectedAppsDock");
+  const connectedConjureAppsDockHeight = obj.useConnectedConjureAppsDockHeight(
+    require("VoicePanelDockLayout").useChannelDockHeight(),
+    useSafeAreaInsetsDefault().bottom,
+  );
+  _require = connectedConjureAppsDockHeight;
+  const obj2 = require("VoicePanelDockLayout");
+  const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(connectedConjureAppsDockHeight);
+  items = [sharedValue, connectedConjureAppsDockHeight];
   const effect = noop.useEffect(() => {
     const result = _undefined2.set(spring_spring.withSpring(c0, VoicePanelSheetMorph.DOCK_SPACE_SPRING_CONFIG));
   }, items);
-  const obj2 = require("../../../../_runtime/metro/01662__.js");
+  const obj3 = require("../../../../_runtime/metro/01662__.js");
   const items1 = [closure_4, tmp, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -41,9 +46,9 @@ export default function useVoiceMessageBottomInset() {
   useVoiceMessageBottomInsetTsx1.__closure = items2;
   useVoiceMessageBottomInsetTsx1.__workletHash = 9835465598919;
   useVoiceMessageBottomInsetTsx1.__initData = tmp5;
-  const obj3 = require("../../../../_runtime/metro/01662__.js");
+  const obj4 = require("../../../../_runtime/metro/01662__.js");
   return {
     bottomInset: require("../../../../_runtime/metro/01662__.js").useDerivedValue(useVoiceMessageBottomInsetTsx1),
-    targetBottomInset: Math.max(insets.bottom, channelDockHeight),
+    targetBottomInset: Math.max(insets.bottom, connectedConjureAppsDockHeight),
   };
 }

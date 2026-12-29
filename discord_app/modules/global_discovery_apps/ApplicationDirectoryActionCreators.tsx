@@ -56,7 +56,7 @@ let closure_22 = async function _getApplication(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -230,7 +230,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -355,7 +355,7 @@ let closure_25 = async function _search(arg0) {
           closure_131_18 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -507,7 +507,7 @@ let closure_26 = async function _fetchCollections() {
           closure_129_7 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -696,11 +696,11 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
     }
   }
 };
-fn(7836).FetchState;
-fn(13538).FetchState;
-fn(13533).FetchState;
-fn(13539).FetchState;
-const FetchState = fn(13540).FetchState;
+fn(7837).FetchState;
+fn(13607).FetchState;
+fn(13602).FetchState;
+fn(13608).FetchState;
+const FetchState = fn(13609).FetchState;
 const Endpoints = fn(1071).Endpoints;
 let c18 = 600000;
 const map = new Map();

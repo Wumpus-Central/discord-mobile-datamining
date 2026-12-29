@@ -6,7 +6,7 @@ import _modDef4499 from "../../conjure/intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import BottomSheetModal from "../../../../_runtime/07161_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07162_BottomSheetModal.js";
 import BottomSheetTitleHeader from "../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import SegmentedControlState from "../../../design/components/SegmentedControl/native/SegmentedControlState.native.tsx";
@@ -100,7 +100,7 @@ function hideSheet() {
 }
 function ServerWidgetOptionRow(widget) {
   widget = widget.widget;
-  const getOrFetchApplication = widget(7840).useGetOrFetchApplication(widget.applicationId);
+  const getOrFetchApplication = widget(7841).useGetOrFetchApplication(widget.applicationId);
   let str;
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
@@ -109,15 +109,15 @@ function ServerWidgetOptionRow(widget) {
     str = "";
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
-  const obj = widget(7840);
-  obj2.icon = closure_6(widget(7022).TableRow.Icon, { IconComponent: widget(12434).CirclePlusIcon });
+  const obj = widget(7841);
+  obj2.icon = closure_6(widget(7023).TableRow.Icon, { IconComponent: widget(12510).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1114).intl;
   obj2.subLabel = intl.formatToPlainString(_modDef4499.ZZywee, { applicationName: str });
   obj2.onPress = function onPress() {
     return turnOnConjureServerWidgetDefault(widget.applicationId, hideSheet);
   };
-  return closure_6(widget(7022).TableRow, obj2);
+  return closure_6(widget(7023).TableRow, obj2);
 }
 function ServerWidgetsOptionsPage(offers) {
   offers = offers.offers;

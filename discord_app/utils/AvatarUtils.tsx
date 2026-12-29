@@ -808,10 +808,10 @@ function isAnimatedIconHash(storageHash) {
   }
   return startsWithResult;
 }
-function makeSource(automodAvatarURL) {
-  let tmp = automodAvatarURL;
-  if (typeof automodAvatarURL !== "number") {
-    const obj = { uri: automodAvatarURL };
+function makeSource(src) {
+  let tmp = src;
+  if (typeof src !== "number") {
+    const obj = { uri: src };
     tmp = obj;
   }
   return tmp;

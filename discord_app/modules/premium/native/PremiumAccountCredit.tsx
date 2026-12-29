@@ -123,8 +123,8 @@ let obj2 = {
   creditDescription: null,
 };
 let size = {
-  width: fn(7844).GameIconImageSize[fn(undefined, 7844).GameIconSizes.SMALL],
-  height: fn(7844).GameIconImageSize[fn(undefined, 7844).GameIconSizes.SMALL],
+  width: fn(7845).GameIconImageSize[fn(undefined, 7845).GameIconSizes.SMALL],
+  height: fn(7845).GameIconImageSize[fn(undefined, 7845).GameIconSizes.SMALL],
   alignItems: "center",
   justifyContent: "center",
 };
@@ -177,7 +177,7 @@ export default function PremiumAccountCredit(currentSubscription) {
       };
       const intl = tmp2(1114).intl;
       obj3.children = intl.string(tmp2(1114).t["2GKrvn"]);
-      const items1 = [closure_6(tmp2(5925).Text, obj3), , ,];
+      const items1 = [closure_6(tmp2(5926).Text, obj3), , ,];
       const obj4 = { style: null, children: null };
       const items2 = [tmp.creditList, creditListContainerStyle];
       obj4.style = items2;
@@ -202,7 +202,7 @@ export default function PremiumAccountCredit(currentSubscription) {
       const obj5 = { style: tmp.creditDescription, variant: "body-sm/medium", children: null };
       const intl2 = tmp2(1114).intl;
       obj5.children = intl2.string(tmp2(1114).t.Z5b2Gf);
-      items1[2] = closure_6(tmp2(5925).Text, obj5);
+      items1[2] = closure_6(tmp2(5926).Text, obj5);
       let tmp9Result = null;
       if (null != currentSubscription) {
         tmp9Result = null;
@@ -210,7 +210,7 @@ export default function PremiumAccountCredit(currentSubscription) {
           const obj6 = { style: tmp.creditDescription, variant: "body-sm/medium", children: null };
           const intl3 = tmp2(1114).intl;
           obj6.children = intl3.string(tmp2(1114).t.azRP0E);
-          tmp9Result = closure_6(tmp2(5925).Text, obj6);
+          tmp9Result = closure_6(tmp2(5926).Text, obj6);
         }
       }
       items1[3] = tmp9Result;

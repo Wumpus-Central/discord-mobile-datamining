@@ -41,7 +41,7 @@ export default noop.memo(function ConjureAppChannelMembersSheet(channelId) {
       disableThemedGradient: true,
       listStyleOverride: tmp.list,
     };
-    obj2.children = jsx(guild_id(12633), {
+    obj2.children = jsx(guild_id(12709), {
       channelId,
       guildId: guild_id,
       headerShown: false,
@@ -50,7 +50,7 @@ export default noop.memo(function ConjureAppChannelMembersSheet(channelId) {
       disableThemedGradient: true,
       listStyleOverride: tmp.list,
     });
-    tmp7 = jsx(channelId(7818).BottomSheet, {
+    tmp7 = jsx(channelId(7819).BottomSheet, {
       startExpanded: true,
       scrollable: true,
       bodyStyles: tmp.body,

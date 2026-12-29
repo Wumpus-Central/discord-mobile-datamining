@@ -83,41 +83,41 @@ export default function ConjureBotProfileFooter(guildId) {
   } else {
     ({ creator, editProject } = tmp10);
     remixProject = tmp10.remixProject;
-    let inlineCreator = fontScale <= 1.2 && (null != editProject) !== (null != remixProject);
-    let tmp11 = null;
     if (null != editProject) {
-      const obj3 = { variant: "secondary-overlay", grow: !inlineCreator, text: null, onPress: null };
-      const intl = tmp3(tmp2[18]).intl;
-      obj3.text = intl.string(tmp3(tmp2[18]).t.bt75uw);
+      const obj3 = { variant: "secondary-overlay", grow: fontScale > 1.2, text: null, onPress: null };
+      const intl2 = tmp3(tmp2[18]).intl;
+      obj3.text = intl2.string(tmp3(tmp2[18]).t.bt75uw);
       obj3.onPress = function onPress() {
         openConjureProjectInBuilderDefault(editProject);
       };
-      tmp11 = closure_7(tmp3(tmp2[17]).Button, obj3);
+      let tmp11 = closure_7(tmp3(tmp2[17]).Button, obj3);
+    } else {
+      tmp11 = null;
+      if (null != remixProject) {
+        const obj4 = { variant: "secondary-overlay", grow: fontScale > 1.2, text: null, onPress: null };
+        const intl = tmp3(tmp2[18]).intl;
+        obj4.text = intl.string(tmp(tmp2[20]).XWgAfc);
+        obj4.onPress = function onPress() {
+          const stack = ActionSheetStore.getStack();
+          const atResult = stack.at(-2);
+          guildId = atResult;
+          let str = "replaceTopSheet";
+          if (1 === stack.length) {
+            str = "stack";
+          }
+          const obj = { stackingBehavior: str, closeParentSheet: null };
+          if (null != atResult) {
+            let fn = () => closure_1(editProject[9]).hideActionSheet(atResult.key);
+          } else if (close != null) {
+            fn = close.close;
+          }
+          obj.closeParentSheet = fn;
+          openConjureSharedProjectRemixSheetDefault(remixProject, guildId, null, obj);
+        };
+        tmp11 = closure_7(tmp3(tmp2[17]).Button, obj4);
+      }
     }
-    let tmp13 = null;
-    if (null != remixProject) {
-      const obj4 = { variant: "secondary-overlay", grow: !inlineCreator, text: null, onPress: null };
-      const intl2 = tmp3(tmp2[18]).intl;
-      obj4.text = intl2.string(tmp(tmp2[20]).XWgAfc);
-      obj4.onPress = function onPress() {
-        const stack = ActionSheetStore.getStack();
-        const atResult = stack.at(-2);
-        guildId = atResult;
-        let str = "replaceTopSheet";
-        if (1 === stack.length) {
-          str = "stack";
-        }
-        const obj = { stackingBehavior: str, closeParentSheet: null };
-        if (null != atResult) {
-          let fn = () => closure_1(editProject[9]).hideActionSheet(atResult.key);
-        } else if (close != null) {
-          fn = close.close;
-        }
-        obj.closeParentSheet = fn;
-        openConjureSharedProjectRemixSheetDefault(remixProject, guildId, null, obj);
-      };
-      tmp13 = closure_7(tmp3(tmp2[17]).Button, obj4);
-    }
+    let inlineCreator = fontScale <= 1.2 && null != tmp11;
     items = [tmp9.footer];
     let inline = inlineCreator;
     if (inlineCreator) {
@@ -135,28 +135,22 @@ export default function ConjureBotProfileFooter(guildId) {
     const obj7 = { style: null, children: null };
     items2[1] = inlineCreator;
     obj7.style = items2;
-    let tmp17Result = null != creator;
-    if (tmp17Result) {
-      const obj8 = { creator, guildId, onClose: closeProfile, showDivider: false };
-      tmp17Result = closure_7(tmp(tmp2[23]), obj8);
+    let tmp16Result = null != creator;
+    if (tmp16Result) {
+      const obj8 = {
+        creator,
+        isCopy: null != tmp10.originalCreator,
+        guildId,
+        onClose: closeProfile,
+        showDivider: false,
+      };
+      tmp16Result = closure_7(tmp(tmp2[23]), obj8);
     }
-    obj7.children = tmp17Result;
+    obj7.children = tmp16Result;
     items1[1] = closure_7(View, obj7);
-    if (null != tmp11) {
-      if (null != tmp13) {
-        const obj9 = { children: null };
-        const items3 = [tmp11, tmp13];
-        obj9.children = items3;
-        let tmp15Result = closure_8(tmp3(tmp2[24]).TwinButtons, obj9);
-      }
-      items1[2] = tmp15Result;
-      obj5.children = items1;
-      return closure_8(View, obj5);
-    }
-    tmp15Result = tmp11;
-    if (tmp11 == null) {
-      tmp15Result = tmp13;
-    }
+    items1[2] = tmp11;
+    obj5.children = items1;
+    return closure_8(View, obj5);
   }
   const tmp3Result = guildId(editProject[15]);
 }

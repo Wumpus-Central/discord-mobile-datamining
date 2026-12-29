@@ -1,10 +1,10 @@
 // discord_app/modules/applications/utils/ApplicationInstallUtils.tsx
-import ApplicationIntegrationType from "../../../../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx";
 import isConjureApplicationDefault from "../../conjure/shared/isConjureApplication.tsx";
+import ApplicationIntegrationType from "../../../../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx";
 import ApplicationCommandIndexStore from "../../application_commands/ApplicationCommandIndexStore.tsx";
 
 require = fn;
-const BuiltInSectionId = fn(6895).BuiltInSectionId;
+const BuiltInSectionId = fn(6896).BuiltInSectionId;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/applications/utils/ApplicationInstallUtils.tsx");
 

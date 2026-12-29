@@ -15,7 +15,7 @@ function handlePress() {
   const obj2 = { aboutText: null };
   const obj = ActionSheetActionCreatorsDefault;
   const intl = util.intl;
-  const tmp = asyncRequireImpl(14589, dependencyMap.paths);
+  const tmp = asyncRequireImpl(14653, dependencyMap.paths);
   obj2.aboutText = intl.formatToPlainString(_modDef3911["5xN/C1"], { premiumGroupProductName: closure_5() });
   obj.openLazy(tmp, "PremiumGroupEducationActionSheet", obj2);
 }

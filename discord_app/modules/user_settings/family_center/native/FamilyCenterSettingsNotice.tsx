@@ -20,7 +20,7 @@ export default function FamilyCenterSettingsParentalControlsNotice() {
   obj2.labelHook = function handleMessageParentClick() {
     openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
       const intl = activeLinkUserIds(1114).intl;
-      return activeLinkUserIds(6115).presentFailedToast(
+      return activeLinkUserIds(6116).presentFailedToast(
         intl.formatToPlainString(_modDef2935.D1BwNC, { count: length.length }),
       );
     });

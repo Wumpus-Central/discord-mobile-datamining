@@ -9,7 +9,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(6854).NO_MEMBER_VERIFICATION_FORM;
+let closure_8 = fn(6855).NO_MEMBER_VERIFICATION_FORM;
 const VerificationLevels = fn(1071).VerificationLevels;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -67,7 +67,7 @@ export default function MemberVerificationForm(guild) {
                   const obj2 = { text: null, variant: "critical" };
                   const intl = closure_1_0(1114).intl;
                   obj2.text = intl.string(closure_1_0(1114).t.StC497);
-                  closure_1_1(6116).open("MEMBER_VERIFICATION_FORM_INCOMPLETE", obj2);
+                  closure_1_1(6117).open("MEMBER_VERIFICATION_FORM_INCOMPLETE", obj2);
                 })();
                 c6 = 3;
                 return { value: "JSON", done: null };

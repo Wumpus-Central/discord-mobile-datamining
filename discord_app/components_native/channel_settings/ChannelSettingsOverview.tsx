@@ -127,7 +127,7 @@ const ChannelRecord = fn(5253);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(5268).isGuildNSFW;
-let closure_25 = fn(20157).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(20182).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -465,7 +465,7 @@ class ChannelSettingsOverview extends PureComponent {
               const features = guild2.features;
               if (features.has(constants.COMMUNITY)) {
                 if (guild2.publicUpdatesChannelId === closure_128_1.id) {
-                  tmp65 = tmp5(5833);
+                  tmp65 = tmp5(5834);
                   const obj6 = { title: null, confirmText: null, children: null };
                   let intl5 = tmp2(1114).intl;
                   obj6.title = intl5.string(tmp2(1114).t["TY/V+H"]);
@@ -475,7 +475,7 @@ class ChannelSettingsOverview extends PureComponent {
                   const obj11 = { style: closure_128_0.alertText, variant: "body-md/medium", children: null };
                   const intl7 = tmp2(1114).intl;
                   obj11.children = intl7.string(tmp2(1114).t["1B1/NB"]);
-                  items = [closure_1_47(tmp2(5925).Text, obj11)];
+                  items = [closure_1_47(tmp2(5926).Text, obj11)];
                   const obj12 = { style: closure_128_0.alertText, variant: "body-md/medium", children: null };
                   const intl8 = tmp2(1114).intl;
                   const obj13 = {
@@ -486,13 +486,13 @@ class ChannelSettingsOverview extends PureComponent {
                     },
                   };
                   obj12.children = intl8.format(tmp2(1114).t.LAJbDm, obj13);
-                  items[1] = closure_1_47(tmp2(5925).Text, obj12);
+                  items[1] = closure_1_47(tmp2(5926).Text, obj12);
                   obj10.children = items;
                   obj6.children = closure_1_48(closure_1_49, obj10);
                   tmp65.show(obj6);
                   c3 = 3;
                 }
-                const obj7 = tmp2(6022);
+                const obj7 = tmp2(6023);
                 closure_128_4 = obj7.computeChannelName(closure_128_1, UserStore, RelationshipStore, true);
                 closure_128_5 = function showDeleteAlert() {
                   if (closure_0.props.isForumPost) {
@@ -529,10 +529,10 @@ class ChannelSettingsOverview extends PureComponent {
                   obj2.confirmColor = common_AlertDefault.Colors.RED;
                   return actions_AlertActionCreatorsDefault.show(obj2);
                 };
-                closure_128_6 = tmp2(7905).conjureChannelAppId(closure_128_1);
+                closure_128_6 = tmp2(7906).conjureChannelAppId(closure_128_1);
                 if (tmp65 != guild2) {
                   if (tmp65 != closure_128_6) {
-                    const conjureServerApp = tmp2(13014).loadConjureServerApp(guild2.id, closure_128_6);
+                    const conjureServerApp = tmp2(13086).loadConjureServerApp(guild2.id, closure_128_6);
                     tmp65 = closure_128_5;
                     conjureServerApp.then((app) => {
                       if (null == app) {
@@ -545,7 +545,7 @@ class ChannelSettingsOverview extends PureComponent {
                       }
                       return tmp6;
                     }, closure_128_5);
-                    const obj9 = tmp2(13014);
+                    const obj9 = tmp2(13086);
                   }
                 }
                 closure_128_5();
@@ -565,7 +565,7 @@ class ChannelSettingsOverview extends PureComponent {
                 const obj17 = { style: closure_128_0.alertText, variant: "body-md/medium", children: null };
                 let intl3 = tmp2(1114).intl;
                 obj17.children = intl3.string(tmp2(1114).t.iWlB6h);
-                const items1 = [closure_1_47(tmp2(5925).Text, obj17)];
+                const items1 = [closure_1_47(tmp2(5926).Text, obj17)];
                 const obj18 = { style: closure_128_0.alertText, variant: "body-md/medium", children: null };
                 let intl4 = tmp2(1114).intl;
                 const obj19 = {
@@ -576,11 +576,11 @@ class ChannelSettingsOverview extends PureComponent {
                   },
                 };
                 obj18.children = intl4.format(tmp2(1114).t.ajiBwB, obj19);
-                items1[1] = closure_1_47(tmp2(5925).Text, obj18);
+                items1[1] = closure_1_47(tmp2(5926).Text, obj18);
                 obj16.children = items1;
                 obj15.children = closure_1_48(closure_1_49, obj16);
-                tmp5(5833).show(obj15);
-                let obj = tmp5(5833);
+                tmp5(5834).show(obj15);
+                let obj = tmp5(5834);
               }
             }
           }
@@ -712,7 +712,7 @@ prototype["updateNavigation"] = function updateNavigation(submitting, hasChanges
       stringResult1 = intl.string(hasChanges(1114).t.XPDhcc);
     }
     if (submitting) {
-      let fn = tmp3(7050).HeaderSubmittingIndicator;
+      let fn = tmp3(7051).HeaderSubmittingIndicator;
     } else {
       fn = (arg0) => {
         const obj = {};
@@ -900,8 +900,8 @@ prototype["renderSlowmode"] = function renderSlowmode() {
       obj2.maxValue = length.length - 1;
       obj2.onChange = self.handleSlowmodeChange;
       obj2.formatValue = formatSlowmodeCooldown;
-      obj.children = closure_1_47(tmp8(15987).TableSliderRow, obj2);
-      items.push(closure_1_47(tmp8(7113).TableRowGroup, obj, "slowmode-section"));
+      obj.children = closure_1_47(tmp8(16039).TableSliderRow, obj2);
+      items.push(closure_1_47(tmp8(7114).TableRowGroup, obj, "slowmode-section"));
       return items;
     } else {
       return null;
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(20163).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(20188).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1263,13 +1263,13 @@ prototype["renderRegionOverride"] = function renderRegionOverride() {
           const intl4 = channel(1114).intl;
           obj2.label = intl4.string(channel(1114).t["Ms8bX+"]);
           const obj3 = { text: name };
-          obj2.trailing = closure_47(channel(7022).TableRow.TrailingText, obj3);
+          obj2.trailing = closure_47(channel(7023).TableRow.TrailingText, obj3);
           obj2.disabled = tmp2;
           obj2.onPress = function onPress() {
             return self.pushScreen(constants2.CHANGE_RTC_REGION);
           };
-          obj.children = closure_47(channel(7022).TableRow, obj2);
-          items.push(closure_47(channel(7113).TableRowGroup, obj, "channel-region-override"));
+          obj.children = closure_47(channel(7023).TableRow, obj2);
+          items.push(closure_47(channel(7114).TableRowGroup, obj, "channel-region-override"));
           return items;
         }
       }
@@ -1318,8 +1318,8 @@ prototype["renderPermissions"] = function renderPermissions() {
     obj2.onPress = function onPress() {
       return self.pushScreen(constants2.PERMISSIONS, { origin: constants2.OVERVIEW });
     };
-    obj.children = closure_47(self(7022).TableRow, obj2);
-    closure_47(self(7113).TableRowGroup, obj);
+    obj.children = closure_47(self(7023).TableRow, obj2);
+    closure_47(self(7114).TableRowGroup, obj);
   }
 };
 prototype["renderSettingsSection"] = function renderSettingsSection(items) {
@@ -1349,7 +1349,7 @@ prototype["renderCommonSettingsSection"] = function renderCommonSettingsSection(
       }
       return result;
     };
-    items.push(closure_47(channel(7022).TableRow, obj, "rowNotifications"));
+    items.push(closure_47(channel(7023).TableRow, obj, "rowNotifications"));
   }
   if (closure_8(channel.type)) {
     const obj2 = { label: null, arrow: true, icon: null, onPress: null, disabled: null };
@@ -1361,7 +1361,7 @@ prototype["renderCommonSettingsSection"] = function renderCommonSettingsSection(
       return self.pushScreen(constants2.PINNED_MESSAGES);
     };
     obj2.disabled = self.props.pinDisabled;
-    items.push(closure_47(channel(7022).TableRow, obj2, "rowPinnedMessages"));
+    items.push(closure_47(channel(7023).TableRow, obj2, "rowPinnedMessages"));
   }
   if (canManageChannels) {
     canManageChannels = channel.type !== constants3.GUILD_CATEGORY;
@@ -1373,11 +1373,11 @@ prototype["renderCommonSettingsSection"] = function renderCommonSettingsSection(
     const obj4 = { label: null, arrow: true, icon: null, onPress: null };
     const intl3 = channel(1114).intl;
     obj4.label = intl3.string(channel(1114).t.ngRFjZ);
-    obj4.icon = closure_47(channel(6130).LinkIcon, {});
+    obj4.icon = closure_47(channel(6131).LinkIcon, {});
     obj4.onPress = function onPress() {
       return self.pushScreen(constants2.INSTANT_INVITES);
     };
-    items.push(closure_47(channel(7022).TableRow, obj4, "rowInstantInvites"));
+    items.push(closure_47(channel(7023).TableRow, obj4, "rowInstantInvites"));
   }
   return self.renderSettingsSection(items);
 };
@@ -1403,20 +1403,20 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
       stringResult = intl3.string(GridSquareIcon(1114).t["4HXEZG"]);
     }
     const obj4 = { text: stringResult };
-    obj3.trailing = closure_47(self(7022).TableRow.TrailingText, obj4);
+    obj3.trailing = closure_47(self(7023).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5259).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(20167).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(20192).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
-      tmpResult = closure_47(GridSquareIcon(7628).ListViewIcon, {});
+      tmpResult = closure_47(GridSquareIcon(7629).ListViewIcon, {});
     }
     obj3.icon = tmpResult;
     obj3.onPress = function onPress() {
       return self.pushScreen(constants2.DEFAULT_FORUM_LAYOUT);
     };
-    obj2.children = closure_47(self(7022).TableRow, obj3, "forumDefaultLayout");
-    closure_47(self(7113).TableRowGroup, obj2, "default-forum-layout");
+    obj2.children = closure_47(self(7023).TableRow, obj3, "forumDefaultLayout");
+    closure_47(self(7114).TableRowGroup, obj2, "default-forum-layout");
   }
 };
 prototype["renderUncommonSettingsSection"] = function renderUncommonSettingsSection() {
@@ -1601,17 +1601,17 @@ prototype["renderDeleteButton"] = function renderDeleteButton() {
       items = [null];
       const obj3 = {
         variant: "danger",
-        icon: closure_47(tmp8(6141).TrashIcon, { color: "text-feedback-critical" }),
+        icon: closure_47(tmp8(6142).TrashIcon, { color: "text-feedback-critical" }),
         label: stringResult,
         onPress: this.handleDeleteChannel,
       };
-      items[1] = closure_47(tmp8(7022).TableRow, obj3);
+      items[1] = closure_47(tmp8(7023).TableRow, obj3);
       obj2.children = items;
       tmp = closure_48(tmp14, obj2);
     } else {
       const obj = {
         variant: "danger",
-        icon: closure_47(tmp8(6128).UserMinusIcon, { color: "text-feedback-critical" }),
+        icon: closure_47(tmp8(6129).UserMinusIcon, { color: "text-feedback-critical" }),
         label: null,
         onPress: null,
       };
@@ -1628,7 +1628,7 @@ prototype["renderDeleteButton"] = function renderDeleteButton() {
       obj.onPress = function onPress() {
         return ThreadActionCreatorsDefault.leaveThread(channel, "Context Menu");
       };
-      closure_47(tmp8(7022).TableRow, obj);
+      closure_47(tmp8(7023).TableRow, obj);
     }
   }
   return tmp;
@@ -1691,7 +1691,7 @@ prototype["renderForumTags"] = function renderForumTags() {
     }
     obj3.children = tmp6Result;
     obj2.children = closure_47(View, obj3);
-    const items1 = [closure_47(canManageChannels(7113).TableRowGroup, obj2), , ,];
+    const items1 = [closure_47(canManageChannels(7114).TableRowGroup, obj2), , ,];
     let tmp10Result3 = null;
     if (channel.availableTags.length <= 0) {
       const obj8 = {
@@ -1706,14 +1706,14 @@ prototype["renderForumTags"] = function renderForumTags() {
       const obj9 = { variant: "body-sm/semibold", color: "text-brand", style: tmp.createTagButtonText, children: null };
       const intl4 = canManageChannels(1114).intl;
       obj9.children = intl4.string(canManageChannels(1114).t.F4is7L);
-      obj8.children = closure_47(canManageChannels(5925).Text, obj9);
-      tmp10Result3 = closure_47(canManageChannels(7031).PressableOpacity, obj8);
+      obj8.children = closure_47(canManageChannels(5926).Text, obj9);
+      tmp10Result3 = closure_47(canManageChannels(7032).PressableOpacity, obj8);
     }
     items1[1] = tmp10Result3;
     let tmp10Result4 = null != error && error.length > 0;
     if (tmp10Result4) {
       const obj10 = { variant: "body-sm/normal", color: "text-feedback-critical", children: error };
-      tmp10Result4 = closure_47(canManageChannels(5925).Text, obj10);
+      tmp10Result4 = closure_47(canManageChannels(5926).Text, obj10);
     }
     items1[2] = tmp10Result4;
     let tmp18 = !canManageChannels;
@@ -1726,10 +1726,10 @@ prototype["renderForumTags"] = function renderForumTags() {
     obj12.label = intl5.string(canManageChannels(1114).t.yX24uI);
     obj12.value = channel.hasFlag(constants10.REQUIRE_TAG);
     obj12.onValueChange = self.handleToggleRequireTag;
-    obj11.children = closure_47(canManageChannels(7879).TableSwitchRow, obj12);
-    items1[3] = closure_47(canManageChannels(7113).TableRowGroup, obj11);
+    obj11.children = closure_47(canManageChannels(7880).TableSwitchRow, obj12);
+    items1[3] = closure_47(canManageChannels(7114).TableRowGroup, obj11);
     obj.children = items1;
-    return closure_48(canManageChannels(5924).Stack, obj);
+    return closure_48(canManageChannels(5925).Stack, obj);
   } else {
     return null;
   }
@@ -1763,12 +1763,12 @@ prototype["renderCategory"] = function renderCategory() {
         let stringResult = intl.string(self(1114).t.GSfOoo);
         let tmp7 = self;
       } else {
-        stringResult = self(6022).computeChannelName(category, UserStore, RelationshipStore);
+        stringResult = self(6023).computeChannelName(category, UserStore, RelationshipStore);
         tmp7 = self;
-        const obj = self(6022);
+        const obj = self(6023);
       }
       const obj2 = {
-        icon: closure_47(tmp7(18907).FolderPlusIcon, {}),
+        icon: closure_47(tmp7(18921).FolderPlusIcon, {}),
         label: null,
         trailing: null,
         arrow: null,
@@ -1777,7 +1777,7 @@ prototype["renderCategory"] = function renderCategory() {
       const intl2 = tmp7(1114).intl;
       obj2.label = intl2.string(tmp7(1114).t.vHCZwr);
       const obj3 = { text: stringResult };
-      obj2.trailing = closure_47(tmp7(7022).TableRow.TrailingText, obj3);
+      obj2.trailing = closure_47(tmp7(7023).TableRow.TrailingText, obj3);
       obj2.arrow = canManageParent;
       let fn;
       if (canManageParent) {
@@ -1785,8 +1785,8 @@ prototype["renderCategory"] = function renderCategory() {
       }
       const obj4 = { hasIcons: true, children: null };
       obj2.onPress = fn;
-      obj4.children = closure_47(tmp7(7022).TableRow, obj2);
-      return closure_47(tmp7(7113).TableRowGroup, obj4);
+      obj4.children = closure_47(tmp7(7023).TableRow, obj2);
+      return closure_47(tmp7(7114).TableRowGroup, obj4);
     }
   }
   return null;

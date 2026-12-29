@@ -168,14 +168,14 @@ export function isRecallingLine(current) {
     return intl.string(item) === closure_0;
   });
 }
-export function connectionLabel(stateFromStores10) {
-  if ("connecting" === stateFromStores10) {
+export function connectionLabel(tmp2Result42) {
+  if ("connecting" === tmp2Result42) {
     const intl3 = util.intl;
     return intl3.string(_modDef4499["ECl+Dx"]);
-  } else if ("closed" === stateFromStores10) {
+  } else if ("closed" === tmp2Result42) {
     const intl2 = util.intl;
     return intl2.string(_modDef4499.mQZSp1);
-  } else if ("failed" === stateFromStores10) {
+  } else if ("failed" === tmp2Result42) {
     const intl = util.intl;
     return intl.string(_modDef4499.xzJSZ6);
   }

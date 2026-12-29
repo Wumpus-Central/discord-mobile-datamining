@@ -9,7 +9,7 @@ import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import useFontScale from "../../screen/native/useFontScale.tsx";
 import ApplicationCommandTypes from "../ApplicationCommandTypes.tsx";
 import ApplicationCommandQueryTypes from "../ApplicationCommandQueryTypes.tsx";
-import _modDef11696 from "../../../../_runtime/metro/11696__.js";
+import _modDef11695 from "../../../../_runtime/metro/11695__.js";
 import ApplicationSectionHeader from "ApplicationSectionHeader.tsx";
 import ApplicationCommandDiscoveryManager from "../ApplicationCommandDiscoveryManager.tsx";
 import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories.tsx";
@@ -21,10 +21,10 @@ const ApplicationSectionHeaderDefault = ApplicationSectionHeader;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, SectionList: metroImportDefault } = get_ActivityIndicator);
-const ApplicationCommandConstants = fn(6895);
+const ApplicationCommandConstants = fn(6896);
 ({ BuiltInSectionId: closure_8, DISCOVERY_COMMANDS_QUERY_LIMIT: closure_9 } = ApplicationCommandConstants);
-const ITEM_HEIGHT = fn(13824).ITEM_HEIGHT;
-const AUTOCOMPLETE_ROW_HEIGHT = fn(11530).AUTOCOMPLETE_ROW_HEIGHT;
+const ITEM_HEIGHT = fn(13892).ITEM_HEIGHT;
+const AUTOCOMPLETE_ROW_HEIGHT = fn(11529).AUTOCOMPLETE_ROW_HEIGHT;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, SectionListElementType: map1 } = Constants);
 const jsxProd = fn(21);
@@ -333,7 +333,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const section = item.section;
     let found;
     if (item.inputType === ApplicationCommandTypes.ApplicationCommandInputType.PLACEHOLDER) {
-      return filteredSectionId(onHeightChange(13828), {});
+      return filteredSectionId(onHeightChange(13896), {});
     } else {
       found = sectionDescriptors.find((id) => id.id === item.applicationId);
       const obj = {
@@ -349,7 +349,7 @@ export default function ApplicationCommandDiscovery(channel) {
         showIcon: item.applicationId !== section.section.id,
         guildId: found.guild_id,
       };
-      return filteredSectionId(onHeightChange(13829), obj);
+      return filteredSectionId(onHeightChange(13897), obj);
     }
   };
   obj9.renderSectionHeader = function renderSectionHeader(section) {
@@ -364,8 +364,8 @@ export default function ApplicationCommandDiscovery(channel) {
     let tmp3Result = 0 === section.data.length;
     if (tmp3Result) {
       const obj3 = {
-        lightSource: _modDef11696,
-        darkSource: _modDef11696,
+        lightSource: _modDef11695,
+        darkSource: _modDef11695,
         body: null,
         containerStyle: null,
         imageStyle: null,

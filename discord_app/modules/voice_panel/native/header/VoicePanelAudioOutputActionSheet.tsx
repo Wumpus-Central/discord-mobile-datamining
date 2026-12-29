@@ -26,7 +26,7 @@ function VoicePanelAudioPhoneOutputSection() {
   closure_1 = noop.useCallback((arg0) => {
     availableDevices(9512).setAudioOutputDevice(arg0);
     const obj = availableDevices(9512);
-    closure_1(5834).hideActionSheet(closure_1_9);
+    closure_1(5835).hideActionSheet(closure_1_9);
   }, []);
   let tmp5 = null;
   if (availableDevices.length > 0) {
@@ -46,7 +46,7 @@ function VoicePanelAudioPhoneOutputSection() {
       children: availableDevices.map((deviceId) => {
         const obj = {
           value: deviceId.deviceId,
-          icon: closure_1_11(availableDevices(7034).TableRowIcon, {
+          icon: closure_1_11(availableDevices(7035).TableRowIcon, {
             source: availableDevices(9502).audioDeviceToIconMap[deviceId.simpleDeviceType],
           }),
           label: null,
@@ -64,10 +64,10 @@ function VoicePanelAudioPhoneOutputSection() {
           deviceName1 = deviceId.deviceName;
         }
         obj.subLabel = deviceName1;
-        return closure_1_11(availableDevices(7114).TableRadioRow, obj, deviceId.deviceId);
+        return closure_1_11(availableDevices(7115).TableRadioRow, obj, deviceId.deviceId);
       }),
     };
-    obj2.children = closure_11(tmp2(7111).TableRadioGroup, obj3);
+    obj2.children = closure_11(tmp2(7112).TableRadioGroup, obj3);
     tmp5 = closure_11(tmp2(9513).VoicePanelFormSection, obj2);
   }
   return tmp5;
@@ -76,8 +76,8 @@ function VoicePanelAudioConsoleSection(channel) {
   channel = channel.channel;
   let arr;
   let awaitingRemoteSessionInfo;
-  arr = arr(14914)();
-  dependencyMap = arr(14805)();
+  arr = arr(14973)();
+  dependencyMap = arr(14864)();
   let tmp = closure_13();
   items = [awaitingRemoteSessionInfo];
   const stateFromStores = channel(563).useStateFromStores(items, () =>
@@ -128,7 +128,7 @@ function VoicePanelAudioConsoleSection(channel) {
     }
   }, items3);
   let obj2 = channel(563);
-  const tmp8 = !channel(7931).useIsDismissibleContentDismissed_UNSAFE(
+  const tmp8 = !channel(7932).useIsDismissibleContentDismissed_UNSAFE(
     channel(5234).DismissibleContent.DONUT_MOBILE_NUX,
   );
   awaitingRemoteSessionInfo = tmp8;
@@ -179,7 +179,7 @@ function VoicePanelAudioConsoleSection(channel) {
       return tmp5;
     });
     obj5.children = mapped.filter((item) => Boolean(item));
-    obj4.children = closure_11(tmp3(7111).TableRadioGroup, obj5);
+    obj4.children = closure_11(tmp3(7112).TableRadioGroup, obj5);
     tmp10 = closure_11(tmp3(9513).VoicePanelFormSection, obj4);
   }
   return tmp10;

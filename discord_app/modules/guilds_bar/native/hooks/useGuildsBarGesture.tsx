@@ -7,7 +7,7 @@ import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import shared from "../../../../design/shared.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import useIsScreenReaderEnabled from "../../../a11y/native/useIsScreenReaderEnabled.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import FastList from "../../../../lib/native/FastList.tsx";
 import ContextMenuState from "../../../../design/components/ContextMenu/native/ContextMenuState.native.tsx";
 import roundToNearestPixelDefault from "../../../voice_panel/native/utils/roundToNearestPixel.tsx";
@@ -274,8 +274,8 @@ function getItemAndNodeFromTouchEvent(absoluteY, arg1, c4, map) {
   }
 }
 const Dimensions = fn(17).Dimensions;
-const GuildsNodeType = fn(6262).GuildsNodeType;
-const GuildsBarConstants = fn(19094);
+const GuildsNodeType = fn(6263).GuildsNodeType;
+const GuildsBarConstants = fn(19117);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11 } = GuildsBarConstants);
 let c12 = 160;
 let obj = { pan: null, itemMeasurements: null, activeIndex: null };
@@ -285,7 +285,7 @@ module_1662 = fn(1662);
 obj.itemMeasurements = module_1662.makeMutable([]);
 module_1662 = fn(1662);
 obj.activeIndex = module_1662.makeMutable(-1);
-let closure_15 = debounce(fn(5836).triggerHapticFeedback, 16);
+let closure_15 = debounce(fn(5837).triggerHapticFeedback, 16);
 let closure_16 = debounce((intl) => {
   const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(intl);
@@ -644,7 +644,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    state1.setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
+    state1.setStateShallow({ dragSpecs: "getCurrentUser", overSpecs: "fileBytes" });
     value = gestureState.get();
     if (null != value.mode) {
       const obj11 = {};
@@ -887,9 +887,9 @@ export default function useGuildsBarGesture() {
                 str3 = "self";
                 if (node3.id !== node2.id) {
                   const type2 = item3.type;
-                  if (tmp66(7608).FastListItemTypes.SECTION === type2) {
+                  if (tmp66(7609).FastListItemTypes.SECTION === type2) {
                     let type = item2.type;
-                    if (tmp66(7608).FastListItemTypes.SECTION === type) {
+                    if (tmp66(7609).FastListItemTypes.SECTION === type) {
                       const str5 = "self";
                       if (item2.recyclerKey !== item3.recyclerKey) {
                         let str6 = "after";
@@ -1065,7 +1065,7 @@ export default function useGuildsBarGesture() {
   }, items4);
   let obj7 = require("../../../../../_runtime/metro/01662__.js");
   let items5 = [callback4];
-  const onFastListScrollWorklet = tmp(17692).useExternalScrollEventHandler({ id: "guilds" });
+  const onFastListScrollWorklet = tmp(12200).useExternalScrollEventHandler({ id: "guilds" });
   let items6 = [
     dragDropInProgress,
     dragRegion,

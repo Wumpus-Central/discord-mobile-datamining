@@ -98,15 +98,15 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterActivitySection(displayType) {
   displayType = displayType.displayType;
   let loadMoreButton = closure_13();
-  const actionsForDisplayType = displayType(17424).useActionsForDisplayType(displayType);
-  const obj = displayType(17424);
-  const actionTotalsForDisplayType = displayType(17424).useActionTotalsForDisplayType(displayType);
+  const actionsForDisplayType = displayType(17472).useActionsForDisplayType(displayType);
+  const obj = displayType(17472);
+  const actionTotalsForDisplayType = displayType(17472).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
     const intl = displayType(1114).intl;
-    displayType(6115).presentFailedToast(intl.string(loadMore(2935).Wu8BK2));
+    displayType(6116).presentFailedToast(intl.string(loadMore(2935).Wu8BK2));
   }, []);
-  const obj2 = displayType(17424);
-  const familyCenterActions = displayType(13085).useFamilyCenterActions({ onError: callback });
+  const obj2 = displayType(17472);
+  const familyCenterActions = displayType(13157).useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const tmp7 = _slicedToArray(noop.useState(closure_7), 2);
   dependencyMap = tmp7[1];
@@ -124,7 +124,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const obj6 = { displayType };
     const items1 = [
       closure_9(FamilyCenterActivitySectionHeader, obj6),
-      substr.map((action) => closure_1_9(loadMore(17430), { action }, action.event_id)),
+      substr.map((action) => closure_1_9(loadMore(17478), { action }, action.event_id)),
     ];
     if (substr.length >= actionTotalsForDisplayType) {
       items1[2] = null;
@@ -153,12 +153,12 @@ export default function FamilyCenterActivitySection(displayType) {
           color: "text-overlay-light",
           children: formatToPlainStringResult,
         };
-        obj10.children = closure_9(tmp(5925).Text, obj11);
-        tmp18Result = closure_9(tmp(7031).PressableOpacity, obj10);
+        obj10.children = closure_9(tmp(5926).Text, obj11);
+        tmp18Result = closure_9(tmp(7032).PressableOpacity, obj10);
       }
       obj7.children = tmp18Result;
       closure_9(closure_6, obj7);
     }
   }
-  const obj3 = displayType(13085);
+  const obj3 = displayType(13157);
 }

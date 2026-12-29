@@ -6,7 +6,7 @@ import ThemeStore from "../../ThemeStore.tsx";
 
 require = fn;
 const SystemTheme = fn(1197).SystemTheme;
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

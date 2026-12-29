@@ -21,12 +21,12 @@ import QuestUtils from "../../quests/native/QuestUtils.native.tsx";
 import AnalyticsActions from "../../quests/lib/analytics/AnalyticsActions.tsx";
 import closeVoicePanelsDefault from "../../voice_panel/native/utils/closeVoicePanels.tsx";
 import instant_invite_InstantInviteUtils from "../../instant_invite/native/InstantInviteUtils.tsx";
+import BountyActionCreators from "../../quests/BountyActionCreators.tsx";
 import guild_templates_GuildTemplateActionCreatorsDefault from "../../guild_templates/native/GuildTemplateActionCreators.tsx";
 import ApplicationUtils from "../../../utils/native/ApplicationUtils.tsx";
 import authorizeCallbackDefault from "../../oauth2/native/authorizeCallback.tsx";
 import FamilyCenterNativeUtils from "../../parent_tools/native/FamilyCenterNativeUtils.tsx";
 import CreateGuildModalActionCreatorsDefault from "../../create_guild/native/CreateGuildModalActionCreators.tsx";
-import BountyActionCreators from "../../quests/BountyActionCreators.tsx";
 import openConjureProjectLinkSheetDefault from "../../conjure/app_hover_card/native/openConjureProjectLinkSheet.tsx";
 import MidjourneyOnboardingUtils from "../../midjourney_onboarding/MidjourneyOnboardingUtils.tsx";
 import GuildSettingsPickerActionCreators from "../../guild_settings_picker/GuildSettingsPickerActionCreators.native.tsx";
@@ -42,8 +42,8 @@ const require = globalThis.__r;
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5978).addPostConnectionCallback;
-let closure_10 = fn(6186).handleMobileWebCheckoutStatus;
+fn(5979).addPostConnectionCallback;
+let closure_10 = fn(6187).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({
   AnalyticEvents: map1,
@@ -54,12 +54,12 @@ const Constants = fn(1071);
   ME: closure_18,
 } = Constants);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
-const StreamTypes = fn(5983).StreamTypes;
-const NativePermissionTypes = fn(6747).NativePermissionTypes;
-let closure_22 = fn(12848).OAUTH2_AUTHORIZE_MODAL_KEY;
+const StreamTypes = fn(5984).StreamTypes;
+const NativePermissionTypes = fn(6748).NativePermissionTypes;
+let closure_22 = fn(12925).OAUTH2_AUTHORIZE_MODAL_KEY;
 let closure_23 = fn(8520).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_24 = fn(6151).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15685).SHARE_SCREEN_MODAL_KEY;
+let closure_24 = fn(6152).MobileWebRedirectCheckoutDeepLinkActions;
+const SHARE_SCREEN_MODAL_KEY = fn(15737).SHARE_SCREEN_MODAL_KEY;
 const MobileUserSettings = fn(8661).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
@@ -237,7 +237,7 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       require("DiceRollActionCreators").startDiceRoll(channelId2, diceCount, diceSides);
-      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
+      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: 1090519387 };
       let obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[33])(obj25);
@@ -275,14 +275,14 @@ export default function handleSupportedURL(payload) {
                 closure_128_0 = undefined;
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
-                tmp2(5973).popAll();
+                tmp2(5974).popAll();
                 const tmp42 = tmp3(10754);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != tmp3.skuId) {
-                  closure_128_2 = tmp3(6794).default;
+                  closure_128_2 = tmp3(6795).default;
                   ({ guildId, skuId } = tmp3);
                   c2 = 1;
                   dependencyMap = 1;
@@ -295,7 +295,7 @@ export default function handleSupportedURL(payload) {
                   const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                   dependencyMap = 3;
                 }
-                const obj7 = tmp2(5973);
+                const obj7 = tmp2(5974);
               }
             } else if (arg0 === 1) {
               dependencyMap = 3;
@@ -307,7 +307,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(7861).URI_SCHEME];
+                items = [tmp2(7862).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -316,9 +316,9 @@ export default function handleSupportedURL(payload) {
             dependencyMap = 3;
             const obj6 = { value: undefined, done: true };
             return obj6;
-          } catch (tmp23) {
+          } catch (tmp27) {
             dependencyMap = tmp;
-            throw tmp23;
+            throw tmp27;
           }
         }
       }),
@@ -407,7 +407,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15696, dependencyMap.paths),
+                    asyncRequireImpl(15748, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -756,7 +756,7 @@ export default function handleSupportedURL(payload) {
                       closure_134_12 = undefined;
                       c9 = 1;
                       c10 = 1;
-                      return { value: "formatToPlainString", done: null };
+                      return { value: "formatToPlainString", done: true };
                     }
                     break;
                   case 1:

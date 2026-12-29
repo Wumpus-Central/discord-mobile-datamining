@@ -15,7 +15,7 @@ export default function AppDetailsOverflowMenu(application) {
   const onAddAppMenuClick = application.onAddAppMenuClick;
   dependencyMap = application(11204).getInstallAppProps(application);
   let obj = application(11204);
-  const tmp3 = onAddAppMenuClick(13601);
+  const tmp3 = onAddAppMenuClick(13670);
   let tmp3Result = tmp3(application(11204).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
@@ -28,7 +28,7 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(12434).CirclePlusIcon;
+    obj3.IconComponent = tmp(12510).CirclePlusIcon;
     items.push(obj3);
   }
   const DeveloperMode = tmp(5226).DeveloperMode;
@@ -40,7 +40,7 @@ export default function AppDetailsOverflowMenu(application) {
       ClipboardUtils.copy(application.id);
       ToastUtils.presentIdCopied();
     };
-    obj4.IconComponent = tmp(11911).IdIcon;
+    obj4.IconComponent = tmp(11910).IdIcon;
     items.push(obj4);
   }
   let tmp8 = null;

@@ -225,7 +225,7 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition,
       };
-      obj3.children = jsx(trackAction(7792).FlashList, {
+      obj3.children = jsx(trackAction(7793).FlashList, {
         horizontal: true,
         renderScrollComponent: tmp2(9656),
         data: similarGames,

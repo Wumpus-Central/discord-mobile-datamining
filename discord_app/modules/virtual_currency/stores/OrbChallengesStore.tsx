@@ -17,10 +17,10 @@ function constructOrbChallengeItemFromUserAchievement(achievementIdentifier) {
 }
 const items = [
   null,
-  fn(16188).UserAchievementStatus.NONE,
-  fn(16188).UserAchievementStatus.IN_PROGRESS,
-  fn(16188).UserAchievementStatus.ELIGIBLE,
-  fn(16188).UserAchievementStatus.COMPLETED,
+  fn(16238).UserAchievementStatus.NONE,
+  fn(16238).UserAchievementStatus.IN_PROGRESS,
+  fn(16238).UserAchievementStatus.ELIGIBLE,
+  fn(16238).UserAchievementStatus.COMPLETED,
 ];
 const set = new Set(items);
 const ClientUnreadNotificationType = {

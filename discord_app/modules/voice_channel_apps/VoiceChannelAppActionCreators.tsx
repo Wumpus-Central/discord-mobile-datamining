@@ -8,8 +8,8 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_channel_apps/VoiceChannelAppActionCreators.tsx");
 
-export function toggleVoiceChannelAppSurface(id) {
-  DispatcherDefault.dispatch({ type: "VOICE_CHANNEL_APP_SURFACE_TOGGLE", channelId: id });
+export function toggleVoiceChannelAppSurface(channelId) {
+  DispatcherDefault.dispatch({ type: "VOICE_CHANNEL_APP_SURFACE_TOGGLE", channelId });
 }
 export function closeVoiceChannelApp(channelId) {
   const framesForSurface = FramesStore.getFramesForSurface(voiceChannelAppSession.voiceChannelAppSurface(channelId));

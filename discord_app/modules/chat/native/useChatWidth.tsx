@@ -1,8 +1,8 @@
 // discord_app/modules/chat/native/useChatWidth.tsx
 import useChatLayoutDefault from "useChatLayout.tsx";
 import useBaseAppContainerDimensionsDefault from "../../screen/native/useBaseAppContainerDimensions.tsx";
-import ChatViewWidthContextDefault from "ChatViewWidthContext.tsx";
 import useDrawerWidth from "../../screen/native/drawer/useDrawerWidth.tsx";
+import ChatViewWidthContextDefault from "ChatViewWidthContext.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;

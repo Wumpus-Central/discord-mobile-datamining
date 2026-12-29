@@ -101,7 +101,7 @@ function ConnectionsSection(onAdd) {
       accounts.map((account) => closure_2_11(ConnectedAccountDefault, { theme, locale, account }, account.id)),
     ];
     obj13.children = items7;
-    let tmp12Result = closure_12(tmp4(5924).Stack, obj13);
+    let tmp12Result = closure_12(tmp4(5925).Stack, obj13);
   } else {
     if (!fetching) {
       if (!tmp7.isLoading) {
@@ -119,7 +119,7 @@ function ConnectionsSection(onAdd) {
               accessibilityLabel: accessibilityLabel.name,
               onPress() {
                 closure_1(8092)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
-                const result = type(17484).trackEmptyStateCardClicked({ platformType: type });
+                const result = type(17532).trackEmptyStateCardClicked({ platformType: type });
               },
               children: null,
             };
@@ -139,7 +139,7 @@ function ConnectionsSection(onAdd) {
         const intl5 = tmp4(1114).intl;
         obj16.text = intl5.string(tmp4(1114).t["UKOtz+"]);
         obj16.onPress = onAdd;
-        obj15.children = closure_11(tmp4(5939).Button, obj16);
+        obj15.children = closure_11(tmp4(5940).Button, obj16);
         items8[1] = closure_11(closure_5, obj15);
         obj14.children = items8;
         tmp12Result = closure_12(closure_5, obj14);
@@ -210,9 +210,9 @@ let result = size.fileFinishedImporting("modules/user_settings/connected_apps/na
 
 export default function ConnectedAppsScreen() {
   const tmp = closure_14();
-  const authorizedApps = apps(17485).useAuthorizedApps();
+  const authorizedApps = apps(17533).useAuthorizedApps();
   apps = authorizedApps.apps;
-  let obj = apps(17485);
+  let obj = apps(17533);
   const stackNavigation = apps(1509).useStackNavigation();
   items = [stackNavigation];
   const callback = noop.useCallback(() => {
@@ -239,11 +239,11 @@ export default function ConnectedAppsScreen() {
   const obj5 = { children: null };
   const items2 = [
     closure_11(ConnectionsSection, { onAdd: callback }),
-    closure_11(apps(17485).AuthorizedAppsHeader, {}),
+    closure_11(apps(17533).AuthorizedAppsHeader, {}),
   ];
   obj5.children = items2;
   obj3.ListHeaderComponent = closure_12(closure_13, obj5);
-  obj3.ListEmptyComponent = closure_11(apps(17485).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
+  obj3.ListEmptyComponent = closure_11(apps(17533).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
   obj3.data = apps;
   obj3.renderItem = function renderItem(app) {
     const index = app.index;
@@ -256,5 +256,5 @@ export default function ConnectedAppsScreen() {
   obj3.keyExtractor = function keyExtractor(id) {
     return id.id;
   };
-  return closure_11(apps(7792).FlashList, obj3);
+  return closure_11(apps(7793).FlashList, obj3);
 }

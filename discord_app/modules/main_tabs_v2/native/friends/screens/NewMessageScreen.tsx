@@ -9,7 +9,7 @@ import useMountEffectDefault from "../../../../../hooks/useMountEffect.tsx";
 import components_Button_Button from "../../../../../design/components/Button/native/Button.native.tsx";
 import timing_timing from "../../../../../design/animation/reanimated/timing/timing.tsx";
 import UserPlusIcon from "../../../../../design/components/Icon/native/redesign/generated/UserPlusIcon.tsx";
-import _modDef6125 from "../../../../../../_runtime/metro/06125__.js";
+import _modDef6126 from "../../../../../../_runtime/metro/06126__.js";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import useAnalyticsLocationsDefault from "../../../../app_analytics/useAnalyticsLocations.tsx";
 import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocation.tsx";
@@ -17,7 +17,7 @@ import ChannelActionCreatorsDefault from "../../../../../actions/ChannelActionCr
 import FakePlaceholderPrivateChannel from "../../../../channel/FakePlaceholderPrivateChannel.tsx";
 import HeaderShared from "../../shared_components/HeaderShared.tsx";
 import GroupPlusIcon from "../../../../../design/components/Icon/native/redesign/generated/GroupPlusIcon.tsx";
-import _modDef11339 from "../../../../../../_runtime/metro/11339__.js";
+import _modDef11338 from "../../../../../../_runtime/metro/11338__.js";
 import ChatViewDefault from "../../../../chat/native/ChatView.tsx";
 import NewMessageUserListDefault from "../../shared_components/user_list/NewMessageUserList.tsx";
 import NoResultsDefault from "../../shared_components/user_list/NoResults.tsx";
@@ -259,7 +259,7 @@ function ChatPreview(channelId) {
     secondaryTextFieldRef: channelId.tagListInputRef,
   };
   obj4.portal = channelId(1383).isAndroid();
-  items2[1] = closure_17(channelId(19605).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19637).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
@@ -277,7 +277,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-let closure_19 = module_1662.createAnimatedComponent(fn(5925).Text);
+let closure_19 = module_1662.createAnimatedComponent(fn(5926).Text);
 const createStyles = fn(5398);
 let obj = {
   container: { flex: 1 },
@@ -544,8 +544,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12647).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12647);
+    enabled = tmp13(12723).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12723);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -710,7 +710,7 @@ export default function NewMessageScreen(navigation) {
     if (constants) {
       if (stateFromStores1) {
         const obj = {
-          icon: _modDef11339,
+          icon: _modDef11338,
           IconComponent: GroupPlusIcon.GroupPlusIcon,
           label: null,
           iconVariant: "default",
@@ -724,7 +724,7 @@ export default function NewMessageScreen(navigation) {
         items.push(obj);
       }
       const obj2 = {
-        icon: _modDef6125,
+        icon: _modDef6126,
         IconComponent: UserPlusIcon.UserPlusIcon,
         label: null,
         iconVariant: "default",
@@ -742,7 +742,7 @@ export default function NewMessageScreen(navigation) {
   const items13 = [navigation, tmp, insets.bottom];
   const memo1 = obj.useMemo(() => {
     const obj = {
-      icon: _modDef6125,
+      icon: _modDef6126,
       IconComponent: UserPlusIcon.UserPlusIcon,
       label: null,
       iconVariant: "default",

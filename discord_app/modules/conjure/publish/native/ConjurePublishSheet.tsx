@@ -37,7 +37,7 @@ function PublishSheetBody(project) {
     () => conjureAppInServer.readConjureBotInGuild(project, publish.guildId),
     items1,
   );
-  const context = noop.useContext(tmp(7821));
+  const context = noop.useContext(tmp(7822));
   let transitionState;
   if (context != null) {
     transitionState = context.transitionState;
@@ -48,13 +48,13 @@ function PublishSheetBody(project) {
     tmp11 = "visible" === transitionState;
   }
   const obj2 = { open: tmp11, close: hidePublishSheet, placesViewsAsFirstPublish: null };
-  const tmpResult = publish(19580);
-  obj2.placesViewsAsFirstPublish = project(12858).conjurePlacesViewsAsFirstPublish(
+  const tmpResult = publish(19612);
+  obj2.placesViewsAsFirstPublish = project(12931).conjurePlacesViewsAsFirstPublish(
     project.install_scope,
     publish.status,
     stateFromStores,
   );
-  const tmp6Result = project(12858);
+  const tmp6Result = project(12931);
   ({ review, saveError, disabled, handlePublish, onConjureIcon } = tmpResult(
     project,
     publish,
@@ -64,7 +64,7 @@ function PublishSheetBody(project) {
   if (saveError == null) {
     saveError = publish.failure;
   }
-  publish(5919)(() => true, review.saving);
+  publish(5920)(() => true, review.saving);
   const intl = tmp6(1114).intl;
   if ("adds_surfaces" === review.reason) {
     let NEPcoi = tmp(4499).wnZ4yU;
@@ -89,7 +89,7 @@ function PublishSheetBody(project) {
       style: tmp4Result.footerError,
       children: saveError,
     };
-    tmp15Result = closure_8(tmp6(5925).Text, obj5);
+    tmp15Result = closure_8(tmp6(5926).Text, obj5);
   }
   const items2 = [tmp15Result];
   const obj6 = { bottom: true, style: tmp4Result.footerBody, children: null };
@@ -100,7 +100,7 @@ function PublishSheetBody(project) {
   }
   const items3 = [
     tmp15Result2,
-    closure_8(project(5939).Button, {
+    closure_8(project(5940).Button, {
       variant: "primary",
       size: "md",
       text: publish.label,
@@ -110,7 +110,7 @@ function PublishSheetBody(project) {
     }),
   ];
   obj6.children = items3;
-  items2[1] = closure_9(project(7790).SafeAreaPaddingView, obj6);
+  items2[1] = closure_9(project(7791).SafeAreaPaddingView, obj6);
   obj4.children = items2;
   obj3.footer = closure_9(View, obj4);
   const obj8 = {
@@ -124,9 +124,9 @@ function PublishSheetBody(project) {
   const stringResult = intl.string(NEPcoi);
   obj3.children = closure_8(View, {
     style: tmp4Result.content,
-    children: closure_8(publish(19586), { review, onConjureIcon }),
+    children: closure_8(publish(19618), { review, onConjureIcon }),
   });
-  return closure_8(project(7876).ActionSheet, obj3);
+  return closure_8(project(7877).ActionSheet, obj3);
 }
 function PublishDestination(destination) {
   destination = destination.destination;
@@ -155,8 +155,8 @@ function PublishDestination(destination) {
   const intl2 = tmp8(1114).intl;
   obj5.children = intl2.string(_modDef4499.XHjO6t);
   const items1 = [
-    tmp10(tmp8(5925).Text, obj5),
-    tmp10(tmp8(5925).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
+    tmp10(tmp8(5926).Text, obj5),
+    tmp10(tmp8(5926).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
   ];
   obj4.children = items1;
   items[1] = React6(View, obj4);

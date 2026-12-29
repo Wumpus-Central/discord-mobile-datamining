@@ -15,12 +15,12 @@ import AnalyticsTypes from "../../lib/analytics/AnalyticsTypes.tsx";
 import captureAdUserActionTypes from "../../../ads/analytics/captureAdUserActionTypes.tsx";
 import AssetUtils from "../../lib/AssetUtils.tsx";
 import cheapWorkletShallowEqual from "../../../reanimated/native/cheapWorkletShallowEqual.tsx";
-import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import QuestDockUtils from "QuestDockUtils.tsx";
-import QuestDockGestureContext from "QuestDockGestureContext.tsx";
-import useYouBarMargins from "../../../main_tabs_v2/native/you_bar/hooks/useYouBarMargins.tsx";
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext.tsx";
 import useYouBarTotalHeight from "../../../main_tabs_v2/native/you_bar/hooks/useYouBarTotalHeight.tsx";
+import useYouBarMargins from "../../../main_tabs_v2/native/you_bar/hooks/useYouBarMargins.tsx";
+import QuestDockGestureContext from "QuestDockGestureContext.tsx";
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext.tsx";
+import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import AdCreativeUtils from "../../../ads/utils/AdCreativeUtils.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -58,16 +58,16 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17697, dependencyMap.paths),
+      asyncRequireImpl(12205, dependencyMap.paths),
       "QuestDockContextMenuActionSheet",
       { creative, impressionId: questImpressionId, onClose, onNavigateAway },
       closure_1,
     );
   }, items);
 }
-const QuestConstants = fn(6271);
+const QuestConstants = fn(6272);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode } = QuestConstants);
-const QuestDockConstants = fn(17688);
+const QuestDockConstants = fn(12154);
 ({
   QUEST_DOCK_CLOSED_HEIGHT: closure_8,
   QUEST_DOCK_COLLAPSED_HEIGHT: closure_9,

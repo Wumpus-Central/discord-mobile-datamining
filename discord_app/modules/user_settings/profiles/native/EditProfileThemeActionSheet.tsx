@@ -25,7 +25,7 @@ export default function EditProfileThemeActionSheet(onResetTheme) {
   obj3.title = intl.string(onResetTheme(1114).t.DMeO2X);
   obj3.trailing = closure_3(onResetTheme(1189).NitroWheel, { style: tmp.nitroWheel });
   ({ titleWrapper: obj2.titleWrapperStyle, titleContainer: obj2.titleContainerStyle } = tmp);
-  items = [closure_3(onResetTheme(7817).BottomSheetTitleHeader, obj3)];
+  items = [closure_3(onResetTheme(7818).BottomSheetTitleHeader, obj3)];
   const obj5 = { hasIcons: false, children: null };
   const obj9 = { label: null, subLabel: null, onPress: null };
   const intl2 = onResetTheme(1114).intl;
@@ -36,8 +36,8 @@ export default function EditProfileThemeActionSheet(onResetTheme) {
     onResetTheme();
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj5.children = closure_3(onResetTheme(7022).TableRow, obj9);
-  items[1] = closure_3(onResetTheme(7113).TableRowGroup, obj5);
+  obj5.children = closure_3(onResetTheme(7023).TableRow, obj9);
+  items[1] = closure_3(onResetTheme(7114).TableRowGroup, obj5);
   obj.children = items;
-  return closure_4(onResetTheme(7876).ActionSheet, obj);
+  return closure_4(onResetTheme(7877).ActionSheet, obj);
 }

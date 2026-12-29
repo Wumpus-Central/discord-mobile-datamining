@@ -145,7 +145,7 @@ function ThinkingIndicator(line) {
   tmp22Result = tmp22(line(paused[10]).Text, { variant: "body-xs/medium", color: "text-subtle", children });
 }
 const View = fn(17).View;
-const AI_LOADER_CYCLE_MS = fn(15945).AI_LOADER_CYCLE_MS;
+const AI_LOADER_CYCLE_MS = fn(15997).AI_LOADER_CYCLE_MS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -285,14 +285,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19622).thinkingLabel(obj3);
-  const tmp2Result = projectId(19622);
+  const thinkingLabelResult = projectId(19656).thinkingLabel(obj3);
+  const tmp2Result = projectId(19656);
   const tmp12 = useConjureRetryCountdownDefault(retry);
-  const thinkingLabelTextResult = projectId(19622).thinkingLabelText(thinkingLabelResult, retry, tmp12);
+  const thinkingLabelTextResult = projectId(19656).thinkingLabelText(thinkingLabelResult, retry, tmp12);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19622).runesUsedLabels(projectUsage);
-    const tmp2Result5 = tmp2(19622);
+    runesUsedLabelsResult = tmp2(19656).runesUsedLabels(projectUsage);
+    const tmp2Result5 = tmp2(19656);
   }
   let tmp15 = null != activity;
   if (tmp15) {
@@ -333,7 +333,7 @@ export default function ConjureNativeStatusStrip(projectId) {
           str3 = "text-feedback-critical";
         }
         const obj8 = { variant: "body-xs/medium", color: str3, children: connLabel };
-        tmp19Result3 = closure_8(tmp2(5925).Text, obj8);
+        tmp19Result3 = closure_8(tmp2(5926).Text, obj8);
       }
       items5[1] = tmp19Result3;
       let tmp17Result = null;
@@ -347,18 +347,18 @@ export default function ConjureNativeStatusStrip(projectId) {
           children: null,
         };
         const obj10 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
-        const items6 = [closure_8(tmp2(5925).Text, obj10)];
+        const items6 = [closure_8(tmp2(5926).Text, obj10)];
         const obj11 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        items6[1] = closure_8(tmp2(6138).CircleInformationIcon, obj11);
+        items6[1] = closure_8(tmp2(6139).CircleInformationIcon, obj11);
         obj9.children = items6;
-        tmp17Result = closure_9(tmp2(7031).PressableOpacity, obj9);
+        tmp17Result = closure_9(tmp2(7032).PressableOpacity, obj9);
       }
       items5[2] = tmp17Result;
       obj4.children = items5;
       return closure_9(View, obj4);
     }
   }
-  const tmp21 = thinkingLabelResult === projectId(19622).RECALLING_LINES[0];
+  const tmp21 = thinkingLabelResult === projectId(19656).RECALLING_LINES[0];
   let tmp22 = thinking;
   if (!thinking) {
     tmp22 = tmp21;
@@ -391,8 +391,8 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj12.accessibilityState = tmp24;
   if (tmp23) {
     if (null != retry) {
-      let retrySpokenLineResult = tmp2(19622).retrySpokenLine(retry);
-      const tmp2Result6 = tmp2(19622);
+      let retrySpokenLineResult = tmp2(19656).retrySpokenLine(retry);
+      const tmp2Result6 = tmp2(19656);
     }
     obj12.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
@@ -405,10 +405,10 @@ export default function ConjureNativeStatusStrip(projectId) {
     obj12.onPress = onToggleThinking;
     const obj14 = { line: thinkingLabelTextResult, rotating: tmp21, immediate: flag, retrying: tmp23, paused };
     obj12.children = closure_8(ThinkingIndicator, obj14);
-    tmp19Result4 = closure_8(tmp2(7031).PressableOpacity, obj12);
+    tmp19Result4 = closure_8(tmp2(7032).PressableOpacity, obj12);
   }
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;
   }
-  const tmp2Result4 = projectId(19622);
+  const tmp2Result4 = projectId(19656);
 }

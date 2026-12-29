@@ -25,13 +25,13 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: onPressViewBadge(15031) };
+    const obj4 = { uri: onPressViewBadge(15086) };
     obj3.source = obj4;
     obj3.style = tmp.background;
-    let tmp9Result = closure_6(onPressViewBadge(6121), obj3);
+    let tmp9Result = closure_6(onPressViewBadge(6122), obj3);
     let tmp12 = onPressViewBadge;
     let tmp13 = closure_6;
-    const tmp15 = onPressViewBadge(6121);
+    const tmp15 = onPressViewBadge(6122);
   } else {
     const obj5 = {
       source: null,
@@ -42,9 +42,9 @@ function OrbBadgeCollectedRootScreen(modalKey) {
       pauseWhileAppInactive: true,
       paused: false,
     };
-    const obj6 = { uri: onPressViewBadge(15032) };
+    const obj6 = { uri: onPressViewBadge(15087) };
     obj5.source = obj6;
-    obj5.poster = onPressViewBadge(15031);
+    obj5.poster = onPressViewBadge(15086);
     obj5.style = tmp.background;
     tmp9Result = closure_6(tmp2(9145).VideoComponent, obj5);
     tmp12 = onPressViewBadge;
@@ -59,35 +59,35 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   obj9.uri = tmp12(9738);
   obj8.source = obj9;
   obj8.style = tmp.orbBadge;
-  const items4 = [tmp13(tmp12(6121), obj8)];
+  const items4 = [tmp13(tmp12(6122), obj8)];
   const obj10 = { style: tmp.bottomContainer, children: null };
   const obj11 = { style: tmp.textContainer, children: null };
   const obj12 = { variant: "heading-xl/semibold", color: "text-overlay-light", style: tmp.text, children: null };
   const intl = tmp2(1114).intl;
   obj12.children = intl.string(modalKey(1114).t.Bal8Cv);
-  const items5 = [tmp13(modalKey(5925).Text, obj12)];
+  const items5 = [tmp13(modalKey(5926).Text, obj12)];
   const obj13 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.text, children: null };
   const intl2 = tmp2(1114).intl;
   obj13.children = intl2.string(modalKey(1114).t.B25MUf);
-  items5[1] = tmp13(modalKey(5925).Text, obj13);
+  items5[1] = tmp13(modalKey(5926).Text, obj13);
   obj11.children = items5;
   const items6 = [closure_7(closure_4, obj11)];
   const obj14 = { style: tmp.buttonsContainer, children: null };
   const obj15 = { onPress: callback, variant: "primary", size: "lg", text: null };
   const intl3 = tmp2(1114).intl;
   obj15.text = intl3.string(modalKey(1114).t.uYLGci);
-  const items7 = [tmp13(modalKey(5939).Button, obj15)];
+  const items7 = [tmp13(modalKey(5940).Button, obj15)];
   const obj16 = { onPress: callback1, variant: "secondary", size: "lg", text: null };
   const intl4 = tmp2(1114).intl;
   obj16.text = intl4.string(modalKey(1114).t["6gF4aS"]);
-  items7[1] = tmp13(modalKey(5939).Button, obj16);
+  items7[1] = tmp13(modalKey(5940).Button, obj16);
   obj14.children = items7;
   items6[1] = closure_7(closure_4, obj14);
   obj10.children = items6;
   items4[1] = closure_7(closure_4, obj10);
   obj7.children = items4;
   rect.children = closure_7(closure_4, obj7);
-  items3[1] = tmp13(modalKey(7790).SafeAreaPaddingView, rect);
+  items3[1] = tmp13(modalKey(7791).SafeAreaPaddingView, rect);
   obj2.children = items3;
   return closure_7(closure_4, obj2);
 }

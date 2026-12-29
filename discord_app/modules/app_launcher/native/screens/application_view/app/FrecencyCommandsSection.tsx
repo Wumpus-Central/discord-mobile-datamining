@@ -13,7 +13,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
 let obj2 = {
-  container: { marginBottom: fn(13596).BETWEEN_SECTIONS_MARGIN },
+  container: { marginBottom: fn(13665).BETWEEN_SECTIONS_MARGIN },
   header: { flexDirection: "row", alignItems: "center", gap: 4, marginBottom: 8 },
 };
 let closure_8 = createStyles.createStyles(obj2);
@@ -51,7 +51,7 @@ export default function FrecencyCommandsSection(commands) {
     const obj3 = { variant: "body-md/medium", color: "text-default", children: null };
     const intl = context(1114).intl;
     obj3.children = intl.string(context(1114).t.acSE0h);
-    obj2.children = arr(context(5925).Heading, obj3);
+    obj2.children = arr(context(5926).Heading, obj3);
     const items1 = [
       arr(View, obj2),
       arr.map((command, index) =>

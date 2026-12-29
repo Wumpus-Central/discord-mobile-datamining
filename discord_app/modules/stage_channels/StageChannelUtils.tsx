@@ -7,7 +7,7 @@ import RTCConnectionStore from "../../stores/RTCConnectionStore.tsx";
 import StageInstanceStore from "StageInstanceStore.tsx";
 
 require = fn;
-const constants = fn(6242).RequestToSpeakPermissionStates;
+const constants = fn(6243).RequestToSpeakPermissionStates;
 const Permissions = fn(1071).Permissions;
 const RowType = fn(8189).RowType;
 const size = fn(2);

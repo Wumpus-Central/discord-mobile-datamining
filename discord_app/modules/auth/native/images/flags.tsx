@@ -1,18 +1,4 @@
 // discord_app/modules/auth/native/images/flags.tsx
-import _mod18066 from "../../../../../_runtime/metro/18066__.js";
-import _mod18067 from "../../../../../_runtime/metro/18067__.js";
-import _mod18068 from "../../../../../_runtime/metro/18068__.js";
-import _mod18069 from "../../../../../_runtime/metro/18069__.js";
-import _mod18070 from "../../../../../_runtime/metro/18070__.js";
-import _mod18071 from "../../../../../_runtime/metro/18071__.js";
-import _mod18072 from "../../../../../_runtime/metro/18072__.js";
-import _mod18073 from "../../../../../_runtime/metro/18073__.js";
-import _mod18074 from "../../../../../_runtime/metro/18074__.js";
-import _mod18075 from "../../../../../_runtime/metro/18075__.js";
-import _mod18076 from "../../../../../_runtime/metro/18076__.js";
-import _mod18077 from "../../../../../_runtime/metro/18077__.js";
-import _mod18078 from "../../../../../_runtime/metro/18078__.js";
-import _mod18079 from "../../../../../_runtime/metro/18079__.js";
 import _mod18080 from "../../../../../_runtime/metro/18080__.js";
 import _mod18081 from "../../../../../_runtime/metro/18081__.js";
 import _mod18082 from "../../../../../_runtime/metro/18082__.js";
@@ -30,40 +16,54 @@ import _mod18093 from "../../../../../_runtime/metro/18093__.js";
 import _mod18094 from "../../../../../_runtime/metro/18094__.js";
 import _mod18095 from "../../../../../_runtime/metro/18095__.js";
 import _mod18096 from "../../../../../_runtime/metro/18096__.js";
+import _mod18097 from "../../../../../_runtime/metro/18097__.js";
+import _mod18098 from "../../../../../_runtime/metro/18098__.js";
+import _mod18099 from "../../../../../_runtime/metro/18099__.js";
+import _mod18100 from "../../../../../_runtime/metro/18100__.js";
+import _mod18101 from "../../../../../_runtime/metro/18101__.js";
+import _mod18102 from "../../../../../_runtime/metro/18102__.js";
+import _mod18103 from "../../../../../_runtime/metro/18103__.js";
+import _mod18104 from "../../../../../_runtime/metro/18104__.js";
+import _mod18105 from "../../../../../_runtime/metro/18105__.js";
+import _mod18106 from "../../../../../_runtime/metro/18106__.js";
+import _mod18107 from "../../../../../_runtime/metro/18107__.js";
+import _mod18108 from "../../../../../_runtime/metro/18108__.js";
+import _mod18109 from "../../../../../_runtime/metro/18109__.js";
+import _mod18110 from "../../../../../_runtime/metro/18110__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
 export const flags = {
-  bg: _mod18066,
-  cs: _mod18067,
-  da: _mod18068,
-  de: _mod18069,
-  el: _mod18070,
-  "en-GB": _mod18071,
-  "en-US": _mod18072,
-  "es-ES": _mod18073,
-  "es-419": _mod18074,
-  fi: _mod18075,
-  fr: _mod18076,
-  hi: _mod18077,
-  hr: _mod18078,
-  hu: _mod18079,
-  it: _mod18080,
-  ja: _mod18081,
-  ko: _mod18082,
-  lt: _mod18083,
-  nl: _mod18084,
-  no: _mod18085,
-  pl: _mod18086,
-  "pt-BR": _mod18087,
-  ro: _mod18088,
-  ru: _mod18089,
-  "sv-SE": _mod18090,
-  th: _mod18091,
-  tr: _mod18092,
-  uk: _mod18093,
-  vi: _mod18094,
-  "zh-CN": _mod18095,
-  "zh-TW": _mod18096,
+  bg: _mod18080,
+  cs: _mod18081,
+  da: _mod18082,
+  de: _mod18083,
+  el: _mod18084,
+  "en-GB": _mod18085,
+  "en-US": _mod18086,
+  "es-ES": _mod18087,
+  "es-419": _mod18088,
+  fi: _mod18089,
+  fr: _mod18090,
+  hi: _mod18091,
+  hr: _mod18092,
+  hu: _mod18093,
+  it: _mod18094,
+  ja: _mod18095,
+  ko: _mod18096,
+  lt: _mod18097,
+  nl: _mod18098,
+  no: _mod18099,
+  pl: _mod18100,
+  "pt-BR": _mod18101,
+  ro: _mod18102,
+  ru: _mod18103,
+  "sv-SE": _mod18104,
+  th: _mod18105,
+  tr: _mod18106,
+  uk: _mod18107,
+  vi: _mod18108,
+  "zh-CN": _mod18109,
+  "zh-TW": _mod18110,
 };

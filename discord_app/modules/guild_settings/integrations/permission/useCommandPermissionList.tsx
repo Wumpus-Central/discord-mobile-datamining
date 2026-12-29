@@ -128,12 +128,12 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
     });
     const mapped = found.map((id) => id.id);
     if (0 !== mapped.length) {
-      const membersById = dependencyMap(6800).requestMembersById(mapped, mapped, false);
+      const membersById = dependencyMap(6801).requestMembersById(mapped, mapped, false);
       closure_5((arg0) => {
         items = [...mapped];
         return new Set(items);
       });
-      const obj = dependencyMap(6800);
+      const obj = dependencyMap(6801);
     }
   }, items4);
   return { sortedOverwrites, onRemove, onChange };

@@ -33,7 +33,7 @@ const obj = {
   activeViewType: null,
   activeChannelId: null,
   closeReason: fn(11206).AppLauncherCloseReason.DISMISSED,
-  initialState: "d",
+  initialState: "round",
 };
 const Store = initializeDefault.Store;
 class AppLauncherStore extends Store {}

@@ -231,7 +231,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
             closure_132_5 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (arg0 === 1) {
           c7 = 3;

@@ -3,9 +3,11 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import conjureAttachmentRequests from "../conjureAttachmentRequests.tsx";
+import ConjureAttachmentTypes from "../ConjureAttachmentTypes.tsx";
 import useConjureAttachmentImage from "../useConjureAttachmentImage.tsx";
 import openConjureNativeImages from "openConjureNativeImages.tsx";
+import ConjureNativeVideoAttachmentDefault from "ConjureNativeVideoAttachment.tsx";
+import ConjureNativeAudioAttachmentDefault from "ConjureNativeAudioAttachment.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -121,15 +123,21 @@ export default function ConjureAttachmentPills(projectId) {
   const attachments = projectId.attachments;
   let first;
   noop = undefined;
-  let single;
-  const tmp = single();
+  closure_10 = undefined;
+  const tmp = closure_10();
   closure_2 = tmp;
-  const tmp2 = first(
+  let tmp2 = first(
     noop.useState(() => new Set()),
     2,
   );
   first = tmp2[0];
   noop = tmp2[1];
+  const tmp4 = first(
+    noop.useState(() => new Set()),
+    2,
+  );
+  const first1 = tmp4[0];
+  closure_6 = tmp4[1];
   const onGone = noop.useCallback((arg0) => {
     closure_0 = arg0;
     closure_4((has) => {
@@ -142,55 +150,61 @@ export default function ConjureAttachmentPills(projectId) {
       return addResult;
     });
   }, []);
-  items = [attachments];
+  const onFallback = noop.useCallback((arg0) => {
+    closure_0 = arg0;
+    closure_6((has) => {
+      let addResult = has;
+      if (!has.has(closure_0)) {
+        const _Set = Set;
+        set = new Set(has);
+        addResult = set.add(closure_0);
+      }
+      return addResult;
+    });
+  }, []);
+  items = [attachments, first, first1];
   const memo = noop.useMemo(
-    () => attachments.filter((item) => projectId(closure_1_2[10]).isViewableConjureImage(item)),
+    () =>
+      ConjureAttachmentTypes.partitionConjureAttachments(attachments, (arg0) => {
+        const hasItem = set.has(arg0);
+        let tmp2 = !hasItem;
+        if (!hasItem) {
+          tmp2 = !set2.has(arg0);
+        }
+        return tmp2;
+      }),
     items,
   );
-  const items1 = [memo, first];
-  const memo1 = noop.useMemo(() => memo.filter((id) => !set.has(id.id)), items1);
-  const items2 = [attachments, first];
-  const memo2 = noop.useMemo(
-    () =>
-      attachments.filter((id) => {
-        const result = projectId(closure_2[10]).isViewableConjureImage(id);
-        let hasItem = !result;
-        if (result) {
-          hasItem = set.has(id.id);
-        }
-        return hasItem;
-      }),
-    items2,
-  );
-  const items3 = [projectId, memo1];
-  closure_8 = noop.useCallback((index) => {
+  const inlineImages = memo.inlineImages;
+  ({ inlineVideos, inlineAudios, otherAttachments } = memo);
+  const items1 = [projectId, inlineImages];
+  closure_10 = noop.useCallback((index) => {
     const result = openConjureNativeImages.openConjureNativeImages(
       projectId,
-      memo1.map((id) => ({ id: id.id, alt: id.name })),
+      inlineImages.map((id) => ({ id: id.id, alt: id.name })),
       index,
     );
-  }, items3);
-  const items4 = [projectId];
-  closure_9 = noop.useCallback((arg0) => {
-    const attachmentUrl = conjureAttachmentRequests.getAttachmentUrl(projectId, arg0);
-    attachmentUrl.then((result) => attachments(closure_1_2[13]).openURL(result)).catch(() => {});
-  }, items4);
-  single = 1 === memo1.length;
+  }, items1);
+  const items2 = [projectId];
+  closure_11 = noop.useCallback((id) => {
+    const result = openConjureNativeImages.openConjureNativeAttachment(projectId, id);
+  }, items2);
+  const single = 1 === inlineImages.length;
   let obj = { style: tmp.container, children: null };
-  let tmp7 = null;
-  if (memo1.length > 0) {
+  let tmp9 = null;
+  if (inlineImages.length > 0) {
     let obj2 = {
       style: tmp.imageGrid,
-      children: memo1.map((image, index) => {
+      children: inlineImages.map((image, index) => {
         projectId = index;
-        return closure_8(
-          InlineNativeImage,
+        return onFallback(
+          closure_11,
           {
             projectId,
             image,
             single,
             onOpen() {
-              return closure_8(closure_0);
+              return closure_10(closure_0);
             },
             onGone,
           },
@@ -198,20 +212,28 @@ export default function ConjureAttachmentPills(projectId) {
         );
       }),
     };
-    tmp7 = closure_8(tmp6, obj2);
+    tmp9 = onFallback(tmp8, obj2);
   }
-  const items5 = [tmp7];
-  let tmp9 = null;
-  if (memo2.length > 0) {
+  const items3 = [
+    tmp9,
+    inlineVideos.map((attachment) =>
+      React5(ConjureNativeVideoAttachmentDefault, { projectId, attachment, onGone, onFallback }, attachment.id),
+    ),
+    inlineAudios.map((attachment) =>
+      React5(ConjureNativeAudioAttachmentDefault, { projectId, attachment, onGone, onFallback }, attachment.id),
+    ),
+  ];
+  let tmp11 = null;
+  if (otherAttachments.length > 0) {
     let obj3 = {
       style: tmp.attachmentPills,
-      children: memo2.map((id, index) => {
+      children: otherAttachments.map((id, index) => {
         if (null != id.id) {
           if (!first.has(id.id)) {
             const obj = {
               style: closure_2.attachmentPill,
               onPress() {
-                return closure_9(id.id);
+                return closure_11(id.id);
               },
               accessibilityLabel: null,
               children: null,
@@ -220,8 +242,8 @@ export default function ConjureAttachmentPills(projectId) {
             const obj2 = { name: id.name };
             obj.accessibilityLabel = intl.formatToPlainString(attachments(closure_2[8]).GtNukg, obj2);
             const obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
-            obj.children = closure_8(projectId(closure_2[15]).Text, obj3);
-            let tmp12 = closure_8(projectId(closure_2[14]).Card, obj, id.id);
+            obj.children = onFallback(projectId(closure_2[15]).Text, obj3);
+            let tmp12 = onFallback(projectId(closure_2[14]).Card, obj, id.id);
           }
           return tmp12;
         }
@@ -229,14 +251,14 @@ export default function ConjureAttachmentPills(projectId) {
         const obj5 = { variant: "body-xs/medium", color: "text-muted", children: null };
         const intl2 = projectId(closure_2[7]).intl;
         obj5.children = intl2.formatToPlainString(attachments(closure_2[8]).nd81jR, { name: id.name });
-        obj4.children = closure_8(projectId(closure_2[15]).Text, obj5);
-        tmp12 = closure_8(memo1, obj4, "" + id.name + "-" + index);
+        obj4.children = onFallback(projectId(closure_2[15]).Text, obj5);
+        tmp12 = onFallback(closure_7, obj4, "" + id.name + "-" + index);
         const obj6 = { name: id.name };
       }),
     };
-    tmp9 = closure_8(tmp6, obj3);
+    tmp11 = onFallback(tmp8, obj3);
   }
-  items5[1] = tmp9;
-  obj.children = items5;
-  return closure_9(memo1, obj);
+  items3[3] = tmp11;
+  obj.children = items3;
+  return inlineImages(onGone, obj);
 }

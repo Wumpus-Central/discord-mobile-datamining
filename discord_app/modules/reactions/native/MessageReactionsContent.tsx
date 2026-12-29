@@ -14,7 +14,7 @@ import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../haptics/HapticFeedbackTypes.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import showUserProfileActionSheetDefault from "../../user_profile/native/showUserProfileActionSheet.tsx";
-import BottomSheetModal from "../../../../_runtime/07161_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07162_BottomSheetModal.js";
 import FastListDefault from "../../../lib/native/FastList.tsx";
 import EmojiDefault from "../../emojis/native/Emoji.tsx";
 import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
@@ -221,14 +221,14 @@ function EmojiOptionsButton(channelId) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp3 = messageId(11992)(stateFromStores);
+  const tmp3 = messageId(11991)(stateFromStores);
   const canRemoveReactions = tmp3;
   dependencyMap = tmp4;
   const items2 = [channelId, messageId, reactions[reactionSelectedIndex], tmp3];
   const obj2 = {
     onPress: noop.useCallback(() => {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(11993, dependencyMap.paths),
+        asyncRequireImpl(11992, dependencyMap.paths),
         "ReactionEmojiOptionsActionSheet",
         { channelId, messageId, reaction, canRemoveReactions },
         "replaceTopSheet",
@@ -240,9 +240,9 @@ function EmojiOptionsButton(channelId) {
   const obj3 = { variant: "body-xs/semibold", color: "text-subtle", children: null };
   const intl = channelId(1114).intl;
   obj3.children = intl.string(channelId(1114).t.pCaYID);
-  const items3 = [closure_17(channelId(5925).Text, obj3)];
+  const items3 = [closure_17(channelId(5926).Text, obj3)];
   const obj = channelId(504);
-  items3[1] = closure_17(channelId(7888).ChevronSmallRightIcon, {
+  items3[1] = closure_17(channelId(7889).ChevronSmallRightIcon, {
     color: messageId(575).colors.ICON_SUBTLE,
     size: "xs",
   });
@@ -281,14 +281,14 @@ function ReactionTabs(setReactionSelectedIndex) {
   };
   ({ tab: obj2.tabStyle, tabActive: obj2.tabStyleActive, tabSelected: obj2.tabStyleSelected } = tmp);
   items = [
-    closure_17(setReactionSelectedIndex(11994), obj3),
+    closure_17(setReactionSelectedIndex(11993), obj3),
     closure_17(setReactionSelectedIndex(8429), { outer: true }),
   ];
   const obj4 = { style: tmp.removeButtonContainer, children: null };
   const obj6 = { style: tmp.emojiTextIdentifier, variant: "body-sm/medium", color: "text-default", children: null };
-  const tmp2 = setReactionSelectedIndex(11994);
+  const tmp2 = setReactionSelectedIndex(11993);
   obj6.children = reactionSelectedIndex(5342).getReactionEmojiName(reactions[reactionSelectedIndex].emoji);
-  const items1 = [closure_17(reactionSelectedIndex(5925).Text, obj6)];
+  const items1 = [closure_17(reactionSelectedIndex(5926).Text, obj6)];
   const merged = Object.assign(setReactionSelectedIndex);
   items1[1] = closure_17(EmojiOptionsButton, {});
   obj4.children = items1;
@@ -488,9 +488,9 @@ export function MessageReactionsContent(channelId) {
   const items1 = [channelId];
   const stateFromStores = tmp10(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp10Result = tmp10(504);
-  const isActiveChannelOrUnarchivableThread = tmp10(7946).useIsActiveChannelOrUnarchivableThread(stateFromStores);
+  const isActiveChannelOrUnarchivableThread = tmp10(7947).useIsActiveChannelOrUnarchivableThread(stateFromStores);
   closure_130_0 = channelId;
-  const tmp10Result3 = tmp10(7946);
+  const tmp10Result3 = tmp10(7947);
   const tmp20 = useSafeAreaInsetsDefault();
   const items2 = [PermissionStore];
   const items3 = [channelId];
@@ -720,5 +720,5 @@ export function MessageReactionsContent(channelId) {
     const tmp19Result2 = FastListDefault;
   }
   obj3.children = tmp27Result4;
-  return closure_17(tmp10(7818).BottomSheet, obj3);
+  return closure_17(tmp10(7819).BottomSheet, obj3);
 }

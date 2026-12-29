@@ -168,13 +168,13 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12519).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12595).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
-        const tmp2Result = closure_1(5969);
+        const tmp2Result = closure_1(5970);
         const participant = tmp2Result.selectParticipant(
           channel.id,
-          tmp9(5987).encodeStreamKey(currentUserActiveStream),
+          tmp9(5988).encodeStreamKey(currentUserActiveStream),
         );
         if ("android" === closure_17.platform) {
           closure_13.start(15000, () => {
@@ -192,9 +192,9 @@ prototype["_initialize"] = function _initialize() {
             );
           });
         }
-        const tmp9Result = tmp9(5987);
+        const tmp9Result = tmp9(5988);
       }
-      obj2 = currentUserActiveStream(12519);
+      obj2 = currentUserActiveStream(12595);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

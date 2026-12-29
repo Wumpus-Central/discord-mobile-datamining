@@ -98,6 +98,6 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     return obj;
   }, items2);
   const tmpResult3 = tieredTenureBadgeData(9917);
-  const coachmark = tieredTenureBadgeData(11985).useCoachmark(targetRef, memo);
+  const coachmark = tieredTenureBadgeData(11984).useCoachmark(targetRef, memo);
   return null;
 }

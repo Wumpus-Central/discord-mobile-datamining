@@ -262,7 +262,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       const obj10 = {
         size: "sm",
         variant: "tertiary",
-        icon: closure_5(tmp(7106).XSmallIcon, { size: "sm" }),
+        icon: closure_5(tmp(7107).XSmallIcon, { size: "sm" }),
         accessibilityLabel: null,
         onPress: null,
       };

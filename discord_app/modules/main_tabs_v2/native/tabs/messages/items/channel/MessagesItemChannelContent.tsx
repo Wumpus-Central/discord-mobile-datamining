@@ -5,15 +5,15 @@ import native from "../../../../../../../design/void/native.tsx";
 import _modDef2178 from "../../../../../../../../_runtime/metro/02178__.js";
 import useChannelNameDefault from "../../../../../../channel/useChannelName.tsx";
 import useThemeDefault from "../../../../../../../hooks/useTheme.tsx";
-import _modDef7150 from "../../../../../../../../_runtime/metro/07150__.js";
+import _modDef7151 from "../../../../../../../../_runtime/metro/07151__.js";
 import isChangelogChannelDefault from "../../../../../../changelog/utils/isChangelogChannel.tsx";
 import BotTagDefault from "../../../../../../applications/native/BotTag.tsx";
 import GuildTagDefault from "../../../../../../guild_tag/native/GuildTag.tsx";
 import UsernameWithEffectsDefault from "../../../../../../display_name_styles/native/UsernameWithEffects.tsx";
 import ActivityStatusDefault from "../../../../../../activity_status/native/ActivityStatus.tsx";
-import _modDef11341 from "../../../../../../../../_runtime/metro/11341__.js";
-import _modDef11434 from "../../../../../../../../_runtime/metro/11434__.js";
-import _modDef12197 from "../../../../../../../../_runtime/metro/12197__.js";
+import _modDef11340 from "../../../../../../../../_runtime/metro/11340__.js";
+import _modDef11433 from "../../../../../../../../_runtime/metro/11433__.js";
+import _modDef12275 from "../../../../../../../../_runtime/metro/12275__.js";
 import useMessagePreviewsDefault from "../../../../../useMessagePreviews.tsx";
 import usePrivateChannelWaveDefault from "../../../../../../channel/usePrivateChannelWave.native.tsx";
 import MessagesItemChannelWaveDefault from "MessagesItemChannelWave.tsx";
@@ -25,19 +25,19 @@ function MessagesItemChannelContentIcon(selected) {
   ({ muted, favorite, ignored, blocked } = selected);
   const tmp = closure_11(selected.selected);
   if (blocked) {
-    const obj2 = { source: _modDef12197, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj2 = { source: _modDef12275, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     items = [,];
     ({ channelIcon: arr4[0], channelMutedIcon: arr4[1] } = tmp);
     obj2.style = items;
     let tmp2 = timestampProducer(native.Icon, obj2);
   } else if (ignored) {
-    const obj3 = { source: _modDef7150, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj3 = { source: _modDef7151, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     const items1 = [,];
     ({ channelIcon: arr3[0], channelIgnoredIcon: arr3[1] } = tmp);
     obj3.style = items1;
     tmp2 = timestampProducer(native.Icon, obj3);
   } else if (muted) {
-    const obj4 = { source: _modDef11434, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj4 = { source: _modDef11433, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     const items2 = [,];
     ({ channelIcon: arr2[0], channelMutedIcon: arr2[1] } = tmp);
     obj4.style = items2;
@@ -45,7 +45,7 @@ function MessagesItemChannelContentIcon(selected) {
   } else {
     tmp2 = null;
     if (favorite) {
-      const obj = { source: _modDef11341, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+      const obj = { source: _modDef11340, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
       const items3 = [,];
       ({ channelIcon: arr[0], channelFavoriteIcon: arr[1] } = tmp);
       obj.style = items3;
@@ -55,7 +55,7 @@ function MessagesItemChannelContentIcon(selected) {
   return tmp2;
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6266).UnreadSetting;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 let createStyles = fn(5398);
@@ -182,7 +182,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     tmp12 = !isChangelogChannelDefault(channel.id);
   }
   const tmpResult = channel(504);
-  const tmpResult3 = channel(18791);
+  const tmpResult3 = channel(18805);
   let id = stateFromStores;
   if (stateFromStores == null) {
     id = channel.id;
@@ -198,7 +198,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
   const waveShouldShow = tmp17.waveShouldShow;
   let obj4 = { variant: null, style: null, lineClamp: 1, ellipsizeMode: "tail" };
   const obj2 = { timestamp: SnowflakeUtilsDefault.extractTimestamp(id) };
-  obj4.variant = channel(5916).useToken(nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_NAME_TEXT_STYLE);
+  obj4.variant = channel(5917).useToken(nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_NAME_TEXT_STYLE);
   const items1 = [,];
   ({ channelText: arr2[0], channelName: arr2[1] } = tmp9);
   obj4.style = items1;
@@ -220,7 +220,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
   const obj9 = {};
   const merged = Object.assign(obj4);
   obj9.children = tmp16;
-  const items2 = [closure_6(channel(5925).Text, obj9), ,];
+  const items2 = [closure_6(channel(5926).Text, obj9), ,];
   let tmp20Result = null;
   if (tmp15) {
     const obj10 = { userId: channel.recipients[0], disabledTooltip: true };
@@ -267,7 +267,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
       ({ channelText: arr8[0], timestamp: arr8[1] } = tmp9);
       obj17.style = items7;
       obj17.children = relativeTimestamp;
-      tmp20Result6 = closure_6(tmp(5925).Text, obj17);
+      tmp20Result6 = closure_6(tmp(5926).Text, obj17);
     }
     items6[1] = tmp20Result6;
     obj14.children = items6;
@@ -295,7 +295,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
       obj19.color = str7;
       obj19.layout = tmp(9309).ChannelListLayoutTypes.COZY_DRAWER_SMOL;
       obj19.muted = muted;
-      let tmp20Result7 = closure_6(tmp(11403).ChannelRowPreview, obj19);
+      let tmp20Result7 = closure_6(tmp(11402).ChannelRowPreview, obj19);
     } else if (channel.isDM()) {
       const obj20 = { textStyle: tmp9.channelText, userId: channel.getRecipientId(), guildId: null };
       let guild_id;
@@ -311,7 +311,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
         const obj21 = { variant: "body-xs/medium", style: tmp9.channelText, lineClamp: 1, children: null };
         const intl = tmp(1114).intl;
         obj21.children = intl.string(tmp(1114).t.FL5T01);
-        tmp20Result7 = closure_6(tmp(5925).Text, obj21);
+        tmp20Result7 = closure_6(tmp(5926).Text, obj21);
       }
     }
     obj18.children = tmp20Result7;
@@ -345,5 +345,5 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     }
     const obj24 = { backgroundColor: combined };
   }
-  const tmpResult4 = channel(5916);
+  const tmpResult4 = channel(5917);
 });

@@ -135,7 +135,7 @@ function useMediaShareActions(source) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              v2(5834).hideActionSheet();
+              v2(5835).hideActionSheet();
               if (null != sourceURI) {
                 dependencyMap = 1;
                 v2 = 2;
@@ -143,17 +143,17 @@ function useMediaShareActions(source) {
                 const obj5 = { value: tmp3(9209).copyImageToClipboard(sourceURI), done: false };
                 return obj5;
               }
-              const obj6 = v2(5834);
+              const obj6 = v2(5835);
             }
           } else {
             if (1 === tmp7) {
               dependencyMap = 0;
               const intl = tmp3(1114).intl;
-              tmp3(6115).presentFailedToast(intl.string(tmp3(1114).t.PTPbjx));
+              tmp3(6116).presentFailedToast(intl.string(tmp3(1114).t.PTPbjx));
               const MediaViewerAnalytics2 = tmp3(9108).MediaViewerAnalytics;
               const obj8 = { url: closure_128_8, success: false };
               const result = MediaViewerAnalytics2.trackMediaViewerImageCopied(obj8);
-              const obj4 = tmp3(6115);
+              const obj4 = tmp3(6116);
             } else if (arg0 === 1) {
               c3 = 3;
               throw value;
@@ -235,7 +235,7 @@ function useMediaShareActions(source) {
             message: stateFromStores,
             source: "media-viewer",
             initialSelectedDestinations: "t",
-            forwardOptions: "Reward Configuration",
+            forwardOptions: "Application ID",
           };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
@@ -248,7 +248,7 @@ function useMediaShareActions(source) {
           message: stateFromStores,
           source: "media-viewer",
           initialSelectedDestinations: "t",
-          forwardOptions: "Reward Configuration",
+          forwardOptions: "Application ID",
         };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
@@ -279,7 +279,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12575, dependencyMap.paths), closure_12, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12651, dependencyMap.paths), closure_12, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;
@@ -399,7 +399,7 @@ function useMediaShareActions(source) {
 }
 const Constants = fn(1071);
 ({ AnalyticsSections: closure_9, GIF_RE_IOS: closure_10, MediaType: closure_11 } = Constants);
-let closure_12 = fn(6728).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
+let closure_12 = fn(6729).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaShareActions.tsx");

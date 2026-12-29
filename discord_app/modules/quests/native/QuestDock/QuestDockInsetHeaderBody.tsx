@@ -4,9 +4,9 @@ import native from "../../../../design/void/native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
+import QuestDockHooks from "QuestDockHooks.tsx";
 import QuestRewardTileDefault from "../QuestRewardTile.tsx";
 import QuestDockRewardTileDefault from "../QuestDockRewardTile.tsx";
-import QuestDockHooks from "QuestDockHooks.tsx";
 import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground.tsx";
 import PremiumRewardGradientDefault from "../PremiumRewardGradient.tsx";
 import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext.tsx";
@@ -15,8 +15,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const QuestsExperimentLocations = fn(6271).QuestsExperimentLocations;
-const QuestDockConstants = fn(17688);
+const QuestsExperimentLocations = fn(6272).QuestsExperimentLocations;
+const QuestDockConstants = fn(12154);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
 ({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } =
   QuestDockConstants);

@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/ExperimentalJoinStreamAbstractUI.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef14977 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-1x.png.js";
-import _modDef14978 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-2x.png.js";
-import _modDef14979 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-3x.png.js";
+import _modDef15036 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-1x.png.js";
+import _modDef15037 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-2x.png.js";
+import _modDef15038 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class ExperimentalJoinStreamAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14977 }, 3: null };
-let obj2 = { uri: _modDef14977 };
-obj[2] = { uri: _modDef14978 };
-const obj3 = { uri: _modDef14978 };
-obj[3] = { uri: _modDef14979 };
+let obj = { 1: null, 2: { uri: _modDef15036 }, 3: null };
+let obj2 = { uri: _modDef15036 };
+obj[2] = { uri: _modDef15037 };
+const obj3 = { uri: _modDef15037 };
+obj[3] = { uri: _modDef15038 };
 ExperimentalJoinStreamAbstractUI.asset = { kind: "illustration", width: 360, height: 202 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

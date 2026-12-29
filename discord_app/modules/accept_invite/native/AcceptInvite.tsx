@@ -154,7 +154,7 @@ obj2.cardContent = { padding: 16, flex: 1, justifyContent: "center", alignItems:
 obj2.cardState = { alignSelf: "stretch", alignItems: "center", justifyContent: "center" };
 obj2.resolvingContainer = { padding: 64 };
 let closure_8 = createStyles.createStyles(obj2);
-let closure_9 = module_1662.createAnimatedComponent(fn(7024).Card);
+let closure_9 = module_1662.createAnimatedComponent(fn(7025).Card);
 const constants = {
   LOADING: 0,
   [0]: "LOADING",

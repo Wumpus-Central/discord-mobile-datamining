@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import Navigator from "../../../../design/components/Navigator/native/Navigator.native.tsx";
 import InappropriateConversationsActionCreators from "../InappropriateConversationsActionCreators.tsx";
-import _modDef12219 from "../../../../../discord_assets/assets/images/native/self_mod/vibing_wumpus_rings-2x.png.js";
-import _modDef12220 from "../../../../../discord_assets/assets/images/native/self_mod/vibing_wumpus_rings-3x.png.js";
+import _modDef12297 from "../../../../../discord_assets/assets/images/native/self_mod/vibing_wumpus_rings-2x.png.js";
+import _modDef12298 from "../../../../../discord_assets/assets/images/native/self_mod/vibing_wumpus_rings-3x.png.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -156,17 +156,17 @@ class VibingWumpusScreen {
   }
 }
 const View = fn(17).View;
-const VIBING_WUMPUS_MODAL_KEY = fn(12164).VIBING_WUMPUS_MODAL_KEY;
-const InappropriateConversationsConstants = fn(12218);
+const VIBING_WUMPUS_MODAL_KEY = fn(12242).VIBING_WUMPUS_MODAL_KEY;
+const InappropriateConversationsConstants = fn(12296);
 ({ VibingWumpusAction: closure_8, VibingWumpusSource: closure_9 } = InappropriateConversationsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef12219 }, 3: null };
-let obj2 = { uri: _modDef12219 };
-obj[2] = { uri: _modDef12219 };
-let obj3 = { uri: _modDef12219 };
-obj[3] = { uri: _modDef12220 };
+let obj = { 1: null, 2: { uri: _modDef12297 }, 3: null };
+let obj2 = { uri: _modDef12297 };
+obj[2] = { uri: _modDef12297 };
+let obj3 = { uri: _modDef12297 };
+obj[3] = { uri: _modDef12298 };
 const createStyles = fn(5398);
 let obj6 = {
   container: null,
@@ -177,7 +177,7 @@ let obj6 = {
   wumpus: null,
   rings: null,
 };
-let obj4 = { uri: _modDef12220 };
+let obj4 = { uri: _modDef12298 };
 obj6.container = {
   display: "flex",
   alignItems: "center",

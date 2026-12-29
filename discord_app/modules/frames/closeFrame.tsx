@@ -1,8 +1,8 @@
 // discord_app/modules/frames/closeFrame.tsx
 import EmbeddedSurfaceType from "../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import leaveFrame from "leaveFrame.tsx";
-import closeFramePopoutDefault from "closeFramePopout.native.tsx";
 import VoiceChannelAppActionCreators from "../voice_channel_apps/VoiceChannelAppActionCreators.tsx";
+import closeFramePopoutDefault from "closeFramePopout.native.tsx";
 import FramesStore from "FramesStore.tsx";
 
 require = fn;

@@ -12,8 +12,8 @@ require = fn;
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, Routes: closure_8 } = Constants);
-const GuildOnboardingTab = fn(7635).GuildOnboardingTab;
-let closure_10 = fn(7631).CHANNELS_AND_ROLES_MODAL_KEY;
+const GuildOnboardingTab = fn(7636).GuildOnboardingTab;
+let closure_10 = fn(7632).CHANNELS_AND_ROLES_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/native/openStaticChannelRoute.tsx");
 
@@ -29,13 +29,13 @@ export default function openStaticChannelRoute(arg0) {
         const features3 = guild.features;
         if (features3.has(constants.COMMUNITY)) {
           const obj3 = { guildId, defaultTab: GuildOnboardingTab.BROWSE };
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12447, dependencyMap.paths), obj3, closure_10);
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12523, dependencyMap.paths), obj3, closure_10);
         }
       } else if ("customize" === staticRoute) {
         const features2 = guild.features;
         if (features2.has(constants.COMMUNITY)) {
           const obj5 = { guildId, defaultTab: GuildOnboardingTab.CUSTOMIZE };
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12447, dependencyMap.paths), obj5, closure_10);
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12523, dependencyMap.paths), obj5, closure_10);
         }
       } else {
         if ("home" !== staticRoute) {
@@ -52,17 +52,17 @@ export default function openStaticChannelRoute(arg0) {
                       const obj2 = ActionSheetActionCreatorsDefault;
                       const obj6 = { role, guildId };
                       obj2.openLazy(
-                        asyncRequireImpl(12461, dependencyMap.paths),
+                        asyncRequireImpl(12537, dependencyMap.paths),
                         "GuildRoleConnectionsConnectAccountsActionSheet-" + role.id,
                         obj6,
                       );
-                      const tmp9 = asyncRequireImpl(12461, dependencyMap.paths);
+                      const tmp9 = asyncRequireImpl(12537, dependencyMap.paths);
                     }
                   }
                 }
               }
               const obj8 = { guildId };
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12470, dependencyMap.paths), obj8);
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12546, dependencyMap.paths), obj8);
             } else {
               GlobalUtils.assertNever(staticRoute);
             }

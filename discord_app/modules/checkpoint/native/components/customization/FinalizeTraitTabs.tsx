@@ -103,7 +103,7 @@ function TraitTab(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CheckpointConstants = fn(6338);
+const CheckpointConstants = fn(6339);
 ({ CHECKPOINT_DARK_CYAN: metroImportDefault, CHECKPOINT_PRIMARY } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -158,26 +158,26 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
     const current = ref.current;
     const result = current.set(more, { x: layout.x, width: layout.width });
     if (more === str) {
-      const current3 = ref.current;
-      value = current3.get(tmp3);
-      const current4 = ref3.current;
+      const current4 = ref.current;
+      value = current4.get(tmp3);
+      const current5 = ref3.current;
       if (null != value) {
-        if (0 !== current4) {
+        if (0 !== current5) {
           let x = value.x;
-          const diff = value.x + value.width + 2 * PX_16 - current4;
-          const current5 = ref2.current;
-          if (current5 <= x) {
-            let tmp4 = null;
-            if (current5 < diff) {
-              tmp4 = diff;
+          const diff = value.x + value.width + 2 * PX_16 - current5;
+          const current2 = ref2.current;
+          if (current2 <= x) {
+            let tmp7 = null;
+            if (current2 < diff) {
+              tmp7 = diff;
             }
-            x = tmp4;
+            x = tmp7;
           }
           if (null != x) {
-            const current2 = ref.current;
-            if (current2 != null) {
+            const current3 = ref.current;
+            if (current3 != null) {
               const obj2 = { x, animated: !stateFromStores };
-              current2.scrollTo(obj2);
+              current3.scrollTo(obj2);
             }
           }
         }
@@ -186,22 +186,22 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
     const obj = { x: layout.x, width: layout.width };
   }
   const tmp = ref();
-  let tmp4 = activeCustomizationOption(6706).CUSTOMIZATION_OPTION_TO_TRAIT[activeCustomizationOption];
+  const tmp4 = activeCustomizationOption(6707).CUSTOMIZATION_OPTION_TO_TRAIT[activeCustomizationOption];
   closure_5 = tmp4;
   let nitroLockedMessage;
   if (isCurrentTraitBlocked) {
     if (!flag) {
-      nitroLockedMessage = tmp2(6706).getNitroLockedMessage(tmp4);
-      const tmp2Result = tmp2(6706);
+      nitroLockedMessage = tmp2(6707).getNitroLockedMessage(tmp4);
+      const tmp2Result = tmp2(6707);
     }
   }
-  const sum = tmp2(6706).FINALIZE_TAB_OPTIONS.length + 1;
+  const sum = tmp2(6707).FINALIZE_TAB_OPTIONS.length + 1;
   c7 = sum;
-  const FINALIZE_MORE_OPTIONS = tmp2(6706).FINALIZE_MORE_OPTIONS;
+  const FINALIZE_MORE_OPTIONS = tmp2(6707).FINALIZE_MORE_OPTIONS;
   const hasItem = FINALIZE_MORE_OPTIONS.includes(activeCustomizationOption);
   if (null != moreTabOption) {
-    const customizationOptionName = tmp2(6706).getCustomizationOptionName(moreTabOption);
-    const tmp2Result6 = tmp2(6706);
+    const customizationOptionName = tmp2(6707).getCustomizationOptionName(moreTabOption);
+    const tmp2Result6 = tmp2(6707);
   }
   closure_8 = tmp9;
   str = "more";
@@ -216,19 +216,19 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
       if (0 !== current2) {
         let x = value.x;
         const diff = value.x + value.width + 2 * PX_16 - current2;
-        const current4 = ref2.current;
-        if (current4 <= x) {
-          let tmp2 = null;
-          if (current4 < diff) {
-            tmp2 = diff;
+        const current3 = ref2.current;
+        if (current3 <= x) {
+          let tmp5 = null;
+          if (current3 < diff) {
+            tmp5 = diff;
           }
-          x = tmp2;
+          x = tmp5;
         }
         if (null != x) {
-          const current3 = ref.current;
-          if (current3 != null) {
+          const current4 = ref.current;
+          if (current4 != null) {
             const obj = { x, animated: !stateFromStores };
-            current3.scrollTo(obj);
+            current4.scrollTo(obj);
           }
         }
       }
@@ -243,7 +243,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   isCurrentTraitBlocked.useRef(0);
   const items1 = [str, stateFromStores];
   const effect = isCurrentTraitBlocked.useEffect(scrollActiveTabIntoView, items1);
-  activeCustomizationOption(5916);
+  activeCustomizationOption(5917);
   if (isCurrentTraitBlocked) {
     let obj = {
       ref,
@@ -257,19 +257,19 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           if (0 !== current2) {
             let x = value.x;
             const diff = value.x + value.width + 2 * PX_16 - current2;
-            const current4 = ref2.current;
-            if (current4 <= x) {
-              let tmp2 = null;
-              if (current4 < diff) {
-                tmp2 = diff;
+            const current3 = ref2.current;
+            if (current3 <= x) {
+              let tmp5 = null;
+              if (current3 < diff) {
+                tmp5 = diff;
               }
-              x = tmp2;
+              x = tmp5;
             }
             if (null != x) {
-              const current3 = ref.current;
-              if (current3 != null) {
+              const current4 = ref.current;
+              if (current4 != null) {
                 const obj = { x, animated: !stateFromStores };
-                current3.scrollTo(obj);
+                current4.scrollTo(obj);
               }
             }
           }
@@ -302,7 +302,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
       str3 = "tablist";
     }
     obj2.accessibilityRole = str3;
-    const FINALIZE_TAB_OPTIONS = tmp2(6706).FINALIZE_TAB_OPTIONS;
+    const FINALIZE_TAB_OPTIONS = tmp2(6707).FINALIZE_TAB_OPTIONS;
     const items2 = [
       FINALIZE_TAB_OPTIONS.map((item, index) => {
         closure_0 = item;
@@ -373,7 +373,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
         } else if (closure_8) {
           const obj = { selectedOption: activeCustomizationOption, onSelectOption };
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(13429, dependencyMap.paths),
+            asyncRequireImpl(13499, dependencyMap.paths),
             "CheckpointFinalizeTraitPicker",
             obj,
           );
@@ -386,7 +386,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
       handleTabLayout("more", nativeEvent);
     };
     const obj6 = { color: tmp15, size: "xs" };
-    obj3.trailing = str(tmp2(13430).ChevronSmallDownIcon, obj6);
+    obj3.trailing = str(tmp2(13500).ChevronSmallDownIcon, obj6);
     items2[1] = str(ref2, obj3);
     obj2.children = items2;
     obj.children = tmp20(tmp21, obj2);

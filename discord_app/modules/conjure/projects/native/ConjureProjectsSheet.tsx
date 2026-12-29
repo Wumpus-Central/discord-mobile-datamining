@@ -6,7 +6,7 @@ import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import BottomSheetModal from "../../../../../_runtime/07161_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/07162_BottomSheetModal.js";
 import Search_SearchBar from "../../../../design/components/Search/native/SearchBar.native.tsx";
 import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../../design/components/Sheet/native/ActionSheet.native.tsx";
@@ -15,7 +15,7 @@ import IconButton from "../../../../design/components/Button/native/IconButton.n
 import useConjureEntryPointPlacementDefault from "../../title_bar/native/useConjureEntryPointPlacement.tsx";
 import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import ConjureProjectIcon from "ConjureProjectIcon.tsx";
-import _modDef11341 from "../../../../../_runtime/metro/11341__.js";
+import _modDef11340 from "../../../../../_runtime/metro/11340__.js";
 import confirmConjureYouBarPinDefault from "../../title_bar/native/confirmConjureYouBarPin.tsx";
 import ConjureProjectGroupListDefault from "ConjureProjectGroupList.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -52,7 +52,7 @@ export default function ConjureProjectsSheet() {
   obj.title = intl.string(_modDef4499.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
-    const obj2 = { icon: _modDef11341, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj2 = { icon: _modDef11340, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
     obj2.accessibilityLabel = intl2.string(_modDef4499.qCBh6V);
     obj2.onPress = confirmPin;

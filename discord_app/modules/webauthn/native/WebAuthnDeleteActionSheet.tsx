@@ -34,20 +34,20 @@ export default function WebAuthnDeleteActionSheet(credential) {
   const obj2 = { title: null, trailing: null };
   const intl = credential(1114).intl;
   obj2.title = intl.formatToPlainString(credential(1114).t.mI3CoL, { keyName: credential.name });
-  obj2.trailing = closure_4(credential(7877).ActionSheetCloseButton, { onPress: handleClose });
-  items = [closure_4(credential(7817).BottomSheetTitleHeader, obj2), , ,];
+  obj2.trailing = closure_4(credential(7878).ActionSheetCloseButton, { onPress: handleClose });
+  items = [closure_4(credential(7818).BottomSheetTitleHeader, obj2), , ,];
   const obj4 = { style: tmp.content, children: null };
   const obj5 = { variant: "heading-sm/medium", style: tmp.subtitle, children: null };
   const intl2 = credential(1114).intl;
   obj5.children = intl2.string(credential(1114).t.IfTbc1);
-  obj4.children = closure_4(credential(5925).Text, obj5);
+  obj4.children = closure_4(credential(5926).Text, obj5);
   items[1] = closure_4(View, obj4);
   const obj6 = { children: null };
   const obj7 = { text: null, onPress: null, variant: "primary", grow: true };
   const intl3 = credential(1114).intl;
   obj7.text = intl3.string(credential(1114).t["lqK//z"]);
   obj7.onPress = handleClose;
-  obj6.children = closure_4(credential(5939).Button, obj7);
+  obj6.children = closure_4(credential(5940).Button, obj7);
   items[2] = closure_4(View, obj6);
   const obj8 = { children: null };
   const obj9 = { text: null, onPress: null, variant: "destructive", disabled: null, loading: null, grow: true };
@@ -63,8 +63,8 @@ export default function WebAuthnDeleteActionSheet(credential) {
   };
   obj9.disabled = deleting;
   obj9.loading = deleting;
-  obj8.children = closure_4(credential(5939).Button, obj9);
+  obj8.children = closure_4(credential(5940).Button, obj9);
   items[3] = closure_4(View, obj8);
   obj.children = items;
-  return closure_5(credential(7818).BottomSheet, obj);
+  return closure_5(credential(7819).BottomSheet, obj);
 }

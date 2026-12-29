@@ -85,7 +85,7 @@ export default function GameProfileGameClaimCta(trackAction) {
       const intl = trackAction(1114).intl;
       obj.text = intl.string(trackAction(1114).t["mqg+to"]);
       obj.onPress = callback;
-      tmp2 = jsx(trackAction(5939).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+      tmp2 = jsx(trackAction(5940).Button, { variant: "secondary", size: "md", text: null, onPress: null });
     }
   }
   return tmp2;

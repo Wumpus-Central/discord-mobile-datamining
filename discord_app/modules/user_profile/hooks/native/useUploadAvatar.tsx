@@ -71,12 +71,12 @@ export default function useUploadAvatar(guildId) {
               let originalMd5;
               closure_128_3 = undefined;
               closure_128_4 = undefined;
-              tmp22(5834).hideActionSheet();
-              const obj13 = tmp22(5834);
+              tmp22(5835).hideActionSheet();
+              const obj13 = tmp22(5835);
               const obj6 = { size };
               dependencyMap = 1;
               c3 = 1;
-              const obj8 = { value: tmp22(6746).openImagePicker(obj6), done: false };
+              const obj8 = { value: tmp22(6747).openImagePicker(obj6), done: false };
               return obj8;
             }
           } else if (arg0 === 1) {
@@ -112,7 +112,7 @@ export default function useUploadAvatar(guildId) {
             }
             const obj10 = { imageUri: base64, description: null, originalMd5: null };
             tmp22 = tmp2;
-            const obj2 = tmp2(15744);
+            const obj2 = tmp2(15796);
             obj10.description = tmp2(9082).generateAvatarDescription();
             obj10.originalMd5 = originalMd5;
             closure_128_4 = obj2.createPendingImage(obj10);

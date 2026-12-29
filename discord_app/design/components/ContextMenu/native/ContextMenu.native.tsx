@@ -7,7 +7,7 @@ import shared from "../../../shared.tsx";
 import HapticUtils from "../../../../modules/haptics/HapticUtils.native.tsx";
 import useIsScreenReaderEnabled from "../../../../modules/a11y/native/useIsScreenReaderEnabled.native.tsx";
 import setAccessibilityFocus from "../../../../modules/a11y/native/setAccessibilityFocus.android.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import ContextMenuConstants from "ContextMenuConstants.native.tsx";
 import ContextMenuState from "ContextMenuState.native.tsx";
 import UID from "../../../../modules/core/web/UID.tsx";
@@ -850,7 +850,7 @@ export function ContextMenu(triggerOnLongPress) {
     let tmp51Result = tmp51(c4, obj5);
   } else {
     const obj6 = { gesture: memo2, children: children(obj4) };
-    tmp51Result = tmp51(tmp(7189).GestureDetector, obj6);
+    tmp51Result = tmp51(tmp(7190).GestureDetector, obj6);
   }
   return tmp51Result;
 }

@@ -4,8 +4,8 @@ import HTTPUtils from "../../../../../discord_common/js/packages/http-utils/HTTP
 import RPCErrorDefault from "../../RPCError.tsx";
 import ApplicationFlagUtils from "../../../applications/utils/ApplicationFlagUtils.tsx";
 import TestModeUtils from "../../../game_store/TestModeUtils.tsx";
-import createRpcJoiSchemaObjectDefault from "../../helpers/createRpcJoiSchemaObject.tsx";
 import RPCHelpers from "../../RPCHelpers.tsx";
+import createRpcJoiSchemaObjectDefault from "../../helpers/createRpcJoiSchemaObject.tsx";
 import getCurrentEmbeddedActivityChannelDefault from "../../helpers/getCurrentEmbeddedActivityChannel.tsx";
 import ActivitySessionAnalytics from "../../../activities/ActivitySessionAnalytics.tsx";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
@@ -72,7 +72,7 @@ export default {
     },
   },
   [RPCCommands.GET_APPLICATION_TICKET]: {
-    scope: fn(6083).RPC_LOCAL_SCOPE,
+    scope: fn(6084).RPC_LOCAL_SCOPE,
     handler(socket) {
       const id = socket.socket.application.id;
       if (null == id) {

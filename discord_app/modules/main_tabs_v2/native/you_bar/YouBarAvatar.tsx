@@ -4,7 +4,7 @@ import native from "../../../../design/void/native.tsx";
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
 import native2 from "../../../../../discord_common/js/packages/design/native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import ClipView from "../../../../design/components/Icon/native/ClipView.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -237,7 +237,7 @@ function YouBarAvatarLarge(transitionState) {
       status: null,
       statusSizeOverride: null,
       cutout: null,
-      statusStyle: "body-sm/normal",
+      statusStyle: 1,
     };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
@@ -437,7 +437,7 @@ function YouBarAvatar(transitionState) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const YouBarConstants = fn(17691);
+const YouBarConstants = fn(12189);
 ({
   YOU_BAR_AVATAR_LARGE_SIZE: closure_11,
   YOU_BAR_AVATAR_PLACEHOLDER_SIZE: closure_12,
@@ -685,7 +685,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     obj6.children = items6;
     obj5.children = closure_23(_modDef1662.View, obj6);
     obj4.children = closure_22(closure_7, obj5);
-    tmp18Result2 = closure_22(tmp2(7189).GestureDetector, obj4);
+    tmp18Result2 = closure_22(tmp2(7190).GestureDetector, obj4);
   }
   return tmp18Result2;
 });

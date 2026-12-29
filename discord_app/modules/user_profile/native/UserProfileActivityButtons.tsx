@@ -38,7 +38,7 @@ const getActivityJoinabilityDefault = getActivityJoinability;
 require = fn;
 const Constants = fn(1071);
 ({ PlatformTypes: closure_15, UserSettingsSections: closure_16 } = Constants);
-const SpotifyConstants = fn(7950);
+const SpotifyConstants = fn(7951);
 ({ SpotifyEndpoints: closure_17, SpotifyResourceTypes: closure_18 } = SpotifyConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -275,9 +275,9 @@ export function PlayOnSpotifyButton(arg0) {
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12724).attributeInstall();
-          const obj = v3(12724);
-          closure_1_1(6113).openURL(constants.APP_STORE);
+          v3(12800).attributeInstall();
+          const obj = v3(12800);
+          closure_1_1(6114).openURL(constants.APP_STORE);
         });
         await "JSON";
         return value;

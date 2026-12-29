@@ -25,23 +25,23 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
     }
   }, items);
   const tmp = closure_7();
-  const unmountEffect = markAsDismissed(5934).useUnmountEffect(() => {
+  const unmountEffect = markAsDismissed(5935).useUnmountEffect(() => {
     callback(ContentDismissActionType.AUTO_DISMISS);
   });
   const items1 = [callback];
   const callback1 = callback.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
-  const obj = markAsDismissed(5934);
-  const eclairAnnouncementCopy = markAsDismissed(20331).getEclairAnnouncementCopy(
-    markAsDismissed(20332).EclairAnnouncementVariant.SUBSCRIBER,
+  const obj = markAsDismissed(5935);
+  const eclairAnnouncementCopy = markAsDismissed(20356).getEclairAnnouncementCopy(
+    markAsDismissed(20357).EclairAnnouncementVariant.SUBSCRIBER,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items2 = [
-    closure_5(markAsDismissed(20325).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
-    closure_5(markAsDismissed(7038).Badge, { type: "beta", variant: "primary" }),
+    closure_5(markAsDismissed(20350).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_5(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items2;
   obj3.illustration = closure_6(View, obj4);
@@ -52,6 +52,6 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
   const intl = markAsDismissed(1114).intl;
   obj5.text = intl.string(markAsDismissed(1114).t["NX+WJN"]);
   obj5.onPress = callback1;
-  obj3.actions = closure_5(markAsDismissed(5939).Button, obj5);
+  obj3.actions = closure_5(markAsDismissed(5940).Button, obj5);
   return closure_5(markAsDismissed(11008).PromoSheet, obj3);
 }

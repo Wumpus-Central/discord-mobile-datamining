@@ -9,7 +9,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7820).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -132,19 +132,19 @@ export default function SurveyModalScreen(arg0) {
   if (null == question) {
     obj5.style = tmp3.successIcon;
     const obj6 = { size: "md", color: tmp(575).colors.ICON_FEEDBACK_POSITIVE };
-    obj5.children = closure_8(ref(7801).CheckmarkSmallIcon, obj6);
+    obj5.children = closure_8(ref(7802).CheckmarkSmallIcon, obj6);
     const items2 = [closure_8(closure_6, obj5), , ,];
     const obj7 = { ref, variant: "heading-lg/semibold", children: null };
     const intl2 = ref(1114).intl;
     obj7.children = intl2.string(ref(1114).t.kZbFIO);
-    items2[1] = closure_8(ref(5925).Heading, obj7);
+    items2[1] = closure_8(ref(5926).Heading, obj7);
     const obj8 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.thanksBody, children: thanksBody };
-    items2[2] = closure_8(ref(5925).Text, obj8);
+    items2[2] = closure_8(ref(5926).Text, obj8);
     const obj9 = { text: null, variant: "secondary", onPress: null };
     const intl3 = ref(1114).intl;
     obj9.text = intl3.string(ref(1114).t.cpT0Cq);
     obj9.onPress = onClose;
-    items2[3] = closure_8(ref(5939).Button, obj9);
+    items2[3] = closure_8(ref(5940).Button, obj9);
     obj4.children = items2;
     let tmp13 = ref;
     let tmp14 = obj4;
@@ -154,7 +154,7 @@ export default function SurveyModalScreen(arg0) {
     const intl = ref(1114).intl;
     const obj11 = { step: question };
     obj10.children = intl.format(tmp(2242).oVt9CC, obj11);
-    const items3 = [closure_8(ref(5925).Text, obj10)];
+    const items3 = [closure_8(ref(5926).Text, obj10)];
     const obj12 = {
       style: tmp3.track,
       accessibilityElementsHidden: true,
@@ -179,7 +179,7 @@ export default function SurveyModalScreen(arg0) {
     if (null != footer) {
       const obj14 = { style: tmp3.footer, children: null };
       const obj15 = { direction: "horizontal", spacing: tmp(575).space.PX_8, style: tmp3.actions, children: footer };
-      obj14.children = closure_8(tmp13(5924).Stack, obj15);
+      obj14.children = closure_8(tmp13(5925).Stack, obj15);
       tmp9Result = closure_8(closure_6, obj14);
     }
   }

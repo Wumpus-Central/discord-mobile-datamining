@@ -245,7 +245,7 @@ export default function OneTimeLoginModal(token) {
   let obj4 = { style: tmp.container, children: null };
   let obj5 = { style: tmp.centerContent, children: null };
   const obj6 = { source: null, style: null };
-  obj6.source = token(15695);
+  obj6.source = token(15747);
   obj6.style = tmp.logo;
   const items7 = [closure_12(FastImageDefault, obj6)];
   const obj7 = { style: tmp.loadingContainer, children: null };
@@ -253,7 +253,7 @@ export default function OneTimeLoginModal(token) {
   const obj8 = { variant: "body-lg/semibold", children: null };
   let intl = token(1114).intl;
   obj8.children = intl.string(token(1114).t.W9uNdG);
-  items8[1] = closure_12(token(5925).Text, obj8);
+  items8[1] = closure_12(token(5926).Text, obj8);
   obj7.children = items8;
   items7[1] = closure_13(callback1, obj7);
   obj5.children = items7;
@@ -262,13 +262,13 @@ export default function OneTimeLoginModal(token) {
   const obj10 = { variant: "body-sm/normal", children: null };
   let intl2 = token(1114).intl;
   obj10.children = intl2.string(token(1114).t["ZXe5/Y"]);
-  const items10 = [closure_12(token(5925).Text, obj10)];
+  const items10 = [closure_12(token(5926).Text, obj10)];
   const obj11 = { textColor: "text-default", text: null, variant: "body-sm/medium", onPress: null, textStyle: null };
   let intl3 = token(1114).intl;
   obj11.text = intl3.string(token(1114).t.FIEwfG);
   obj11.onPress = onPress;
   obj11.textStyle = tmp.link;
-  items10[1] = closure_12(token(7488).LinkButton, obj11);
+  items10[1] = closure_12(token(7489).LinkButton, obj11);
   obj9.children = items10;
   items9[1] = closure_13(callback1, obj9);
   obj4.children = items9;

@@ -25,7 +25,7 @@ export default function openUserProfileAddTagActionSheet(widgetEdited) {
     widgetEdited: widgetEdited.widgetType,
   };
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(15435, dependencyMap.paths),
+    asyncRequireImpl(15489, dependencyMap.paths),
     UserProfileAddTagActionSheet,
     widgetEdited,
   );

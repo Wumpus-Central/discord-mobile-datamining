@@ -17,7 +17,7 @@ import QuestStore from "../../QuestStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ContentImpressionTrackerConstants = fn(15023);
+const ContentImpressionTrackerConstants = fn(15078);
 ({
   HEARTBEAT_SECONDS: closure_6,
   MIN_QUEST_VIEW_TIME_SECONDS: metroImportDefault,
@@ -152,7 +152,7 @@ class QuestContentImpression {
             const adContentIds = closure_129_0.entity.adContentIds;
             const item = adContentIds.forEach((item, index) => {
               adUser.trackViewedPlacement(item);
-              if (adUser.entity.adCreativeType === obj2(6278).AdCreativeType.QUEST) {
+              if (adUser.entity.adCreativeType === obj2(6279).AdCreativeType.QUEST) {
                 quest = quest.getQuest(tmp6);
                 let isQuestExpiredResult = null == quest;
                 if (!isQuestExpiredResult) {
@@ -161,7 +161,7 @@ class QuestContentImpression {
                 }
                 if (!isQuestExpiredResult) {
                   items = [tmp6];
-                  tmp4(9935).markAdContentSeen(tmp4(6278).AdCreativeType.QUEST, items);
+                  tmp4(9935).markAdContentSeen(tmp4(6279).AdCreativeType.QUEST, items);
                   const tmp4Result8 = tmp4(9935);
                 }
               }
@@ -194,7 +194,7 @@ class QuestContentImpression {
                 questContentRowIndex: obj5.questContentRowIndex,
                 trackGuildAndChannelMetadata: obj5.trackGuildAndChannelMetadata,
               } = adUser);
-              if (adUser.entity.adCreativeType === obj2(6278).AdCreativeType.QUEST) {
+              if (adUser.entity.adCreativeType === obj2(6279).AdCreativeType.QUEST) {
                 const obj3 = {};
                 const merged1 = Object.assign(obj2);
                 obj3.adCreativeType = adUser.entity.adCreativeType;
@@ -374,7 +374,7 @@ class QuestContentImpression {
           item,
           obj2(9943).getAdProvenanceMetadataSealed(closure_1_0.sourceQuestContent, item),
         );
-        if (closure_1_0.entity.adCreativeType === obj2(6278).AdCreativeType.QUEST) {
+        if (closure_1_0.entity.adCreativeType === obj2(6279).AdCreativeType.QUEST) {
           obj2 = {
             adCreativeType: closure_1_0.entity.adCreativeType,
             adCreativeId: closure_1_0.entity.adContentIds[index],

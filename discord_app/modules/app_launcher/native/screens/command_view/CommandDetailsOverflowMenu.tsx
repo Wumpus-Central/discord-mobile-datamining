@@ -23,7 +23,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
         ClipboardUtils.copy(commandId);
         ToastUtils.presentIdCopied();
       };
-      obj.IconComponent = tmp(11911).IdIcon;
+      obj.IconComponent = tmp(11910).IdIcon;
       items = [obj];
       const obj2 = {
         items,

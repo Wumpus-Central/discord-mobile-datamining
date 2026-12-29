@@ -21,9 +21,9 @@ function ChannelRow(channel) {
   channel = channel.channel;
   const onChannelSelected = channel.onChannelSelected;
   ({ selected, guild, start, end } = channel);
-  let str = onChannelSelected(6022)(channel);
+  let str = onChannelSelected(6023)(channel);
   items = [onChannelSelected, channel];
-  const channelIconComponentOrDefault = channel(17874).getChannelIconComponentOrDefault(channel, guild);
+  const channelIconComponentOrDefault = channel(17888).getChannelIconComponentOrDefault(channel, guild);
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onChannelSelected(channel);
@@ -32,7 +32,7 @@ function ChannelRow(channel) {
     value: channel.id,
     start,
     end,
-    icon: closure_13(channel(7022).TableRow.Icon, { IconComponent: channelIconComponentOrDefault }),
+    icon: closure_13(channel(7023).TableRow.Icon, { IconComponent: channelIconComponentOrDefault }),
     label: null,
     labelLineClamp: 1,
     legacyCompat_selected: null,
@@ -44,7 +44,7 @@ function ChannelRow(channel) {
   obj2.label = str;
   obj2.legacyCompat_selected = selected;
   obj2.legacyCompat_onPress = callback;
-  return closure_13(channel(7114).TableRadioRow, obj2);
+  return closure_13(channel(7115).TableRadioRow, obj2);
 }
 const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
@@ -124,8 +124,8 @@ export default function ChannelSelectorActionSheet(guildId) {
   let obj3 = { scrollable: true, startExpanded: true, header: null, children: null };
   const obj4 = { style: tmp.header, children: null };
   const items4 = [
-    closure_13(guildId(7817).BottomSheetTitleHeader, { title }),
-    closure_13(guildId(7586).SearchBar, {
+    closure_13(guildId(7818).BottomSheetTitleHeader, { title }),
+    closure_13(guildId(7587).SearchBar, {
       size: "md",
       placeholder: stringResult,
       accessibilityLabel: stringResult,
@@ -171,8 +171,8 @@ export default function ChannelSelectorActionSheet(guildId) {
   if (!hideCreateChannel) {
     const obj7 = { style: tmp.createChannelRow, children: null };
     const obj8 = { start: true, end: true, icon: null, label: null, onPress: null };
-    const obj9 = { IconComponent: tmp6(14252).PlusMediumIcon };
-    obj8.icon = closure_13(tmp6(7022).TableRow.Icon, obj9);
+    const obj9 = { IconComponent: tmp6(14320).PlusMediumIcon };
+    obj8.icon = closure_13(tmp6(7023).TableRow.Icon, obj9);
     const intl3 = tmp6(1114).intl;
     obj8.label = intl3.string(tmp6(1114).t.d7AN7W);
     obj8.onPress = function handleCreateChannel() {
@@ -194,14 +194,14 @@ export default function ChannelSelectorActionSheet(guildId) {
         CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY,
       );
     };
-    obj7.children = closure_13(tmp6(7022).TableRow, obj8);
+    obj7.children = closure_13(tmp6(7023).TableRow, obj8);
     tmp9Result = closure_13(tmp10, obj7);
   }
   obj5.ListHeaderComponent = tmp9Result;
   const obj10 = { style: tmp.emptyState, variant: "body-md/normal", color: "text-muted", children: null };
   const intl4 = tmp6(1114).intl;
   obj10.children = intl4.string(guildId(1114).t.V6nAfF);
-  obj5.ListEmptyComponent = closure_13(guildId(5925).Text, obj10);
-  obj3.children = closure_13(guildId(7792).BottomSheetFlashList, obj5);
-  return closure_13(guildId(7818).BottomSheet, obj3);
+  obj5.ListEmptyComponent = closure_13(guildId(5926).Text, obj10);
+  obj3.children = closure_13(guildId(7793).BottomSheetFlashList, obj5);
+  return closure_13(guildId(7819).BottomSheet, obj3);
 }

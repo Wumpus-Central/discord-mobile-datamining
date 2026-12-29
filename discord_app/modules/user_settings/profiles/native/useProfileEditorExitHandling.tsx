@@ -28,9 +28,9 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   closure_6 = tmp2[1];
   const effect = first.useEffect(
     () => () => {
-      const result = hasUnsavedChanges(7521).resetAndCloseUserProfileForm();
+      const result = hasUnsavedChanges(7522).resetAndCloseUserProfileForm();
       closure_1_6.resetState();
-      const obj = hasUnsavedChanges(7521);
+      const obj = hasUnsavedChanges(7522);
       shouldBlockExit(11036).clearPendingWidgets();
     },
     [],
@@ -42,8 +42,8 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
       yield onSave();
       closure_128_0 = value;
       if (true === closure_128_0) {
-        tmp2(5764).fireSurveyAction(tmp2(5777).SurveyActionTypes.PROFILE_SAVED);
-        tmp2(5764);
+        tmp2(5765).fireSurveyAction(tmp2(5778).SurveyActionTypes.PROFILE_SAVED);
+        tmp2(5765);
       }
       return closure_128_0;
     }),

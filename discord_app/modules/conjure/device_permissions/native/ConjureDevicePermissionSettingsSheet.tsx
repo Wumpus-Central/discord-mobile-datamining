@@ -53,7 +53,7 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
         return permission(permission, arg0);
       };
       return jsx(
-        _undefined(7879).TableSwitchRow,
+        _undefined(7880).TableSwitchRow,
         {
           label: _undefined(11048).getConjureDevicePermissionLabel(permission),
           subLabel: null,

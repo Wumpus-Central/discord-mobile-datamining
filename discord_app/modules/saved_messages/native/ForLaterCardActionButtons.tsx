@@ -47,18 +47,18 @@ export function useForLaterCardMenuItems(savedMessage) {
   const callback = noop.useCallback(
     () =>
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(12053, dependencyMap.paths),
+        asyncRequireImpl(12052, dependencyMap.paths),
         "MessageReminderDurationActionSheet",
         {
           createReminder(dueAt) {
             const obj2 = {};
             const merged = Object.assign(closure_1_0.saveData);
             obj2.dueAt = dueAt;
-            obj2.source = savedMessage(12055).SavedMessageSources.FOR_LATER_LIST;
-            return savedMessage(12046).addOrUpdateSavedMessage(obj2);
+            obj2.source = savedMessage(12054).SavedMessageSources.FOR_LATER_LIST;
+            return savedMessage(12045).addOrUpdateSavedMessage(obj2);
           },
           removeReminder() {
-            return savedMessage(12046).removeSavedMessage({
+            return savedMessage(12045).removeSavedMessage({
               channelId: closure_1_0.saveData.channelId,
               messageId: closure_1_0.saveData.messageId,
               displayToast: true,
@@ -73,7 +73,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   );
   const intl = savedMessage(1114).intl;
   obj.label = intl.string(savedMessage(1114).t["+TSRGD"]);
-  obj.IconComponent = savedMessage(12056).ChatArrowRightIcon;
+  obj.IconComponent = savedMessage(12055).ChatArrowRightIcon;
   obj.action = function action() {
     return jumpToMessage();
   };
@@ -86,7 +86,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   }
   items1[1] = {
     label: intl2.string(SvXS1Z),
-    IconComponent: savedMessage(7106).XSmallIcon,
+    IconComponent: savedMessage(7107).XSmallIcon,
     action() {
       return SavedMessageHelpers.removeSavedMessage(savedMessage.saveData);
     },
@@ -103,7 +103,7 @@ export function useForLaterCardMenuItems(savedMessage) {
       action: null,
     };
     if (savedMessage.throttledNow > savedMessage.saveData.dueAt) {
-      tmp2Result = tmp2(12058);
+      tmp2Result = tmp2(12057);
       let PencilIcon = tmp2Result.BellZIcon;
     } else {
       PencilIcon = tmp2(10250).PencilIcon;

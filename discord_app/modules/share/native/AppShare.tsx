@@ -20,10 +20,10 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6236);
-const ShareStore = fn(16831);
+const AnalyticsTrackingStore = fn(6237);
+const ShareStore = fn(16882);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13847).MultiAccountSwitchLocation;
+let closure_8 = fn(13915).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -60,8 +60,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13850);
-        closure_0(13850)
+        const obj = closure_0(13918);
+        closure_0(13918)
           .switchAccount(targetUserId, false, constants.SHARE_EXTENSION)
           .then(() => {
             closure_1_3(true);
@@ -147,7 +147,7 @@ export default function AppShare(targetUserId) {
     tmp23Result = closure_9(ShareFlowDefault, obj6);
     tmp25 = closure_9;
   } else {
-    tmp23Result = closure_9(tmp9(7574).SceneLoadingIndicator, {});
+    tmp23Result = closure_9(tmp9(7575).SceneLoadingIndicator, {});
     tmp25 = closure_9;
   }
   const items5 = [

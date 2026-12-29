@@ -24,9 +24,9 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   const tmp3 = _modDef4499;
   const obj = { label: intl.string(arg1 ? tmp3.bd0Ufh : tmp3.dxBzpe), IconComponent: null, onPress: null };
   if (arg1) {
-    let VoiceXIcon = tmp(6991).VoiceNormalIcon;
+    let VoiceXIcon = tmp(6992).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(13412).VoiceXIcon;
+    VoiceXIcon = tmp(12184).VoiceXIcon;
   }
   obj.IconComponent = VoiceXIcon;
   obj.onPress = function onPress() {
@@ -44,14 +44,14 @@ export function getConjureAppSoundToggle(id, userMuted, stateFromStores) {
   const intl = require("util").intl;
   const tmp4 = _modDef4499;
   if (tmp) {
-    const VoiceNormalIcon = tmp2(6991).VoiceNormalIcon;
+    const VoiceNormalIcon = tmp2(6992).VoiceNormalIcon;
   } else {
-    const VoiceXIcon = tmp2(13412).VoiceXIcon;
+    const VoiceXIcon = tmp2(12184).VoiceXIcon;
   }
   if (tmp) {
-    let VoiceNormalIcon2 = tmp2(13412).VoiceXIcon;
+    let VoiceNormalIcon2 = tmp2(12184).VoiceXIcon;
   } else {
-    VoiceNormalIcon2 = tmp2(6991).VoiceNormalIcon;
+    VoiceNormalIcon2 = tmp2(6992).VoiceNormalIcon;
   }
   function onPress() {
     return FramesActionCreatorsDefault.setFrameUserMuted(closure_0, !closure_1);

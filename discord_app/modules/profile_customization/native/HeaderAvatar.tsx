@@ -128,7 +128,7 @@ export default function HeaderAvatar(animate) {
       const merged2 = Object.assign(obj7);
     }
     obj8.children = jsx(obj(1189).Avatar, obj10);
-    jsx(obj(7031).PressableOpacity, {
+    jsx(obj(7032).PressableOpacity, {
       ref,
       onPress,
       onLongPress: onPress,

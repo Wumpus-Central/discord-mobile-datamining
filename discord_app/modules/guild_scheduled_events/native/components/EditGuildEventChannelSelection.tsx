@@ -36,7 +36,7 @@ export default function EditGuildEventChannelSelection(guild) {
   closure_6 = guild(9391).useGetEventChannelsByType(guild.id, channelType);
   let obj = guild(9391);
   guild(9377).useChannelsUserCanStartStageIn(guild);
-  const tmp6 = channel(6022)(channel);
+  const tmp6 = channel(6023)(channel);
   let obj2 = guild(9377);
   items = [closure_5];
   closure_8 = guild(504).useStateFromStores(items, () => PermissionStore.can(constants2.MANAGE_CHANNELS, guild));
@@ -49,14 +49,14 @@ export default function EditGuildEventChannelSelection(guild) {
     items2,
   );
   if (null != channel) {
-    let channelIcon = tmp3(6920).getChannelIcon(channel);
-    const tmp3Result = tmp3(6920);
+    let channelIcon = tmp3(6921).getChannelIcon(channel);
+    const tmp3Result = tmp3(6921);
   } else {
     channelIcon = channel(9379);
   }
   if (null != channel) {
-    let LocationIcon = tmp3(6920).getChannelIconComponent(channel);
-    const tmp3Result2 = tmp3(6920);
+    let LocationIcon = tmp3(6921).getChannelIconComponent(channel);
+    const tmp3Result2 = tmp3(6921);
   } else {
     LocationIcon = tmp3(9380).LocationIcon;
   }
@@ -72,7 +72,7 @@ export default function EditGuildEventChannelSelection(guild) {
   const items3 = [tmp.container, guild.style];
   obj5.style = items3;
   const items4 = [
-    closure_11(guild(5925).Heading, {
+    closure_11(guild(5926).Heading, {
       style: tmp.channelTypeText,
       variant: "body-sm/semibold",
       color: "text-subtle",
@@ -135,8 +135,8 @@ export default function EditGuildEventChannelSelection(guild) {
         if (null != found) {
           closure_1_4(found);
         }
-        channel(5834).hideActionSheet();
-        const obj = channel(5834);
+        channel(5835).hideActionSheet();
+        const obj = channel(5835);
       },
       selectedItem: null,
       hasIcons: false,
@@ -156,7 +156,7 @@ export default function EditGuildEventChannelSelection(guild) {
     tmp11Result = closure_11(tmp3(1189).Icon, obj8);
   }
   obj7.icon = tmp11Result;
-  obj7.label = closure_11(guild(5925).Text, {
+  obj7.label = closure_11(guild(5926).Text, {
     variant: "body-md/medium",
     color: "interactive-text-active",
     children: tmp6,
@@ -169,7 +169,7 @@ export default function EditGuildEventChannelSelection(guild) {
     children: stringResult,
   };
   obj7.trailing = closure_11(guild(1189).Icon, { source: channel(9376) });
-  items4[1] = closure_11(guild(7022).TableRow, obj7);
+  items4[1] = closure_11(guild(7023).TableRow, obj7);
   obj5.children = items4;
   return closure_12(View, obj5);
 }

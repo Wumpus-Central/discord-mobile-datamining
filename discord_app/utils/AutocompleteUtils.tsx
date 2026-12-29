@@ -10,7 +10,7 @@ import PermissionUtilsAll from "PermissionUtils.tsx";
 import UserUtilsDefault from "UserUtils.tsx";
 import RegexUtilsDefault from "RegexUtils.tsx";
 import StickersTypes from "../modules/stickers/StickersTypes.tsx";
-import fuzzysearchDefault from "../../_runtime/06797_fuzzysearch.js";
+import fuzzysearchDefault from "../../_runtime/06798_fuzzysearch.js";
 import autocompleter_sortByMatchScoreDefault from "../modules/autocompleter/sortByMatchScore.tsx";
 import GuildUtilsDefault from "GuildUtils.tsx";
 import isSoundValidDefault from "../modules/premium/sounds/soundmoji/utils/isSoundValid.tsx";
@@ -125,13 +125,13 @@ function getRecordSearchNames(item10021, toLocaleLowerCaseResult) {
     const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
     items = [stripDiacriticsResult];
     let normalizeResult = stripDiacriticsResult;
-    if (!obj4.test(stripDiacriticsResult)) {
+    if (!obj3.test(stripDiacriticsResult)) {
       const normalizer = StringUtils;
       normalizeResult = normalizer.normalize(stripDiacriticsResult);
     }
     items[1] = normalizeResult;
-    const obj2 = { name: toLocaleLowerCaseResult, variants: items };
-    const result = weakMap.set(item10021, obj2);
+    const obj4 = { name: toLocaleLowerCaseResult, variants: items };
+    const result = weakMap.set(item10021, obj4);
     return items;
   }
 }
@@ -554,7 +554,7 @@ function getCategoryName(parent_id, arg1) {
     return tmp2;
   }
 }
-const InAppNavigationRecord = fn(6270);
+const InAppNavigationRecord = fn(6271);
 ({ InAppNavigationRecord: hasOwnProperty, InAppNavigationType: closure_6 } = InAppNavigationRecord);
 const ChannelRecord = fn(5253);
 ({
@@ -574,18 +574,18 @@ let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6795).AutocompleterResultTypes;
+fn(6796).AutocompleterResultTypes;
 const StaticChannelId = fn(5256).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6796).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6796).default.MENTION_HERE;
-const MENTION_GAME = fn(6796).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6796).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6796).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6797).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6797).default.MENTION_HERE;
+const MENTION_GAME = fn(6797).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6797).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6797).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({
@@ -1658,16 +1658,16 @@ export default {
                   const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
                   variants = [stripDiacriticsResult];
                   let normalizeResult = stripDiacriticsResult;
-                  if (!obj5.test(stripDiacriticsResult)) {
+                  if (!obj3.test(stripDiacriticsResult)) {
                     const normalizer = StringUtils;
                     normalizeResult = normalizer.normalize(stripDiacriticsResult);
                   }
                   variants[1] = normalizeResult;
-                  const obj2 = { name: toLocaleLowerCaseResult, variants };
-                  const result = weakMap.set(item, obj2);
-                  obj5 = /^[ -~]*$/;
+                  const obj4 = { name: toLocaleLowerCaseResult, variants };
+                  const result = weakMap.set(item, obj4);
+                  obj3 = /^[ -~]*$/;
                 }
-                [tmp7, tmp8] = variants;
+                [tmp10, tmp11] = variants;
                 if (!mentionable) {
                   mentionable = flag;
                 }
@@ -1675,22 +1675,22 @@ export default {
                   mentionable = flag7;
                 }
                 if (mentionable) {
-                  let tmp13 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp7);
-                  if (!tmp13) {
-                    let tmp14 = tmp8 !== tmp7;
-                    if (tmp14) {
-                      tmp14 = fuzzysearchDefault(c9, tmp8);
+                  let tmp16 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp10);
+                  if (!tmp16) {
+                    let tmp17 = tmp11 !== tmp10;
+                    if (tmp17) {
+                      tmp17 = fuzzysearchDefault(c9, tmp11);
                     }
-                    tmp13 = tmp14;
+                    tmp16 = tmp17;
                   }
-                  if (!tmp13) {
-                    let tmp16 = allowSnowflake;
+                  if (!tmp16) {
+                    let tmp19 = allowSnowflake;
                     if (allowSnowflake) {
-                      tmp16 = formatted === id;
+                      tmp19 = formatted === id;
                     }
-                    tmp13 = tmp16;
+                    tmp16 = tmp19;
                   }
-                  mentionable = tmp13;
+                  mentionable = tmp16;
                 }
                 if (mentionable) {
                   mentionable = id !== SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
@@ -1712,16 +1712,16 @@ export default {
                 const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
                 variants = [stripDiacriticsResult];
                 let normalizeResult = stripDiacriticsResult;
-                if (!obj5.test(stripDiacriticsResult)) {
+                if (!obj3.test(stripDiacriticsResult)) {
                   const normalizer = StringUtils;
                   normalizeResult = normalizer.normalize(stripDiacriticsResult);
                 }
                 variants[1] = normalizeResult;
-                const obj2 = { name: toLocaleLowerCaseResult, variants };
-                const result = weakMap.set(item, obj2);
-                obj5 = /^[ -~]*$/;
+                const obj4 = { name: toLocaleLowerCaseResult, variants };
+                const result = weakMap.set(item, obj4);
+                obj3 = /^[ -~]*$/;
               }
-              [tmp7, tmp8] = variants;
+              [tmp10, tmp11] = variants;
               if (!mentionable) {
                 mentionable = flag;
               }
@@ -1729,22 +1729,22 @@ export default {
                 mentionable = flag7;
               }
               if (mentionable) {
-                let tmp13 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp7);
-                if (!tmp13) {
-                  let tmp14 = tmp8 !== tmp7;
-                  if (tmp14) {
-                    tmp14 = fuzzysearchDefault(c9, tmp8);
+                let tmp16 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp10);
+                if (!tmp16) {
+                  let tmp17 = tmp11 !== tmp10;
+                  if (tmp17) {
+                    tmp17 = fuzzysearchDefault(c9, tmp11);
                   }
-                  tmp13 = tmp14;
+                  tmp16 = tmp17;
                 }
-                if (!tmp13) {
-                  let tmp16 = allowSnowflake;
+                if (!tmp16) {
+                  let tmp19 = allowSnowflake;
                   if (allowSnowflake) {
-                    tmp16 = formatted === id;
+                    tmp19 = formatted === id;
                   }
-                  tmp13 = tmp16;
+                  tmp16 = tmp19;
                 }
-                mentionable = tmp13;
+                mentionable = tmp16;
               }
               if (mentionable) {
                 mentionable = id !== SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
@@ -1770,15 +1770,15 @@ export default {
                   const stripDiacriticsResult = channel(flag7[33]).stripDiacritics(toLocaleLowerCaseResult);
                   variants = [stripDiacriticsResult];
                   let normalizeResult = stripDiacriticsResult;
-                  if (!obj4.test(stripDiacriticsResult)) {
+                  if (!obj3.test(stripDiacriticsResult)) {
                     const normalizer = channel(flag7[33]);
                     normalizeResult = normalizer.normalize(stripDiacriticsResult);
                   }
                   variants[1] = normalizeResult;
-                  const obj2 = { name: toLocaleLowerCaseResult, variants };
-                  const result = weakMap.set(name, obj2);
-                  const obj3 = channel(flag7[33]);
-                  obj4 = /^[ -~]*$/;
+                  const obj4 = { name: toLocaleLowerCaseResult, variants };
+                  const result = weakMap.set(name, obj4);
+                  const obj2 = channel(flag7[33]);
+                  obj3 = /^[ -~]*$/;
                 }
                 return variants[1];
               },
@@ -2191,11 +2191,11 @@ export default {
         const _RegExp = RegExp;
         let obj2 = toLocaleLowerCaseResult(2162);
         const _HermesInternal = HermesInternal;
-        const regExp = new RegExp("^" + nextResult(5972).escape(stripDiacriticsResult), "i");
+        const regExp = new RegExp("^" + nextResult(5973).escape(stripDiacriticsResult), "i");
         const _RegExp2 = RegExp;
-        const obj3 = nextResult(5972);
+        const obj3 = nextResult(5973);
         const _HermesInternal2 = HermesInternal;
-        const regExp1 = new RegExp("" + nextResult(5972).escape(stripDiacriticsResult), "i");
+        const regExp1 = new RegExp("" + nextResult(5973).escape(stripDiacriticsResult), "i");
         const stickerMetadataArrays = StickersStore.getStickerMetadataArrays();
         let item = stickerMetadataArrays.forEach((arr) => {
           const item = arr.forEach((item, index) => {
@@ -2218,12 +2218,12 @@ export default {
                     } else if (regex.test(value)) {
                       num4 = 7 * tmp9;
                     } else {
-                      let tmp18 = tmp7 !== flag(6326).StickerMetadataTypes.GUILD_NAME;
+                      let tmp18 = tmp7 !== flag(6327).StickerMetadataTypes.GUILD_NAME;
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6326).StickerMetadataTypes.PACK_NAME;
+                        tmp18 = tmp7 !== flag(6327).StickerMetadataTypes.PACK_NAME;
                       }
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6326).StickerMetadataTypes.STICKER_NAME;
+                        tmp18 = tmp7 !== flag(6327).StickerMetadataTypes.STICKER_NAME;
                       }
                       if (!tmp18) {
                         tmp18 = !regex2.test(value);
@@ -2261,11 +2261,11 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11664);
+              obj2 = flag(11663);
             }
           });
         });
-        const obj4 = nextResult(5972);
+        const obj4 = nextResult(5973);
       }
     }
     let iter2 = items[Symbol.iterator]();

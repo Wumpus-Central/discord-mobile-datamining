@@ -2,9 +2,9 @@
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import transitionToChannel from "../../routing/transitionToChannel.tsx";
 import FramesActionCreatorsDefault from "../../frames/FramesActionCreators.native.tsx";
-import FramePoolManagerDefault from "../../frames/native/FramePoolManager.tsx";
 import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame.tsx";
 import conjureAppPictureInPictureFrames from "native/conjureAppPictureInPictureFrames.tsx";
+import FramePoolManagerDefault from "../../frames/native/FramePoolManager.tsx";
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
@@ -24,8 +24,8 @@ export default {
   hasOwnPictureInPicture(frame) {
     return isConjureAppChannelFrameDefault(frame);
   },
-  isPictureInPicture(surface) {
-    const tmp = hasOwnProperty(surface);
+  isPictureInPicture(frame) {
+    const tmp = hasOwnProperty(frame);
     let activityPanelMode;
     if (tmp != null) {
       activityPanelMode = tmp.data.activityPanelMode;
@@ -35,6 +35,9 @@ export default {
   enterPictureInPicture(frameId) {
     FramesActionCreatorsDefault.updateFramePanelMode(frameId, ActivityPanelModes.PIP);
     const result = FramesActionCreatorsDefault.updateFrameLayoutMode({ frameId, layoutMode: constants.PIP });
+  },
+  exitMainSlotPictureInPicture(id) {
+    FramesActionCreatorsDefault.demoteMainFrame(id);
   },
   isOnScreen(id) {
     const frame = FramesStore.getFrame(id);
@@ -55,5 +58,13 @@ export default {
       const tmpResult = transitionToChannel;
     }
     return flag;
+  },
+  openPinnedApp() {
+    return false;
+  },
+  focusMainSlotFrame(id) {
+    FramesActionCreatorsDefault.updateFramePanelMode(id, ActivityPanelModes.PANEL);
+    const result = FramesActionCreatorsDefault.updateFrameLayoutMode({ frameId: id, layoutMode: constants.FOCUSED });
+    return true;
   },
 };

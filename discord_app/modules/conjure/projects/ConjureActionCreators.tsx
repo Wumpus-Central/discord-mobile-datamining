@@ -278,7 +278,7 @@ let closure_23 = async function _forgetMissingProjects() {
       } else if (1 === tmp5) {
         c5 = 0;
         _require.return();
-        throw closure_1_4;
+        throw projectId;
       } else if (2 === tmp5) {
         if (arg0 === 1) {
           c7 = 3;
@@ -307,7 +307,7 @@ let closure_23 = async function _forgetMissingProjects() {
       } else {
         if (3 === tmp5) {
           c5 = 1;
-          closure_130_3 = closure_1_4;
+          closure_130_3 = projectId;
           let obj2 = closure_131_0(closure_131_3[16]);
           closure_130_2 = obj2.createFailureStatus(closure_130_3);
         } else if (arg0 === 1) {
@@ -1843,13 +1843,13 @@ function refreshConjureInstallState(id) {
     const obj2 = require("conjureAppInServer");
   }
 }
-let closure_4 = ["ws_ticket", "remix_preview"];
+let projectId = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7988);
+const ConjureTurnedOffBotPermissionsStore = fn(7989);
 ({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } =
   ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6266).ReadStateTypes;
+const ReadStateTypes = fn(6267).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_27 = new BackoffDefault(30000, 300000);
 const set = new Set();
@@ -1971,10 +1971,10 @@ export function refetchProjectsAfterReconnect() {
 }
 export { currentSession };
 export { isCurrentSession };
-export function isConjureProjectUnavailable(c1) {
-  let hasItem = set1.has(c1);
+export function isConjureProjectUnavailable(c4) {
+  let hasItem = set1.has(c4);
   if (hasItem) {
-    hasItem = null == ConjureProjectStore.getProject(c1);
+    hasItem = null == ConjureProjectStore.getProject(c4);
   }
   return hasItem;
 }
@@ -2270,11 +2270,11 @@ export function approveConjureBotPermissions(id, allow) {
 }
 export { updateConjureBotPermissions };
 export { refreshConjureInstallState };
-export function setSelectedProjectForGuild(guildId, c1) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_SELECT", guildId, projectId: importDefault });
+export function setSelectedProjectForGuild(guildId, c4) {
+  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_SELECT", guildId, projectId });
 }
-export function selectGlobalChatProject(c1) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_GLOBAL_SELECT", projectId: importDefault });
+export function selectGlobalChatProject(c4) {
+  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_GLOBAL_SELECT", projectId });
 }
 export function clearGlobalChatProject(projectId) {
   DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_GLOBAL_CLEAR", projectId });

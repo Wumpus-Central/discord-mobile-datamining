@@ -110,7 +110,7 @@ export default function RecommendationsBannerCard(application) {
   });
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    let tmp12Result2 = closure_6(tmp4(13548).BaseAppRow, obj5);
+    let tmp12Result2 = closure_6(tmp4(13617).BaseAppRow, obj5);
   } else {
     const items1 = [tmp.container, ,];
     let num = 8;
@@ -151,7 +151,7 @@ export default function RecommendationsBannerCard(application) {
         const obj14 = { variant: "footnote/medium", color: "mobile-text-heading-primary", children: null };
         const intl = tmp4(1114).intl;
         obj14.children = intl.string(tmp4(1114).t["/eVltv"]);
-        obj13.children = closure_6(tmp4(5925).Text, obj14);
+        obj13.children = closure_6(tmp4(5926).Text, obj14);
         showsPromoted = closure_6(View, obj13);
       }
       items3[1] = showsPromoted;
@@ -177,16 +177,16 @@ export default function RecommendationsBannerCard(application) {
       lineClamp: 1,
       children: application.name,
     };
-    const items6 = [closure_6(tmp4(5925).Text, obj18)];
+    const items6 = [closure_6(tmp4(5926).Text, obj18)];
     const obj19 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: application.description };
-    items6[1] = closure_6(tmp4(5925).Text, obj19);
+    items6[1] = closure_6(tmp4(5926).Text, obj19);
     obj17.children = items6;
     items5[1] = closure_7(View, obj17);
-    items5[2] = closure_6(tmp4(7035).TableRowArrow, {});
+    items5[2] = closure_6(tmp4(7036).TableRowArrow, {});
     obj15.children = items5;
     items4[1] = closure_7(View, obj15);
     obj7.children = items4;
-    tmp12Result2 = closure_7(tmp4(7031).PressableOpacity, obj7);
+    tmp12Result2 = closure_7(tmp4(7032).PressableOpacity, obj7);
     const tmp4Result = tmp4(11204);
   }
   return tmp12Result2;

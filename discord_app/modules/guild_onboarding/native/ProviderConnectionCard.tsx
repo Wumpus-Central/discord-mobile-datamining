@@ -71,7 +71,7 @@ export default function ProviderConnectionCard(connection) {
               } else {
                 const obj4 = {};
                 const obj5 = v3(1259);
-                const merged = Object.assign(provider_id(5785).collectGuildAnalyticsMetadata(guildId));
+                const merged = Object.assign(provider_id(5786).collectGuildAnalyticsMetadata(guildId));
                 obj4.connection_type = "provider";
                 provider_id = connection.provider_id;
                 if (provider_id == null) {

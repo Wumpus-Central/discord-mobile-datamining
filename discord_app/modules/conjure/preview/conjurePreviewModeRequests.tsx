@@ -11,13 +11,13 @@ export function requestConjurePreviewMode(arg0, widget) {
     continue;
   }
 }
-export function useConjurePreviewModeRequests(projectId, current) {
-  noop = projectId;
+export function useConjurePreviewModeRequests(projectId1, current) {
+  noop = projectId1;
   closure_2 = noop.useRef(current);
   const layoutEffect = noop.useLayoutEffect(() => {
     closure_2.current = current;
   });
-  items = [projectId];
+  items = [projectId1];
   const effect = noop.useEffect(() => {
     if (null != listener) {
       listener = function listener(arg0, AUTO_DISMISS) {

@@ -403,7 +403,7 @@ function applyAgentReactions(items) {
       for (const item10022 of steps) {
         if ("reaction" === item10022.kind) {
           if (null != item10022.message_id) {
-            let obj2 = map(7983);
+            let obj2 = map(7984);
             let result = obj2.agentReactionFromStep(item10022);
             if (null != result) {
               let result1 = map.set(item10022.message_id, tmp10);
@@ -437,6 +437,26 @@ function applyAgentReactions(items) {
     });
   }
   return mapped;
+}
+function isUnclaimedPlaceholder(role) {
+  let everyResult = null != role;
+  if (everyResult) {
+    everyResult = "assistant" === role.role;
+  }
+  if (everyResult) {
+    everyResult = null == role.turn_id;
+  }
+  if (everyResult) {
+    const steps = role.steps;
+    everyResult = steps.every((kind) => "preview_ready" === kind.kind);
+  }
+  if (everyResult) {
+    everyResult = !conjureChatTurns.isOutsideTurn(role);
+  }
+  if (everyResult) {
+    everyResult = !conjureChatTurns.turnSettled(role);
+  }
+  return everyResult;
 }
 function nextTurnPlaceholder(value4, findIndexResult) {
   let tmp = findIndexResult;
@@ -615,11 +635,11 @@ prototype["hasPendingSettingsRequest"] = function hasPendingSettingsRequest(arg0
 prototype["isThinking"] = function isThinking(id) {
   return conjureChatTurns.hasOpenTurn(map.get(id));
 };
-prototype["hasLoadedHistory"] = function hasLoadedHistory(projectId) {
-  return map11.has(projectId);
+prototype["hasLoadedHistory"] = function hasLoadedHistory(c0) {
+  return map11.has(c0);
 };
-prototype["isHistoryUnavailable"] = function isHistoryUnavailable(projectId) {
-  return set2.has(projectId);
+prototype["isHistoryUnavailable"] = function isHistoryUnavailable(c0) {
+  return set2.has(c0);
 };
 prototype["getFinishedAt"] = function getFinishedAt(id) {
   let tmp = null;
@@ -632,15 +652,15 @@ prototype["getFinishedAt"] = function getFinishedAt(id) {
   }
   return tmp;
 };
-prototype["getProjectUsage"] = function getProjectUsage(projectId) {
-  value = map3.get(projectId);
+prototype["getProjectUsage"] = function getProjectUsage(c0) {
+  value = map3.get(c0);
   if (value == null) {
     value = null;
   }
   return value;
 };
-prototype["getThinkingActivity"] = function getThinkingActivity(projectId) {
-  value = map4.get(projectId);
+prototype["getThinkingActivity"] = function getThinkingActivity(c0) {
+  value = map4.get(c0);
   if (value == null) {
     value = null;
   }
@@ -653,11 +673,11 @@ prototype["getTurnSummary"] = function getTurnSummary(projectId) {
   }
   return value;
 };
-prototype["isCompacting"] = function isCompacting(projectId) {
-  return set.has(projectId);
+prototype["isCompacting"] = function isCompacting(c0) {
+  return set.has(c0);
 };
-prototype["getModelRetry"] = function getModelRetry(projectId) {
-  value = map6.get(projectId);
+prototype["getModelRetry"] = function getModelRetry(c0) {
+  value = map6.get(c0);
   if (value == null) {
     value = null;
   }
@@ -674,7 +694,7 @@ prototype["getActivityOrderedProjectIds"] = function getActivityOrderedProjectId
   return closure_14.slice();
 };
 const map11 = new Map();
-const set2 = new Set();
+let set2 = new Set();
 const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
   LOGOUT: function handleLogout() {
     if (0 === map.size) {
@@ -722,25 +742,57 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     closure_14.length = 0;
   },
   CONJURE_CHAT_HISTORY_SET: function handleChatHistorySet(arg0) {
-    ({ projectId, entries, cursor, degraded } = arg0);
-    set = undefined;
+    ({ projectId, entries, cursor, degraded, preserveOptimisticIds } = arg0);
+    set1 = undefined;
     c1 = undefined;
-    let num;
-    value = map11.get(projectId);
-    if (map11.has(projectId)) {
-      let value2 = map.get(projectId);
-      if (value2 == null) {
-        value2 = [];
-      }
-      items = value2;
-    } else {
+    let num3;
+    set2 = undefined;
+    let items5 = map.get(projectId);
+    if (items5 == null) {
+      items5 = [];
+    }
+    let value2 = map11.get(projectId);
+    items = items5;
+    if (!map11.has(projectId)) {
       items = [];
     }
-    let tmp4 = cursor;
-    if (cursor == null) {
-      tmp4 = null;
+    set = null;
+    if (null != preserveOptimisticIds) {
+      set = null;
+      if (preserveOptimisticIds.length > 0) {
+        const _Set = Set;
+        set = new Set(preserveOptimisticIds);
+      }
     }
-    const result = map11.set(projectId, tmp4);
+    const items1 = [];
+    let tmp7 = null;
+    if (null != set) {
+      const iter = items5[Symbol.iterator]();
+      const nextResult = iter.next();
+      while (iter !== undefined) {
+        let tmp12 = nextResult;
+        if (set.has(nextResult.id)) {
+          let arr = items1.push(tmp12);
+        } else {
+          let tmp13 = items1.length > 0;
+          if (tmp13) {
+            tmp13 = null == tmp7;
+          }
+          if (tmp13) {
+            tmp13 = isUnclaimedPlaceholder(tmp12);
+          }
+          if (tmp13) {
+            tmp7 = nextResult;
+          }
+        }
+        continue;
+      }
+    }
+    let tmp19 = cursor;
+    if (cursor == null) {
+      tmp19 = null;
+    }
+    const result = map11.set(projectId, tmp19);
     if (true === degraded) {
       set2.add(projectId);
     } else {
@@ -753,51 +805,92 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     map7.delete(projectId);
     map9.delete(projectId);
     map10.delete(projectId);
-    set = new Set();
+    set1 = new Set();
     const found = entries.filter((id) => {
       let tmp = null == id.id;
       if (!tmp) {
-        const hasItem = set.has(id.id);
+        const hasItem = set1.has(id.id);
         let flag = !hasItem;
         if (!hasItem) {
-          set.add(id.id);
+          set1.add(id.id);
           flag = true;
         }
         tmp = flag;
       }
       return tmp;
     });
-    const messagesFromHistoryResult = conjureChatHistory.messagesFromHistory(found);
+    const messagesFromHistoryResult = set1(num3[5]).messagesFromHistory(found);
     c1 = messagesFromHistoryResult;
-    num = -1;
+    num3 = -1;
     if (null != cursor) {
-      num = -1;
+      num3 = -1;
       if (true !== degraded) {
-        num = messagesFromHistoryResult.findIndex((id) => null != id.id);
+        num3 = messagesFromHistoryResult.findIndex((id) => null != id.id);
       }
     }
-    let num2 = -1;
-    if (-1 !== num) {
-      num2 = items.findIndex((id) => id.id === _undefined[num].id);
+    let num4 = -1;
+    if (-1 !== num3) {
+      num4 = items.findIndex((id) => id.id === _undefined[num3].id);
     }
-    if (-1 !== num2) {
-      if (value == null) {
-        value = null;
+    if (-1 !== num4) {
+      if (value2 == null) {
+        value2 = null;
       }
-      const result1 = map11.set(projectId, value);
+      const result1 = map11.set(projectId, value2);
     }
-    let tmp22 = messagesFromHistoryResult;
-    if (-1 !== num2) {
-      const items1 = [];
+    let tmp38 = messagesFromHistoryResult;
+    if (-1 !== num4) {
+      const items2 = [];
       HermesBuiltin.arraySpread(
-        messagesFromHistoryResult.slice(num),
-        HermesBuiltin.arraySpread(items.slice(0, num2), 0),
+        messagesFromHistoryResult.slice(num3),
+        HermesBuiltin.arraySpread(items.slice(0, num4), 0),
       );
-      tmp22 = items1;
-      const arraySpreadResult = HermesBuiltin.arraySpread(items.slice(0, num2), 0);
+      tmp38 = items2;
+      const arraySpreadResult = HermesBuiltin.arraySpread(items.slice(0, num4), 0);
     }
-    const result2 = map.set(projectId, applyAgentReactions(tmp22));
+    const tmp37Result = applyAgentReactions(tmp38);
+    if (items1.length > 0) {
+      const _Set2 = Set;
+      set2 = new Set(tmp37Result.map((id) => id.id));
+      const found1 = items1.filter((id) => !set2.has(id.id));
+      if (found1.length > 0) {
+        const findIndexResult = found1.findIndex(
+          (content) => !set1(num3[8]).isConjureAgentHiddenMessage(content.content),
+        );
+        if (!tmp34Result.hasOpenTurn(tmp37Result)) {
+          if (-1 !== findIndexResult) {
+            let newMessageResult = tmp7;
+            if (tmp7 == null) {
+              const obj3 = { ts: null };
+              const _Date = Date;
+              const date = new Date(found1[findIndexResult].created_at);
+              obj3.ts = date.toISOString();
+              newMessageResult = tmp34(tmp35[5]).newMessage("assistant", "", obj3);
+              const tmp34Result2 = tmp34(tmp35[5]);
+            }
+            const items3 = [];
+            const arraySpreadResult8 = HermesBuiltin.arraySpread(
+              found1.slice(0, findIndexResult + 1),
+              HermesBuiltin.arraySpread(tmp37Result, 0),
+            );
+            items3[arraySpreadResult8] = newMessageResult;
+            HermesBuiltin.arraySpread(found1.slice(findIndexResult + 1), arraySpreadResult8 + 1);
+            const result2 = map.set(projectId, items3);
+            const arraySpreadResult7 = HermesBuiltin.arraySpread(tmp37Result, 0);
+          }
+        }
+        const items4 = [];
+        HermesBuiltin.arraySpread(found1, HermesBuiltin.arraySpread(tmp37Result, 0));
+        const result3 = map.set(projectId, items4);
+        tmp34Result = tmp34(tmp35[3]);
+      } else {
+        const result4 = map.set(projectId, tmp37Result);
+      }
+    } else {
+      const result5 = map.set(projectId, tmp37Result);
+    }
     recordThinkingTransition(projectId);
+    const obj2 = set1(num3[5]);
   },
   CONJURE_CHAT_HISTORY_PREPEND: function handleChatHistoryPrepend(cursor) {
     ({ projectId, entries } = cursor);
@@ -840,9 +933,10 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
   CONJURE_CHAT_MESSAGE_APPEND: function handleChatMessageAppend(optimisticId) {
     ({ projectId, content, id } = optimisticId);
     optimisticId = optimisticId.optimisticId;
+    const timestamp = optimisticId.timestamp;
     let num5;
     c3 = undefined;
-    ({ userId, timestamp, inReplyTo, attachments } = optimisticId);
+    ({ userId, inReplyTo, attachments } = optimisticId);
     let items2 = map.get(projectId);
     if (items2 == null) {
       items2 = [];
@@ -896,7 +990,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
                 }
               });
             }
-            mapped.push(conjureChatHistory.newMessage("assistant", ""));
+            const obj3 = { ts: timestamp };
+            mapped.push(conjureChatHistory.newMessage("assistant", "", obj3));
             tmp7 = mapped;
             const tmp29Result4 = conjureChatHistory;
           }
@@ -916,7 +1011,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       c3 = -1;
       let sum = num5 + 1;
       if (sum < items2.length) {
-        while (obj5.isOutsideTurn(items2[sum])) {
+        while (obj6.isOutsideTurn(items2[sum])) {
           sum = sum + 1;
         }
         let everyResult = null != tmp22;
@@ -941,7 +1036,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         if (everyResult) {
           c3 = sum;
         }
-        obj5 = conjureChatTurns;
+        obj6 = conjureChatTurns;
       }
       const result3 = map.set(
         projectId,
@@ -1511,7 +1606,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id };
-      const newMessageResult = id(7981).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7982).newMessage("assistant", content, obj3);
       newMessageResult.kind = "publish_notice";
       newMessageResult.publishNotice = publishNotice;
       newMessageResult.finished = true;
@@ -1529,7 +1624,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         if (!tmpResult.turnSettled(value[findLastIndexResult])) {
           tmp5 = value[findLastIndexResult];
         }
-        tmpResult = id(7979);
+        tmpResult = id(7980);
       }
       if (null != tmp5) {
         if (0 !== tmp5.steps.length) {
@@ -1561,7 +1656,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items2[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result2 = map.set(projectId, items2);
       }
-      const obj2 = id(7981);
+      const obj2 = id(7982);
     }
   },
   CONJURE_CHAT_PROJECT_EVENT: function handleChatProjectEvent(arg0) {
@@ -1594,8 +1689,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (!tmp2) {
       let tmp5 = null != value;
       if (tmp5) {
-        tmp5 = -1 !== step(7979).resolveTurnIndex(value, undefined);
-        let obj2 = step(7979);
+        tmp5 = -1 !== step(7980).resolveTurnIndex(value, undefined);
+        let obj2 = step(7980);
       }
       tmp2 = tmp5;
     }
@@ -2084,17 +2179,17 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         turnSettled = dependencyMap;
         let findTurnSegmentResult = conjureChatTurns.findTurnSegment(turnSettledResult, turnId);
         if (-1 === findTurnSegmentResult) {
-          const findOpenTurnResult = tmp6(7979).findOpenTurn(turnSettledResult);
+          const findOpenTurnResult = tmp6(7980).findOpenTurn(turnSettledResult);
           let tmp10 = tmp2 != findOpenTurnResult && tmp2 == findOpenTurnResult.turn_id;
           if (tmp10) {
             const id = findOpenTurnResult.id;
-            tmp10 = !id.startsWith(tmp6(7981).TURN_ENTRY_PREFIX);
+            tmp10 = !id.startsWith(tmp6(7982).TURN_ENTRY_PREFIX);
           }
           flag = tmp10;
-          const tmp6Result = tmp6(7979);
+          const tmp6Result = tmp6(7980);
         }
       }
-      tmp6 = tmp6(7979);
+      tmp6 = tmp6(7980);
       turnSettled = tmp6.turnSettled;
       findTurnSegmentResult = turnSettled(turnSettledResult[findTurnSegmentResult]);
       flag = !findTurnSegmentResult;

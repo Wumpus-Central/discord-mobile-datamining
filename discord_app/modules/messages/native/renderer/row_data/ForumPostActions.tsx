@@ -1,7 +1,7 @@
 // discord_app/modules/messages/native/renderer/row_data/ForumPostActions.tsx
 import Constants from "../../../../../Constants.tsx";
 import ReactionUtils from "../../../../reactions/ReactionUtils.tsx";
-import _modDef7046 from "../../../../../../_runtime/metro/07046__.js";
+import _modDef7047 from "../../../../../../_runtime/metro/07047__.js";
 import renderer_EmbedUtils from "../EmbedUtils.tsx";
 import _modDef8626 from "../../../../../../_runtime/metro/08626__.js";
 import size from "../../../../../../_runtime/metro/00002__.js";
@@ -29,7 +29,7 @@ export function createDefaultReaction(arg0) {
           name: "Array",
           animated: customGuildEmoji.animated,
           src: true,
-          displayName: "2026-09-declarative-notification-settings-redesign",
+          displayName: "jumpNone",
         };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
@@ -86,7 +86,7 @@ export function createForumPostActions(arg0) {
   ({ hasReactions, showMediaPostSharePrompt } = arg0);
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   if (isFollowing) {
-    let assetUriForEmbed = getAssetUriForEmbed(_modDef7046);
+    let assetUriForEmbed = getAssetUriForEmbed(_modDef7047);
     let tmp6 = importDefault;
     let tmp8 = require;
   } else {
@@ -96,7 +96,7 @@ export function createForumPostActions(arg0) {
   }
   if (null != assetUriForEmbed) {
     let stringResult;
-    const assetUriForEmbed1 = tmp8(8623).getAssetUriForEmbed(tmp6(6131));
+    const assetUriForEmbed1 = tmp8(8623).getAssetUriForEmbed(tmp6(6132));
     if (!hasReactions) {
       let emoji;
       if (defaultReaction != null) {
@@ -122,7 +122,7 @@ export function createForumPostActions(arg0) {
       const tmp6Result = tmp6(2198);
       obj.icon = tmp8(8623).getAssetUriForEmbed(tmp6(8627));
       const tmp8Result3 = tmp8(8623);
-      obj.closeIcon = tmp8(8623).getAssetUriForEmbed(tmp6(7624));
+      obj.closeIcon = tmp8(8623).getAssetUriForEmbed(tmp6(7625));
       tmp14 = obj;
       const tmp8Result4 = tmp8(8623);
     }
@@ -156,7 +156,7 @@ export function createForumPostActions(arg0) {
   } else {
     const _HermesInternal = HermesInternal;
     tmp6(1245).captureMessage(
-      "Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7046 : 8626),
+      "Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7047 : 8626),
     );
     const tmp6Result2 = tmp6(1245);
   }

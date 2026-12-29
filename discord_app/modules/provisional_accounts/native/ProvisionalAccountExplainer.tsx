@@ -32,7 +32,7 @@ export function ChatProvisionalAccountExplainerCard(iconSize) {
       hasOwnProperty(ApplicationIconAndNameDefault, { application, textVariant, iconSize }, application.id),
     items,
   );
-  const provisionalAccountExplanationText = iconSize(14084).useProvisionalAccountExplanationText({
+  const provisionalAccountExplanationText = iconSize(14152).useProvisionalAccountExplanationText({
     userId,
     renderApplicationName: callback,
   });
@@ -44,20 +44,20 @@ export function ChatProvisionalAccountExplainerCard(iconSize) {
   const intl = iconSize(1114).intl;
   obj4.children = intl.string(iconSize(1114).t.Iyka0U);
   const items2 = [
-    closure_5(iconSize(5925).Text, obj4),
-    closure_5(iconSize(7139).CircleErrorIcon, { size: "xs", color: "text-default" }),
+    closure_5(iconSize(5926).Text, obj4),
+    closure_5(iconSize(7140).CircleErrorIcon, { size: "xs", color: "text-default" }),
   ];
   obj3.children = items2;
   const items3 = [
     closure_6(View, obj3),
-    closure_5(iconSize(5925).Text, {
+    closure_5(iconSize(5926).Text, {
       variant: "body-sm/normal",
       color: "text-default",
       children: provisionalAccountExplanationText,
     }),
   ];
   obj2.children = items3;
-  return closure_6(iconSize(7024).Card, obj2);
+  return closure_6(iconSize(7025).Card, obj2);
 }
 export function UserProfileProvisionalAccountExplainerCard(iconSize) {
   iconSize = iconSize.iconSize;
@@ -69,16 +69,16 @@ export function UserProfileProvisionalAccountExplainerCard(iconSize) {
       hasOwnProperty(ApplicationIconAndNameDefault, { application, textVariant, iconSize }, application.id),
     items,
   );
-  const provisionalAccountExplanationText = iconSize(14084).useProvisionalAccountExplanationText({
+  const provisionalAccountExplanationText = iconSize(14152).useProvisionalAccountExplanationText({
     userId,
     renderApplicationName: callback,
   });
   const obj2 = { style, title: null, titleIcon: null, children: null };
-  const obj = iconSize(14084);
+  const obj = iconSize(14152);
   const intl = iconSize(1114).intl;
   obj2.title = intl.string(iconSize(1114).t.Iyka0U);
-  obj2.titleIcon = closure_5(iconSize(7139).CircleErrorIcon, { size: "xs", color: "text-default" });
-  obj2.children = closure_5(iconSize(5925).Text, {
+  obj2.titleIcon = closure_5(iconSize(7140).CircleErrorIcon, { size: "xs", color: "text-default" });
+  obj2.children = closure_5(iconSize(5926).Text, {
     variant: "body-md/normal",
     color: "text-default",
     children: provisionalAccountExplanationText,

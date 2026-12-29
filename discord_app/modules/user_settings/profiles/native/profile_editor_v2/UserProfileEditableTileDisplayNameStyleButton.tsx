@@ -23,8 +23,8 @@ export default function _default(disabled) {
   const tmp = closure_8();
   const nativeStackNavigation = guildId(1509).useNativeStackNavigation();
   const obj = guildId(1509);
-  const displayNameAfterSave = guildId(17077).useDisplayNameAfterSave(user, guildId);
-  const obj2 = guildId(17077);
+  const displayNameAfterSave = guildId(17125).useDisplayNameAfterSave(user, guildId);
+  const obj2 = guildId(17125);
   const guildMemberOrUserPendingDisplayNameStyles = guildId(8910).useGuildMemberOrUserPendingDisplayNameStyles(
     user,
     guildId,
@@ -54,8 +54,8 @@ export default function _default(disabled) {
   const obj4 = guildId(8910);
   const intl = guildId(1114).intl;
   obj5.accessibilityLabel = intl.string(guildId(1114).t.vKBV4A);
-  const tmp10 = nativeStackNavigation(17069);
-  obj5.accessibilityValue = guildId(17070).getDisplayNameStyleAccessibleValue(profilePreviewValue);
+  const tmp10 = nativeStackNavigation(17117);
+  obj5.accessibilityValue = guildId(17118).getDisplayNameStyleAccessibleValue(profilePreviewValue);
   const obj7 = {
     style: tmp.preview,
     accessibilityElementsHidden: true,
@@ -72,7 +72,7 @@ export default function _default(disabled) {
     defaultColor: "text-muted",
     lineClamp: 1,
   };
-  const obj6 = guildId(17070);
+  const obj6 = guildId(17118);
   if (profilePreviewValue == null) {
     profilePreviewValue = null;
   }

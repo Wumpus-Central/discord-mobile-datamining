@@ -5,9 +5,9 @@ import CustomTypingIndicatorUtils from "../CustomTypingIndicatorUtils.tsx";
 import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const Stack_Stack = tmp3(5924);
-const Text_Text = tmp3(5925);
-const Pressables = tmp3(7031);
+const Stack_Stack = tmp3(5925);
+const Text_Text = tmp3(5926);
+const Pressables = tmp3(7032);
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);

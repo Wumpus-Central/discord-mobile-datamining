@@ -2,20 +2,20 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ConstantsIOS from "../../../../ConstantsIOS.tsx";
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import _modDef8815 from "../../../../../_runtime/metro/08815__.js";
 import PremiumImages from "../PremiumImages.tsx";
 import PremiumImage from "../PremiumImage.tsx";
-import _modDef14664 from "../../../../../_runtime/metro/14664__.js";
-import _modDef14665 from "../../../../../_runtime/metro/14665__.js";
+import _modDef14728 from "../../../../../_runtime/metro/14728__.js";
+import _modDef14729 from "../../../../../_runtime/metro/14729__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const PremiumTypes = fn(1394).PremiumTypes;
-const getPremiumGradientColor = fn(6207).getPremiumGradientColor;
+const getPremiumGradientColor = fn(6208).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -62,9 +62,9 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14664;
+    let tmp5Result = _modDef14728;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14665;
+    tmp5Result = _modDef14729;
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = _modDef8815;
   }

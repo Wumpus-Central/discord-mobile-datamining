@@ -53,7 +53,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
   const obj2 = { variant: "body-md/medium", color: "text-subtle", accessibilityRole: "header", children: null };
   const intl = guildId(1114).intl;
   obj2.children = intl.string(guildId(1114).t.wRnfnY);
-  const items1 = [closure_7(guildId(5925).Text, obj2), ,];
+  const items1 = [closure_7(guildId(5926).Text, obj2), ,];
   const tmp4 = useGuildTagBadgeCollectionDefault();
   items1[1] = closure_7(closure_5, {
     accessibilityRole: "radiogroup",
@@ -69,7 +69,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
         children: null,
       };
       size = { badge: badge.kind, width: GuildTagBadgeSize.SIZE_32, height: GuildTagBadgeSize.SIZE_32 };
-      obj.children = closure_1_7(guildId(15852).GuildBadge, size);
+      obj.children = closure_1_7(guildId(15904).GuildBadge, size);
       return closure_1_7(GuildSettingsServerTagPickerCellDefault, obj, badge.kind);
     }),
   });
@@ -84,19 +84,19 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     const substr = lockedBadges.slice(0, 10);
     obj5.children = substr.map((badge) => {
       size = { badge: badge.kind, width: 21, height: 21 };
-      return closure_1_7(guildId(15852).GuildBadge, size, badge.kind);
+      return closure_1_7(guildId(15904).GuildBadge, size, badge.kind);
     });
     const items2 = [closure_7(closure_5, obj5), ,];
     const obj6 = { variant: "body-md/medium", color: "text-subtle", style: tmp.upsellText, children: null };
     const intl3 = tmp7(1114).intl;
     obj6.children = intl3.string(tmp7(1114).t.U5p3GZ);
-    items2[1] = closure_7(tmp7(5925).Text, obj6);
+    items2[1] = closure_7(tmp7(5926).Text, obj6);
     const obj7 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-    items2[2] = closure_7(tmp7(7888).ChevronSmallRightIcon, obj7);
+    items2[2] = closure_7(tmp7(7889).ChevronSmallRightIcon, obj7);
     obj4.children = items2;
     tmp6Result = closure_8(closure_4, obj4);
   }
   items1[2] = tmp6Result;
   obj.children = items1;
-  return closure_8(guildId(5924).Stack, obj);
+  return closure_8(guildId(5925).Stack, obj);
 }

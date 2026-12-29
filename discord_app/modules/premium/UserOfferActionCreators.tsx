@@ -76,7 +76,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_137_12 = undefined;
           c13 = 1;
           c14 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

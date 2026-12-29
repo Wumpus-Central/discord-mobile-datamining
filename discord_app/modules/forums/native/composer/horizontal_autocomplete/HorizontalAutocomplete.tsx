@@ -178,15 +178,15 @@ export default {
     if (channel.type === constants.GUILD_CATEGORY) {
       let channelIconWithGuild = _modDef8877;
     } else {
-      channelIconWithGuild = tmp2(6920).getChannelIconWithGuild(channel, tmp5);
-      const tmp2Result = tmp2(6920);
+      channelIconWithGuild = tmp2(6921).getChannelIconWithGuild(channel, tmp5);
+      const tmp2Result = tmp2(6921);
     }
     const tmp = closure_13();
     const tmp8 = closure_11(channel(1189).Icon, { source: channelIconWithGuild });
     const obj = { onPress: channel.onPress, children: null };
     items = [tmp8];
-    const channelName = channel(6022).computeChannelName(channel, UserStore, RelationshipStore);
-    items[1] = closure_11(channel(5925).Text, {
+    const channelName = channel(6023).computeChannelName(channel, UserStore, RelationshipStore);
+    items[1] = closure_11(channel(5926).Text, {
       style: tmp.channelName,
       variant: "body-sm/semibold",
       children: channelName,

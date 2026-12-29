@@ -11,7 +11,7 @@ function initializeState() {
   isEligibleToBeVisible = false;
   isExpandedOnScreen = false;
 }
-const QuestDockMode = fn(6271).QuestDockMode;
+const QuestDockMode = fn(6272).QuestDockMode;
 let COLLAPSED = QuestDockMode.COLLAPSED;
 let questDockSoftDismissedAt = {};
 let isEligibleToBeVisible = false;

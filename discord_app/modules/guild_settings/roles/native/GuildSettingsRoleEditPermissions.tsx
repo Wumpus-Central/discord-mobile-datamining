@@ -82,7 +82,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
         metroImportDefault.dismiss();
         const obj = ActionSheetActionCreatorsDefault;
         obj.openLazy(
-          asyncRequireImpl(21123, dependencyMap.paths),
+          asyncRequireImpl(21145, dependencyMap.paths),
           "role-permission-templates-" + guild.id + "-" + role.id,
           { permissionsEdited, onPermissionsChanged, guildId: guild.id },
         );
@@ -91,11 +91,11 @@ export default function GuildSettingsRoleEditPermission(guild) {
     };
     obj5.onTemplateOpen = obj6;
     obj4.children = intl.format(guild(1114).t.ZhSOBy, obj5);
-    tmp18Result = closure_14(guild(5925).Text, obj4);
+    tmp18Result = closure_14(guild(5926).Text, obj4);
   }
   canResult = PermissionUtilsAll.can({ permission: constants2.ADMINISTRATOR, user: currentUser, context: guild });
   const tmp18Result3 = closure_14(closure_6, { children: tmp18Result });
-  const guildPermissionSpec = role(19781).generateGuildPermissionSpec(guild);
+  const guildPermissionSpec = role(19819).generateGuildPermissionSpec(guild);
   const mapped = guildPermissionSpec.map((permissions) => {
     const obj = {};
     const merged = Object.assign(permissions);
@@ -108,9 +108,9 @@ export default function GuildSettingsRoleEditPermission(guild) {
   });
   const found = mapped.filter((permissions) => permissions.permissions.length > 0);
   const mapped1 = found.map((title) => ({ title: title.title, data: title.permissions }));
-  const children = [closure_14(role(21120), { role }), , ,];
+  const children = [closure_14(role(21142), { role }), , ,];
   const obj7 = {
-    children: closure_14(guild(7586).SearchBar, {
+    children: closure_14(guild(7587).SearchBar, {
       size: "md",
       onChange: function handleSearchQuery(str) {
         closure_8(str);

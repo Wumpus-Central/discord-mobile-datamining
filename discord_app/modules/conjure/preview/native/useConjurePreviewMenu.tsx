@@ -13,54 +13,48 @@ const result = size.fileFinishedImporting("modules/conjure/preview/native/useCon
 
 export default function useConjurePreviewMenu(projectId) {
   projectId = projectId.projectId;
-  const refreshApplicationId = projectId.refreshApplicationId;
-  let pending;
-  const tmp = refreshApplicationId(pending[2])(refreshApplicationId);
-  pending = tmp.pending;
-  const refresh = tmp.refresh;
-  const conjureConnectActions = projectId(pending[3]).useConjureConnectActions(
+  let connect;
+  let memo;
+  const conjureConnectActions = projectId(connect[2]).useConjureConnectActions(
     projectId,
-    projectId(pending[4]).presentError,
+    projectId(connect[3]).presentError,
   );
-  const pending2 = conjureConnectActions.pending;
-  const connect = conjureConnectActions.connect;
-  let obj = projectId(pending[3]);
-  items = [pending2];
+  const pending = conjureConnectActions.pending;
+  connect = conjureConnectActions.connect;
+  let obj = projectId(connect[2]);
+  items = [memo];
   const items1 = [projectId];
-  const stateFromStores = projectId(pending[5]).useStateFromStores(
+  const stateFromStores = projectId(connect[4]).useStateFromStores(
     items,
     () => ConjureSettingsStore.getDeclaredConnections(projectId),
     items1,
   );
   const items2 = [stateFromStores];
-  const memo = refresh.useMemo(() => conjureExternalConnections.externalConnectionOffers(stateFromStores), items2);
-  const items3 = [pending2, memo, refreshApplicationId, pending];
-  const memo1 = refresh.useMemo(
+  memo = stateFromStores.useMemo(() => conjureExternalConnections.externalConnectionOffers(stateFromStores), items2);
+  const items3 = [pending, memo];
+  const memo1 = stateFromStores.useMemo(
     () =>
       conjureProjectMenuItems.previewMenuItems({
-        canRefresh: null != refreshApplicationId,
-        refreshPending: pending,
+        canRefresh: false,
+        refreshPending: false,
         offers: memo,
-        connectPending: pending2,
+        connectPending: pending,
       }),
     items3,
   );
-  const items4 = [connect, stateFromStores, refresh];
-  const onPress = refresh.useCallback((kind) => {
-    if ("refresh" !== kind.kind) {
-      const found = stateFromStores.find((type) => type.type === kind.connectionType);
-      if (null != found) {
-        if (found.configured) {
-          connect(found);
-        } else {
-          const intl = util.intl;
-          ToastUtils.presentError(intl.string(_modDef4499["jCQ/1B"]));
-        }
+  const items4 = [connect, stateFromStores];
+  const onPress = stateFromStores.useCallback((arg0) => {
+    const connectionType = arg0;
+    const found = stateFromStores.find((type) => type.type === connectionType.connectionType);
+    if (null != found) {
+      if (found.configured) {
+        connect(found);
+      } else {
+        const intl = util.intl;
+        ToastUtils.presentError(intl.string(_modDef4499["jCQ/1B"]));
       }
-    } else {
-      refresh();
     }
   }, items4);
   const items5 = [memo1, onPress];
-  return refresh.useMemo(() => ({ items: memo1, onPress }), items5);
+  return stateFromStores.useMemo(() => ({ items: memo1, onPress }), items5);
 }

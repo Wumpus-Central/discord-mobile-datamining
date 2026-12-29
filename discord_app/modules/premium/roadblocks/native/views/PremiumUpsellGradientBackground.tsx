@@ -1,10 +1,10 @@
 // discord_app/modules/premium/roadblocks/native/views/PremiumUpsellGradientBackground.tsx
 import ConstantsIOS from "../../../../../ConstantsIOS.tsx";
-import LinearGradientDefault from "../../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../_runtime/05953_LinearGradient.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const Gradients = fn(6207).Gradients;
+const Gradients = fn(6208).Gradients;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 const obj2 = { gradient: null };

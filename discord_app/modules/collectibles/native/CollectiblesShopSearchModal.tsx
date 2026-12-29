@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/collectibles/native/Collectib
 
 export default function _default(shopSessionId) {
   let isMobileShopSearchEnabled;
-  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18555).useIsMobileShopSearchEnabled(
+  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18569).useIsMobileShopSearchEnabled(
     "collectibles_shop_search_screen",
     { autoTrackExposure: false },
   );

@@ -22,7 +22,7 @@ export default function Label(style) {
       AccessibilityAnnouncer.announce(nodeText);
     }
   }, items);
-  return jsx(nodeText(5925).Text, {
+  return jsx(nodeText(5926).Text, {
     style: style.style,
     variant: "body-xs/medium",
     color: "text-feedback-critical",

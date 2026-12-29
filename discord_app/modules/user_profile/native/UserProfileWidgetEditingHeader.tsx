@@ -30,9 +30,9 @@ export default function UserProfileWidgetEditingHeader() {
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.heading, children: null };
   const intl = stateFromStores(1114).intl;
   obj4.children = intl.string(stateFromStores(1114).t.OYlggR);
-  const items1 = [closure_7(stateFromStores(5925).Heading, obj4), ,];
+  const items1 = [closure_7(stateFromStores(5926).Heading, obj4), ,];
   const obj5 = { size: "sm", variant: "secondary", icon: null, text: null, onPress: null };
-  let obj2 = stateFromStores(15487);
+  let obj2 = stateFromStores(15541);
   obj5.icon = closure_7(stateFromStores(9768).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
   const intl2 = stateFromStores(1114).intl;
   obj5.text = intl2.string(stateFromStores(1114).t["lBG2s/"]);
@@ -43,11 +43,11 @@ export default function UserProfileWidgetEditingHeader() {
     });
     const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(16389, dependencyMap.paths),
+      asyncRequireImpl(16440, dependencyMap.paths),
       "UserProfileWidgetAddActionSheet",
     );
   };
-  items1[1] = closure_7(stateFromStores(5939).Button, obj5);
+  items1[1] = closure_7(stateFromStores(5940).Button, obj5);
   const obj7 = {
     ref,
     size: "sm",
@@ -58,13 +58,13 @@ export default function UserProfileWidgetEditingHeader() {
     onPress: null,
   };
   const obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  obj7.icon = closure_7(stateFromStores(13622).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
+  obj7.icon = closure_7(stateFromStores(13690).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
   const intl3 = stateFromStores(1114).intl;
   obj7.accessibilityLabel = intl3.string(stateFromStores(1114).t.tm1WHd);
   obj7.disabled = obj2.useBoardWidgets(stateFromStores).length < 2;
   obj7.onPress = function onPress() {
     return ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17105, dependencyMap.paths),
+      asyncRequireImpl(17153, dependencyMap.paths),
       "UserProfileWidgetReorderActionSheet",
       { returnFocusRef: ref },
     );

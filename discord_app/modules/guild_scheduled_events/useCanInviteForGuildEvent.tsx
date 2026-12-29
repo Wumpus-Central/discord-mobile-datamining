@@ -70,7 +70,7 @@ function isGuildEventInvitable(guildEvent) {
     return canViewInviteModalResult;
   }
 }
-const isGuildEventEnded = fn(6036).isGuildEventEnded;
+const isGuildEventEnded = fn(6037).isGuildEventEnded;
 const constants = fn(5255).GuildScheduledEventEntityTypes;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

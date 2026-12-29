@@ -19,7 +19,7 @@ export default function useMediaKeyboardConfig(arg0) {
   const tmp5 = useUploadDisabledDefault(channel);
   dependencyMap = tmp5;
   let obj = context(8630);
-  let canStartThread = context(7946).useCanStartThread(channel);
+  let canStartThread = context(7947).useCanStartThread(channel);
   if (canStartThread) {
     const GUILD_THREADS_ONLY = mediaKeyboardDraftType.GUILD_THREADS_ONLY;
     canStartThread = !GUILD_THREADS_ONLY.has(channel.type);
@@ -30,11 +30,11 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result = context(7946);
-  const tmp8 = context(11237).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp2Result = context(7947);
+  const tmp8 = context(11236).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result3 = context(11237);
-  mediaKeyboardDraftType = context(11921).getMediaKeyboardDraftType(context.target);
+  const tmp2Result3 = context(11236);
+  mediaKeyboardDraftType = context(11920).getMediaKeyboardDraftType(context.target);
   items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(() => {
     const target = context.target;

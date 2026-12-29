@@ -36,7 +36,7 @@ function EffectiveSettingsHeader() {
     obj3.loading = loading;
     obj2.action = obj3;
     obj.children = closure_7(loading(8273).InlineNotice, obj2);
-    tmp8 = closure_7(loading(5924).Stack, obj);
+    tmp8 = closure_7(loading(5925).Stack, obj);
   }
   children[1] = tmp8;
   return closure_9(closure_8, { children });

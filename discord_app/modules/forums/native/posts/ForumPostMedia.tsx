@@ -83,9 +83,9 @@ function ForumPostMedia(obscureReason) {
   if (obscureReason.isMediaPost) {
     const obj2 = {};
     const merged = Object.assign(obscureReason);
-    let tmp6Result = closure_9(ref(12951), obj2);
+    let tmp6Result = closure_9(ref(13023), obj2);
     let tmp12 = closure_9;
-    const tmp19 = ref(12951);
+    const tmp19 = ref(13023);
   } else {
     if (tmp3Result.isAndroid()) {
       const obj3 = {};
@@ -114,12 +114,12 @@ function ForumPostMedia(obscureReason) {
           onPress() {
             const obj = ref(8210);
             const result = obj.showAgeVerificationGetStartedModal({
-              entryPoint: obscureReason(6062).AgeVerificationModalEntryPoint.FORUM_POST_MEDIA_PREVIEW,
+              entryPoint: obscureReason(6063).AgeVerificationModalEntryPoint.FORUM_POST_MEDIA_PREVIEW,
             });
           },
           children: tmp6Result,
         };
-        obj5.children = tmp12(tmp3(7031).PressableOpacity, obj6);
+        obj5.children = tmp12(tmp3(7032).PressableOpacity, obj6);
         let tmp12Result = tmp12(closure_5, obj5);
       }
       return tmp12Result;
@@ -143,7 +143,7 @@ function ForumPostMedia(obscureReason) {
       },
       children: tmp6Result,
     };
-    obj7.children = tmp12(tmp3(7031).PressableOpacity, obj8);
+    obj7.children = tmp12(tmp3(7032).PressableOpacity, obj8);
     tmp12Result = tmp12(closure_5, obj7);
   } else {
     const obj9 = { style: null, ref: null, children: null };

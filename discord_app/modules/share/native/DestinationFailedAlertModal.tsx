@@ -77,7 +77,7 @@ function FailedUserRow(user) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5925).Text, obj5);
+    items2[1] = closure_10(tmp2(5926).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -98,13 +98,13 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(14291).GuildIconWithChannelType, {
+    closure_10(channel(14355).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(14291).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(14355).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
-    closure_10(channel(5925).Text, {
+    closure_10(channel(5926).Text, {
       style: tmp.label,
       variant: "body-md/medium",
       lineClamp: 1,

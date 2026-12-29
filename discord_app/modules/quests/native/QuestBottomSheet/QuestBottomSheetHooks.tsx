@@ -10,7 +10,7 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestDockMode = fn(6271).QuestDockMode;
+const QuestDockMode = fn(6272).QuestDockMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestBottomSheet/QuestBottomSheetHooks.tsx");
 
@@ -130,10 +130,10 @@ export function useMobileActivityPressHandler(questId) {
           } else {
             const obj7 = {
               type: tmp4(10039).AdUserActionType.CLICK_INTERNAL,
-              adCreativeType: tmp4(6278).AdCreativeType.QUEST,
+              adCreativeType: tmp4(6279).AdCreativeType.QUEST,
               adCreativeId: closure_128_0,
               questContentCTA: tmp4(9949).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
-              surfaceId: tmp4(6274).QuestContent.QUEST_BOTTOM_SHEET,
+              surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET,
               sourceQuestContent: closure_128_1,
               impressionId: null,
               questContentPosition: null,

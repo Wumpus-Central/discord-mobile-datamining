@@ -62,12 +62,12 @@ export default function UserSettingsAuthedAppPermissions(oauth2Token) {
       children[2] = items.map((children, index) => {
         const obj = { style: items.permissionContainer, children: null };
         items = [,];
-        items[0] = closure_2_5(items(7850).CircleCheckIcon, {
+        items[0] = closure_2_5(items(7851).CircleCheckIcon, {
           style: items.permissionIcon,
           size: "xs",
           color: c1(575).colors.STATUS_POSITIVE,
         });
-        items[1] = closure_2_5(items(5925).Text, {
+        items[1] = closure_2_5(items(5926).Text, {
           style: items.permissionText,
           variant: "body-sm/normal",
           color: "text-default",

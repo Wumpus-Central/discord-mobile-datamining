@@ -15,8 +15,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 import MultiAccountStore from "../MultiAccountStore.tsx";
 import MultiAccountSwitchStore from "../MultiAccountSwitchStore.tsx";
 
-const CircleInformationIcon = CheckmarkSmallIcon(6138);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7801);
+const CircleInformationIcon = CheckmarkSmallIcon(6139);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7802);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -56,7 +56,7 @@ function AccountButton(user) {
   if (user.hidePersonalInformation) {
     str = "never";
   }
-  obj2.accessibilityLabel = selected(5598).getUserTag(tmp4, { mode: "username", identifiable: str });
+  obj2.accessibilityLabel = selected(5599).getUserTag(tmp4, { mode: "username", identifiable: str });
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const intl2 = tmp(1114).intl;
     let stringResult = intl2.string(tmp(1114).t.tYX2ps);
@@ -267,8 +267,8 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13846).MultiAccountTokenStatus;
-let Constants = fn(13847);
+const MultiAccountTokenStatus = fn(13914).MultiAccountTokenStatus;
+let Constants = fn(13915);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);

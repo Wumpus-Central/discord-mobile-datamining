@@ -20,7 +20,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(14212);
+const HubConstants = fn(14280);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
@@ -61,7 +61,7 @@ export default function HubEmailConnectionContent(arg0) {
   let obj4;
   function handleLearnMore() {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(14227, dependencyMap.paths),
+      asyncRequireImpl(14295, dependencyMap.paths),
       "HubEmailConnectionDescriptionActionsheet",
       {
         onClose() {
@@ -318,11 +318,11 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore,
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7518)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7519)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7518)().insets.bottom + invite(575).space.PX_16 };
-  const tmp19 = ref;
+  let obj7 = { paddingBottom: invite(7519)().insets.bottom + invite(575).space.PX_16 };
+  const tmp20 = ref;
   const items2 = [
     closure_12(c6, {
       style: tmp3.header,
@@ -427,6 +427,6 @@ export default function HubEmailConnectionContent(arg0) {
   obj17.children = closure_12(components_Button_Button.Button, obj18);
   items3[2] = closure_12(c6, obj17);
   obj6.children = items3;
-  obj13.children = closure_13(tmp19, obj6);
+  obj13.children = closure_13(tmp20, obj6);
   return closure_12(HubEmailConnectionModal.HubEmailConnectionScreen, obj13);
 }

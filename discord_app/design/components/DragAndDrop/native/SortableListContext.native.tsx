@@ -6,7 +6,7 @@ const obj = {
   gap: 0,
   gestureState: "y",
   dragRegion: "code",
-  dragSource: "rejectWithError",
+  dragSource: "right",
   dropTarget: "hasIcons",
   isScrolling: "t",
   scrollPosition: "find",

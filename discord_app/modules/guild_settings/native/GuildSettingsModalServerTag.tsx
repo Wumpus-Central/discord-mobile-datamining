@@ -226,8 +226,8 @@ export default function GuildSettingsModalServerTag(guildId) {
               }
             }
             const intl = tmp2(1114).intl;
-            tmp2(6115).presentError(intl.string(tmp2(1114).t.RTSuVn));
-            const obj = tmp2(6115);
+            tmp2(6116).presentError(intl.string(tmp2(1114).t.RTSuVn));
+            const obj = tmp2(6116);
           }
           c3 = 3;
         } catch (tmp27) {
@@ -259,7 +259,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         if (c7) {
           let obj = {
             headerRight: first
-              ? () => closure_1_13(guildId(7050).HeaderSubmittingIndicator, {})
+              ? () => closure_1_13(guildId(7051).HeaderSubmittingIndicator, {})
               : () => {
                   const obj = { text: null, onPress: null, disabled: null };
                   const intl = guildId(1114).intl;
@@ -344,16 +344,16 @@ export default function GuildSettingsModalServerTag(guildId) {
             return GuildProfileActionCreators.getGuildProfile(guildId, true);
           },
         };
-        return closure_13(navigation(15076), obj8);
+        return closure_13(navigation(15131), obj8);
       } else if (null == stateFromStores1) {
-        return closure_13(tmp2(7574).SceneLoadingIndicator, {});
+        return closure_13(tmp2(7575).SceneLoadingIndicator, {});
       } else {
         let tmp29;
         if (tmp14) {
           if (null != stateFromStores1.tag) {
             if ("" !== stateFromStores1.tag) {
               const obj9 = { variant: "body-md/normal", color: "text-muted", children: stateFromStores1.tag };
-              tmp29 = closure_13(tmp2(5925).Text, obj9);
+              tmp29 = closure_13(tmp2(5926).Text, obj9);
             }
           }
         }
@@ -366,7 +366,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         obj11.value = tmp14;
         obj11.onValueChange = callback;
         obj11.disabled = !guildSupportsTagsResult;
-        const items11 = [closure_13(tmp2(7879).TableSwitchRow, obj11)];
+        const items11 = [closure_13(tmp2(7880).TableSwitchRow, obj11)];
         let obj12 = { label: null, arrow: true, disabled: null, onPress: null, trailing: null };
         let intl3 = tmp2(1114).intl;
         obj12.label = intl3.string(tmp2(1114).t.oPzTHw);
@@ -394,16 +394,16 @@ export default function GuildSettingsModalServerTag(guildId) {
             let badgeColorSecondary = stateFromStores1.badgeColorSecondary;
             size.secondaryTintColor = badgeColorSecondary;
             ({ SIZE_16: obj16.width, SIZE_16: obj16.height } = closure_12);
-            tmp32Result = tmp32(tmp2(15852).GuildBadge, size);
+            tmp32Result = tmp32(tmp2(15904).GuildBadge, size);
           }
           const items12 = [tmp32Result, tmp29];
           obj13.children = items12;
-          tmp31Result = closure_14(tmp2(5924).Stack, obj13);
+          tmp31Result = closure_14(tmp2(5925).Stack, obj13);
         }
         obj12.trailing = tmp31Result;
-        items11[1] = closure_13(tmp2(7022).TableRow, obj12);
+        items11[1] = closure_13(tmp2(7023).TableRow, obj12);
         obj10.children = items11;
-        const tmp31Result2 = closure_14(tmp2(7113).TableRowGroup, obj10);
+        const tmp31Result2 = closure_14(tmp2(7114).TableRowGroup, obj10);
         const obj14 = { style: tmp.container, contentContainerStyle: null, children: null };
         const items13 = [tmp.containerContent, guildId.contentContainerStyle];
         obj14.contentContainerStyle = items13;
@@ -412,7 +412,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           const obj17 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.description, children: null };
           let intl4 = tmp2(1114).intl;
           obj17.children = intl4.string(tmp2(1114).t["qVCnq+"]);
-          const items14 = [tmp32(tmp2(5925).Text, obj17), tmp31Result2, ,];
+          const items14 = [tmp32(tmp2(5926).Text, obj17), tmp31Result2, ,];
           const obj18 = {
             variant: "body-sm/medium",
             color: "text-muted",
@@ -422,7 +422,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           };
           const intl5 = tmp2(1114).intl;
           obj18.children = intl5.string(tmp2(1114).t.SKNnqq);
-          items14[2] = tmp32(tmp2(5925).Text, obj18);
+          items14[2] = tmp32(tmp2(5926).Text, obj18);
           const obj19 = { guildId, tag: null, badge: null, primaryColor: null, secondaryColor: null, isDirty: null };
           ({
             tag: obj22.tag,
@@ -431,20 +431,20 @@ export default function GuildSettingsModalServerTag(guildId) {
             badgeColorSecondary: obj22.secondaryColor,
           } = stateFromStores1);
           obj19.isDirty = result1;
-          items14[3] = tmp32(tmp39(15849), obj19);
+          items14[3] = tmp32(tmp39(15901), obj19);
           obj15.children = items14;
           let tmp40 = obj15;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp32(tmp39(21037), obj20), tmp31Result2];
+          const items15 = [tmp32(tmp39(21059), obj20), tmp31Result2];
           obj15.children = items15;
           tmp40 = obj15;
         }
-        obj14.children = closure_14(tmp2(5924).Stack, tmp40);
+        obj14.children = closure_14(tmp2(5925).Stack, tmp40);
         return closure_13(tmp2(8423).Form, obj14);
       }
     } else {
-      return closure_13(tmp2(7574).SceneLoadingIndicator, {});
+      return closure_13(tmp2(7575).SceneLoadingIndicator, {});
     }
   } else {
     return null;

@@ -5,7 +5,7 @@ import util from "../../../../intl/index.native.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import _modDef6131 from "../../../../../_runtime/metro/06131__.js";
+import _modDef6132 from "../../../../../_runtime/metro/06132__.js";
 import MessageActionCreatorsDefault from "../../../../actions/MessageActionCreators.tsx";
 import _modDef9465 from "../../../../../_runtime/metro/09465__.js";
 import _modDef10919 from "../../../../../_runtime/metro/10919__.js";
@@ -104,7 +104,7 @@ items[1] = {
   type: obj.COPY,
   icon: _modDef10919,
   isAvailable: Promise.resolve(true),
-  IconComponent: _modDef6131,
+  IconComponent: _modDef6132,
   getLabel() {
     const intl = util.intl;
     return intl.string(util.t.WqhZss);
@@ -167,11 +167,11 @@ obj5.onPress = function onPress(channel) {
   let obj = channel(10927);
   const tmp = channel;
   if (obj2.isIOS()) {
-    code(5834).hideActionSheet();
-    let obj3 = code(5834);
+    code(5835).hideActionSheet();
+    let obj3 = code(5835);
   }
   obj2 = channel(1383);
-  tmp(6107).sendSMS({ body: message }, (arg0, arg1, arg2) => {
+  tmp(6108).sendSMS({ body: message }, (arg0, arg1, arg2) => {
     if (arg0) {
       const obj2 = {
         inviteKey: code,
@@ -199,7 +199,7 @@ obj5.onPress = function onPress(channel) {
       actions_AlertActionCreatorsDefault.show(obj5);
     }
   });
-  const tmpResult = tmp(6107);
+  const tmpResult = tmp(6108);
 };
 items[3] = obj5;
 const obj6 = { type: obj.MAIL, fullIcon: null, icon: null, isAvailable: null, getLabel: null, onPress: null };
@@ -229,11 +229,11 @@ obj6.onPress = function onPress(channel) {
   let obj = channel(10927);
   const tmp = channel;
   if (obj2.isIOS()) {
-    code(5834).hideActionSheet();
-    let obj3 = code(5834);
+    code(5835).hideActionSheet();
+    let obj3 = code(5835);
   }
   obj2 = channel(1383);
-  tmp(6107).sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
+  tmp(6108).sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
     if (arg0) {
       const obj2 = {
         inviteKey: code,
@@ -261,7 +261,7 @@ obj6.onPress = function onPress(channel) {
       actions_AlertActionCreatorsDefault.show(obj5);
     }
   });
-  const tmpResult = tmp(6107);
+  const tmpResult = tmp(6108);
 };
 items[4] = obj6;
 const obj7 = { type: obj.FB_MESSENGER, fullIcon: _modDef10981, isAvailable: null, getLabel: null, onPress: null };

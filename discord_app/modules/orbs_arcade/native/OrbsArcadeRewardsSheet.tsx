@@ -55,25 +55,25 @@ export default function OrbsArcadeRewardsSheet(gameId) {
     }
     const obj7 = { header: null, children: null };
     obj4.subtitle = formatToPlainStringResult;
-    obj7.header = closure_4(tmp(7817).BottomSheetTitleHeader, obj4);
+    obj7.header = closure_4(tmp(7818).BottomSheetTitleHeader, obj4);
     const obj8 = { game: stateFromStores, gameState: stateFromStores1 };
     const items6 = [closure_4(OrbsArcadeRewardChainDefault, obj8)];
     let obj9 = {
       game: stateFromStores,
       sheetKey: "OrbsArcadeRewardsSheet",
-      location: tmp(17648).OrbsArcadeCtaLocation.REWARDS_SHEET,
+      location: tmp(17696).OrbsArcadeCtaLocation.REWARDS_SHEET,
       surface: gameId.surface,
       primaryAction: null,
       secondaryAction: null,
       style: null,
     };
     const tmp10 = OrbsArcadeSheetActionsDefault;
-    const result = tmp(17640).hasOrbsArcadeUnclaimedRewards(stateFromStores1);
-    const OrbsArcadeSheetPrimaryAction = tmp(17658).OrbsArcadeSheetPrimaryAction;
+    const result = tmp(17688).hasOrbsArcadeUnclaimedRewards(stateFromStores1);
+    const OrbsArcadeSheetPrimaryAction = tmp(17706).OrbsArcadeSheetPrimaryAction;
     obj9.primaryAction = result ? OrbsArcadeSheetPrimaryAction.CLAIM : OrbsArcadeSheetPrimaryAction.PLAY;
-    const tmpResult = tmp(17640);
-    const result1 = tmp(17640).hasOrbsArcadeUnlockedRewards(stateFromStores1);
-    let OrbsArcadeSheetSecondaryAction = tmp(17658).OrbsArcadeSheetSecondaryAction;
+    const tmpResult = tmp(17688);
+    const result1 = tmp(17688).hasOrbsArcadeUnlockedRewards(stateFromStores1);
+    let OrbsArcadeSheetSecondaryAction = tmp(17706).OrbsArcadeSheetSecondaryAction;
     const obj10 = { spacing: 0, children: null };
     obj9.secondaryAction = result1 ? OrbsArcadeSheetSecondaryAction.CLOSE : OrbsArcadeSheetSecondaryAction.HOW_TO_PLAY;
     actionsContainer = actionsContainer.actionsContainer;
@@ -81,10 +81,10 @@ export default function OrbsArcadeRewardsSheet(gameId) {
     obj9 = closure_4(tmp10, obj9);
     items6[1] = obj9;
     obj10.children = items6;
-    OrbsArcadeSheetSecondaryAction = closure_5(tmp(5924).Stack, obj10);
+    OrbsArcadeSheetSecondaryAction = closure_5(tmp(5925).Stack, obj10);
     obj7.children = OrbsArcadeSheetSecondaryAction;
-    closure_4(tmp(7876).ActionSheet, obj7);
-    const tmpResult2 = tmp(17640);
+    closure_4(tmp(7877).ActionSheet, obj7);
+    const tmpResult2 = tmp(17688);
   }
   const obj3 = gameId(504);
 }

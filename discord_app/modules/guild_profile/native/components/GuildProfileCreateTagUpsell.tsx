@@ -20,9 +20,9 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(15078).useGuildTagCreationUpsell(
+  const guildTagCreationUpsell = guildId(15133).useGuildTagCreationUpsell(
     GuildProfileCreateTagUpsell,
-    creatableGuilds(15080),
+    creatableGuilds(15135),
   );
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
@@ -40,7 +40,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp2(1114).intl;
     obj3.children = intl.string(tmp2(1114).t.J0YWRq);
-    obj2.children = jsx(tmp2(5925).Text, { variant: "body-md/medium", color: "text-muted", children: null });
+    obj2.children = jsx(tmp2(5926).Text, { variant: "body-md/medium", color: "text-muted", children: null });
     tmp5 = (
       <Pressable
         style={tmp.upsell}

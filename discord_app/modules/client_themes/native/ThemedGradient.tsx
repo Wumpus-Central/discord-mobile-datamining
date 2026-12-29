@@ -11,7 +11,7 @@ import shared from "../../../design/shared.tsx";
 import client_themes_ClientThemesUtils from "ClientThemesUtils.tsx";
 import GuildThemePresets from "../../guild_themes/GuildThemePresets.tsx";
 import useRoutedActiveGuildThemeDefault from "../../guild_themes/native/useRoutedActiveGuildTheme.tsx";
-import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05953_LinearGradient.js";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
 import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

@@ -3,9 +3,9 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import _modDef1662 from "../../../../../../_runtime/metro/01662__.js";
 import ButtonConstants from "../../../../../design/components/Button/native/ButtonConstants.native.tsx";
 import useScaledTextLineHeight from "../../../../screen/native/useScaledTextLineHeight.android.tsx";
-import _modDef6125 from "../../../../../../_runtime/metro/06125__.js";
+import _modDef6126 from "../../../../../../_runtime/metro/06126__.js";
 import HeaderDebugOverlayDefault from "../../../../devtools/design_toggles/HeaderDebugOverlay.native.tsx";
-import _modDef7588 from "../../../../../../_runtime/metro/07588__.js";
+import _modDef7589 from "../../../../../../_runtime/metro/07589__.js";
 import MobileVisualRefreshExperiment from "../../../../themes/experiments/MobileVisualRefreshExperiment.tsx";
 import MessageRequestsButtonDefault from "../../shared_components/MessageRequestsButton.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -49,7 +49,7 @@ let obj4 = {
   justifyContent: "space-between",
 };
 obj.headerPanelButtons = {
-  height: fn(5944).SMALL_BUTTON_HEIGHT,
+  height: fn(5945).SMALL_BUTTON_HEIGHT,
   gap: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_GAP,
   flexDirection: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_LAYOUT,
   alignItems: "center",
@@ -65,7 +65,7 @@ let closure_11 = {
   code: "(function MessagesHeaderTsx1(){let[withSpring,scrollPosition,Reanimated3DefaultSpringConfig]=this.__closure;return{opacity:withSpring(scrollPosition.get()>0?1:0,Reanimated3DefaultSpringConfig)};})",
 };
 let obj5 = {
-  height: fn(5944).SMALL_BUTTON_HEIGHT,
+  height: fn(5945).SMALL_BUTTON_HEIGHT,
   gap: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_GAP,
   flexDirection: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_LAYOUT,
   alignItems: "center",
@@ -169,7 +169,7 @@ export default noop.memo(function MessagesHeader(height) {
   });
   const items3 = [closure_6(closure_4, obj6), , ,];
   const obj7 = { style: tmp.headerPanelButtons, children: null };
-  const obj8 = { onPress: callback2, variant: "secondary", size: "sm", icon: _modDef7588, accessibilityLabel: null };
+  const obj8 = { onPress: callback2, variant: "secondary", size: "sm", icon: _modDef7589, accessibilityLabel: null };
   const intl3 = tmp3(1114).intl;
   obj8.accessibilityLabel = intl3.string(require("util").t["5h0QOP"]);
   const items4 = [
@@ -182,7 +182,7 @@ export default noop.memo(function MessagesHeader(height) {
     grow: true,
     shrink: true,
     size: "sm",
-    icon: _modDef6125,
+    icon: _modDef6126,
     onPress: callback1,
     maxFontSizeMultiplier: 1,
     text: null,

@@ -7,7 +7,7 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import GroupIcon from "../../../design/components/Icon/native/redesign/generated/GroupIcon.tsx";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
-import _modDef7848 from "../../../../_runtime/metro/07848__.js";
+import _modDef7849 from "../../../../_runtime/metro/07849__.js";
 import getGameOrganizationGameDisplay from "../getGameOrganizationGameDisplay.tsx";
 import GameOrganizationIconDefault from "../../game_organization_invites/native/GameOrganizationIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -93,7 +93,7 @@ export default function GameOrganizationCard(trailing) {
       const obj12 = { uri: gameOrganizationGameIconURL };
       let tmp10Result2 = obj12;
     } else {
-      tmp10Result2 = _modDef7848;
+      tmp10Result2 = _modDef7849;
     }
     const obj13 = { source: tmp10Result2, style: Text.gameIcon };
     const items3 = [React3(tmp8Result, obj13)];

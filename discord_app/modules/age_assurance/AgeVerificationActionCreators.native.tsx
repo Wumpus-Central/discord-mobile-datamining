@@ -38,7 +38,7 @@ function openIncodeAgeVerificationModal(arg0) {
   if (flag) {
     (async () => {
       closure_0 = tmp3;
-      await tmp3(6754).requestPermission(constants.CAMERA, { showAuthorizationError: true });
+      await tmp3(6755).requestPermission(constants.CAMERA, { showAuthorizationError: true });
       if (1 === tmp7) {
         dependencyMap = 0;
         tmp3(8192).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
@@ -57,7 +57,7 @@ function openIncodeAgeVerificationModal(arg0) {
           const v3 = 3;
           c4 = 1;
           return {
-            value: tmp3(5973).pushLazy(
+            value: tmp3(5974).pushLazy(
               v3(async () => {
                 await tmp2(paths[10])(paths[9], paths.paths);
                 closure_128_0 = value.default;
@@ -194,7 +194,7 @@ function showManualReviewFallbackModal(AUTOMATED_UNDERAGE_APPEALS, arg1) {
     const obj = require("useAlertStore");
   }
 }
-const AgeVerificationConstants = fn(6061);
+const AgeVerificationConstants = fn(6062);
 ({
   AGE_VERIFICATION_MODAL_KEY: hasOwnProperty,
   AGE_VERIFICATION_GET_STARTED_MODAL_KEY: closure_6,
@@ -205,7 +205,7 @@ const AgeVerificationConstants = fn(6061);
   VerificationVendorName: closure_11,
 } = AgeVerificationConstants);
 let closure_12 = fn(8211).AGE_VERIFICATION_INCODE_PATH;
-const NativePermissionTypes = fn(6747).NativePermissionTypes;
+const NativePermissionTypes = fn(6748).NativePermissionTypes;
 const SafetyToastType = fn(8187).SafetyToastType;
 const jsx = fn(21).jsx;
 let c18 = false;
@@ -293,7 +293,7 @@ export default {
                 if (value) {
                   showManualReviewFallbackModal(closure_129_0, closure_129_1);
                 } else {
-                  onClose(5973).pushLazy(
+                  onClose(5974).pushLazy(
                     v3(async () => {
                       await tmp2(paths[10])(paths[23], paths.paths);
                       closure_128_0 = value.default;
@@ -312,7 +312,7 @@ export default {
                     {},
                     closure_1_6,
                   );
-                  const obj = onClose(5973);
+                  const obj = onClose(5974);
                 }
                 v3 = 3;
               }

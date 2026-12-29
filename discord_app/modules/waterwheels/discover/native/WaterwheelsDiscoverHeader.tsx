@@ -275,7 +275,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const intl = tmp(1114).intl;
       const obj16 = { count: diff };
       obj15.children = intl.formatToPlainString(tmp4(2773)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5925).Text, obj15);
+      items6[3] = closure_7(tmp(5926).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;

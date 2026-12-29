@@ -53,8 +53,8 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
-const usePromoEmailConsentStore = fn(6075).usePromoEmailConsentStore;
-const useRegistrationUIStore = fn(18694).useRegistrationUIStore;
+const usePromoEmailConsentStore = fn(6076).usePromoEmailConsentStore;
+const useRegistrationUIStore = fn(18708).useRegistrationUIStore;
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

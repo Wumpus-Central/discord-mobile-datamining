@@ -864,7 +864,7 @@ function GuildTag(primaryGuildOverride) {
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
 const getBadgeName = fn(8982).getBadgeName;
-const Constants = fn(7887);
+const Constants = fn(7888);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const GuildTagBadgeSize = fn(8619).GuildTagBadgeSize;

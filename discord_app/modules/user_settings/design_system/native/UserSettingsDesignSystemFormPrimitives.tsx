@@ -8,8 +8,8 @@ import TableRadioGroup from "../../../../design/components/TableRow/native/Table
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableRadioRow from "../../../../design/components/TableRow/native/TableRadioRow.native.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
-import Checkbox from "../../../../design/components/Checkbox/native/Checkbox.native.tsx";
 import VoiceXIcon from "../../../../design/components/Icon/native/redesign/generated/VoiceXIcon.tsx";
+import Checkbox from "../../../../design/components/Checkbox/native/Checkbox.native.tsx";
 import Slider from "../../../../design/components/Slider/native/Slider.native.tsx";
 import TableSliderRow from "../../../../design/components/TableRow/native/TableSliderRow.native.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";

@@ -24,8 +24,8 @@ require = fn;
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
-let closure_13 = fn(19255).useDockUserPlayingSoundboardId;
-const VoicePanelDockConstants = fn(12143);
+let closure_13 = fn(19278).useDockUserPlayingSoundboardId;
+const VoicePanelDockConstants = fn(12142);
 ({ DOCK_FADE_TIMING: closure_14, DOCK_TILE_RADIUS, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
@@ -227,11 +227,11 @@ export function DockChannelIcon(streaming) {
   let channelId;
   let guildId;
   const tmp = closure_19();
-  const tmp4Result = guildId(16315)(channelId(575).Shadow.SHADOW_MEDIUM);
-  const context = noop.useContext(guildId(12118));
+  const tmp4Result = guildId(16365)(channelId(575).Shadow.SHADOW_MEDIUM);
+  const context = noop.useContext(guildId(12117));
   channelId = context.channelId;
   guildId = context.guildId;
-  const tmp4 = guildId(16315);
+  const tmp4 = guildId(16365);
   items = [GuildStore];
   const items1 = [guildId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
@@ -269,13 +269,13 @@ export function DockChannelIcon(streaming) {
     obj3.style = items4;
     const obj5 = { streaming, children: null };
     const obj6 = { guild: stateFromStores, size: null, style: null };
-    const tmp2Result = tmp2(19257);
-    obj6.size = tmp5(6873).GuildIconSizes.SMALL_32;
+    const tmp2Result = tmp2(19280);
+    obj6.size = tmp5(6874).GuildIconSizes.SMALL_32;
     obj6.style = tmp.guildIconAsset;
-    obj5.children = closure_16(tmp2(6873), obj6);
+    obj5.children = closure_16(tmp2(6874), obj6);
     obj3.children = closure_16(tmp2Result, obj5);
     let tmp13 = closure_16(View, obj3);
-    const tmp2Result3 = tmp2(6873);
+    const tmp2Result3 = tmp2(6874);
   } else {
     tmp13 = null;
     if (null != stateFromStores1) {
@@ -287,9 +287,9 @@ export function DockChannelIcon(streaming) {
       const obj9 = { streaming, children: null };
       const obj10 = { user: stateFromStores1, guildId: "t", size: tmp5(1189).AvatarSizes.REFRESH_MEDIUM_32 };
       obj9.children = closure_16(tmp5(1189).Avatar, obj10);
-      obj7.children = closure_16(tmp2(19257), obj9);
+      obj7.children = closure_16(tmp2(19280), obj9);
       tmp13 = closure_16(View, obj7);
-      const tmp2Result4 = tmp2(19257);
+      const tmp2Result4 = tmp2(19280);
     }
   }
   return tmp13;
@@ -329,14 +329,14 @@ export function DockChannelTitle() {
     items3,
   );
   if (stateFromStores) {
-    let VoiceNormalIcon = tmp4(6988).VoiceLockIcon;
+    let VoiceNormalIcon = tmp4(6989).VoiceLockIcon;
   } else {
-    VoiceNormalIcon = tmp4(6991).VoiceNormalIcon;
+    VoiceNormalIcon = tmp4(6992).VoiceNormalIcon;
   }
   const obj2 = channelId(504);
   const items4 = [
     closure_16(VoiceNormalIcon, { size: "sm", color: nativeDefault.colors.ICON_DEFAULT }),
-    closure_16(channelId(5925).Text, {
+    closure_16(channelId(5926).Text, {
       variant: "body-md/medium",
       color: "text-default",
       lineClamp: 1,
@@ -563,7 +563,7 @@ export function DockFace(userId) {
   if (null != memo) {
     const obj7 = { style: tmp.avatar, children: null };
     const obj8 = { style: tmp.avatarImage, source: memo };
-    obj7.children = closure_16(tmp2(6121), obj8);
+    obj7.children = closure_16(tmp2(6122), obj8);
     tmp24 = closure_16(View, obj7);
   }
   items9[2] = tmp24;

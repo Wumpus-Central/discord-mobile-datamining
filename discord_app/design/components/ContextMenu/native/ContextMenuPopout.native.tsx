@@ -10,7 +10,7 @@ import native from "../../../../../discord_common/js/packages/design/native.tsx"
 import Backdrop from "../../Backdrop/native/Backdrop.native.tsx";
 import useBackPressHandlerDefault from "../../../../modules/routing/native/useBackPressHandler.tsx";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../../../modules/safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import ContextMenuConstants from "ContextMenuConstants.native.tsx";
 import ContextMenuState from "ContextMenuState.native.tsx";
@@ -155,7 +155,7 @@ let items2 = [
   {
     code: "(function backdropEnteringAnimation_ContextMenuPopoutNativeTsx7(){let[withSpring,CONTEXT_MENU_SPRING]=this.__closure;return{initialValues:{opacity:0},animations:{opacity:withSpring(1,CONTEXT_MENU_SPRING)}};})",
   },
-  fn(5936).withSpring,
+  fn(5937).withSpring,
   fn(10252).CONTEXT_MENU_SPRING,
 ];
 let closure_130_0;
@@ -538,7 +538,7 @@ export function ContextMenuPopout(cleanUp) {
       accessibilityRole: "header",
       children: title,
     };
-    obj9.children = tmp57(tmp6(5925).Text, obj10);
+    obj9.children = tmp57(tmp6(5926).Text, obj10);
     const items18 = [tmp57(c5, obj9), tmp57(ContextMenuDivider, {})];
     obj8.children = items18;
     tmp55Result = tmp55(tmp56, obj8);

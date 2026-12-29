@@ -18,7 +18,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ onGoBack: c2, ref: c3 } = stickerId(10889)());
   const tmp2 = stickerId(10889)();
   const isFocused = Link.useIsFocused();
-  stickerId(5919)(() => {
+  stickerId(5920)(() => {
     onFinish(true);
     return true;
   }, isFocused);

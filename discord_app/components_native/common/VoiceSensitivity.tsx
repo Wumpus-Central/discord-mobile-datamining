@@ -13,7 +13,7 @@ import AppStateStore from "../../stores/native/AppStateStore.tsx";
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
-const NativePermissionTypes = fn(6747).NativePermissionTypes;
+const NativePermissionTypes = fn(6748).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5398);
@@ -134,7 +134,7 @@ export default function VoiceSensitivity(auto) {
               c1 = 1;
               c2 = 1;
               const obj4 = {
-                value: onThresholdChange(6754).hasPermission(constants.AUDIO, { showAuthorizationError: false }),
+                value: onThresholdChange(6755).hasPermission(constants.AUDIO, { showAuthorizationError: false }),
                 done: false,
               };
               return obj4;
@@ -153,7 +153,7 @@ export default function VoiceSensitivity(auto) {
             }
             if (tmp5) {
               mediaEngine = mediaEngine.getMediaEngine();
-              mediaEngine.on(auto(5623).MediaEngineEvent.VoiceActivity, callback);
+              mediaEngine.on(auto(5624).MediaEngineEvent.VoiceActivity, callback);
             }
             c2 = 3;
             return { value: "JSON", done: null };

@@ -70,7 +70,7 @@ function handleGuildJoinRequestCreateOrUpdate(request) {
   }
   return false;
 }
-const joinRequestFromServer = fn(5768).joinRequestFromServer;
+const joinRequestFromServer = fn(5769).joinRequestFromServer;
 const map = new Map();
 const dependencyMap = {};
 let closure_8 = {};

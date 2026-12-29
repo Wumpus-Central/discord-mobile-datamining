@@ -14,9 +14,9 @@ import openIgnoreThermalStateAlert from "../../../activities/native/openIgnoreTh
 import StreamActionCreators from "../../../../actions/StreamActionCreators.tsx";
 import useScreenshareUtilsDefault from "../useScreenshareUtils.tsx";
 import CameraLottie from "../../../../design/components/LottieIcon/native/generated/CameraLottie.tsx";
-import _modDef14866 from "../../../../../_runtime/metro/14866__.js";
-import _modDef14867 from "../../../../../_runtime/metro/14867__.js";
-import _modDef14868 from "../../../../../_runtime/metro/14868__.js";
+import _modDef14925 from "../../../../../_runtime/metro/14925__.js";
+import _modDef14926 from "../../../../../_runtime/metro/14926__.js";
+import _modDef14927 from "../../../../../_runtime/metro/14927__.js";
 import ChannelCallConnectingScreen from "ChannelCallConnectingScreen.tsx";
 import ChannelCallMicButton from "ChannelCallMicButton.tsx";
 import DisconnectRemoteButton from "DisconnectRemoteButton.tsx";
@@ -269,7 +269,7 @@ function LeaveActivityButton(isSmallSize) {
     obj2.applicationId = applicationId;
     const result = leaveEmbeddedActivity.leaveEmbeddedActivity(obj2);
   };
-  obj.source = _modDef14868;
+  obj.source = _modDef14927;
   obj.isSmallSize = isSmallSize.isSmallSize;
   return colors(CallBarActionAll.PrimaryActionButton, obj);
 }
@@ -356,8 +356,8 @@ function useActionBarPrimaryButtons(channel) {
   return obj6;
 }
 const View = fn(17).View;
-const ParticipantTypes = fn(5592).ParticipantTypes;
-const Features = fn(5602).Features;
+const ParticipantTypes = fn(5593).ParticipantTypes;
+const Features = fn(5603).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 const createStyles = fn(5398);

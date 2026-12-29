@@ -16,7 +16,7 @@ const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSe
 
 require = fn;
 let closure_4 = fn(10991).useInstantInviteSendStates;
-const InviteSendStates = fn(6037).InviteSendStates;
+const InviteSendStates = fn(6038).InviteSendStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

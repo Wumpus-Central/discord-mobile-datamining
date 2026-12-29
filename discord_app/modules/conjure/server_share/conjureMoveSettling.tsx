@@ -524,9 +524,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp28(7981).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp28(7982).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp28(7981).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp28(7982).TURN_ENTRY_PREFIX.length);
                   }
                 }
               }
@@ -1091,8 +1091,8 @@ export function getConjureMoveSettlingState(arg0) {
   }
   return str;
 }
-export function useConjureMoveSettlingState(projectId) {
-  closure_0 = projectId;
+export function useConjureMoveSettlingState(projectId1) {
+  closure_0 = projectId1;
   return noop.useSyncExternalStore(subscribe, () => {
     let tmp2 = null;
     if (null != closure_0) {

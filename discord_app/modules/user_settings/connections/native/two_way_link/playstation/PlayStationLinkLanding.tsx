@@ -28,7 +28,7 @@ export function PlayStationLinkLanding(platformType) {
     obj.label = intl.string(navigation(1114).t["+eJP7o"]);
     const intl2 = navigation(1114).intl;
     obj.subLabel = intl2.string(navigation(1114).t["+0VIUh"]);
-    obj.icon = navigation(6991).VoiceNormalIcon;
+    obj.icon = navigation(6992).VoiceNormalIcon;
     items = [obj];
     const obj2 = { label: null, icon: null };
     const intl3 = navigation(1114).intl;

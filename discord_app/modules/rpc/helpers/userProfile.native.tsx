@@ -89,7 +89,7 @@ export function openUserProfile(arg0) {
             const obj7 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_4 };
             v2 = 2;
             c3 = 1;
-            const obj8 = { value: v2(5977)(obj7), done: false };
+            const obj8 = { value: v2(5978)(obj7), done: false };
             return obj8;
           }
         }

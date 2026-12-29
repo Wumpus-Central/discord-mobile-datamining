@@ -12,7 +12,7 @@ import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/B
 import ActionSheet from "../../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import ActionSheetRow from "../../../../design/components/Sheet/native/ActionSheetRow.native.tsx";
 import PromoSheet from "../../../../design/components/Sheet/native/PromoSheet.native.tsx";
-import _modDef18485 from "../../../../../discord_assets/assets/mana/asset-library/generated/BugSpotIllustration-2x.png.js";
+import _modDef18499 from "../../../../../discord_assets/assets/mana/asset-library/generated/BugSpotIllustration-2x.png.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -48,7 +48,7 @@ function DemoScrollingPickerSheet() {
       text: "Apply",
       disabled: null == tmp2[0],
       onPress() {
-        return closure_1(5834).hideActionSheet(closure_1_12);
+        return closure_1(5835).hideActionSheet(closure_1_12);
       },
     }),
   };
@@ -60,7 +60,7 @@ function DemoScrollingPickerSheet() {
     text: "Apply",
     disabled: null == tmp2[0],
     onPress() {
-      return closure_1(5834).hideActionSheet(closure_1_12);
+      return closure_1(5835).hideActionSheet(closure_1_12);
     },
   };
   const tmp4 = closure_11(tmp3[0]);
@@ -70,7 +70,7 @@ function DemoScrollingPickerSheet() {
       return closure_0(String(arg0));
     },
     accessibilityLabel: "Pick an option",
-    children: closure_13.map((value) => closure_1_8(closure_0(7114).TableRadioRow, { value, label: value }, value)),
+    children: closure_13.map((value) => closure_1_8(closure_0(7115).TableRadioRow, { value, label: value }, value)),
   });
   obj.children = closure_8(require("Sheet/BottomSheetScrollView").BottomSheetScrollView, obj5);
   return closure_8(require("ActionSheet").ActionSheet, obj);
@@ -102,7 +102,7 @@ function DemoActionSheet() {
   let tmp14Result2 = tmp2;
   if (tmp2) {
     const obj3 = { onPress: NOOP };
-    tmp14Result2 = React5(tmp15(7877).ActionSheetCloseButton, obj3);
+    tmp14Result2 = React5(tmp15(7878).ActionSheetCloseButton, obj3);
   }
   const obj4 = { header: React5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj), children: null };
   obj.trailing = tmp14Result2;
@@ -166,7 +166,7 @@ function DemoPromoSheet() {
   };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = React5(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18485 };
+  obj3.src = { uri: _modDef18499 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return React5(PromoSheet.PromoSheet, obj2);

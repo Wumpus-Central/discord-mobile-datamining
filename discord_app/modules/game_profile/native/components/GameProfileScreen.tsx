@@ -476,7 +476,7 @@ export default function GameProfileScreen(hideClaim) {
           source,
           trackAction: callback1,
           onGuildInviteResolved: tmp13[1],
-          closeModal: tmp5(5834).hideAllActionSheets,
+          closeModal: tmp5(5835).hideAllActionSheets,
           scrollY: sharedValue,
           websiteButtons: null,
           onStoreLinksMeasured: null,
@@ -499,7 +499,7 @@ export default function GameProfileScreen(hideClaim) {
           viewId,
           scrollY: sharedValue,
           trackAction: callback1,
-          closeModal: tmp5(5834).hideAllActionSheets,
+          closeModal: tmp5(5835).hideAllActionSheets,
         };
         tmp76Result5 = tmp76(tmp5(9817), obj8);
         const tmp5Result6 = tmp5(9817);
@@ -507,7 +507,7 @@ export default function GameProfileScreen(hideClaim) {
       items24[1] = tmp76Result5;
       obj6.children = items24;
       obj5.children = tmp69(tmp5(9637), obj6);
-      let tmp76Result6 = tmp76(tmp2(7161).BottomSheetScrollView, obj5);
+      let tmp76Result6 = tmp76(tmp2(7162).BottomSheetScrollView, obj5);
       const tmp5Result4 = tmp5(9637);
     }
     const items25 = [tmp76Result6, , ,];
@@ -548,7 +548,7 @@ export default function GameProfileScreen(hideClaim) {
     }
     items25[2] = tmp76Result8;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
-    items25[3] = tmp76(tmp2(7823).ActionSheetHeaderBar, obj12);
+    items25[3] = tmp76(tmp2(7824).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
     return tmp69(tmp70, obj4);
   }

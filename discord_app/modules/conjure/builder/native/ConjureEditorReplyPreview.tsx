@@ -5,7 +5,7 @@ import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import shared from "../../../../design/shared.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import conjureChatTurns from "../../chat/conjureChatTurns.tsx";
 import inlineStyles from "../../../../../_runtime/08279_inlineStyles.js";
 import conjureFileMentions from "../../chat/conjureFileMentions.tsx";

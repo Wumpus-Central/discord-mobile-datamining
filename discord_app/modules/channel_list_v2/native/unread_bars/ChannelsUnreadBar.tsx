@@ -9,7 +9,7 @@ import 01662__ from "../../../../../_runtime/metro/01662__.js";
 const require = globalThis.__r;
 
 const require = fn;
-const RedesignChannelListConstants = fn(5962);
+const RedesignChannelListConstants = fn(5963);
 ({ getScaledSearchBarHeight: hasOwnProperty, VIEWABILITY_CONFIG: closure_6 } = RedesignChannelListConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -265,11 +265,11 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   ChannelsUnreadBarTsx1.__initData = tmp25;
   const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ChannelsUnreadBarTsx1);
   if (first) {
-    let ArrowSmallUpIcon = tmp7(6980).AtIcon;
+    let ArrowSmallUpIcon = tmp7(6981).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(18423).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(18437).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(18421).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(18435).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

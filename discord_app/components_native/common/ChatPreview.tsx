@@ -285,8 +285,8 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: "Select a guild channel first",
-          scrollPosition: "critical",
+          animated: "press",
+          scrollPosition: "press",
           focusTargetId: null,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
@@ -322,12 +322,12 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12486).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(12562).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(12486);
-          applyArgumentsResult(5965).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
+          const obj = applyArgumentsResult(12562);
+          applyArgumentsResult(5966).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
     };
@@ -360,8 +360,8 @@ class ChatPreviewBase extends PureComponent {
           channel = channel.getChannel(arg1);
           if (null != channel) {
             const obj2 = { source, navigationReplace: true };
-            applyArgumentsResult(5965).transitionToThread(channel, obj2);
-            const obj = applyArgumentsResult(5965);
+            applyArgumentsResult(5966).transitionToThread(channel, obj2);
+            const obj = applyArgumentsResult(5966);
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
@@ -664,10 +664,10 @@ export function ChatPreview(channelId) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
-  const isChannelSpoilerGated = channelId(6096).useIsChannelSpoilerGated(stateFromStores1);
-  const obj3 = channelId(6096);
-  const isChannelContentGated = channelId(6068).useIsChannelContentGated(stateFromStores1);
-  const obj4 = channelId(6068);
+  const isChannelSpoilerGated = channelId(6097).useIsChannelSpoilerGated(stateFromStores1);
+  const obj3 = channelId(6097);
+  const isChannelContentGated = channelId(6069).useIsChannelContentGated(stateFromStores1);
+  const obj4 = channelId(6069);
   const items2 = [ActionSheetStore];
   const obj6 = {};
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => null != content.getContent());

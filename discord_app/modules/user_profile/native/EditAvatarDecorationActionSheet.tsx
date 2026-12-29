@@ -158,7 +158,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
   const items1 = [
     closure_10(purchase(9094), obj3),
-    closure_10(purchase(15314), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo }),
+    closure_10(purchase(15368), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo }),
   ];
   obj.children = items1;
   return closure_11(View, obj);
@@ -200,14 +200,14 @@ export default function EditAvatarDecorationActionSheet(arg0) {
   if (analyticsLocations == null) {
     analyticsLocations = [];
   }
-  const analyticsLocations2 = selectedAvatarDecoration(7834)(
+  const analyticsLocations2 = selectedAvatarDecoration(7835)(
     analyticsLocations,
-    tmp2(7861).EDIT_AVATAR_DECORATION_SHEET,
+    tmp2(7862).EDIT_AVATAR_DECORATION_SHEET,
   ).analyticsLocations;
   items = [selectedAvatarDecoration, setPendingAvatarDecoration];
   const callback = noop.useCallback(() => {
     const obj = first(1259);
-    obj.track(constants.OPEN_POPOUT, { type: first(7861).EDIT_AVATAR_DECORATION_SHEET, is_fullscreen: true });
+    obj.track(constants.OPEN_POPOUT, { type: first(7862).EDIT_AVATAR_DECORATION_SHEET, is_fullscreen: true });
   }, []);
   const callback1 = noop.useCallback((arg0) => {
     let purchasedItem = useShopProductItems.getPurchasedItem(arg0, "firstAvatarDecoration");
@@ -231,8 +231,8 @@ export default function EditAvatarDecorationActionSheet(arg0) {
   const obj7 = { title: null };
   const intl = tmp5(1114).intl;
   obj7.title = intl.string(setPendingAvatarDecoration(1114).t.HykynS);
-  obj6.header = closure_10(setPendingAvatarDecoration(7817).BottomSheetTitleHeader, obj7);
-  const tmp9 = selectedAvatarDecoration(7834);
+  obj6.header = closure_10(setPendingAvatarDecoration(7818).BottomSheetTitleHeader, obj7);
+  const tmp9 = selectedAvatarDecoration(7835);
   const items1 = [
     closure_10(View, {
       style: tmp.container,
@@ -280,10 +280,10 @@ export default function EditAvatarDecorationActionSheet(arg0) {
   obj9.isTryItOut = isTryItOut;
   obj9.onApply = callback1;
   obj9.analyticsLocations = analyticsLocations2;
-  obj9.analyticsSource = selectedAvatarDecoration(7861).EDIT_AVATAR_DECORATION_SHEET;
+  obj9.analyticsSource = selectedAvatarDecoration(7862).EDIT_AVATAR_DECORATION_SHEET;
   items1[1] = closure_10(selectedAvatarDecoration(8921), obj9);
   obj6.children = items1;
-  obj5.children = closure_11(setPendingAvatarDecoration(7818).BottomSheet, obj6);
-  obj10.children = closure_10(setPendingAvatarDecoration(7834).AnalyticsLocationProvider, obj5);
+  obj5.children = closure_11(setPendingAvatarDecoration(7819).BottomSheet, obj6);
+  obj10.children = closure_10(setPendingAvatarDecoration(7835).AnalyticsLocationProvider, obj5);
   return closure_10(setPendingAvatarDecoration(5431).ThemeContextProvider, obj10);
 }

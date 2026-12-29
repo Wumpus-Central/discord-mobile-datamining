@@ -65,7 +65,7 @@ export default function UserSettingsCommunityNotifications() {
         return hasOwnProperty(TableRowGroup.TableRowGroup, obj, item);
       }),
     };
-    obj3.children = closure_4(tmp2(5924).Stack, obj4);
+    obj3.children = closure_4(tmp2(5925).Stack, obj4);
     tmp5 = closure_4(tmp2(8423).Form, obj3);
   }
   return tmp5;

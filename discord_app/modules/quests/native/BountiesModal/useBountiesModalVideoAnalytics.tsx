@@ -125,7 +125,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               closure_129_3 = undefined;
               let impressionId;
               closure_129_5 = undefined;
-              VIDEO_MODAL_MOBILE = closure_0(6276).QuestContent.VIDEO_MODAL_MOBILE;
+              VIDEO_MODAL_MOBILE = closure_0(6277).QuestContent.VIDEO_MODAL_MOBILE;
               ({ bountyId: closure_129_2, sourceQuestContent: closure_129_3 } = ref.current);
               c4 = 1;
               const current = ref.current;
@@ -153,7 +153,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             closure_129_5 = value;
             const obj8 = {
               adContentId: closure_129_2,
-              adCreativeType: closure_0(6278).AdCreativeType.BOUNTY,
+              adCreativeType: closure_0(6279).AdCreativeType.BOUNTY,
               event: constants.QUEST_CONTENT_ENGAGED_VIEWED,
               properties: null,
               sourceQuestContent: null,

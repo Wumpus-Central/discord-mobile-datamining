@@ -48,7 +48,7 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
       style: tmp.icon,
       resizeMode: "contain",
     }),
-    React3(tmp6(5925).Text, {
+    React3(tmp6(5926).Text, {
       variant: "body-sm/medium",
       color: "mobile-text-heading-primary",
       style: tmp.label,

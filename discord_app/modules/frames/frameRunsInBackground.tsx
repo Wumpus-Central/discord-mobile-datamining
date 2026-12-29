@@ -6,7 +6,11 @@ const isLaunched = FramesConstants.isLaunched;
 const result = size.fileFinishedImporting("modules/frames/frameRunsInBackground.tsx");
 
 export default function frameRunsInBackground(data, allowConjureRunInBackground) {
-  allowConjureRunInBackground = isLaunched(data) && data.data.runsInBackground;
+  allowConjureRunInBackground = isLaunched(data);
+  if (allowConjureRunInBackground) {
+    allowConjureRunInBackground = data.data.runsInBackground || data.data.audioRunsInBackground;
+    const tmp = data.data.runsInBackground || data.data.audioRunsInBackground;
+  }
   if (allowConjureRunInBackground) {
     allowConjureRunInBackground = allowConjureRunInBackground.allowConjureRunInBackground;
   }

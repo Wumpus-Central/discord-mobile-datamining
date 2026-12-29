@@ -1,13 +1,14 @@
 // discord_app/modules/frames/native/FramePoolManager.tsx
 import leaveFrame from "../leaveFrame.tsx";
+import AbstractFramePoolManager2 from "../AbstractFramePoolManager.tsx";
 import FrameStackLevel from "../FrameStackLevel.tsx";
 import FramePoolActionCreators from "../FramePoolActionCreators.tsx";
-import AbstractFramePoolManager from "../AbstractFramePoolManager.tsx";
 
 require = fn;
 class FramePoolManager extends tmp4 {
   constructor() {
-    tmp1 = new tmp({ maxBackgrounded: 1, timeoutMs: 90000 }, new.target, tmp);
+    obj = { maxBackgrounded: 1, timeoutMs: closure_0(closure_1[0]).FRAME_POOL_BACKGROUND_TIMEOUT_MS };
+    tmp1 = new tmp(obj, closure_0, new.target, tmp);
     tmp1.poolNodeTag = 0;
     map = new Map();
     tmp1.loadedWebViewKeys = map;
@@ -47,11 +48,28 @@ prototype["isWebViewLoaded"] = function isWebViewLoaded(frameId, frameEntry) {
   return loadedWebViewKeys.get(frameId) === frameEntry;
 };
 prototype["place"] = function place(id, target, level) {
+  this.publishVisibility(id, level);
+};
+prototype["onWinningTargetStateChange"] = function onWinningTargetStateChange(id, level) {
+  this.publishVisibility(id, level);
+};
+prototype["publishVisibility"] = function publishVisibility(id, level) {
+  let tmp3 = level === FrameStackLevel.FrameStackLevel.Backstage;
+  if (tmp3) {
+    const self = this;
+    const winningTargetState = this.getWinningTargetState(id);
+    let allowBackgroundAudio;
+    if (winningTargetState != null) {
+      allowBackgroundAudio = winningTargetState.allowBackgroundAudio;
+    }
+    tmp3 = true === allowBackgroundAudio;
+  }
   let str = "hidden";
   if (level !== FrameStackLevel.FrameStackLevel.Backstage) {
     str = "visible";
   }
-  const result = FramePoolActionCreators.updateFramePoolVisibility(id, str);
+  const result = FramePoolActionCreators.updateFramePoolVisibility(id, str, tmp3);
+  const tmpResult = FramePoolActionCreators;
 };
 prototype["unplace"] = function unplace(id) {
   const result = FramePoolActionCreators.updateFramePoolVisibility(id, "hidden");
@@ -61,7 +79,7 @@ function destroyFrame(id) {
 }
 prototype["destroyFrame"] = destroyFrame;
 const destroyFrame1 = new destroyFrame(
-  { maxBackgrounded: 1, timeoutMs: 90000 },
+  { maxBackgrounded: 1, timeoutMs: fn(12175).FRAME_POOL_BACKGROUND_TIMEOUT_MS },
   tmp2,
   tmp,
   "destroyFrame",
@@ -71,6 +89,7 @@ const destroyFrame1 = new destroyFrame(
   globalThis,
 );
 destroyFrame1.poolNodeTag = 0;
+let obj = { maxBackgrounded: 1, timeoutMs: fn(12175).FRAME_POOL_BACKGROUND_TIMEOUT_MS };
 destroyFrame1.loadedWebViewKeys = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/native/FramePoolManager.tsx");

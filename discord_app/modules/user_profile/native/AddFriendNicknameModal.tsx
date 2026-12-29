@@ -166,7 +166,7 @@ export default function AddFriendNicknameModal(arg0) {
   const obj4 = { children: null };
   const tmp5Result = initialize;
   let obj5 = { confirmText: null, onConfirm: null, cancelText: null, onCancel: null, children: null };
-  const tmp3Result = showUserProfile(6868);
+  const tmp3Result = showUserProfile(6869);
   const intl3 = util.intl;
   obj5.confirmText = intl3.string(util.t["R3BPH+"]);
   obj5.onConfirm = function handleSubmit() {
@@ -214,8 +214,8 @@ export default function AddFriendNicknameModal(arg0) {
     color: "mobile-text-heading-primary",
     children: stringResult,
   };
-  const tmp3Result3 = showUserProfile(5957);
-  obj8.placeholder = showUserProfile(5598).getName(stateFromStores1);
+  const tmp3Result3 = showUserProfile(5958);
+  obj8.placeholder = showUserProfile(5599).getName(stateFromStores1);
   obj8.defaultValue = stateFromStores;
   items3[2] = closure_9(TextField.TextField, obj8);
   obj5.children = items3;

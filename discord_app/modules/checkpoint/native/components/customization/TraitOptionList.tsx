@@ -27,7 +27,7 @@ function SelectedWindow(size) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6338).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6339).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
@@ -96,9 +96,9 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(13163)(options(13392));
-  const tmp4 = options(13163);
-  const isScreenReaderEnabled = size(5908).useIsScreenReaderEnabled();
+  closure_7 = options(13235)(options(13464));
+  const tmp4 = options(13235);
+  const isScreenReaderEnabled = size(5909).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
   closure_11 = noop.useRef(null);
@@ -106,10 +106,10 @@ export default function TraitOptionList(size) {
     options.findIndex((optionId) => optionId.optionId === dependencyMap),
     0,
   );
-  const tmp8 = options(6884)(bound);
-  let obj2 = size(5908);
+  const tmp8 = options(6885)(bound);
+  let obj2 = size(5909);
   [tmp10, c13] = disabled(noop.useState(options(1503)().width), 2);
-  const width = size(13418).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(13488).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -264,7 +264,7 @@ export default function TraitOptionList(size) {
   const obj5 = { style: tmp.radioGroup, accessibilityRole: "radiogroup", accessibilityLabel: null, children: null };
   const tmp15 = ref;
   const tmp9 = disabled(noop.useState(options(1503)().width), 2);
-  obj5.accessibilityLabel = tmp2(6706).getCustomizationOptionName(size.customizationOption);
+  obj5.accessibilityLabel = tmp2(6707).getCustomizationOptionName(size.customizationOption);
   obj5.children = options.map((traitOption, index) => {
     size = traitOption;
     closure_1 = index;
@@ -278,8 +278,8 @@ export default function TraitOptionList(size) {
       disabled: null,
       onPress: null,
     };
-    const tmp2 = options(13418);
-    obj.accessibilityLabel = size(6706).getAssetAccessibilityLabel(traitOption, {
+    const tmp2 = options(13488);
+    obj.accessibilityLabel = size(6707).getAssetAccessibilityLabel(traitOption, {
       skipRarity: skipDescription,
       skipDescription,
     });

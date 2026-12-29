@@ -36,8 +36,8 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  quest = quest(17727).useVideoQuestModalContext().quest;
-  let obj = quest(17727);
+  quest = quest(17741).useVideoQuestModalContext().quest;
+  let obj = quest(17741);
   const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
@@ -76,7 +76,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const obj5 = { variant: "heading-sm/semibold", color: "text-overlay-light", style: textShadow2, children: null };
   const intl = tmp3(1114).intl;
   obj5.children = intl.formatToPlainString(quest(1114).t.EQa7os, { questName: quest.config.messages.questName });
-  const items1 = [closure_5(quest(5925).Text, obj5)];
+  const items1 = [closure_5(quest(5926).Text, obj5)];
   const obj7 = {
     variant: "heading-xs/semibold",
     color: "text-overlay-light",
@@ -96,11 +96,11 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     }
   }
   obj7.children = gamePublisher;
-  items1[1] = closure_5(quest(5925).Text, obj7);
+  items1[1] = closure_5(quest(5926).Text, obj7);
   obj4.children = items1;
   const items2 = [
     closure_6(View, obj4),
-    closure_5(questTaskDetails(17748), { iconColor: closeButtonIconColor, onClose }),
+    closure_5(questTaskDetails(17762), { iconColor: closeButtonIconColor, onClose }),
   ];
   obj3.children = items2;
   return closure_6(View, obj3);

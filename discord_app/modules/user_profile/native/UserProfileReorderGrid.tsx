@@ -3,14 +3,14 @@ import util from "../../../intl/index.native.tsx";
 import _mod1662 from "../../../../_runtime/metro/01662__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07190_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;
 
-const useReorderAutoScrollDefault = tmp6(15443);
+const useReorderAutoScrollDefault = tmp6(15497);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);

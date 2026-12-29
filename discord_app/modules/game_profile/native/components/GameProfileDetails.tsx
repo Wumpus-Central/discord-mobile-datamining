@@ -33,7 +33,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
 obj[fn(9007).PlatformType.DESKTOP] = fn(9787).ScreenIcon;
-obj.mobile = fn(7506).MobilePhoneIcon;
+obj.mobile = fn(7507).MobilePhoneIcon;
 obj[fn(9007).PlatformType.XBOX] = fn(9632).XboxNeutralIcon;
 obj[fn(9007).PlatformType.PLAYSTATION] = fn(9789).PlaystationNeutralIcon;
 obj[fn(9007).PlatformType.NINTENDO] = fn(9791).NintendoSwitchNeutralIcon;
@@ -266,7 +266,7 @@ export default function GameProfileDetails(game) {
     };
     let intl = tmp2(1114).intl;
     obj3.children = intl.string(tmp2(1114).t["7OjmmH"]);
-    let items1 = [closure_8(tmp2(5925).Heading, obj3)];
+    let items1 = [closure_8(tmp2(5926).Heading, obj3)];
     let obj4 = {
       style: tmp.detailsContainer,
       children: memo.map((children, index) => {

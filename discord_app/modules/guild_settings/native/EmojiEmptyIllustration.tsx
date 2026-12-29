@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/native/EmojiEmptyIllustration.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
-import "module_21002";
-import "module_21003";
-import "module_21004";
-import "module_21005";
-import "module_21006";
+import "module_21025";
+import "module_21026";
+import "module_21027";
+import "module_21028";
+import "module_21029";
 import metadata from "../../../../discord_assets/assets/images/native/illustrations/empty_server_settings_emoji_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;
@@ -13,17 +13,17 @@ let obj = { dark: null, darker: null, light: null };
 obj.dark = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7122).getAssetSource(obj2);
+  return metadata(7123).getAssetSource(obj2);
 };
 obj.darker = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7122).getAssetSource(obj2);
+  return metadata(7123).getAssetSource(obj2);
 };
 obj.light = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7122).getAssetSource(obj2);
+  return metadata(7123).getAssetSource(obj2);
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/native/EmojiEmptyIllustration.tsx");
@@ -33,7 +33,7 @@ export function EmojiEmptyIllustration(arg0) {
   const theme = obj.useThemeContext().theme;
   const obj2 = {};
   const merged = Object.assign(arg0);
-  const tmp5 = metadata(6121);
+  const tmp5 = metadata(6122);
   obj2.source = metadata(9441).getIllustrationSource(theme, obj);
   let num = 181;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {

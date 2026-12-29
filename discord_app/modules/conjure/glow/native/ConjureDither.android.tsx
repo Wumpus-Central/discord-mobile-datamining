@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/glow/native/ConjureDither.android.tsx
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import inlineStyles from "../../../../../_runtime/08279_inlineStyles.js";
-import _mod16224 from "../../../../../_runtime/metro/16224__.js";
+import _mod16274 from "../../../../../_runtime/metro/16274__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -31,9 +31,9 @@ function BandPicture(width) {
     const size = {
       x: item.x,
       y: item.y,
-      width: _mod16224.CELL,
-      height: _mod16224.CELL,
-      rx: _mod16224.CORNER,
+      width: _mod16274.CELL,
+      height: _mod16274.CELL,
+      rx: _mod16274.CORNER,
       fill,
       fillOpacity,
     };
@@ -55,10 +55,10 @@ function BandPicture(width) {
   items[2] = BLOBS.map((peak, index) => {
     const obj = { id: "blob-" + combined + "-" + index, children: null };
     const obj2 = { offset: null, stopColor: "#fff", stopOpacity: 1 };
-    const obj3 = _mod16224;
+    const obj3 = _mod16274;
     ({ peak, radius } = peak);
-    const blobReachResult = _mod16224.blobReach(peak, radius, closure_5 + _mod16224.FADE_HALF);
-    obj2.offset = obj3.isoStop(blobReachResult, _mod16224.blobReach(peak.peak, peak.radius, bound));
+    const blobReachResult = _mod16274.blobReach(peak, radius, closure_5 + _mod16274.FADE_HALF);
+    obj2.offset = obj3.isoStop(blobReachResult, _mod16274.blobReach(peak.peak, peak.radius, bound));
     items = [
       timestampProducer(inlineStyles.Stop, obj2),
       timestampProducer(inlineStyles.Stop, { offset: 1, stopColor: "#fff", stopOpacity: 0 }),
@@ -84,7 +84,7 @@ function BandPicture(width) {
   const items2 = [tmp9Result];
   const BLOBS1 = tmp(tmp2[3]).BLOBS;
   items2[1] = BLOBS1.map((peak, index) => {
-    const blobReachResult = _mod16224.blobReach(peak.peak, peak.radius, bound);
+    const blobReachResult = _mod16274.blobReach(peak.peak, peak.radius, bound);
     if (blobReachResult <= 0) {
       return null;
     } else {
@@ -137,10 +137,16 @@ export default function ConjureDither(width) {
   _require = width;
   ({ height: c1, thinking } = width);
   dependencyMap = thinking;
+  let flag = width.paused;
+  if (flag === undefined) {
+    flag = false;
+  }
   ({ fill: c3, fillOpacity: c4 } = width);
   let sharedValue2;
-  closure_6 = undefined;
-  closure_7 = undefined;
+  let frameCallback;
+  thinking = undefined;
+  closure_8 = undefined;
+  closure_9 = undefined;
   const sharedValue = require("../../../../../_runtime/metro/01662__.js").useSharedValue(0);
   let obj = require("../../../../../_runtime/metro/01662__.js");
   let num = 1;
@@ -162,6 +168,7 @@ export default function ConjureDither(width) {
     }
     const result = sharedValue2.set(num);
   }, items);
+  const obj4 = noop;
   const tmpResult = require("../../../../../_runtime/metro/01662__.js");
   const items1 = [closure_10, 80, sharedValue1, sharedValue2, sharedValue, 9000];
   _require = undefined;
@@ -191,52 +198,62 @@ export default function ConjureDither(width) {
   ConjureDitherAndroidTsx1.__closure = items2;
   ConjureDitherAndroidTsx1.__workletHash = 13577503851898;
   ConjureDitherAndroidTsx1.__initData = tmp7;
-  require("../../../../../_runtime/metro/01662__.js").useFrameCallback(ConjureDitherAndroidTsx1);
+  frameCallback = require("../../../../../_runtime/metro/01662__.js").useFrameCallback(ConjureDitherAndroidTsx1, false);
+  if (thinking) {
+    thinking = !flag;
+  }
+  if (thinking) {
+    thinking = width > 0;
+  }
+  const items3 = [thinking, frameCallback];
+  const effect1 = obj4.useEffect(() => {
+    frameCallback.setActive(thinking);
+  }, items3);
   const tmpResult4 = require("../../../../../_runtime/metro/01662__.js");
-  const items3 = [closure_11, sharedValue];
+  const items4 = [closure_11, sharedValue];
   _require = undefined;
-  [tmp14, tmp15] = items3;
+  [tmp15, tmp16] = items4;
   class ConjureDitherAndroidTsx2 {
     constructor() {
       obj = { opacity: (1 + Math.cos(closure_0.get())) / 2 };
       return obj;
     }
   }
-  const items4 = [tmp15];
-  ConjureDitherAndroidTsx2.__closure = items4;
+  const items5 = [tmp16];
+  ConjureDitherAndroidTsx2.__closure = items5;
   ConjureDitherAndroidTsx2.__workletHash = 2589685812342;
-  ConjureDitherAndroidTsx2.__initData = tmp14;
-  closure_6 = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ConjureDitherAndroidTsx2);
+  ConjureDitherAndroidTsx2.__initData = tmp15;
+  closure_8 = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ConjureDitherAndroidTsx2);
   const tmpResult5 = require("../../../../../_runtime/metro/01662__.js");
-  const items5 = [closure_12, sharedValue];
+  const items6 = [closure_12, sharedValue];
   _require = undefined;
-  [tmp16, tmp17] = items5;
+  [tmp17, tmp18] = items6;
   class ConjureDitherAndroidTsx3 {
     constructor() {
       obj = { opacity: (1 - Math.cos(closure_0.get())) / 2 };
       return obj;
     }
   }
-  const items6 = [tmp17];
-  ConjureDitherAndroidTsx3.__closure = items6;
+  const items7 = [tmp18];
+  ConjureDitherAndroidTsx3.__closure = items7;
   ConjureDitherAndroidTsx3.__workletHash = 9176560266449;
-  ConjureDitherAndroidTsx3.__initData = tmp16;
-  closure_7 = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ConjureDitherAndroidTsx3);
-  let tmp18 = null;
+  ConjureDitherAndroidTsx3.__initData = tmp17;
+  closure_9 = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(ConjureDitherAndroidTsx3);
+  let tmp19 = null;
   if (width > 0) {
     const obj3 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: null };
-    const LEVELS = tmp(16224).LEVELS;
+    const LEVELS = tmp(16274).LEVELS;
     obj3.children = LEVELS.map((item, index) =>
-      items.map((item, state) => {
+      closure_8.map((item, state) => {
         items = [React4.absoluteFill];
         const obj = { style: items, renderToHardwareTextureAndroid: true, children: null };
-        items[1] = 0 === state ? closure_6 : closure_7;
+        items[1] = 0 === state ? closure_8 : closure_9;
         const size = { band: index, state, width: index, height, fill, fillOpacity };
         obj.children = timestampProducer(BandPicture, size);
         return timestampProducer(_modDef1662.View, obj, "" + index + "-" + state);
       }),
     );
-    tmp18 = closure_6(sharedValue2, obj3);
+    tmp19 = frameCallback(sharedValue2, obj3);
   }
-  return tmp18;
+  return tmp19;
 }

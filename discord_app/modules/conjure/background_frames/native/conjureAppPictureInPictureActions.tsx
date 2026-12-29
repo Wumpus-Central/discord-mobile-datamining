@@ -1,10 +1,10 @@
 // discord_app/modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import Sheet_showSimpleActionSheet from "../../../../design/components/Sheet/native/showSimpleActionSheet.native.tsx";
-import getConjureAppSoundButtonDefault from "../../app_channel/native/getConjureAppSoundButton.tsx";
 import closeFrameDefault from "../../../frames/closeFrame.tsx";
-import EmbeddedAppShimExperiment from "../../../activities/experiments/EmbeddedAppShimExperiment.tsx";
 import conjureBackgroundFrames from "../conjureBackgroundFrames.tsx";
+import getConjureAppSoundButtonDefault from "../../app_channel/native/getConjureAppSoundButton.tsx";
+import EmbeddedAppShimExperiment from "../../../activities/experiments/EmbeddedAppShimExperiment.tsx";
 import FramesStore from "../../../frames/FramesStore.tsx";
 
 require = fn;

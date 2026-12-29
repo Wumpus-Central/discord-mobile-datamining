@@ -52,8 +52,8 @@ function useHandleBuyNow(product) {
           return obj7;
         } else {
           closure_128_4(false);
-          v1(5834).hideAllActionSheets();
-          const obj = v1(5834);
+          v1(5835).hideAllActionSheets();
+          const obj = v1(5835);
           const obj8 = {
             product: closure_128_0,
             useCategoryImage: true,
@@ -71,7 +71,7 @@ function useHandleBuyNow(product) {
   };
   ({ analyticsLocations, orderId } = product);
   [isBuying, _slicedToArray] = noop.useState(false);
-  const tmp3 = onBuySettled(14346)({
+  const tmp3 = onBuySettled(14410)({
     product,
     analyticsLocations,
     onPurchaseComplete() {

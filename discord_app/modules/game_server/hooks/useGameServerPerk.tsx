@@ -1,7 +1,7 @@
 // discord_app/modules/game_server/hooks/useGameServerPerk.tsx
 import util from "../../../intl/index.native.tsx";
 import _modDef3555 from "../GameServer.messages.js";
-import _modDef14027 from "../../../../discord_assets/assets/premium/game_servers/game_server_tile.png.js";
+import _modDef14095 from "../../../../discord_assets/assets/premium/game_servers/game_server_tile.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GameServerStore from "../GameServerStore.tsx";
 
@@ -48,8 +48,8 @@ export default function useGameServerPerk(guildId) {
         obj.cost = tmp2;
         obj.dependencies = [];
         obj.type = GuildPowerupType.PERK;
-        obj.animatedImageUrl = _modDef14027;
-        obj.staticImageUrl = _modDef14027;
+        obj.animatedImageUrl = _modDef14095;
+        obj.staticImageUrl = _modDef14095;
         tmp = obj;
       }
     }

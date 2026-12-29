@@ -227,7 +227,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
           let body;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -332,7 +332,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
           ({ gameOrganizationId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -387,8 +387,8 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationApplicationConfigStore = fn(12018);
-const GameOrganizationGameStore = fn(12273);
+const GameOrganizationApplicationConfigStore = fn(12017);
+const GameOrganizationGameStore = fn(12351);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 

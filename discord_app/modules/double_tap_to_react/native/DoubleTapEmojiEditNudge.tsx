@@ -101,7 +101,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
               return obj16;
             } else {
               const obj17 = { emoji: closure_129_0 };
-              const result = _location(11982).showDoubleTapEmojiUpdatedToast(obj17);
+              const result = _location(11981).showDoubleTapEmojiUpdatedToast(obj17);
               c4 = 3;
               return { value: "JSON", done: null };
             }
@@ -122,12 +122,12 @@ function DoubleTapEmojiEditNudgeInner(location) {
       }
       return applyArgumentsResult;
     };
-    let result = _location(11979).openEmojiPickerActionSheet(obj2, "stack");
+    let result = _location(11978).openEmojiPickerActionSheet(obj2, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: null };
   const intl = _location(1114).intl;
   obj4.children = intl.string(_location(1114).t["1EUr/W"]);
-  const items3 = [closure_11(_location(5925).Text, obj4), ,];
+  const items3 = [closure_11(_location(5926).Text, obj4), ,];
   const obj5 = {
     style: tmp5.doubleTapEmojiContainer,
     fastImageStyle: tmp5.doubleTapCustomEmoji,
@@ -141,13 +141,13 @@ function DoubleTapEmojiEditNudgeInner(location) {
     str = emoji.surrogates;
   }
   obj5.name = str;
-  items3[1] = closure_11(emoji(7798), obj5);
+  items3[1] = closure_11(emoji(7799), obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: null };
   const obj7 = { color: "text-brand", variant: "body-sm/normal", children: null };
   const intl2 = tmp(1114).intl;
   obj7.children = intl2.string(_location(1114).t.bt75uw);
-  obj6.children = closure_11(_location(5925).Text, obj7);
-  items3[2] = closure_11(_location(7031).PressableOpacity, obj6);
+  obj6.children = closure_11(_location(5926).Text, obj7);
+  items3[2] = closure_11(_location(7032).PressableOpacity, obj6);
   obj3.children = items3;
   return closure_12(View, obj3);
 }

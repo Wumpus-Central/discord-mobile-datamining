@@ -34,6 +34,7 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
   appChannelApplication = tmp5;
   const tmp8 = guild_id(appChannelApplication[3])(tmp5, guild_id, null != tmp5);
   const creator = tmp8.creator;
+  const originalCreator = tmp8.originalCreator;
   const remixProject = tmp8.remixProject;
   const editProject = tmp8.editProject;
   const tmp9 = guild_id(appChannelApplication[4])(remixProject, editProject, undefined);
@@ -52,6 +53,7 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
     coverURL,
     onCoverError,
     creator,
+    originalCreator,
     guild_id,
     remixProject,
     editProject,
@@ -67,6 +69,7 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
         coverURL,
         onCoverError,
         creator,
+        originalCreator,
         remixProject,
         editProject,
         guildId: guild_id,
@@ -77,6 +80,7 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
         coverURL,
         onCoverError,
         creator,
+        originalCreator,
         remixProject,
         editProject,
         guildId: guild_id,
@@ -84,11 +88,11 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
       });
     }
     const obj2 = { header: tmp2, remixProject: null, hasCopyButton: null, hasEditButton: null, hasCover: null };
-    let tmp13 = null;
+    let tmp14 = null;
     if (null != appChannelApplication) {
-      tmp13 = remixProject;
+      tmp14 = remixProject;
     }
-    obj2.remixProject = tmp13;
+    obj2.remixProject = tmp14;
     obj2.hasCopyButton = hasCopyButton;
     obj2.hasEditButton = hasEditButton;
     obj2.hasCover = null != coverURL;

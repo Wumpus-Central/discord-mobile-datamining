@@ -4,7 +4,7 @@ import useSafeAreaInsetsDefault from "../../../../modules/safe_area/useSafeAreaI
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../animation/reanimated/spring/springPresets.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;

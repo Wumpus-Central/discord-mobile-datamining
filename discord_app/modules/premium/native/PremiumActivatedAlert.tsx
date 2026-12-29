@@ -46,7 +46,7 @@ obj2.description = {
   lineHeight: 16,
   textAlign: "center",
   marginTop: 20,
-  color: fn(6268).DARK_PRIMARY_300_LIGHT_PRIMARY_400,
+  color: fn(6269).DARK_PRIMARY_300_LIGHT_PRIMARY_400,
 };
 let closure_7 = createStyles.createStyles(obj2);
 createStyles = fn(5398);

@@ -1,5 +1,6 @@
 // discord_app/modules/conjure/connection/ConjureWebSocket.tsx
 import shared from "../../../design/shared.tsx";
+import ConjureAnalytics from "../shared/ConjureAnalytics.tsx";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
 
 require = fn;
@@ -530,6 +531,24 @@ prototype["sendBuilderClosed"] = function sendBuilderClosed() {
   const error = new Error("WebSocket not open");
   throw error;
 };
+prototype["sendPreviewActivity"] = function sendPreviewActivity(activity) {
+  const self = this;
+  if (null != this.socket) {
+    const _WebSocket = WebSocket;
+    if (self.socket.readyState === WebSocket.OPEN) {
+      try {
+        const socket = self.socket;
+        const _JSON = JSON;
+        const obj = { type: "preview_activity", activity };
+        socket.send(JSON.stringify(obj));
+        return true;
+      } catch (err) {
+        return false;
+      }
+    }
+  }
+  return false;
+};
 prototype["sendRestartSandbox"] = function sendRestartSandbox() {
   const self = this;
   if (null != this.socket) {
@@ -595,10 +614,12 @@ prototype["sendControlAck"] = function sendControlAck(id, failed, response, mess
   if (null != this.socket) {
     const _WebSocket = WebSocket;
     if (self.socket.readyState === WebSocket.OPEN) {
+      const obj2 = { platform: ConjureAnalytics.clientPlatform(), build_number: "36120900000000" };
       try {
         const socket = self.socket;
         const _JSON = JSON;
         const obj = { type: "control_ack", id, status: failed, response, message };
+        const merged = Object.assign(obj2);
         socket.send(JSON.stringify(obj));
       } catch (err) {}
     }

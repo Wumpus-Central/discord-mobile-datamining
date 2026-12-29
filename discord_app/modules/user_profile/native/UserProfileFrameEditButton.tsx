@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const COLLECTIBLES_PREVIEW_SIZE = fn(7887).COLLECTIBLES_PREVIEW_SIZE;
+const COLLECTIBLES_PREVIEW_SIZE = fn(7888).COLLECTIBLES_PREVIEW_SIZE;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const NOOP = fn(1082).NOOP;
 const jsx = fn(21).jsx;
@@ -63,7 +63,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
-  const fetchCollectiblesProduct = user(12292).useFetchCollectiblesProduct(skuId);
+  const fetchCollectiblesProduct = user(12370).useFetchCollectiblesProduct(skuId);
   const product = fetchCollectiblesProduct.product;
   let type;
   if (product != null) {
@@ -75,7 +75,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (type === user(2121).CollectiblesItemType.PROFILE_FRAME) {
     const first1 = product.items[0];
   }
-  const tmp2Result = user(12292);
+  const tmp2Result = user(12370);
   userProfileFrame = user(8910).useUserProfileFrame({ user, guildId });
   if (undefined !== pendingProfileFrame) {
     userProfileFrame = pendingProfileFrame;
@@ -83,7 +83,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const items1 = [userProfileFrame, guildId, user, tmp4[1]];
   let name;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17177, dependencyMap.paths), "Profile Frame", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17225, dependencyMap.paths), "Profile Frame", {
       user,
       currentProfileFrame: userProfileFrame,
       guildId,
@@ -121,7 +121,7 @@ export default function UserProfileFrameEditButton(arg0) {
     const intl5 = user(1114).intl;
     obj5.buttonText = intl5.string(user(1114).t.MKDeyL);
     obj5.onPress = NOOP;
-    obj5.leading = jsx(user(6867).ActivityIndicator, { animating: true, size: "large" });
+    obj5.leading = jsx(user(6868).ActivityIndicator, { animating: true, size: "large" });
     let obj6 = obj5;
   } else {
     obj6 = {
@@ -135,7 +135,7 @@ export default function UserProfileFrameEditButton(arg0) {
     const intl3 = user(1114).intl;
     obj6.label = intl3.string(user(1114).t.GWrZOd);
     const obj7 = { showNewBadge: tmp4[0] === user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE };
-    obj6.labelTrailing = jsx(user(17095).UserProfileEditFormLabelBadges, {
+    obj6.labelTrailing = jsx(user(17143).UserProfileEditFormLabelBadges, {
       showNewBadge: tmp4[0] === user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE,
     });
     obj6.buttonText = formatToPlainStringResult;
@@ -164,5 +164,5 @@ export default function UserProfileFrameEditButton(arg0) {
     }
     obj6.leading = tmp18Result;
   }
-  return jsx(user(17095).UserProfileEditFormButton, obj6);
+  return jsx(user(17143).UserProfileEditFormButton, obj6);
 }

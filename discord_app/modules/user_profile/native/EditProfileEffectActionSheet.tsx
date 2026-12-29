@@ -144,7 +144,7 @@ function ProfileEffectSectionPreview(arg0) {
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
-  items1[1] = closure_9(purchase(5952), obj2);
+  items1[1] = closure_9(purchase(5953), obj2);
   obj.children = items1;
   return closure_10(closure_5, obj);
 }
@@ -186,7 +186,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   selectedProfileEffect = tmp6[0];
   const tmp4 = isTryItOut(9001);
   let obj = guildId(8912);
-  const analyticsLocations = isTryItOut(7834)(tmp2(7861).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
+  const analyticsLocations = isTryItOut(7835)(tmp2(7862).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
   items = [guildId, tmp4Result];
   memo = memo.useMemo(() => {
     const obj = {
@@ -242,8 +242,8 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   const obj4 = { title: null };
   const intl = guildId(1114).intl;
   obj4.title = intl.string(guildId(1114).t["/6nv6N"]);
-  obj3.header = closure_9(guildId(7817).BottomSheetTitleHeader, obj4);
-  const tmp2Result = isTryItOut(7834);
+  obj3.header = closure_9(guildId(7818).BottomSheetTitleHeader, obj4);
+  const tmp2Result = isTryItOut(7835);
   const items3 = [
     closure_9(closure_5, {
       style: tmp.container,
@@ -288,9 +288,9 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   obj6.isTryItOut = isTryItOut;
   obj6.onApply = callback1;
   obj6.analyticsLocations = analyticsLocations;
-  obj6.analyticsSource = isTryItOut(7861).EDIT_PROFILE_EFFECT_SHEET;
+  obj6.analyticsSource = isTryItOut(7862).EDIT_PROFILE_EFFECT_SHEET;
   items3[1] = closure_9(isTryItOut(8921), obj6);
   obj3.children = items3;
-  obj2.children = closure_10(guildId(7818).BottomSheet, obj3);
-  return closure_9(guildId(7834).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_10(guildId(7819).BottomSheet, obj3);
+  return closure_9(guildId(7835).AnalyticsLocationProvider, obj2);
 }

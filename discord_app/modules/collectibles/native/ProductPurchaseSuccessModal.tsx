@@ -6,7 +6,7 @@ import CollectiblesItemType from "../../../../discord_common/js/shared/shared-co
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import _mod7057 from "../../../../_runtime/metro/07057__.js";
+import _mod7058 from "../../../../_runtime/metro/07058__.js";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
 import tinycolorDefault from "../../../../_runtime/08535_tinycolor.js";
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators.tsx";
@@ -42,7 +42,7 @@ function CancelButton(arg0) {
   };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
-  return closure_11(_mod7057.HeaderBackButton, obj);
+  return closure_11(_mod7058.HeaderBackButton, obj);
 }
 function ProductPurchaseGradientBackground(product) {
   product = product.product;
@@ -419,7 +419,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       let obj5 = { uri: mobileBgUrl };
       obj3.source = obj5;
       obj3.style = tmp6.imageBackground;
-      let tmp38 = closure_11(tmp4(6121), obj3);
+      let tmp38 = closure_11(tmp4(6122), obj3);
       let tmp39 = closure_11;
       let tmp40 = closure_11;
     }
@@ -515,7 +515,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl3 = tmp2(1114).intl;
       const obj21 = { itemName: product.name };
       obj20.children = intl3.format(tmp2(1114).t.YNaxMp, obj21);
-      const items16 = [tmp40(tmp2(5925).Heading, obj20)];
+      const items16 = [tmp40(tmp2(5926).Heading, obj20)];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
       let result = tmp2(8537).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1114).intl;
@@ -530,7 +530,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       }
       const obj25 = { children: null };
       obj22.children = formatResult;
-      items16[1] = tmp40(tmp2(5925).Text, obj22);
+      items16[1] = tmp40(tmp2(5926).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
       const tmp2Result24 = tmp2(8537);
@@ -558,11 +558,11 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl = tmp2(1114).intl;
       obj29.text = intl.string(tmp2(1114).t["2p2aYz"]);
     }
-    obj27.children = tmp40(tmp2(5939).Button, obj29);
+    obj27.children = tmp40(tmp2(5940).Button, obj29);
     obj26.children = tmp40(closure_7, obj27);
     items12[2] = tmp40(closure_7, obj26);
     rect.children = items12;
-    items9[1] = closure_12(tmp2(7790).SafeAreaPaddingView, rect);
+    items9[1] = closure_12(tmp2(7791).SafeAreaPaddingView, rect);
     const obj30 = { style: null, pointerEvents: "none" };
     const items17 = [tmp6.curtain, animatedStyle2];
     obj30.style = items17;

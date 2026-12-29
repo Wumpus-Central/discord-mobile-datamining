@@ -1,17 +1,17 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockContentExpanded.tsx
 import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
-import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import QuestDockUtils from "QuestDockUtils.tsx";
 import QuestDockGestureContext from "QuestDockGestureContext.tsx";
+import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const _modDef1662 = _mod1662;
 
 require = fn;
-let closure_4 = fn(17688).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(12154).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const EXPANDED = fn(6271).QuestDockMode.EXPANDED;
+const EXPANDED = fn(6272).QuestDockMode.EXPANDED;
 const createStyles = fn(5398);
 const obj = { wrapper: null };
 const obj3 = {};

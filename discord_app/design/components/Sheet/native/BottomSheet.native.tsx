@@ -6,9 +6,9 @@ import useWindowDimensionsDefault from "../../../../modules/screen/useWindowDime
 import useSafeAreaInsetsDefault from "../../../../modules/safe_area/useSafeAreaInsets.native.tsx";
 import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import _mod1715 from "../../../../../_runtime/metro/01715__.js";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
-import BottomSheetModal from "../../../../../_runtime/07161_BottomSheetModal.js";
-import LegacyBaseButton from "../../../../../_runtime/07189_LegacyBaseButton.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
+import BottomSheetModal from "../../../../../_runtime/07162_BottomSheetModal.js";
+import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import NavScrim from "../../Navigator/native/NavScrim.android.tsx";
 import BottomSheetSnapPoints from "BottomSheetSnapPoints.tsx";
 import ActionSheetHeaderBar from "ActionSheetHeaderBar.native.tsx";
@@ -229,7 +229,7 @@ function BorderGradientBackground(borderGradient) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ActionSheetConstants = fn(7819);
+const ActionSheetConstants = fn(7820);
 ({
   ACTION_SHEET_START_HEIGHT_RATIO: metroImportDefault,
   ACTION_SHEET_MAX_WIDTH: closure_8,
@@ -708,7 +708,7 @@ export function BottomSheet(scrollable) {
   c12 = undefined;
   let ref2;
   ref = undefined;
-  const context = onExpand.useContext(right(7821));
+  const context = onExpand.useContext(right(7822));
   const transitionState = context.transitionState;
   const close = context.close;
   const onLeave = context.onLeave;
@@ -737,7 +737,7 @@ export function BottomSheet(scrollable) {
   const tmp13 = onExpand.useContext(left(5412).AccessibilityPreferencesContext).reducedMotion.enabled
     ? registerDismissHandler
     : onLeave;
-  const bottomSheetImperativeHandle = left(7822).useBottomSheetImperativeHandle(ref, ref1);
+  const bottomSheetImperativeHandle = left(7823).useBottomSheetImperativeHandle(ref, ref1);
   let items1 = [transitionState, close];
   const effect = obj.useEffect(() => {
     let current = "exiting" !== transitionState;
@@ -759,8 +759,8 @@ export function BottomSheet(scrollable) {
       close();
     }
   }, items1);
-  const tmp6Result8 = left(7822);
-  const unmountEffect = left(5934).useUnmountEffect(() => {
+  const tmp6Result8 = left(7823);
+  const unmountEffect = left(5935).useUnmountEffect(() => {
     if (ref.current) {
       if (onDismiss != null) {
         tmp();
@@ -797,7 +797,7 @@ export function BottomSheet(scrollable) {
       onExpand();
     }
   }, items3);
-  const tmp6Result9 = left(5934);
+  const tmp6Result9 = left(5935);
   if (animatedIndex == null) {
     animatedIndex = tmp6Result10.useSharedValue(-1);
   }
@@ -909,7 +909,7 @@ export function BottomSheet(scrollable) {
   const tmp36 = flag ? ScrollableBottomSheetInner : ContentSizeBottomSheetInner;
   const tmp6Result12 = left(1662);
   const obj3 = { resyncOnRotation, keepsStartHeightAfterExpanding: tmp37, isAndroid: null };
-  const tmp6Result13 = left(7820);
+  const tmp6Result13 = left(7821);
   obj3.isAndroid = left(1383).isAndroid();
   let result1 = tmp6Result13.isRotationResyncEnabled(obj3);
   const tmp39 = right(5539)();
@@ -998,7 +998,7 @@ export function BottomSheet(scrollable) {
   obj4.extraContent = extraContent;
   if (result1) {
     const obj5 = { bottomSheetRef: ref1, isExitingRef: ref2, isSingleSnapPointForced: tmp37 };
-    result1 = closure_16(tmp6(7825).BottomSheetRotationResync, obj5);
+    result1 = closure_16(tmp6(7826).BottomSheetRotationResync, obj5);
   }
   const items17 = [result1];
   const obj6 = { style: null, children: null };
@@ -1017,7 +1017,7 @@ export function BottomSheet(scrollable) {
     obj9.style = items20;
     obj9.children = children;
     obj8.children = closure_16(tmp46, obj9);
-    items19[1] = closure_16(tmp6(7828).BottomSheetScrollRestorationContext, obj8);
+    items19[1] = closure_16(tmp6(7829).BottomSheetScrollRestorationContext, obj8);
     obj6.children = items19;
     obj7.children = closure_17(tmp46, obj6);
     items17[1] = closure_16(tmp45, obj7);

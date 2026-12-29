@@ -110,7 +110,7 @@ let closure_21 = async function _executeCommand(arg0) {
             closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp4) {
@@ -751,7 +751,7 @@ let closure_21 = async function _executeCommand(arg0) {
                           tmp4 = obj39.lastMessageId(closure_1_32) === closure_1_33;
                         }
                         if (tmp4) {
-                          const obj4 = closure_0(7777);
+                          const obj4 = closure_0(7778);
                           const obj3 = {
                             section: constants.CHANNEL,
                             object: constants2.APP_COMMAND,
@@ -909,7 +909,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       onFailure: obj4.onFailure,
     } = interactionLifecycleOptions);
     const obj7 = {
-      interactionType: onMessageSuccess(6342).InteractionTypes.APPLICATION_COMMAND,
+      interactionType: onMessageSuccess(6343).InteractionTypes.APPLICATION_COMMAND,
       applicationId,
       channelId: id,
     };
@@ -969,8 +969,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     }
     closure_129_0 = message;
     closure_129_1 = onMessageSuccess;
-    const obj10 = { type: onMessageSuccess(6730).MessageDataType.COMMAND, message };
-    message(6730).enqueue(obj10, (ok) => {
+    const obj10 = { type: onMessageSuccess(6731).MessageDataType.COMMAND, message };
+    message(6731).enqueue(obj10, (ok) => {
       ({ nonce, applicationId, channelId, guildId } = closure_0);
       if (guildId == null) {
         guildId = null;
@@ -991,7 +991,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       }
       const obj = onMessageSuccess(dependencyMap[30]);
     });
-    const obj6 = message(6730);
+    const obj6 = message(6731);
   }
 }
 function displayInteractionLifecycleInChat() {
@@ -1341,13 +1341,13 @@ let closure_29 = async function _stageAttachments(arg0) {
             const intl = closure_0(1114).intl;
             const obj2 = { maxSize: null };
             const obj = closure_2(8869);
-            obj2.maxSize = closure_0(6742).sizeString(dependencyMap);
+            obj2.maxSize = closure_0(6743).sizeString(dependencyMap);
             obj.setFailed(
               closure_1_1,
               constants.ENTITY_TOO_LARGE,
               intl.formatToPlainString(closure_0(1114).t.fxEKdS, obj2),
             );
-            const obj3 = closure_0(6742);
+            const obj3 = closure_0(6743);
           };
           const obj11 = UploadLimits;
           effectiveUploadLimit = obj11.getEffectiveUploadLimit(FileUtils.maxFileSize(closure_2));

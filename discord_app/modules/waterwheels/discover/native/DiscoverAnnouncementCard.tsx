@@ -158,7 +158,7 @@ export default function DiscoverAnnouncementCard(announcement) {
       const obj6 = { uri: announcement.iconUrl };
       obj5.source = obj6;
       obj5.style = tmp.icon;
-      let tmp20 = closure_7(tmp18(6121), obj5);
+      let tmp20 = closure_7(tmp18(6122), obj5);
       let tmp19 = closure_7;
     } else {
       tmp19 = closure_7;
@@ -175,7 +175,7 @@ export default function DiscoverAnnouncementCard(announcement) {
       style: tmp.name,
       children: title,
     };
-    const items3 = [tmp19(announcement(5925).Heading, obj10)];
+    const items3 = [tmp19(announcement(5926).Heading, obj10)];
     let tmp19Result = null;
     if (null != memo) {
       const obj11 = { accessible: false, style: tmp.badgeContainer, children: null };
@@ -190,7 +190,7 @@ export default function DiscoverAnnouncementCard(announcement) {
     if (null != channelName) {
       const obj13 = { style: tmp.subtitle, children: null };
       const obj14 = { size: "xxs", color: tmp18(575).colors.ICON_MUTED, accessible: false };
-      const items5 = [tmp19(tmp16(6984).AnnouncementsIcon, obj14), ,];
+      const items5 = [tmp19(tmp16(6985).AnnouncementsIcon, obj14), ,];
       const obj15 = {
         variant: "body-sm/medium",
         color: "text-muted",
@@ -198,7 +198,7 @@ export default function DiscoverAnnouncementCard(announcement) {
         style: tmp.name,
         children: channelName,
       };
-      items5[1] = tmp19(tmp16(5925).Text, obj15);
+      items5[1] = tmp19(tmp16(5926).Text, obj15);
       let tmp19Result2 = null;
       if (null != timestamp) {
         const obj16 = { timestamp };
@@ -232,7 +232,7 @@ export default function DiscoverAnnouncementCard(announcement) {
       style: tmp.bodyText,
       children: body,
     };
-    obj18.children = tmp19(announcement(5925).Text, obj19);
+    obj18.children = tmp19(announcement(5926).Text, obj19);
     items7[1] = tmp19(closure_4, obj18);
     obj.children = items7;
     return closure_8(closure_5, obj);

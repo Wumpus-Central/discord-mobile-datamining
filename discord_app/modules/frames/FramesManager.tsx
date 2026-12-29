@@ -2,8 +2,8 @@
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
 import ChannelRecord from "../../records/ChannelRecord.tsx";
 import leaveFrame from "leaveFrame.tsx";
-import closeFramePopoutDefault from "closeFramePopout.native.tsx";
 import isShareSurfaceDefault from "utils/isShareSurface.tsx";
+import closeFramePopoutDefault from "closeFramePopout.native.tsx";
 import isPostMessageDisconnectDefault from "../rpc/helpers/isPostMessageDisconnect.tsx";
 import FramesStore from "FramesStore.tsx";
 import Constants from "../../Constants.tsx";
@@ -22,22 +22,22 @@ const prototype = function FramesManager() {
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16884).trackFrameSessionStart(applicationId, analyticsContext);
-        const obj = applyArgumentsResult(16884);
+        const result = applyArgumentsResult(16932).trackFrameSessionStart(applicationId, analyticsContext);
+        const obj = applyArgumentsResult(16932);
       }
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(16884).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
-        const obj = applyArgumentsResult(16884);
+        const result = applyArgumentsResult(16932).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        const obj = applyArgumentsResult(16932);
       }
     },
     FRAME_STOP(arg0) {
       ({ applicationId, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        applyArgumentsResult(16884).trackFrameSessionEnd(applicationId);
-        const obj = applyArgumentsResult(16884);
+        applyArgumentsResult(16932).trackFrameSessionEnd(applicationId);
+        const obj = applyArgumentsResult(16932);
       }
     },
     VOICE_CHANNEL_SELECT(arg0) {

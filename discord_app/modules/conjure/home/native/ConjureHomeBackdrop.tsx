@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/home/native/ConjureHomeBackdrop.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import useTheme from "../../../../hooks/useTheme.tsx";
 import inlineStyles from "../../../../../_runtime/08279_inlineStyles.js";
 import noop from "../../../../../_runtime/metro/00019__.js";

@@ -173,7 +173,7 @@ function NitroCreditRewardPrimaryAction(consumed) {
   consumed = consumed.consumed;
   const intl = consumed(1114).intl;
   const t = consumed(1114).t;
-  return closure_10(consumed(5939).Button, {
+  return closure_10(consumed(5940).Button, {
     size: "lg",
     text: intl.string(consumed ? t.ERKK6v : t["Jr6N+s"]),
     onPress() {
@@ -255,12 +255,12 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
   closure_8 = undefined;
   const tmp = closure_13();
   importDefault = tmp;
-  const token = skuId(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  let obj = skuId(5916);
-  const token1 = skuId(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOWER);
-  let obj2 = skuId(5916);
-  const token2 = skuId(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
-  let obj3 = skuId(5916);
+  const token = skuId(5917).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  let obj = skuId(5917);
+  const token1 = skuId(5917).useToken(nativeDefault.colors.BACKGROUND_BASE_LOWER);
+  let obj2 = skuId(5917);
+  const token2 = skuId(5917).useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
+  let obj3 = skuId(5917);
   items = [bound];
   dependencyMap = skuId(504).useStateFromStores(items, () => bound.useReducedMotion);
   const ref1 = num.useRef(null);
@@ -296,13 +296,13 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
     };
     const items2 = [token, token1, token2];
     obj7.colors = items2;
-    const items3 = [closure_10(tmp4(5952), obj7)];
+    const items3 = [closure_10(tmp4(5953), obj7)];
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: null };
     const obj8 = { style: tmp.header, children: null };
     const obj9 = { variant: "tertiary", icon: tmp4(10853), accessibilityLabel: null, onPress: null };
     const intl3 = tmp2(1114).intl;
     obj9.accessibilityLabel = intl3.string(tmp2(1114).t.cpT0Cq);
-    obj9.onPress = tmp2(17660).closeOrbsArcadeRewardsCollectedModal;
+    obj9.onPress = tmp2(17708).closeOrbsArcadeRewardsCollectedModal;
     obj8.children = closure_10(tmp2(8276).IconButton, obj9);
     const items4 = [closure_10(closure_6, obj8), ,];
     const obj10 = { style: tmp.pager, ref, onLayout, children: null };
@@ -363,7 +363,7 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
       tmp28Result4 = closure_10(tmp27, obj13);
     }
     const items5 = [tmp28Result4];
-    if (tmp13.type === tmp2(17641).OrbsArcadeRewardType.COLLECTIBLE) {
+    if (tmp13.type === tmp2(17689).OrbsArcadeRewardType.COLLECTIBLE) {
       const obj16 = { reward: tmp13 };
       let tmp28Result5 = closure_10(CollectibleRewardPrimaryAction, obj16, tmp13.id);
     } else {
@@ -384,11 +384,11 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
       const obj18 = { size: "lg", children: null };
       items6[1] = null;
       obj18.children = items6;
-      items5[1] = closure_11(tmp2(6257).ButtonGroup, obj18);
+      items5[1] = closure_11(tmp2(6258).ButtonGroup, obj18);
       obj12.children = items5;
       items4[2] = closure_11(tmp27, obj12);
       rect.children = items4;
-      items3[1] = closure_11(tmp2(7790).SafeAreaPaddingView, rect);
+      items3[1] = closure_11(tmp2(7791).SafeAreaPaddingView, rect);
       obj6.children = items3;
       return closure_11(tmp27, obj6);
     } else {
@@ -408,10 +408,10 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
           closure_6(bound + 1);
         }
       };
-      closure_10(tmp2(5939).Button, t);
+      closure_10(tmp2(5940).Button, t);
       const tmp22 = tmp24 ? t.i4jeWR : t.PDTjLN;
     }
-    const tmp4Result = tmp4(5952);
+    const tmp4Result = tmp4(5953);
   }
   const obj4 = skuId(504);
 }

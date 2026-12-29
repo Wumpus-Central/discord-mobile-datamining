@@ -9,10 +9,10 @@ import ChannelStore from "../../../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 
 const _modDef1662 = tmp(1662);
-const isVoiceEmbeddedActivityDefault = tmp(11235);
-const FrameRenderTargetDefault = tmp(12851);
-const EmbeddedActivityViewDefault = tmp(14741);
-const getActivityContainerPIPStylesSpecDefault = tmp(20439);
+const isVoiceEmbeddedActivityDefault = tmp(11234);
+const FrameRenderTargetDefault = tmp(12928);
+const EmbeddedActivityViewDefault = tmp(14804);
+const getActivityContainerPIPStylesSpecDefault = tmp(20463);
 const require = fn;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const FramesConstants = fn(5580);

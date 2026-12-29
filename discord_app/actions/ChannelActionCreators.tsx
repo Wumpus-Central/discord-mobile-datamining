@@ -333,8 +333,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(5764).fireSurveyAction(tmp2(5777).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(5764);
+        tmp5(5765).fireSurveyAction(tmp2(5778).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(5765);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });

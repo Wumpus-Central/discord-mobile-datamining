@@ -578,7 +578,7 @@ export function useCreateThreadCommon(parentChannel) {
                   }
                   if (null != items1) {
                     if (items1.length > 0) {
-                      const obj4 = closure_1_1(6228);
+                      const obj4 = closure_1_1(6229);
                       id = id.id;
                       const obj3 = { location: constants.THREAD_CREATION };
                       let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8831).parse(id, arg1), obj3);
@@ -586,7 +586,7 @@ export function useCreateThreadCommon(parentChannel) {
                     }
                     return sendStickersResult;
                   }
-                  obj = closure_1_1(6228);
+                  obj = closure_1_1(6229);
                   sendStickersResult = obj.sendMessage(id.id, closure_1_1(8831).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
                   const obj2 = closure_1_1(8831);
                   const obj6 = { location: constants.THREAD_CREATION };

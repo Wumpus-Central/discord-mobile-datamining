@@ -133,28 +133,28 @@ const EmojiIntention = fn(1395).EmojiIntention;
 const jsx = fn(21).jsx;
 let c7 = 28;
 let items = [
-  fn(18004).EmojiAngryFaceWithHornsIcon,
-  fn(18006).EmojiColdFaceIcon,
-  fn(18008).EmojiCowboyHatFaceIcon,
-  fn(18010).EmojiCryingFaceIcon,
-  fn(18012).EmojiDisguisedFaceIcon,
-  fn(18014).EmojiFaceVomitingIcon,
-  fn(18016).EmojiFaceWithMonocleIcon,
-  fn(18018).EmojiFaceWithSpiralEyesIcon,
-  fn(18020).EmojiMeltingFaceIcon,
-  fn(18022).EmojiMoneyMouthFaceIcon,
-  fn(18024).EmojiNerdFaceIcon,
-  fn(18026).EmojiPartyingFaceIcon,
-  fn(18028).EmojiSalutingFaceIcon,
-  fn(18030).EmojiSkullIcon,
-  fn(18032).EmojiSmilingFaceWithHornsIcon,
-  fn(18034).EmojiSmilingFaceWithSunglassesIcon,
-  fn(18036).EmojiSquintingFaceWithTongueIcon,
-  fn(18038).EmojiUpsideDownFaceIcon,
-  fn(18040).EmojiWoozyFaceIcon,
-  fn(18042).EmojiZanyFaceIcon,
-  fn(18044).EmojiRollingOnTheFloorLaughingIcon,
-  fn(18046).EmojiSmilingFaceWithHeartsIcon,
+  fn(18018).EmojiAngryFaceWithHornsIcon,
+  fn(18020).EmojiColdFaceIcon,
+  fn(18022).EmojiCowboyHatFaceIcon,
+  fn(18024).EmojiCryingFaceIcon,
+  fn(18026).EmojiDisguisedFaceIcon,
+  fn(18028).EmojiFaceVomitingIcon,
+  fn(18030).EmojiFaceWithMonocleIcon,
+  fn(18032).EmojiFaceWithSpiralEyesIcon,
+  fn(18034).EmojiMeltingFaceIcon,
+  fn(18036).EmojiMoneyMouthFaceIcon,
+  fn(18038).EmojiNerdFaceIcon,
+  fn(18040).EmojiPartyingFaceIcon,
+  fn(18042).EmojiSalutingFaceIcon,
+  fn(18044).EmojiSkullIcon,
+  fn(18046).EmojiSmilingFaceWithHornsIcon,
+  fn(18048).EmojiSmilingFaceWithSunglassesIcon,
+  fn(18050).EmojiSquintingFaceWithTongueIcon,
+  fn(18052).EmojiUpsideDownFaceIcon,
+  fn(18054).EmojiWoozyFaceIcon,
+  fn(18056).EmojiZanyFaceIcon,
+  fn(18058).EmojiRollingOnTheFloorLaughingIcon,
+  fn(18060).EmojiSmilingFaceWithHeartsIcon,
 ];
 const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({
@@ -198,5 +198,5 @@ export default function CustomTypingIndicatorEmojiSlots(emojis) {
       />
     );
   });
-  return jsx(emojis(5924).Stack, { direction: "horizontal", spacing: 8, children: null });
+  return jsx(emojis(5925).Stack, { direction: "horizontal", spacing: 8, children: null });
 }

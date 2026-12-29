@@ -31,7 +31,7 @@ export default {
                     closure_0 = closure_1_0;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F96324 */ function() { ... });
+                      let nextPromise = resolved.then(/* F96493 */ function() { ... });
                     } else {
                       nextPromise = closure_2_5.get(closure_1_0);
                       if (null == nextPromise) {
@@ -41,10 +41,10 @@ export default {
                         let obj4 = { url: closure_2_3.UNRESOLVED_GUILD_TEMPLATE(closure_1_0), oldFormErrors: true, rejectWithError: true };
                         let value = HTTP.get(obj4);
                         let tmp2Result = closure_2_1(closure_2_2[1]);
-                        let cleanupPromise = value.then(/* F96325 */ function() { ... }, /* F96326 */ function() { ... }).finally(/* F96327 */ function() { ... });
+                        let cleanupPromise = value.then(/* F96494 */ function() { ... }, /* F96495 */ function() { ... }).finally(/* F96496 */ function() { ... });
                         let result = closure_2_5.set(closure_1_0, cleanupPromise);
                         nextPromise = cleanupPromise;
-                        let nextPromise1 = value.then(/* F96325 */ function() { ... }, /* F96326 */ function() { ... });
+                        let nextPromise1 = value.then(/* F96494 */ function() { ... }, /* F96495 */ function() { ... });
                       }
                     }
                     return nextPromise;

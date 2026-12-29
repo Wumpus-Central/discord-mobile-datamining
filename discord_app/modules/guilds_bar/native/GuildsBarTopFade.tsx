@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
 import _modDef1662 from "../../../../_runtime/metro/01662__.js";
-import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05953_LinearGradient.js";
 import useAppFrameDefault from "../../main_tabs_v2/native/useAppFrame.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 

@@ -7,7 +7,7 @@ import GuildChannelStore from "../../../../stores/GuildChannelStore.tsx";
 
 require = fn;
 const Keyboard = fn(17).Keyboard;
-const CreateGuildConstants = fn(7517);
+const CreateGuildConstants = fn(7518);
 ({ CreateGuildModalStates: closure_6, GuildTemplateTriggers: metroImportDefault } = CreateGuildConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AnalyticsSections: closure_9 } = Constants);
@@ -57,7 +57,7 @@ export default function CreateGuildModal(channel) {
       },
       headerLeft: NavigatorHeader.getHeaderCloseButton(CreateGuildModalActionCreatorsDefault.closeCreateGuildModal),
       render() {
-        return closure_1_10(closure_1(14163), { trigger: constants2.IN_APP });
+        return closure_1_10(closure_1(14231), { trigger: constants2.IN_APP });
       },
     };
     impressionProperties[constants.GUILD_TEMPLATES] = obj2;
@@ -69,7 +69,7 @@ export default function CreateGuildModal(channel) {
         return null;
       },
       render(guildTemplate) {
-        return closure_1_10(closure_1(14192), {
+        return closure_1_10(closure_1(14260), {
           guildTemplate: guildTemplate.guildTemplate,
           trigger: constants2.IN_APP,
         });
@@ -83,7 +83,7 @@ export default function CreateGuildModal(channel) {
         return null;
       },
       render(guildTemplate) {
-        return closure_1_10(closure_1(14192), {
+        return closure_1_10(closure_1(14260), {
           guildTemplate: guildTemplate.guildTemplate,
           trigger: constants2.IN_APP,
         });
@@ -102,7 +102,7 @@ export default function CreateGuildModal(channel) {
         const merged = Object.assign(arg0);
         obj.onCreate = function onCreate(guild) {
           const id = guild.guild.id;
-          const guildProgress = closure_0(13921).createGuildProgress(id);
+          const guildProgress = closure_0(13989).createGuildProgress(id);
           defaultChannel = defaultChannel.getDefaultChannel(id);
           if (null != defaultChannel) {
             closure_1(10933).init(id, defaultChannel.id, { location: "Guild Create Flow" });
@@ -114,11 +114,11 @@ export default function CreateGuildModal(channel) {
             closure_1(1259).track(constants3.USER_FLOW_TRANSITION, obj7);
             const obj4 = closure_1(1259);
           }
-          const obj = closure_0(13921);
+          const obj = closure_0(13989);
         };
         const intl = initialRoute(1114).intl;
         obj.customTitle = intl.string(initialRoute(1114).t["5HZu07"]);
-        return closure_10(closure_1(13787), obj);
+        return closure_10(closure_1(13855), obj);
       },
     };
     const obj5 = {
@@ -134,7 +134,7 @@ export default function CreateGuildModal(channel) {
         const merged = Object.assign(arg0);
         obj.onCreate = function onCreate(guild) {
           const id = guild.guild.id;
-          const guildProgress = closure_0(13921).createGuildProgress(id);
+          const guildProgress = closure_0(13989).createGuildProgress(id);
           defaultChannel = defaultChannel.getDefaultChannel(id);
           if (null != defaultChannel) {
             closure_1(10933).init(id, defaultChannel.id, { location: "Guild Create Flow" });
@@ -146,11 +146,11 @@ export default function CreateGuildModal(channel) {
             closure_1(1259).track(constants3.USER_FLOW_TRANSITION, obj7);
             const obj4 = closure_1(1259);
           }
-          const obj = closure_0(13921);
+          const obj = closure_0(13989);
         };
         const intl = initialRoute(1114).intl;
         obj.customTitle = intl.string(initialRoute(1114).t["5HZu07"]);
-        return closure_10(closure_1(13787), obj);
+        return closure_10(closure_1(13855), obj);
       },
     };
     impressionProperties[constants.GUILD_INVITE] = {
@@ -162,7 +162,7 @@ export default function CreateGuildModal(channel) {
       },
       render(guildId) {
         guildId = guildId.guildId;
-        return closure_1_10(closure_1(14201), {
+        return closure_1_10(closure_1(14269), {
           closeOnEditInviteLink: false,
           onClose() {
             const result = initialState(onSuccess[9]).transitionToGuildSync(guildId);
@@ -185,7 +185,7 @@ export default function CreateGuildModal(channel) {
       },
       render(guildId) {
         guildId = guildId.guildId;
-        return closure_1_10(closure_1(14201), {
+        return closure_1_10(closure_1(14269), {
           closeOnEditInviteLink: false,
           onClose() {
             const result = initialState(onSuccess[9]).transitionToGuildSync(guildId);
@@ -248,8 +248,8 @@ export default function CreateGuildModal(channel) {
         return null;
       },
       render(code) {
-        const obj = { code: code.code, onPressClose: closure_1(14161).closeCreateGuildModal };
-        return closure_1_10(closure_1(14207), obj);
+        const obj = { code: code.code, onPressClose: closure_1(14229).closeCreateGuildModal };
+        return closure_1_10(closure_1(14275), obj);
       },
     };
     const obj9 = {
@@ -264,7 +264,7 @@ export default function CreateGuildModal(channel) {
         return null;
       },
       render() {
-        return closure_1_10(closure_1(14222), { isNestedNavigator: true });
+        return closure_1_10(closure_1(14290), { isNestedNavigator: true });
       },
     };
     impressionProperties[constants.JOIN_STUDENT_HUB] = obj9;

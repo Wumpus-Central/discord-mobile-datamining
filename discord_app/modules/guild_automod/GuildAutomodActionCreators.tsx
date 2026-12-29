@@ -374,7 +374,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
             return obj3;
           } else {
             const obj4 = { feedback_type: tmp2(8609).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
-            tmp2(5785).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
+            tmp2(5786).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
             const HTTP = tmp2(1289).HTTP;
             const obj6 = { url: closure_1_8.GUILD_AUTOMOD_CLEAR_MENTION_RAID(_require), rejectWithError: true };
             c1 = 1;

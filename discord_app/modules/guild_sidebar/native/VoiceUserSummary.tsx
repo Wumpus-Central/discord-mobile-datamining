@@ -41,7 +41,7 @@ export default noop.memo(function UserSummaryItem(guildId) {
   obj2.style = items;
   if (renderIcon) {
     if (stageIcon) {
-      let VoiceNormalIcon = tmp4(6987).StageIcon;
+      let VoiceNormalIcon = tmp4(6988).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3)];
@@ -72,7 +72,7 @@ export default noop.memo(function UserSummaryItem(guildId) {
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(6991).VoiceNormalIcon;
+  VoiceNormalIcon = tmp4(6992).VoiceNormalIcon;
   let obj = guildId(9302);
 });
 export const VOICE_USER_SUMMARY_HEIGHT = 40;

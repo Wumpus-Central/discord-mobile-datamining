@@ -146,13 +146,19 @@ export default function useConjureProjectLinkEmbeds(channelId) {
           if (conjureProjectLinkCard != null) {
             type = conjureProjectLinkCard.type;
           }
-          let tmp14 = "ready" === type;
-          if (tmp14) {
-            tmp14 = null == tmp12.creator;
-          }
-          if (tmp14) {
-            let tmp9Result = conjureMessageAuthors;
-            let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+          if ("ready" === type) {
+            if (null == tmp12.creator) {
+              let tmp9Result = conjureMessageAuthors;
+              let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+            }
+            let tmp18 = null != tmp12.originalOwnerId;
+            if (tmp18) {
+              tmp18 = null == tmp12.originalCreator;
+            }
+            if (tmp18) {
+              let tmp9Result2 = conjureMessageAuthors;
+              let messageAuthor1 = tmp9Result2.requestMessageAuthor(tmp12.originalOwnerId);
+            }
           }
           continue;
         }

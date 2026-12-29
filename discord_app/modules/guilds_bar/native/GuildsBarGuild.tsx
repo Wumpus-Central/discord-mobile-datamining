@@ -20,8 +20,8 @@ const require = globalThis.__r;
 require = fn;
 const GuildRecord = fn(5268);
 ({ getGuildIconSource: closure_4, getGuildIconURL: hasOwnProperty } = GuildRecord);
-const useItemDragState = fn(19097).useItemDragState;
-const TRANSITION_PHYSICS = fn(19094).TRANSITION_PHYSICS;
+const useItemDragState = fn(19120).useItemDragState;
+const TRANSITION_PHYSICS = fn(19117).TRANSITION_PHYSICS;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ Fragment: closure_14, jsxs: closure_15, jsx: closure_16 } = jsxProd);
@@ -141,7 +141,7 @@ export default noop.memo(function GuildsBarGuild(guildId) {
                 const obj2 = c1(1259);
               }
             }
-            c1(15724)(_undefined);
+            c1(15776)(_undefined);
           }
         }
         const obj3 = { title: null, body: null };
@@ -149,7 +149,7 @@ export default noop.memo(function GuildsBarGuild(guildId) {
         obj3.title = intl.string(c0(1114).t.R0RpRX);
         const intl2 = c0(1114).intl;
         obj3.body = intl2.string(c0(1114).t.m9gRVN);
-        return c1(5832).show(obj3);
+        return c1(5833).show(obj3);
       },
     }),
     items4,
@@ -350,21 +350,21 @@ export default noop.memo(function GuildsBarGuild(guildId) {
   if (enableHome) {
     if (!flag2) {
       const obj10 = { guildId, onActiveHookChange: callback };
-      tmp28Result = closure_16(tmp4(19127), obj10);
+      tmp28Result = closure_16(tmp4(19150), obj10);
     }
   }
   obj8.expandedChildren = tmp28Result;
   if (isUnavailable) {
-    const obj11 = { source: tmp4(19149), style: tmp.guildIcon };
-    let tmp28Result2 = closure_16(tmp4(6121), obj11);
-    const tmp4Result3 = tmp4(6121);
+    const obj11 = { source: tmp4(19172), style: tmp.guildIcon };
+    let tmp28Result2 = closure_16(tmp4(6122), obj11);
+    const tmp4Result3 = tmp4(6122);
   } else if (null != tmp15) {
     const obj12 = { source: tmp15, style: tmp.guildIcon };
-    tmp28Result2 = closure_16(tmp4(6121), obj12);
+    tmp28Result2 = closure_16(tmp4(6122), obj12);
   } else {
-    const obj13 = { value: guildName, selected, animate: selected, size: tmp2(6873).GuildIconSizes.LARGE };
-    tmp28Result2 = closure_16(tmp4(6873), obj13);
-    const tmp4Result4 = tmp4(6873);
+    const obj13 = { value: guildName, selected, animate: selected, size: tmp2(6874).GuildIconSizes.LARGE };
+    tmp28Result2 = closure_16(tmp4(6874), obj13);
+    const tmp4Result4 = tmp4(6874);
   }
   obj8.children = tmp28Result2;
   return closure_16(GuildsBarAnimatedItemWrapperDefault, obj8);

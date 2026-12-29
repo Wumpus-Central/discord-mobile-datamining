@@ -11,8 +11,8 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import ConjurePreviewPauseStore from "ConjurePreviewPauseStore.tsx";
 
 require = fn;
-function leaveConjureBuilderPreviewFrames(c1) {
-  const project = ConjureProjectStore.getProject(c1);
+function leaveConjureBuilderPreviewFrames(c4) {
+  const project = ConjureProjectStore.getProject(c4);
   let prop;
   if (project != null) {
     prop = project.preview_application_id;
@@ -41,7 +41,7 @@ let closure_9 = async function _loadConjurePreviewDm() {
   closure_130_1(closure_130_2[7]).dispatch({ type: "CHANNEL_CREATE", channel: closure_129_1 });
   return closure_129_1.id;
 };
-let closure_4 = fn(5253).createChannelRecordFromServer;
+const projectId = fn(5253).createChannelRecordFromServer;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");
@@ -76,16 +76,16 @@ export function setBuilderPreviewMobile(enabled) {
 export function setBuilderPreviewLandscape(landscape) {
   DispatcherDefault.dispatch({ type: "CONJURE_BUILDER_PREVIEW_LANDSCAPE_SET", landscape });
 }
-export function pauseConjurePreview(c1, id) {
-  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: true });
-  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: true };
+export function pauseConjurePreview(c4, id) {
+  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true });
+  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true };
   leaveFrame.leaveFrame(id);
-  leaveConjureBuilderPreviewFrames(importDefault);
+  leaveConjureBuilderPreviewFrames(projectId);
 }
 export { leaveConjureBuilderPreviewFrames };
-export function resumeConjurePreview(c1) {
-  if (ConjurePreviewPauseStore.isPaused(importDefault)) {
-    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: importDefault, paused: false };
+export function resumeConjurePreview(c4) {
+  if (ConjurePreviewPauseStore.isPaused(projectId)) {
+    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: false };
     DispatcherDefault.dispatch(obj2);
   }
 }

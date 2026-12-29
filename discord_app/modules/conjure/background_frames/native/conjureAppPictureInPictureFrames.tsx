@@ -3,26 +3,18 @@ import initialize from "../../../../../discord_common/js/packages/flux/index.tsx
 import util from "../../../../intl/index.native.tsx";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
-import conjurePreviewSurface from "../../preview/conjurePreviewSurface.tsx";
-import frameRunsInBackgroundDefault from "../../../frames/frameRunsInBackground.tsx";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
-import closeFrameDefault from "../../../frames/closeFrame.tsx";
-import conjureBackgroundFrameRules from "../conjureBackgroundFrameRules.tsx";
+import frameRunsInBackgroundDefault from "../../../frames/frameRunsInBackground.tsx";
 import isConjureAppChannelFrameDefault from "../isConjureAppChannelFrame.tsx";
-import isLeftBuilderPreviewFrameDefault from "../isLeftBuilderPreviewFrame.tsx";
+import closeFrameDefault from "../../../frames/closeFrame.tsx";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
 import FramesStore from "../../../frames/FramesStore.tsx";
 import UnsyncedUserSettingsStore from "../../../user_settings/UnsyncedUserSettingsStore.tsx";
-import ConjureBuilderPreviewStore from "../../preview/ConjureBuilderPreviewStore.tsx";
 import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
 
 require = fn;
 function canFloat(id) {
-  if (isConjureAppChannelFrameDefault(id)) {
-    let tmp3 = !conjureBackgroundFrameRules.isBuilderPreviewFrame(id);
-  } else {
-    tmp3 = isLeftBuilderPreviewFrameDefault(id);
-  }
+  let tmp3 = isConjureAppChannelFrameDefault(id);
   if (tmp3) {
     tmp3 = frameRunsInBackgroundDefault(id, UnsyncedUserSettingsStore);
   }
@@ -37,11 +29,7 @@ function canFloat(id) {
   return tmp3;
 }
 function isConjureAppPictureInPictureFrame(frame) {
-  if (isConjureAppChannelFrameDefault(frame)) {
-    let tmp3 = !conjureBackgroundFrameRules.isBuilderPreviewFrame(frame);
-  } else {
-    tmp3 = isLeftBuilderPreviewFrameDefault(frame);
-  }
+  let tmp3 = isConjureAppChannelFrameDefault(frame);
   if (tmp3) {
     tmp3 = frameRunsInBackgroundDefault(frame, UnsyncedUserSettingsStore);
   }
@@ -54,10 +42,10 @@ function isConjureAppPictureInPictureFrame(frame) {
     tmp3 = id !== frame.id;
   }
   if (tmp3) {
-    const tmp11 = timestampProducer(frame);
+    const tmp10 = timestampProducer(frame);
     let layoutMode;
-    if (tmp11 != null) {
-      layoutMode = tmp11.data.layoutMode;
+    if (tmp10 != null) {
+      layoutMode = tmp10.data.layoutMode;
     }
     tmp3 = layoutMode === constants.PIP;
   }
@@ -95,13 +83,7 @@ function closeToMakeRoom(arg0) {
 }
 const FramesConstants = fn(5580);
 ({ asLaunched: closure_6, FrameLayoutModes: metroImportDefault } = FramesConstants);
-const items = [
-  FramesStore,
-  UnsyncedUserSettingsStore,
-  ApplicationStore,
-  ConjureProjectStore,
-  ConjureBuilderPreviewStore,
-];
+const items = [FramesStore, UnsyncedUserSettingsStore, ApplicationStore, ConjureProjectStore];
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/conjure/background_frames/native/conjureAppPictureInPictureFrames.tsx",
@@ -114,39 +96,32 @@ export function getFloatableFrames() {
 }
 export function getStrandedFloatingFrames() {
   const allFrames = FramesStore.getAllFrames();
-  return allFrames.filter((surface) => {
-    let result = isConjureAppChannelFrameDefault(surface);
-    if (!result) {
-      result = conjurePreviewSurface.isConjurePreviewSurface(surface.surface);
-    }
-    if (result) {
-      const tmp6 = closure_1_6(surface);
+  return allFrames.filter((id) => {
+    let tmp3 = isConjureAppChannelFrameDefault(id);
+    if (tmp3) {
+      const tmp5 = closure_1_6(id);
       let layoutMode;
-      if (tmp6 != null) {
-        layoutMode = tmp6.data.layoutMode;
+      if (tmp5 != null) {
+        layoutMode = tmp5.data.layoutMode;
       }
-      result = layoutMode === constants.PIP;
+      tmp3 = layoutMode === constants.PIP;
     }
-    if (result) {
-      if (isConjureAppChannelFrameDefault(surface)) {
-        let tmp10 = !conjureBackgroundFrameRules.isBuilderPreviewFrame(surface);
-      } else {
-        tmp10 = isLeftBuilderPreviewFrameDefault(surface);
+    if (tmp3) {
+      let tmp9 = isConjureAppChannelFrameDefault(id);
+      if (tmp9) {
+        tmp9 = frameRunsInBackgroundDefault(id, UnsyncedUserSettingsStore);
       }
-      if (tmp10) {
-        tmp10 = frameRunsInBackgroundDefault(surface, UnsyncedUserSettingsStore);
-      }
-      if (tmp10) {
+      if (tmp9) {
         mainFrame = mainFrame.getMainFrame();
-        let id;
+        id = undefined;
         if (mainFrame != null) {
           id = mainFrame.id;
         }
-        tmp10 = id !== surface.id;
+        tmp9 = id !== id.id;
       }
-      result = !tmp10;
+      tmp3 = !tmp9;
     }
-    return result;
+    return tmp3;
   });
 }
 export { isConjureAppPictureInPictureFrame };
@@ -157,33 +132,49 @@ export function useConjureAppPictureInPictureFrameIds() {
 export function enterConjureAppPictureInPicture(id) {
   const frame = FramesStore.getFrame(id);
   if (null != frame) {
-    if (isConjureAppChannelFrameDefault(frame)) {
-      let tmp2 = !conjureBackgroundFrameRules.isBuilderPreviewFrame(frame);
-    } else {
-      tmp2 = isLeftBuilderPreviewFrameDefault(frame);
+    let tmp3 = isConjureAppChannelFrameDefault(frame);
+    if (tmp3) {
+      tmp3 = frameRunsInBackgroundDefault(frame, UnsyncedUserSettingsStore);
     }
-    if (tmp2) {
-      tmp2 = frameRunsInBackgroundDefault(frame, UnsyncedUserSettingsStore);
-    }
-    if (tmp2) {
+    if (tmp3) {
       const mainFrame = FramesStore.getMainFrame();
       id = undefined;
       if (mainFrame != null) {
         id = mainFrame.id;
       }
-      tmp2 = id !== frame.id;
+      tmp3 = id !== frame.id;
     }
-    if (tmp2) {
-      if (!isConjureAppPictureInPictureFrame(frame)) {
+    if (tmp3) {
+      let tmp6 = isConjureAppChannelFrameDefault(frame);
+      if (tmp6) {
+        tmp6 = frameRunsInBackgroundDefault(frame, UnsyncedUserSettingsStore);
+      }
+      if (tmp6) {
+        const mainFrame1 = FramesStore.getMainFrame();
+        let id1;
+        if (mainFrame1 != null) {
+          id1 = mainFrame1.id;
+        }
+        tmp6 = id1 !== frame.id;
+      }
+      if (tmp6) {
+        const tmp11 = timestampProducer(frame);
+        let layoutMode;
+        if (tmp11 != null) {
+          layoutMode = tmp11.data.layoutMode;
+        }
+        tmp6 = layoutMode === constants.PIP;
+      }
+      if (!tmp6) {
         const allFrames = FramesStore.getAllFrames();
         const found = allFrames.filter(isConjureAppPictureInPictureFrame);
         const mapped = found.map((id) => id.id);
         const _Math = Math;
         const substr = mapped.slice(0, Math.max(0, mapped.length - 2 + 1));
         const item = substr.forEach(closeToMakeRoom);
-        const obj3 = { frameId: id, layoutMode: constants.PIP };
-        const result = FramesActionCreatorsDefault.updateFrameLayoutMode(obj3);
-        const tmp13Result = FramesActionCreatorsDefault;
+        const obj2 = { frameId: id, layoutMode: constants.PIP };
+        const result = FramesActionCreatorsDefault.updateFrameLayoutMode(obj2);
+        const tmp20Result = FramesActionCreatorsDefault;
       }
     }
   }

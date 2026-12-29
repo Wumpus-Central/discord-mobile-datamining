@@ -24,8 +24,8 @@ function GuildChannelMemberCount(channel) {
   if (flag === undefined) {
     flag = false;
   }
-  const token = channel(5916).useToken(nativeDefault.modules.mobile.CHANNEL_HEADER_ICON_SIZE);
-  let obj = channel(5916);
+  const token = channel(5917).useToken(nativeDefault.modules.mobile.CHANNEL_HEADER_ICON_SIZE);
+  let obj = channel(5917);
   items = [ChannelMemberStore, ChannelMemberCountStore];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => {
     let flag = false;
@@ -67,8 +67,8 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(12248);
-    return tmpResult.renderMemberCountText(online, total, flag, tmp(7154).ICON_SIZE[token]);
+    const tmpResult = tmp(12326);
+    return tmpResult.renderMemberCountText(online, total, flag, tmp(7155).ICON_SIZE[token]);
   }
   const obj2 = channel(504);
 }
@@ -139,7 +139,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
     return obj;
   }, items1);
   let obj = guild(9917);
-  const coachmark = guild(11985).useCoachmark(guild.iconRef, memo);
+  const coachmark = guild(11984).useCoachmark(guild.iconRef, memo);
   return null;
 }
 const View = fn(17).View;

@@ -150,7 +150,7 @@ const prototype = function AcceptInviteManager() {
             inviteInstanceId,
           };
           ModalActionCreatorsDefault.pushLazy(
-            asyncRequireImpl(20678, dependencyMap.paths),
+            asyncRequireImpl(20701, dependencyMap.paths),
             obj4,
             ACCEPT_INVITE_MODAL_KEY,
           );

@@ -8,8 +8,8 @@ const shared_components_BadgeDefault = shared_components_Badge;
 
 require = fn;
 const View = fn(17).View;
-const MUTED_OPACITY_CONTENT = fn(5962).MUTED_OPACITY_CONTENT;
-const UnreadSetting = fn(6266).UnreadSetting;
+const MUTED_OPACITY_CONTENT = fn(5963).MUTED_OPACITY_CONTENT;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({

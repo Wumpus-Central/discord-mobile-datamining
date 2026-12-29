@@ -139,7 +139,7 @@ function openSendTimeActionSheet(title) {
   const result = title(10243).trackScheduledMessageTimePickerOpened({ entryPoint, isEditing, channelId });
   let obj = title(10243);
   let obj3 = { key, header: { title }, hasIcons: false, options: null };
-  let obj2 = title(7873);
+  let obj2 = title(7874);
   const presetScheduledTimes = title(10243).getPresetScheduledTimes();
   items = [
     ...presetScheduledTimes.map((label) => {

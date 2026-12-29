@@ -55,7 +55,7 @@ function CutoutGuildBanner(guild) {
   obj4.children = tmp12Result;
   const items4 = [closure_14(ClipViewDefault, obj4)];
   const obj7 = { style: tmp.guildIcon, guild: memo, size: null, animate: null };
-  obj7.size = guild(6873).GuildIconSizes.LARGE;
+  obj7.size = guild(6874).GuildIconSizes.LARGE;
   obj7.animate = !stateFromStores;
   items4[1] = closure_14(GuildIconDefault, obj7);
   obj3.children = items4;
@@ -208,14 +208,14 @@ function FeaturedServer(guild) {
               const merged = Object.assign(closure_128_0);
               dependencyMap = 2;
               c3 = 1;
-              const obj15 = { value: closure_1(6800).transitionToGuildSync(closure_129_0.id, obj14), done: false };
+              const obj15 = { value: closure_1(6801).transitionToGuildSync(closure_129_0.id, obj14), done: false };
               return obj15;
             } else {
               closure_129_1(false);
               const obj16 = { text: null };
               const intl = tmp2(1114).intl;
               obj16.text = intl.string(tmp2(1114).t.CG4Hks);
-              closure_1(6116).open("RecommeendedServersRow", obj16);
+              closure_1(6117).open("RecommeendedServersRow", obj16);
               c3 = 3;
               const obj19 = { value: undefined, done: true };
               return obj19;
@@ -246,7 +246,7 @@ function FeaturedServer(guild) {
   const items2 = [closure_14(CutoutGuildBanner, { guild }), ,];
   let obj3 = { style: tmp.featuredServerInnerContainer, children: null };
   const items3 = [
-    closure_14(guild(5925).Text, {
+    closure_14(guild(5926).Text, {
       maxFontSizeMultiplier: 1,
       lineClamp: 1,
       style: tmp.featuredServerTitle,
@@ -254,7 +254,7 @@ function FeaturedServer(guild) {
       color: "mobile-text-heading-primary",
       children: guild.name,
     }),
-    closure_14(guild(5925).Text, {
+    closure_14(guild(5926).Text, {
       maxFontSizeMultiplier: 1,
       lineClamp: 3,
       variant: "body-xs/normal",
@@ -276,7 +276,7 @@ function FeaturedServer(guild) {
   }
   obj7.text = stringResult;
   obj7.onPress = callback;
-  obj6.children = closure_14(guild(5939).Button, obj7);
+  obj6.children = closure_14(guild(5940).Button, obj7);
   items2[2] = closure_14(View, obj6);
   obj2.children = items2;
   return closure_15(View, obj2);
@@ -315,7 +315,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createICYMIStyles = fn(19368);
+const createICYMIStyles = fn(19391);
 let closure_17 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = {
     container: { marginVertical: nativeDefault.space.PX_24 },

@@ -26,7 +26,7 @@ function GuildRow(guildActivity) {
     const obj2 = { label: stateFromStores.name, subLabel: topUserOrGuildDescription, icon: null };
     const obj3 = { guild: stateFromStores, style: tmp.guildIcon };
     obj2.icon = closure_4(GuildIconDefault, obj3);
-    return closure_4(tmp2(7022).TableRow, obj2);
+    return closure_4(tmp2(7023).TableRow, obj2);
   }
   const obj = guildActivity(504);
 }

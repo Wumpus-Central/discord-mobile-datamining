@@ -76,6 +76,6 @@ export default function useBurstToggleCoachmark(targetRef) {
     return obj;
   }, items3);
   const tmpResult = first(9917);
-  const coachmark = first(11985).useCoachmark(targetRef, memo);
+  const coachmark = first(11984).useCoachmark(targetRef, memo);
   return tmp5[1];
 }

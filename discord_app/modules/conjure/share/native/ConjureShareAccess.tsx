@@ -26,7 +26,7 @@ function PublicLinkRows(link) {
   const intl = link(1114).intl;
   obj.description = intl.string(_modDef4499.KLSEDd);
   const obj2 = {
-    icon: closure_5(link(7034).TableRowIcon, { IconComponent: link(6130).LinkIcon }),
+    icon: closure_5(link(7035).TableRowIcon, { IconComponent: link(6131).LinkIcon }),
     label: null,
     subLabel: null,
     subLabelLineClamp: 1,
@@ -38,17 +38,17 @@ function PublicLinkRows(link) {
   obj2.subLabel = link;
   obj2.disabled = disabled;
   obj2.onPress = callback;
-  const items2 = [closure_5(link(7022).TableRow, obj2)];
+  const items2 = [closure_5(link(7023).TableRow, obj2)];
   const obj4 = { icon: null, label: null, disabled: null, onPress: null };
-  const obj3 = { IconComponent: link(6130).LinkIcon };
-  obj4.icon = closure_5(link(7034).TableRowIcon, { IconComponent: link(12878).ShareIcon });
+  const obj3 = { IconComponent: link(6131).LinkIcon };
+  obj4.icon = closure_5(link(7035).TableRowIcon, { IconComponent: link(12952).ShareIcon });
   const intl3 = link(1114).intl;
   obj4.label = intl3.string(link(1114).t.RDE0Sc);
   obj4.disabled = disabled;
   obj4.onPress = callback1;
-  items2[1] = closure_5(link(7022).TableRow, obj4);
+  items2[1] = closure_5(link(7023).TableRow, obj4);
   obj.children = items2;
-  return closure_6(link(7113).TableRowGroup, obj);
+  return closure_6(link(7114).TableRowGroup, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

@@ -53,11 +53,11 @@ export default function BuildOverrideModal(overrideUrl) {
   }
   let stateFromStores;
   const tmp = closure_8();
-  const tmp4 = stateFromStores(6214)();
+  const tmp4 = stateFromStores(6215)();
   if (obj.isThemeDark(tmp4)) {
-    let tmp2Result = tmp2(15708);
+    let tmp2Result = tmp2(15760);
   } else {
-    tmp2Result = tmp2(15709);
+    tmp2Result = tmp2(15761);
   }
   obj = str(5405);
   items = [BuildOverrideStore];
@@ -68,7 +68,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[tmp5(undefined, 12771).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[tmp5(undefined, 12847).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }
@@ -86,13 +86,13 @@ export default function BuildOverrideModal(overrideUrl) {
   const obj2 = { style: tmp.content, children: null };
   const humanizeResult = tmp2Result2.duration(stateFromStores(2178)().diff(expiresAt)).humanize();
   const items2 = [
-    closure_5(View, { style: tmp.imageWrapper, children: closure_5(stateFromStores(6121), { source: tmp2Result }) }),
+    closure_5(View, { style: tmp.imageWrapper, children: closure_5(stateFromStores(6122), { source: tmp2Result }) }),
     ,
   ];
   const obj5 = { style: tmp.text, variant: "body-md/medium", children: null };
   const intl = tmp5(1114).intl;
   obj5.children = intl.string(str(1114).t["6ILkNN"]);
-  items2[1] = closure_5(str(5925).Text, obj5);
+  items2[1] = closure_5(str(5926).Text, obj5);
   if (null != id) {
     const obj6 = { children: null };
     const obj7 = {
@@ -101,7 +101,7 @@ export default function BuildOverrideModal(overrideUrl) {
       color: "mobile-text-heading-primary",
       children: id,
     };
-    const items3 = [closure_5(tmp5(5925).Text, obj7)];
+    const items3 = [closure_5(tmp5(5926).Text, obj7)];
     const obj8 = {
       style: tmp.buildOverrideExpiration,
       variant: "body-md/medium",
@@ -111,7 +111,7 @@ export default function BuildOverrideModal(overrideUrl) {
     const intl3 = tmp5(1114).intl;
     const obj9 = { expirationDuration: humanizeResult };
     obj8.children = intl3.format(tmp5(1114).t.lOsPpu, obj9);
-    items3[1] = closure_5(tmp5(5925).Text, obj8);
+    items3[1] = closure_5(tmp5(5926).Text, obj8);
     obj6.children = items3;
     let tmp14Result = closure_7(closure_6, obj6);
   } else {
@@ -123,7 +123,7 @@ export default function BuildOverrideModal(overrideUrl) {
     };
     const intl2 = tmp5(1114).intl;
     obj10.children = intl2.string(tmp5(1114).t["cz+sue"]);
-    tmp14Result = closure_5(tmp5(5925).Text, obj10);
+    tmp14Result = closure_5(tmp5(5926).Text, obj10);
   }
   items2[2] = tmp14Result;
   obj2.children = items2;
@@ -142,15 +142,15 @@ export default function BuildOverrideModal(overrideUrl) {
       }
       const result = build_overrides_BuildOverrideUtils.setBuildOverrideFromLink(str);
     };
-    obj13.children = closure_5(tmp5(5939).Button, obj14);
+    obj13.children = closure_5(tmp5(5940).Button, obj14);
     const items5 = [closure_5(View, obj13)];
     const obj15 = { text: null, variant: "secondary", grow: true, onPress: null };
     const intl6 = tmp5(1114).intl;
     obj15.text = intl6.string(tmp5(1114).t.b5KKph);
     obj15.onPress = function onPress() {
-      return stateFromStores(5973).pop();
+      return stateFromStores(5974).pop();
     };
-    items5[1] = closure_5(tmp5(5939).Button, obj15);
+    items5[1] = closure_5(tmp5(5940).Button, obj15);
     obj12.children = items5;
     let tmp12Result2 = closure_7(closure_6, obj12);
   } else {
@@ -158,12 +158,12 @@ export default function BuildOverrideModal(overrideUrl) {
     const intl4 = tmp5(1114).intl;
     obj16.text = intl4.string(tmp5(1114).t.WRkdCQ);
     obj16.onPress = function onPress() {
-      return stateFromStores(5973).pop();
+      return stateFromStores(5974).pop();
     };
-    tmp12Result2 = closure_5(tmp5(5939).Button, obj16);
+    tmp12Result2 = closure_5(tmp5(5940).Button, obj16);
   }
   obj11.children = tmp12Result2;
   items4[1] = closure_5(View, obj11);
   rect.children = items4;
-  return closure_7(str(7790).SafeAreaPaddingView, rect);
+  return closure_7(str(7791).SafeAreaPaddingView, rect);
 }

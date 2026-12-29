@@ -2,10 +2,10 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import getGameMediaRefURLDefault from "../../games/getGameMediaRefURL.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef7845 from "../../../../_runtime/metro/07845__.js";
 import _modDef7846 from "../../../../_runtime/metro/07846__.js";
 import _modDef7847 from "../../../../_runtime/metro/07847__.js";
 import _modDef7848 from "../../../../_runtime/metro/07848__.js";
+import _modDef7849 from "../../../../_runtime/metro/07849__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 class GameIcon {

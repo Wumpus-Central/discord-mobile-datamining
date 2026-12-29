@@ -189,8 +189,8 @@ export default function CollectiblesShopGiftModal(skuId) {
   const obj2 = skuId(9775);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const tmp5 = skuId1;
-  const tmp6 = skuId1(7834);
-  items2[HermesBuiltin.arraySpread(analyticsLocations, 0)] = skuId1(7861).COLLECTIBLES_MOBILE_GIFT_MODAL;
+  const tmp6 = skuId1(7835);
+  items2[HermesBuiltin.arraySpread(analyticsLocations, 0)] = skuId1(7862).COLLECTIBLES_MOBILE_GIFT_MODAL;
   skuId1 = undefined;
   if (stateFromStores != null) {
     skuId1 = stateFromStores.skuId;

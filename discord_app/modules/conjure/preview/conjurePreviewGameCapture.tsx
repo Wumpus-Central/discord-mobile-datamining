@@ -136,13 +136,13 @@ let closure_10 = async function _loadGameCapture(arg0) {
     }
   }
 };
-function selectedGameCapture(applicationId) {
-  if (ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== applicationId) {
+function selectedGameCapture(prop) {
+  if (ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== prop) {
     return null;
   } else {
-    const result = ConjureProjectStore.findProjectByApplicationId(applicationId);
+    const result = ConjureProjectStore.findProjectByApplicationId(prop);
     if (null != result) {
-      if (result.preview_application_id === applicationId) {
+      if (result.preview_application_id === prop) {
         const selectedCapture = ConjureGameCapturesStore.getSelectedCapture(result.id);
         let tmp6 = null;
         if (null != selectedCapture) {

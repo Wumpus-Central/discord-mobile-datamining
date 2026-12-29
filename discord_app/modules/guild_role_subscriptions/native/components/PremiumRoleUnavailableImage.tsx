@@ -2,19 +2,19 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef19004 from "../../../../../discord_assets/assets/images/native/guild_role_subscriptions/premium_role_unavailable-2x.png.js";
-import _modDef19005 from "../../../../../discord_assets/assets/images/native/guild_role_subscriptions/premium_role_unavailable-3x.png.js";
+import _modDef19027 from "../../../../../discord_assets/assets/images/native/guild_role_subscriptions/premium_role_unavailable-2x.png.js";
+import _modDef19028 from "../../../../../discord_assets/assets/images/native/guild_role_subscriptions/premium_role_unavailable-3x.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19004 }, 3: null };
-let obj2 = { uri: _modDef19004 };
-obj[2] = { uri: _modDef19004 };
-let obj3 = { uri: _modDef19004 };
-obj[3] = { uri: _modDef19005 };
+let obj = { 1: null, 2: { uri: _modDef19027 }, 3: null };
+let obj2 = { uri: _modDef19027 };
+obj[2] = { uri: _modDef19027 };
+let obj3 = { uri: _modDef19027 };
+obj[3] = { uri: _modDef19028 };
 const createStyles = fn(5398);
 const obj6 = { image: { width: 311, height: 205.5 }, box: null };
 const rect = {

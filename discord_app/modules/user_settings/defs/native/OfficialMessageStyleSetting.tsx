@@ -34,7 +34,7 @@ function useOfficialMessageStyleSettingOptions() {
     return items;
   }, []);
 }
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

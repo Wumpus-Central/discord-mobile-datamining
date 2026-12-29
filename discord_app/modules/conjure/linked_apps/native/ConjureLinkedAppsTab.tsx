@@ -40,7 +40,7 @@ function ConnectionSection(purpose) {
   const obj5 = { style: tmp.app, children: null };
   if (null != otherProject) {
     const obj6 = { project: otherProject, size: "header" };
-    let tmp15 = closure_5(otherName(11304), obj6);
+    let tmp15 = closure_5(otherName(11303), obj6);
     let tmp14 = closure_5;
   } else {
     tmp14 = closure_5;
@@ -229,29 +229,29 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     const obj2 = { variant: "body-sm/normal", color: "text-subtle", children: null };
     const intl5 = tmp3(1114).intl;
     obj2.children = intl5.string(_modDef4499.HLPZMu);
-    items = [c5(tmp3(5925).Text, obj2), ,];
+    items = [c5(tmp3(5926).Text, obj2), ,];
     const obj3 = { hasIcons: false, children: null };
     const obj4 = { label: null, subLabel: null };
     const intl6 = tmp3(1114).intl;
     obj4.label = intl6.string(_modDef4499.fRTWn2);
     const intl7 = tmp3(1114).intl;
     obj4.subLabel = intl7.string(_modDef4499.p7G7PQ);
-    const items1 = [c5(tmp3(7022).TableRow, obj4)];
+    const items1 = [c5(tmp3(7023).TableRow, obj4)];
     const obj5 = { label: null, subLabel: null };
     const intl8 = tmp3(1114).intl;
     obj5.label = intl8.string(_modDef4499["5/XYee"]);
     const intl9 = tmp3(1114).intl;
     obj5.subLabel = intl9.string(_modDef4499.rdQhKP);
-    items1[1] = c5(tmp3(7022).TableRow, obj5);
+    items1[1] = c5(tmp3(7023).TableRow, obj5);
     obj3.children = items1;
-    items[1] = tmp2(tmp3(7113).TableRowGroup, obj3);
+    items[1] = tmp2(tmp3(7114).TableRowGroup, obj3);
     let tmp18Result = null;
     if (null != onConnectApp) {
       const obj6 = { variant: "primary", size: "sm", text: null, onPress: null };
       const intl10 = tmp3(1114).intl;
       obj6.text = intl10.string(_modDef4499["6ZzPbr"]);
       obj6.onPress = onConnectApp;
-      tmp18Result = tmp18(tmp3(5939).Button, obj6);
+      tmp18Result = tmp18(tmp3(5940).Button, obj6);
     }
     items[2] = tmp18Result;
     obj.children = items;
@@ -266,7 +266,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
       const intl = tmp3(1114).intl;
       obj8.children = intl.string(_modDef4499.uLPdNT);
       const items2 = [
-        c5(tmp3(5925).Text, obj8),
+        c5(tmp3(5926).Text, obj8),
         callers.map((project_id) => {
           const obj = {
             id: "caller-" + project_id.project_id,
@@ -296,7 +296,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
         }),
       ];
       obj7.children = items2;
-      tmp2Result = tmp2(tmp3(5924).Stack, obj7);
+      tmp2Result = tmp2(tmp3(5925).Stack, obj7);
     }
     const items3 = [tmp2Result, , ,];
     let tmp2Result2 = null;
@@ -306,7 +306,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
       const intl2 = tmp3(1114).intl;
       obj10.children = intl2.string(_modDef4499.L3Bf1s);
       const items4 = [
-        c5(tmp3(5925).Text, obj10),
+        c5(tmp3(5926).Text, obj10),
         targets.map((project_id) => {
           let tmp = _undefined[project_id.project_id];
           if (tmp == null) {
@@ -358,7 +358,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
         }),
       ];
       obj9.children = items4;
-      tmp2Result2 = tmp2(tmp3(5924).Stack, obj9);
+      tmp2Result2 = tmp2(tmp3(5925).Stack, obj9);
     }
     items3[1] = tmp2Result2;
     let tmp11 = null;
@@ -367,7 +367,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
       const intl3 = tmp3(1114).intl;
       obj11.text = intl3.string(_modDef4499.v3ACTL);
       obj11.onPress = onConnectApp;
-      tmp11 = c5(tmp3(5939).Button, obj11);
+      tmp11 = c5(tmp3(5940).Button, obj11);
     }
     items3[2] = tmp11;
     if (!failed) {
@@ -401,7 +401,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     const intl4 = tmp3(1114).intl;
     const tmp5Result = _modDef4499;
     obj12.children = intl4.string(failed ? tmp5Result.dIEOrl : tmp5Result["/d6saK"]);
-    c5(tmp3(5925).Text, obj12);
+    c5(tmp3(5926).Text, obj12);
   }
-  return c6(linkedApps(5924).Stack, tmp17);
+  return c6(linkedApps(5925).Stack, tmp17);
 }

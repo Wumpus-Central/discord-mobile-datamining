@@ -36,20 +36,20 @@ let closure_10 = noop.memo(function BugReporterFeature(item) {
   const obj = {
     start,
     end,
-    value: item(11452).getFeatureId(item),
+    value: item(11451).getFeatureId(item),
     label: item.name,
     legacyCompat_selected: null,
     legacyCompat_onPress: null,
   };
-  const obj2 = item(11452);
-  const featureId = item(11452).getFeatureId(item);
-  const obj3 = item(11452);
-  obj.legacyCompat_selected = featureId === item(11452).getFeatureId(feature);
+  const obj2 = item(11451);
+  const featureId = item(11451).getFeatureId(item);
+  const obj3 = item(11451);
+  obj.legacyCompat_selected = featureId === item(11451).getFeatureId(feature);
   obj.legacyCompat_onPress = function legacyCompat_onPress() {
     setFeature(item);
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  return closure_6(item(7114).TableRadioRow, obj);
+  return closure_6(item(7115).TableRadioRow, obj);
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/bug_reporter/native/components/BugReporterFeatureActionSheet.tsx");

@@ -171,7 +171,7 @@ function _startExpirationChecker() {
   }
   _runExpirationCheck();
 }
-const QuestsExperimentLocations = fn(6271).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6272).QuestsExperimentLocations;
 new Map();
 let c34 = null;
 let c35 = null;
@@ -432,7 +432,7 @@ const questStore = new QuestStore(DispatcherDefault, {
       let obj5 = mapped(9906);
       let result1 = map1.set(nextResult.id, obj5.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6274).QuestContent.QUEST_BAR)) {
+      if (targetedContent.includes(mapped(6275).QuestContent.QUEST_BAR)) {
         let tmp13Result = tmp13(9907);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp13Result.getQuestLogger(obj4);

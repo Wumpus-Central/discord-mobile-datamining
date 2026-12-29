@@ -215,7 +215,7 @@ export default function NewContentPill(onPress) {
     obj5.style = items11;
     obj5.animatedProps = animatedProps;
     const obj6 = { onPress: callback, style: tmp.container, children: null };
-    const items12 = [first2(tmp2(18421).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" })];
+    const items12 = [first2(tmp2(18435).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" })];
     const obj7 = {
       style: { marginLeft: 4 },
       variant: "heading-sm/semibold",
@@ -224,9 +224,9 @@ export default function NewContentPill(onPress) {
     };
     const intl = tmp2(1114).intl;
     obj7.children = intl.string(tmp2(1114).t["4Nl0Rl"]);
-    items12[1] = first2(tmp2(5925).Text, obj7);
+    items12[1] = first2(tmp2(5926).Text, obj7);
     obj6.children = items12;
-    obj5.children = closure_10(tmp2(7031).PressableOpacity, obj6);
+    obj5.children = closure_10(tmp2(7032).PressableOpacity, obj6);
     let tmp36Result2 = first2(tmp9(1662).View, obj5);
   } else {
     const obj8 = { style: null, animatedProps: null, children: null };
@@ -244,7 +244,7 @@ export default function NewContentPill(onPress) {
       tmp36(tmp27, unsafe_rawColors);
       const tmp29 = tmp2(5405).isThemeDark(tmp10) ? unsafe_rawColors.WHITE : unsafe_rawColors.PRIMARY_500;
     } else {
-      const items14 = [tmp36(tmp2(18421).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" }), ,];
+      const items14 = [tmp36(tmp2(18435).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" }), ,];
       const substr = stateFromStoresArray1.slice(0, stateFromStoresArray1.length - 1);
       items14[1] = substr.map((guild, index) => {
         let num = 4;
@@ -263,15 +263,15 @@ export default function NewContentPill(onPress) {
       obj10.style = obj11;
       const obj12 = {
         guild: stateFromStoresArray1[stateFromStoresArray1.length - 1],
-        size: tmp2(6873).GuildIconSizes.XSMALL,
+        size: tmp2(6874).GuildIconSizes.XSMALL,
         style: tmp.guildIconBG,
       };
-      obj10.children = tmp36(tmp9(6873), obj12);
+      obj10.children = tmp36(tmp9(6874), obj12);
       items14[2] = tmp36(closure_6, obj10);
       obj9.children = items14;
       obj8.children = tmp37(tmp38, obj9);
       tmp36Result2 = tmp36(tmp9(1662).View, obj8);
-      const tmp9Result = tmp9(6873);
+      const tmp9Result = tmp9(6874);
     }
     tmp37 = closure_10;
   }

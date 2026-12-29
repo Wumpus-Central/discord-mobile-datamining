@@ -4,7 +4,7 @@ import util from "../../../../../intl/index.native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import showUserProfileActionSheetDefault from "../../../../user_profile/native/showUserProfileActionSheet.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
-import BottomSheetModal from "../../../../../../_runtime/07161_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../../_runtime/07162_BottomSheetModal.js";
 import Form from "../../../../../design/void/Form/native/index.tsx";
 import StageSparkleDefault from "../../../../stage_channels/native/components/StageSparkle.tsx";
 import _modDef9496 from "../../../../../../_runtime/metro/09496__.js";
@@ -110,7 +110,7 @@ const memoResult = noop.memo(function UserRow(eventUser) {
   eventUser = eventUser.eventUser;
   let analyticsLocations;
   const tmp = closure_9();
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   items = [UserStore];
   const stateFromStores = eventUser(504).useStateFromStores(items, () => UserStore.getUser(eventUser.user_id));
   const obj = eventUser(504);
@@ -149,8 +149,8 @@ const memoResult = noop.memo(function UserRow(eventUser) {
     nick = member.nick;
   }
   if (nick == null) {
-    nick = tmp2(5598).getName(eventUser.user);
-    const tmp2Result2 = tmp2(5598);
+    nick = tmp2(5599).getName(eventUser.user);
+    const tmp2Result2 = tmp2(5599);
   }
   obj6.nick = nick;
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
@@ -217,7 +217,7 @@ export default function EventDetailRsvpSheet(arg0) {
       }
       items1[1] = { paddingBottom: safeBottomPadding };
       obj3.style = items1;
-      obj2.children = closure_7(guildId(6867).ActivityIndicator, obj3);
+      obj2.children = closure_7(guildId(6868).ActivityIndicator, obj3);
       let tmp8 = closure_7(StaticMessageContainer, obj2);
     }
     return tmp8;
@@ -294,7 +294,7 @@ export default function EventDetailRsvpSheet(arg0) {
     obj.renderItem = callback;
     obj.ItemSeparatorComponent = guildId(8423).FormDivider;
     obj.keyExtractor = keyExtractor;
-    tmp8 = closure_7(guildId(7792).BottomSheetFlashList, obj);
+    tmp8 = closure_7(guildId(7793).BottomSheetFlashList, obj);
   }
 }
 export const UserRow = memoResult;

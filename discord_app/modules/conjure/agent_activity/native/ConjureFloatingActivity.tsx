@@ -119,7 +119,7 @@ export default function ConjureFloatingActivity(agents) {
     if (null != todos) {
       const obj5 = { style: tmp.panel, children: null };
       const obj6 = { todos, agents: agents.agents, live: todosLive, announceProgress: false };
-      obj5.children = closure_6(tmp13(19759), obj6);
+      obj5.children = closure_6(tmp13(19797), obj6);
       tmp14 = closure_6(View, obj5);
     }
   }
@@ -161,7 +161,7 @@ export default function ConjureFloatingActivity(agents) {
     const obj12 = {
       variant: "default",
       size: "sm",
-      icon: tmp13(6818),
+      icon: tmp13(6819),
       pressed: tmp10,
       accessibilityLabel: null,
       onPress: null,
@@ -169,7 +169,7 @@ export default function ConjureFloatingActivity(agents) {
     const intl2 = tmp2(1114).intl;
     obj12.accessibilityLabel = intl2.string(tmp13(4499).Qp2isI);
     obj12.onPress = callback;
-    obj11.children = closure_6(tmp2(15986).ToggleIconButton, obj12);
+    obj11.children = closure_6(tmp2(16038).ToggleIconButton, obj12);
     tmp18Result = closure_6(View, obj11);
   }
   items6[1] = tmp18Result;

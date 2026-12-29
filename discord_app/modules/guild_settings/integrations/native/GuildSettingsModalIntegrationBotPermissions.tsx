@@ -51,7 +51,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   navigation = navigation(1509).useNavigation();
   let obj = navigation(1509);
   const tmp5 = name;
-  ({ guild, integration } = name(21053)(applicationId));
+  ({ guild, integration } = name(21075)(applicationId));
   let application;
   if (integration != null) {
     application = integration.application;
@@ -68,7 +68,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
         const intl = navigation(1114).intl;
         obj.title = intl.string(navigation(1114).t.xrmhRX);
         obj.subtitle = subtitle;
-        return closure_2_4(navigation(7050).NavigatorHeader, obj);
+        return closure_2_4(navigation(7051).NavigatorHeader, obj);
       },
     });
   }, items);
@@ -83,8 +83,8 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj4 = { spacing: tmp5(575).space.PX_24, children: null };
       const obj5 = { guild, application };
       obj4.children = closure_4(BotPermissions, obj5);
-      obj3.children = closure_4(tmp2(5924).Stack, obj4);
-      const items2 = [closure_4(tmp2(8423).Form, obj3), closure_4(tmp2(7575).NavScrim, {})];
+      obj3.children = closure_4(tmp2(5925).Stack, obj4);
+      const items2 = [closure_4(tmp2(8423).Form, obj3), closure_4(tmp2(7576).NavScrim, {})];
       obj2.children = items2;
       tmp10 = closure_6(closure_5, obj2);
     }

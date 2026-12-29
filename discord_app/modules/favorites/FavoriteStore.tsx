@@ -119,7 +119,7 @@ function initializeFromUserSettings() {
   }
 }
 const createChannelRecord = fn(5253).createChannelRecord;
-const FavoritesConstants = fn(5597);
+const FavoritesConstants = fn(5598);
 const FAVORITES_AUTO_ADD_THREADS_NEVER = FavoritesConstants.FAVORITES_AUTO_ADD_THREADS_NEVER;
 ({
   FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: hasOwnProperty,

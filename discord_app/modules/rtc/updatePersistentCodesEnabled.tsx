@@ -217,9 +217,9 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                       c0 = 1;
                       const obj4 = {
                         value: closure_1_9(closure_0, () => {
-                          c1(6239).disconnect();
-                          const obj = c1(6239);
-                          const voiceChannel = c1(6239).selectVoiceChannel(dependencyMap);
+                          c1(6240).disconnect();
+                          const obj = c1(6240);
+                          const voiceChannel = c1(6240).selectVoiceChannel(dependencyMap);
                         }),
                         done: false,
                       };

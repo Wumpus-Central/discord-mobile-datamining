@@ -176,7 +176,7 @@ const Constants = fn(1071);
 ({ AnalyticsLocations: map1, LinkingTypes: closure_14, Routes: closure_15 } = Constants);
 const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
-const NotificationTypes = fn(6077).NotificationTypes;
+const NotificationTypes = fn(6078).NotificationTypes;
 const constants3 = fn(1113).OpenThreadAnalyticsLocations;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapLink.tsx");
@@ -450,7 +450,7 @@ export function handleMessagesTapLink(tapLinkData) {
                   constants.MESSAGE_EMBED,
                 );
               } else {
-                const tmp104 = asyncRequireImpl(12552, dependencyMap.paths);
+                const tmp104 = asyncRequireImpl(12628, dependencyMap.paths);
                 const obj45 = { location: constants.MESSAGE_EMBED, messageId: data.message.id, notificationType: null };
                 let TOP_MESSAGE_PUSH = data.notificationType;
                 if (TOP_MESSAGE_PUSH == null) {

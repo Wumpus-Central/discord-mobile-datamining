@@ -57,12 +57,12 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
   const obj8 = { title: null };
   const intl7 = guildId(1114).intl;
   obj8.title = intl7.string(guildId(1114).t.f5hd9P);
-  obj7.header = closure_6(guildId(7817).BottomSheetTitleHeader, obj8);
+  obj7.header = closure_6(guildId(7818).BottomSheetTitleHeader, obj8);
   const obj9 = { style: closure_8().container, children: null };
   const tmp = closure_8();
-  const tmp9 = raid_lockdown_feedback_type(6868);
+  const tmp9 = raid_lockdown_feedback_type(6869);
   const items1 = [
-    closure_6(guildId(7113).TableRowGroup, {
+    closure_6(guildId(7114).TableRowGroup, {
       hasIcons: false,
       children: items.map((label) => {
         value = label.value;
@@ -99,7 +99,7 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
     obj11.onChange = function handleTextInputChange(arg0) {
       closure_4(arg0);
     };
-    hasItem = closure_6(tmp5(7620).TextArea, obj11);
+    hasItem = closure_6(tmp5(7621).TextArea, obj11);
   }
   items1[1] = hasItem;
   const obj12 = {
@@ -116,8 +116,8 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
   };
   const intl9 = tmp5(1114).intl;
   obj12.text = intl9.string(guildId(1114).t.nAt0rE);
-  items1[2] = closure_6(guildId(5939).Button, obj12);
+  items1[2] = closure_6(guildId(5940).Button, obj12);
   obj9.children = items1;
   obj7.children = closure_7(tmp9, obj9);
-  return closure_6(guildId(7876).ActionSheet, obj7);
+  return closure_6(guildId(7877).ActionSheet, obj7);
 }

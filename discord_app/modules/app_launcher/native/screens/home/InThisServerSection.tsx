@@ -13,7 +13,7 @@ function AppInThisServer(onAppSelected) {
   onAppSelected = onAppSelected.onAppSelected;
   const tmp = closure_7();
   const application = onAppSelected.appItem.application;
-  const appLauncherIconSource = onAppSelected(13514).getAppLauncherIconSource(application);
+  const appLauncherIconSource = onAppSelected(13583).getAppLauncherIconSource(application);
   const obj2 = {
     accessible: true,
     accessibilityLabel: application.name,
@@ -34,11 +34,11 @@ function AppInThisServer(onAppSelected) {
   let tmp6 = null;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(13519), obj3);
+    tmp6 = closure_5(application(13588), obj3);
   }
   items = [
     tmp6,
-    closure_5(onAppSelected(5925).Text, {
+    closure_5(onAppSelected(5926).Text, {
       variant: "body-md/semibold",
       color: "mobile-text-heading-primary",
       lineClamp: 1,

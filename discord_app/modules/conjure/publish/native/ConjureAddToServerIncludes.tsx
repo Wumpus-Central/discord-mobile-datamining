@@ -122,7 +122,7 @@ function MountedChannelRow(id) {
   return closure_7(IncludeRow, { label });
 }
 const View = fn(17).View;
-const TABLE_DIVIDER_WIDTH = fn(7020).TABLE_DIVIDER_WIDTH;
+const TABLE_DIVIDER_WIDTH = fn(7021).TABLE_DIVIDER_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_24 = nativeDefault.space.PX_24;
@@ -139,7 +139,7 @@ let obj2 = {
 };
 let obj3 = { gap: nativeDefault.space.PX_8 };
 obj2.divider = {
-  marginStart: fn(7020).TABLE_ROW_PADDING + PX_24 + PX_8,
+  marginStart: fn(7021).TABLE_ROW_PADDING + PX_24 + PX_8,
   marginTop: -TABLE_DIVIDER_WIDTH,
   height: TABLE_DIVIDER_WIDTH,
   backgroundColor: nativeDefault.colors.BORDER_SUBTLE,
@@ -149,7 +149,7 @@ let size = { width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20
 obj2.icon = size;
 obj2.label = { flex: 1 };
 let obj5 = {};
-const merged = Object.assign(fn(5925).TextStyleSheet["body-md/medium"]);
+const merged = Object.assign(fn(5926).TextStyleSheet["body-md/medium"]);
 obj5.color = nativeDefault.colors.TEXT_STRONG;
 obj5.alignSelf = "stretch";
 obj5.padding = 0;
@@ -175,7 +175,7 @@ export default function ConjureAddToServerIncludes(review) {
     let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
     let intl = review(1114).intl;
     obj2.children = intl.string(placement(4499).qXebuS);
-    items = [closure_7(review(5925).Text, obj2), , ,];
+    items = [closure_7(review(5926).Text, obj2), , ,];
     let mapped;
     if (placement != null) {
       const rows = placement.rows;
@@ -276,7 +276,7 @@ export default function ConjureAddToServerIncludes(review) {
         color: "text-feedback-warning",
         children: placement.appChannelsLimitCaption,
       };
-      tmp5Result = closure_7(tmp6(5925).Text, obj4);
+      tmp5Result = closure_7(tmp6(5926).Text, obj4);
     }
     items[2] = tmp5Result;
     let missingNotice;
@@ -298,7 +298,7 @@ export default function ConjureAddToServerIncludes(review) {
       const mapped1 = found.map((name) => name.name);
       obj6.views = mapped1.join(", ");
       obj5.children = intl2.formatToPlainString(tmp8(4499).Z36A4Q, obj6);
-      tmp5Result2 = closure_7(tmp6(5925).Text, obj5);
+      tmp5Result2 = closure_7(tmp6(5926).Text, obj5);
     }
     items[3] = tmp5Result2;
     obj.children = items;

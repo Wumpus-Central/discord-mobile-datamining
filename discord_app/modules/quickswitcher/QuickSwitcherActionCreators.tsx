@@ -450,7 +450,7 @@ let closure_29 = async function _openInviteFromQuickSwitcher(arg0) {
     }
   }
 };
-const InAppNavigationType = fn(6270).InAppNavigationType;
+const InAppNavigationType = fn(6271).InAppNavigationType;
 const ChannelRecordBase = fn(5253).ChannelRecordBase;
 const Constants = fn(1071);
 ({
@@ -613,7 +613,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(14304);
+                      const obj = tmp5(14368);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
@@ -668,7 +668,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(14304);
+                      const obj = tmp5(14368);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;

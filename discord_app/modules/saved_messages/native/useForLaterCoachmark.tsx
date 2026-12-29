@@ -34,11 +34,11 @@ export default function useForLaterCoachmark(targetRef) {
       dependencyMap(constants.USER_DISMISS);
     };
     obj.renderImgComponent = function renderImgComponent() {
-      return closure_1_5(first(12066).BookmarksSpotIllustration, { width: 120, height: 80, accessible: false });
+      return closure_1_5(first(12065).BookmarksSpotIllustration, { width: 120, height: 80, accessible: false });
     };
     return obj;
   }, items1);
   let obj = first(9917);
-  const coachmark = first(11985).useCoachmark(targetRef, memo);
+  const coachmark = first(11984).useCoachmark(targetRef, memo);
   return tmp[1];
 }

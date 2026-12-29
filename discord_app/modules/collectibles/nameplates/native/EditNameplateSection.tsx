@@ -17,7 +17,7 @@ let obj = {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    paddingHorizontal: fn(15309).GUTTER_SIZE,
+    paddingHorizontal: fn(15363).GUTTER_SIZE,
   },
   rowSpacer: null,
   nameplate: null,
@@ -26,9 +26,9 @@ let obj3 = {
   flexDirection: "row",
   alignItems: "center",
   justifyContent: "space-between",
-  paddingHorizontal: fn(15309).GUTTER_SIZE,
+  paddingHorizontal: fn(15363).GUTTER_SIZE,
 };
-obj.rowSpacer = { height: fn(15309).GUTTER_SIZE };
+obj.rowSpacer = { height: fn(15363).GUTTER_SIZE };
 obj.nameplate = { overflow: "hidden" };
 let closure_9 = createStyles.createStyles(obj);
 const memoResult = noop.memo((arg0) => {
@@ -87,7 +87,7 @@ const memoResult1 = noop.memo((nameplate) => {
   const items2 = [closure_9().nameplate, { borderRadius: 6 }];
   obj2.style = items2;
   obj.children = closure_6(setSelectedNameplate(9039), obj2);
-  return closure_6(nameplate(15310).EditCollectiblesListItemProduct, obj);
+  return closure_6(nameplate(15364).EditCollectiblesListItemProduct, obj);
 });
 memoResult1.displayName = "EditNameplateItem";
 let size = fn(2);

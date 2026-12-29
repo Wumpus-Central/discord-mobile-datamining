@@ -28,9 +28,9 @@ export default noop.memo(function StickerPickerListEmptyState(insetBottom) {
     items,
   );
   const tmp = closure_7();
-  const modalDismissGuardRefreshControl = insetTop(11587).useModalDismissGuardRefreshControl();
+  const modalDismissGuardRefreshControl = insetTop(11586).useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = insetTop(7161).BottomSheetScrollView;
+    let BottomSheetScrollView = insetTop(7162).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -53,7 +53,7 @@ export default noop.memo(function StickerPickerListEmptyState(insetBottom) {
     emptyStateContainer: obj3.containerStyle,
     emptyStateImage: obj3.imageStyle,
   } = tmp);
-  obj5.source = insetBottom(11696);
+  obj5.source = insetBottom(11695);
   obj5.titleStyle = { marginBottom: 0 };
   obj2.children = jsx(insetTop(1189).RefreshEmptyState, {
     body: null,

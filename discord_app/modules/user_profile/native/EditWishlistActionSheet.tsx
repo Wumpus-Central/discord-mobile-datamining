@@ -3,7 +3,7 @@ import Discord from "../../../index.native.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07190_LegacyBaseButton.js";
 import WishlistActionCreatorsDefault from "../../wishlists/WishlistActionCreators.tsx";
 import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
 import WishlistItemCardDefault from "../../wishlists/native/WishlistItemCard.tsx";
@@ -28,7 +28,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const getWishlistProductLines = fn(8990).getWishlistProductLines;
 let closure_13 = fn(8982).TrackUserProfileWishlistActions;
-const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7820).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 const remove = "remove";
@@ -75,7 +75,7 @@ let items = [
   {
     code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})",
   },
-  fn(5951).withTiming,
+  fn(5952).withTiming,
 ];
 let closure_129_0;
 [tmp4, tmp5] = items;

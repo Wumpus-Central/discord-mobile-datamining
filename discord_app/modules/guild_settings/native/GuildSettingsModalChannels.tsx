@@ -21,13 +21,13 @@ import HeaderActionButton from "../../../design/components/Navigator/native/Head
 import Form from "../../../design/void/Form/native/index.tsx";
 import ChannelSettingsActionCreators from "../../../actions/ChannelSettingsActionCreators.tsx";
 import AppChannelPermissionUtils from "../../app_channels/AppChannelPermissionUtils.tsx";
-import _modDef12769 from "../../../../_runtime/metro/12769__.js";
+import _modDef12845 from "../../../../_runtime/metro/12845__.js";
 import canManageChannelList from "../../channel_sorting/canManageChannelList.tsx";
 import ChannelSortingUtils from "../../channel_sorting/ChannelSortingUtils.tsx";
-import _modDef17936 from "../../../../_runtime/metro/17936__.js";
+import _modDef17950 from "../../../../_runtime/metro/17950__.js";
 import GuildSettingsModalChannelsActionCreatorsDefault from "../GuildSettingsModalChannelsActionCreators.tsx";
 import ChannelReorderActions from "ChannelReorderActions.tsx";
-import _modDef18903 from "../../../../_runtime/metro/18903__.js";
+import _modDef18917 from "../../../../_runtime/metro/18917__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -199,7 +199,7 @@ function CreateButton(guild) {
       const result = showSimpleActionSheet.showSimpleActionSheet(obj2);
     };
     obj3.icon = closure_16(tmp(9768).PlusSmallIcon, { color: "white" });
-    obj2.children = closure_16(tmp(5939).Button, obj3);
+    obj2.children = closure_16(tmp(5940).Button, obj3);
     tmp5 = closure_16(closure_5, obj2);
   }
   return tmp5;
@@ -330,7 +330,7 @@ Category.prototype["render"] = function render() {
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj7 = { source: tmp12(18901), style: actionIconStyle };
+      const obj7 = { source: tmp12(18915), style: actionIconStyle };
       tmp3Result = closure_1_16(native.Icon, obj7);
     }
   }
@@ -492,7 +492,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                                   if (closure_2_0.pendingFocusId === closure_1_0) {
                                     if (0 < diff) {
                                       let _setTimeout = setTimeout;
-                                      closure_2_0.focusTimer = setTimeout(/* F149183 */ function() { ... }, 100);
+                                      closure_2_0.focusTimer = setTimeout(/* F149528 */ function() { ... }, 100);
                                     }
                                     closure_2_0.revealPendingRow();
                                   }
@@ -547,9 +547,9 @@ class GuildSettingsModalChannels extends PureComponent3 {
           let obj = { name: null, category: null, position: null, count: null };
           const isCategoryResult = localChannel.isCategory();
           const tmp6 = localChannel.isCategory() ? tmp5.pFQlDd : tmp5["4nn94X"];
-          obj.name = tmp10(6022).computeChannelName(localChannel, UserStore, RelationshipStore);
+          obj.name = tmp10(6023).computeChannelName(localChannel, UserStore, RelationshipStore);
           if (null != channel) {
-            tmp10 = tmp10(6022);
+            tmp10 = tmp10(6023);
             computeChannelName = tmp10.computeChannelName;
             let channelName = computeChannelName(channel, UserStore, RelationshipStore);
           } else {
@@ -560,7 +560,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
           obj.position = position;
           obj.count = count;
           obj = applyArgumentsResult.scheduleFeedback(order, intl.formatToPlainString(tmp6, obj));
-          const tmp10Result = tmp10(6022);
+          const tmp10Result = tmp10(6023);
         }
       }
     };
@@ -699,12 +699,12 @@ class GuildSettingsModalChannels extends PureComponent3 {
           reorderActions = obj.getReorderActions(channel);
         }
         obj2.reorderActions = reorderActions;
-        obj2.isFavoritesGuild = applyArgumentsResult(5601).isFavoritesGuildId(obj.props.guild.id);
+        obj2.isFavoritesGuild = applyArgumentsResult(5602).isFavoritesGuildId(obj.props.guild.id);
         obj2.sortingEnabled = null != sortingType;
         obj2.onPress = obj.handleChannelPress;
         obj2.style = tmp.row;
         let tmp5Result = closure_1_16(ChannelItem, obj2);
-        const obj3 = applyArgumentsResult(5601);
+        const obj3 = applyArgumentsResult(5602);
       } else {
         tmp5Result = closure_1_16(closure_1_5, {});
       }
@@ -719,26 +719,26 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef18903;
+        obj.icon = _modDef18917;
         obj.onPress = function onPress() {
-          closure_1_1(18897).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(18911).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
       const obj2 = { label: null, icon: null, onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t.nIfr0Y);
-      obj2.icon = _modDef12769;
+      obj2.icon = _modDef12845;
       obj2.onPress = function onPress() {
-        closure_1_1(18897).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(18911).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef17936;
+      obj3.icon = _modDef17950;
       obj3.onPress = function onPress() {
-        closure_1_1(18897).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(18911).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -870,7 +870,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         tmp = parent_id;
       }
       if (channel.canMove(tmp)) {
-        const reorderSiblings = applyArgumentsResult(14315).getReorderSiblings(channel, obj.props.channels);
+        const reorderSiblings = applyArgumentsResult(14379).getReorderSiblings(channel, obj.props.channels);
         const findIndexResult = reorderSiblings.findIndex((channel) => channel.channel.id === user.id);
         let fn;
         if (findIndexResult > 0) {
@@ -916,8 +916,8 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj2 = { key: null, name: null, title: null, returnRef: null, onClose: null, options: null };
         const _HermesInternal = HermesInternal;
         obj2.key = "ChannelReorderCategory-" + id;
-        let obj = applyArgumentsResult(18899);
-        obj2.name = applyArgumentsResult(6022).computeChannelName(localChannel, UserStore, RelationshipStore);
+        let obj = applyArgumentsResult(18913);
+        obj2.name = applyArgumentsResult(6023).computeChannelName(localChannel, UserStore, RelationshipStore);
         const intl = applyArgumentsResult(1114).intl;
         obj2.title = intl.string(_modDef5109.FINzph);
         obj2.returnRef = applyArgumentsResult.getReorderRef(id);
@@ -929,7 +929,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
           channel = channel.channel;
           let obj = {
             name: channel.id,
-            label: applyArgumentsResult(6022).computeChannelName(channel, UserStore, RelationshipStore),
+            label: applyArgumentsResult(6023).computeChannelName(channel, UserStore, RelationshipStore),
             action() {
               const channels = GuildSettingsModalChannelsStore.channels;
               const localChannel = GuildSettingsModalChannelsStore.getLocalChannel(closure_0);
@@ -948,7 +948,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
           return obj;
         });
         const result = obj.openChannelReorderActionSheet(obj2);
-        const obj3 = applyArgumentsResult(6022);
+        const obj3 = applyArgumentsResult(6023);
       }
       tmp2 = null != localChannel && null != channels;
     };
@@ -1040,17 +1040,17 @@ class GuildSettingsModalChannels extends PureComponent3 {
                         const _setTimeout = setTimeout;
                         unmounted.failureToastTimer = setTimeout(showToast, 1500);
                       }
-                      tmp2Result = applyArgumentsResult(5908);
+                      tmp2Result = applyArgumentsResult(5909);
                     }
                     obj = applyArgumentsResult(1383);
                     let obj2 = { text: null, variant: "critical" };
                     let intl = applyArgumentsResult(1114).intl;
                     const obj4 = { name: null };
                     let obj3 = ToastActionCreatorsDefault;
-                    obj4.name = applyArgumentsResult(6022).computeChannelName(closure_1_0, UserStore, RelationshipStore);
+                    obj4.name = applyArgumentsResult(6023).computeChannelName(closure_1_0, UserStore, RelationshipStore);
                     obj2.text = intl.formatToPlainString(_modDef5109["bH+Fhl"], obj4);
                     obj3.open("CHANNEL_REORDER_FAILED", obj2);
-                    const tmp2Result2 = applyArgumentsResult(6022);
+                    const tmp2Result2 = applyArgumentsResult(6023);
                   }
                 });
                 let batchChannelUpdateResult = GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found);
@@ -1083,17 +1083,17 @@ class GuildSettingsModalChannels extends PureComponent3 {
                             const _setTimeout = setTimeout;
                             unmounted.failureToastTimer = setTimeout(showToast, 1500);
                           }
-                          tmp2Result = applyArgumentsResult(5908);
+                          tmp2Result = applyArgumentsResult(5909);
                         }
                         obj = applyArgumentsResult(1383);
                         let obj2 = { text: null, variant: "critical" };
                         let intl = applyArgumentsResult(1114).intl;
                         const obj4 = { name: null };
                         let obj3 = ToastActionCreatorsDefault;
-                        obj4.name = applyArgumentsResult(6022).computeChannelName(closure_1_0, UserStore, RelationshipStore);
+                        obj4.name = applyArgumentsResult(6023).computeChannelName(closure_1_0, UserStore, RelationshipStore);
                         obj2.text = intl.formatToPlainString(_modDef5109["bH+Fhl"], obj4);
                         obj3.open("CHANNEL_REORDER_FAILED", obj2);
-                        const tmp2Result2 = applyArgumentsResult(6022);
+                        const tmp2Result2 = applyArgumentsResult(6023);
                       }
                     });
                     const batchChannelUpdateResult = GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found);
@@ -1106,12 +1106,12 @@ class GuildSettingsModalChannels extends PureComponent3 {
                 obj3.title = intl3.string(tmp5(1114).t.YWMtRe);
                 const intl4 = tmp5(1114).intl;
                 const obj7 = { channelName: null, categoryName: null };
-                const tmp5Result3 = tmp5(6022);
+                const tmp5Result3 = tmp5(6023);
                 obj7.channelName = tmp5Result3.computeChannelName(localChannel, UserStore, RelationshipStore, true);
                 let str = "";
                 if (null != channel) {
-                  str = tmp5(6022).computeChannelName(channel, UserStore, RelationshipStore);
-                  const tmp5Result4 = tmp5(6022);
+                  str = tmp5(6023).computeChannelName(channel, UserStore, RelationshipStore);
+                  const tmp5Result4 = tmp5(6023);
                 }
                 obj7.categoryName = str;
                 obj3.body = intl4.format(tmp5(1114).t["iKW+jY"], obj7);
@@ -1144,17 +1144,17 @@ class GuildSettingsModalChannels extends PureComponent3 {
                               const _setTimeout = setTimeout;
                               unmounted.failureToastTimer = setTimeout(showToast, 1500);
                             }
-                            tmp2Result = applyArgumentsResult(5908);
+                            tmp2Result = applyArgumentsResult(5909);
                           }
                           obj = applyArgumentsResult(1383);
                           let obj2 = { text: null, variant: "critical" };
                           let intl = applyArgumentsResult(1114).intl;
                           const obj4 = { name: null };
                           let obj3 = ToastActionCreatorsDefault;
-                          obj4.name = applyArgumentsResult(6022).computeChannelName(closure_1_0, UserStore, RelationshipStore);
+                          obj4.name = applyArgumentsResult(6023).computeChannelName(closure_1_0, UserStore, RelationshipStore);
                           obj2.text = intl.formatToPlainString(_modDef5109["bH+Fhl"], obj4);
                           obj3.open("CHANNEL_REORDER_FAILED", obj2);
-                          const tmp2Result2 = applyArgumentsResult(6022);
+                          const tmp2Result2 = applyArgumentsResult(6023);
                         }
                       });
                       const batchChannelUpdateResult = GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found);
@@ -1169,7 +1169,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                 AlertActionCreatorsDefault.show(obj3);
               }
             }
-            obj2 = applyArgumentsResult(5601);
+            obj2 = applyArgumentsResult(5602);
           }
         }
       }

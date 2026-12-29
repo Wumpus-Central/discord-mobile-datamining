@@ -33,7 +33,7 @@ function openStageChannel(channel) {
   }
 }
 const setIsOnStartStageScreen = fn(8183).setIsOnStartStageScreen;
-const StageChannelsConstants = fn(6242);
+const StageChannelsConstants = fn(6243);
 ({
   START_STAGE_CHANNEL_EVENT_SHEET_KEY: hasOwnProperty,
   STAGE_BLOCKED_USERS_SHEET_KEY: closure_6,
@@ -61,7 +61,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
   });
 }
 export function openEndStageModal(channel) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15513, dependencyMap.paths), React5, { channel });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15565, dependencyMap.paths), React5, { channel });
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

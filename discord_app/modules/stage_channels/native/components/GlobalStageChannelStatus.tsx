@@ -48,7 +48,7 @@ class StageChannelRaiseHandAck {
             } else {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
-                  const obj5 = { entryPoint: tmp3(6062).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
+                  const obj5 = { entryPoint: tmp3(6063).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
                   const result = v2(8210).showAgeVerificationGetStartedModal(obj5);
                   const obj4 = v2(8210);
                 } else {
@@ -59,7 +59,7 @@ class StageChannelRaiseHandAck {
                   const obj6 = { value: tmp3(8186).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
-                obj9 = tmp3(6248);
+                obj9 = tmp3(6249);
               }
               c4 = 3;
             }
@@ -349,7 +349,7 @@ export default function GlobalStageChannelStatus(arg0) {
           const obj5 = {
             style: activeSpeakerIcon,
             size: tmp8(1189).Icon.Sizes.REFRESH_SMALL_16,
-            source: tmp8(6920).getChannelIconWithGuild(channel, guild),
+            source: tmp8(6921).getChannelIconWithGuild(channel, guild),
           };
           items2[1] = closure_10(tmp8(1189).Icon, obj5);
           let tmp13Result = "" !== str2;
@@ -389,7 +389,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2[2] = closure_11(tmp8(1189).LegacyText, obj8);
           obj3.children = items2;
           tmp13Result2 = closure_11(View, obj3);
-          const tmp8Result2 = tmp8(6920);
+          const tmp8Result2 = tmp8(6921);
         }
         return tmp13Result2;
       }

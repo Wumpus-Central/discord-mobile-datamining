@@ -39,9 +39,9 @@ function ConjureContentItem(showSkeletons) {
   c8 = undefined;
   const tmp = c8();
   let obj = dependencyMap;
-  closure_5 = fields(15464).useEmojiOverflowStyle("body-sm/normal");
-  let obj2 = fields(15464);
-  closure_6 = fields(15464).useEmojiOverflowStyle("body-xs/normal");
+  closure_5 = fields(15518).useEmojiOverflowStyle("body-sm/normal");
+  let obj2 = fields(15518);
+  closure_6 = fields(15518).useEmojiOverflowStyle("body-xs/normal");
   items = [fields(11090).ResolvedValueType.STRING];
   let iter = resolveFieldValue(fields.url, items);
   value = undefined;
@@ -348,11 +348,11 @@ function ConjureContentItem(showSkeletons) {
     obj15.uri = fieldValue;
     obj.source = obj15;
     obj.style = singleThumbnail;
-    let tmp11 = closure_5(resolveFieldValue(6121), obj);
-    const tmp19 = resolveFieldValue(6121);
+    let tmp11 = closure_5(resolveFieldValue(6122), obj);
+    const tmp19 = resolveFieldValue(6122);
   } else if (showSkeletons) {
     const obj16 = { style: singleThumbnail };
-    tmp11 = closure_5(tmp2(15465).ImageSkeleton, obj16);
+    tmp11 = closure_5(tmp2(15519).ImageSkeleton, obj16);
   } else if (tmp10) {
     const obj17 = { style: tmp.gridThumbnailSpacer };
     tmp11 = closure_5(showSkeletons, obj17);

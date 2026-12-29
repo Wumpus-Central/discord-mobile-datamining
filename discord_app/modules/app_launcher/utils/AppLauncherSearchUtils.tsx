@@ -141,9 +141,9 @@ const ApplicationCommandIndexStore = fn(10168);
   useContextIndexState: closure_9,
   useUserIndexState: closure_10,
 } = ApplicationCommandIndexStore);
-const FetchState = fn(13533).FetchState;
-const BuiltInSectionId = fn(6895).BuiltInSectionId;
-const COMMAND_SENTINEL = fn(6896).COMMAND_SENTINEL;
+const FetchState = fn(13602).FetchState;
+const BuiltInSectionId = fn(6896).BuiltInSectionId;
+const COMMAND_SENTINEL = fn(6897).COMMAND_SENTINEL;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherSearchUtils.tsx");
 

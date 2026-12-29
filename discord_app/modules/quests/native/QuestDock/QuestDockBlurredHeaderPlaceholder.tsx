@@ -1,18 +1,18 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockBlurredHeaderPlaceholder.tsx
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import thumbHashToRGBA from "../../../../../_runtime/17806_thumbHashToRGBA.js";
+import thumbHashToRGBA from "../../../../../_runtime/17820_thumbHashToRGBA.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
-const QuestDockConstants = fn(17688);
+const QuestDockConstants = fn(12154);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const EXPANDED = fn(6271).QuestDockMode.EXPANDED;
+const EXPANDED = fn(6272).QuestDockMode.EXPANDED;
 const createStyles = fn(5398);
 let obj = { imageContainer: null, overlay: null };
 let obj3 = {};

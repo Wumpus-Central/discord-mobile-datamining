@@ -30,25 +30,84 @@ function isEntrypointVisible(isRolloutForced, arg1) {
   }
   return isInstalled;
 }
-let closure_7 = async function _getIsPhoenixEntrypointVisible() {
-  closure_3 = tmp2;
-  closure_131_0 = closure_0;
-  let flag = closure_1;
-  if (closure_1 === undefined) {
-    flag = false;
+let closure_7 = async function _getIsPhoenixEntrypointVisible(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_4 = tmp5;
+          closure_3 = tmp2;
+          closure_131_1 = undefined;
+          closure_131_0 = closure_0;
+          let flag = closure_1;
+          if (closure_1 === undefined) {
+            flag = false;
+          }
+          closure_131_1 = flag;
+          closure_131_2 = undefined;
+          c5 = 1;
+          c6 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          const obj6 = { isStaffOrDeveloper: closure_132_4.isDeveloper };
+          c5 = 2;
+          c6 = 1;
+          const obj7 = { value: closure_132_0(closure_132_2[3]).getPhoenixInstallState(), done: false };
+          return obj7;
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c6 = 3;
+        const obj8 = { value, done: true };
+        return obj8;
+      } else {
+        const merged = Object.assign(value);
+        closure_131_2 = obj6;
+        const obj10 = { location: closure_131_0 };
+        const obj11 = { autoTrackExposure: closure_132_5(closure_131_1, closure_131_2) };
+        c6 = 3;
+        const obj = {
+          value: closure_132_6(closure_131_2, closure_132_1(closure_132_2[4]).getConfig(obj10, obj11).enabled),
+          done: true,
+        };
+        return obj;
+      }
+    } catch (tmp11) {
+      c6 = tmp;
+      throw tmp11;
+    }
   }
-  closure_131_1 = flag;
-  await "formatToPlainString";
-  await closure_132_0(closure_132_2[3]).getPhoenixInstallState();
-  const merged = Object.assign(value);
-  closure_131_2 = { isStaffOrDeveloper: closure_132_4.isDeveloper };
-  return closure_132_6(
-    closure_131_2,
-    closure_132_1(closure_132_2[4]).getConfig(
-      { location: closure_131_0 },
-      { autoTrackExposure: closure_132_5(closure_131_1, closure_131_2) },
-    ).enabled,
-  );
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixEntrypoint.tsx");

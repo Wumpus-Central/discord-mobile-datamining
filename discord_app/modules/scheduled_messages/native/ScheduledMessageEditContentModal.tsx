@@ -104,8 +104,8 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             return obj;
           } else {
             if (value) {
-              v1(5973).pop();
-              const arr = v1(5973);
+              v1(5974).pop();
+              const arr = v1(5974);
             }
             dependencyMap = 3;
             return { value: "JSON", done: null };

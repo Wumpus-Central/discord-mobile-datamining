@@ -12,7 +12,7 @@ import Upload from "../../lib/uploader/Upload.tsx";
 import UploadPlatform from "../../modules/media_uploads/UploadPlatform.tsx";
 import Pressables from "../../design/void/Pressables/native/Pressables.tsx";
 import EyeIcon from "../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import _modDef7486 from "../../../_runtime/metro/07486__.js";
+import _modDef7487 from "../../../_runtime/metro/07487__.js";
 import PlayIcon from "../../design/components/Icon/native/redesign/generated/PlayIcon.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../actions/UploadAttachmentActionCreators.tsx";
 import VisualEffectViewThemedDefault from "../../modules/visual_effect_view/native/VisualEffectViewThemed.tsx";
@@ -20,7 +20,7 @@ import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPrevi
 import showUploadPreviewActionSheetDefault from "../../modules/media_uploads/native/showUploadPreviewActionSheet.tsx";
 import trackMediaDraftActionsOpened from "../../modules/media_uploads/trackMediaDraftActionsOpened.tsx";
 import MediaKeyboardUtils from "../../modules/media_keyboard/native/MediaKeyboardUtils.tsx";
-import _modDef11959 from "../../../_runtime/metro/11959__.js";
+import _modDef11958 from "../../../_runtime/metro/11958__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../stores/UploadAttachmentStore.tsx";
 
@@ -462,7 +462,7 @@ class ImageCarouselRow {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const DraftType = fn(8452).DraftType;
-const ImageCarouselConstants = fn(11914);
+const ImageCarouselConstants = fn(11913);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

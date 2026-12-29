@@ -200,8 +200,8 @@ function findNearestUnreadItem(c0, c1, headerHeight, youBarTotalHeight) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const getScaledChannelRowHeight = fn(5962).getScaledChannelRowHeight;
-const UnreadSetting = fn(6266).UnreadSetting;
+const getScaledChannelRowHeight = fn(5963).getScaledChannelRowHeight;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5398);

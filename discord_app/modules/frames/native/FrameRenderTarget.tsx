@@ -30,9 +30,10 @@ export default function FrameRenderTarget(frameId) {
   const portraitSafeAreasConfig = presentation.portraitSafeAreasConfig;
   let webViewKey = portraitSafeAreasConfig;
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
-  items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig];
-  const memo = noop.useMemo(
-    () => ({ layoutMode, portraitSafeAreasConfig: webViewKey, landscapeSafeAreasConfig }),
+  const allowBackgroundAudio = presentation.allowBackgroundAudio;
+  items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig, allowBackgroundAudio];
+  const memo = allowBackgroundAudio.useMemo(
+    () => ({ layoutMode, portraitSafeAreasConfig: webViewKey, landscapeSafeAreasConfig, allowBackgroundAudio }),
     items,
   );
   const tmp4 = webViewKey(landscapeSafeAreasConfig[4])(frameId, frameId.level, memo);

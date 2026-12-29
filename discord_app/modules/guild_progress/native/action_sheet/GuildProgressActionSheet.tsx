@@ -41,7 +41,7 @@ class GuildProgressHeader {
   }
 }
 const View = fn(17).View;
-const GuildProgressConstants = fn(13915);
+const GuildProgressConstants = fn(13983);
 ({ AnalyticsSetupTypes: closure_8, AnalyticsActions: closure_9 } = GuildProgressConstants);
 const Constants = fn(1071);
 ({
@@ -96,12 +96,12 @@ export default function GuildProgressActionSheet(guild) {
             let base64;
             tmp5(9448).init(View);
             const obj6 = tmp5(9448);
-            tmp2(13921).hideActionSheet(id.id);
-            const obj7 = tmp2(13921);
+            tmp2(13989).hideActionSheet(id.id);
+            const obj7 = tmp2(13989);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(6746).openImagePicker(obj4), done: false };
+            const obj5 = { value: tmp5(6747).openImagePicker(obj4), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {

@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/background_frames/conjureBackgroundFrameRules.tsx
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import conjurePreviewSurface from "../preview/conjurePreviewSurface.tsx";
-import frameRunsInBackgroundDefault from "../../frames/frameRunsInBackground.tsx";
 import validateConjureAppFrame from "../../rpc/helpers/validateConjureAppFrame.tsx";
+import frameRunsInBackgroundDefault from "../../frames/frameRunsInBackground.tsx";
 import EmbeddedActivitiesStore from "../../activities/EmbeddedActivitiesStore.tsx";
 import FramesStore from "../../frames/FramesStore.tsx";
 import UnsyncedUserSettingsStore from "../../user_settings/UnsyncedUserSettingsStore.tsx";

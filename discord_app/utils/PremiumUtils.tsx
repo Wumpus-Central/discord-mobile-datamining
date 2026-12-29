@@ -76,13 +76,13 @@ function getPrice(planId) {
     tmp2 = null != currency && null != contextPlanPrices[planId] && contextPlanPrices[planId].currency !== currency;
   }
   if (null != SubscriptionPlanStore.get(planId)) {
-    let str2 = constants3.DEFAULT;
+    let str3 = constants3.DEFAULT;
     if (flag2) {
-      str2 = constants3.GIFT;
+      str3 = constants3.GIFT;
     } else if (flag) {
-      str2 = constants3.PREMIUM_TIER_1;
+      str3 = constants3.PREMIUM_TIER_1;
     }
-    const obj5 = { paymentSourceId, purchaseType: str2, currency };
+    const obj5 = { paymentSourceId, purchaseType: str3, currency };
     ({ paymentSourceId: paymentSourceId2, purchaseType, currency: currency2 } = obj5);
     const obj6 = { paymentSourceId: paymentSourceId2, purchaseType };
     const arr = experimentalGetPrices(planId, obj6);
@@ -104,7 +104,7 @@ function getPrice(planId) {
         if (null != paymentSourceId2) {
           const obj7 = { purchaseType };
           found1 = experimentalGetPrices(planId, obj7).find((currency) => currency.currency === currency.toLowerCase());
-          const tmp10Result = experimentalGetPrices(planId, obj7);
+          const tmp15Result = experimentalGetPrices(planId, obj7);
         }
         found = found1;
       }
@@ -113,13 +113,13 @@ function getPrice(planId) {
       first = arr[0];
     }
     if (null == first) {
-      const _Error = Error;
+      const _Error2 = Error;
       const error = new Error("Couldn't find price");
       if (flag3) {
         const obj8 = { extra: null, tags: null };
         const obj9 = { paymentSourceId };
         obj8.extra = obj9;
-        const obj11 = { purchaseType: str2.toString(), planId, currency: null };
+        const obj11 = { purchaseType: str3.toString(), planId, currency: null };
         if (currency == null) {
           currency = "unknown";
         }
@@ -132,16 +132,16 @@ function getPrice(planId) {
       return first;
     }
   } else {
-    const _Error2 = Error;
+    const _Error = Error;
     const error1 = new Error("Plan not found");
     if (flag3) {
       const obj12 = { planId, currency: null };
-      let str = currency;
+      let str2 = currency;
       if (currency == null) {
-        str = "unknown";
+        str2 = "unknown";
       }
       const obj13 = { tags: null, extra: null };
-      obj12.currency = str;
+      obj12.currency = str2;
       obj13.tags = obj12;
       const obj23 = {};
       const merged = Object.assign(obj);
@@ -2431,35 +2431,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(12650).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(12650).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(12650).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(12650).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(12650).canUploadLargeFiles,
-  canUseBadges: fn(12650).canUseBadges,
-  canUseHighVideoUploadQuality: fn(12650).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(12650).canEditDiscriminator,
-  hasBoostDiscount: fn(12650).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(12650).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(12650).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(12650).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(12650).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(12650).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(12650).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(12650).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(12650).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(12650).canUseClientThemes,
-  canStreamQuality: fn(12650).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(12650).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(12650).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(12650).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(12650).canUseCustomBackgrounds,
-  canUseCollectibles: fn(12650).canUseCollectibles,
-  canUseMonthlyOrbs: fn(12650).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(12650).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(12650).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(12726).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(12726).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(12726).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(12726).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(12726).canUploadLargeFiles,
+  canUseBadges: fn(12726).canUseBadges,
+  canUseHighVideoUploadQuality: fn(12726).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(12726).canEditDiscriminator,
+  hasBoostDiscount: fn(12726).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(12726).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(12726).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(12726).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(12726).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(12726).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(12726).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(12726).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(12726).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(12726).canUseClientThemes,
+  canStreamQuality: fn(12726).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(12726).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(12726).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(12726).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(12726).canUseCustomBackgrounds,
+  canUseCollectibles: fn(12726).canUseCollectibles,
+  canUseMonthlyOrbs: fn(12726).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(12726).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(12726).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(12650).StreamQuality,
+  StreamQuality: fn(12726).StreamQuality,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -3462,8 +3462,8 @@ export const isPremiumAtLeast = fn(2117).isPremiumAtLeast;
 export const isPremiumAtMost = fn(2117).isPremiumAtMost;
 export const isPremium = fn(2117).isPremium;
 export const isPremiumExactly = fn(2117).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(12650).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(12650).StreamQuality;
+export const getMaxFileSizeForPremiumType = fn(12726).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(12726).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());

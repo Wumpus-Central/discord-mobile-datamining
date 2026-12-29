@@ -9,10 +9,10 @@ import showUserProfileActionSheetDefault from "../../../user_profile/native/show
 import _modDef8118 from "../../../../../_runtime/metro/08118__.js";
 import RevealProvider from "RevealProvider.tsx";
 import TouchableStreamPreviewDefault from "../../../../components_native/TouchableStreamPreview.tsx";
-import _modDef14984 from "../../../../../_runtime/metro/14984__.js";
-import _modDef14985 from "../../../../../_runtime/metro/14985__.js";
-import _modDef14986 from "../../../../../_runtime/metro/14986__.js";
-import _modDef14987 from "../../../../../_runtime/metro/14987__.js";
+import _modDef15043 from "../../../../../_runtime/metro/15043__.js";
+import _modDef15044 from "../../../../../_runtime/metro/15044__.js";
+import _modDef15045 from "../../../../../_runtime/metro/15045__.js";
+import _modDef15046 from "../../../../../_runtime/metro/15046__.js";
 import ParticipantTitleDefault from "ParticipantTitle.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
@@ -43,17 +43,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14984;
+    let tmp3 = _modDef15043;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14985;
+      tmp3 = _modDef15044;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef8118;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14986;
+      tmp3 = _modDef15045;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14987;
+      tmp3 = _modDef15046;
     }
   }
   let tmp14 = null;
@@ -162,7 +162,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const ChannelCallStore = fn(10122);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5592);
+const CallConstants = fn(5593);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);

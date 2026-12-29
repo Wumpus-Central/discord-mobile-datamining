@@ -1001,8 +1001,8 @@ export function useConjurePublishChanges(id) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "AnalyticEvents",
-          removedBotPermissions: "Apply Balance",
+          previewCoverImage: "JSON",
+          removedBotPermissions: "/assets/design/components/Icon/native/redesign/generated/images",
         };
       }
       return obj;

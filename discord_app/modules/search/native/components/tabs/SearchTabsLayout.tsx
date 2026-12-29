@@ -1,6 +1,6 @@
 // discord_app/modules/search/native/components/tabs/SearchTabsLayout.tsx
 import ComponentDispatchUtils from "../../../../../utils/ComponentDispatchUtils.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/07189_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/07190_LegacyBaseButton.js";
 import SearchPlatformUtilsDefault from "../../SearchPlatformUtils.tsx";
 import SearchUtils from "../../../SearchUtils.tsx";
 import TrackingDefault from "../../tracking/Tracking.tsx";
@@ -315,19 +315,19 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(20062).useAutoSearchGuildChannelTab(
+  const autoSearchGuildChannelTab = searchContext(20087).useAutoSearchGuildChannelTab(
     searchContext,
     !memo.has(constants.GUILD_CHANNELS),
   );
-  const obj3 = searchContext(20062);
-  const autoSearchMembersTab = searchContext(20063).useAutoSearchMembersTab(
+  const obj3 = searchContext(20087);
+  const autoSearchMembersTab = searchContext(20088).useAutoSearchMembersTab(
     searchContext,
     !memo.has(constants.MEMBERS),
   );
-  const obj4 = searchContext(20063);
-  const autoSearchPeopleTab = searchContext(20064).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(20064);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(20065).useAutoTrackSearchTabCountsViewedAnalytics({
+  const obj4 = searchContext(20088);
+  const autoSearchPeopleTab = searchContext(20089).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(20089);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(20090).useAutoTrackSearchTabCountsViewedAnalytics({
     searchContext,
     contextualProperties,
     visibleTabCounts,

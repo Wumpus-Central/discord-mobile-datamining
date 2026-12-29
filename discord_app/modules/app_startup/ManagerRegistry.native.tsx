@@ -295,6 +295,7 @@ obj.CommunicationDisabledManager = {
 };
 obj.ConjureBackgroundFramesManager = {
   actions: ["FRAME_LAUNCH_START"],
+  hasStoreChangeListeners: true,
   inlineRequire() {
     return require("ConjureBackgroundFramesManager").default;
   },

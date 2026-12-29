@@ -101,7 +101,7 @@ let obj = {
                     const obj9 = tmp2(1410);
                   }
                 }
-                const obj10 = item(6228);
+                const obj10 = item(6229);
                 const obj12 = {
                   messageReference: obj7,
                   location: constants2.FORWARDING,
@@ -133,7 +133,7 @@ let obj = {
                   const obj2 = tmp2(9243);
                 }
                 if (!result) {
-                  const obj3 = item(6228);
+                  const obj3 = item(6229);
                   const id = closure_128_0.id;
                   const obj25 = { location: constants2.FORWARDING, flags: closure_128_1 };
                   dependencyMap = 2;

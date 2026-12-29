@@ -186,6 +186,6 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
     orbMultiplierEligibility === multiplier(10056).QuestOrbMultiplierEligibilityType.NITRO ||
     orbMultiplierEligibility === multiplier(10056).QuestOrbMultiplierEligibilityType.UPSELL;
   obj3.children = closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result });
-  obj2.children = closure_8(orbMultiplierEligibility(17768), obj3);
-  return closure_8(multiplier(7818).BottomSheet, obj2);
+  obj2.children = closure_8(orbMultiplierEligibility(17782), obj3);
+  return closure_8(multiplier(7819).BottomSheet, obj2);
 }

@@ -61,19 +61,19 @@ function Integration(integration) {
       };
       const intl2 = tmp(1114).intl;
       obj4.children = intl2.string(tmp(1114).t.fEptJP);
-      tmp12 = closure_15(tmp(5925).Text, obj4);
+      tmp12 = closure_15(tmp(5926).Text, obj4);
     }
     const obj5 = { style: legacyClassComponentStyles.integrationContainer, children: null };
     const obj6 = { style: legacyClassComponentStyles.integrationContainerInternal, children: null };
     const obj7 = {
       guild: integration.guild,
-      size: tmp(6873).GuildIconSizes.SMALL,
+      size: tmp(6874).GuildIconSizes.SMALL,
       style: legacyClassComponentStyles.integrationGuildIcon,
     };
     const items4 = [closure_15(GuildIconDefault, obj7), ,];
     const obj8 = { style: legacyClassComponentStyles.integrationTextRowContainer, children: null };
     const obj9 = { lineClamp: 1, variant: "body-sm/medium", children: integration.guild.name };
-    const items5 = [closure_15(tmp(5925).Text, obj9)];
+    const items5 = [closure_15(tmp(5926).Text, obj9)];
     value = PlatformsDefault.get(integration.type);
     let platformUserUrl;
     if (value != null) {
@@ -83,7 +83,7 @@ function Integration(integration) {
       }
     }
     const obj10 = { lineClamp: 1, variant: "body-xs/medium", color: "text-muted", children: platformUserUrl };
-    items5[1] = closure_15(tmp(5925).Text, obj10);
+    items5[1] = closure_15(tmp(5926).Text, obj10);
     obj8.children = items5;
     items4[1] = closure_16(View, obj8);
     items4[2] = tmp7;
@@ -114,7 +114,7 @@ function Integration(integration) {
       stringResult = string(RXvQQu.XpeFYr);
     }
     obj13.text = stringResult;
-    obj13 = closure_15(tmp(5939).Button, obj13);
+    obj13 = closure_15(tmp(5940).Button, obj13);
     obj11.children = obj13;
     closure_15(View, obj11);
   }
@@ -146,7 +146,7 @@ const Constants = fn(1071);
   HelpdeskArticles: map1,
   Fonts,
 } = Constants);
-const MetadataFields = fn(7859).MetadataFields;
+const MetadataFields = fn(7860).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
 const createStyles = fn(5398);
@@ -604,46 +604,46 @@ prototype["renderMetadata"] = function renderMetadata() {
       metadata = {};
     }
     let stringResult = dependencyMap;
-    const createdAtDate = account(7858).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
+    const createdAtDate = account(7859).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
     const type = account.type;
     if (constants2.REDDIT === type) {
-      let redditMetadataItems = tmp3(12476).generateRedditMetadataItems(metadata);
-      const tmp3Result = tmp3(12476);
+      let redditMetadataItems = tmp3(12552).generateRedditMetadataItems(metadata);
+      const tmp3Result = tmp3(12552);
     } else if (constants2.STEAM === type) {
-      redditMetadataItems = tmp3(12476).generateSteamMetadataItems(metadata);
-      const tmp3Result7 = tmp3(12476);
+      redditMetadataItems = tmp3(12552).generateSteamMetadataItems(metadata);
+      const tmp3Result7 = tmp3(12552);
     } else if (constants2.LETTERBOXD === type) {
-      redditMetadataItems = tmp3(12476).generateLetterboxdMetadataItems(metadata);
-      const tmp3Result8 = tmp3(12476);
+      redditMetadataItems = tmp3(12552).generateLetterboxdMetadataItems(metadata);
+      const tmp3Result8 = tmp3(12552);
     } else {
       if (constants2.BLUESKY !== type) {
         if (constants2.TWITTER !== type) {
           if (constants2.MASTODON !== type) {
             if (constants2.EBAY === type) {
-              redditMetadataItems = tmp3(12476).generateEbayMetadataItems(metadata);
-              const tmp3Result9 = tmp3(12476);
+              redditMetadataItems = tmp3(12552).generateEbayMetadataItems(metadata);
+              const tmp3Result9 = tmp3(12552);
             } else if (constants2.PAYPAL === type) {
-              redditMetadataItems = tmp3(12476).generatePaypalMetadataItems(metadata);
-              const tmp3Result10 = tmp3(12476);
+              redditMetadataItems = tmp3(12552).generatePaypalMetadataItems(metadata);
+              const tmp3Result10 = tmp3(12552);
             } else {
               redditMetadataItems = [];
               if (constants2.TIKTOK === type) {
-                redditMetadataItems = tmp3(12476).generateTikTokMetadataItems(metadata);
-                const tmp3Result11 = tmp3(12476);
+                redditMetadataItems = tmp3(12552).generateTikTokMetadataItems(metadata);
+                const tmp3Result11 = tmp3(12552);
               }
             }
           }
         }
       }
-      redditMetadataItems = tmp3(12476).generateTwitterMetadataItems(metadata);
-      const tmp3Result12 = tmp3(12476);
+      redditMetadataItems = tmp3(12552).generateTwitterMetadataItems(metadata);
+      const tmp3Result12 = tmp3(12552);
     }
     if (null !== createdAtDate) {
       let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
       const intl = tmp3(1114).intl;
       const obj3 = { date: createdAtDate };
       obj.children = intl.format(tmp3(1114).t["9rfonh"], obj3);
-      redditMetadataItems.push(closure_15(tmp3(5925).Text, obj, MetadataFields.CREATED_AT));
+      redditMetadataItems.push(closure_15(tmp3(5926).Text, obj, MetadataFields.CREATED_AT));
     }
     let intl2 = self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed;
     function handleRefresh() {
@@ -655,7 +655,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       });
     }
     if (0 === redditMetadataItems.length) {
-      value = self(7643).get(account.type);
+      value = self(7644).get(account.type);
       let hasMetadata;
       if (value != null) {
         hasMetadata = value.hasMetadata;
@@ -675,11 +675,11 @@ prototype["renderMetadata"] = function renderMetadata() {
         const obj6 = { variant: "body-xs/normal", children: null };
         const intl5 = tmp3(1114).intl;
         obj6.children = intl5.string(tmp3(1114).t.eH16Gn);
-        items1[1] = closure_15(tmp3(5925).Text, obj6);
+        items1[1] = closure_15(tmp3(5926).Text, obj6);
         const obj7 = { style: tmp.rowDivider };
         items1[2] = closure_15(View, obj7);
         let obj8 = { style: tmp.addDetailsButton, children: null };
-        let string = tmp3(5939).Button;
+        let string = tmp3(5940).Button;
         const intl6 = tmp3(1114).intl;
         const string2 = intl6.string;
         let Button = tmp3(1114).t;
@@ -692,14 +692,14 @@ prototype["renderMetadata"] = function renderMetadata() {
         obj8.children = closure_15(string, obj9);
         items1[3] = closure_15(View, obj8);
         const obj10 = { style: tmp.learnMoreButton, children: null };
-        Button = tmp3(5939).Button;
+        Button = tmp3(5940).Button;
         const obj11 = { text: null, variant: "secondary", size: "sm", onPress: null };
         intl2 = tmp3(1114).intl;
         string = intl2.string;
         stringResult = string(tmp3(1114).t["8O0mlf"]);
         obj11.text = stringResult;
         obj11.onPress = function onPress() {
-          const obj = self(6113);
+          const obj = self(6114);
           return obj.openURL(self(2198).getArticleURL(constants.CONNECTION_DETAILS));
         };
         tmp = closure_15(Button, obj11);
@@ -709,12 +709,12 @@ prototype["renderMetadata"] = function renderMetadata() {
         obj4.children = items1;
         closure_16(View, obj4);
       }
-      const obj15 = self(7643);
+      const obj15 = self(7644);
     } else {
       if (self.state.metadataAlreadyRefreshed) {
         let tmp20Result = closure_15(tmp3(9015).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp20Result = closure_15(tmp3(12849).RefreshIcon, { size: "sm" });
+        tmp20Result = closure_15(tmp3(12926).RefreshIcon, { size: "sm" });
       }
       const obj12 = {
         size: "sm",
@@ -736,7 +736,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       obj13.children = items2;
       return closure_16(View, obj13);
     }
-    const obj2 = account(7858);
+    const obj2 = account(7859);
   }
 };
 prototype["renderFriendSyncCheckRow"] = function renderFriendSyncCheckRow() {

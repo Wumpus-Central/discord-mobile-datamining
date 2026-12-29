@@ -615,8 +615,8 @@ export function resumeAppStoreAgeSignalReport() {
     if (tmp6) {
       let result = connection(8249).isAppStoreAgeSignalSupported();
       if (result) {
-        result = tmp3(6065).shouldCollectAppStoreSignal();
-        const tmp3Result = tmp3(6065);
+        result = tmp3(6066).shouldCollectAppStoreSignal();
+        const tmp3Result = tmp3(6066);
       }
       tmp6 = result;
       let obj = connection(8249);

@@ -20,7 +20,7 @@ export function getNoResultsAltSource(theme) {
       return require("../../../../../../../_runtime/metro/09443__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/07590__.js");
+      return require("../../../../../../../_runtime/metro/07591__.js");
     },
   });
 }
@@ -34,7 +34,7 @@ export function useNoResultsAltSource() {
       return require("../../../../../../../_runtime/metro/09443__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/07590__.js");
+      return require("../../../../../../../_runtime/metro/07591__.js");
     },
   });
 }
@@ -48,7 +48,7 @@ export function NoResultsAlt(arg0) {
       return require("../../../../../../../_runtime/metro/09443__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/07590__.js");
+      return require("../../../../../../../_runtime/metro/07591__.js");
     },
   });
   const obj4 = {};
@@ -60,7 +60,7 @@ export function NoResultsAlt(arg0) {
       return require("../../../../../../../_runtime/metro/09443__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/07590__.js");
+      return require("../../../../../../../_runtime/metro/07591__.js");
     },
   };
   const merged = Object.assign(arg0);

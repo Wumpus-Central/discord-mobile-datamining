@@ -154,13 +154,13 @@ export default function GuildEventRecurrence(recurrenceId) {
     };
     const obj5 = { isActive, event: stateFromStores, showUserCount: false, showCreator: false, recurrenceId };
     obj4.children = closure_8(tmp2(9461).GuildEventCardHeader, obj5);
-    const items5 = [closure_8(tmp2(7031).PressableOpacity, obj4)];
+    const items5 = [closure_8(tmp2(7032).PressableOpacity, obj4)];
     const obj6 = { style: tmp.actions, children: null };
     if (tmp21Result) {
       const obj7 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: null };
       const intl2 = tmp2(1114).intl;
       obj7.children = intl2.string(tmp2(1114).t.fyBVRm);
-      tmp21Result = closure_8(tmp2(5925).Text, obj7);
+      tmp21Result = closure_8(tmp2(5926).Text, obj7);
     }
     const items6 = [tmp21Result];
     const obj8 = {
@@ -189,7 +189,7 @@ export default function GuildEventRecurrence(recurrenceId) {
     obj8.style = tmp.secondarySmallButton;
     const obj9 = { source: tmp5(9491), size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
     obj8.children = closure_8(tmp2(1189).Icon, obj9);
-    items6[1] = closure_8(tmp2(7031).PressableOpacity, obj8);
+    items6[1] = closure_8(tmp2(7032).PressableOpacity, obj8);
     obj6.children = items6;
     items5[1] = closure_9(stateFromStores1, obj6);
     obj3.children = items5;

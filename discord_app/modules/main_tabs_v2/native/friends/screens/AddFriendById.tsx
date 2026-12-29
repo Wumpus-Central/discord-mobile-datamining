@@ -391,7 +391,7 @@ export default function _default(arg0) {
   obj5.style = items6;
   let intl = sourcePage(1114).intl;
   obj5.children = intl.string(sourcePage(1114).t.Yi6Mpu);
-  const items7 = [closure_9(sourcePage(5925).Text, obj5), ,];
+  const items7 = [closure_9(sourcePage(5926).Text, obj5), ,];
   let obj6 = {
     returnKeyType: "done",
     submitBehavior: "submit",
@@ -408,7 +408,7 @@ export default function _default(arg0) {
     }
   }
   obj6.status = str2;
-  items7[1] = closure_9(sourcePage(7620).TextArea, obj6);
+  items7[1] = closure_9(sourcePage(7621).TextArea, obj6);
   if (first1.status === constants2.ERROR) {
     if (first1.field === constants3.MESSAGE) {
       const obj7 = { errorMessage: first1.message };
@@ -428,14 +428,14 @@ export default function _default(arg0) {
     obj10.disabled = str.trim().length <= 0;
     obj10.onPress = handleSubmitEditing;
     obj10.loading = first1.status === constants2.LOADING;
-    items8[2] = closure_9(sourcePage(5939).Button, obj10);
+    items8[2] = closure_9(sourcePage(5940).Button, obj10);
     obj8.children = items8;
     return closure_10(closure_11, obj8);
   }
   const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: null };
   let intl2 = sourcePage(1114).intl;
   obj11.children = intl2.string(sourcePage(1114).t.UtfQNw);
-  tmp16Result = closure_9(sourcePage(5925).Text, obj11);
+  tmp16Result = closure_9(sourcePage(5926).Text, obj11);
   let obj = { status: constants2.NONE };
   let obj3 = {
     textState,

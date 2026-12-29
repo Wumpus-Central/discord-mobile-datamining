@@ -411,7 +411,7 @@ export function usePremiumPerkCard() {
   const obj22 = { uri: _modDef10617 };
   obj24.termsLink = HelpdeskUtilsDefault.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0);
   obj23.children = intl37.format(tmp(1114).t["9Wv+8h"], obj24);
-  obj21.bodyComponent = closure_9(tmp(5925).Text, obj23);
+  obj21.bodyComponent = closure_9(tmp(5926).Text, obj23);
   obj4.xboxGamePass = obj21;
   return obj4;
 }

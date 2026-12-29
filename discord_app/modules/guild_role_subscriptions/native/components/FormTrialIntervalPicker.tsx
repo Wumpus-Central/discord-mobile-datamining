@@ -26,10 +26,10 @@ export default function FormTrialIntervalPicker(interval) {
     const intl3 = tmp2(1114).intl;
     let stringResult = intl3.string(tmp2(1114).t.WZG1BU);
   } else {
-    stringResult = tmp2(17860).formatPlanIntervalDuration(interval);
-    const tmp2Result = tmp2(17860);
+    stringResult = tmp2(17874).formatPlanIntervalDuration(interval);
+    const tmp2Result = tmp2(17874);
   }
-  obj.trailing = jsx(interval(7022).TableRow.TrailingText, { text: stringResult });
+  obj.trailing = jsx(interval(7023).TableRow.TrailingText, { text: stringResult });
   obj.onPress = function handleSelectTrialInterval() {
     const obj2 = { title: null, items: null, onItemSelect: null, selectedItem: null, hasIcons: false };
     const obj = ActionSheetActionCreatorsDefault;
@@ -51,7 +51,7 @@ export default function FormTrialIntervalPicker(interval) {
     const tmp = asyncRequireImpl(9375, dependencyMap.paths);
   };
   obj.disabled = interval.disabled;
-  return jsx(interval(7022).TableRow, {
+  return jsx(interval(7023).TableRow, {
     label: null,
     subLabel: null,
     trailing: null,

@@ -14,7 +14,7 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
   ({ user, guildId } = disabled);
   const id = user.id;
   let obj = id(9001)(id, guildId);
-  const tmp3 = id(7834);
+  const tmp3 = id(7835);
   items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [guildId, id];
   const stateFromStoresObject = guildId(504).useStateFromStoresObject(
@@ -53,29 +53,29 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const bannerAccessibleValue = guildId(17070).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
+    const bannerAccessibleValue = guildId(17118).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = {
       user,
       guildId,
-      analyticsLocations: tmp3(id(7861).EDIT_BANNER).analyticsLocations,
+      analyticsLocations: tmp3(id(7862).EDIT_BANNER).analyticsLocations,
       showRemoveBanner: null,
     };
-    const tmp4Result = guildId(17070);
-    const tmpResult = tmp(17022);
+    const tmp4Result = guildId(17118);
+    const tmpResult = tmp(17070);
     obj3.showRemoveBanner = guildId(8910).showRemoveBanner(pendingBanner, currentProfileBanner);
     const tmp4Result2 = guildId(8910);
     const obj4 = {
       displayProfile: obj,
       bannerChange: pendingBanner,
-      bannerColor: id(17079)(user, obj, guildId).bannerColor,
+      bannerColor: id(17127)(user, obj, guildId).bannerColor,
       accessibilityValue: bannerAccessibleValue,
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,
     };
-    return jsx(tmp(17080), {
+    return jsx(tmp(17128), {
       displayProfile: obj,
       bannerChange: pendingBanner,
-      bannerColor: id(17079)(user, obj, guildId).bannerColor,
+      bannerColor: id(17127)(user, obj, guildId).bannerColor,
       accessibilityValue: bannerAccessibleValue,
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,

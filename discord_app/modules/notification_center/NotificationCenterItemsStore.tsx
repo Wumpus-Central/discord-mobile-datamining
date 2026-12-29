@@ -201,7 +201,7 @@ function handleRelationshipAddOrUpdate(relationship) {
   }
   tmp14 = type === RelationshipTypes.BLOCKED || userIgnored;
 }
-const isGuildEventEnded = fn(6036).isGuildEventEnded;
+const isGuildEventEnded = fn(6037).isGuildEventEnded;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 let obj = {
   loading: false,
@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: 2365,
-  notifCenterTabFocused: 2366,
+  notifCenterActive: "field_hockey",
+  notifCenterTabFocused: "lacrosse",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 2365,
-      notifCenterTabFocused: 2366,
+      notifCenterActive: "field_hockey",
+      notifCenterTabFocused: "lacrosse",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 2365,
-      notifCenterTabFocused: 2366,
+      notifCenterActive: "field_hockey",
+      notifCenterTabFocused: "lacrosse",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 2365,
-      notifCenterTabFocused: 2366,
+      notifCenterActive: "field_hockey",
+      notifCenterTabFocused: "lacrosse",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

@@ -60,6 +60,39 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
     }
   });
 }
+export function dismissChannelSecondaryViewChat(id) {
+  const rootNavigationRef = require("RootNavigationRef").getRootNavigationRef();
+  _require = id;
+  const obj = require("RootNavigationRef");
+  const tmp = _require;
+  const rootNavigationRef1 = require("RootNavigationRef").getRootNavigationRef();
+  let num = -1;
+  if (null != rootNavigationRef1) {
+    num = -1;
+    if (rootNavigationRef1.isReady()) {
+      const routes = rootNavigationRef1.getRootState().routes;
+      num = routes.findIndex((item) => {
+        const result = handleFrameDeepLinkQueued(dependencyMap[3]).coerceChannelSecondaryViewChatRoute(item);
+        channelId = undefined;
+        if (result != null) {
+          channelId = result.params.channelId;
+        }
+        return channelId === closure_0;
+      });
+    }
+  }
+  if (null != rootNavigationRef) {
+    if (-1 !== num) {
+      const rootState = rootNavigationRef.getRootState();
+      const obj2 = {};
+      const StackActions = tmp(1510).StackActions;
+      const merged = Object.assign(StackActions.pop(rootState.routes.length - num));
+      obj2.target = rootState.key;
+      rootNavigationRef.dispatch(obj2);
+    }
+  }
+  const obj3 = require("RootNavigationRef");
+}
 export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   closure_0 = channelId;
   items = [channelId];

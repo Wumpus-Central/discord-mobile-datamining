@@ -76,7 +76,7 @@ function ViewPicker(label) {
     str = "text-feedback-critical";
   }
   const items1 = [
-    label(label(5925).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
+    label(label(5926).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
     label(label(10251).ContextMenu, {
       items: memo,
       title: label,

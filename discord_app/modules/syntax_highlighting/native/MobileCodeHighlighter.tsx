@@ -546,7 +546,7 @@ export function highlightMobileCodeAsync() {
 export function highlightMessageCodeBlocks(content) {
   if (obj.hasCodeHighlighter()) {
     c1 = false;
-    enabled(7016).walkAst(content, (type) => {
+    enabled(7017).walkAst(content, (type) => {
       if ("codeBlock" === type.type) {
         if (typeof type.content === "string") {
           if (typeof type.lang === "string") {

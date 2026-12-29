@@ -16,13 +16,13 @@ function closeModal() {
 function PlaintextFilePreviewContent(wordWrap) {
   ({ url, fileName, renderMarkdown } = wordWrap);
   const tmp = closure_11();
-  const downloadedFile = fileContents(12619).useDownloadedFile(url, undefined);
+  const downloadedFile = fileContents(12695).useDownloadedFile(url, undefined);
   ({ fileContents, hadError } = downloadedFile);
   let tmp5 = !renderMarkdown;
   if (!renderMarkdown) {
     tmp5 = !hadError;
   }
-  const obj = fileContents(12619);
+  const obj = fileContents(12695);
   const parts = fileName.split(".");
   let tmp7 = null;
   const tmp2Result = fileContents(8748);
@@ -108,13 +108,13 @@ function PlaintextFilePreviewContent(wordWrap) {
     let obj3 = { variant: "body-md/normal", color: "text-muted", children: null };
     const intl = fileContents(1114).intl;
     obj3.children = intl.string(fileContents(1114).t.fEptJP);
-    obj2.children = closure_8(fileContents(5925).Text, obj3);
+    obj2.children = closure_8(fileContents(5926).Text, obj3);
     return closure_8(closure_7, obj2);
   } else if (null == fileContents) {
-    const obj4 = { style: tmp.loadingContainer, children: closure_8(fileContents(6867).ActivityIndicator, {}) };
+    const obj4 = { style: tmp.loadingContainer, children: closure_8(fileContents(6868).ActivityIndicator, {}) };
     return closure_8(closure_7, obj4);
   } else {
-    const bytesLeftNotice = fileContents(12619).getBytesLeftNotice(downloadedFile.bytesLeft);
+    const bytesLeftNotice = fileContents(12695).getBytesLeftNotice(downloadedFile.bytesLeft);
     const obj5 = {
       variant: "body-sm/normal",
       color: "text-default",
@@ -125,7 +125,7 @@ function PlaintextFilePreviewContent(wordWrap) {
     let tmp14 = fileContents;
     if (null != spans) {
       const obj6 = { text: fileContents, spans, maxRuns: 8192 };
-      tmp14 = closure_8(fileContents(12620).HighlightedCodeText, obj6);
+      tmp14 = closure_8(fileContents(12696).HighlightedCodeText, obj6);
     }
     const items1 = [tmp14];
     let combined = null;
@@ -135,7 +135,7 @@ function PlaintextFilePreviewContent(wordWrap) {
     }
     items1[1] = combined;
     obj5.children = items1;
-    const tmp28Result = closure_9(fileContents(5925).Text, obj5);
+    const tmp28Result = closure_9(fileContents(5926).Text, obj5);
     if (wordWrap.wordWrap) {
       const obj8 = { style: null, contentContainerStyle: null, children: null };
       ({ scroller: obj7.style, scrollerContent: obj7.contentContainerStyle } = tmp);
@@ -153,9 +153,9 @@ function PlaintextFilePreviewContent(wordWrap) {
       const obj13 = { style: null, contentContainerStyle: null, children: null };
       ({ scroller: obj9.style, scrollerContent: obj9.contentContainerStyle } = tmp);
       const obj14 = { text: fileContents, notice: bytesLeftNotice };
-      obj13.children = closure_8(linearHighlightLanguage(12622), obj14);
+      obj13.children = closure_8(linearHighlightLanguage(12698), obj14);
       obj12.children = closure_8(closure_6, obj13);
-      tmp18Result2 = closure_8(fileContents(12621).ErrorBoundary, obj12, url);
+      tmp18Result2 = closure_8(fileContents(12697).ErrorBoundary, obj12, url);
     }
     return tmp18Result2;
   }
@@ -194,7 +194,7 @@ export default function PlaintextFilePreviewModal(url) {
   const tmp = closure_11();
   dependencyMap = tmp;
   [first, _slicedToArray] = hasItem.useState(true);
-  const MARKDOWN_LANGUAGES = url(12630).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12706).MARKDOWN_LANGUAGES;
   const parts = str.split(".");
   hasItem = MARKDOWN_LANGUAGES.has(parts.slice(-1)[0]);
   const tmp7 = _slicedToArray(hasItem.useState(true), 2);
@@ -286,5 +286,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj[constants.PREVIEW] = obj2;
     return obj;
   }, items1);
-  return memo(url(12631).Modal, { screens: memo1, initialRouteName: constants.PREVIEW });
+  return memo(url(12707).Modal, { screens: memo1, initialRouteName: constants.PREVIEW });
 }

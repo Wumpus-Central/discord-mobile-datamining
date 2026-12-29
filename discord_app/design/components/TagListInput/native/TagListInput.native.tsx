@@ -4,9 +4,9 @@ import util from "../../../../intl/index.native.tsx";
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import Text_Text from "../../Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import useInitialValueDefault from "../../../../hooks/useInitialValue.tsx";
-import _modDef7090 from "../../../../../_runtime/metro/07090__.js";
+import _modDef7091 from "../../../../../_runtime/metro/07091__.js";
 import useBottomSheetKeyboardHandlingDefault from "../../Sheet/native/useBottomSheetKeyboardHandling.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -313,7 +313,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
     }
   }, items3);
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp2(7161).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp2(7162).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = onChangeText;
   }
@@ -400,7 +400,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
       obj2.children = items2;
       obj.maskElement = React6(hasOwnProperty, obj2);
       obj.children = children;
-      tmp = React5(_modDef7090, obj);
+      tmp = React5(_modDef7091, obj);
     }
     return tmp;
   }, items7);
@@ -638,7 +638,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
   const obj13 = { size: "sm", disabled, isFocused, children: null };
   if (null == icon) {
     const obj14 = { style: tmp.iconLeft, size: "xs", color: "interactive-text-default" };
-    icon = tmp46(tmp2(7587).MagnifyingGlassIcon, obj14);
+    icon = tmp46(tmp2(7588).MagnifyingGlassIcon, obj14);
   }
   const items14 = [icon, obj6.wrap(c8(BottomSheetScrollView, obj7))];
   if (null == footer) {

@@ -64,7 +64,7 @@ export default function ConjureAppProfile(arg0) {
   if (hasFullDescription === undefined) {
     hasFullDescription = false;
   }
-  ({ actions, footer } = arg0);
+  ({ originalCreator, actions, footer } = arg0);
   const tmp = closure_7();
   let str2;
   if (application.description != null) {
@@ -108,7 +108,7 @@ export default function ConjureAppProfile(arg0) {
     React4(ConjureSharedProjectTypeTagsDefault, { types }),
   ];
   obj9.children = items4;
-  const items5 = [hasOwnProperty(View, obj9)];
+  const items5 = [hasOwnProperty(View, obj9), ,];
   let tmp10Result = null;
   if ("" !== str2) {
     const obj11 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 3, children: str2 };
@@ -116,6 +116,7 @@ export default function ConjureAppProfile(arg0) {
   }
   const obj12 = { children: null };
   items5[1] = tmp10Result;
+  items5[2] = originalCreator;
   obj8.children = items5;
   items3[1] = hasOwnProperty(Stack_Stack.Stack, obj8);
   items3[2] = actions;

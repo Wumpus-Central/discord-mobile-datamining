@@ -82,7 +82,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         )
       ) {
         let obj = {
-          type: tmp4(13945).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(14013).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -105,7 +105,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         )
       ) {
         const obj2 = {
-          type: tmp4(13945).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(14013).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -118,7 +118,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         };
         tmp6 = obj2;
       }
-      tmp4Result2 = tmp4(13944);
+      tmp4Result2 = tmp4(14012);
     }
     obj = tmp6;
   }
@@ -200,7 +200,7 @@ function useGuildPowerupsNotificationIndicator(guildId, stateFromStores1, lastBo
   items1[5] = entitlements;
   return noop.useMemo(() => {
     if (null == closure_1) {
-      return { indicator: "formatToPlainString", showUnread: null };
+      return { indicator: "formatToPlainString", showUnread: true };
     } else {
       const _Object = Object;
       items = [];
@@ -249,7 +249,7 @@ function useGuildPowerupsNotificationIndicator(guildId, stateFromStores1, lastBo
               let obj3 = obj;
             }
           }
-          obj3 = { indicator: "formatToPlainString", showUnread: null };
+          obj3 = { indicator: "formatToPlainString", showUnread: true };
         }
         return obj3;
       }
@@ -501,7 +501,7 @@ export function maybeGetLevelUnlockedPopoutDCF(arg0, arg1) {
         }
         if (null != tmp6) {
           const obj = {
-            type: tmp(13945).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
+            type: tmp(14013).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
             powerup: tmp6,
             markAsDismissed(AUTO_DISMISS) {
               const result = closure_0(closure_2[10]).markContentAsDismissed(closure_2, closure_0, true, AUTO_DISMISS);
@@ -510,7 +510,7 @@ export function maybeGetLevelUnlockedPopoutDCF(arg0, arg1) {
           return obj;
         }
       }
-      tmpResult = tmp(13944);
+      tmpResult = tmp(14012);
     }
   }
 }

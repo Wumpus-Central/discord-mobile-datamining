@@ -159,7 +159,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
     }
   }
 };
-const FetchState = fn(7987).FetchState;
+const FetchState = fn(7988).FetchState;
 const conjureServerWidgetUpsellDismissals = "conjureServerWidgetUpsellDismissals";
 let closure_14 = [];
 const size = fn(2);
@@ -418,7 +418,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
   const applicationId = widget.applicationId;
   _require = applicationId;
   const getOrFetchApplication = require("useGetOrFetchApplications").useGetOrFetchApplication(applicationId);
-  const tmp5 = dismiss(15475)(userId, applicationId);
+  const tmp5 = dismiss(15529)(userId, applicationId);
   _require = tmp5;
   items = [tmp5];
   const memo = noop.useMemo(() => {
@@ -529,8 +529,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(12368).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15475)(userId, applicationId);
+  const messageAuthorUser = tmp(12444).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15529)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

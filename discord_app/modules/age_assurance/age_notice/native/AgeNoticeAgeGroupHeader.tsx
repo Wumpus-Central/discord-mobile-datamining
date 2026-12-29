@@ -33,14 +33,14 @@ function AccountStatusNotice(arg0) {
       const obj3 = { style: tmp.notice, children: null };
       const obj4 = {
         style: tmp.noticeIcon,
-        children: closure_8(tmp2(6138).CircleInformationIcon, { size: "xs", color: "text-link" }),
+        children: closure_8(tmp2(6139).CircleInformationIcon, { size: "xs", color: "text-link" }),
       };
       items = [closure_8(View, obj4), ,];
       const obj5 = { style: tmp.noticeBody, variant: "body-sm/normal", color: "text-default", children: null };
       const intl = tmp2(1114).intl;
       obj6 = { handleOnBlogHook: handleOpenBlog };
       obj5.children = intl.format(obj6[arg0.ageGroup], obj6);
-      items[1] = closure_8(tmp2(5925).Text, obj5);
+      items[1] = closure_8(tmp2(5926).Text, obj5);
       obj7 = {
         style: tmp.noticeDismiss,
         activeOpacity: 0.5,
@@ -53,8 +53,8 @@ function AccountStatusNotice(arg0) {
       const intl2 = tmp2(1114).intl;
       obj7.accessibilityLabel = intl2.string(tmp2(1114).t.WAI6xu);
       obj7.onPress = tmp7;
-      obj7.children = closure_8(tmp2(7106).XSmallIcon, { size: "sm", color: "icon-strong" });
-      items[2] = closure_8(tmp2(7031).PressableOpacity, obj7);
+      obj7.children = closure_8(tmp2(7107).XSmallIcon, { size: "sm", color: "icon-strong" });
+      items[2] = closure_8(tmp2(7032).PressableOpacity, obj7);
       obj3.children = items;
       tmp8 = closure_9(View, obj3);
     }
@@ -109,7 +109,7 @@ function AgeGroupCallToAction(ageGroup) {
   }
 }
 const View = fn(17).View;
-const AGE_NOTICE_BLOG_URL = fn(6071).AGE_NOTICE_BLOG_URL;
+const AGE_NOTICE_BLOG_URL = fn(6072).AGE_NOTICE_BLOG_URL;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -151,13 +151,13 @@ let closure_10 = createStyles.createStyles(obj2);
 let items = [fn(5234).DismissibleContent.TINY_BRONCO_NOTICE];
 let closure_12 = [];
 let obj6 = {};
-obj6[fn(6094).AgeGroup.ADULT] = _modDef3751["8TWztV"];
-obj6[fn(6094).AgeGroup.TEEN] = _modDef3751.qSkhZH;
-obj6[fn(6094).AgeGroup.UNVERIFIED] = _modDef3751.vGxRDB;
+obj6[fn(6095).AgeGroup.ADULT] = _modDef3751["8TWztV"];
+obj6[fn(6095).AgeGroup.TEEN] = _modDef3751.qSkhZH;
+obj6[fn(6095).AgeGroup.UNVERIFIED] = _modDef3751.vGxRDB;
 let obj7 = {};
-obj7[fn(6094).AgeGroup.ADULT] = _modDef3751.t5QjmQ;
-obj7[fn(6094).AgeGroup.TEEN] = _modDef3751["41MDhK"];
-obj7[fn(6094).AgeGroup.UNVERIFIED] = _modDef3751.m95jW8;
+obj7[fn(6095).AgeGroup.ADULT] = _modDef3751.t5QjmQ;
+obj7[fn(6095).AgeGroup.TEEN] = _modDef3751["41MDhK"];
+obj7[fn(6095).AgeGroup.UNVERIFIED] = _modDef3751.m95jW8;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeAgeGroupHeader.tsx");
 

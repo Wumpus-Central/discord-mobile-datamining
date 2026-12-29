@@ -54,8 +54,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6831).closeContextMenu();
-      const tmp23Result = tmp23(6831);
+      obj = tmp23(6832).closeContextMenu();
+      const tmp23Result = tmp23(6832);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {

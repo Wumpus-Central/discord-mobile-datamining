@@ -162,7 +162,7 @@ function StageBlockedUsersActionSheetHeader(arg0) {
   }
 }
 const View = fn(17).View;
-let closure_8 = fn(6242).STAGE_BLOCKED_USERS_SHEET_KEY;
+let closure_8 = fn(6243).STAGE_BLOCKED_USERS_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -243,14 +243,14 @@ export default function StageBlockedUsersActionSheet(channel) {
     onAccept(channel);
     ActionSheetActionCreatorsDefault.hideActionSheet(closure_8);
   };
-  items = [closure_9(channel(5939).Button, obj4)];
+  items = [closure_9(channel(5940).Button, obj4)];
   const obj5 = { variant: "secondary", text: null, onPress: null };
   const intl2 = channel(1114).intl;
   obj5.text = intl2.string(channel(1114).t.CZGqeT);
   obj5.onPress = function handleDismiss() {
-    onAccept(5834).hideActionSheet(closure_1_8);
+    onAccept(5835).hideActionSheet(closure_1_8);
   };
-  items[1] = closure_9(channel(5939).Button, obj5);
+  items[1] = closure_9(channel(5940).Button, obj5);
   obj3.children = items;
   items1 = [];
   const obj2 = channel(8421);
@@ -261,7 +261,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       blockedUserCount: stageBlockedUsers.length,
       ignoredUserCount: stageIgnoredUsers.length,
     }),
-    footer: closure_10(channel(7790).SafeAreaPaddingView, obj3),
+    footer: closure_10(channel(7791).SafeAreaPaddingView, obj3),
     children: null,
   };
   const obj7 = {
@@ -272,7 +272,7 @@ export default function StageBlockedUsersActionSheet(channel) {
     renderItem: null,
     itemSize: null,
   };
-  const tmp4 = closure_10(channel(7790).SafeAreaPaddingView, obj3);
+  const tmp4 = closure_10(channel(7791).SafeAreaPaddingView, obj3);
   const intl3 = channel(1114).intl;
   obj7.accessibilityLabel = intl3.string(channel(1114).t["3VoRLH"]);
   const items2 = [items1.length];
@@ -283,7 +283,7 @@ export default function StageBlockedUsersActionSheet(channel) {
   obj7.itemSize = function getRowHeight() {
     return 48;
   };
-  const items3 = [closure_9(onAccept(7608), obj7), closure_9(View, { style: { height: tmp2[0] } })];
+  const items3 = [closure_9(onAccept(7609), obj7), closure_9(View, { style: { height: tmp2[0] } })];
   obj6.children = items3;
-  return closure_10(channel(7818).BottomSheet, obj6);
+  return closure_10(channel(7819).BottomSheet, obj6);
 }

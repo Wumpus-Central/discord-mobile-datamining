@@ -273,17 +273,17 @@ export default function useGuildProfileEditForm() {
                       assetOrigin = closure_132_1.assetOrigin;
                     }
                     obj16.avatarAssetOrigin = assetOrigin;
-                    const result1 = stateFromStores(7524).trackUserAvatarUpdated(obj16);
-                    const obj4 = stateFromStores(7524);
+                    const result1 = stateFromStores(7525).trackUserAvatarUpdated(obj16);
+                    const obj4 = stateFromStores(7525);
                   }
                   if (closure_131_2) {
                     const obj17 = { perks: null, content: null, contentSurface: null };
                     items = [constants.DISPLAY_NAME_STYLE];
                     obj17.perks = items;
-                    obj17.content = stateFromStores(6274).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
-                    obj17.contentSurface = stateFromStores(17048).HexagonCampaignContentSurface.GUILD_PROFILE;
-                    const result2 = stateFromStores(17048).trackHexagonCampaignPerkAction(obj17);
-                    const obj6 = stateFromStores(17048);
+                    obj17.content = stateFromStores(6275).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                    obj17.contentSurface = stateFromStores(17096).HexagonCampaignContentSurface.GUILD_PROFILE;
+                    const result2 = stateFromStores(17096).trackHexagonCampaignPerkAction(obj17);
+                    const obj6 = stateFromStores(17096);
                   }
                 } else {
                   let avatar;
@@ -294,16 +294,16 @@ export default function useGuildProfileEditForm() {
                     }
                   }
                   if (null != avatar) {
-                    const aPIError = new stateFromStores(6078).APIError(closure_131_5);
+                    const aPIError = new stateFromStores(6079).APIError(closure_131_5);
                     const firstFieldErrorMessage = aPIError.getFirstFieldErrorMessage("avatar");
                     stateFromStores = firstFieldErrorMessage;
                     if (firstFieldErrorMessage == null) {
                       const intl = stateFromStores(1114).intl;
                       stateFromStores = intl.string(stateFromStores(1114).t.s35OuK);
                     }
-                    const result3 = stateFromStores(17049).showGenericGuildProfileUpdateFailureToast(stateFromStores);
+                    const result3 = stateFromStores(17097).showGenericGuildProfileUpdateFailureToast(stateFromStores);
                     closure_131_4 = true;
-                    const obj19 = stateFromStores(17049);
+                    const obj19 = stateFromStores(17097);
                   }
                 }
                 let tmp61 = closure_131_3;
@@ -334,13 +334,13 @@ export default function useGuildProfileEditForm() {
                 ok1 = closure_131_9.ok;
               }
               if (!ok1) {
-                const aPIError1 = new stateFromStores(6078).APIError(closure_131_9);
+                const aPIError1 = new stateFromStores(6079).APIError(closure_131_9);
                 firstFieldErrorMessage2 = aPIError1.getFirstFieldErrorMessage("banner");
                 if (null != firstFieldErrorMessage2) {
                   const result4 =
-                    stateFromStores(17049).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
+                    stateFromStores(17097).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
                   closure_131_4 = true;
-                  const obj2 = stateFromStores(17049);
+                  const obj2 = stateFromStores(17097);
                 }
               }
               let tmp24 = closure_131_3;
@@ -363,10 +363,10 @@ export default function useGuildProfileEditForm() {
             }
             if (!tmp82) {
               const intl2 = stateFromStores(1114).intl;
-              const result5 = stateFromStores(17049).showGenericGuildProfileUpdateFailureToast(
+              const result5 = stateFromStores(17097).showGenericGuildProfileUpdateFailureToast(
                 intl2.string(stateFromStores(1114).t.s35OuK),
               );
-              const obj11 = stateFromStores(17049);
+              const obj11 = stateFromStores(17097);
             }
             if (closure_131_3) {
               closure_132_13.delay();

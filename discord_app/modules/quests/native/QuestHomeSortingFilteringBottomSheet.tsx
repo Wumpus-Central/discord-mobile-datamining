@@ -43,7 +43,7 @@ function FilterFooter(inline) {
   return metroImportDefault(View, obj);
 }
 const View = fn(17).View;
-const QuestHomeSortMethods = fn(6271).QuestHomeSortMethods;
+const QuestHomeSortMethods = fn(6272).QuestHomeSortMethods;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -155,7 +155,7 @@ export default function QuestHomeSortingFilteringBottomSheet(onSortMethodChange)
           },
           checked: closure_4.some((group) => group.group === item.group && group.filter === arr.filter),
         };
-        return ref(onSortMethodChange(7021).TableCheckboxRow, obj, index);
+        return ref(onSortMethodChange(7022).TableCheckboxRow, obj, index);
       });
       return metroImportDefault(TableRowGroup.TableRowGroup, obj, index);
     }),

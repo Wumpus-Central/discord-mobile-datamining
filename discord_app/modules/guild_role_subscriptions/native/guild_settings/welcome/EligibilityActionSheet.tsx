@@ -27,8 +27,8 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
     () => ({
       actions: {
         onEnableMFAClick() {
-          closure_1_1(5834).hideActionSheet(closure_1_7);
-          const obj = closure_1_1(5834);
+          closure_1_1(5835).hideActionSheet(closure_1_7);
+          const obj = closure_1_1(5835);
           closure_1_1(9448).close();
           const obj2 = closure_1_1(9448);
           onRequireModeratorMFAClick(8444).openUserSettings({ screen: constants.ACCOUNT });
@@ -46,13 +46,13 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   let obj2 = { style: tmp.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = onRequireModeratorMFAClick(1114).intl;
   obj2.children = intl.string(onRequireModeratorMFAClick(1114).t["3s47iN"]);
-  const items1 = [closure_5(onRequireModeratorMFAClick(5925).Heading, obj2)];
+  const items1 = [closure_5(onRequireModeratorMFAClick(5926).Heading, obj2)];
   const tmp3 = useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo);
   items1[1] = closure_5(EligibilityChecklistDefault, {
     style: tmp.container,
     items: useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo),
   });
   obj.children = items1;
-  return closure_6(onRequireModeratorMFAClick(7818).BottomSheet, obj);
+  return closure_6(onRequireModeratorMFAClick(7819).BottomSheet, obj);
 }
 export const ELIGIBILITY_ACTION_SHEET_KEY = "EligibilityActionSheet";

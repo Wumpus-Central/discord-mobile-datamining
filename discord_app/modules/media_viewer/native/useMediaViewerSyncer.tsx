@@ -218,8 +218,8 @@ export function useMediaViewerSyncer(sources) {
         closure_2_19,
         closure_1_8,
         derivedValue,
-        c0(5936).withSpring,
-        c0(5942).Reanimated3DefaultSpringConfig,
+        c0(5937).withSpring,
+        c0(5943).Reanimated3DefaultSpringConfig,
         tmp,
         c0(1662).interpolate,
         closure_1_7,
@@ -475,8 +475,8 @@ export function useMediaViewerSyncer(sources) {
           mapped,
           mapped1,
           closure_1_8,
-          c0(5936).withSpring,
-          c0(5942).Reanimated3DefaultSpringConfig,
+          c0(5937).withSpring,
+          c0(5943).Reanimated3DefaultSpringConfig,
         ];
         c0 = undefined;
         start = undefined;

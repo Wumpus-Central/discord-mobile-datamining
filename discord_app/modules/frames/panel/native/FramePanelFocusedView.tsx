@@ -1,7 +1,7 @@
 // discord_app/modules/frames/panel/native/FramePanelFocusedView.tsx
 import FramesActionCreatorsDefault from "../../FramesActionCreators.native.tsx";
-import FrameRenderTargetDefault from "../../native/FrameRenderTarget.tsx";
 import FrameStackLevel from "../../FrameStackLevel.tsx";
+import FrameRenderTargetDefault from "../../native/FrameRenderTarget.tsx";
 import ConjureFrameUpdateBarDefault from "../../../conjure/app_channel/native/ConjureFrameUpdateBar.tsx";
 import ActivityPanelFocusedView from "../../../activities/panel/native/ActivityPanelFocusedView.tsx";
 import FramePanelStateContextDefault from "FramePanelStateContext.tsx";

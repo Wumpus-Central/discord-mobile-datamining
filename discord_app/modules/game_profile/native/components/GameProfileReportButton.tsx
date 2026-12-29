@@ -26,5 +26,5 @@ export default function GameProfileReportButton(applicationId) {
   const intl = applicationId(1114).intl;
   obj.text = intl.string(applicationId(1114).t.qP2cXd);
   obj.onPress = callback;
-  return jsx(applicationId(5939).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+  return jsx(applicationId(5940).Button, { variant: "secondary", size: "md", text: null, onPress: null });
 }

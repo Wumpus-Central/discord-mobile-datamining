@@ -25,7 +25,7 @@ export default noop.memo(function MediaModalPortal(paused) {
   const muted = paused.muted;
   ({ onLoad: dependencyMap, portal } = paused);
   ({ style, pointerEvents } = paused);
-  const tmp2 = muted(7511)(() => {
+  const tmp2 = muted(7512)(() => {
     let tmp;
     if (dependencyMap != null) {
       tmp = dependencyMap();

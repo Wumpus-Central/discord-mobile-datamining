@@ -76,7 +76,7 @@ function RuleActionRow(onPress) {
   }
 }
 let closure_4 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(13032).AutomodActionType;
+const AutomodActionType = fn(13104).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -88,7 +88,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20928).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20951).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };
@@ -221,7 +221,7 @@ export default function RuleActionRows(rule) {
         actionType,
       );
     });
-    tmp3 = closure_6(tmp(7113).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(7114).TableRowGroup, obj2);
   }
   return tmp3;
 }

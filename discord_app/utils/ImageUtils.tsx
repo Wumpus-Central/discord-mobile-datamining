@@ -284,8 +284,8 @@ export function makeCssUrlString(arg0) {
   return str;
 }
 export { getPalette };
-export function getPaletteForAvatar(automodAvatarURL) {
-  return utils_ImageUtils.default.getPaletteForAvatarMobile(automodAvatarURL);
+export function getPaletteForAvatar(src) {
+  return utils_ImageUtils.default.getPaletteForAvatarMobile(src);
 }
 export function readFileAsBase64(value) {
   closure_0 = value;

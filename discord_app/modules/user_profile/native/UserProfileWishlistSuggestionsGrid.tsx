@@ -92,7 +92,7 @@ function WishlistSuggestionsGridContents(arg0) {
   let obj2 = trackUserProfileWishlistAction(504);
   const obj3 = { minCardSize: 80, maxCardSize: 120, containerWidth, maxWidth, sidePadding: closure_8 + PX_16 + 1, gap };
   const tmp7 = useInitialValueDefault(() => trackUserProfileWishlistAction(dependencyMap[17]).v4());
-  let obj4 = trackUserProfileWishlistAction(16436);
+  let obj4 = trackUserProfileWishlistAction(16487);
   const items2 = obj4.useAddToWishlistGridItems({
     userId,
     wishlist,
@@ -123,14 +123,14 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj7 = {
       size: "md",
       variant: "secondary",
-      icon: closure_12(tmp(13606).ShopIcon, { size: "sm" }),
+      icon: closure_12(tmp(13675).ShopIcon, { size: "sm" }),
       text: null,
       onPress: null,
     };
     const intl3 = tmp(1114).intl;
     obj7.text = intl3.string(tmp(1114).t.RSyoZu);
     obj7.onPress = callback;
-    obj6.children = closure_12(tmp(5939).Button, obj7);
+    obj6.children = closure_12(tmp(5940).Button, obj7);
     let tmp12Result = closure_12(View, obj6);
   } else {
     const obj8 = { newValue: null, children: null };
@@ -154,7 +154,7 @@ function WishlistSuggestionsGridContents(arg0) {
     };
     const intl4 = tmp(1114).intl;
     obj12.children = intl4.string(tmp(1114).t["+GB8Kt"]);
-    const items4 = [closure_12(tmp(5925).Text, obj12)];
+    const items4 = [closure_12(tmp(5926).Text, obj12)];
     const items5 = [tmp3.dismissButton];
     let hiddenDismissButton = !isDismissible;
     if (!isDismissible) {
@@ -182,7 +182,7 @@ function WishlistSuggestionsGridContents(arg0) {
     obj13.importantForAccessibility = str2;
     const obj14 = { size: "sm", variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null };
     const obj15 = { size: "sm", color: nativeDefault.colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    obj14.icon = closure_12(tmp(7106).XSmallIcon, obj15);
+    obj14.icon = closure_12(tmp(7107).XSmallIcon, obj15);
     obj14.onPress = markAsDismissed;
     const intl = tmp(1114).intl;
     obj14.accessibilityLabel = intl.string(tmp(1114).t.WAI6xu);
@@ -196,24 +196,24 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj33 = {
       size: "md",
       variant: "secondary",
-      icon: closure_12(tmp(13606).ShopIcon, { size: "sm" }),
+      icon: closure_12(tmp(13675).ShopIcon, { size: "sm" }),
       text: null,
       onPress: null,
     };
     const intl2 = tmp(1114).intl;
     obj33.text = intl2.string(tmp(1114).t.RSyoZu);
     obj33.onPress = callback;
-    obj18.children = closure_12(tmp(5939).Button, obj33);
+    obj18.children = closure_12(tmp(5940).Button, obj33);
     items6[2] = closure_12(View, obj18);
     obj10.children = items6;
     obj8.children = closure_13(_modDef1662.View, obj10);
-    tmp12Result = closure_12(tmp(16437).WishlistAnalyticsProvider, obj8);
+    tmp12Result = closure_12(tmp(16488).WishlistAnalyticsProvider, obj8);
   }
   return tmp12Result;
 }
 const View = fn(17).View;
 let closure_7 = fn(8982).TrackUserProfileWishlistActions;
-const Constants = fn(7887);
+const Constants = fn(7888);
 ({ PROFILE_SIDE_PADDING: closure_8, WISHLIST_SUGGESTION_CARD_GAP: closure_9 } = Constants);
 const SKUProductLines = fn(1071).SKUProductLines;
 let closure_11 = fn(1073).CollectiblesMobileShopScreen;

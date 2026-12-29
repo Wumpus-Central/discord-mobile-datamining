@@ -16,7 +16,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(21077).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(21099).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -25,25 +25,25 @@ export default function CommandList(onPressCommand) {
       const intl2 = TableRowGroup(1114).intl;
       obj4.title = intl2.string(TableRowGroup(1114).t["0hKkS+"]);
       obj4.style = tmp.title;
-      items = [closure_3(TableRowGroup(7113).TableRowGroupTitle, obj4), ,];
+      items = [closure_3(TableRowGroup(7114).TableRowGroupTitle, obj4), ,];
       const obj5 = { size: "md", accessibilityLabel: null, onChange: null };
       const intl3 = TableRowGroup(1114).intl;
       obj5.accessibilityLabel = intl3.string(TableRowGroup(1114).t["5h0QOP"]);
       obj5.onChange = tmp3;
-      items[1] = closure_3(TableRowGroup(7586).SearchBar, obj5);
+      items[1] = closure_3(TableRowGroup(7587).SearchBar, obj5);
       if (results.length > 0) {
-        TableRowGroup = TableRowGroup(7113).TableRowGroup;
+        TableRowGroup = TableRowGroup(7114).TableRowGroup;
         obj = {
           hasIcons: true,
           children: results.map((type) => {
             closure_0 = type;
             if (type.type === onPressCommand(2126).ApplicationCommandType.CHAT) {
-              let PaperIcon = onPressCommand(12708).SlashBoxIcon;
+              let PaperIcon = onPressCommand(12784).SlashBoxIcon;
             } else {
-              PaperIcon = onPressCommand(15126).PaperIcon;
+              PaperIcon = onPressCommand(15181).PaperIcon;
             }
             const obj = {
-              icon: closure_1_3(onPressCommand(7022).TableRow.Icon, { IconComponent: PaperIcon }),
+              icon: closure_1_3(onPressCommand(7023).TableRow.Icon, { IconComponent: PaperIcon }),
               label: onPressCommand(8487).commandName(type.type, type.displayName),
               trailing: null,
               arrow: true,
@@ -58,13 +58,13 @@ export default function CommandList(onPressCommand) {
               const obj2 = { text: null };
               const intl = onPressCommand(1114).intl;
               obj2.text = intl.string(onPressCommand(1114).t.jH4B9O);
-              tmpResult = closure_1_3(onPressCommand(7037).TableRowTrailingText, obj2);
+              tmpResult = closure_1_3(onPressCommand(7038).TableRowTrailingText, obj2);
             }
             obj.trailing = tmpResult;
             obj.onPress = function onPress() {
               return onPressCommand(closure_0);
             };
-            return closure_1_3(onPressCommand(7022).TableRow, obj, type.id);
+            return closure_1_3(onPressCommand(7023).TableRow, obj, type.id);
           }),
         };
         let tmp10Result = closure_3(TableRowGroup, obj);
@@ -77,10 +77,10 @@ export default function CommandList(onPressCommand) {
       }
       items[2] = tmp10Result;
       obj3.children = items;
-      closure_4(TableRowGroup(5924).Stack, obj3);
+      closure_4(TableRowGroup(5925).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(21077);
+  let obj2 = onPressCommand(21099);
   let intl = TableRowGroup(1114).intl;
   const string = intl.string;
   const t = TableRowGroup(1114).t;

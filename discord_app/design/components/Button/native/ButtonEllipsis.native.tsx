@@ -105,7 +105,7 @@ let items = [
   500,
   fn(1662).withDelay,
   fn(1662).withRepeat,
-  fn(5951).withTiming,
+  fn(5952).withTiming,
   obj,
 ];
 let closure_129_0;

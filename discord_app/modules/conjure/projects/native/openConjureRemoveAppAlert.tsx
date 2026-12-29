@@ -66,7 +66,7 @@ function ConjureRemoveFromServerAlert(target) {
             throw error;
           } else {
             const obj6 = { text: closure_128_0, variant: "success" };
-            tmp5(6116).open("CONJURE_APP_REMOVED", obj6);
+            tmp5(6117).open("CONJURE_APP_REMOVED", obj6);
             c3 = 3;
             return { value: "JSON", done: null };
           }
@@ -95,7 +95,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(13016), obj5);
+    tmp5Result = closure_6(tmp(13088), obj5);
   }
   items = [
     tmp5Result,
@@ -110,7 +110,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/medium", color: "text-feedback-critical", children: error };
-    tmp5Result2 = closure_6(tmp6(5925).Text, obj6);
+    tmp5Result2 = closure_6(tmp6(5926).Text, obj6);
   }
   items[2] = tmp5Result2;
   obj.extraContent = closure_7(require("Stack/Stack").Stack, { spacing: 12, children: items });
@@ -280,11 +280,11 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             importDefault(null);
-            const obj5 = tmp3(7986);
+            const obj5 = tmp3(7987);
             dependencyMap = 1;
             c3 = 1;
             const obj4 = {
-              value: tmp3(7986)
+              value: tmp3(7987)
                 .deleteProject(id.id)
                 .catch(() => null),
               done: false,
@@ -401,7 +401,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(13014).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(13086).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

@@ -39,7 +39,7 @@ function TodoAgents(agents) {
       obj3.accessibilityLabel = intl.formatToPlainString(items(4499).SPGdDc, obj4);
       const _HermesInternal = HermesInternal;
       obj3.children = "+" + overflow;
-      tmp9 = closure_6(tmp2(5925).Text, obj3);
+      tmp9 = closure_6(tmp2(5926).Text, obj3);
     }
     items1[1] = tmp9;
     obj2.children = items1;
@@ -102,7 +102,7 @@ function TodoMarker(status) {
     stringResult1 = intl6.string(_modDef4499.lRpwhD);
     tmp21 = require;
   }
-  { accessible: true, accessibilityRole: "image", accessibilityLabel: stringResult1, children: timestampProducer(tmp21(7041).FormCheckbox, { checked: "completed" === status }) };
+  { accessible: true, accessibilityRole: "image", accessibilityLabel: stringResult1, children: timestampProducer(tmp21(7042).FormCheckbox, { checked: "completed" === status }) };
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
@@ -158,8 +158,8 @@ export default function ConjureTodoList(announceProgress) {
   noop = undefined;
   const tmp = closure_8();
   dependencyMap = tmp;
-  let obj = agents(19641);
-  ({ completed, total } = agents(19641).todoProgress(todos));
+  let obj = agents(19675);
+  ({ completed, total } = agents(19675).todoProgress(todos));
   items = [agents];
   noop = noop.useMemo(() => {
     items = agents;
@@ -172,7 +172,7 @@ export default function ConjureTodoList(announceProgress) {
     return null;
   }
   const intl = agents(1114).intl;
-  const todoProgressResult = agents(19641).todoProgress(todos);
+  const todoProgressResult = agents(19675).todoProgress(todos);
   const intl2 = agents(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(flag2(4499)["P/I+JW"], { completed, total });
   let obj2 = { title: null, meta: null, showHeader: null, superseded: null, expanded: null, onToggleExpanded: null, children: null };
@@ -186,7 +186,7 @@ export default function ConjureTodoList(announceProgress) {
       str = "polite";
     }
   }
-  obj2.meta = closure_6(agents(19760).ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult });
+  obj2.meta = closure_6(agents(19798).ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult });
   obj2.showHeader = total > 0;
   obj2.superseded = flag3;
   obj2.expanded = flag4;
@@ -229,7 +229,7 @@ export default function ConjureTodoList(announceProgress) {
       let obj4 = { style: tmp.row, children: null };
       let items2 = [closure_6(TodoMarker, { status: "pending" }), ];
       const obj5 = { variant: "body-sm/normal", color: "text-muted", style: tmp.text, children: provisional };
-      items2[1] = closure_6(agents(5925).Text, obj5);
+      items2[1] = closure_6(agents(5926).Text, obj5);
       obj4.children = items2;
       tmp10Result = closure_7(closure_5, obj4);
     }
@@ -237,5 +237,5 @@ export default function ConjureTodoList(announceProgress) {
   items1[1] = tmp10Result;
   obj3.children = items1;
   obj2.children = closure_7(closure_5, obj3);
-  return closure_6(flag2(19760), obj2);
+  return closure_6(flag2(19798), obj2);
 };

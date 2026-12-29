@@ -36,7 +36,7 @@ function RadioTagSection(section) {
   const intl = section(1114).intl;
   obj2.label = intl.string(section(1114).t.PoWNfe);
   obj2.value = none;
-  items = [closure_6(section(7114).TableRadioRow, obj2)];
+  items = [closure_6(section(7115).TableRadioRow, obj2)];
   const tags1 = section.tags;
   items[1] = tags1.map((value) => {
     const widgetGameTagMetadata = section(dependencyMap[10]).getWidgetGameTagMetadata(value);
@@ -48,7 +48,7 @@ function RadioTagSection(section) {
     return tmp3;
   });
   obj.children = items;
-  return closure_7(section(7111).TableRadioGroup, obj);
+  return closure_7(section(7112).TableRadioGroup, obj);
 }
 function CheckboxTagSection(arg0) {
   ({ section, currentTags: require, onTagsChange: importDefault } = arg0);

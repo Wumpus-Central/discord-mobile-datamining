@@ -35,22 +35,22 @@ export function receiveLocalNotification(getData) {
         const result = GuildActionCreatorsDefault.transitionToGuildSync(tmp4.guildId);
         const tmpResult = GuildActionCreatorsDefault;
       } else if (constants.CALL_RING === type) {
-        data(2128)(11242, dependencyMap.paths).then((result) => result.default(projectId.channelId));
-        const promise2 = data(2128)(11242, dependencyMap.paths);
+        data(2128)(11241, dependencyMap.paths).then((result) => result.default(projectId.channelId));
+        const promise2 = data(2128)(11241, dependencyMap.paths);
       } else if (constants.MESSAGE_SEND_FAILED === type) {
-        data(2128)(5965, dependencyMap.paths).then((transitionToMessage) => {
+        data(2128)(5966, dependencyMap.paths).then((transitionToMessage) => {
           ({ channelId, messageId } = projectId);
           return transitionToMessage.transitionToMessage(channelId, messageId, {
-            jumpType: data(6724).JumpType.INSTANT,
+            jumpType: data(6725).JumpType.INSTANT,
           });
         });
-        const promise = data(2128)(5965, dependencyMap.paths);
+        const promise = data(2128)(5966, dependencyMap.paths);
       } else if (constants.CONJURE === type) {
         projectId = tmp4.projectId;
-        data(2128)(11270, dependencyMap.paths).then((openConjureHomeScreenWhenReady) =>
+        data(2128)(11269, dependencyMap.paths).then((openConjureHomeScreenWhenReady) =>
           openConjureHomeScreenWhenReady.openConjureHomeScreenWhenReady(projectId),
         );
-        const promise3 = data(2128)(11270, dependencyMap.paths);
+        const promise3 = data(2128)(11269, dependencyMap.paths);
       }
     }
     let obj2 = data(9956);

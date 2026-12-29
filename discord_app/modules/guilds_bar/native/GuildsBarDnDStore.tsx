@@ -21,12 +21,12 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragRegion: require("../../../../_runtime/metro/01662__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "flag_cv",
-    scrollPosition: "minibus",
-    windowSize: "ASH",
-    setStateShallow: "postformat",
-    dropStart: "isAwaitingGuildUpdate",
-    dropComplete: "form",
+    listInsets: "handbag",
+    scrollPosition: "<string:1563557889>",
+    windowSize: "<string:3173187585>",
+    setStateShallow: "<string:3173122049>",
+    dropStart: "<string:3247046657>",
+    dropComplete: "<string:2052128769>",
   };
   let obj2 = require("../../../../_runtime/metro/01662__.js");
   obj.gestureState = require("../../../../_runtime/metro/01662__.js").makeMutable(obj);

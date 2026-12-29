@@ -1,5 +1,5 @@
 // discord_app/modules/activities/panel/native/MinimizeActivityButton.tsx
-import _modDef13431 from "../../../../../_runtime/metro/13431__.js";
+import _modDef13501 from "../../../../../_runtime/metro/13501__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -21,7 +21,7 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
     if ("" !== activityName) {
       const obj2 = { style: tmp2.buttonParent, children: null };
       const obj3 = {
-        icon: _modDef13431,
+        icon: _modDef13501,
         accessibilityLabel: null,
         onPress: null,
         text: null,
@@ -34,8 +34,8 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
       obj3.accessibilityLabel = intl2.string(setMode(1114).t.brPQ5U);
       obj3.onPress = callback;
       obj3.text = activityName;
-      obj2.children = jsx(setMode(5939).Button, {
-        icon: _modDef13431,
+      obj2.children = jsx(setMode(5940).Button, {
+        icon: _modDef13501,
         accessibilityLabel: null,
         onPress: null,
         text: null,
@@ -49,7 +49,7 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
     return tmp3;
   }
   const obj = {
-    icon: _modDef13431,
+    icon: _modDef13501,
     accessibilityLabel: null,
     onPress: null,
     size: "sm",
@@ -60,7 +60,7 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
   obj.accessibilityLabel = intl.string(setMode(1114).t.brPQ5U);
   obj.onPress = callback;
   tmp3 = jsx(setMode(8276).IconButton, {
-    icon: _modDef13431,
+    icon: _modDef13501,
     accessibilityLabel: null,
     onPress: null,
     size: "sm",

@@ -18,7 +18,7 @@ export default function LeaveVoiceCallElement(channel) {
   const reportId = channel.reportId;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  const tmp2 = reportId(6022)(channel);
+  const tmp2 = reportId(6023)(channel);
   [tmp4, c2] = noop.useState(false);
   const tmp3 = _slicedToArray(noop.useState(false), 2);
   items = [SelectedChannelStore];
@@ -32,7 +32,7 @@ export default function LeaveVoiceCallElement(channel) {
   const obj3 = { variant: "body-xs/medium", color: "text-subtle", children: null };
   const intl2 = tmp5(1114).intl;
   obj3.children = intl2.formatToPlainString(channel(1114).t["TUtm8/"], { channelName: tmp2 });
-  obj2.subLabel = jsx(channel(5925).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
+  obj2.subLabel = jsx(channel(5926).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
   obj2.icon = jsx(channel(9314).PhoneHangUpIcon, { color: "text-feedback-critical" });
   obj2.disabled = tmp4;
   obj2.onPress = function leaveCall() {
@@ -48,7 +48,7 @@ export default function LeaveVoiceCallElement(channel) {
       _undefined(true);
     }
   };
-  return jsx(channel(7022).TableRow, {
+  return jsx(channel(7023).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

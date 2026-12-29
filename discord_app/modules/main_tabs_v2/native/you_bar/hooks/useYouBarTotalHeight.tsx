@@ -1,6 +1,6 @@
 // discord_app/modules/main_tabs_v2/native/you_bar/hooks/useYouBarTotalHeight.tsx
-import useYouBarMargins from "useYouBarMargins.tsx";
 import YouBarConstants from "../YouBarConstants.tsx";
+import useYouBarMargins from "useYouBarMargins.tsx";
 import useConnectionBannerHeight from "useConnectionBannerHeight.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
 

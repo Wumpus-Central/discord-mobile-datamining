@@ -184,9 +184,9 @@ function PreviewItem(overState) {
           id: -1,
           parentId: "formatToPlainString",
           name: "t",
-          color: "fileBytes",
-          expanded: 7405569,
-          children: 1895825903,
+          color: "JSON",
+          expanded: "/assets/design/components/Icon/native/redesign/generated/images",
+          children: 24,
         };
         items = [tmp2];
         element.children = items;
@@ -398,7 +398,7 @@ function AnimatedItemPreview(cleanUp) {
     };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(19105), obj5);
+    let tmp22Result = tmp22(tmp4(19128), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
@@ -406,14 +406,14 @@ function AnimatedItemPreview(cleanUp) {
       tmp25 = transitionState === tmp2(5431).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(19126), obj6);
-    const tmp4Result = tmp4(19126);
+    tmp22Result = tmp22(tmp4(19149), obj6);
+    const tmp4Result = tmp4(19149);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1662.View, obj4);
 }
-let GuildsNodeType = fn(6262).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(19094).GUILD_ITEM_INSET_LEFT;
+let GuildsNodeType = fn(6263).GuildsNodeType;
+const GUILD_ITEM_INSET_LEFT = fn(19117).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
 let createStyles = fn(5398);
 let closure_8 = createStyles.createStyles({
@@ -507,10 +507,10 @@ export default noop.memo(function GuildsBarDragPreview() {
             dropPosition: "Button",
             gestureState: true,
             scrollPosition: "/assets/images/platforms",
-            dragRegion: 24,
-            windowSize: 24,
+            dragRegion: 255,
+            windowSize: 255,
             dropComplete: null,
-            listInsets: "eee65ba7b1514e4ac5eb13df20b9cde9",
+            listInsets: "6aac6dfb7a93b44151193b49a9d5adfb",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;

@@ -35,7 +35,7 @@ export default function ConjureGameSettingRow(def) {
   if (isArray) {
     isArray = !pickingEmpty;
   }
-  const tmp5 = def.key === def(11253).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+  const tmp5 = def.key === def(11252).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   const mapped = items.map((item) => {
     let tmp = closure_3(item);
     if (tmp == null) {
@@ -50,7 +50,7 @@ export default function ConjureGameSettingRow(def) {
     const obj3 = { variant: "body-sm/normal", color: "text-default", children: null };
     const intl = tmp2(1114).intl;
     obj3.children = intl.string(_modDef4499.cqWCNY);
-    tmp9 = items(tmp2(5925).Text, obj3);
+    tmp9 = items(tmp2(5926).Text, obj3);
   }
   const items1 = [tmp9, , ,];
   const obj4 = { label: def.label, subLabel: null, arrow: true, disabled: null, onPress: null };
@@ -81,7 +81,7 @@ export default function ConjureGameSettingRow(def) {
     };
     ActionSheetActionCreators.showActionSheet(obj2);
   };
-  const items2 = [items(def(7022).TableRow, obj4)];
+  const items2 = [items(def(7023).TableRow, obj4)];
   const intl3 = tmp2(1114).intl;
   const tmp15 = _modDef4499;
   if (tmp5) {
@@ -106,9 +106,9 @@ export default function ConjureGameSettingRow(def) {
     dependencyMap(!arg0);
     importDefault([]);
   };
-  items2[1] = items(def(7021).TableCheckboxRow, obj5);
+  items2[1] = items(def(7022).TableCheckboxRow, obj5);
   obj7.children = items2;
-  items1[1] = closure_5(def(7113).TableRowGroup, obj7);
+  items1[1] = closure_5(def(7114).TableRowGroup, obj7);
   let tmp12Result = null;
   if (!tmp5) {
     tmp12Result = null;
@@ -128,7 +128,7 @@ export default function ConjureGameSettingRow(def) {
     };
     const intl5 = tmp2(1114).intl;
     obj9.children = intl5.string(tmp17(4499)["/++Pf+"]);
-    tmp12Result2 = tmp12(tmp2(5925).Text, obj9);
+    tmp12Result2 = tmp12(tmp2(5926).Text, obj9);
   }
   items1[3] = tmp12Result2;
   obj2.children = items1;

@@ -4,7 +4,7 @@ import ConstantsIOS from "../../../../ConstantsIOS.tsx";
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage.tsx";
 import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage.tsx";
 import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage.tsx";
@@ -56,7 +56,7 @@ function PremiumFeaturesCarousel(arg0) {
   let mapped;
   noop = undefined;
   const tmp = closure_14();
-  const isScreenReaderEnabled = onEndReached(5908).useIsScreenReaderEnabled();
+  const isScreenReaderEnabled = onEndReached(5909).useIsScreenReaderEnabled();
   const tmp5 = mapped(noop.useState(0), 2);
   const currentIndex = tmp5[0];
   dependencyMap = tmp7;
@@ -150,7 +150,7 @@ function PremiumFeaturesCarousel(arg0) {
     obj2.children = items3;
     return closure_11(closure_6, obj2);
   }
-  let obj = onEndReached(5908);
+  let obj = onEndReached(5909);
   tmp19 = closure_10(closure_5, {
     style: tmp.carousel,
     contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 },
@@ -178,7 +178,7 @@ function PremiumFeaturesCarousel(arg0) {
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Gradients = fn(6207).Gradients;
+const Gradients = fn(6208).Gradients;
 const PremiumTypes = fn(1394).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -224,7 +224,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   first = undefined;
   dependencyMap = undefined;
   const tmp = closure_14();
-  const analyticsLocations = first(7834)().analyticsLocations;
+  const analyticsLocations = first(7835)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
   ({ width, ref, onLayout } = first(9069)());
   if (undefined === width) {
@@ -252,7 +252,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const intl = analyticsLocations(1114).intl;
   obj4.children = intl.string(analyticsLocations(1114).t.RGadQR);
   const items2 = [
-    closure_10(analyticsLocations(5925).Text, obj4),
+    closure_10(analyticsLocations(5926).Text, obj4),
     closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback }),
   ];
   obj3.children = items2;

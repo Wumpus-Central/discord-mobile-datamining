@@ -27,7 +27,7 @@ let obj = {
   container: null,
   gradient: null,
 };
-let prop = fn(5925).TextStyleSheet["body-md/semibold"];
+let prop = fn(5926).TextStyleSheet["body-md/semibold"];
 let num;
 if (prop != null) {
   num = prop.lineHeight;
@@ -163,7 +163,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                     c1 = 1;
                     c2 = 1;
                     const obj6 = {
-                      value: tmp2(12474).putRoleConnectionsConfigurations(guildId, tmp2.id, []),
+                      value: tmp2(12550).putRoleConnectionsConfigurations(guildId, tmp2.id, []),
                       done: false,
                     };
                     return obj6;
@@ -334,7 +334,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     if (null != prop) {
       const obj24 = {
         size: tmp5(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16,
-        source: require("../../../../../_runtime/metro/11566__.js"),
+        source: require("../../../../../_runtime/metro/11565__.js"),
         "aria-label": null,
         style: null,
       };

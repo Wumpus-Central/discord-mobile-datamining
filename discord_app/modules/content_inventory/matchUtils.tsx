@@ -130,10 +130,10 @@ export function findMatchingEntry(entries, activity) {
       }
       return tmp;
     });
-  } else if (activity.type === tmp(5787).ActivityTypes.LISTENING) {
+  } else if (activity.type === tmp(5788).ActivityTypes.LISTENING) {
     const found3 = found.filter(tmp(9006).isListenedSessionEntry);
     found2 = found3.find((item) => isMatchingListeningActivity(item, closure_0));
-  } else if (activity.type === tmp(5787).ActivityTypes.WATCHING) {
+  } else if (activity.type === tmp(5788).ActivityTypes.WATCHING) {
     const found4 = entries.filter(tmp(9006).isWatchedMediaEntry);
     found2 = found4.find((extra) => {
       const tmp3 = isCrunchyrollActivityDefault(activity);

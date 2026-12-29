@@ -5,7 +5,7 @@ import util from "../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05953_LinearGradient.js";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import CarouselDefault from "../../../components_native/common/Carousel.tsx";
 import GameOrganizationBenefits from "../GameOrganizationBenefits.tsx";
@@ -53,8 +53,8 @@ function BenefitsCarousel(cardWidth) {
   const tmp8 = _slicedToArray(noop.useState(false), 2);
   closure_5 = tmp8[1];
   const tmp6 = _slicedToArray(noop.useState(false), 2);
-  const token = cardWidth(5916).useToken(backgroundColor);
-  let obj = cardWidth(5916);
+  const token = cardWidth(5917).useToken(backgroundColor);
+  let obj = cardWidth(5917);
   const obj2 = _modDef671(token);
   const hexResult = _modDef671(token).alpha(0).hex();
   const alphaResult = _modDef671(token).alpha(0);
@@ -100,7 +100,7 @@ function BenefitsCarousel(cardWidth) {
     children: null,
   };
   const tmp16 = _slicedToArray(noop.useState(0), 2);
-  const prop = cardWidth(12809).GAME_ORGANIZATION_BENEFITS;
+  const prop = cardWidth(12885).GAME_ORGANIZATION_BENEFITS;
   obj5.children = prop.map((key, index) => {
     const obj = { cardWidth, text: null, Illustration: null, isLast: null };
     const intl = util.intl;
@@ -140,14 +140,14 @@ function BenefitsCarousel(cardWidth) {
   obj4.children = items;
   const items5 = [c7(closure_5, obj4)];
   let tmp20Result4 = null;
-  if (cardWidth(12809).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12885).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp20Result4 = null;
     if (tmp15 > 0) {
       tmp20Result4 = null;
       if (tmp17 > tmp15) {
         const obj8 = {
           containerStyle: tmp4.pagination,
-          numberOfItems: tmp9(12809).GAME_ORGANIZATION_BENEFITS.length,
+          numberOfItems: tmp9(12885).GAME_ORGANIZATION_BENEFITS.length,
           currentIndex: tmp5[0],
         };
         tmp20Result4 = tmp20(tmp9(1189).CarouselPagination, obj8);

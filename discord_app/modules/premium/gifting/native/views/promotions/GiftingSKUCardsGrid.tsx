@@ -7,7 +7,7 @@ import ColorUtils from "../../../../../../utils/ColorUtils.tsx";
 import useA11yRolesNative from "../../../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import useToken from "../../../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../../../_runtime/05952_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../../_runtime/05953_LinearGradient.js";
 import Pressables from "../../../../../../design/void/Pressables/native/Pressables.tsx";
 import CheckmarkLargeBoldIcon from "../../../../../../design/components/Icon/native/redesign/generated/CheckmarkLargeBoldIcon.tsx";
 import useFetchCollectiblesProduct from "../../../../../collectibles/hooks/useFetchCollectiblesProduct.tsx";
@@ -38,12 +38,12 @@ function GiftingSKUCardItemPreview(arg0) {
     const obj6 = { uri: currentUser(9058) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
-    const items1 = [closure_10(currentUser(6121), obj5)];
+    const items1 = [closure_10(currentUser(6122), obj5)];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
     items1[1] = closure_10(currentUser(9023), obj7);
     obj4.children = items1;
     tmp8 = closure_11(closure_4, obj4);
-    const tmp19 = currentUser(6121);
+    const tmp19 = currentUser(6122);
   } else {
     tmp8 = null;
     if (isProfileFrameRecord(item)) {

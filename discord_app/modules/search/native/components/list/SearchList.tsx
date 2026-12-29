@@ -1,7 +1,7 @@
 // discord_app/modules/search/native/components/list/SearchList.tsx
 import util from "../../../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod7792 from "../../../../../../discord_common/js/packages/flash-list/index.js";
+import _mod7793 from "../../../../../../discord_common/js/packages/flash-list/index.js";
 import MediaGridPlaceholderDefault from "../tabs/pages/placeholders/MediaGridPlaceholder.tsx";
 import DMRowDefault from "rows/DMRow.tsx";
 import rows_GroupDMRowDefault from "rows/GroupDMRow.tsx";
@@ -288,7 +288,7 @@ export default noop.memo(function SearchList(arg0) {
   obj4.ItemSeparatorComponent = ItemSeparatorComponent;
   obj4.numColumns = numColumns;
   obj4.viewabilityConfigCallbackPairs = viewabilityConfigCallbackPairs;
-  items1[1] = React5(_mod7792.AnimatedFlashList, obj4);
+  items1[1] = React5(_mod7793.AnimatedFlashList, obj4);
   obj.children = items1;
   return React6(React4, obj);
 });
