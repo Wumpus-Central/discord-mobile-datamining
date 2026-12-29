@@ -1,6 +1,6 @@
-// === Module 16487: PathUtils ===
+// === Module 16538: PathUtils ===
 
-// Module 16487 (PathUtils)
+// Module 16538 (PathUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/PathUtils.tsx");

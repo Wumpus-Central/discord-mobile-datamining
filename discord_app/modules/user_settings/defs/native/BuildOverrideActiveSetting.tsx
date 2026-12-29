@@ -1,19 +1,19 @@
-// === Module 18425: BuildOverrideActiveSetting ===
+// === Module 18439: BuildOverrideActiveSetting ===
 
-// Module 18425 (BuildOverrideActiveSetting)
+// Module 18439 (BuildOverrideActiveSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef2472 from "module_2472" /* 2472 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import IconButton from "IconButton" /* 8276 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12771 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14437 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 18235 */;
-import DevToolsContent from "DevToolsContent" /* 18419 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12847 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14501 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 18249 */;
+import DevToolsContent from "DevToolsContent" /* 18433 */;
 import noop from "module_19" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12271 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12349 */;
 
 require = fn;
 function handleBuildOverrideActivePress() {
@@ -21,14 +21,14 @@ function handleBuildOverrideActivePress() {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const obj2 = {
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef2472.jBvMiO);
   },
   parent: null,
-  IconComponent: fn(12849).RefreshIcon,
+  IconComponent: fn(12926).RefreshIcon,
   useDescription: function useBuildOverrideActiveDescription() {
     items = [BuildOverrideStore];
     const stateFromStores = initialize.useStateFromStores(items, () => {
@@ -89,7 +89,7 @@ export default SettingBuilders.createStatic({
     return intl.string(_modDef2472.jBvMiO);
   },
   parent: null,
-  IconComponent: fn(12849).RefreshIcon,
+  IconComponent: fn(12926).RefreshIcon,
   useDescription: function useBuildOverrideActiveDescription() {
     items = [BuildOverrideStore];
     const stateFromStores = initialize.useStateFromStores(items, () => {

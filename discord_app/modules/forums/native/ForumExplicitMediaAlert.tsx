@@ -1,8 +1,8 @@
-// === Module 14672: ForumExplicitMediaAlert ===
+// === Module 14736: ForumExplicitMediaAlert ===
 
-// Module 14672 (ForumExplicitMediaAlert)
+// Module 14736 (ForumExplicitMediaAlert)
 import nativeDefault from "native" /* 575 */;
-import ExplicitMediaActionCreators from "ExplicitMediaActionCreators" /* 13077 */;
+import ExplicitMediaActionCreators from "ExplicitMediaActionCreators" /* 13149 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

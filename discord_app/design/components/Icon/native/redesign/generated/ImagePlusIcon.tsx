@@ -2,7 +2,7 @@
 
 // Module 11150 (ImagePlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod11151 from "module_11151" /* 11151 */;
 import noop from "module_19" /* 19 */;
 

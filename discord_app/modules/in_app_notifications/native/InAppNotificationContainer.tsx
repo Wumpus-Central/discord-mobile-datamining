@@ -1,25 +1,25 @@
-// === Module 11398: InAppNotificationContainer ===
+// === Module 11397: InAppNotificationContainer ===
 
-// Module 11398 (InAppNotificationContainer)
+// Module 11397 (InAppNotificationContainer)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
-import MessageNotificationDefault from "MessageNotification" /* 11400 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11444 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11447 */;
-import BugReporterNotification from "BugReporterNotification" /* 11448 */;
-import AlertNotificationDefault from "AlertNotification" /* 11493 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 11494 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 12034 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12071 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12074 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12075 */;
-import ConjureTurnNotificationDefault from "ConjureTurnNotification" /* 12082 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import MessageNotificationDefault from "MessageNotification" /* 11399 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11443 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11446 */;
+import BugReporterNotification from "BugReporterNotification" /* 11447 */;
+import AlertNotificationDefault from "AlertNotification" /* 11492 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 11493 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 12033 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12070 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12073 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12074 */;
+import ConjureTurnNotificationDefault from "ConjureTurnNotification" /* 12081 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11399 */;
+import NativeMenuStore from "NativeMenuStore" /* 11398 */;
 
 const require = globalThis.__r;
 
@@ -71,7 +71,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(11384);
+const InAppNotificationConstants = fn(11383);
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: closure_8, MIN_SWIPE_DISTANCE: closure_9, MIN_SWIPE_VELOCITY: closure_10, PAN_INPUT_RANGE: closure_11, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
@@ -108,8 +108,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(12083).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(12083);
+    isIOSResult = tmp2(12082).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(12082);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);
@@ -179,7 +179,7 @@ export default function InAppNotificationContainer(notification) {
       AnalyticsUtilsDefault.track(constants.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
-  const Gesture = tmp2(7189).Gesture;
+  const Gesture = tmp2(7190).Gesture;
   const tmp20 = dependencyMap2;
   const tmp2Result11 = require("initialize");
   const items4 = [closure_19, sharedValue2, sharedValue, sharedValue1, require("module_1715").scheduleOnRN, tmp12[1]];

@@ -1,8 +1,8 @@
-// === Module 18921: useGuildPowerupsBoostAction ===
+// === Module 18935: useGuildPowerupsBoostAction ===
 
-// Module 18921 (useGuildPowerupsBoostAction)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13986 */;
+// Module 18935 (useGuildPowerupsBoostAction)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 14054 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8691 */;
@@ -86,7 +86,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
         closure_128_0 = PERK;
         availableGuildBoostSlots = tmp3(8690).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
         if (availableGuildBoostSlots.length >= closure_129_2) {
-          tmp15 = tmp3(6258);
+          tmp15 = tmp3(6259);
           const obj9 = { guildBoostSlots: availableGuildBoostSlots.slice(0, closure_129_2), guildId: closure_129_0, intent: closure_128_0 };
           tmp15.openTransferModal(obj9);
         } else if (!closure_129_4) {
@@ -107,8 +107,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             }
             const obj = guildId(dependencyMap[9]);
           };
-          const result = tmp3(13987).launchGuildBoostFlowOrAlert(obj10);
-          const obj6 = tmp3(13987);
+          const result = tmp3(14055).launchGuildBoostFlowOrAlert(obj10);
+          const obj6 = tmp3(14055);
         }
         const obj5 = tmp3(8690);
       } catch (tmp50) {

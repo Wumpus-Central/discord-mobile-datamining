@@ -1,7 +1,7 @@
 // === Module 8783: ChannelLinkUrls ===
 
 // Module 8783 (ChannelLinkUrls)
-import LinkUtils from "LinkUtils" /* 5970 */;
+import LinkUtils from "LinkUtils" /* 5971 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,18 +1,18 @@
-// === Module 15098: StartStageChannelModal ===
+// === Module 15153: StartStageChannelModal ===
 
-// Module 15098 (StartStageChannelModal)
+// Module 15153 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef7624 from "module_7624" /* 7624 */;
-import HotspotStore2 from "HotspotStore" /* 7892 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef7625 from "module_7625" /* 7625 */;
+import HotspotStore2 from "HotspotStore" /* 7893 */;
 import Form from "Form" /* 8423 */;
 import StageSparkleDefault from "StageSparkle" /* 9493 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -38,7 +38,7 @@ function NavigationBar(guild) {
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t.cpT0Cq);
     obj2.onPress = closeModal;
-    const obj3 = { source: _modDef7624 };
+    const obj3 = { source: _modDef7625 };
     obj2.children = gesture(native.Icon, obj3);
     obj.children = gesture(Pressables.PressableOpacity, obj2);
     tmp2 = gesture(metroImportDefault, obj);
@@ -99,7 +99,7 @@ class NotificationToggle {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const StageChannelsConstants = fn(6242);
+const StageChannelsConstants = fn(6243);
 ({ MAX_STAGE_TOPIC_LENGTH: closure_10, START_STAGE_CHANNEL_EVENT_MODAL_KEY: closure_11 } = StageChannelsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let constants = fn(5255).GuildScheduledEventPrivacyLevel;
@@ -196,7 +196,7 @@ export default function StartStageChannelModal(arg0) {
           if (1 === tmp7) {
             dependencyMap = 0;
             closure_128_1 = tmp66;
-            const aPIError = new closure_0(6078).APIError(closure_128_1);
+            const aPIError = new closure_0(6079).APIError(closure_128_1);
             closure_128_0 = aPIError;
             closure_129_9(closure_128_0);
             closure_129_8(false);
@@ -211,8 +211,8 @@ export default function StartStageChannelModal(arg0) {
                   tmp8 = closure_129_13;
                 }
                 if (tmp8) {
-                  tmp66(7895).hideHotspot(closure_0(7892).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
-                  const obj2 = tmp66(7895);
+                  tmp66(7896).hideHotspot(closure_0(7893).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
+                  const obj2 = tmp66(7896);
                 }
               }
             } else if (arg0 === 1) {
@@ -260,7 +260,7 @@ export default function StartStageChannelModal(arg0) {
       const tmp = c16();
       const intl = require("util").intl;
       obj.accessibilityLabel = intl.string(require("util").t.cpT0Cq);
-      obj.source = require("module_7624");
+      obj.source = require("module_7625");
       obj.onPress = onPress;
       return obj5(require("TouchableHitBox"), obj);
     }

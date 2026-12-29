@@ -1,20 +1,20 @@
-// === Module 12248: ChannelHeaderShared ===
+// === Module 12326: ChannelHeaderShared ===
 
-// Module 12248 (ChannelHeaderShared)
+// Module 12326 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import Pressables from "Pressables" /* 7032 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import _modDef12249 from "module_12249" /* 12249 */;
-import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12250 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12251 */;
+import _modDef12327 from "module_12327" /* 12327 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12328 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12329 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -48,7 +48,7 @@ function TitleWrapper(headerAccessibilityLabel) {
 }
 function ChannelTitleArrow() {
   const tmp = closure_11();
-  return React5(native.Icon, { source: _modDef12249, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
+  return React5(native.Icon, { source: _modDef12327, size: native.Icon.Sizes.REFRESH_SMALL_16, style: closure_11().arrowIcon });
 }
 function ChannelTitle(guildId) {
   ({ title, accessibleTitle, subtitle, disableArrow } = guildId);

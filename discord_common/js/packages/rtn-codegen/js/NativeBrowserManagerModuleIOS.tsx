@@ -1,6 +1,6 @@
-// === Module 6147: NativeBrowserManagerModuleIOS ===
+// === Module 6148: NativeBrowserManagerModuleIOS ===
 
-// Module 6147 (NativeBrowserManagerModuleIOS)
+// Module 6148 (NativeBrowserManagerModuleIOS)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 13481: useTextareaPlaceholderAndLabels ===
+// === Module 13551: useTextareaPlaceholderAndLabels ===
 
-// Module 13481 (useTextareaPlaceholderAndLabels)
+// Module 13551 (useTextareaPlaceholderAndLabels)
 import util from "util" /* 1114 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

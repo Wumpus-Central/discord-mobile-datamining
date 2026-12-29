@@ -1,18 +1,18 @@
-// === Module 14838: StageAudienceActionSheet ===
+// === Module 14897: StageAudienceActionSheet ===
 
-// Module 14838 (StageAudienceActionSheet)
+// Module 14897 (StageAudienceActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4629 from "module_4629" /* 4629 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import TableSwitchRow from "TableSwitchRow" /* 7879 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14839 */;
-import useStageSummaryDefault from "useStageSummary" /* 14842 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14898 */;
+import useStageSummaryDefault from "useStageSummary" /* 14901 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -63,16 +63,16 @@ function StageAudienceActionSheetContent(channel) {
   channel = channel.channel;
   const tmp = closure_11();
   importDefault = tmp;
-  dependencyMap = channel(6243).useCanModerateRequestToSpeak(channel.id);
-  let obj = channel(6243);
+  dependencyMap = channel(6244).useCanModerateRequestToSpeak(channel.id);
+  let obj = channel(6244);
   const tmp2 = useStageSummaryDefault(channel.id);
-  const canToggleRequestToSpeak = channel(6243).useCanToggleRequestToSpeak(channel);
+  const canToggleRequestToSpeak = channel(6244).useCanToggleRequestToSpeak(channel);
   closure_129_0 = canToggleRequestToSpeak;
-  let obj2 = channel(6243);
-  const sortedRequestToSpeakParticipants = channel(6255).useSortedRequestToSpeakParticipants(channel.id);
+  let obj2 = channel(6244);
+  const sortedRequestToSpeakParticipants = channel(6256).useSortedRequestToSpeakParticipants(channel.id);
   closure_129_1 = sortedRequestToSpeakParticipants;
-  let obj3 = channel(6255);
-  const throttledStageAudience = channel(14840).useThrottledStageAudience(channel.id);
+  let obj3 = channel(6256);
+  const throttledStageAudience = channel(14899).useThrottledStageAudience(channel.id);
   closure_129_2 = throttledStageAudience;
   items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = noop.useMemo(() => {
@@ -105,8 +105,8 @@ function StageAudienceActionSheetContent(channel) {
   let intl2 = channel(1114).intl;
   obj6.title = intl2.string(channel(1114).t.suRApw);
   obj6.subtitle = tmp2;
-  obj5.header = closure_8(channel(7817).BottomSheetTitleHeader, obj6);
-  obj5.children = closure_8(channel(7792).BottomSheetFlashList, {
+  obj5.header = closure_8(channel(7818).BottomSheetTitleHeader, obj6);
+  obj5.children = closure_8(channel(7793).BottomSheetFlashList, {
     contentContainerStyle: tmp.list,
     data: memo,
     renderItem(item) {
@@ -140,7 +140,7 @@ function StageAudienceActionSheetContent(channel) {
     },
     getItemType
   });
-  return closure_8(channel(7876).ActionSheet, obj5);
+  return closure_8(channel(7877).ActionSheet, obj5);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -273,7 +273,7 @@ export default function StageAudienceActionSheet(channelId) {
     const obj2 = { value: tmp2(AnalyticsLocationDefault.AUDIENCE_SHEET).analyticsLocations, children: null };
     const obj3 = { channel: stateFromStores };
     obj2.children = closure_8(StageAudienceActionSheetContent, obj3);
-    tmp5 = closure_8(tmp3(7834).AnalyticsLocationProvider, obj2);
+    tmp5 = closure_8(tmp3(7835).AnalyticsLocationProvider, obj2);
   }
   return tmp5;
 };

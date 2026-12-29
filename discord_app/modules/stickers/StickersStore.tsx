@@ -1,6 +1,6 @@
-// === Module 6324: StickersStore ===
+// === Module 6325: StickersStore ===
 
-// Module 6324 (StickersStore)
+// Module 6325 (StickersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
@@ -8,8 +8,8 @@ import TryLoad from "TryLoad" /* 5297 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildStickersStore from "GuildStickersStore" /* 6325 */;
-import StickersPackStore from "StickersPackStore" /* 6327 */;
+import GuildStickersStore from "GuildStickersStore" /* 6326 */;
+import StickersPackStore from "StickersPackStore" /* 6328 */;
 
 require = fn;
 function loadSavedGuildStickers() {
@@ -58,7 +58,7 @@ let closure_11 = async function _loadSavedGuildStickers() {
               Loaded = tmp27.Loaded;
               c2 = 1;
               c3 = 1;
-              const obj6 = { value: TryLoad.tryLoadOrResetCacheGatewayAsync("StickerStore.loadSavedGuildStickers", async () => closure_1(10).timeAsync("\u{1F4BE}", "loadSavedGuildStickers", async () => closure_2_1(6328).getAsync(closure_1_0))), done: false };
+              const obj6 = { value: TryLoad.tryLoadOrResetCacheGatewayAsync("StickerStore.loadSavedGuildStickers", async () => closure_1(10).timeAsync("\u{1F4BE}", "loadSavedGuildStickers", async () => closure_2_1(6329).getAsync(closure_1_0))), done: false };
               return obj6;
             }
           }

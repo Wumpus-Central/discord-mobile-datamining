@@ -4,7 +4,7 @@
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5614 */;
+import FrecencyDefault from "Frecency" /* 5615 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 

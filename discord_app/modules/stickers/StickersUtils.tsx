@@ -1,11 +1,11 @@
-// === Module 6720: StickersUtils ===
+// === Module 6721: StickersUtils ===
 
-// Module 6720 (StickersUtils)
+// Module 6721 (StickersUtils)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2033 */;
-import StickersTypes from "StickersTypes" /* 6326 */;
+import StickersTypes from "StickersTypes" /* 6327 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -34,7 +34,7 @@ const API_ENDPOINT = GLOBAL_ENV.API_ENDPOINT;
 const MEDIA_PROXY_ENDPOINT = GLOBAL_ENV.MEDIA_PROXY_ENDPOINT;
 ({ PROJECT_ENV: closure_10, ASSET_ENDPOINT } = GLOBAL_ENV);
 const CDN_HOST = GLOBAL_ENV.CDN_HOST;
-const values = Object.values(fn(6326).StickerExtensions);
+const values = Object.values(fn(6327).StickerExtensions);
 const decodeURIComponentResult = decodeURIComponent(Endpoints.STICKER_ASSET("[\\d]+", "(" + values.join("|") + ")"));
 const regExp = new RegExp("(" + location.protocol + ASSET_ENDPOINT + "|" + location.protocol + MEDIA_PROXY_ENDPOINT + ")(" + decodeURIComponentResult + ")", "ig");
 const regExp1 = new RegExp("" + location.protocol + API_ENDPOINT + "(" + decodeURIComponentResult + ")", "ig");

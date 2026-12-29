@@ -1,8 +1,8 @@
-// === Module 13631: ApplicationCommandValidationUtils ===
+// === Module 13699: ApplicationCommandValidationUtils ===
 
-// Module 13631 (ApplicationCommandValidationUtils)
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12935 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13632 */;
+// Module 13699 (ApplicationCommandValidationUtils)
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13007 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13700 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandValidationUtils.tsx");

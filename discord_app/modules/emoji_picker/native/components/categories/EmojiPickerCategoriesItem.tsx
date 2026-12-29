@@ -1,15 +1,15 @@
-// === Module 11617: EmojiPickerCategoriesItem ===
+// === Module 11616: EmojiPickerCategoriesItem ===
 
-// Module 11617 (EmojiPickerCategoriesItem)
+// Module 11616 (EmojiPickerCategoriesItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import timingPresets from "timingPresets" /* 6861 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import LockIcon from "LockIcon" /* 6985 */;
-import Pressables from "Pressables" /* 7031 */;
-import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11618 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import timingPresets from "timingPresets" /* 6862 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import LockIcon from "LockIcon" /* 6986 */;
+import Pressables from "Pressables" /* 7032 */;
+import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11617 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ const GuildIconDefault = GuildIcon;
 
 require = fn;
 const View = fn(17).View;
-const EmojiCategoryTypes = fn(6286).EmojiCategoryTypes;
+const EmojiCategoryTypes = fn(6287).EmojiCategoryTypes;
 const Constants = fn(1071);
 ({ CATEGORY_ICON_RIPPLE_CONFIG: metroImportDefault, CATEGORY_ICON_SIZE, NODE_SIZE } = Constants);
 const jsxProd = fn(21);

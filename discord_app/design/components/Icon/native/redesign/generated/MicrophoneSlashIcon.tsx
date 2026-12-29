@@ -2,7 +2,7 @@
 
 // Module 9523 (MicrophoneSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9524 from "module_9524" /* 9524 */;
 import noop from "module_19" /* 19 */;
 

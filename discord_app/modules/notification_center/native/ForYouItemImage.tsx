@@ -1,9 +1,9 @@
-// === Module 19337: ForYouItemImage ===
+// === Module 19360: ForYouItemImage ===
 
-// Module 19337 (ForYouItemImage)
+// Module 19360 (ForYouItemImage)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Pressables from "Pressables" /* 7031 */;
+import Pressables from "Pressables" /* 7032 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -12,7 +12,7 @@ import UserStore from "UserStore" /* 1392 */;
 require = fn;
 const View = fn(17).View;
 const getGuildAcronym = fn(5268).getGuildAcronym;
-const Constants = fn(19338);
+const Constants = fn(19361);
 ({ FRIEND_BACKGROUND, MESSAGE_BACKGROUND, PROFILE_BACKGROUND } = Constants);
 const jsx = fn(21).jsx;
 let createStyles = fn(5398);

@@ -1,10 +1,10 @@
-// === Module 20287: BurstReactionAnimationContainer ===
+// === Module 20312: BurstReactionAnimationContainer ===
 
-// Module 20287 (BurstReactionAnimationContainer)
+// Module 20312 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11907 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ function BurstReactionAnimationContainerInner() {
       dependencyMap({ channelId: channelId.channelId, emoji: channelId.emoji, messageId: channelId.messageId });
       closure_1_4(true);
       _undefined4.current = true;
-      const result = handleEffectReceived(5836).triggerHapticFeedback(c1(5837).IMPACT_HEAVY);
+      const result = handleEffectReceived(5837).triggerHapticFeedback(c1(5838).IMPACT_HEAVY);
     }
     const subscription = _undefined2(_undefined3[10]).subscribe("BURST_REACTION_EFFECT_SEND", handleEffectReceived);
     return () => {

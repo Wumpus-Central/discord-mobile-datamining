@@ -1,6 +1,6 @@
-// === Module 6904: markup/ChannelUtils ===
+// === Module 6905: markup/ChannelUtils ===
 
-// Module 6904 (markup/ChannelUtils)
+// Module 6905 (markup/ChannelUtils)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import size from "module_2" /* 2 */;
 

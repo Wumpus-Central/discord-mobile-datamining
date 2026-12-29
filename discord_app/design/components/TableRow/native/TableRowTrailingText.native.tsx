@@ -1,7 +1,7 @@
-// === Module 7037: TableRowTrailingText ===
+// === Module 7038: TableRowTrailingText ===
 
-// Module 7037 (TableRowTrailingText)
-import Text_Text from "Text/Text" /* 5925 */;
+// Module 7038 (TableRowTrailingText)
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

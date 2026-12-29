@@ -1,10 +1,10 @@
-// === Module 14845: ChannelCallNavigatorIcon ===
+// === Module 14904: ChannelCallNavigatorIcon ===
 
-// Module 14845 (ChannelCallNavigatorIcon)
+// Module 14904 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
-import Pressables from "Pressables" /* 7031 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
+import Pressables from "Pressables" /* 7032 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

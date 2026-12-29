@@ -2,7 +2,7 @@
 
 // Module 10182 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import ThreadHooks from "ThreadHooks" /* 7946 */;
+import ThreadHooks from "ThreadHooks" /* 7947 */;
 import MessageParserDefault from "MessageParser" /* 8831 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 import ForumActivePostStore from "ForumActivePostStore" /* 9318 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 
 require = fn;
 function getIsPrivate(threadSettingsDraft, privateThreadMode) {
@@ -580,7 +580,7 @@ export function useCreateThreadCommon(parentChannel) {
                   }
                   if (null != items1) {
                     if (items1.length > 0) {
-                      const obj4 = closure_1_1(6228);
+                      const obj4 = closure_1_1(6229);
                       id = id.id;
                       const obj3 = { location: constants.THREAD_CREATION };
                       let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8831).parse(id, arg1), obj3);
@@ -588,7 +588,7 @@ export function useCreateThreadCommon(parentChannel) {
                     }
                     return sendStickersResult;
                   }
-                  obj = closure_1_1(6228);
+                  obj = closure_1_1(6229);
                   sendStickersResult = obj.sendMessage(id.id, closure_1_1(8831).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
                   const obj2 = closure_1_1(8831);
                   const obj6 = { location: constants.THREAD_CREATION };

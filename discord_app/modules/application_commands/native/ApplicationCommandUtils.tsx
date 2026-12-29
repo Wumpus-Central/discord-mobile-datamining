@@ -1,15 +1,15 @@
-// === Module 13691: application_commands/ApplicationCommandUtils ===
+// === Module 13759: application_commands/ApplicationCommandUtils ===
 
-// Module 13691 (application_commands/ApplicationCommandUtils)
+// Module 13759 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2116 from "module_2116" /* 2116 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11915 */;
-import _modDef13692 from "module_13692" /* 13692 */;
-import _modDef13693 from "module_13693" /* 13693 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11914 */;
+import _modDef13760 from "module_13760" /* 13760 */;
+import _modDef13761 from "module_13761" /* 13761 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;
 import size from "module_2" /* 2 */;
 
@@ -25,9 +25,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13692);
+      return AvatarUtilsDefault.makeSource(_modDef13760);
     } else if (tmp10.FRECENCY === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13693);
+      return AvatarUtilsDefault.makeSource(_modDef13761);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };

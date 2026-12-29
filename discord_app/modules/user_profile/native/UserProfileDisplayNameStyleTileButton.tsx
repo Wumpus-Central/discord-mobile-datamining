@@ -1,6 +1,6 @@
-// === Module 17140: UserProfileDisplayNameStyleTileButton ===
+// === Module 17188: UserProfileDisplayNameStyleTileButton ===
 
-// Module 17140 (UserProfileDisplayNameStyleTileButton)
+// Module 17188 (UserProfileDisplayNameStyleTileButton)
 import nativeDefault from "native" /* 575 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8910 */;
 import noop from "module_19" /* 19 */;
@@ -40,7 +40,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   obj3.accessibilityLabel = intl.string(user(1114).t.lsjENp);
   const obj4 = { text: null };
   const obj2 = user(504);
-  obj4.text = user(17070).getDisplayNameStyleAccessibleValue(displayNameStyles);
+  obj4.text = user(17118).getDisplayNameStyleAccessibleValue(displayNameStyles);
   obj3.accessibilityValue = obj4;
   const intl2 = user(1114).intl;
   obj3.accessibilityHint = intl2.string(user(1114).t["4lAcxv"]);
@@ -54,10 +54,10 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
-    const items2 = [closure_6(View, obj6), closure_6(tmp2(7035).TableRowArrow, {})];
+    const items2 = [closure_6(View, obj6), closure_6(tmp2(7036).TableRowArrow, {})];
     obj3.children = items2;
-    return closure_7(user(7031).PressableHighlight, obj3);
+    return closure_7(user(7032).PressableHighlight, obj3);
   }
   STATIC = tmp2(10671).EffectDisplayType.STATIC;
-  const obj5 = user(17070);
+  const obj5 = user(17118);
 };

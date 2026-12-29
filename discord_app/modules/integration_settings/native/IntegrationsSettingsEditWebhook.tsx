@@ -1,20 +1,20 @@
-// === Module 20203: IntegrationsSettingsEditWebhook ===
+// === Module 20228: IntegrationsSettingsEditWebhook ===
 
-// Module 20203 (IntegrationsSettingsEditWebhook)
+// Module 20228 (IntegrationsSettingsEditWebhook)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import useNavigation from "useNavigation" /* 1509 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import common_AlertDefault from "common/Alert" /* 5957 */;
-import NavScrim from "NavScrim" /* 7575 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import common_AlertDefault from "common/Alert" /* 5958 */;
+import NavScrim from "NavScrim" /* 7576 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9300 */;
-import openChannelPickerDefault from "openChannelPicker" /* 12090 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20193 */;
-import IconLabelBlockDefault from "IconLabelBlock" /* 20204 */;
+import openChannelPickerDefault from "openChannelPicker" /* 12089 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20218 */;
+import IconLabelBlockDefault from "IconLabelBlock" /* 20229 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -118,7 +118,7 @@ class EditWebhook extends PureComponent {
         obj2.title = intl.string(navigation(1114).t.N5riYn);
         const intl2 = navigation(1114).intl;
         obj2.body = intl2.string(navigation(1114).t["/4TwKf"]);
-        closure_1_1(5833).show(obj2);
+        closure_1_1(5834).show(obj2);
       });
     };
     applyArgumentsResult.handleDeleteWebhook = function handleDeleteWebhook() {
@@ -257,21 +257,21 @@ prototype["render"] = function render() {
     }
   }
   obj5.errorMessage = first;
-  items1[1] = closure_11(webhookId(7135).TextInput, obj5);
+  items1[1] = closure_11(webhookId(7136).TextInput, obj5);
   const obj6 = { title: null, hasIcons: true, children: null };
   const intl4 = tmp3(1114).intl;
   obj6.title = intl4.string(webhookId(1114).t.GK18KJ);
   const obj7 = { label: null, arrow: true, onPress: null, icon: null };
-  const tmp2Result = closure_11(webhookId(5925).Text, { variant: "body-sm/medium", color: "text-link", children: stringResult });
-  obj7.label = webhookId(6022).computeChannelName(channel, UserStore, RelationshipStore);
+  const tmp2Result = closure_11(webhookId(5926).Text, { variant: "body-sm/medium", color: "text-link", children: stringResult });
+  obj7.label = webhookId(6023).computeChannelName(channel, UserStore, RelationshipStore);
   obj7.onPress = self.handleChannelChange;
   const obj8 = { size: webhookId(1189).Icon.Sizes.CUSTOM, source: null, style: null };
-  const tmp3Result = webhookId(6022);
-  obj8.source = webhookId(6920).getChannelIcon(channel);
+  const tmp3Result = webhookId(6023);
+  obj8.source = webhookId(6921).getChannelIcon(channel);
   obj8.style = tmp.channelIcon;
   obj7.icon = closure_11(webhookId(1189).Icon, obj8);
-  obj6.children = closure_11(webhookId(7022).TableRow, obj7);
-  items1[2] = closure_11(webhookId(7113).TableRowGroup, obj6);
+  obj6.children = closure_11(webhookId(7023).TableRow, obj7);
+  items1[2] = closure_11(webhookId(7114).TableRowGroup, obj6);
   let tmp2Result4 = null;
   if (null != token) {
     const obj9 = { title: null, hasIcons: false, children: null };
@@ -283,8 +283,8 @@ prototype["render"] = function render() {
     obj10.label = "" + aPIBaseURL + closure_7.WEBHOOK_INTEGRATION(webhookId, token);
     obj10.onPress = self.handleCopyUrl;
     obj10.trailing = tmp2Result;
-    obj9.children = closure_11(tmp3(7022).TableRow, obj10);
-    tmp2Result4 = closure_11(tmp3(7113).TableRowGroup, obj9);
+    obj9.children = closure_11(tmp3(7023).TableRow, obj10);
+    tmp2Result4 = closure_11(tmp3(7114).TableRowGroup, obj9);
     const tmp3Result4 = tmp3(1289);
   }
   items1[3] = tmp2Result4;
@@ -292,10 +292,10 @@ prototype["render"] = function render() {
   const obj12 = { variant: "danger", onPress: self.handleDeleteWebhook, label: null };
   const intl6 = tmp3(1114).intl;
   obj12.label = intl6.string(webhookId(1114).t.oyYWHE);
-  obj11.children = closure_11(webhookId(7022).TableRow, obj12);
-  items1[4] = closure_11(webhookId(7113).TableRowGroup, obj11);
+  obj11.children = closure_11(webhookId(7023).TableRow, obj12);
+  items1[4] = closure_11(webhookId(7114).TableRowGroup, obj11);
   obj2.children = items1;
-  obj.children = closure_12(webhookId(5924).Stack, obj2);
+  obj.children = closure_12(webhookId(5925).Stack, obj2);
   return closure_11(webhookId(8423).Form, obj);
 };
 EditWebhook.contextType = fn(5431).ThemeContext;

@@ -1,9 +1,9 @@
-// === Module 18463: UserSettingsDesignSystemTooltip ===
+// === Module 18477: UserSettingsDesignSystemTooltip ===
 
-// Module 18463 (UserSettingsDesignSystemTooltip)
-import Text_Text from "Text/Text" /* 5925 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import LayerScope from "LayerScope" /* 7826 */;
+// Module 18477 (UserSettingsDesignSystemTooltip)
+import Text_Text from "Text/Text" /* 5926 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
+import LayerScope from "LayerScope" /* 7827 */;
 import DeviceOrientation from "DeviceOrientation" /* 9175 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -49,7 +49,7 @@ function Content() {
   const obj3 = { children: null };
   const obj4 = {
     style: tmp.container,
-    children: closure_5(visible(5939).Button, {
+    children: closure_5(visible(5940).Button, {
       ref,
       onPress() {
         dependencyMap(!first);
@@ -59,7 +59,7 @@ function Content() {
       size: "md"
     })
   };
-  const items2 = [closure_5(View, obj4), closure_5(visible(7879).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
+  const items2 = [closure_5(View, obj4), closure_5(visible(7880).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
   const obj2 = visible(8949);
   const obj5 = {
     ref,
@@ -70,7 +70,7 @@ function Content() {
     text: str,
     size: "md"
   };
-  items2[2] = closure_5(visible(7111).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(7114).TableRadioRow, { label, value: label }, label)) });
+  items2[2] = closure_5(visible(7112).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(7115).TableRadioRow, { label, value: label }, label)) });
   items2[3] = closure_5(TooltipNote, {});
   obj3.children = items2;
   return closure_7(closure_6, obj3);

@@ -1,17 +1,17 @@
-// === Module 19151: HomeDrawerDM ===
+// === Module 19174: HomeDrawerDM ===
 
-// Module 19151 (HomeDrawerDM)
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
+// Module 19174 (HomeDrawerDM)
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9309 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11353 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11403 */;
-import BellZIcon from "BellZIcon" /* 12058 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16470 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17955 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11352 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11402 */;
+import BellZIcon from "BellZIcon" /* 12057 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16521 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17969 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -37,9 +37,9 @@ function HomeDrawerDMExpandedChildren(channel) {
     return tmp2;
   });
   let obj2 = channel(504);
-  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(19152).useBaseChannelUnreadBadgeState(channel, false).unread });
+  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(19175).useBaseChannelUnreadBadgeState(channel, false).unread });
   closure_4 = tmp3;
-  const obj3 = channel(19152);
+  const obj3 = channel(19175);
   const items2 = [UserGuildSettingsStore];
   const stateFromStores1 = channel(504).useStateFromStores(items2, () => UserGuildSettingsStore.getChannelMuteConfig(channel.guild_id, channel.id));
   const items3 = [stateFromStores1];
@@ -95,7 +95,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(19118).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(19141).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
 const isMultiUserDM = fn(5253).isMultiUserDM;

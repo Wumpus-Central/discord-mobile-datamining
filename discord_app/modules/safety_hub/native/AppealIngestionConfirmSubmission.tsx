@@ -1,15 +1,15 @@
-// === Module 13067: AppealIngestionConfirmSubmission ===
+// === Module 13139: AppealIngestionConfirmSubmission ===
 
-// Module 13067 (AppealIngestionConfirmSubmission)
+// Module 13139 (AppealIngestionConfirmSubmission)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8215 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13050 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 13055 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13058 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13063 */;
-import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 13068 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13122 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 13127 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13130 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13135 */;
+import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 13140 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8242 */;
 
@@ -79,10 +79,10 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
               closure_1_1(572).dispatch({ type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput });
               const obj = closure_1_1(572);
               const obj2 = { type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput };
-              closure_1_1(5834).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+              closure_1_1(5835).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             },
             onClose() {
-              return closure_1_1(5834).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+              return closure_1_1(5835).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             }
           });
         },

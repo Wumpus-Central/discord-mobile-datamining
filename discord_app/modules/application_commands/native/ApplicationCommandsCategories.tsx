@@ -1,17 +1,17 @@
-// === Module 13827: ApplicationCommandsCategories ===
+// === Module 13895: ApplicationCommandsCategories ===
 
-// Module 13827 (ApplicationCommandsCategories)
+// Module 13895 (ApplicationCommandsCategories)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13691 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13759 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 require = fn;
 const View = fn(17).View;
-const ApplicationCommandsCategoriesConstants = fn(13824);
+const ApplicationCommandsCategoriesConstants = fn(13892);
 ({ ICON_SIZE, NODE_SIZE, NODE_MARGIN, ITEM_WIDTH: closure_6 } = ApplicationCommandsCategoriesConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -66,7 +66,7 @@ let closure_9 = noop.memo(function CategoryItem(section) {
   obj3.accessibilityLabel = formatToPlainStringResult;
   const items2 = [tmp.item, active ? tmp.activeItem : tmp.fadedItem];
   obj3.children = <stateFromStores style={items2}>{tmp6}</stateFromStores>;
-  return jsx(section(7031).PressableOpacity, {
+  return jsx(section(7032).PressableOpacity, {
     onPress() {
       return importDefault(dependencyMap);
     },

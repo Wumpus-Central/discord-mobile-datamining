@@ -1,16 +1,16 @@
-// === Module 12794: GameOrganizationCharacterList ===
+// === Module 12870: GameOrganizationCharacterList ===
 
-// Module 12794 (GameOrganizationCharacterList)
+// Module 12870 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
-import useToken from "useToken" /* 5916 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Card from "Card" /* 7024 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7139 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12680 */;
+import useToken from "useToken" /* 5917 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Card from "Card" /* 7025 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12756 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -153,15 +153,15 @@ export default function GameOrganizationCharacterList(characters) {
   const obj2 = { style: tmp.title, title: null };
   const intl = characters(1114).intl;
   obj2.title = intl.formatToPlainString(_modDef2769["Xm+emB"], { displayNoun });
-  const items1 = [closure_5(characters(7113).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
+  const items1 = [closure_5(characters(7114).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
   if (someResult) {
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const intl2 = tmp4(1114).intl;
     const obj5 = { displayNoun };
     obj4.children = intl2.formatToPlainString(_modDef2769.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5925).Text, obj4);
+    someResult = closure_5(tmp4(5926).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5924).Stack, obj);
+  return closure_6(characters(5925).Stack, obj);
 };

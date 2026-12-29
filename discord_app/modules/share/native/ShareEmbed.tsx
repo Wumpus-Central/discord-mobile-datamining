@@ -1,10 +1,10 @@
-// === Module 15834: ShareEmbed ===
+// === Module 15886: ShareEmbed ===
 
-// Module 15834 (ShareEmbed)
+// Module 15886 (ShareEmbed)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -127,7 +127,7 @@ export default function ShareEmbed(embed) {
       let tmp9Result = null != memo;
       if (tmp9Result) {
         let obj2 = { style: tmp.thumbnail, source: memo, resizeMode: "cover" };
-        tmp9Result = closure_5(isLoadingEmbed(6121), obj2);
+        tmp9Result = closure_5(isLoadingEmbed(6122), obj2);
       }
       let obj3 = { children: null };
       const items6 = [tmp9Result, ];

@@ -1,6 +1,6 @@
-// === Module 6264: GuildAvailabilityStore ===
+// === Module 6265: GuildAvailabilityStore ===
 
-// Module 6264 (GuildAvailabilityStore)
+// Module 6265 (GuildAvailabilityStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

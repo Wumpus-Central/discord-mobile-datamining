@@ -1,6 +1,6 @@
-// === Module 13409: CheckpointSummaryStatsScreen ===
+// === Module 13481: CheckpointSummaryStatsScreen ===
 
-// Module 13409 (CheckpointSummaryStatsScreen)
+// Module 13481 (CheckpointSummaryStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,25 +9,25 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _modDef3683 from "module_3683" /* 3683 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6363 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6364 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8393 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
-import FlagIcon from "FlagIcon" /* 11629 */;
-import CheckpointScreen from "CheckpointScreen" /* 13348 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13349 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13358 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13379 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13385 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 13410 */;
+import FlagIcon from "FlagIcon" /* 11628 */;
+import CheckpointScreen from "CheckpointScreen" /* 13420 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13421 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13430 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13451 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13457 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 13482 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
 
 const GuildIconDefault = GuildIcon;
 const CheckpointScreenDefault = CheckpointScreen;
@@ -461,7 +461,7 @@ function ItemStat(arg0) {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const CheckpointConstants = fn(6338);
+const CheckpointConstants = fn(6339);
 ({ CHECKPOINT_PRIMARY: metroImportDefault, CHECKPOINT_CONTROL_SIZE, CHECKPOINT_NAV_HEIGHT } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

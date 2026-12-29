@@ -1,11 +1,11 @@
-// === Module 11403: ChannelRowPreview ===
+// === Module 11402: ChannelRowPreview ===
 
-// Module 11403 (ChannelRowPreview)
+// Module 11402 (ChannelRowPreview)
 import UserSettings from "UserSettings" /* 5226 */;
 import createStyles from "createStyles" /* 5398 */;
-import useToken from "useToken" /* 5916 */;
-import LinkIcon from "LinkIcon" /* 6130 */;
-import ImageIcon from "ImageIcon" /* 6977 */;
+import useToken from "useToken" /* 5917 */;
+import LinkIcon from "LinkIcon" /* 6131 */;
+import ImageIcon from "ImageIcon" /* 6978 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;
 import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8595 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
@@ -13,9 +13,9 @@ import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
 import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9314 */;
 import AttachmentIcon from "AttachmentIcon" /* 10263 */;
 import MusicIcon from "MusicIcon" /* 10842 */;
-import VideoIcon from "VideoIcon" /* 11404 */;
-import StickerIcon from "StickerIcon" /* 11406 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11413 */;
+import VideoIcon from "VideoIcon" /* 11403 */;
+import StickerIcon from "StickerIcon" /* 11405 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11412 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

@@ -1,7 +1,7 @@
 // === Module 9744: NitroCoinStackSpotIllustration ===
 
 // Module 9744 (NitroCoinStackSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef9745 from "module_9745" /* 9745 */;
 import _modDef9746 from "module_9746" /* 9746 */;
 import _modDef9747 from "module_9747" /* 9747 */;

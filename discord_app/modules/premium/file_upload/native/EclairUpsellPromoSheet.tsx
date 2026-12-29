@@ -1,9 +1,9 @@
-// === Module 20333: EclairUpsellPromoSheet ===
+// === Module 20358: EclairUpsellPromoSheet ===
 
-// Module 20333 (EclairUpsellPromoSheet)
+// Module 20358 (EclairUpsellPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
-import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20331 */;
+import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20356 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   noop = undefined;
   onPress = undefined;
   const tmp = closure_10();
-  analyticsLocations = analyticsLocations(7834)(analyticsLocations(7861).ECLAIR_UPSELL).analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)(analyticsLocations(7862).ECLAIR_UPSELL).analyticsLocations;
   dependencyMap = noop.useRef(ContentDismissActionType.AUTO_DISMISS);
   noop = noop.useRef(false);
   items = [markAsDismissed];
@@ -42,8 +42,8 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
       markAsDismissed(arg0);
     }
   }, items);
-  const tmp2 = analyticsLocations(7834);
-  const unmountEffect = markAsDismissed(5934).useUnmountEffect(() => {
+  const tmp2 = analyticsLocations(7835);
+  const unmountEffect = markAsDismissed(5935).useUnmountEffect(() => {
     callback(ref.current);
   });
   const items1 = [callback, analyticsLocations];
@@ -52,8 +52,8 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     const obj2 = { screen: constants.PREMIUM, params: { analyticsLocations } };
     openUserSettings.openUserSettings(obj2);
   }, items1);
-  let obj = markAsDismissed(5934);
-  const items2 = [analyticsLocations(7861).ECLAIR_UPSELL];
+  let obj = markAsDismissed(5935);
+  const items2 = [analyticsLocations(7862).ECLAIR_UPSELL];
   const tmp6 = analyticsLocations(10275);
   ({ loading, onPress } = analyticsLocations(10275)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2));
   const items3 = [onPress];
@@ -66,11 +66,11 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
   const tmp6Result = analyticsLocations(10275)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
-  const eclairAnnouncementCopy = markAsDismissed(20331).getEclairAnnouncementCopy(markAsDismissed(20332).EclairAnnouncementVariant.UPSELL);
+  const eclairAnnouncementCopy = markAsDismissed(20356).getEclairAnnouncementCopy(markAsDismissed(20357).EclairAnnouncementVariant.UPSELL);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
-  const items5 = [closure_8(markAsDismissed(20325).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7038).Badge, { type: "beta", variant: "primary" })];
+  const items5 = [closure_8(markAsDismissed(20350).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" })];
   obj4.children = items5;
   obj3.illustration = closure_9(callback, obj4);
   obj3.title = title;
@@ -84,6 +84,6 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     tmp12 = callback2;
   }
   obj5.onPress = tmp12;
-  obj3.actions = closure_8(markAsDismissed(5939).Button, obj5);
+  obj3.actions = closure_8(markAsDismissed(5940).Button, obj5);
   return closure_8(markAsDismissed(11008).PromoSheet, obj3);
 };

@@ -5,7 +5,7 @@ import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8910 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9033 */;
-import CollectiblesProductOptionTile from "CollectiblesProductOptionTile" /* 15304 */;
+import CollectiblesProductOptionTile from "CollectiblesProductOptionTile" /* 15358 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

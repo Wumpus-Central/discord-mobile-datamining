@@ -1,7 +1,7 @@
-// === Module 20583: VoicePanelControlUtils ===
+// === Module 20606: VoicePanelControlUtils ===
 
-// Module 20583 (VoicePanelControlUtils)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13549 */;
+// Module 20606 (VoicePanelControlUtils)
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13618 */;
 
 const items = [{ code: "(function getDrawerSpec_VoicePanelControlUtilsTsx1(height,top){let[roundToNearestPixel]=this.__closure;const maxHeight=height-top;return{minHeight:roundToNearestPixel(maxHeight*0.65),maxHeight:maxHeight};})" }, roundToNearestPixelDefault];
 let c0;

@@ -1,11 +1,11 @@
-// === Module 14284: closeAndExitAppChannel ===
+// === Module 14351: closeAndExitAppChannel ===
 
-// Module 14284 (closeAndExitAppChannel)
+// Module 14351 (closeAndExitAppChannel)
 import router_utils from "router_utils" /* 1100 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import useAppChannelClosed from "useAppChannelClosed" /* 14285 */;
-import closeFrameDefault from "closeFrame" /* 14287 */;
-import getAppChannelExitDestinationDefault from "getAppChannelExitDestination" /* 14290 */;
+import closeFrameDefault from "closeFrame" /* 12172 */;
+import useAppChannelClosed from "useAppChannelClosed" /* 14352 */;
+import getAppChannelExitDestinationDefault from "getAppChannelExitDestination" /* 14354 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 

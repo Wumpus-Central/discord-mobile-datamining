@@ -1,6 +1,6 @@
-// === Module 18750: useChannelScreensFromNavigation ===
+// === Module 18764: useChannelScreensFromNavigation ===
 
-// Module 18750 (useChannelScreensFromNavigation)
+// Module 18764 (useChannelScreensFromNavigation)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
@@ -8,7 +8,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 require = fn;
 function getActiveTabsRoute(coerceTabsRouteResult) {

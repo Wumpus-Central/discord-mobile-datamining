@@ -1,10 +1,10 @@
-// === Module 13869: ChatInputCharCounter ===
+// === Module 13937: ChatInputCharCounter ===
 
-// Module 13869 (ChatInputCharCounter)
+// Module 13937 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,12 +1,12 @@
-// === Module 14291: GuildIconWithChannelType ===
+// === Module 14355: GuildIconWithChannelType ===
 
-// Module 14291 (GuildIconWithChannelType)
+// Module 14355 (GuildIconWithChannelType)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import ClipView from "ClipView" /* 9034 */;
-import Pile from "Pile" /* 14071 */;
+import Pile from "Pile" /* 14139 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
@@ -17,9 +17,9 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const GuildIconWithChannelTypeSizes = { SMALL_32: "SMALL_32", LARGE_48: "LARGE_48" };
 let obj2 = {};
-obj2[GuildIconWithChannelTypeSizes.SMALL_32] = { pileSize: 32, guildIconSize: fn(6873).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
-let obj3 = { pileSize: 32, guildIconSize: fn(6873).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
-obj2[GuildIconWithChannelTypeSizes.LARGE_48] = { pileSize: 48, guildIconSize: fn(6873).GuildIconSizes.LARGE, typeIconSize: 12, typeIconPadding: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_4 };
+obj2[GuildIconWithChannelTypeSizes.SMALL_32] = { pileSize: 32, guildIconSize: fn(6874).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
+let obj3 = { pileSize: 32, guildIconSize: fn(6874).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
+obj2[GuildIconWithChannelTypeSizes.LARGE_48] = { pileSize: 48, guildIconSize: fn(6874).GuildIconSizes.LARGE, typeIconSize: 12, typeIconPadding: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_4 };
 const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;

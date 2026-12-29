@@ -1,13 +1,13 @@
-// === Module 20379: SimpleGuildContainer ===
+// === Module 20404: SimpleGuildContainer ===
 
-// Module 20379 (SimpleGuildContainer)
+// Module 20404 (SimpleGuildContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import MaskedBadgeDefault from "MaskedBadge" /* 9298 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19141 */;
-import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 20378 */;
-import CutoutImageDefault from "CutoutImage" /* 20380 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19164 */;
+import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 20403 */;
+import CutoutImageDefault from "CutoutImage" /* 20405 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;

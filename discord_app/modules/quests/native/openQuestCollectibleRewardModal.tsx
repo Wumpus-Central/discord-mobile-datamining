@@ -1,10 +1,10 @@
-// === Module 15033: openQuestCollectibleRewardModal ===
+// === Module 15088: openQuestCollectibleRewardModal ===
 
-// Module 15033 (openQuestCollectibleRewardModal)
+// Module 15088 (openQuestCollectibleRewardModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import getQuestLogger from "getQuestLogger" /* 9907 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
@@ -27,7 +27,7 @@ function QuestCollectibleRewardModalMessages(quest) {
   obj4.children = items1;
   return metroImportDefault(timestampProducer, obj4);
 }
-const QuestsExperimentLocations = fn(6271).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6272).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);

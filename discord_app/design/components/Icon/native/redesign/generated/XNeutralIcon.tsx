@@ -1,7 +1,7 @@
 // === Module 8762: XNeutralIcon ===
 
 // Module 8762 (XNeutralIcon)
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8763 from "module_8763" /* 8763 */;
 import noop from "module_19" /* 19 */;
 

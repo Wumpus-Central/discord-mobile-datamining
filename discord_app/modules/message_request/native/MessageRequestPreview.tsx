@@ -1,11 +1,11 @@
-// === Module 20233: MessageRequestPreview ===
+// === Module 20258: MessageRequestPreview ===
 
-// Module 20233 (MessageRequestPreview)
+// Module 20258 (MessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -31,10 +31,10 @@ const result = size.fileFinishedImporting("modules/message_request/native/Messag
 export default noop.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const tmp = closure_9();
-  const messageRequestPreview = channel(14048).useMessageRequestPreview(channel);
+  const messageRequestPreview = channel(14116).useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
-  let obj = channel(14048);
+  let obj = channel(14116);
   items = [RelationshipStore];
   const items1 = [message];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => {
@@ -122,7 +122,7 @@ export default noop.memo(function MessageRequestPreview(channel) {
         }
         stringResult = stringResult1;
         flag = false;
-        tmp2Result = tmp2(6720);
+        tmp2Result = tmp2(6721);
       } else {
         const intl = tmp2(1114).intl;
         stringResult = intl.string(tmp2(1114).t["0KfDxM"]);

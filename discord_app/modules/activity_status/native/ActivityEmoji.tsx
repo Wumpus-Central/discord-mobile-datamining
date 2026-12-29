@@ -2,7 +2,7 @@
 
 // Module 10850 (ActivityEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

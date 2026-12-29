@@ -2,7 +2,7 @@
 
 // Module 8792
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import PriceUtils from "PriceUtils" /* 6193 */;
+import PriceUtils from "PriceUtils" /* 6194 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 
 require = fn;

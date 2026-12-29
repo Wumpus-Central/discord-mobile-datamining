@@ -1,7 +1,7 @@
 // === Module 10840: isGameActivity ===
 
 // Module 10840 (isGameActivity)
-import ActivityTypes from "ActivityTypes" /* 5787 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isGameActivity.tsx");

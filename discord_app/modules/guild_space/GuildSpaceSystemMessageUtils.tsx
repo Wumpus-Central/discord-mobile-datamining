@@ -3,7 +3,7 @@
 // Module 8636 (GuildSpaceSystemMessageUtils)
 import util from "util" /* 1114 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8637 */;
 import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8638 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8639 */;

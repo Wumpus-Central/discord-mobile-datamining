@@ -1,6 +1,6 @@
-// === Module 15825: ShareNavigator ===
+// === Module 15877: ShareNavigator ===
 
-// Module 15825 (ShareNavigator)
+// Module 15877 (ShareNavigator)
 import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
 

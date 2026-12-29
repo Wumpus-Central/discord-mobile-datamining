@@ -3,7 +3,7 @@
 // Module 9108 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);

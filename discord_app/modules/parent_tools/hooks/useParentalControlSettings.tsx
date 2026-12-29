@@ -1,13 +1,13 @@
-// === Module 17343: useParentalControlSettings ===
+// === Module 17391: useParentalControlSettings ===
 
-// Module 17343 (useParentalControlSettings)
+// Module 17391 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8516 */;
 import useUserLinks from "useUserLinks" /* 8518 */;
 import useSelectedTeen from "useSelectedTeen" /* 8585 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17344 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17347 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17392 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17395 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8523 */;
@@ -111,7 +111,7 @@ export function useDefaultGuildsRestricted() {
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
   const selectedTeen = controlledSetting(8585).useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(17344).ParentalControlledFriendSourceFlags;
+  const ParentalControlledFriendSourceFlags = controlledSetting(17392).ParentalControlledFriendSourceFlags;
   let id;
   if (selectedTeen != null) {
     id = selectedTeen.id;

@@ -1,11 +1,11 @@
-// === Module 14960: StageChannelAnimationUtils ===
+// === Module 15019: StageChannelAnimationUtils ===
 
-// Module 14960 (StageChannelAnimationUtils)
+// Module 15019 (StageChannelAnimationUtils)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12076 */;
-import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14801 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12075 */;
+import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14860 */;
 import size from "module_2" /* 2 */;
 
 let obj = { duration: 250, easing: null };

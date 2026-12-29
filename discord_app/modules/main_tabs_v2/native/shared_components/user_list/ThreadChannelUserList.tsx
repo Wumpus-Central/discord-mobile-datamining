@@ -1,8 +1,8 @@
-// === Module 20029: ThreadChannelUserList ===
+// === Module 20054: ThreadChannelUserList ===
 
-// Module 20029 (ThreadChannelUserList)
+// Module 20054 (ThreadChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

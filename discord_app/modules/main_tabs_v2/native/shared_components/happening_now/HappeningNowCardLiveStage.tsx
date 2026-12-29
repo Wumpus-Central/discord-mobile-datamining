@@ -1,13 +1,13 @@
-// === Module 18827: HappeningNowCardLiveStage ===
+// === Module 18841: HappeningNowCardLiveStage ===
 
-// Module 18827 (HappeningNowCardLiveStage)
+// Module 18841 (HappeningNowCardLiveStage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import HappeningNowCard from "HappeningNowCard" /* 17934 */;
-import useLiveStageData from "useLiveStageData" /* 18828 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import HappeningNowCard from "HappeningNowCard" /* 17948 */;
+import useLiveStageData from "useLiveStageData" /* 18842 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -176,7 +176,7 @@ function getUsersSubtitle(arg0) {
   }
 }
 const View = fn(17).View;
-const HappeningNowConstants = fn(17933);
+const HappeningNowConstants = fn(17947);
 ({ HappeningNowCardTrackingType: hasOwnProperty, HAPPENING_NOW_CONTENT_HEIGHT, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, HAPPENING_NOW_STAGE_PREVIEW_WIDTH } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -206,7 +206,7 @@ export default noop.memo(function HappeningNowCardLiveStage(arg0) {
   const callback = noop.useCallback(() => {
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, { order: index, guild_id, type: constants.GUILD_LIVE_STAGE_CARD, destination_channel_id: channel_id });
     const obj2 = { order: index, guild_id, type: constants.GUILD_LIVE_STAGE_CARD, destination_channel_id: channel_id };
-    asyncRequireImpl(11242, dependencyMap.paths).then((result) => {
+    asyncRequireImpl(11241, dependencyMap.paths).then((result) => {
       result.default(channel_id, true);
     });
   }, items);

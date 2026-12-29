@@ -1,7 +1,7 @@
-// === Module 21328: EmojiAlias ===
+// === Module 21350: EmojiAlias ===
 
-// Module 21328 (EmojiAlias)
-import Text_Text from "Text/Text" /* 5925 */;
+// Module 21350 (EmojiAlias)
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

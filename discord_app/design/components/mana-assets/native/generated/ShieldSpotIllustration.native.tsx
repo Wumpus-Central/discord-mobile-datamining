@@ -1,7 +1,7 @@
 // === Module 8221: ShieldSpotIllustration ===
 
 // Module 8221 (ShieldSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef8222 from "module_8222" /* 8222 */;
 import _modDef8223 from "module_8223" /* 8223 */;
 import _modDef8224 from "module_8224" /* 8224 */;

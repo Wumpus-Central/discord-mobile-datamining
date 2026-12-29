@@ -1,10 +1,10 @@
-// === Module 18439: UserSettingsDesignSystemButtonGroup ===
+// === Module 18453: UserSettingsDesignSystemButtonGroup ===
 
-// Module 18439 (UserSettingsDesignSystemButtonGroup)
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ButtonGroup from "ButtonGroup" /* 6257 */;
+// Module 18453 (UserSettingsDesignSystemButtonGroup)
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ButtonGroup from "ButtonGroup" /* 6258 */;
 import IconButton from "IconButton" /* 8276 */;
 import _modDef10950 from "module_10950" /* 10950 */;
 import noop from "module_19" /* 19 */;

@@ -1,10 +1,10 @@
-// === Module 12427: SearchMemberTabStore ===
+// === Module 12503: SearchMemberTabStore ===
 
-// Module 12427 (SearchMemberTabStore)
+// Module 12503 (SearchMemberTabStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import sortByMatchScoreDefault from "sortByMatchScore" /* 9228 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

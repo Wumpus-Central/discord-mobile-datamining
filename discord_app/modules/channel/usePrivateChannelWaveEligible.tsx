@@ -1,7 +1,7 @@
-// === Module 18793: usePrivateChannelWaveEligible ===
+// === Module 18807: usePrivateChannelWaveEligible ===
 
-// Module 18793 (usePrivateChannelWaveEligible)
-import MessageStore from "MessageStore" /* 6333 */;
+// Module 18807 (usePrivateChannelWaveEligible)
+import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 const require = globalThis.__r;

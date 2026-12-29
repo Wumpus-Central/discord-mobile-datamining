@@ -1,25 +1,25 @@
-// === Module 18979: TextChannel ===
+// === Module 19002: TextChannel ===
 
-// Module 18979 (TextChannel)
+// Module 19002 (TextChannel)
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6903 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6904 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14284 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18980 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14351 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19003 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 
 require = fn;
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5962);
+const RedesignChannelListConstants = fn(5963);
 ({ CHANNEL_MARGIN_VERTICAL: closure_11, CHANNEL_TITLE_LINE_HEIGHT: closure_12 } = RedesignChannelListConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);

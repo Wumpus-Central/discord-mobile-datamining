@@ -1,13 +1,13 @@
-// === Module 15266: NameplateProductPreview ===
+// === Module 15320: NameplateProductPreview ===
 
-// Module 15266 (NameplateProductPreview)
+// Module 15320 (NameplateProductPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import utils from "utils" /* 2118 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import TableRow from "TableRow" /* 7022 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import TableRow from "TableRow" /* 7023 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -42,7 +42,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = noop.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "user", "aria-hidden": null };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": "\u{1F947}" };
     return timestampProducer(native.Avatar, obj);
   }, items1);
   return closure_6(currentUser(stateFromStores[20]).UserNameplateRow, { nameplate, icon, label, isPreviewRow: true });

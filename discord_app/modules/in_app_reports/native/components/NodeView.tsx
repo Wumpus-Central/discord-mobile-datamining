@@ -3,16 +3,16 @@
 // Module 8504 (NodeView)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CustomMarkupAll from "CustomMarkup" /* 5958 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CustomMarkupAll from "CustomMarkup" /* 5959 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import MenuTypes from "MenuTypes" /* 8497 */;
 import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8506 */;
 import ArrowDefault from "Arrow" /* 8507 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
@@ -93,7 +93,7 @@ function ChildItem(child) {
   }
   if (stateFromStores) {
     const obj3 = { style: tmp.debugText, variant: "body-xs/normal", color: "text-muted", children: report_type };
-    stateFromStores = closure_16(tmp5(5925).Text, obj3);
+    stateFromStores = closure_16(tmp5(5926).Text, obj3);
   }
   obj2.children = stateFromStores;
   return closure_16(InAppReportsOptionRowDefault, obj2);

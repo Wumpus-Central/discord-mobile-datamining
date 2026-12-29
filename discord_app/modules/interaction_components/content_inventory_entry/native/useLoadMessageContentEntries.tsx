@@ -1,6 +1,6 @@
-// === Module 12354: useLoadMessageContentEntries ===
+// === Module 12430: useLoadMessageContentEntries ===
 
-// Module 12354 (useLoadMessageContentEntries)
+// Module 12430 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2126 */;
 import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8882 */;

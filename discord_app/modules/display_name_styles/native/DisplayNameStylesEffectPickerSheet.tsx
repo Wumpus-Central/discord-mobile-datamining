@@ -1,11 +1,11 @@
-// === Module 17980: DisplayNameStylesEffectPickerSheet ===
+// === Module 17994: DisplayNameStylesEffectPickerSheet ===
 
-// Module 17980 (DisplayNameStylesEffectPickerSheet)
+// Module 17994 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3491 from "module_3491" /* 3491 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10673 */;
@@ -74,7 +74,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   EFFECT_ORDER = undefined;
   const tmp = closure_10();
   let obj = userId(8912);
-  const displayNameStylesNewEffects = userId(17975).useDisplayNameStylesNewEffects(EFFECT_ORDER);
+  const displayNameStylesNewEffects = userId(17989).useDisplayNameStylesNewEffects(EFFECT_ORDER);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
   closure_6 = tmp7;
@@ -92,8 +92,8 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     const intl2 = tmp2(1114).intl;
     obj5.text = intl2.string(tmp2(1114).t.XqMe3N);
     obj5.onPress = tmp8;
-    obj4.trailing = closure_8(tmp2(5939).Button, obj5);
-    obj3.header = closure_8(onSelectEffect(17978), obj4);
+    obj4.trailing = closure_8(tmp2(5940).Button, obj5);
+    obj3.header = closure_8(onSelectEffect(17992), obj4);
     const obj6 = { style: tmp.container, children: null };
     const obj7 = { style: tmp.contentContainer, children: null };
     const obj8 = {
@@ -116,11 +116,11 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
           }, effectId);
         })
     };
-    obj7.children = closure_8(tmp2(5924).Stack, obj8);
+    obj7.children = closure_8(tmp2(5925).Stack, obj8);
     obj6.children = closure_8(closure_5, obj7);
     obj3.children = closure_8(closure_5, obj6);
-    tmp9 = closure_8(tmp2(7818).BottomSheet, obj3);
-    const tmp12 = onSelectEffect(17978);
+    tmp9 = closure_8(tmp2(7819).BottomSheet, obj3);
+    const tmp12 = onSelectEffect(17992);
   }
   return tmp9;
 };

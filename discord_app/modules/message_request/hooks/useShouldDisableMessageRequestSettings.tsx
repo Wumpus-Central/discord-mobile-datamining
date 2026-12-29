@@ -1,7 +1,7 @@
-// === Module 18620: useShouldDisableMessageRequestSettings ===
+// === Module 18634: useShouldDisableMessageRequestSettings ===
 
-// Module 18620 (useShouldDisableMessageRequestSettings)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
+// Module 18634 (useShouldDisableMessageRequestSettings)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8513 */;
 import size from "module_2" /* 2 */;
 

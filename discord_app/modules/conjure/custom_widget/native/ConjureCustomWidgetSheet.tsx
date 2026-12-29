@@ -1,6 +1,6 @@
-// === Module 16388: ConjureCustomWidgetSheet ===
+// === Module 16439: ConjureCustomWidgetSheet ===
 
-// Module 16388 (ConjureCustomWidgetSheet)
+// Module 16439 (ConjureCustomWidgetSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -26,7 +26,7 @@ export default function ConjureCustomWidgetSheet() {
   const tmp4 = _slicedToArray(memo.useState(null), 2);
   [tmp7, asyncGeneratorStep] = memo.useState(false);
   _slicedToArray = memo.useRef(false);
-  memo = memo.useMemo(() => first(7905).resolveConjureWorkspaceGuildId("ConjureCustomWidgetSheet"), []);
+  memo = memo.useMemo(() => first(7906).resolveConjureWorkspaceGuildId("ConjureCustomWidgetSheet"), []);
   const callback = memo.useCallback((arg0) => {
     closure_1(arg0);
     dependencyMap(null);
@@ -140,7 +140,7 @@ export default function ConjureCustomWidgetSheet() {
   let obj2 = { title: null };
   let intl = value(1114).intl;
   obj2.title = intl.string(_modDef4499.yI85oV);
-  obj.header = closure_9(value(7817).BottomSheetTitleHeader, obj2);
+  obj.header = closure_9(value(7818).BottomSheetTitleHeader, obj2);
   let obj3 = { style: tmp.body, children: null };
   const obj4 = { label: null, placeholder: null, description: null, errorMessage: null, value: null, onChange: null, maxLength: null, disabled: null };
   const intl2 = value(1114).intl;
@@ -152,18 +152,18 @@ export default function ConjureCustomWidgetSheet() {
   obj4.errorMessage = tmp5;
   obj4.value = value;
   obj4.onChange = callback;
-  obj4.maxLength = value(16386).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH;
+  obj4.maxLength = value(16437).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH;
   obj4.disabled = tmp7;
-  const items1 = [closure_9(value(7620).TextArea, obj4), ];
+  const items1 = [closure_9(value(7621).TextArea, obj4), ];
   let obj5 = { variant: "primary", text: null, onPress: null, loading: null, disabled: null };
   const intl5 = tmp12(1114).intl;
   obj5.text = intl5.string(_modDef4499.MDZXiK);
   obj5.onPress = callback1;
   obj5.loading = tmp7;
   obj5.disabled = null == memo;
-  items1[1] = closure_9(value(5939).Button, obj5);
+  items1[1] = closure_9(value(5940).Button, obj5);
   obj3.children = items1;
   obj.children = closure_10(View, obj3);
-  return closure_9(value(7876).ActionSheet, obj);
+  return closure_9(value(7877).ActionSheet, obj);
 };
 export const CONJURE_CUSTOM_WIDGET_SHEET_KEY = "ConjureCustomWidgetSheet";

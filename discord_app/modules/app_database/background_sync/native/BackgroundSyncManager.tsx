@@ -1,10 +1,10 @@
-// === Module 20700: BackgroundSyncManager ===
+// === Module 20723: BackgroundSyncManager ===
 
-// Module 20700 (BackgroundSyncManager)
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20701 */;
+// Module 20723 (BackgroundSyncManager)
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20724 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 class BackgroundSyncManager extends tmp2 {

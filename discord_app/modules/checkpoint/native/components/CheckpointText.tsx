@@ -1,13 +1,13 @@
-// === Module 13350: CheckpointText ===
+// === Module 13422: CheckpointText ===
 
-// Module 13350 (CheckpointText)
-import Text_Text from "Text/Text" /* 5925 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 13168 */;
+// Module 13422 (CheckpointText)
+import Text_Text from "Text/Text" /* 5926 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 13240 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let closure_5 = { color: fn(6338).CHECKPOINT_PRIMARY };
+let closure_5 = { color: fn(6339).CHECKPOINT_PRIMARY };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/CheckpointText.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 12959: TypingStore ===
+// === Module 13031: TypingStore ===
 
-// Module 12959 (TypingStore)
+// Module 13031 (TypingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

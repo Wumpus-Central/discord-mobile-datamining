@@ -1,7 +1,7 @@
-// === Module 19648: conjurePendingPlan ===
+// === Module 19682: conjurePendingPlan ===
 
-// Module 19648 (conjurePendingPlan)
-import conjureChatTurns from "conjureChatTurns" /* 7979 */;
+// Module 19682 (conjurePendingPlan)
+import conjureChatTurns from "conjureChatTurns" /* 7980 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/plan/conjurePendingPlan.tsx");
@@ -36,7 +36,7 @@ export function pendingPlanRenderId(memo) {
     return null;
   }
 }
-export function takeArrivedPlan(current, projectId, stateFromStores2) {
+export function takeArrivedPlan(current, c0, stateFromStores2) {
   if (0 === stateFromStores2.length) {
     return null;
   } else {
@@ -48,14 +48,14 @@ export function takeArrivedPlan(current, projectId, stateFromStores2) {
       }
     }
     current = current.current;
-    const obj = { projectId, planId: render_id };
+    const obj = { projectId: _require, planId: render_id };
     current.current = obj;
-    projectId = undefined;
+    let projectId;
     if (current != null) {
       projectId = current.projectId;
     }
     let tmp5 = null;
-    if (projectId === projectId) {
+    if (projectId === _require) {
       tmp5 = null;
       if (null != render_id) {
         tmp5 = null;

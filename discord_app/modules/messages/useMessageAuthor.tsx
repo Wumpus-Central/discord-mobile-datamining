@@ -1,8 +1,8 @@
-// === Module 6711: useMessageAuthor ===
+// === Module 6712: useMessageAuthor ===
 
-// Module 6711 (useMessageAuthor)
+// Module 6712 (useMessageAuthor)
 import _modDef38 from "module_38" /* 38 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

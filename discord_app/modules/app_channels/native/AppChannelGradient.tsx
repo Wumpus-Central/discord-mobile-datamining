@@ -1,9 +1,9 @@
-// === Module 19593: AppChannelGradient ===
+// === Module 19625: AppChannelGradient ===
 
-// Module 19593 (AppChannelGradient)
+// Module 19625 (AppChannelGradient)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useToken from "useToken" /* 5916 */;
+import useToken from "useToken" /* 5917 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
 import noop from "module_19" /* 19 */;
 

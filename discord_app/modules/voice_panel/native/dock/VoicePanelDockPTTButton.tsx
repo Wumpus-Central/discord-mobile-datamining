@@ -1,19 +1,19 @@
-// === Module 19311: VoicePanelDockPTTButton ===
+// === Module 19334: VoicePanelDockPTTButton ===
 
-// Module 19311 (VoicePanelDockPTTButton)
+// Module 19334 (VoicePanelDockPTTButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12106 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12105 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(12143);
+const VoicePanelDockConstants = fn(12142);
 ({ DOCK_ROW_HEIGHT, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
@@ -120,13 +120,13 @@ export default noop.memo(function VoicePanelDockPTTButton(measureGlowOffset) {
       let withTiming = require;
       let obj2 = dependencyMap;
       if (useReducedMotion.get()) {
-        withTiming = withTiming(5951).withTiming;
+        withTiming = withTiming(5952).withTiming;
         obj2 = { duration: 150 };
         let withTimingResult3 = withTiming(0, obj2);
-        const withTimingResult2 = withTiming(5951);
+        const withTimingResult2 = withTiming(5952);
       } else {
-        withTimingResult3 = withTiming(5936).withSpring(0, closure_10);
-        const withTimingResult4 = withTiming(5936);
+        withTimingResult3 = withTiming(5937).withSpring(0, closure_10);
+        const withTimingResult4 = withTiming(5937);
       }
       const result2 = sharedValue4.set(withTimingResult3);
     }

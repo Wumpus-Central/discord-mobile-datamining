@@ -2,7 +2,7 @@
 
 // Module 9380 (LocationIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9381 from "module_9381" /* 9381 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
-// === Module 20339: IncentivizedAccountLinkConfirmationPromoSheet ===
+// === Module 20364: IncentivizedAccountLinkConfirmationPromoSheet ===
 
-// Module 20339 (IncentivizedAccountLinkConfirmationPromoSheet)
+// Module 20364 (IncentivizedAccountLinkConfirmationPromoSheet)
 import initialize from "initialize" /* 504 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import PromoSheet from "PromoSheet" /* 11008 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -22,7 +22,7 @@ export default function IncentivizedAccountLinkConfirmationPromoSheet(arg0) {
   const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: null, resizeMode: "contain", style: null, enableAnimation: null };
   const obj3 = { uri: null };
-  obj3.uri = importDefault(stateFromStores ? 18549 : 18550);
+  obj3.uri = importDefault(stateFromStores ? 18563 : 18564);
   obj2.source = obj3;
   obj2.style = tmp.illustration;
   obj2.enableAnimation = !stateFromStores;

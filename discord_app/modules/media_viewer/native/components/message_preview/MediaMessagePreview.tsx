@@ -1,25 +1,25 @@
-// === Module 15207: MediaMessagePreview ===
+// === Module 15261: MediaMessagePreview ===
 
-// Module 15207 (MediaMessagePreview)
+// Module 15261 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8632 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11966 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12444 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12511 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15209 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11965 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12520 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12587 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15263 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8454 */;
 import SearchMessageStore from "SearchMessageStore" /* 8482 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 9208 */;
 
 require = fn;

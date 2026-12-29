@@ -1,9 +1,9 @@
-// === Module 14083: ApplicationIconAndName ===
+// === Module 14151: ApplicationIconAndName ===
 
-// Module 14083 (ApplicationIconAndName)
+// Module 14151 (ApplicationIconAndName)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

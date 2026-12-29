@@ -1,23 +1,23 @@
-// === Module 14663: PremiumTierCard ===
+// === Module 14727: PremiumTierCard ===
 
-// Module 14663 (PremiumTierCard)
+// Module 14727 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Card from "Card" /* 7024 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Card from "Card" /* 7025 */;
 import _modDef8815 from "module_8815" /* 8815 */;
 import PremiumImages from "PremiumImages" /* 10356 */;
 import PremiumImage from "PremiumImage" /* 10357 */;
-import _modDef14664 from "module_14664" /* 14664 */;
-import _modDef14665 from "module_14665" /* 14665 */;
+import _modDef14728 from "module_14728" /* 14728 */;
+import _modDef14729 from "module_14729" /* 14729 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const PremiumTypes = fn(1394).PremiumTypes;
-const getPremiumGradientColor = fn(6207).getPremiumGradientColor;
+const getPremiumGradientColor = fn(6208).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -44,9 +44,9 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14664;
+    let tmp5Result = _modDef14728;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14665;
+    tmp5Result = _modDef14729;
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = _modDef8815;
   }

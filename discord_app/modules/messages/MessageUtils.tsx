@@ -1,7 +1,7 @@
-// === Module 11369: MessageUtils ===
+// === Module 11368: MessageUtils ===
 
-// Module 11369 (MessageUtils)
-import AgeGateUtils from "AgeGateUtils" /* 6068 */;
+// Module 11368 (MessageUtils)
+import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 

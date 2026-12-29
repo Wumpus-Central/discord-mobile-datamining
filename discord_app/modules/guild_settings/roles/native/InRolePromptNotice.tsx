@@ -1,13 +1,13 @@
-// === Module 21120: InRolePromptNotice ===
+// === Module 21142: InRolePromptNotice ===
 
-// Module 21120 (InRolePromptNotice)
+// Module 21142 (InRolePromptNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import _modDef12993 from "module_12993" /* 12993 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 21121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import _modDef13065 from "module_13065" /* 13065 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 21143 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,7 +35,7 @@ export default function InRolePromptNotice(role) {
     const tmpResult = GuildSettingsUtils;
     let Icon = native.Icon;
     if (isRolePowerfulResult) {
-      const obj3 = { style: string.icon, source: _modDef12993, color: nativeDefault.unsafe_rawColors.YELLOW_300 };
+      const obj3 = { style: string.icon, source: _modDef13065, color: nativeDefault.unsafe_rawColors.YELLOW_300 };
       items = [hasOwnProperty(Icon, obj3), ];
       const obj4 = { style: string.promptText, variant: "body-sm/medium", children: null };
       const intl2 = util.intl;
@@ -47,7 +47,7 @@ export default function InRolePromptNotice(role) {
       obj2.children = items;
       let tmp4Result = timestampProducer(View, obj2);
     } else {
-      const obj5 = { style: string.icon, source: _modDef12993 };
+      const obj5 = { style: string.icon, source: _modDef13065 };
       const items1 = [hasOwnProperty(Icon, obj5), ];
       const obj6 = { style: string.promptText, variant: "body-sm/medium", children: null };
       const intl = util.intl;

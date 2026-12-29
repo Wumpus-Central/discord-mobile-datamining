@@ -7,7 +7,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 require = fn;
 function callConnect() {

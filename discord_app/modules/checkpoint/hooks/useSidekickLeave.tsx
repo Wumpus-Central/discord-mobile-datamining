@@ -1,7 +1,7 @@
-// === Module 13403: useSidekickLeave ===
+// === Module 13475: useSidekickLeave ===
 
-// Module 13403 (useSidekickLeave)
-import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
+// Module 13475 (useSidekickLeave)
+import CheckpointNavigation from "CheckpointNavigation" /* 6709 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

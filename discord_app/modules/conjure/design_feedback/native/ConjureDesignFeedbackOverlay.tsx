@@ -1,9 +1,9 @@
-// === Module 19599: ConjureDesignFeedbackOverlay ===
+// === Module 19631: ConjureDesignFeedbackOverlay ===
 
-// Module 19599 (ConjureDesignFeedbackOverlay)
+// Module 19631 (ConjureDesignFeedbackOverlay)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19600 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19632 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -57,14 +57,14 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     return () => {
       closure_1_9.current = false;
       if (ref.current) {
-        size(5834).hideActionSheet(projectId(19600).CONJURE_DESIGN_REMARK_SHEET_KEY);
-        const obj = size(5834);
+        size(5835).hideActionSheet(projectId(19632).CONJURE_DESIGN_REMARK_SHEET_KEY);
+        const obj = size(5835);
       }
     };
   }, []);
   const items1 = [projectId];
   const effect2 = noop.useEffect(() => () => {
-    const result = projectId(8072).inspectConjurePreviewPoint(closure_1_0, projectId(15556).CONJURE_INSPECT_CLEAR_POINT);
+    const result = projectId(8072).inspectConjurePreviewPoint(closure_1_0, projectId(15608).CONJURE_INSPECT_CLEAR_POINT);
   }, items1);
   const items2 = [first2];
   const effect3 = noop.useEffect(() => {
@@ -182,7 +182,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     items6[1] = null;
     const obj5 = { style: tmp.hint, accessibilityLiveRegion: "polite", children: null };
     const obj6 = { variant: "body-sm/medium", color: "text-default", style: tmp.hintText, children: stringResult };
-    obj5.children = tmp24(tmp16(5925).Text, obj6);
+    obj5.children = tmp24(tmp16(5926).Text, obj6);
     items6[2] = tmp24(tmp27, obj5);
     obj2.children = items6;
     obj.children = closure_9(tmp27, obj2);

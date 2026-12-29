@@ -1,8 +1,8 @@
-// === Module 14699: DCDVideoRenderer ===
+// === Module 14763: DCDVideoRenderer ===
 
-// Module 14699 (DCDVideoRenderer)
-import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14700 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5914 */;
+// Module 14763 (DCDVideoRenderer)
+import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14764 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5915 */;
 
 const obj = { componentName: "DCDVideoRenderer", componentFoundInstance: null };
 obj.componentFoundInstance = VideoRendererNativeComponentDefault;

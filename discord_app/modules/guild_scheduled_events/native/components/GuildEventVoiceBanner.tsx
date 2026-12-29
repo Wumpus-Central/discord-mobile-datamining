@@ -2,7 +2,7 @@
 
 // Module 9339 (GuildEventVoiceBanner)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9350 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9480 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(6036).isGuildScheduledEventActive;
+let closure_6 = fn(6037).isGuildScheduledEventActive;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);

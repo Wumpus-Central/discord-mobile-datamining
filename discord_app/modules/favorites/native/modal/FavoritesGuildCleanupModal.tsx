@@ -1,12 +1,12 @@
-// === Module 18892: FavoritesGuildCleanupModal ===
+// === Module 18906: FavoritesGuildCleanupModal ===
 
-// Module 18892 (FavoritesGuildCleanupModal)
+// Module 18906 (FavoritesGuildCleanupModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import TableRadioRow from "TableRadioRow" /* 7114 */;
-import Modal from "Modal" /* 12631 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import TableRadioRow from "TableRadioRow" /* 7115 */;
+import Modal from "Modal" /* 12707 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ function closeCleanup() {
 }
 function CleanupScreen() {
   const tmp3 = closure_14(loading(1637)().bottom);
-  const tmp4 = loading(18893)(closeCleanup);
+  const tmp4 = loading(18907)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: null };
@@ -116,7 +116,7 @@ function CleanupScreen() {
     const obj14 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: null };
     const intl13 = tmp6(1114).intl;
     obj14.children = intl13.string(tmp(4077).toOYQw);
-    tmp7Result = closure_12(tmp6(5925).Text, obj14);
+    tmp7Result = closure_12(tmp6(5926).Text, obj14);
   }
   items1[3] = tmp7Result;
   obj3.children = items1;
@@ -139,7 +139,7 @@ function CleanupScreen() {
   return closure_13(require("Stack/Stack").Stack, obj);
 }
 const ScrollView = fn(17).ScrollView;
-const FavoritesConstants = fn(5597);
+const FavoritesConstants = fn(5598);
 ({ FAVORITES_AUTO_ADD_THREADS_NEVER: hasOwnProperty, FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: closure_6, FAVORITES_AUTO_ADD_THREADS_PER_GUILD: metroImportDefault, FAVORITES_PRUNE_INACTIVE_THREADS_DAY_OPTIONS: closure_8, FAVORITES_PRUNE_SCOPE_ALL: closure_9, FAVORITES_PRUNE_SCOPE_AUTO_ADDED: closure_10, FAVORITES_PRUNE_WHEN_ARCHIVED: closure_11 } = FavoritesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);

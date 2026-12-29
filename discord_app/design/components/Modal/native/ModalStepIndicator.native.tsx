@@ -1,11 +1,11 @@
-// === Module 12824: ModalStepIndicator ===
+// === Module 12900: ModalStepIndicator ===
 
-// Module 12824 (ModalStepIndicator)
+// Module 12900 (ModalStepIndicator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef2340 from "module_2340" /* 2340 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

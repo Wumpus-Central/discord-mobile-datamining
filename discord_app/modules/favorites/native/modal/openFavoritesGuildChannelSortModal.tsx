@@ -1,15 +1,15 @@
-// === Module 18894: openFavoritesGuildChannelSortModal ===
+// === Module 18908: openFavoritesGuildChannelSortModal ===
 
-// Module 18894 (openFavoritesGuildChannelSortModal)
+// Module 18908 (openFavoritesGuildChannelSortModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildChannelSortModal = "FavoritesGuildChannelSortModal";
 const result = size.fileFinishedImporting("modules/favorites/native/modal/openFavoritesGuildChannelSortModal.tsx");
 
 export default function openFavoritesGuildChannelSortModal() {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18895, dependencyMap.paths), undefined, FavoritesGuildChannelSortModal);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18909, dependencyMap.paths), undefined, FavoritesGuildChannelSortModal);
 };
 export function closeFavoritesGuildChannelSortModal() {
   ModalActionCreatorsDefault.popWithKey(FavoritesGuildChannelSortModal);

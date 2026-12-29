@@ -1,14 +1,14 @@
-// === Module 18121: ClearWebBrowserDataSetting ===
+// === Module 18135: ClearWebBrowserDataSetting ===
 
-// Module 18121 (ClearWebBrowserDataSetting)
+// Module 18135 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import BrowserManager from "BrowserManager" /* 6145 */;
+import BrowserManager from "BrowserManager" /* 6146 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
@@ -51,7 +51,7 @@ const pressable = SettingBuilders.createPressable({
             } else {
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp4(6145).browserManagerClearWebsiteData(), done: false };
+              const obj5 = { value: tmp4(6146).browserManagerClearWebsiteData(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -65,7 +65,7 @@ const pressable = SettingBuilders.createPressable({
             const obj7 = { text: null };
             const intl = tmp4(1114).intl;
             obj7.text = intl.string(tmp4(1114).t["zaEQz+"]);
-            v1(6116).open("web-browser-data-cleared", obj7);
+            v1(6117).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
             return { value: "JSON", done: null };
           }

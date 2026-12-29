@@ -1,11 +1,11 @@
-// === Module 20960: ExemptChannelsActionSheet ===
+// === Module 20983: ExemptChannelsActionSheet ===
 
-// Module 20960 (ExemptChannelsActionSheet)
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import TableRow from "TableRow" /* 7022 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7779 */;
+// Module 20983 (ExemptChannelsActionSheet)
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import TableRow from "TableRow" /* 7023 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7780 */;
 import noop from "module_19" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7778 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -65,5 +65,5 @@ export default function ExemptChannelsActionSheet(guildId) {
   obj3.renderLabel = getChannelOptionName;
   obj3.renderIcon = callback;
   obj3.onSave = onSave;
-  return jsx(stateFromStores(20959), { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null });
+  return jsx(stateFromStores(20982), { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null });
 };

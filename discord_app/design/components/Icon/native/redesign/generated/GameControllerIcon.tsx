@@ -2,7 +2,7 @@
 
 // Module 8101 (GameControllerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8102 from "module_8102" /* 8102 */;
 import noop from "module_19" /* 19 */;
 

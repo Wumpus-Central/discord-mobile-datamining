@@ -1,13 +1,13 @@
-// === Module 20421: pip/usePIPAvoidanceSpecs ===
+// === Module 20446: pip/usePIPAvoidanceSpecs ===
 
-// Module 20421 (pip/usePIPAvoidanceSpecs)
+// Module 20446 (pip/usePIPAvoidanceSpecs)
 import _mod1662 from "module_1662" /* 1662 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10151 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12123 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19515 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20285 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20422 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20423 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12122 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19548 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20310 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20447 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20448 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { code: "(function usePIPAvoidanceSpecsTsx1(){let[keyboardHeight,workletSafeAreaBottom,screenName]=this.__closure;return{keyboardHeight:keyboardHeight.get(),safeAreaBottom:workletSafeAreaBottom,screenName:screenName.get()};})" };

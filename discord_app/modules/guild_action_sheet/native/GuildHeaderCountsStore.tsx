@@ -1,13 +1,13 @@
-// === Module 15918: GuildHeaderCountsStore ===
+// === Module 15970: GuildHeaderCountsStore ===
 
-// Module 15918 (GuildHeaderCountsStore)
+// Module 15970 (GuildHeaderCountsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7973 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const obj = {};
 const dependencyMap = obj;
@@ -56,21 +56,21 @@ const guildHeaderCountsStore = new GuildHeaderCountsStore(DispatcherDefault, {
   GUILD_HEADER_MEMBER_COUNT: function handleMemberCount(guildId) {
     guildId = guildId.guildId;
     if (null == dependencyMap[guildId]) {
-      dependencyMap[guildId] = { activeChannelsCount: "tag", onlineCount: "code", memberCount: "default" };
+      dependencyMap[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "constructor" };
     }
     dependencyMap[guildId].memberCount = guildId.count;
   },
   GUILD_HEADER_ONLINE_COUNT: function handleOnlineCount(guildId) {
     guildId = guildId.guildId;
     if (null == dependencyMap[guildId]) {
-      dependencyMap[guildId] = { activeChannelsCount: "tag", onlineCount: "code", memberCount: "default" };
+      dependencyMap[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "constructor" };
     }
     dependencyMap[guildId].onlineCount = guildId.count;
   },
   GUILD_HEADER_ACTIVE_CHANNELS_COUNT: function handleActiveChannelsCount(guildId) {
     guildId = guildId.guildId;
     if (null == dependencyMap[guildId]) {
-      dependencyMap[guildId] = { activeChannelsCount: "tag", onlineCount: "code", memberCount: "default" };
+      dependencyMap[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "constructor" };
     }
     dependencyMap[guildId].activeChannelsCount = guildId.count;
   }

@@ -1,15 +1,15 @@
-// === Module 7488: Login ===
+// === Module 7489: Login ===
 
-// Module 7488 (Login)
+// Module 7489 (Login)
 import util from "util" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6763 */;
-import Pressables from "Pressables" /* 7031 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6764 */;
+import Pressables from "Pressables" /* 7032 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7489 */;
+import PhoneStore from "PhoneStore" /* 7490 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;
@@ -213,32 +213,92 @@ export default function Login(isMultiAccount) {
     }
   }), items1);
   _require = asyncGeneratorStep(async (isMultiAccount, arg1) => {
-    closure_131_0 = isMultiAccount;
-    closure_131_1 = closure_1;
-    let flag = closure_2;
-    if (closure_2 === undefined) {
-      flag = false;
-    }
-    closure_131_2 = flag;
-    await "formatToPlainString";
-    _undefined(true);
-    tmp3({});
-    await navigation(ref[19]).login({ login: closure_131_0, password: closure_131_1, undelete: closure_131_2, isMultiAccount });
-    if (2 === tmp7) {
-      c6 = 0;
-      closure_131_4 = closure_5;
-      _undefined(false);
-      const authenticationErrorsFromV6OrEarlierAPIError = isMultiAccount(ref[23]).getAuthenticationErrorsFromV6OrEarlierAPIError(closure_131_4);
-      callback(authenticationErrorsFromV6OrEarlierAPIError);
+    if (c8 === 2) {
       c8 = 3;
-      isMultiAccount(ref[23]);
-    } else if (isMultiAccount === 1) {
-      c8 = 3;
-      throw value;
-    } else if (isMultiAccount !== 2) {
-      c6 = 0;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
+      if (isMultiAccount === 1) {
+        throw value;
+      } else if (isMultiAccount === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c8 = 2;
+        if (0 === c7) {
+          if (isMultiAccount === 1) {
+            c8 = 3;
+            throw value;
+          } else if (isMultiAccount === 2) {
+            c8 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            _undefined = tmp7;
+            closure_131_2 = undefined;
+            closure_131_0 = isMultiAccount;
+            closure_131_1 = closure_1;
+            let flag = closure_2;
+            if (closure_2 === undefined) {
+              flag = false;
+            }
+            closure_131_2 = flag;
+            let authenticationErrorsFromV6OrEarlierAPIError;
+            c7 = 1;
+            c8 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === tmp7) {
+          if (isMultiAccount === 1) {
+            c8 = 3;
+            throw value;
+          } else if (isMultiAccount === 2) {
+            c8 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            _undefined(true);
+            tmp3({});
+            c6 = 1;
+            const obj6 = { login: closure_131_0, password: closure_131_1, undelete: closure_131_2, isMultiAccount };
+            c7 = 3;
+            c8 = 1;
+            const obj8 = { value: navigation(ref[19]).login(obj6), done: false };
+            return obj8;
+          }
+        } else {
+          if (2 === tmp7) {
+            c6 = 0;
+            closure_131_4 = closure_5;
+            _undefined(false);
+            authenticationErrorsFromV6OrEarlierAPIError = isMultiAccount(ref[23]).getAuthenticationErrorsFromV6OrEarlierAPIError(closure_131_4);
+            callback(authenticationErrorsFromV6OrEarlierAPIError);
+            c8 = 3;
+            const obj2 = isMultiAccount(ref[23]);
+          } else if (isMultiAccount === 1) {
+            c8 = 3;
+            throw value;
+          } else if (isMultiAccount !== 2) {
+            c6 = 0;
+          }
+          c6 = 0;
+          c8 = 3;
+          const obj = { value, done: true };
+          return obj;
+        }
+      } catch (tmp22) {
+        closure_5 = tmp22;
+        if (tmp4 === c6) {
+          c8 = tmp2;
+          throw tmp22;
+        } else {
+          c7 = tmp;
+        }
+      }
     }
-    return value;
   });
   const items2 = [callback, flag];
   const callback1 = first.useCallback(function() {

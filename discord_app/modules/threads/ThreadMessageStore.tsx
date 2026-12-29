@@ -7,12 +7,12 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import size from "module_2" /* 2 */;
 
 function updateState(type, fn) {

@@ -3,7 +3,7 @@
 // Module 8451 (Tracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import TrackingUtils from "TrackingUtils" /* 8456 */;
 import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8467 */;
 import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8468 */;

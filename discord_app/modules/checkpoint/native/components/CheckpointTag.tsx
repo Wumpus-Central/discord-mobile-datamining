@@ -1,9 +1,9 @@
-// === Module 13388: CheckpointTag ===
+// === Module 13460: CheckpointTag ===
 
-// Module 13388 (CheckpointTag)
+// Module 13460 (CheckpointTag)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -12,7 +12,7 @@ const inlineStylesDefault = inlineStyles;
 
 require = fn;
 const View = fn(17).View;
-const CHECKPOINT_PRIMARY = fn(6338).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6339).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);

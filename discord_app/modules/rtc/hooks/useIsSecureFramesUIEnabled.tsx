@@ -2,7 +2,7 @@
 
 // Module 9564 (useIsSecureFramesUIEnabled)
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 
 const require = fn;
 let closure_4 = fn(9547).END_TO_END_ENCRYPTION_DISABLED;

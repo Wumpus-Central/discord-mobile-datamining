@@ -1,10 +1,10 @@
-// === Module 12237: useIsPinotMemberCoachmarkEligible ===
+// === Module 12315: useIsPinotMemberCoachmarkEligible ===
 
-// Module 12237 (useIsPinotMemberCoachmarkEligible)
+// Module 12315 (useIsPinotMemberCoachmarkEligible)
 import PinotExperiment from "PinotExperiment" /* 9428 */;
-import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 12232 */;
-import useCanMessageInPinotChannel from "useCanMessageInPinotChannel" /* 12235 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 12238 */;
+import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 12310 */;
+import useCanMessageInPinotChannel from "useCanMessageInPinotChannel" /* 12313 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 12316 */;
 import size from "module_2" /* 2 */;
 
 let c2 = true;

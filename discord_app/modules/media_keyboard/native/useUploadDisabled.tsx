@@ -1,6 +1,6 @@
-// === Module 13696: useUploadDisabled ===
+// === Module 13764: useUploadDisabled ===
 
-// Module 13696 (useUploadDisabled)
+// Module 13764 (useUploadDisabled)
 import DraftStore from "DraftStore" /* 8452 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8635 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

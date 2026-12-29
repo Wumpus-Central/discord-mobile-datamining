@@ -110,8 +110,8 @@ export default noop.memo(function UsernameWithEffects(userName) {
   }
   const merged = Object.assign(userName, Object.assign({ userId: 0, guildId: 0, userName: 0, effectDisplayType: 0, pendingDisplayNameStyles: 0, defaultColor: 0, containerStyle: 0, ignoreDisabledStylesSetting: 0 }));
   let num2;
-  const tmp6 = num2(6712)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
-  obj = userName(6713);
+  const tmp6 = num2(6713)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
+  obj = userName(6714);
   const displayNameStylesEnabled = obj.useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
   const displayNameStylesFont = userName(9568).useDisplayNameStylesFont({ displayNameStyles: tmp6, ignoreDisabledStylesSetting });
   let tmp10;
@@ -133,10 +133,10 @@ export default noop.memo(function UsernameWithEffects(userName) {
     tmp11 = tmp12;
   }
   const obj2 = userName(9568);
-  const token = userName(5916).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
-  const tmp7Result = userName(5916);
-  const token1 = userName(5916).useToken(tmp4(575).colors.WHITE);
-  const tmp7Result6 = userName(5916);
+  const token = userName(5917).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
+  const tmp7Result = userName(5917);
+  const token1 = userName(5917).useToken(tmp4(575).colors.WHITE);
+  const tmp7Result6 = userName(5917);
   const displayNameStylesAccessibleColors = userName(10672).useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp6, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
@@ -154,7 +154,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
     colorVariants = tmp7(1400).generateColorVariants(first);
     const tmp7Result8 = tmp7(1400);
   }
-  const tmp18 = userName(5925).TextStyleSheet[merged.variant];
+  const tmp18 = userName(5926).TextStyleSheet[merged.variant];
   const flattenResult = closure_7.flatten(merged.style);
   num2 = undefined;
   if (flattenResult != null) {
@@ -282,7 +282,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
                     const items5 = [items1, tmp26Result.popBackLayer];
                     obj8.style = items5;
                     obj8.children = userName;
-                    const items6 = [closure_9(tmp7(5925).Text, obj8), ];
+                    const items6 = [closure_9(tmp7(5926).Text, obj8), ];
                     const obj9 = {};
                     const merged3 = Object.assign(merged);
                     obj9.textStrokeWidth = sum;
@@ -294,7 +294,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
                     const items7 = [items1, tmp26Result.popFrontLayer];
                     obj9.style = items7;
                     obj9.children = userName;
-                    items6[1] = closure_9(tmp7(5925).Text, obj9);
+                    items6[1] = closure_9(tmp7(5926).Text, obj9);
                     obj7.children = items6;
                     return closure_10(closure_4, obj7);
                   }
@@ -330,7 +330,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
               obj11.textStrokeWidth = tmp30;
               obj11.textStrokeColor = tmp29;
               obj11.children = userName;
-              return closure_9(tmp7(5925).Text, obj11);
+              return closure_9(tmp7(5926).Text, obj11);
             }
             const mapped = displayNameStylesAccessibleColors.map((item) => closure_1_5(item));
             const found = mapped.filter(tmp7(1258).isNotNullish);
@@ -365,14 +365,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
       obj12.style = items12;
       obj12.color = defaultColor;
       obj12.children = userName;
-      return closure_9(tmp7(5925).Text, obj12);
+      return closure_9(tmp7(5926).Text, obj12);
     }
   }
   const obj13 = {};
   const merged6 = Object.assign(merged);
   obj13.color = defaultColor;
   obj13.children = userName;
-  return closure_9(userName(5925).Text, obj13);
+  return closure_9(userName(5926).Text, obj13);
 });
 export const AVERAGE_FONT_WIDTH_RATIO = 0.6;
 export const DISPLAY_NAME_FONT_LINE_HEIGHT_RATIOS = { [fn(1402).DisplayNameFont.DEFAULT]: 1.334, [fn(1402).DisplayNameFont.BANGERS]: 1.334, [fn(1402).DisplayNameFont.BIO_RHYME]: 1.334, [fn(1402).DisplayNameFont.CHERRY_BOMB]: 1.334, [fn(1402).DisplayNameFont.CHICLE]: 1.334, [fn(1402).DisplayNameFont.COMPAGNON]: 1.334, [fn(1402).DisplayNameFont.MUSEO_MODERNO]: 1.3343, [fn(1402).DisplayNameFont.NEO_CASTEL]: 1.334, [fn(1402).DisplayNameFont.PIXELIFY]: 1.334, [fn(1402).DisplayNameFont.RIBES]: 1.334, [fn(1402).DisplayNameFont.SINISTRE]: 1.414, [fn(1402).DisplayNameFont.ZILLA_SLAB]: 1.334, [fn(1402).DisplayNameFont.PLAYPEN_SANS]: 1.3345, [fn(1402).DisplayNameFont.ORBITRON]: 1.3344, [fn(1402).DisplayNameFont.NEW_ROCKER]: 1.334, [fn(1402).DisplayNameFont.KALAM]: 1.334, [fn(1402).DisplayNameFont.HEXAGON]: 1.334 };

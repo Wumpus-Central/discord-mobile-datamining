@@ -1,15 +1,15 @@
-// === Module 20833: ParentalConsentWarningModal ===
+// === Module 20856: ParentalConsentWarningModal ===
 
-// Module 20833 (ParentalConsentWarningModal)
+// Module 20856 (ParentalConsentWarningModal)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5976 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5977 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8522 */;
 import noop from "module_19" /* 19 */;
@@ -98,7 +98,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       ModalDispatchQueueDefault.enqueue(() => daysRemaining(callback[10]).openUserSettings({ screen: constants3.FAMILY_CENTER }));
       const tmp2Result3 = ModalDispatchQueueDefault;
     } else {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20834, dependencyMap.paths));
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20857, dependencyMap.paths));
       const tmp2Result4 = ModalActionCreatorsDefault;
     }
   }, items2);

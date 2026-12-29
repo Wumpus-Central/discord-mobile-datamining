@@ -1,8 +1,8 @@
-// === Module 18734: AgeGateUnderage ===
+// === Module 18748: AgeGateUnderage ===
 
-// Module 18734 (AgeGateUnderage)
+// Module 18748 (AgeGateUnderage)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

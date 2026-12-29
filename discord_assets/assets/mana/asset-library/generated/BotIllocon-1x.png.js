@@ -1,6 +1,6 @@
-// === Module 19752: ? ===
+// === Module 19790: ? ===
 
-// Module 19752
+// Module 19790
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BotIllocon-1x.png.js");

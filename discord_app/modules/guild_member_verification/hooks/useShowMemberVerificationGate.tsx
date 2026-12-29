@@ -1,7 +1,7 @@
-// === Module 6949: useShowMemberVerificationGate ===
+// === Module 6950: useShowMemberVerificationGate ===
 
-// Module 6949 (useShowMemberVerificationGate)
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6885 */;
+// Module 6950 (useShowMemberVerificationGate)
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6886 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;

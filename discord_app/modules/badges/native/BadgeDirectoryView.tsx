@@ -1,11 +1,11 @@
-// === Module 14402: BadgeDirectoryView ===
+// === Module 14466: BadgeDirectoryView ===
 
-// Module 14402 (BadgeDirectoryView)
+// Module 14466 (BadgeDirectoryView)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
-import BadgeUtils from "BadgeUtils" /* 14405 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14408 */;
+import BadgeUtils from "BadgeUtils" /* 14469 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14472 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -172,9 +172,9 @@ export default function BadgeDirectoryView(arg0) {
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
-  isBadgeUnreadStateEnabled = targetUsername(14363).useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
-  const tmp5Result7 = targetUsername(14363);
-  badgeIndicatorIds = targetUsername(14406).useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp31Result }).badgeIndicatorIds;
+  isBadgeUnreadStateEnabled = targetUsername(14427).useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
+  const tmp5Result7 = targetUsername(14427);
+  badgeIndicatorIds = targetUsername(14470).useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp31Result }).badgeIndicatorIds;
   const items11 = [stateFromStoresArray, isBadgeUnreadStateEnabled, null != targetUserId && targetUserId !== stateFromStores, badgeIndicatorIds];
   const memo1 = obj7.useMemo(() => {
     if (!closure_2) {
@@ -226,21 +226,21 @@ export default function BadgeDirectoryView(arg0) {
         const obj5 = { variant: "body-md/semibold", children: null };
         const intl3 = targetUsername(1114).intl;
         obj5.children = intl3.string(targetUsername(1114).t.iufib1);
-        const items14 = [closure_10(targetUsername(5925).Text, obj5), , ];
+        const items14 = [closure_10(targetUsername(5926).Text, obj5), , ];
         const obj6 = { variant: "body-md/normal", color: "text-subtle", children: null };
         const intl4 = targetUsername(1114).intl;
         obj6.children = intl4.string(targetUsername(1114).t.eAn6z2);
-        items14[1] = closure_10(targetUsername(5925).Text, obj6);
+        items14[1] = closure_10(targetUsername(5926).Text, obj6);
         const obj8 = { variant: "secondary", size: "sm", onPress: callback, text: null };
         const intl5 = targetUsername(1114).intl;
         obj8.text = intl5.string(targetUsername(1114).t["7NqTJn"]);
-        items14[2] = closure_10(targetUsername(5939).Button, obj8);
+        items14[2] = closure_10(targetUsername(5940).Button, obj8);
         obj4.children = items14;
         return closure_11(isBadgeUnreadStateEnabled, obj4);
       }
     }
     if (!stateFromStores1) {
-      const obj9 = { style: tmp.centered, children: closure_10(targetUsername(6867).ActivityIndicator, {}) };
+      const obj9 = { style: tmp.centered, children: closure_10(targetUsername(6868).ActivityIndicator, {}) };
       closure_10(isBadgeUnreadStateEnabled, obj9);
     }
     let result1 = (diff - result) / 4;
@@ -276,7 +276,7 @@ export default function BadgeDirectoryView(arg0) {
       string = intl9.string;
       stringResult1 = string(targetUsername(1114).t.msyp90);
       obj15.text = stringResult1;
-      items = closure_10(targetUsername(5939).Button, obj15);
+      items = closure_10(targetUsername(5940).Button, obj15);
       obj14.children = items;
       let tmp31Result2 = closure_10(tmp29, obj14);
     } else {
@@ -286,7 +286,7 @@ export default function BadgeDirectoryView(arg0) {
         const obj17 = { variant: "secondary", onPress: callback1, text: null };
         const intl8 = targetUsername(1114).intl;
         obj17.text = intl8.string(targetUsername(1114).t["6CLLyH"]);
-        obj16.children = closure_10(targetUsername(5939).Button, obj17);
+        obj16.children = closure_10(targetUsername(5940).Button, obj17);
         tmp31Result2 = closure_10(tmp29, obj16);
       }
     }
@@ -296,5 +296,5 @@ export default function BadgeDirectoryView(arg0) {
   }
   const intl = targetUsername(1114).intl;
   formatToPlainStringResult = intl.string(targetUsername(1114).t.UqnlQF);
-  const tmp5Result8 = targetUsername(14406);
+  const tmp5Result8 = targetUsername(14470);
 };

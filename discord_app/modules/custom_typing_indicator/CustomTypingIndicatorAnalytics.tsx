@@ -1,6 +1,6 @@
-// === Module 13465: CustomTypingIndicatorAnalytics ===
+// === Module 13535: CustomTypingIndicatorAnalytics ===
 
-// Module 13465 (CustomTypingIndicatorAnalytics)
+// Module 13535 (CustomTypingIndicatorAnalytics)
 import user from "user" /* 1405 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// === Module 18867: FavoritesGuildCategorySettingsModal ===
+// === Module 18881: FavoritesGuildCategorySettingsModal ===
 
-// Module 18867 (FavoritesGuildCategorySettingsModal)
+// Module 18881 (FavoritesGuildCategorySettingsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 
 require = fn;
 function FavoritesGuildCategorySettings(categoryId) {
@@ -118,7 +118,7 @@ function FavoritesGuildCategorySettings(categoryId) {
   return ref(c5, obj6);
 }
 const ScrollView = fn(17).ScrollView;
-let maxLength = fn(5597).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
+let maxLength = fn(5598).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

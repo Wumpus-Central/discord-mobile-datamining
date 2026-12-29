@@ -1,13 +1,13 @@
-// === Module 21415: AVErrorContext ===
+// === Module 21437: AVErrorContext ===
 
-// Module 21415 (AVErrorContext)
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5759 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
+// Module 21437 (AVErrorContext)
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5760 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 
 require = fn;
 function getCommonErrorContext() {

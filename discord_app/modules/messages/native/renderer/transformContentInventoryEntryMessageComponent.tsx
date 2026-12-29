@@ -7,9 +7,9 @@ import util from "util" /* 1114 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
 import Constants from "Constants" /* 2153 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import _modDef6925 from "module_6925" /* 6925 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7970 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import _modDef6926 from "module_6926" /* 6926 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7971 */;
 import _modDef8102 from "module_8102" /* 8102 */;
 import _modDef8394 from "module_8394" /* 8394 */;
 import _modDef8843 from "module_8843" /* 8843 */;
@@ -210,7 +210,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           }
           if (null != tmp7) {
             const items8 = [];
-            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef6925).uri };
+            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef6926).uri };
             const timestamp = message.timestamp;
             const time = timestamp.getTime();
             const obj11 = {};

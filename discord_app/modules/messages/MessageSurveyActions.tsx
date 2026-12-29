@@ -1,7 +1,7 @@
-// === Module 15673: MessageSurveyActions ===
+// === Module 15725: MessageSurveyActions ===
 
-// Module 15673 (MessageSurveyActions)
-import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
+// Module 15725 (MessageSurveyActions)
+import SurveyActionTypes from "SurveyActionTypes" /* 5778 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/MessageSurveyActions.tsx");
@@ -23,6 +23,6 @@ export function fireMessageSendSurvey(hasClipUpload) {
     tmp3 = require;
     EMOJI_MESSAGE_SENT = SurveyActionTypes.SurveyActionTypes.EMOJI_MESSAGE_SENT;
   }
-  tmp3(5764).fireSurveyAction(EMOJI_MESSAGE_SENT);
-  const tmp3Result = tmp3(5764);
+  tmp3(5765).fireSurveyAction(EMOJI_MESSAGE_SENT);
+  const tmp3Result = tmp3(5765);
 }

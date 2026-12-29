@@ -1,21 +1,21 @@
-// === Module 20974: AuditLog ===
+// === Module 20997: AuditLog ===
 
-// Module 20974 (AuditLog)
+// Module 20997 (AuditLog)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import EmojiDefault from "Emoji" /* 7798 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
-import AppliedForumTag from "AppliedForumTag" /* 11909 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20964 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import EmojiDefault from "Emoji" /* 7799 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;
+import AppliedForumTag from "AppliedForumTag" /* 11908 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20987 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -574,7 +574,7 @@ prototype["render"] = function render() {
   obj4.border = str3;
   obj4.onPress = onHeaderClick;
   const obj5 = { style: tmp.rowContainer, children: null };
-  const items2 = [closure_14(user(20968), { action: log.action }), , , ];
+  const items2 = [closure_14(user(20991), { action: log.action }), , , ];
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
   const intl = tmp10(1114).intl;
   obj7.accessibilityLabel = intl.string(tmp10(1114).t.iXAna6);
@@ -596,7 +596,7 @@ prototype["render"] = function render() {
       if (log.action !== constants2.AUTO_MODERATION_USER_COMMUNICATION_DISABLED) {
         if (log.action !== constants2.AUTO_MODERATION_QUARANTINE_USER) {
           if (null != log.options.integration_type) {
-            value = tmp18(7643).get(log.options.integration_type);
+            value = tmp18(7644).get(log.options.integration_type);
             if (null != value) {
               const icon = value.icon;
               const tmp9Result = tmp9(5405);
@@ -604,7 +604,7 @@ prototype["render"] = function render() {
               let source = tmp9(1419).makeSource(tmp25);
               const tmp9Result5 = tmp9(1419);
             }
-            const tmp18Result = tmp18(7643);
+            const tmp18Result = tmp18(7644);
           }
           if (null != guildId) {
             const user2 = log.user;
@@ -618,7 +618,7 @@ prototype["render"] = function render() {
         obj8.source = source;
         obj8.size = tmp10(1189).AvatarSizes.SMALL;
         obj7.children = closure_14(tmp20, obj8);
-        items2[1] = closure_14(tmp10(7031).PressableOpacity, obj7);
+        items2[1] = closure_14(tmp10(7032).PressableOpacity, obj7);
         obj9 = { accessibilityRole: "button", accessibilityState: null, onPress: null, style: null, disabled: null, children: null };
         const obj10 = { expanded, disabled: !checkChangesToRenderResult };
         obj9.accessibilityState = obj10;
@@ -627,14 +627,14 @@ prototype["render"] = function render() {
         obj9.disabled = !checkChangesToRenderResult;
         const items3 = [self.renderTitle(), tmp8];
         obj9.children = items3;
-        items2[2] = closure_15(tmp10(7031).PressableOpacity, obj9);
+        items2[2] = closure_15(tmp10(7032).PressableOpacity, obj9);
         let tmp17Result = null;
         if (checkChangesToRenderResult) {
           const obj11 = { style: null, size: null, source: null };
           const items4 = [tmp.arrow, rotate90];
           obj11.style = items4;
           obj11.size = tmp10(1189).Icon.Sizes.CUSTOM;
-          obj11.source = tmp18(17028);
+          obj11.source = tmp18(17076);
           tmp17Result = closure_14(tmp10(1189).Icon, obj11);
         }
         items2[3] = tmp17Result;
@@ -646,7 +646,7 @@ prototype["render"] = function render() {
         }
         items5[1] = renderChangeSummaryResult;
         obj4.children = items5;
-        return closure_15(tmp10(7024).Card, obj4);
+        return closure_15(tmp10(7025).Card, obj4);
       }
     }
   }

@@ -1,8 +1,8 @@
-// === Module 16001: createAccessibleNativeStackNavigator ===
+// === Module 16053: createAccessibleNativeStackNavigator ===
 
-// Module 16001 (createAccessibleNativeStackNavigator)
+// Module 16053 (createAccessibleNativeStackNavigator)
 import Link from "Link" /* 1510 */;
-import Navigator from "Navigator" /* 7534 */;
+import Navigator from "Navigator" /* 7535 */;
 import NativeStackNavigator from "NativeStackNavigator" /* 10893 */;
 import noop from "module_19" /* 19 */;
 

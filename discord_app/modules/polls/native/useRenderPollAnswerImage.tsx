@@ -1,10 +1,10 @@
-// === Module 13685: useRenderPollAnswerImage ===
+// === Module 13753: useRenderPollAnswerImage ===
 
-// Module 13685 (useRenderPollAnswerImage)
+// Module 13753 (useRenderPollAnswerImage)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiTypes from "EmojiTypes" /* 5347 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;

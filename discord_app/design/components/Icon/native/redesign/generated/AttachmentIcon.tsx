@@ -2,7 +2,7 @@
 
 // Module 10263 (AttachmentIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10264 from "module_10264" /* 10264 */;
 import noop from "module_19" /* 19 */;
 

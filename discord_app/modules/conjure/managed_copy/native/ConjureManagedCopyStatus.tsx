@@ -4,8 +4,8 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import useConjureManagedCopy from "useConjureManagedCopy" /* 11138 */;
 import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 11144 */;
 import noop from "module_19" /* 19 */;

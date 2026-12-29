@@ -2,7 +2,7 @@
 
 // Module 9725 (ReactionIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9726 from "module_9726" /* 9726 */;
 import noop from "module_19" /* 19 */;
 

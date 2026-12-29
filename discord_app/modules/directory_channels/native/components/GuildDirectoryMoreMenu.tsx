@@ -1,14 +1,14 @@
-// === Module 13767: GuildDirectoryMoreMenu ===
+// === Module 13835: GuildDirectoryMoreMenu ===
 
-// Module 13767 (GuildDirectoryMoreMenu)
+// Module 13835 (GuildDirectoryMoreMenu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ReportModals from "ReportModals" /* 8495 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13761 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13768 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13770 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13829 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13836 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13838 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,7 +35,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     let obj2 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl2 = entry(1114).intl;
     obj2.label = intl2.string(entry(1114).t.KUxYWH);
-    obj2.IconComponent = entry(6141).TrashIcon;
+    obj2.IconComponent = entry(6142).TrashIcon;
     obj2.action = function handleRemove() {
       const obj2 = { title: null, body: null, onConfirm: null, confirmColor: null, confirmText: null, cancelText: null, onCancel: null, isDismissable: false };
       const intl = util.intl;
@@ -61,7 +61,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl3 = entry(1114).intl;
     obj3.label = intl3.string(entry(1114).t.Aen9eh);
-    obj3.IconComponent = entry(11629).FlagIcon;
+    obj3.IconComponent = entry(11628).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };

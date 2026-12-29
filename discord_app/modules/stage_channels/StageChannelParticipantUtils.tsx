@@ -1,9 +1,9 @@
-// === Module 14844: StageChannelParticipantUtils ===
+// === Module 14903: StageChannelParticipantUtils ===
 
-// Module 14844 (StageChannelParticipantUtils)
+// Module 14903 (StageChannelParticipantUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
-import UserUtils from "UserUtils" /* 5598 */;
+import UserUtils from "UserUtils" /* 5599 */;
 
 require = fn;
 const DAY = DurationsDefault.Millis.DAY;

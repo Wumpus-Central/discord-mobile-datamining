@@ -1,9 +1,9 @@
-// === Module 12913: useIsComponentTreeLoading ===
+// === Module 12985: useIsComponentTreeLoading ===
 
-// Module 12913 (useIsComponentTreeLoading)
-import usePreviousDefault from "usePrevious" /* 6066 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6346 */;
+// Module 12985 (useIsComponentTreeLoading)
+import usePreviousDefault from "usePrevious" /* 6067 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ export function useIsComponentTreeLoading(memo, callback) {
       const obj2 = { loading: true, component: tmp };
       let obj = obj2;
     } else {
-      obj = { loading: false, component: "t" };
+      obj = { loading: false, component: "isArray" };
     }
     return obj;
   }, items1);

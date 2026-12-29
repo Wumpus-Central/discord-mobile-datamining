@@ -1,13 +1,13 @@
-// === Module 15302: CollectiblesSelectionBottomSheet ===
+// === Module 15356: CollectiblesSelectionBottomSheet ===
 
-// Module 15302 (CollectiblesSelectionBottomSheet)
+// Module 15356 (CollectiblesSelectionBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import IconButton from "IconButton" /* 8276 */;
-import ShopIcon from "ShopIcon" /* 13606 */;
+import ShopIcon from "ShopIcon" /* 13675 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

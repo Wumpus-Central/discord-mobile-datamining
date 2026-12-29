@@ -1,9 +1,9 @@
-// === Module 20399: ParentalConsentWarningBanner ===
+// === Module 20424: ParentalConsentWarningBanner ===
 
-// Module 20399 (ParentalConsentWarningBanner)
+// Module 20424 (ParentalConsentWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8522 */;
 import tinycolorDefault from "tinycolor" /* 8535 */;

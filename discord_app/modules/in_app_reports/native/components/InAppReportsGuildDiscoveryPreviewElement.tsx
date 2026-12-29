@@ -1,13 +1,13 @@
-// === Module 15492: InAppReportsGuildDiscoveryPreviewElement ===
+// === Module 15546: InAppReportsGuildDiscoveryPreviewElement ===
 
-// Module 15492 (InAppReportsGuildDiscoveryPreviewElement)
+// Module 15546 (InAppReportsGuildDiscoveryPreviewElement)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

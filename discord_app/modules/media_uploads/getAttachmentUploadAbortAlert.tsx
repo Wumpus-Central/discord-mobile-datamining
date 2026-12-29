@@ -1,9 +1,9 @@
-// === Module 14670: getAttachmentUploadAbortAlert ===
+// === Module 14734: getAttachmentUploadAbortAlert ===
 
-// Module 14670 (getAttachmentUploadAbortAlert)
+// Module 14734 (getAttachmentUploadAbortAlert)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import UploadUtils from "UploadUtils" /* 6736 */;
+import UploadUtils from "UploadUtils" /* 6737 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

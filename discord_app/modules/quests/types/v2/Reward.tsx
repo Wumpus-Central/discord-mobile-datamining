@@ -1,7 +1,7 @@
 // === Module 9914: Reward ===
 
 // Module 9914 (Reward)
-import QuestTypes from "QuestTypes" /* 6274 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
 import size from "module_2" /* 2 */;
 

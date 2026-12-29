@@ -1,6 +1,6 @@
-// === Module 20767: FrecencyUserSettingsManager ===
+// === Module 20790: FrecencyUserSettingsManager ===
 
-// Module 20767 (FrecencyUserSettingsManager)
+// Module 20790 (FrecencyUserSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;
@@ -8,12 +8,12 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
 import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6323 */;
-import FrecencyStore from "FrecencyStore" /* 6332 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6324 */;
+import FrecencyStore from "FrecencyStore" /* 6333 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 function handleConnectionOpen() {
@@ -139,7 +139,7 @@ function resetTimer(arg0, arg1) {
   }
   timeout = setTimeout(() => saveProtos(c0), arg0);
 }
-const MAX_NUM_SELECTED_ITEMS = fn(6332).MAX_NUM_SELECTED_ITEMS;
+const MAX_NUM_SELECTED_ITEMS = fn(6333).MAX_NUM_SELECTED_ITEMS;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const FREQUENCY_ITEM_LIMIT = fn(1368).FREQUENCY_ITEM_LIMIT;
 const random = Math.random();

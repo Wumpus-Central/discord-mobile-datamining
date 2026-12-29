@@ -1,19 +1,19 @@
-// === Module 15837: AccountSwitcherListItem ===
+// === Module 15889: AccountSwitcherListItem ===
 
-// Module 15837 (AccountSwitcherListItem)
+// Module 15889 (AccountSwitcherListItem)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import Pressables from "Pressables" /* 7031 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import Pressables from "Pressables" /* 7032 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -52,7 +52,7 @@ class AccountStatusIcon {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13846).MultiAccountTokenStatus;
+const MultiAccountTokenStatus = fn(13914).MultiAccountTokenStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

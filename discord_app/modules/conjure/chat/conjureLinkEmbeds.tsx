@@ -1,6 +1,6 @@
-// === Module 15573: conjureLinkEmbeds ===
+// === Module 15625: conjureLinkEmbeds ===
 
-// Module 15573 (conjureLinkEmbeds)
+// Module 15625 (conjureLinkEmbeds)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

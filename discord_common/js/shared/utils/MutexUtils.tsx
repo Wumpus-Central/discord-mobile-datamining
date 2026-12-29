@@ -1,6 +1,6 @@
-// === Module 16990: MutexUtils ===
+// === Module 17038: MutexUtils ===
 
-// Module 16990 (MutexUtils)
+// Module 17038 (MutexUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/MutexUtils.tsx");

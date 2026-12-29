@@ -1,6 +1,6 @@
-// === Module 6288: dedupeEmojisByNameOrId ===
+// === Module 6289: dedupeEmojisByNameOrId ===
 
-// Module 6288 (dedupeEmojisByNameOrId)
+// Module 6289 (dedupeEmojisByNameOrId)
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import size from "module_2" /* 2 */;
 

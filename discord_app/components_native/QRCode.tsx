@@ -2,8 +2,8 @@
 
 // Module 10960 (components_native/QRCode)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import QRCodeDefault from "QRCode" /* 10961 */;
 import _mod10975 from "module_10975" /* 10975 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10976 */;

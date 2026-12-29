@@ -1,9 +1,9 @@
-// === Module 21063: useCommandPermissionList ===
+// === Module 21085: useCommandPermissionList ===
 
-// Module 21063 (useCommandPermissionList)
+// Module 21085 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8487 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
@@ -126,12 +126,12 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
     });
     const mapped = found.map((id) => id.id);
     if (0 !== mapped.length) {
-      const membersById = dependencyMap(6800).requestMembersById(mapped, mapped, false);
+      const membersById = dependencyMap(6801).requestMembersById(mapped, mapped, false);
       closure_5((arg0) => {
         items = [...mapped];
         return new Set(items);
       });
-      const obj = dependencyMap(6800);
+      const obj = dependencyMap(6801);
     }
   }, items4);
   return { sortedOverwrites, onRemove, onChange };

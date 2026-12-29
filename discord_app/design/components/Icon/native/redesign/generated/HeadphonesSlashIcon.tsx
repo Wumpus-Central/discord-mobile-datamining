@@ -2,7 +2,7 @@
 
 // Module 9519 (HeadphonesSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9520 from "module_9520" /* 9520 */;
 import noop from "module_19" /* 19 */;
 

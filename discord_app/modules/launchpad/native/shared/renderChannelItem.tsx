@@ -1,16 +1,16 @@
-// === Module 19980: renderChannelItem ===
+// === Module 20005: renderChannelItem ===
 
-// Module 19980 (renderChannelItem)
+// Module 20005 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9294 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19982 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19984 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20006 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 20007 */;
+import renderChannelContentDefault from "renderChannelContent" /* 20009 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -26,12 +26,12 @@ function LaunchpadChannelIcon(channel) {
   const obj3 = { style: tmp.guildBadgeIcon, children: null };
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj3.children = closure_8(GuildIconDefault, { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize });
-  const items1 = [closure_8(View, obj3), closure_8(channel(13666).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  const items1 = [closure_8(View, obj3), closure_8(channel(13734).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   obj2.children = items1;
   return closure_10(closure_9, obj2);
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6266).UnreadSetting;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

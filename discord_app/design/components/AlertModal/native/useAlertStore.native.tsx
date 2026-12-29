@@ -1,7 +1,7 @@
-// === Module 5847: useAlertStore ===
+// === Module 5848: useAlertStore ===
 
-// Module 5847 (useAlertStore)
-import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5850 */;
+// Module 5848 (useAlertStore)
+import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5851 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ export function dismissAlerts() {
     });
   });
   if (tmp4) {
-    arr4(5848)();
+    arr4(5849)();
   }
   const obj = first(1266);
   tmp4 = 0 === tmp[1].length && first.length > 0;
@@ -69,7 +69,7 @@ export function dismissAlert(c6) {
       }
     });
     if (tmp2) {
-      found(5848)();
+      found(5849)();
     }
     let obj = require("ReactBatchUpdates");
   }

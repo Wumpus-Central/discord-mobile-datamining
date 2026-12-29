@@ -1,9 +1,9 @@
-// === Module 15206: useMediaModalFooterBackground ===
+// === Module 15260: useMediaModalFooterBackground ===
 
-// Module 15206 (useMediaModalFooterBackground)
+// Module 15260 (useMediaModalFooterBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useToken from "useToken" /* 5916 */;
+import useToken from "useToken" /* 5917 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

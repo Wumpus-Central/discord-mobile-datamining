@@ -1,9 +1,9 @@
-// === Module 11936: NativeMenuActionCreators ===
+// === Module 11935: NativeMenuActionCreators ===
 
-// Module 11936 (NativeMenuActionCreators)
+// Module 11935 (NativeMenuActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/native_menu/native/NativeMenuActionCreators.tsx");

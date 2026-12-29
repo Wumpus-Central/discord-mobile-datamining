@@ -1,11 +1,11 @@
-// === Module 17826: QuestDockBountyBackground ===
+// === Module 17840: QuestDockBountyBackground ===
 
-// Module 17826 (QuestDockBountyBackground)
+// Module 17840 (QuestDockBountyBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AssetUtils from "AssetUtils" /* 10048 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17686 */;
+import QuestDockStore from "QuestDockStore" /* 12152 */;
 
 const require = globalThis.__r;
 
@@ -17,8 +17,8 @@ function QuestDockBackgroundSmokeArt() {
   const stateFromStores = width(563).useStateFromStores(items, () => QuestDockStore.prevRestingQuestDockMode);
   const obj = width(563);
   const tmp5 = height;
-  const tmp7 = height(17816)(QuestDockMode.EXPANDED);
-  let size = width(17818).useSmokeArtSize();
+  const tmp7 = height(17830)(QuestDockMode.EXPANDED);
+  let size = width(17832).useSmokeArtSize();
   width = size.width;
   height = size.height;
   const items1 = [width, height];
@@ -27,16 +27,16 @@ function QuestDockBackgroundSmokeArt() {
     const obj3 = { style: null, children: null };
     const items2 = [tmp.smokeArtWrapper, tmp8];
     obj3.style = items2;
-    const obj4 = { surface: tmp2(17818).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== QuestDockMode.EXPANDED };
-    obj3.children = jsx(tmp5(17818), { surface: tmp2(17818).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== QuestDockMode.EXPANDED });
+    const obj4 = { surface: tmp2(17832).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== QuestDockMode.EXPANDED };
+    obj3.children = jsx(tmp5(17832), { surface: tmp2(17832).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== QuestDockMode.EXPANDED });
     tmp9 = <View style={null}>{null}</View>;
-    const tmp5Result = tmp5(17818);
+    const tmp5Result = tmp5(17832);
   }
   return tmp9;
 }
 const View = fn(17).View;
-const QuestDockMode = fn(6271).QuestDockMode;
-const expandedHeight = fn(17688).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
+const QuestDockMode = fn(6272).QuestDockMode;
+const expandedHeight = fn(12154).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({ smokeArtWrapper: { position: "absolute", left: 0, bottom: 0 } });
@@ -63,5 +63,5 @@ export default noop.memo(function QuestDockBountyBackground(imageUrl) {
   obj4.backdropColor = memo1;
   obj4.expandedHeight = expandedHeight;
   obj4.foregroundContent = <QuestDockBackgroundSmokeArt />;
-  return jsx(token(17815), { imageUrl: imageUrl.previewImageUrl, videoUrl: pickBountyPreviewUrlResult, videoMimetype: memo, collapsedMediaMode: null, gradientBaseColor: null, backdropColor: null, expandedHeight: null, foregroundContent: null });
+  return jsx(token(17829), { imageUrl: imageUrl.previewImageUrl, videoUrl: pickBountyPreviewUrlResult, videoMimetype: memo, collapsedMediaMode: null, gradientBaseColor: null, backdropColor: null, expandedHeight: null, foregroundContent: null });
 });

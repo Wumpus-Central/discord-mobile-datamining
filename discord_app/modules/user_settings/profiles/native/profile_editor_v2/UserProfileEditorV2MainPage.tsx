@@ -1,15 +1,15 @@
-// === Module 17088: UserProfileEditorV2MainPage ===
+// === Module 17136: UserProfileEditorV2MainPage ===
 
-// Module 17088 (UserProfileEditorV2MainPage)
+// Module 17136 (UserProfileEditorV2MainPage)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11957 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17033 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17089 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17090 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17091 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17096 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11956 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17081 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17137 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17138 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17139 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17144 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
@@ -199,8 +199,8 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const stateFromStores1 = user(504).useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
   const obj3 = user(504);
-  const canEditNickname = user(15898).useGuildActionSheetPermissions(guild).canEditNickname;
-  const obj4 = user(15898);
+  const canEditNickname = user(15950).useGuildActionSheetPermissions(guild).canEditNickname;
+  const obj4 = user(15950);
   const obj6 = { style: tmp.fields, children: null };
   const result = id(2183).canUsePremiumGuildMemberProfile(user);
   const obj7 = { inputRef: nameRef, label: null, errorMessage: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, disabled: null };
@@ -222,8 +222,8 @@ function GuildProfileFields(user) {
   obj7.onChange = function onChange(nickname) {
     return UserProfileSettingsActionCreators.setPendingChanges({ guildId: id, nickname });
   };
-  const tmp13 = id(17090);
-  obj7.placeholder = id(5598).getName(user);
+  const tmp13 = id(17138);
+  obj7.placeholder = id(5599).getName(user);
   obj7.maxLength = maxLength;
   let tmp15 = !canEditNickname;
   if (canEditNickname) {
@@ -232,7 +232,7 @@ function GuildProfileFields(user) {
   obj7.disabled = tmp15;
   const items2 = [closure_15(tmp13, obj7), , ];
   const obj8 = { inputRef: pronounsRef, label: null, errorMessage: null, description: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, spellCheck: false, autoCorrect: false, disabled: null };
-  const tmp8Result = id(5598);
+  const tmp8Result = id(5599);
   const intl2 = tmp2(1114).intl;
   obj8.label = intl2.string(user(1114).t["+T3RI/"]);
   const pronouns = errors.pronouns;
@@ -269,7 +269,7 @@ function GuildProfileFields(user) {
   obj8.placeholder = str2;
   obj8.maxLength = maxLength2;
   obj8.disabled = disabled;
-  items2[1] = closure_15(id(17090), obj8);
+  items2[1] = closure_15(id(17138), obj8);
   let tmp12Result = null;
   if (result) {
     const obj9 = { inputRef: bioRef, label: null, errorMessage: null, description: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, numberOfLines: 5, disabled: null };
@@ -309,8 +309,8 @@ function GuildProfileFields(user) {
     obj9.placeholder = str4;
     obj9.maxLength = bioMaxLength;
     obj9.disabled = disabled;
-    tmp12Result = closure_15(tmp8(17090), obj9);
-    const tmp8Result4 = tmp8(17090);
+    tmp12Result = closure_15(tmp8(17138), obj9);
+    const tmp8Result4 = tmp8(17138);
   }
   items2[2] = tmp12Result;
   obj6.children = items2;
@@ -385,5 +385,5 @@ export default function UserProfileEditorV2MainPage(arg0) {
     }
     return tmp14;
   }
-  tmp6 = stateFromStores1(17102)(stateFromStores1);
+  tmp6 = stateFromStores1(17150)(stateFromStores1);
 };

@@ -1,9 +1,9 @@
-// === Module 6051: shouldAgeVerifyForAgeGate ===
+// === Module 6052: shouldAgeVerifyForAgeGate ===
 
-// Module 6051 (shouldAgeVerifyForAgeGate)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
+// Module 6052 (shouldAgeVerifyForAgeGate)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6065 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/shouldAgeVerifyForAgeGate.tsx");

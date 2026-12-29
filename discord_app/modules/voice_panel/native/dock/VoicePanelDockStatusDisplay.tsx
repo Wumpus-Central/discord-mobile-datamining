@@ -1,17 +1,17 @@
-// === Module 19254: VoicePanelDockStatusDisplay ===
+// === Module 19277: VoicePanelDockStatusDisplay ===
 
-// Module 19254 (VoicePanelDockStatusDisplay)
+// Module 19277 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef3619 from "module_3619" /* 3619 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 19256 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 19279 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CallStore from "CallStore" /* 8205 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const _modDef1662 = _mod1662;
 
@@ -195,7 +195,7 @@ function StatusText(status) {
   let obj3 = { style: animatedStyle, children: null };
   const obj4 = { onLayout: callback, children: null };
   if ("self-joined" === status.kind) {
-    let tmp59Result = closure_11(tmp32(19256).DockYouTitle, {});
+    let tmp59Result = closure_11(tmp32(19279).DockYouTitle, {});
   } else if (null != status.userId) {
     const obj5 = { userId: status.userId, dimmed: null, ringing: null };
     let tmp62 = "left" === status.kind;
@@ -214,9 +214,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj5.ringing = ringing;
-    tmp59Result = closure_11(tmp32(19256).DockUserTitle, obj5);
+    tmp59Result = closure_11(tmp32(19279).DockUserTitle, obj5);
   } else {
-    tmp59Result = closure_11(tmp32(19256).DockChannelTitle, {});
+    tmp59Result = closure_11(tmp32(19279).DockChannelTitle, {});
   }
   obj4.children = tmp59Result;
   const items7 = [closure_11(c5, obj4), ];
@@ -231,7 +231,7 @@ function StatusText(status) {
       str4 = "text-muted";
     }
     const obj7 = { variant: "body-xs/medium", color: str4, lineClamp: 1, children: stringResult1 };
-    obj6.children = closure_11(tmp32(5925).Text, obj7);
+    obj6.children = closure_11(tmp32(5926).Text, obj7);
     tmp59Result2 = closure_11(_modDef1662.View, obj6);
   }
   items7[1] = tmp59Result2;
@@ -546,10 +546,10 @@ function StatusLayer(exit) {
   if (tmp3) {
     if (null != status.transfer) {
       let obj4 = { glyph: status.transfer.glyph };
-      let tmp34Result = tmp34(items6(19259).TransferMomentIcon, obj4);
+      let tmp34Result = tmp34(items6(19282).TransferMomentIcon, obj4);
     } else {
       let obj5 = { size: "xs", color: tmp35(575).colors.ICON_VOICE_CONNECTED, accessible: false };
-      tmp34Result = tmp34(items6(19281).ArrowLargeRightIcon, obj5);
+      tmp34Result = tmp34(items6(19304).ArrowLargeRightIcon, obj5);
     }
     let obj6 = { children: null };
     items6 = [tmp34Result, ];
@@ -566,10 +566,10 @@ function StatusLayer(exit) {
       }
       obj8.dimmed = tmp37;
       obj8.entered = tmp14[0];
-      let tmp34Result3 = tmp34(items6(19256).DockFace, obj8);
+      let tmp34Result3 = tmp34(items6(19279).DockFace, obj8);
     } else {
       const obj9 = { streaming: status.streaming };
-      tmp34Result3 = tmp34(items6(19256).DockChannelIcon, obj9);
+      tmp34Result3 = tmp34(items6(19279).DockChannelIcon, obj9);
     }
     obj3.children = tmp34Result3;
     const items7 = [tmp34(_modDef1662.View, obj3), ];
@@ -609,15 +609,15 @@ function getStatusItemKey(status) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(19255);
+const VoicePanelDockStatusStore = fn(19278);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(12143);
+const VoicePanelDockConstants = fn(12142);
 ({ DOCK_TILE_RADIUS, DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const spring = { mass: 0.6, stiffness: 560, damping: 24 };
-fn(5925).TextStyleSheet["body-md/medium"].lineHeight;
-const lineHeight = fn(5925).TextStyleSheet["body-xs/medium"].lineHeight;
+fn(5926).TextStyleSheet["body-md/medium"].lineHeight;
+const lineHeight = fn(5926).TextStyleSheet["body-xs/medium"].lineHeight;
 const createStyles = fn(5398);
 let obj = { display: { flexGrow: 1, flexShrink: 1, height: DOCK_TILE_SIZE }, layer: null, tile: null, selfMomentTile: null, selfMomentTileBorder: null, textSlot: null, subtext: null, transferSubtext: null };
 let obj3 = {};

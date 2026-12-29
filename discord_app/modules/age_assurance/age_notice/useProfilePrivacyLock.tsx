@@ -1,8 +1,8 @@
-// === Module 17342: useProfilePrivacyLock ===
+// === Module 17390: useProfilePrivacyLock ===
 
-// Module 17342 (useProfilePrivacyLock)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
+// Module 17390 (useProfilePrivacyLock)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8513 */;
 import size from "module_2" /* 2 */;
 

@@ -8,7 +8,7 @@ import guildThemeSerialization from "guildThemeSerialization" /* 5273 */;
 import Powerups from "Powerups" /* 8620 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 require = fn;
 function snapshotSelectedGuildId(guildId) {

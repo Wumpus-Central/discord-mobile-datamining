@@ -1,20 +1,20 @@
-// === Module 6052: AgeVerificationUtils ===
+// === Module 6053: AgeVerificationUtils ===
 
-// Module 6052 (AgeVerificationUtils)
+// Module 6053 (AgeVerificationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2126 */;
 import _modDef3719 from "module_3719" /* 3719 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
-import usePreviousDefault from "usePrevious" /* 6066 */;
-import ReactiveCheckActionCreators from "ReactiveCheckActionCreators" /* 6067 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6065 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
+import usePreviousDefault from "usePrevious" /* 6067 */;
+import ReactiveCheckActionCreators from "ReactiveCheckActionCreators" /* 6068 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 6053 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 6054 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 6060 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 6061 */;
 
 const require = globalThis.__r;
 
@@ -36,7 +36,7 @@ function useShouldCallReactiveCheck() {
   }
   _require = tmp5;
   const obj = require("initialize");
-  const isFeatureAgeGated = require("RegionalFeatureConfigUtils").useIsFeatureAgeGated(tmp(6064).AgeGatedFeature.REACTIVE_CHECK);
+  const isFeatureAgeGated = require("RegionalFeatureConfigUtils").useIsFeatureAgeGated(tmp(6065).AgeGatedFeature.REACTIVE_CHECK);
   const tmpResult = require("RegionalFeatureConfigUtils");
   const items1 = [AgeVerificationStore];
   const items2 = [tmp5, isFeatureAgeGated];
@@ -129,10 +129,10 @@ let closure_15 = async function _maybePerformReactiveCheck() {
     }
   }
 };
-fn(6061).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
+fn(6062).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
 const AgeGateConstants = fn(1096);
 ({ AgeGateSource, REACTIVE_CHECK_AGE_GATE_SOURCES: closure_10 } = AgeGateConstants);
-let items = [fn(6062).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT, fn(6062).AgeVerificationModalEntryPoint.START_STAGE_PROMPT, fn(6062).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND];
+let items = [fn(6063).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT, fn(6063).AgeVerificationModalEntryPoint.START_STAGE_PROMPT, fn(6063).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND];
 const set = new Set(items);
 let items1 = [, , , , , ];
 ({ NSFW_SERVER: arr2[0], NSFW_SERVER_INVITE: arr2[1], NSFW_SERVER_INVITE_EMBED: arr2[2], LARGE_GUILD: arr2[3], JOIN_LARGE_GUILD_UNDERAGE: arr2[4], ACCESS_LARGE_GUILD_UNDERAGE: arr2[5] } = AgeGateSource);

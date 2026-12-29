@@ -1,12 +1,12 @@
-// === Module 14372: GiftingSKUSelectScreen ===
+// === Module 14436: GiftingSKUSelectScreen ===
 
-// Module 14372 (GiftingSKUSelectScreen)
+// Module 14436 (GiftingSKUSelectScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import GiftingSKUCardsGridDefault from "GiftingSKUCardsGrid" /* 14373 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import GiftingSKUCardsGridDefault from "GiftingSKUCardsGrid" /* 14437 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

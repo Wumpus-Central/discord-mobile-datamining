@@ -1,11 +1,11 @@
-// === Module 11382: useFormattedMessagePreview ===
+// === Module 11381: useFormattedMessagePreview ===
 
-// Module 11382 (useFormattedMessagePreview)
+// Module 11381 (useFormattedMessagePreview)
 import apply from "apply" /* 12 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import util from "util" /* 1114 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6711 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6712 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import useIsCallActiveDefault from "useIsCallActive" /* 8669 */;
 import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8674 */;
 import VoiceSessionUtils from "VoiceSessionUtils" /* 8818 */;

@@ -1,9 +1,9 @@
-// === Module 7992: conjureUnread ===
+// === Module 7993: conjureUnread ===
 
-// Module 7992 (conjureUnread)
+// Module 7993 (conjureUnread)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectMute from "conjureProjectMute" /* 7993 */;
+import conjureProjectMute from "conjureProjectMute" /* 7994 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
@@ -48,7 +48,7 @@ function isProjectInGuild(project, arg1) {
     return tmp2;
   }
 }
-const ReadStateTypes = fn(6266).ReadStateTypes;
+const ReadStateTypes = fn(6267).ReadStateTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureUnread.tsx");
 

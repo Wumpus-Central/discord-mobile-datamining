@@ -1,13 +1,13 @@
-// === Module 18718: RegisterUsernameInput ===
+// === Module 18732: RegisterUsernameInput ===
 
-// Module 18718 (RegisterUsernameInput)
+// Module 18732 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7139 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 16002 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 17222 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 16054 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 17270 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -67,7 +67,7 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(18694);
+const RegistrationUIStore = fn(18708);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
@@ -141,13 +141,13 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   let str2;
-  if (type === tmp14(17222).NameValidationState.ERROR) {
+  if (type === tmp14(17270).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: null };
   obj3.status = str2;
   obj3.submitBehavior = submitBehavior;
-  const items3 = [closure_9(setUsername(7135).TextInput, obj3), closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] })];
+  const items3 = [closure_9(setUsername(7136).TextInput, obj3), closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] })];
   obj6.children = items3;
   return closure_10(closure_11, obj6);
 }

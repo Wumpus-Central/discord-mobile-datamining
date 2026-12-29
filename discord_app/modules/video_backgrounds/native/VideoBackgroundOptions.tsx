@@ -1,15 +1,15 @@
-// === Module 14905: VideoBackgroundOptions ===
+// === Module 14964: VideoBackgroundOptions ===
 
-// Module 14905 (VideoBackgroundOptions)
+// Module 14964 (VideoBackgroundOptions)
 import nativeDefault from "native" /* 575 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5794 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5795 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const BLUR_BACKGROUND_OPTION = fn(5780).BLUR_BACKGROUND_OPTION;
+const BLUR_BACKGROUND_OPTION = fn(5781).BLUR_BACKGROUND_OPTION;
 const jsx = fn(21).jsx;
 const none = "none";
 const createStyles = fn(5398);

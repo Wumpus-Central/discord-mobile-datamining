@@ -1,6 +1,6 @@
-// === Module 17025: UserProfileUpsellButton ===
+// === Module 17073: UserProfileUpsellButton ===
 
-// Module 17025 (UserProfileUpsellButton)
+// Module 17073 (UserProfileUpsellButton)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
 import noop from "module_19" /* 19 */;
@@ -18,9 +18,9 @@ let result = size.fileFinishedImporting("modules/user_profile/native/UserProfile
 export default function UserProfileUpsellButton(analyticsObject) {
   analyticsObject = analyticsObject.analyticsObject;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   const tmp = closure_10();
-  let label = analyticsObject(6217).useNitroTrialCtaOverride();
+  let label = analyticsObject(6218).useNitroTrialCtaOverride();
   items = [analyticsLocations, analyticsObject];
   const effect = noop.useEffect(() => {
     const obj2 = { type: PremiumUpsellTypes.CUSTOM_PROFILE_SETTINGS_BANNER_BUTTON, location: { page: constants.USER_SETTINGS, section: constants3.USER_PROFILE, object: analyticsObject }, location_stack: analyticsLocations };
@@ -44,7 +44,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
   }
   obj2.text = label;
   obj2.icon = jsx(analyticsObject(8919).NitroWheelIcon, { color: "white", size: "sm", style: tmp.nitroWheel });
-  return jsx(analyticsObject(5939).Button, {
+  return jsx(analyticsObject(5940).Button, {
     onPress() {
       const obj2 = { initialUpsellKey: constants2.CUSTOM_PROFILES, analyticsLocation: { page: constants.USER_SETTINGS, section: constants3.USER_PROFILE, object: analyticsObject }, analyticsLocations, analyticsProperties: { type: PremiumUpsellTypes.CUSTOM_PROFILE_UPSELL } };
       const result = PremiumUpsellUtilsDefault.handleShowUpsellAlert(obj2);

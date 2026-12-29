@@ -10,7 +10,7 @@ import PermissionUtils from "PermissionUtils" /* 5335 */;
 import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5339 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

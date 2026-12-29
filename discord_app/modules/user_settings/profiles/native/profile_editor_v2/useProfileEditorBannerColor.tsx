@@ -1,6 +1,6 @@
-// === Module 17079: useProfileEditorBannerColor ===
+// === Module 17127: useProfileEditorBannerColor ===
 
-// Module 17079 (useProfileEditorBannerColor)
+// Module 17127 (useProfileEditorBannerColor)
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 
 const require = globalThis.__r;

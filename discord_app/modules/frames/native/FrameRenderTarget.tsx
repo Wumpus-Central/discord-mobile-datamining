@@ -1,7 +1,7 @@
-// === Module 12851: FrameRenderTarget ===
+// === Module 12928: FrameRenderTarget ===
 
-// Module 12851 (FrameRenderTarget)
-import FramePoolManagerDefault from "FramePoolManager" /* 12853 */;
+// Module 12928 (FrameRenderTarget)
+import FramePoolManagerDefault from "FramePoolManager" /* 12174 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -32,8 +32,9 @@ export default function FrameRenderTarget(frameId) {
   const portraitSafeAreasConfig = presentation.portraitSafeAreasConfig;
   let webViewKey = portraitSafeAreasConfig;
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
-  items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig];
-  const memo = noop.useMemo(() => ({ layoutMode, portraitSafeAreasConfig: webViewKey, landscapeSafeAreasConfig }), items);
+  const allowBackgroundAudio = presentation.allowBackgroundAudio;
+  items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig, allowBackgroundAudio];
+  const memo = allowBackgroundAudio.useMemo(() => ({ layoutMode, portraitSafeAreasConfig: webViewKey, landscapeSafeAreasConfig, allowBackgroundAudio }), items);
   const tmp4 = webViewKey(landscapeSafeAreasConfig[4])(frameId, frameId.level, memo);
   webViewKey = tmp4.webViewKey;
   if (null == webViewKey) {

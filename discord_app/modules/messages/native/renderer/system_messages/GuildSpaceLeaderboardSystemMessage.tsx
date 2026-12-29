@@ -4,7 +4,7 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8639 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;

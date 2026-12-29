@@ -1,11 +1,11 @@
-// === Module 14889: isKnownNitroPremiumSound ===
+// === Module 14948: isKnownNitroPremiumSound ===
 
-// Module 14889 (isKnownNitroPremiumSound)
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6913 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
+// Module 14948 (isKnownNitroPremiumSound)
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6914 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6910).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6911).DEFAULT_SOUND_GUILD_ID;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/isKnownNitroPremiumSound.tsx");
 

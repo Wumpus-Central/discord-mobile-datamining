@@ -3,7 +3,7 @@
 // Module 9346 (useEventSchedule)
 import ScheduleUtils from "ScheduleUtils" /* 9343 */;
 import useEventException from "useEventException" /* 9347 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 
 const require = globalThis.__r;
 const useEventExceptionDefault = useEventException;

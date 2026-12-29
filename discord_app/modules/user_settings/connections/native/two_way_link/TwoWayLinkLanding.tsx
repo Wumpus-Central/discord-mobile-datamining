@@ -3,14 +3,14 @@
 // Module 8104 (TwoWayLinkLanding)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import TableRow from "TableRow" /* 7022 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import TableRow from "TableRow" /* 7023 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8105 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -46,7 +46,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   }
   items1[1] = imgStyle;
   obj5.style = items1;
-  const items2 = [closure_6(valueProps(6121), obj5), , , ];
+  const items2 = [closure_6(valueProps(6122), obj5), , , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, accessibilityRole: "header", children: null };
   let tmp11 = headerConnect;
   if (stateFromStores) {
@@ -59,7 +59,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   items2[1] = closure_6(Text_Text.Text, obj6);
   items2[2] = closure_6(Text_Text.Text, { variant: "body-md/medium", color: "text-default", style: twoWayLinkStyles.body, children: body });
   const obj7 = { variant: "body-md/medium", color: "text-default", style: twoWayLinkStyles.body, children: body };
-  const tmp10 = valueProps(6121);
+  const tmp10 = valueProps(6122);
   items2[3] = closure_6(closure_3, {
     style: tmp.valueProps,
     children: valueProps.map((label, index) => {

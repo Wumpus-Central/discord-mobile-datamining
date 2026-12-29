@@ -1,8 +1,8 @@
-// === Module 8024: conjureAgentNeedsPreview ===
+// === Module 8025: conjureAgentNeedsPreview ===
 
-// Module 8024 (conjureAgentNeedsPreview)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8025 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+// Module 8025 (conjureAgentNeedsPreview)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8026 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 
 const require = globalThis.__r;
 
@@ -10,21 +10,21 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/conjureAgentNeedsPreview.tsx");
 
-export function conjureAgentNeedsPreview(id) {
-  let isThinkingResult = ConjureChatStore.isThinking(id);
+export function conjureAgentNeedsPreview(projectId) {
+  let isThinkingResult = ConjureChatStore.isThinking(projectId);
   if (!isThinkingResult) {
-    isThinkingResult = conjurePreviewControlLease.isConjureControlActive(id);
+    isThinkingResult = conjurePreviewControlLease.isConjureControlActive(projectId);
   }
   return isThinkingResult;
 }
-export function useConjureAgentNeedsPreview(projectId) {
-  _require = projectId;
+export function useConjureAgentNeedsPreview(projectId1) {
+  _require = projectId1;
   items = [ConjureChatStore];
-  const items1 = [projectId];
+  const items1 = [projectId1];
   let stateFromStores = require("initialize").useStateFromStores(items, () => ConjureChatStore.isThinking(closure_0), items1);
   const obj = require("initialize");
   if (!stateFromStores) {
-    stateFromStores = obj2.useConjureControlActive(projectId);
+    stateFromStores = obj2.useConjureControlActive(projectId1);
   }
   return stateFromStores;
 }

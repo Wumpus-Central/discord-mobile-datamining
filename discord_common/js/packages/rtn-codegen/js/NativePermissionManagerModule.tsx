@@ -1,6 +1,6 @@
-// === Module 6761: NativePermissionManagerModule ===
+// === Module 6762: NativePermissionManagerModule ===
 
-// Module 6761 (NativePermissionManagerModule)
+// Module 6762 (NativePermissionManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

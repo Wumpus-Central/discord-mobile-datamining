@@ -1,6 +1,6 @@
-// === Module 5785: AppAnalyticsUtils ===
+// === Module 5786: AppAnalyticsUtils ===
 
-// Module 5785 (AppAnalyticsUtils)
+// Module 5786 (AppAnalyticsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
@@ -8,18 +8,18 @@ import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -259,7 +259,7 @@ export function collectVoiceAnalyticsMetadata(id) {
       });
       const merged = Object.assign(obj3);
       const tmp9Result = obj3(12)(VoiceStateStore.getVoiceStates(guildId));
-      const merged1 = Object.assign(id(5792).getVoiceAnalyticsMetadataAdditional());
+      const merged1 = Object.assign(id(5793).getVoiceAnalyticsMetadataAdditional());
       return obj;
     }
   }

@@ -1,10 +1,10 @@
-// === Module 17058: BackIconWithBadge ===
+// === Module 17106: BackIconWithBadge ===
 
-// Module 17058 (BackIconWithBadge)
+// Module 17106 (BackIconWithBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7054 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import ClipView from "ClipView" /* 9034 */;
 import XLargeIcon from "XLargeIcon" /* 10852 */;
 import noop from "module_19" /* 19 */;

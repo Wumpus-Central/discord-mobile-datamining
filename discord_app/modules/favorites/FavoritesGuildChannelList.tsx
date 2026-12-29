@@ -1,25 +1,25 @@
-// === Module 19083: FavoritesGuildChannelList ===
+// === Module 19106: FavoritesGuildChannelList ===
 
-// Module 19083 (FavoritesGuildChannelList)
+// Module 19106 (FavoritesGuildChannelList)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
 import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11017 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 
 const require = globalThis.__r;
 
@@ -591,8 +591,8 @@ function computeFavoritesState(favoriteChannels, arg1) {
 }
 const ChannelRecord = fn(5253);
 ({ THREAD_CHANNEL_TYPES: closure_8, isGuildReadableType: closure_9, isVoiceChannel: closure_10 } = ChannelRecord);
-let closure_19 = fn(19084).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5597);
+let closure_19 = fn(19107).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5598);
 ({ FAVORITES_RAW_GUILD_ID: closure_20, MAX_FAVORITE_CHANNELS: closure_21 } = FavoritesConstants);
 const constants = fn(10000).ChannelListChannelNoticeRow;
 const Permissions = fn(1082).Permissions;

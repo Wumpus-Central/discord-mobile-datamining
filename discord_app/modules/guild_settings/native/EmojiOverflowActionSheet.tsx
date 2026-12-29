@@ -1,8 +1,8 @@
-// === Module 20998: EmojiOverflowActionSheet ===
+// === Module 21021: EmojiOverflowActionSheet ===
 
-// Module 20998 (EmojiOverflowActionSheet)
-import FastImageDefault from "FastImage" /* 6121 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11606 */;
+// Module 21021 (EmojiOverflowActionSheet)
+import FastImageDefault from "FastImage" /* 6122 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11605 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -29,36 +29,36 @@ export default function EmojiOverflowActionSheet(emoji) {
   items = [closure_6(tmp6, obj2), ];
   const obj4 = onSelectRolesForEmoji(1419);
   const obj5 = { id: emoji.id, animated: emoji.animated, size: 48 };
-  items[1] = closure_6(emoji(5925).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: ":" + emoji.name + ":" });
+  items[1] = closure_6(emoji(5926).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: ":" + emoji.name + ":" });
   obj.children = items;
   const items1 = [closure_7(View, obj), ];
-  const obj7 = { icon: closure_6(emoji(6141).TrashIcon, { color: "text-feedback-critical" }), label: null, onPress: null };
+  const obj7 = { icon: closure_6(emoji(6142).TrashIcon, { color: "text-feedback-critical" }), label: null, onPress: null };
   const obj8 = { variant: "body-md/semibold", color: "text-feedback-critical", children: null };
   let intl = emoji(1114).intl;
   obj8.children = intl.string(emoji(1114).t.oyYWHE);
-  obj7.label = closure_6(emoji(5925).Text, obj8);
+  obj7.label = closure_6(emoji(5926).Text, obj8);
   obj7.onPress = function onPress() {
     EmojiActionCreators.deleteEmoji(importDefault, emoji.id);
     onClose();
   };
-  const items2 = [closure_6(emoji(7022).TableRow, obj7), , , ];
+  const items2 = [closure_6(emoji(7023).TableRow, obj7), , , ];
   const obj9 = { icon: closure_6(emoji(10250).PencilIcon, {}), label: null, onPress: null };
   const obj10 = { variant: "body-md/semibold", children: null };
   const intl2 = emoji(1114).intl;
   obj10.children = intl2.string(emoji(1114).t.bt75uw);
-  obj9.label = closure_6(emoji(5925).Text, obj10);
+  obj9.label = closure_6(emoji(5926).Text, obj10);
   obj9.onPress = function onPress() {
     dependencyMap();
     onClose();
   };
-  items2[1] = closure_6(emoji(7022).TableRow, obj9);
+  items2[1] = closure_6(emoji(7023).TableRow, obj9);
   let tmp5Result = null;
   if (null != onSelectRolesForEmoji) {
     const obj11 = { icon: closure_6(tmp3(10250).PencilIcon, {}), label: null, onPress: null };
     const obj12 = { variant: "body-md/semibold", children: null };
     const intl3 = tmp3(1114).intl;
     obj12.children = intl3.string(tmp3(1114).t["+riKdA"]);
-    obj11.label = closure_6(tmp3(5925).Text, obj12);
+    obj11.label = closure_6(tmp3(5926).Text, obj12);
     obj11.onPress = onClose(function*() {
       closure_2 = tmp3;
       yield onSelectRolesForEmoji(emoji);
@@ -99,20 +99,20 @@ export default function EmojiOverflowActionSheet(emoji) {
       }
       return value;
     });
-    tmp5Result = closure_6(tmp3(7022).TableRow, obj11);
+    tmp5Result = closure_6(tmp3(7023).TableRow, obj11);
   }
   const obj13 = { children: null };
   const obj14 = { hasIcons: true, children: null };
   items2[2] = tmp5Result;
-  const obj15 = { icon: closure_6(emoji(7106).XSmallIcon, {}), label: null, onPress: null };
+  const obj15 = { icon: closure_6(emoji(7107).XSmallIcon, {}), label: null, onPress: null };
   const obj16 = { variant: "body-md/semibold", children: null };
   const intl4 = tmp3(1114).intl;
   obj16.children = intl4.string(emoji(1114).t["ETE/oC"]);
-  obj15.label = closure_6(emoji(5925).Text, obj16);
+  obj15.label = closure_6(emoji(5926).Text, obj16);
   obj15.onPress = onClose;
-  items2[3] = closure_6(emoji(7022).TableRow, obj15);
+  items2[3] = closure_6(emoji(7023).TableRow, obj15);
   obj14.children = items2;
-  items1[1] = closure_7(emoji(7113).TableRowGroup, obj14);
+  items1[1] = closure_7(emoji(7114).TableRowGroup, obj14);
   obj13.children = items1;
-  return closure_7(emoji(7876).ActionSheet, obj13);
+  return closure_7(emoji(7877).ActionSheet, obj13);
 };

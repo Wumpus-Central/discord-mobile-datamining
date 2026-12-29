@@ -87,16 +87,16 @@ export function makeLazyWithPreload(arg0) {
       tmp = closure_3;
       first = closure_2(closure_3.useState(() => closure_1_4), 1)[0];
       if (null != first) {
-        tmp9 = jsx;
+        tmp10 = jsx;
         obj1 = {};
-        tmp10 = obj1;
-        tmp11 = arg0;
+        tmp11 = obj1;
+        tmp12 = arg0;
         merged = Object.assign(arg0);
-        tmp13Result1 = jsx(first, obj1);
+        tmp3Result1 = jsx(first, obj1);
       } else {
-        tmp13 = jsx;
+        tmp3 = jsx;
         if (null != renderLoader) {
-          tmp13Result = renderLoader();
+          tmp3Result = renderLoader();
         } else {
           str = "transparent";
           transparent = "transparent";
@@ -105,19 +105,19 @@ export function makeLazyWithPreload(arg0) {
           size.backgroundColor = "transparent";
           obj.style = size;
           str2 = "div";
-          tmp13Result = tmp13("div", obj);
+          tmp3Result = tmp3("div", obj);
         }
         obj6 = { fallback: null, children: null };
-        obj6.fallback = tmp13Result;
-        tmp4 = closure_5;
+        obj6.fallback = tmp3Result;
+        tmp5 = closure_5;
         obj7 = {};
-        tmp5 = obj7;
-        tmp6 = arg0;
+        tmp6 = obj7;
+        tmp7 = arg0;
         merged1 = Object.assign(arg0);
-        obj6.children = tmp13(closure_5, obj7);
-        tmp13Result1 = tmp13(tmp.Suspense, obj6);
+        obj6.children = tmp3(closure_5, obj7);
+        tmp3Result1 = tmp3(tmp.Suspense, obj6);
       }
-      return tmp13Result1;
+      return tmp3Result1;
     }
   }
   let memoResult = Wrapper;

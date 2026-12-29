@@ -1,6 +1,6 @@
-// === Module 19227: CUJSurveyCardExperiment ===
+// === Module 19250: CUJSurveyCardExperiment ===
 
-// Module 19227 (CUJSurveyCardExperiment)
+// Module 19250 (CUJSurveyCardExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1457 */;
 
 const size = fn(2);

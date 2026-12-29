@@ -1,7 +1,7 @@
-// === Module 15778: CoverTitle ===
+// === Module 15830: CoverTitle ===
 
-// Module 15778 (CoverTitle)
-import Text_Text from "Text/Text" /* 5925 */;
+// Module 15830 (CoverTitle)
+import Text_Text from "Text/Text" /* 5926 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

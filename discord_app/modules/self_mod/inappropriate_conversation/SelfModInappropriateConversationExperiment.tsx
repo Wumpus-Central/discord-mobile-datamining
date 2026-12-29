@@ -1,6 +1,6 @@
-// === Module 12171: SelfModInappropriateConversationExperiment ===
+// === Module 12249: SelfModInappropriateConversationExperiment ===
 
-// Module 12171 (SelfModInappropriateConversationExperiment)
+// Module 12249 (SelfModInappropriateConversationExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1457 */;
 
 const tmp2 = apex_ApexExperimentDefault({ name: "2026-04-inappropriate-conversations-prescan", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

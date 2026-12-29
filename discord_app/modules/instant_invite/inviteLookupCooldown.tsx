@@ -1,6 +1,6 @@
-// === Module 15519: inviteLookupCooldown ===
+// === Module 15571: inviteLookupCooldown ===
 
-// Module 15519 (inviteLookupCooldown)
+// Module 15571 (inviteLookupCooldown)
 import size from "module_2" /* 2 */;
 
 let closure_0 = 0;

@@ -7,7 +7,7 @@ import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 94
 import usePrevValueDefault from "usePrevValue" /* 9489 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 
 const require = globalThis.__r;
 

@@ -3,7 +3,7 @@
 // Module 8685 (WelcomeCTAUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const WELCOME_STICKERS = fn(8686).WELCOME_STICKERS;

@@ -1,13 +1,13 @@
-// === Module 21442: NavigationTTIDispatcherManager ===
+// === Module 21464: NavigationTTIDispatcherManager ===
 
-// Module 21442 (NavigationTTIDispatcherManager)
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12699 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13453 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19446 */;
+// Module 21464 (NavigationTTIDispatcherManager)
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12775 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13523 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19469 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 function handleChannelSelect(arg0) {

@@ -3,7 +3,7 @@
 // Module 10657 (BalanceCounter)
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop_mod from "module_19" /* 19 */;
 

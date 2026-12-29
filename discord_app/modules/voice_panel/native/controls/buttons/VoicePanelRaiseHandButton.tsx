@@ -1,13 +1,13 @@
-// === Module 20614: VoicePanelRaiseHandButton ===
+// === Module 20637: VoicePanelRaiseHandButton ===
 
-// Module 20614 (VoicePanelRaiseHandButton)
+// Module 20637 (VoicePanelRaiseHandButton)
 import util from "util" /* 1114 */;
-import HandRequestSpeakIcon2 from "HandRequestSpeakIcon" /* 12079 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import useRaiseHandControlDefault from "useRaiseHandControl" /* 14850 */;
-import HandRequestDenyIcon from "HandRequestDenyIcon" /* 14856 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20595 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20596 */;
+import HandRequestSpeakIcon2 from "HandRequestSpeakIcon" /* 12078 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import useRaiseHandControlDefault from "useRaiseHandControl" /* 14909 */;
+import HandRequestDenyIcon from "HandRequestDenyIcon" /* 14915 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20618 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20619 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

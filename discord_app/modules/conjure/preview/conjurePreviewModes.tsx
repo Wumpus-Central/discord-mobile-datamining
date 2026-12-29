@@ -2,7 +2,7 @@
 
 // Module 11086 (conjurePreviewModes)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8003 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
 import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11088 */;
 import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11089 */;
 import size from "module_2" /* 2 */;

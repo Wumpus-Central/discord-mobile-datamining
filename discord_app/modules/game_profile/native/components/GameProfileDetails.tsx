@@ -5,8 +5,8 @@ import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2126 */;
 import DateUtilsAll from "DateUtils" /* 5223 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinkingDefault from "Linking" /* 6113 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinkingDefault from "Linking" /* 6114 */;
 import SKUUtils from "SKUUtils" /* 9643 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,7 +35,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
 obj[fn(9007).PlatformType.DESKTOP] = fn(9787).ScreenIcon;
-obj.mobile = fn(7506).MobilePhoneIcon;
+obj.mobile = fn(7507).MobilePhoneIcon;
 obj[fn(9007).PlatformType.XBOX] = fn(9632).XboxNeutralIcon;
 obj[fn(9007).PlatformType.PLAYSTATION] = fn(9789).PlaystationNeutralIcon;
 obj[fn(9007).PlatformType.NINTENDO] = fn(9791).NintendoSwitchNeutralIcon;
@@ -222,7 +222,7 @@ export default function GameProfileDetails(game) {
     let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: null };
     let intl = tmp2(1114).intl;
     obj3.children = intl.string(tmp2(1114).t["7OjmmH"]);
-    let items1 = [closure_8(tmp2(5925).Heading, obj3), ];
+    let items1 = [closure_8(tmp2(5926).Heading, obj3), ];
     let obj4 = {
       style: tmp.detailsContainer,
       children: memo.map((children, index) => {

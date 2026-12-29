@@ -1,13 +1,13 @@
-// === Module 7880: FormSwitch ===
+// === Module 7881: FormSwitch ===
 
-// Module 7880 (FormSwitch)
+// Module 7881 (FormSwitch)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import IconDefault from "Icon" /* 5941 */;
-import springPresets from "springPresets" /* 5942 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import IconDefault from "Icon" /* 5942 */;
+import springPresets from "springPresets" /* 5943 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -225,14 +225,14 @@ export function FormSwitch(onValueChange) {
   } else {
     const obj7 = { source: null, size: null, style: null };
     if (tmp6) {
-      obj7.source = tmp10(7042);
-      obj7.size = tmp10(5941).Sizes.SMALL_20;
+      obj7.source = tmp10(7043);
+      obj7.size = tmp10(5942).Sizes.SMALL_20;
       const items7 = [tmp9.selectedIcon, iconAnimation];
       obj7.style = items7;
       let tmp38 = obj7;
     } else {
-      obj7.source = tmp10(7881);
-      obj7.size = tmp10(5941).Sizes.SMALL;
+      obj7.source = tmp10(7882);
+      obj7.size = tmp10(5942).Sizes.SMALL;
       const items8 = [tmp9.unselectedIcon, tmp35];
       obj7.style = items8;
       tmp38 = obj7;

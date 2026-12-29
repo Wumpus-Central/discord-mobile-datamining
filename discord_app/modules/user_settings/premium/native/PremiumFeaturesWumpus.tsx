@@ -1,8 +1,8 @@
 // === Module 10355: PremiumFeaturesWumpus ===
 
 // Module 10355 (PremiumFeaturesWumpus)
-import FastImageDefault from "FastImage" /* 6121 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import PremiumImages from "PremiumImages" /* 10356 */;
 import _modDef10449 from "module_10449" /* 10449 */;
 import noop from "module_19" /* 19 */;

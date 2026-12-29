@@ -1,29 +1,29 @@
-// === Module 20553: CallTransferRemoteControls ===
+// === Module 20576: CallTransferRemoteControls ===
 
-// Module 20553 (CallTransferRemoteControls)
+// Module 20576 (CallTransferRemoteControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef3651 from "module_3651" /* 3651 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import _modDef6125 from "module_6125" /* 6125 */;
-import _modDef6940 from "module_6940" /* 6940 */;
-import Card from "Card" /* 7024 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import _modDef6126 from "module_6126" /* 6126 */;
+import _modDef6941 from "module_6941" /* 6941 */;
+import Card from "Card" /* 7025 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9114 */;
 import _modDef9315 from "module_9315" /* 9315 */;
 import CallsUtils from "CallsUtils" /* 9502 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12294 */;
-import _modDef13975 from "module_13975" /* 13975 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14858 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19274 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 19289 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19291 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12372 */;
+import _modDef14043 from "module_14043" /* 14043 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14917 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19297 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 19312 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19314 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import CallTransferStore from "CallTransferStore" /* 12146 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
+import CallTransferStore from "CallTransferStore" /* 12145 */;
 
 const require = globalThis.__r;
 
@@ -38,8 +38,8 @@ function ToggleKey(pressed) {
 }
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
-const VoicePanelModes = fn(12119).VoicePanelModes;
-const VoicePanelDockConstants = fn(12143);
+const VoicePanelModes = fn(12118).VoicePanelModes;
+const VoicePanelDockConstants = fn(12142);
 ({ DOCK_TILE_SIZE, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -125,7 +125,7 @@ export function CallTransferRemoteControls(channel) {
   name = transferDevice.name;
   let intl = tmp2(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(_modDef3651.uWHJZf, { deviceName: name });
-  const context = noop.useContext(tmp6(12118));
+  const context = noop.useContext(tmp6(12117));
   ({ setMode: c9, safeArea, dockRowInset, isRemoteDrawerShown, dockSheetWidth } = context);
   let obj6 = noop;
   const tmp2Result = require("CallTransferDevices");
@@ -218,7 +218,7 @@ export function CallTransferRemoteControls(channel) {
   } else {
     if (!tmp9) {
       if (!flag5) {
-        MicrophoneSlashIcon = tmp2(13140).MicrophoneIcon;
+        MicrophoneSlashIcon = tmp2(13212).MicrophoneIcon;
       }
     }
     MicrophoneSlashIcon = tmp2(9523).MicrophoneSlashIcon;
@@ -267,7 +267,7 @@ export function CallTransferRemoteControls(channel) {
   } else if (flag) {
     HeadphonesIcon = tmp2(9519).HeadphonesSlashIcon;
   } else {
-    HeadphonesIcon = tmp2(13976).HeadphonesIcon;
+    HeadphonesIcon = tmp2(14044).HeadphonesIcon;
   }
   obj15.IconComponent = HeadphonesIcon;
   obj15.onPress = function toggleDeafen() {
@@ -289,7 +289,7 @@ export function CallTransferRemoteControls(channel) {
   const intl4 = tmp2(1114).intl;
   obj17.text = intl4.string(require("util").t.ABjMWI);
   obj17.collapseText = sharedValue;
-  obj17.icon = _modDef13975;
+  obj17.icon = _modDef14043;
   let tmp31 = !canChannelUseSoundboard;
   if (canChannelUseSoundboard) {
     tmp31 = tmp10;
@@ -348,7 +348,7 @@ export function CallTransferRemoteControls(channel) {
   const intl6 = tmp2(1114).intl;
   obj18.text = intl6.string(require("util").t["5KxXrK"]);
   obj18.collapseText = sharedValue;
-  obj18.icon = _modDef6940;
+  obj18.icon = _modDef6941;
   obj18.onPress = function openChat() {
     const ComponentDispatch = channel(_undefined2[48]).ComponentDispatch;
     ComponentDispatch.dispatch(name.VOICE_PANEL_OPEN_CHAT_TAB, { source: channel(_undefined2[49]).VoicePanelTabAnalyticsSources.REMOTE_CONTROLS });
@@ -358,7 +358,7 @@ export function CallTransferRemoteControls(channel) {
   const intl7 = tmp2(1114).intl;
   obj19.text = intl7.string(require("util").t["EE+P0H"]);
   obj19.collapseText = sharedValue;
-  obj19.icon = _modDef6125;
+  obj19.icon = _modDef6126;
   let tmp33 = !canInviteMembers;
   if (canInviteMembers) {
     tmp33 = tmp7;

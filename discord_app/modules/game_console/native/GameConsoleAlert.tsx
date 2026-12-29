@@ -1,8 +1,8 @@
-// === Module 14923: GameConsoleAlert ===
+// === Module 14982: GameConsoleAlert ===
 
-// Module 14923 (GameConsoleAlert)
+// Module 14982 (GameConsoleAlert)
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 
 const require = fn;
 const View = fn(17).View;

@@ -2,7 +2,7 @@
 
 // Module 10678 (utils/openGiftModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/utils/openGiftModal.tsx");

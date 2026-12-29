@@ -1,9 +1,9 @@
-// === Module 5814: VideoQualityStats ===
+// === Module 5815: VideoQualityStats ===
 
-// Module 5814 (VideoQualityStats)
-import TimeUtils from "TimeUtils" /* 5606 */;
-import Histogram from "Histogram" /* 5732 */;
-import SystemResourcesDefault from "SystemResources" /* 5740 */;
+// Module 5815 (VideoQualityStats)
+import TimeUtils from "TimeUtils" /* 5607 */;
+import Histogram from "Histogram" /* 5733 */;
+import SystemResourcesDefault from "SystemResources" /* 5741 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

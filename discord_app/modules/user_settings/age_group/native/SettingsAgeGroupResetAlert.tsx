@@ -1,6 +1,6 @@
-// === Module 17251: SettingsAgeGroupResetAlert ===
+// === Module 17299: SettingsAgeGroupResetAlert ===
 
-// Module 17251 (SettingsAgeGroupResetAlert)
+// Module 17299 (SettingsAgeGroupResetAlert)
 import _modDef3719 from "module_3719" /* 3719 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -42,13 +42,13 @@ export default function SettingsAgeGroupResetAlert() {
             dependencyMap = 1;
             c1 = 2;
             c3 = 1;
-            const obj6 = { value: tmp3(6067).resetAgeVerification(), done: false };
+            const obj6 = { value: tmp3(6068).resetAgeVerification(), done: false };
             return obj6;
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
           const intl = tmp3(1114).intl;
-          tmp3(6115).presentError(intl.string(tmp3(1114).t.fEptJP));
+          tmp3(6116).presentError(intl.string(tmp3(1114).t.fEptJP));
           const _Error = Error;
           const error = new Error("Reset failed");
           throw error;
@@ -61,7 +61,7 @@ export default function SettingsAgeGroupResetAlert() {
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          tmp3(5847).dismissAlert(closure_1_6);
+          tmp3(5848).dismissAlert(closure_1_6);
           closure_128_0.goBack();
           dependencyMap = 0;
           c3 = 3;

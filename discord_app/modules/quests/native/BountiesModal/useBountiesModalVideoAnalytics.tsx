@@ -1,17 +1,17 @@
-// === Module 17574: useBountiesModalVideoAnalytics ===
+// === Module 17622: useBountiesModalVideoAnalytics ===
 
-// Module 17574 (useBountiesModalVideoAnalytics)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+// Module 17622 (useBountiesModalVideoAnalytics)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 10103 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17564 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17576 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17612 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17624 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -120,7 +120,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               closure_129_3 = undefined;
               let impressionId;
               closure_129_5 = undefined;
-              VIDEO_MODAL_MOBILE = closure_0(6276).QuestContent.VIDEO_MODAL_MOBILE;
+              VIDEO_MODAL_MOBILE = closure_0(6277).QuestContent.VIDEO_MODAL_MOBILE;
               ({ bountyId: closure_129_2, sourceQuestContent: closure_129_3 } = ref.current);
               c4 = 1;
               const current = ref.current;
@@ -146,7 +146,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             return obj7;
           } else {
             closure_129_5 = value;
-            const obj8 = { adContentId: closure_129_2, adCreativeType: closure_0(6278).AdCreativeType.BOUNTY, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
+            const obj8 = { adContentId: closure_129_2, adCreativeType: closure_0(6279).AdCreativeType.BOUNTY, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
             const obj10 = {};
             const obj9 = closure_0(9938);
             const merged = Object.assign(closure_0(9949).getContentProperties(VIDEO_MODAL_MOBILE));

@@ -1,24 +1,24 @@
-// === Module 20081: AccountSwitcherRail ===
+// === Module 20106: AccountSwitcherRail ===
 
-// Module 20081 (AccountSwitcherRail)
+// Module 20106 (AccountSwitcherRail)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13850 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 19193 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13918 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 19216 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
-import MultiAccountStore from "MultiAccountStore" /* 13846 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15827 */;
+import MultiAccountStore from "MultiAccountStore" /* 13914 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15879 */;
 
-const CircleInformationIcon = CheckmarkSmallIcon(6138);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7801);
+const CircleInformationIcon = CheckmarkSmallIcon(6139);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7802);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -50,7 +50,7 @@ function AccountButton(user) {
   if (user.hidePersonalInformation) {
     str = "never";
   }
-  obj2.accessibilityLabel = selected(5598).getUserTag(tmp4, { mode: "username", identifiable: str });
+  obj2.accessibilityLabel = selected(5599).getUserTag(tmp4, { mode: "username", identifiable: str });
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const intl2 = tmp(1114).intl;
     let stringResult = intl2.string(tmp(1114).t.tYX2ps);
@@ -231,8 +231,8 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13846).MultiAccountTokenStatus;
-let Constants = fn(13847);
+const MultiAccountTokenStatus = fn(13914).MultiAccountTokenStatus;
+let Constants = fn(13915);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);

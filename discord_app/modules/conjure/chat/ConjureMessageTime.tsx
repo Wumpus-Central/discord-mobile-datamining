@@ -1,6 +1,6 @@
-// === Module 19626: ConjureMessageTime ===
+// === Module 19660: ConjureMessageTime ===
 
-// Module 19626 (ConjureMessageTime)
+// Module 19660 (ConjureMessageTime)
 import DateUtils from "DateUtils" /* 5223 */;
 import size from "module_2" /* 2 */;
 

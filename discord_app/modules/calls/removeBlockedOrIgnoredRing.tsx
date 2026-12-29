@@ -1,6 +1,6 @@
-// === Module 16211: removeBlockedOrIgnoredRing ===
+// === Module 16261: removeBlockedOrIgnoredRing ===
 
-// Module 16211 (removeBlockedOrIgnoredRing)
+// Module 16261 (removeBlockedOrIgnoredRing)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

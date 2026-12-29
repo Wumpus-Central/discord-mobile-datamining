@@ -5,11 +5,11 @@ import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import _mod7057 from "module_7057" /* 7057 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import _mod7058 from "module_7058" /* 7058 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import tinycolorDefault from "tinycolor" /* 8535 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10630 */;
 import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10632 */;
@@ -44,7 +44,7 @@ function CancelButton(arg0) {
   };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
-  return closure_11(_mod7057.HeaderBackButton, obj);
+  return closure_11(_mod7058.HeaderBackButton, obj);
 }
 function ProductPurchaseGradientBackground(product) {
   product = product.product;
@@ -349,7 +349,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       let obj5 = { uri: mobileBgUrl };
       obj3.source = obj5;
       obj3.style = tmp6.imageBackground;
-      let tmp38 = closure_11(tmp4(6121), obj3);
+      let tmp38 = closure_11(tmp4(6122), obj3);
       let tmp39 = closure_11;
       let tmp40 = closure_11;
     }
@@ -428,7 +428,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl3 = tmp2(1114).intl;
       const obj21 = { itemName: product.name };
       obj20.children = intl3.format(tmp2(1114).t.YNaxMp, obj21);
-      const items16 = [tmp40(tmp2(5925).Heading, obj20), ];
+      const items16 = [tmp40(tmp2(5926).Heading, obj20), ];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
       let result = tmp2(8537).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1114).intl;
@@ -443,7 +443,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       }
       const obj25 = { children: null };
       obj22.children = formatResult;
-      items16[1] = tmp40(tmp2(5925).Text, obj22);
+      items16[1] = tmp40(tmp2(5926).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
       const tmp2Result24 = tmp2(8537);
@@ -464,11 +464,11 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl = tmp2(1114).intl;
       obj29.text = intl.string(tmp2(1114).t["2p2aYz"]);
     }
-    obj27.children = tmp40(tmp2(5939).Button, obj29);
+    obj27.children = tmp40(tmp2(5940).Button, obj29);
     obj26.children = tmp40(closure_7, obj27);
     items12[2] = tmp40(closure_7, obj26);
     rect.children = items12;
-    items9[1] = closure_12(tmp2(7790).SafeAreaPaddingView, rect);
+    items9[1] = closure_12(tmp2(7791).SafeAreaPaddingView, rect);
     const obj30 = { style: null, pointerEvents: "none" };
     const items17 = [tmp6.curtain, animatedStyle2];
     obj30.style = items17;

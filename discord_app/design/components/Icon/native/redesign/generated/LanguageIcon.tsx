@@ -2,7 +2,7 @@
 
 // Module 9825 (LanguageIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9826 from "module_9826" /* 9826 */;
 import noop from "module_19" /* 19 */;
 

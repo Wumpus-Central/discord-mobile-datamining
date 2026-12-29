@@ -3,9 +3,9 @@
 // Module 9642 (GameProfileHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import SKUUtils from "SKUUtils" /* 9643 */;
 import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9644 */;
 import GameCoverArt from "GameCoverArt" /* 9645 */;

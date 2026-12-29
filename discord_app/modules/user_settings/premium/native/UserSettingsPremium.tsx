@@ -3,11 +3,11 @@
 // Module 10454 (UserSettingsPremium)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import UserOfferActionCreators from "UserOfferActionCreators" /* 8811 */;
 import useStoreConnectionErrorAlertDefault from "useStoreConnectionErrorAlert" /* 10456 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 10461 */;
@@ -17,7 +17,7 @@ import PremiumSubscriptionDetailsDefault from "PremiumSubscriptionDetails" /* 10
 import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10553 */;
 import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10559 */;
 import PremiumNitroHomeDefault from "PremiumNitroHome" /* 10560 */;
-import PremiumMarketingPageDefault from "PremiumMarketingPage" /* 14518 */;
+import PremiumMarketingPageDefault from "PremiumMarketingPage" /* 14582 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -25,7 +25,7 @@ import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import EntitlementStore from "EntitlementStore" /* 8573 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import IAPStore from "IAPStore" /* 6205 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -63,10 +63,10 @@ export default function UserSettingsPremium(applicationId) {
   state2 = undefined;
   const tmp = closure_21();
   useStoreConnectionErrorAlertDefault();
-  const settingNavigationRoute = applicationId(7529).useSettingNavigationRoute();
+  const settingNavigationRoute = applicationId(7530).useSettingNavigationRoute();
   let params = settingNavigationRoute.params;
   let analyticsLocations1;
-  let obj = applicationId(7529);
+  let obj = applicationId(7530);
   if (params != null) {
     analyticsLocations1 = params.analyticsLocations;
   }
@@ -180,11 +180,11 @@ export default function UserSettingsPremium(applicationId) {
     ref.current = stateFromStores;
   }, items11);
   const tmp5Result20 = applicationId(10459);
-  premiumTrialOffer = applicationId(6218).usePremiumTrialOffer();
+  premiumTrialOffer = applicationId(6219).usePremiumTrialOffer();
   const tmp25 = useAndroidAndLegacyIOSPremiumDiscountOffer();
   closure_11 = tmp25;
-  const tmp5Result21 = applicationId(6218);
-  const premiumTrialOfferPremiumType = applicationId(6217).usePremiumTrialOfferPremiumType();
+  const tmp5Result21 = applicationId(6219);
+  const premiumTrialOfferPremiumType = applicationId(6218).usePremiumTrialOfferPremiumType();
   const items12 = [premiumTrialOffer, tmp25];
   const effect2 = settingNavigationRoute.useEffect(() => {
     if (null != premiumTrialOffer) {
@@ -195,7 +195,7 @@ export default function UserSettingsPremium(applicationId) {
     }
   }, items12);
   let tmp33Result6 = null != tmp12 && stateFromStores3 && tmp13;
-  const tmp5Result22 = applicationId(6217);
+  const tmp5Result22 = applicationId(6218);
   const hasTier2Premium = applicationId(2183).useHasTier2Premium();
   let tmp30 = hasTier2Premium;
   if (hasTier2Premium) {

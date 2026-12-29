@@ -1,12 +1,12 @@
-// === Module 20153: ChannelDetailsNavigator ===
+// === Module 20178: ChannelDetailsNavigator ===
 
-// Module 20153 (ChannelDetailsNavigator)
+// Module 20178 (ChannelDetailsNavigator)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11947 */;
-import _modDef14272 from "module_14272" /* 14272 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 20154 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11946 */;
+import _modDef14340 from "module_14340" /* 14340 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 20179 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -25,14 +25,14 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   channel = channel.channel;
   [][0] = channel;
-  const canStartThread = channel(7946).useCanStartThread(channel);
+  const canStartThread = channel(7947).useCanStartThread(channel);
   let tmp5 = null;
   if (canStartThread) {
     const obj2 = { accessibilityLabel: null, onPress: null, source: null };
     const intl = tmp(1114).intl;
     obj2.accessibilityLabel = intl.string(tmp(1114).t.rBIGBL);
     obj2.onPress = tmp4;
-    obj2.source = _modDef14272;
+    obj2.source = _modDef14340;
     tmp5 = closure_9(tmp(9286).HeaderIconButton, obj2);
   }
   return tmp5;
@@ -40,7 +40,7 @@ function CreateThreadHeaderButton(channel) {
 const View = fn(17).View;
 const constants = fn(10884).ChannelDetailsNavigatorScreens;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SearchNavigatorScreens = fn(19959).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19984).SearchNavigatorScreens;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = Object.freeze({});

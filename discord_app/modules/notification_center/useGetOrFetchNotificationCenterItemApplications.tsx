@@ -1,7 +1,7 @@
-// === Module 19329: useGetOrFetchNotificationCenterItemApplications ===
+// === Module 19352: useGetOrFetchNotificationCenterItemApplications ===
 
-// Module 19329 (useGetOrFetchNotificationCenterItemApplications)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
+// Module 19352 (useGetOrFetchNotificationCenterItemApplications)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
 import noop from "module_19" /* 19 */;
 
 let items = [fn(9293).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS, fn(9293).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS_ACCEPTED, fn(9293).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS, fn(9293).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED];

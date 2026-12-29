@@ -1,10 +1,10 @@
-// === Module 17144: UserProfileTryItOutGetPremiumUpsell ===
+// === Module 17192: UserProfileTryItOutGetPremiumUpsell ===
 
-// Module 17144 (UserProfileTryItOutGetPremiumUpsell)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+// Module 17192 (UserProfileTryItOutGetPremiumUpsell)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17135 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17183 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 
 export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
   let analyticsLocations;
-  let nitroTrialCtaOverride = analyticsLocations(6217).useNitroTrialCtaOverride();
+  let nitroTrialCtaOverride = analyticsLocations(6218).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   items = [analyticsLocations];
   const callback = noop.useCallback(() => {
@@ -24,7 +24,7 @@ export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
     openPremiumModalDefault(obj);
   }, items);
   const obj2 = { text: null, buttonText: null, buttonVariant: "experimental_premium-primary", onButtonPress: null, onLayout: null };
-  let obj = analyticsLocations(6217);
+  let obj = analyticsLocations(6218);
   const intl = analyticsLocations(1114).intl;
   obj2.text = intl.format(analyticsLocations(1114).t.TmfgI2, { onClick: callback });
   if (nitroTrialCtaOverride == null) {

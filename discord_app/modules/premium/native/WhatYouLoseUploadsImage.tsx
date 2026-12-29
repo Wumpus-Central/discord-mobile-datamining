@@ -1,8 +1,8 @@
 // === Module 10535: WhatYouLoseUploadsImage ===
 
 // Module 10535 (WhatYouLoseUploadsImage)
-import FastImageDefault from "FastImage" /* 6121 */;
-import assetHelpers from "assetHelpers" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef10536 from "module_10536" /* 10536 */;
 import _modDef10537 from "module_10537" /* 10537 */;
 import noop from "module_19" /* 19 */;

@@ -1,7 +1,7 @@
 // === Module 10851: ActionButton ===
 
 // Module 10851 (ActionButton)
-import ButtonHooks from "ButtonHooks" /* 5945 */;
+import ButtonHooks from "ButtonHooks" /* 5946 */;
 import IconButton from "IconButton" /* 8276 */;
 import noop from "module_19" /* 19 */;
 

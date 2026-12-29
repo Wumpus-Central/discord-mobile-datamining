@@ -1,12 +1,12 @@
-// === Module 21051: GuildSettingsModalIntegrationApplication ===
+// === Module 21073: GuildSettingsModalIntegrationApplication ===
 
-// Module 21051 (GuildSettingsModalIntegrationApplication)
+// Module 21073 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 21082 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 21104 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildSettingsIntegrationsStore from "GuildSettingsIntegrationsStore" /* 21052 */;
+import GuildSettingsIntegrationsStore from "GuildSettingsIntegrationsStore" /* 21074 */;
 
 const require = fn;
 const Permissions = fn(1071).Permissions;

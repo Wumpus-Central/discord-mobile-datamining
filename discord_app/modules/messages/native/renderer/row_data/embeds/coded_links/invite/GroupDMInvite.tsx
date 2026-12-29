@@ -1,15 +1,15 @@
-// === Module 15349: GroupDMInvite ===
+// === Module 15403: GroupDMInvite ===
 
-// Module 15349 (GroupDMInvite)
+// Module 15403 (GroupDMInvite)
 import util from "util" /* 1114 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15347 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15401 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const InviteTypes = fn(6037).InviteTypes;
+const InviteTypes = fn(6038).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/invite/GroupDMInvite.tsx");
 
@@ -53,8 +53,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    channelIconSource = tmp8(15350).getChannelIconSource(channel);
-    const tmp8Result = tmp8(15350);
+    channelIconSource = tmp8(15404).getChannelIconSource(channel);
+    const tmp8Result = tmp8(15404);
   }
   let uri = null;
   if (null != channelIconSource) {
@@ -65,8 +65,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName = null;
     if (null != channel) {
-      channelName = tmp8(6022).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result5 = tmp8(6022);
+      channelName = tmp8(6023).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result5 = tmp8(6023);
     }
   }
   if (!channelName) {
@@ -125,8 +125,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      channelName1 = tmp8(6022).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result6 = tmp8(6022);
+      channelName1 = tmp8(6023).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result6 = tmp8(6023);
     }
   }
   obj2.channelName = channelName1;

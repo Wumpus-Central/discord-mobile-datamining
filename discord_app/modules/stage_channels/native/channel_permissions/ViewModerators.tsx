@@ -1,9 +1,9 @@
-// === Module 20175: ViewModerators ===
+// === Module 20200: ViewModerators ===
 
-// Module 20175 (ViewModerators)
+// Module 20200 (ViewModerators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9431 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -76,7 +76,7 @@ export default function ViewModerators(channel) {
                 const obj9 = { value: tmp2(9403).savePermissionUpdates(tmp2.id, items), done: false };
                 return obj9;
               }
-              obj11 = tmp2(6243);
+              obj11 = tmp2(6244);
             }
           } else {
             if (1 === tmp5) {
@@ -96,9 +96,9 @@ export default function ViewModerators(channel) {
               const obj = { value, done: true };
               return obj;
             }
-            const result = tmp2(6115).memberOrRoleRemovedToast(closure_128_0.name);
-            const obj2 = tmp2(6115);
-            v1(5834).hideActionSheet();
+            const result = tmp2(6116).memberOrRoleRemovedToast(closure_128_0.name);
+            const obj2 = tmp2(6116);
+            v1(5835).hideActionSheet();
             c2 = 3;
             return { value: "JSON", done: null };
           }
@@ -176,8 +176,8 @@ export default function ViewModerators(channel) {
             const _HermesInternal = HermesInternal;
             const obj2 = ActionSheetActionCreatorsDefault;
             const obj3 = { channel, canSkip: false };
-            obj2.openLazy(asyncRequireImpl(20176, dependencyMap.paths), "channel-add-moderators-" + channel.id, obj3);
-            const tmp7 = asyncRequireImpl(20176, dependencyMap.paths);
+            obj2.openLazy(asyncRequireImpl(20201, dependencyMap.paths), "channel-add-moderators-" + channel.id, obj3);
+            const tmp7 = asyncRequireImpl(20201, dependencyMap.paths);
           }
         };
         obj9.disabled = !canUpdateStageChannelModerators;
@@ -208,5 +208,5 @@ export function openAddModeratorsActionSheet(channel) {
   }
   AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_POPOUT, { type: "Grant Channel Access" });
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequireImpl(20176, dependencyMap.paths), "channel-add-moderators-" + channel.id, { channel, canSkip: flag });
+  obj2.openLazy(asyncRequireImpl(20201, dependencyMap.paths), "channel-add-moderators-" + channel.id, { channel, canSkip: flag });
 }

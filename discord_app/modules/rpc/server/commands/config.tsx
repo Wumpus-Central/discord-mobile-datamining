@@ -1,12 +1,12 @@
-// === Module 16889: commands/config ===
+// === Module 16937: commands/config ===
 
-// Module 16889 (commands/config)
+// Module 16937 (commands/config)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RPCErrorDefault from "RPCError" /* 7962 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 11222 */;
-import Constants_mod from "Constants" /* 6083 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
+import RPCErrorDefault from "RPCError" /* 7963 */;
+import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16874 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16922 */;
 import size from "module_2" /* 2 */;
 
 let Constants = Constants_mod;

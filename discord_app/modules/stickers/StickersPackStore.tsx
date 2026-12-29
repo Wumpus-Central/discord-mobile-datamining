@@ -1,8 +1,8 @@
-// === Module 6327: StickersPackStore ===
+// === Module 6328: StickersPackStore ===
 
-// Module 6327 (StickersPackStore)
+// Module 6328 (StickersPackStore)
 import DurationsDefault from "Durations" /* 1088 */;
-import StickersTypes from "StickersTypes" /* 6326 */;
+import StickersTypes from "StickersTypes" /* 6327 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

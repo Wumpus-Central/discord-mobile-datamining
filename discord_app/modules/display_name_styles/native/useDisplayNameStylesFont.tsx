@@ -2,7 +2,7 @@
 
 // Module 9568 (useDisplayNameStylesFont)
 import DisplayNameFont from "DisplayNameFont" /* 1402 */;
-import useDisplayNameStylesEnabled from "useDisplayNameStylesEnabled" /* 6713 */;
+import useDisplayNameStylesEnabled from "useDisplayNameStylesEnabled" /* 6714 */;
 import useDisplayNameFontsAvailable from "useDisplayNameFontsAvailable" /* 9569 */;
 import size from "module_2" /* 2 */;
 

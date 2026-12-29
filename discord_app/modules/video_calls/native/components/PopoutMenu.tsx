@@ -1,15 +1,15 @@
-// === Module 14677: PopoutMenu ===
+// === Module 14741: PopoutMenu ===
 
-// Module 14677 (PopoutMenu)
+// Module 14741 (PopoutMenu)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Patterns from "Patterns" /* 5838 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import FormRowDefault from "FormRow" /* 7805 */;
+import Patterns from "Patterns" /* 5839 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import FormRowDefault from "FormRow" /* 7806 */;
 import Form from "Form" /* 8423 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -221,7 +221,7 @@ export default function PopoutMenu(onClose) {
     const obj3 = { gesture: tmp33, children: null };
     const obj4 = { ref: ref1, children: trigger };
     obj3.children = c6(c5, obj4);
-    const items8 = [c6(tmp21(7189).GestureDetector, obj3), ];
+    const items8 = [c6(tmp21(7190).GestureDetector, obj3), ];
     let tmp35Result = null;
     if (first1) {
       const obj5 = { ref: ref2, style: null, onLayout: null, children: null };

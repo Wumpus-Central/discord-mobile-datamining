@@ -1,14 +1,14 @@
-// === Module 19139: useGuildsBarBadges ===
+// === Module 19162: useGuildsBarBadges ===
 
-// Module 19139 (useGuildsBarBadges)
+// Module 19162 (useGuildsBarBadges)
 import native from "native" /* 1189 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5769 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 19110 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19141 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5770 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 19133 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19164 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11365 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5768 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11364 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5769 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

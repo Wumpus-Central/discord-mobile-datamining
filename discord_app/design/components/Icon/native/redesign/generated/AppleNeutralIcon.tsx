@@ -2,7 +2,7 @@
 
 // Module 8259 (AppleNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8260 from "module_8260" /* 8260 */;
 import noop from "module_19" /* 19 */;
 

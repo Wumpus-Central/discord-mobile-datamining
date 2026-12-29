@@ -1,12 +1,12 @@
-// === Module 12595: AppInteractionInfoActionSheet ===
+// === Module 12671: AppInteractionInfoActionSheet ===
 
-// Module 12595 (AppInteractionInfoActionSheet)
+// Module 12671 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import Pressables from "Pressables" /* 7031 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7054 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import Pressables from "Pressables" /* 7032 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -97,14 +97,14 @@ export default function AppInteractionInfoActionSheet(message) {
   }
   if (null != stateFromStores1) {
     const obj5 = { icon: null, label: null, subLabel: null };
-    const obj6 = { guild: stateFromStores1, size: tmp10(6873).GuildIconSizes.SMALL_32 };
-    obj5.icon = closure_7(onBack(6873), obj6);
+    const obj6 = { guild: stateFromStores1, size: tmp10(6874).GuildIconSizes.SMALL_32 };
+    obj5.icon = closure_7(onBack(6874), obj6);
     obj5.label = stateFromStores1.name;
     let intl2 = tmp10(1114).intl;
     const obj7 = { application: message.author.username };
     obj5.subLabel = intl2.formatToPlainString(tmp10(1114).t.ShLXXB, obj7);
-    let tmp25 = closure_7(tmp10(7022).TableRow, obj5);
-    const tmp28 = onBack(6873);
+    let tmp25 = closure_7(tmp10(7023).TableRow, obj5);
+    const tmp28 = onBack(6874);
   } else {
     tmp25 = null;
     if (null != stateFromStores) {
@@ -118,7 +118,7 @@ export default function AppInteractionInfoActionSheet(message) {
       obj8.onPress = function onPress() {
         return showUserProfileActionSheetDefault({ userId: stateFromStores.id, channelId: message.channel_id });
       };
-      tmp25 = closure_7(tmp10(7022).TableRow, obj8);
+      tmp25 = closure_7(tmp10(7023).TableRow, obj8);
     }
   }
   const obj11 = { header: memo, bodyStyles: tmp.body, children: null };
@@ -134,9 +134,9 @@ export default function AppInteractionInfoActionSheet(message) {
     obj12.onPress = function onPress() {
       return showUserProfileActionSheetDefault({ userId: id.id, channelId: message.channel_id });
     };
-    tmp29Result = closure_7(tmp10(7022).TableRow, obj12);
+    tmp29Result = closure_7(tmp10(7023).TableRow, obj12);
   }
   items5[1] = tmp29Result;
-  obj11.children = closure_8(message(7113).TableRowGroup, { hasIcons: true, children: items5 });
-  return closure_7(message(7818).BottomSheet, obj11);
+  obj11.children = closure_8(message(7114).TableRowGroup, { hasIcons: true, children: items5 });
+  return closure_7(message(7819).BottomSheet, obj11);
 };

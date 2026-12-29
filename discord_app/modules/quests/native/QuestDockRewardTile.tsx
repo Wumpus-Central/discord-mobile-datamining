@@ -1,6 +1,6 @@
-// === Module 15016: QuestDockRewardTile ===
+// === Module 15071: QuestDockRewardTile ===
 
-// Module 15016 (QuestDockRewardTile)
+// Module 15071 (QuestDockRewardTile)
 import nativeDefault from "native" /* 575 */;
 import AssetUtils from "AssetUtils" /* 10048 */;
 import _slicedToArray from "module_32" /* 32 */;

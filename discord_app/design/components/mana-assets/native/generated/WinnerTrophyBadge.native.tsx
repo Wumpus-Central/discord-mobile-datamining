@@ -1,7 +1,7 @@
 // === Module 10873: WinnerTrophyBadge ===
 
 // Module 10873 (WinnerTrophyBadge)
-import assetHelpers from "assetHelpers" /* 7122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef10874 from "module_10874" /* 10874 */;
 import _modDef10875 from "module_10875" /* 10875 */;
 import _modDef10876 from "module_10876" /* 10876 */;

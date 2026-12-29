@@ -1,9 +1,9 @@
-// === Module 14833: GroupArrowDownIcon ===
+// === Module 14892: GroupArrowDownIcon ===
 
-// Module 14833 (GroupArrowDownIcon)
+// Module 14892 (GroupArrowDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod14834 from "module_14834" /* 14834 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod14893 from "module_14893" /* 14893 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GroupArrowDownIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14834, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14893, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

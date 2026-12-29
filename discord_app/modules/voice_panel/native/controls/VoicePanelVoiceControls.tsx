@@ -1,25 +1,25 @@
-// === Module 20623: VoicePanelVoiceControls ===
+// === Module 20646: VoicePanelVoiceControls ===
 
-// Module 20623 (VoicePanelVoiceControls)
+// Module 20646 (VoicePanelVoiceControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12078 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13440 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14858 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14874 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14896 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 15117 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19233 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20497 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20618 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20624 */;
-import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20634 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13510 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14917 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14933 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14955 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 15172 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19256 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20520 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20641 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20647 */;
+import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20657 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -31,7 +31,7 @@ require = fn;
 function NOOP() {
 
 }
-const CONTROLS_DRAWER_HEADER_EXPANDED_SIZE = fn(12117).CONTROLS_DRAWER_HEADER_EXPANDED_SIZE;
+const CONTROLS_DRAWER_HEADER_EXPANDED_SIZE = fn(12116).CONTROLS_DRAWER_HEADER_EXPANDED_SIZE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);

@@ -1,6 +1,6 @@
-// === Module 17513: PremiumTabBadgeCopy ===
+// === Module 17561: PremiumTabBadgeCopy ===
 
-// Module 17513 (PremiumTabBadgeCopy)
+// Module 17561 (PremiumTabBadgeCopy)
 import util from "util" /* 1114 */;
 import MarketingStringFormat from "MarketingStringFormat" /* 9890 */;
 import size from "module_2" /* 2 */;

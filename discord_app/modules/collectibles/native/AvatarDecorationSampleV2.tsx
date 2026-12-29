@@ -4,7 +4,7 @@
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _modDef9032 from "module_9032" /* 9032 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9033 */;
 import noop from "module_19" /* 19 */;

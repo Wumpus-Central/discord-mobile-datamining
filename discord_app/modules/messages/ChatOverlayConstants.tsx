@@ -1,6 +1,6 @@
-// === Module 12266: ChatOverlayConstants ===
+// === Module 12344: ChatOverlayConstants ===
 
-// Module 12266 (ChatOverlayConstants)
+// Module 12344 (ChatOverlayConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/ChatOverlayConstants.tsx");

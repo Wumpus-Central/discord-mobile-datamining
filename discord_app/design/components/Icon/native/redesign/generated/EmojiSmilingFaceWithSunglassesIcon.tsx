@@ -1,9 +1,9 @@
-// === Module 18034: EmojiSmilingFaceWithSunglassesIcon ===
+// === Module 18048: EmojiSmilingFaceWithSunglassesIcon ===
 
-// Module 18034 (EmojiSmilingFaceWithSunglassesIcon)
+// Module 18048 (EmojiSmilingFaceWithSunglassesIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod18035 from "module_18035" /* 18035 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod18049 from "module_18049" /* 18049 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiSmilingFaceWithSunglassesIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18035, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18049, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

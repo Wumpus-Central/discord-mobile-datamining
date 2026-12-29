@@ -2,8 +2,8 @@
 
 // Module 9405 (CreateChannelModalActionCreators)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

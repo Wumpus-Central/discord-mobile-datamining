@@ -1,7 +1,7 @@
-// === Module 19353: ChannelWrapper ===
+// === Module 19376: ChannelWrapper ===
 
-// Module 19353 (ChannelWrapper)
-import ChannelListLayout from "ChannelListLayout" /* 11408 */;
+// Module 19376 (ChannelWrapper)
+import ChannelListLayout from "ChannelListLayout" /* 11407 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

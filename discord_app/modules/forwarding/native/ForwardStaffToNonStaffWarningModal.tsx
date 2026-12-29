@@ -2,7 +2,7 @@
 
 // Module 9247 (ForwardStaffToNonStaffWarningModal)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5851 */;
+import AlertModal from "AlertModal" /* 5852 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 

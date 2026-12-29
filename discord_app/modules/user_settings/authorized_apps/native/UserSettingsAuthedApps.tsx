@@ -1,24 +1,24 @@
-// === Module 17485: UserSettingsAuthedApps ===
+// === Module 17533: UserSettingsAuthedApps ===
 
-// Module 17485 (UserSettingsAuthedApps)
+// Module 17533 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7843 */;
 import applications from "applications" /* 8080 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9413 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 9422 */;
-import EmbedIcon from "EmbedIcon" /* 15551 */;
+import EmbedIcon from "EmbedIcon" /* 15603 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7774).FetchState;
+const FetchState = fn(7775).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -114,5 +114,5 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  return closure_10(app(7022).TableRow, obj2);
+  return closure_10(app(7023).TableRow, obj2);
 }

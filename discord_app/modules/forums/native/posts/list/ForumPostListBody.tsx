@@ -1,13 +1,13 @@
-// === Module 12965: ForumPostListBody ===
+// === Module 13037: ForumPostListBody ===
 
-// Module 12965 (ForumPostListBody)
-import ForumPostUsername from "ForumPostUsername" /* 12945 */;
-import ForumPostMedia from "ForumPostMedia" /* 12949 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12954 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 12955 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 12956 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12966 */;
-import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 12968 */;
+// Module 13037 (ForumPostListBody)
+import ForumPostUsername from "ForumPostUsername" /* 13017 */;
+import ForumPostMedia from "ForumPostMedia" /* 13021 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 13026 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 13027 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 13028 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13038 */;
+import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 13040 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

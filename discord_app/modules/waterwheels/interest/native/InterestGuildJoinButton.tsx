@@ -1,6 +1,6 @@
-// === Module 15767: InterestGuildJoinButton ===
+// === Module 15819: InterestGuildJoinButton ===
 
-// Module 15767 (InterestGuildJoinButton)
+// Module 15819 (InterestGuildJoinButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef2773 from "module_2773" /* 2773 */;
 import useGetIsMountedDefault from "useGetIsMounted" /* 9087 */;
@@ -105,12 +105,12 @@ export default function InterestGuildJoinButton(guildId) {
   const items1 = [guildId];
   let stateFromStores = guildId(504).useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
   let obj = guildId(504);
-  const currentUserGuildJoinRequest = guildId(6823).useCurrentUserGuildJoinRequest(guildId);
+  const currentUserGuildJoinRequest = guildId(6824).useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  const tmp7 = applicationStatus === guildId(5770).GuildJoinRequestApplicationStatuses.SUBMITTED;
+  const tmp7 = applicationStatus === guildId(5771).GuildJoinRequestApplicationStatuses.SUBMITTED;
   _slicedToArray = tmp7;
   [loading, closure_6] = loading.useState(false);
   closure_7 = useGetIsMountedDefault();
@@ -167,6 +167,6 @@ export default function InterestGuildJoinButton(guildId) {
     }
     return applyArgumentsResult;
   };
-  obj6.children = jsx(guildId(5939).Button, obj7);
+  obj6.children = jsx(guildId(5940).Button, obj7);
   return jsx(closure_6, obj6);
 };

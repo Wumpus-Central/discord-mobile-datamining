@@ -1,12 +1,12 @@
-// === Module 16314: GroupAvatar ===
+// === Module 16364: GroupAvatar ===
 
-// Module 16314 (GroupAvatar)
+// Module 16364 (GroupAvatar)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import shared from "shared" /* 5405 */;
 import SemanticColorContext from "SemanticColorContext" /* 5531 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

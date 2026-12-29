@@ -2,9 +2,9 @@
 
 // Module 9043 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5916 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import _modDef7090 from "module_7090" /* 7090 */;
+import useToken from "useToken" /* 5917 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import _modDef7091 from "module_7091" /* 7091 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9044 */;
 import ProfileFrameDefault from "ProfileFrame" /* 9045 */;
 import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9050 */;
@@ -17,7 +17,7 @@ function filterLayer(responsive) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7887).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7888).UserProfileThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -72,7 +72,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   const obj7 = { style: { position: "absolute", top: overflowTop, bottom: overflowBottom, left: 0, width: overflowHorizontal, backgroundColor: "black" } };
   const obj8 = { style: { position: "absolute", top: overflowTop, bottom: overflowBottom, right: 0, width: overflowHorizontal, backgroundColor: "black" } };
   const obj9 = { style: { position: "absolute", top: overflowTop - xs, left: overflowHorizontal - xs, width: 2 * xs, height: 2 * xs, borderRadius: xs, backgroundColor: "black" } };
-  tmp13 = _modDef7090;
+  tmp13 = _modDef7091;
   obj18.uri = _modDef9058;
   obj17.source = obj18;
   obj17.style = tmp.sampleProfile;

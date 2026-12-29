@@ -1,6 +1,6 @@
-// === Module 13947: getGuildPowerupFormattedDateString ===
+// === Module 14015: getGuildPowerupFormattedDateString ===
 
-// Module 13947 (getGuildPowerupFormattedDateString)
+// Module 14015 (getGuildPowerupFormattedDateString)
 import LocaleStore from "LocaleStore" /* 2199 */;
 
 const size = fn(2);

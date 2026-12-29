@@ -1,13 +1,13 @@
-// === Module 11246: SpotifyUtils ===
+// === Module 11245: SpotifyUtils ===
 
-// Module 11246 (SpotifyUtils)
+// Module 11245 (SpotifyUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7951 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11245 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7952 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11244 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7952 */;
-import SpotifyStore from "SpotifyStore" /* 7949 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7953 */;
+import SpotifyStore from "SpotifyStore" /* 7950 */;
 
 require = fn;
 function asString(str) {
@@ -109,7 +109,7 @@ let closure_13 = async function _getSpotifyMetadataFromActivity(arg0) {
     }
   }
 };
-const SpotifyConstants = fn(7950);
+const SpotifyConstants = fn(7951);
 ({ SPOTIFY_APP_PROTOCOL: metroImportDefault, SpotifyResourceTypes: closure_8, getSpotifyResourceType: closure_9 } = SpotifyConstants);
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_11 = 30 * DurationsDefault.Millis.SECOND;
@@ -132,7 +132,7 @@ export function ensureSpotifyPlayable() {
     if (RunningGameStore.isObservedAppRunning(obj2.get(PlatformTypes.SPOTIFY).name)) {
       if (playableComputerDevices.length > 0) {
         ({ socket, device } = playableComputerDevices[0]);
-        playableComputerDevices(7951).setActiveDevice(socket.accountId, device.id);
+        playableComputerDevices(7952).setActiveDevice(socket.accountId, device.id);
         const obj4 = { socket, device };
         return Promise.resolve(obj4);
       }

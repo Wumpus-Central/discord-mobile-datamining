@@ -1,16 +1,16 @@
-// === Module 16154: LocalAppDetectionStore ===
+// === Module 16204: LocalAppDetectionStore ===
 
-// Module 16154 (LocalAppDetectionStore)
+// Module 16204 (LocalAppDetectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16155 */;
-import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 16156 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16205 */;
+import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 16206 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ConsentStore from "ConsentStore" /* 6076 */;
+import ConsentStore from "ConsentStore" /* 6077 */;
 
 require = fn;
 const Consents = fn(1071).Consents;
-let closure_6 = { detected: false, lastScannedAt: "t" };
+let closure_6 = { detected: false, lastScannedAt: "isArray" };
 let closure_7 = { apps: {} };
 const DeviceSettingsStore = initializeDefault.DeviceSettingsStore;
 class LocalAppDetectionStore extends DeviceSettingsStore {

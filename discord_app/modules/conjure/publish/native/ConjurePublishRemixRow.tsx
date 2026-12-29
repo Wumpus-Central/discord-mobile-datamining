@@ -1,10 +1,10 @@
-// === Module 19589: ConjurePublishRemixRow ===
+// === Module 19621: ConjurePublishRemixRow ===
 
-// Module 19589 (ConjurePublishRemixRow)
+// Module 19621 (ConjurePublishRemixRow)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import TableSwitchRow from "TableSwitchRow" /* 7879 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

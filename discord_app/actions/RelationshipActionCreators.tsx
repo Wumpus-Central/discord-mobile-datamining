@@ -5,12 +5,12 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import shared from "shared" /* 5405 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5764 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6802 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6831 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5765 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5778 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6803 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6832 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8192 */;
 import SafetyToastsUtils from "SafetyToastsUtils" /* 8193 */;
 import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8199 */;
@@ -20,7 +20,7 @@ import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8202 *
 import getSteamFriendRequestNoteDefault from "getSteamFriendRequestNote" /* 8203 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -56,8 +56,8 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp23 = require;
         tmp24 = obj;
       }
-      obj = tmp23(6831).closeContextMenu();
-      const tmp23Result = tmp23(6831);
+      obj = tmp23(6832).closeContextMenu();
+      const tmp23Result = tmp23(6832);
       AlertActionCreatorsDefault.show(tmp24);
     }
   } else {

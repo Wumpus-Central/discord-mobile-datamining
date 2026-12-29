@@ -1,32 +1,32 @@
-// === Module 14260: ForumChannel ===
+// === Module 14328: ForumChannel ===
 
-// Module 14260 (ForumChannel)
+// Module 14328 (ForumChannel)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6850 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6851 */;
 import Tracking from "Tracking" /* 8451 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9302 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11502 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 12027 */;
-import ForumPostDefault from "ForumPost" /* 12940 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12972 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14269 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11501 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 12026 */;
+import ForumPostDefault from "ForumPost" /* 13012 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 13044 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14337 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DraftStore from "DraftStore" /* 8452 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6241 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 
 const require = globalThis.__r;
 
@@ -132,7 +132,7 @@ function SortAndViewOptions(channel) {
   items = [id];
   const callback = noop.useCallback(() => {
     const combined = "ForumDisplaySettingsActionSheet-" + id;
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14263, dependencyMap.paths), combined, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14331, dependencyMap.paths), combined, {
       channelId: id,
       onClose() {
         ActionSheetActionCreatorsDefault.hideActionSheet(combined);
@@ -148,7 +148,7 @@ function SortAndViewOptions(channel) {
     stringResult = string(t.xyYt8A);
   }
   isMediaChannelResult = channel.isMediaChannel();
-  return closure_15(id(5939).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13622).ArrowsUpDownIcon, { size: "xxs" }) });
+  return closure_15(id(5940).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13690).ArrowsUpDownIcon, { size: "xxs" }) });
 }
 function TagFilter(channel) {
   channel = channel.channel;
@@ -156,10 +156,10 @@ function TagFilter(channel) {
   const intl = channel(1114).intl;
   obj.text = intl.string(channel(1114).t["112vVE"]);
   obj.onPress = function handlePress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14264, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14332, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
   };
   obj.icon = closure_15(channel(9066).TagIcon, { size: "xxs" });
-  return closure_15(channel(5939).Button, obj);
+  return closure_15(channel(5940).Button, obj);
 }
 function getForumItemType(arg0) {
   let str = "thread";
@@ -414,10 +414,10 @@ function onCreatePostWithoutPermission() {
   ToastActionCreatorsDefault.open("FORUM_NO_POST_PERMISSION_HELP", obj2);
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12941).useForumChannelStore;
+const useForumChannelStore = fn(13013).useForumChannelStore;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1 } = Constants);
-let closure_14 = fn(12143).getVoicePanelDockButtonsTop;
+let closure_14 = fn(12142).getVoicePanelDockButtonsTop;
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
@@ -475,14 +475,14 @@ export default function ForumChannel(channel) {
   let obj3 = { channelId: channel.id };
   let tmp2Result = channel(analyticsLocations[18]);
   showMemberVerificationGate = channel(analyticsLocations[50]).useShowMemberVerificationGate(channel.guild_id);
-  const tmp2Result7 = channel(analyticsLocations[50]);
+  const tmp2Result8 = channel(analyticsLocations[50]);
   const items1 = [DraftStore];
   const items2 = [channel.id];
   stateFromStores1 = channel(analyticsLocations[20]).useStateFromStores(items1, () => DraftStore.getThreadSettings(channel.id), items2);
-  const tmp2Result8 = channel(analyticsLocations[20]);
+  const tmp2Result9 = channel(analyticsLocations[20]);
   const tmp11 = require("useShowChannelOptInNotice")(channel);
   const pinotMemberNotice = channel(analyticsLocations[52]).usePinotMemberNotice(channel, "mobile_forum_channel");
-  const tmp2Result9 = channel(analyticsLocations[52]);
+  const tmp2Result10 = channel(analyticsLocations[52]);
   const items3 = [channel.id];
   const isForumChannelSearchActive = channel(analyticsLocations[53]).useIsForumChannelSearchActive(channel.id);
   const effect = searchQuery.useEffect(() => () => {
@@ -572,34 +572,37 @@ export default function ForumChannel(channel) {
     tmp17 = tmp18;
   }
   const insets = tmp7(tmp3[63])({ includeKeyboardHeight: true }).insets;
-  const tmp2Result10 = channel(analyticsLocations[53]);
+  const tmp2Result11 = channel(analyticsLocations[53]);
   const clientThemesOverride = channel(analyticsLocations[15]).useClientThemesOverride(tmp.noHeight);
-  const tmp2Result11 = channel(analyticsLocations[15]);
+  const tmp2Result12 = channel(analyticsLocations[15]);
   const chatDockHeight = channel(analyticsLocations[64]).useChatDockHeight();
+  const tmp2Result13 = channel(analyticsLocations[64]);
+  const connectedConjureAppsChatInset = channel(analyticsLocations[65]).useConnectedConjureAppsChatInset();
   if (chatDockHeight > 0) {
     const _Math = Math;
-    let bottom = Math.max(tmp22, insets.bottom);
+    let bottom = Math.max(tmp23, insets.bottom);
   } else {
     bottom = insets.bottom;
   }
-  const sum = bottom + tmp7(tmp3[13]).space.PX_16;
+  const sum = bottom + connectedConjureAppsChatInset;
+  const sum1 = sum + tmp7(tmp3[13]).space.PX_16;
   let obj4 = { style: tmp.background, children: null };
-  let tmp27 = pinotMemberNotice.visible && !isForumChannelSearchActive;
-  if (tmp27) {
-    let obj5 = { channel, onDismiss: pinotMemberNotice.dismiss };
-    tmp27 = closure_15(tmp2(tmp3[52]).PinotMemberNoticeBar, obj5);
-  }
-  const items6 = [tmp27, , , , , , , ];
-  const visible = pinotMemberNotice.visible;
-  let tmp29 = !visible;
-  if (!visible) {
-    tmp29 = tmp11;
-  }
+  let tmp29 = pinotMemberNotice.visible && !isForumChannelSearchActive;
   if (tmp29) {
-    let obj6 = { channel, ctaProps: { variant: "secondary" }, topBorder: true };
-    tmp29 = closure_15(tmp2(tmp3[65]).OptInChannelBanner, obj6);
+    let obj5 = { channel, onDismiss: pinotMemberNotice.dismiss };
+    tmp29 = closure_15(tmp2(tmp3[52]).PinotMemberNoticeBar, obj5);
   }
-  items6[1] = tmp29;
+  const items6 = [tmp29, , , , , , , ];
+  const visible = pinotMemberNotice.visible;
+  let tmp31 = !visible;
+  if (!visible) {
+    tmp31 = tmp11;
+  }
+  if (tmp31) {
+    let obj6 = { channel, ctaProps: { variant: "secondary" }, topBorder: true };
+    tmp31 = closure_15(tmp2(tmp3[66]).OptInChannelBanner, obj6);
+  }
+  items6[1] = tmp31;
   let obj7 = { style: tmp.headerRow, children: null };
   const obj8 = { style: tmp.headerLeftContainer, children: null };
   let isGameInvitesChannelResult = channel.isGameInvitesChannel();
@@ -610,12 +613,12 @@ export default function ForumChannel(channel) {
   const items7 = [isGameInvitesChannelResult, closure_15(SortAndViewOptions, { channel })];
   obj8.children = items7;
   const items8 = [closure_17(showMemberVerificationGate, obj8), ];
-  let tmp34Result = channel.availableTags.length > 0;
-  if (tmp34Result) {
+  let tmp36Result = channel.availableTags.length > 0;
+  if (tmp36Result) {
     const obj10 = { channel };
-    tmp34Result = closure_15(TagFilter, obj10);
+    tmp36Result = closure_15(TagFilter, obj10);
   }
-  items8[1] = tmp34Result;
+  items8[1] = tmp36Result;
   obj7.children = items8;
   items6[2] = closure_17(showMemberVerificationGate, obj7);
   const obj11 = { style: null };
@@ -624,37 +627,39 @@ export default function ForumChannel(channel) {
   items6[3] = closure_15(showMemberVerificationGate, obj11);
   const obj12 = { style: tmp.container, children: null };
   const obj13 = { channel, paddingBottom: null, searchQuery: null };
-  if (chatDockHeight > 0) {
-    let bottom2 = sum + tmp2(tmp3[66]).FAB_BUTTON_SIZE;
-  } else {
-    bottom2 = insets.bottom;
+  if (chatDockHeight <= 0) {
+    if (connectedConjureAppsChatInset <= 0) {
+      let bottom2 = insets.bottom;
+    }
+    obj13.paddingBottom = bottom2 + tmp7(tmp3[13]).space.PX_16;
+    obj13.searchQuery = searchQuery;
+    obj12.children = closure_15(tmp39, obj13);
+    items6[4] = closure_15(tmp28, obj12);
+    items6[5] = closure_15(tmp7(tmp3[68]), {});
+    const obj14 = { accessibilityLabel: null, icon: null, disabled: null, positionBottom: null, onPress: null, onPressDisabled: null, accessibilityHint: null };
+    const intl = tmp2(tmp3[17]).intl;
+    obj14.accessibilityLabel = intl.string(tmp2(tmp3[17]).t.TyAuoT);
+    obj14.icon = tmp7(tmp3[70]);
+    obj14.disabled = tmp17;
+    obj14.positionBottom = sum1;
+    obj14.onPress = callback1;
+    obj14.onPressDisabled = onCreatePostWithoutPermission;
+    let stringResult;
+    if (tmp17) {
+      const intl2 = tmp2(tmp3[17]).intl;
+      stringResult = intl2.string(tmp2(tmp3[17]).t.iyzwnD);
+    }
+    obj14.accessibilityHint = stringResult;
+    items6[6] = closure_15(tmp2(tmp3[69]).FloatingActionButton, obj14);
+    let tmp36Result2 = null;
+    if (null != channel.guild_id) {
+      const obj15 = { channel };
+      tmp36Result2 = closure_15(tmp2(tmp3[71]).MemberActionChatInputBannerGuarded, obj15);
+    }
+    items6[7] = tmp36Result2;
+    obj4.children = items6;
+    return closure_17(tmp28, obj4);
   }
-  obj13.paddingBottom = bottom2 + require("native").space.PX_16;
-  obj13.searchQuery = searchQuery;
-  obj12.children = closure_15(ForumChannelContent, obj13);
-  items6[4] = closure_15(showMemberVerificationGate, obj12);
-  items6[5] = closure_15(require("VoicePanelDockScrim"), {});
-  const obj14 = { accessibilityLabel: null, icon: null, disabled: null, positionBottom: null, onPress: null, onPressDisabled: null, accessibilityHint: null };
-  const intl = tmp2(tmp3[17]).intl;
-  obj14.accessibilityLabel = intl.string(channel(analyticsLocations[17]).t.TyAuoT);
-  obj14.icon = require("module_14272");
-  obj14.disabled = tmp17;
-  obj14.positionBottom = sum;
-  obj14.onPress = callback1;
-  obj14.onPressDisabled = onCreatePostWithoutPermission;
-  let stringResult;
-  if (tmp17) {
-    const intl2 = tmp2(tmp3[17]).intl;
-    stringResult = intl2.string(tmp2(tmp3[17]).t.iyzwnD);
-  }
-  obj14.accessibilityHint = stringResult;
-  items6[6] = closure_15(channel(analyticsLocations[68]).FloatingActionButton, obj14);
-  let tmp34Result2 = null;
-  if (null != channel.guild_id) {
-    const obj15 = { channel };
-    tmp34Result2 = closure_15(tmp2(tmp3[70]).MemberActionChatInputBannerGuarded, obj15);
-  }
-  items6[7] = tmp34Result2;
-  obj4.children = items6;
-  return closure_17(showMemberVerificationGate, obj4);
+  bottom2 = sum1 + tmp2(tmp3[67]).FAB_BUTTON_SIZE;
+  const tmp2Result14 = channel(analyticsLocations[65]);
 };

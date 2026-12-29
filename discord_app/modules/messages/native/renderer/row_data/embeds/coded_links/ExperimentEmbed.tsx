@@ -1,17 +1,17 @@
-// === Module 12885: ExperimentEmbed ===
+// === Module 12957: ExperimentEmbed ===
 
-// Module 12885 (ExperimentEmbed)
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 6029 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 6031 */;
+// Module 12957 (ExperimentEmbed)
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 6030 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 6032 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12341 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 12342 */;
-import useApexExperiments from "useApexExperiments" /* 12343 */;
-import _modDef12886 from "module_12886" /* 12886 */;
-import _modDef12887 from "module_12887" /* 12887 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12888 */;
-import _modDef12889 from "module_12889" /* 12889 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12419 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 12420 */;
+import useApexExperiments from "useApexExperiments" /* 12421 */;
+import _modDef12958 from "module_12958" /* 12958 */;
+import _modDef12959 from "module_12959" /* 12959 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12960 */;
+import _modDef12961 from "module_12961" /* 12961 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -69,8 +69,8 @@ function ExperimentOverrideActionSheet(override) {
   return jsx(id(memo[19]).BottomSheet, { header: jsx(id(memo[20]).BottomSheetTitleHeader, { title: experiment.title, subtitle: id }), children: jsx(id(memo[21]).ExperimentDetails, { experiment, override: override.override, id, options: memo1, onCopyLink: callback }) });
 }
 const Image = fn(17).Image;
-const ExperimentEmbedType = fn(5824).ExperimentEmbedType;
-const InviteTypes = fn(6037).InviteTypes;
+const ExperimentEmbedType = fn(5825).ExperimentEmbedType;
+const InviteTypes = fn(6038).InviteTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/ExperimentEmbed.tsx");
@@ -169,7 +169,7 @@ export function createExperimentEmbed(url, theme) {
         obj5.titleColor = colors.titleColor;
         obj5.subtitle = label;
         obj5.subtitleColor = colors.subtitleColor;
-        obj5.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12889);
+        obj5.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12961);
         obj5.thumbnailBackgroundColor = colors.backgroundColor;
         obj5.acceptLabelColor = null != tmp12 && null != iter && tmp12.variantId === iter.value ? colors.clearLabelRedColor : colors.acceptLabelGreenColor;
         obj5.acceptLabelBackgroundColor = null != tmp12 && null != iter && tmp12.variantId === iter.value ? colors.clearLabelRedBackgroundColor : colors.acceptLabelGreenBackgroundColor;
@@ -198,7 +198,7 @@ export function createExperimentEmbed(url, theme) {
         }
         obj6.subtitle = combined1;
         obj6.subtitleColor = colors.subtitleColor;
-        obj6.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12889);
+        obj6.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12961);
         ({ backgroundColor: obj13.thumbnailBackgroundColor, acceptLabelGreenColor: obj13.acceptLabelColor, acceptLabelGreenBackgroundColor: obj13.acceptLabelBackgroundColor } = colors);
         obj6.acceptLabelText = "View Experiment Details";
         obj6.embedCanBeTapped = true;
@@ -222,9 +222,9 @@ export function createExperimentEmbed(url, theme) {
   obj7.bodyText = "This client is missing this experiment. You may need to open the surface where the experiment is used first.";
   obj7.bodyTextColor = colors.bodyTextColor;
   if (tmp4Result10.isThemeDark(theme)) {
-    let tmpResult = _modDef12886;
+    let tmpResult = _modDef12958;
   } else {
-    tmpResult = _modDef12887;
+    tmpResult = _modDef12959;
   }
   obj7.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   obj7.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

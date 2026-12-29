@@ -1,26 +1,26 @@
-// === Module 20594: VoicePanelMicButton ===
+// === Module 20617: VoicePanelMicButton ===
 
-// Module 20594 (VoicePanelMicButton)
+// Module 20617 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9521 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12106 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13874 */;
-import useMuteStates from "useMuteStates" /* 13875 */;
-import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14911 */;
-import useDeafStates from "useDeafStates" /* 14940 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12105 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13942 */;
+import useMuteStates from "useMuteStates" /* 13943 */;
+import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14970 */;
+import useDeafStates from "useDeafStates" /* 14999 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

@@ -3,7 +3,7 @@
 // Module 10748 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import WishlistBannerUtils from "WishlistBannerUtils" /* 10753 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(7920).WishlistRecommendationReason;
+let closure_7 = fn(7921).WishlistRecommendationReason;
 const PremiumConstants = fn(1394);
 ({ GiftingOrigin: closure_8, PremiumSubscriptionSKUToPremiumType: closure_9 } = PremiumConstants);
 const Constants = fn(1071);

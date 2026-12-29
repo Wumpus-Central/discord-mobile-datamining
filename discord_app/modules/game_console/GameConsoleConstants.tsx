@@ -1,7 +1,7 @@
 // === Module 8112: GameConsoleConstants ===
 
 // Module 8112 (GameConsoleConstants)
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
 import size from "module_2" /* 2 */;
 

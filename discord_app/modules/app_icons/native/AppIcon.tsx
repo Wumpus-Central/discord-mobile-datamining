@@ -1,9 +1,9 @@
-// === Module 17995: AppIcon ===
+// === Module 18009: AppIcon ===
 
-// Module 17995 (AppIcon)
+// Module 18009 (AppIcon)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

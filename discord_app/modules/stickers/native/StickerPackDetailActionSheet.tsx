@@ -1,16 +1,16 @@
-// === Module 11672: StickerPackDetailActionSheet ===
+// === Module 11671: StickerPackDetailActionSheet ===
 
-// Module 11672 (StickerPackDetailActionSheet)
+// Module 11671 (StickerPackDetailActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import StickerPickerListRowDefault from "StickerPickerListRow" /* 11678 */;
+import StickerPickerListRowDefault from "StickerPickerListRow" /* 11677 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const StickerPickerConstants = fn(11540);
+const StickerPickerConstants = fn(11539);
 ({ MIN_MARGIN: hasOwnProperty, STICKER_SIZE: closure_6 } = StickerPickerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7820).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 const createStyles = fn(5398);

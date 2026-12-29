@@ -1,8 +1,8 @@
 // === Module 9414: AppChannelApplicationActionSheet ===
 
 // Module 9414 (AppChannelApplicationActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRadioRow from "TableRadioRow" /* 7114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRadioRow from "TableRadioRow" /* 7115 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9413 */;
 import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9415 */;
 import noop from "module_19" /* 19 */;
@@ -41,9 +41,9 @@ export default function AppChannelApplicationActionSheet(surface) {
     const obj2 = { value: "", label: null };
     const intl2 = tmp5(1114).intl;
     obj2.label = intl2.string(onChange(4597).KEB4Rm);
-    mapped.push(jsx(tmp5(7114).TableRadioRow, { value: "", label: null }, "none"));
+    mapped.push(jsx(tmp5(7115).TableRadioRow, { value: "", label: null }, "none"));
   }
-  const obj3 = { header: jsx(APP_CHANNEL(7817).BottomSheetTitleHeader, { title: label }), children: null };
+  const obj3 = { header: jsx(APP_CHANNEL(7818).BottomSheetTitleHeader, { title: label }), children: null };
   const obj4 = { accessibilityLabel: label, value: null, onChange: null, hasIcons: true, children: null };
   if (selectedApplicationId == null) {
     selectedApplicationId = "";
@@ -51,7 +51,7 @@ export default function AppChannelApplicationActionSheet(surface) {
   obj4.value = selectedApplicationId;
   obj4.onChange = callback;
   obj4.children = mapped;
-  obj3.children = jsx(APP_CHANNEL(7111).TableRadioGroup, { accessibilityLabel: label, value: null, onChange: null, hasIcons: true, children: null });
-  return jsx(APP_CHANNEL(7876).ActionSheet, { header: jsx(APP_CHANNEL(7817).BottomSheetTitleHeader, { title: label }), children: null });
+  obj3.children = jsx(APP_CHANNEL(7112).TableRadioGroup, { accessibilityLabel: label, value: null, onChange: null, hasIcons: true, children: null });
+  return jsx(APP_CHANNEL(7877).ActionSheet, { header: jsx(APP_CHANNEL(7818).BottomSheetTitleHeader, { title: label }), children: null });
 };
 export const APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY = "AppChannelApplicationActionSheet";

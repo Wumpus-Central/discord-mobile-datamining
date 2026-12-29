@@ -1,18 +1,18 @@
-// === Module 19496: GuildSettingsModalMembers ===
+// === Module 19519: GuildSettingsModalMembers ===
 
-// Module 19496 (GuildSettingsModalMembers)
+// Module 19519 (GuildSettingsModalMembers)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7940 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7941 */;
 import sortByMatchScore from "sortByMatchScore" /* 9228 */;
 import RolePillDefault from "RolePill" /* 10995 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -56,10 +56,10 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
     let formatToPlainStringResult;
     if (found.length > 0) {
       const user = UserStore.getUser(guildMember.userId);
-      let str = guildMember(6021).getNickname(guild.id, undefined, user);
+      let str = guildMember(6022).getNickname(guild.id, undefined, user);
       if (str == null) {
-        str = tmp9(5598).getGlobalName(user);
-        const tmp9Result = tmp9(5598);
+        str = tmp9(5599).getGlobalName(user);
+        const tmp9Result = tmp9(5599);
       }
       if (str == null) {
         let username;
@@ -76,7 +76,7 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
       const intl = tmp2(1114).intl;
       const obj3 = { memberName: str, roleNames: joined };
       formatToPlainStringResult = intl.formatToPlainString(tmp2(1114).t["6eGpWx"], obj3);
-      const obj2 = guildMember(6021);
+      const obj2 = guildMember(6022);
       tmp9 = guildMember;
     }
     const obj4 = { userId: guildMember.userId, guildId: guild.id, accessibilityLabel: formatToPlainStringResult, subLabel: null, disabled: null, onPress: null, arrow: true, start: null, end: null };

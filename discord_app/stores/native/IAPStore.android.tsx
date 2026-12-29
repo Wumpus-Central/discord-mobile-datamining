@@ -1,12 +1,12 @@
-// === Module 6204: IAPStore ===
+// === Module 6205: IAPStore ===
 
-// Module 6204 (IAPStore)
+// Module 6205 (IAPStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import BillingUtils from "BillingUtils" /* 5214 */;
-import PriceUtils from "PriceUtils" /* 6193 */;
-import Constants from "Constants" /* 6205 */;
+import PriceUtils from "PriceUtils" /* 6194 */;
+import Constants from "Constants" /* 6206 */;
 import size from "module_2" /* 2 */;
 
 function updateProduct(currencyCode) {

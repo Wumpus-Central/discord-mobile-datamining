@@ -1,14 +1,14 @@
-// === Module 18218: UserSettingsStartupTimings ===
+// === Module 18232: UserSettingsStartupTimings ===
 
-// Module 18218 (UserSettingsStartupTimings)
+// Module 18232 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
-import TableRow from "TableRow" /* 7022 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11458 */;
-import ShareIcon from "ShareIcon" /* 12878 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
+import TableRow from "TableRow" /* 7023 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11457 */;
+import ShareIcon from "ShareIcon" /* 12952 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -105,7 +105,7 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(11458)(closure_128_0);
+          closure_128_1 = tmp5(11457)(closure_128_0);
           const obj7 = { message: closure_128_1 };
           tmp2(9212).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
@@ -273,6 +273,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7792).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7793).FlashList, obj5);
   return closure_8(checked, obj4);
 };

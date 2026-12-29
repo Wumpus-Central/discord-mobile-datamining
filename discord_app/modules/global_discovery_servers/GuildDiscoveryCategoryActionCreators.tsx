@@ -1,10 +1,10 @@
-// === Module 19385: GuildDiscoveryCategoryActionCreators ===
+// === Module 19408: GuildDiscoveryCategoryActionCreators ===
 
-// Module 19385 (GuildDiscoveryCategoryActionCreators)
+// Module 19408 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19386 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19409 */;
 
 const require = globalThis.__r;
 
@@ -171,7 +171,7 @@ let closure_10 = async function _saveGuildMetadata(arg0) {
           let about;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

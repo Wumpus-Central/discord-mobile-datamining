@@ -1,8 +1,8 @@
-// === Module 19483: useResourceChannels ===
+// === Module 19506: useResourceChannels ===
 
-// Module 19483 (useResourceChannels)
+// Module 19506 (useResourceChannels)
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7937 */;
 
 const require = globalThis.__r;
 

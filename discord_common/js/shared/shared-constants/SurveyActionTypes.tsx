@@ -1,6 +1,6 @@
-// === Module 5777: SurveyActionTypes ===
+// === Module 5778: SurveyActionTypes ===
 
-// Module 5777 (SurveyActionTypes)
+// Module 5778 (SurveyActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx");

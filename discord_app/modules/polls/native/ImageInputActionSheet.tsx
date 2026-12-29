@@ -1,8 +1,8 @@
-// === Module 13686: ImageInputActionSheet ===
+// === Module 13754: ImageInputActionSheet ===
 
-// Module 13686 (ImageInputActionSheet)
+// Module 13754 (ImageInputActionSheet)
 import nativeDefault from "native" /* 575 */;
-import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13687 */;
+import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13755 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

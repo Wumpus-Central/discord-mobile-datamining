@@ -1,16 +1,16 @@
-// === Module 19877: ConjureHomeFeaturedProjects ===
+// === Module 19909: ConjureHomeFeaturedProjects ===
 
-// Module 19877 (ConjureHomeFeaturedProjects)
+// Module 19909 (ConjureHomeFeaturedProjects)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Card from "Card" /* 7024 */;
-import _modDef7090 from "module_7090" /* 7090 */;
-import LocalSvgDefault from "LocalSvg" /* 15750 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19843 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19847 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Card from "Card" /* 7025 */;
+import _modDef7091 from "module_7091" /* 7091 */;
+import LocalSvgDefault from "LocalSvg" /* 15802 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19879 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19883 */;
 import noop from "module_19" /* 19 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 

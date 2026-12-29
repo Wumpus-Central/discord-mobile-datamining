@@ -1,15 +1,15 @@
-// === Module 19603: ConjureProfileWidgetActionButton ===
+// === Module 19635: ConjureProfileWidgetActionButton ===
 
-// Module 19603 (ConjureProfileWidgetActionButton)
+// Module 19635 (ConjureProfileWidgetActionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import openConjureDestination from "openConjureDestination" /* 11030 */;
-import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16370 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16374 */;
-import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19604 */;
+import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16421 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16425 */;
+import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19636 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

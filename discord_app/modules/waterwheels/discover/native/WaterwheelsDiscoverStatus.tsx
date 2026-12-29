@@ -1,6 +1,6 @@
-// === Module 19075: WaterwheelsDiscoverStatus ===
+// === Module 19098: WaterwheelsDiscoverStatus ===
 
-// Module 19075 (WaterwheelsDiscoverStatus)
+// Module 19098 (WaterwheelsDiscoverStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -203,13 +203,13 @@ export function WaterwheelsDiscoverRefreshError(visible) {
   const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: null };
   let intl = retryAfterAt(1114).intl;
   obj2.children = intl.string(visibilityInitialized(2773)["4O8kV0"]);
-  const items4 = [closure_5(retryAfterAt(5925).Text, obj2), ];
+  const items4 = [closure_5(retryAfterAt(5926).Text, obj2), ];
   const obj3 = { size: "sm", variant: "secondary", text: null, onPress: null, disabled: null };
   const intl2 = retryAfterAt(1114).intl;
   obj3.text = intl2.string(retryAfterAt(1114).t["7NqTJn"]);
   obj3.onPress = visible.onRetry;
   obj3.disabled = syncExternalStore;
-  items4[1] = closure_5(retryAfterAt(5939).Button, obj3);
+  items4[1] = closure_5(retryAfterAt(5940).Button, obj3);
   obj.children = items4;
   return closure_6(View, obj);
 }

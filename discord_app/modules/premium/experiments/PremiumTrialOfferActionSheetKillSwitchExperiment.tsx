@@ -1,6 +1,6 @@
-// === Module 20358: PremiumTrialOfferActionSheetKillSwitchExperiment ===
+// === Module 20383: PremiumTrialOfferActionSheetKillSwitchExperiment ===
 
-// Module 20358 (PremiumTrialOfferActionSheetKillSwitchExperiment)
+// Module 20383 (PremiumTrialOfferActionSheetKillSwitchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

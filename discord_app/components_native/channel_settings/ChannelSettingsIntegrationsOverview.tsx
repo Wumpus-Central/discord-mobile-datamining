@@ -1,17 +1,17 @@
-// === Module 20188: ChannelSettingsIntegrationsOverview ===
+// === Module 20213: ChannelSettingsIntegrationsOverview ===
 
-// Module 20188 (ChannelSettingsIntegrationsOverview)
+// Module 20213 (ChannelSettingsIntegrationsOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import TableRow from "TableRow" /* 7022 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import TableRow from "TableRow" /* 7023 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
 import Form from "Form" /* 8423 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9413 */;
-import WebhookIcon from "WebhookIcon" /* 20069 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20189 */;
+import WebhookIcon from "WebhookIcon" /* 20094 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20214 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -25,7 +25,7 @@ function LinkedLobbyFormSection(channel) {
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7840).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7841).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -37,8 +37,8 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(7022).TableRow, obj4);
-    tmp5 = closure_6(tmp(7113).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(7023).TableRow, obj4);
+    tmp5 = closure_6(tmp(7114).TableRowGroup, obj3);
   }
   return tmp5;
 }

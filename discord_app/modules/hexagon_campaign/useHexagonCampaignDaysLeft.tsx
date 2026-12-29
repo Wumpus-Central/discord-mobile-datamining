@@ -1,6 +1,6 @@
-// === Module 17171: useHexagonCampaignDaysLeft ===
+// === Module 17219: useHexagonCampaignDaysLeft ===
 
-// Module 17171 (useHexagonCampaignDaysLeft)
+// Module 17219 (useHexagonCampaignDaysLeft)
 import DurationsDefault from "Durations" /* 1088 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;
 import noop from "module_19" /* 19 */;
@@ -38,7 +38,7 @@ export function useHexagonCampaignDaysLeft(perk) {
     }
     return hexagonCampaignPerkCutoffMs;
   }, items1);
-  const tmp3 = stateFromStores(6215)(memo, closure_5);
+  const tmp3 = stateFromStores(6216)(memo, closure_5);
   let num = 0;
   if (tmp3.hours > 0) {
     num = 1;

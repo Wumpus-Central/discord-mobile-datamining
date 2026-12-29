@@ -1,6 +1,6 @@
-// === Module 19915: ThreadCreationTitleInput ===
+// === Module 19947: ThreadCreationTitleInput ===
 
-// Module 19915 (ThreadCreationTitleInput)
+// Module 19947 (ThreadCreationTitleInput)
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
 import noop from "module_19" /* 19 */;

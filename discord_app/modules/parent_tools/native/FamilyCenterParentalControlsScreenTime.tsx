@@ -1,6 +1,6 @@
-// === Module 17468: FamilyCenterParentalControlsScreenTime ===
+// === Module 17516: FamilyCenterParentalControlsScreenTime ===
 
-// Module 17468 (FamilyCenterParentalControlsScreenTime)
+// Module 17516 (FamilyCenterParentalControlsScreenTime)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,10 +17,10 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  const scheduleRuleDateRange = rule(11368).getScheduleRuleDateRange(rule);
-  let obj = rule(11368);
-  const obj2 = rule(11368);
-  const obj3 = { label: scheduleRuleDateRange, subLabel: rule(11368).formatDays(rule.days), trailing: null, arrow: null, onPress: null };
+  const scheduleRuleDateRange = rule(11367).getScheduleRuleDateRange(rule);
+  let obj = rule(11367);
+  const obj2 = rule(11367);
+  const obj3 = { label: scheduleRuleDateRange, subLabel: rule(11367).formatDays(rule.days), trailing: null, arrow: null, onPress: null };
   const intl = rule(1114).intl;
   const string = intl.string;
   const tmp4 = _modDef2935;
@@ -29,7 +29,7 @@ function ScheduleRuleRow(rule) {
   } else {
     stringResult = string(tmp4["4z9fN+"]);
   }
-  obj3.trailing = closure_5(rule(5925).Text, { variant: "body-sm/medium", color: "text-subtle", children: stringResult });
+  obj3.trailing = closure_5(rule(5926).Text, { variant: "body-sm/medium", color: "text-subtle", children: stringResult });
   obj3.arrow = !readOnly;
   let fn;
   if (!readOnly) {
@@ -41,7 +41,7 @@ function ScheduleRuleRow(rule) {
     };
   }
   obj3.onPress = fn;
-  return closure_5(rule(7022).TableRow, obj3);
+  return closure_5(rule(7023).TableRow, obj3);
 }
 const View = _mod17.View;
 const UserSettingsSections = Constants.UserSettingsSections;

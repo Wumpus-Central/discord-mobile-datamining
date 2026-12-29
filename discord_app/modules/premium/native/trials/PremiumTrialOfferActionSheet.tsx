@@ -1,6 +1,6 @@
-// === Module 18348: PremiumTrialOfferActionSheet ===
+// === Module 18362: PremiumTrialOfferActionSheet ===
 
-// Module 18348 (PremiumTrialOfferActionSheet)
+// Module 18362 (PremiumTrialOfferActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
 import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10512 */;

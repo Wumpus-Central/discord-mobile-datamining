@@ -3,8 +3,8 @@
 // Module 9457 (EditGuildEventPreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ScheduleUtils from "ScheduleUtils" /* 9343 */;
 import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
 import guildEventDetailsParser from "guildEventDetailsParser" /* 9460 */;
@@ -21,7 +21,7 @@ function PreviewBody(event) {
   items = [eventLocationIconSource];
   const items1 = [channel_id];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channel_id), items1);
-  const tmp6 = channel_id(6022)(stateFromStores);
+  const tmp6 = channel_id(6023)(stateFromStores);
   dependencyMap = tmp6;
   let obj = require("initialize");
   const tmp5 = channel_id;

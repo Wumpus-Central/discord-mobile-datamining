@@ -1,6 +1,6 @@
-// === Module 18711: getDeviceCountry ===
+// === Module 18725: getDeviceCountry ===
 
-// Module 18711 (getDeviceCountry)
+// Module 18725 (getDeviceCountry)
 import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1115 */;
 import size from "module_2" /* 2 */;
 

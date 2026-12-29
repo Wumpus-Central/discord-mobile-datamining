@@ -1,12 +1,12 @@
-// === Module 19678: ConjureTipHint ===
+// === Module 19711: ConjureTipHint ===
 
-// Module 19678 (ConjureTipHint)
+// Module 19711 (ConjureTipHint)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import IconButton from "IconButton" /* 8276 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19679 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19712 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let c6 = "body-sm/normal";
 const createStyles = fn(5398);
 let obj2 = { line: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4 }, text: { flexShrink: 1 }, dismiss: null };
 let obj3 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4 };
-obj2.dismiss = { height: fn(5925).TextStyleSheet["body-sm/normal"].lineHeight, justifyContent: "center" };
+obj2.dismiss = { height: fn(5926).TextStyleSheet["body-sm/normal"].lineHeight, justifyContent: "center" };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/tips/native/ConjureTipHint.tsx");

@@ -1,62 +1,43 @@
-// === Module 19619: ConjureEditorIconButton ===
+// === Module 19653: ConjureEditorIconButton ===
 
-// Module 19619 (ConjureEditorIconButton)
+// Module 19653 (ConjureEditorIconButton)
 import nativeDefault from "native" /* 575 */;
-import BaseIconButton from "BaseIconButton" /* 7027 */;
+import BaseIconButton from "BaseIconButton" /* 7028 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const CONJURE_EDITOR_BUTTON_SIZES = { sm: { size: nativeDefault.space.PX_32, radius: nativeDefault.radii.sm }, md: null, lg: null };
-const obj2 = { size: nativeDefault.space.PX_32, radius: nativeDefault.radii.sm };
-CONJURE_EDITOR_BUTTON_SIZES.md = { size: nativeDefault.space.PX_40 - nativeDefault.space.PX_4, radius: nativeDefault.radii.md };
-const obj3 = { size: nativeDefault.space.PX_40 - nativeDefault.space.PX_4, radius: nativeDefault.radii.md };
-CONJURE_EDITOR_BUTTON_SIZES.lg = { size: nativeDefault.space.PX_48 - nativeDefault.space.PX_4, radius: nativeDefault.radii.lg };
-const size = fn(2);
+let obj = { lg: nativeDefault.space.PX_48 - nativeDefault.space.PX_4 };
+const createStyles = fn(5398);
+let obj3 = { pill: null };
+let size = { borderRadius: nativeDefault.radii.round, width: obj.lg, height: obj.lg };
+obj3.pill = size;
+let closure_4 = createStyles.createStyles(obj3);
+size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorIconButton.tsx");
 
-export default function ConjureEditorIconButton(size) {
-  let str = size.size;
-  ({ IconComponent, onPress, accessibilityLabel, accessibilityHint } = size);
-  if (str === undefined) {
-    str = "md";
+export default function ConjureEditorIconButton(arg0) {
+  ({ active, disabled } = arg0);
+  ({ IconComponent, onPress, accessibilityLabel } = arg0);
+  if (disabled === undefined) {
+    disabled = false;
   }
-  let flag = size.primary;
-  if (flag === undefined) {
-    flag = false;
+  let str = "secondary";
+  if (true === active) {
+    str = "primary";
   }
-  let flag2 = size.loading;
-  if (flag2 === undefined) {
-    flag2 = false;
-  }
-  let flag3 = size.disabled;
-  if (flag3 === undefined) {
-    flag3 = false;
-  }
-  let flag4 = size.muted;
-  if (flag4 === undefined) {
-    flag4 = false;
-  }
-  let str2 = "secondary";
-  if (flag) {
-    str2 = "primary";
-  }
-  obj = { variant: str2, size: "sm", pillStyle: { width: obj[str].size, height: obj[str].size, borderRadius: obj[str].radius }, icon: null, onPress: null, loading: null, disabled: null, accessibilityLabel: null, accessibilityHint: null };
+  const obj = { variant: str, size: "sm", pillStyle: closure_4().pill, icon: null, onPress: null, disabled: null, accessibilityLabel: null, accessibilityState: null };
   colors = nativeDefault.colors;
-  if (flag) {
-    let CONTROL_PRIMARY_TEXT_DEFAULT = colors.CONTROL_PRIMARY_TEXT_DEFAULT;
-  } else {
-    CONTROL_PRIMARY_TEXT_DEFAULT = flag4 ? colors.ICON_MUTED : colors.CONTROL_SECONDARY_TEXT_DEFAULT;
-  }
-  obj.icon = <IconComponent size="refresh_sm" color={CONTROL_PRIMARY_TEXT_DEFAULT} />;
+  obj.icon = <IconComponent size="refresh_sm" color={true === active ? colors.ICON_OVERLAY_LIGHT : colors.ICON_STRONG} />;
   obj.onPress = onPress;
-  obj.loading = flag2;
-  if (!flag2) {
-    flag2 = flag3;
-  }
-  obj.disabled = flag2;
+  obj.disabled = disabled;
   obj.accessibilityLabel = accessibilityLabel;
-  obj.accessibilityHint = accessibilityHint;
-  return jsx(BaseIconButton.BaseIconButton, { variant: str2, size: "sm", pillStyle: { width: obj[str].size, height: obj[str].size, borderRadius: obj[str].radius }, icon: null, onPress: null, loading: null, disabled: null, accessibilityLabel: null, accessibilityHint: null });
+  let tmp5;
+  if (null != active) {
+    const obj3 = { selected: tmp2, disabled };
+    tmp5 = obj3;
+  }
+  obj.accessibilityState = tmp5;
+  return jsx(BaseIconButton.BaseIconButton, { variant: str, size: "sm", pillStyle: closure_4().pill, icon: null, onPress: null, disabled: null, accessibilityLabel: null, accessibilityState: null });
 };
-export { CONJURE_EDITOR_BUTTON_SIZES };
+export const CONJURE_EDITOR_BUTTON_SIZES = obj;

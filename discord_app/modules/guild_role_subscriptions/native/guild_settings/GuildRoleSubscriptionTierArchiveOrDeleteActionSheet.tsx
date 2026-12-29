@@ -1,17 +1,17 @@
-// === Module 21319: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
+// === Module 21341: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
 
-// Module 21319 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 21341 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21320 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21342 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

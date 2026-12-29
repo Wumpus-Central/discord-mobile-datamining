@@ -4,7 +4,7 @@
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

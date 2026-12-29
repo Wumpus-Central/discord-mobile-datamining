@@ -1,6 +1,6 @@
-// === Module 20236: useSortedMessageRequests ===
+// === Module 20261: useSortedMessageRequests ===
 
-// Module 20236 (useSortedMessageRequests)
+// Module 20261 (useSortedMessageRequests)
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;

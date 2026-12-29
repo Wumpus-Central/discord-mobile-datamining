@@ -3,11 +3,11 @@
 // Module 9243 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import StickersUtils from "StickersUtils" /* 6720 */;
+import StickersUtils from "StickersUtils" /* 6721 */;
 import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9244 */;
 import SlowmodeUtils from "SlowmodeUtils" /* 9245 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6324 */;
+import StickersStore from "StickersStore" /* 6325 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -64,7 +64,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
     if (null != channel) {
       if (obj.isChannelOrGuildNSFW(channel)) {
         if (tmp2) {
-          tmp12(6068);
+          tmp12(6069);
         }
         const obj2 = { label: null, lineClamp: 2 };
         const intl = tmp12(1114).intl;
@@ -80,10 +80,10 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           if (currentUser != null) {
             nsfwAllowed = currentUser.nsfwAllowed;
           }
-          let needsAgeVerificationResult = tmp12(6052).needsAgeVerification();
+          let needsAgeVerificationResult = tmp12(6053).needsAgeVerification();
           if (needsAgeVerificationResult) {
-            needsAgeVerificationResult = tmp12(6065).isFeatureAgeGated(tmp12(6064).AgeGatedFeature.AGE_GATED_SPACES);
-            const tmp12Result10 = tmp12(6065);
+            needsAgeVerificationResult = tmp12(6066).isFeatureAgeGated(tmp12(6065).AgeGatedFeature.AGE_GATED_SPACES);
+            const tmp12Result10 = tmp12(6066);
           }
           let tmp19 = !tmp18;
           if (false !== nsfwAllowed) {
@@ -94,9 +94,9 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
             disableAgeRestrictedDestinations = ForwardAgeRestrictedDestinationsExperimentDefault.getConfig({ location: "getDestinationIsUnavailable" }).disableAgeRestrictedDestinations;
           }
           flag2 = disableAgeRestrictedDestinations;
-          const tmp12Result9 = tmp12(6052);
+          const tmp12Result9 = tmp12(6053);
         }
-        tmp12Result8 = tmp12(6068);
+        tmp12Result8 = tmp12(6069);
       }
       if (flag2) {
         const obj3 = { label: null, lineClamp: 2 };
@@ -123,9 +123,9 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
                 obj5.label = intl3.string(tmp12(1114).t.Wr4RIX);
                 return obj5;
               }
-              tmp12Result12 = tmp12(6718);
+              tmp12Result12 = tmp12(6719);
             }
-            tmp12Result11 = tmp12(6718);
+            tmp12Result11 = tmp12(6719);
           } else {
             const messageSnapshots2 = components.messageSnapshots;
           }
@@ -136,12 +136,12 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
               obj6.label = intl4.string(tmp12(1114).t.Wr4RIX);
               return obj6;
             }
-            tmp12Result13 = tmp12(6718);
+            tmp12Result13 = tmp12(6719);
           }
           items = [];
           const messageSnapshots3 = components.messageSnapshots;
-          const tmp12Result14 = tmp12(6720);
-          HermesBuiltin.arraySpread(messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)), HermesBuiltin.arraySpread(tmp12(6720).getMessageStickers(components), 0));
+          const tmp12Result14 = tmp12(6721);
+          HermesBuiltin.arraySpread(messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)), HermesBuiltin.arraySpread(tmp12(6721).getMessageStickers(components), 0));
           if (items.length > 0) {
             if (!PermissionStore.can(constants2.USE_EXTERNAL_STICKERS, type)) {
               if (items.some((id) => {
@@ -173,7 +173,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           } else {
             const messageSnapshots4 = components.messageSnapshots;
           }
-          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6720).getMessageStickers(components), 0);
+          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6721).getMessageStickers(components), 0);
         }
       }
       obj = require("AgeGateUtils");
@@ -203,8 +203,8 @@ export function useSelectedDestinationNames(arg0) {
         if (null != user) {
           nickname = nickname.getNickname(user.id);
           if (nickname == null) {
-            nickname = closure_1_1(5598).getName(user);
-            const obj2 = closure_1_1(5598);
+            nickname = closure_1_1(5599).getName(user);
+            const obj2 = closure_1_1(5599);
           }
           tmp13 = nickname;
         }
@@ -213,7 +213,7 @@ export function useSelectedDestinationNames(arg0) {
         channel = channel.getChannel(id);
         let channelName = null;
         if (null != channel) {
-          const obj = closure_1_0(6022);
+          const obj = closure_1_0(6023);
           channelName = obj.computeChannelName(channel, user, nickname, true);
         }
         return channelName;

@@ -1,19 +1,19 @@
-// === Module 17793: QuestDockContentExpanded ===
+// === Module 17807: QuestDockContentExpanded ===
 
-// Module 17793 (QuestDockContentExpanded)
+// Module 17807 (QuestDockContentExpanded)
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12152 */;
-import QuestDockUtils from "QuestDockUtils" /* 17687 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17689 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import QuestDockUtils from "QuestDockUtils" /* 12153 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 12198 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12202 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
 
 require = fn;
-let closure_4 = fn(17688).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(12154).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const EXPANDED = fn(6271).QuestDockMode.EXPANDED;
+const EXPANDED = fn(6272).QuestDockMode.EXPANDED;
 const createStyles = fn(5398);
 const obj = { wrapper: null };
 const obj3 = {};

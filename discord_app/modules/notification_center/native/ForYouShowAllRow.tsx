@@ -1,19 +1,19 @@
-// === Module 19357: ForYouShowAllRow ===
+// === Module 19380: ForYouShowAllRow ===
 
-// Module 19357 (ForYouShowAllRow)
+// Module 19380 (ForYouShowAllRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef7810 from "module_7810" /* 7810 */;
-import ChannelListLayout from "ChannelListLayout" /* 11408 */;
-import AvatarDuoPile from "AvatarDuoPile" /* 16008 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19352 */;
-import ChannelWrapper from "ChannelWrapper" /* 19353 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef7811 from "module_7811" /* 7811 */;
+import ChannelListLayout from "ChannelListLayout" /* 11407 */;
+import AvatarDuoPile from "AvatarDuoPile" /* 16060 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19375 */;
+import ChannelWrapper from "ChannelWrapper" /* 19376 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,14 +45,14 @@ function ForYouShowAllRow(panelVariant) {
   obj11.children = metroImportDefault(Text_Text.Text, obj12);
   items1[1] = metroImportDefault(View, obj11);
   const obj10 = { size: ChannelListLayout.isLayoutCompact(layout) ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL, "aria-label": "", children };
-  items1[2] = metroImportDefault(native.Icon, { style: tmp4.icon, color: tmp4.iconColor.color, source: _modDef7810, size: native.IconSizes.CUSTOM });
+  items1[2] = metroImportDefault(native.Icon, { style: tmp4.icon, color: tmp4.iconColor.color, source: _modDef7811, size: native.IconSizes.CUSTOM });
   obj9.children = items1;
   obj5.children = obj6.renderChannelWrapper(React6(React5, obj9), { layout, fontScale, panelVariant });
   return obj4.renderChannelPressableWrapper(metroImportDefault(Pressables.PressableHighlight, obj5), { layout, panelVariant });
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Sections = fn(14152).Sections;
+const Sections = fn(14220).Sections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

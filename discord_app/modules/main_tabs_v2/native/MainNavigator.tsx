@@ -1,20 +1,20 @@
-// === Module 18688: MainNavigator ===
+// === Module 18702: MainNavigator ===
 
-// Module 18688 (MainNavigator)
+// Module 18702 (MainNavigator)
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10903 */;
-import StartupProfiler from "StartupProfiler" /* 12370 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14807 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16001 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18690 */;
-import AutoAnalytics from "AutoAnalytics" /* 20082 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20134 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 20368 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20399 */;
-import AppComponents from "AppComponents" /* 20401 */;
+import StartupProfiler from "StartupProfiler" /* 12446 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14866 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16053 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18704 */;
+import AutoAnalytics from "AutoAnalytics" /* 20107 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20159 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20393 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20424 */;
+import AppComponents from "AppComponents" /* 20426 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,7 +86,7 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(18689).StackNavigationAnimationSettings;
+let closure_7 = fn(18703).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -125,14 +125,14 @@ function getChannelScreen() {
             type = action.type;
           }
         }
-        obj = animation(5991);
+        obj = animation(5992);
         if ("GO_BACK" === type) {
           let SWIPE = constants2.BACK_BUTTON;
         } else {
           SWIPE = constants2.SWIPE;
         }
-        closure_1_1(5785).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-        const obj4 = closure_1_1(5785);
+        closure_1_1(5786).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+        const obj4 = closure_1_1(5786);
       }
     },
     options(arg0) {
@@ -241,14 +241,14 @@ export default noop.memo(function StackNavigator() {
                     type = action.type;
                   }
                 }
-                obj = animation(5991);
+                obj = animation(5992);
                 if ("GO_BACK" === type) {
                   let SWIPE = constants2.BACK_BUTTON;
                 } else {
                   SWIPE = constants2.SWIPE;
                 }
-                closure_1_1(5785).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-                const obj4 = closure_1_1(5785);
+                closure_1_1(5786).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+                const obj4 = closure_1_1(5786);
               }
             },
             options(arg0) {
@@ -455,14 +455,14 @@ export default noop.memo(function StackNavigator() {
                   type = action.type;
                 }
               }
-              obj = animation(5991);
+              obj = animation(5992);
               if ("GO_BACK" === type) {
                 let SWIPE = constants2.BACK_BUTTON;
               } else {
                 SWIPE = constants2.SWIPE;
               }
-              closure_1_1(5785).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-              const obj4 = closure_1_1(5785);
+              closure_1_1(5786).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+              const obj4 = closure_1_1(5786);
             }
           },
           options(arg0) {

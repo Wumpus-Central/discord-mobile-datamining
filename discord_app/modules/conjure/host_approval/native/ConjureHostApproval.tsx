@@ -4,9 +4,9 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ConjureHostApproval from "ConjureHostApproval" /* 8064 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11162 */;
 import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11163 */;
@@ -116,7 +116,7 @@ export function ConjureAllowedHostsSetting(projectId) {
       intl = intl(1114).intl;
       stringResult = intl.string(_modDef4499.AweHIi);
       obj3.label = stringResult;
-      let mapped = closure_4(intl(7022).TableRow, obj3);
+      let mapped = closure_4(intl(7023).TableRow, obj3);
     } else {
       mapped = conjureAllowedHosts.map((label) => {
         closure_0 = label;
@@ -129,12 +129,12 @@ export function ConjureAllowedHostsSetting(projectId) {
         obj2.onPress = function onPress() {
           return ConjureHostApproval.removeAllowedHost(projectId, closure_0);
         };
-        obj.trailing = closure_1_4(projectId(5939).Button, obj2);
-        return closure_1_4(projectId(7022).TableRow, obj, label);
+        obj.trailing = closure_1_4(projectId(5940).Button, obj2);
+        return closure_1_4(projectId(7023).TableRow, obj, label);
       });
     }
     obj2.children = mapped;
-    closure_4(intl(7113).TableRowGroup, obj2);
+    closure_4(intl(7114).TableRowGroup, obj2);
   }
   let obj = projectId(8064);
 }

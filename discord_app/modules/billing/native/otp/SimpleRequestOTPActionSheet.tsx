@@ -1,6 +1,6 @@
-// === Module 18358: SimpleRequestOTPActionSheet ===
+// === Module 18372: SimpleRequestOTPActionSheet ===
 
-// Module 18358 (SimpleRequestOTPActionSheet)
+// Module 18372 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
@@ -10,7 +10,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 
 require = fn;
 function GiftPurchaseSKUView(selectedSkuId) {
@@ -124,7 +124,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   items = [closure_8];
   const stateFromStores = selectedSkuId(504).useStateFromStores(items, () => SKUStore.get(selectedSkuId));
   let obj3 = selectedSkuId(504);
-  const fetchCollectiblesProduct = selectedSkuId(12292).useFetchCollectiblesProduct(selectedSkuId);
+  const fetchCollectiblesProduct = selectedSkuId(12370).useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   noop = product;
   let isFetching = fetchCollectiblesProduct.isFetching;
@@ -265,9 +265,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
     },
     giftParams: { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } }
   };
-  closure_8 = tmp(14346)(obj6);
+  closure_8 = tmp(14410)(obj6);
   const items5 = [product];
-  let obj4 = selectedSkuId(12292);
+  let obj4 = selectedSkuId(12370);
   const obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
   [tmp16, tmp17] = tmp3(obj.useMemo(() => {
     if (null == c5) {
@@ -299,13 +299,13 @@ function GiftPurchaseSKUView(selectedSkuId) {
     }
   }
   items6[14] = str;
-  const items7 = [closure_11(selectedSkuId(5925).Text, { variant: "body-md/medium", color: "text-overlay-light", children: items6 }), , ];
+  const items7 = [closure_11(selectedSkuId(5926).Text, { variant: "body-md/medium", color: "text-overlay-light", children: items6 }), , ];
   let str4 = "Send Gift";
   if (isFetching) {
     str4 = "Loading...";
   }
   let obj9 = {
-    children: closure_12(selectedSkuId(5939).Button, {
+    children: closure_12(selectedSkuId(5940).Button, {
       variant: "primary",
       text: str4,
       onPress: function submitGiftPurchase() {
@@ -321,16 +321,16 @@ function GiftPurchaseSKUView(selectedSkuId) {
       disabled: isFetching
     })
   };
-  items7[1] = closure_12(selectedSkuId(7024).Card, obj9);
+  items7[1] = closure_12(selectedSkuId(7025).Card, obj9);
   const obj11 = { children: null };
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: null };
   const items8 = ["Select style: ", giftStyle];
   obj12.children = items8;
-  const items9 = [closure_11(selectedSkuId(5925).Text, obj12), closure_12(first(10779), {})];
+  const items9 = [closure_11(selectedSkuId(5926).Text, obj12), closure_12(first(10779), {})];
   obj11.children = items9;
-  items7[2] = closure_11(selectedSkuId(7024).Card, obj11);
+  items7[2] = closure_11(selectedSkuId(7025).Card, obj11);
   obj8.children = items7;
-  return closure_11(selectedSkuId(5924).Stack, obj8);
+  return closure_11(selectedSkuId(5925).Stack, obj8);
 }
 function SimpleRequestOTPActionSheet(giftMessage) {
   ({ selectedSkuId, requestType, giftRecipientId } = giftMessage);
@@ -357,7 +357,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
         let tmp8 = closure_12;
       }
       const obj4 = { children: tmp6Result };
-      return tmp8(tmp(7818).BottomSheet, obj4);
+      return tmp8(tmp(7819).BottomSheet, obj4);
     }
   }
   tmp8 = closure_12;

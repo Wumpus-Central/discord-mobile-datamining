@@ -1,6 +1,6 @@
-// === Module 19042: GameCommunityMultiGuildUpsellCard ===
+// === Module 19065: GameCommunityMultiGuildUpsellCard ===
 
-// Module 19042 (GameCommunityMultiGuildUpsellCard)
+// Module 19065 (GameCommunityMultiGuildUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;

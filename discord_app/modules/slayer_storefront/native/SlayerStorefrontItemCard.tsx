@@ -2,7 +2,7 @@
 
 // Module 9060 (SlayerStorefrontItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7919 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7920 */;
 import tinycolorDefault from "tinycolor" /* 8535 */;
 import noop from "module_19" /* 19 */;
 

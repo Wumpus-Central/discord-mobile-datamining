@@ -1,10 +1,10 @@
-// === Module 16039: DispatcherWorkScheduler ===
+// === Module 16091: DispatcherWorkScheduler ===
 
-// Module 16039 (DispatcherWorkScheduler)
+// Module 16091 (DispatcherWorkScheduler)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import BasicWorkScheduler2 from "BasicWorkScheduler" /* 16040 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 16038 */;
+import BasicWorkScheduler2 from "BasicWorkScheduler" /* 16092 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 16090 */;
 import size from "module_2" /* 2 */;
 
 ({ DISPATCHER_CALLBACK_MAX_TIME_REMAINING_MS: c2, NATIVE_WORK_BACKOFF_MS: c3, NATIVE_WORK_DEADLINE_MS: closure_4, WorkIdleDeadline: hasOwnProperty } = DispatcherWorkConstants);

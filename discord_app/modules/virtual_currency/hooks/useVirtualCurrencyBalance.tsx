@@ -1,6 +1,6 @@
-// === Module 15288: useVirtualCurrencyBalance ===
+// === Module 15342: useVirtualCurrencyBalance ===
 
-// Module 15288 (useVirtualCurrencyBalance)
+// Module 15342 (useVirtualCurrencyBalance)
 import initialize from "initialize" /* 504 */;
 import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9755 */;
 

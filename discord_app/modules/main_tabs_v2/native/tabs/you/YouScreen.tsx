@@ -1,23 +1,23 @@
-// === Module 20122: YouScreen ===
+// === Module 20147: YouScreen ===
 
-// Module 20122 (YouScreen)
+// Module 20147 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import Pressables from "Pressables" /* 7031 */;
+import Pressables from "Pressables" /* 7032 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
 import YouBannerDecorations from "YouBannerDecorations" /* 9829 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10976 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 16237 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 17058 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 16287 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 17106 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17206 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17254 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import UserStore from "UserStore" /* 1392 */;
 import module_1662_mod from "module_1662" /* 1662 */;
@@ -550,12 +550,12 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(19189);
+const YouConstants = fn(19212);
 ({ YOU_ACTION_SHEET_TOP_INSET: closure_12, YOU_AVATAR_SIZE: map1, YOU_SCREEN_ID: closure_14, YOU_SCROLL_EVENT_THROTTLE: closure_15 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
-const Constants = fn(7887);
+const Constants = fn(7888);
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);

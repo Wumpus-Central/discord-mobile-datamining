@@ -2,7 +2,7 @@
 
 // Module 10342 (SuperReactionIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10343 from "module_10343" /* 10343 */;
 import noop from "module_19" /* 19 */;
 

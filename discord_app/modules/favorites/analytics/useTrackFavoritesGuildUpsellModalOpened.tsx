@@ -2,8 +2,8 @@
 
 // Module 11007 (useTrackFavoritesGuildUpsellModalOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import noop from "module_19" /* 19 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;

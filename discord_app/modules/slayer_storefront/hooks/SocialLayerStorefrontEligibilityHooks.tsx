@@ -8,8 +8,8 @@ import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9004 */
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7922 */;
 
 const require = globalThis.__r;
 

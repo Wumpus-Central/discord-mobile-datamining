@@ -1,16 +1,16 @@
-// === Module 18554: useCollectiblesShopHeader ===
+// === Module 18568: useCollectiblesShopHeader ===
 
-// Module 18554 (useCollectiblesShopHeader)
+// Module 18568 (useCollectiblesShopHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7801 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import ShopIcon from "ShopIcon" /* 13606 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18556 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7802 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import ShopIcon from "ShopIcon" /* 13675 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18570 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -58,9 +58,9 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj.label = intl.string(util.t["xNiB/O"]);
     obj.action = function action() {
       const obj2 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [sessionId(7861).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM];
+      items = [sessionId(7862).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM];
       obj2.analyticsLocations = items;
-      obj2.analyticsSource = sessionId(7861).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
+      obj2.analyticsSource = sessionId(7862).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
       obj2.screen = constants.FEATURED_PAGE;
       const result = currentScreen(8524).openCollectiblesShopMobile(obj2);
     };
@@ -75,9 +75,9 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj2.label = intl2.string(util.t.RSyoZu);
     obj2.action = function action() {
       const obj2 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [sessionId(7861).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM];
+      items = [sessionId(7862).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM];
       obj2.analyticsLocations = items;
-      obj2.analyticsSource = sessionId(7861).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
+      obj2.analyticsSource = sessionId(7862).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
       obj2.screen = constants.SHOP_ALL;
       const result = currentScreen(8524).openCollectiblesShopMobile(obj2);
     };
@@ -92,9 +92,9 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj3.label = intl3.string(util.t.fG3RIg);
     obj3.action = function action() {
       const obj2 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [sessionId(7861).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM];
+      items = [sessionId(7862).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM];
       obj2.analyticsLocations = items;
-      obj2.analyticsSource = sessionId(7861).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
+      obj2.analyticsSource = sessionId(7862).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
       obj2.screen = constants.ORBS;
       const result = currentScreen(8524).openCollectiblesShopMobile(obj2);
     };
@@ -219,7 +219,7 @@ const CollectiblesShopConstants = fn(1073);
 ({ CollectiblesMobileShopScreen: closure_6, CollectiblesSearchBarCTAName: metroImportDefault, CollectiblesSearchBarTileType: closure_8 } = CollectiblesShopConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsPages: closure_10 } = Constants);
-const RewardFilterTypes = fn(6271).RewardFilterTypes;
+const RewardFilterTypes = fn(6272).RewardFilterTypes;
 const UserProfileSections = fn(8982).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);

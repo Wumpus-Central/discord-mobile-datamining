@@ -2,7 +2,7 @@
 
 // Module 8925 (openProductDetailsActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import size from "module_2" /* 2 */;

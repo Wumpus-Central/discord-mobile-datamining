@@ -1,6 +1,6 @@
-// === Module 13399: ? ===
+// === Module 13471: ? ===
 
-// Module 13399
+// Module 13471
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/gaming_loop_400w.png.js");

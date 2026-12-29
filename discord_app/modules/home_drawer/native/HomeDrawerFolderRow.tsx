@@ -1,15 +1,15 @@
-// === Module 19117: HomeDrawerFolderRow ===
+// === Module 19140: HomeDrawerFolderRow ===
 
-// Module 19117 (HomeDrawerFolderRow)
+// Module 19140 (HomeDrawerFolderRow)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11353 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11352 */;
 import noop from "module_19" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 require = fn;
 function Wrapper(folder) {
@@ -221,7 +221,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16470).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16521).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

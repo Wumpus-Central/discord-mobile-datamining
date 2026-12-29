@@ -1,12 +1,12 @@
-// === Module 20174: ChannelSettingsPermissionsStore ===
+// === Module 20199: ChannelSettingsPermissionsStore ===
 
-// Module 20174 (ChannelSettingsPermissionsStore)
+// Module 20199 (ChannelSettingsPermissionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12670 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12746 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelSettingsStore from "ChannelSettingsStore" /* 8448 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -88,7 +88,7 @@ function syncChannelUpdates(id) {
           }
           const obj5 = PermissionUtilsAll;
           tmp = null != guildId1 && null == obj2[guildId1];
-          closure_4 = obj5.areChannelsLocked(channel, category, obj4(12670).getAppChannelBotUserId(channel));
+          closure_4 = obj5.areChannelsLocked(channel, category, obj4(12746).getAppChannelBotUserId(channel));
           return true;
         }
       }

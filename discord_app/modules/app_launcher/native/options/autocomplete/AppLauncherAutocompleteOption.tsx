@@ -1,15 +1,15 @@
-// === Module 13645: AppLauncherAutocompleteOption ===
+// === Module 13713: AppLauncherAutocompleteOption ===
 
-// Module 13645 (AppLauncherAutocompleteOption)
+// Module 13713 (AppLauncherAutocompleteOption)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
-import InputFieldContainer from "InputFieldContainer" /* 7155 */;
-import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13644 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
+import InputFieldContainer from "InputFieldContainer" /* 7156 */;
+import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13712 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,7 +31,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
       tmp();
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13646, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13714, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
       option,
       initChoice,
       onChoiceSelect(arg0) {

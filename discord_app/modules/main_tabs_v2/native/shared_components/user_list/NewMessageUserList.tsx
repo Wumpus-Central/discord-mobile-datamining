@@ -1,12 +1,12 @@
-// === Module 12429: NewMessageUserList ===
+// === Module 12505: NewMessageUserList ===
 
-// Module 12429 (NewMessageUserList)
+// Module 12505 (NewMessageUserList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,19 +1,19 @@
-// === Module 20690: AppAnalyticsManager ===
+// === Module 20713: AppAnalyticsManager ===
 
-// Module 20690 (AppAnalyticsManager)
+// Module 20713 (AppAnalyticsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import Timers from "Timers" /* 5246 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6104 */;
-import getGamePlatformDefault from "getGamePlatform" /* 20088 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6105 */;
+import getGamePlatformDefault from "getGamePlatform" /* 20113 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import SpeakingStore from "SpeakingStore" /* 6246 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SpeakingStore from "SpeakingStore" /* 6247 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

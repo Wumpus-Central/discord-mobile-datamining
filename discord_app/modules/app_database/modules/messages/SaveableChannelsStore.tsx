@@ -8,7 +8,7 @@ import isReadableChannel from "isReadableChannel" /* 9965 */;
 import isLimitedChannel from "isLimitedChannel" /* 9966 */;
 import withFallbacks from "withFallbacks" /* 9967 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import FileSystemStore from "FileSystemStore" /* 9960 */;

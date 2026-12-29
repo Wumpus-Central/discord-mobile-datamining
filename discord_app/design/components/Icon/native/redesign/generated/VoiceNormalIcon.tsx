@@ -1,9 +1,9 @@
-// === Module 6991: VoiceNormalIcon ===
+// === Module 6992: VoiceNormalIcon ===
 
-// Module 6991 (VoiceNormalIcon)
+// Module 6992 (VoiceNormalIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod6930 from "module_6930" /* 6930 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod6931 from "module_6931" /* 6931 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VoiceNormalIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6930, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6931, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

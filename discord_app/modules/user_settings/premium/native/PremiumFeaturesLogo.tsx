@@ -2,7 +2,7 @@
 
 // Module 10353 (PremiumFeaturesLogo)
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import _modDef6212 from "module_6212" /* 6212 */;
+import _modDef6213 from "module_6213" /* 6213 */;
 import _modDef10354 from "module_10354" /* 10354 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,10 +19,10 @@ export default function PremiumFeaturesLogo(premiumType) {
     let tmp = importDefault;
   } else {
     tmp = importDefault;
-    tmp3 = _modDef6212;
+    tmp3 = _modDef6213;
   }
   const obj = { accessible: true, accessibilityLabel: null, accessibilityRole: "header", style: null, resizeMode: "contain", source: null };
-  const tmpResult = tmp(6121);
+  const tmpResult = tmp(6122);
   obj.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   obj.style = premiumType.style;
   obj.source = tmp3;

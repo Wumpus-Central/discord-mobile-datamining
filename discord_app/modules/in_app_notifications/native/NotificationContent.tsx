@@ -1,8 +1,8 @@
-// === Module 11438: NotificationContent ===
+// === Module 11437: NotificationContent ===
 
-// Module 11438 (NotificationContent)
+// Module 11437 (NotificationContent)
 import nativeDefault from "native" /* 575 */;
-import MessageNotificationHeader from "MessageNotificationHeader" /* 11439 */;
+import MessageNotificationHeader from "MessageNotificationHeader" /* 11438 */;
 import noop from "module_19" /* 19 */;
 
 const MessageNotificationHeaderDefault = MessageNotificationHeader;

@@ -1,7 +1,7 @@
 // === Module 8974: CollectiblesPromotionBadgeUtils ===
 
 // Module 8974 (CollectiblesPromotionBadgeUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import StorefrontTypes from "StorefrontTypes" /* 7927 */;
 import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8935 */;
 import size from "module_2" /* 2 */;
 

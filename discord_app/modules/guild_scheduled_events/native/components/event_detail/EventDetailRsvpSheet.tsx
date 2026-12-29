@@ -3,17 +3,17 @@
 // Module 9492 (EventDetailRsvpSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import Form from "Form" /* 8423 */;
 import StageSparkleDefault from "StageSparkle" /* 9493 */;
 import _modDef9496 from "module_9496" /* 9496 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import UserStore from "UserStore" /* 1392 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 
 require = fn;
 function EmptyDisplay(arg0) {
@@ -81,7 +81,7 @@ const memoResult = noop.memo(function UserRow(eventUser) {
   eventUser = eventUser.eventUser;
   let analyticsLocations;
   const tmp = closure_9();
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   items = [UserStore];
   const stateFromStores = eventUser(504).useStateFromStores(items, () => UserStore.getUser(eventUser.user_id));
   const obj = eventUser(504);
@@ -104,8 +104,8 @@ const memoResult = noop.memo(function UserRow(eventUser) {
     nick = member.nick;
   }
   if (nick == null) {
-    nick = tmp2(5598).getName(eventUser.user);
-    const tmp2Result2 = tmp2(5598);
+    nick = tmp2(5599).getName(eventUser.user);
+    const tmp2Result2 = tmp2(5599);
   }
   obj6.nick = nick;
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
@@ -170,7 +170,7 @@ export default function EventDetailRsvpSheet(arg0) {
       }
       items1[1] = { paddingBottom: safeBottomPadding };
       obj3.style = items1;
-      obj2.children = closure_7(guildId(6867).ActivityIndicator, obj3);
+      obj2.children = closure_7(guildId(6868).ActivityIndicator, obj3);
       let tmp8 = closure_7(StaticMessageContainer, obj2);
     }
     return tmp8;
@@ -241,7 +241,7 @@ export default function EventDetailRsvpSheet(arg0) {
     obj.renderItem = callback;
     obj.ItemSeparatorComponent = guildId(8423).FormDivider;
     obj.keyExtractor = keyExtractor;
-    tmp8 = closure_7(guildId(7792).BottomSheetFlashList, obj);
+    tmp8 = closure_7(guildId(7793).BottomSheetFlashList, obj);
   }
 };
 export const UserRow = memoResult;

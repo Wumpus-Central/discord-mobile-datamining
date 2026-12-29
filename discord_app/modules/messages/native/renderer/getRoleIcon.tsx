@@ -2,7 +2,7 @@
 
 // Module 8719 (getRoleIcon)
 import util from "util" /* 1114 */;
-import useRoleIconProps from "useRoleIconProps" /* 7866 */;
+import useRoleIconProps from "useRoleIconProps" /* 7867 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/getRoleIcon.tsx");

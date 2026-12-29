@@ -2,7 +2,7 @@
 
 // Module 8998 (maybeFetchUserProfile)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import useAvatarColor from "useAvatarColor" /* 8884 */;

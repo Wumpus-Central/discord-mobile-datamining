@@ -1,7 +1,7 @@
 // === Module 8498: showReportModal ===
 
 // Module 8498 (showReportModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import VoiceCallReportStore from "VoiceCallReportStore" /* 8496 */;
 
@@ -56,7 +56,7 @@ let closure_8 = async function _showReportModal(arg0, arg1, arg2) {
             closure_131_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp7) {

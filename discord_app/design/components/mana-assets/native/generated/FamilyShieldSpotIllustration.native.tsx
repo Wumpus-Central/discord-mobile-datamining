@@ -1,10 +1,10 @@
-// === Module 13099: FamilyShieldSpotIllustration ===
+// === Module 13171: FamilyShieldSpotIllustration ===
 
-// Module 13099 (FamilyShieldSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef13100 from "module_13100" /* 13100 */;
-import _modDef13101 from "module_13101" /* 13101 */;
-import _modDef13102 from "module_13102" /* 13102 */;
+// Module 13171 (FamilyShieldSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7123 */;
+import _modDef13172 from "module_13172" /* 13172 */;
+import _modDef13173 from "module_13173" /* 13173 */;
+import _modDef13174 from "module_13174" /* 13174 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class FamilyShieldSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13100 }, 3: null };
-let obj2 = { uri: _modDef13100 };
-obj[2] = { uri: _modDef13101 };
-const obj3 = { uri: _modDef13101 };
-obj[3] = { uri: _modDef13102 };
+let obj = { 1: null, 2: { uri: _modDef13172 }, 3: null };
+let obj2 = { uri: _modDef13172 };
+obj[2] = { uri: _modDef13173 };
+const obj3 = { uri: _modDef13173 };
+obj[3] = { uri: _modDef13174 };
 FamilyShieldSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FamilyShieldSpotIllustration.native.tsx");

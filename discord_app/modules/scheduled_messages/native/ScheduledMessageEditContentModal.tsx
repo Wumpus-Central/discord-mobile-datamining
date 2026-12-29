@@ -3,8 +3,8 @@
 // Module 10279 (ScheduledMessageEditContentModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
 import MessageParserDefault from "MessageParser" /* 8831 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
 import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10243 */;
@@ -86,8 +86,8 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
           return obj;
         } else {
           if (value) {
-            v1(5973).pop();
-            const arr = v1(5973);
+            v1(5974).pop();
+            const arr = v1(5974);
           }
           dependencyMap = 3;
           return { value: "JSON", done: null };

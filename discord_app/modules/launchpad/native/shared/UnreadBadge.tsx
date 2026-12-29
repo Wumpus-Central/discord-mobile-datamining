@@ -1,17 +1,17 @@
-// === Module 20385: UnreadBadge ===
+// === Module 20410: UnreadBadge ===
 
-// Module 20385 (UnreadBadge)
-import useFontScale from "useFontScale" /* 5946 */;
+// Module 20410 (UnreadBadge)
+import useFontScale from "useFontScale" /* 5947 */;
 import shared_components_Badge from "shared_components/Badge" /* 9299 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20006 */;
 import noop from "module_19" /* 19 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;
 
 require = fn;
 const View = fn(17).View;
-const MUTED_OPACITY_CONTENT = fn(5962).MUTED_OPACITY_CONTENT;
-const UnreadSetting = fn(6266).UnreadSetting;
+const MUTED_OPACITY_CONTENT = fn(5963).MUTED_OPACITY_CONTENT;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({ unreadBadge: { flexGrow: 0, flexShrink: 0, position: "absolute" } });

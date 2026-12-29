@@ -1,6 +1,6 @@
-// === Module 16343: BadgeDirectoryNuxGraphicUtils ===
+// === Module 16394: BadgeDirectoryNuxGraphicUtils ===
 
-// Module 16343 (BadgeDirectoryNuxGraphicUtils)
+// Module 16394 (BadgeDirectoryNuxGraphicUtils)
 import _slicedToArray from "module_32" /* 32 */;
 
 let items = [fn(8983).BadgeId.STREAMING, fn(8983).BadgeId.GAME_VARIETY, fn(8983).BadgeId.GAME_TIME, fn(8983).BadgeId.ACCOUNT_AGE];

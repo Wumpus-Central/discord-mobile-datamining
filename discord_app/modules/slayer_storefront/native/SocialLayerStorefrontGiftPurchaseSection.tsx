@@ -1,6 +1,6 @@
-// === Module 14336: SocialLayerStorefrontGiftPurchaseSection ===
+// === Module 14400: SocialLayerStorefrontGiftPurchaseSection ===
 
-// Module 14336 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 14400 (SocialLayerStorefrontGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,7 +13,7 @@ import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-let useNativeCheckoutStore = fn(6189).useNativeCheckoutStore;
+let useNativeCheckoutStore = fn(6190).useNativeCheckoutStore;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const GiftingOrigin = fn(1394).GiftingOrigin;
 const jsxProd = fn(21);

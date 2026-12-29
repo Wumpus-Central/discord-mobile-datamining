@@ -1,14 +1,14 @@
-// === Module 15089: getConsoleIcon ===
+// === Module 15144: getConsoleIcon ===
 
-// Module 15089 (getConsoleIcon)
+// Module 15144 (getConsoleIcon)
 import Constants from "Constants" /* 1071 */;
-import CallConstants from "CallConstants" /* 5592 */;
+import CallConstants from "CallConstants" /* 5593 */;
 import _modDef8118 from "module_8118" /* 8118 */;
-import _modDef14986 from "module_14986" /* 14986 */;
+import _modDef15045 from "module_15045" /* 15045 */;
 import size from "module_2" /* 2 */;
 
 const VoicePlatforms = CallConstants.VoicePlatforms;
-const obj = { [XBOX]: _modDef8118, [PLAYSTATION]: _modDef14986, [PLAYSTATION_STAGING]: _modDef14986 };
+const obj = { [XBOX]: _modDef8118, [PLAYSTATION]: _modDef15045, [PLAYSTATION_STAGING]: _modDef15045 };
 ({ XBOX, PLAYSTATION, PLAYSTATION_STAGING } = Constants.PlatformTypes);
 const result = size.fileFinishedImporting("modules/game_console/native/getConsoleIcon.tsx");
 
@@ -21,7 +21,7 @@ export function getConsoleIconForVoicePlatform(voicePlatform) {
   } else {
     tmp2 = null;
     if (voicePlatform === tmp.PLAYSTATION) {
-      tmp2 = _modDef14986;
+      tmp2 = _modDef15045;
     }
   }
   return tmp2;

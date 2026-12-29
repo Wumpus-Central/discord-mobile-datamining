@@ -1,8 +1,8 @@
-// === Module 6021: NicknameUtils ===
+// === Module 6022: NicknameUtils ===
 
-// Module 6021 (NicknameUtils)
+// Module 6022 (NicknameUtils)
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

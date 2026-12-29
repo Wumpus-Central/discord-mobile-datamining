@@ -3,7 +3,7 @@
 // Module 9934 (BountyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 
 require = fn;
 function resetStateForDeliveredBounties(items) {

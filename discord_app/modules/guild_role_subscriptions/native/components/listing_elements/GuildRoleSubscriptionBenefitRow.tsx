@@ -1,12 +1,12 @@
-// === Module 17873: GuildRoleSubscriptionBenefitRow ===
+// === Module 17887: GuildRoleSubscriptionBenefitRow ===
 
-// Module 17873 (GuildRoleSubscriptionBenefitRow)
+// Module 17887 (GuildRoleSubscriptionBenefitRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import EmojiIconDefault from "EmojiIcon" /* 17871 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17874 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import EmojiIconDefault from "EmojiIcon" /* 17885 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17888 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -49,20 +49,20 @@ export function ChannelBenefitRow(benefit) {
   const obj2 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = benefit(1114).intl;
   obj2.children = "[" + intl.string(benefit(1114).t.bz1PZX) + "]";
-  let tmp7 = closure_5(benefit(5925).Text, obj2);
+  let tmp7 = closure_5(benefit(5926).Text, obj2);
   if (null != stateFromStores) {
     const obj3 = { style: tmp.channelTitle, children: null };
     const obj4 = { style: tmp.channelIcon, size: "xs", color: "interactive-text-default" };
-    const items2 = [tmp2(17874).renderChannelIcon(stateFromStores, obj4), ];
+    const items2 = [tmp2(17888).renderChannelIcon(stateFromStores, obj4), ];
     const obj5 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: tmp5 };
-    items2[1] = closure_5(tmp2(5925).Text, obj5);
+    items2[1] = closure_5(tmp2(5926).Text, obj5);
     obj3.children = items2;
     tmp7 = closure_6(View, obj3);
-    const tmp2Result = tmp2(17874);
+    const tmp2Result = tmp2(17888);
   }
   const obj6 = { emojiId: null, guildId: null, title: null, description: null };
   tmp5 = useChannelNameDefault(stateFromStores);
-  obj6.emojiId = benefit(17874).getBenefitEmojiId(benefit);
+  obj6.emojiId = benefit(17888).getBenefitEmojiId(benefit);
   obj6.guildId = benefit.guildId;
   obj6.title = tmp7;
   obj6.description = benefit.description;

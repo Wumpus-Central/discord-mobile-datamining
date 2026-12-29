@@ -1,10 +1,10 @@
-// === Module 11563: RoleSubscriptionEmojiUpsellAlert ===
+// === Module 11562: RoleSubscriptionEmojiUpsellAlert ===
 
-// Module 11563 (RoleSubscriptionEmojiUpsellAlert)
+// Module 11562 (RoleSubscriptionEmojiUpsellAlert)
 import util from "util" /* 1114 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import _modDef10197 from "module_10197" /* 10197 */;
-import CreatorRevenueButton from "CreatorRevenueButton" /* 11564 */;
+import CreatorRevenueButton from "CreatorRevenueButton" /* 11563 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

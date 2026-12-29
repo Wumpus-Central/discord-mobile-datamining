@@ -1,7 +1,7 @@
-// === Module 14321: useConjureAppCreator ===
+// === Module 14385: useConjureAppCreator ===
 
-// Module 14321 (useConjureAppCreator)
-import ImagePreload from "ImagePreload" /* 14325 */;
+// Module 14385 (useConjureAppCreator)
+import ImagePreload from "ImagePreload" /* 14389 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -27,6 +27,12 @@ export default function useConjureAppCreator(conjureProjectId, arg1, isConjureMo
   const isSettled = tmp3Result.isSettled;
   const tmp6 = require("useConjureProjectOwner")(project, isConjureMobileEnabled);
   const owner = tmp6.owner;
+  let originalOwner = tmp6.originalOwner;
+  let tmp7 = null;
+  if (undefined !== originalOwner) {
+    tmp7 = originalOwner;
+  }
+  originalOwner = tmp7;
   const isSettled2 = tmp6.isSettled;
   let avatarURL;
   if (owner != null) {
@@ -42,6 +48,6 @@ export default function useConjureAppCreator(conjureProjectId, arg1, isConjureMo
       ImagePreload.preloadImage(avatarURL);
     }
   }, items);
-  const items1 = [owner, project, remixProject, editProject, conjureProjectId, isSettled, isSettled2];
-  return remixProject.useMemo(() => ({ creator: owner, project, remixProject, editProject, isSettled: null != closure_0 && isSettled && isSettled2 }), items1);
+  const items1 = [owner, tmp7, project, remixProject, editProject, conjureProjectId, isSettled, isSettled2];
+  return remixProject.useMemo(() => ({ creator: owner, originalCreator: originalOwner, project, remixProject, editProject, isSettled: null != closure_0 && isSettled && isSettled2 }), items1);
 };

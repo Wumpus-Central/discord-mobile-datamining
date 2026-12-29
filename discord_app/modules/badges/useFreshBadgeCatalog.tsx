@@ -1,6 +1,6 @@
-// === Module 17035: useFreshBadgeCatalog ===
+// === Module 17083: useFreshBadgeCatalog ===
 
-// Module 17035 (useFreshBadgeCatalog)
+// Module 17083 (useFreshBadgeCatalog)
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;

@@ -1,9 +1,9 @@
-// === Module 15534: URLCallout ===
+// === Module 15586: URLCallout ===
 
-// Module 15534 (URLCallout)
+// Module 15586 (URLCallout)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import SharedStateUtils from "SharedStateUtils" /* 15535 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import SharedStateUtils from "SharedStateUtils" /* 15587 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

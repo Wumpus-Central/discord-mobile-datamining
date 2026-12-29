@@ -1,9 +1,9 @@
-// === Module 18799: useMessagesData ===
+// === Module 18813: useMessagesData ===
 
-// Module 18799 (useMessagesData)
+// Module 18813 (useMessagesData)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5574 */;

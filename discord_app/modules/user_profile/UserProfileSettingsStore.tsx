@@ -4,7 +4,7 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import FavoritesConstants from "FavoritesConstants" /* 5597 */;
+import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8903 */;
 import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8904 */;
 import Constants from "Constants" /* 1071 */;

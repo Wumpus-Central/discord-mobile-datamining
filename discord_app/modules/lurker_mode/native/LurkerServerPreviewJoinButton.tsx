@@ -1,6 +1,6 @@
-// === Module 18908: LurkerServerPreviewJoinButton ===
+// === Module 18922: LurkerServerPreviewJoinButton ===
 
-// Module 18908 (LurkerServerPreviewJoinButton)
+// Module 18922 (LurkerServerPreviewJoinButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -2,7 +2,7 @@
 
 // Module 9802 (TwitchNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9803 from "module_9803" /* 9803 */;
 import noop from "module_19" /* 19 */;
 

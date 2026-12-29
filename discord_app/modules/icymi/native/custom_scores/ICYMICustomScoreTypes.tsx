@@ -1,6 +1,6 @@
-// === Module 19380: ICYMICustomScoreTypes ===
+// === Module 19403: ICYMICustomScoreTypes ===
 
-// Module 19380 (ICYMICustomScoreTypes)
+// Module 19403 (ICYMICustomScoreTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/native/custom_scores/ICYMICustomScoreTypes.tsx");

@@ -1,6 +1,6 @@
-// === Module 17529: VirtualCurrencyAnalyticsUtil ===
+// === Module 17577: VirtualCurrencyAnalyticsUtil ===
 
-// Module 17529 (VirtualCurrencyAnalyticsUtil)
+// Module 17577 (VirtualCurrencyAnalyticsUtil)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

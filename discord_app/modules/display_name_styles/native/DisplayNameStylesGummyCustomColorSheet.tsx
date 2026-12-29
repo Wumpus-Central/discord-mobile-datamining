@@ -1,10 +1,10 @@
-// === Module 17985: DisplayNameStylesGummyCustomColorSheet ===
+// === Module 17999: DisplayNameStylesGummyCustomColorSheet ===
 
-// Module 17985 (DisplayNameStylesGummyCustomColorSheet)
+// Module 17999 (DisplayNameStylesGummyCustomColorSheet)
 import nativeDefault from "native" /* 575 */;
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   const sharedValue = obj.useSharedValue(obj2.wrapHue(onSelect(1089).int2hslRaw(onSelect.initialColor).h));
   items = [sharedValue, onSelect];
   const callback = noop.useCallback(() => {
-    const result = onSelect(5836).triggerHapticFeedback(onSelect(5836).HapticFeedbackTypes.IMPACT_LIGHT);
+    const result = onSelect(5837).triggerHapticFeedback(onSelect(5837).HapticFeedbackTypes.IMPACT_LIGHT);
   }, []);
   const callback1 = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
@@ -48,16 +48,16 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   const intl2 = onSelect(1114).intl;
   obj6.text = intl2.string(onSelect(1114).t.XqMe3N);
   obj6.onPress = callback1;
-  obj5.trailing = closure_7(onSelect(5939).Button, obj6);
-  obj4.header = closure_7(sharedValue(17978), obj5);
+  obj5.trailing = closure_7(onSelect(5940).Button, obj6);
+  obj4.header = closure_7(sharedValue(17992), obj5);
   const obj7 = { style: tmp.body, children: null };
   const obj8 = { style: tmp.previewWrapper, children: null };
-  const tmp5 = sharedValue(17978);
-  obj8.children = closure_7(View, { style: tmp.preview, children: closure_7(sharedValue(17986), { hue: sharedValue }) });
+  const tmp5 = sharedValue(17992);
+  obj8.children = closure_7(View, { style: tmp.preview, children: closure_7(sharedValue(18000), { hue: sharedValue }) });
   const items1 = [closure_7(View, obj8), ];
-  const obj10 = { style: tmp.huePickerInset, children: closure_7(sharedValue(12989), { hue: sharedValue, onPanFinalize: callback, saturation, lightness, fullWidth: true }) };
+  const obj10 = { style: tmp.huePickerInset, children: closure_7(sharedValue(13061), { hue: sharedValue, onPanFinalize: callback, saturation, lightness, fullWidth: true }) };
   items1[1] = closure_7(View, obj10);
   obj7.children = items1;
   obj4.children = closure_8(View, obj7);
-  return closure_7(onSelect(7818).BottomSheet, obj4);
+  return closure_7(onSelect(7819).BottomSheet, obj4);
 };

@@ -7,7 +7,7 @@ import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10940 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 
 const require = globalThis.__r;
 

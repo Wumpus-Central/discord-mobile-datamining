@@ -1,12 +1,12 @@
-// === Module 16138: ActiveChannelsStore ===
+// === Module 16188: ActiveChannelsStore ===
 
-// Module 16138 (ActiveChannelsStore)
+// Module 16188 (ActiveChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 function truncateOldMessageData(channelId) {
   if (null != dependencyMap2[channelId]) {

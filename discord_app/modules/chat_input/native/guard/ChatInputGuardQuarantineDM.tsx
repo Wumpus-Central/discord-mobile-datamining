@@ -1,13 +1,13 @@
-// === Module 13897: ChatInputGuardQuarantineDM ===
+// === Module 13965: ChatInputGuardQuarantineDM ===
 
-// Module 13897 (ChatInputGuardQuarantineDM)
+// Module 13965 (ChatInputGuardQuarantineDM)
 import util from "util" /* 1114 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13894 */;
-import ChatWarningIcon from "ChatWarningIcon" /* 13899 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13962 */;
+import ChatWarningIcon from "ChatWarningIcon" /* 13967 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QUARANTINE_APPEAL_LINK = fn(13898).QUARANTINE_APPEAL_LINK;
+const QUARANTINE_APPEAL_LINK = fn(13966).QUARANTINE_APPEAL_LINK;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardQuarantineDM.tsx");

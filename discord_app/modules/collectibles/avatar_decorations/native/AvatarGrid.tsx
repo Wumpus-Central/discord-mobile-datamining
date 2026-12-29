@@ -1,11 +1,11 @@
-// === Module 15314: AvatarGrid ===
+// === Module 15368: AvatarGrid ===
 
-// Module 15314 (AvatarGrid)
+// Module 15368 (AvatarGrid)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 
 require = fn;
 function GridAvatar(user) {

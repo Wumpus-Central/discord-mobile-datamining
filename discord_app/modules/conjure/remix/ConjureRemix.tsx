@@ -2,9 +2,9 @@
 
 // Module 11024 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7994 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7995 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7997 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -45,9 +45,9 @@ function startRemix(id, guildId, arg2, onReserved) {
                         const obj = { share_ticket: tmp7 };
                         tmp = obj;
                       }
-                      const obj3 = c0(7996);
-                      closure_8 = obj2.acceptRemix(c0(7996).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
-                      const acceptRemixResult = obj2.acceptRemix(c0(7996).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+                      const obj3 = c0(7997);
+                      closure_8 = obj2.acceptRemix(c0(7997).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
+                      const acceptRemixResult = obj2.acceptRemix(c0(7997).mintRemixTicket(v0.id, tmp), id, closure_1_1);
                     }
                     return closure_8;
                   })(closure_128_0.id),
@@ -114,7 +114,7 @@ function startRemix(id, guildId, arg2, onReserved) {
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
       }
-      tmpResult = tmp(7905);
+      tmpResult = tmp(7906);
     }
     tmp4 = tmp7;
   }
@@ -240,8 +240,8 @@ export function conjureCopyChangesType(install_scope, id) {
   return "guild" === install_scope.install_scope !== (null != id);
 }
 export const CONJURE_REMIX_STARTING_MAX_MS = 30000;
-export function isConjureRemixCreating(c1) {
-  return set.has(c1);
+export function isConjureRemixCreating(c4) {
+  return set.has(c4);
 }
 export function createConjureRemix(c0, arg1, shareTicket) {
   closure_0 = c0;
@@ -285,7 +285,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

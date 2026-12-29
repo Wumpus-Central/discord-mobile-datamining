@@ -1,11 +1,11 @@
-// === Module 13421: RarityBadge ===
+// === Module 13491: RarityBadge ===
 
-// Module 13421 (RarityBadge)
+// Module 13491 (RarityBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6339 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -15,7 +15,7 @@ const inlineStylesDefault = inlineStyles;
 
 require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6338);
+const CheckpointConstants = fn(6339);
 ({ CHECKPOINT_RARITY_TO_COLOR: closure_6, CHECKPOINT_RARITY_TO_LABEL_MESSAGE: metroImportDefault } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

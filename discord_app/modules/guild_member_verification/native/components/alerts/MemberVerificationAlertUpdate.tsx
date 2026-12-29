@@ -1,12 +1,12 @@
-// === Module 7625: MemberVerificationAlertUpdate ===
+// === Module 7626: MemberVerificationAlertUpdate ===
 
-// Module 7625 (MemberVerificationAlertUpdate)
+// Module 7626 (MemberVerificationAlertUpdate)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import common_AlertDefault from "common/Alert" /* 5957 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import _modDef7626 from "module_7626" /* 7626 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import common_AlertDefault from "common/Alert" /* 5958 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import _modDef7627 from "module_7627" /* 7627 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function MemberVerificationAlertUpdate(onClose) {
   obj.onCancel = onClose.onClose;
   const obj2 = { source: null, style: null };
   const tmp2 = common_AlertDefault;
-  obj2.source = _modDef7626;
+  obj2.source = _modDef7627;
   obj2.style = tmp.headerImage;
   items = [React4(FastImageDefault, obj2), , ];
   const obj3 = { style: tmp.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };

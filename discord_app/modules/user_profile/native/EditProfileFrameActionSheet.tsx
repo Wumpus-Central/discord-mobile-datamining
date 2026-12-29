@@ -1,13 +1,13 @@
-// === Module 17177: EditProfileFrameActionSheet ===
+// === Module 17225: EditProfileFrameActionSheet ===
 
-// Module 17177 (EditProfileFrameActionSheet)
+// Module 17225 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 17179 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 17227 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8541 */;
@@ -134,7 +134,7 @@ function ProfileFrameSectionPreview(arg0) {
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
-  items1[1] = closure_9(purchase(5952), obj2);
+  items1[1] = closure_9(purchase(5953), obj2);
   obj.children = items1;
   return closure_10(closure_5, obj);
 }

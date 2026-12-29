@@ -2,7 +2,7 @@
 
 // Module 9092 (Banner)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 19000: SectionFooterHelpers ===
+// === Module 19023: SectionFooterHelpers ===
 
-// Module 19000 (SectionFooterHelpers)
+// Module 19023 (SectionFooterHelpers)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
 require = fn;

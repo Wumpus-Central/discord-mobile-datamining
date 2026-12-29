@@ -1,6 +1,6 @@
-// === Module 13673: usePollDurationOptions ===
+// === Module 13741: usePollDurationOptions ===
 
-// Module 13673 (usePollDurationOptions)
+// Module 13741 (usePollDurationOptions)
 import util from "util" /* 1114 */;
 import PollsConstants from "PollsConstants" /* 8634 */;
 import size from "module_2" /* 2 */;

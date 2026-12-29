@@ -3,7 +3,7 @@
 // Module 9294 (NotificationCenterUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import getTimestampString from "getTimestampString" /* 6349 */;
+import getTimestampString from "getTimestampString" /* 6350 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9293 */;
 import size from "module_2" /* 2 */;
 

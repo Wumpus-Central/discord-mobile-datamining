@@ -1,10 +1,10 @@
-// === Module 13142: CheckpointShareCardFooter ===
+// === Module 13214: CheckpointShareCardFooter ===
 
-// Module 13142 (CheckpointShareCardFooter)
+// Module 13214 (CheckpointShareCardFooter)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
-import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13138 */;
+import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13210 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

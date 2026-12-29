@@ -1,7 +1,7 @@
 // === Module 8031: UserProfileGameWidgetTypes ===
 
 // Module 8031 (UserProfileGameWidgetTypes)
-import GameWidgetLimits from "GameWidgetLimits" /* 7000 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 7001 */;
 import WidgetType from "WidgetType" /* 8030 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8032 */;
 import size from "module_2" /* 2 */;

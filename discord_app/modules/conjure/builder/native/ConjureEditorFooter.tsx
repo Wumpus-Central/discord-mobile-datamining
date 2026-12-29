@@ -1,13 +1,9 @@
-// === Module 19618: ConjureEditorFooter ===
+// === Module 19652: ConjureEditorFooter ===
 
-// Module 19618 (ConjureEditorFooter)
+// Module 19652 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import _modDef4499 from "module_4499" /* 4499 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import useConjureOtherActiveUsersDefault from "useConjureOtherActiveUsers" /* 19528 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19619 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 19620 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -19,10 +15,9 @@ require = fn;
 let closure_3 = ["style"];
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable } = get_ActivityIndicator);
-const interruptTurn = fn(8040).interruptTurn;
 const jsxProd = fn(21);
-({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-let closure_11 = module_1662.createAnimatedComponent(Pressable);
+({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+let closure_10 = module_1662.createAnimatedComponent(Pressable);
 let items = [nativeDefault.unsafe_rawColors.ILLO_BLUE_40, nativeDefault.unsafe_rawColors.ILLO_PINK_40];
 let items1 = [nativeDefault.unsafe_rawColors.ILLO_BLUE_40, nativeDefault.unsafe_rawColors.ILLO_PURPLE_40, nativeDefault.unsafe_rawColors.ILLO_PINK_40];
 const start = { x: 0, y: 0.5 };
@@ -30,11 +25,11 @@ const end = { x: 1, y: 0.5 };
 const createStyles = fn(5398);
 let obj = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 }, prompt: null, workingTint: null, promptPress: null, promptText: null, statusLine: null, avatarWrap: null, avatarHalo: null, avatarInner: null, unreadBadge: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 };
-obj.prompt = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minHeight: fn(19619).CONJURE_EDITOR_BUTTON_SIZES.lg.size, paddingRight: nativeDefault.space.PX_6, borderWidth: fn(5944).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, overflow: "hidden" };
-const rect = { position: "absolute", top: -fn(5944).BUTTON_BORDER_WIDTH, bottom: -fn(5944).BUTTON_BORDER_WIDTH, left: -fn(5944).BUTTON_BORDER_WIDTH, right: -fn(5944).BUTTON_BORDER_WIDTH, opacity: 0.18 };
+obj.prompt = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: fn(19653).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
+const rect = { position: "absolute", top: -fn(5945).BUTTON_BORDER_WIDTH, bottom: -fn(5945).BUTTON_BORDER_WIDTH, left: -fn(5945).BUTTON_BORDER_WIDTH, right: -fn(5945).BUTTON_BORDER_WIDTH, opacity: 0.18 };
 obj.workingTint = rect;
-let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minHeight: fn(19619).CONJURE_EDITOR_BUTTON_SIZES.lg.size, paddingRight: nativeDefault.space.PX_6, borderWidth: fn(5944).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, overflow: "hidden" };
-obj.promptPress = { flex: 1, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, paddingLeft: nativeDefault.space.PX_16 };
+let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: fn(19653).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
+obj.promptPress = { flex: 1, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, paddingLeft: nativeDefault.space.PX_16, paddingRight: nativeDefault.space.PX_6 - fn(5945).BUTTON_BORDER_WIDTH };
 obj.promptText = { flex: 1 };
 obj.statusLine = { flex: 1, overflow: "hidden" };
 let size = { width: 28 + nativeDefault.space.PX_4, height: 28 + nativeDefault.space.PX_4, alignItems: "center", justifyContent: "center" };
@@ -45,58 +40,59 @@ const size1 = { width: 28, height: 28, borderRadius: nativeDefault.radii.round, 
 obj.avatarInner = size1;
 const rect2 = { position: "absolute", top: -1, right: -1, borderRadius: nativeDefault.radii.round, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.unreadBadge = rect2;
-let closure_16 = createStyles.createStyles(obj);
-let closure_17 = { code: "(function ConjureEditorFooterTsx1(){let[working,pulse]=this.__closure;return{opacity:working?0.35+pulse.get()*0.65:0,transform:[{scale:working?0.98+pulse.get()*0.08:1}]};})" };
+let closure_15 = createStyles.createStyles(obj);
+let closure_16 = { code: "(function ConjureEditorFooterTsx1(){let[working,pulse]=this.__closure;return{opacity:working?0.35+pulse.get()*0.65:0,transform:[{scale:working?0.98+pulse.get()*0.08:1}]};})" };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorFooter.tsx");
 
-export default function ConjureEditorFooter(projectId) {
-  projectId = projectId.projectId;
-  _require = projectId;
-  let flag = projectId.paused;
-  if (flag === undefined) {
-    flag = false;
+export default function ConjureEditorFooter(surfaceActions) {
+  ({ projectId, paused } = surfaceActions);
+  if (paused === undefined) {
+    paused = false;
   }
-  importDefault = flag;
+  _require = paused;
+  surfaceActions = surfaceActions.surfaceActions;
+  if (surfaceActions === undefined) {
+    surfaceActions = [];
+  }
+  importDefault = undefined;
   let stateFromStores;
   let sharedValue;
-  ({ onOpenMenu, onOpenChat } = projectId);
-  const tmp = closure_16();
-  const tmp4 = useConjureActivityLineDefault(projectId);
-  dependencyMap = tmp5;
+  ({ onOpenMenu, onOpenChat } = surfaceActions);
+  const tmp = closure_15();
+  const tmp4 = require("useConjureActivityLine")(projectId);
+  importDefault = tmp5;
   const tmp7 = null != require("conjureUnread").useConjureProjectBadge(projectId) && null == tmp4;
-  const arr = useConjureOtherActiveUsersDefault(projectId);
-  items = [projectId];
-  const callback = noop.useCallback(() => interruptTurn(c0), items);
-  const intl = tmp6(1114).intl;
-  const stringResult = intl.string(_modDef4499.vq1Qlq);
-  let tmp10 = tmp4;
+  const arr2 = require("useConjureOtherActiveUsers")(projectId);
+  const intl = tmp6(tmp3[13]).intl;
+  const stringResult = intl.string(require("module_4499").vq1Qlq);
+  let tmp9 = tmp4;
   if (null == tmp4) {
     let combined = stringResult;
     if (tmp7) {
-      const intl2 = tmp6(1114).intl;
+      const intl2 = tmp6(tmp3[13]).intl;
       const _HermesInternal = HermesInternal;
-      combined = "" + stringResult + ", " + intl2.string(tmp2(4499)["N+3Pzk"]);
+      combined = "" + stringResult + ", " + intl2.string(tmp2(tmp3[14])["N+3Pzk"]);
     }
-    tmp10 = combined;
+    tmp9 = combined;
   }
-  let combined1 = tmp10;
-  if (arr.length > 0) {
-    const intl3 = tmp6(1114).intl;
-    const stringResult1 = intl3.string(tmp2(4499).pQZqMA);
+  let combined1 = tmp9;
+  if (arr2.length > 0) {
+    const intl3 = tmp6(tmp3[13]).intl;
+    const stringResult1 = intl3.string(tmp2(tmp3[14]).pQZqMA);
     const _HermesInternal2 = HermesInternal;
-    combined1 = "" + tmp10 + ", " + stringResult1 + ": " + tmp6(14073).getListSummaryLabel(arr.map((item) => _undefined(closure_2[17]).getName(item)), arr.length);
-    const tmp6Result = tmp6(14073);
+    combined1 = "" + tmp9 + ", " + stringResult1 + ": " + tmp6(tmp3[15]).getListSummaryLabel(arr2.map((item) => _undefined(stateFromStores[16]).getName(item)), arr2.length);
+    const tmp6Result = tmp6(tmp3[15]);
   }
   let obj = require("conjureUnread");
-  items1 = [AccessibilityStore];
-  stateFromStores = require("initialize").useStateFromStores(items1, () => useReducedMotion.useReducedMotion);
+  items = [AccessibilityStore];
+  stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const tmp6Result7 = require("initialize");
   sharedValue = require("module_1662").useSharedValue(0);
-  const items2 = [flag, sharedValue, stateFromStores, null != tmp4];
+  items1 = [paused, sharedValue, stateFromStores, null != tmp4];
   const effect = noop.useEffect(() => {
-    if (closure_2) {
-      if (!c1) {
+    if (c1) {
+      if (!c0) {
         if (!stateFromStores) {
           const obj = _mod1662;
           const obj2 = _mod1662;
@@ -108,26 +104,26 @@ export default function ConjureEditorFooter(projectId) {
           const Easing2 = _mod1662.Easing;
           obj6.easing = Easing2.inOut(_mod1662.Easing.ease);
           const result = sharedValue.set(obj.withRepeat(obj2.withSequence(withTimingResult, timing_timing.withTiming(0.25, obj6)), -1, false));
-          const fn = () => c0(closure_2[6]).cancelAnimation(sharedValue);
+          const fn = () => c0(stateFromStores[5]).cancelAnimation(sharedValue);
         }
         return fn;
       }
     }
     _mod1662.cancelAnimation(sharedValue);
     let num4 = 0;
-    if (closure_2) {
+    if (c1) {
       num4 = 0;
       if (stateFromStores) {
         num4 = 0.5;
       }
     }
     const result1 = sharedValue.set(num4);
-  }, items2);
+  }, items1);
   const tmp6Result8 = require("module_1662");
-  const items3 = [closure_17, null != tmp4, sharedValue];
+  const items2 = [closure_16, null != tmp4, sharedValue];
   _require = undefined;
   importDefault = undefined;
-  [tmp20, tmp21, tmp22] = items3;
+  [tmp19, tmp20, tmp21] = items2;
   class ConjureEditorFooterTsx1 {
     constructor() {
       num = 0;
@@ -152,99 +148,90 @@ export default function ConjureEditorFooter(projectId) {
       return obj;
     }
   }
-  const items4 = [tmp21, tmp22];
-  ConjureEditorFooterTsx1.__closure = items4;
+  const items3 = [tmp20, tmp21];
+  ConjureEditorFooterTsx1.__closure = items3;
   ConjureEditorFooterTsx1.__workletHash = 5737557315508;
-  ConjureEditorFooterTsx1.__initData = tmp20;
+  ConjureEditorFooterTsx1.__initData = tmp19;
   const animatedStyle = require("module_1662").useAnimatedStyle(ConjureEditorFooterTsx1);
   const tmp6Result9 = require("module_1662");
   const sharedValue1 = require("module_1662").useSharedValue(0);
   const tmp6Result10 = require("module_1662");
   const buttonPressAnimationProps = require("ButtonHooks").useButtonPressAnimationProps(sharedValue1);
   const tmp6Result11 = require("ButtonHooks");
-  const tmp26 = sharedValue(buttonPressAnimationProps, stateFromStores);
-  let obj3 = { style: tmp.footer, children: null };
+  const tmp25 = _objectWithoutProperties(buttonPressAnimationProps, sharedValue);
+  let obj2 = { style: tmp.footer, children: null };
   const buttonPillStyles = require("ButtonHooks").useButtonPillStyles("secondary", sharedValue1);
-  let obj4 = { IconComponent: null, size: "lg", onPress: null, accessibilityLabel: null };
+  let obj3 = { IconComponent: null, onPress: null, accessibilityLabel: null };
   const tmp6Result12 = require("ButtonHooks");
-  obj4.IconComponent = require("MoreHorizontalIcon").MoreHorizontalIcon;
-  obj4.onPress = onOpenMenu;
-  const intl4 = tmp6(1114).intl;
-  obj4.accessibilityLabel = intl4.string(require("util").t["UKOtz+"]);
-  const items5 = [closure_9(ConjureEditorIconButtonDefault, obj4), ];
-  let obj5 = { style: null, children: null };
-  const items6 = [tmp.prompt, buttonPillStyles, buttonPressAnimationProps.style];
-  obj5.style = items6;
-  let tmp30Result = null;
+  obj3.IconComponent = require("MoreHorizontalIcon").MoreHorizontalIcon;
+  obj3.onPress = onOpenMenu;
+  const intl4 = tmp6(tmp3[13]).intl;
+  obj3.accessibilityLabel = intl4.string(require("util").t["UKOtz+"]);
+  const items4 = [closure_8(require("ConjureEditorIconButton"), obj3), surfaceActions.map((IconComponent) => closure_1_8(_undefined2(stateFromStores[8]), { IconComponent: IconComponent.IconComponent, onPress: IconComponent.onPress, accessibilityLabel: IconComponent.accessibilityLabel, active: IconComponent.active, disabled: IconComponent.disabled }, IconComponent.key)), ];
+  let obj4 = { style: null, children: null };
+  const items5 = [tmp.prompt, buttonPillStyles, buttonPressAnimationProps.style];
+  obj4.style = items5;
+  let tmp29Result = null;
   if (null != tmp4) {
-    let obj6 = { colors: items, start, end, style: tmp.workingTint };
-    tmp30Result = closure_9(tmp2(5952), obj6);
+    let obj5 = { colors: items, start, end, style: tmp.workingTint };
+    tmp29Result = closure_8(tmp2(tmp3[21]), obj5);
   }
-  const items7 = [tmp30Result, , ];
-  let obj7 = {};
-  const merged = Object.assign(tmp26);
-  obj7.style = tmp.promptPress;
-  obj7.onPress = onOpenChat;
-  obj7.accessibilityRole = "button";
-  obj7.accessibilityLabel = combined1;
+  const items6 = [tmp29Result, ];
+  let obj6 = {};
+  const merged = Object.assign(tmp25);
+  obj6.style = tmp.promptPress;
+  obj6.onPress = onOpenChat;
+  obj6.accessibilityRole = "button";
+  obj6.accessibilityLabel = combined1;
   if (null != tmp4) {
-    const obj8 = { style: tmp.statusLine, children: null };
-    if (flag) {
-      const obj9 = { variant: "body-md/normal", color: "text-strong", lineClamp: 1, children: tmp4 };
-      let tmp30Result7 = closure_9(tmp6(5925).Text, obj9);
+    let obj7 = { style: tmp.statusLine, children: null };
+    if (paused) {
+      const obj8 = { variant: "body-md/normal", color: "text-strong", lineClamp: 1, children: tmp4 };
+      let tmp29Result6 = closure_8(tmp6(tmp3[22]).Text, obj8);
     } else {
-      const obj10 = { text: tmp4, variant: "body-md/normal", color: "text-strong" };
-      tmp30Result7 = closure_9(tmp6(15948).AIShimmer, obj10);
+      const obj9 = { text: tmp4, variant: "body-md/normal", color: "text-strong" };
+      tmp29Result6 = closure_8(tmp6(tmp3[23]).AIShimmer, obj9);
     }
-    obj8.children = tmp30Result7;
-    closure_9(closure_6, obj8);
+    obj7.children = tmp29Result6;
+    closure_8(closure_6, obj7);
   } else {
-    const obj11 = { variant: "body-md/normal", color: "text-muted", lineClamp: 1, style: tmp.promptText, children: stringResult };
-    const items8 = [closure_9(tmp6(5925).Text, obj11), , ];
-    let tmp30Result9 = null;
-    if (arr.length > 0) {
-      const obj12 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
-      const obj13 = { projectId, guildId: projectId.guildId, maxAvatars: 2, animate: !flag };
-      obj12.children = closure_9(tmp2(19527), obj13);
-      tmp30Result9 = closure_9(closure_6, obj12);
+    const obj10 = { variant: "body-md/normal", color: "text-muted", lineClamp: 1, style: tmp.promptText, children: stringResult };
+    const items7 = [closure_8(tmp6(tmp3[22]).Text, obj10), , ];
+    let tmp29Result8 = null;
+    if (arr2.length > 0) {
+      const obj11 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
+      const obj12 = { projectId, guildId: surfaceActions.guildId, maxAvatars: 2, animate: !paused };
+      obj11.children = closure_8(tmp2(tmp3[24]), obj12);
+      tmp29Result8 = closure_8(closure_6, obj11);
     }
-    items8[1] = tmp30Result9;
-    const obj14 = { style: tmp.avatarWrap, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
-    let tmp30Result10 = null;
+    items7[1] = tmp29Result8;
+    const obj13 = { style: tmp.avatarWrap, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
+    let tmp29Result9 = null;
     if (tmp5) {
-      const obj15 = { style: null, children: null };
-      const items9 = [tmp.avatarHalo, animatedStyle];
-      obj15.style = items9;
-      const obj16 = { colors: items1, start, end, style: tmp.avatarHalo };
-      obj15.children = closure_9(tmp2(5952), obj16);
-      tmp30Result10 = closure_9(tmp2(1662).View, obj15);
+      const obj14 = { style: null, children: null };
+      const items8 = [tmp.avatarHalo, animatedStyle];
+      obj14.style = items8;
+      const obj15 = { colors: items1, start, end, style: tmp.avatarHalo };
+      obj14.children = closure_8(tmp2(tmp3[21]), obj15);
+      tmp29Result9 = closure_8(tmp2(tmp3[5]).View, obj14);
     }
-    const items10 = [tmp30Result10, , ];
-    const obj17 = { style: tmp.avatarInner, children: closure_9(tmp6(19623).ConjureAvatar, { size: 28 }) };
-    items10[1] = closure_9(closure_6, obj17);
-    let tmp30Result11 = null;
+    const items9 = [tmp29Result9, , ];
+    const obj16 = { style: tmp.avatarInner, children: closure_8(tmp6(tmp3[25]).ConjureAvatar, { size: 28 }) };
+    items9[1] = closure_8(closure_6, obj16);
+    let tmp29Result10 = null;
     if (tmp7) {
-      const obj18 = { style: tmp.unreadBadge, children: closure_9(tmp6(9017).IndicatorDot, { variant: "primary", size: "sm" }) };
-      tmp30Result11 = closure_9(closure_6, obj18);
+      const obj17 = { style: tmp.unreadBadge, children: closure_8(tmp6(tmp3[26]).IndicatorDot, { variant: "primary", size: "sm" }) };
+      tmp29Result10 = closure_8(closure_6, obj17);
     }
-    items10[2] = tmp30Result11;
-    obj14.children = items10;
-    items8[2] = closure_10(closure_6, obj14);
-    obj7.children = items8;
-    items7[1] = closure_10(closure_11, obj7);
-    let tmp30Result12 = null;
-    if (tmp5) {
-      const obj19 = { IconComponent: tmp6(15141).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: null };
-      const intl5 = tmp6(1114).intl;
-      obj19.accessibilityLabel = intl5.string(tmp2(4499).wiguT0);
-      tmp30Result12 = closure_9(tmp2(19619), obj19);
-      const tmp2Result2 = tmp2(19619);
-    }
-    items7[2] = tmp30Result12;
-    obj5.children = items7;
-    items5[1] = closure_10(tmp2(1662).View, obj5);
-    obj3.children = items5;
-    return closure_10(closure_6, obj3);
+    items9[2] = tmp29Result10;
+    obj13.children = items9;
+    items7[2] = closure_9(closure_6, obj13);
+    obj6.children = items7;
+    items6[1] = closure_9(closure_10, obj6);
+    obj4.children = items6;
+    items4[2] = closure_9(tmp2(tmp3[5]).View, obj4);
+    obj2.children = items4;
+    return closure_9(closure_6, obj2);
   }
-  const tmp2Result = ConjureEditorIconButtonDefault;
+  const tmp2Result = require("ConjureEditorIconButton");
 };

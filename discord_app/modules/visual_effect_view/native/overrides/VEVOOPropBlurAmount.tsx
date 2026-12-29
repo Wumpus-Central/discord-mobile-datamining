@@ -1,7 +1,7 @@
-// === Module 18683: VEVOOPropBlurAmount ===
+// === Module 18697: VEVOOPropBlurAmount ===
 
-// Module 18683 (VEVOOPropBlurAmount)
-import FormSwitch from "FormSwitch" /* 7880 */;
+// Module 18697 (VEVOOPropBlurAmount)
+import FormSwitch from "FormSwitch" /* 7881 */;
 import Form from "Form" /* 8423 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -9,7 +9,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const VEVOOStore = fn(5912);
+const VEVOOStore = fn(5913);
 ({ getVisualEffectViewOverrides: hasOwnProperty, setVisualEffectViewOverides: closure_6 } = VEVOOStore);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -69,7 +69,7 @@ export default noop.memo(function VEVOOPropBlurAmount() {
     }
   };
   const ref = noop.useRef(first);
-  obj.subLabel = jsx(first(18684), { disabled: !tmp3, disabledOpacity: !tmp3, initialValue: noop.useRef(first), onValueChange, accessibilityLabel: "Blur Amount" });
+  obj.subLabel = jsx(first(18698), { disabled: !tmp3, disabledOpacity: !tmp3, initialValue: noop.useRef(first), onValueChange, accessibilityLabel: "Blur Amount" });
   return jsx(Form.FormRow, {
     label: "Blur Amount " + str,
     leadingStyle: tmp.enabledSwitchStyle,

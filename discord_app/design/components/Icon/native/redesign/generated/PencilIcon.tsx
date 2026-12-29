@@ -2,7 +2,7 @@
 
 // Module 10250 (PencilIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8653 from "module_8653" /* 8653 */;
 import noop from "module_19" /* 19 */;
 

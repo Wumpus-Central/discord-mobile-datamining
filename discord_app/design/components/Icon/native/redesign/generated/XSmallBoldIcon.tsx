@@ -1,9 +1,9 @@
-// === Module 12269: XSmallBoldIcon ===
+// === Module 12347: XSmallBoldIcon ===
 
-// Module 12269 (XSmallBoldIcon)
+// Module 12347 (XSmallBoldIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod7881 from "module_7881" /* 7881 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod7882 from "module_7882" /* 7882 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function XSmallBoldIcon(WHITE) {
   }
   const merged = Object.assign(WHITE, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7881, color: INTERACTIVE_ICON_DEFAULT, style: WHITE.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7882, color: INTERACTIVE_ICON_DEFAULT, style: WHITE.style });
 }

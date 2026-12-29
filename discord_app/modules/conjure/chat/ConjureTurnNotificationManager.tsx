@@ -1,21 +1,21 @@
-// === Module 20722: ConjureTurnNotificationManager ===
+// === Module 20745: ConjureTurnNotificationManager ===
 
-// Module 20722 (ConjureTurnNotificationManager)
+// Module 20745 (ConjureTurnNotificationManager)
 import UserSettings from "UserSettings" /* 5226 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
-import conjureProjectMute from "conjureProjectMute" /* 7993 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
+import conjureProjectMute from "conjureProjectMute" /* 7994 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
-import SoundUtils from "SoundUtils" /* 11391 */;
-import conjureMentions from "conjureMentions" /* 19617 */;
+import SoundUtils from "SoundUtils" /* 11390 */;
+import conjureMentions from "conjureMentions" /* 19651 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11366 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11365 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7985 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7986 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 function handleConjureTurnSettled(projectId) {

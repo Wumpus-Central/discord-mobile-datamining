@@ -1,24 +1,24 @@
-// === Module 15373: EmbeddedActivityInstanceEmbed ===
+// === Module 15427: EmbeddedActivityInstanceEmbed ===
 
-// Module 15373 (EmbeddedActivityInstanceEmbed)
+// Module 15427 (EmbeddedActivityInstanceEmbed)
 import util from "util" /* 1114 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13437 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13438 */;
-import getPlayInContext from "getPlayInContext" /* 13439 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13441 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13599 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15356 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15374 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13507 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13508 */;
+import getPlayInContext from "getPlayInContext" /* 13509 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13511 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13668 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15410 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15428 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(13436).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13506).CodedLinkExtendedType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/EmbeddedActivityInstanceEmbed.tsx");
 

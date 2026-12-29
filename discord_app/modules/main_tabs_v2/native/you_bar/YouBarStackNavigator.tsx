@@ -1,10 +1,10 @@
-// === Module 18766: YouBarStackNavigator ===
+// === Module 18780: YouBarStackNavigator ===
 
-// Module 18766 (YouBarStackNavigator)
-import notifications_Notifications from "notifications/Notifications" /* 19317 */;
+// Module 18780 (YouBarStackNavigator)
+import notifications_Notifications from "notifications/Notifications" /* 19340 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 require = fn;
 function getGuildsComponent() {

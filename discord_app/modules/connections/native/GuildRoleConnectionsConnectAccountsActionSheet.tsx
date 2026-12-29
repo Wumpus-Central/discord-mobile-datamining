@@ -1,6 +1,6 @@
-// === Module 12461: GuildRoleConnectionsConnectAccountsActionSheet ===
+// === Module 12537: GuildRoleConnectionsConnectAccountsActionSheet ===
 
-// Module 12461 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12537 (GuildRoleConnectionsConnectAccountsActionSheet)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,37 +10,37 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 7860 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7861 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import BotTagDefault from "BotTag" /* 9498 */;
-import _modDef12463 from "module_12463" /* 12463 */;
-import _modDef12464 from "module_12464" /* 12464 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12465 */;
-import _modDef12468 from "module_12468" /* 12468 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12474 */;
+import _modDef12539 from "module_12539" /* 12539 */;
+import _modDef12540 from "module_12540" /* 12540 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12541 */;
+import _modDef12544 from "module_12544" /* 12544 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12550 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
@@ -374,7 +374,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     }
   }, items3);
   let tmp3 = _slicedToArray(noop.useState(0), 2);
-  roleColor = eligibilityStatesGroups(5916).useToken(nativeDefault.unsafe_rawColors.GREEN_330);
+  roleColor = eligibilityStatesGroups(5917).useToken(nativeDefault.unsafe_rawColors.GREEN_330);
   let obj3 = { children: null };
   const keys = Object.keys(memo1);
   const sorted = keys.sort((arg0, arg1) => {
@@ -429,7 +429,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     if (null != bot) {
       tmp11 = new closure_11(application.bot);
     }
-    const officialApplicationIds = eligibilityStatesGroups(7858).officialApplicationIds;
+    const officialApplicationIds = eligibilityStatesGroups(7859).officialApplicationIds;
     let str;
     if (application != null) {
       str = application.id;
@@ -453,24 +453,24 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp20 = tmp19 <= c8;
     }
     if (tmp3) {
-      const obj3 = { source: _modDef12463, style: closure_5.connectionsChecksGroupCheckmark };
+      const obj3 = { source: _modDef12539, style: closure_5.connectionsChecksGroupCheckmark };
       let tmp22Result = closure_1_29(tmp15(1189).Icon, obj3);
       let tmp24 = closure_1_29;
     } else if (tmp20) {
       const obj4 = { variant: "body-sm/semibold", color: "text-brand", children: null };
       const intl2 = tmp15(1114).intl;
       obj4.children = intl2.string(tmp15(1114).t["5911Lb"]);
-      tmp22Result = closure_1_29(tmp15(5925).Text, obj4);
+      tmp22Result = closure_1_29(tmp15(5926).Text, obj4);
       tmp24 = closure_1_29;
     } else if (tmp8) {
-      const obj5 = { source: _modDef12464, style: closure_5.connectionsChecksGroupCaret };
+      const obj5 = { source: _modDef12540, style: closure_5.connectionsChecksGroupCaret };
       tmp22Result = closure_1_29(tmp15(1189).Icon, obj5);
       tmp24 = closure_1_29;
     } else {
       const obj6 = { variant: "body-md/medium", color: "text-muted", children: null };
       const intl = tmp15(1114).intl;
       obj6.children = intl.string(tmp15(1114).t.cEts68);
-      tmp22Result = closure_1_29(tmp15(5925).Text, obj6);
+      tmp22Result = closure_1_29(tmp15(5926).Text, obj6);
       tmp24 = closure_1_29;
     }
     let type1;
@@ -545,7 +545,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
         const obj11 = { variant: "body-xs/normal", color: "text-overlay-light", children: null };
         const intl4 = tmp15(1114).intl;
         obj11.children = intl4.string(tmp15(1114).t.UB3hKo);
-        obj10.children = tmp24(tmp15(5925).Text, obj11);
+        obj10.children = tmp24(tmp15(5926).Text, obj11);
         tmp24Result5 = tmp24(c8, obj10);
       }
     }
@@ -575,7 +575,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       }
       name = name1;
     }
-    const items2 = [tmp24(eligibilityStatesGroups(5925).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: name }), tmp24Result, ];
+    const items2 = [tmp24(eligibilityStatesGroups(5926).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: name }), tmp24Result, ];
     let tmp24Result8 = null;
     if (null != tmp28) {
       const obj16 = {
@@ -586,7 +586,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
           },
         children: null
       };
-      const obj17 = { source: _modDef12468, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
+      const obj17 = { source: _modDef12544, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
       obj16.children = tmp24(tmp15(1189).Icon, obj17);
       tmp24Result8 = tmp24(c7, obj16);
     }
@@ -697,7 +697,7 @@ function ConnectedUserAccountOptions(account) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, Pressable: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-let Constants = fn(7859);
+let Constants = fn(7860);
 ({ MetadataFields: closure_17, OperatorTypes: closure_18, GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_19, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_20 } = Constants);
 Constants = fn(1071);
 ({ PlatformTypes: closure_21, UserSettingsSections: closure_22, AnalyticEvents: closure_23, MarketingURLs: closure_24, FRIEND_SYNC_PLATFORM_TYPES: closure_25, ACTIVITY_PLATFORM_TYPES: closure_26, Permissions: closure_27, EMPTY_STRING_SNOWFLAKE_ID: closure_28 } = Constants);
@@ -1068,11 +1068,11 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                   prop = closure_1.role_connections_verification_url;
                 }
                 const resolved = Promise.resolve({ default: closure_1_40 });
-                const obj = closure_1(5834);
+                const obj = closure_1(5835);
                 const obj2 = { default: closure_1_40 };
                 const obj4 = { role, guildId, initialAttemptedPlatformType: platformType, initialAttemptedApplicationId: null, overrideUrl: null, onCloseModal: null };
                 let tmp7 = null;
-                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12469).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
+                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12545).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
                 if (null != platformType) {
                   tmp7 = id;
                 }
@@ -1080,7 +1080,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 obj4.overrideUrl = { overrideUrl: prop }.overrideUrl;
                 obj4.onCloseModal = onCloseModal;
                 obj.openLazy(resolved, guildRoleConnectionsConnectAccountsActionSheetKey, obj4);
-                const obj3 = platformType(12469);
+                const obj3 = platformType(12545);
               },
               overrideUrl: null
             };

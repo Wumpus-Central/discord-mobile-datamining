@@ -3,7 +3,7 @@
 // Module 10119 (IntlLink)
 import nativeDefault from "native" /* 575 */;
 import _modDef2077 from "module_2077" /* 2077 */;
-import LinkingDefault from "Linking" /* 6113 */;
+import LinkingDefault from "Linking" /* 6114 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

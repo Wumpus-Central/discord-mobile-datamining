@@ -1,29 +1,29 @@
-// === Module 16389: UserProfileWidgetAddActionSheet ===
+// === Module 16440: UserProfileWidgetAddActionSheet ===
 
-// Module 16389 (UserProfileWidgetAddActionSheet)
+// Module 16440 (UserProfileWidgetAddActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet from "ActionSheet" /* 7876 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
+import ActionSheet from "ActionSheet" /* 7877 */;
 import SegmentedControlState from "SegmentedControlState" /* 9483 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
 import UserWidgetLimits from "UserWidgetLimits" /* 11035 */;
-import Tabs_Tabs from "Tabs/Tabs" /* 11274 */;
-import SegmentedControlPages from "SegmentedControlPages" /* 14068 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 16364 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16369 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16374 */;
-import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 16376 */;
-import useAddProfileWidgetDefault from "useAddProfileWidget" /* 16385 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 16386 */;
-import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 16387 */;
-import useWidgetPickerCategoriesDefault from "useWidgetPickerCategories" /* 16390 */;
+import Tabs_Tabs from "Tabs/Tabs" /* 11273 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 14136 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 16415 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16420 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16425 */;
+import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 16427 */;
+import useAddProfileWidgetDefault from "useAddProfileWidget" /* 16436 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 16437 */;
+import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 16438 */;
+import useWidgetPickerCategoriesDefault from "useWidgetPickerCategories" /* 16441 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -99,7 +99,7 @@ function hideSheet() {
 }
 function ServerWidgetOptionRow(widget) {
   widget = widget.widget;
-  const getOrFetchApplication = widget(7840).useGetOrFetchApplication(widget.applicationId);
+  const getOrFetchApplication = widget(7841).useGetOrFetchApplication(widget.applicationId);
   let str;
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
@@ -108,15 +108,15 @@ function ServerWidgetOptionRow(widget) {
     str = "";
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
-  const obj = widget(7840);
-  obj2.icon = closure_6(widget(7022).TableRow.Icon, { IconComponent: widget(12434).CirclePlusIcon });
+  const obj = widget(7841);
+  obj2.icon = closure_6(widget(7023).TableRow.Icon, { IconComponent: widget(12510).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1114).intl;
   obj2.subLabel = intl.formatToPlainString(_modDef4499.ZZywee, { applicationName: str });
   obj2.onPress = function onPress() {
     return turnOnConjureServerWidgetDefault(widget.applicationId, hideSheet);
   };
-  return closure_6(widget(7022).TableRow, obj2);
+  return closure_6(widget(7023).TableRow, obj2);
 }
 function ServerWidgetsOptionsPage(offers) {
   offers = offers.offers;

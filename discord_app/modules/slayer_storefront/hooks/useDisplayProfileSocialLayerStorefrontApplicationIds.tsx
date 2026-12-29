@@ -5,7 +5,7 @@ import apply from "apply" /* 12 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import noop from "module_19" /* 19 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7922 */;
 
 const require = globalThis.__r;
 

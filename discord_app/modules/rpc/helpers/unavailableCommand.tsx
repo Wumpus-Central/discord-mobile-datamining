@@ -1,8 +1,8 @@
-// === Module 16881: unavailableCommand ===
+// === Module 16929: unavailableCommand ===
 
-// Module 16881 (unavailableCommand)
+// Module 16929 (unavailableCommand)
 import Constants from "Constants" /* 1071 */;
-import RPCErrorDefault from "RPCError" /* 7962 */;
+import RPCErrorDefault from "RPCError" /* 7963 */;
 import size from "module_2" /* 2 */;
 
 const RPCErrors = Constants.RPCErrors;

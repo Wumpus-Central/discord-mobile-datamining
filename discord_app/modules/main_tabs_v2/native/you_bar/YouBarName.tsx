@@ -1,21 +1,21 @@
-// === Module 19207: YouBarName ===
+// === Module 19230: YouBarName ===
 
-// Module 19207 (YouBarName)
+// Module 19230 (YouBarName)
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 9579 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13430 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19208 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13500 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19231 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 require = fn;
 function Username(userId) {
@@ -80,12 +80,12 @@ export default noop.memo(function YouName(username) {
     const obj8 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: null };
     let humanizeStatusResult = gameMentionsAsPlainText;
     if (gameMentionsAsPlainText == null) {
-      humanizeStatusResult = tmp2(5598).humanizeStatus(stateFromStores);
-      const tmp2Result2 = tmp2(5598);
+      humanizeStatusResult = tmp2(5599).humanizeStatus(stateFromStores);
+      const tmp2Result2 = tmp2(5599);
     }
     const obj9 = { children: null };
     obj8.children = humanizeStatusResult;
-    items3[1] = closure_11(tmp2(5925).Text, obj8);
+    items3[1] = closure_11(tmp2(5926).Text, obj8);
     obj9.children = items3;
     tmp9Result = closure_12(closure_13, obj9);
   }

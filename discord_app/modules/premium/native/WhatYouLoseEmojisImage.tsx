@@ -1,8 +1,8 @@
 // === Module 10532: WhatYouLoseEmojisImage ===
 
 // Module 10532 (WhatYouLoseEmojisImage)
-import FastImageDefault from "FastImage" /* 6121 */;
-import assetHelpers from "assetHelpers" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef10533 from "module_10533" /* 10533 */;
 import _modDef10534 from "module_10534" /* 10534 */;
 import noop from "module_19" /* 19 */;

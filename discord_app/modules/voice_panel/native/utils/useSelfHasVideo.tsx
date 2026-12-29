@@ -1,7 +1,7 @@
-// === Module 20483: useSelfHasVideo ===
+// === Module 20506: useSelfHasVideo ===
 
-// Module 20483 (useSelfHasVideo)
-import participantHasVideo from "participantHasVideo" /* 12124 */;
+// Module 20506 (useSelfHasVideo)
+import participantHasVideo from "participantHasVideo" /* 12123 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

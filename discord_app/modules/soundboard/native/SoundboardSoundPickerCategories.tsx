@@ -1,21 +1,21 @@
-// === Module 19310: SoundboardSoundPickerCategories ===
+// === Module 19333: SoundboardSoundPickerCategories ===
 
-// Module 19310 (SoundboardSoundPickerCategories)
+// Module 19333 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import ClockIcon from "ClockIcon" /* 6143 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import SoundboardTypes from "SoundboardTypes" /* 6912 */;
-import LockIcon from "LockIcon" /* 6985 */;
-import Pressables from "Pressables" /* 7031 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import ClockIcon from "ClockIcon" /* 6144 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import SoundboardTypes from "SoundboardTypes" /* 6913 */;
+import LockIcon from "LockIcon" /* 6986 */;
+import Pressables from "Pressables" /* 7032 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import IndicatorDot from "IndicatorDot" /* 9017 */;
 import ClipViewDefault from "ClipView" /* 9034 */;
 import TrophyIcon from "TrophyIcon" /* 9648 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10294 */;
-import _modDef11668 from "module_11668" /* 11668 */;
-import _modDef19308 from "module_19308" /* 19308 */;
+import _modDef11667 from "module_11667" /* 11667 */;
+import _modDef19331 from "module_19331" /* 19331 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -50,7 +50,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     stringResult = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11668;
+    tmp5 = _modDef11667;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -63,13 +63,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef19308;
+    tmp5 = _modDef19331;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     stringResult = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef19308;
+    tmp5 = _modDef19331;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {

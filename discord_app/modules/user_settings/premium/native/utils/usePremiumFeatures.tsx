@@ -5,7 +5,7 @@ import util from "util" /* 1114 */;
 import user from "user" /* 1405 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import _modDef3911 from "module_3911" /* 3911 */;
-import FriendsIcon from "FriendsIcon" /* 6119 */;
+import FriendsIcon from "FriendsIcon" /* 6120 */;
 import ScreenStreamIcon from "ScreenStreamIcon" /* 8099 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import ReactionIcon from "ReactionIcon" /* 9725 */;

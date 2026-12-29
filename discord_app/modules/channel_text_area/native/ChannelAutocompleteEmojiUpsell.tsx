@@ -1,9 +1,9 @@
-// === Module 13811: ChannelAutocompleteEmojiUpsell ===
+// === Module 13879: ChannelAutocompleteEmojiUpsell ===
 
-// Module 13811 (ChannelAutocompleteEmojiUpsell)
+// Module 13879 (ChannelAutocompleteEmojiUpsell)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

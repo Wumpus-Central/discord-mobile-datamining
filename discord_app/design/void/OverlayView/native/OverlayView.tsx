@@ -1,7 +1,7 @@
-// === Module 5852: OverlayView ===
+// === Module 5853: OverlayView ===
 
-// Module 5852 (OverlayView)
-import _modDef5902 from "module_5902" /* 5902 */;
+// Module 5853 (OverlayView)
+import _modDef5903 from "module_5903" /* 5903 */;
 import noop from "module_19" /* 19 */;
 
 get_ActivityIndicator = fn(17);
@@ -11,11 +11,11 @@ const jsx = fn(21).jsx;
 let PlatformUtils = fn(1383);
 let FullWindowOverlay = View;
 if (PlatformUtils.isIOS()) {
-  FullWindowOverlay = fn(5853).FullWindowOverlay;
+  FullWindowOverlay = fn(5854).FullWindowOverlay;
 }
 PlatformUtils = fn(1383);
 if (PlatformUtils.isIOS()) {
-  View = _modDef5902;
+  View = _modDef5903;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/OverlayView/native/OverlayView.tsx");

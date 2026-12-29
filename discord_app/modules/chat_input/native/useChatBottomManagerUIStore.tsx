@@ -2,7 +2,7 @@
 
 // Module 10141 (useChatBottomManagerUIStore)
 import Storage3 from "Storage" /* 510 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

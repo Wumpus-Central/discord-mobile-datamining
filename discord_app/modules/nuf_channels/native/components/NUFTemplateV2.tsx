@@ -1,8 +1,8 @@
 // === Module 9331: NUFTemplateV2 ===
 
 // Module 9331 (NUFTemplateV2)
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

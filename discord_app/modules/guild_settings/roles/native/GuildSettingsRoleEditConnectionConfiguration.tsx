@@ -1,20 +1,20 @@
-// === Module 21126: GuildSettingsRoleEditConnectionConfiguration ===
+// === Module 21148: GuildSettingsRoleEditConnectionConfiguration ===
 
-// Module 21126 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 21148 (GuildSettingsRoleEditConnectionConfiguration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import TableRow from "TableRow" /* 7022 */;
-import Pressables from "Pressables" /* 7031 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12462 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 21127 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import TableRow from "TableRow" /* 7023 */;
+import Pressables from "Pressables" /* 7032 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12538 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 21149 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -132,7 +132,7 @@ function BooleanConfigRule(metadataField) {
     }
     _slicedToArray(tmp, num);
   };
-  return closure_12(metadataField(7879).TableSwitchRow, obj, metadataField);
+  return closure_12(metadataField(7880).TableSwitchRow, obj, metadataField);
 }
 function NumericalConfigRule(existingPendingConfiguration) {
   ({ fieldText, fieldTextHook, metadataField } = existingPendingConfiguration);
@@ -175,7 +175,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(21127).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(21149).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -183,9 +183,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(21127);
-  const tmpResult = metadataField(21127);
-  str1 = metadataField(21127).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(21149);
+  const tmpResult = metadataField(21149);
+  str1 = metadataField(21149).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -261,7 +261,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       obj5.children = onInputValueChange(metadataField(1189).TextInput, obj6, metadataField);
       let items1 = [onInputValueChange(map, obj5, "_numericalInputContainer"), ];
       const obj7 = { variant: "body-md/semibold", style: map.appNumericalInputText, children: fieldText };
-      items1[1] = onInputValueChange(metadataField(5925).Text, obj7);
+      items1[1] = onInputValueChange(metadataField(5926).Text, obj7);
       obj4.children = items1;
       tmp21Result = closure_13(tmp22, obj4);
     }
@@ -297,9 +297,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
           _slicedToArray(tmp3, num);
         }
     };
-    return onInputValueChange(metadataField(7879).TableSwitchRow, obj8, metadataField);
+    return onInputValueChange(metadataField(7880).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(21127).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(21149).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);
@@ -523,7 +523,7 @@ function ApplicationMetadataRules(arg0) {
 }
 const View = fn(17).View;
 const PlatformTypes = fn(1071).PlatformTypes;
-const Constants = fn(7859);
+const Constants = fn(7860);
 ({ MetadataFields: metroImportDefault, OperatorTypes: closure_8, MetadataItemTypes: closure_9, GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_10, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);

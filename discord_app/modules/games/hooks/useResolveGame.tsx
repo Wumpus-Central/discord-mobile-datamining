@@ -1,7 +1,7 @@
 // === Module 9604: useResolveGame ===
 
 // Module 9604 (useResolveGame)
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;
 import useGame from "useGame" /* 9576 */;
 import noop from "module_19" /* 19 */;
 

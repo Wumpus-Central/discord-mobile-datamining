@@ -2,7 +2,7 @@
 
 // Module 10344 (BoostGemIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10345 from "module_10345" /* 10345 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 6869: useCustomKeyboardHeight ===
+// === Module 6870: useCustomKeyboardHeight ===
 
-// Module 6869 (useCustomKeyboardHeight)
+// Module 6870 (useCustomKeyboardHeight)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
 import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1507 */;
 import size from "module_2" /* 2 */;

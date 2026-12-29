@@ -1,9 +1,9 @@
-// === Module 20444: BlurVisualEffectView ===
+// === Module 20468: BlurVisualEffectView ===
 
-// Module 20444 (BlurVisualEffectView)
+// Module 20468 (BlurVisualEffectView)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
-import useToken from "useToken" /* 5916 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
+import useToken from "useToken" /* 5917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

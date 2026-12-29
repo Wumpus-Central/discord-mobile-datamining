@@ -1,6 +1,6 @@
-// === Module 13951: useGuildPowerupNewPerkMarketingVersion ===
+// === Module 14019: useGuildPowerupNewPerkMarketingVersion ===
 
-// Module 13951 (useGuildPowerupNewPerkMarketingVersion)
+// Module 14019 (useGuildPowerupNewPerkMarketingVersion)
 import Powerups from "Powerups" /* 8620 */;
 import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9451 */;
 import noop from "module_19" /* 19 */;

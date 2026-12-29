@@ -3,8 +3,8 @@
 // Module 8826 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import _modDef6123 from "module_6123" /* 6123 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import _modDef6124 from "module_6124" /* 6124 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8830 */;
 import _modDef8836 from "module_8836" /* 8836 */;
@@ -65,7 +65,7 @@ export function createGiftIntentEmbed(message, theme) {
         obj9.giftIntentType = giftIntentType;
         ({ headerTextColor: obj4.headerTextColor, subHeaderTextColor: obj4.subHeaderTextColor, backgroundColor: obj4.backgroundColor, borderColor: obj4.borderColor } = closure_6(theme));
         const tmp6 = closure_6(theme);
-        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6123);
+        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6124);
         const intl3 = util.intl;
         obj9.primaryCtaLabel = intl3.string(util.t.ilhtIa);
         obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8836);

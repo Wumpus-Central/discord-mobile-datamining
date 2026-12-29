@@ -1,9 +1,9 @@
-// === Module 20766: ForumManager ===
+// === Module 20789: ForumManager ===
 
-// Module 20766 (ForumManager)
-import ForumPostDataLoader from "ForumPostDataLoader" /* 12027 */;
+// Module 20789 (ForumManager)
+import ForumPostDataLoader from "ForumPostDataLoader" /* 12026 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 const isStaticChannelRoute = fn(5256).isStaticChannelRoute;

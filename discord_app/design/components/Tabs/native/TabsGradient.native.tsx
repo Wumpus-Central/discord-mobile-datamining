@@ -1,9 +1,9 @@
-// === Module 14259: TabsGradient ===
+// === Module 14327: TabsGradient ===
 
-// Module 14259 (TabsGradient)
+// Module 14327 (TabsGradient)
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
 
 const module_1662 = _mod1662;

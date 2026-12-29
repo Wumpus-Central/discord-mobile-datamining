@@ -1,6 +1,6 @@
-// === Module 16298: useTrackUserProfileActivityView ===
+// === Module 16348: useTrackUserProfileActivityView ===
 
-// Module 16298 (useTrackUserProfileActivityView)
+// Module 16348 (useTrackUserProfileActivityView)
 import _slicedToArray from "module_32" /* 32 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9004 */;
 

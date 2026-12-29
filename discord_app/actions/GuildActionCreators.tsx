@@ -1,28 +1,28 @@
-// === Module 6800: GuildActionCreators ===
+// === Module 6801: GuildActionCreators ===
 
-// Module 6800 (GuildActionCreators)
+// Module 6801 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import AgeGateUtils from "AgeGateUtils" /* 6068 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import AgeGateUtils from "AgeGateUtils" /* 6069 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
 import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8206 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15514 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15583 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15566 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15635 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BulkBanStore from "BulkBanStore" /* 6801 */;
+import BulkBanStore from "BulkBanStore" /* 6802 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6263 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6264 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,7 @@ let closure_26 = async function _joinGuild(arg0) {
           closure_131_11 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -209,7 +209,7 @@ let closure_26 = async function _joinGuild(arg0) {
                 obj2.title = intl.string(closure_1_0(1114).t.ZZlox4);
                 const intl2 = closure_1_0(1114).intl;
                 obj2.body = intl2.string(closure_1_0(1114).t.ZUEGFn);
-                closure_1_1(5832).show(obj2);
+                closure_1_1(5833).show(obj2);
               })();
               const obj17 = { cause: closure_131_12 };
               const joinGuildRefusedError3 = new closure_132_0(closure_132_3[16]).JoinGuildRefusedError(obj17);

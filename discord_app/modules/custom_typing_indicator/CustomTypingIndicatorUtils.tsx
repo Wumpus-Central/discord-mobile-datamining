@@ -1,6 +1,6 @@
-// === Module 13463: CustomTypingIndicatorUtils ===
+// === Module 13533: CustomTypingIndicatorUtils ===
 
-// Module 13463 (CustomTypingIndicatorUtils)
+// Module 13533 (CustomTypingIndicatorUtils)
 import initialize from "initialize" /* 504 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
@@ -8,12 +8,12 @@ import user2 from "user" /* 1405 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1414 */;
 import _modDef4501 from "module_4501" /* 4501 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import EmojiPackStore from "EmojiPackStore" /* 5349 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;

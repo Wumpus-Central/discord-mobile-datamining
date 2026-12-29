@@ -1,12 +1,12 @@
-// === Module 12572: ChannelPinActionCreators ===
+// === Module 12648: ChannelPinActionCreators ===
 
-// Module 12572 (ChannelPinActionCreators)
+// Module 12648 (ChannelPinActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelPinsStore from "ChannelPinsStore" /* 12573 */;
+import ChannelPinsStore from "ChannelPinsStore" /* 12649 */;
 
 const require = fn;
-const FetchState = fn(12573).FetchState;
+const FetchState = fn(12649).FetchState;
 const Constants = fn(1071);
 ({ AbortCodes: closure_6, Endpoints: metroImportDefault, MAX_PINS_PER_CHANNEL: closure_8 } = Constants);
 let obj = {
@@ -57,7 +57,7 @@ let obj = {
             const HTTP = tmp3(1289).HTTP;
             const obj6 = { url: closure_1_7.PIN(closure_128_0, closure_129_1), rejectWithError: true };
             HTTP.put(obj6).catch((error) => {
-              const aPIError = new _private(6078).APIError(error);
+              const aPIError = new _private(6079).APIError(error);
               const code = aPIError.code;
               const intl = _private(1114).intl;
               const intl2 = _private(1114).intl;
@@ -119,8 +119,8 @@ let obj = {
               const obj2 = { title: stringResult3, body: stringResult1, confirmText: null };
               const intl17 = _private(1114).intl;
               obj2.confirmText = intl17.string(_private(1114).t.BddRzS);
-              channelName(5832).show(obj2);
-              const obj4 = channelName(5832);
+              channelName(5833).show(obj2);
+              const obj4 = channelName(5833);
             });
             c3 = 3;
             return { value: "JSON", done: null };
@@ -187,7 +187,7 @@ let obj = {
               obj2.cancelText = intl4.string(closure_0(1114).t["ETE/oC"]);
               unpinMessage = unpinMessage.unpinMessage;
               obj2.onConfirm = unpinMessage.bind(unpinMessage, closure_1_0, closure_1_1);
-              return closure_1(5832).show(obj2);
+              return closure_1(5833).show(obj2);
             });
             c3 = 3;
             return { value: "JSON", done: null };

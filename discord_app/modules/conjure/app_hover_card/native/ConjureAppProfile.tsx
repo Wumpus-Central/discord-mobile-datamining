@@ -1,13 +1,13 @@
-// === Module 12840: ConjureAppProfile ===
+// === Module 12916: ConjureAppProfile ===
 
-// Module 12840 (ConjureAppProfile)
+// Module 12916 (ConjureAppProfile)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12252 */;
-import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12841 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12330 */;
+import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -37,7 +37,7 @@ export default function ConjureAppProfile(arg0) {
   if (hasFullDescription === undefined) {
     hasFullDescription = false;
   }
-  ({ actions, footer } = arg0);
+  ({ originalCreator, actions, footer } = arg0);
   const tmp = closure_7();
   let str2;
   if (application.description != null) {
@@ -72,7 +72,7 @@ export default function ConjureAppProfile(arg0) {
   const obj9 = { style: tmp.nameRow, children: null };
   const items4 = [React4(Text_Text.Heading, { variant: "heading-lg/medium", color: "text-strong", lineClamp: 1, style: tmp.name, children: application.name }), React4(ConjureSharedProjectTypeTagsDefault, { types })];
   obj9.children = items4;
-  const items5 = [hasOwnProperty(View, obj9), ];
+  const items5 = [hasOwnProperty(View, obj9), , ];
   let tmp10Result = null;
   if ("" !== str2) {
     const obj11 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 3, children: str2 };
@@ -80,6 +80,7 @@ export default function ConjureAppProfile(arg0) {
   }
   const obj12 = { children: null };
   items5[1] = tmp10Result;
+  items5[2] = originalCreator;
   obj8.children = items5;
   items3[1] = hasOwnProperty(Stack_Stack.Stack, obj8);
   items3[2] = actions;

@@ -22,11 +22,11 @@ export default noop.memo(function InstantInviteShareApps(onItemPressed) {
   onItemPressed = onItemPressed.onItemPressed;
   dependencyMap = undefined;
   const tmp = closure_10();
-  closure_1 = onItemPressed(5946).useFontScale();
-  let obj = onItemPressed(5946);
+  closure_1 = onItemPressed(5947).useFontScale();
+  let obj = onItemPressed(5947);
   [arr, c2] = noop.useState(closure_8);
   const tmp2 = _slicedToArray(noop.useState(closure_8), 2);
-  gesture = onItemPressed(7189).useNativeGesture({ disallowInterruption: true });
+  gesture = onItemPressed(7190).useNativeGesture({ disallowInterruption: true });
   const effect = noop.useEffect(() => {
     Promise.all(metroImportDefault.map((isAvailable) => isAvailable.isAvailable)).then((arr) => {
       items = [];
@@ -143,5 +143,5 @@ export default noop.memo(function InstantInviteShareApps(onItemPressed) {
     obj.children = tmpResult;
     return <closure_1_5 key={type.type} style={{ maxWidth: 76 * closure_1 }}>{null}</closure_1_5>;
   })}</closure_6>;
-  return jsx(onItemPressed(7189).GestureDetector, { gesture, children });
+  return jsx(onItemPressed(7190).GestureDetector, { gesture, children });
 });

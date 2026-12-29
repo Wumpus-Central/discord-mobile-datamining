@@ -1,15 +1,15 @@
-// === Module 16438: AddToWishlistGrid ===
+// === Module 16489: AddToWishlistGrid ===
 
-// Module 16438 (AddToWishlistGrid)
-import WishlistAnalyticsContext from "WishlistAnalyticsContext" /* 16437 */;
-import AddToWishlistItemCardDefault from "AddToWishlistItemCard" /* 16439 */;
+// Module 16489 (AddToWishlistGrid)
+import WishlistAnalyticsContext from "WishlistAnalyticsContext" /* 16488 */;
+import AddToWishlistItemCardDefault from "AddToWishlistItemCard" /* 16490 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let closure_5 = createStyles.createStyles({ itemsContainer: { flexDirection: "row", flexWrap: "wrap", gap: fn(7887).WISHLIST_SUGGESTION_CARD_GAP, justifyContent: "flex-start" } });
+let closure_5 = createStyles.createStyles({ itemsContainer: { flexDirection: "row", flexWrap: "wrap", gap: fn(7888).WISHLIST_SUGGESTION_CARD_GAP, justifyContent: "flex-start" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/wishlists/native/AddToWishlistGrid.tsx");
 

@@ -1,7 +1,7 @@
-// === Module 17765: QuestDockBlurredContentBackground ===
+// === Module 17779: QuestDockBlurredContentBackground ===
 
-// Module 17765 (QuestDockBlurredContentBackground)
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5910 */;
+// Module 17779 (QuestDockBlurredContentBackground)
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5911 */;
 import noop from "module_19" /* 19 */;
 
 const StyleSheet = fn(17).StyleSheet;

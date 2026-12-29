@@ -1,19 +1,19 @@
-// === Module 21400: NativeExperimentBridgeManager ===
+// === Module 21422: NativeExperimentBridgeManager ===
 
-// Module 21400 (NativeExperimentBridgeManager)
+// Module 21422 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
 import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10035 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 12083 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21401 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 12082 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21423 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 function syncYYTextReplacementExperiment() {

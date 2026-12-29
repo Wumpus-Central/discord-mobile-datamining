@@ -1,8 +1,8 @@
-// === Module 15203: MediaModalOverlayAltText ===
+// === Module 15257: MediaModalOverlayAltText ===
 
-// Module 15203 (MediaModalOverlayAltText)
+// Module 15257 (MediaModalOverlayAltText)
 import nativeDefault from "native" /* 575 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12372 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12448 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -39,8 +39,8 @@ export default noop.memo(function MediaModalOverlayAltTextButton(description) {
       const obj2 = { variant: "body-xs/semibold", color: "text-overlay-light", children: null };
       const intl = tmp3(1114).intl;
       obj2.children = intl.string(tmp3(1114).t.Q5VqrN);
-      obj.children = jsx(tmp3(5925).Text, { variant: "body-xs/semibold", color: "text-overlay-light", children: null });
-      tmp4 = jsx(tmp3(7031).PressableOpacity, {
+      obj.children = jsx(tmp3(5926).Text, { variant: "body-xs/semibold", color: "text-overlay-light", children: null });
+      tmp4 = jsx(tmp3(7032).PressableOpacity, {
         style: tmp2.container,
         onPress() {
               if (str == null) {

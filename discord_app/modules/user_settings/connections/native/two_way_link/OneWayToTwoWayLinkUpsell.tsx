@@ -1,10 +1,10 @@
-// === Module 17479: OneWayToTwoWayLinkUpsell ===
+// === Module 17527: OneWayToTwoWayLinkUpsell ===
 
-// Module 17479 (OneWayToTwoWayLinkUpsell)
+// Module 17527 (OneWayToTwoWayLinkUpsell)
 import nativeDefault from "native" /* 575 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11907 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 
 const require = fn;
 function OneWayToTwoWayNewTag(markAsDismissed) {
@@ -53,17 +53,17 @@ export function OneWayToTwoWayLinkUpsell(newIndicatorDismissibleContent) {
   };
   items = [newIndicatorDismissibleContent];
   obj4.contentTypes = items;
-  const items1 = [closure_6(SelectedDismissibleContentDefault, obj4), closure_6(newIndicatorDismissibleContent(5925).Text, { style: tmp.title, variant: "body-md/semibold", children: title })];
+  const items1 = [closure_6(SelectedDismissibleContentDefault, obj4), closure_6(newIndicatorDismissibleContent(5926).Text, { style: tmp.title, variant: "body-md/semibold", children: title })];
   obj3.children = items1;
   const items2 = [closure_7(View, obj3), img];
   obj2.children = items2;
-  const items3 = [closure_7(View, obj2), closure_6(newIndicatorDismissibleContent(5925).Text, { style: tmp.body, variant: "body-sm/medium", children: body }), ];
+  const items3 = [closure_7(View, obj2), closure_6(newIndicatorDismissibleContent(5926).Text, { style: tmp.body, variant: "body-sm/medium", children: body }), ];
   const obj7 = { style: tmp.reconnectButton, children: null };
   const obj8 = { text: null, onPress: null };
   const intl = newIndicatorDismissibleContent(1114).intl;
   obj8.text = intl.string(newIndicatorDismissibleContent(1114).t.vD60Pv);
   obj8.onPress = onPress;
-  obj7.children = closure_6(newIndicatorDismissibleContent(5939).Button, obj8);
+  obj7.children = closure_6(newIndicatorDismissibleContent(5940).Button, obj8);
   items3[2] = closure_6(View, obj7);
   obj.children = items3;
   return closure_7(View, obj);

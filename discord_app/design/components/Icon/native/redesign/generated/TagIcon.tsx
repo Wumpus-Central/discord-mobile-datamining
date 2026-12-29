@@ -2,7 +2,7 @@
 
 // Module 9066 (TagIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9067 from "module_9067" /* 9067 */;
 import noop from "module_19" /* 19 */;
 

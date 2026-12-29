@@ -1,6 +1,6 @@
-// === Module 17424: useFamilyCenterActivities ===
+// === Module 17472: useFamilyCenterActivities ===
 
-// Module 17424 (useFamilyCenterActivities)
+// Module 17472 (useFamilyCenterActivities)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 
@@ -44,8 +44,8 @@ export function useFormattedTotalForDisplayType(displayType) {
     if (null != totalSpendAmount) {
       result = num;
       if (null != totalSpendCurrency) {
-        result = tmp(6193).shortenAndFormatPrice(totalSpendAmount, totalSpendCurrency);
-        const tmpResult3 = tmp(6193);
+        result = tmp(6194).shortenAndFormatPrice(totalSpendAmount, totalSpendCurrency);
+        const tmpResult3 = tmp(6194);
       }
     }
     return result;
@@ -53,8 +53,8 @@ export function useFormattedTotalForDisplayType(displayType) {
     const totalGiftValue = FamilyCenterStore.getTotalGiftValue();
     let result1 = num;
     if (null != totalGiftValue) {
-      result1 = tmp(6193).shortenAndFormatPrice(totalGiftValue.amount, totalGiftValue.currency);
-      const tmpResult4 = tmp(6193);
+      result1 = tmp(6194).shortenAndFormatPrice(totalGiftValue.amount, totalGiftValue.currency);
+      const tmpResult4 = tmp(6194);
     }
     return result1;
   } else {

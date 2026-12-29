@@ -1,12 +1,12 @@
-// === Module 15289: useOrbCheckoutOrder ===
+// === Module 15343: useOrbCheckoutOrder ===
 
-// Module 15289 (useOrbCheckoutOrder)
+// Module 15343 (useOrbCheckoutOrder)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ItemPurchaseType = fn(6151).ItemPurchaseType;
+const ItemPurchaseType = fn(6152).ItemPurchaseType;
 const PaymentGateways = fn(1082).PaymentGateways;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/checkout/native/useOrbCheckoutOrder.tsx");
@@ -70,7 +70,7 @@ export function useOrbCheckoutOrder(skuId) {
               obj4.paymentGateway = constants2.VIRTUAL_CURRENCY;
               c4 = 3;
               c5 = 1;
-              const obj8 = { value: skuId(6200).createOrder(obj4), done: false };
+              const obj8 = { value: skuId(6201).createOrder(obj4), done: false };
               return obj8;
             }
           } else if (1 === tmp8) {
@@ -81,10 +81,10 @@ export function useOrbCheckoutOrder(skuId) {
             c3 = 1;
             closure_128_1 = tmp66;
             if (obj5.isExpectedHttpClientError(closure_128_1)) {
-              if (closure_128_1 instanceof closure_2_1(6080)) {
+              if (closure_128_1 instanceof closure_2_1(6081)) {
                 let tmp56 = closure_128_1;
               } else {
-                tmp56 = new closure_2_1(6080)(closure_128_1);
+                tmp56 = new closure_2_1(6081)(closure_128_1);
               }
               c3(tmp56);
             } else {

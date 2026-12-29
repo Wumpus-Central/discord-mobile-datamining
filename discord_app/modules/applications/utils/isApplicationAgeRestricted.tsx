@@ -1,7 +1,7 @@
 // === Module 11217: isApplicationAgeRestricted ===
 
 // Module 11217 (isApplicationAgeRestricted)
-import utils from "utils" /* 7002 */;
+import utils from "utils" /* 7003 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;

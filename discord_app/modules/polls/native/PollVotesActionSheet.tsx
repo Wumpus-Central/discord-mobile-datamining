@@ -1,29 +1,29 @@
-// === Module 12584: PollVotesActionSheet ===
+// === Module 12660: PollVotesActionSheet ===
 
-// Module 12584 (PollVotesActionSheet)
+// Module 12660 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import PollsUtils from "PollsUtils" /* 8630 */;
 import PollTextUtils from "PollTextUtils" /* 8742 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12585 */;
-import _modDef12592 from "module_12592" /* 12592 */;
-import _modDef12593 from "module_12593" /* 12593 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12661 */;
+import _modDef12668 from "module_12668" /* 12668 */;
+import _modDef12669 from "module_12669" /* 12669 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -386,7 +386,7 @@ function VotersList(channelId) {
   PollVotesActionSheetTsx1.__workletHash = 11579760846087;
   PollVotesActionSheetTsx1.__initData = tmp11;
   const animatedStyle = require("module_1662").useAnimatedStyle(PollVotesActionSheetTsx1);
-  const obj6 = { style: animatedStyle, children: closure_13(require("module_7792").BottomSheetFlashList, { contentContainerStyle: tmp.list, data: reactors, renderItem: callback, onScroll: reactorsOnScrollNative }) };
+  const obj6 = { style: animatedStyle, children: closure_13(require("module_7793").BottomSheetFlashList, { contentContainerStyle: tmp.list, data: reactors, renderItem: callback, onScroll: reactorsOnScrollNative }) };
   return closure_13(tmp2(analyticsLocations[33]).View, obj6);
 }
 function NoResults() {
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12592;
+    let tmp2Result = _modDef12668;
   } else {
-    tmp2Result = _modDef12593;
+    tmp2Result = _modDef12669;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];

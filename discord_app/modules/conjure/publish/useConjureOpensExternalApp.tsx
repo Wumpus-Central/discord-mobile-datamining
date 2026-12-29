@@ -1,7 +1,7 @@
-// === Module 14323: useConjureOpensExternalApp ===
+// === Module 14387: useConjureOpensExternalApp ===
 
-// Module 14323 (useConjureOpensExternalApp)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+// Module 14387 (useConjureOpensExternalApp)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 

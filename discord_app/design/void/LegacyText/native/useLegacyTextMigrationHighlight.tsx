@@ -2,7 +2,7 @@
 
 // Module 8441 (useLegacyTextMigrationHighlight)
 import nativeDefault from "native" /* 575 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 
 const require = fn;
 const createStyles = fn(5398);

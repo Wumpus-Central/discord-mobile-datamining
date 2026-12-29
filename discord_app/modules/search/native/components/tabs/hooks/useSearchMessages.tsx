@@ -1,9 +1,9 @@
-// === Module 20035: useSearchMessages ===
+// === Module 20060: useSearchMessages ===
 
-// Module 20035 (useSearchMessages)
-import SearchUtils from "SearchUtils" /* 12401 */;
+// Module 20060 (useSearchMessages)
+import SearchUtils from "SearchUtils" /* 12477 */;
 import SearchMessageStore from "SearchMessageStore" /* 8482 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 
 const require = globalThis.__r;
 

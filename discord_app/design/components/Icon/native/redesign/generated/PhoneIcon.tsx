@@ -1,9 +1,9 @@
-// === Module 13090: PhoneIcon ===
+// === Module 13162: PhoneIcon ===
 
-// Module 13090 (PhoneIcon)
+// Module 13162 (PhoneIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod13091 from "module_13091" /* 13091 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod13163 from "module_13163" /* 13163 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PhoneIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13091, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13163, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

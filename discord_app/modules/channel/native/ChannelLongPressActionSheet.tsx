@@ -7,20 +7,20 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7780 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import ActionSheetRow from "ActionSheetRow" /* 7878 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7781 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
+import ActionSheetRow from "ActionSheetRow" /* 7879 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
 import ReportModals from "ReportModals" /* 8495 */;
@@ -31,23 +31,23 @@ import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSh
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
 import openFavoritesGuildMoveToCategoryActionSheetDefault from "openFavoritesGuildMoveToCategoryActionSheet" /* 11001 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11022 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11270 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11342 */;
-import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 11343 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11346 */;
-import markChannelUnreadDefault from "markChannelUnread" /* 11351 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11357 */;
-import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 11358 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 14281 */;
-import openAppChannelToChatDefault from "openAppChannelToChat" /* 14282 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14284 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14319 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11341 */;
+import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 11342 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11345 */;
+import markChannelUnreadDefault from "markChannelUnread" /* 11350 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11356 */;
+import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 11357 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 14349 */;
+import openAppChannelToChatDefault from "openAppChannelToChat" /* 14350 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14351 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6097 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6098 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -57,7 +57,7 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -883,7 +883,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj44.IconComponent = tmp5(tmp2[76]).ChatIcon;
             obj44.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11359, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11358, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj44);
@@ -1086,10 +1086,10 @@ function ChannelLongPressActionSheetConnected(channel) {
                 if (onPress.isDestructive) {
                   str = "danger";
                 }
-                return closure_1_35(channel(7878).ActionSheetRow, {
+                return closure_1_35(channel(7879).ActionSheetRow, {
                   variant: str,
                   label,
-                  icon: closure_1_35(channel(7878).ActionSheetRow.Icon, { IconComponent, style: iconStyle, disableColor }),
+                  icon: closure_1_35(channel(7879).ActionSheetRow.Icon, { IconComponent, style: iconStyle, disableColor }),
                   trailing,
                   onPress() {
                     if (onPress != null) {

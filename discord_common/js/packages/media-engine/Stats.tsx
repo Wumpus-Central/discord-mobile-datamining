@@ -1,6 +1,6 @@
-// === Module 5634: Stats ===
+// === Module 5635: Stats ===
 
-// Module 5634 (Stats)
+// Module 5635 (Stats)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/Stats.tsx");

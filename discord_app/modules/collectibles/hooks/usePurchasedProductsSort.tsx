@@ -1,6 +1,6 @@
-// === Module 17629: usePurchasedProductsSort ===
+// === Module 17677: usePurchasedProductsSort ===
 
-// Module 17629 (usePurchasedProductsSort)
+// Module 17677 (usePurchasedProductsSort)
 import _mod19 from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8541 */;
 import size from "module_2" /* 2 */;

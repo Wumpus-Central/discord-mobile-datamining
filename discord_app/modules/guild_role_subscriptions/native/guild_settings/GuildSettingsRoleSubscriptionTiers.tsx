@@ -1,17 +1,17 @@
-// === Module 21318: GuildSettingsRoleSubscriptionTiers ===
+// === Module 21340: GuildSettingsRoleSubscriptionTiers ===
 
-// Module 21318 (GuildSettingsRoleSubscriptionTiers)
+// Module 21340 (GuildSettingsRoleSubscriptionTiers)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17856 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21317 */;
-import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 21321 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21322 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17870 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21339 */;
+import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 21343 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21344 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
@@ -113,7 +113,7 @@ function EditListingButton(editStateId) {
     items2[1] = tierPriceWithoutBadge;
     obj7.style = items2;
     obj7.children = "";
-    items1[3] = closure_15(tmp2(5925).Text, obj7);
+    items1[3] = closure_15(tmp2(5926).Text, obj7);
     obj6.children = items1;
     obj5.subLabel = closure_16(closure_7, obj6);
     if (null != first1) {
@@ -122,25 +122,25 @@ function EditListingButton(editStateId) {
       obj8.source = obj9;
       let tmp11Result6 = closure_15(FastImageDefault, obj8);
     } else {
-      const obj10 = { IconComponent: tmp2(11964).TagsIcon };
-      tmp11Result6 = closure_15(tmp2(7022).TableRow.Icon, obj10);
+      const obj10 = { IconComponent: tmp2(11963).TagsIcon };
+      tmp11Result6 = closure_15(tmp2(7023).TableRow.Icon, obj10);
     }
     obj5.icon = tmp11Result6;
     obj5.onPress = editStateId.onPress;
     obj5.onLongPress = function onLongPress() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21319, dependencyMap.paths), "TierArchiveOrDelete", { editStateId, guildId, groupListingId });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(21341, dependencyMap.paths), "TierArchiveOrDelete", { editStateId, guildId, groupListingId });
     };
-    return closure_15(tmp2(7022).TableRow, obj5);
+    return closure_15(tmp2(7023).TableRow, obj5);
   } else if (null != first2) {
     const intl = tmp2(1114).intl;
-    const obj11 = { price: tmp2(6193).formatPrice(first, first2.currency), interval: null };
-    const tmp2Result = tmp2(6193);
-    obj11.interval = tmp2(17860).formatPlanInterval(first2);
+    const obj11 = { price: tmp2(6194).formatPrice(first, first2.currency), interval: null };
+    const tmp2Result = tmp2(6194);
+    obj11.interval = tmp2(17874).formatPlanInterval(first2);
     let formatToPlainStringResult = intl.formatToPlainString(tmp2(1114).t.CgmBaG, obj11);
-    const tmp2Result3 = tmp2(17860);
+    const tmp2Result3 = tmp2(17874);
   } else {
-    formatToPlainStringResult = tmp2(17860).formatMonthlyPriceLabel(first);
-    const tmp2Result4 = tmp2(17860);
+    formatToPlainStringResult = tmp2(17874).formatMonthlyPriceLabel(first);
+    const tmp2Result4 = tmp2(17874);
   }
 }
 function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
@@ -185,7 +185,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
         obj.title = intl.string(guildId(1114).t.pXbGYc);
         const intl2 = guildId(1114).intl;
         obj.subtitle = intl2.string(guildId(1114).t["KzCF/6"]);
-        return closure_1_15(guildId(7050).NavigatorHeader, obj);
+        return closure_1_15(guildId(7051).NavigatorHeader, obj);
       }
     });
   });
@@ -245,7 +245,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
             if (first != null) {
               id = first.id;
             }
-            guildEligibleForTierTemplates(21321).pushTierEditScene(navigation, {
+            guildEligibleForTierTemplates(21343).pushTierEditScene(navigation, {
               groupListingId: id,
               initialEditStateId,
               onBeforeDispatchNewListing(id) {
@@ -259,7 +259,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
                 });
               }
             });
-            let obj = guildEligibleForTierTemplates(21321);
+            let obj = guildEligibleForTierTemplates(21343);
             const obj2 = {
               groupListingId: id,
               initialEditStateId,
@@ -311,7 +311,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const MAX_SUBSCRIPTION_TIERS = fn(17835).MAX_SUBSCRIPTION_TIERS;
+const MAX_SUBSCRIPTION_TIERS = fn(17849).MAX_SUBSCRIPTION_TIERS;
 const Constants = fn(1071);
 ({ GuildSettingsSections: map1, GuildSettingsSubsections: closure_14 } = Constants);
 const jsxProd = fn(21);

@@ -1,16 +1,16 @@
-// === Module 5940: BaseTextButton ===
+// === Module 5941: BaseTextButton ===
 
-// Module 5940 (BaseTextButton)
+// Module 5941 (BaseTextButton)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import IconDefault from "Icon" /* 5941 */;
-import springPresets from "springPresets" /* 5942 */;
-import ButtonConstants from "ButtonConstants" /* 5944 */;
-import ButtonHooks from "ButtonHooks" /* 5945 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import IconDefault from "Icon" /* 5942 */;
+import springPresets from "springPresets" /* 5943 */;
+import ButtonConstants from "ButtonConstants" /* 5945 */;
+import ButtonHooks from "ButtonHooks" /* 5946 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -449,15 +449,15 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
   }
 });
 let obj6 = { sm: null, md: null, lg: null };
-const LARGE_BUTTON_HEIGHT = fn(5944).LARGE_BUTTON_HEIGHT;
-const bound = Math.max((fn(5944).MINIMUM_HIT_AREA - fn(5944).SMALL_BUTTON_HEIGHT) / 2, 0);
+const LARGE_BUTTON_HEIGHT = fn(5945).LARGE_BUTTON_HEIGHT;
+const bound = Math.max((fn(5945).MINIMUM_HIT_AREA - fn(5945).SMALL_BUTTON_HEIGHT) / 2, 0);
 const rect = { top: bound, left: "t", right: "JSON", bottom: bound };
 obj6.sm = rect;
-const LARGE_BUTTON_HEIGHT2 = fn(5944).LARGE_BUTTON_HEIGHT;
-const bound1 = Math.max((fn(5944).MINIMUM_HIT_AREA - fn(5944).MEDIUM_BUTTON_HEIGHT) / 2, 0);
+const LARGE_BUTTON_HEIGHT2 = fn(5945).LARGE_BUTTON_HEIGHT;
+const bound1 = Math.max((fn(5945).MINIMUM_HIT_AREA - fn(5945).MEDIUM_BUTTON_HEIGHT) / 2, 0);
 const rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
 obj6.md = rect1;
-const bound2 = Math.max((fn(5944).MINIMUM_HIT_AREA - fn(5944).LARGE_BUTTON_HEIGHT) / 2, 0);
+const bound2 = Math.max((fn(5945).MINIMUM_HIT_AREA - fn(5945).LARGE_BUTTON_HEIGHT) / 2, 0);
 const rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
 obj6.lg = rect2;
 function getTextPlatformLineHeight(arg0, arg1) {

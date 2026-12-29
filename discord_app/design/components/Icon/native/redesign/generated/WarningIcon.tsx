@@ -2,7 +2,7 @@
 
 // Module 8274 (WarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8275 from "module_8275" /* 8275 */;
 import noop from "module_19" /* 19 */;
 

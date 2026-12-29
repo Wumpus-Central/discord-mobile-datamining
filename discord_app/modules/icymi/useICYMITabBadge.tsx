@@ -1,6 +1,6 @@
-// === Module 19212: useICYMITabBadge ===
+// === Module 19235: useICYMITabBadge ===
 
-// Module 19212 (useICYMITabBadge)
+// Module 19235 (useICYMITabBadge)
 import initialize from "initialize" /* 504 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 

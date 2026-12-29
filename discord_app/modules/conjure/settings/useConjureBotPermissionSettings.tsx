@@ -1,6 +1,6 @@
-// === Module 11266: useConjureBotPermissionSettings ===
+// === Module 11265: useConjureBotPermissionSettings ===
 
-// Module 11266 (useConjureBotPermissionSettings)
+// Module 11265 (useConjureBotPermissionSettings)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import _slicedToArray from "module_32" /* 32 */;

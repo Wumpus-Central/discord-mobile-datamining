@@ -1,10 +1,10 @@
-// === Module 14976: ExperimentalJoinStreamAbstractUI ===
+// === Module 15035: ExperimentalJoinStreamAbstractUI ===
 
-// Module 14976 (ExperimentalJoinStreamAbstractUI)
-import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef14977 from "module_14977" /* 14977 */;
-import _modDef14978 from "module_14978" /* 14978 */;
-import _modDef14979 from "module_14979" /* 14979 */;
+// Module 15035 (ExperimentalJoinStreamAbstractUI)
+import assetHelpers from "assetHelpers" /* 7123 */;
+import _modDef15036 from "module_15036" /* 15036 */;
+import _modDef15037 from "module_15037" /* 15037 */;
+import _modDef15038 from "module_15038" /* 15038 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class ExperimentalJoinStreamAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14977 }, 3: null };
-let obj2 = { uri: _modDef14977 };
-obj[2] = { uri: _modDef14978 };
-const obj3 = { uri: _modDef14978 };
-obj[3] = { uri: _modDef14979 };
+let obj = { 1: null, 2: { uri: _modDef15036 }, 3: null };
+let obj2 = { uri: _modDef15036 };
+obj[2] = { uri: _modDef15037 };
+const obj3 = { uri: _modDef15037 };
+obj[3] = { uri: _modDef15038 };
 ExperimentalJoinStreamAbstractUI.asset = { kind: "illustration", width: 360, height: 202 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ExperimentalJoinStreamAbstractUI.native.tsx");

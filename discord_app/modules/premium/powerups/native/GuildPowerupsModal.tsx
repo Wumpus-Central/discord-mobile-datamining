@@ -1,11 +1,11 @@
-// === Module 13930: GuildPowerupsModal ===
+// === Module 13998: GuildPowerupsModal ===
 
-// Module 13930 (GuildPowerupsModal)
+// Module 13998 (GuildPowerupsModal)
 import nativeDefault from "native" /* 575 */;
-import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13961 */;
-import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13995 */;
-import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 14012 */;
-import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 14018 */;
+import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 14029 */;
+import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 14063 */;
+import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 14080 */;
+import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 14086 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

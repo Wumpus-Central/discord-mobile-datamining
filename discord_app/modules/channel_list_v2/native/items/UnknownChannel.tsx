@@ -1,13 +1,13 @@
-// === Module 18999: UnknownChannel ===
+// === Module 19022: UnknownChannel ===
 
-// Module 18999 (UnknownChannel)
+// Module 19022 (UnknownChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import ChannelItemDefault from "ChannelItem" /* 18871 */;
+import ChannelItemDefault from "ChannelItem" /* 18885 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,12 +18,12 @@ function handlePress() {
   obj2.icon = CircleInformationIcon.CircleInformationIcon;
   ToastActionCreatorsDefault.open("UNKNOWN_CHANNEL_UPDATE_DISCORD", obj2);
 }
-const UnreadSetting = fn(6266).UnreadSetting;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let obj = { container: { marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
+let obj = { container: { marginVertical: fn(5963).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_6 = createStyles.createStyles(obj);
-const obj3 = { marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
+const obj3 = { marginVertical: fn(5963).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel_list_v2/native/items/UnknownChannel.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 19458: UnavailableNotice ===
+// === Module 19481: UnavailableNotice ===
 
-// Module 19458 (UnavailableNotice)
+// Module 19481 (UnavailableNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 19003 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 19026 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

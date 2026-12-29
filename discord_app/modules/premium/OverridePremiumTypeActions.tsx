@@ -1,6 +1,6 @@
-// === Module 18342: OverridePremiumTypeActions ===
+// === Module 18356: OverridePremiumTypeActions ===
 
-// Module 18342 (OverridePremiumTypeActions)
+// Module 18356 (OverridePremiumTypeActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import createMessage from "createMessage" /* 11218 */;
 import UserStore from "UserStore" /* 1392 */;

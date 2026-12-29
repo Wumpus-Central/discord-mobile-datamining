@@ -1,6 +1,6 @@
-// === Module 21060: IntegrationPermissionActionCreators ===
+// === Module 21082: IntegrationPermissionActionCreators ===
 
-// Module 21060 (IntegrationPermissionActionCreators)
+// Module 21082 (IntegrationPermissionActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
@@ -88,7 +88,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

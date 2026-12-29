@@ -1,20 +1,20 @@
-// === Module 14957: RTCDebugOverlay ===
+// === Module 15016: RTCDebugOverlay ===
 
-// Module 14957 (RTCDebugOverlay)
+// Module 15016 (RTCDebugOverlay)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5622 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14958 */;
+import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5623 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 15017 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import RTCDebugStore from "RTCDebugStore" /* 5621 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import RTCDebugStore from "RTCDebugStore" /* 5622 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -96,9 +96,9 @@ function RTCDebugGeneral() {
   }
   const obj5 = { title: "general", children: null };
   const obj6 = { obj: null };
-  const tmp4 = channelId(6022)(stateFromStores1);
+  const tmp4 = channelId(6023)(stateFromStores1);
   obj4.name = name;
-  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(6022)(stateFromStores1) } };
+  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(6023)(stateFromStores1) } };
   obj5.children = closure_14(ObjectKV, obj6);
   return closure_14(Section, obj5);
 }
@@ -139,7 +139,7 @@ function RTCDebugContext(context) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet } = get_ActivityIndicator);
-const MediaEngineContextTypes = fn(5602).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5603).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 function asString(arg0) {

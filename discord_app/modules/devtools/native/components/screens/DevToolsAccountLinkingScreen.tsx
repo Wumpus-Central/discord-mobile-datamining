@@ -1,17 +1,17 @@
-// === Module 18393: DevToolsAccountLinkingScreen ===
+// === Module 18407: DevToolsAccountLinkingScreen ===
 
-// Module 18393 (DevToolsAccountLinkingScreen)
+// Module 18407 (DevToolsAccountLinkingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useStartAuthorizeDefault from "useStartAuthorize" /* 7837 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
+import useStartAuthorizeDefault from "useStartAuthorize" /* 7838 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7843 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
@@ -51,8 +51,8 @@ export default function DevToolsAccountLinkingScreen() {
   const obj3 = value(504);
   let found = useGetOrFetchApplicationsDefault(gameApplicationIds).filter((item) => null != item);
   const arr4 = useGetOrFetchApplicationsDefault(gameApplicationIds);
-  getOrFetchApplication = value(7840).useGetOrFetchApplication(value);
-  const tmp8Result = value(7840);
+  getOrFetchApplication = value(7841).useGetOrFetchApplication(value);
+  const tmp8Result = value(7841);
   const items2 = [ApplicationStore];
   const stateFromStoresArray = value(504).useStateFromStoresArray(items2, () => {
     let found;
@@ -135,15 +135,15 @@ export default function DevToolsAccountLinkingScreen() {
         return closure_1_11(first(dependencyMap[16]).TableRow, obj, name.id);
       });
     } else {
-      mapped1 = closure_11(tmp8(7022).TableRow, { label: "No official games" });
+      mapped1 = closure_11(tmp8(7023).TableRow, { label: "No official games" });
     }
   } else {
-    obj6.children = closure_11(tmp8(7022).TableRow, { label: "No guild selected" });
-    const items6 = [closure_11(tmp8(7113).TableRowGroup, obj6), , , , ];
+    obj6.children = closure_11(tmp8(7023).TableRow, { label: "No guild selected" });
+    const items6 = [closure_11(tmp8(7114).TableRowGroup, obj6), , , , ];
     const obj7 = { label: null };
     const obj8 = { label: "Application ID", value, onChange: tmp7 };
-    obj7.label = closure_11(tmp8(7135).TextInput, obj8);
-    const items7 = [closure_11(tmp8(7022).TableRow, obj7), , ];
+    obj7.label = closure_11(tmp8(7136).TextInput, obj8);
+    const items7 = [closure_11(tmp8(7023).TableRow, obj7), , ];
     if (null != getOrFetchApplication) {
       str = getOrFetchApplication.name;
     }
@@ -151,13 +151,13 @@ export default function DevToolsAccountLinkingScreen() {
     const obj10 = { label: null };
     let _HermesInternal = HermesInternal;
     obj10.label = "Name: " + str;
-    items7[1] = closure_11(tmp8(7022).TableRow, obj10);
+    items7[1] = closure_11(tmp8(7023).TableRow, obj10);
     const obj11 = { label: null };
     const _HermesInternal2 = HermesInternal;
     obj11.label = "Linked Games: " + str2;
-    items7[2] = closure_11(tmp8(7022).TableRow, obj11);
+    items7[2] = closure_11(tmp8(7023).TableRow, obj11);
     obj9.children = items7;
-    items6[1] = closure_12(tmp8(7113).TableRowGroup, obj9);
+    items6[1] = closure_12(tmp8(7114).TableRowGroup, obj9);
     let str6 = "text-feedback-critical";
     if (debug.hasConnectionEntrypointUrl) {
       str6 = "text-feedback-positive";
@@ -169,8 +169,8 @@ export default function DevToolsAccountLinkingScreen() {
     }
     const obj13 = { label: "Connection Entrypoint URL", trailing: null };
     obj12.children = str7;
-    obj13.trailing = closure_11(tmp8(5925).Text, obj12);
-    const items8 = [closure_11(tmp8(7022).TableRow, obj13), ];
+    obj13.trailing = closure_11(tmp8(5926).Text, obj12);
+    const items8 = [closure_11(tmp8(7023).TableRow, obj13), ];
     let str8 = "text-muted";
     if (hasAlreadyLinked) {
       str8 = "text-feedback-positive";
@@ -183,10 +183,10 @@ export default function DevToolsAccountLinkingScreen() {
     const obj15 = { title: "Authorization", hasIcons: false, children: null };
     const obj16 = { label: "Already Linked", trailing: null };
     obj14.children = str9;
-    obj16.trailing = closure_11(tmp8(5925).Text, obj14);
-    items8[1] = closure_11(tmp8(7022).TableRow, obj16);
+    obj16.trailing = closure_11(tmp8(5926).Text, obj14);
+    items8[1] = closure_11(tmp8(7023).TableRow, obj16);
     obj15.children = items8;
-    items6[2] = closure_12(tmp8(7113).TableRowGroup, obj15);
+    items6[2] = closure_12(tmp8(7114).TableRowGroup, obj15);
     const obj17 = { style: tmp.buttonRow, children: null };
     const obj18 = {
       disabled: !tmp11.canStartAuthorization,
@@ -196,9 +196,9 @@ export default function DevToolsAccountLinkingScreen() {
       variant: "primary",
       text: "Start Authorization"
     };
-    const items9 = [closure_11(tmp8(5939).Button, obj18), ];
+    const items9 = [closure_11(tmp8(5940).Button, obj18), ];
     const obj19 = { disabled: !tmp15, onPress: callback, variant: "critical-primary", text: "Deauthorize" };
-    items9[1] = closure_11(tmp8(5939).Button, obj19);
+    items9[1] = closure_11(tmp8(5940).Button, obj19);
     obj17.children = items9;
     items6[3] = closure_12(closure_6, obj17);
     let prop;
@@ -216,7 +216,7 @@ export default function DevToolsAccountLinkingScreen() {
         const obj23 = { uri: connectionApp.applicationAccountLinkBenefitConfig.reward_image };
         obj22.source = obj23;
         obj22.style = tmp.rewardImage;
-        obj20.children = closure_11(tmp2(6121), obj22);
+        obj20.children = closure_11(tmp2(6122), obj22);
         tmp18Result = closure_11(closure_6, obj20);
       }
       const items10 = [tmp18Result, ];
@@ -228,9 +228,9 @@ export default function DevToolsAccountLinkingScreen() {
       const obj25 = { label: null };
       const _HermesInternal3 = HermesInternal;
       obj25.label = "Reward: " + str10;
-      items10[1] = closure_11(tmp8(7022).TableRow, obj25);
+      items10[1] = closure_11(tmp8(7023).TableRow, obj25);
       obj24.children = items10;
-      tmp16Result = closure_12(tmp8(7113).TableRowGroup, obj24);
+      tmp16Result = closure_12(tmp8(7114).TableRowGroup, obj24);
     }
     items6[4] = tmp16Result;
     obj4.children = items6;

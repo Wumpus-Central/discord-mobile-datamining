@@ -1,12 +1,12 @@
-// === Module 20218: ChannelSecondaryViewChatNavigator ===
+// === Module 20243: ChannelSecondaryViewChatNavigator ===
 
-// Module 20218 (ChannelSecondaryViewChatNavigator)
+// Module 20243 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
-import ChannelContainer from "ChannelContainer" /* 11362 */;
-import ChatViewDefault from "ChatView" /* 12107 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19605 */;
+import ChannelContainer from "ChannelContainer" /* 11361 */;
+import ChatViewDefault from "ChatView" /* 12106 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19637 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -42,7 +42,7 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
   const tmp = closure_7();
   dependencyMap = tmp;
   const tmp2 = params(5539)();
-  const accessibilityNativeStackOptions = navigation(7534).useAccessibilityNativeStackOptions();
+  const accessibilityNativeStackOptions = navigation(7535).useAccessibilityNativeStackOptions();
   const channelId = params.channelId;
   items = [channelId, tmp, navigation, accessibilityNativeStackOptions];
   const memo = accessibilityNativeStackOptions.useMemo(() => {

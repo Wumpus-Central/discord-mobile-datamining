@@ -1,6 +1,6 @@
-// === Module 17222: UniqueUsernamesTypes ===
+// === Module 17270: UniqueUsernamesTypes ===
 
-// Module 17222 (UniqueUsernamesTypes)
+// Module 17270 (UniqueUsernamesTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/unique_usernames/UniqueUsernamesTypes.tsx");

@@ -1,18 +1,18 @@
-// === Module 14373: GiftingSKUCardsGrid ===
+// === Module 14437: GiftingSKUCardsGrid ===
 
-// Module 14373 (GiftingSKUCardsGrid)
+// Module 14437 (GiftingSKUCardsGrid)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import Pressables from "Pressables" /* 7032 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 9015 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12292 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12370 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,12 +40,12 @@ function GiftingSKUCardItemPreview(arg0) {
     const obj6 = { uri: currentUser(9058) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
-    const items1 = [closure_10(currentUser(6121), obj5), ];
+    const items1 = [closure_10(currentUser(6122), obj5), ];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
     items1[1] = closure_10(currentUser(9023), obj7);
     obj4.children = items1;
     tmp8 = closure_11(closure_4, obj4);
-    const tmp19 = currentUser(6121);
+    const tmp19 = currentUser(6122);
   } else {
     tmp8 = null;
     if (isProfileFrameRecord(item)) {

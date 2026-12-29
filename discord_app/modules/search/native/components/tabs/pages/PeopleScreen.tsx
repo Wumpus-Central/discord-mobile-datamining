@@ -1,12 +1,12 @@
-// === Module 20025: PeopleScreen ===
+// === Module 20050: PeopleScreen ===
 
-// Module 20025 (PeopleScreen)
-import TrackingDefault from "Tracking" /* 12415 */;
+// Module 20050 (PeopleScreen)
+import TrackingDefault from "Tracking" /* 12491 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12428 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12504 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 
 const require = globalThis.__r;
 

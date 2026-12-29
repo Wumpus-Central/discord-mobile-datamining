@@ -7,7 +7,7 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import _modDef1496 from "module_1496" /* 1496 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7525 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
 import size from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {

@@ -1,21 +1,21 @@
-// === Module 19335: ForYouItemActionButtons ===
+// === Module 19358: ForYouItemActionButtons ===
 
-// Module 19335 (ForYouItemActionButtons)
+// Module 19358 (ForYouItemActionButtons)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import parseURLDefault from "parseURL" /* 6149 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 6185 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import parseURLDefault from "parseURL" /* 6150 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 6186 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9293 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18798 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18812 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -489,7 +489,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
   const callback4 = noop.useCallback(() => {
     const dMChannel = ChannelActionCreatorsDefault.getDMChannel(id);
     dMChannel.then((channelId) => {
-      closure_1(6185)({ payload: closure_1(6149)("https://discord.com/channels/@me/" + channelId).payload, safe: true, navigationReplace: false });
+      closure_1(6186)({ payload: closure_1(6150)("https://discord.com/channels/@me/" + channelId).payload, safe: true, navigationReplace: false });
       let obj;
       let tmp3;
       if (null != channelId) {

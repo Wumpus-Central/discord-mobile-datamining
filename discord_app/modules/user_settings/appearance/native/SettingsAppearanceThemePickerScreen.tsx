@@ -1,29 +1,29 @@
-// === Module 17900: SettingsAppearanceThemePickerScreen ===
+// === Module 17914: SettingsAppearanceThemePickerScreen ===
 
-// Module 17900 (SettingsAppearanceThemePickerScreen)
+// Module 17914 (SettingsAppearanceThemePickerScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
-import Pressables from "Pressables" /* 7031 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
+import Pressables from "Pressables" /* 7032 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
 import StatusBarDefault from "StatusBar" /* 10137 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 12072 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16471 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 17047 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17048 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17783 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17784 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17901 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17903 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17905 */;
-import SettingsAppearanceChannelListDefault from "SettingsAppearanceChannelList" /* 17928 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 12071 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16522 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17095 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17096 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17797 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17798 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17915 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17917 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17919 */;
+import SettingsAppearanceChannelListDefault from "SettingsAppearanceChannelList" /* 17942 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -195,7 +195,7 @@ function ThemePicker(defaultIndex) {
   [tmp12, c13] = noop.useState(str);
   const tmp8Result = _slicedToArray(noop.useState(str), 2);
   closure_14 = tmp14;
-  const headerHeight = require("module_7057").useHeaderHeight();
+  const headerHeight = require("module_7058").useHeaderHeight();
   const tmp15 = useMeasuredLayoutDefault();
   const width = tmp15.width;
   let num = 0;
@@ -205,7 +205,7 @@ function ThemePicker(defaultIndex) {
   }
   const memo = obj2.useMemo(getSegmentedControlItems, []);
   const memo1 = obj2.useMemo(() => closure_21.findIndex((item) => item === theme.theme), []);
-  const tmp3Result = require("module_7057");
+  const tmp3Result = require("module_7058");
   items = [themeIndex];
   stateFromStores = require("useStateFromStores").useStateFromStores(items, () => closure_0(_undefined2[26]).isThemeLight(first.systemTheme) ? activeIndex.LIGHT : activeIndex.DARK);
   const tmp3Result9 = require("useStateFromStores");
@@ -695,7 +695,7 @@ function ThemePicker(defaultIndex) {
           stringResult = intl.string(closure_0(1114).t.XAS5Pi);
         }
         obj.children = stringResult;
-        return obj4(closure_0(5925).Text, obj);
+        return obj4(closure_0(5926).Text, obj);
       },
       headerTitleAlign: "center",
       headerRight: null
@@ -744,7 +744,7 @@ function ThemePicker(defaultIndex) {
   }
   if ("nitro" === themeSelector) {
     const obj5 = { themes: mobileThemes, currentThemeIndex: themeIndex, isPreview, isSynced, defaultIndex, deviceWidth: rounded, animatedStyles: obj4, hasOnyxNux, onThemeSelected: callback4 };
-    let tmp62 = obj4(tmp6(17906), obj5);
+    let tmp62 = obj4(tmp6(17920), obj5);
     let tmp63 = obj4;
   } else {
     let tmp58;
@@ -765,7 +765,7 @@ function ThemePicker(defaultIndex) {
     obj9.style = items16;
     let intl = tmp3(1114).intl;
     obj9.children = intl.string(tmp3(1114).t.d5Gu9A);
-    items15[1] = obj4(tmp3(5925).Text, obj9);
+    items15[1] = obj4(tmp3(5926).Text, obj9);
     obj6.children = items15;
     tmp62 = first1(c6, obj6);
     tmp63 = obj4;
@@ -788,7 +788,7 @@ function ThemePicker(defaultIndex) {
     }
     _undefined(str);
   }, items17);
-  const memo3 = obj2.useMemo(tmp6(17916), []);
+  const memo3 = obj2.useMemo(tmp6(17930), []);
   const obj10 = { themes: mobileThemes, themeIndex, animatedStyles: obj4, data: memo3, useGradientBackground: "nitro" === themeSelector, isNitroLocked: null };
   let result = tmp14;
   const tmp3Result15 = require("useNavigatorBackPressHandler");
@@ -796,8 +796,8 @@ function ThemePicker(defaultIndex) {
     result = isPreview;
   }
   if (result) {
-    result = tmp3(16471).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
-    const tmp3Result16 = tmp3(16471);
+    result = tmp3(16522).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
+    const tmp3Result16 = tmp3(16522);
   }
   obj10.isNitroLocked = result;
   const tmp63Result = tmp63(SettingsAppearanceChannelListDefault, obj10);
@@ -811,7 +811,7 @@ function ThemePicker(defaultIndex) {
   let tmp63Result2 = null;
   if ("nitro" === themeSelector) {
     const obj12 = { themes: mobileThemes, themeIndex, isDimmed: true };
-    tmp63Result2 = tmp63(tmp6(17937), obj12);
+    tmp63Result2 = tmp63(tmp6(17951), obj12);
   }
   const items19 = [tmp63Result2, ];
   const items20 = [tmp.container, , ];

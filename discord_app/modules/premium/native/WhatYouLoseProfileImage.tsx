@@ -1,8 +1,8 @@
 // === Module 10541: WhatYouLoseProfileImage ===
 
 // Module 10541 (WhatYouLoseProfileImage)
-import FastImageDefault from "FastImage" /* 6121 */;
-import assetHelpers from "assetHelpers" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef10542 from "module_10542" /* 10542 */;
 import _modDef10543 from "module_10543" /* 10543 */;
 import noop from "module_19" /* 19 */;

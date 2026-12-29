@@ -33,7 +33,7 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
     tmp6 = require;
   }
   const obj = { size, isSelected, onSelect, name: stringResult, children: null };
-  items = [React3(tmp6(1189).Icon, { source: _modDef8920, size: tmp6(1189).IconSizes.LARGE, style: tmp.icon, resizeMode: "contain" }), React3(tmp6(5925).Text, { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.label, maxFontSizeMultiplier: 2, children: stringResult })];
+  items = [React3(tmp6(1189).Icon, { source: _modDef8920, size: tmp6(1189).IconSizes.LARGE, style: tmp.icon, resizeMode: "contain" }), React3(tmp6(5926).Text, { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.label, maxFontSizeMultiplier: 2, children: stringResult })];
   obj.children = items;
   return React4(tmp6(8918).CollectiblesOptionTile, obj);
 }

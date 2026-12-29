@@ -1,27 +1,27 @@
-// === Module 16414: UserProfileConnections ===
+// === Module 16465: UserProfileConnections ===
 
-// Module 16414 (UserProfileConnections)
+// Module 16465 (UserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native2 from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import TableRow from "TableRow" /* 7022 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7886 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import TableRow from "TableRow" /* 7023 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7887 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12476 */;
-import _modDef12481 from "module_12481" /* 12481 */;
-import _modDef12482 from "module_12482" /* 12482 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16418 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12552 */;
+import _modDef12557 from "module_12557" /* 12557 */;
+import _modDef12558 from "module_12558" /* 12558 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16469 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 
 require = fn;
 function VerifiedIcon(arg0) {
@@ -40,10 +40,10 @@ function VerifiedIcon(arg0) {
       let WHITE = nativeDefault.unsafe_rawColors.BLACK;
     }
     const obj3 = { style: tmp.verifiedIconContainer, children: null };
-    const obj4 = { source: _modDef12481, color: PLATFORM_TWITTER };
+    const obj4 = { source: _modDef12557, color: PLATFORM_TWITTER };
     const merged = Object.assign(obj);
     items = [application_id(native2.Icon, obj4), ];
-    const obj5 = { source: _modDef12482, color: WHITE };
+    const obj5 = { source: _modDef12558, color: WHITE };
     const merged1 = Object.assign(obj);
     items[1] = application_id(native2.Icon, obj5);
     obj3.children = items;
@@ -53,11 +53,11 @@ function VerifiedIcon(arg0) {
   tmp2Result = shared;
 }
 const View = fn(17).View;
-let Constants = fn(7887);
+let Constants = fn(7888);
 ({ CARD_ROWS_ICON_SIZE: metroImportDefault, CARD_ROWS_ICON_SIZE_VARIANT: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, PlatformTypes: closure_10 } = Constants);
-const MetadataFields = fn(7859).MetadataFields;
+const MetadataFields = fn(7860).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 const REFRESH_SMALL_16 = fn(1189).Icon.Sizes.REFRESH_SMALL_16;
@@ -402,7 +402,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   const stateFromStores = userId(504).useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
   const obj3 = userId(504);
   const tmp5 = theme;
-  ({ connections, appIdentities } = theme(16415)(userId));
+  ({ connections, appIdentities } = theme(16466)(userId));
   if (!stateFromStores) {
     const items2 = [];
     HermesBuiltin.arraySpread(appIdentities.map((application) => {
@@ -416,8 +416,8 @@ export function UserProfileAccountConnectionsCard(userId) {
     obj4.style = userId.style;
     obj4.titleStyle = tmp.refreshCardTitle;
     const obj5 = { hasIcons: true, children: items2 };
-    obj4.children = closure_12(tmp2(7113).TableRowGroup, obj5);
-    return closure_12(tmp5(7886), obj4);
+    obj4.children = closure_12(tmp2(7114).TableRowGroup, obj5);
+    return closure_12(tmp5(7887), obj4);
   }
   return null;
 }

@@ -1,13 +1,13 @@
-// === Module 19009: CreatorMonetizationOnboardingV2UpsellActionSheet ===
+// === Module 19032: CreatorMonetizationOnboardingV2UpsellActionSheet ===
 
-// Module 19009 (CreatorMonetizationOnboardingV2UpsellActionSheet)
+// Module 19032 (CreatorMonetizationOnboardingV2UpsellActionSheet)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import _modDef19010 from "module_19010" /* 19010 */;
+import _modDef19033 from "module_19033" /* 19033 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,7 +40,7 @@ export default function CreatorMonetizationOnboardingV2UpsellActionSheet(arg0) {
   const intl2 = util.intl;
   obj4.children = intl2.string(util.t.kUUFbG);
   items[1] = closure_6(Text_Text.Text, obj4);
-  const obj5 = { style: tmp.image, resizeMode: "contain", source: _modDef19010 };
+  const obj5 = { style: tmp.image, resizeMode: "contain", source: _modDef19033 };
   items[2] = closure_6(FastImageDefault, obj5);
   const obj6 = {
     onPress: function handleCheckItOut() {

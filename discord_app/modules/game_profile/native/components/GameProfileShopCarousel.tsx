@@ -2,7 +2,7 @@
 
 // Module 9731 (GameProfileShopCarousel)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameProfileSection from "GameProfileSection" /* 9708 */;
@@ -65,7 +65,7 @@ function GameProfileShopCarouselContent(trackAction) {
         snapToInterval: closeModal(9732).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9732).COLLECTIBLES_SHOP_CARD_GAP,
         maintainVisibleContentPosition
       };
-      obj3.children = jsx(closeModal(7792).FlashList, {
+      obj3.children = jsx(closeModal(7793).FlashList, {
         horizontal: true,
         renderScrollComponent: trackAction(9656),
         data: products,

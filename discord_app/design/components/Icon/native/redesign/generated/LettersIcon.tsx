@@ -1,9 +1,9 @@
-// === Module 18317: LettersIcon ===
+// === Module 18331: LettersIcon ===
 
-// Module 18317 (LettersIcon)
+// Module 18331 (LettersIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod18318 from "module_18318" /* 18318 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod18332 from "module_18332" /* 18332 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LettersIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18318, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18332, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -5,7 +5,7 @@ import FlagUtils from "FlagUtils" /* 1410 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 8658 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6241 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 

@@ -2,7 +2,7 @@
 
 // Module 9095 (isStreaming)
 import Constants from "Constants" /* 2153 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
 import size from "module_2" /* 2 */;
 
 function _isStreaming(type) {

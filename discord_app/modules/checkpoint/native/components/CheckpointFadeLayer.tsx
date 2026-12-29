@@ -1,10 +1,10 @@
-// === Module 13167: CheckpointFadeLayer ===
+// === Module 13239: CheckpointFadeLayer ===
 
-// Module 13167 (CheckpointFadeLayer)
+// Module 13239 (CheckpointFadeLayer)
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import useStableCallbackDefault from "useStableCallback" /* 7510 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 13168 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import useStableCallbackDefault from "useStableCallback" /* 7511 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 13240 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -258,7 +258,7 @@ export default function CheckpointFadeLayer(visible) {
       currentWhen = children;
     }
     obj5.children = currentWhen;
-    obj3.children = stateFromStores(tmp11(13168).Provider, obj5);
+    obj3.children = stateFromStores(tmp11(13240).Provider, obj5);
     let tmp27Result = tmp27(tmp11(1662).View, obj3);
   } else {
     tmp27Result = null;

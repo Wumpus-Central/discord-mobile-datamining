@@ -1,10 +1,10 @@
-// === Module 14478: useReferralProgramBannerDetails ===
+// === Module 14542: useReferralProgramBannerDetails ===
 
-// Module 14478 (useReferralProgramBannerDetails)
+// Module 14542 (useReferralProgramBannerDetails)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 
 const require = fn;
 const size = fn(2);

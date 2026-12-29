@@ -1,14 +1,14 @@
-// === Module 19095: GuildsBar ===
+// === Module 19118: GuildsBar ===
 
-// Module 19095 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 6876 */;
-import FastListDefault from "FastList" /* 7608 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12370 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18930 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19096 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19104 */;
-import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19172 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19173 */;
+// Module 19118 (GuildsBar)
+import NativeViewDefault from "NativeView" /* 6877 */;
+import FastListDefault from "FastList" /* 7609 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12446 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18944 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19119 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19127 */;
+import useRecomputeBlocksOnChunkBaseChangeDefault from "useRecomputeBlocksOnChunkBaseChange" /* 19195 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 19196 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -36,7 +36,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   useRecomputeBlocksOnChunkBaseChangeDefault(listProps.chunkBase, fastListRef);
   const obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(12370).Profiles.Guilds;
+  obj.profile = fastListRef(12446).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp9 = StartupProfilerDefault;
@@ -63,6 +63,6 @@ export default noop.memo(function GuildsBar(enableHome) {
   const items1 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items1;
   obj2.children = closure_5(tmp11, obj3);
-  obj.children = closure_4(fastListRef(7189).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(7190).GestureDetector, obj2);
   return closure_4(tmp9, obj);
 });

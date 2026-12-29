@@ -1,15 +1,15 @@
-// === Module 13716: PortalKeyboardPlaceholder ===
+// === Module 13784: PortalKeyboardPlaceholder ===
 
-// Module 13716 (PortalKeyboardPlaceholder)
+// Module 13784 (PortalKeyboardPlaceholder)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2030 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5993 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6869 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5994 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6870 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9302 */;
 import noop from "module_19" /* 19 */;
 

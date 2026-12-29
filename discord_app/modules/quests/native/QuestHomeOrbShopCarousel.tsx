@@ -1,14 +1,14 @@
-// === Module 17635: QuestHomeOrbShopCarousel ===
+// === Module 17683: QuestHomeOrbShopCarousel ===
 
-// Module 17635 (QuestHomeOrbShopCarousel)
+// Module 17683 (QuestHomeOrbShopCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8943 */;
 import SkeletonCardDefault from "SkeletonCard" /* 9773 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17636 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17684 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BountyStore from "BountyStore" /* 9934 */;
@@ -66,13 +66,13 @@ function QuestHomeOrbShopCarouselPlaceholder(cardWidth) {
   return closure_8(cardWidth(listEdgeSpacing[13]).FlashList, obj);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6271).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6272).BOUNTY_ORB_AMOUNT;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const PX_12 = nativeDefault.space.PX_12;
 const contentContainerStyle = { backgroundColor: "transparent" };
-const data = Array.from({ length: fn(17623).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
+const data = Array.from({ length: fn(17671).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHomeOrbShopCarousel.tsx");
 
@@ -147,7 +147,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   if (!tmp10) {
     return null;
   } else {
-    let obj2 = { theme: obtainableOrbRewards(17163).ThemeTypes.ONYX, children: null };
+    let obj2 = { theme: obtainableOrbRewards(17211).ThemeTypes.ONYX, children: null };
     const obj3 = { orbRewardAmount: obtainableOrbRewards };
     const items6 = [length(QuestHomeOrbShopCarouselHeading, obj3), ];
     let obj4 = { style: memo, children: null };
@@ -169,7 +169,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
       obj6.ListFooterComponent = callback1;
       obj6.ItemSeparatorComponent = ItemSeparator;
       obj6.onMomentumScrollEnd = callback2;
-      tmp16Result = tmp16(obtainableOrbRewards(7792).FlashList, obj6);
+      tmp16Result = tmp16(obtainableOrbRewards(7793).FlashList, obj6);
     }
     const obj7 = { children: null };
     obj4.children = tmp16Result;

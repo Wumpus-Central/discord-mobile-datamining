@@ -1,6 +1,6 @@
-// === Module 21406: BasicGuildActionCreators ===
+// === Module 21428: BasicGuildActionCreators ===
 
-// Module 21406 (BasicGuildActionCreators)
+// Module 21428 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

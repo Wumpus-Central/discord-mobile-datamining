@@ -1,7 +1,7 @@
-// === Module 12212: InappropriateConversationUtils ===
+// === Module 12290: InappropriateConversationUtils ===
 
-// Module 12212 (InappropriateConversationUtils)
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12177 */;
+// Module 12290 (InappropriateConversationUtils)
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12255 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1392 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;

@@ -1,7 +1,7 @@
 // === Module 10349: useDiscountedPremiumProductInfo ===
 
 // Module 10349 (useDiscountedPremiumProductInfo)
-import PriceUtils from "PriceUtils" /* 6193 */;
+import PriceUtils from "PriceUtils" /* 6194 */;
 import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8804 */;
 import noop from "module_19" /* 19 */;
 

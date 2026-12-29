@@ -5,7 +5,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
 
 function unpackStageChannelParty(party) {
   if (null != party) {
@@ -26,7 +26,7 @@ function unpackStageChannelParty(party) {
     }
   }
 }
-const STAGE_APPLICATION_ID = fn(6242).STAGE_APPLICATION_ID;
+const STAGE_APPLICATION_ID = fn(6243).STAGE_APPLICATION_ID;
 const GuildFeatures = fn(1071).GuildFeatures;
 let c7 = "stage:";
 const size = fn(2);

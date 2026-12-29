@@ -1,6 +1,6 @@
-// === Module 7860: getConnectionsRoles ===
+// === Module 7861: getConnectionsRoles ===
 
-// Module 7860 (getConnectionsRoles)
+// Module 7861 (getConnectionsRoles)
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;

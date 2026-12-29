@@ -2,7 +2,7 @@
 
 // Module 9796 (YoutubeNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9797 from "module_9797" /* 9797 */;
 import noop from "module_19" /* 19 */;
 

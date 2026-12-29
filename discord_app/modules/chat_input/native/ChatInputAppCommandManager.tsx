@@ -1,16 +1,16 @@
-// === Module 13834: ChatInputAppCommandManager ===
+// === Module 13902: ChatInputAppCommandManager ===
 
-// Module 13834 (ChatInputAppCommandManager)
+// Module 13902 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 7001 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12933 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13835 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 7002 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 13005 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13903 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8479 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8480 */;
 import GameStore from "GameStore" /* 2149 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6998 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6999 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -299,7 +299,7 @@ class ChatInputAppCommandManager {
     return null;
   }
 }
-const ChannelAutocompleteConstants = fn(6896);
+const ChannelAutocompleteConstants = fn(6897);
 ({ extractGameMentionIds: closure_11, GAME_MENTION_RAW_RE_GLOBAL: closure_12, GAME_MENTION_SENTINEL: map1 } = ChannelAutocompleteConstants);
 const createStyles = fn(5398);
 let obj = { commandOption: { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.xs, fontSize: 14 }, commandErrorOption: null, gameMention: null, timestampMention: null, autocomplete: null };

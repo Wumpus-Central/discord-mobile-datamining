@@ -1,17 +1,17 @@
-// === Module 12182: MoreTipsModal ===
+// === Module 12260: MoreTipsModal ===
 
-// Module 12182 (MoreTipsModal)
+// Module 12260 (MoreTipsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import _modDef8097 from "module_8097" /* 8097 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12177 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 12183 */;
-import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 12189 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12255 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 12261 */;
+import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 12267 */;
 import noop from "module_19" /* 19 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
 

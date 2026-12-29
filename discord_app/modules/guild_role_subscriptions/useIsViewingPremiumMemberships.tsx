@@ -1,6 +1,6 @@
-// === Module 14275: useIsViewingPremiumMemberships ===
+// === Module 14343: useIsViewingPremiumMemberships ===
 
-// Module 14275 (useIsViewingPremiumMemberships)
+// Module 14343 (useIsViewingPremiumMemberships)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import _mod5563 from "module_5563" /* 5563 */;

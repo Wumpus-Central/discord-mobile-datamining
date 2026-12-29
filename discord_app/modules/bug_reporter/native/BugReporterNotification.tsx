@@ -1,14 +1,14 @@
-// === Module 11448: BugReporterNotification ===
+// === Module 11447: BugReporterNotification ===
 
-// Module 11448 (BugReporterNotification)
+// Module 11447 (BugReporterNotification)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11385 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11384 */;
 import noop from "module_19" /* 19 */;
-import BugReportStore from "BugReportStore" /* 11449 */;
+import BugReportStore from "BugReportStore" /* 11448 */;
 
 require = fn;
 const View = fn(17).View;
@@ -38,7 +38,7 @@ export function BugReporterNotification(notification) {
   let obj4 = { text: null };
   let intl = notification(1114).intl;
   obj4.text = intl.string(notification(1114).t["hCx3j/"]);
-  obj3.children = jsx(notification(11401).SystemMessageText, { text: null });
+  obj3.children = jsx(notification(11400).SystemMessageText, { text: null });
   obj3.rightAccessory = <View style={tmp.rightAccessoryContainer}>{null}</View>;
   obj3.onPress = function onPress() {
     if (!BugReportStore.getField("isReportOpen")) {
@@ -49,7 +49,7 @@ export function BugReporterNotification(notification) {
       InAppNotificationActionCreatorsDefault.clearNotification();
       BugReportStore.setState({ isReportOpen: true });
       ({ imageUri: obj7.screenshotUri, image: obj7.screenshot } = notification);
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11450, dependencyMap.paths), { screenshotUri: null, screenshot: null });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11449, dependencyMap.paths), { screenshotUri: null, screenshot: null });
       const obj10 = { screenshotUri: null, screenshot: null };
     }
   };
@@ -57,5 +57,5 @@ export function BugReporterNotification(notification) {
     notification(8444).openUserSettings({ screen: constants.OVERVIEW });
   };
   obj3.notification = notification;
-  return jsx(notification(11437).NotificationPressable, { header: memo, children: null, rightAccessory: null, onPress: null, onSettingsPress: null, notification: null });
+  return jsx(notification(11436).NotificationPressable, { header: memo, children: null, rightAccessory: null, onPress: null, onSettingsPress: null, notification: null });
 }

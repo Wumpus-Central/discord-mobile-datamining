@@ -1,8 +1,8 @@
-// === Module 16918: ApplicationSubscriptionsActionCreators ===
+// === Module 16966: ApplicationSubscriptionsActionCreators ===
 
-// Module 16918 (ApplicationSubscriptionsActionCreators)
+// Module 16966 (ApplicationSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationSubscriptionsHttpApiAll from "ApplicationSubscriptionsHttpApi" /* 11227 */;
+import ApplicationSubscriptionsHttpApiAll from "ApplicationSubscriptionsHttpApi" /* 11226 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function transformSubscriptionListingToSku(id) {
@@ -131,7 +131,7 @@ let closure_12 = async function _fetchSubscriptionListingForPlan(arg0) {
           closure_131_3 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

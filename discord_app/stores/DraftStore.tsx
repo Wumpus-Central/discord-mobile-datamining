@@ -10,7 +10,7 @@ import DraftCommand from "DraftCommand" /* 8453 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 
 require = fn;
 function handleChanged(type) {

@@ -1,8 +1,8 @@
-// === Module 7911: useUnmountAbortSignal ===
+// === Module 7912: useUnmountAbortSignal ===
 
-// Module 7911 (useUnmountAbortSignal)
-import useMountEffect from "useMountEffect" /* 5934 */;
-import useInitialValueDefault from "useInitialValue" /* 6884 */;
+// Module 7912 (useUnmountAbortSignal)
+import useMountEffect from "useMountEffect" /* 5935 */;
+import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("hooks/useUnmountAbortSignal.tsx");

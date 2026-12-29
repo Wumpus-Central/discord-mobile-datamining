@@ -1,11 +1,11 @@
-// === Module 15075: GuildProfileTraits ===
+// === Module 15130: GuildProfileTraits ===
 
-// Module 15075 (GuildProfileTraits)
+// Module 15130 (GuildProfileTraits)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

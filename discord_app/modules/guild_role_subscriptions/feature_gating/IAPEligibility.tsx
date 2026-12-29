@@ -1,8 +1,8 @@
-// === Module 6321: IAPEligibility ===
+// === Module 6322: IAPEligibility ===
 
-// Module 6321 (IAPEligibility)
+// Module 6322 (IAPEligibility)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import getSystemVersion from "getSystemVersion" /* 6322 */;
+import getSystemVersion from "getSystemVersion" /* 6323 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -75,7 +75,7 @@ export function canUseRoleSubscriptionIAP(guildId) {
 export function useCanUseRoleSubscriptionIAP(guildId) {
   _require = guildId;
   const memo = noop.useMemo(() => {
-    const str = guildId(6322).getSystemVersion();
+    const str = guildId(6323).getSystemVersion();
     let tmp = null != str;
     if (tmp) {
       const parts = str.split(".");

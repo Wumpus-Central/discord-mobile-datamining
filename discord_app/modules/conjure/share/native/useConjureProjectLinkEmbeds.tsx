@@ -1,9 +1,9 @@
-// === Module 12361: useConjureProjectLinkEmbeds ===
+// === Module 12437: useConjureProjectLinkEmbeds ===
 
-// Module 12361 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12363 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12366 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12368 */;
+// Module 12437 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12439 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12442 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12444 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -14,7 +14,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12362 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12438 */;
 
 const require = globalThis.__r;
 
@@ -127,13 +127,19 @@ export default function useConjureProjectLinkEmbeds(channelId) {
           if (conjureProjectLinkCard != null) {
             type = conjureProjectLinkCard.type;
           }
-          let tmp14 = "ready" === type;
-          if (tmp14) {
-            tmp14 = null == tmp12.creator;
-          }
-          if (tmp14) {
-            let tmp9Result = conjureMessageAuthors;
-            let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+          if ("ready" === type) {
+            if (null == tmp12.creator) {
+              let tmp9Result = conjureMessageAuthors;
+              let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+            }
+            let tmp18 = null != tmp12.originalOwnerId;
+            if (tmp18) {
+              tmp18 = null == tmp12.originalCreator;
+            }
+            if (tmp18) {
+              let tmp9Result2 = conjureMessageAuthors;
+              let messageAuthor1 = tmp9Result2.requestMessageAuthor(tmp12.originalOwnerId);
+            }
           }
           continue;
         }

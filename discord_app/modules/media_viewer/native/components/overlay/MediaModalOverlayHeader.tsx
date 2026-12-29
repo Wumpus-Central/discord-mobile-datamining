@@ -1,21 +1,21 @@
-// === Module 15199: MediaModalOverlayHeader ===
+// === Module 15253: MediaModalOverlayHeader ===
 
-// Module 15199 (MediaModalOverlayHeader)
+// Module 15253 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import MediaShareActions from "MediaShareActions" /* 9177 */;
 import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 9218 */;
 import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9219 */;
 import ContextMenu from "ContextMenu" /* 10251 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12561 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15196 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15200 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12637 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15250 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15254 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -117,7 +117,7 @@ export function MediaModalOverlayHeader(arg0) {
               obj.accessibilityLabel = intl.string(_undefined(1114).t.PdRCRg);
               const tmp4 = _undefined2(9219);
               if (obj2.isAndroid()) {
-                let tmp2Result = closure_1_6(_undefined(15201).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
+                let tmp2Result = closure_1_6(_undefined(15255).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
               } else {
                 tmp2Result = closure_1_6(_undefined(8090).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
               }

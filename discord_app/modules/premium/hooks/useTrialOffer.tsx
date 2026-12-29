@@ -1,10 +1,10 @@
-// === Module 6220: useTrialOffer ===
+// === Module 6221: useTrialOffer ===
 
-// Module 6220 (useTrialOffer)
+// Module 6221 (useTrialOffer)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserOfferStore from "UserOfferStore" /* 6221 */;
+import UserOfferStore from "UserOfferStore" /* 6222 */;
 
 const require = globalThis.__r;
 
@@ -90,7 +90,7 @@ export function useTrialOffer(stateFromStores) {
                             }
                             if (closure_1_0 != null) {
                               let _Math = Math;
-                              closure_1_0.start(Math.min(num, closure_3_6), /* F143742 */ function() { ... });
+                              closure_1_0.start(Math.min(num, closure_3_6), /* F144079 */ function() { ... });
                             }
                           }
                         });

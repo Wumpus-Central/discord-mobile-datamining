@@ -35,14 +35,14 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     obj5.subLabel = intl2.string(_modDef4499.heoCNf);
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
     obj5.onValueChange = tmp6;
-    obj3.children = closure_6(tmp2(7879).TableSwitchRow, obj5);
-    items = [closure_6(tmp2(7113).TableRowGroup, obj3), ];
+    obj3.children = closure_6(tmp2(7880).TableSwitchRow, obj5);
+    items = [closure_6(tmp2(7114).TableRowGroup, obj3), ];
     if (tmp5[0]) {
       const obj6 = { accessibilityRole: "alert", children: null };
       const obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
       const intl3 = tmp2(1114).intl;
       obj11.children = intl3.string(tmp11(4499)["UU+oef"]);
-      obj6.children = closure_6(tmp2(5925).Text, obj11);
+      obj6.children = closure_6(tmp2(5926).Text, obj11);
       let tmp10Result = closure_6(View, obj6);
     } else {
       tmp10Result = null;

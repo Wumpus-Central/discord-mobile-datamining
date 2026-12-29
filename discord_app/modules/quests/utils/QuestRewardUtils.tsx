@@ -3,7 +3,7 @@
 // Module 10053 (QuestRewardUtils)
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
 import QuestDataUtils from "QuestDataUtils" /* 9943 */;
 import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 10054 */;

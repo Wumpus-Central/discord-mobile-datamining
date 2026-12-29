@@ -1,24 +1,24 @@
-// === Module 14338: SocialLayerStorefrontPoductPurchaseSuccessModal ===
+// === Module 14402: SocialLayerStorefrontPoductPurchaseSuccessModal ===
 
-// Module 14338 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14402 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef4369 from "module_4369" /* 4369 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7919 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7920 */;
 import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10754 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 
 const require = globalThis.__r;
 
@@ -277,7 +277,7 @@ function PurchaseSuccessModalBase(sku) {
   };
   const intl2 = tmp4(tmp3[21]).intl;
   obj16.accessibilityLabel = intl2.string(require("util").t.cpT0Cq);
-  obj15.children = closure_14(require("module_7057").HeaderBackButton, obj16);
+  obj15.children = closure_14(require("module_7058").HeaderBackButton, obj16);
   const items23 = [closure_14(closure_7, obj15), , ];
   const obj17 = { style: tmp.scroll, contentContainerStyle: null, onLayout: null, alwaysBounceVertical: false, children: null };
   const items24 = [tmp.body, ];
@@ -329,7 +329,7 @@ function PurchaseSuccessModalBase(sku) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-let numDays = fn(7922).SOCIAL_LAYER_DAYS_TO_CLAIM_ITEM;
+let numDays = fn(7923).SOCIAL_LAYER_DAYS_TO_CLAIM_ITEM;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HorizontalGradient: closure_12, VerticalGradient: map1 } = Constants);
 const jsxProd = fn(21);

@@ -1,13 +1,13 @@
-// === Module 19978: ChannelContent ===
+// === Module 20003: ChannelContent ===
 
-// Module 19978 (ChannelContent)
-import Text_Text from "Text/Text" /* 5925 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6952 */;
-import LockIcon from "LockIcon" /* 6985 */;
+// Module 20003 (ChannelContent)
+import Text_Text from "Text/Text" /* 5926 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6953 */;
+import LockIcon from "LockIcon" /* 6986 */;
 import WarningIcon from "WarningIcon" /* 8274 */;
-import ChannelListLayout from "ChannelListLayout" /* 11408 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18873 */;
-import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19979 */;
+import ChannelListLayout from "ChannelListLayout" /* 11407 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18887 */;
+import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 20004 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -138,7 +138,7 @@ function ChannelContentComponent(arg0) {
   return timestampProducer(View, obj2);
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6266).UnreadSetting;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -148,7 +148,7 @@ if (PlatformUtils.isIOS()) {
   num = 2;
 }
 let obj3 = { channelContent: { flex: 1, marginTop: num }, channelContainer: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, leftBox: { flexDirection: "column", alignItems: "flex-start", flexShrink: 1 }, rightBox: { flexDirection: "column", alignItems: "flex-end" }, rightContentAbsolute: { position: "absolute", right: 0, top: 0 }, channelTraits: { display: "flex", flexDirection: "row", alignItems: "center" }, channelTraitIcon: null };
-let obj4 = { opacity: fn(5962).SUBTITLE_OPACITY_NORMAL, marginRight: 4, marginTop: null };
+let obj4 = { opacity: fn(5963).SUBTITLE_OPACITY_NORMAL, marginRight: 4, marginTop: null };
 PlatformUtils = fn(1383);
 let num2 = 0;
 if (PlatformUtils.isAndroid()) {

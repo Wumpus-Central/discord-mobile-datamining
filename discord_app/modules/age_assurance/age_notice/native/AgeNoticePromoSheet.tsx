@@ -1,18 +1,18 @@
-// === Module 17237: AgeNoticePromoSheet ===
+// === Module 17285: AgeNoticePromoSheet ===
 
-// Module 17237 (AgeNoticePromoSheet)
+// Module 17285 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3751 from "module_3751" /* 3751 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17236 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17284 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const AGE_NOTICE_BLOG_URL = fn(6071).AGE_NOTICE_BLOG_URL;
+const AGE_NOTICE_BLOG_URL = fn(6072).AGE_NOTICE_BLOG_URL;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
@@ -30,9 +30,9 @@ let result = size.fileFinishedImporting("modules/age_assurance/age_notice/native
 export default function AgeNoticePromoSheet(markAsDismissed) {
   let dismissOnce;
   const tmp = closure_10();
-  const isVerifiedTeen = dismissOnce(6052).useIsVerifiedTeen();
-  let obj = dismissOnce(6052);
-  dismissOnce = dismissOnce(17238).useDismissOnce(markAsDismissed.markAsDismissed);
+  const isVerifiedTeen = dismissOnce(6053).useIsVerifiedTeen();
+  let obj = dismissOnce(6053);
+  dismissOnce = dismissOnce(17286).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,10 +82,10 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(17238);
-  obj5.source = tmp14(17239);
+  let obj2 = dismissOnce(17286);
+  obj5.source = tmp14(17287);
   obj5.style = tmp.illustration;
-  obj4.illustration = closure_8(tmp14(6121), obj5);
+  obj4.illustration = closure_8(tmp14(6122), obj5);
   const intl2 = tmp2(1114).intl;
   obj4.title = intl2.string(tmp14(3751).GdTVPF);
   const intl3 = tmp2(1114).intl;
@@ -101,13 +101,13 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   obj4.description = formatResult;
   obj4.onDismiss = callback;
   const obj8 = { size: "lg", style: tmp.actions, children: null };
-  const items5 = [closure_8(dismissOnce(5939).Button, { size: "lg", text: tmp15.text, onPress: tmp15.onPress }), ];
+  const items5 = [closure_8(dismissOnce(5940).Button, { size: "lg", text: tmp15.text, onPress: tmp15.onPress }), ];
   const obj10 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = tmp2(1114).intl;
   obj10.text = intl4.string(dismissOnce(1114).t["NX+WJN"]);
   obj10.onPress = callback1;
-  items5[1] = closure_8(dismissOnce(5939).Button, obj10);
+  items5[1] = closure_8(dismissOnce(5940).Button, obj10);
   obj8.children = items5;
-  obj4.actions = closure_9(dismissOnce(6257).ButtonGroup, obj8);
+  obj4.actions = closure_9(dismissOnce(6258).ButtonGroup, obj8);
   return closure_8(dismissOnce(11008).PromoSheet, obj4);
 };

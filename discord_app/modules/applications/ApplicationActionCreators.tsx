@@ -1,8 +1,8 @@
-// === Module 7835: ApplicationActionCreators ===
+// === Module 7836: ApplicationActionCreators ===
 
-// Module 7835 (ApplicationActionCreators)
+// Module 7836 (ApplicationActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7836 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7837 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -57,7 +57,7 @@ let closure_11 = async function _fetchApplication(arg0) {
           closure_131_3 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

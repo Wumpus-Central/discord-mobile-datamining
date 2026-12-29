@@ -1,9 +1,9 @@
-// === Module 20458: FramePanelStateContext ===
+// === Module 20482: FramePanelStateContext ===
 
-// Module 20458 (FramePanelStateContext)
+// Module 20482 (FramePanelStateContext)
 import noop from "module_19" /* 19 */;
 
-const context = noop.createContext(fn(20435).activityPanelStateContextDefault);
+const context = noop.createContext(fn(20459).activityPanelStateContextDefault);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelStateContext.tsx");
 

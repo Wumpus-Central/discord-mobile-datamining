@@ -1,16 +1,16 @@
-// === Module 18786: MessagesItemChannelBase ===
+// === Module 18800: MessagesItemChannelBase ===
 
-// Module 18786 (MessagesItemChannelBase)
+// Module 18800 (MessagesItemChannelBase)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -71,7 +71,7 @@ export default noop.memo(function MessagesItemChannelBase(channel) {
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       let obj3 = obj2;
     } else {
-      obj3 = { status: "t", activities: "formatToPlainString" };
+      obj3 = { status: "getCurrentUser", activities: "fileBytes" };
     }
     return obj3;
   });

@@ -1,10 +1,10 @@
-// === Module 21422: AVErrorStreamBadNetworkQuality ===
+// === Module 21444: AVErrorStreamBadNetworkQuality ===
 
-// Module 21422 (AVErrorStreamBadNetworkQuality)
+// Module 21444 (AVErrorStreamBadNetworkQuality)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import AVError from "AVError" /* 5811 */;
-import AVErrorContext from "AVErrorContext" /* 21415 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import AVError from "AVError" /* 5812 */;
+import AVErrorContext from "AVErrorContext" /* 21437 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 
 require = fn;
 const RTCConnectionQuality = fn(1071).RTCConnectionQuality;

@@ -1,9 +1,9 @@
-// === Module 15820: useFilteredGuilds ===
+// === Module 15872: useFilteredGuilds ===
 
-// Module 15820 (useFilteredGuilds)
+// Module 15872 (useFilteredGuilds)
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;

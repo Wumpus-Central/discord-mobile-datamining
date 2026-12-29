@@ -2,7 +2,7 @@
 
 // Module 9432 (ShieldUserIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8876 from "module_8876" /* 8876 */;
 import noop from "module_19" /* 19 */;
 

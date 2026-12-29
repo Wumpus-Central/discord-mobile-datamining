@@ -5,26 +5,26 @@ import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9311 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
 import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9314 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11357 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12313 */;
-import useSearchContext from "useSearchContext" /* 12392 */;
-import TrackingDefault from "Tracking" /* 12415 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13754 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14284 */;
-import IconActionButtonDefault from "IconActionButton" /* 15131 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 15144 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15146 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11356 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12391 */;
+import useSearchContext from "useSearchContext" /* 12468 */;
+import TrackingDefault from "Tracking" /* 12491 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13822 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14351 */;
+import IconActionButtonDefault from "IconActionButton" /* 15185 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 15198 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15200 */;
 import noop from "module_19" /* 19 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 require = fn;
 function JoinCallIcon() {
@@ -362,7 +362,7 @@ function WrappedChannelNavButtons(channelId) {
   ({ screenIndex, isNavigationScreen, showCreateThread } = channelId);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(6068);
+  channelId(6069);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;
@@ -423,7 +423,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(15145).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(15199).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

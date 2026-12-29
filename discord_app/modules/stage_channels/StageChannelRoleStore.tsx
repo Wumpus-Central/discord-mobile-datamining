@@ -1,19 +1,19 @@
-// === Module 6247: StageChannelRoleStore ===
+// === Module 6248: StageChannelRoleStore ===
 
-// Module 6247 (StageChannelRoleStore)
+// Module 6248 (StageChannelRoleStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6248 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 require = fn;
 function buildStageChannelUserRoles(user, id2) {

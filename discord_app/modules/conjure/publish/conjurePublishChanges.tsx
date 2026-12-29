@@ -1,13 +1,13 @@
-// === Module 19573: conjurePublishChanges ===
+// === Module 19605: conjurePublishChanges ===
 
-// Module 19573 (conjurePublishChanges)
+// Module 19605 (conjurePublishChanges)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19572 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19574 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19604 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19606 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -18,8 +18,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19571 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19603 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 
@@ -885,7 +885,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     let obj = readConjurePublishChangesInput(closure_0);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: "Apply Balance" };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "JSON", removedBotPermissions: "/assets/design/components/Icon/native/redesign/generated/images" };
     }
     return obj;
   }, items1);

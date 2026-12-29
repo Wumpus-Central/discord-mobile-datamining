@@ -1,6 +1,6 @@
-// === Module 12520: PopoutWindowStore ===
+// === Module 12596: PopoutWindowStore ===
 
-// Module 12520 (PopoutWindowStore)
+// Module 12596 (PopoutWindowStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

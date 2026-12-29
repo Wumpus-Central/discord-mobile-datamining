@@ -2,7 +2,7 @@
 
 // Module 8257 (GoogleNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8258 from "module_8258" /* 8258 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,10 +2,10 @@
 
 // Module 8436 (FormSwitchRow)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import RedesignCompat from "RedesignCompat" /* 7112 */;
-import FormRowDefault from "FormRow" /* 7805 */;
-import FormLabelDefault from "FormLabel" /* 7807 */;
-import TableSwitchRow from "TableSwitchRow" /* 7879 */;
+import RedesignCompat from "RedesignCompat" /* 7113 */;
+import FormRowDefault from "FormRow" /* 7806 */;
+import FormLabelDefault from "FormLabel" /* 7808 */;
+import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

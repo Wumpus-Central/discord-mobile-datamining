@@ -1,6 +1,6 @@
-// === Module 16065: getGatewayClientState ===
+// === Module 16117: getGatewayClientState ===
 
-// Module 16065 (getGatewayClientState)
+// Module 16117 (getGatewayClientState)
 import isCacheEnabled from "isCacheEnabled" /* 10010 */;
 import GuildVersionsDefault from "GuildVersions" /* 10014 */;
 import KvCacheVersionDefault from "KvCacheVersion" /* 10015 */;

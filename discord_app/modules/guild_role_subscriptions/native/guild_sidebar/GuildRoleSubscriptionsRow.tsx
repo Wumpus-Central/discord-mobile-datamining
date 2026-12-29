@@ -1,12 +1,12 @@
-// === Module 18955: GuildRoleSubscriptionsRow ===
+// === Module 18969: GuildRoleSubscriptionsRow ===
 
-// Module 18955 (GuildRoleSubscriptionsRow)
+// Module 18969 (GuildRoleSubscriptionsRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13802 */;
-import _modDef14278 from "module_14278" /* 14278 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13870 */;
+import _modDef14346 from "module_14346" /* 14346 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const Routes = fn(1071).Routes;
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let obj2 = { container: { marginVertical: fn(5962).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
+let obj2 = { container: { marginVertical: fn(5963).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_sidebar/GuildRoleSubscriptionsRow.tsx");
@@ -29,14 +29,14 @@ export default function GuildRoleSubscriptionsRow(selected) {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
   }, items);
   const callback1 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18956, dependencyMap.paths), c1, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18970, dependencyMap.paths), c1, {
       guildId: id,
       onClose() {
         c1(dependencyMap[8]).hideActionSheet(closure_1_1);
       }
     });
   }, items1);
-  const ChannelModes = id(13802).ChannelModes;
+  const ChannelModes = id(13870).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp6 = tmp4;
@@ -54,7 +54,7 @@ export default function GuildRoleSubscriptionsRow(selected) {
   const intl2 = tmp6(1114).intl;
   obj2.name = intl2.string(tmp6(1114).t["KzCF/6"]);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp6(13802).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp6(13802).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef14278 });
+  obj.name = jsx(tmp6(13870).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp6(13870).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef14346 });
   return <tmp8 onPress={callback} onLongPress={callback1} style={closure_7().container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} />;
 };

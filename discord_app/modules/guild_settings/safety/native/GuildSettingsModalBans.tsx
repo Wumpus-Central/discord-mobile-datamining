@@ -1,11 +1,11 @@
-// === Module 21181: GuildSettingsModalBans ===
+// === Module 21203: GuildSettingsModalBans ===
 
-// Module 21181 (GuildSettingsModalBans)
+// Module 21203 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7873 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7874 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

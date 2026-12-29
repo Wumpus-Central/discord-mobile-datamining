@@ -1,20 +1,20 @@
-// === Module 17994: DisplayNameStylesEditPreview ===
+// === Module 18008: DisplayNameStylesEditPreview ===
 
-// Module 17994 (DisplayNameStylesEditPreview)
+// Module 18008 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9082 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
 import useAvatarDecoration from "useAvatarDecoration" /* 10136 */;
 import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10669 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15249 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15303 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;

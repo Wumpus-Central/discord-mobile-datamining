@@ -1,7 +1,7 @@
-// === Module 14309: ModalActionButton ===
+// === Module 14373: ModalActionButton ===
 
-// Module 14309 (ModalActionButton)
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+// Module 14373 (ModalActionButton)
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,0 +1,165 @@
+// === Module 18990: conjurePreviewPresenceDisplay ===
+
+// Module 18990 (conjurePreviewPresenceDisplay)
+import util from "util" /* 1114 */;
+import hasFlagDefault from "hasFlag" /* 9572 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12444 */;
+import noop from "module_19" /* 19 */;
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 18988 */;
+
+const require = globalThis.__r;
+
+require = fn;
+const ActivityFlags = fn(1071).ActivityFlags;
+let size = fn(2);
+const result = size.fileFinishedImporting("modules/conjure/presence/conjurePreviewPresenceDisplay.tsx");
+
+export function getPreviewActivitySummary(details) {
+  if (null != details.details) {
+    if ("" !== details.details) {
+      let name = details.details;
+    }
+    return name;
+  }
+  if (null != details.state) {
+    if ("" !== details.state) {
+      name = details.state;
+    }
+  }
+  name = details.name;
+}
+export function getPreviewActivityPartyText(activity) {
+  const party = activity.party;
+  let size;
+  if (party != null) {
+    size = party.size;
+  }
+  let tmp2 = null;
+  if (null != size) {
+    tmp2 = null;
+    if (size.length >= 2) {
+      if (0 === size[1]) {
+        const intl2 = util.intl;
+        const obj2 = { count: null };
+        size = size[0];
+        obj2.count = size;
+        let formatToPlainStringResult = intl2.formatToPlainString(util.t.IM4J4e, obj2);
+      } else {
+        const intl = util.intl;
+        const obj = { count: null, max: null };
+        [obj.count, obj.max] = size;
+        formatToPlainStringResult = intl.formatToPlainString(util.t["u//9By"], obj);
+      }
+    }
+  }
+  return tmp2;
+}
+export function getPreviewActivityJoinSecret(activity) {
+  const secrets = activity.secrets;
+  let join;
+  if (secrets != null) {
+    join = secrets.join;
+  }
+  let tmp2 = null;
+  if (typeof join === "string") {
+    tmp2 = null;
+    if (join.length > 0) {
+      tmp2 = join;
+    }
+  }
+  return tmp2;
+}
+export function hasPreviewActivityJoin(activity) {
+  const secrets = activity.secrets;
+  let join;
+  if (secrets != null) {
+    join = secrets.join;
+  }
+  let tmp2 = null;
+  if (typeof join === "string") {
+    tmp2 = null;
+    if (join.length > 0) {
+      tmp2 = join;
+    }
+  }
+  let tmp3 = null != tmp2;
+  if (!tmp3) {
+    tmp3 = hasFlagDefault(activity, ActivityFlags.JOIN);
+  }
+  return tmp3;
+}
+export function getPreviewActivityButtonUrls(activity) {
+  const metadata = activity.metadata;
+  let button_urls;
+  if (metadata != null) {
+    button_urls = metadata.button_urls;
+  }
+  if (Array.isArray(button_urls)) {
+    let mapped = button_urls.map((item) => {
+      let tmp;
+      if (typeof item === "string") {
+        tmp = item;
+      }
+      return tmp;
+    });
+  } else {
+    mapped = [];
+  }
+  return mapped;
+}
+export function useConjurePreviewPresences(id, previewAppId) {
+  _require = id;
+  closure_1 = previewAppId;
+  items = [memo];
+  stateFromStores = require("initialize").useStateFromStores(items, () => memo.getId());
+  let obj = require("initialize");
+  const items1 = [stateFromStoresArray];
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => stateFromStoresArray.getCurrentUser());
+  const obj2 = require("initialize");
+  const items2 = [ConjurePreviewPresenceStore];
+  const items3 = [previewAppId];
+  const stateFromStores2 = require("initialize").useStateFromStores(items2, () => ConjurePreviewPresenceStore.getLocalActivity(closure_1), items3);
+  const obj3 = require("initialize");
+  const items4 = [ConjurePreviewPresenceStore];
+  const items5 = [previewAppId];
+  const stateFromStores3 = require("initialize").useStateFromStores(items4, () => ConjurePreviewPresenceStore.getLocalUpdatedAt(closure_1), items5);
+  const obj4 = require("initialize");
+  const items6 = [ConjurePreviewPresenceStore];
+  const items7 = [id];
+  const stateFromStores4 = require("initialize").useStateFromStores(items6, () => ConjurePreviewPresenceStore.getRemoteEntries(closure_0), items7);
+  const items8 = [stateFromStores, stateFromStores4];
+  memo = stateFromStores4.useMemo(() => stateFromStores4.filter((userId) => userId.userId !== stateFromStores), items8);
+  const items9 = [memo];
+  const effect = stateFromStores4.useEffect(() => {
+    for (const item10005 of memo) {
+      let obj = conjureMessageAuthors;
+      let messageAuthor = obj.requestMessageAuthor(item10005.userId);
+      continue;
+    }
+  }, items9);
+  const obj5 = require("initialize");
+  const items10 = [stateFromStoresArray];
+  const items11 = [memo];
+  stateFromStoresArray = require("initialize").useStateFromStoresArray(items10, () => memo.map((userId) => user.getUser(userId.userId)), items11);
+  const items12 = [memo, stateFromStoresArray];
+  const memo1 = stateFromStores4.useMemo(() => {
+    items = [];
+    for (let num = 0; num < memo.length; num = num + 1) {
+      let tmp2 = stateFromStoresArray[num];
+      if (null != tmp2) {
+        let obj = { userId: memo[num].userId, user: tmp2, activity: memo[num].activity };
+        let arr = items.push(obj);
+      }
+    }
+    return items;
+  }, items12);
+  const obj7 = { currentUser: stateFromStores1, localActivity: stateFromStores2, localUpdatedAt: stateFromStores3, collaborators: memo1, hasAny: null };
+  let tmp9 = null != stateFromStores2;
+  if (!tmp9) {
+    tmp9 = memo1.length > 0;
+  }
+  obj7.hasAny = tmp9;
+  return obj7;
+}

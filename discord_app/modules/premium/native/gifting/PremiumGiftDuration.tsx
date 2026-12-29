@@ -1,11 +1,11 @@
-// === Module 14376: PremiumGiftDuration ===
+// === Module 14440: PremiumGiftDuration ===
 
-// Module 14376 (PremiumGiftDuration)
+// Module 14440 (PremiumGiftDuration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRow from "TableRow" /* 7022 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRow from "TableRow" /* 7023 */;
 import RowButton2 from "RowButton" /* 8425 */;
 import NativeGiftContext from "NativeGiftContext" /* 10681 */;
 import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10707 */;
@@ -105,7 +105,7 @@ export default function PremiumGiftDuration() {
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: null };
   const intl = planInterval(1114).intl;
   obj3.children = intl.string(planInterval(1114).t["8XT6Nf"]);
-  items = [closure_6(planInterval(5925).Text, obj3), ];
+  items = [closure_6(planInterval(5926).Text, obj3), ];
   items[1] = items.map((planInterval, index) => timestampProducer(PremiumGiftDurationButton, { selected: planInterval === planInterval, planInterval }, index));
   obj2.children = items;
   return closure_7(View, obj2);

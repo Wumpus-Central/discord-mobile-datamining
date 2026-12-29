@@ -1,6 +1,6 @@
-// === Module 15413: useAreGamesLoading ===
+// === Module 15467: useAreGamesLoading ===
 
-// Module 15413 (useAreGamesLoading)
+// Module 15467 (useAreGamesLoading)
 import GameStore from "GameStore" /* 2149 */;
 
 const require = globalThis.__r;

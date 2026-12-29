@@ -1,15 +1,15 @@
-// === Module 20842: MobileGiftIntentCardManager ===
+// === Module 20865: MobileGiftIntentCardManager ===
 
-// Module 20842 (MobileGiftIntentCardManager)
+// Module 20865 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Timers from "Timers" /* 5246 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10812 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8827 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20843 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20866 */;
 
 require = fn;
 const PremiumConstants = fn(1394);
@@ -42,8 +42,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(5932).trackImpression(obj);
-            const tmpResult2 = tmp(5932);
+            tmp(5933).trackImpression(obj);
+            const tmpResult2 = tmp(5933);
           }
         } else {
           MessageStore.whenReady(id, () => {

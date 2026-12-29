@@ -2,7 +2,7 @@
 
 // Module 8898 (useRecommendedCollectiblesSections)
 import _mod19 from "module_19" /* 19 */;
-import useInitialValueDefault from "useInitialValue" /* 6884 */;
+import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 8899 */;
 import size from "module_2" /* 2 */;
 

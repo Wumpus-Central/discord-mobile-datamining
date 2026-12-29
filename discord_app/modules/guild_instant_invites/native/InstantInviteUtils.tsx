@@ -1,8 +1,8 @@
 // === Module 10923: guild_instant_invites/InstantInviteUtils ===
 
 // Module 10923 (guild_instant_invites/InstantInviteUtils)
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import _modDef10924 from "module_10924" /* 10924 */;
 import getInviteURLDefault from "getInviteURL" /* 10926 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;

@@ -2,7 +2,7 @@
 
 // Module 11014 (FavoritesGuildAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

@@ -1,10 +1,10 @@
-// === Module 19816: openConjureMakePersonalAlert ===
+// === Module 19853: openConjureMakePersonalAlert ===
 
-// Module 19816 (openConjureMakePersonalAlert)
+// Module 19853 (openConjureMakePersonalAlert)
 import _modDef4499 from "module_4499" /* 4499 */;
-import useAlertStore from "useAlertStore" /* 5847 */;
-import useConjureMakePersonalDefault from "useConjureMakePersonal" /* 19817 */;
-import ConjureChangeListDefault from "ConjureChangeList" /* 19818 */;
+import useAlertStore from "useAlertStore" /* 5848 */;
+import useConjureMakePersonalDefault from "useConjureMakePersonal" /* 19854 */;
+import ConjureChangeListDefault from "ConjureChangeList" /* 19855 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -56,10 +56,10 @@ function ConjureMakePersonalAlert(project) {
             const error = new Error("make personal failed");
             throw error;
           } else {
-            tmp5(5834).hideAllActionSheets();
-            const obj = tmp5(5834);
+            tmp5(5835).hideAllActionSheets();
+            const obj = tmp5(5835);
             const obj7 = { text: closure_128_0, variant: "success" };
-            tmp5(6116).open("CONJURE_MADE_PERSONAL", obj7);
+            tmp5(6117).open("CONJURE_MADE_PERSONAL", obj7);
             c3 = 3;
             return { value: "JSON", done: null };
           }
@@ -81,13 +81,13 @@ function ConjureMakePersonalAlert(project) {
   let tmp4Result = null;
   if (null != keptChannels) {
     const obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = closure_4(tmp5(5925).Text, obj2);
+    tmp4Result = closure_4(tmp5(5926).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = closure_4(tmp5(5925).Text, obj3);
+    tmp4Result2 = closure_4(tmp5(5926).Text, obj3);
   }
   items[2] = tmp4Result2;
   obj.extraContent = closure_5(require("Stack/Stack").Stack, { spacing: 12, children: items });

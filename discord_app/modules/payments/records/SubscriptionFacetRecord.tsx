@@ -1,6 +1,6 @@
-// === Module 6195: SubscriptionFacetRecord ===
+// === Module 6196: SubscriptionFacetRecord ===
 
-// Module 6195 (SubscriptionFacetRecord)
+// Module 6196 (SubscriptionFacetRecord)
 import Record from "Record" /* 1412 */;
 
 const prototype = function SubscriptionFacetRecord(subscriptionId) {

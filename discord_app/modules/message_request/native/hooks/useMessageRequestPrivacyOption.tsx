@@ -1,9 +1,9 @@
-// === Module 15842: useMessageRequestPrivacyOption ===
+// === Module 15894: useMessageRequestPrivacyOption ===
 
-// Module 15842 (useMessageRequestPrivacyOption)
+// Module 15894 (useMessageRequestPrivacyOption)
 import UserSettings from "UserSettings" /* 5226 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13891 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ function MessageRequestRestrictedGuildPrivacyOption(guild) {
   obj.value = tmp5;
   obj.onValueChange = callback;
   obj.disabled = hasItem1;
-  return jsx(id(7878).ActionSheetSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null, disabled: null });
+  return jsx(id(7879).ActionSheetSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null, disabled: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

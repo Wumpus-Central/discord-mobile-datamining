@@ -1,8 +1,8 @@
-// === Module 16255: openShareUserProfileModal ===
+// === Module 16305: openShareUserProfileModal ===
 
-// Module 16255 (openShareUserProfileModal)
+// Module 16305 (openShareUserProfileModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9222 */;
 import size from "module_2" /* 2 */;
 
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/openShare
 export const SHARE_USER_PROFILE_MODAL_KEY = "share-user-profile-modal";
 export function openShareUserProfileModal(arg0) {
   ({ userId, initialSelectedDestinations } = arg0);
-  showSearchableDestinationListModalDefault(asyncRequireImpl(16256, dependencyMap.paths), { userId, initialSelectedDestinations }, c3);
+  showSearchableDestinationListModalDefault(asyncRequireImpl(16306, dependencyMap.paths), { userId, initialSelectedDestinations }, c3);
 }
 export function closeShareUserProfileModal() {
   ModalActionCreatorsDefault.popWithKey(c3);

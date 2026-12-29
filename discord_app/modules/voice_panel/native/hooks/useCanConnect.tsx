@@ -1,11 +1,11 @@
-// === Module 19273: useCanConnect ===
+// === Module 19296: useCanConnect ===
 
-// Module 19273 (useCanConnect)
-import ChannelUtils from "ChannelUtils" /* 6013 */;
+// Module 19296 (useCanConnect)
+import ChannelUtils from "ChannelUtils" /* 6014 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

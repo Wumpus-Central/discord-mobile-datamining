@@ -1,9 +1,9 @@
-// === Module 17403: FamilyCenterParentalConsentNotice ===
+// === Module 17451: FamilyCenterParentalConsentNotice ===
 
-// Module 17403 (FamilyCenterParentalConsentNotice)
+// Module 17451 (FamilyCenterParentalConsentNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17404 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17452 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

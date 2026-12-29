@@ -1,9 +1,9 @@
-// === Module 13412: VoiceXIcon ===
+// === Module 12184: VoiceXIcon ===
 
-// Module 13412 (VoiceXIcon)
+// Module 12184 (VoiceXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod13413 from "module_13413" /* 13413 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod12185 from "module_12185" /* 12185 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VoiceXIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13413, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12185, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

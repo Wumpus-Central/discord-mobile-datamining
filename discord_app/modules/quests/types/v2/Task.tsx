@@ -1,7 +1,7 @@
 // === Module 9910: Task ===
 
 // Module 9910 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6280 */;
 import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9911 */;
 import v2_Video from "v2/Video" /* 9912 */;
 import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9913 */;

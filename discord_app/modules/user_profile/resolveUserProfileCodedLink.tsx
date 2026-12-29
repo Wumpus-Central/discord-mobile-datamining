@@ -1,6 +1,6 @@
-// === Module 20808: resolveUserProfileCodedLink ===
+// === Module 20831: resolveUserProfileCodedLink ===
 
-// Module 20808 (resolveUserProfileCodedLink)
+// Module 20831 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8998 */;

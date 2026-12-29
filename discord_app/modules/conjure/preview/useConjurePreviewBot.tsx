@@ -1,11 +1,11 @@
-// === Module 19522: useConjurePreviewBot ===
+// === Module 19556: useConjurePreviewBot ===
 
-// Module 19522 (useConjurePreviewBot)
+// Module 19556 (useConjurePreviewBot)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7990 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 11075 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15569 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15621 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -131,8 +131,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7989).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7989);
+    usesPreviewAppResult = id(7990).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7990);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];

@@ -1,13 +1,13 @@
-// === Module 6156: actions/BillingActionCreators ===
+// === Module 6157: actions/BillingActionCreators ===
 
-// Module 6156 (actions/BillingActionCreators)
+// Module 6157 (actions/BillingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6157 */;
-import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators" /* 6168 */;
-import HandleConfirmPaymentRegistry from "HandleConfirmPaymentRegistry" /* 6176 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6158 */;
+import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators" /* 6169 */;
+import HandleConfirmPaymentRegistry from "HandleConfirmPaymentRegistry" /* 6177 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PaymentSourceRecord from "PaymentSourceRecord" /* 2186 */;
@@ -651,7 +651,7 @@ let closure_29 = async function _createSubscription(arg0) {
           closure_135_14 = undefined;
           c10 = 1;
           c11 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp6) {
@@ -1386,7 +1386,7 @@ let closure_37 = async function _fetchIpCountryCode() {
           let country_code;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1490,7 +1490,7 @@ let closure_38 = async function _fetchIpLocation() {
           let subdivision_code;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

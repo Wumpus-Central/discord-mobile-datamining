@@ -1,13 +1,13 @@
-// === Module 7608: FastList ===
+// === Module 7609: FastList ===
 
-// Module 7608 (FastList)
+// Module 7609 (FastList)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7610 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7611 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -874,7 +874,7 @@ prototype2["getChunkIndexFromSectionItem"] = function getChunkIndexFromSectionIt
         iter.return();
       } else if (targetSection === tmp2.section) {
         obj = { startIndex: null, endIndex: null };
-        let tmp4 = globalThis;
+        let tmp5 = globalThis;
         let _Math = Math;
         obj.startIndex = Math.floor(tmp2.layoutStart / self.chunkSize);
         let _Math2 = Math;

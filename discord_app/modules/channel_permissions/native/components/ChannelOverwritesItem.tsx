@@ -4,10 +4,10 @@
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRow from "TableRow" /* 7022 */;
-import FormCheckbox from "FormCheckbox" /* 7041 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRow from "TableRow" /* 7023 */;
+import FormCheckbox from "FormCheckbox" /* 7042 */;
 import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9402 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 9432 */;
 import _modDef9433 from "module_9433" /* 9433 */;
@@ -55,8 +55,8 @@ function RemoveIcon(item) {
       prop = tmp.rowRemoveIconDisabled;
     }
     let obj2 = { style: prop };
-    obj.children = closure_7(item(7145).CircleXIcon, obj2);
-    tmp3Result = closure_7(item(7031).PressableOpacity, obj);
+    obj.children = closure_7(item(7146).CircleXIcon, obj2);
+    tmp3Result = closure_7(item(7032).PressableOpacity, obj);
   }
   return tmp3Result;
 }

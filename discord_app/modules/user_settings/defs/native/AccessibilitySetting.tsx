@@ -1,8 +1,8 @@
-// === Module 17964: AccessibilitySetting ===
+// === Module 17978: AccessibilitySetting ===
 
-// Module 17964 (AccessibilitySetting)
+// Module 17978 (AccessibilitySetting)
 import util from "util" /* 1114 */;
-import Badge from "Badge" /* 7038 */;
+import Badge from "Badge" /* 7039 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -11,14 +11,14 @@ require = fn;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsx = fn(21).jsx;
 let items = [fn(5234).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.G0neg7);
   },
   parent: null,
-  IconComponent: fn(17965).AccessibilityIcon,
+  IconComponent: fn(17979).AccessibilityIcon,
   useTrailing() {
     [tmp4, r10012] = useSelectedDismissibleContent.useSelectedDismissibleContent(items);
     let tmp5 = null;

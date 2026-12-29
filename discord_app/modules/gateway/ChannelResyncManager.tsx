@@ -1,6 +1,6 @@
-// === Module 20711: ChannelResyncManager ===
+// === Module 20734: ChannelResyncManager ===
 
-// Module 20711 (ChannelResyncManager)
+// Module 20734 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,10 +8,10 @@ import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 const require = fn;
 function handleGuildCreate(guild) {

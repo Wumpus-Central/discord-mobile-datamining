@@ -2,7 +2,7 @@
 
 // Module 10273 (PlusLargeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10274 from "module_10274" /* 10274 */;
 import noop from "module_19" /* 19 */;
 

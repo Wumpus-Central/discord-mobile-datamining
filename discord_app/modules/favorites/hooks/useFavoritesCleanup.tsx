@@ -1,10 +1,10 @@
-// === Module 18893: useFavoritesCleanup ===
+// === Module 18907: useFavoritesCleanup ===
 
-// Module 18893 (useFavoritesCleanup)
+// Module 18907 (useFavoritesCleanup)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 
 const require = globalThis.__r;
 

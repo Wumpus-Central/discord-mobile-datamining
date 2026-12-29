@@ -1,18 +1,18 @@
-// === Module 20533: VoicePanelAnimatedActivityCard ===
+// === Module 20556: VoicePanelAnimatedActivityCard ===
 
-// Module 20533 (VoicePanelAnimatedActivityCard)
+// Module 20556 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import native from "native" /* 5431 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10127 */;
 import fetchShelf from "fetchShelf" /* 10160 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13525 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19515 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13594 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19548 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -70,7 +70,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
     const shelf = fetchShelf.fetchShelf({ guildId });
   }, items2);
   const items3 = [applicationId];
-  const first = tmp2(tmp4(7840)(items3), 1)[0];
+  const first = tmp2(tmp4(7841)(items3), 1)[0];
   c8 = first;
   const tmp8Result = require("useActivityShelfItemData");
   const items4 = [c5];
@@ -417,37 +417,37 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       obj6.activityName = name;
       obj6.isActivityFocused = first1;
       const obj7 = { channel: stateFromStores, layoutMode: tmp76 };
-      obj6.children = closure_14(tmp4(14741), obj7, tmp3[0]);
-      const items27 = [closure_14(tmp4(20535), obj6), ];
+      obj6.children = closure_14(tmp4(14804), obj7, tmp3[0]);
+      const items27 = [closure_14(tmp4(20558), obj6), ];
       let tmp80Result = null;
       if (stateFromStores2) {
-        tmp80Result = closure_14(tmp4(20536), {});
+        tmp80Result = closure_14(tmp4(20559), {});
       }
       items27[1] = tmp80Result;
       obj5.children = items27;
       obj4.children = closure_15(tmp4(1662).View, obj5);
-      let tmp80Result2 = closure_14(tmp8(7189).GestureDetector, obj4);
+      let tmp80Result2 = closure_14(tmp8(7190).GestureDetector, obj4);
       let tmp77 = closure_14;
-      const tmp4Result2 = tmp4(20535);
+      const tmp4Result2 = tmp4(20558);
     } else if (null == activityShelfItemData) {
       const obj8 = { activity: stateFromStores1, application: first };
-      tmp80Result2 = closure_14(tmp4(20537), obj8);
+      tmp80Result2 = closure_14(tmp4(20560), obj8);
       tmp77 = closure_14;
     } else {
       tmp77 = closure_14;
       const obj10 = { gesture: memo1, children: null };
       const obj11 = { context: memo, guildId: stateFromStores.guild_id, activityItem: activityShelfItemData, locationObject: analyticsContext.location, itemDimensions: tmp2Result2[0], disableBadges: true };
-      obj10.children = closure_14(tmp4(20541), obj11);
-      tmp80Result2 = closure_14(tmp8(7189).GestureDetector, obj10);
+      obj10.children = closure_14(tmp4(20564), obj11);
+      tmp80Result2 = closure_14(tmp8(7190).GestureDetector, obj10);
     }
-    const obj12 = { value: tmp4Result(tmp4(7861).ACTIVITY_TILE).analyticsLocations, children: tmp80Result2 };
-    return tmp77(tmp8(7834).AnalyticsLocationProvider, obj12);
+    const obj12 = { value: tmp4Result(tmp4(7862).ACTIVITY_TILE).analyticsLocations, children: tmp80Result2 };
+    return tmp77(tmp8(7835).AnalyticsLocationProvider, obj12);
   }
   const tmp8Result18 = require("initialize");
 }
-const VoicePanelConstants = fn(12119);
+const VoicePanelConstants = fn(12118);
 ({ IS_IOS: closure_8, VoicePanelModes: closure_9 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(12117).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(12116).VoicePanelControlsModes;
 const ThemeTypes = fn(1071).ThemeTypes;
 let closure_12 = fn(2153).ACTIVITY_LOCKED_ASPECT_RATIO;
 const ActivityLayoutMode = fn(11198).ActivityLayoutMode;

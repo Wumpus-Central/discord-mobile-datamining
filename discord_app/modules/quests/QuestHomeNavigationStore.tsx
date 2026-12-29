@@ -1,7 +1,7 @@
 // === Module 9930: QuestHomeNavigationStore ===
 
 // Module 9930 (QuestHomeNavigationStore)
-import ZustandStore from "ZustandStore" /* 5995 */;
+import ZustandStore from "ZustandStore" /* 5996 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ sort: null, filter: null, scrollToQuestId: null, scrollToSection: null }));

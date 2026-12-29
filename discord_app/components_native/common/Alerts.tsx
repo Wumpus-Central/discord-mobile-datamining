@@ -1,20 +1,20 @@
-// === Module 20290: Alerts ===
+// === Module 20315: Alerts ===
 
-// Module 20290 (Alerts)
+// Module 20315 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import OverlayViewDefault from "OverlayView" /* 5852 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6868 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20291 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import OverlayViewDefault from "OverlayView" /* 5853 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6869 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20316 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16202 */;
-import PermissionVADStore from "PermissionVADStore" /* 16832 */;
-import AlertStore from "AlertStore" /* 12387 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16252 */;
+import PermissionVADStore from "PermissionVADStore" /* 16883 */;
+import AlertStore from "AlertStore" /* 12463 */;
 
 const require = globalThis.__r;
 
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "tag", renderKey: "code", props: "default" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "code", props: "constructor" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "tag", renderKey: "code", props: "default" };
+        return { renderAlert: "t", renderKey: "code", props: "constructor" };
       }
     }
   });

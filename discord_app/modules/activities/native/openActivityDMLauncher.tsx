@@ -1,6 +1,6 @@
-// === Module 15932: openActivityDMLauncher ===
+// === Module 15984: openActivityDMLauncher ===
 
-// Module 15932 (openActivityDMLauncher)
+// Module 15984 (openActivityDMLauncher)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -47,7 +47,7 @@ let closure_5 = async function _openActivityDMLauncher(arg0) {
           closure_129_8 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

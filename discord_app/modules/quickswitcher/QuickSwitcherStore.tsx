@@ -9,8 +9,8 @@ import SidebarActionTypes from "SidebarActionTypes" /* 8483 */;
 import sortByMatchScore from "sortByMatchScore" /* 9228 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9240 */;
 import ReadStateUtils from "ReadStateUtils" /* 9241 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6998 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6999 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8481 */;
@@ -22,8 +22,8 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 

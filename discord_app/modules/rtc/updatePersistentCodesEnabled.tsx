@@ -1,6 +1,6 @@
-// === Module 18590: updatePersistentCodesEnabled ===
+// === Module 18604: updatePersistentCodesEnabled ===
 
-// Module 18590 (updatePersistentCodesEnabled)
+// Module 18604 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
@@ -8,7 +8,7 @@ import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9550
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 require = fn;
 function savePersistentCodesEnabled() {
@@ -216,9 +216,9 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                       c0 = 1;
                       const obj4 = {
                         value: closure_1_9(closure_0, () => {
-                                  c1(6239).disconnect();
-                                  const obj = c1(6239);
-                                  const voiceChannel = c1(6239).selectVoiceChannel(dependencyMap);
+                                  c1(6240).disconnect();
+                                  const obj = c1(6240);
+                                  const voiceChannel = c1(6240).selectVoiceChannel(dependencyMap);
                                 }),
                         done: false
                       };

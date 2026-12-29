@@ -1,20 +1,20 @@
-// === Module 16285: Badges ===
+// === Module 16335: Badges ===
 
-// Module 16285 (Badges)
+// Module 16335 (Badges)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import GameControllerIcon from "GameControllerIcon" /* 8101 */;
 import utils from "utils" /* 8887 */;
 import TrophyIcon from "TrophyIcon" /* 9648 */;
-import RetryIcon from "RetryIcon" /* 11445 */;
-import TimerIcon from "TimerIcon" /* 12665 */;
-import FireIcon from "FireIcon" /* 15071 */;
-import NewUserIcon from "NewUserIcon" /* 16286 */;
-import FlashIcon from "FlashIcon" /* 16288 */;
-import TrendingType from "TrendingType" /* 16290 */;
+import RetryIcon from "RetryIcon" /* 11444 */;
+import TimerIcon from "TimerIcon" /* 12741 */;
+import FireIcon from "FireIcon" /* 15126 */;
+import NewUserIcon from "NewUserIcon" /* 16336 */;
+import FlashIcon from "FlashIcon" /* 16338 */;
+import TrendingType from "TrendingType" /* 16340 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 

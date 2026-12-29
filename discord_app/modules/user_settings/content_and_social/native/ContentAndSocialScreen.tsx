@@ -1,16 +1,16 @@
-// === Module 18607: ContentAndSocialScreen ===
+// === Module 18621: ContentAndSocialScreen ===
 
-// Module 18607 (ContentAndSocialScreen)
+// Module 18621 (ContentAndSocialScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14132 */;
-import SettingLayoutDefault from "SettingLayout" /* 17204 */;
-import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 17340 */;
-import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 18608 */;
-import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 18614 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14200 */;
+import SettingLayoutDefault from "SettingLayout" /* 17252 */;
+import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 17388 */;
+import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 18622 */;
+import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 18628 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,12 +1,12 @@
-// === Module 6873: GuildIcon ===
+// === Module 6874: GuildIcon ===
 
-// Module 6873 (GuildIcon)
+// Module 6874 (GuildIcon)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_5 = fn(6874).ExpressionSourceGuildRecord;
+let closure_5 = fn(6875).ExpressionSourceGuildRecord;
 const GuildRecord = fn(5268);
 ({ getGuildIconSource: closure_6, getGuildAcronym: metroImportDefault } = GuildRecord);
 const Fonts = fn(1071).Fonts;

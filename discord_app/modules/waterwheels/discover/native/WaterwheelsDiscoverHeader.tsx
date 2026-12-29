@@ -1,13 +1,13 @@
-// === Module 19069: WaterwheelsDiscoverHeader ===
+// === Module 19092: WaterwheelsDiscoverHeader ===
 
-// Module 19069 (WaterwheelsDiscoverHeader)
+// Module 19092 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import GameControllerIcon from "GameControllerIcon" /* 8101 */;
-import useGameRecordsDefault from "useGameRecords" /* 15412 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19070 */;
+import useGameRecordsDefault from "useGameRecords" /* 15466 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19093 */;
 import noop from "module_19" /* 19 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9191 */;
 
@@ -189,7 +189,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const intl = tmp(1114).intl;
       const obj16 = { count: diff };
       obj15.children = intl.formatToPlainString(tmp4(2773)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5925).Text, obj15);
+      items6[3] = closure_7(tmp(5926).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;

@@ -1,6 +1,6 @@
-// === Module 13884: useChangelogRenderedAnalytics ===
+// === Module 13952: useChangelogRenderedAnalytics ===
 
-// Module 13884 (useChangelogRenderedAnalytics)
+// Module 13952 (useChangelogRenderedAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8756 */;
 import noop from "module_19" /* 19 */;

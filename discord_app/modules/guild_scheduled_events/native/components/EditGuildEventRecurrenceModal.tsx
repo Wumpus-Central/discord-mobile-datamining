@@ -4,7 +4,7 @@
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import useEventExceptionDefault from "useEventException" /* 9347 */;
 import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9353 */;
 import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9354 */;
@@ -143,10 +143,10 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
     return applyArgumentsResult;
   };
   obj3.disabled = null != first;
-  const action = closure_8(guildEvent(5939).Button, obj3);
+  const action = closure_8(guildEvent(5940).Button, obj3);
   let obj5 = {
     style: null,
-    children: closure_8(guildEvent(7534).Navigator, {
+    children: closure_8(guildEvent(7535).Navigator, {
       screens: {
         [closure_11.TIME]: {
           title: "",

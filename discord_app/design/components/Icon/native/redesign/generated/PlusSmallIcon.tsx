@@ -2,7 +2,7 @@
 
 // Module 9768 (PlusSmallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9769 from "module_9769" /* 9769 */;
 import noop from "module_19" /* 19 */;
 

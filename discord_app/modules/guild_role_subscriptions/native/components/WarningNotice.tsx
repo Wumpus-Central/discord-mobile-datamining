@@ -1,10 +1,10 @@
-// === Module 21242: WarningNotice ===
+// === Module 21264: WarningNotice ===
 
-// Module 21242 (WarningNotice)
+// Module 21264 (WarningNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7139 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

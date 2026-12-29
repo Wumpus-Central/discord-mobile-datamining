@@ -1,19 +1,19 @@
-// === Module 17341: AgeNoticeSettingsNotices ===
+// === Module 17389: AgeNoticeSettingsNotices ===
 
-// Module 17341 (AgeNoticeSettingsNotices)
+// Module 17389 (AgeNoticeSettingsNotices)
 import nativeDefault from "native" /* 575 */;
 import _modDef3751 from "module_3751" /* 3751 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6072 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6073 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
 import useUserIsTeen from "useUserIsTeen" /* 8517 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17203 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17232 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17244 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17342 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17343 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17251 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17280 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17292 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17390 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17391 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -49,7 +49,7 @@ function UnconfirmedNotice(noticeType) {
   }
   let CONTENT_AND_SOCIAL_NOTICE = noticeType.entryPoint;
   if (CONTENT_AND_SOCIAL_NOTICE === undefined) {
-    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(6062).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
+    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(6063).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
   }
   items = [AGE_CONFIRMATION_NOTICE];
   const effect = noop.useEffect(() => {
@@ -85,7 +85,7 @@ class MessageRequestsUnconfirmedNotice {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(6071).AGE_NOTICE_SETTINGS_LOCATION;
+let closure_6 = fn(6072).AGE_NOTICE_SETTINGS_LOCATION;
 const Constants = fn(8187);
 ({ SafetySettingsNoticeAction: metroImportDefault, SafetySettingsNoticeType: closure_8 } = Constants);
 const jsx = fn(21).jsx;

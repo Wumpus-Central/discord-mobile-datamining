@@ -2,7 +2,7 @@
 
 // Module 10814 (makeUserListPillData)
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

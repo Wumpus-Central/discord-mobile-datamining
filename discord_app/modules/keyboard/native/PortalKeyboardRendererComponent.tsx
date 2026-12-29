@@ -1,7 +1,7 @@
-// === Module 19606: PortalKeyboardRendererComponent ===
+// === Module 19638: PortalKeyboardRendererComponent ===
 
-// Module 19606 (PortalKeyboardRendererComponent)
-import useBackPressHandler from "useBackPressHandler" /* 5919 */;
+// Module 19638 (PortalKeyboardRendererComponent)
+import useBackPressHandler from "useBackPressHandler" /* 5920 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8635 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -54,13 +54,13 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
     if (undefined !== memo1) {
       if (tmp(1635).KeyboardTypes.APP_LAUNCHER === type) {
         const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(11206).AppLauncherEntrypoint.TEXT };
-        return jsx(chatInputRef(13498), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(11206).AppLauncherEntrypoint.TEXT });
+        return jsx(chatInputRef(13567), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(11206).AppLauncherEntrypoint.TEXT });
       } else if (tmp(1635).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19607), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19639), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1635).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19613), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19645), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

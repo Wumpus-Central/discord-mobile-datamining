@@ -1,11 +1,11 @@
-// === Module 12864: ConjureAppProfileActions ===
+// === Module 12938: ConjureAppProfileActions ===
 
-// Module 12864 (ConjureAppProfileActions)
+// Module 12938 (ConjureAppProfileActions)
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11270 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12866 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12879 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12880 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12940 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12953 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12954 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

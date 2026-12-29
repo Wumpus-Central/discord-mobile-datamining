@@ -3,7 +3,7 @@
 // Module 10122 (ChannelCallStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import DeviceOrientation from "DeviceOrientation" /* 9175 */;
 import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10124 */;
 import useSelectedParticipantDefault from "useSelectedParticipant" /* 10125 */;
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 require = fn;
 const ChannelCallConstants = fn(10123);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5592).ParticipantTypes;
+const ParticipantTypes = fn(5593).ParticipantTypes;
 const timeout = new fn(5246).Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: null };
 let obj2 = {};

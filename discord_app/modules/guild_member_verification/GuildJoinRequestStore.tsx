@@ -1,12 +1,12 @@
-// === Module 6230: GuildJoinRequestStore ===
+// === Module 6231: GuildJoinRequestStore ===
 
-// Module 6230 (GuildJoinRequestStore)
+// Module 6231 (GuildJoinRequestStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5769 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5770 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function handleGuildJoinRequestCreateOrUpdate(request) {
   }
   return false;
 }
-const joinRequestFromServer = fn(5768).joinRequestFromServer;
+const joinRequestFromServer = fn(5769).joinRequestFromServer;
 const map = new Map();
 const dependencyMap = {};
 let closure_8 = {};

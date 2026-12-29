@@ -3,7 +3,7 @@
 // Module 9071 (CollectiblesItemMiniPreview)
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2118 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import ProfileEffectDefault from "ProfileEffect" /* 9023 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9031 */;
 import NameplateDefault from "Nameplate" /* 9039 */;

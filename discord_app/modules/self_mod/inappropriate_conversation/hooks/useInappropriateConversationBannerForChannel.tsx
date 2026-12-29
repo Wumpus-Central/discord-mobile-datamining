@@ -1,11 +1,11 @@
-// === Module 12170: useInappropriateConversationBannerForChannel ===
+// === Module 12248: useInappropriateConversationBannerForChannel ===
 
-// Module 12170 (useInappropriateConversationBannerForChannel)
+// Module 12248 (useInappropriateConversationBannerForChannel)
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 12168 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12169 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12171 */;
-import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12172 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 12246 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12247 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12249 */;
+import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12250 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

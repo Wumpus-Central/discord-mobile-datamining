@@ -1,6 +1,6 @@
-// === Module 6807: MemberVerificationAlertSuccess ===
+// === Module 6808: MemberVerificationAlertSuccess ===
 
-// Module 6807 (MemberVerificationAlertSuccess)
+// Module 6808 (MemberVerificationAlertSuccess)
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;

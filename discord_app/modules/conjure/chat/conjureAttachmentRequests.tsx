@@ -218,34 +218,7 @@ function getAttachmentUrl() {
   }
   return applyArgumentsResult;
 }
-let closure_10 = async function _getAttachmentUrl() {
-  closure_3 = tmp2;
-  closure_131_0 = closure_0;
-  closure_131_1 = closure_1;
-  let obj5 = closure_2;
-  if (closure_2 === undefined) {
-    obj5 = {};
-  }
-  let flag = obj5.download;
-  if (flag === undefined) {
-    flag = false;
-  }
-  closure_131_2 = flag;
-  await "formatToPlainString";
-  await closure_132_0(closure_132_1[2]).getMediaTicket(closure_131_0);
-  closure_131_3 = value;
-  const ticket = closure_131_3.ticket;
-  const baseUrl = closure_131_3.baseUrl;
-  const _URLSearchParams = URLSearchParams;
-  const uRLSearchParams = new URLSearchParams({ ticket });
-  closure_131_6 = uRLSearchParams;
-  if (closure_131_2) {
-    const result = closure_131_6.set("download", "1");
-  }
-  const _HermesInternal = HermesInternal;
-  return "" + baseUrl + closure_132_12(closure_131_1) + "?" + closure_131_6;
-};
-let closure_11 = async function _isAttachmentAvailable(arg0) {
+let closure_10 = async function _getAttachmentUrl(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -253,8 +226,8 @@ let closure_11 = async function _isAttachmentAvailable(arg0) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
-      const obj3 = { value, done: true };
-      return obj3;
+      const obj2 = { value, done: true };
+      return obj2;
     } else {
       return { value: "JSON", done: null };
     }
@@ -272,88 +245,288 @@ let closure_11 = async function _isAttachmentAvailable(arg0) {
         } else {
           closure_4 = tmp5;
           closure_3 = tmp2;
+          closure_131_2 = undefined;
           closure_131_0 = closure_0;
           closure_131_1 = closure_1;
-          closure_131_2 = closure_2;
-          closure_131_5 = undefined;
-          function probe() {
-            const self = this;
-            const apply = closure_4.apply;
-            if (typeof apply === "unknown") {
-              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-            } else {
-              applyArgumentsResult = apply(self, arguments);
-            }
-            return applyArgumentsResult;
+          let obj5 = closure_2;
+          if (closure_2 === undefined) {
+            obj5 = {};
           }
-          closure_131_3 = probe;
-          closure_131_4 = function _probe() {
-            const self = this;
-            const tmp = closure_2(function*() {
-              closure_1 = tmp4;
-              const _fetch = fetch;
-              yield closure_1_9(closure_2_0, closure_2_1);
-              return fetch(value, { method: "HEAD", cache: closure_129_2 });
-            });
-            closure_4 = tmp;
-            const apply = tmp.apply;
-            if (typeof apply === "unknown") {
-              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-            } else {
-              applyArgumentsResult = apply(self, arguments);
-            }
-            return applyArgumentsResult;
-          };
+          let flag = obj5.download;
+          if (flag === undefined) {
+            flag = false;
+          }
+          closure_131_2 = flag;
+          closure_131_3 = undefined;
+          let ticket;
+          let baseUrl;
+          closure_131_6 = undefined;
           c5 = 1;
           c6 = 1;
-          const obj5 = { value: probe(), done: false };
-          return obj5;
+          return { value: "formatToPlainString", done: true };
         }
-      } else {
-        if (1 === tmp5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            closure_131_5 = value;
-            if (401 === closure_131_5.status) {
-              closure_132_0(closure_132_1[2]).retireMediaTicket(closure_131_0);
-              c5 = 2;
-              c6 = 1;
-              const obj7 = { value: closure_131_3(), done: false };
-              return obj7;
-            }
-          }
-        } else if (arg0 === 1) {
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
           c6 = 3;
           throw value;
         } else if (arg0 === 2) {
           c6 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          c5 = 2;
+          c6 = 1;
+          const obj7 = { value: closure_132_0(closure_132_1[2]).getMediaTicket(closure_131_0), done: false };
+          return obj7;
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c6 = 3;
+        const obj8 = { value, done: true };
+        return obj8;
+      } else {
+        closure_131_3 = value;
+        ticket = closure_131_3.ticket;
+        baseUrl = closure_131_3.baseUrl;
+        const _URLSearchParams = URLSearchParams;
+        const obj9 = { ticket };
+        const uRLSearchParams = new URLSearchParams(obj9);
+        closure_131_6 = uRLSearchParams;
+        if (closure_131_2) {
+          const result = closure_131_6.set("download", "1");
+        }
+        const _HermesInternal = HermesInternal;
+        c6 = 3;
+        const obj = { value: "" + baseUrl + closure_132_15(closure_131_1) + "?" + closure_131_6, done: true };
+        return obj;
+      }
+    } catch (tmp23) {
+      c6 = tmp;
+      throw tmp23;
+    }
+  }
+};
+function fetchAttachmentWithRetry() {
+  const self = this;
+  const apply = closure_12.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_12 = async function _fetchAttachmentWithRetry(arg0) {
+  closure_6 = tmp2;
+  closure_134_0 = closure_0;
+  closure_134_1 = closure_1;
+  closure_134_2 = closure_2;
+  const _fetch2 = fetch;
+  await getAttachmentUrl(closure_0, closure_1);
+  await fetch(value, closure_134_2);
+  if (2 === tmp5) {
+    if (arg0 === 1) {
+      c8 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c8 = 3;
+      return { value, done: true };
+    } else {
+      closure_134_3 = value;
+      if (401 === closure_134_3.status) {
+        closure_133_0(closure_133_1[2]).retireMediaTicket(closure_134_0);
+        const _fetch = fetch;
+        c7 = 3;
+        c8 = 1;
+        return { value: closure_133_9(closure_134_0, closure_134_1), done: false };
+      } else {
+        c8 = 3;
+      }
+    }
+  } else if (3 === tmp5) {
+    if (arg0 === 1) {
+      c8 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c8 = 3;
+      return { value, done: true };
+    } else {
+      c7 = 4;
+      c8 = 1;
+      return { value: fetch(value, closure_134_2), done: false };
+    }
+  } else if (arg0 === 1) {
+    c8 = 3;
+    throw value;
+  } else if (arg0 !== 2) {
+    closure_134_3 = value;
+  }
+  return value;
+};
+let closure_13 = async function _isAttachmentAvailable(arg0, arg1) {
+  closure_0 = arg0;
+  closure_1 = arg1;
+  c4 = 0;
+  c5 = 0;
+  return (async (arg0, value, arg2) => {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_3 = tmp4;
+            closure_131_0 = undefined;
+            const obj4 = { method: "HEAD", cache };
+            c4 = 1;
+            c5 = 1;
+            const obj5 = { value: fetchAttachmentWithRetry(closure_0, closure_1, obj4), done: false };
+            return obj5;
+          }
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
           const obj = { value, done: true };
           return obj;
         } else {
-          closure_131_5 = value;
+          closure_131_0 = value;
+          if (404 === closure_131_0.status) {
+            c5 = 3;
+            return { value: false, done: true };
+          } else if (closure_131_0.ok) {
+            c5 = 3;
+            return { value: true, done: true };
+          } else {
+            const _Error = Error;
+            const _HermesInternal = HermesInternal;
+            const error = new Error("attachment availability check failed (" + closure_131_0.status + ")");
+            throw error;
+          }
         }
-        if (404 === closure_131_5.status) {
-          c6 = 3;
-          return { value: false, done: true };
-        } else if (closure_131_5.ok) {
-          c6 = 3;
-          return { value: true, done: true };
-        } else {
-          const _Error = Error;
-          const _HermesInternal = HermesInternal;
-          const error = new Error("attachment availability check failed (" + closure_131_5.status + ")");
-          throw error;
-        }
+      } catch (tmp18) {
+        c5 = tmp;
+        throw tmp18;
       }
-    } catch (tmp28) {
+    }
+  })();
+};
+let closure_14 = async function _fetchAttachmentBlob(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_4 = tmp5;
+          closure_3 = tmp2;
+          let signal;
+          closure_131_0 = closure_0;
+          closure_131_1 = closure_1;
+          let obj4 = closure_2;
+          if (closure_2 === undefined) {
+            obj4 = {};
+          }
+          signal = obj4.signal;
+          closure_131_3 = undefined;
+          c5 = 1;
+          c6 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          const obj6 = { signal };
+          c5 = 2;
+          c6 = 1;
+          const obj7 = { value: closure_132_11(closure_131_0, closure_131_1, obj6), done: false };
+          return obj7;
+        }
+      } else if (2 === tmp5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          closure_131_3 = value;
+          if (404 === closure_131_3.status) {
+            c6 = 3;
+            return { value: null, done: true };
+          } else if (closure_131_3.ok) {
+            c5 = 3;
+            c6 = 1;
+            const obj9 = { value: closure_131_3.blob(), done: false };
+            return obj9;
+          } else {
+            const _Error = Error;
+            const _HermesInternal = HermesInternal;
+            const error = new Error("attachment fetch failed (" + closure_131_3.status + ")");
+            throw error;
+          }
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c6 = 3;
+        const obj10 = { value, done: true };
+        return obj10;
+      } else {
+        c6 = 3;
+        const obj = { value, done: true };
+        return obj;
+      }
+    } catch (tmp21) {
       c6 = tmp;
-      throw tmp28;
+      throw tmp21;
     }
   }
 };
@@ -412,7 +585,17 @@ export function deleteStagedAttachment() {
 export { getAttachmentUrl };
 export function isAttachmentAvailable() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_13.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+export function fetchAttachmentBlob() {
+  const self = this;
+  const apply = closure_14.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

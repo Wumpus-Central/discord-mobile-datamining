@@ -1,6 +1,6 @@
-// === Module 17138: useTryItOutProfileTheme ===
+// === Module 17186: useTryItOutProfileTheme ===
 
-// Module 17138 (useTryItOutProfileTheme)
+// Module 17186 (useTryItOutProfileTheme)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useAvatarColor from "useAvatarColor" /* 8884 */;

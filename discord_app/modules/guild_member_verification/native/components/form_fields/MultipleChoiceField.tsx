@@ -1,9 +1,9 @@
-// === Module 7623: MultipleChoiceField ===
+// === Module 7624: MultipleChoiceField ===
 
-// Module 7623 (MultipleChoiceField)
+// Module 7624 (MultipleChoiceField)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 
 const require = globalThis.__r;
 

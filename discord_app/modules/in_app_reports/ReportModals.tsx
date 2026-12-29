@@ -2,7 +2,7 @@
 
 // Module 8495 (ReportModals)
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import MenuTypes from "MenuTypes" /* 8497 */;
 import showReportModal from "showReportModal" /* 8498 */;
 import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8501 */;
@@ -119,17 +119,17 @@ export function showStaffTestReportModalForGuild(guild_id, arg1, onSubmit) {
 export function showReportModalForVoiceCall(id, location) {
   const tmp = closure_8(id.id);
   if (null == VoiceCallReportStore.getReportId(tmp)) {
-    const obj2 = { channel_id: null, guild_id: null, media_session_id: null };
-    ({ id: obj4.channel_id, guild_id: obj4.guild_id } = id);
-    obj2.media_session_id = tmp;
+    const obj = { channel_id: null, guild_id: null, media_session_id: null };
+    ({ id: obj.channel_id, guild_id: obj.guild_id } = id);
+    obj.media_session_id = tmp;
     const obj3 = { report_type: MenuTypes.ReportNames.VOICE_CALL, location };
-    const merged = Object.assign(obj2);
+    const merged = Object.assign(obj);
     AppAnalyticsUtilsDefault.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, obj3);
   }
-  const obj = showReportModal;
-  obj.showReportModal({ name: MenuTypes.ReportNames.VOICE_CALL, record: id, location }, {}, { isEligibleForFeedback: false, location });
-  const obj10 = { isEligibleForFeedback: false, location };
-  const obj6 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
+  const obj4 = showReportModal;
+  obj4.showReportModal({ name: MenuTypes.ReportNames.VOICE_CALL, record: id, location }, {}, { isEligibleForFeedback: false, location });
+  const obj5 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
+  const obj6 = { isEligibleForFeedback: false, location };
 }
 export function showReportModalForStageChannel(channel, onSubmit) {
   const stageInstanceByChannel = StageInstanceStore.getStageInstanceByChannel(channel.id);
@@ -225,7 +225,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
+  const merged = Object.assign({ message_id: "getCurrentUser", channel_id: "fileBytes" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" });
   const obj2 = { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" };
   const obj3 = showReportModal;

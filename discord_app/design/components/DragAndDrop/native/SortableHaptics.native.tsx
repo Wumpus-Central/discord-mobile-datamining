@@ -1,11 +1,11 @@
-// === Module 15448: SortableHaptics ===
+// === Module 15502: SortableHaptics ===
 
-// Module 15448 (SortableHaptics)
-import HapticUtils from "HapticUtils" /* 5836 */;
+// Module 15502 (SortableHaptics)
+import HapticUtils from "HapticUtils" /* 5837 */;
 import debounce from "debounce" /* 551 */;
 
 require = fn;
-let closure_2 = debounce(fn(5836).triggerHapticFeedback, 16);
+let closure_2 = debounce(fn(5837).triggerHapticFeedback, 16);
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableHaptics.native.tsx");
 

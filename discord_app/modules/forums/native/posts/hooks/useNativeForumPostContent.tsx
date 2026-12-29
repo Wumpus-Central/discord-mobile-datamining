@@ -1,10 +1,10 @@
-// === Module 12969: useNativeForumPostContent ===
+// === Module 13041: useNativeForumPostContent ===
 
-// Module 12969 (useNativeForumPostContent)
+// Module 13041 (useNativeForumPostContent)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import StickersUtils from "StickersUtils" /* 6720 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import StickersUtils from "StickersUtils" /* 6721 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6793 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

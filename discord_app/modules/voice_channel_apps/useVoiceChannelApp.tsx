@@ -1,7 +1,7 @@
-// === Module 20166: useVoiceChannelApp ===
+// === Module 20191: useVoiceChannelApp ===
 
-// Module 20166 (useVoiceChannelApp)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
+// Module 20191 (useVoiceChannelApp)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
 const require = globalThis.__r;

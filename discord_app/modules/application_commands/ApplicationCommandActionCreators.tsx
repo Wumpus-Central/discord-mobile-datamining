@@ -5,7 +5,7 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import InteractionTypes from "InteractionTypes" /* 6342 */;
+import InteractionTypes from "InteractionTypes" /* 6343 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

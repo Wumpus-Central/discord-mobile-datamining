@@ -1,34 +1,34 @@
-// === Module 16336: UserProfileContent ===
+// === Module 16387: UserProfileContent ===
 
-// Module 16336 (UserProfileContent)
+// Module 16387 (UserProfileContent)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import UserProfileRolesCardDefault from "UserProfileRolesCard" /* 7864 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import UserProfileRolesCardDefault from "UserProfileRolesCard" /* 7865 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 10111 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14074 */;
-import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 14082 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15260 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 16271 */;
-import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16327 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 16330 */;
-import WishlistUtils from "WishlistUtils" /* 16337 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16361 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16394 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16406 */;
-import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16409 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16410 */;
-import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16413 */;
-import UserProfileConnections from "UserProfileConnections" /* 16414 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16419 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16425 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16434 */;
-import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16443 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14142 */;
+import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 14150 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15314 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 16321 */;
+import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16378 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 16381 */;
+import WishlistUtils from "WishlistUtils" /* 16388 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16412 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16445 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16457 */;
+import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16460 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16461 */;
+import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16464 */;
+import UserProfileConnections from "UserProfileConnections" /* 16465 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16470 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16476 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16485 */;
+import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16494 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
@@ -69,7 +69,7 @@ function CustomStatusBubble(guildId) {
   const items2 = [channelId, guildId, user];
   let tmp7 = null;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15246, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15300, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
   }, items2);
   if (null == customStatusActivity) {
     tmp7 = null;
@@ -130,7 +130,7 @@ function RemoveGameFriendIconButton(user) {
   const channelId = user.channelId;
   items = [channelId, guildId, user];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16339, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16390, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
   }, items);
   const obj = { size: "sm", variant: "secondary-overlay", icon: closure_19(user(channelId[33]).UserPlatformIcon, { size: "sm", color: "white" }), accessibilityLabel: null, onPress: null };
   const intl = user(channelId[30]).intl;
@@ -276,7 +276,7 @@ function EditSection(initialTab) {
   const obj3 = { style: tmp3.primaryButtons, maxWidth: ACTION_SHEET_MAX_WIDTH, primaryButton: null, secondaryButton: null };
   const obj2 = guildId(504);
   const obj4 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
-  const tmp7 = trackUserProfileAction(16269);
+  const tmp7 = trackUserProfileAction(16319);
   obj4.icon = closure_19(guildId(10250).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
   if (null != stateFromStores) {
     const intl2 = tmp4(1114).intl;
@@ -292,7 +292,7 @@ function EditSection(initialTab) {
     closeVoicePanelsDefault();
     closure_2();
   };
-  obj3.primaryButton = closure_19(guildId(5939).Button, obj4);
+  obj3.primaryButton = closure_19(guildId(5940).Button, obj4);
   let tmp6Result;
   if (null != stateFromStores) {
     const obj6 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
@@ -306,7 +306,7 @@ function EditSection(initialTab) {
       closeVoicePanelsDefault();
       closure_3();
     };
-    tmp6Result = closure_19(tmp4(5939).Button, obj6);
+    tmp6Result = closure_19(tmp4(5940).Button, obj6);
   }
   obj3.secondaryButton = tmp6Result;
   return closure_19(tmp7, obj3);
@@ -328,10 +328,10 @@ function UserProfileActivityTabContainer(arg0) {
 }
 const View = fn(17).View;
 const UserProfileSections = fn(8982).UserProfileSections;
-const Constants = fn(7887);
+const Constants = fn(7888);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: closure_14, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: closure_15 } = Constants);
 const RelationshipTypes = fn(1071).RelationshipTypes;
-const ACTION_SHEET_MAX_WIDTH = fn(7819).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7820).ACTION_SHEET_MAX_WIDTH;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -347,23 +347,22 @@ export default noop.memo(function UserProfileContent(user) {
   ({ disableCalls, isPreviewingChanges } = user);
   ({ avatarDecorationOverride, navigateToPremium } = user);
   const navigateToShop = user.navigateToShop;
-  const scrollPosition = user.scrollPosition;
-  let stateFromStores;
+  ({ scrollPosition, renderPreviewActivity } = user);
   let isCurrentUser;
   let userProfileGameFriendApplicationIds;
   let name;
   let pendingBio;
   pendingBadgeDisplayOrder = undefined;
   let pendingBadgeHiddenBadges;
-  closure_17 = undefined;
+  closure_18 = undefined;
   let stateFromStoresArray;
   let hasCustomProfileTheme;
   let containerBackground;
   let stateFromStores1;
   let stateFromStores2;
-  closure_23 = undefined;
+  closure_24 = undefined;
   let isMobileWidgetEditingEnabled;
-  closure_25 = undefined;
+  closure_26 = undefined;
   let hasNewWishlistItems;
   ref = undefined;
   let wishlistTabIndex;
@@ -380,14 +379,14 @@ export default noop.memo(function UserProfileContent(user) {
   let obj9;
   ({ disableMessage, navigationReplace, disableStatus, location: _location, initialSection, scrollViewRef } = user);
   const tmp3 = channel(guildId[17])();
-  closure_8 = tmp3;
-  const tmp4 = channel(guildId[52])(closure_17);
+  closure_9 = tmp3;
+  const tmp4 = channel(guildId[52])(pendingBadgeHiddenBadges);
   ({ bannerAnimatedStyle, bannerImageAnimatedStyle, contentAnimatedStyle, blurAnimatedProps, showBlur } = channel(guildId[53])({ scrollPosition, bannerHeight: tmp4 }));
   const tmp5 = channel(guildId[53])({ scrollPosition, bannerHeight: tmp4 });
   const trackUserProfileAction = user(guildId[24]).useUserProfileAnalyticsContext().trackUserProfileAction;
   let obj = user(guildId[24]);
-  let items1 = [stateFromStores];
-  stateFromStores = user(guildId[18]).useStateFromStores(items1, () => stateFromStores.getCurrentUser());
+  let items1 = [trackUserProfileAction];
+  const stateFromStores = user(guildId[18]).useStateFromStores(items1, () => trackUserProfileAction.getCurrentUser());
   let id;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -395,8 +394,8 @@ export default noop.memo(function UserProfileContent(user) {
   let tmp9 = id === user.id;
   isCurrentUser = tmp9;
   let obj2 = user(guildId[18]);
-  let obj3 = { isItemShown: stateFromStores2 };
-  let items2 = [trackUserProfileAction];
+  let obj3 = { isItemShown: stateFromStores1 };
+  let items2 = [closure_9];
   const stateFromStoresObject = user(guildId[18]).useStateFromStoresObject(items2, () => ({ relationshipType: RelationshipStore.getRelationshipType(user.id), originApplicationId: RelationshipStore.getOriginApplicationId(user.id) }));
   ({ relationshipType, originApplicationId } = stateFromStoresObject);
   const tmp6Result = user(guildId[18]);
@@ -427,8 +426,8 @@ export default noop.memo(function UserProfileContent(user) {
   const subscribeGuildMembers = user(guildId[59]).useSubscribeGuildMembers(memo, "UserProfileContent");
   const tmp17 = channel(guildId[60])(user.id);
   const tmp6Result23 = user(guildId[59]);
-  const items4 = [isCurrentUser];
-  const stateFromStoresObject1 = user(guildId[18]).useStateFromStoresObject(items4, () => isCurrentUser.getPendingChanges());
+  const items4 = [stateFromStores];
+  const stateFromStoresObject1 = user(guildId[18]).useStateFromStoresObject(items4, () => stateFromStores.getPendingChanges());
   pendingBio = stateFromStoresObject1.pendingBio;
   ({ pendingThemeColors, pendingBadgeDisplayOrder } = stateFromStoresObject1);
   pendingBadgeHiddenBadges = stateFromStoresObject1.pendingBadgeHiddenBadges;
@@ -436,7 +435,7 @@ export default noop.memo(function UserProfileContent(user) {
   const tmp6Result24 = user(guildId[18]);
   const pendingAvatarSrc = user(guildId[61]).getPendingAvatarSrc({ userId: user.id, image: pendingAvatar });
   const tmp20 = channel(guildId[34])(displayProfile, pendingLegacyUsernameDisabled);
-  closure_17 = tmp20;
+  closure_18 = tmp20;
   let obj5 = { userId: user.id, image: pendingAvatar };
   const tmp6Result25 = user(guildId[61]);
   const items5 = [navigateToPremium];
@@ -450,7 +449,7 @@ export default noop.memo(function UserProfileContent(user) {
     tmp2 = BadgeDirectoryStore.hasCatalogFor(user.id) && !BadgeDirectoryStore.isCatalogStaleFor(user.id);
   }, items7);
   const items8 = [tmp20, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
-  const memo1 = showUserProfileActionSheet.useMemo(() => PendingBadgeSettings.getPendingProfileBadges(closure_17, stateFromStoresArray, { pendingBadgeDisplayOrder, pendingBadgeHiddenBadges }), items8);
+  const memo1 = showUserProfileActionSheet.useMemo(() => PendingBadgeSettings.getPendingProfileBadges(closure_18, stateFromStoresArray, { pendingBadgeDisplayOrder, pendingBadgeHiddenBadges }), items8);
   let obj6 = { user, displayProfile, pendingThemeColors: null };
   let tmp25;
   const tmp6Result26 = user(guildId[18]);
@@ -469,7 +468,7 @@ export default noop.memo(function UserProfileContent(user) {
   const tmp6Result27 = user(guildId[65]);
   const ref2 = showUserProfileActionSheet.useRef(null);
   const ref1 = showUserProfileActionSheet.useRef(null);
-  const items9 = [userProfileGameFriendApplicationIds];
+  const items9 = [isCurrentUser];
   stateFromStores1 = user(guildId[18]).useStateFromStores(items9, () => UserProfileStore.getFirstWishlistId(user.id));
   const tmp6Result28 = user(guildId[18]);
   const fetchWishlist = user(guildId[66]).useFetchWishlist({ wishlistId: stateFromStores1, userId: user.id });
@@ -493,7 +492,7 @@ export default noop.memo(function UserProfileContent(user) {
     }
     tmp34 = tmp35;
   }
-  closure_23 = tmp34;
+  closure_24 = tmp34;
   const tmp6Result30 = user(guildId[18]);
   let tmp36 = user(guildId[67]).useDisplayableBoardWidgets(user.id).length > 0;
   const tmp6Result31 = user(guildId[67]);
@@ -511,7 +510,7 @@ export default noop.memo(function UserProfileContent(user) {
     tmp36 = tmp39;
   }
   isMobileWidgetEditingEnabled = tmp36;
-  closure_25 = tmp40;
+  closure_26 = tmp40;
   hasNewWishlistItems = tmp34;
   if (tmp34) {
     hasNewWishlistItems = tmp(tmp2[55])(user, obj3).hasNewWishlistItems;
@@ -559,7 +558,7 @@ export default noop.memo(function UserProfileContent(user) {
   isVisible = tmp48;
   isVisible2 = tmp49;
   ({ handleTabChange, activeProfileTabSectionIndex } = profileSectionTabs);
-  if (activeProfileTabSection === name.WIDGETS) {
+  if (activeProfileTabSection === userProfileGameFriendApplicationIds.WIDGETS) {
     if (isMobileWidgetEditingEnabled) {
       const WIDGETS = tmp47.WIDGETS;
     }
@@ -578,16 +577,16 @@ export default noop.memo(function UserProfileContent(user) {
       navigateToShop();
     }
   }, items16);
-  const items17 = [user, stateFromStores, tmp9, containerBackground, tmp3, isPreviewingChanges, callback1, callback2, null != primaryColor, guildId, userProfileGameFriendApplicationIds, displayProfile, name, pendingBio, channel, showUserProfileActionSheet];
+  const items17 = [user, stateFromStores, tmp9, containerBackground, tmp3, isPreviewingChanges, callback1, callback2, null != primaryColor, guildId, userProfileGameFriendApplicationIds, displayProfile, name, pendingBio, channel, showUserProfileActionSheet, renderPreviewActivity];
   callback3 = obj10.useCallback(() => {
     if (null != user) {
       if (null != stateFromStores) {
-        items = [closure_8.card, ];
+        items = [closure_9.card, ];
         const obj2 = { backgroundColor: containerBackground };
         items[1] = obj2;
         const obj3 = { style: null, children: null };
         const items1 = [, ];
-        ({ cards: arr3[0], profileContent: arr3[1] } = closure_8);
+        ({ cards: arr3[0], profileContent: arr3[1] } = closure_9);
         obj3.style = items1;
         let _private;
         if (displayProfile != null) {
@@ -613,66 +612,71 @@ export default noop.memo(function UserProfileContent(user) {
           tmp10 = closure_2_19(UserProfileDismissibleUpsellsDefault, obj5);
         }
         items2[2] = tmp10;
-        const obj6 = { user, currentUser: stateFromStores, guildId, style: items };
-        items2[3] = closure_2_19(UserProfileActivityDefault, obj6);
-        let tmp18Result = userProfileGameFriendApplicationIds.length > 0;
-        if (tmp18Result) {
-          const obj7 = { userId: user.id, applicationIds: tmp22 };
-          tmp18Result = closure_2_19(UserProfileGameFriendsCardDefault, obj7);
+        if (null != renderPreviewActivity) {
+          let tmp22 = renderPreviewActivity(items);
+        } else {
+          const obj6 = { user, currentUser: stateFromStores, guildId, style: items };
+          tmp22 = closure_2_19(UserProfileActivityDefault, obj6);
         }
-        items2[4] = tmp18Result;
+        items2[3] = tmp22;
+        let tmp24 = userProfileGameFriendApplicationIds.length > 0;
+        if (tmp24) {
+          const obj7 = { userId: user.id, applicationIds: tmp23 };
+          tmp24 = closure_2_19(UserProfileGameFriendsCardDefault, obj7);
+        }
+        items2[4] = tmp24;
         obj9 = { userId: user.id, displayProfile, pendingBio: null };
-        let tmp26;
+        let tmp33;
         if (isPreviewingChanges) {
-          tmp26 = pendingBio;
+          tmp33 = pendingBio;
         }
-        obj9.pendingBio = tmp26;
+        obj9.pendingBio = tmp33;
         items2[5] = closure_2_19(UserProfileAboutMeCardDefault, obj9);
-        let tmp18Result5 = null != guildId;
-        if (tmp18Result5) {
-          const obj10 = { userId: user.id, guildId };
-          tmp18Result5 = closure_2_19(UserProfileRolesCardDefault, obj10);
+        let tmp28Result = null != guildId;
+        if (tmp28Result) {
+          const obj10 = { userId: user.id, guildId: tmp34 };
+          tmp28Result = closure_2_19(UserProfileRolesCardDefault, obj10);
         }
-        items2[6] = tmp18Result5;
+        items2[6] = tmp28Result;
         let guild_id;
         if (channel != null) {
           guild_id = channel.guild_id;
         }
-        let tmp18Result6 = null != guild_id;
-        if (tmp18Result6) {
+        let tmp28Result4 = null != guild_id;
+        if (tmp28Result4) {
           const obj11 = { user, currentUser: stateFromStores, guildId: null, channelId: null, showUserProfile: null };
           ({ guild_id: obj8.guildId, id: obj8.channelId } = channel);
           obj11.showUserProfile = showUserProfileActionSheet;
-          tmp18Result6 = closure_2_19(UserProfileModeratorActionsDefault, obj11);
+          tmp28Result4 = closure_2_19(UserProfileModeratorActionsDefault, obj11);
         }
-        items2[7] = tmp18Result6;
+        items2[7] = tmp28Result4;
         const obj12 = { userId: user.id };
         items2[8] = closure_2_19(UserProfileConnections.UserProfileAccountConnectionsCard, obj12);
         const obj13 = { userId: user.id };
         items2[9] = closure_2_19(UserProfileConnections.UserProfileApplicationRoleConnectionsCard, obj13);
-        let tmp18Result7 = closure_11;
-        if (closure_11) {
-          tmp18Result7 = !isPreviewingChanges;
+        let tmp28Result5 = closure_12;
+        if (closure_12) {
+          tmp28Result5 = !isPreviewingChanges;
         }
-        if (tmp18Result7) {
-          tmp18Result7 = closure_2_19(CheckpointProfileEntrypointDefault, { source: "user_profile_action_sheet" });
+        if (tmp28Result5) {
+          tmp28Result5 = closure_2_19(CheckpointProfileEntrypointDefault, { source: "user_profile_action_sheet" });
         }
-        items2[10] = tmp18Result7;
-        let tmp18Result8 = !isPreviewingChanges;
+        items2[10] = tmp28Result5;
+        let tmp28Result6 = !isPreviewingChanges;
         if (!isPreviewingChanges) {
           const obj25 = { userId: user.id, onBack: showUserProfileActionSheet };
-          tmp18Result8 = closure_2_19(UserProfileNoteDefault, obj25);
+          tmp28Result6 = closure_2_19(UserProfileNoteDefault, obj25);
         }
-        items2[11] = tmp18Result8;
+        items2[11] = tmp28Result6;
         obj3.children = items2;
         return nativeID2(View, obj3);
       }
     }
     return null;
   }, items17);
-  const items18 = [tmp3.profileContent, stateFromStores1, activeProfileTabSection === name.WISHLIST, user.id, tmp9];
+  const items18 = [tmp3.profileContent, stateFromStores1, activeProfileTabSection === userProfileGameFriendApplicationIds.WISHLIST, user.id, tmp9];
   callback4 = obj10.useCallback(() => {
-    const obj = { style: closure_8.profileContent, children: null };
+    const obj = { style: closure_9.profileContent, children: null };
     if (null == stateFromStores1) {
       let tmp10 = closure_2_19(UserProfileWishlistGrid.WishlistEmptyState, {});
       let tmp9 = closure_2_19;
@@ -682,8 +686,8 @@ export default noop.memo(function UserProfileContent(user) {
       tmp10 = closure_2_19(UserProfileWishlistGridDefault, obj2);
     }
     items = [tmp10, ];
-    let tmp9Result = closure_11;
-    if (closure_11) {
+    let tmp9Result = closure_12;
+    if (closure_12) {
       const obj3 = { userId: user.id, wishlistId: stateFromStores1, maxWidth: ACTION_SHEET_MAX_WIDTH };
       tmp9Result = tmp9(UserProfileWishlistSuggestionsGridDefault, obj3);
     }
@@ -697,7 +701,7 @@ export default noop.memo(function UserProfileContent(user) {
     id2 = channel.id;
   }
   items19[9] = id2;
-  items19[10] = activeProfileTabSection === name.WIDGETS;
+  items19[10] = activeProfileTabSection === userProfileGameFriendApplicationIds.WIDGETS;
   items19[11] = tmp9;
   items19[12] = containerBackground;
   const memo2 = obj10.useMemo(() => {
@@ -714,7 +718,7 @@ export default noop.memo(function UserProfileContent(user) {
       obj2.page = closure_2_19(UserProfileWidgetsBoardContainer, obj3);
       items.push(obj2);
     }
-    if (closure_25) {
+    if (closure_26) {
       const obj4 = { id: "activity", label: null, page: null };
       const intl3 = util.intl;
       obj4.label = intl3.string(util.t.chq59f);
@@ -728,7 +732,7 @@ export default noop.memo(function UserProfileContent(user) {
       obj4.page = closure_2_19(UserProfileActivityTabContainer, obj5);
       items.push(obj4);
     }
-    if (closure_23) {
+    if (closure_24) {
       const obj6 = { id: "wishlist", label: null, page: null, indicatorDot: null };
       const intl4 = util.intl;
       obj6.label = intl4.string(util.t["7lZ31J"]);
@@ -774,8 +778,8 @@ export default noop.memo(function UserProfileContent(user) {
         const items22 = [tmp3.privateBanner, bannerAnimatedStyle];
         obj11.style = items22;
         let obj12 = { primaryColor };
-        obj11.children = hasCustomProfileTheme(tmp(tmp2[90]), obj12);
-        tmp62 = hasCustomProfileTheme(tmp(tmp2[89]).View, obj11);
+        obj11.children = stateFromStoresArray(tmp(tmp2[90]), obj12);
+        tmp62 = stateFromStoresArray(tmp(tmp2[89]).View, obj11);
       }
       const items23 = [tmp62, , , ];
       let obj13 = { user, displayProfile, bannerHeight: tmp4, pendingBanner: null, pendingAvatarSrc: null, pendingAccentColor: null, pendingThemeColors: null, disableInteraction: null, bannerAnimatedStyle: null, bannerImageAnimatedStyle: null, blurAnimatedProps: null, showBlur: null };
@@ -806,7 +810,7 @@ export default noop.memo(function UserProfileContent(user) {
       obj13.bannerImageAnimatedStyle = bannerImageAnimatedStyle;
       obj13.blurAnimatedProps = blurAnimatedProps;
       obj13.showBlur = showBlur;
-      items23[1] = hasCustomProfileTheme(tmp(tmp2[91]), obj13);
+      items23[1] = stateFromStoresArray(tmp(tmp2[91]), obj13);
       let tmp59Result = !isPreviewingChanges;
       if (!isPreviewingChanges) {
         const items24 = [tmp3.bannerButtons, , ];
@@ -827,14 +831,14 @@ export default noop.memo(function UserProfileContent(user) {
           if (user.id !== stateFromStores.id) {
             tmp72 = null;
             if (!user.bot) {
-              if (relationshipType === pendingBadgeHiddenBadges.FRIEND) {
+              if (relationshipType === pendingBadgeDisplayOrder.FRIEND) {
                 const obj15 = { user };
-                let tmp64Result = tmp64(isMobileWidgetEditingEnabled, obj15);
+                let tmp64Result = tmp64(closure_24, obj15);
               } else {
                 tmp64Result = null;
                 if (isGameFriends) {
                   const obj16 = { user };
-                  tmp64Result = tmp64(closure_25, obj16);
+                  tmp64Result = tmp64(isMobileWidgetEditingEnabled, obj16);
                 }
               }
             }
@@ -865,18 +869,18 @@ export default noop.memo(function UserProfileContent(user) {
       obj19.backgroundColor = avatarBackground;
       const obj20 = { backgroundColor: statusBackground };
       obj19.statusStyle = obj20;
-      const items26 = [hasCustomProfileTheme(OpenableUserProfileAvatar, obj19), ];
+      const items26 = [stateFromStoresArray(OpenableUserProfileAvatar, obj19), ];
       const items27 = [tmp3.profileContentWrapper, ];
       if (!tmp9) {
         let num3 = 0;
         if (null == tmp17) {
-          num3 = pendingBadgeDisplayOrder;
+          num3 = pendingBio;
         }
       } else {
         num3 = 0;
       }
       const obj21 = { style: null, children: null };
-      const obj22 = { paddingTop: num3, paddingBottom: channel(guildId[54])().bottom + pendingBio };
+      const obj22 = { paddingTop: num3, paddingBottom: channel(guildId[54])().bottom + name };
       items27[1] = obj22;
       obj21.style = items27;
       const obj23 = { customStatusActivity: tmp17, user, guildId, channelId: null, hasCustomProfileTheme: null, showUserProfileActionSheet: null, isPreviewingChanges: null, bubbleRef: null };
@@ -889,7 +893,7 @@ export default noop.memo(function UserProfileContent(user) {
       obj23.showUserProfileActionSheet = showUserProfileActionSheet;
       obj23.isPreviewingChanges = isPreviewingChanges;
       obj23.bubbleRef = ref1;
-      const items28 = [hasCustomProfileTheme(closure_23, obj23), ];
+      const items28 = [stateFromStoresArray(stateFromStores2, obj23), ];
       let tmp59Result2 = null;
       if (null != stateFromStores) {
         const obj24 = { style: null, children: null };
@@ -930,14 +934,14 @@ export default noop.memo(function UserProfileContent(user) {
           tmp9 = !isPreviewingChanges;
         }
         obj25.showBadgeDirectoryNuxCoachmark = tmp9;
-        const items30 = [tmp64(hasNewWishlistItems, obj25), , , , , , ];
+        const items30 = [tmp64(closure_26, obj25), , , , , , ];
         let tmp64Result5 = user.id !== stateFromStores.id;
         if (tmp64Result5) {
           const obj26 = { user, guildId };
           tmp64Result5 = tmp64(tmp(tmp2[94]), obj26);
         }
         items30[1] = tmp64Result5;
-        let tmp64Result6 = relationshipType === pendingBadgeHiddenBadges.PENDING_INCOMING;
+        let tmp64Result6 = relationshipType === pendingBadgeDisplayOrder.PENDING_INCOMING;
         if (tmp64Result6) {
           const obj27 = { user, channelId: null, guildId: null, applicationId: null, style: null, showUserProfile: null };
           let id5;
@@ -970,7 +974,7 @@ export default noop.memo(function UserProfileContent(user) {
         let tmp64Result7 = user.id === stateFromStores.id && !isPreviewingChanges;
         if (tmp64Result7) {
           const obj29 = { guildId, initialEditingTab: WIDGETS };
-          tmp64Result7 = tmp64(ref, obj29);
+          tmp64Result7 = tmp64(hasNewWishlistItems, obj29);
         }
         items30[5] = tmp64Result7;
         let tmp64Result8 = user.id !== stateFromStores.id;
@@ -994,7 +998,7 @@ export default noop.memo(function UserProfileContent(user) {
         items30[6] = tmp64Result8;
         obj24.children = items30;
         tmp59Result2 = tmp59(tmp80, obj24);
-        tmp92 = pendingBadgeHiddenBadges;
+        tmp92 = pendingBadgeDisplayOrder;
       }
       const items31 = [tmp59Result2, ];
       if (!tmp34) {
@@ -1024,23 +1028,23 @@ export default noop.memo(function UserProfileContent(user) {
       }
       const obj36 = { children: null };
       obj35.variant = str;
-      const items32 = [hasCustomProfileTheme(tmp6(tmp2[98]).Tabs, obj35), ];
+      const items32 = [stateFromStoresArray(tmp6(tmp2[98]).Tabs, obj35), ];
       const obj37 = { ref: ref2, style: null, collapsable: false, pointerEvents: "box-none" };
       const rect = { position: "absolute", left: null, top: 0, right: 0, bottom: 0 };
       const _Math = Math;
       rect.left = `${Math.max(wishlistTabIndex, 0) / arr22.length * 100}%`;
       obj37.style = rect;
-      items32[1] = hasCustomProfileTheme(isPreviewingChanges, obj37);
+      items32[1] = stateFromStoresArray(isPreviewingChanges, obj37);
       obj34.children = items32;
-      const items33 = [stateFromStores1(isPreviewingChanges, obj34), , ];
+      const items33 = [containerBackground(isPreviewingChanges, obj34), , ];
       const obj38 = { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef };
-      items33[1] = hasCustomProfileTheme(tmp(tmp2[86]), obj38);
+      items33[1] = stateFromStoresArray(tmp(tmp2[86]), obj38);
       const obj39 = { anchorRef: ref2, isVisible, markAsDismissed, onViewWishlist: tmp58 };
-      items33[2] = hasCustomProfileTheme(tmp(tmp2[99]), obj39);
+      items33[2] = stateFromStoresArray(tmp(tmp2[99]), obj39);
       obj36.children = items33;
-      obj33.children = stateFromStores1(tmp6(tmp2[93]).LayerScope, obj36);
+      obj33.children = containerBackground(tmp6(tmp2[93]).LayerScope, obj36);
       callback3Result = tmp64(tmp80, obj33);
-      tmp60 = containerBackground;
+      tmp60 = hasCustomProfileTheme;
       const tmpResult6 = tmp(tmp2[91]);
     }
   }

@@ -1,11 +1,11 @@
-// === Module 19178: useYouBarCoachmark ===
+// === Module 19201: useYouBarCoachmark ===
 
-// Module 19178 (useYouBarCoachmark)
+// Module 19201 (useYouBarCoachmark)
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 require = fn;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;

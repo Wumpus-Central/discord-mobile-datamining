@@ -1,12 +1,12 @@
-// === Module 15074: GuildProfileGamesActionSheet ===
+// === Module 15129: GuildProfileGamesActionSheet ===
 
-// Module 15074 (GuildProfileGamesActionSheet)
+// Module 15129 (GuildProfileGamesActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRow from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRow from "TableRow" /* 7023 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import components_GameIconDefault from "components/GameIcon" /* 15069 */;
+import components_GameIconDefault from "components/GameIcon" /* 15124 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,8 +35,8 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  const allGuildProfileGames = id(15073).useAllGuildProfileGames(profile);
-  let obj = id(15073);
+  const allGuildProfileGames = id(15128).useAllGuildProfileGames(profile);
+  let obj = id(15128);
   const intl = id(1114).intl;
   const obj2 = id(8912);
   items = [id];
@@ -49,8 +49,8 @@ export default function GuildProfileGamesActionSheet(profile) {
   const obj4 = { children: null };
   const obj5 = { style: tmp.container, children: null };
   const str1 = intl.format(id(1114).t.vuAVo7, { serverName: profile.name }).toString();
-  obj5.children = jsx(id(7113).TableRowGroup, { title: intl.format(id(1114).t.vuAVo7, { serverName: profile.name }).toString(), hasIcons: true, children: allGuildProfileGames.map((game) => <GuildProfileGameRow key={game.id} game={game} activityLevel={gameActivity[game.id]} />) });
+  obj5.children = jsx(id(7114).TableRowGroup, { title: intl.format(id(1114).t.vuAVo7, { serverName: profile.name }).toString(), hasIcons: true, children: allGuildProfileGames.map((game) => <GuildProfileGameRow key={game.id} game={game} activityLevel={gameActivity[game.id]} />) });
   obj4.children = <View style={tmp.container}>{null}</View>;
-  obj3.children = jsx(id(7161).BottomSheetScrollView, { children: null });
-  return jsx(id(7818).BottomSheet, { ref: obj2.useBottomSheetRef().bottomSheetRef, scrollable: true, onDismiss: callback, startHeight: 300, children: null });
+  obj3.children = jsx(id(7162).BottomSheetScrollView, { children: null });
+  return jsx(id(7819).BottomSheet, { ref: obj2.useBottomSheetRef().bottomSheetRef, scrollable: true, onDismiss: callback, startHeight: 300, children: null });
 };

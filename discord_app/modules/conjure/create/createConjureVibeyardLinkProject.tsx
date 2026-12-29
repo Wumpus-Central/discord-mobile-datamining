@@ -1,10 +1,10 @@
-// === Module 19875: createConjureVibeyardLinkProject ===
+// === Module 19907: createConjureVibeyardLinkProject ===
 
-// Module 19875 (createConjureVibeyardLinkProject)
+// Module 19907 (createConjureVibeyardLinkProject)
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11057 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 require = fn;
 let closure_7 = async function _finishLinkedChannelRefresh(arg0) {
@@ -148,7 +148,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp10) {
         if (arg0 === 1) {

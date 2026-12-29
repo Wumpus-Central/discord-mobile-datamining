@@ -2,8 +2,8 @@
 
 // Module 10995 (RolePill)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,7 +30,7 @@ export default function RolePill(role) {
   ({ guildId, color } = role);
   const DeveloperMode = role(5226).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  const roleIconProps = role(7866).useRoleIconProps({ guildId, roleId: role.id, size: 12 });
+  const roleIconProps = role(7867).useRoleIconProps({ guildId, roleId: role.id, size: 12 });
   let name = role.name;
   let combined = name;
   if (role.name.length > closure_5) {
@@ -70,8 +70,8 @@ export default function RolePill(role) {
     }
     obj5.guildId = guildId;
     obj5.roleColor = color;
-    let tmp10Result = closure_6(combined(7882), obj5);
-    const tmp15 = combined(7882);
+    let tmp10Result = closure_6(combined(7883), obj5);
+    const tmp15 = combined(7883);
   } else {
     items = [tmp9.bubble, ];
     if (null != color) {
@@ -91,13 +91,13 @@ export default function RolePill(role) {
     const obj9 = { style: tmp9.roleIcon, children: null };
     const obj10 = {};
     const merged = Object.assign(roleIconProps);
-    obj9.children = closure_6(combined(7885), obj10);
+    obj9.children = closure_6(combined(7886), obj10);
     tmp10Result2 = closure_6(View, obj9);
-    const tmp18 = combined(7885);
+    const tmp18 = combined(7886);
   }
   items1[1] = tmp10Result2;
-  items1[2] = closure_6(role(5925).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
+  items1[2] = closure_6(role(5926).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
   obj4.children = items1;
   obj3.children = closure_7(View, obj4);
-  return closure_6(role(7031).PressableHighlight, obj3);
+  return closure_6(role(7032).PressableHighlight, obj3);
 };

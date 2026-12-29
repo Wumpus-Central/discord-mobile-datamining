@@ -1,21 +1,21 @@
-// === Module 14878: VoiceSensitivity ===
+// === Module 14937: VoiceSensitivity ===
 
-// Module 14878 (VoiceSensitivity)
+// Module 14937 (VoiceSensitivity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import SpeakingStore from "SpeakingStore" /* 6246 */;
+import SpeakingStore from "SpeakingStore" /* 6247 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
-const NativePermissionTypes = fn(6747).NativePermissionTypes;
+const NativePermissionTypes = fn(6748).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5398);
@@ -117,7 +117,7 @@ export default function VoiceSensitivity(auto) {
               closure_0 = tmp4;
               c1 = 1;
               c2 = 1;
-              const obj4 = { value: onThresholdChange(6754).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
+              const obj4 = { value: onThresholdChange(6755).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -134,7 +134,7 @@ export default function VoiceSensitivity(auto) {
             }
             if (tmp5) {
               mediaEngine = mediaEngine.getMediaEngine();
-              mediaEngine.on(auto(5623).MediaEngineEvent.VoiceActivity, callback);
+              mediaEngine.on(auto(5624).MediaEngineEvent.VoiceActivity, callback);
             }
             c2 = 3;
             return { value: "JSON", done: null };

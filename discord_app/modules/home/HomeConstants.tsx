@@ -1,6 +1,6 @@
-// === Module 16144: HomeConstants ===
+// === Module 16194: HomeConstants ===
 
-// Module 16144 (HomeConstants)
+// Module 16194 (HomeConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 5 * DurationsDefault.Millis.MINUTE;

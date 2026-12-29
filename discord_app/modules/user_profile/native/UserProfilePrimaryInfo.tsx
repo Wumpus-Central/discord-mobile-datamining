@@ -1,12 +1,12 @@
-// === Module 15248: UserProfilePrimaryInfo ===
+// === Module 15302: UserProfilePrimaryInfo ===
 
-// Module 15248 (UserProfilePrimaryInfo)
+// Module 15302 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import Pressables from "Pressables" /* 7031 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import Pressables from "Pressables" /* 7032 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import GuildTagUtils from "GuildTagUtils" /* 8906 */;
 import BadgeId from "BadgeId" /* 8983 */;
@@ -18,9 +18,9 @@ import captureAdUserAction from "captureAdUserAction" /* 9937 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14400 */;
-import BadgeUtils from "BadgeUtils" /* 14405 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14424 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14464 */;
+import BadgeUtils from "BadgeUtils" /* 14469 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14488 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
@@ -767,7 +767,7 @@ function GuildTag(primaryGuildOverride) {
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
 const getBadgeName = fn(8982).getBadgeName;
-const Constants = fn(7887);
+const Constants = fn(7888);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const GuildTagBadgeSize = fn(8619).GuildTagBadgeSize;

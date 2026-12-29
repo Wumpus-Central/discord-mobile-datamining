@@ -1,13 +1,13 @@
-// === Module 17470: ScheduleDowntimeScreen ===
+// === Module 17518: ScheduleDowntimeScreen ===
 
-// Module 17470 (ScheduleDowntimeScreen)
+// Module 17518 (ScheduleDowntimeScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import InlineNotice from "InlineNotice" /* 8273 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11368 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11367 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -315,7 +315,7 @@ export default function ScheduleDowntimeScreen() {
                 c4 = 2;
                 dependencyMap = 3;
                 c5 = 1;
-                const obj6 = { value: closure_0(17472).deleteRestrictedScheduleRule(teenId, rule.ruleId), done: false };
+                const obj6 = { value: closure_0(17520).deleteRestrictedScheduleRule(teenId, rule.ruleId), done: false };
                 return obj6;
               }
             }
@@ -325,8 +325,8 @@ export default function ScheduleDowntimeScreen() {
           if (2 === tmp8) {
             c4 = 1;
             const intl = closure_0(1114).intl;
-            closure_0(6115).presentFailedToast(intl.string(tmp4(2935).Wu8BK2));
-            const obj2 = closure_0(6115);
+            closure_0(6116).presentFailedToast(intl.string(tmp4(2935).Wu8BK2));
+            const obj2 = closure_0(6116);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -426,7 +426,7 @@ export default function ScheduleDowntimeScreen() {
                 c4 = 2;
                 dependencyMap = 3;
                 c5 = 1;
-                const obj6 = { value: closure_0(17472).deleteRestrictedScheduleRule(teenId, rule.ruleId), done: false };
+                const obj6 = { value: closure_0(17520).deleteRestrictedScheduleRule(teenId, rule.ruleId), done: false };
                 return obj6;
               }
             }
@@ -436,8 +436,8 @@ export default function ScheduleDowntimeScreen() {
           if (2 === tmp8) {
             c4 = 1;
             const intl = closure_0(1114).intl;
-            closure_0(6115).presentFailedToast(intl.string(tmp4(2935).Wu8BK2));
-            const obj2 = closure_0(6115);
+            closure_0(6116).presentFailedToast(intl.string(tmp4(2935).Wu8BK2));
+            const obj2 = closure_0(6116);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -541,7 +541,7 @@ export default function ScheduleDowntimeScreen() {
     obj13.trailing = first1(tmp2(stringResult[23]).Text, obj14);
     obj13.onPress = function handleStartTimePress() {
       const intl = util.intl;
-      const f138141 = (first1) => {
+      const f138463 = (first1) => {
         closure_1_12(first1);
         const result = (closure_0(rule[17]).timeToMinutes(first1) + 540) % 1440;
         const time = { hours: Math.floor(result / 60), minutes: result % 60 };

@@ -1,9 +1,9 @@
-// === Module 11994: TabBar ===
+// === Module 11993: TabBar ===
 
-// Module 11994 (TabBar)
+// Module 11993 (TabBar)
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import _mod7792 from "module_7792" /* 7792 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import _mod7793 from "module_7793" /* 7793 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ function Tab(index) {
   ({ children, tabKey, tabStyle, tabStyleActive, tabStyleSelected } = index);
   const tmp = closure_8();
   items = [tabKey];
-  [tmp3, tmp4] = _mod7792.useRecyclingState(false, items);
+  [tmp3, tmp4] = _mod7793.useRecyclingState(false, items);
   c2 = tmp4;
   const items1 = [tmp4];
   const items2 = [tmp4];

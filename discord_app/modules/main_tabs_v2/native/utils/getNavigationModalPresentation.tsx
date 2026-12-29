@@ -3,7 +3,7 @@
 // Module 10903 (getNavigationModalPresentation)
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7491 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7492 */;
 import DeviceOrientation from "DeviceOrientation" /* 9175 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;

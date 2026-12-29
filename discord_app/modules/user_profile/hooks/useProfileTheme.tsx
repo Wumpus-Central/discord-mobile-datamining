@@ -5,7 +5,7 @@ import initialize from "initialize" /* 504 */;
 import shims from "shims" /* 574 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import shared from "shared" /* 5405 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import useAvatarColor from "useAvatarColor" /* 8884 */;
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8987 */;
 import _slicedToArray from "module_32" /* 32 */;

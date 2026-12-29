@@ -1,17 +1,17 @@
-// === Module 13702: AppLauncherOnboardingChatInputButtonAnimation ===
+// === Module 13770: AppLauncherOnboardingChatInputButtonAnimation ===
 
-// Module 13702 (AppLauncherOnboardingChatInputButtonAnimation)
+// Module 13770 (AppLauncherOnboardingChatInputButtonAnimation)
 import Discord from "Discord" /* 0 */;
 import logAppStart from "logAppStart" /* 1 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import ButtonConstants from "ButtonConstants" /* 5944 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6808 */;
+import ButtonConstants from "ButtonConstants" /* 5945 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6809 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9302 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13500 */;
-import _mod13528 from "module_13528" /* 13528 */;
-import _mod13703 from "module_13703" /* 13703 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13569 */;
+import _mod13597 from "module_13597" /* 13597 */;
+import _mod13771 from "module_13771" /* 13771 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -33,7 +33,7 @@ let closure_9 = createStyles.createStyles(() => {
   obj.glowAnimation = { pointerEvents: "none" };
   return obj;
 });
-let items = [{ code: "(function EnteringAnimation_AppLauncherOnboardingChatInputButtonAnimationTsx1(){let[withTiming,timingStandard]=this.__closure;const initialValues={opacity:0};const animations={opacity:withTiming(1,timingStandard)};return{initialValues:initialValues,animations:animations};})" }, fn(5951).withTiming, fn(6861).timingStandard];
+let items = [{ code: "(function EnteringAnimation_AppLauncherOnboardingChatInputButtonAnimationTsx1(){let[withTiming,timingStandard]=this.__closure;const initialValues={opacity:0};const animations={opacity:withTiming(1,timingStandard)};return{initialValues:initialValues,animations:animations};})" }, fn(5952).withTiming, fn(6862).timingStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -49,7 +49,7 @@ let items1 = [tmp6, tmp7];
 EnteringAnimation.__closure = items1;
 EnteringAnimation.__workletHash = 5247795390408;
 EnteringAnimation.__initData = tmp5;
-let items2 = [{ code: "(function ExitingAnimation_AppLauncherOnboardingChatInputButtonAnimationTsx2(){let[withTiming,timingStandard]=this.__closure;const initialValues={opacity:1};const animations={opacity:withTiming(0,timingStandard)};return{initialValues:initialValues,animations:animations};})" }, fn(5951).withTiming, fn(6861).timingStandard];
+let items2 = [{ code: "(function ExitingAnimation_AppLauncherOnboardingChatInputButtonAnimationTsx2(){let[withTiming,timingStandard]=this.__closure;const initialValues={opacity:1};const animations={opacity:withTiming(0,timingStandard)};return{initialValues:initialValues,animations:animations};})" }, fn(5952).withTiming, fn(6862).timingStandard];
 let closure_130_0;
 let closure_130_1;
 [tmp8, tmp9, tmp10] = items2;
@@ -80,7 +80,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const items1 = [absoluteFill.absoluteFill, tmp.glowAnimation];
   obj4.style = items1;
   const obj5 = { collapsable: false, style: tmp.glowLottie, source: null, autoPlay: null };
-  obj5.source = _mod13703;
+  obj5.source = _mod13771;
   obj5.autoPlay = !stateFromStores;
   const items2 = [timestampProducer(LottieAnimationViewDefault, obj5), , ];
   const obj6 = { collapsable: false, style: null };
@@ -92,7 +92,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const items4 = [metroImportDefault(_modDef1662.View, obj4), ];
   const obj8 = { collapsable: false, style: tmp.trinketsLottie, source: null, autoPlay: null };
   const obj7 = { collapsable: false, style: tmp.fakeButton };
-  obj8.source = _mod13528;
+  obj8.source = _mod13597;
   obj8.autoPlay = !stateFromStores;
   items4[1] = timestampProducer(LottieAnimationViewDefault, obj8);
   obj3.children = items4;

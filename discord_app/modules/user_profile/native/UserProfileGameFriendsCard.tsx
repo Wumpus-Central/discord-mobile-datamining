@@ -1,11 +1,11 @@
-// === Module 16413: UserProfileGameFriendsCard ===
+// === Module 16464: UserProfileGameFriendsCard ===
 
-// Module 16413 (UserProfileGameFriendsCard)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14083 */;
+// Module 16464 (UserProfileGameFriendsCard)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14151 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileCardDefault = tmp2(7886);
+const UserProfileCardDefault = tmp2(7887);
 const require = fn;
 let jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -66,7 +66,7 @@ export default function UserProfileGameFriendsCard(arg0) {
     const intl3 = tmp6(1114).intl;
     obj4.title = intl3.string(tmp6(1114).t["Uv/eTx"]);
     const obj5 = { variant: "body-md/normal", color: "text-default", children: formatResult };
-    obj4.children = jsx(tmp6(5925).Text, { variant: "body-md/normal", color: "text-default", children: formatResult });
+    obj4.children = jsx(tmp6(5926).Text, { variant: "body-md/normal", color: "text-default", children: formatResult });
     return jsx(UserProfileCardDefault, { style: null, title: null, children: null });
   }
   const arr = useGetOrFetchApplicationsDefault(applicationIds);

@@ -3,8 +3,8 @@
 // Module 9556 (useIsSecureFramesKeyInconsistent)
 import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 
 require = fn;
 const size = fn(2);

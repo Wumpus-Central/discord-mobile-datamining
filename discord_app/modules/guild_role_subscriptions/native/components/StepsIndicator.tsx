@@ -1,10 +1,10 @@
-// === Module 21353: components/StepsIndicator ===
+// === Module 21375: components/StepsIndicator ===
 
-// Module 21353 (components/StepsIndicator)
+// Module 21375 (components/StepsIndicator)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

@@ -1,10 +1,10 @@
-// === Module 14678: PictureInPictureVideo ===
+// === Module 14742: PictureInPictureVideo ===
 
-// Module 14678 (PictureInPictureVideo)
+// Module 14742 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import transitionToActivityDefault from "transitionToActivity" /* 10121 */;
 import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10145 */;
 import usePipDimensionsDefault from "usePipDimensions" /* 10148 */;
@@ -16,7 +16,7 @@ import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SpeakingStore from "SpeakingStore" /* 6246 */;
+import SpeakingStore from "SpeakingStore" /* 6247 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 
 require = fn;
@@ -29,7 +29,7 @@ get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const ChannelCallStore = fn(10122);
 ({ togglePipFocus: map1, useIsVoiceChatFocused: closure_14 } = ChannelCallStore);
-const ParticipantTypes = fn(5592).ParticipantTypes;
+const ParticipantTypes = fn(5593).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_16, Fragment: closure_17, jsxs: closure_18 } = jsxProd);
 const createStyles = fn(5398);

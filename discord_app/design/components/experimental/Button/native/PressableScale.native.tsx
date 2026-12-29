@@ -2,7 +2,7 @@
 
 // Module 9370 (PressableScale)
 import _mod1662 from "module_1662" /* 1662 */;
-import ButtonHooks from "ButtonHooks" /* 5945 */;
+import ButtonHooks from "ButtonHooks" /* 5946 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

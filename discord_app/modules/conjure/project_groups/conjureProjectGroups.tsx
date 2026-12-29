@@ -1,6 +1,6 @@
-// === Module 15050: conjureProjectGroups ===
+// === Module 15105: conjureProjectGroups ===
 
-// Module 15050 (conjureProjectGroups)
+// Module 15105 (conjureProjectGroups)
 import conjureServerProject from "conjureServerProject" /* 5554 */;
 import size from "module_2" /* 2 */;
 

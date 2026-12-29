@@ -1,23 +1,23 @@
-// === Module 15392: createMediaPostPreviewEmbedContent ===
+// === Module 15446: createMediaPostPreviewEmbedContent ===
 
-// Module 15392 (createMediaPostPreviewEmbedContent)
+// Module 15446 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import LinkUtils from "LinkUtils" /* 5970 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6016 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6017 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6020 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
+import LinkUtils from "LinkUtils" /* 5971 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6017 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6018 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6021 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8854 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12274 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12352 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -92,7 +92,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
             if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
               const obj5 = {};
               const merged = Object.assign(mediaPostEmbedCommonData);
-              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15393)).uri;
+              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(15447)).uri;
               obj5.footer = formatToPartsResult;
               obj5.ctaButtonColor = tmp11;
               return obj5;

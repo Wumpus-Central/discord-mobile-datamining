@@ -1,15 +1,15 @@
-// === Module 20747: KvBackgroundManager ===
+// === Module 20770: KvBackgroundManager ===
 
-// Module 20747 (KvBackgroundManager)
+// Module 20770 (KvBackgroundManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20748 */;
+import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20771 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13846 */;
+import MultiAccountStore from "MultiAccountStore" /* 13914 */;
 import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9959 */;
 import FileSystemStore from "FileSystemStore" /* 9960 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 let require = fn;
 let SaveableChannelsStore = fn(9959);

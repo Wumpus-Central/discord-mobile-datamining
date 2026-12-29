@@ -1,10 +1,10 @@
-// === Module 19223: NumericRatingSelector ===
+// === Module 19246: NumericRatingSelector ===
 
-// Module 19223 (NumericRatingSelector)
+// Module 19246 (NumericRatingSelector)
 import nativeDefault from "native" /* 575 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

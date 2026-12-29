@@ -1,6 +1,6 @@
-// === Module 12904: ConnectionsRoleMessageBadgeActionSheet ===
+// === Module 12976: ConnectionsRoleMessageBadgeActionSheet ===
 
-// Module 12904 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 12976 (ConnectionsRoleMessageBadgeActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,18 +8,18 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7045 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import BotTagDefault from "BotTag" /* 9498 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12465 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12469 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12541 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12545 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -27,7 +27,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12905 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12977 */;
 
 require = fn;
 function PopoutCheck(arg0) {
@@ -184,7 +184,7 @@ class PopoutChecks {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const OperatorTypes = fn(7859).OperatorTypes;
+const OperatorTypes = fn(7860).OperatorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, EMPTY_STRING_SNOWFLAKE_ID: closure_15 } = Constants);
 const jsxProd = fn(21);

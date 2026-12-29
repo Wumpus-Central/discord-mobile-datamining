@@ -1,6 +1,6 @@
-// === Module 20112: UsernameSearchScreen ===
+// === Module 20137: UsernameSearchScreen ===
 
-// Module 20112 (UsernameSearchScreen)
+// Module 20137 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -33,14 +33,14 @@ export default function UsernameSearchScreen(navigation) {
   const effect = noop.useEffect(() => {
     ref(1259).track(constants.FRIEND_ADD_VIEWED, { friend_add_type: constants2.FRIENDS_ADD_BY_USERNAME_MODAL });
   }, []);
-  const insets = ref(7518)().insets;
+  const insets = ref(7519)().insets;
   ref = noop.useRef(null);
   items = [navigation];
   const effect1 = noop.useEffect(() => navigation.addListener("transitionEnd", (data) => {
     let closing = data.data.closing;
     if (!closing) {
-      closing = navigation(5908).getIsScreenReaderEnabled();
-      const obj = navigation(5908);
+      closing = navigation(5909).getIsScreenReaderEnabled();
+      const obj = navigation(5909);
     }
     if (!closing) {
       const current = ref.current;
@@ -69,7 +69,7 @@ export default function UsernameSearchScreen(navigation) {
   const items2 = [closure_8(ref(10820), { absolute: true }), ];
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: null, children: null };
   const items3 = [tmp.container, prop, ];
-  const tmp3Result = ref(6868);
+  const tmp3Result = ref(6869);
   items3[2] = { paddingBottom: insets.bottom + ref(575).space.PX_16 };
   obj5.contentContainerStyle = items3;
   const obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: null, headerTextStyle: null, ref: null };
@@ -78,7 +78,7 @@ export default function UsernameSearchScreen(navigation) {
   obj7.headerText = intl.string(navigation(1114).t.YEOwDM);
   obj7.headerTextStyle = tmp.headerText;
   obj7.ref = ref;
-  obj5.children = closure_8(ref(15689), obj7);
+  obj5.children = closure_8(ref(15741), obj7);
   items2[1] = closure_8(closure_4, obj5);
   obj4.children = items2;
   obj3.children = closure_9(tmp3Result, obj4);

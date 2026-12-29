@@ -1,6 +1,6 @@
-// === Module 6735: UploadPlatform ===
+// === Module 6736: UploadPlatform ===
 
-// Module 6735 (UploadPlatform)
+// Module 6736 (UploadPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/UploadPlatform.tsx");

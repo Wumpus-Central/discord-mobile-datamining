@@ -1,13 +1,13 @@
-// === Module 18967: useConjureGuildUnreadSummary ===
+// === Module 18981: useConjureGuildUnreadSummary ===
 
-// Module 18967 (useConjureGuildUnreadSummary)
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+// Module 18981 (useConjureGuildUnreadSummary)
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
-const ReadStateTypes = fn(6266).ReadStateTypes;
+const ReadStateTypes = fn(6267).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/useConjureGuildUnreadSummary.tsx");
 
@@ -32,5 +32,5 @@ export default function useConjureGuildUnreadSummary(arg0) {
     }
   }, items1);
   let obj = stateFromStoresArray(504);
-  return stateFromStoresArray(7992).useConjureUnreadSummary(arg0);
+  return stateFromStoresArray(7993).useConjureUnreadSummary(arg0);
 };

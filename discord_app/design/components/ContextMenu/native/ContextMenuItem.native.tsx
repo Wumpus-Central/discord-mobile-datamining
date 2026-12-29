@@ -1,9 +1,9 @@
-// === Module 15988: ContextMenuItem ===
+// === Module 16040: ContextMenuItem ===
 
-// Module 15988 (ContextMenuItem)
+// Module 16040 (ContextMenuItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import IconDefault from "Icon" /* 5941 */;
+import IconDefault from "Icon" /* 5942 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
 import ContextMenuState from "ContextMenuState" /* 10253 */;
 import noop from "module_19" /* 19 */;
@@ -282,7 +282,7 @@ export function ContextMenuItem(children) {
     }
     obj9.color = str3;
     obj9.children = subLabel;
-    tmp39Result = tmp39(tmp(5925).Text, obj9);
+    tmp39Result = tmp39(tmp(5926).Text, obj9);
   }
   items11[1] = tmp39Result;
   obj8.children = items11;

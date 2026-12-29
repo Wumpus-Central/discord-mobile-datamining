@@ -1,13 +1,13 @@
-// === Module 19694: ConjureProjectEventLine ===
+// === Module 19732: ConjureProjectEventLine ===
 
-// Module 19694 (ConjureProjectEventLine)
+// Module 19732 (ConjureProjectEventLine)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19627 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19687 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19661 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19720 */;
 import noop from "module_19" /* 19 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8049 */;
 
@@ -53,18 +53,18 @@ export default function ConjureProjectEventLine(projectId) {
     canSend = false;
   }
   const tmp = closure_10();
-  const tmp4 = askId(19695)(projectId, event, renderMention);
-  const tmp5 = askId(19672)(projectId, event, askId);
+  const tmp4 = askId(19733)(projectId, event, renderMention);
+  const tmp5 = askId(19705)(projectId, event, askId);
   items = [ConjureManagedCopyStore];
   const items1 = [projectId];
   const items2 = [askId, projectId];
   const stateFromStores = projectId(504).useStateFromStores(items, () => null != ConjureManagedCopyStore.getCopy(projectId), items1);
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    return closure_7(tmp2(19697), obj2);
+    return closure_7(tmp2(19735), obj2);
   } else if ("upstream_update_notice" === event.type) {
     const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
-    const items3 = [closure_7(tmp6(5925).Text, obj3), , ];
+    const items3 = [closure_7(tmp6(5926).Text, obj3), , ];
     const obj4 = { items: event.summary, styles: tmp };
     items3[1] = closure_7(BulletList, obj4);
     let tmp19Result = null;
@@ -75,21 +75,21 @@ export default function ConjureProjectEventLine(projectId) {
       obj6.text = intl.string(tmp2(4499).jNjtpQ);
       obj6.disabled = !canSend;
       obj6.onPress = tmp8;
-      obj5.children = closure_7(tmp6(5939).Button, obj6);
+      obj5.children = closure_7(tmp6(5940).Button, obj6);
       tmp19Result = closure_7(View, obj5);
     }
     const obj7 = { spacing: 8, children: null };
     items3[2] = tmp19Result;
     obj7.children = items3;
-    return closure_8(tmp6(5924).Stack, obj7);
+    return closure_8(tmp6(5925).Stack, obj7);
   } else {
     if ("remixed" === event.type) {
       let tmp9 = true === event.copy;
       if (!tmp9) {
         tmp9 = stateFromStores;
       }
-      let remixedEventBullets = tmp6(19695).getRemixedEventBullets(tmp9, event.conversion);
-      const tmp6Result = tmp6(19695);
+      let remixedEventBullets = tmp6(19733).getRemixedEventBullets(tmp9, event.conversion);
+      const tmp6Result = tmp6(19733);
     } else {
       remixedEventBullets = [];
     }
@@ -97,18 +97,18 @@ export default function ConjureProjectEventLine(projectId) {
       if (remixedEventBullets.length > 0) {
         const obj8 = { spacing: 8, children: null };
         const obj9 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
-        const items4 = [closure_7(tmp6(5925).Text, obj9), ];
+        const items4 = [closure_7(tmp6(5926).Text, obj9), ];
         const obj10 = { items: remixedEventBullets, styles: tmp };
         items4[1] = closure_7(BulletList, obj10);
         obj8.children = items4;
-        let tmp10Result = closure_8(tmp6(5924).Stack, obj8);
+        let tmp10Result = closure_8(tmp6(5925).Stack, obj8);
         let tmp14 = closure_7;
       }
       const items5 = [tmp10Result, ];
       let tmp14Result = null;
       if (null != tmp5) {
         const obj11 = { projectId, kind: "settings", request: tmp5.request, askId, onInputFocusChange: projectId.onInputFocusChange };
-        tmp14Result = tmp14(tmp2(19699), obj11);
+        tmp14Result = tmp14(tmp2(19737), obj11);
       }
       const obj12 = { children: null };
       items5[1] = tmp14Result;
@@ -116,7 +116,7 @@ export default function ConjureProjectEventLine(projectId) {
       return closure_8(tmp11, obj12);
     }
     const obj13 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
-    tmp10Result = closure_7(tmp6(5925).Text, obj13);
+    tmp10Result = closure_7(tmp6(5926).Text, obj13);
     tmp14 = closure_7;
   }
   const obj = projectId(504);

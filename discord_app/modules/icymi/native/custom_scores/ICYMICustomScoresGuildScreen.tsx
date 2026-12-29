@@ -1,21 +1,21 @@
-// === Module 19373: ICYMICustomScoresGuildScreen ===
+// === Module 19396: ICYMICustomScoresGuildScreen ===
 
-// Module 19373 (ICYMICustomScoresGuildScreen)
+// Module 19396 (ICYMICustomScoresGuildScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ICYMIUtils from "ICYMIUtils" /* 9189 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13430 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19375 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13500 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19398 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelListStore from "ChannelListStore" /* 9992 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 
 require = fn;
@@ -265,6 +265,6 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   obj4.renderItem = callback;
   obj4.data = memo;
   obj4.keyExtractor = keyExtractor;
-  obj3.children = closure_11(navigation(7792).AnimatedFlashList, obj4);
+  obj3.children = closure_11(navigation(7793).AnimatedFlashList, obj4);
   return closure_11(guildChannels, obj3);
 };

@@ -1,16 +1,16 @@
-// === Module 12912: OverflowMenuComponentActionSheet ===
+// === Module 12984: OverflowMenuComponentActionSheet ===
 
-// Module 12912 (OverflowMenuComponentActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
+// Module 12984 (OverflowMenuComponentActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
 import ComponentStateContext from "ComponentStateContext" /* 8865 */;
-import renderComponents from "renderComponents" /* 12914 */;
+import renderComponents from "renderComponents" /* 12986 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function OverflowMenuSheetContent(component) {
   component = component.component;
-  let obj = component(6337);
+  let obj = component(6338);
   const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(component(8865).useComponentContainerId(), component.id);
   const groups = component.groups;
   dependencyMap = groups.some((components) => {
@@ -29,7 +29,7 @@ function OverflowMenuSheetContent(component) {
     return items;
   }, items1);
   const obj2 = component(8865);
-  const isComponentTreeLoading = component(12913).useIsComponentTreeLoading(memo, callback);
+  const isComponentTreeLoading = component(12985).useIsComponentTreeLoading(memo, callback);
   const obj4 = { children: null };
   const groups1 = component.groups;
   obj4.children = groups1.map((label, index) => {
@@ -38,7 +38,7 @@ function OverflowMenuSheetContent(component) {
     obj.children = renderComponents.renderComponents(components.filter((type) => type.type === component(hasIcons[9]).ComponentType.MENU_ACTION_ITEM));
     return jsx(TableRowGroup.TableRowGroup, { title: label.label, hasIcons, children: null }, index);
   });
-  return jsx(component(7876).ActionSheet, { children: null });
+  return jsx(component(7877).ActionSheet, { children: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

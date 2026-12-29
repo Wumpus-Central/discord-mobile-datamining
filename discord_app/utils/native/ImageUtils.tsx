@@ -125,9 +125,9 @@ function getMobileOptimizedSrc(animatedMediaUrl, width, height) {
   obj3.animated = flag;
   return getSrcWithWidthAndHeight(obj3);
 }
-function getPaletteForAvatarMobile(automodAvatarURL) {
+function getPaletteForAvatarMobile(src) {
   const obj = utils_AvatarUtils;
-  const ensureAvatarSourceResult = obj.ensureAvatarSource(AvatarUtils.makeSource(automodAvatarURL));
+  const ensureAvatarSourceResult = obj.ensureAvatarSource(AvatarUtils.makeSource(src));
   return NativeImageManagerModuleDefault.getDominantColors(ensureAvatarSourceResult);
 }
 const PixelRatio = fn(17).PixelRatio;

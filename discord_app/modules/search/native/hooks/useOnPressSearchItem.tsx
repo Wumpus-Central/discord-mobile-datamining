@@ -1,20 +1,20 @@
-// === Module 19958: useOnPressSearchItem ===
+// === Module 19983: useOnPressSearchItem ===
 
-// Module 19958 (useOnPressSearchItem)
+// Module 19983 (useOnPressSearchItem)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12393 */;
-import TrackingDefault from "Tracking" /* 12415 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12424 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12469 */;
+import TrackingDefault from "Tracking" /* 12491 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12500 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8615 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -95,7 +95,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
 };
 const SearchConstants = fn(9308);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(19959).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19984).SearchNavigatorScreens;
 const SearchFilterAddLocations = fn(9307).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
@@ -536,11 +536,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(12393).delayUntilNavigationComplete(() => {
+      const result = searchContext(12469).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(12393);
+      let obj2 = searchContext(12469);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

@@ -1,9 +1,9 @@
-// === Module 14087: ChatBeginningRowJoinApplication ===
+// === Module 14155: ChatBeginningRowJoinApplication ===
 
-// Module 14087 (ChatBeginningRowJoinApplication)
+// Module 14155 (ChatBeginningRowJoinApplication)
 import nativeDefault from "native" /* 575 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;

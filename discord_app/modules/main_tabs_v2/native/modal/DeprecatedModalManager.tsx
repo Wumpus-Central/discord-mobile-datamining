@@ -1,16 +1,16 @@
-// === Module 20888: DeprecatedModalManager ===
+// === Module 20911: DeprecatedModalManager ===
 
-// Module 20888 (DeprecatedModalManager)
+// Module 20911 (DeprecatedModalManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5974 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15713 */;
-import constants from "constants" /* 20890 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5975 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15765 */;
+import constants from "constants" /* 20913 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20889 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20912 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 function handlePushedModal(modal) {

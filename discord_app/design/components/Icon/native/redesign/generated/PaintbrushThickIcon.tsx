@@ -1,9 +1,9 @@
-// === Module 17146: PaintbrushThickIcon ===
+// === Module 17194: PaintbrushThickIcon ===
 
-// Module 17146 (PaintbrushThickIcon)
+// Module 17194 (PaintbrushThickIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod17147 from "module_17147" /* 17147 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod17195 from "module_17195" /* 17195 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PaintbrushThickIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17147, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17195, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

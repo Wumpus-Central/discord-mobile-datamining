@@ -10,9 +10,9 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
 import shared from "shared" /* 5405 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import useMessageAuthor from "useMessageAuthor" /* 6711 */;
-import _modDef7141 from "module_7141" /* 7141 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import useMessageAuthor from "useMessageAuthor" /* 6712 */;
+import _modDef7142 from "module_7142" /* 7142 */;
 import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8595 */;
 import AutomodMessageUtils from "AutomodMessageUtils" /* 8599 */;
 import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
@@ -84,7 +84,7 @@ export function createAutoModerationActionSystemMessage(message) {
             const internal5 = nativeDefault.internal;
             obj2.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal5.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));
             const tmpResult38 = RowGeneratorStyleSheet;
-            obj2.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7141)).uri;
+            obj2.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7142)).uri;
             const tmpResult39 = AvatarUtils;
             const internal6 = nativeDefault.internal;
             obj2.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal6.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));
@@ -173,7 +173,7 @@ export function createAutoModerationActionSystemMessage(message) {
             const internal = nativeDefault.internal;
             obj5.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
             const tmpResult47 = RowGeneratorStyleSheet;
-            obj5.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7141)).uri;
+            obj5.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7142)).uri;
             const tmpResult48 = AvatarUtils;
             const internal2 = nativeDefault.internal;
             obj5.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal2.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
@@ -190,7 +190,7 @@ export function createAutoModerationActionSystemMessage(message) {
             const internal9 = nativeDefault.internal;
             obj6.headerColor = RowGeneratorStyleSheet.processColorOrThrow(internal9.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
             const tmpResult50 = RowGeneratorStyleSheet;
-            obj6.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7141)).uri;
+            obj6.headerIconURL = React4.resolveAssetSource(AvatarUtils.makeSource(_modDef7142)).uri;
             const tmpResult51 = AvatarUtils;
             const internal10 = nativeDefault.internal;
             obj6.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal10.resolveSemanticColor(theme, nativeDefault.colors.TEXT_SUBTLE));
@@ -241,7 +241,7 @@ export function createAutoModerationActionSystemMessage(message) {
       let getRaidAlertResolveCTAText = React4.resolveAssetSource;
       let internal8 = AvatarUtils;
       let intl11 = internal8.makeSource;
-      obj9.headerIconURL = getRaidAlertResolveCTAText(intl11(importDefault(tmp43 ? 8717 : 7141))).uri;
+      obj9.headerIconURL = getRaidAlertResolveCTAText(intl11(importDefault(tmp43 ? 8717 : 7142))).uri;
       const tmpResult53 = RowGeneratorStyleSheet;
       internal8 = nativeDefault.internal;
       obj9.headerIconColor = RowGeneratorStyleSheet.processColorOrThrow(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL));

@@ -1,10 +1,10 @@
-// === Module 7840: useGetOrFetchApplications ===
+// === Module 7841: useGetOrFetchApplications ===
 
-// Module 7840 (useGetOrFetchApplications)
+// Module 7841 (useGetOrFetchApplications)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 

@@ -1,6 +1,6 @@
-// === Module 12104: ? ===
+// === Module 12103: ? ===
 
-// Module 12104
+// Module 12103
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/channel_following/channel_following_success_3_dark-3x.png.js");

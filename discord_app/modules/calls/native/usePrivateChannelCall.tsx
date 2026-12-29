@@ -1,6 +1,6 @@
-// === Module 16452: usePrivateChannelCall ===
+// === Module 16503: usePrivateChannelCall ===
 
-// Module 16452 (usePrivateChannelCall)
+// Module 16503 (usePrivateChannelCall)
 import util from "util" /* 1114 */;
 import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10824 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

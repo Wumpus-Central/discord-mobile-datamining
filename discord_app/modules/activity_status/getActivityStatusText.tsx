@@ -2,8 +2,8 @@
 
 // Module 10843 (getActivityStatusText)
 import util from "util" /* 1114 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5788 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5789 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 9009 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10844 */;

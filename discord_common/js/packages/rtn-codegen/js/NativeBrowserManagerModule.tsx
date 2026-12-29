@@ -1,6 +1,6 @@
-// === Module 6146: NativeBrowserManagerModule ===
+// === Module 6147: NativeBrowserManagerModule ===
 
-// Module 6146 (NativeBrowserManagerModule)
+// Module 6147 (NativeBrowserManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

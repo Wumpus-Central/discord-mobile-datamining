@@ -3,7 +3,7 @@
 // Module 11009 (Graphic)
 import native from "native" /* 5431 */;
 import GraphicTypes from "GraphicTypes" /* 5529 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

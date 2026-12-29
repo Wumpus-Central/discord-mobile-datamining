@@ -1,7 +1,7 @@
 // === Module 9458: GuildEventUtils ===
 
 // Module 9458 (GuildEventUtils)
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import _modDef9379 from "module_9379" /* 9379 */;
 import LocationIcon2 from "LocationIcon" /* 9380 */;
 import size from "module_2" /* 2 */;

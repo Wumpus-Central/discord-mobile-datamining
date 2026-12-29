@@ -1,14 +1,14 @@
-// === Module 20062: useAutoSearchGuildChannelTab ===
+// === Module 20087: useAutoSearchGuildChannelTab ===
 
-// Module 20062 (useAutoSearchGuildChannelTab)
+// Module 20087 (useAutoSearchGuildChannelTab)
 import apply from "apply" /* 12 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12393 */;
-import SearchUtils from "SearchUtils" /* 12401 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12424 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12469 */;
+import SearchUtils from "SearchUtils" /* 12477 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12500 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_4 = fn(12410).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
+let closure_4 = fn(12486).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoSearchGuildChannelTab.tsx");
 

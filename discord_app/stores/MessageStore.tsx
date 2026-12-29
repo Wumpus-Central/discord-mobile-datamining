@@ -1,6 +1,6 @@
-// === Module 6333: MessageStore ===
+// === Module 6334: MessageStore ===
 
-// Module 6333 (MessageStore)
+// Module 6334 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -9,28 +9,28 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import Server from "Server" /* 2126 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import InteractionTypes from "InteractionTypes" /* 6342 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6722 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6727 */;
-import MessageQueue from "MessageQueue" /* 6730 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6790 */;
-import canEditMessageDefault from "canEditMessage" /* 6791 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
+import InteractionTypes from "InteractionTypes" /* 6343 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6728 */;
+import MessageQueue from "MessageQueue" /* 6731 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6791 */;
+import canEditMessageDefault from "canEditMessage" /* 6792 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
-import EphemeralMessageStore from "EphemeralMessageStore" /* 6334 */;
+import EphemeralMessageStore from "EphemeralMessageStore" /* 6335 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import DimensionStore from "DimensionStore" /* 6721 */;
+import DimensionStore from "DimensionStore" /* 6722 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -846,7 +846,7 @@ const messageStore = new MessageStore(DispatcherDefault, {
   MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(ids) {
     ids = ids.ids;
     let mutation;
-    const orCreate = mutation(6722).getOrCreate(ids.channelId);
+    const orCreate = mutation(6723).getOrCreate(ids.channelId);
     if (null == orCreate) {
       return false;
     } else {
@@ -895,14 +895,14 @@ const messageStore = new MessageStore(DispatcherDefault, {
           }
           tmpResult = tmp(12);
         }
-        tmp(6722).commit(tmp3);
+        tmp(6723).commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
         });
-        const tmpResult2 = tmp(6722);
+        const tmpResult2 = tmp(6723);
       }
     }
-    let obj = mutation(6722);
+    let obj = mutation(6723);
   },
   MESSAGE_REVEAL: function handleMessageReveal(arg0) {
     ({ channelId, messageId } = arg0);

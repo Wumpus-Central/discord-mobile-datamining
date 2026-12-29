@@ -1,7 +1,7 @@
-// === Module 12267: useShowChannelOptInNotice ===
+// === Module 12345: useShowChannelOptInNotice ===
 
-// Module 12267 (useShowChannelOptInNotice)
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+// Module 12345 (useShowChannelOptInNotice)
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 
 const require = globalThis.__r;
 

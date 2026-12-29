@@ -2,7 +2,7 @@
 
 // Module 11189 (FileIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod11190 from "module_11190" /* 11190 */;
 import noop from "module_19" /* 19 */;
 

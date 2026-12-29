@@ -1,20 +1,20 @@
-// === Module 17293: AccountSmsBackupSetting ===
+// === Module 17341: AccountSmsBackupSetting ===
 
-// Module 17293 (AccountSmsBackupSetting)
+// Module 17341 (AccountSmsBackupSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7581 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 17282 */;
-import account_MFAUtils from "account/MFAUtils" /* 17287 */;
-import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 17290 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7582 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 17330 */;
+import account_MFAUtils from "account/MFAUtils" /* 17335 */;
+import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 17338 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const UserFlags = fn(1071).UserFlags;
-let closure_5 = fn(7579).PHONE_VERIFICATION_MODAL_KEY;
+let closure_5 = fn(7580).PHONE_VERIFICATION_MODAL_KEY;
 const apply = fn(12);
 let closure_6 = apply.debounce(function toggleSMS(user) {
   user = user.user;
@@ -48,11 +48,11 @@ let closure_6 = apply.debounce(function toggleSMS(user) {
     const obj5 = { reason: null };
     let obj = ModalActionCreatorsDefault;
     obj5.reason = PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE;
-    obj.pushLazy(asyncRequireImpl(7578, dependencyMap.paths), obj5, closure_5);
-    const tmp5 = asyncRequireImpl(7578, dependencyMap.paths);
+    obj.pushLazy(asyncRequireImpl(7579, dependencyMap.paths), obj5, closure_5);
+    const tmp5 = asyncRequireImpl(7579, dependencyMap.paths);
   }
 }, 200);
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -98,7 +98,7 @@ const toggle = SettingBuilders.createToggle({
     }
     return sMSBackupDisabledMessage;
   },
-  usePredicate: fn(17199).useIsTOTPEnabled
+  usePredicate: fn(17247).useIsTOTPEnabled
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountSmsBackupSetting.tsx");

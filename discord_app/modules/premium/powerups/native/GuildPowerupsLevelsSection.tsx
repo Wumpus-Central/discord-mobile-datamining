@@ -1,10 +1,10 @@
-// === Module 14012: GuildPowerupsLevelsSection ===
+// === Module 14080: GuildPowerupsLevelsSection ===
 
-// Module 14012 (GuildPowerupsLevelsSection)
+// Module 14080 (GuildPowerupsLevelsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import MarketingCardsScroller from "MarketingCardsScroller" /* 14013 */;
-import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 14014 */;
+import MarketingCardsScroller from "MarketingCardsScroller" /* 14081 */;
+import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 14082 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,8 +45,8 @@ export default function GuildPowerupsLevelsSection(arg0) {
   obj2.title = intl.string(listings(2967)["TXY/b0"]);
   const intl2 = util.intl;
   obj2.description = intl2.string(listings(2967).aJv4PB);
-  const items1 = [closure_5(listings(14001), obj2), ];
-  const tmp3 = listings(14001);
+  const items1 = [closure_5(listings(14069), obj2), ];
+  const tmp3 = listings(14069);
   items1[1] = closure_5(MarketingCardsScroller.MarketingCardsScroller, {
     cardMarginRight: PX_16,
     cardWidth: 250,

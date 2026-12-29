@@ -4,8 +4,8 @@
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7016 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
 import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8744 */;
 import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8748 */;
 import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8753 */;

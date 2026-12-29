@@ -1,17 +1,17 @@
-// === Module 18443: UserSettingsDesignSystemExperimentalButtons ===
+// === Module 18457: UserSettingsDesignSystemExperimentalButtons ===
 
-// Module 18443 (UserSettingsDesignSystemExperimentalButtons)
+// Module 18457 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
-import useToken from "useToken" /* 5916 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import _modDef6135 from "module_6135" /* 6135 */;
-import _modDef7036 from "module_7036" /* 7036 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import _modDef7588 from "module_7588" /* 7588 */;
+import useToken from "useToken" /* 5917 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import _modDef6136 from "module_6136" /* 6136 */;
+import _modDef7037 from "module_7037" /* 7037 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import _modDef7589 from "module_7589" /* 7589 */;
 import RowButton from "RowButton" /* 8425 */;
 import native2 from "native" /* 9365 */;
 import _modDef10950 from "module_10950" /* 10950 */;
@@ -41,7 +41,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef7036,
+    icon: _modDef7037,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -55,7 +55,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef7036,
+    icon: _modDef7037,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -67,7 +67,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
       },
       size: "lg",
       text: "Search",
-      icon: _modDef7588,
+      icon: _modDef7589,
       round: true
     }),
 
@@ -78,7 +78,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "Search",
-    icon: _modDef7588,
+    icon: _modDef7589,
     round: true
   };
   items1[1] = timestampProducer(native2.InputButton, {
@@ -87,7 +87,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    icon: _modDef6135,
+    icon: _modDef6136,
     iconPosition: "end",
     accessibilityLabel: "Copy, http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
   });
@@ -127,7 +127,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    icon: _modDef6135,
+    icon: _modDef6136,
     iconPosition: "end",
     accessibilityLabel: "Copy, http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
   };

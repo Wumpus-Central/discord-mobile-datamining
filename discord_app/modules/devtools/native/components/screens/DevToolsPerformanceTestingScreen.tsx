@@ -1,9 +1,9 @@
-// === Module 18394: DevToolsPerformanceTestingScreen ===
+// === Module 18408: DevToolsPerformanceTestingScreen ===
 
-// Module 18394 (DevToolsPerformanceTestingScreen)
+// Module 18408 (DevToolsPerformanceTestingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 17014 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 17062 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -28,9 +28,9 @@ export default noop.memo(function DevToolsPerformanceTestingScreen() {
   const entries = Object.entries(require("DevToolsScreens").PerformanceTestingScreens);
   obj4.children = entries.map((item) => {
     [tmp, ] = item;
-    return jsx(screenKey(7022).TableRow, {
+    return jsx(screenKey(7023).TableRow, {
       label: tmp2,
-      icon: jsx(screenKey(7022).TableRow.Icon, { IconComponent: tmp3 }),
+      icon: jsx(screenKey(7023).TableRow.Icon, { IconComponent: tmp3 }),
       arrow: true,
       onPress() {
         if (null != screenKey.push) {

@@ -1,10 +1,10 @@
-// === Module 18640: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting ===
+// === Module 18654: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting ===
 
-// Module 18640 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
+// Module 18654 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
 import util from "util" /* 1114 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8854 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17343 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17347 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17391 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17395 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 
 require = fn;
@@ -25,7 +25,7 @@ function onObscuredContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
     const intl = selectedTeenId(1114).intl;
-    const obj = selectedTeenId(17347);
+    const obj = selectedTeenId(17395);
     const stringResult = intl.string(selectedTeenId(1114).t.GYpoAq);
     const obj3 = { title: stringResult, subtitle: null, excluded: null, handlePress: null, currentValue: null };
     const intl2 = selectedTeenId(1114).intl;
@@ -36,11 +36,11 @@ function onObscuredContentNonFriendsDmOnPress() {
       const result = FamilyCenterControlledSettingsUtils.updateExplicitContentSetting(selectedTeenId, { explicitContentNonFriendDm });
     };
     obj3.currentValue = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentNonFriendDm;
-    let result = selectedTeenId(17353).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(17353);
+    let result = selectedTeenId(17401).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(17401);
   }
 }
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;

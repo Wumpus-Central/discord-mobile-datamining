@@ -1,21 +1,21 @@
-// === Module 13544: PortalKeyboardBottomSheet ===
+// === Module 13613: PortalKeyboardBottomSheet ===
 
-// Module 13544 (PortalKeyboardBottomSheet)
+// Module 13613 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import native from "native" /* 9365 */;
-import isChannelFocused from "isChannelFocused" /* 11374 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13545 */;
-import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13546 */;
+import isChannelFocused from "isChannelFocused" /* 11373 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13614 */;
+import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13615 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11399 */;
+import NativeMenuStore from "NativeMenuStore" /* 11398 */;
 
 const require = globalThis.__r;
 const BottomSheetModalDefault = BottomSheetModal;
@@ -406,7 +406,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(11542), obj9);
+    tmp50Result = tmp50(tmp3(11541), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});

@@ -1,8 +1,8 @@
-// === Module 11512: useCreateThread ===
+// === Module 11511: useCreateThread ===
 
-// Module 11512 (useCreateThread)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+// Module 11511 (useCreateThread)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import MessageParserDefault from "MessageParser" /* 8831 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10188 */;
@@ -52,7 +52,7 @@ export function useCreateForumPost(parentChannel) {
   const threadSettings = parentChannel.threadSettings;
   let analyticsLocations;
   ({ appliedTags, onThreadCreated } = parentChannel);
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   _require = asyncGeneratorStep(async (arg0) => {
     const guildId = arg0;
     c2 = 0;
@@ -60,11 +60,11 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11513)();
+      const obj7 = new analyticsLocations(11512)();
       closure_129_1 = obj7;
-      const maxFileSizeResult = guildId(6742).maxFileSize(guildId.getGuildId());
+      const maxFileSizeResult = guildId(6743).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;
-      const effectiveUploadLimit = guildId(6771).getEffectiveUploadLimit(maxFileSizeResult);
+      const effectiveUploadLimit = guildId(6772).getEffectiveUploadLimit(maxFileSizeResult);
       obj7.on("progress", (currentSize) => {
         if (currentSize.currentSize > closure_1_3) {
           analyticsLocations.cancel();

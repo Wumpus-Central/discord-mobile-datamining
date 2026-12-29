@@ -1,6 +1,6 @@
-// === Module 21157: ReviewStep ===
+// === Module 21179: ReviewStep ===
 
-// Module 21157 (ReviewStep)
+// Module 21179 (ReviewStep)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 const require = fn;
-let closure_6 = fn(21140).closeLinkGameOrganizationModal;
+let closure_6 = fn(21162).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);

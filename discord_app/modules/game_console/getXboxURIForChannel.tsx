@@ -1,9 +1,9 @@
-// === Module 14930: getXboxURIForChannel ===
+// === Module 14989: getXboxURIForChannel ===
 
-// Module 14930 (getXboxURIForChannel)
+// Module 14989 (getXboxURIForChannel)
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import useChannelName from "useChannelName" /* 6022 */;
+import useChannelName from "useChannelName" /* 6023 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

@@ -2,7 +2,7 @@
 
 // Module 10088 (StarIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10089 from "module_10089" /* 10089 */;
 import noop from "module_19" /* 19 */;
 

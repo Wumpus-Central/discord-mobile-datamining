@@ -1,10 +1,10 @@
-// === Module 6186: PremiumPlanPurchasedStore ===
+// === Module 6187: PremiumPlanPurchasedStore ===
 
-// Module 6186 (PremiumPlanPurchasedStore)
+// Module 6187 (PremiumPlanPurchasedStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6188 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 
 const require = globalThis.__r;
 
@@ -84,6 +84,6 @@ export function reset() {
         str = "dismissed";
       }
     }
-    obj3.setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "JSON" });
+    obj3.setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "code" });
   });
 }

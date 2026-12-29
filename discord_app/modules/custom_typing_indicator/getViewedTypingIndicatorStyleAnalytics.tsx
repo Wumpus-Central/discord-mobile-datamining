@@ -1,8 +1,8 @@
-// === Module 13464: getViewedTypingIndicatorStyleAnalytics ===
+// === Module 13534: getViewedTypingIndicatorStyleAnalytics ===
 
-// Module 13464 (getViewedTypingIndicatorStyleAnalytics)
-import PremiumPerkGates from "PremiumPerkGates" /* 12650 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13465 */;
+// Module 13534 (getViewedTypingIndicatorStyleAnalytics)
+import PremiumPerkGates from "PremiumPerkGates" /* 12726 */;
+import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13535 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

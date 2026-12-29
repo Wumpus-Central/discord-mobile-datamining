@@ -6,7 +6,7 @@ import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils from "utils" /* 2118 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9021 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9031 */;
 import NameplateDummyUserPreview from "NameplateDummyUserPreview" /* 9038 */;

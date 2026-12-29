@@ -6,7 +6,7 @@ import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2126 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8487 */;

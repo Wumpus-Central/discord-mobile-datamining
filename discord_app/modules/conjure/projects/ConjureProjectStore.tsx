@@ -142,7 +142,7 @@ prototype["getProject"] = function getProject(arg0) {
   }
   return value;
 };
-prototype["findProjectByApplicationId"] = function findProjectByApplicationId(applicationId) {
+prototype["findProjectByApplicationId"] = function findProjectByApplicationId(prop) {
   const values = map.values();
   for (const item10009 of values) {
     obj.return();
@@ -201,8 +201,8 @@ prototype["getIntegrationStatus"] = function getIntegrationStatus(arg0) {
 prototype["isCreatedProjectPendingList"] = function isCreatedProjectPendingList(arg0) {
   return set1.has(arg0);
 };
-prototype["isProjectDeleting"] = function isProjectDeleting(c1) {
-  return set.has(c1);
+prototype["isProjectDeleting"] = function isProjectDeleting(c4) {
+  return set.has(c4);
 };
 prototype["getSelectedProjectId"] = function getSelectedProjectId(guildId) {
   value = map2.get(guildId);
@@ -214,8 +214,8 @@ prototype["getSelectedProjectId"] = function getSelectedProjectId(guildId) {
 prototype["getGlobalSelectedProjectId"] = function getGlobalSelectedProjectId() {
   return c9;
 };
-prototype["getProjectLoadStatus"] = function getProjectLoadStatus(c1) {
-  value = map3.get(c1);
+prototype["getProjectLoadStatus"] = function getProjectLoadStatus(c4) {
+  value = map3.get(c4);
   if (value == null) {
     value = null;
   }

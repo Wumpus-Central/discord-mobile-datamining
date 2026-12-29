@@ -1,17 +1,17 @@
-// === Module 18054: ContrastModeSetting ===
+// === Module 18068: ContrastModeSetting ===
 
-// Module 18054 (ContrastModeSetting)
+// Module 18068 (ContrastModeSetting)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12434 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16840 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17950 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12510 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16891 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17964 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;

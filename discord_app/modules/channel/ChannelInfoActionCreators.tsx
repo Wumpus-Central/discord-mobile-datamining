@@ -1,8 +1,8 @@
-// === Module 12321: ChannelInfoActionCreators ===
+// === Module 12399: ChannelInfoActionCreators ===
 
-// Module 12321 (ChannelInfoActionCreators)
+// Module 12399 (ChannelInfoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelStatusStore from "ChannelStatusStore" /* 9995 */;
 
 const size = fn(2);

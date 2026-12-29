@@ -1,7 +1,7 @@
-// === Module 14320: useConjureAppChannelSheet ===
+// === Module 14384: useConjureAppChannelSheet ===
 
-// Module 14320 (useConjureAppChannelSheet)
-import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 14326 */;
+// Module 14384 (useConjureAppChannelSheet)
+import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 14390 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -36,6 +36,7 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
   appChannelApplication = tmp5;
   const tmp8 = guild_id(appChannelApplication[3])(tmp5, guild_id, null != tmp5);
   const creator = tmp8.creator;
+  const originalCreator = tmp8.originalCreator;
   const remixProject = tmp8.remixProject;
   const editProject = tmp8.editProject;
   const tmp9 = guild_id(appChannelApplication[4])(remixProject, editProject, undefined);
@@ -49,19 +50,19 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
   const tmp12 = guild_id(appChannelApplication[5])(tmp5);
   const coverURL = tmp12.coverURL;
   const onCoverError = tmp12.onCoverError;
-  items = [tmp5, coverURL, onCoverError, creator, guild_id, remixProject, editProject, onClose, null != tmp5 && null == ownerProject && null != tmp9.copyProject, tmp10];
+  items = [tmp5, coverURL, onCoverError, creator, originalCreator, guild_id, remixProject, editProject, onClose, null != tmp5 && null == ownerProject && null != tmp9.copyProject, tmp10];
   return creator.useMemo(() => {
     let tmp2 = null;
     if (null != appChannelApplication) {
-      const obj = { application: appChannelApplication, coverURL, onCoverError, creator, remixProject, editProject, guildId: guild_id, onClose };
-      tmp2 = jsx(ConjureAppChannelSheetHeaderDefault, { application: appChannelApplication, coverURL, onCoverError, creator, remixProject, editProject, guildId: guild_id, onClose });
+      const obj = { application: appChannelApplication, coverURL, onCoverError, creator, originalCreator, remixProject, editProject, guildId: guild_id, onClose };
+      tmp2 = jsx(ConjureAppChannelSheetHeaderDefault, { application: appChannelApplication, coverURL, onCoverError, creator, originalCreator, remixProject, editProject, guildId: guild_id, onClose });
     }
     const obj2 = { header: tmp2, remixProject: null, hasCopyButton: null, hasEditButton: null, hasCover: null };
-    let tmp13 = null;
+    let tmp14 = null;
     if (null != appChannelApplication) {
-      tmp13 = remixProject;
+      tmp14 = remixProject;
     }
-    obj2.remixProject = tmp13;
+    obj2.remixProject = tmp14;
     obj2.hasCopyButton = hasCopyButton;
     obj2.hasEditButton = hasEditButton;
     obj2.hasCover = null != coverURL;

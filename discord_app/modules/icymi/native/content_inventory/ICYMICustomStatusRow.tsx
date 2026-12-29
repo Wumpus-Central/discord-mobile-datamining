@@ -1,16 +1,16 @@
-// === Module 19425: ICYMICustomStatusRow ===
+// === Module 19448: ICYMICustomStatusRow ===
 
-// Module 19425 (ICYMICustomStatusRow)
+// Module 19448 (ICYMICustomStatusRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TrashIcon from "TrashIcon" /* 6141 */;
-import Pressables from "Pressables" /* 7031 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TrashIcon from "TrashIcon" /* 6142 */;
+import Pressables from "Pressables" /* 7032 */;
 import ReactionIcon from "ReactionIcon" /* 9725 */;
 import PencilIcon from "PencilIcon" /* 10250 */;
-import _modDef11959 from "module_11959" /* 11959 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12601 */;
+import _modDef11958 from "module_11958" /* 11958 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12677 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -19,7 +19,7 @@ import ICYMIStore from "ICYMIStore" /* 9178 */;
 require = fn;
 function UploadPlaceholder() {
   const obj = { style: closure_13(false).uploadContainer, children: null };
-  items = [React5(native.Icon, { source: _modDef11959, size: native.IconSizes.SMALL }), ];
+  items = [React5(native.Icon, { source: _modDef11958, size: native.IconSizes.SMALL }), ];
   const obj3 = { variant: "body-md/normal", color: "text-strong", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t["3UB9ad"]);
@@ -36,7 +36,7 @@ let closure_12 = createStyles.createStyles((backgroundColor) => {
   const obj = { background: { backgroundColor, overflow: "hidden" } };
   return obj;
 });
-const createICYMIStyles = fn(19368);
+const createICYMIStyles = fn(19391);
 let closure_13 = createICYMIStyles.createICYMIStyles((gap, arg1) => {
   let num = 56;
   if (!arg1) {

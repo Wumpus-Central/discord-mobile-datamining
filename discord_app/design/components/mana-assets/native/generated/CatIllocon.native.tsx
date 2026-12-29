@@ -1,11 +1,11 @@
-// === Module 19727: CatIllocon ===
+// === Module 19765: CatIllocon ===
 
-// Module 19727 (CatIllocon)
-import FastImageDefault from "FastImage" /* 6121 */;
-import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef19728 from "module_19728" /* 19728 */;
-import _modDef19729 from "module_19729" /* 19729 */;
-import _modDef19730 from "module_19730" /* 19730 */;
+// Module 19765 (CatIllocon)
+import FastImageDefault from "FastImage" /* 6122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
+import _modDef19766 from "module_19766" /* 19766 */;
+import _modDef19767 from "module_19767" /* 19767 */;
+import _modDef19768 from "module_19768" /* 19768 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class CatIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19728 }, 3: null };
-const obj2 = { uri: _modDef19728 };
-obj[2] = { uri: _modDef19729 };
-const obj3 = { uri: _modDef19729 };
-obj[3] = { uri: _modDef19730 };
+let obj = { 1: null, 2: { uri: _modDef19766 }, 3: null };
+const obj2 = { uri: _modDef19766 };
+obj[2] = { uri: _modDef19767 };
+const obj3 = { uri: _modDef19767 };
+obj[3] = { uri: _modDef19768 };
 CatIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CatIllocon.native.tsx");

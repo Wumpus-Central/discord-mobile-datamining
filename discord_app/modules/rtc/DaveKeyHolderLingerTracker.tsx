@@ -1,7 +1,7 @@
-// === Module 5701: DaveKeyHolderLingerTracker ===
+// === Module 5702: DaveKeyHolderLingerTracker ===
 
-// Module 5701 (DaveKeyHolderLingerTracker)
-import TimeUtils from "TimeUtils" /* 5606 */;
+// Module 5702 (DaveKeyHolderLingerTracker)
+import TimeUtils from "TimeUtils" /* 5607 */;
 import size from "module_2" /* 2 */;
 
 let set = new Set();
@@ -68,7 +68,7 @@ prototype["rosterChanged"] = function rosterChanged(keyHolders, installedUsers, 
       detail.removalTransition = undefined;
       detail.readdedAfterRemoval = true;
       const _Object = Object;
-      const merged = Object.assign(detail.detail, { commit_ms: "tag", commit_callback_ms: "code", ready_ms: "call", execute_received_ms: "count", execute_answered_ms: "color" });
+      const merged = Object.assign(detail.detail, { commit_ms: "t", commit_callback_ms: "code", ready_ms: "pointerEvents", execute_received_ms: "useMemo", execute_answered_ms: "_desired" });
     }
   });
   self.installed = installedUsers;

@@ -1,16 +1,16 @@
-// === Module 11503: ForumComposerModal ===
+// === Module 11502: ForumComposerModal ===
 
-// Module 11503 (ForumComposerModal)
+// Module 11502 (ForumComposerModal)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11502 */;
-import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11505 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11501 */;
+import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11504 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11399 */;
+import NativeMenuStore from "NativeMenuStore" /* 11398 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;
@@ -71,11 +71,11 @@ export default function ForumComposerModal(parentChannelId) {
                     const result = parentChannelId(8451).maybeTrackForumNewPostDraftCreated({ guildId: stateFromStores.guild_id, channelId: stateFromStores.id });
                     const obj = parentChannelId(8451);
                     const obj2 = { guildId: stateFromStores.guild_id, channelId: stateFromStores.id };
-                    const result1 = parentChannelId(11502).closeCreateForumPostModal();
+                    const result1 = parentChannelId(11501).closeCreateForumPostModal();
                   },
             onCancel() {
-                    const result = parentChannelId(11502).closeCreateForumPostModal();
-                    const obj = parentChannelId(11502);
+                    const result = parentChannelId(11501).closeCreateForumPostModal();
+                    const obj = parentChannelId(11501);
                     threadId(8477).clearDraft(closure_1_0, DraftType.ThreadSettings);
                     const obj2 = threadId(8477);
                     threadId(8477).clearDraft(closure_1_0, DraftType.ChannelMessage);
@@ -100,7 +100,7 @@ export default function ForumComposerModal(parentChannelId) {
   const items3 = [threadId];
   const stateFromStores1 = parentChannelId(504).useStateFromStores(items2, () => ChannelStore.getChannel(threadId), items3);
   let obj3 = parentChannelId(504);
-  const tmp6 = threadId(11504)(parentChannelId);
+  const tmp6 = threadId(11503)(parentChannelId);
   const items4 = [ForumPostMessagesStore];
   const stateFromStores2 = parentChannelId(504).useStateFromStores(items4, () => {
     let firstMessage = null;
@@ -116,7 +116,7 @@ export default function ForumComposerModal(parentChannelId) {
   const items5 = [stateFromStores];
   const stateFromStores3 = parentChannelId(504).useStateFromStores(items5, () => stateFromStores.isOpen());
   const obj5 = parentChannelId(504);
-  parentChannelId(7056).useNavigatorBackPressHandler(() => {
+  parentChannelId(7057).useNavigatorBackPressHandler(() => {
     handleClose(false);
     return true;
   });
@@ -126,7 +126,7 @@ export default function ForumComposerModal(parentChannelId) {
     if (stateFromStores.isForumLikeChannel()) {
       if (isEdit) {
         if (!isEdit) {
-          let obj2 = { value: threadId(7834)(parentChannelId.analyticsLocations).analyticsLocations, children: null };
+          let obj2 = { value: threadId(7835)(parentChannelId.analyticsLocations).analyticsLocations, children: null };
           let obj7 = { style: tmp.container, importantForAccessibility: null, children: null };
           let str;
           if (stateFromStores3) {
@@ -134,9 +134,9 @@ export default function ForumComposerModal(parentChannelId) {
           }
           obj7.importantForAccessibility = str;
           let obj8 = { parentChannel: stateFromStores, thread: stateFromStores1, message: stateFromStores2, threadSettingsDraft: tmp6, onClose: handleClose, isEdit };
-          obj7.children = jsx(tmp2(11506), { parentChannel: stateFromStores, thread: stateFromStores1, message: stateFromStores2, threadSettingsDraft: tmp6, onClose: handleClose, isEdit });
+          obj7.children = jsx(tmp2(11505), { parentChannel: stateFromStores, thread: stateFromStores1, message: stateFromStores2, threadSettingsDraft: tmp6, onClose: handleClose, isEdit });
           obj2.children = <isEdit style={tmp.container} importantForAccessibility={null}>{null}</isEdit>;
-          tmp11Result = jsx(tmp4(7834).AnalyticsLocationProvider, { value: threadId(7834)(parentChannelId.analyticsLocations).analyticsLocations, children: null });
+          tmp11Result = jsx(tmp4(7835).AnalyticsLocationProvider, { value: threadId(7835)(parentChannelId.analyticsLocations).analyticsLocations, children: null });
         } else {
           tmp11Result = null;
         }

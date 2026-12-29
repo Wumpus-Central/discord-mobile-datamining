@@ -1,12 +1,12 @@
-// === Module 13989: GuildPowerupsDeactivateAlert ===
+// === Module 14057: GuildPowerupsDeactivateAlert ===
 
-// Module 13989 (GuildPowerupsDeactivateAlert)
+// Module 14057 (GuildPowerupsDeactivateAlert)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13990 */;
-import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13991 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 14058 */;
+import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 14059 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ export default function GuildPowerupsDeactivateAlert(arg0) {
   let tmp7Result = null != error;
   if (tmp7Result) {
     const obj7 = { style: tmp.warningText, variant: "body-xs/semibold", color: "text-feedback-critical", children: error };
-    tmp7Result = closure_4(tmp5(5925).Text, obj7);
+    tmp7Result = closure_4(tmp5(5926).Text, obj7);
   }
   const obj8 = { children: null };
   items = [tmp7Result, , ];

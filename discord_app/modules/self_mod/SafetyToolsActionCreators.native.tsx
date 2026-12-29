@@ -1,8 +1,8 @@
-// === Module 12206: SafetyToolsActionCreators ===
+// === Module 12284: SafetyToolsActionCreators ===
 
-// Module 12206 (SafetyToolsActionCreators)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Constants from "Constants" /* 12164 */;
+// Module 12284 (SafetyToolsActionCreators)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Constants from "Constants" /* 12242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/self_mod/SafetyToolsActionCre
 export function openSafetyToolsActionSheet(channelId, recipientId, warningId, warningType) {
   const tmp = closure_3(channelId);
   _require = tmp;
-  ActionSheetActionCreatorsDefault.openLazy(require("asyncRequireImpl")(12207, dependencyMap.paths), tmp, {
+  ActionSheetActionCreatorsDefault.openLazy(require("asyncRequireImpl")(12285, dependencyMap.paths), tmp, {
     channelId,
     warningId,
     warningType,

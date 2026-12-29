@@ -1,8 +1,8 @@
-// === Module 15390: transformStickers ===
+// === Module 15444: transformStickers ===
 
-// Module 15390 (transformStickers)
+// Module 15444 (transformStickers)
 import util from "util" /* 1114 */;
-import StickersUtils from "StickersUtils" /* 6720 */;
+import StickersUtils from "StickersUtils" /* 6721 */;
 import getAccessibilityLabelOrCheapFallbackUnsafe from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8628 */;
 import NativeLottieView from "NativeLottieView" /* 8683 */;
 import size from "module_2" /* 2 */;

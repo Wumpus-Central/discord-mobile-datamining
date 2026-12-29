@@ -1,13 +1,13 @@
-// === Module 18207: AppVersionSetting ===
+// === Module 18221: AppVersionSetting ===
 
-// Module 18207 (AppVersionSetting)
+// Module 18221 (AppVersionSetting)
 import util from "util" /* 1114 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 18208 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 18222 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1382 */;
 
 require = fn;
 const constants = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 let obj = {
   useTitle: function useAppVersionSettingTitle() {
     const intl = util.intl;

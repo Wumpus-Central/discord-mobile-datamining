@@ -2,7 +2,7 @@
 
 // Module 9574 (isPlayingGameActivity)
 import Constants from "Constants" /* 2153 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
 import size from "module_2" /* 2 */;
 

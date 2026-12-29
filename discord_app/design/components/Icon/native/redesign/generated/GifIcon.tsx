@@ -1,8 +1,8 @@
-// === Module 11656: GifIcon ===
+// === Module 11655: GifIcon ===
 
-// Module 11656 (GifIcon)
+// Module 11655 (GifIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8837 from "module_8837" /* 8837 */;
 import noop from "module_19" /* 19 */;
 

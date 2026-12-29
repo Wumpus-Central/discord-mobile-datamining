@@ -1,10 +1,10 @@
-// === Module 20003: SearchListSection ===
+// === Module 20028: SearchListSection ===
 
-// Module 20003 (SearchListSection)
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7888 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13430 */;
+// Module 20028 (SearchListSection)
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13500 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

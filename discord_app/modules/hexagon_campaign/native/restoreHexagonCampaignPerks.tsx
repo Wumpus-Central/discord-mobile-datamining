@@ -1,20 +1,20 @@
-// === Module 20348: restoreHexagonCampaignPerks ===
+// === Module 20373: restoreHexagonCampaignPerks ===
 
-// Module 20348 (restoreHexagonCampaignPerks)
+// Module 20373 (restoreHexagonCampaignPerks)
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;
 import isPerModeThemingActive from "isPerModeThemingActive" /* 5429 */;
-import AppIconUtils from "AppIconUtils" /* 14500 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 17047 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17783 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17905 */;
-import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 20349 */;
-import saveHexagonCampaignDisplayNameStyles from "saveHexagonCampaignDisplayNameStyles" /* 20350 */;
+import AppIconUtils from "AppIconUtils" /* 14564 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17095 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17797 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17919 */;
+import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 20374 */;
+import saveHexagonCampaignDisplayNameStyles from "saveHexagonCampaignDisplayNameStyles" /* 20375 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserStore from "UserStore" /* 1392 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16830 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16881 */;
 
 require = fn;
 function restoreHexagonCampaignPerk(CLIENT_THEME, arg1) {

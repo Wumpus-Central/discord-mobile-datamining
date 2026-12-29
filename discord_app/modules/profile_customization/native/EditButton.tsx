@@ -1,6 +1,6 @@
-// === Module 17031: EditButton ===
+// === Module 17079: EditButton ===
 
-// Module 17031 (EditButton)
+// Module 17079 (EditButton)
 import IconButton from "IconButton" /* 8276 */;
 import _modDef8653 from "module_8653" /* 8653 */;
 import noop from "module_19" /* 19 */;

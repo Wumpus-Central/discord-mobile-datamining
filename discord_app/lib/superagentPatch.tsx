@@ -1,13 +1,13 @@
-// === Module 20649: superagentPatch ===
+// === Module 20672: superagentPatch ===
 
-// Module 20649 (superagentPatch)
+// Module 20672 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _createForOfIteratorHelperDefault from "_createForOfIteratorHelper" /* 1290 */;
-import getTimeZoneDefault from "getTimeZone" /* 20652 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 20655 */;
+import getTimeZoneDefault from "getTimeZone" /* 20675 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20678 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 function isAnalyticsEndpoint(pathname) {
@@ -22,7 +22,7 @@ function isAnalyticsEndpoint(pathname) {
 const AbortCodes = fn(1071).AbortCodes;
 let closure_6 = ["https://cdn.discordapp.com/bad-domains/updated_hashes.json", "https://cdn.discordapp.com/bad-domains/hashes.json"];
 _createForOfIteratorHelperDefault.parse[""] = JSON.parse;
-const idGenerator = new fn(20650).IdGenerator();
+const idGenerator = new fn(20673).IdGenerator();
 const re8 = /\/api(\/v\d+)?\/science/;
 const ApexExperiment = fn(1456);
 let obj2 = { name: "2026-07-reject-with-error-kill-switch", kind: "user", defaultConfig: { migrationKilled: false }, variations: null };
@@ -66,7 +66,7 @@ HTTPUtils.setRequestPatch({
         const result = promise.set("Authorization", _default.getToken());
       }
       const tmpResult = tmp(1289);
-      const result1 = tmp(20651).updateDynamicSuperProperties();
+      const result1 = tmp(20674).updateDynamicSuperProperties();
       const superPropertiesBase64 = _default4.getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         const result2 = promise.set("X-Super-Properties", superPropertiesBase64);
@@ -134,13 +134,13 @@ HTTPUtils.setRequestPatch({
         if (tmp26) {
           const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
         }
-        const trafficContextHeaderValue = tmp(20653).getTrafficContextHeaderValue();
+        const trafficContextHeaderValue = tmp(20676).getTrafficContextHeaderValue();
         let tmp29 = null != trafficContextHeaderValue;
         if (tmp29) {
           tmp29 = "" !== trafficContextHeaderValue;
         }
         if (tmp29) {
-          const result10 = promise.set(tmp(20653).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+          const result10 = promise.set(tmp(20676).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
         }
         if (_default2.isTracingRequests) {
           const currentUser = _default3.getCurrentUser();
@@ -172,10 +172,10 @@ HTTPUtils.setRequestPatch({
           } catch (err) {
           }
         }
-        const tmpResult4 = tmp(20653);
+        const tmpResult4 = tmp(20676);
       }
       promise.unset("X-Installation-ID");
-      const tmpResult3 = tmp(20651);
+      const tmpResult3 = tmp(20674);
     }
     importAll = (function shouldTrackHttpRequest(url) {
       return !isAnalyticsEndpoint(url);
@@ -277,7 +277,7 @@ HTTPUtils.setRequestPatch({
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        items = [statusCode(2128)(20658, dependencyMap.paths), statusCode(2128)(6159, dependencyMap.paths)];
+        items = [statusCode(2128)(20681, dependencyMap.paths), statusCode(2128)(6160, dependencyMap.paths)];
         const allPromises = Promise.all(items);
         const nextPromise = Promise.all(items).then((result) => {
           const iter = result[Symbol.iterator]();
@@ -376,12 +376,12 @@ HTTPUtils.setRequestPatch({
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = statusCode(2128)(18321, dependencyMap.paths);
-          statusCode(2128)(18321, dependencyMap.paths).then((openMFAModal) => {
+          const promise4 = statusCode(2128)(18335, dependencyMap.paths);
+          statusCode(2128)(18335, dependencyMap.paths).then((openMFAModal) => {
             openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
           }).catch(interceptCancel);
           flag = true;
-          const nextPromise2 = statusCode(2128)(18321, dependencyMap.paths).then((openMFAModal) => {
+          const nextPromise2 = statusCode(2128)(18335, dependencyMap.paths).then((openMFAModal) => {
             openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
           });
         }
@@ -393,11 +393,11 @@ HTTPUtils.setRequestPatch({
       code1 = body4.code;
     }
     if (obj.isLimitedAccessErrorCode(statusCode.statusCode, code1)) {
-      tmp7(2128)(6802, dependencyMap.paths).then((result) => {
+      tmp7(2128)(6803, dependencyMap.paths).then((result) => {
         result.default();
       });
       flag = false;
-      const promise3 = tmp7(2128)(6802, dependencyMap.paths);
+      const promise3 = tmp7(2128)(6803, dependencyMap.paths);
     } else {
       const body5 = statusCode.body;
       let code2;
@@ -405,7 +405,7 @@ HTTPUtils.setRequestPatch({
         code2 = body5.code;
       }
       if (tmp7Result.isLimitedAccessErrorCode(statusCode.statusCode, code2)) {
-        tmp7(2128)(5990, dependencyMap.paths).then((result) => {
+        tmp7(2128)(5991, dependencyMap.paths).then((result) => {
           const body = statusCode.body;
           let guild_id;
           if (body != null) {
@@ -414,7 +414,7 @@ HTTPUtils.setRequestPatch({
           result.default(guild_id);
         });
         flag = false;
-        const promise2 = tmp7(2128)(5990, dependencyMap.paths);
+        const promise2 = tmp7(2128)(5991, dependencyMap.paths);
       } else {
         if (403 === statusCode.statusCode) {
           const body6 = statusCode.body;
@@ -423,11 +423,11 @@ HTTPUtils.setRequestPatch({
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            tmp7(2128)(20670, dependencyMap.paths).then((openRestrictedHoursModal) => {
+            tmp7(2128)(20693, dependencyMap.paths).then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
             flag = false;
-            const promise = tmp7(2128)(20670, dependencyMap.paths);
+            const promise = tmp7(2128)(20693, dependencyMap.paths);
           }
         }
         flag = 400 === statusCode.statusCode;
@@ -444,7 +444,7 @@ HTTPUtils.setRequestPatch({
           flag = false;
         }
       }
-      tmp7Result = tmp7(20669);
+      tmp7Result = tmp7(20692);
     }
     obj = statusCode(8200);
   }

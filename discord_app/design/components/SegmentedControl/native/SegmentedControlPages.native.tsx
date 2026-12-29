@@ -1,8 +1,8 @@
-// === Module 14068: SegmentedControlPages ===
+// === Module 14136: SegmentedControlPages ===
 
-// Module 14068 (SegmentedControlPages)
+// Module 14136 (SegmentedControlPages)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -695,7 +695,7 @@ export function SegmentedControlPages(arg0) {
     let tmp83Result2 = tmp83Result;
     if (null != nativeGesture) {
       const obj8 = { gesture: nativeGesture, children: tmp83Result };
-      tmp83Result2 = tmp83(tmp(7189).GestureDetector, obj8);
+      tmp83Result2 = tmp83(tmp(7190).GestureDetector, obj8);
     }
     return tmp83Result2;
   }

@@ -1,6 +1,6 @@
-// === Module 19632: useConjureIncompleteAppNotice ===
+// === Module 19666: useConjureIncompleteAppNotice ===
 
-// Module 19632 (useConjureIncompleteAppNotice)
+// Module 19666 (useConjureIncompleteAppNotice)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -11,10 +11,10 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjureIncompleteAppNotice.tsx");
 
-export default function useConjureIncompleteAppNotice(projectId) {
-  _require = projectId;
-  const conjureMoveSettlingState = require("conjureMoveSettling").useConjureMoveSettlingState(projectId);
-  const tmp5 = guildId(11075)(projectId);
+export default function useConjureIncompleteAppNotice(projectId1) {
+  _require = projectId1;
+  const conjureMoveSettlingState = require("conjureMoveSettling").useConjureMoveSettlingState(projectId1);
+  const tmp5 = guildId(11075)(projectId1);
   guildId = undefined;
   if (tmp5 != null) {
     guildId = tmp5.guildId;
@@ -51,7 +51,7 @@ export default function useConjureIncompleteAppNotice(projectId) {
   let tmp10 = null;
   if (null != missingSurface) {
     tmp10 = null;
-    if (tmp8[0] !== projectId) {
+    if (tmp8[0] !== projectId1) {
       tmp10 = null;
       if ("settling" !== conjureMoveSettlingState) {
         if ("settled" !== conjureMoveSettlingState) {

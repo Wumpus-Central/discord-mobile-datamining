@@ -1,15 +1,15 @@
-// === Module 12487: ChannelConversationsStore ===
+// === Module 12563: ChannelConversationsStore ===
 
-// Module 12487 (ChannelConversationsStore)
+// Module 12563 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1460 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12348 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12426 */;
 import ConversationStore from "ConversationStore" /* 8615 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12347 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12425 */;
 
 const require = fn;
 function evictChannel(arg0) {
@@ -25,7 +25,7 @@ function resetState() {
   map.clear();
   closure_14 = closure_14 + 1;
 }
-const ConversationConstants = fn(5971);
+const ConversationConstants = fn(5972);
 ({ CONVERSATION_COLORS: closure_8, CONVERSATION_FEEDBACK_RATINGS_CACHE_MAX: closure_9, MAX_CONVERSATIONS_PER_CHANNEL: closure_10, MAX_CHANNELS_WITH_CONVERSATIONS } = ConversationConstants);
 const navigation = new privDefault({
   max: MAX_CHANNELS_WITH_CONVERSATIONS,

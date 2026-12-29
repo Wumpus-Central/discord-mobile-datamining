@@ -1,12 +1,12 @@
-// === Module 17014: DevToolsNavigator ===
+// === Module 17062: DevToolsNavigator ===
 
-// Module 17014 (DevToolsNavigator)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import Types from "Types" /* 5975 */;
+// Module 17062 (DevToolsNavigator)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import Types from "Types" /* 5976 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
-import SettingHookHarnessDefault from "SettingHookHarness" /* 17015 */;
-import DevToolsContentDefault from "DevToolsContent" /* 18419 */;
+import SettingHookHarnessDefault from "SettingHookHarness" /* 17063 */;
+import DevToolsContentDefault from "DevToolsContent" /* 18433 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -50,9 +50,9 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
         return {
           headerTitle() {
             const obj = { style: { flexDirection: "row" }, children: null };
-            items = [closure_1_4(closure_1_0(13025).HammerIcon, { size: "sm" }), ];
+            items = [closure_1_4(closure_1_0(13097).HammerIcon, { size: "sm" }), ];
             const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
-            items[1] = closure_1_4(closure_1_0(5925).Text, obj2);
+            items[1] = closure_1_4(closure_1_0(5926).Text, obj2);
             obj.children = items;
             return closure_1_5(closure_1_3, obj);
           },
@@ -63,8 +63,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
   ,
 
   ];
-  let merged = Object.assign(tmp(18233).DevToolsScreens);
-  let merged1 = Object.assign(tmp(18233).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(18247).DevToolsScreens);
+  let merged1 = Object.assign(tmp(18247).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp, ] = item;
@@ -88,9 +88,9 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
       return {
         headerTitle() {
           const obj = { style: { flexDirection: "row" }, children: null };
-          items = [closure_1_4(closure_1_0(13025).HammerIcon, { size: "sm" }), ];
+          items = [closure_1_4(closure_1_0(13097).HammerIcon, { size: "sm" }), ];
           const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
-          items[1] = closure_1_4(closure_1_0(5925).Text, obj2);
+          items[1] = closure_1_4(closure_1_0(5926).Text, obj2);
           obj.children = items;
           return closure_1_5(closure_1_3, obj);
         },

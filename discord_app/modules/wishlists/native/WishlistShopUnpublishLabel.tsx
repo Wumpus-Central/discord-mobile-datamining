@@ -4,7 +4,7 @@
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Badge from "Badge" /* 7038 */;
+import Badge from "Badge" /* 7039 */;
 import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 9013 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

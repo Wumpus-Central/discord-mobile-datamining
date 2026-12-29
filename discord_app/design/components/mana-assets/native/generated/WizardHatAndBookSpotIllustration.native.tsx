@@ -1,10 +1,10 @@
-// === Module 17447: WizardHatAndBookSpotIllustration ===
+// === Module 17495: WizardHatAndBookSpotIllustration ===
 
-// Module 17447 (WizardHatAndBookSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef17448 from "module_17448" /* 17448 */;
-import _modDef17449 from "module_17449" /* 17449 */;
-import _modDef17450 from "module_17450" /* 17450 */;
+// Module 17495 (WizardHatAndBookSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7123 */;
+import _modDef17496 from "module_17496" /* 17496 */;
+import _modDef17497 from "module_17497" /* 17497 */;
+import _modDef17498 from "module_17498" /* 17498 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class WizardHatAndBookSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17448 }, 3: null };
-let obj2 = { uri: _modDef17448 };
-obj[2] = { uri: _modDef17449 };
-const obj3 = { uri: _modDef17449 };
-obj[3] = { uri: _modDef17450 };
+let obj = { 1: null, 2: { uri: _modDef17496 }, 3: null };
+let obj2 = { uri: _modDef17496 };
+obj[2] = { uri: _modDef17497 };
+const obj3 = { uri: _modDef17497 };
+obj[3] = { uri: _modDef17498 };
 WizardHatAndBookSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WizardHatAndBookSpotIllustration.native.tsx");

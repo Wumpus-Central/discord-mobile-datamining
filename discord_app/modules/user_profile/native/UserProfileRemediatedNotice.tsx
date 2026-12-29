@@ -1,8 +1,8 @@
-// === Module 16448: UserProfileRemediatedNotice ===
+// === Module 16499: UserProfileRemediatedNotice ===
 
-// Module 16448 (UserProfileRemediatedNotice)
+// Module 16499 (UserProfileRemediatedNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ export default function RemediatedUserNotice(user) {
       const obj3 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: null };
       const intl = tmp4(1114).intl;
       obj3.children = intl.string(tmp4(1114).t["oC/fU6"]);
-      isBlocked = closure_6(tmp4(5925).Text, obj3);
+      isBlocked = closure_6(tmp4(5926).Text, obj3);
     }
     const items2 = [isBlocked, ];
     if (isIgnored) {
@@ -42,7 +42,7 @@ export default function RemediatedUserNotice(user) {
       const obj5 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: null };
       const intl2 = tmp4(1114).intl;
       obj5.children = intl2.string(tmp4(1114).t.HXz5An);
-      const items3 = [closure_6(tmp4(5925).Text, obj5), closure_6(tmp4(5925).Text, { variant: "body-sm/semibold", color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no", children: "\u2022" }), ];
+      const items3 = [closure_6(tmp4(5926).Text, obj5), closure_6(tmp4(5926).Text, { variant: "body-sm/semibold", color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no", children: "\u2022" }), ];
       const intl3 = tmp4(1114).intl;
       const obj6 = {
         unignoreHook(children) {

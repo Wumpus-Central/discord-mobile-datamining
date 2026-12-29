@@ -3,8 +3,8 @@
 // Module 9486 (EventDetailInfoSheet)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8209 */;
 import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9470 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9471 */;
@@ -13,9 +13,9 @@ import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import UserStore from "UserStore" /* 1392 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 
 require = fn;
 const View = fn(17).View;
@@ -102,7 +102,7 @@ export default function EventDetailInfoSheet(guildEvent) {
   const obj13 = { variant: "body-sm/medium", color: "text-default", children: null };
   const intl = guildEvent(1114).intl;
   obj13.children = intl.format(guildEvent(1114).t["+DLsD8"], { count: tmp8 });
-  items9[1] = closure_12(guildEvent(5925).Text, obj13);
+  items9[1] = closure_12(guildEvent(5926).Text, obj13);
   obj11.children = items9;
   items8[4] = closure_13(creator, obj11);
   let tmp11Result = null != creator && stateFromStores1;
@@ -153,7 +153,7 @@ export default function EventDetailInfoSheet(guildEvent) {
         }
     };
     obj16.children = intl2.format(tmp2(1114).t["66DLFs"], obj17);
-    items10[1] = closure_12(tmp2(5925).Text, obj16);
+    items10[1] = closure_12(tmp2(5926).Text, obj16);
     obj14.children = items10;
     tmp11Result = closure_13(tmp12, obj14);
   }
@@ -197,7 +197,7 @@ export default function EventDetailInfoSheet(guildEvent) {
   items12[1] = tmp13Result;
   items12[2] = closure_12(guildEvent(9461).GuildEventModeratorAction, { event: guildEvent, recurrenceId });
   obj20.children = items12;
-  items8[8] = closure_13(guildEvent(6257).ButtonGroup, obj20);
+  items8[8] = closure_13(guildEvent(6258).ButtonGroup, obj20);
   let tmp13Result2 = null != result;
   if (tmp13Result2) {
     const obj23 = {

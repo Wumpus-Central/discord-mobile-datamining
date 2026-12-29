@@ -3,9 +3,9 @@
 // Module 9724 (AnnouncementMarkup)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _modDef2077 from "module_2077" /* 2077 */;
-import CustomMarkup from "CustomMarkup" /* 5958 */;
-import Spoiler from "Spoiler" /* 5961 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
+import CustomMarkup from "CustomMarkup" /* 5959 */;
+import Spoiler from "Spoiler" /* 5962 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import parseNativeMarkupDefault from "parseNativeMarkup" /* 8772 */;
 import noop from "module_19" /* 19 */;
 import apply_mod from "apply" /* 12 */;

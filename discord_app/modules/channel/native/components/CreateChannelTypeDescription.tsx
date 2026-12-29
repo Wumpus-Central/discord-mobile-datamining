@@ -2,8 +2,8 @@
 
 // Module 9417 (CreateChannelTypeDescription)
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildProfileVisibility from "GuildProfileVisibility" /* 6829 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildProfileVisibility from "GuildProfileVisibility" /* 6830 */;
 import useGuildProfile from "useGuildProfile" /* 9419 */;
 import noop from "module_19" /* 19 */;
 

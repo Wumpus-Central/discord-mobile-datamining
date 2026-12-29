@@ -1,10 +1,10 @@
-// === Module 16583: NewTag ===
+// === Module 16634: NewTag ===
 
-// Module 16583 (NewTag)
+// Module 16634 (NewTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

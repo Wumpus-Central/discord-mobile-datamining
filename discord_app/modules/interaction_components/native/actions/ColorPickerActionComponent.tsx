@@ -1,12 +1,12 @@
-// === Module 12982: ColorPickerActionComponent ===
+// === Module 13054: ColorPickerActionComponent ===
 
-// Module 12982 (ColorPickerActionComponent)
+// Module 13054 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13055 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -175,7 +175,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   if (!type.required) {
     tmp27 = null;
     if (null != formatted) {
-      const obj10 = { size: "sm", variant: "tertiary", icon: closure_5(tmp(7106).XSmallIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
+      const obj10 = { size: "sm", variant: "tertiary", icon: closure_5(tmp(7107).XSmallIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
       if (null != label) {
         const intl4 = tmp(1114).intl;
         const obj11 = { label: null };

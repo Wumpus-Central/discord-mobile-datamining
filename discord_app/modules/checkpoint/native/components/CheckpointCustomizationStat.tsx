@@ -1,29 +1,29 @@
-// === Module 13414: CheckpointCustomizationStat ===
+// === Module 13484: CheckpointCustomizationStat ===
 
-// Module 13414 (CheckpointCustomizationStat)
+// Module 13484 (CheckpointCustomizationStat)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3683 from "module_3683" /* 3683 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
-import ChatIcon from "ChatIcon" /* 6961 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
+import ChatIcon from "ChatIcon" /* 6962 */;
 import GameControllerIcon from "GameControllerIcon" /* 8101 */;
 import CalendarIcon from "CalendarIcon" /* 9475 */;
 import ServerIcon from "ServerIcon" /* 10999 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13132 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13140 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13349 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13379 */;
-import CheckpointTagDefault from "CheckpointTag" /* 13388 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13204 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13212 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13421 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13451 */;
+import CheckpointTagDefault from "CheckpointTag" /* 13460 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
 
 require = fn;
 const View = fn(17).View;
-const CHECKPOINT_PRIMARY = fn(6338).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6339).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);

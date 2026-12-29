@@ -1,11 +1,11 @@
-// === Module 18868: ThreadChannel ===
+// === Module 18882: ThreadChannel ===
 
-// Module 18868 (ThreadChannel)
+// Module 18882 (ThreadChannel)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11498 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18869 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11497 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18883 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -13,8 +13,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 
 const inlineStylesDefault = inlineStyles;
 
@@ -187,10 +187,10 @@ function ThreadChannel(channel) {
   tmp8Result = tmp8(obj[24]);
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5962);
+const RedesignChannelListConstants = fn(5963);
 ({ getScaledChannelRowHeight: map1, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Permissions = fn(1071).Permissions;
-const UnreadSetting = fn(6266).UnreadSetting;
+const UnreadSetting = fn(6267).UnreadSetting;
 let closure_16 = fn(1113).OpenThreadAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18, Fragment: closure_19 } = jsxProd);

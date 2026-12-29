@@ -1,18 +1,18 @@
-// === Module 17815: QuestDockVideoBackground ===
+// === Module 17829: QuestDockVideoBackground ===
 
-// Module 17815 (QuestDockVideoBackground)
+// Module 17829 (QuestDockVideoBackground)
 import _modDef671 from "module_671" /* 671 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2032 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9114 */;
-import QuestDockUtils from "QuestDockUtils" /* 17687 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17689 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17788 */;
-import useIsQuestDockModeActiveOrExitingDefault from "useIsQuestDockModeActiveOrExiting" /* 17816 */;
+import QuestDockUtils from "QuestDockUtils" /* 12153 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 12198 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17802 */;
+import useIsQuestDockModeActiveOrExitingDefault from "useIsQuestDockModeActiveOrExiting" /* 17830 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -53,10 +53,10 @@ function QuestDockBackgroundMediaFade(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ AppState: hasOwnProperty, Pressable: closure_6, StyleSheet, View: metroImportDefault } = get_ActivityIndicator);
-const QuestConstants = fn(6271);
+const QuestConstants = fn(6272);
 let QuestDockMode = QuestConstants.QuestDockMode;
 const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-const QuestDockConstants = fn(17688);
+const QuestDockConstants = fn(12154);
 ({ QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_11, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED: closure_12 } = QuestDockConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
@@ -221,7 +221,7 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
   }
   const tmp24 = _slicedToArray(noop.useState("active" !== c5.currentState), 2);
   const isAndroidResult = require("PlatformUtils").isAndroid();
-  const QuestBarAndroidVideoExperiment = tmp4(17817).QuestBarAndroidVideoExperiment;
+  const QuestBarAndroidVideoExperiment = tmp4(17831).QuestBarAndroidVideoExperiment;
   if (isRendered) {
     let tmp32 = !isAndroidResult;
     if (isAndroidResult) {
@@ -318,7 +318,7 @@ export default noop.memo(function QuestDockVideoBackground(imageUrl) {
       obj8.style = items11;
       const obj9 = { uri: imageUrl };
       obj8.source = obj9;
-      obj7.children = closure_14(tmp7(6121), obj8);
+      obj7.children = closure_14(tmp7(6122), obj8);
       tmp55 = closure_14(tmp7(1662).View, obj7);
     } else {
       tmp55 = null;

@@ -1,7 +1,7 @@
-// === Module 20384: renderChannelPressableWrapper ===
+// === Module 20409: renderChannelPressableWrapper ===
 
-// Module 20384 (renderChannelPressableWrapper)
-import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
+// Module 20409 (renderChannelPressableWrapper)
+import getLayoutStylesDefault from "getLayoutStyles" /* 20006 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

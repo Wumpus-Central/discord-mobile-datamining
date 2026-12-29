@@ -1,25 +1,25 @@
-// === Module 18691: Auth ===
+// === Module 18705: Auth ===
 
-// Module 18691 (Auth)
+// Module 18705 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1651 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6862 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7490 */;
-import WideAuthScrollContext from "WideAuthScrollContext" /* 7513 */;
-import Navigator from "Navigator" /* 7534 */;
-import StackNavigator from "StackNavigator" /* 7537 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18692 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18698 */;
-import RegistrationUtils from "RegistrationUtils" /* 18701 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18743 */;
-import _mod18744 from "module_18744" /* 18744 */;
-import AuthManagerDefault from "AuthManager" /* 18745 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18747 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6863 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7491 */;
+import WideAuthScrollContext from "WideAuthScrollContext" /* 7514 */;
+import Navigator from "Navigator" /* 7535 */;
+import StackNavigator from "StackNavigator" /* 7538 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18706 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18712 */;
+import RegistrationUtils from "RegistrationUtils" /* 18715 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18757 */;
+import _mod18758 from "module_18758" /* 18758 */;
+import AuthManagerDefault from "AuthManager" /* 18759 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18761 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13846 */;
+import MultiAccountStore from "MultiAccountStore" /* 13914 */;
 
 require = fn;
 function getInitialAuthRouteStack() {
@@ -64,7 +64,7 @@ function NavigatorWithCaptchaHook() {
     closure_1(false);
   }, []);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  obj3.backgroundImageSource = _mod18744;
+  obj3.backgroundImageSource = _mod18758;
   const children = [closure_9(BackgroundImageDefault, obj3), , ];
   let tmp18Result = null;
   if (tmp5) {
@@ -72,7 +72,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp18Result = null;
       if (tmp7) {
-        tmp18Result = closure_9(tmp4(6859), {});
+        tmp18Result = closure_9(tmp4(6860), {});
       }
     }
   }
@@ -145,7 +145,7 @@ get_ActivityIndicator = fn(17);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-let RegistrationStepsUtils = fn(18693);
+let RegistrationStepsUtils = fn(18707);
 RegistrationStepsUtils = RegistrationStepsUtils.getAllAuthScreens();
 RegistrationStepsUtils = Object.entries(RegistrationStepsUtils);
 const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
@@ -198,7 +198,7 @@ const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
   return items;
 }));
 let num = 540;
-if (fn(7497).hasWebAuthn) {
+if (fn(7498).hasWebAuthn) {
   num = 600;
 }
 let obj = {};

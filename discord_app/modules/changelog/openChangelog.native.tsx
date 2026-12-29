@@ -1,10 +1,10 @@
-// === Module 20709: openChangelog ===
+// === Module 20732: openChangelog ===
 
-// Module 20709 (openChangelog)
+// Module 20732 (openChangelog)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ChangelogConstants from "ChangelogConstants" /* 5301 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const CHANGELOG_MODAL_KEY = ChangelogConstants.CHANGELOG_MODAL_KEY;
@@ -20,6 +20,6 @@ export function openChangelog() {
     isModalOpenResult = NavigationRouteUtils.isModalOpen();
   }
   if (!isModalOpenResult) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18193, dependencyMap.paths), {}, CHANGELOG_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18207, dependencyMap.paths), {}, CHANGELOG_MODAL_KEY);
   }
 }

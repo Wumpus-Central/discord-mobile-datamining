@@ -1,15 +1,15 @@
-// === Module 15403: UserProfileWidgetsBoard ===
+// === Module 15457: UserProfileWidgetsBoard ===
 
-// Module 15403 (UserProfileWidgetsBoard)
+// Module 15457 (UserProfileWidgetsBoard)
 import nativeDefault from "native" /* 575 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import WidgetUtils from "WidgetUtils" /* 11033 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15404 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15408 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15423 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15425 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15462 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15458 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15462 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15477 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15479 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -47,7 +47,7 @@ let obj = { board: { gap: nativeDefault.space.PX_16 }, emptyState: null, singleG
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj.emptyState = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
 let obj4 = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
-obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(15404).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
+obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(15458).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
 obj.singleGameEmptyStateText = { flex: 1 };
 let closure_10 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function WidgetSection(userId) {

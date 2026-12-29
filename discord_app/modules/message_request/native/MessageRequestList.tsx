@@ -1,10 +1,10 @@
-// === Module 20230: MessageRequestList ===
+// === Module 20255: MessageRequestList ===
 
-// Module 20230 (MessageRequestList)
+// Module 20255 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -170,17 +170,17 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   let data;
   const tmp = closure_9();
   const bottom = data(1637)().bottom;
-  data = data(20236)();
-  dependencyMap = goToMessageRequestPreview(20238).useListHasSingleMessageRequest();
-  let obj = goToMessageRequestPreview(20238);
+  data = data(20261)();
+  dependencyMap = goToMessageRequestPreview(20263).useListHasSingleMessageRequest();
+  let obj = goToMessageRequestPreview(20263);
   const tmp2 = data;
-  const isRestricted = goToMessageRequestPreview(13887).useIsMessageRequestRestrictedViewer();
+  const isRestricted = goToMessageRequestPreview(13955).useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: null };
     const intl2 = tmp4(1114).intl;
     obj3.bodyText = intl2.string(tmp4(1114).t.SXrqTf);
-    let tmp9Result = closure_7(tmp2(20241), obj3);
-    const tmp2Result = tmp2(20241);
+    let tmp9Result = closure_7(tmp2(20266), obj3);
+    const tmp2Result = tmp2(20266);
   } else {
     items = [tmp.list, ];
     let num = 0;
@@ -223,9 +223,9 @@ export default function MessageRequestList(goToMessageRequestPreview) {
     const intl = tmp4(1114).intl;
     const obj9 = { pendingRequestNumber: data.length };
     obj8.children = intl.format(tmp4(1114).t.evH4Yb, obj9);
-    obj7.children = closure_7(tmp4(5925).Text, obj8);
+    obj7.children = closure_7(tmp4(5926).Text, obj8);
     obj4.ListHeaderComponent = closure_7(closure_5, obj7);
-    tmp9Result = closure_7(tmp4(7792).FlashList, obj4);
+    tmp9Result = closure_7(tmp4(7793).FlashList, obj4);
     tmp4Result = tmp4(1383);
   }
   return tmp9Result;

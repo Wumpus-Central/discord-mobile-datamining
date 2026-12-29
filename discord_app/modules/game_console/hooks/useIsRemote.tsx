@@ -2,7 +2,7 @@
 
 // Module 10161 (useIsRemote)
 import initialize from "initialize" /* 504 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 
 require = fn;
 const size = fn(2);

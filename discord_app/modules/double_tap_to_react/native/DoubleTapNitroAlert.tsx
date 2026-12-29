@@ -2,8 +2,8 @@
 
 // Module 8660 (DoubleTapNitroAlert)
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7139 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import noop from "module_19" /* 19 */;
 

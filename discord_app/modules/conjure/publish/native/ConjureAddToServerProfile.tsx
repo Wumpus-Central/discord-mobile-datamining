@@ -1,14 +1,14 @@
-// === Module 19587: ConjureAddToServerProfile ===
+// === Module 19619: ConjureAddToServerProfile ===
 
-// Module 19587 (ConjureAddToServerProfile)
+// Module 19619 (ConjureAddToServerProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Card from "Card" /* 7024 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Card from "Card" /* 7025 */;
 import BottomSheetTextInput from "BottomSheetTextInput" /* 9436 */;
 import ImagePlusIcon from "ImagePlusIcon" /* 11150 */;
 import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 11162 */;
@@ -117,13 +117,13 @@ obj2.profile = { gap: nativeDefault.space.PX_16 };
 let obj5 = { gap: nativeDefault.space.PX_16 };
 obj2.text = { gap: nativeDefault.space.PX_8 };
 let obj7 = {};
-const merged = Object.assign(fn(5925).TextStyleSheet["heading-lg/semibold"]);
+const merged = Object.assign(fn(5926).TextStyleSheet["heading-lg/semibold"]);
 obj7.color = nativeDefault.colors.TEXT_STRONG;
 obj7.alignSelf = "stretch";
 obj7.padding = 0;
 obj2.name = obj7;
 const obj8 = {};
-const merged1 = Object.assign(fn(5925).TextStyleSheet["body-sm/normal"]);
+const merged1 = Object.assign(fn(5926).TextStyleSheet["body-sm/normal"]);
 obj8.color = nativeDefault.colors.TEXT_SUBTLE;
 obj8.alignSelf = "stretch";
 obj8.padding = 0;

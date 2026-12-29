@@ -1,9 +1,9 @@
-// === Module 16903: getEmbeddedActivityPopoutWindowKey ===
+// === Module 16951: getEmbeddedActivityPopoutWindowKey ===
 
-// Module 16903 (getEmbeddedActivityPopoutWindowKey)
+// Module 16951 (getEmbeddedActivityPopoutWindowKey)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12520 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12596 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;

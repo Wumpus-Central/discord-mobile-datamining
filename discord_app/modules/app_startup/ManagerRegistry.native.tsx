@@ -1,9 +1,9 @@
-// === Module 20676: ManagerRegistry ===
+// === Module 20699: ManagerRegistry ===
 
-// Module 20676 (ManagerRegistry)
+// Module 20699 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21476 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21481 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21498 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21503 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -289,6 +289,7 @@ obj.CommunicationDisabledManager = {
 };
 obj.ConjureBackgroundFramesManager = {
   actions: ["FRAME_LAUNCH_START"],
+  hasStoreChangeListeners: true,
   inlineRequire() {
     return require("ConjureBackgroundFramesManager").default;
   }

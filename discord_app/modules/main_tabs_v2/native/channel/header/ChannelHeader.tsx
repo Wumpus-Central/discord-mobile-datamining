@@ -1,16 +1,16 @@
-// === Module 15151: ChannelHeader ===
+// === Module 15205: ChannelHeader ===
 
-// Module 15151 (ChannelHeader)
+// Module 15205 (ChannelHeader)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12313 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 15152 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 15153 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 15156 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 15161 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 15162 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12391 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 15206 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 15207 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 15210 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 15215 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 15216 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -38,7 +38,7 @@ export default function ChannelHeader(channelId) {
   items = [ChannelStore];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj = channelId(563);
-  const isChannelContentGated = channelId(6068).useIsChannelContentGated(stateFromStores);
+  const isChannelContentGated = channelId(6069).useIsChannelContentGated(stateFromStores);
   let tmp4 = !isChannelContentGated;
   if (!isChannelContentGated) {
     tmp4 = pressable;

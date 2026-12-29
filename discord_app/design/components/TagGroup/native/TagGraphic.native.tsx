@@ -2,7 +2,7 @@
 
 // Module 11157 (TagGraphic)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import TagGroupTypes from "TagGroupTypes" /* 11154 */;
 import noop from "module_19" /* 19 */;
 

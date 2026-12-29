@@ -5,19 +5,19 @@ import _modDef38 from "module_38" /* 38 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2126 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8192 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8208 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const HTTPUtils = obj(1289);
-const AppAnalyticsUtils = obj(5785);
-const useStageSpeakingForCurrentUser = obj(6248);
+const AppAnalyticsUtils = obj(5786);
+const useStageSpeakingForCurrentUser = obj(6249);
 const StageChannelUtils = obj(8188);
 require = fn;
 function audienceAckRequestToSpeak(channel, suppress) {

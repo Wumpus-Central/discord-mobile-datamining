@@ -1,7 +1,7 @@
-// === Module 18315: DevToolsProfilingUseStateFromStores ===
+// === Module 18329: DevToolsProfilingUseStateFromStores ===
 
-// Module 18315 (DevToolsProfilingUseStateFromStores)
-import useStateFromStoresPerformanceDebugging from "useStateFromStoresPerformanceDebugging" /* 18316 */;
+// Module 18329 (DevToolsProfilingUseStateFromStores)
+import useStateFromStoresPerformanceDebugging from "useStateFromStoresPerformanceDebugging" /* 18330 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

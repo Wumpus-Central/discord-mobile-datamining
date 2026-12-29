@@ -1,16 +1,16 @@
-// === Module 19594: ConjureNativePreview ===
+// === Module 19626: ConjureNativePreview ===
 
-// Module 19594 (ConjureNativePreview)
+// Module 19626 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import Card from "Card" /* 7024 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import Card from "Card" /* 7025 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8072 */;
@@ -18,13 +18,13 @@ import PlayIcon from "PlayIcon" /* 8143 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import restartFrames from "restartFrames" /* 15135 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15462 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15563 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19595 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19596 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19602 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19603 */;
+import restartFrames from "restartFrames" /* 15189 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15614 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19627 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19628 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19634 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19635 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 require = fn;
 function StatusCard(body) {
@@ -608,7 +608,7 @@ function PreviewBot(projectId) {
     const intl3 = tmp7(1114).intl;
     obj4.text = intl3.string(tmp7(1114).t["5911Lb"]);
     obj4.onPress = callback;
-    obj3.children = closure_24(tmp7(5939).Button, obj4);
+    obj3.children = closure_24(tmp7(5940).Button, obj4);
     let tmp28Result = closure_24(StatusCard, obj3);
   } else if (null == stateFromStores) {
     const obj5 = { style: tmp.centered, children: closure_24(closure_6, {}) };
@@ -616,10 +616,10 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: null };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true, hideSafeAreaBottom: true };
-    const items8 = [closure_24(previewApplicationId(12107), obj7, stateFromStores.id), ];
+    const items8 = [closure_24(previewApplicationId(12106), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_24(tmp7(19605).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_24(tmp7(19637).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -651,7 +651,7 @@ function PausedPreview(onResume) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19551);
+const conjureDesignFeedbackStore = fn(19536);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);
@@ -727,7 +727,7 @@ export default function ConjureNativePreview(projectId) {
         const intl3 = tmp2(1114).intl;
         obj5.text = intl3.string(_modDef4499.RGeB11);
         ({ onAddBot: obj3.onPress, loading: obj3.loading } = botInstall);
-        obj4.children = closure_24(tmp2(5939).Button, obj5);
+        obj4.children = closure_24(tmp2(5940).Button, obj5);
         return closure_24(StatusCard, obj4);
       }
     }
@@ -737,7 +737,7 @@ export default function ConjureNativePreview(projectId) {
       const obj7 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: null };
       const intl8 = tmp2(1114).intl;
       obj7.children = intl8.string(_modDef4499["+1Em5x"]);
-      items2[1] = closure_24(tmp2(5925).Text, obj7);
+      items2[1] = closure_24(tmp2(5926).Text, obj7);
       obj6.children = items2;
       return closure_25(closure_8, obj6);
     } else if ("frame" === mode) {

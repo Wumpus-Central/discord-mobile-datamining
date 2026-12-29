@@ -1,8 +1,8 @@
-// === Module 5747: getFrontierTuningConfigIfEligible ===
+// === Module 5748: getFrontierTuningConfigIfEligible ===
 
-// Module 5747 (getFrontierTuningConfigIfEligible)
+// Module 5748 (getFrontierTuningConfigIfEligible)
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5748 */;
+import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5749 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = fn;

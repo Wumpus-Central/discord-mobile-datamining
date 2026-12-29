@@ -1,6 +1,6 @@
-// === Module 6179: GiftSubscriptionCodeUtils ===
+// === Module 6180: GiftSubscriptionCodeUtils ===
 
-// Module 6179 (GiftSubscriptionCodeUtils)
+// Module 6180 (GiftSubscriptionCodeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftSubscriptionCodeUtils.tsx");

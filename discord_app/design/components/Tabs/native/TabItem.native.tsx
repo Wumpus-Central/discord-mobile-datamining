@@ -1,11 +1,11 @@
-// === Module 11275: TabItem ===
+// === Module 11274: TabItem ===
 
-// Module 11275 (TabItem)
+// Module 11274 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -3,13 +3,13 @@
 // Module 8076 (useOAuth2AuthorizeForm)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
-import Authorize from "Authorize" /* 6040 */;
-import scopes2 from "scopes" /* 6041 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
-import permissions2 from "permissions" /* 7990 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
+import Authorize from "Authorize" /* 6041 */;
+import scopes2 from "scopes" /* 6042 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
+import permissions2 from "permissions" /* 7991 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
 import SamsungManagerDefault from "SamsungManager" /* 8078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -18,7 +18,7 @@ import noop from "module_19" /* 19 */;
 import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5345 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -512,7 +512,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             let body;
             state = 1;
             nonce = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp8) {
@@ -1051,12 +1051,12 @@ export default function useOAuth2AuthorizeForm(clientId) {
       obj5.onPress = function onPress() {
         return callback5();
       };
-      obj3.footer = loading(tmp20(5939).Button, obj5);
+      obj3.footer = loading(tmp20(5940).Button, obj5);
       return obj3;
     } else {
       let str4 = "";
       if (null != connectedAccountProvider) {
-        value = tmp87(7643).get(connectedAccountProvider);
+        value = tmp87(7644).get(connectedAccountProvider);
         let str5;
         class Spinner {
           constructor() {
@@ -1068,7 +1068,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
           str5 = "";
         }
         str4 = str5;
-        const tmp87Result = tmp87(7643);
+        const tmp87Result = tmp87(7644);
       }
       class Spinner {
         constructor() {
@@ -1118,7 +1118,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
                 return jsx(View, obj);
               }
             }
-            tmp94 = loading(tmp87(15541), obj10);
+            tmp94 = loading(tmp87(15593), obj10);
             flag6 = false;
             flag7 = false;
             flag8 = false;
@@ -1147,15 +1147,15 @@ export default function useOAuth2AuthorizeForm(clientId) {
                   }
                 }
                 if (hasItem) {
-                  hasItem = requestedScopes.includes(tmp20(6042).OAuth2Scopes.WEBHOOK_INCOMING);
+                  hasItem = requestedScopes.includes(tmp20(6043).OAuth2Scopes.WEBHOOK_INCOMING);
                 }
                 let tmp98 = hasItem;
                 if (!hasItem) {
                   const tmp99 = first6 === tmp20(8073).ApplicationIntegrationType.GUILD_INSTALL;
                   if (tmp99) {
-                    let hasItem1 = requestedScopes.includes(tmp20(6042).OAuth2Scopes.BOT);
+                    let hasItem1 = requestedScopes.includes(tmp20(6043).OAuth2Scopes.BOT);
                     if (!hasItem1) {
-                      hasItem1 = requestedScopes.includes(tmp20(6042).OAuth2Scopes.APPLICATIONS_COMMANDS);
+                      hasItem1 = requestedScopes.includes(tmp20(6043).OAuth2Scopes.APPLICATIONS_COMMANDS);
                     }
                     class Spinner {
                       constructor() {
@@ -1185,17 +1185,17 @@ export default function useOAuth2AuthorizeForm(clientId) {
                 }
                 const items26 = [tmp104, , , , ];
                 let obj13 = { application: first.application, accountScopes };
-                items26[1] = loading(tmp87(15542), obj13);
+                items26[1] = loading(tmp87(15594), obj13);
                 let obj14 = { application: first.application, accountScopes, requestedScopes, integrationType: first6, errors: obj11, isTrustedName: null };
                 const tmp20Result14 = tmp20(8082);
                 if (!flag2) {
                   flag2 = isSocialLayerParentApplication;
                 }
                 obj14.isTrustedName = flag2;
-                items26[2] = loading(tmp87(15546), obj14);
+                items26[2] = loading(tmp87(15598), obj14);
                 let tmp102Result = null;
                 if (tmp98) {
-                  const items27 = [tmp106(tmp20(15545).AuthorizeFormSeparator, {}), ];
+                  const items27 = [tmp106(tmp20(15597).AuthorizeFormSeparator, {}), ];
                   class Spinner {
                     constructor() {
                       obj = { style: closure_17.loading, children: jsx(closure_0(closure_3[39]).ActivityIndicator, {}) };
@@ -1203,7 +1203,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
                     }
                   }
                   if (items28 == null) {
-                    items28 = obj11[tmp20(undefined, 6042).OAuth2Scopes.APPLICATIONS_COMMANDS];
+                    items28 = obj11[tmp20(undefined, 6043).OAuth2Scopes.APPLICATIONS_COMMANDS];
                   }
                   if (items28 == null) {
                     items28 = [];
@@ -1219,15 +1219,15 @@ export default function useOAuth2AuthorizeForm(clientId) {
                   }
                   let obj16 = { children: null };
                   obj15.disabled = tmp110;
-                  items27[1] = tmp106(tmp87(15547), obj15);
+                  items27[1] = tmp106(tmp87(15599), obj15);
                   obj16.children = items27;
                   tmp102Result = tmp102(tmp103, obj16);
-                  const tmp87Result6 = tmp87(15547);
+                  const tmp87Result6 = tmp87(15599);
                 }
                 items26[3] = tmp102Result;
                 let tmp102Result3 = null;
                 if (hasItem) {
-                  const items29 = [tmp106(tmp20(15545).AuthorizeFormSeparator, {}), ];
+                  const items29 = [tmp106(tmp20(15597).AuthorizeFormSeparator, {}), ];
                   class Spinner {
                     constructor() {
                       obj = { style: closure_17.loading, children: jsx(closure_0(closure_3[39]).ActivityIndicator, {}) };
@@ -1239,16 +1239,16 @@ export default function useOAuth2AuthorizeForm(clientId) {
                   }
                   const obj17 = { children: null };
                   const obj18 = { error: items30[0], selectedChannelId: first4, selectedGuildId: first3, onChannelChange: tmp15 };
-                  items29[1] = tmp106(tmp87(15548), obj18);
+                  items29[1] = tmp106(tmp87(15600), obj18);
                   obj17.children = items29;
                   tmp102Result3 = tmp102(tmp103, obj17);
-                  const tmp87Result7 = tmp87(15548);
+                  const tmp87Result7 = tmp87(15600);
                 }
                 const obj19 = { children: null };
                 items26[4] = tmp102Result3;
                 obj19.children = items26;
-                const tmp87Result5 = tmp87(15546);
-                let hasItem2 = requestedScopes.includes(tmp20(6042).OAuth2Scopes.BOT);
+                const tmp87Result5 = tmp87(15598);
+                let hasItem2 = requestedScopes.includes(tmp20(6043).OAuth2Scopes.BOT);
                 if (hasItem2) {
                   hasItem2 = !tmp16(1083).equals(memo4, tmp16(5335).NONE);
                   const tmp16Result = tmp16(1083);
@@ -1315,7 +1315,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
               obj22.deniedPermissions = first5;
               obj22.onPermissionsChange = tmp90;
               obj22.guild = memo;
-              tmp94 = loading(tmp87(15549), obj22);
+              tmp94 = loading(tmp87(15601), obj22);
               flag6 = true;
               flag7 = true;
               flag8 = false;
@@ -1360,8 +1360,8 @@ export default function useOAuth2AuthorizeForm(clientId) {
               obj23.approximateGuildCount = tmp126;
               obj23.isEmbeddedFlow = flag3;
               obj23.connectedAccount = stateFromStores1;
-              tmp123Result = tmp123(tmp87(15550), obj23);
-              const tmp87Result8 = tmp87(15550);
+              tmp123Result = tmp123(tmp87(15602), obj23);
+              const tmp87Result8 = tmp87(15602);
             }
           }
         }
@@ -1385,7 +1385,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
           }
           obj24.accountScopes = accountScopes;
           obj24.bot = first.bot;
-          tmp127 = loading(tmp87(15553), obj24);
+          tmp127 = loading(tmp87(15605), obj24);
         }
         let tmp129 = flag8;
         if (flag8) {
@@ -1427,7 +1427,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
                 }
               }
             }
-            obj26.children = tmp130(tmp20(5939).Button, tmp133);
+            obj26.children = tmp130(tmp20(5940).Button, tmp133);
             tmp130(tmp137, obj26);
           }
         }

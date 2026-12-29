@@ -1,9 +1,9 @@
-// === Module 19598: useConjureControlBar ===
+// === Module 19630: useConjureControlBar ===
 
-// Module 19598 (useConjureControlBar)
+// Module 19630 (useConjureControlBar)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 
 const require = globalThis.__r;
 

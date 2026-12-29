@@ -1,7 +1,7 @@
 // === Module 9045: ProfileFrame ===
 
 // Module 9045 (ProfileFrame)
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9057 */;
 import noop from "module_19" /* 19 */;
 

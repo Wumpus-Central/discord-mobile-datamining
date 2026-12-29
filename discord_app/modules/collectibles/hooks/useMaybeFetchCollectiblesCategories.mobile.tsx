@@ -3,7 +3,7 @@
 // Module 8915
 import initialize from "initialize" /* 504 */;
 import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 8916 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 
 require = fn;
 const size = fn(2);

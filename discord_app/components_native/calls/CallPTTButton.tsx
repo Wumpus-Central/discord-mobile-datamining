@@ -1,14 +1,14 @@
-// === Module 12105: CallPTTButton ===
+// === Module 12104: CallPTTButton ===
 
-// Module 12105 (CallPTTButton)
+// Module 12104 (CallPTTButton)
 import nativeDefault from "native" /* 575 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10162 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12106 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12105 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 
 const require = globalThis.__r;
 
@@ -105,7 +105,7 @@ export default noop.memo((look) => {
     }
     ref.current = tmp;
   }, items4);
-  const Gesture = tmp2(7189).Gesture;
+  const Gesture = tmp2(7190).Gesture;
   const tmp2Result = require("VoiceChatModalContext");
   const items5 = [closure_12, require("module_1715").scheduleOnRN, tmp9[1], tmp6[1], prop];
   _require = undefined;
@@ -191,7 +191,7 @@ export default noop.memo((look) => {
         obj6.children = <style style={buttonBlurPressed} textStyle={string.textStyle} text={null} onTouchStart={null} onTouchEnd={null} darkenOnPress />;
         onEndResult = <View style={items11}>{null}</View>;
         obj4.children = onEndResult;
-        jsx(tmp2(7189).GestureDetector, { gesture: onEndResult, children: null });
+        jsx(tmp2(7190).GestureDetector, { gesture: onEndResult, children: null });
       }
     }
   }

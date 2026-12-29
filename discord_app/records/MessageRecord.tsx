@@ -3,7 +3,7 @@
 // Module 5341 (MessageRecord)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
 import Record from "Record" /* 1412 */;

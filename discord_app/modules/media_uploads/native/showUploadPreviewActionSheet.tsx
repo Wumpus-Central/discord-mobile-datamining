@@ -1,8 +1,8 @@
-// === Module 11915: showUploadPreviewActionSheet ===
+// === Module 11914: showUploadPreviewActionSheet ===
 
-// Module 11915 (showUploadPreviewActionSheet)
+// Module 11914 (showUploadPreviewActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
@@ -15,10 +15,10 @@ export default function showUploadPreviewActionSheet(type) {
   if ("channel" === type.type) {
     const type2 = type.type;
     const tmp10 = _objectWithoutProperties(type, closure_3);
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11916, dependencyMap.paths), "UploadPreviewActionSheet", tmp10);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11915, dependencyMap.paths), "UploadPreviewActionSheet", tmp10);
   } else {
     type = type.type;
     const tmp3 = _objectWithoutProperties(type, closure_4);
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11919, dependencyMap.paths), "UploadPreviewActionSheet", tmp3);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11918, dependencyMap.paths), "UploadPreviewActionSheet", tmp3);
   }
 };

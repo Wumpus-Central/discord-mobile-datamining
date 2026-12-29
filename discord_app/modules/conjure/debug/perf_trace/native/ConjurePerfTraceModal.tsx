@@ -1,17 +1,17 @@
-// === Module 19881: ConjurePerfTraceModal ===
+// === Module 19913: ConjurePerfTraceModal ===
 
-// Module 19881 (ConjurePerfTraceModal)
+// Module 19913 (ConjurePerfTraceModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7888 */;
-import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19882 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19883 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19886 */;
-import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19890 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
+import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19914 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19915 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19918 */;
+import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19922 */;
 import noop from "module_19" /* 19 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 8041 */;
 
@@ -22,11 +22,11 @@ function WaterfallRow(node) {
   ({ onSelect: dependencyMap, onToggle: noop, onExpandSubtree: closure_4 } = node);
   const tmp = closure_11();
   const detail = tmp;
-  const perfCategoryColors = node(19882).usePerfCategoryColors();
+  const perfCategoryColors = node(19914).usePerfCategoryColors();
   if (collapsed) {
-    let ChevronSmallDownIcon = tmp2(7888).ChevronSmallRightIcon;
+    let ChevronSmallDownIcon = tmp2(7889).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(13430).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(13500).ChevronSmallDownIcon;
   }
   if (node.failed) {
     let running = tmp.failed;
@@ -66,7 +66,7 @@ function WaterfallRow(node) {
   obj2.accessibilityState = obj3;
   const obj4 = { style: null, children: null };
   const items1 = [tmp.rowTop, ];
-  let obj = node(19882);
+  let obj = node(19914);
   items1[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
   obj4.style = items1;
   if (node.children.length > 0) {
@@ -97,22 +97,22 @@ function WaterfallRow(node) {
   let tmp13Result = null;
   if (node.descendants > 0) {
     const obj9 = { variant: "body-xs/normal", color: "text-muted", children: node.descendants };
-    tmp13Result = tmp13(tmp2(5925).Text, obj9);
+    tmp13Result = tmp13(tmp2(5926).Text, obj9);
   }
   items2[1] = tmp13Result;
   const obj10 = { style: null };
   const items3 = [tmp.swatch, perfCategoryColors[node.colorSlot]];
   obj10.style = items3;
   items2[2] = tmp13(closure_6, obj10);
-  items2[3] = tmp13(node(5925).Text, { variant: "body-xs/semibold", color: "text-strong", children: node.service });
-  items2[4] = tmp13(node(5925).Text, { variant: "body-xs/normal", color: "text-default", style: tmp.operation, lineClamp: 1, children: node.operation });
+  items2[3] = tmp13(node(5926).Text, { variant: "body-xs/semibold", color: "text-strong", children: node.service });
+  items2[4] = tmp13(node(5926).Text, { variant: "body-xs/normal", color: "text-default", style: tmp.operation, lineClamp: 1, children: node.operation });
   let tmp13Result4 = null;
   if (node.count > 1) {
     const obj13 = { style: tmp.badge, children: null };
     const obj14 = { variant: "footnote/semibold", color: "text-default", children: null };
     const _HermesInternal = HermesInternal;
     obj14.children = "\u00D7" + node.count;
-    obj13.children = tmp13(tmp2(5925).Text, obj14);
+    obj13.children = tmp13(tmp2(5926).Text, obj14);
     tmp13Result4 = tmp13(closure_6, obj13);
   }
   items2[5] = tmp13Result4;
@@ -126,8 +126,8 @@ function WaterfallRow(node) {
   const obj11 = { variant: "body-xs/semibold", color: "text-strong", children: node.service };
   const obj12 = { variant: "body-xs/normal", color: "text-default", style: tmp.operation, lineClamp: 1, children: node.operation };
   const obj5 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-  obj16.children = node(19883).perfNodeDuration(node);
-  items2[7] = tmp13(node(5925).Text, obj16);
+  obj16.children = node(19915).perfNodeDuration(node);
+  items2[7] = tmp13(node(5926).Text, obj16);
   obj4.children = items2;
   const items4 = [closure_9(closure_6, obj4), , ];
   const obj17 = { style: tmp.track, children: null };
@@ -143,8 +143,8 @@ function WaterfallRow(node) {
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
     items6[1] = obj21;
     obj20.style = items6;
-    const tmp2Result2 = tmp2(19883);
-    obj20.children = tmp2(19883).perfNodeSections(node).map((item) => {
+    const tmp2Result2 = tmp2(19915);
+    obj20.children = tmp2(19915).perfNodeSections(node).map((item) => {
       ({ title, rows } = item);
       let obj = { style: detail.detail, children: null };
       let tmp3 = null;
@@ -164,7 +164,7 @@ function WaterfallRow(node) {
             tmp4 = detail;
           }
           const obj = { style: detailLine, children: null };
-          items = [closure_2_8(node(5925).Text, { variant: "body-xs/semibold", color: "text-muted", children: label }), closure_2_8(node(5925).Text, { variant: "body-xs/normal", color: "text-default", style: tmp4.operation, selectable: true, children: children.value })];
+          items = [closure_2_8(node(5926).Text, { variant: "body-xs/semibold", color: "text-muted", children: label }), closure_2_8(node(5926).Text, { variant: "body-xs/normal", color: "text-default", style: tmp4.operation, selectable: true, children: children.value })];
           obj.children = items;
           return closure_2_9(closure_2_6, obj, label);
         })
@@ -176,7 +176,7 @@ function WaterfallRow(node) {
       return React6(timestampProducer, obj, title);
     });
     tmp13Result6 = tmp13(closure_6, obj20);
-    const perfNodeSectionsResult = tmp2(19883).perfNodeSections(node);
+    const perfNodeSectionsResult = tmp2(19915).perfNodeSections(node);
   }
   items4[2] = tmp13Result6;
   obj2.children = items4;
@@ -260,7 +260,7 @@ function Waterfall(trace) {
     const intl = tmp5(1114).intl;
     const obj10 = { name: trace.started_by.trace_name };
     obj9.children = intl.formatToPlainString(tmp2(4499).qrxxEn, obj10);
-    tmp9Result = closure_8(tmp5(5925).Text, obj9);
+    tmp9Result = closure_8(tmp5(5926).Text, obj9);
   }
   items1[2] = tmp9Result;
   let tmp9Result2 = null;
@@ -269,7 +269,7 @@ function Waterfall(trace) {
     const intl2 = tmp5(1114).intl;
     const obj12 = { count: trace.dropped };
     obj11.children = intl2.formatToPlainString(tmp2(4499).k816xe, obj12);
-    tmp9Result2 = closure_8(tmp5(5925).Text, obj11);
+    tmp9Result2 = closure_8(tmp5(5926).Text, obj11);
   }
   items1[3] = tmp9Result2;
   obj4.children = items1;
@@ -326,7 +326,7 @@ function PerfTraceScreen(projectId) {
     const obj2 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl = tmp(1114).intl;
     obj2.children = intl.string(traceId(4499).nUFNQz);
-    let tmp6 = closure_8(tmp(5925).Text, obj2);
+    let tmp6 = closure_8(tmp(5926).Text, obj2);
   } else {
     const obj3 = { trace: stateFromStores };
     tmp6 = closure_8(Waterfall, obj3);

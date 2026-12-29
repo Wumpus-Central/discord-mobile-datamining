@@ -1,27 +1,27 @@
-// === Module 12669: ChannelMembersActionSheet ===
+// === Module 12745: ChannelMembersActionSheet ===
 
-// Module 12669 (ChannelMembersActionSheet)
+// Module 12745 (ChannelMembersActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import InlineNotice from "InlineNotice" /* 8273 */;
 import RowButton from "RowButton" /* 8425 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9431 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11338 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12668 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12670 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12671 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11337 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12744 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12746 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12747 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

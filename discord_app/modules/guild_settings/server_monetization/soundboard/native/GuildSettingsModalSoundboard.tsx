@@ -1,17 +1,17 @@
-// === Module 21021: GuildSettingsModalSoundboard ===
+// === Module 21044: GuildSettingsModalSoundboard ===
 
-// Module 21021 (GuildSettingsModalSoundboard)
+// Module 21044 (GuildSettingsModalSoundboard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8690 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13108 */;
-import SoundboardCreationUtils from "SoundboardCreationUtils" /* 21022 */;
-import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 21034 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13180 */;
+import SoundboardCreationUtils from "SoundboardCreationUtils" /* 21045 */;
+import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 21056 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -26,20 +26,20 @@ function SoundboardSoundRow(arg0) {
   const obj2 = { style: tmp.soundEmoji, children: null };
   if (null == sound.emojiId) {
     if (null == sound.emojiName) {
-      let tmp5Result = closure_11(sound(6977).ImageIcon, { size: "lg", color: "icon-subtle" });
+      let tmp5Result = closure_11(sound(6978).ImageIcon, { size: "lg", color: "icon-subtle" });
     }
     const obj3 = { icon: null, label: null, trailing: null, onPress: null };
     obj2.children = tmp5Result;
     obj3.icon = closure_11(closure_6, obj2);
     const obj4 = { variant: "heading-xs/semibold", color: "text-strong", style: tmp.name, children: sound.name };
-    const items2 = [closure_11(sound(5925).Text, obj4), ];
+    const items2 = [closure_11(sound(5926).Text, obj4), ];
     let tmp12Result = null;
     if (null != stateFromStores) {
       const obj5 = { style: tmp.userRow, children: null };
       const obj6 = { user: stateFromStores, size: sound(1189).AvatarSizes.XSMALL_20, guildId };
       const items3 = [closure_11(sound(1189).Avatar, obj6), ];
       const obj7 = { variant: "body-sm/medium", color: "text-subtle", children: NicknameUtilsDefault.getName(guildId, undefined, stateFromStores) };
-      items3[1] = closure_11(sound(5925).Text, obj7);
+      items3[1] = closure_11(sound(5926).Text, obj7);
       obj5.children = items3;
       tmp12Result = closure_12(closure_6, obj5);
     }
@@ -49,7 +49,7 @@ function SoundboardSoundRow(arg0) {
     obj3.label = closure_12(closure_6, obj8);
     let tmp5Result2;
     if (canManage) {
-      tmp5Result2 = closure_11(sound(7035).TableRowArrow, {});
+      tmp5Result2 = closure_11(sound(7036).TableRowArrow, {});
     }
     obj3.trailing = tmp5Result2;
     obj3.onPress = onPress;
@@ -76,7 +76,7 @@ function AddSoundButton(guildId) {
   obj2.onPress = function onPress() {
     return SoundboardCreationUtils.showAddSoundboardSoundOptions(guildId);
   };
-  obj.children = closure_11(guildId(5939).Button, obj2);
+  obj.children = closure_11(guildId(5940).Button, obj2);
   return closure_11(closure_6, obj);
 }
 get_ActivityIndicator = fn(17);

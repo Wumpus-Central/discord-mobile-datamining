@@ -1,26 +1,26 @@
-// === Module 13810: Autocomplete ===
+// === Module 13878: Autocomplete ===
 
-// Module 13810 (Autocomplete)
+// Module 13878 (Autocomplete)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TimestampUtils from "TimestampUtils" /* 6915 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import TableRow from "TableRow" /* 7022 */;
-import Pressables from "Pressables" /* 7031 */;
-import TableRowTrailingText from "TableRowTrailingText" /* 7037 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TimestampUtils from "TimestampUtils" /* 6916 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import TableRow from "TableRow" /* 7023 */;
+import Pressables from "Pressables" /* 7032 */;
+import TableRowTrailingText from "TableRowTrailingText" /* 7038 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8393 */;
 import Form from "Form" /* 8423 */;
 import _modDef8877 from "module_8877" /* 8877 */;
-import StickerDefault from "Sticker" /* 11443 */;
-import StickersHooks from "StickersHooks" /* 11662 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13811 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13812 */;
+import StickerDefault from "Sticker" /* 11442 */;
+import StickersHooks from "StickersHooks" /* 11661 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13879 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13880 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -37,8 +37,8 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { row: { height: fn(11530).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, leading: null, trailing: null, username: null, emoji: null, emojiImage: null, emojiText: null, stickerContainer: null, commandChoiceLoadingContainer: null, commandChoiceLoadingItem: null, autocompleteIcon: null, gameIcon: null, gameIconBackground: null, labelRow: null };
-let obj3 = { height: fn(11530).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let obj2 = { row: { height: fn(11529).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, leading: null, trailing: null, username: null, emoji: null, emojiImage: null, emojiText: null, stickerContainer: null, commandChoiceLoadingContainer: null, commandChoiceLoadingItem: null, autocompleteIcon: null, gameIcon: null, gameIconBackground: null, labelRow: null };
+let obj3 = { height: fn(11529).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.leading = { fontSize: 16, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, fontFamily: Fonts.PRIMARY_SEMIBOLD };
 let obj4 = { fontSize: 16, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, fontFamily: Fonts.PRIMARY_SEMIBOLD };
 obj2.trailing = { fontSize: 14, color: nativeDefault.colors.TEXT_MUTED };
@@ -83,8 +83,8 @@ export default {
       nick = stateFromStores;
     }
     if (nick == null) {
-      nick = guildId(5598).getName(user);
-      const obj3 = guildId(5598);
+      nick = guildId(5599).getName(user);
+      const obj3 = guildId(5599);
     }
     obj2.label = closure_9(AutocompleteLabel, { text: nick });
     const obj = user(504);

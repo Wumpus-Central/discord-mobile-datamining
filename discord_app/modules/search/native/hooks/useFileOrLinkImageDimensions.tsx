@@ -1,6 +1,6 @@
-// === Module 20044: useFileOrLinkImageDimensions ===
+// === Module 20069: useFileOrLinkImageDimensions ===
 
-// Module 20044 (useFileOrLinkImageDimensions)
+// Module 20069 (useFileOrLinkImageDimensions)
 import noop from "module_19" /* 19 */;
 
 const SearchConstants = fn(9308);

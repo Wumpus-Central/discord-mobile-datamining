@@ -1,9 +1,9 @@
-// === Module 17709: QuestDisclosureModalInner ===
+// === Module 12221: QuestDisclosureModalInner ===
 
-// Module 17709 (QuestDisclosureModalInner)
+// Module 12221 (QuestDisclosureModalInner)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -49,7 +49,7 @@ export default function QuestDisclosureModalInner(isTargetedDisclosure) {
     const intl = tmp2(1114).intl;
     obj.text = intl.string(tmp2(1114).t.xQSdPv);
     items1 = [obj, , ];
-    const obj2 = { icon: closure_6(tmp2(11262).UserIcon, { size: "xs" }), text: null };
+    const obj2 = { icon: closure_6(tmp2(11261).UserIcon, { size: "xs" }), text: null };
     const intl2 = tmp2(1114).intl;
     obj2.text = intl2.string(tmp2(1114).t.mYt7hQ);
     items1[1] = obj2;
@@ -83,7 +83,7 @@ export default function QuestDisclosureModalInner(isTargetedDisclosure) {
           return metroImportDefault(React4, obj, index);
         })
     };
-    isTargetedDisclosure = tmp6(tmp2(7024).Card, obj7);
+    isTargetedDisclosure = tmp6(tmp2(7025).Card, obj7);
   }
   items2[2] = isTargetedDisclosure;
   const obj8 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: null };

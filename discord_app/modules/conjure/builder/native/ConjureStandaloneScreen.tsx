@@ -1,20 +1,20 @@
-// === Module 19511: ConjureStandaloneScreen ===
+// === Module 19534: ConjureStandaloneScreen ===
 
-// Module 19511 (ConjureStandaloneScreen)
+// Module 19534 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1510 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureActivity from "ConjureActivity" /* 5555 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9288 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19512 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19521 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19841 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 19867 */;
-import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19878 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19879 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19535 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19555 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19877 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 19899 */;
+import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19910 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19911 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -43,7 +43,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19512), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19535), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;

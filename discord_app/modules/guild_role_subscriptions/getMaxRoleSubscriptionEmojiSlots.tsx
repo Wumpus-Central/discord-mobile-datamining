@@ -1,6 +1,6 @@
-// === Module 21360: getMaxRoleSubscriptionEmojiSlots ===
+// === Module 21382: getMaxRoleSubscriptionEmojiSlots ===
 
-// Module 21360 (getMaxRoleSubscriptionEmojiSlots)
+// Module 21382 (getMaxRoleSubscriptionEmojiSlots)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/getMaxRoleSubscriptionEmojiSlots.tsx");

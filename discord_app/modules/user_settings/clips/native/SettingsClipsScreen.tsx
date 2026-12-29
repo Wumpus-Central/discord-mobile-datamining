@@ -1,8 +1,8 @@
-// === Module 17504: SettingsClipsScreen ===
+// === Module 17552: SettingsClipsScreen ===
 
-// Module 17504 (SettingsClipsScreen)
-import SettingBuilders from "SettingBuilders" /* 12315 */;
-import SettingLayoutDefault from "SettingLayout" /* 17204 */;
+// Module 17552 (SettingsClipsScreen)
+import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingLayoutDefault from "SettingLayout" /* 17252 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

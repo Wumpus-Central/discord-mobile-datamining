@@ -1,9 +1,9 @@
-// === Module 13056: AppealIngestionSpeedBump ===
+// === Module 13128: AppealIngestionSpeedBump ===
 
-// Module 13056 (AppealIngestionSpeedBump)
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13058 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13063 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13064 */;
+// Module 13128 (AppealIngestionSpeedBump)
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13130 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13135 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13136 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8242 */;
 
@@ -100,7 +100,7 @@ export default function AppealIngestionSpeedBump(arg0) {
     const obj10 = { variant: "body-xs/normal", children: null };
     const intl6 = tmp2(1114).intl;
     obj10.children = intl6.format(tmp2(1114).t.WMUgCX, {});
-    isDsaEligible = closure_7(tmp2(5925).Text, obj10);
+    isDsaEligible = closure_7(tmp2(5926).Text, obj10);
   }
   const obj11 = { children: null };
   items2[5] = isDsaEligible;

@@ -1,6 +1,6 @@
-// === Module 12026: ThreadNotificationSettingsBottomSheet ===
+// === Module 12025: ThreadNotificationSettingsBottomSheet ===
 
-// Module 12026 (ThreadNotificationSettingsBottomSheet)
+// Module 12025 (ThreadNotificationSettingsBottomSheet)
 import jsxProd from "jsxProd" /* 21 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8449 */;
@@ -12,12 +12,12 @@ const result = size.fileFinishedImporting("modules/threads/native/components/Thr
 
 export default function ThreadNotificationsBottomSheet(channel) {
   channel = channel.channel;
-  const threadNotificationSetting = channel(11373).useThreadNotificationSetting(channel);
+  const threadNotificationSetting = channel(11372).useThreadNotificationSetting(channel);
   const obj2 = { header: null, children: null };
   const obj3 = { title: null };
   const intl = channel(1114).intl;
   obj3.title = intl.string(channel(1114).t.h850Ss);
-  obj2.header = jsx(channel(7817).BottomSheetTitleHeader, { title: null });
+  obj2.header = jsx(channel(7818).BottomSheetTitleHeader, { title: null });
   const obj4 = {
     hasIcons: false,
     value: threadNotificationSetting,
@@ -29,12 +29,12 @@ export default function ThreadNotificationsBottomSheet(channel) {
   };
   const intl2 = channel(1114).intl;
   obj4.accessibilityLabel = intl2.string(channel(1114).t.h850Ss);
-  const obj = channel(11373);
+  const obj = channel(11372);
   obj4.children = closure_3().map((label) => {
     const setting = label.setting;
     return jsx(channel(dependencyMap[8]).TableRadioRow, { value: setting, label: label.label }, "" + setting);
   });
-  obj2.children = jsx(channel(7111).TableRadioGroup, {
+  obj2.children = jsx(channel(7112).TableRadioGroup, {
     hasIcons: false,
     value: threadNotificationSetting,
     onChange(flags) {
@@ -43,5 +43,5 @@ export default function ThreadNotificationsBottomSheet(channel) {
     accessibilityLabel: null,
     children: null
   });
-  return jsx(channel(7876).ActionSheet, { header: null, children: null });
+  return jsx(channel(7877).ActionSheet, { header: null, children: null });
 };

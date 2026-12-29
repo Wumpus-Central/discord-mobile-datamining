@@ -1,12 +1,12 @@
-// === Module 11905: verifyGuildMembers ===
+// === Module 11904: verifyGuildMembers ===
 
-// Module 11905 (verifyGuildMembers)
+// Module 11904 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import createMessage from "createMessage" /* 11218 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -278,7 +278,7 @@ function clearRetryBackoffs() {
   }
   map5.clear();
 }
-let closure_5 = fn(5980).MAX_GUILD_MEMBER_REQUEST_SIZE;
+let closure_5 = fn(5981).MAX_GUILD_MEMBER_REQUEST_SIZE;
 const GuildMemberFlags = fn(5317).GuildMemberFlags;
 let c10 = 300000;
 let map = new Map();

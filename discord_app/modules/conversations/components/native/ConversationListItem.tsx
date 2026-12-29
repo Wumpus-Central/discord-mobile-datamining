@@ -1,12 +1,12 @@
-// === Module 12502: ConversationListItem ===
+// === Module 12578: ConversationListItem ===
 
-// Module 12502 (ConversationListItem)
+// Module 12578 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12486 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12489 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12494 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 12504 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 12505 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12562 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12565 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12570 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 12580 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 12581 */;
 import noop from "module_19" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8615 */;
 
@@ -86,7 +86,7 @@ function ConversationListItemBase(conversation) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(5971).MOBILE_PREVIEW_MESSAGE_COUNT;
+let closure_6 = fn(5972).MOBILE_PREVIEW_MESSAGE_COUNT;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

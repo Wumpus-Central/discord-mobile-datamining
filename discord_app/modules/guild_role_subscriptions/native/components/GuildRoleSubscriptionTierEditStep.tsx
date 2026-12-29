@@ -1,13 +1,13 @@
-// === Module 21316: GuildRoleSubscriptionTierEditStep ===
+// === Module 21338: GuildRoleSubscriptionTierEditStep ===
 
-// Module 21316 (GuildRoleSubscriptionTierEditStep)
+// Module 21338 (GuildRoleSubscriptionTierEditStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import FormSeparatorDefault from "FormSeparator" /* 17847 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
+import FormSeparatorDefault from "FormSeparator" /* 17861 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,7 +35,7 @@ function Footer(arg0) {
   const tmp = closure_8();
   items[1] = { paddingBottom: useSafeAreaInsetsDefault().bottom };
   obj.style = items;
-  obj.children = timestampProducer(tmp5(5939).Button, { loading: submitting, disabled: !canProceedToNextStep, text: stringResult, onPress: onProceed });
+  obj.children = timestampProducer(tmp5(5940).Button, { loading: submitting, disabled: !canProceedToNextStep, text: stringResult, onPress: onProceed });
   return timestampProducer(React4, obj);
 }
 get_ActivityIndicator = fn(17);

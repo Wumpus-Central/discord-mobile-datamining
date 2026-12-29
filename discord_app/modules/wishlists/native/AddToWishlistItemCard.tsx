@@ -1,6 +1,6 @@
-// === Module 16439: AddToWishlistItemCard ===
+// === Module 16490: AddToWishlistItemCard ===
 
-// Module 16439 (AddToWishlistItemCard)
+// Module 16490 (AddToWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
 import HeartOutlineIcon from "HeartOutlineIcon" /* 8976 */;
 import SKUPreviewDefault from "SKUPreview" /* 8984 */;

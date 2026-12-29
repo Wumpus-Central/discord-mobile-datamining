@@ -1,14 +1,14 @@
-// === Module 6235: NetStats ===
+// === Module 6236: NetStats ===
 
-// Module 6235 (NetStats)
+// Module 6236 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1487 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5812 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5813 */;
 import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 10029 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6237 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import NetworkUtils from "utils/NetworkUtils" /* 1486 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;

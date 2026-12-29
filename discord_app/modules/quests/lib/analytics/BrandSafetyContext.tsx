@@ -6,7 +6,7 @@ import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9936 
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -105,14 +105,14 @@ export function getBrandSafetyContext(surfaceId) {
             if (null !== tmp16) {
               obj3.selected_guild_banner_url = tmp16;
             }
-            if (obj3.guilds.length > tmp(6273).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.guilds.length > tmp(6274).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const guilds = obj3.guilds;
-              obj3.guilds = guilds.slice(0, tmp(6273).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.guilds = guilds.slice(0, tmp(6274).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
-            if (obj3.channels.length > tmp(6273).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.channels.length > tmp(6274).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const channels = obj3.channels;
-              obj3.channels = channels.slice(0, tmp(6273).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.channels = channels.slice(0, tmp(6274).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
             const obj9 = { brand_safety_context: null };

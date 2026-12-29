@@ -1,20 +1,20 @@
-// === Module 19130: HomeDrawerGuildVoiceState ===
+// === Module 19153: HomeDrawerGuildVoiceState ===
 
-// Module 19130 (HomeDrawerGuildVoiceState)
+// Module 19153 (HomeDrawerGuildVoiceState)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14983 */;
-import AvatarPile from "AvatarPile" /* 16004 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 15042 */;
+import AvatarPile from "AvatarPile" /* 16056 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 
 const require = globalThis.__r;
 

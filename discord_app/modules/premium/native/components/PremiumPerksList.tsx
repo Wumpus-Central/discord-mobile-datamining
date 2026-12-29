@@ -1,8 +1,8 @@
-// === Module 18354: PremiumPerksList ===
+// === Module 18368: PremiumPerksList ===
 
-// Module 18354 (PremiumPerksList)
+// Module 18368 (PremiumPerksList)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

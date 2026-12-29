@@ -2,7 +2,7 @@
 
 // Module 9478 (GuildEventsListActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
 import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9350 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9471 */;
 import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9479 */;
@@ -44,12 +44,12 @@ function GuildEventsListHeader(arg0) {
     tmp3Result = jsx(guild(9383).ActionSheetHeaderPressableText, { accessibilityLabel: null, label: null, onPress: null });
   }
   obj2.trailing = tmp3Result;
-  return jsx(guild(7817).BottomSheetTitleHeader, { title: formatToPlainStringResult, trailing: null });
+  return jsx(guild(7818).BottomSheetTitleHeader, { title: formatToPlainStringResult, trailing: null });
 }
 const View = fn(17).View;
 let closure_6 = fn(5255).ANALYTICS_GUILD_EVENTS_MODAL_NAME;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ReadStateTypes = fn(6266).ReadStateTypes;
+const ReadStateTypes = fn(6267).ReadStateTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles({ container: { flex: 1 } });
@@ -80,7 +80,7 @@ export default function GuildEventsListActionSheet(guild) {
       }
     });
   }, items1);
-  events(5934)(() => {
+  events(5935)(() => {
     AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_MODAL, { type, guild_id: guild.id, guild_events_count: arr.length });
   });
   const items2 = [guild.id];
@@ -97,8 +97,8 @@ export default function GuildEventsListActionSheet(guild) {
   const obj4 = { inActionSheet: true, events, onPressEvent: callback1, onCloseAction: callback, guild, lastAckedId: null };
   const obj2 = { eventCount: events.length, guild };
   const ref = noop.useRef(ReadStateStore.ackMessageId(guild.id, ReadStateTypes.GUILD_EVENT));
-  obj4.lastAckedId = events(6875)(ref);
-  obj3.children = jsx(events(15091), { inActionSheet: true, events, onPressEvent: callback1, onCloseAction: callback, guild, lastAckedId: null });
+  obj4.lastAckedId = events(6876)(ref);
+  obj3.children = jsx(events(15146), { inActionSheet: true, events, onPressEvent: callback1, onCloseAction: callback, guild, lastAckedId: null });
   obj.children = <View style={tmp.container}>{null}</View>;
-  return jsx(guild(7818).BottomSheet, { showGradient: true, scrollable: events.length > 0, startExpanded: true, dismissAccessibilityLabel: null, header: null, children: null });
+  return jsx(guild(7819).BottomSheet, { showGradient: true, scrollable: events.length > 0, startExpanded: true, dismissAccessibilityLabel: null, header: null, children: null });
 };

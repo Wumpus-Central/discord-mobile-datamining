@@ -1,10 +1,10 @@
-// === Module 15770: InterestScrollHeader ===
+// === Module 15822: InterestScrollHeader ===
 
-// Module 15770 (InterestScrollHeader)
+// Module 15822 (InterestScrollHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;

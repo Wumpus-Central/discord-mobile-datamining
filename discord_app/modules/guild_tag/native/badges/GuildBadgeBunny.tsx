@@ -1,9 +1,9 @@
-// === Module 15876: GuildBadgeBunny ===
+// === Module 15928: GuildBadgeBunny ===
 
-// Module 15876 (GuildBadgeBunny)
+// Module 15928 (GuildBadgeBunny)
 import v1 from "v1" /* 1273 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15854 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15906 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -177,7 +177,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
             obj3.text = intl.string(tmp4(1114).t.KyUKhT);
             obj3.disabled = tmp3;
             obj3.loading = tmp3;
-            obj2.children = jsx(tmp4(5939).Button, {
+            obj2.children = jsx(tmp4(5940).Button, {
               onPress: function handleUndo() {
                           const self = this;
                           const apply = closure_2.apply;

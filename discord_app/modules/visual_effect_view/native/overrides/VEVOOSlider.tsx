@@ -1,8 +1,8 @@
-// === Module 18684: VEVOOSlider ===
+// === Module 18698: VEVOOSlider ===
 
-// Module 18684 (VEVOOSlider)
+// Module 18698 (VEVOOSlider)
 import nativeDefault from "native" /* 575 */;
-import Slider from "Slider" /* 14881 */;
+import Slider from "Slider" /* 14940 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

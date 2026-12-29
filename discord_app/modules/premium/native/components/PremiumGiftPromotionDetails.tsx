@@ -4,8 +4,8 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import SKUPreview from "SKUPreview" /* 8984 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -148,7 +148,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
     if (flag) {
       let obj3 = { style: tmp2.lockedOverlay, children: null };
       const obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-      obj3.children = closure_7(tmp9(6985).LockIcon, obj4);
+      obj3.children = closure_7(tmp9(6986).LockIcon, obj4);
       flag = closure_7(closure_5, obj3);
     }
     items1[1] = flag;

@@ -1,10 +1,10 @@
-// === Module 19097: GuildsBarDnDStore ===
+// === Module 19120: GuildsBarDnDStore ===
 
-// Module 19097 (GuildsBarDnDStore)
+// Module 19120 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5314 from "module_5314" /* 5314 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "flag_cv", scrollPosition: "minibus", windowSize: "ASH", setStateShallow: "postformat", dropStart: "isAwaitingGuildUpdate", dropComplete: "form" };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "handbag", scrollPosition: "<string:1563557889>", windowSize: "<string:3173187585>", setStateShallow: "<string:3173122049>", dropStart: "<string:3247046657>", dropComplete: "<string:2052128769>" };
   let obj2 = require("module_1662");
   obj.gestureState = require("module_1662").makeMutable(obj);
   let obj3 = require("module_1662");

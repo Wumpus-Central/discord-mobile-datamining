@@ -1,24 +1,24 @@
-// === Module 11450: BugReporterModal ===
+// === Module 11449: BugReporterModal ===
 
-// Module 11450 (BugReporterModal)
+// Module 11449 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import UploadDefault from "Upload" /* 6734 */;
-import UploadPlatform from "UploadPlatform" /* 6735 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import TableRadioRow from "TableRadioRow" /* 7114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import UploadDefault from "Upload" /* 6735 */;
+import UploadPlatform from "UploadPlatform" /* 6736 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import TableRadioRow from "TableRadioRow" /* 7115 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import BugReportStore from "BugReportStore" /* 11449 */;
+import BugReportStore from "BugReportStore" /* 11448 */;
 import n from "module_671" /* 671 */;
 
 require = fn;
@@ -450,14 +450,14 @@ class BugCreateScreen {
                                 const intl2 = closure_2_0(1114).intl;
                                 obj5.text = intl2.string(closure_2_0(1114).t.jB8yOL);
                                 obj5.duration = duration;
-                                closure_2_1(6116).open("BUG_REPORT_BUG_SUBMITTED", obj5);
-                                const obj6 = closure_2_1(6116);
+                                closure_2_1(6117).open("BUG_REPORT_BUG_SUBMITTED", obj5);
+                                const obj6 = closure_2_1(6117);
                               } else {
                                 const obj7 = { text: null, variant: "critical" };
                                 const intl = closure_2_0(1114).intl;
                                 obj7.text = intl.string(closure_2_0(1114).t["4t1o0u"]);
-                                closure_2_1(6116).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
-                                const obj4 = closure_2_1(6116);
+                                closure_2_1(6117).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
+                                const obj4 = closure_2_1(6117);
                               }
                               c6 = 3;
                             }
@@ -502,7 +502,7 @@ class BugCreateScreen {
                         }
                         c5 = 1;
                         c6 = 1;
-                        const obj11 = { value: closure_2_0(11452).submitReport(closure_131_0, closure_131_1, closure_131_2), done: false };
+                        const obj11 = { value: closure_2_0(11451).submitReport(closure_131_0, closure_131_1, closure_131_2), done: false };
                         return obj11;
                       } catch (tmp46) {
                         c6 = tmp;
@@ -525,10 +525,10 @@ class BugCreateScreen {
                     let intl2 = handleSubmit(1114).intl;
                     obj5.text = intl2.string(handleSubmit(1114).t.Uuqbcm);
                     obj5.duration = duration;
-                    screenshot(6116).open("BUG_REPORT_SUBMITTING_BUG", obj5);
+                    screenshot(6117).open("BUG_REPORT_SUBMITTING_BUG", obj5);
                     closure_1_16(true);
                     first8();
-                    let obj9 = screenshot(6116);
+                    let obj9 = screenshot(6117);
                   }
                   priority = 3;
                 } else {
@@ -537,7 +537,7 @@ class BugCreateScreen {
                     let obj7 = { text: null, variant: "critical" };
                     let intl = handleSubmit(1114).intl;
                     obj7.text = intl.string(handleSubmit(1114).t["4t1o0u"]);
-                    screenshot(6116).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
+                    screenshot(6117).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
                     callback(false);
                     priority = 3;
                     const obj8 = { value: undefined, done: true };
@@ -545,7 +545,7 @@ class BugCreateScreen {
                   } else {
                     description = 1;
                     priority = 1;
-                    let obj10 = { value: handleSubmit(11451).getAttachments(first3), done: false };
+                    let obj10 = { value: handleSubmit(11450).getAttachments(first3), done: false };
                     return obj10;
                   }
                 }
@@ -949,7 +949,7 @@ class BugCreateScreen {
       obj36 = { disabled: null, onPress: null, label: null, arrow: true };
       obj36.disabled = null == first7;
       obj36.onPress = function onPress() {
-        return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11490, dependencyMap.paths), "BugReporterFeatureActionSheet", { features: null != first7 ? first7.features : [], feature: first8, setFeature });
+        return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11489, dependencyMap.paths), "BugReporterFeatureActionSheet", { features: null != first7 ? first7.features : [], feature: first8, setFeature });
       };
       if (null != first8) {
         name = first8.name;
@@ -1006,6 +1006,6 @@ export default function BugReportModal(screenshotUri) {
     obj2.BUG_REPORT_CREATE = obj3;
     return obj2;
   }, items);
-  return closure_10(screenshotUri(7534).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
+  return closure_10(screenshotUri(7535).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
 };
 export { BugCreateScreen };

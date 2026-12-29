@@ -3,9 +3,9 @@
 // Module 8425 (RowButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import TableRow from "TableRow" /* 7022 */;
-import Card from "Card" /* 7024 */;
-import TableRowIcon from "TableRowIcon" /* 7034 */;
+import TableRow from "TableRow" /* 7023 */;
+import Card from "Card" /* 7025 */;
+import TableRowIcon from "TableRowIcon" /* 7035 */;
 import BackgroundBlurView from "BackgroundBlurView" /* 8426 */;
 import noop from "module_19" /* 19 */;
 
@@ -121,9 +121,9 @@ let closure_5 = createStyles.createStyles(() => {
   obj.cardWithBlur = { overflow: "hidden" };
   return obj;
 });
-RowButton.Icon = fn(7034).TableRowIcon;
+RowButton.Icon = fn(7035).TableRowIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/TableRow/native/RowButton.native.tsx");
 
-export const RowButtonIconProps = fn(7034).TableRowIconProps;
+export const RowButtonIconProps = fn(7035).TableRowIconProps;
 export { RowButton };

@@ -1,10 +1,10 @@
-// === Module 12252: ConjureAppSheetIcon ===
+// === Module 12330: ConjureAppSheetIcon ===
 
-// Module 12252 (ConjureAppSheetIcon)
+// Module 12330 (ConjureAppSheetIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11307 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11306 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

@@ -1,12 +1,12 @@
-// === Module 7485: FreeFormTextInput ===
+// === Module 7486: FreeFormTextInput ===
 
-// Module 7485 (FreeFormTextInput)
+// Module 7486 (FreeFormTextInput)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef7486 from "module_7486" /* 7486 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef7487 from "module_7487" /* 7487 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ function ClearButton(onPress) {
   obj.onPress = onPress.onPress;
   obj.hitSlop = { top: 8, bottom: 8, right: 8 };
   const tmp = closure_9();
-  obj.children = metroImportDefault(native.Icon, { source: _modDef7486, style: closure_9().closeIcon, size: native.Icon.Sizes.MEDIUM });
+  obj.children = metroImportDefault(native.Icon, { source: _modDef7487, style: closure_9().closeIcon, size: native.Icon.Sizes.MEDIUM });
   return metroImportDefault(Pressables.PressableOpacity, obj);
 }
 get_ActivityIndicator = fn(17);

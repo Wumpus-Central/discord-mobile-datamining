@@ -1,15 +1,15 @@
-// === Module 14964: SpeakerTile ===
+// === Module 15023: SpeakerTile ===
 
-// Module 14964 (SpeakerTile)
+// Module 15023 (SpeakerTile)
 import nativeDefault from "native" /* 575 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
-import StageTileTypes from "StageTileTypes" /* 14965 */;
+import StageTileTypes from "StageTileTypes" /* 15024 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 
 require = fn;
 const View = fn(17).View;
-const ParticipantTypes = fn(5592).ParticipantTypes;
+const ParticipantTypes = fn(5593).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let obj = { FULL: 212, [212]: "FULL", HALF: 112, [112]: "HALF", THIRD: 112, [112]: "THIRD" };

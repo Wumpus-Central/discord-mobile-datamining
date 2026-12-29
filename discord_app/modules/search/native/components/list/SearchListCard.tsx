@@ -1,15 +1,15 @@
-// === Module 19990: SearchListCard ===
+// === Module 20015: SearchListCard ===
 
-// Module 19990 (SearchListCard)
+// Module 20015 (SearchListCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import ForumIcon from "ForumIcon" /* 6978 */;
-import Card from "Card" /* 7024 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import ForumIcon from "ForumIcon" /* 6979 */;
+import Card from "Card" /* 7025 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
 import noop from "module_19" /* 19 */;
 

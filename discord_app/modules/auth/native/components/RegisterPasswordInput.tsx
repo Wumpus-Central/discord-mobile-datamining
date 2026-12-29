@@ -1,14 +1,14 @@
-// === Module 18719: RegisterPasswordInput ===
+// === Module 18733: RegisterPasswordInput ===
 
-// Module 18719 (RegisterPasswordInput)
+// Module 18733 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import usePasswordScore from "usePasswordScore" /* 18716 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import usePasswordScore from "usePasswordScore" /* 18730 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7489 */;
+import PhoneStore from "PhoneStore" /* 7490 */;
 
 require = fn;
 function PasswordStrength(passwordScore) {
@@ -53,7 +53,7 @@ function PasswordStrength(passwordScore) {
   return null;
 }
 let closure_3 = ["password"];
-const RegistrationUIStore = fn(18694);
+const RegistrationUIStore = fn(18708);
 ({ setRegistrationErrors: closure_8, useRegistrationUIStore: closure_9 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsxs: closure_10, jsx: closure_11, Fragment: closure_12 } = jsxProd);
@@ -97,13 +97,13 @@ export function RegisterPasswordInput(ref) {
     autoFocus = false;
   }
   obj2.enabled = autoFocus;
-  isPasswordFocused(16002)(obj2);
+  isPasswordFocused(16054)(obj2);
   const tmp8 = _slicedToArray(noop.useState(false), 2);
   isPasswordFocused = tmp8[0];
   dependencyMap = tmp10;
   const tmp11 = closure_9((errors) => errors.errors);
   user = tmp11;
-  const tmp12 = tmp4(7503)("password", tmp11);
+  const tmp12 = tmp4(7504)("password", tmp11);
   items = [onPasswordChange, tmp11];
   const callback = noop.useCallback((arg0) => {
     if (null != user.password) {
@@ -113,10 +113,10 @@ export function RegisterPasswordInput(ref) {
     onPasswordChange(arg0);
   }, items);
   const tmp14 = onPasswordChange;
-  const tmp6 = isPasswordFocused(16002);
+  const tmp6 = isPasswordFocused(16054);
   const items1 = [PhoneStore];
   stateFromStores = onPasswordChange(504).useStateFromStores(items1, () => {
-    const FRANCE_AND_FRENCH_REGION = onPasswordChange(6056).CountryCodesSets.FRANCE_AND_FRENCH_REGION;
+    const FRANCE_AND_FRENCH_REGION = onPasswordChange(6057).CountryCodesSets.FRANCE_AND_FRENCH_REGION;
     let num = 8;
     if (FRANCE_AND_FRENCH_REGION.has(countryCode.getCountryCode().alpha2)) {
       num = 12;
@@ -161,7 +161,7 @@ export function RegisterPasswordInput(ref) {
     str = "error";
   }
   obj4.status = str;
-  const children = [closure_11(onPasswordChange(7135).TextInput, obj4), closure_11(PasswordStrength, { password, isPasswordFocused, passwordError: tmp12, passwordScore }), ];
+  const children = [closure_11(onPasswordChange(7136).TextInput, obj4), closure_11(PasswordStrength, { password, isPasswordFocused, passwordError: tmp12, passwordScore }), ];
   let tmp21Result = null;
   if (null != memo) {
     tmp21Result = null;
@@ -174,7 +174,7 @@ export function RegisterPasswordInput(ref) {
       obj6.color = "text-muted";
       obj6.animated = true;
       obj6.children = memo;
-      tmp21Result = closure_11(tmp14(5925).Text, obj6);
+      tmp21Result = closure_11(tmp14(5926).Text, obj6);
     }
   }
   children[2] = tmp21Result;

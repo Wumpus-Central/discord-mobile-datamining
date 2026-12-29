@@ -3,7 +3,7 @@
 // Module 8166 (InstantInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6039 */;
 import headDefault from "head" /* 8168 */;
 import reverseDefault from "reverse" /* 8170 */;
 import _modDef8171 from "module_8171" /* 8171 */;

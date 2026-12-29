@@ -2,7 +2,7 @@
 
 // Module 9652 (CirclePlayIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9653 from "module_9653" /* 9653 */;
 import _mod9654 from "module_9654" /* 9654 */;
 import noop from "module_19" /* 19 */;

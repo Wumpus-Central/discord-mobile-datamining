@@ -2,7 +2,7 @@
 
 // Module 9966 (isLimitedChannel)
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

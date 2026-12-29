@@ -1,22 +1,22 @@
-// === Module 18482: UserSettingsDesignSystemBadge ===
+// === Module 18496: UserSettingsDesignSystemBadge ===
 
-// Module 18482 (UserSettingsDesignSystemBadge)
+// Module 18496 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LockIcon from "LockIcon" /* 6985 */;
-import Card from "Card" /* 7024 */;
-import Badge from "Badge" /* 7038 */;
-import TableRadioGroup from "TableRadioGroup" /* 7111 */;
-import TextInput from "TextInput" /* 7135 */;
-import TableSwitchRow from "TableSwitchRow" /* 7879 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LockIcon from "LockIcon" /* 6986 */;
+import Card from "Card" /* 7025 */;
+import Badge from "Badge" /* 7039 */;
+import TableRadioGroup from "TableRadioGroup" /* 7112 */;
+import TextInput from "TextInput" /* 7136 */;
+import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import TagIcon from "TagIcon" /* 9066 */;
 import StarIcon3 from "StarIcon" /* 10088 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14415 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14417 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14419 */;
-import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14421 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14479 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14481 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14483 */;
+import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14485 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

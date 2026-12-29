@@ -1,10 +1,10 @@
-// === Module 15680: premiumOrbsDeliveredModal ===
+// === Module 15732: premiumOrbsDeliveredModal ===
 
-// Module 15680 (premiumOrbsDeliveredModal)
+// Module 15732 (premiumOrbsDeliveredModal)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import NitroOrbsDeliveredModalDefault from "NitroOrbsDeliveredModal" /* 15682 */;
-import PremiumOrbsDeliveredModalExperimentDefault from "PremiumOrbsDeliveredModalExperiment" /* 15684 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import NitroOrbsDeliveredModalDefault from "NitroOrbsDeliveredModal" /* 15734 */;
+import PremiumOrbsDeliveredModalExperimentDefault from "PremiumOrbsDeliveredModalExperiment" /* 15736 */;
 import noop from "module_19" /* 19 */;
 import EntitlementStore from "EntitlementStore" /* 8573 */;
 
@@ -13,7 +13,7 @@ function getCoinEntitlements() {
   return EntitlementStore.getForSku(SINGLE_ORB_SKU_ID);
 }
 const jsx = fn(21).jsx;
-const SINGLE_ORB_SKU_ID = fn(15681).SINGLE_ORB_SKU_ID;
+const SINGLE_ORB_SKU_ID = fn(15733).SINGLE_ORB_SKU_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/premium_marketing/native/premiumOrbsDeliveredModal.tsx");
 

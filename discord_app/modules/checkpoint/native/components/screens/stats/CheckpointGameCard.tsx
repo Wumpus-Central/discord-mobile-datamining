@@ -1,17 +1,17 @@
-// === Module 13397: CheckpointGameCard ===
+// === Module 13469: CheckpointGameCard ===
 
-// Module 13397 (CheckpointGameCard)
+// Module 13469 (CheckpointGameCard)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 
 require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6338);
+const CheckpointConstants = fn(6339);
 ({ CHECKPOINT_DARK_CYAN, CHECKPOINT_PRIMARY, CHECKPOINT_WHITE } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);

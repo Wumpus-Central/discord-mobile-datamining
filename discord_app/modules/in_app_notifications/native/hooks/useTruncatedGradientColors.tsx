@@ -1,6 +1,6 @@
-// === Module 11402: useTruncatedGradientColors ===
+// === Module 11401: useTruncatedGradientColors ===
 
-// Module 11402 (useTruncatedGradientColors)
+// Module 11401 (useTruncatedGradientColors)
 import _mod19 from "module_19" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/in_app_notifications/native/h
 
 export default function useTruncatedGradientColors() {
   const tmp = closure_4();
-  token = token(5916).useToken(nativeDefault.colors.MOBILE_ALERT_BACKGROUND_DEFAULT);
+  token = token(5917).useToken(nativeDefault.colors.MOBILE_ALERT_BACKGROUND_DEFAULT);
   const obj2 = { gradientColors: null, gradientStyles: tmp.gradient };
   items = [token];
   obj2.gradientColors = useMemo(() => {

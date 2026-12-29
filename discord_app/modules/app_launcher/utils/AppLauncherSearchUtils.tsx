@@ -1,18 +1,18 @@
-// === Module 13532: AppLauncherSearchUtils ===
+// === Module 13601: AppLauncherSearchUtils ===
 
-// Module 13532 (AppLauncherSearchUtils)
+// Module 13601 (AppLauncherSearchUtils)
 import Server from "Server" /* 2126 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11204 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13534 */;
-import ArraySearch from "ArraySearch" /* 13535 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13536 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13603 */;
+import ArraySearch from "ArraySearch" /* 13604 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13605 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
 import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13533 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13602 */;
 
 const require = globalThis.__r;
 
@@ -135,9 +135,9 @@ function sortCommandsAlpha(displayName, displayName2) {
 }
 const ApplicationCommandIndexStore = fn(10168);
 ({ appLauncherOnlyCompareNames: metroImportDefault, getSection: closure_8, useContextIndexState: closure_9, useUserIndexState: closure_10 } = ApplicationCommandIndexStore);
-const FetchState = fn(13533).FetchState;
-const BuiltInSectionId = fn(6895).BuiltInSectionId;
-const COMMAND_SENTINEL = fn(6896).COMMAND_SENTINEL;
+const FetchState = fn(13602).FetchState;
+const BuiltInSectionId = fn(6896).BuiltInSectionId;
+const COMMAND_SENTINEL = fn(6897).COMMAND_SENTINEL;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherSearchUtils.tsx");
 

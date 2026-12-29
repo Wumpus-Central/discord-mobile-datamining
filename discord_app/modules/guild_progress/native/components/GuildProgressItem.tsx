@@ -1,9 +1,9 @@
-// === Module 14040: GuildProgressItem ===
+// === Module 14108: GuildProgressItem ===
 
-// Module 14040 (GuildProgressItem)
-import GuildProgressUtils from "GuildProgressUtils" /* 13921 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13924 */;
-import GuildProgressCircleDefault from "GuildProgressCircle" /* 14042 */;
+// Module 14108 (GuildProgressItem)
+import GuildProgressUtils from "GuildProgressUtils" /* 13989 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13992 */;
+import GuildProgressCircleDefault from "GuildProgressCircle" /* 14110 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

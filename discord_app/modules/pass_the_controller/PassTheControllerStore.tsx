@@ -1,18 +1,18 @@
-// === Module 5981: PassTheControllerStore ===
+// === Module 5982: PassTheControllerStore ===
 
-// Module 5981 (PassTheControllerStore)
+// Module 5982 (PassTheControllerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import InputEvent from "InputEvent" /* 16025 */;
-import InputHostDefault from "InputHost" /* 16026 */;
-import InputGuestDefault from "InputGuest" /* 16030 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import InputEvent from "InputEvent" /* 16077 */;
+import InputHostDefault from "InputHost" /* 16078 */;
+import InputGuestDefault from "InputGuest" /* 16082 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 
 require = fn;
 function handleControllerGrab(arg0) {
@@ -98,11 +98,11 @@ function stopGuest(streamKey) {
   }
   return flag;
 }
-let closure_7 = fn(16017).isPassTheControllerBlocked;
+let closure_7 = fn(16069).isPassTheControllerBlocked;
 const Constants = fn(1071);
 ({ ApplicationStreamDeleteReasons: closure_8, RTCConnectionStates: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(5983).StreamTypes;
-const constants4 = fn(5602).VideoEncoderLatencyProfile;
+const StreamTypes = fn(5984).StreamTypes;
+const constants4 = fn(5603).VideoEncoderLatencyProfile;
 let c13 = null;
 let c14 = null;
 let c15 = null;
@@ -206,7 +206,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                 const rTCConnection = RTCConnectionStore.getRTCConnection();
                 tmp50 = null;
                 if (null != rTCConnection) {
-                  const inputConnection = new inputConnection1(16018).InputConnection(rTCConnection, AuthenticationStore.getId());
+                  const inputConnection = new inputConnection1(16070).InputConnection(rTCConnection, AuthenticationStore.getId());
                   closure_129_0 = inputConnection;
                   function h() {
                     if (c13 === inputConnection1) {
@@ -224,7 +224,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                       }
                     }
                   }
-                  inputConnection.on(inputConnection1(16025).InputEvent.Disconnect, h);
+                  inputConnection.on(inputConnection1(16077).InputEvent.Disconnect, h);
                   inputConnection.connect();
                   inputConnection1 = inputConnection;
                   tmp50 = inputConnection;
@@ -267,7 +267,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
             const rTCConnection2 = RTCConnectionStore.getRTCConnection();
             tmp15 = null;
             if (null != rTCConnection2) {
-              inputConnection1 = new inputConnection1(16018).InputConnection(rTCConnection2, AuthenticationStore.getId());
+              inputConnection1 = new inputConnection1(16070).InputConnection(rTCConnection2, AuthenticationStore.getId());
               h = function h() {
                 if (c13 === inputConnection1) {
                   if (null != c15) {
@@ -284,7 +284,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                   }
                 }
               };
-              inputConnection1.on(inputConnection1(16025).InputEvent.Disconnect, h);
+              inputConnection1.on(inputConnection1(16077).InputEvent.Disconnect, h);
               inputConnection1.connect();
               tmp15 = inputConnection1;
             }

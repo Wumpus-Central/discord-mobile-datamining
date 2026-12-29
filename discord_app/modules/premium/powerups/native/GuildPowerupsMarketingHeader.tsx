@@ -1,14 +1,14 @@
-// === Module 15592: GuildPowerupsMarketingHeader ===
+// === Module 15644: GuildPowerupsMarketingHeader ===
 
-// Module 15592 (GuildPowerupsMarketingHeader)
+// Module 15644 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13938 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13957 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15593 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15594 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14006 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14025 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15645 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15646 */;
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
 
@@ -78,7 +78,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
       }
       const obj7 = { perks: str2 };
       obj2.children = intl.format(_modDef2967["7lwpzR"], obj7);
-      obj.children = jsx(guild(5925).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
+      obj.children = jsx(guild(5926).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
       return <View style={tmp.container}>{null}</View>;
     }
   }

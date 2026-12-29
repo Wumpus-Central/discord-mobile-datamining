@@ -1,6 +1,6 @@
-// === Module 14632: BoostGemPixel ===
+// === Module 14696: BoostGemPixel ===
 
-// Module 14632 (BoostGemPixel)
+// Module 14696 (BoostGemPixel)
 import inlineStyles from "inlineStyles" /* 8279 */;
 import noop from "module_19" /* 19 */;
 

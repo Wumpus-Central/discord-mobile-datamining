@@ -1,8 +1,8 @@
-// === Module 21173: LinkedGameOrganizationOverflowMenu ===
+// === Module 21195: LinkedGameOrganizationOverflowMenu ===
 
-// Module 21173 (LinkedGameOrganizationOverflowMenu)
+// Module 21195 (LinkedGameOrganizationOverflowMenu)
 import _modDef2771 from "module_2771" /* 2771 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15902 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15954 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,11 +32,11 @@ export default function LinkedGameOrganizationOverflowMenu(guildId) {
     obj3.confirmText = formatToPlainStringResult;
     displayNoun = asyncGeneratorStep(async () => {
       const gameOrganizationId = tmp3;
-      await closure_0(15901).unlinkGameOrganization({ gameOrganizationId, applicationId });
+      await closure_0(15953).unlinkGameOrganization({ gameOrganizationId, applicationId });
       if (1 === tmp7) {
         c3 = 0;
         closure_128_0 = applicationId;
-        _undefined(21161)({ error: closure_128_0 });
+        _undefined(21183)({ error: closure_128_0 });
         c5 = 3;
       } else if (arg0 === 1) {
         c5 = 3;

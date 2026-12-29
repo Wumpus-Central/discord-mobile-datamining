@@ -1,8 +1,8 @@
-// === Module 11387: GuildAntiRaidPermissionsUtils ===
+// === Module 11386: GuildAntiRaidPermissionsUtils ===
 
-// Module 11387 (GuildAntiRaidPermissionsUtils)
+// Module 11386 (GuildAntiRaidPermissionsUtils)
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11365 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11364 */;
 
 const require = globalThis.__r;
 

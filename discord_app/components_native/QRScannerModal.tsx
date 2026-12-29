@@ -1,20 +1,20 @@
-// === Module 15705: QRScannerModal ===
+// === Module 15757: QRScannerModal ===
 
-// Module 15705 (QRScannerModal)
+// Module 15757 (QRScannerModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import QRLoginUtils from "QRLoginUtils" /* 6180 */;
-import _modDef7624 from "module_7624" /* 7624 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import QRLoginUtils from "QRLoginUtils" /* 6181 */;
+import _modDef7625 from "module_7625" /* 7625 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13049 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 13082 */;
-import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15706 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 13154 */;
+import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15758 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -86,7 +86,7 @@ export default function QRScannerModal(showHelp) {
             ModalActionCreatorsDefault.pop();
             const tmp21Result = ModalActionCreatorsDefault;
             obj2 = { remoteAuthFingerprint: result };
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15696, dependencyMap.paths), obj2);
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15748, dependencyMap.paths), obj2);
             const tmp21Result4 = ModalActionCreatorsDefault;
           } else {
             let match;
@@ -119,8 +119,8 @@ export default function QRScannerModal(showHelp) {
         actions_AlertActionCreatorsDefault.show(obj4);
         tmp9 = importDefault;
       }
-      tmp9(5973).pop();
-      const tmp9Result = tmp9(5973);
+      tmp9(5974).pop();
+      const tmp9Result = tmp9(5974);
     };
     tmp10Result = closure_8(DCDQRScanner, obj3);
     tmp14 = closure_8;
@@ -130,7 +130,7 @@ export default function QRScannerModal(showHelp) {
   const tmp7 = useSafeAreaInsetsDefault();
   let intl = onScanSuccess(1114).intl;
   obj4.accessibilityLabel = intl.string(onScanSuccess(1114).t.cpT0Cq);
-  obj4.source = _modDef7624;
+  obj4.source = _modDef7625;
   const items2 = [tmp12.closeButton, { marginTop: top }];
   obj4.style = items2;
   obj4.onPress = ModalActionCreatorsDefault.pop;

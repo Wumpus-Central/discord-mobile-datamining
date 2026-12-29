@@ -1,10 +1,10 @@
-// === Module 19032: ChatControllersSpotIllustration ===
+// === Module 19055: ChatControllersSpotIllustration ===
 
-// Module 19032 (ChatControllersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef19033 from "module_19033" /* 19033 */;
-import _modDef19034 from "module_19034" /* 19034 */;
-import _modDef19035 from "module_19035" /* 19035 */;
+// Module 19055 (ChatControllersSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7123 */;
+import _modDef19056 from "module_19056" /* 19056 */;
+import _modDef19057 from "module_19057" /* 19057 */;
+import _modDef19058 from "module_19058" /* 19058 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class ChatControllersSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19033 }, 3: null };
-let obj2 = { uri: _modDef19033 };
-obj[2] = { uri: _modDef19034 };
-const obj3 = { uri: _modDef19034 };
-obj[3] = { uri: _modDef19035 };
+let obj = { 1: null, 2: { uri: _modDef19056 }, 3: null };
+let obj2 = { uri: _modDef19056 };
+obj[2] = { uri: _modDef19057 };
+const obj3 = { uri: _modDef19057 };
+obj[3] = { uri: _modDef19058 };
 ChatControllersSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChatControllersSpotIllustration.native.tsx");

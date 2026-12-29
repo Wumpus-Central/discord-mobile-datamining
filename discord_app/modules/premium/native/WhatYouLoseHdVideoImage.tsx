@@ -1,8 +1,8 @@
 // === Module 10287: WhatYouLoseHdVideoImage ===
 
 // Module 10287 (WhatYouLoseHdVideoImage)
-import FastImageDefault from "FastImage" /* 6121 */;
-import assetHelpers from "assetHelpers" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef10288 from "module_10288" /* 10288 */;
 import _modDef10289 from "module_10289" /* 10289 */;
 import noop from "module_19" /* 19 */;

@@ -1,7 +1,7 @@
-// === Module 16610: NitroWheel ===
+// === Module 16661: NitroWheel ===
 
-// Module 16610 (NitroWheel)
-import FastImageDefault from "FastImage" /* 6121 */;
+// Module 16661 (NitroWheel)
+import FastImageDefault from "FastImage" /* 6122 */;
 import _modDef10327 from "module_10327" /* 10327 */;
 import noop from "module_19" /* 19 */;
 

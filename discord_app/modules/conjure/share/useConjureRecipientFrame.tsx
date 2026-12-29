@@ -1,6 +1,6 @@
-// === Module 12845: useConjureRecipientFrame ===
+// === Module 12922: useConjureRecipientFrame ===
 
-// Module 12845 (useConjureRecipientFrame)
+// Module 12922 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

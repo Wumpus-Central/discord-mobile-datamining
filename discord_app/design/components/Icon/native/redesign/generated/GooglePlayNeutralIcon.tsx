@@ -2,7 +2,7 @@
 
 // Module 9659 (GooglePlayNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9660 from "module_9660" /* 9660 */;
 import noop from "module_19" /* 19 */;
 

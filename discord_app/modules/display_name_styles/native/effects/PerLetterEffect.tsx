@@ -57,6 +57,6 @@ export default function PerLetterEffect(name) {
   const items2 = [textStyle, { lineHeight: "isArray" }];
   obj2.style = items2;
   obj2.children = memo;
-  obj.children = jsx(name(5925).Text, {});
+  obj.children = jsx(name(5926).Text, {});
   return <closure_4 style={null}>{null}</closure_4>;
 };

@@ -2,7 +2,7 @@
 
 // Module 9408 (sanitizeChannelName)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6050 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6051 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
 import size from "module_2" /* 2 */;
 

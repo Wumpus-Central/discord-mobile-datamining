@@ -1,14 +1,14 @@
-// === Module 16216: UserProfileSpeedBumpActionSheet ===
+// === Module 16266: UserProfileSpeedBumpActionSheet ===
 
-// Module 16216 (UserProfileSpeedBumpActionSheet)
+// Module 16266 (UserProfileSpeedBumpActionSheet)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import TableRow from "TableRow" /* 7022 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import TableRow from "TableRow" /* 7023 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
-import _modDef12196 from "module_12196" /* 12196 */;
+import _modDef12274 from "module_12274" /* 12274 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -18,11 +18,11 @@ import UserStore from "UserStore" /* 1392 */;
 require = fn;
 function InformationTable(speedBumpType) {
   items = undefined;
-  let obj = { icon: _modDef12196, text: null };
+  let obj = { icon: _modDef12274, text: null };
   const intl = items(1114).intl;
   obj.text = intl.string(items(1114).t.kcuWva);
   items = [obj, ];
-  const obj2 = { icon: _modDef12196, text: null };
+  const obj2 = { icon: _modDef12274, text: null };
   if ("block" === speedBumpType.speedBumpType) {
     const intl3 = tmp2(1114).intl;
     let stringResult = intl3.string(tmp2(1114).t.QxrDY1);
@@ -32,7 +32,7 @@ function InformationTable(speedBumpType) {
   }
   obj2.text = stringResult;
   items[1] = obj2;
-  return closure_12(items(7113).TableRowGroup, {
+  return closure_12(items(7114).TableRowGroup, {
     hasIcons: true,
     children: items.map((icon, index) => {
       const obj = { start: 0 === index, end: items.length === index, icon: application_id(native.Icon, { size: native.Icon.Sizes.MEDIUM, source: icon.icon }), label: icon.text };

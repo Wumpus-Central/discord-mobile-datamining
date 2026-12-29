@@ -1,10 +1,10 @@
-// === Module 17911: HexagonCampaignThemeLegal ===
+// === Module 17925: HexagonCampaignThemeLegal ===
 
-// Module 17911 (HexagonCampaignThemeLegal)
+// Module 17925 (HexagonCampaignThemeLegal)
 import nativeDefault from "native" /* 575 */;
 import _modDef4883 from "module_4883" /* 4883 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 17166 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 17214 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -56,12 +56,12 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
       return timestampProducer(Text_Text.Text, obj, arg1);
     }
   });
-  const tmp3Result = closure_6(animatedStyles(5925).Text, obj);
+  const tmp3Result = closure_6(animatedStyles(5926).Text, obj);
   let tmp8 = tmp3Result;
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: null };
     const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    const items1 = [closure_6(tmp4(17912).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    const items1 = [closure_6(tmp4(17926).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
     obj3.children = items1;
     tmp8 = closure_7(View, obj3);
   }

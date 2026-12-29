@@ -3,12 +3,12 @@
 // Module 9223 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import LinkIcon from "LinkIcon" /* 6130 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import LinkIcon from "LinkIcon" /* 6131 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9220 */;
 import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9221 */;
@@ -20,7 +20,7 @@ import noop from "module_19" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8615 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 9208 */;
 
 const require = globalThis.__r;
@@ -230,7 +230,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5847).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9247), {
+                    closure_1_0(5848).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9247), {
                       onConfirm() {
                         return closure_0(true);
                       },

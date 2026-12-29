@@ -1,13 +1,13 @@
-// === Module 18779: useHomeDrawerPeekHint ===
+// === Module 18793: useHomeDrawerPeekHint ===
 
-// Module 18779 (useHomeDrawerPeekHint)
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18777 */;
+// Module 18793 (useHomeDrawerPeekHint)
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18791 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18771 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18785 */;
 
 const require = globalThis.__r;
 
@@ -96,13 +96,13 @@ export function useHomeDrawerPeekHint(enablePeekHint, sharedValue8) {
       closure_11.current = setTimeout(() => {
         ref3.current = null;
         ref4.current = false;
-        const result = _undefined.set(c0(5936).withSpring(0, c0(18777).HOME_DRAWER_FLING_PHYSICS));
+        const result = _undefined.set(c0(5937).withSpring(0, c0(18791).HOME_DRAWER_FLING_PHYSICS));
         const current = ref.current;
         if (current != null) {
           current(first1.AUTO_DISMISS);
         }
         closure_1_8(false);
-        const obj = c0(5936);
+        const obj = c0(5937);
       }, 2500);
       const obj2 = { duration: 1500, easing };
     }, items1);

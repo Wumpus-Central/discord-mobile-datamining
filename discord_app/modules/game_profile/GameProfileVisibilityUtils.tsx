@@ -1,7 +1,7 @@
 // === Module 9785: GameProfileVisibilityUtils ===
 
 // Module 9785 (GameProfileVisibilityUtils)
-import useGameProfileObscured from "useGameProfileObscured" /* 7001 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 7002 */;
 import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 9602 */;
 import size from "module_2" /* 2 */;
 

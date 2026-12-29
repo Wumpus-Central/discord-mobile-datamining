@@ -5,7 +5,7 @@ import initialize from "initialize" /* 504 */;
 import Server from "Server" /* 2126 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6218 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6219 */;
 import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8802 */;
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8803 */;
 import useDiscountOfferDefault from "useDiscountOffer" /* 8808 */;
@@ -176,11 +176,11 @@ export function useFetchChurnUserDiscountOffer(arg0) {
     const obj3 = { churnUserDiscountOffer: tmp13, isFetchingChurnDiscountOffer: tmp10 };
     return obj3;
   } else {
-    let tmp14 = tmp10;
+    let tmp15 = tmp10;
     if (!tmp10) {
-      tmp14 = tmp8;
+      tmp15 = tmp8;
     }
-    if (!tmp14) {
+    if (!tmp15) {
       tmp11(true);
       const churnDiscountOffer = UserOfferActionCreators.fetchChurnDiscountOffer();
       churnDiscountOffer.then((result) => {

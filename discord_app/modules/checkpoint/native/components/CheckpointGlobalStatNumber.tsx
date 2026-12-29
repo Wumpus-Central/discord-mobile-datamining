@@ -1,10 +1,10 @@
-// === Module 13377: CheckpointGlobalStatNumber ===
+// === Module 13449: CheckpointGlobalStatNumber ===
 
-// Module 13377 (CheckpointGlobalStatNumber)
+// Module 13449 (CheckpointGlobalStatNumber)
 import nativeDefault from "native" /* 575 */;
-import CheckpointStatNumber from "CheckpointStatNumber" /* 13349 */;
-import CheckpointGlobeAnimationDefault from "CheckpointGlobeAnimation" /* 13351 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13378 */;
+import CheckpointStatNumber from "CheckpointStatNumber" /* 13421 */;
+import CheckpointGlobeAnimationDefault from "CheckpointGlobeAnimation" /* 13423 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13450 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

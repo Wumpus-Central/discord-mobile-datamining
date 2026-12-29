@@ -2,7 +2,7 @@
 
 // Module 9618 (SteamNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9619 from "module_9619" /* 9619 */;
 import noop from "module_19" /* 19 */;
 

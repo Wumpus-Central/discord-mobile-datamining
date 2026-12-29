@@ -1,11 +1,11 @@
-// === Module 19760: ConjureNativeCollapsibleSection ===
+// === Module 19798: ConjureNativeCollapsibleSection ===
 
-// Module 19760 (ConjureNativeCollapsibleSection)
+// Module 19798 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ const jsxProd = fn(21);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_8 = nativeDefault.space.PX_8;
 let obj = {};
-const merged = Object.assign(fn(5942).SUBTLE_SPRING);
+const merged = Object.assign(fn(5943).SUBTLE_SPRING);
 obj.overshootClamping = true;
 const createStyles = fn(5398);
 let obj3 = { root: { gap: PX_8 }, header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 }, headerTrailing: null, headerToggle: null, headerToggleExpanded: null };
@@ -216,14 +216,14 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (!flag3) {
     first1 = tmp5[0];
   }
-  const items6 = [ref2(obj10(5925).Text, { variant: "body-sm/medium", color: "text-subtle", children: title }), ];
+  const items6 = [ref2(obj10(5926).Text, { variant: "body-sm/medium", color: "text-subtle", children: title }), ];
   const obj2 = { style: obj.headerTrailing, children: null };
   const items7 = [meta, ];
   let tmp29Result = null;
   if (flag2) {
     const obj4 = { style: animatedStyle1, children: null };
     const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    obj4.children = tmp29(obj10(7888).ChevronSmallRightIcon, obj6);
+    obj4.children = tmp29(obj10(7889).ChevronSmallRightIcon, obj6);
     tmp29Result = tmp29(_modDef1662.View, obj4);
   }
   const obj7 = { children: null };

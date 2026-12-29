@@ -1,10 +1,10 @@
-// === Module 16554: utils/KeyboardUtils ===
+// === Module 16605: utils/KeyboardUtils ===
 
-// Module 16554 (utils/KeyboardUtils)
+// Module 16605 (utils/KeyboardUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
-import keyCodeDefault from "keyCode" /* 16555 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16556 */;
+import keyCodeDefault from "keyCode" /* 16606 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16607 */;
 import _slicedToArray from "module_32" /* 32 */;
 import apply_mod from "apply" /* 12 */;
 
@@ -484,7 +484,7 @@ export function toCombo(shortcut) {
     }
     const str2 = shortcut.replace(/numpad plus/i, "");
     const str4 = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus");
-    const parts = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus").replace(/mod/i, KEYBOARD_KEY(16557).modKey).split("+");
+    const parts = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus").replace(/mod/i, KEYBOARD_KEY(16608).modKey).split("+");
     const mapped = parts.map((item) => item.trim().replace("plus", "+"));
     return mapped.reduce((arr, item) => {
       const tmp3 = keyToCode((function toUglyKey(item) {

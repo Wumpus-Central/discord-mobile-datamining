@@ -1,13 +1,13 @@
-// === Module 16373: AvailableWidgetFooter ===
+// === Module 16424: AvailableWidgetFooter ===
 
-// Module 16373 (AvailableWidgetFooter)
+// Module 16424 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import transitionToGuild from "transitionToGuild" /* 9207 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
 import noop from "module_19" /* 19 */;
@@ -69,8 +69,8 @@ function CreatorLine(creator) {
     nick = member.nick;
   }
   if (nick == null) {
-    nick = tmp(5598).getName(creator);
-    const tmpResult4 = tmp(5598);
+    nick = tmp(5599).getName(creator);
+    const tmpResult4 = tmp(5599);
   }
   obj2.children = intl.format(guildId(4499)["9Gdk53"], {
     name: nick,
@@ -85,10 +85,10 @@ function CreatorLine(creator) {
       return metroImportDefault(Text_Text.Text, obj, id);
     }
   });
-  return closure_7(creator(5925).Text, obj2);
+  return closure_7(creator(5926).Text, obj2);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7887).CARD_PADDING;
+const CARD_PADDING = fn(7888).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let createStyles = fn(5398);
@@ -178,7 +178,7 @@ export function ServerWidgetAttribution(guild) {
         }
     };
     obj5.children = intl.formatToPlainString(id(4499).CbSGXO, obj6);
-    items3[1] = closure_7(tmp3(5925).Text, obj5);
+    items3[1] = closure_7(tmp3(5926).Text, obj5);
     obj3.children = items3;
     items2[1] = closure_8(View, obj3);
     obj2.children = items2;
@@ -195,8 +195,8 @@ export function ServerWidgetAttribution(guild) {
       guildMemberAvatarSource = creator.getAvatarSource(guild.id, false, 64);
     }
     const obj7 = { source: guildMemberAvatarSource, style: tmp.avatar, accessible: false, importantForAccessibility: "no-hide-descendants" };
-    closure_7(id(6121), obj7);
-    const tmp11 = id(6121);
+    closure_7(id(6122), obj7);
+    const tmp11 = id(6122);
   }
   let obj = guild(504);
 }

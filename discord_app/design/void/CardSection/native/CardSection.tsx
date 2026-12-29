@@ -4,7 +4,7 @@
 import nativeDefault from "native" /* 575 */;
 import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8440 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);

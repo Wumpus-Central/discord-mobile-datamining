@@ -1,13 +1,13 @@
-// === Module 6157: BillingSharedActionCreators ===
+// === Module 6158: BillingSharedActionCreators ===
 
-// Module 6157 (BillingSharedActionCreators)
+// Module 6158 (BillingSharedActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import BillingUtils from "BillingUtils" /* 5214 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
-import ClientBillingError2 from "ClientBillingError" /* 6158 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
+import ClientBillingError2 from "ClientBillingError" /* 6159 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PaymentSourceRecord from "PaymentSourceRecord" /* 2186 */;
 
@@ -137,7 +137,7 @@ let closure_10 = async function _createPaymentSource(arg0) {
           closure_133_7 = undefined;
           c9 = 1;
           c10 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

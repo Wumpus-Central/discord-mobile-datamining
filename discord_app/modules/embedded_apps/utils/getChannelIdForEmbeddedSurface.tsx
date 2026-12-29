@@ -1,6 +1,6 @@
-// === Module 5587: getChannelIdForEmbeddedSurface ===
+// === Module 5588: getChannelIdForEmbeddedSurface ===
 
-// Module 5587 (getChannelIdForEmbeddedSurface)
+// Module 5588 (getChannelIdForEmbeddedSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 

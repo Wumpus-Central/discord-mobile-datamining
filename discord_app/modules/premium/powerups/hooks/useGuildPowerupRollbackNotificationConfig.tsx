@@ -1,10 +1,10 @@
-// === Module 13946: useGuildPowerupRollbackNotificationConfig ===
+// === Module 14014: useGuildPowerupRollbackNotificationConfig ===
 
-// Module 13946 (useGuildPowerupRollbackNotificationConfig)
+// Module 14014 (useGuildPowerupRollbackNotificationConfig)
 import util from "util" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13947 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 14015 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
 
 const require = globalThis.__r;

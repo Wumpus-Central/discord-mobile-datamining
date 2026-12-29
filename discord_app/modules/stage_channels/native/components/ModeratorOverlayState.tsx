@@ -1,6 +1,6 @@
-// === Module 14796: ModeratorOverlayState ===
+// === Module 14855: ModeratorOverlayState ===
 
-// Module 14796 (ModeratorOverlayState)
+// Module 14855 (ModeratorOverlayState)
 import _mod5314 from "module_5314" /* 5314 */;
 import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;

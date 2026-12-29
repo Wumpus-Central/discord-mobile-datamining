@@ -1,7 +1,7 @@
-// === Module 13982: useCanGuildPowerupBeToggled ===
+// === Module 14050: useCanGuildPowerupBeToggled ===
 
-// Module 13982 (useCanGuildPowerupBeToggled)
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13963 */;
+// Module 14050 (useCanGuildPowerupBeToggled)
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14031 */;
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
 

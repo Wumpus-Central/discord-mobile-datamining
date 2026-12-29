@@ -1,11 +1,11 @@
-// === Module 16934: conjureLivePreview ===
+// === Module 16982: conjureLivePreview ===
 
-// Module 16934 (conjureLivePreview)
+// Module 16982 (conjureLivePreview)
 import Constants2 from "Constants" /* 1071 */;
 import conjureLiveRelaunch from "conjureLiveRelaunch" /* 11059 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16867 */;
-import Constants from "Constants" /* 6083 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16874 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 12159 */;
+import Constants from "Constants" /* 6084 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16922 */;
 import size from "module_2" /* 2 */;
 
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);

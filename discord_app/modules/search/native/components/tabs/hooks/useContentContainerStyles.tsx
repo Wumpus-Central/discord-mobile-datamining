@@ -1,6 +1,6 @@
-// === Module 20028: useContentContainerStyles ===
+// === Module 20053: useContentContainerStyles ===
 
-// Module 20028 (useContentContainerStyles)
+// Module 20053 (useContentContainerStyles)
 import SearchConstants from "SearchConstants" /* 9308 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

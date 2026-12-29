@@ -1,11 +1,11 @@
-// === Module 16300: useStreamRequestActivities ===
+// === Module 16350: useStreamRequestActivities ===
 
-// Module 16300 (useStreamRequestActivities)
+// Module 16350 (useStreamRequestActivities)
 import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9574 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
 
 const require = globalThis.__r;
 

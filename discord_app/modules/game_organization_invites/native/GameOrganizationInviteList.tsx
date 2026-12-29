@@ -1,8 +1,8 @@
-// === Module 15907: GameOrganizationInviteList ===
+// === Module 15959: GameOrganizationInviteList ===
 
-// Module 15907 (GameOrganizationInviteList)
+// Module 15959 (GameOrganizationInviteList)
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationInviteRowDefault from "GameOrganizationInviteRow" /* 15908 */;
+import GameOrganizationInviteRowDefault from "GameOrganizationInviteRow" /* 15960 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

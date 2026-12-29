@@ -1,22 +1,22 @@
-// === Module 11606: EmojiActionCreators ===
+// === Module 11605: EmojiActionCreators ===
 
-// Module 11606 (EmojiActionCreators)
+// Module 11605 (EmojiActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import wrappers from "wrappers" /* 1229 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6288 */;
-import InlineUploaderDefault from "InlineUploader" /* 6779 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6289 */;
+import InlineUploaderDefault from "InlineUploader" /* 6780 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5345 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import EmojiPackStore from "EmojiPackStore" /* 5349 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 
 const require = globalThis.__r;
 
@@ -55,7 +55,7 @@ let closure_13 = async function _updateEmoji(arg0) {
           ({ guildId: closure_129_0, emojiId: closure_129_1, name: closure_129_2, roles: closure_129_3 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

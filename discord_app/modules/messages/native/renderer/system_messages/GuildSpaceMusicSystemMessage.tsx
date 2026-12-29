@@ -3,7 +3,7 @@
 // Module 8844 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8637 */;
 import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8638 */;
@@ -12,7 +12,7 @@ import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
 import _modDef8845 from "module_8845" /* 8845 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6250 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6251 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 11599: MessageEmojiActionSheet ===
+// === Module 11598: MessageEmojiActionSheet ===
 
-// Module 11599 (MessageEmojiActionSheet)
+// Module 11598 (MessageEmojiActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import StandardEmojiContentDefault from "StandardEmojiContent" /* 11600 */;
-import CustomEmojiContentDefault from "CustomEmojiContent" /* 11608 */;
+import StandardEmojiContentDefault from "StandardEmojiContent" /* 11599 */;
+import CustomEmojiContentDefault from "CustomEmojiContent" /* 11607 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -50,7 +50,7 @@ function MessageCustomEmojiActionSheet(emojiNode) {
     const obj5 = { emojiNode, sourceType: tmp5, expressionSourceApplication: tmp7, expressionSourceGuild: tmp6, customEmojiFromJoinedGuild: tmp9, hasJoinedEmojiSourceGuild: tmp8, nonce: v4Result };
     obj4.children = jsx(CustomEmojiContentDefault, { emojiNode, sourceType: tmp5, expressionSourceApplication: tmp7, expressionSourceGuild: tmp6, customEmojiFromJoinedGuild: tmp9, hasJoinedEmojiSourceGuild: tmp8, nonce: v4Result });
     obj3.children = <View style={tmp.contentWrapper}>{null}</View>;
-    return jsx(tmp2(7818).BottomSheet, {
+    return jsx(tmp2(7819).BottomSheet, {
       startExpanded: true,
       onDismiss() {
           AnalyticsUtilsDefault.track(AnalyticEvents.CLOSE_POPOUT, { nonce });

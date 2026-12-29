@@ -3,7 +3,7 @@
 // Module 8799 (useIsEligibleSenderForReferralProgram)
 import initialize from "initialize" /* 504 */;
 import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8800 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 
 require = fn;
 const size = fn(2);

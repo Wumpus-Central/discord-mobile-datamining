@@ -1,6 +1,6 @@
-// === Module 12639: useCanInviteToLinkedGameOrganization ===
+// === Module 12715: useCanInviteToLinkedGameOrganization ===
 
-// Module 12639 (useCanInviteToLinkedGameOrganization)
+// Module 12715 (useCanInviteToLinkedGameOrganization)
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

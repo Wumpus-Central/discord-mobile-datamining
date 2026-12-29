@@ -4,8 +4,8 @@
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8592 */;
 import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8614 */;
 import GuildTagConstants from "GuildTagConstants" /* 8619 */;
@@ -17,7 +17,7 @@ import transformMessageComponentsDefault from "transformMessageComponents" /* 88
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8597 */;
 import InteractionStore from "InteractionStore" /* 8611 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
@@ -1157,7 +1157,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result76 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: 2365, hasBailedAst: 2366 };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "field_hockey", hasBailedAst: "lacrosse" };
     const tmp14Result70 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

@@ -1,11 +1,11 @@
-// === Module 16307: UserProfileActivityVoiceChannelUsers ===
+// === Module 16357: UserProfileActivityVoiceChannelUsers ===
 
-// Module 16307 (UserProfileActivityVoiceChannelUsers)
+// Module 16357 (UserProfileActivityVoiceChannelUsers)
 import util from "util" /* 1114 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 14058 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 14126 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 
 const UserProfileStackedActionSheetDefault = UserProfileStackedActionSheet;
 
@@ -25,7 +25,7 @@ function UserRow(user) {
   obj3.icon = jsx(user(1189).Avatar, { user, avatarDecoration, size: user(1189).AvatarSizes.REFRESH_MEDIUM_32, guildId: channel.guild_id, status, isMobileOnline, isVROnline, autoStatusCutout: true });
   obj3.start = start;
   obj3.end = end;
-  return jsx(user(7022).TableRow, { onPress, label: null, icon: null, start: null, end: null });
+  return jsx(user(7023).TableRow, { onPress, label: null, icon: null, start: null, end: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -1,16 +1,16 @@
-// === Module 19557: conjureProjectActions ===
+// === Module 19587: conjureProjectActions ===
 
-// Module 19557 (conjureProjectActions)
+// Module 19587 (conjureProjectActions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CopyIcon from "CopyIcon" /* 6134 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CopyIcon from "CopyIcon" /* 6135 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 11160 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19560 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19590 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 
@@ -177,7 +177,7 @@ export function deleteConjureProject(project, removeTarget) {
     obj3.onConfirm = function onConfirm() {
       const result = ConjureActionCreators.deleteProjectInBackground(project.id, () => {
         const intl = project(1114).intl;
-        return project(6115).presentError(intl.string(closure_1_1(4499)["0XDHob"]));
+        return project(6116).presentError(intl.string(closure_1_1(4499)["0XDHob"]));
       });
     };
     require("AlertModal").showConfirmModal(obj3);

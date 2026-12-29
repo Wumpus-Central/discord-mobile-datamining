@@ -1,17 +1,17 @@
-// === Module 6383: CheckpointCharacterTraits ===
+// === Module 6384: CheckpointCharacterTraits ===
 
-// Module 6383 (CheckpointCharacterTraits)
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6339 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6382 */;
-import CheckpointTrait from "CheckpointTrait" /* 6384 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6385 */;
-import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6386 */;
-import CheckpointCharacterShoes from "CheckpointCharacterShoes" /* 6417 */;
-import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6446 */;
-import CheckpointCharacterFace from "CheckpointCharacterFace" /* 6587 */;
-import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6618 */;
-import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6647 */;
-import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6676 */;
+// Module 6384 (CheckpointCharacterTraits)
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6383 */;
+import CheckpointTrait from "CheckpointTrait" /* 6385 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6386 */;
+import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6387 */;
+import CheckpointCharacterShoes from "CheckpointCharacterShoes" /* 6418 */;
+import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6447 */;
+import CheckpointCharacterFace from "CheckpointCharacterFace" /* 6588 */;
+import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6619 */;
+import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6648 */;
+import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6677 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ function getVisibleTraitRarities(item, stats) {
         prop = null;
       }
       tmp = prop;
-    } else if (tmp3(6384).CheckpointTrait.OUTFIT === item) {
+    } else if (tmp3(6385).CheckpointTrait.OUTFIT === item) {
       const messages = stats.messages;
       let prop1;
       if (messages != null) {
@@ -39,7 +39,7 @@ function getVisibleTraitRarities(item, stats) {
         prop1 = null;
       }
       tmp = prop1;
-    } else if (tmp3(6384).CheckpointTrait.HAT === item) {
+    } else if (tmp3(6385).CheckpointTrait.HAT === item) {
       const guilds = stats.guilds;
       let prop2;
       if (guilds != null) {
@@ -52,7 +52,7 @@ function getVisibleTraitRarities(item, stats) {
         prop2 = null;
       }
       tmp = prop2;
-    } else if (tmp3(6384).CheckpointTrait.SHOES === item) {
+    } else if (tmp3(6385).CheckpointTrait.SHOES === item) {
       const emojis = stats.emojis;
       let prop3;
       if (emojis != null) {
@@ -62,7 +62,7 @@ function getVisibleTraitRarities(item, stats) {
         prop3 = null;
       }
       tmp = prop3;
-    } else if (tmp3(6384).CheckpointTrait.WEARABLE === item) {
+    } else if (tmp3(6385).CheckpointTrait.WEARABLE === item) {
       const games2 = stats.games;
       let prop4;
       if (games2 != null) {
@@ -72,7 +72,7 @@ function getVisibleTraitRarities(item, stats) {
         prop4 = null;
       }
       tmp = prop4;
-    } else if (tmp3(6384).CheckpointTrait.AURA === item) {
+    } else if (tmp3(6385).CheckpointTrait.AURA === item) {
       const games = stats.games;
       let prop5;
       if (games != null) {
@@ -82,7 +82,7 @@ function getVisibleTraitRarities(item, stats) {
         prop5 = null;
       }
       tmp = prop5;
-    } else if (tmp3(6384).CheckpointTrait.BASE === item) {
+    } else if (tmp3(6385).CheckpointTrait.BASE === item) {
       tmp = null;
     }
   }
@@ -106,10 +106,10 @@ function getVisibleTraitRarities(item, stats) {
   }));
 }
 let closure_129_0 = new Set(Object.values(CheckpointTraitRarity.CheckpointTraitRarity));
-let f93598 = (arg0) => require.has(arg0);
+let f93753 = (arg0) => require.has(arg0);
 const set = new Set(Object.values(CheckpointTraitRarity.CheckpointTraitRarity));
 let closure_130_0 = new Set(Object.values(CheckpointTrait.CheckpointTrait));
-f93598 = (arg0) => require.has(arg0);
+f93753 = (arg0) => require.has(arg0);
 let obj = {};
 obj[CheckpointTrait.CheckpointTrait.FACE] = CheckpointTraitConfig.CHECKPOINT_FACE_OPTION_TO_RARITY;
 obj[CheckpointTrait.CheckpointTrait.OUTFIT] = CheckpointTraitConfig.CHECKPOINT_OUTFIT_OPTION_TO_RARITY;
@@ -240,7 +240,7 @@ export function getCharacterLayerOrdering(wearable) {
   const CHECKPOINT_WEARABLE_LAYER_BACKGROUND = CheckpointTraitConfig.CHECKPOINT_WEARABLE_LAYER_BACKGROUND;
   const hasItem = CHECKPOINT_WEARABLE_LAYER_BACKGROUND.has(wearable);
   const tmp2 = CheckpointTraitConfig;
-  return hasItem ? tmp2.CHECKPOINT_LAYER_BACKGROUND_WEARABLE_ORDERING : tmp2.CHECKPOINT_LAYER_DEFAULT_ORDERING.filter(f93598);
+  return hasItem ? tmp2.CHECKPOINT_LAYER_BACKGROUND_WEARABLE_ORDERING : tmp2.CHECKPOINT_LAYER_DEFAULT_ORDERING.filter(f93753);
 }
 export const CHECKPOINT_TRAIT_TO_OPTION_ASSETS = obj2;
 export const CHECKPOINT_TRAIT_TO_OPTION_IDS = obj3;
@@ -256,7 +256,7 @@ export function getOutfitDefaultOptionId(character) {
 export function getTraitOptionRarity(item10034, item10034) {
   let tmp2;
   if (null != obj[item10034][item10034]) {
-    if (typeof f93598 === "function") {
+    if (typeof f93753 === "function") {
       if (closure_131_0.has(tmp)) {
         tmp2 = tmp;
       }
@@ -278,7 +278,7 @@ export function isTraitSelectionLocked(item, arg1, savedCharacter) {
   } else {
     let tmp4;
     if (null != obj[item][arg1]) {
-      if (typeof f93598 === "function") {
+      if (typeof f93753 === "function") {
         if (closure_131_0.has(tmp11)) {
           tmp4 = tmp11;
         }

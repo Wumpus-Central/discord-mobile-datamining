@@ -2,9 +2,9 @@
 
 // Module 10501 (showSpendingLimitReachedAlert)
 import _modDef2935 from "module_2935" /* 2935 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
-import BillingError from "BillingError" /* 6080 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
+import BillingError from "BillingError" /* 6081 */;
 import LayerActionCreators from "LayerActionCreators" /* 8569 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10502 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export function showSpendingLimitReachedAlert() {
     obj4.onConfirm = function onConfirm() {
       return openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
         const intl = activeLinkUserIds(1114).intl;
-        return activeLinkUserIds(6115).presentFailedToast(intl.formatToPlainString(_modDef2935.D1BwNC, { count: length.length }));
+        return activeLinkUserIds(6116).presentFailedToast(intl.formatToPlainString(_modDef2935.D1BwNC, { count: length.length }));
       });
     };
     const intl4 = tmp(1114).intl;

@@ -2,7 +2,7 @@
 
 // Module 9791 (NintendoSwitchNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9792 from "module_9792" /* 9792 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
-// === Module 14948: SingleVideoCall ===
+// === Module 15007: SingleVideoCall ===
 
-// Module 14948 (SingleVideoCall)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+// Module 15007 (SingleVideoCall)
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

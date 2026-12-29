@@ -1,18 +1,18 @@
-// === Module 11693: useStickerPickerListData ===
+// === Module 11692: useStickerPickerListData ===
 
-// Module 11693 (useStickerPickerListData)
+// Module 11692 (useStickerPickerListData)
 import applyDefault from "apply" /* 12 */;
-import StickersTypes from "StickersTypes" /* 6326 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11561 */;
+import StickersTypes from "StickersTypes" /* 6327 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11560 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let useStickerPickerStore = fn(11666).useStickerPickerStore;
-const StickerPickerConstants = fn(11540);
+let useStickerPickerStore = fn(11665).useStickerPickerStore;
+const StickerPickerConstants = fn(11539);
 ({ MIN_MARGIN: hasOwnProperty, ROW_HEIGHT: closure_6, STICKER_SIZE: metroImportDefault, LABEL_HEIGHT } = StickerPickerConstants);
 const StickerPickerSectionType = { STICKERS: 0, [0]: "STICKERS", NSFW: 1, [1]: "NSFW" };
 let closure_9 = LABEL_HEIGHT + 2 * fn(1230).PADDING_VERTICAL;
-let closure_10 = fn(11571).PREMIUM_UPSELL_SECTION_DIVIDER_HEIGHT + fn(11571).PREMIUM_UPSELL_SECTION_DIVIDER_MARGIN;
+let closure_10 = fn(11570).PREMIUM_UPSELL_SECTION_DIVIDER_HEIGHT + fn(11570).PREMIUM_UPSELL_SECTION_DIVIDER_MARGIN;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stickers/native/useStickerPickerListData.tsx");
 
@@ -36,14 +36,13 @@ export default function useStickerPickerListData(containerWidth) {
         flag = false;
       }
       if (true === arg2) {
-        const obj = { type: null, stickersByRow: null };
-        obj.type = obj.NSFW;
-        obj.stickersByRow = [];
-        items3.push(obj);
+        const obj2 = { type: obj.NSFW, stickersByRow: [] };
+        items3.push(obj2);
         num2.push(1);
       } else {
         const found = nitroLocked.filter((format_type) => items1.includes(format_type.format_type));
-        const chunkResult = applyDefault.chunk(found, mapped2);
+        obj = applyDefault;
+        const chunkResult = obj.chunk(found, mapped2);
         const obj3 = { type: obj.STICKERS, stickersByRow: chunkResult };
         items3.push(obj3);
         num2.push(chunkResult.length);

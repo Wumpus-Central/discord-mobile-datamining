@@ -1,15 +1,15 @@
-// === Module 19163: GuildsBarCreateJoinButton ===
+// === Module 19186: GuildsBarCreateJoinButton ===
 
-// Module 19163 (GuildsBarCreateJoinButton)
+// Module 19186 (GuildsBarCreateJoinButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12434 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19106 */;
-import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19164 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12510 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19129 */;
+import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19187 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -113,9 +113,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
   const obj3 = { style: tmp.stretch, children: null };
   const memo = noop.useMemo(() => ({
     onPress() {
-      const obj = { location: closure_1_1(7861).GUILDS_LIST, button: "add_server" };
-      closure_1_1(19121)(obj);
-      const tmp3 = closure_1_1(19121);
+      const obj = { location: closure_1_1(7862).GUILDS_LIST, button: "add_server" };
+      closure_1_1(19144)(obj);
+      const tmp3 = closure_1_1(19144);
       if (obj2.isAtGuildCapAndNonPremium()) {
         (function handleCreateJoinGuildPress() {
           const self = this;
@@ -128,9 +128,9 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
           return applyArgumentsResult;
         })();
       } else {
-        closure_1_1(15724)(closure_1_8);
+        closure_1_1(15776)(closure_1_8);
       }
-      obj2 = closure_1_0(7891);
+      obj2 = closure_1_0(7892);
     }
   }), []);
   const obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: null, expandedChildren: false, children: null };

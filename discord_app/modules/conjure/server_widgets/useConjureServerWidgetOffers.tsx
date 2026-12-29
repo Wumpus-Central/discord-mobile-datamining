@@ -1,14 +1,14 @@
-// === Module 16364: useConjureServerWidgetOffers ===
+// === Module 16415: useConjureServerWidgetOffers ===
 
-// Module 16364 (useConjureServerWidgetOffers)
+// Module 16415 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 11038 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16365 */;
-import useAddableWidgets from "useAddableWidgets" /* 16366 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16416 */;
+import useAddableWidgets from "useAddableWidgets" /* 16417 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7988 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11039 */;

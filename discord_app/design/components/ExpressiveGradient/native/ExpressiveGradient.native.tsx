@@ -3,8 +3,8 @@
 // Module 8219 (ExpressiveGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useToken from "useToken" /* 5916 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import useToken from "useToken" /* 5917 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -7,7 +7,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
-import InviteStore from "InviteStore" /* 6024 */;
+import InviteStore from "InviteStore" /* 6025 */;
 
 const require = globalThis.__r;
 

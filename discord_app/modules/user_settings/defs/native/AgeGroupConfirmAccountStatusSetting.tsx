@@ -1,9 +1,9 @@
-// === Module 17252: AgeGroupConfirmAccountStatusSetting ===
+// === Module 17300: AgeGroupConfirmAccountStatusSetting ===
 
-// Module 17252 (AgeGroupConfirmAccountStatusSetting)
+// Module 17300 (AgeGroupConfirmAccountStatusSetting)
 import SettingsConstants from "SettingsConstants" /* 8661 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17247 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17295 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

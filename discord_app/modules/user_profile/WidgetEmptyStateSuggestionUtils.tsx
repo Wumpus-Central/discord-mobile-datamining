@@ -1,7 +1,7 @@
-// === Module 16383: WidgetEmptyStateSuggestionUtils ===
+// === Module 16434: WidgetEmptyStateSuggestionUtils ===
 
-// Module 16383 (WidgetEmptyStateSuggestionUtils)
-import ApplicationWidgetConstants from "ApplicationWidgetConstants" /* 16384 */;
+// Module 16434 (WidgetEmptyStateSuggestionUtils)
+import ApplicationWidgetConstants from "ApplicationWidgetConstants" /* 16435 */;
 import size from "module_2" /* 2 */;
 
 ({ MARVEL_RIVALS_APPLICATION_ID: c2, WUTHERING_WAVES_APPLICATION_ID: c3 } = ApplicationWidgetConstants);

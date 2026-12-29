@@ -1,31 +1,31 @@
-// === Module 13809: AutocompleteWrapper ===
+// === Module 13877: AutocompleteWrapper ===
 
-// Module 13809 (AutocompleteWrapper)
+// Module 13877 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import Server from "Server" /* 2126 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6796 */;
-import TimestampUtils from "TimestampUtils" /* 6915 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7573 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6797 */;
+import TimestampUtils from "TimestampUtils" /* 6916 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7574 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import GameSearchSession from "GameSearchSession" /* 9236 */;
 import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9237 */;
 import GameSearchSurfaces from "GameSearchSurfaces" /* 9816 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11529 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 11701 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11703 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13691 */;
-import Autocomplete from "Autocomplete" /* 13810 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13821 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11528 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 11700 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11702 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13759 */;
+import Autocomplete from "Autocomplete" /* 13878 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8480 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import StickersStore from "StickersStore" /* 6324 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import StickersStore from "StickersStore" /* 6325 */;
 
 require = fn;
 function getItemKey(type, arg1) {
@@ -74,12 +74,12 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_11, WHITESPACE_RE: closure_12, AnalyticEvents: map1, UpsellTypes: closure_14 } = Constants);
-const BOOLEAN_CHOICES = fn(6895).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(11530);
+const BOOLEAN_CHOICES = fn(6896).BOOLEAN_CHOICES;
+const ApplicationCommandsConstants = fn(11529);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(6896);
+const ChannelAutocompleteConstants = fn(6897);
 ({ MENTION_SENTINEL: closure_18, CHANNEL_SENTINEL: closure_19, EMOJI_SENTINEL: closure_20, COMMAND_SENTINEL: closure_21, GAME_MENTION_INPUT_PREFIX: closure_22, TIMESTAMP_MENTION_INPUT_PREFIX: closure_23 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11702).AutocompleteTypes;
+const AutocompleteTypes = fn(11701).AutocompleteTypes;
 const EmojiInteractionPoint = fn(1395).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
@@ -87,7 +87,7 @@ let c29 = "body-sm/semibold";
 const hairlineWidth = StyleSheet.hairlineWidth;
 let c31 = 200;
 let closure_32 = { allowSpaces: true, maxQueryLength: 64 };
-let obj = { allowSpaces: true, maxQueryLength: fn(6999).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
+let obj = { allowSpaces: true, maxQueryLength: fn(7000).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
 const createStyles = fn(5398);
 let closure_34 = createStyles.createStyles((borderRadius, borderWidth, borderTopWidth, marginHorizontal, marginBottom) => {
   obj = { autocompletePositionRelative: { position: "relative" }, autocompleteWrapper: null, autocompleteContainer: null, autocomplete: null, applicationCommands: null, resultsList: null, sectionDivider: null, sectionTitle: null, stickersAutocompleteList: null, stickersAutocompleteContent: null };

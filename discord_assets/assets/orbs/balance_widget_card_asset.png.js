@@ -1,6 +1,6 @@
-// === Module 17534: ? ===
+// === Module 17582: ? ===
 
-// Module 17534
+// Module 17582
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/balance_widget_card_asset.png.js");

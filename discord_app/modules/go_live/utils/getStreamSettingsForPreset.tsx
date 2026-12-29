@@ -1,10 +1,10 @@
-// === Module 12744: getStreamSettingsForPreset ===
+// === Module 12820: getStreamSettingsForPreset ===
 
-// Module 12744 (getStreamSettingsForPreset)
+// Module 12820 (getStreamSettingsForPreset)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5747 */;
-import canStreamWithSettingsDefault from "canStreamWithSettings" /* 12745 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5697 */;
+import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5748 */;
+import canStreamWithSettingsDefault from "canStreamWithSettings" /* 12821 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5698 */;
 import size from "module_2" /* 2 */;
 
 function getApplicationStreamPresetValues() {

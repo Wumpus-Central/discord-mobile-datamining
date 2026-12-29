@@ -1,12 +1,12 @@
-// === Module 20875: SubscriptionManager ===
+// === Module 20898: SubscriptionManager ===
 
-// Module 20875 (SubscriptionManager)
+// Module 20898 (SubscriptionManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import BillingInfoStore from "BillingInfoStore" /* 2184 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import EntitlementStore from "EntitlementStore" /* 8573 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 let require = fn;
 const PremiumConstants = fn(1394);
@@ -57,7 +57,7 @@ const prototype = function SubscriptionManager() {
               if (!isSubscriptionFetching) {
                 c2 = 1;
                 currentUser = 1;
-                const obj6 = { value: tmp2(6156).fetchSubscriptions(), done: false };
+                const obj6 = { value: tmp2(6157).fetchSubscriptions(), done: false };
                 return obj6;
               }
             }
@@ -213,7 +213,7 @@ const prototype = function SubscriptionManager() {
             applyArgumentsResult = tmp4;
             dependencyMap = 1;
             c2 = 1;
-            const obj6 = { value: applyArgumentsResult(6156).fetchIpCountryCode(), done: false };
+            const obj6 = { value: applyArgumentsResult(6157).fetchIpCountryCode(), done: false };
             return obj6;
           }
         } else {
@@ -228,7 +228,7 @@ const prototype = function SubscriptionManager() {
             } else if (null != ipCountryCode.ipCountryCode) {
               dependencyMap = 2;
               c2 = 1;
-              const obj8 = { value: applyArgumentsResult(6156).fetchPaymentSources(), done: false };
+              const obj8 = { value: applyArgumentsResult(6157).fetchPaymentSources(), done: false };
               return obj8;
             }
           } else if (arg0 === 1) {

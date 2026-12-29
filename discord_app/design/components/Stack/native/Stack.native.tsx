@@ -1,6 +1,6 @@
-// === Module 5924: Stack/Stack ===
+// === Module 5925: Stack/Stack ===
 
-// Module 5924 (Stack/Stack)
+// Module 5925 (Stack/Stack)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

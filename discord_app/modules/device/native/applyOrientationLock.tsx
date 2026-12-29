@@ -1,6 +1,6 @@
-// === Module 15029: applyOrientationLock ===
+// === Module 15084: applyOrientationLock ===
 
-// Module 15029 (applyOrientationLock)
+// Module 15084 (applyOrientationLock)
 import DeviceOrientation from "DeviceOrientation" /* 9175 */;
 import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10127 */;
 import size from "module_2" /* 2 */;

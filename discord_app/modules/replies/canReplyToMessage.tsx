@@ -2,7 +2,7 @@
 
 // Module 8662 (canReplyToMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ThreadHooks from "ThreadHooks" /* 7946 */;
+import ThreadHooks from "ThreadHooks" /* 7947 */;
 import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8663 */;
 import _slicedToArray from "module_32" /* 32 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

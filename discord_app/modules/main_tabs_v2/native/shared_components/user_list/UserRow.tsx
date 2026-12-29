@@ -7,12 +7,12 @@ import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import utils_StringUtils from "utils/StringUtils" /* 2163 */;
-import UserUtils from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ChatIcon from "ChatIcon" /* 6961 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7045 */;
+import UserUtils from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ChatIcon from "ChatIcon" /* 6962 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
@@ -30,7 +30,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 const UserUtilsDefault = UserUtils;
@@ -362,11 +362,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(6115).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(6115);
+                const result = type(6116).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(6116);
               } else {
-                const result1 = type(6115).presentFriendRequestAcceptedToast();
-                obj = type(6115);
+                const result1 = type(6116).presentFriendRequestAcceptedToast();
+                obj = type(6116);
               }
             }
           });
@@ -501,11 +501,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
             if (null != closure_0) {
-              const result = type(6115).presentGameFriendRequestAcceptedToast();
-              const obj2 = type(6115);
+              const result = type(6116).presentGameFriendRequestAcceptedToast();
+              const obj2 = type(6116);
             } else {
-              const result1 = type(6115).presentFriendRequestAcceptedToast();
-              obj = type(6115);
+              const result1 = type(6116).presentFriendRequestAcceptedToast();
+              obj = type(6116);
             }
           }
       };
@@ -537,8 +537,8 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5977, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5977, dependencyMap.paths);
+      asyncRequireImpl(5978, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5978, dependencyMap.paths);
     } else {
       tmp(user);
     }

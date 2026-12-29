@@ -1,25 +1,25 @@
-// === Module 19484: OnboardingHomeResourcesSheet ===
+// === Module 19507: OnboardingHomeResourcesSheet ===
 
-// Module 19484 (OnboardingHomeResourcesSheet)
+// Module 19507 (OnboardingHomeResourcesSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13740 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19483 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13808 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19506 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_3 = fn(19482).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
+let closure_3 = fn(19505).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsx = fn(21).jsx;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/OnboardingHomeResourcesSheet.tsx");
 
 export default function OnboardingHomeResourcesSheet(guildId) {
   guildId = guildId.guildId;
-  importDefault = guildId(5916).useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
-  let obj = guildId(5916);
+  importDefault = guildId(5917).useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
+  let obj = guildId(5917);
   let obj2 = { children: null };
   const arr = useResourceChannelsDefault(guildId);
-  obj2.children = jsx(guildId(7878).ActionSheetRow.Group, {
+  obj2.children = jsx(guildId(7879).ActionSheetRow.Group, {
     hasIcons: true,
     children: useResourceChannelsDefault(guildId).map((label) => {
       const resourceChannelIconURL = height(dependencyMap[10]).getResourceChannelIconURL(label);
@@ -45,5 +45,5 @@ export default function OnboardingHomeResourcesSheet(guildId) {
       return jsx(guildId(dependencyMap[9]).ActionSheetRow, { label: label.title, icon: null, onPress: null, arrow: true }, label.channelId);
     })
   });
-  return jsx(guildId(7876).ActionSheet, { children: null });
+  return jsx(guildId(7877).ActionSheet, { children: null });
 };

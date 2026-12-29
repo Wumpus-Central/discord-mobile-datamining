@@ -1,19 +1,19 @@
-// === Module 14115: GuildWelcomeActionSheet ===
+// === Module 14183: GuildWelcomeActionSheet ===
 
-// Module 14115 (GuildWelcomeActionSheet)
+// Module 14183 (GuildWelcomeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14182 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import WelcomeScreenStore from "WelcomeScreenStore" /* 14112 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import WelcomeScreenStore from "WelcomeScreenStore" /* 14180 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 
 require = fn;
 class WelcomeChannelRow {
@@ -122,8 +122,8 @@ class WelcomeChannelRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const NO_WELCOME_SCREEN = fn(14112).NO_WELCOME_SCREEN;
-const WELCOME_SCREEN_TYPE = fn(14116).WELCOME_SCREEN_TYPE;
+const NO_WELCOME_SCREEN = fn(14180).NO_WELCOME_SCREEN;
+const WELCOME_SCREEN_TYPE = fn(14184).WELCOME_SCREEN_TYPE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Fonts, Routes: closure_14 } = Constants);
 const EMOJI_URL_BASE_SIZE = fn(1395).EMOJI_URL_BASE_SIZE;
@@ -230,8 +230,8 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: null };
       const obj4 = { contentContainerStyle: tmp.container, children: null };
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(14117).Sizes.MEDIUM, textScale: 2 };
-      const items9 = [closure_17(onHide(14117), obj5), , , , ];
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(14185).Sizes.MEDIUM, textScale: 2 };
+      const items9 = [closure_17(onHide(14185), obj5), , , , ];
       const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: null };
       const intl = tmp2(1114).intl;
       const obj7 = {
@@ -241,14 +241,14 @@ export default function GuildWelcomeActionSheet(guildId) {
             }
       };
       obj6.children = intl.format(tmp2(1114).t["0aydCN"], obj7);
-      items9[1] = closure_17(tmp2(5925).Text, obj6);
+      items9[1] = closure_17(tmp2(5926).Text, obj6);
       const obj8 = { style: tmp.guildDescription, variant: "body-sm/medium", color: "text-default", children: welcomeScreen.description };
-      items9[2] = closure_17(tmp2(5925).Text, obj8);
+      items9[2] = closure_17(tmp2(5926).Text, obj8);
       const obj9 = { style: tmp.channelsTitle, variant: "body-sm/medium", color: "text-default", children: null };
       const intl2 = tmp2(1114).intl;
-      const tmp17 = onHide(14117);
+      const tmp17 = onHide(14185);
       obj9.children = intl2.string(tmp2(1114).t["haj5+i"]).toUpperCase();
-      items9[3] = closure_17(tmp2(5925).Text, obj9);
+      items9[3] = closure_17(tmp2(5926).Text, obj9);
       let welcome_channels = welcomeScreen.welcome_channels;
       items9[4] = welcome_channels.map((welcomeChannel, index) => {
         closure_0 = index;
@@ -261,7 +261,7 @@ export default function GuildWelcomeActionSheet(guildId) {
       });
       obj4.children = items9;
       obj3.children = closure_18(hasError, obj4);
-      tmp12 = closure_17(tmp2(7876).ActionSheet, obj3);
+      tmp12 = closure_17(tmp2(7877).ActionSheet, obj3);
       const str = intl2.string(tmp2(1114).t["haj5+i"]);
     }
   }

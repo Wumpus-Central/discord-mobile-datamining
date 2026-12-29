@@ -1,19 +1,19 @@
-// === Module 20526: VoicePanelGridAlignmentSentry ===
+// === Module 20549: VoicePanelGridAlignmentSentry ===
 
-// Module 20526 (VoicePanelGridAlignmentSentry)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+// Module 20549 (VoicePanelGridAlignmentSentry)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const VoicePanelModes = fn(12119).VoicePanelModes;
-const ParticipantTypes = fn(5592).ParticipantTypes;
+const VoicePanelModes = fn(12118).VoicePanelModes;
+const ParticipantTypes = fn(5593).ParticipantTypes;
 const map = new Map();
 let c12 = false;
 let closure_13 = { code: "(function VoicePanelGridAlignmentSentryTsx1(){let[mode,workletVoicePanelModesPanel,focused]=this.__closure;return mode.get()===workletVoicePanelModesPanel&&focused.get()==null;})" };
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F150163 */ function() { ... });
+                                              obj.measureInWindow(/* F150502 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

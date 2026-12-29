@@ -1,8 +1,8 @@
-// === Module 13899: ChatWarningIcon ===
+// === Module 13967: ChatWarningIcon ===
 
-// Module 13899 (ChatWarningIcon)
+// Module 13967 (ChatWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8717 from "module_8717" /* 8717 */;
 import noop from "module_19" /* 19 */;
 

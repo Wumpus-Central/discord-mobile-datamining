@@ -1,16 +1,16 @@
 // === Module 11208: executeCommand ===
 
 // Module 11208 (executeCommand)
-import MessageQueue from "MessageQueue" /* 6730 */;
-import UploadUtils from "UploadUtils" /* 6736 */;
-import FileUtils from "FileUtils" /* 6742 */;
-import UploadLimits from "UploadLimits" /* 6771 */;
+import MessageQueue from "MessageQueue" /* 6731 */;
+import UploadUtils from "UploadUtils" /* 6737 */;
+import FileUtils from "FileUtils" /* 6743 */;
+import UploadLimits from "UploadLimits" /* 6772 */;
 import UserActionCreatorsAll from "UserActionCreators" /* 8039 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8869 */;
 import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11215 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11209 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -105,7 +105,7 @@ let closure_21 = async function _executeCommand(arg0) {
             closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp4) {
@@ -650,7 +650,7 @@ let closure_21 = async function _executeCommand(arg0) {
                           tmp4 = obj39.lastMessageId(closure_1_32) === closure_1_33;
                         }
                         if (tmp4) {
-                          const obj4 = closure_0(7777);
+                          const obj4 = closure_0(7778);
                           const obj3 = { section: constants.CHANNEL, object: constants2.APP_COMMAND, objectType: constants.ACK_SEMI_AUTOMATIC };
                           obj4.ack(closure_1_32, obj3, false, false, closure_1_33);
                         }
@@ -780,7 +780,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message.source = tmp4;
     const obj5 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: null };
     ({ messageId: obj4.messageId, onCreate: obj4.onCreate, onSuccess: obj4.onSuccess, onFailure: obj4.onFailure } = interactionLifecycleOptions);
-    const obj7 = { interactionType: onMessageSuccess(6342).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
+    const obj7 = { interactionType: onMessageSuccess(6343).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
     obj5.data = obj7;
     InteractionActionCreatorsAll.addQueued(message.nonce, obj5);
     if (null != attachments) {
@@ -831,8 +831,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     }
     closure_129_0 = message;
     closure_129_1 = onMessageSuccess;
-    const obj10 = { type: onMessageSuccess(6730).MessageDataType.COMMAND, message };
-    message(6730).enqueue(obj10, (ok) => {
+    const obj10 = { type: onMessageSuccess(6731).MessageDataType.COMMAND, message };
+    message(6731).enqueue(obj10, (ok) => {
       ({ nonce, applicationId, channelId, guildId } = closure_0);
       if (guildId == null) {
         guildId = null;
@@ -847,7 +847,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       }
       const obj = onMessageSuccess(dependencyMap[30]);
     });
-    const obj6 = message(6730);
+    const obj6 = message(6731);
   }
 }
 function displayInteractionLifecycleInChat() {
@@ -1178,9 +1178,9 @@ let closure_29 = async function _stageAttachments(arg0) {
             const intl = closure_0(1114).intl;
             const obj2 = { maxSize: null };
             const obj = closure_2(8869);
-            obj2.maxSize = closure_0(6742).sizeString(dependencyMap);
+            obj2.maxSize = closure_0(6743).sizeString(dependencyMap);
             obj.setFailed(closure_1_1, constants.ENTITY_TOO_LARGE, intl.formatToPlainString(closure_0(1114).t.fxEKdS, obj2));
-            const obj3 = closure_0(6742);
+            const obj3 = closure_0(6743);
           };
           const obj11 = UploadLimits;
           effectiveUploadLimit = obj11.getEffectiveUploadLimit(FileUtils.maxFileSize(closure_2));

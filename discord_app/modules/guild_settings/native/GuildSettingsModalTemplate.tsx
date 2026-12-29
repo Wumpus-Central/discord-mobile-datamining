@@ -1,28 +1,28 @@
-// === Module 21177: GuildSettingsModalTemplate ===
+// === Module 21199: GuildSettingsModalTemplate ===
 
-// Module 21177 (GuildSettingsModalTemplate)
+// Module 21199 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import CopyIcon2 from "CopyIcon" /* 6134 */;
-import Card from "Card" /* 7024 */;
-import Input from "Input" /* 7136 */;
-import CircleXIcon2 from "CircleXIcon" /* 7145 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import CopyIcon2 from "CopyIcon" /* 6135 */;
+import Card from "Card" /* 7025 */;
+import Input from "Input" /* 7137 */;
+import CircleXIcon2 from "CircleXIcon" /* 7146 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import native from "native" /* 9365 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12757 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21178 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12833 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21200 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const SceneLoadingIndicator = Text(7574);
+const SceneLoadingIndicator = Text(7575);
 const Form = Text(8423);
 require = fn;
 function TemplateForm(guildId) {
@@ -126,7 +126,7 @@ function TemplateForm(guildId) {
         obj2.onCloseCallback = function onCloseCallback() {
           return closure_0(false);
         };
-        guildId(5851).showConfirmModal(obj2);
+        guildId(5852).showConfirmModal(obj2);
       });
     } else {
       _Promise1 = _Promise.resolve(true);
@@ -191,7 +191,7 @@ function TemplateForm(guildId) {
                 closure_1_7(null);
                 closure_1_9(true);
                 c3 = 1;
-                const obj2 = guildTemplate(12757);
+                const obj2 = guildTemplate(12833);
                 c4 = 2;
                 c5 = 1;
                 const obj5 = { value: obj2.updateGuildTemplate(closure_0, tmp7.code, str, str2), done: false };
@@ -202,7 +202,7 @@ function TemplateForm(guildId) {
             if (1 === tmp7) {
               c3 = 0;
               closure_128_0 = closure_2;
-              const aPIError = new handleSave(6078).APIError(closure_128_0);
+              const aPIError = new handleSave(6079).APIError(closure_128_0);
               closure_1_7(aPIError);
             } else if (arg0 === 1) {
               c5 = 3;
@@ -356,7 +356,7 @@ function CopyRow(children) {
     tmp10 = importDefault;
   }
   const tmp = closure_10();
-  items = [metroImportDefault(CircleXIcon, { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE }), metroImportDefault(tmp4(5925).Text, { variant: "body-sm/normal", children: children.label })];
+  items = [metroImportDefault(CircleXIcon, { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE }), metroImportDefault(tmp4(5926).Text, { variant: "body-sm/normal", children: children.label })];
   obj.children = items;
   return React5(View, obj);
 }
@@ -467,7 +467,7 @@ let closure_14 = noop.memo(function TemplateControls(arg0) {
   };
   const tmp = _slicedToArray(noop.useState(false), 2);
   _slicedToArray = tmp[1];
-  const tmp3 = guildTemplate(21179)(guildTemplate.code);
+  const tmp3 = guildTemplate(21201)(guildTemplate.code);
   noop = tmp3;
   let obj = { spacing: guildTemplate(575).space.PX_12, children: null };
   let obj2 = { label: null, children: null };

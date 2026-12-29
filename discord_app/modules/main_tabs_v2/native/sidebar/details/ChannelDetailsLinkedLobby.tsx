@@ -1,13 +1,13 @@
-// === Module 20075: ChannelDetailsLinkedLobby ===
+// === Module 20100: ChannelDetailsLinkedLobby ===
 
-// Module 20075 (ChannelDetailsLinkedLobby)
+// Module 20100 (ChannelDetailsLinkedLobby)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;
 import noop from "module_19" /* 19 */;
 
 const util = BPDKoA(1114);
-const Text_Text = BPDKoA(5925);
+const Text_Text = BPDKoA(5926);
 require = fn;
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;

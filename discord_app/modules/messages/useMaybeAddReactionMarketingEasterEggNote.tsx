@@ -1,7 +1,7 @@
-// === Module 11604: useMaybeAddReactionMarketingEasterEggNote ===
+// === Module 11603: useMaybeAddReactionMarketingEasterEggNote ===
 
-// Module 11604 (useMaybeAddReactionMarketingEasterEggNote)
-import useMaybeAddPollsMarketingEasterEggNoteDefault from "useMaybeAddPollsMarketingEasterEggNote" /* 11605 */;
+// Module 11603 (useMaybeAddReactionMarketingEasterEggNote)
+import useMaybeAddPollsMarketingEasterEggNoteDefault from "useMaybeAddPollsMarketingEasterEggNote" /* 11604 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/useMaybeAddReactionMarketingEasterEggNote.tsx");

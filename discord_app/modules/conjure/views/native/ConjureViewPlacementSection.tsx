@@ -1,17 +1,17 @@
-// === Module 19591: ConjureViewPlacementSection ===
+// === Module 19623: ConjureViewPlacementSection ===
 
-// Module 19591 (ConjureViewPlacementSection)
+// Module 19623 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import TrashIcon from "TrashIcon" /* 6141 */;
-import TextInput from "TextInput" /* 7135 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8001 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import TrashIcon from "TrashIcon" /* 6142 */;
+import TextInput from "TextInput" /* 7136 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8002 */;
 import IconButton from "IconButton" /* 8276 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15609 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19590 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15661 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19622 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ function ViewPicker(label) {
     str = "text-feedback-critical";
   }
   const items1 = [
-    label(label(5925).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
+    label(label(5926).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
     label(label(10251).ContextMenu, {
       items: memo,
       title: label,

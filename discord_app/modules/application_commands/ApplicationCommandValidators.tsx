@@ -1,6 +1,6 @@
-// === Module 13633: ApplicationCommandValidators ===
+// === Module 13701: ApplicationCommandValidators ===
 
-// Module 13633 (ApplicationCommandValidators)
+// Module 13701 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2126 */;

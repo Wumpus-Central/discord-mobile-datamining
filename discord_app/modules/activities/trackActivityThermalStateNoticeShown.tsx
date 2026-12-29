@@ -1,10 +1,10 @@
-// === Module 20469: trackActivityThermalStateNoticeShown ===
+// === Module 20493: trackActivityThermalStateNoticeShown ===
 
-// Module 20469 (trackActivityThermalStateNoticeShown)
+// Module 20493 (trackActivityThermalStateNoticeShown)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;

@@ -6,7 +6,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ItemPurchaseType = fn(6151).ItemPurchaseType;
+const ItemPurchaseType = fn(6152).ItemPurchaseType;
 const SubscriptionPlanInfo = fn(1394).SubscriptionPlanInfo;
 const PaymentGateways = fn(1082).PaymentGateways;
 let closure_8 = new LoggerDefault("createOrReuseGiftOrder");
@@ -53,7 +53,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (_location === 1) {
@@ -104,10 +104,10 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
                 }
               }
               const obj8 = { skuId, paymentGateway: closure_129_5, recipientUserId: closure_129_1, purchaseType: constants.ONE_TIME, isGift: true, createdAfter: null, subscriptionPlanId: null, externalGatewayFacet: null, countryCode: null };
-              const obj9 = _location(6200);
+              const obj9 = _location(6201);
               const obj11 = mobileStoreFront(2178)();
               const utcResult = mobileStoreFront(2178)().utc();
-              obj8.createdAfter = mobileStoreFront(2178)().utc().subtract(_location(6200).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
+              obj8.createdAfter = mobileStoreFront(2178)().utc().subtract(_location(6201).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
               obj8.subscriptionPlanId = closure_129_0;
               obj8.externalGatewayFacet = closure_129_6;
               obj8.countryCode = closure_129_7;

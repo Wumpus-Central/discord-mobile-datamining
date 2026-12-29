@@ -1,6 +1,6 @@
-// === Module 17156: UserProfileDisplayNameStylesEditButton ===
+// === Module 17204: UserProfileDisplayNameStylesEditButton ===
 
-// Module 17156 (UserProfileDisplayNameStylesEditButton)
+// Module 17204 (UserProfileDisplayNameStylesEditButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,8 +8,8 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import _modDef8920 from "module_8920" /* 8920 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 17071 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17160 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 17119 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17208 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

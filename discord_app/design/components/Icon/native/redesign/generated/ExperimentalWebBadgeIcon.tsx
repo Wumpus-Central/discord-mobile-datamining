@@ -2,7 +2,7 @@
 
 // Module 9592 (ExperimentalWebBadgeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9593 from "module_9593" /* 9593 */;
 import _mod9594 from "module_9594" /* 9594 */;
 import noop from "module_19" /* 19 */;

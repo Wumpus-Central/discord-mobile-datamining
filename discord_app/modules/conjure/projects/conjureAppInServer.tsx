@@ -2,8 +2,8 @@
 
 // Module 8028 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7990 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;

@@ -1,8 +1,8 @@
-// === Module 13510: AppLauncherOnboardingLayer ===
+// === Module 13579: AppLauncherOnboardingLayer ===
 
-// Module 13510 (AppLauncherOnboardingLayer)
+// Module 13579 (AppLauncherOnboardingLayer)
 import nativeDefault from "native" /* 575 */;
-import AppLauncherOnboardingBannerDefault from "AppLauncherOnboardingBanner" /* 13511 */;
+import AppLauncherOnboardingBannerDefault from "AppLauncherOnboardingBanner" /* 13580 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

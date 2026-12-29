@@ -1,7 +1,7 @@
-// === Module 7960: transformUser ===
+// === Module 7961: transformUser ===
 
-// Module 7960 (transformUser)
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7961 */;
+// Module 7961 (transformUser)
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7962 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/transformUser.tsx");

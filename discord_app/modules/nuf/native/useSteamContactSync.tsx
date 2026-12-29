@@ -1,16 +1,16 @@
-// === Module 15753: useSteamContactSync ===
+// === Module 15805: useSteamContactSync ===
 
-// Module 15753 (useSteamContactSync)
+// Module 15805 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
-import BrowserManager from "BrowserManager" /* 6145 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15710 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15711 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15752 */;
+import BrowserManager from "BrowserManager" /* 6146 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15762 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15763 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15804 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 const require = globalThis.__r;
@@ -140,7 +140,7 @@ export default function useSteamContactSync(current) {
                                   }
                                 }
                                 set.delete(userId);
-                                v2(/* F150069 */ function() { ... });
+                                v2(/* F150411 */ function() { ... });
                                 c5 = 3;
                                 return { value: 0, done: true };
                               } else {
@@ -172,7 +172,7 @@ export default function useSteamContactSync(current) {
                                 const _Set = Set;
                                 set = new Set(closure_130_0.sentIds);
                                 closure_1_6(set);
-                                v2(/* F150070 */ function() { ... });
+                                v2(/* F150412 */ function() { ... });
                                 c3 = 0;
                               } else {
                                 c3 = 0;
@@ -356,7 +356,7 @@ export default function useSteamContactSync(current) {
   [first6, closure_14] = first2.useState(false);
   const ref = first2.useRef(current);
   ref.current = current;
-  let obj3 = { active: false, busy: false, linking: false, linkSucceeded: false, pendingSearchOperation: null, linkStatus: "unknown", browserOpeningOperation: null, browserConnectionPending: false, browserConnectionChecking: false, browserConnectionScheduled: false, browserConnectionDeadline: 0, browserConnectionIds: null, browserConnectionState: null, browserConnectionBackoff: null, appState: null, linkGeneration: 0, linkTimer: null, returnTimer: null, operation: 0, userId: null, controller: null, unregisterLinks: null, sentFriendRequest: false, sentIds: null, resultSteamAccountId: "formatToPlainString", needsLinkSettingsSave: null, settingsState: false, routerOwnsSettings: false, exitSaveQueued: null, backoff: "Dummy implementation" };
+  let obj3 = { active: false, busy: false, linking: false, linkSucceeded: false, pendingSearchOperation: null, linkStatus: "unknown", browserOpeningOperation: null, browserConnectionPending: false, browserConnectionChecking: false, browserConnectionScheduled: false, browserConnectionDeadline: 0, browserConnectionIds: null, browserConnectionState: null, browserConnectionBackoff: null, appState: null, linkGeneration: 0, linkTimer: null, returnTimer: null, operation: 0, userId: null, controller: null, unregisterLinks: null, sentFriendRequest: false, sentIds: null, resultSteamAccountId: "formatToPlainString", needsLinkSettingsSave: null, settingsState: false, routerOwnsSettings: false, exitSaveQueued: null, backoff: 0 };
   let obj2 = require("initialize");
   obj3.browserConnectionIds = new Set();
   const set3 = new Set();
@@ -1117,7 +1117,7 @@ export default function useSteamContactSync(current) {
               callback9();
             }
           }
-          obj = closure_0(6145);
+          obj = closure_0(6146);
         }
         callback1();
       }
@@ -1198,7 +1198,7 @@ export default function useSteamContactSync(current) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {
@@ -1324,8 +1324,8 @@ export default function useSteamContactSync(current) {
           }
           let isInAppBrowserOpen = "active" !== current.appState;
           if (!isInAppBrowserOpen) {
-            isInAppBrowserOpen = closure_0(6145).getIsInAppBrowserOpen();
-            let obj = closure_0(6145);
+            isInAppBrowserOpen = closure_0(6146).getIsInAppBrowserOpen();
+            let obj = closure_0(6146);
           }
           if (!isInAppBrowserOpen) {
             isInAppBrowserOpen = null != current.browserOpeningOperation;
@@ -1442,7 +1442,7 @@ export default function useSteamContactSync(current) {
                                                           if (null != userId) {
                                                             tmp4.linkStatus = "linked";
                                                             tmp4.needsLinkSettingsSave = true;
-                                                            const result = tmp4(15710).setSteamContactSyncConnectionLinked(userId, true);
+                                                            const result = tmp4(15762).setSteamContactSyncConnectionLinked(userId, true);
                                                             logger.info("Steam connection confirmed after browser return");
                                                             const browserConnectionState = tmp4.browserConnectionState;
                                                             c0 = browserConnectionState;
@@ -1469,7 +1469,7 @@ export default function useSteamContactSync(current) {
                                                     } else if (!value) {
                                                       c3 = 2;
                                                       c4 = 1;
-                                                      const obj8 = { value: tmp4(15711).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
+                                                      const obj8 = { value: tmp4(15763).saveSteamContactSyncSettings(() => closure_1_0 === id.getId(), undefined, closure_129_1), done: false };
                                                       return obj8;
                                                     }
                                                   } else if (arg0 === 1) {
@@ -1850,7 +1850,7 @@ export default function useSteamContactSync(current) {
   const effect = obj.useEffect(() => {
     const current = closure_16.current;
     current.active = true;
-    closure_1 = closure_0(6145).subscribeToIsInAppBrowserOpen(() => {
+    closure_1 = closure_0(6146).subscribeToIsInAppBrowserOpen(() => {
       callback10();
       callback12();
     });

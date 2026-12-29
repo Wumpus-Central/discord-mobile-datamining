@@ -1,16 +1,16 @@
-// === Module 14888: trackSoundPlayed ===
+// === Module 14947: trackSoundPlayed ===
 
-// Module 14888 (trackSoundPlayed)
+// Module 14947 (trackSoundPlayed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SoundboardTypes from "SoundboardTypes" /* 6912 */;
-import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14889 */;
+import SoundboardTypes from "SoundboardTypes" /* 6913 */;
+import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14948 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6910).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6911).DEFAULT_SOUND_GUILD_ID;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumConstants = fn(1394);
 ({ AnalyticsPremiumFeatureNames: closure_9, AnalyticsPremiumFeatureTiers: closure_10 } = PremiumConstants);

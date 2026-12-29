@@ -1,7 +1,7 @@
-// === Module 15558: conjurePreviewNativeSurfaces ===
+// === Module 15610: conjurePreviewNativeSurfaces ===
 
-// Module 15558 (conjurePreviewNativeSurfaces)
-import RpcCommandInterception from "RpcCommandInterception" /* 7967 */;
+// Module 15610 (conjurePreviewNativeSurfaces)
+import RpcCommandInterception from "RpcCommandInterception" /* 7968 */;
 import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11046 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
@@ -66,7 +66,7 @@ function answerFor(cmd) {
           tmp3 = null;
         } else if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15559);
+          obj = obj(15611);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
@@ -85,7 +85,7 @@ function answerFor(cmd) {
           });
           obj4.result = obj5;
         }
-        objResult = obj(15559);
+        objResult = obj(15611);
       }
       obj2 = require("conjurePreviewSurface");
     }
@@ -233,8 +233,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "DetermineComponentFrameRoot" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "DetermineComponentFrameRoot" })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "<string:2950779358>" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "<string:2950779358>" })
 };
 let closure_7 = {
   drain() {
@@ -273,7 +273,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7967).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7968).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

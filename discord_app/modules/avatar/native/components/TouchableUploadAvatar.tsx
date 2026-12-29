@@ -1,13 +1,13 @@
-// === Module 15745: TouchableUploadAvatar ===
+// === Module 15797: TouchableUploadAvatar ===
 
-// Module 15745 (TouchableUploadAvatar)
+// Module 15797 (TouchableUploadAvatar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef14272 from "module_14272" /* 14272 */;
-import _modDef15695 from "module_15695" /* 15695 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef14340 from "module_14340" /* 14340 */;
+import _modDef15747 from "module_15747" /* 15747 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export default function TouchableUploadAvatar(onSelectAvatar) {
   }
   const tmp = closure_6();
   if (!showPendingAvatar) {
-    let tmp3 = _modDef15695;
+    let tmp3 = _modDef15747;
   } else {
     tmp3 = avatarSource;
   }
@@ -49,7 +49,7 @@ export default function TouchableUploadAvatar(onSelectAvatar) {
     const obj4 = { resizeMode: "contain", style: defaultLogoStyle, source: tmp3 };
     items = [React4(FastImageDefault, obj4), ];
     const obj5 = { style: tmp.uploadAvatarWrapper, children: null };
-    const obj6 = { size: native.Icon.Sizes.MEDIUM, source: _modDef14272, style: tmp.uploadAvatarIcon };
+    const obj6 = { size: native.Icon.Sizes.MEDIUM, source: _modDef14340, style: tmp.uploadAvatarIcon };
     obj5.children = React4(native.Icon, obj6);
     items[1] = React4(View, obj5);
     obj3.children = items;

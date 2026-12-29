@@ -1,7 +1,7 @@
 // === Module 8768: renderMessageMarkup ===
 
 // Module 8768 (renderMessageMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import MarkupPostProcessors from "MarkupPostProcessors" /* 8769 */;
 import size from "module_2" /* 2 */;
 

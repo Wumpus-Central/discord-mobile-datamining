@@ -1,6 +1,6 @@
-// === Module 6075: PromoEmailConsentStore ===
+// === Module 6076: PromoEmailConsentStore ===
 
-// Module 6075 (PromoEmailConsentStore)
+// Module 6076 (PromoEmailConsentStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

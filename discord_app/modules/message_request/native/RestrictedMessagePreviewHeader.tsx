@@ -1,17 +1,17 @@
-// === Module 20254: RestrictedMessagePreviewHeader ===
+// === Module 20279: RestrictedMessagePreviewHeader ===
 
-// Module 20254 (RestrictedMessagePreviewHeader)
+// Module 20279 (RestrictedMessagePreviewHeader)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(13889).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
+let closure_5 = fn(13957).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -43,16 +43,16 @@ export default function RestrictedMessagePreviewHeader(channel) {
   }, items1);
   let obj3 = { style: tmp.container, children: null };
   const callback2 = userTag.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14057, dependencyMap.paths), "MutualGuildsActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14125, dependencyMap.paths), "MutualGuildsActionSheet", {
       user,
       onPressMutualGuild(arg0) {
         const result = channel(9097).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
         const obj = channel(9097);
         channel(9207).transitionToGuild(arg0);
         const obj2 = channel(9207);
-        user(5834).hideActionSheet();
-        const obj3 = user(5834);
-        user(5973).popWithKey(closure_1_5);
+        user(5835).hideActionSheet();
+        const obj3 = user(5835);
+        user(5974).popWithKey(closure_1_5);
       }
     });
   }, items2);

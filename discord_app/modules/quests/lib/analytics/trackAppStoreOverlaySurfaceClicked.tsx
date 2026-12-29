@@ -1,8 +1,8 @@
 // === Module 10098: trackAppStoreOverlaySurfaceClicked ===
 
 // Module 10098 (trackAppStoreOverlaySurfaceClicked)
-import QuestTypes from "QuestTypes" /* 6274 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import captureAdUserAction from "captureAdUserAction" /* 9937 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;

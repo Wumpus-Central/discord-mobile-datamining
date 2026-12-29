@@ -1,14 +1,14 @@
-// === Module 19917: ThreadParentMessage ===
+// === Module 19949: ThreadParentMessage ===
 
-// Module 19917 (ThreadParentMessage)
+// Module 19949 (ThreadParentMessage)
 import initialize from "initialize" /* 504 */;
 import router_utils from "router_utils" /* 1100 */;
-import Pressables from "Pressables" /* 7031 */;
+import Pressables from "Pressables" /* 7032 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;
 import ChatItemDefault from "ChatItem" /* 10259 */;
 import noop from "module_19" /* 19 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8614 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 
 require = fn;
 const ReferencedMessageState = fn(8614).ReferencedMessageState;

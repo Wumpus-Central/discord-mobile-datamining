@@ -1,14 +1,14 @@
-// === Module 13659: AppLauncherUserOption ===
+// === Module 13727: AppLauncherUserOption ===
 
-// Module 13659 (AppLauncherUserOption)
+// Module 13727 (AppLauncherUserOption)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13651 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13654 */;
-import UsernameTextDefault from "UsernameText" /* 13657 */;
-import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13660 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13719 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13722 */;
+import UsernameTextDefault from "UsernameText" /* 13725 */;
+import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13728 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -67,7 +67,7 @@ export default function AppLauncherUserOption(option) {
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequireImpl(13660, dependencyMap.paths), AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, {
+    obj2.openLazy(asyncRequireImpl(13728, dependencyMap.paths), AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, {
       option,
       channel,
       onUserPress(user) {
@@ -99,7 +99,7 @@ export default function AppLauncherUserOption(option) {
     tmp9Result2 = null;
     if (null != tmp6) {
       const obj6 = { variant: "body-md/medium", color: "text-default", children: tmp6 };
-      tmp9Result2 = tmp9(tmp2(5925).Text, obj6);
+      tmp9Result2 = tmp9(tmp2(5926).Text, obj6);
     }
   }
   obj2.selectedItemName = tmp9Result2;

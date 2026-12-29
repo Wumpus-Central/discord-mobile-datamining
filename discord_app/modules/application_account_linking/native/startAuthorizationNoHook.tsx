@@ -1,8 +1,8 @@
-// === Module 12738: startAuthorizationNoHook ===
+// === Module 12814: startAuthorizationNoHook ===
 
-// Module 12738 (startAuthorizationNoHook)
-import LinkingDefault from "Linking" /* 6113 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7839 */;
+// Module 12814 (startAuthorizationNoHook)
+import LinkingDefault from "Linking" /* 6114 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7840 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

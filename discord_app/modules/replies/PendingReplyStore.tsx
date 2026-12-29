@@ -1,12 +1,12 @@
-// === Module 12278: PendingReplyStore ===
+// === Module 12356: PendingReplyStore ===
 
-// Module 12278 (PendingReplyStore)
+// Module 12356 (PendingReplyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 
 const dependencyMap = {};
 const dependencyMap2 = {};

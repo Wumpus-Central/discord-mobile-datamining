@@ -6,7 +6,7 @@ import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
 import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8460 */;
 import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8461 */;
 import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8464 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ThreadMembersStore from "ThreadMembersStore" /* 8457 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8458 */;

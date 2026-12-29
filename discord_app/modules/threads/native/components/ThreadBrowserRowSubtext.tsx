@@ -1,14 +1,14 @@
-// === Module 20049: ThreadBrowserRowSubtext ===
+// === Module 20074: ThreadBrowserRowSubtext ===
 
-// Module 20049 (ThreadBrowserRowSubtext)
+// Module 20074 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6711 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6899 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6712 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6900 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8648 */;
 import renderMessageMarkupDefault from "renderMessageMarkup" /* 8768 */;
 import noop from "module_19" /* 19 */;
@@ -26,8 +26,8 @@ function MessageContent(arg0) {
   let roleStyle;
   const tmp = closure_13();
   items = [message.author.id];
-  const subscribeGuildMembers = message(12967).useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
-  let obj = message(12967);
+  const subscribeGuildMembers = message(13039).useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
+  let obj = message(13039);
   const items1 = [UserStore];
   const stateFromStores = message(504).useStateFromStores(items1, () => {
     let author = UserStore.getUser(message.author.id);
@@ -75,7 +75,7 @@ function MessageContent(arg0) {
       return React6(native.LegacyText, { children: renderMessageMarkupDefault(message, { formatInline: true, allowGameMentions: true }).content }, arg1);
     }
   });
-  obj7.children = closure_9(message(5925).Text, obj8);
+  obj7.children = closure_9(message(5926).Text, obj8);
   return closure_9(SubstringRow, obj7);
 }
 function SubstringRow(arg0) {

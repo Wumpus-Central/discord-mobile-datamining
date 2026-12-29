@@ -1,12 +1,12 @@
-// === Module 6888: TermsFieldList ===
+// === Module 6889: TermsFieldList ===
 
-// Module 6888 (TermsFieldList)
+// Module 6889 (TermsFieldList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import MentionPillOffset from "MentionPillOffset" /* 7018 */;
-import TableRowDivider from "TableRowDivider" /* 7019 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
+import MentionPillOffset from "MentionPillOffset" /* 7019 */;
+import TableRowDivider from "TableRowDivider" /* 7020 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -54,7 +54,7 @@ export default function TermsFieldList(rules) {
   const intl = rules(1114).intl;
   obj2.children = intl.string(rules(1114).t.prJqwT);
   items = [
-    closure_5(rules(5925).Text, obj2),
+    closure_5(rules(5926).Text, obj2),
     closure_5(View, {
       accessibilityRole: "list",
       children: rules.map((rule, index) => {

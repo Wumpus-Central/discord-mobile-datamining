@@ -1,12 +1,12 @@
-// === Module 19927: conjureBackgroundFramePlatform ===
+// === Module 12169: conjureBackgroundFramePlatform ===
 
-// Module 19927 (conjureBackgroundFramePlatform)
+// Module 12169 (conjureBackgroundFramePlatform)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 12853 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19928 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19929 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 12170 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 12171 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export default {
   hasOwnPictureInPicture(frame) {
     return isConjureAppChannelFrameDefault(frame);
   },
-  isPictureInPicture(surface) {
-    const tmp = hasOwnProperty(surface);
+  isPictureInPicture(frame) {
+    const tmp = hasOwnProperty(frame);
     let activityPanelMode;
     if (tmp != null) {
       activityPanelMode = tmp.data.activityPanelMode;
@@ -37,6 +37,9 @@ export default {
   enterPictureInPicture(frameId) {
     FramesActionCreatorsDefault.updateFramePanelMode(frameId, ActivityPanelModes.PIP);
     const result = FramesActionCreatorsDefault.updateFrameLayoutMode({ frameId, layoutMode: constants.PIP });
+  },
+  exitMainSlotPictureInPicture(id) {
+    FramesActionCreatorsDefault.demoteMainFrame(id);
   },
   isOnScreen(id) {
     const frame = FramesStore.getFrame(id);
@@ -57,5 +60,13 @@ export default {
       const tmpResult = transitionToChannel;
     }
     return flag;
+  },
+  openPinnedApp() {
+    return false;
+  },
+  focusMainSlotFrame(id) {
+    FramesActionCreatorsDefault.updateFramePanelMode(id, ActivityPanelModes.PANEL);
+    const result = FramesActionCreatorsDefault.updateFrameLayoutMode({ frameId: id, layoutMode: constants.FOCUSED });
+    return true;
   }
 };

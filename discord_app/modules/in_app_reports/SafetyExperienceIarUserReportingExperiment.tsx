@@ -1,7 +1,7 @@
-// === Module 16244: SafetyExperienceIarUserReportingExperiment ===
+// === Module 16294: SafetyExperienceIarUserReportingExperiment ===
 
-// Module 16244 (SafetyExperienceIarUserReportingExperiment)
-import createExperiment from "module_5821" /* 5821 */;
+// Module 16294 (SafetyExperienceIarUserReportingExperiment)
+import createExperiment from "module_5822" /* 5822 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", id: "2023-09_iar_user_reporting", label: "Safety Experience IAR User Reporting", defaultConfig: { enabled: false }, treatments: null };

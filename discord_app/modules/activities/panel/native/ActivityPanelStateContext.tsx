@@ -1,6 +1,6 @@
-// === Module 20435: ActivityPanelStateContext ===
+// === Module 20459: ActivityPanelStateContext ===
 
-// Module 20435 (ActivityPanelStateContext)
+// Module 20459 (ActivityPanelStateContext)
 import noop from "module_19" /* 19 */;
 
 const obj = {
@@ -15,11 +15,11 @@ const obj = {
   wrapperOffset: null,
   useActivityWebViewLock: null
 };
-let ReanimatedHelperTypes = fn(7609);
+let ReanimatedHelperTypes = fn(7610);
 obj.pipState = ReanimatedHelperTypes.createFakeSharedValue({ x: -1, y: -1 });
-ReanimatedHelperTypes = fn(7609);
+ReanimatedHelperTypes = fn(7610);
 obj.pipAvoidanceSpecs = ReanimatedHelperTypes.createFakeSharedValue({ top: 0, bottom: 0 });
-ReanimatedHelperTypes = fn(7609);
+ReanimatedHelperTypes = fn(7610);
 obj.wrapperOffset = ReanimatedHelperTypes.createFakeSharedValue({ x: 0, y: 0, gestureActive: false });
 obj.useActivityWebViewLock = function useActivityWebViewLock() {
   return true;

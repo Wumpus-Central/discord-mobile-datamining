@@ -1,6 +1,6 @@
-// === Module 13521: useEmbeddedActivityBackground ===
+// === Module 13590: useEmbeddedActivityBackground ===
 
-// Module 13521 (useEmbeddedActivityBackground)
+// Module 13590 (useEmbeddedActivityBackground)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

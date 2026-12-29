@@ -1,18 +1,18 @@
-// === Module 17846: ManageSubscriptionCard ===
+// === Module 17860: ManageSubscriptionCard ===
 
-// Module 17846 (ManageSubscriptionCard)
+// Module 17860 (ManageSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import Pressables from "Pressables" /* 7031 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13430 */;
-import FormSeparatorDefault from "FormSeparator" /* 17847 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17852 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import Pressables from "Pressables" /* 7032 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13500 */;
+import FormSeparatorDefault from "FormSeparator" /* 17861 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17866 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -124,13 +124,13 @@ function CardBody(isTrial) {
           } else {
             closure_128_0 = undefined;
             const _Date = Date;
-            const resubscribeAction = tmp5(17844).getResubscribeAction(subscription, isTrial, Date.now());
-            if (resubscribeAction !== tmp5(17844).ResubscribeAction.TRIAL_ALERT) {
-              if (resubscribeAction !== tmp5(17844).ResubscribeAction.PURCHASE_PAGE) {
+            const resubscribeAction = tmp5(17858).getResubscribeAction(subscription, isTrial, Date.now());
+            if (resubscribeAction !== tmp5(17858).ResubscribeAction.TRIAL_ALERT) {
+              if (resubscribeAction !== tmp5(17858).ResubscribeAction.PURCHASE_PAGE) {
                 dependencyMap = 1;
                 _slicedToArray(true);
                 closure_128_0 = false;
-                if (resubscribeAction === tmp5(17844).ResubscribeAction.NATIVE_PURCHASE) {
+                if (resubscribeAction === tmp5(17858).ResubscribeAction.NATIVE_PURCHASE) {
                   c4 = 3;
                   c5 = 1;
                   const obj5 = { value: resubscribeSubscription(), done: false };
@@ -138,11 +138,11 @@ function CardBody(isTrial) {
                 } else {
                   c4 = 2;
                   c5 = 1;
-                  const obj6 = { value: tmp36(6156).resubscribeToSubscription(subscription, analyticsLocations), done: false };
+                  const obj6 = { value: tmp36(6157).resubscribeToSubscription(subscription, analyticsLocations), done: false };
                   return obj6;
                 }
               } else {
-                tmp3(17850)(guildId);
+                tmp3(17864)(guildId);
               }
             } else {
               const obj7 = { body: null, confirmText: null, isDismissable: true };
@@ -150,11 +150,11 @@ function CardBody(isTrial) {
               obj7.body = intl.string(tmp5(1114).t.NL7DFi);
               const intl2 = tmp5(1114).intl;
               obj7.confirmText = intl2.string(tmp5(1114).t["NX+WJN"]);
-              tmp3(5833).show(obj7);
-              const obj9 = tmp3(5833);
+              tmp3(5834).show(obj7);
+              const obj9 = tmp3(5834);
             }
             c5 = 3;
-            const obj8 = tmp5(17844);
+            const obj8 = tmp5(17858);
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;
@@ -411,7 +411,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(7024).Card, obj2);
+        tmp6Result = closure_12(tmp4(7025).Card, obj2);
       }
     }
   }

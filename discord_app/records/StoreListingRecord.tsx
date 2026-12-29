@@ -1,7 +1,7 @@
-// === Module 16922: StoreListingRecord ===
+// === Module 16970: StoreListingRecord ===
 
-// Module 16922 (StoreListingRecord)
-import GameStoreAsset from "GameStoreAsset" /* 16923 */;
+// Module 16970 (StoreListingRecord)
+import GameStoreAsset from "GameStoreAsset" /* 16971 */;
 import Record from "Record" /* 1412 */;
 import UserRecord from "UserRecord" /* 1411 */;
 

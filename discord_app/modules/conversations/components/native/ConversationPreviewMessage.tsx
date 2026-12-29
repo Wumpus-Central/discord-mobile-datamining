@@ -1,6 +1,6 @@
-// === Module 12505: ConversationPreviewMessage ===
+// === Module 12581: ConversationPreviewMessage ===
 
-// Module 12505 (ConversationPreviewMessage)
+// Module 12581 (ConversationPreviewMessage)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;

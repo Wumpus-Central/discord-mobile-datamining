@@ -1,9 +1,9 @@
-// === Module 15468: UserProfileApplicationWidgetHeroImage ===
+// === Module 15522: UserProfileApplicationWidgetHeroImage ===
 
-// Module 15468 (UserProfileApplicationWidgetHeroImage)
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import _modDef7090 from "module_7090" /* 7090 */;
+// Module 15522 (UserProfileApplicationWidgetHeroImage)
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import _modDef7091 from "module_7091" /* 7091 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
@@ -79,7 +79,7 @@ export default function UserProfileApplicationWidgetHeroImage(arg0) {
   const items1 = [tmp.image, ];
   const obj3 = { start: HorizontalGradient.START, end: HorizontalGradient.END, colors, style: tmp.gradient };
   const obj4 = { style: tmp.remainder };
-  const tmp12 = _modDef7090;
+  const tmp12 = _modDef7091;
   if (str == null) {
     str = "100%";
   }

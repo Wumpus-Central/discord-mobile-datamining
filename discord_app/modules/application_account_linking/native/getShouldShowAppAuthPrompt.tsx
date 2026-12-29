@@ -1,12 +1,12 @@
-// === Module 12737: getShouldShowAppAuthPrompt ===
+// === Module 12813: getShouldShowAppAuthPrompt ===
 
-// Module 12737 (getShouldShowAppAuthPrompt)
-import useAuthorizationApp from "useAuthorizationApp" /* 7839 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
+// Module 12813 (getShouldShowAppAuthPrompt)
+import useAuthorizationApp from "useAuthorizationApp" /* 7840 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7843 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 
 require = fn;
-const FetchState = fn(7774).FetchState;
+const FetchState = fn(7775).FetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_account_linking/native/getShouldShowAppAuthPrompt.tsx");
 

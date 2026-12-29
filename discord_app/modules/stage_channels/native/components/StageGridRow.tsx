@@ -1,11 +1,11 @@
-// === Module 14972: StageGridRow ===
+// === Module 15031: StageGridRow ===
 
-// Module 14972 (StageGridRow)
-import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
+// Module 15031 (StageGridRow)
+import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10163 */;
-import SpeakerTileDefault from "SpeakerTile" /* 14964 */;
-import StageTileTypes from "StageTileTypes" /* 14965 */;
-import MediaTileDefault from "MediaTile" /* 14973 */;
+import SpeakerTileDefault from "SpeakerTile" /* 15023 */;
+import StageTileTypes from "StageTileTypes" /* 15024 */;
+import MediaTileDefault from "MediaTile" /* 15032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

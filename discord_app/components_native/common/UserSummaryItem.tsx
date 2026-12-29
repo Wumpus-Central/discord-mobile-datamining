@@ -1,6 +1,6 @@
-// === Module 12473: UserSummaryItem ===
+// === Module 12549: UserSummaryItem ===
 
-// Module 12473 (UserSummaryItem)
+// Module 12549 (UserSummaryItem)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

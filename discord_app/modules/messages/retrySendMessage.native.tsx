@@ -1,8 +1,8 @@
-// === Module 12574: retrySendMessage ===
+// === Module 12650: retrySendMessage ===
 
-// Module 12574 (retrySendMessage)
+// Module 12650 (retrySendMessage)
 import MessageConstants from "MessageConstants" /* 5403 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10188 */;
 import size from "module_2" /* 2 */;
 

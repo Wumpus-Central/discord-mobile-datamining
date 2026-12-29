@@ -1,6 +1,6 @@
-// === Module 16883: getCurrentEmbeddedActivityChannel ===
+// === Module 16931: getCurrentEmbeddedActivityChannel ===
 
-// Module 16883 (getCurrentEmbeddedActivityChannel)
+// Module 16931 (getCurrentEmbeddedActivityChannel)
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

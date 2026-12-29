@@ -1,15 +1,15 @@
-// === Module 18266: DevToolsDataStorageScreen ===
+// === Module 18280: DevToolsDataStorageScreen ===
 
-// Module 18266 (DevToolsDataStorageScreen)
+// Module 18280 (DevToolsDataStorageScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import TableRow from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import TableRow from "TableRow" /* 7023 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -18,10 +18,10 @@ require = fn;
 function DevToolsPersistedStoresActionSheet(store) {
   store = store.store;
   const close = store.close;
-  const obj = { header: jsx(store(7817).BottomSheetTitleHeader, { title: store.getName() }), children: null };
+  const obj = { header: jsx(store(7818).BottomSheetTitleHeader, { title: store.getName() }), children: null };
   const obj3 = {
     hasIcons: false,
-    children: jsx(store(7878).ActionSheetRow, {
+    children: jsx(store(7879).ActionSheetRow, {
       variant: "danger",
       label: "Clear persisted store",
       subLabel: "App restart required to re-init the cleared store",
@@ -32,9 +32,9 @@ function DevToolsPersistedStoresActionSheet(store) {
       }
     })
   };
-  obj.children = jsx(store(7878).ActionSheetRow.Group, {
+  obj.children = jsx(store(7879).ActionSheetRow.Group, {
     hasIcons: false,
-    children: jsx(store(7878).ActionSheetRow, {
+    children: jsx(store(7879).ActionSheetRow, {
       variant: "danger",
       label: "Clear persisted store",
       subLabel: "App restart required to re-init the cleared store",
@@ -45,7 +45,7 @@ function DevToolsPersistedStoresActionSheet(store) {
       }
     })
   });
-  return jsx(store(7876).ActionSheet, { header: jsx(store(7817).BottomSheetTitleHeader, { title: store.getName() }), children: null });
+  return jsx(store(7877).ActionSheet, { header: jsx(store(7818).BottomSheetTitleHeader, { title: store.getName() }), children: null });
 }
 const View = fn(17).View;
 let PersistedStore = fn(505).PersistedStore;

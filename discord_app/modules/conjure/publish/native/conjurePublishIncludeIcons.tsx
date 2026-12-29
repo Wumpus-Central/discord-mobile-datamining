@@ -1,14 +1,14 @@
-// === Module 12859: conjurePublishIncludeIcons ===
+// === Module 12932: conjurePublishIncludeIcons ===
 
-// Module 12859 (conjurePublishIncludeIcons)
+// Module 12932 (conjurePublishIncludeIcons)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
-import AppsIcon from "AppsIcon" /* 6996 */;
-import ShieldIcon from "ShieldIcon" /* 11336 */;
-import RobotIcon from "RobotIcon" /* 12611 */;
-import WindowTopIcon from "WindowTopIcon" /* 12842 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 12860 */;
-import BadgeIcon from "BadgeIcon" /* 12862 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
+import AppsIcon from "AppsIcon" /* 6997 */;
+import ShieldIcon from "ShieldIcon" /* 11335 */;
+import RobotIcon from "RobotIcon" /* 12687 */;
+import WindowTopIcon from "WindowTopIcon" /* 12918 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 12933 */;
+import BadgeIcon from "BadgeIcon" /* 12935 */;
 import size from "module_2" /* 2 */;
 
 const obj = { app_channel: AppsIcon.AppsIcon };

@@ -1,13 +1,13 @@
-// === Module 14342: CollectiblesShopCheckoutDetails ===
+// === Module 14406: CollectiblesShopCheckoutDetails ===
 
-// Module 14342 (CollectiblesShopCheckoutDetails)
+// Module 14406 (CollectiblesShopCheckoutDetails)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import util from "util" /* 1114 */;
 import utils from "utils" /* 2118 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9019 */;
@@ -20,7 +20,7 @@ import _modDef9738 from "module_9738" /* 9738 */;
 import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9739 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
 import getProductName from "getProductName" /* 9764 */;
-import _modDef14343 from "module_14343" /* 14343 */;
+import _modDef14407 from "module_14407" /* 14407 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: null };
     const obj2 = { source: null, accessibilityLabel: null, style: null, resizeMode: "cover" };
-    const obj3 = { uri: _modDef14343 };
+    const obj3 = { uri: _modDef14407 };
     obj2.source = obj3;
     obj2.accessibilityLabel = tmp4.accessibilityLabel;
     obj2.style = tmp.profileEffect;

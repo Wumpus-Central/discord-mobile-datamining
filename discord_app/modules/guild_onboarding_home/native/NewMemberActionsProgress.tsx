@@ -1,11 +1,11 @@
-// === Module 18960: NewMemberActionsProgress ===
+// === Module 18974: NewMemberActionsProgress ===
 
-// Module 18960 (NewMemberActionsProgress)
+// Module 18974 (NewMemberActionsProgress)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7937 */;
 import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8471 */;
 
 const require = fn;

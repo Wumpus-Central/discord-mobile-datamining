@@ -1,7 +1,7 @@
 // === Module 8696: useGuildPowerupsBoostCount ===
 
 // Module 8696 (useGuildPowerupsBoostCount)
-import GameServerExperiment from "GameServerExperiment" /* 7943 */;
+import GameServerExperiment from "GameServerExperiment" /* 7944 */;
 import noop from "module_19" /* 19 */;
 import GameServerStore from "GameServerStore" /* 8697 */;
 import GuildStore from "GuildStore" /* 5262 */;

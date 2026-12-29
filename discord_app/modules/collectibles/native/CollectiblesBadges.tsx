@@ -3,8 +3,8 @@
 // Module 8956 (CollectiblesBadges)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LockIcon from "LockIcon" /* 6985 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LockIcon from "LockIcon" /* 6986 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
-// === Module 12971: GameInviteVoiceCount ===
+// === Module 13043: GameInviteVoiceCount ===
 
-// Module 12971 (GameInviteVoiceCount)
+// Module 13043 (GameInviteVoiceCount)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -24,9 +24,9 @@ export default function GameInviteVoiceCount(channel) {
   if (0 !== stateFromStores) {
     const obj2 = { style: tmp.container, children: null };
     const obj3 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const items2 = [closure_5(tmp2(6991).VoiceNormalIcon, obj3), ];
+    const items2 = [closure_5(tmp2(6992).VoiceNormalIcon, obj3), ];
     const obj4 = { variant: "body-sm/medium", color: "text-feedback-positive", children: stateFromStores };
-    items2[1] = closure_5(tmp2(5925).Text, obj4);
+    items2[1] = closure_5(tmp2(5926).Text, obj4);
     obj2.children = items2;
     tmp5 = closure_6(View, obj2);
   }

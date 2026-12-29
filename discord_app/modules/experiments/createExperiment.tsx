@@ -1,17 +1,17 @@
-// === Module 5822: createExperiment ===
+// === Module 5823: createExperiment ===
 
-// Module 5822 (createExperiment)
-import ExperimentManager from "ExperimentManager" /* 5827 */;
+// Module 5823 (createExperiment)
+import ExperimentManager from "ExperimentManager" /* 5828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const noop = fn(19);
 ({ useState: closure_4, useEffect: hasOwnProperty } = noop);
-const ExperimentConstants = fn(5824);
+const ExperimentConstants = fn(5825);
 ({ ExperimentBuckets: closure_8, ExposureTypes: closure_9 } = ExperimentConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/experiments/createExperiment.tsx");

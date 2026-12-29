@@ -1,17 +1,17 @@
-// === Module 17827: QuestDockPlayableHeader ===
+// === Module 17841: QuestDockPlayableHeader ===
 
-// Module 17827 (QuestDockPlayableHeader)
+// Module 17841 (QuestDockPlayableHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17707 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12219 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const QuestDockMode = fn(6271).QuestDockMode;
-const QuestDockConstants = fn(17688);
+const QuestDockMode = fn(6272).QuestDockMode;
+const QuestDockConstants = fn(12154);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6 } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

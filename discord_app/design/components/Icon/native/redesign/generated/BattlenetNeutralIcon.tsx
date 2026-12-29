@@ -2,7 +2,7 @@
 
 // Module 9624 (BattlenetNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9625 from "module_9625" /* 9625 */;
 import noop from "module_19" /* 19 */;
 

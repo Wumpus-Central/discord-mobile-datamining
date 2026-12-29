@@ -4,7 +4,7 @@
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameProfileNavTypes from "GameProfileNavTypes" /* 9635 */;
@@ -215,7 +215,7 @@ export default function GameProfileCommunities(game) {
   const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.heading, children: null };
   const intl = game(1114).intl;
   obj3.children = intl.string(game(1114).t.r6bvTh);
-  const items1 = [closure_11(game(5925).Heading, obj3), ];
+  const items1 = [closure_11(game(5926).Heading, obj3), ];
   if (showLocaleFilter) {
     const obj4 = { size: "sm", variant: "secondary", icon: closure_11(tmp12(9825).LanguageIcon, { size: "sm" }), accessibilityLabel: null, onPress: null };
     const intl2 = tmp12(1114).intl;

@@ -1,6 +1,6 @@
-// === Module 6328: GuildStickers ===
+// === Module 6329: GuildStickers ===
 
-// Module 6328 (GuildStickers)
+// Module 6329 (GuildStickers)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

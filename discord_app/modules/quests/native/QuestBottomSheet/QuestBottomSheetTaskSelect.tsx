@@ -1,10 +1,10 @@
-// === Module 17766: QuestBottomSheetTaskSelect ===
+// === Module 17780: QuestBottomSheetTaskSelect ===
 
-// Module 17766 (QuestBottomSheetTaskSelect)
+// Module 17780 (QuestBottomSheetTaskSelect)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const QuestTaskPlatform = fn(6271).QuestTaskPlatform;
+const QuestTaskPlatform = fn(6272).QuestTaskPlatform;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const size = fn(2);
@@ -23,7 +23,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
     }
     return tmpResult;
   };
-  items = [closure_3(onTaskSelect(7022).TableRow, obj2), ];
+  items = [closure_3(onTaskSelect(7023).TableRow, obj2), ];
   const obj3 = { arrow: true, icon: closure_3(onTaskSelect(8101).GameControllerIcon, {}), label: null, onPress: null };
   const intl2 = onTaskSelect(1114).intl;
   obj3.label = intl2.string(onTaskSelect(1114).t["8lAfuB"]);
@@ -34,7 +34,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
     }
     return tmpResult;
   };
-  items[1] = closure_3(onTaskSelect(7022).TableRow, obj3);
+  items[1] = closure_3(onTaskSelect(7023).TableRow, obj3);
   obj.children = items;
-  return closure_4(onTaskSelect(7113).TableRowGroup, obj);
+  return closure_4(onTaskSelect(7114).TableRowGroup, obj);
 };

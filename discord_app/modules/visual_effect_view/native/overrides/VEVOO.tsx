@@ -1,18 +1,18 @@
-// === Module 18682: VEVOO ===
+// === Module 18696: VEVOO ===
 
-// Module 18682 (VEVOO)
+// Module 18696 (VEVOO)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import springPresets from "springPresets" /* 5942 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import springPresets from "springPresets" /* 5943 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import Form from "Form" /* 8423 */;
 import ActionButtonDefault from "ActionButton" /* 10851 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18683 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18685 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18686 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18697 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18699 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18700 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;

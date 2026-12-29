@@ -1,12 +1,12 @@
-// === Module 16316: useUserProfileActivity ===
+// === Module 16366: useUserProfileActivity ===
 
-// Module 16316 (useUserProfileActivity)
+// Module 16366 (useUserProfileActivity)
 import _mod19 from "module_19" /* 19 */;
-import Constants from "Constants" /* 5602 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16317 */;
+import Constants from "Constants" /* 5603 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16367 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9004 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

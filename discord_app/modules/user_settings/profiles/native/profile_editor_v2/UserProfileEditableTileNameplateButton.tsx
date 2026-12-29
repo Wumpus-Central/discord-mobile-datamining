@@ -1,9 +1,9 @@
-// === Module 17065: UserProfileEditableTileNameplateButton ===
+// === Module 17113: UserProfileEditableTileNameplateButton ===
 
-// Module 17065 (UserProfileEditableTileNameplateButton)
+// Module 17113 (UserProfileEditableTileNameplateButton)
 import utils from "utils" /* 2118 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -64,7 +64,7 @@ export default function UserProfileEditableTileNameplateButton(disabled) {
   }
   const items3 = [user, tmp5, guildId];
   const callback = obj3.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17066, dependencyMap.paths), "Edit Nameplate", { user, currentNameplate: guildNameplate, guildId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17114, dependencyMap.paths), "Edit Nameplate", { user, currentNameplate: guildNameplate, guildId });
   }, items3);
   const obj2 = { variant: "bar", onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const tmpResult4 = user(guildNameplate[7]);

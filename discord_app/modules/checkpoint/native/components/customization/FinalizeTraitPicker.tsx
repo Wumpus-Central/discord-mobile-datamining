@@ -1,19 +1,19 @@
-// === Module 13416: FinalizeTraitPicker ===
+// === Module 13486: FinalizeTraitPicker ===
 
-// Module 13416 (FinalizeTraitPicker)
+// Module 13486 (FinalizeTraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
-import CheckpointTrait from "CheckpointTrait" /* 6384 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
-import TraitOptionItem from "TraitOptionItem" /* 13418 */;
-import TraitPicker from "TraitPicker" /* 13419 */;
-import useTraitPicker from "useTraitPicker" /* 13422 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13426 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13427 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13428 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6384 */;
+import CheckpointTrait from "CheckpointTrait" /* 6385 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
+import TraitOptionItem from "TraitOptionItem" /* 13488 */;
+import TraitPicker from "TraitPicker" /* 13489 */;
+import useTraitPicker from "useTraitPicker" /* 13492 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13496 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13497 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13498 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,8 +84,8 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { message: { paddingHorizontal: fn(13417).CONTENT_INSET }, description: null };
-let obj3 = { paddingHorizontal: fn(13417).CONTENT_INSET };
+let obj2 = { message: { paddingHorizontal: fn(13487).CONTENT_INSET }, description: null };
+let obj3 = { paddingHorizontal: fn(13487).CONTENT_INSET };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

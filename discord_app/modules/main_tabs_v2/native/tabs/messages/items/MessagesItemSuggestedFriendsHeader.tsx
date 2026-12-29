@@ -1,10 +1,10 @@
-// === Module 18853: MessagesItemSuggestedFriendsHeader ===
+// === Module 18867: MessagesItemSuggestedFriendsHeader ===
 
-// Module 18853 (MessagesItemSuggestedFriendsHeader)
+// Module 18867 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const sum = fn(5925).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
+const sum = fn(5926).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
 const createStyles = fn(5398);
 let obj = { headerContainer: { height: sum, justifyContent: "center", overflow: "hidden" }, stickyOverlay: null, headerText: null };
 let obj3 = {};

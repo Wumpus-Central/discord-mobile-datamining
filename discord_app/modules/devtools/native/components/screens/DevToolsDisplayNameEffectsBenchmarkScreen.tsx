@@ -1,12 +1,12 @@
-// === Module 18396: DevToolsDisplayNameEffectsBenchmarkScreen ===
+// === Module 18410: DevToolsDisplayNameEffectsBenchmarkScreen ===
 
-// Module 18396 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 18410 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
 import _modDef3491 from "module_3491" /* 3491 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10673 */;

@@ -1,18 +1,18 @@
-// === Module 21132: GuildSettingsModalVanityURL ===
+// === Module 21154: GuildSettingsModalVanityURL ===
 
-// Module 21132 (GuildSettingsModalVanityURL)
+// Module 21154 (GuildSettingsModalVanityURL)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TextInput from "TextInput" /* 7135 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TextInput from "TextInput" /* 7136 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import getInviteURLDefault from "getInviteURL" /* 10926 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20905 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 21134 */;
-import _modDef21135 from "module_21135" /* 21135 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20928 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 21156 */;
+import _modDef21157 from "module_21157" /* 21157 */;
 import noop from "module_19" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 21133 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 21155 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 
@@ -92,8 +92,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting, isEditing) {
     if (submitting) {
       let fn = () => null;
     } else if (isEditing) {
-      fn = self(7050).getHeaderConditionalBackButton(this.handleCancel);
-      let obj = self(7050);
+      fn = self(7051).getHeaderConditionalBackButton(this.handleCancel);
+      let obj = self(7051);
     }
     let obj2 = { headerLeft: fn, headerRight: null };
     if (submitting) {
@@ -183,7 +183,7 @@ prototype["render"] = function render() {
     obj5.children = items1;
     const items3 = [React6(View, obj5), ];
     const obj12 = { style: styles.center, children: null };
-    const obj13 = { source: _modDef21135, style: styles.image, resizeMode: "contain" };
+    const obj13 = { source: _modDef21157, style: styles.image, resizeMode: "contain" };
     obj12.children = React5(FastImageDefault, obj13);
     items3[1] = React5(View, obj12);
     obj4.children = items3;
@@ -220,7 +220,7 @@ export default function ConnectedGuildSettingsModalVanityURL(guildId) {
   if (null != stateFromStores) {
     const obj5 = { children: null };
     const obj6 = { guild: stateFromStores, vanityURLCode: stateFromStores1, submitting: tmp8, errorDetails: tmp9, navigation, styles: tmp, contentContainerStyle: guildId.contentContainerStyle };
-    const items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(7575).NavScrim, {})];
+    const items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(7576).NavScrim, {})];
     obj5.children = items3;
     tmp10 = closure_9(closure_10, obj5);
   }

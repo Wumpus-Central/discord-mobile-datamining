@@ -1,8 +1,8 @@
 // === Module 8438: FormRadioGroup ===
 
 // Module 8438 (FormRadioGroup)
-import TableRadioGroup from "TableRadioGroup" /* 7111 */;
-import RedesignCompat from "RedesignCompat" /* 7112 */;
+import TableRadioGroup from "TableRadioGroup" /* 7112 */;
+import RedesignCompat from "RedesignCompat" /* 7113 */;
 import FormSectionDefault from "FormSection" /* 8432 */;
 import noop from "module_19" /* 19 */;
 

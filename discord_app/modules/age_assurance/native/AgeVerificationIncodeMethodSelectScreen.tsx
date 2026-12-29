@@ -9,7 +9,7 @@ import ThemeStore from "ThemeStore" /* 1194 */;
 const require = globalThis.__r;
 
 const require = fn;
-const VerificationMethod = fn(6061).VerificationMethod;
+const VerificationMethod = fn(6062).VerificationMethod;
 let closure_8 = fn(8211).buildIncodeParamsInjection;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -128,8 +128,8 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
   const ModalContent = require("ModalContent").ModalContent;
   let obj2 = { children: null };
   if (tmp2) {
-    const obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: closure_9(tmp7(6867).ActivityIndicator, { size: "large" }) };
-    obj2.children = closure_9(tmp7(5924).Stack, obj3);
+    const obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: closure_9(tmp7(6868).ActivityIndicator, { size: "large" }) };
+    obj2.children = closure_9(tmp7(5925).Stack, obj3);
     obj.children = closure_9(ModalContent, obj2);
     let tmp11 = obj;
   } else {
@@ -140,20 +140,20 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     let obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.header, children: null };
     const intl = tmp7(1114).intl;
     obj7.children = intl.string(trustedOrigin(3719).eZvwAe);
-    const items2 = [closure_9(tmp7(5925).Text, obj7), ];
+    const items2 = [closure_9(tmp7(5926).Text, obj7), ];
     const obj8 = { variant: "body-md/medium", color: "text-strong", style: tmp5.header, children: null };
     const intl2 = tmp7(1114).intl;
     obj8.children = intl2.string(trustedOrigin(3719)["5yWXmT"]);
-    items2[1] = closure_9(tmp7(5925).Text, obj8);
+    items2[1] = closure_9(tmp7(5926).Text, obj8);
     obj6.children = items2;
-    items1[1] = closure_10(tmp7(5924).Stack, obj6);
+    items1[1] = closure_10(tmp7(5925).Stack, obj6);
     obj5.children = items1;
-    const items3 = [closure_10(tmp7(5924).Stack, obj5), , ];
+    const items3 = [closure_10(tmp7(5925).Stack, obj5), , ];
     if (tmp6Result) {
       const obj9 = { variant: "body-sm/medium", color: "text-feedback-critical", style: tmp5.header, children: null };
       const intl3 = tmp7(1114).intl;
       obj9.children = intl3.string(tmp7(1114).t.c6kn6F);
-      tmp6Result = closure_9(tmp7(5925).Text, obj9);
+      tmp6Result = closure_9(tmp7(5926).Text, obj9);
     }
     items3[1] = tmp6Result;
     const obj10 = { hasIcons: false, children: null };
@@ -165,7 +165,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     obj11.onPress = function onPress() {
       closure_4(VerificationMethod.FACIAL_AGE_ESTIMATION);
     };
-    const items4 = [closure_9(tmp7(7022).TableRow, obj11), ];
+    const items4 = [closure_9(tmp7(7023).TableRow, obj11), ];
     const obj12 = { arrow: true, label: null, subLabel: null, onPress: null };
     const intl6 = tmp7(1114).intl;
     obj12.label = intl6.string(trustedOrigin(3719)["NeVlw/"]);
@@ -174,11 +174,11 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     obj12.onPress = function onPress() {
       closure_4(VerificationMethod.ID_VERIFICATION);
     };
-    items4[1] = closure_9(tmp7(7022).TableRow, obj12);
+    items4[1] = closure_9(tmp7(7023).TableRow, obj12);
     obj10.children = items4;
-    items3[2] = closure_10(tmp7(7113).TableRowGroup, obj10);
+    items3[2] = closure_10(tmp7(7114).TableRowGroup, obj10);
     obj4.children = items3;
-    obj2.children = closure_10(tmp7(5924).Stack, obj4);
+    obj2.children = closure_10(tmp7(5925).Stack, obj4);
     obj.children = closure_9(ModalContent, obj2);
     tmp11 = obj;
   }

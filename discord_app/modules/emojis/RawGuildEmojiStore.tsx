@@ -1,6 +1,6 @@
-// === Module 6284: RawGuildEmojiStore ===
+// === Module 6285: RawGuildEmojiStore ===
 
-// Module 6284 (RawGuildEmojiStore)
+// Module 6285 (RawGuildEmojiStore)
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import _slicedToArray from "module_32" /* 32 */;
 

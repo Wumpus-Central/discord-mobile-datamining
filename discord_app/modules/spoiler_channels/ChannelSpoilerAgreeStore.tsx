@@ -1,6 +1,6 @@
-// === Module 6097: ChannelSpoilerAgreeStore ===
+// === Module 6098: ChannelSpoilerAgreeStore ===
 
-// Module 6097 (ChannelSpoilerAgreeStore)
+// Module 6098 (ChannelSpoilerAgreeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

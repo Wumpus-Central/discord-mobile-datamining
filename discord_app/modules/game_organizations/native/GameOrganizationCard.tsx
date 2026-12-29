@@ -1,17 +1,17 @@
-// === Module 21164: GameOrganizationCard ===
+// === Module 21186: GameOrganizationCard ===
 
-// Module 21164 (GameOrganizationCard)
+// Module 21186 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import GroupIcon from "GroupIcon" /* 6979 */;
-import Card from "Card" /* 7024 */;
-import _modDef7848 from "module_7848" /* 7848 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12677 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12680 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import GroupIcon from "GroupIcon" /* 6980 */;
+import Card from "Card" /* 7025 */;
+import _modDef7849 from "module_7849" /* 7849 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12753 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12756 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -88,7 +88,7 @@ export default function GameOrganizationCard(trailing) {
       const obj12 = { uri: gameOrganizationGameIconURL };
       let tmp10Result2 = obj12;
     } else {
-      tmp10Result2 = _modDef7848;
+      tmp10Result2 = _modDef7849;
     }
     const obj13 = { source: tmp10Result2, style: Text.gameIcon };
     const items3 = [React3(tmp8Result, obj13), ];

@@ -1,6 +1,6 @@
-// === Module 19412: ICYMIMessageRowPreview ===
+// === Module 19435: ICYMIMessageRowPreview ===
 
-// Module 19412 (ICYMIMessageRowPreview)
+// Module 19435 (ICYMIMessageRowPreview)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -17,7 +17,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  const tmp = messageOptions(6214)();
+  const tmp = messageOptions(6215)();
   let obj = createStyles;
   dependencyMap = obj.createNativeStyleProperties({ seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT })(tmp);
   const RenderEmbeds = UserSettings.RenderEmbeds;
@@ -161,7 +161,7 @@ export const MessageRowPreview = noop.memo(function MessageRowPreview(message) {
     obj.pointerEvents = merged.pointerEvents;
     return obj;
   }, items);
-  const tmp3 = merged(6793)(message);
+  const tmp3 = merged(6794)(message);
   let obj = {};
   const merged1 = Object.assign(memo);
   const obj2 = {};

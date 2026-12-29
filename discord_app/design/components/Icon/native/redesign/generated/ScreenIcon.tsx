@@ -2,7 +2,7 @@
 
 // Module 9787 (ScreenIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9788 from "module_9788" /* 9788 */;
 import noop from "module_19" /* 19 */;
 

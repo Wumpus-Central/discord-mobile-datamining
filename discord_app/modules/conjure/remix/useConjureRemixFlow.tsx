@@ -1,9 +1,9 @@
-// === Module 11321: useConjureRemixFlow ===
+// === Module 11320: useConjureRemixFlow ===
 
-// Module 11321 (useConjureRemixFlow)
+// Module 11320 (useConjureRemixFlow)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -494,7 +494,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -593,7 +593,7 @@ export default function useConjureRemixFlow(remix) {
                                             if (arg0 <= 0) {
                                               let resolved = Promise.resolve();
                                             } else {
-                                              resolved = new Promise(/* F150158 */ function() { ... });
+                                              resolved = new Promise(/* F150497 */ function() { ... });
                                             }
                                             return resolved;
                                           })(num7),

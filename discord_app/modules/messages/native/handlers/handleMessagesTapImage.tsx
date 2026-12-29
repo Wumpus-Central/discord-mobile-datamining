@@ -1,7 +1,7 @@
-// === Module 12388: handleMessagesTapImage ===
+// === Module 12464: handleMessagesTapImage ===
 
-// Module 12388 (handleMessagesTapImage)
-import LinkingDefault from "Linking" /* 6113 */;
+// Module 12464 (handleMessagesTapImage)
+import LinkingDefault from "Linking" /* 6114 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -75,14 +75,14 @@ export function handleMessagesTapImage(tapImageData) {
         const obj4 = { disableDownload: tmp40, initialSources: found1, initialIndex: tmp41, originViewOrOriginLayout: layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: null, contextIcon: null };
         let channelName;
         if (showContextName) {
-          const tmp19Result = tmp19(6022);
+          const tmp19Result = tmp19(6023);
           channelName = tmp19Result.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
         }
         obj4.contextName = channelName;
         let channelIcon;
         if (showContextName) {
-          channelIcon = tmp19(6920).getChannelIcon(messageChannel);
-          const tmp19Result6 = tmp19(6920);
+          channelIcon = tmp19(6921).getChannelIcon(messageChannel);
+          const tmp19Result6 = tmp19(6921);
         }
         obj4.contextIcon = channelIcon;
         let flattenSourceResult = tmp19(9112).flattenSource(found1[_require]);
@@ -92,10 +92,10 @@ export function handleMessagesTapImage(tapImageData) {
         }
         if (true !== noCarousel) {
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const result1 = tmp19(12391).openChannelMediaModal(obj4, message, messageChannel);
-            const tmp19Result9 = tmp19(12391);
+            const result1 = tmp19(12467).openChannelMediaModal(obj4, message, messageChannel);
+            const tmp19Result9 = tmp19(12467);
           }
-          tmp19Result8 = tmp19(12390);
+          tmp19Result8 = tmp19(12466);
         }
         const tmp19Result7 = tmp19(9112);
         tmp19(9106).openMediaModal(obj4);
@@ -120,11 +120,11 @@ export function handleMessagesTapImage(tapImageData) {
       if (null == componentId) {
         return null;
       } else {
-        const renderedComponents = tmp6(12389).getRenderedComponents(contentMessage, embedId);
+        const renderedComponents = tmp6(12465).getRenderedComponents(contentMessage, embedId);
         if (null != renderedComponents) {
           if (0 !== renderedComponents.length) {
             const tmp6Result15 = tmp6(9112);
-            const result3 = tmp6Result15.extractMediaSourcesFromComponent(sourceMessage, renderedComponents, messageChannel.guild_id, tmp6(6346).asComponentId(componentId), componentMediaIndex);
+            const result3 = tmp6Result15.extractMediaSourcesFromComponent(sourceMessage, renderedComponents, messageChannel.guild_id, tmp6(6347).asComponentId(componentId), componentMediaIndex);
             if (null != result3) {
               ({ sources, initialIndex: closure_0 } = result3);
               tmp6(9112).setMediaSourcePortal(sources[_require], portal);
@@ -132,10 +132,10 @@ export function handleMessagesTapImage(tapImageData) {
               tmp19 = tmp6;
               const tmp6Result17 = tmp6(9112);
             }
-            const tmp6Result16 = tmp6(6346);
+            const tmp6Result16 = tmp6(6347);
           }
         }
-        const tmp6Result14 = tmp6(12389);
+        const tmp6Result14 = tmp6(12465);
       }
     } else {
       const result4 = tmp6(9112).extractMediaSourcesFromMessage(sourceMessage, contentMessage, messageChannel.guild_id);

@@ -1,16 +1,16 @@
-// === Module 7864: UserProfileRolesCard ===
+// === Module 7865: UserProfileRolesCard ===
 
-// Module 7864 (UserProfileRolesCard)
+// Module 7865 (UserProfileRolesCard)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildRoleUtils from "GuildRoleUtils" /* 5309 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import useRoleGradient from "useRoleGradient" /* 7865 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7882 */;
-import RoleIconDefault from "RoleIcon" /* 7885 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import useRoleGradient from "useRoleGradient" /* 7866 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7883 */;
+import RoleIconDefault from "RoleIcon" /* 7886 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -214,8 +214,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7886), obj2);
-    const tmp7 = guildId(7886);
+    tmp4 = closure_9(guildId(7887), obj2);
+    const tmp7 = guildId(7887);
   }
   return tmp4;
 };

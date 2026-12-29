@@ -3,7 +3,7 @@
 // Module 10509 (Helpers)
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 
-const CommonTriggerPoints = fn(5824).CommonTriggerPoints;
+const CommonTriggerPoints = fn(5825).CommonTriggerPoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/experiments/trigger_points/Helpers.tsx");
 class CommonTriggerPointConfiguration {

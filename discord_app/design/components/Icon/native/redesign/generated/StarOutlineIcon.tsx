@@ -2,7 +2,7 @@
 
 // Module 10086 (StarOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10087 from "module_10087" /* 10087 */;
 import noop from "module_19" /* 19 */;
 

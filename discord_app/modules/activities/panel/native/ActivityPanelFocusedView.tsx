@@ -1,13 +1,13 @@
-// === Module 20442: ActivityPanelFocusedView ===
+// === Module 20466: ActivityPanelFocusedView ===
 
-// Module 20442 (ActivityPanelFocusedView)
+// Module 20466 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14741 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19515 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20435 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14804 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19548 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20459 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -351,10 +351,10 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const ActivityPanelConstants = fn(5582);
 ({ ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_8, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_9, ActivityPanelModes: closure_10 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(20280);
+const ActivityPanelNativeConstants = fn(20305);
 ({ DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_11, DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_12, DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: map1 } = ActivityPanelNativeConstants);
 let ThemeTypes = fn(1071).ThemeTypes;
-const IS_IOS = fn(12119).IS_IOS;
+const IS_IOS = fn(12118).IS_IOS;
 const ActivityLayoutMode = fn(11198).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);

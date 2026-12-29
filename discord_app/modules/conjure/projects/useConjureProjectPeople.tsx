@@ -1,10 +1,10 @@
-// === Module 12882: useConjureProjectPeople ===
+// === Module 12920: useConjureProjectPeople ===
 
-// Module 12882 (useConjureProjectPeople)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12368 */;
+// Module 12920 (useConjureProjectPeople)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12444 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 
 require = fn;
 const size = fn(2);
@@ -19,9 +19,11 @@ export function useConjureProjectPeople(project) {
   if (project != null) {
     owner_user_id = project.owner_user_id;
   }
-  items = [stateFromStoresArray1];
+  const conjureOriginalOwnerId = id(owner_user_id[3]).getConjureOriginalOwnerId(project);
+  let obj = id(owner_user_id[3]);
+  items = [stateFromStores];
   const items1 = [id, owner_user_id];
-  const stateFromStoresArray = id(owner_user_id[3]).useStateFromStoresArray(items, () => {
+  const stateFromStoresArray = id(owner_user_id[4]).useStateFromStoresArray(items, () => {
     if (null == id) {
       return [];
     } else {
@@ -40,36 +42,56 @@ export function useConjureProjectPeople(project) {
       return items;
     }
   }, items1);
-  const items2 = [owner_user_id, stateFromStoresArray];
-  const effect = stateFromStoresArray.useEffect(() => {
+  const items2 = [owner_user_id, conjureOriginalOwnerId, stateFromStoresArray];
+  const effect = conjureOriginalOwnerId.useEffect(() => {
     if (null != owner_user_id) {
       const messageAuthor = conjureMessageAuthors.requestMessageAuthor(tmp);
-      const item = stateFromStoresArray.forEach(conjureMessageAuthors.requestMessageAuthor);
     }
+    if (null != conjureOriginalOwnerId) {
+      const messageAuthor1 = conjureMessageAuthors.requestMessageAuthor(tmp5);
+    }
+    const item = stateFromStoresArray.forEach(conjureMessageAuthors.requestMessageAuthor);
   }, items2);
-  let obj = id(owner_user_id[3]);
-  const items3 = [stateFromStores];
+  let obj2 = id(owner_user_id[4]);
+  const items3 = [stateFromStoresArray];
   const items4 = [owner_user_id];
-  stateFromStores = id(owner_user_id[3]).useStateFromStores(items3, () => {
+  stateFromStores = id(owner_user_id[4]).useStateFromStores(items3, () => {
     let user = null;
     if (null != owner_user_id) {
       user = UserStore.getUser(tmp);
     }
     return user;
   }, items4);
-  const obj2 = id(owner_user_id[3]);
-  const items5 = [stateFromStores];
-  const items6 = [stateFromStoresArray];
-  stateFromStoresArray1 = id(owner_user_id[3]).useStateFromStoresArray(items5, () => {
+  const obj3 = id(owner_user_id[4]);
+  const items5 = [stateFromStoresArray];
+  const items6 = [conjureOriginalOwnerId];
+  const stateFromStores1 = id(owner_user_id[4]).useStateFromStores(items5, () => {
+    let user = null;
+    if (null != conjureOriginalOwnerId) {
+      user = UserStore.getUser(tmp);
+    }
+    return user;
+  }, items6);
+  const obj4 = id(owner_user_id[4]);
+  const items7 = [stateFromStoresArray];
+  const items8 = [stateFromStoresArray];
+  const stateFromStoresArray1 = id(owner_user_id[4]).useStateFromStoresArray(items7, () => {
     const mapped = stateFromStoresArray.map((item) => user.getUser(item));
     return mapped.filter((item) => null != item);
-  }, items6);
-  const items7 = [stateFromStores, stateFromStoresArray1];
-  return stateFromStoresArray.useMemo(() => {
+  }, items8);
+  const items9 = [stateFromStores, stateFromStores1, stateFromStoresArray1];
+  return conjureOriginalOwnerId.useMemo(() => {
     let tmp = stateFromStores;
     if (stateFromStores == null) {
       tmp = null;
     }
-    return { creator: tmp, collaborators: stateFromStoresArray1 };
-  }, items7);
+    const obj = { creator: tmp, originalCreator: null, collaborators: null };
+    let tmp2 = stateFromStores1;
+    if (stateFromStores1 == null) {
+      tmp2 = null;
+    }
+    obj.originalCreator = tmp2;
+    obj.collaborators = stateFromStoresArray1;
+    return obj;
+  }, items9);
 }

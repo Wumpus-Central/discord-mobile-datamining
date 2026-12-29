@@ -1,7 +1,7 @@
 // === Module 10892: ModalStackNavigator ===
 
 // Module 10892 (ModalStackNavigator)
-import Navigator from "Navigator" /* 7534 */;
+import Navigator from "Navigator" /* 7535 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10903 */;
 import noop from "module_19" /* 19 */;

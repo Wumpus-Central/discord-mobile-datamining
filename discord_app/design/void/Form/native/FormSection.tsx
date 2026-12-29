@@ -3,9 +3,9 @@
 // Module 8432 (FormSection)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import RedesignCompat from "RedesignCompat" /* 7112 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import FormRowDefault from "FormRow" /* 7805 */;
+import RedesignCompat from "RedesignCompat" /* 7113 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import FormRowDefault from "FormRow" /* 7806 */;
 import FormDividerDefault from "FormDivider" /* 8429 */;
 import FormTitleDefault from "FormTitle" /* 8433 */;
 import noop from "module_19" /* 19 */;

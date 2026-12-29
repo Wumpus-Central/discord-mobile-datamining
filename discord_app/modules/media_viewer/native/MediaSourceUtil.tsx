@@ -11,13 +11,13 @@ import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1502 */;
 import Server from "Server" /* 2126 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import MediaTypes from "MediaTypes" /* 6345 */;
-import EmbedUtils from "EmbedUtils" /* 6718 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
+import MediaTypes from "MediaTypes" /* 6346 */;
+import EmbedUtils from "EmbedUtils" /* 6719 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import renderMessageMarkupDefault from "renderMessageMarkup" /* 8768 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;
@@ -573,12 +573,12 @@ export function extractMediaFromMessageComponents(getContentMessage, contentMess
       let type = nextResult.type;
       if (Server.ComponentType.MEDIA_GALLERY === type) {
         items = tmp4.items;
-        for (const item10029 of items) {
-          let tmp16 = toMediaSourceFromUnfurledMedia(arg0, arg2, item10029.media, item10029.description, item10029.spoiler);
-          if (null != tmp16) {
+        for (const item10035 of items) {
+          let tmp18 = toMediaSourceFromUnfurledMedia(arg0, arg2, item10035.media, item10035.description, item10035.spoiler);
+          if (null != tmp18) {
             let obj = { sources: null, unfurledMediaItem: null };
-            obj.sources = tmp17;
-            obj.unfurledMediaItem = item10029.media;
+            obj.sources = tmp19;
+            obj.unfurledMediaItem = item10035.media;
             let arr = items1.push(obj);
           }
           continue;

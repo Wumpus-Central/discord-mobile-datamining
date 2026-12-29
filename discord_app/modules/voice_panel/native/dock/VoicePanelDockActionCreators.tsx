@@ -1,6 +1,6 @@
-// === Module 20564: VoicePanelDockActionCreators ===
+// === Module 20587: VoicePanelDockActionCreators ===
 
-// Module 20564 (VoicePanelDockActionCreators)
+// Module 20587 (VoicePanelDockActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

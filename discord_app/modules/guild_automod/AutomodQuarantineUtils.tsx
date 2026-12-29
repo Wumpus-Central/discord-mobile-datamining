@@ -1,6 +1,6 @@
-// === Module 13041: AutomodQuarantineUtils ===
+// === Module 13113: AutomodQuarantineUtils ===
 
-// Module 13041 (AutomodQuarantineUtils)
+// Module 13113 (AutomodQuarantineUtils)
 import util from "util" /* 1114 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
 import openUserSettings2 from "openUserSettings" /* 8444 */;
@@ -11,7 +11,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (closure_0 == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "t", bio: "formatToPlainString" };
+    const obj = { nick: "getCurrentUser", bio: "fileBytes" };
     let guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

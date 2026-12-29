@@ -1,11 +1,11 @@
-// === Module 15559: conjurePreviewGameCapture ===
+// === Module 15611: conjurePreviewGameCapture ===
 
-// Module 15559 (conjurePreviewGameCapture)
+// Module 15611 (conjurePreviewGameCapture)
 import conjureMediaTickets from "conjureMediaTickets" /* 11172 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15560 */;
-import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15561 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
+import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15612 */;
 
 require = fn;
 function getGameCaptureUrl() {
@@ -138,13 +138,13 @@ let closure_10 = async function _loadGameCapture(arg0) {
     }
   }
 };
-function selectedGameCapture(applicationId) {
-  if (ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== applicationId) {
+function selectedGameCapture(prop) {
+  if (ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== prop) {
     return null;
   } else {
-    const result = ConjureProjectStore.findProjectByApplicationId(applicationId);
+    const result = ConjureProjectStore.findProjectByApplicationId(prop);
     if (null != result) {
-      if (result.preview_application_id === applicationId) {
+      if (result.preview_application_id === prop) {
         const selectedCapture = ConjureGameCapturesStore.getSelectedCapture(result.id);
         let tmp6 = null;
         if (null != selectedCapture) {

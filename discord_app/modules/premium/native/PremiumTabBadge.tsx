@@ -1,6 +1,6 @@
-// === Module 17511: PremiumTabBadge ===
+// === Module 17559: PremiumTabBadge ===
 
-// Module 17511 (PremiumTabBadge)
+// Module 17559 (PremiumTabBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -11,20 +11,20 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import shared from "shared" /* 5405 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6218 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6219 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import ReferralProgramUtils from "ReferralProgramUtils" /* 8798 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8799 */;
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8803 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10620 */;
-import _modDef17512 from "module_17512" /* 17512 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17513 */;
+import _modDef17560 from "module_17560" /* 17560 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17561 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -55,7 +55,7 @@ function OfferBadge(componentId) {
   useTrackImpressionDefault(obj, { disableTrack: null == componentId });
   if (acked) {
     const obj3 = { style: tmp.acked, children: null };
-    const obj4 = { source: _modDef17512, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+    const obj4 = { source: _modDef17560, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
     items = [React5(native.Icon, obj4), ];
     const obj5 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
     const items1 = [, ];
@@ -73,7 +73,7 @@ function OfferBadge(componentId) {
 }
 const View = fn(17).View;
 let closure_6 = fn(1394).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
-const Gradients = fn(6207).Gradients;
+const Gradients = fn(6208).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -218,7 +218,7 @@ export default function PremiumTabBadge() {
           const items4 = [, ];
           ({ premiumDiscountBadge: arr6[0], ackedBadge: arr6[1] } = tmp);
           obj10.style = items4;
-          const obj11 = { source: _modDef17512, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+          const obj11 = { source: _modDef17560, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
           const items5 = [React5(native.Icon, obj11), ];
           const obj12 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
           const items6 = [, ];

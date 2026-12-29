@@ -1,14 +1,14 @@
-// === Module 20871: StageSpeakInviteNotificationManager ===
+// === Module 20894: StageSpeakInviteNotificationManager ===
 
-// Module 20871 (StageSpeakInviteNotificationManager)
+// Module 20894 (StageSpeakInviteNotificationManager)
 import util from "util" /* 1114 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11370 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11385 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12078 */;
-import PushNotificationDefault from "PushNotification" /* 13839 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11369 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11384 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
+import PushNotificationDefault from "PushNotification" /* 13907 */;
 import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -17,7 +17,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;

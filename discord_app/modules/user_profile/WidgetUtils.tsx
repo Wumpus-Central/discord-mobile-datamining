@@ -3,8 +3,8 @@
 // Module 11033 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 7000 */;
-import utils from "utils" /* 7002 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 7001 */;
+import utils from "utils" /* 7003 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8034 */;
 import useGame2 from "useGame" /* 9576 */;

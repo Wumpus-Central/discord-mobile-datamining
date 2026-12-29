@@ -1,11 +1,11 @@
-// === Module 13875: useMuteStates ===
+// === Module 13943: useMuteStates ===
 
-// Module 13875 (useMuteStates)
+// Module 13943 (useMuteStates)
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

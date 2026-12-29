@@ -1,18 +1,18 @@
-// === Module 16362: ConjureServerWidgetUpsell ===
+// === Module 16413: ConjureServerWidgetUpsell ===
 
-// Module 16362 (ConjureServerWidgetUpsell)
+// Module 16413 (ConjureServerWidgetUpsell)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
 import IconButton from "IconButton" /* 8276 */;
 import XLargeIcon from "XLargeIcon" /* 10852 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15462 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16363 */;
-import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16373 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16374 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16414 */;
+import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16424 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16425 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function ServerWidgetUpsellCard(arg0) {
   ({ userId, widget } = arg0);
   let onDismiss;
   ({ guildId, cardStyle } = arg0);
-  const conjureServerWidgetUpsellDetails = widget(16363).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
+  const conjureServerWidgetUpsellDetails = widget(16414).useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
   } else {
@@ -83,7 +83,7 @@ function ServerWidgetUpsellCard(arg0) {
     const obj2 = { userId, widget, cardStyle, rendererProps, previewHeader: null, footer: null };
     const obj3 = { applicationName: application.name, onDismiss, children: null };
     const obj4 = { guild, creator };
-    obj3.children = closure_4(widget(16373).ServerWidgetAttribution, obj4);
+    obj3.children = closure_4(widget(16424).ServerWidgetAttribution, obj4);
     obj2.previewHeader = closure_4(PreviewHeader, obj3);
     const obj5 = {
       variant: "server",
@@ -92,18 +92,18 @@ function ServerWidgetUpsellCard(arg0) {
         },
       children: null
     };
-    const tmp6 = onDismiss(15462);
+    const tmp6 = onDismiss(15516);
     const obj6 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: null };
     const intl = widget(1114).intl;
     obj6.children = intl.string(onDismiss(4499)["7RQEoP"]);
-    obj5.children = closure_4(widget(5925).Text, obj6);
-    obj2.footer = closure_4(onDismiss(16373), obj5);
+    obj5.children = closure_4(widget(5926).Text, obj6);
+    obj2.footer = closure_4(onDismiss(16424), obj5);
     return closure_4(tmp6, obj2);
   }
-  const obj = widget(16363);
+  const obj = widget(16414);
 }
 const View = fn(17).View;
-const CARD_PADDING = fn(7887).CARD_PADDING;
+const CARD_PADDING = fn(7888).CARD_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const createStyles = fn(5398);

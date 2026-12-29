@@ -8,9 +8,9 @@ import noop from "module_19" /* 19 */;
 
 const native = TextArea(1189);
 const shared = TextArea(5405);
-const RedesignCompat = TextArea(7112);
-const TextInput = TextArea(7135);
-const TextArea2 = TextArea(7620);
+const RedesignCompat = TextArea(7113);
+const TextInput = TextArea(7136);
+const TextArea2 = TextArea(7621);
 require = fn;
 const KeyboardThemes = fn(1071).KeyboardThemes;
 const jsx = fn(21).jsx;

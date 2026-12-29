@@ -1,14 +1,14 @@
-// === Module 6078: V6OrEarlierAPIError ===
+// === Module 6079: V6OrEarlierAPIError ===
 
-// Module 6078 (V6OrEarlierAPIError)
+// Module 6079 (V6OrEarlierAPIError)
 import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5222 */;
-import APIErrorDefault from "APIError" /* 6079 */;
-import BillingErrorDefault from "BillingError" /* 6080 */;
-import StripeErrorDefault from "StripeError" /* 6081 */;
-import NativeDispatchErrorDefault from "NativeDispatchError" /* 6082 */;
-import AppliedGuildBoostErrorDefault from "AppliedGuildBoostError" /* 6085 */;
-import ClientOutdatedAcceptGiftErrorDefault from "ClientOutdatedAcceptGiftError" /* 6086 */;
-import UploadVoiceDebugLogsError from "UploadVoiceDebugLogsError" /* 6087 */;
+import APIErrorDefault from "APIError" /* 6080 */;
+import BillingErrorDefault from "BillingError" /* 6081 */;
+import StripeErrorDefault from "StripeError" /* 6082 */;
+import NativeDispatchErrorDefault from "NativeDispatchError" /* 6083 */;
+import AppliedGuildBoostErrorDefault from "AppliedGuildBoostError" /* 6086 */;
+import ClientOutdatedAcceptGiftErrorDefault from "ClientOutdatedAcceptGiftError" /* 6087 */;
+import UploadVoiceDebugLogsError from "UploadVoiceDebugLogsError" /* 6088 */;
 import size from "module_2" /* 2 */;
 
 const UploadVoiceDebugLogsErrorDefault = UploadVoiceDebugLogsError;

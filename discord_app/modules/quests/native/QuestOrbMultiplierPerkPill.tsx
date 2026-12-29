@@ -1,18 +1,18 @@
-// === Module 17769: QuestOrbMultiplierPerkPill ===
+// === Module 17783: QuestOrbMultiplierPerkPill ===
 
-// Module 17769 (QuestOrbMultiplierPerkPill)
+// Module 17783 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import themes from "themes" /* 5420 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useTheme from "useTheme" /* 6214 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useTheme from "useTheme" /* 6215 */;
+import Pressables from "Pressables" /* 7032 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17770 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17784 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -99,7 +99,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     obj16.style = items3;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(orbMultiplierEligibility(5952), obj18);
+      tmp21Result = tmp21(orbMultiplierEligibility(5953), obj18);
     }
     const items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: closure_8(closure_7, obj13) };

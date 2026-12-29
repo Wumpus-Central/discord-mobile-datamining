@@ -1,6 +1,6 @@
-// === Module 19650: conjureAttachmentDrafts ===
+// === Module 19543: conjureAttachmentDrafts ===
 
-// Module 19650 (conjureAttachmentDrafts)
+// Module 19543 (conjureAttachmentDrafts)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11146 */;
@@ -102,8 +102,8 @@ function discardProject(projectId, arg1) {
     zustandStore.setState(obj);
   }
 }
-function takeConjureAttachmentRefs(projectId, chat) {
-  const arr = getConjureAttachmentDrafts(projectId, chat);
+function takeConjureAttachmentRefs(c0, chat) {
+  const arr = getConjureAttachmentDrafts(c0, chat);
   if (0 === arr.length) {
     return [];
   } else {
@@ -116,7 +116,7 @@ function takeConjureAttachmentRefs(projectId, chat) {
       }
       continue;
     }
-    setDrafts(projectId, chat, closure_7);
+    setDrafts(c0, chat, closure_7);
     return arr.flatMap((ref) => {
       if (null != ref.ref) {
         items = [ref.ref];
@@ -132,7 +132,7 @@ let closure_3 = ["converted"];
 const sendUserMessage = fn(8040).sendUserMessage;
 let closure_7 = [];
 let c8 = 1;
-const zustandStore = fn(5995).createZustandStore(() => ({ draftsByProject: {} }));
+const zustandStore = fn(5996).createZustandStore(() => ({ draftsByProject: {} }));
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("LOGOUT", () => {
   const keys = Object.keys(zustandStore.getState().draftsByProject);
@@ -273,7 +273,7 @@ export function clearConjureAttachmentDrafts(substr, chat) {
   }
 }
 export { takeConjureAttachmentRefs };
-export function sendConjureCardReply(projectId, implementation_prompt, arg2) {
+export function sendConjureCardReply(c0, implementation_prompt, arg2) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
@@ -282,7 +282,7 @@ export function sendConjureCardReply(projectId, implementation_prompt, arg2) {
   if (attachments === undefined) {
     attachments = [];
   }
-  const tmp = zustandStore.getState().draftsByProject[projectId];
+  const tmp = zustandStore.getState().draftsByProject[c0];
   let chat;
   if (tmp != null) {
     chat = tmp.chat;
@@ -292,12 +292,12 @@ export function sendConjureCardReply(projectId, implementation_prompt, arg2) {
   }
   if (chat.length > 0) {
     if (chat.every((status) => "ready" === status.status)) {
-      let items1 = takeConjureAttachmentRefs(projectId, "chat");
+      let items1 = takeConjureAttachmentRefs(c0, "chat");
     }
     items = [];
     HermesBuiltin.arraySpread(items1, HermesBuiltin.arraySpread(attachments, 0));
     const obj2 = { queueBehindTurn: true, clarificationAnswers };
-    sendUserMessage(projectId, implementation_prompt, items, obj2);
+    sendUserMessage(c0, implementation_prompt, items, obj2);
   }
   items1 = [];
 }

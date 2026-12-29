@@ -1,6 +1,6 @@
-// === Module 17592: bountiesSoftCapPreload ===
+// === Module 17640: bountiesSoftCapPreload ===
 
-// Module 17592 (bountiesSoftCapPreload)
+// Module 17640 (bountiesSoftCapPreload)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/bountiesSoftCapPreload.tsx");

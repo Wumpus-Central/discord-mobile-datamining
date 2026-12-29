@@ -1,13 +1,13 @@
-// === Module 11928: MediaKeyboardBottomSheetActions ===
+// === Module 11927: MediaKeyboardBottomSheetActions ===
 
-// Module 11928 (MediaKeyboardBottomSheetActions)
+// Module 11927 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import Pressables from "Pressables" /* 7031 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import Pressables from "Pressables" /* 7032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,14 +68,14 @@ export default noop.memo(function MediaKeyboardBottomSheetActions(onHeightChange
     let alphaResult = _modDef671(gradientValue).alpha(0.95);
   }
   let obj = onHeightChange(5537);
-  const tmp6 = closure_8(useSafeAreaInsetsDefault().bottom, onHeightChange(5916).useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
+  const tmp6 = closure_8(useSafeAreaInsetsDefault().bottom, onHeightChange(5917).useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
   importDefault = tmp6;
-  const tmpResult = onHeightChange(5916);
-  dependencyMap = onHeightChange(5916).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_ICON_COLOR_ACTIVE);
-  const tmpResult4 = onHeightChange(5916);
-  noop = onHeightChange(5916).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_COLOR_ACTIVE);
-  const tmpResult5 = onHeightChange(5916);
-  variant = onHeightChange(5916).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_VARIANT);
+  const tmpResult = onHeightChange(5917);
+  dependencyMap = onHeightChange(5917).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_ICON_COLOR_ACTIVE);
+  const tmpResult4 = onHeightChange(5917);
+  noop = onHeightChange(5917).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_COLOR_ACTIVE);
+  const tmpResult5 = onHeightChange(5917);
+  variant = onHeightChange(5917).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_VARIANT);
   items = [tmp6.gradient.color];
   const memo = noop.useMemo(() => {
     const obj = { start: { x: 0, y: 0 }, end: { x: 0, y: 1 }, colors: null };
@@ -97,7 +97,7 @@ export default noop.memo(function MediaKeyboardBottomSheetActions(onHeightChange
     children: null
   };
   let obj4 = { style: tmp6.gradient };
-  const tmpResult6 = onHeightChange(5916);
+  const tmpResult6 = onHeightChange(5917);
   const merged = Object.assign(memo);
   obj4.pointerEvents = "none";
   const items2 = [closure_6(LinearGradientDefault, obj4), ];

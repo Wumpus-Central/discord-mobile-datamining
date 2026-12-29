@@ -1,13 +1,13 @@
-// === Module 20380: CutoutImage ===
+// === Module 20405: CutoutImage ===
 
-// Module 20380 (CutoutImage)
+// Module 20405 (CutoutImage)
 import v1 from "v1" /* 1273 */;
 import inlineStylesDefault from "inlineStyles" /* 8279 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const FastImageDefault = tmp13(6121);
-const getReactNativeSVGImageSourceDefault = tmp13(16007);
+const FastImageDefault = tmp13(6122);
+const getReactNativeSVGImageSourceDefault = tmp13(16059);
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);

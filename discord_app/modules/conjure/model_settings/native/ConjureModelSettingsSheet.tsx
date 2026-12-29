@@ -1,12 +1,12 @@
-// === Module 11313: ConjureModelSettingsSheet ===
+// === Module 11312: ConjureModelSettingsSheet ===
 
-// Module 11313 (ConjureModelSettingsSheet)
+// Module 11312 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7984 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
 import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8068 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11314 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11315 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
@@ -55,9 +55,9 @@ function ModelSettingsPicker(projectId) {
   } else {
     stringResult = string(tmp8["/rJzr6"]);
   }
-  items3[1] = closure_8(projectId(5925).Text, { variant: "body-xs/normal", color: "text-muted", children: stringResult });
+  items3[1] = closure_8(projectId(5926).Text, { variant: "body-xs/normal", color: "text-muted", children: stringResult });
   obj2.children = items3;
-  return closure_9(projectId(5924).Stack, obj2);
+  return closure_9(projectId(5925).Stack, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -68,13 +68,13 @@ const result = size.fileFinishedImporting("modules/conjure/model_settings/native
 export default function ConjureModelSettingsSheet(projectId) {
   projectId = projectId.projectId;
   items = [projectId];
-  const conjureAgentHiddenMode = projectId(7984).useConjureAgentHiddenMode(projectId);
+  const conjureAgentHiddenMode = projectId(7985).useConjureAgentHiddenMode(projectId);
   const callback = noop.useCallback((arg0) => conjureAgentHiddenMessages.setConjureAgentHiddenMode(projectId, arg0), items);
   const obj2 = { header: null, children: null };
   const obj3 = { title: null };
   const intl = projectId(1114).intl;
   obj3.title = intl.string(_modDef4499["3E7Yc0"]);
-  obj2.header = closure_8(projectId(7817).BottomSheetTitleHeader, obj3);
+  obj2.header = closure_8(projectId(7818).BottomSheetTitleHeader, obj3);
   const obj4 = { children: null };
   const obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: null };
   const items1 = [closure_8(ConjureModelSettingsContent, { projectId }), ];
@@ -86,12 +86,12 @@ export default function ConjureModelSettingsSheet(projectId) {
   obj7.subLabel = intl3.string(_modDef4499["6iSAlk"]);
   obj7.value = conjureAgentHiddenMode;
   obj7.onValueChange = callback;
-  obj6.children = closure_8(projectId(7879).TableSwitchRow, obj7);
-  items1[1] = closure_8(projectId(7113).TableRowGroup, obj6);
+  obj6.children = closure_8(projectId(7880).TableSwitchRow, obj7);
+  items1[1] = closure_8(projectId(7114).TableRowGroup, obj6);
   obj5.children = items1;
-  obj4.children = closure_9(projectId(5924).Stack, obj5);
+  obj4.children = closure_9(projectId(5925).Stack, obj5);
   obj2.children = closure_8(View, obj4);
-  return closure_8(projectId(7876).ActionSheet, obj2);
+  return closure_8(projectId(7877).ActionSheet, obj2);
 };
 export const CONJURE_MODEL_SETTINGS_SHEET_KEY = "ConjureModelSettingsSheet";
 export { ConjureModelSettingsContent };

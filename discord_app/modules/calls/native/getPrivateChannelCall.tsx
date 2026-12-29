@@ -2,7 +2,7 @@
 
 // Module 10824 (getPrivateChannelCall)
 import CallsUtils from "CallsUtils" /* 9502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

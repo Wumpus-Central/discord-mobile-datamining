@@ -1,25 +1,25 @@
-// === Module 15748: AddAvatarModal ===
+// === Module 15800: AddAvatarModal ===
 
-// Module 15748 (AddAvatarModal)
+// Module 15800 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import Navigator from "Navigator" /* 7534 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import Navigator from "Navigator" /* 7535 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9082 */;
 import VideoBackground from "VideoBackground" /* 9086 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 15735 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15744 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15746 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 15787 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15796 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15798 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 
 require = fn;
 function AddAvatarScreen() {
@@ -55,7 +55,7 @@ function AddAvatarScreen() {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6746).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6747).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (noop === 1) {
@@ -71,7 +71,7 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15744);
+              const obj = tmp2(15796);
               obj11.description = tmp2(9082).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(9082);
@@ -150,7 +150,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(15745), {
+    closure_9(selectedAvatar(15797), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -176,7 +176,7 @@ function AddAvatarScreen() {
   obj10.children = closure_9(native.LegacyText, obj11);
   items3[2] = closure_9(View, obj10);
   obj5.children = items3;
-  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15735), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(15787), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;
@@ -227,7 +227,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(7108).NAV_BAR_HEIGHT + 32, alignItems: "center" }, headerContainer: { display: "flex", alignItems: "center" }, buttonContainer: { marginHorizontal: 16, marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { textAlign: "center" }, errorContainer: { alignSelf: "center", paddingTop: 24 }, errorText: null };
+let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(7109).NAV_BAR_HEIGHT + 32, alignItems: "center" }, headerContainer: { display: "flex", alignItems: "center" }, buttonContainer: { marginHorizontal: 16, marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { textAlign: "center" }, errorContainer: { alignSelf: "center", paddingTop: 24 }, errorText: null };
 const merged = Object.assign(TextStyles(Fonts.DISPLAY_MEDIUM, nativeDefault.unsafe_rawColors.RED_400, 12));
 obj2.errorText = {};
 let closure_11 = createStyles.createStyles(obj2);

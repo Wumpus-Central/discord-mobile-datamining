@@ -1,11 +1,11 @@
-// === Module 14996: PanGestureAnimations ===
+// === Module 15055: PanGestureAnimations ===
 
-// Module 14996 (PanGestureAnimations)
+// Module 15055 (PanGestureAnimations)
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import size from "module_2" /* 2 */;
 
 let obj = { duration: 500, easing: native.STANDARD_EASING };

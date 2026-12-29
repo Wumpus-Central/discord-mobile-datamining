@@ -1,21 +1,21 @@
-// === Module 17734: useVideoQuestPlayerAnalytics ===
+// === Module 17748: useVideoQuestPlayerAnalytics ===
 
-// Module 17734 (useVideoQuestPlayerAnalytics)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import QuestContent from "QuestContent" /* 6276 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+// Module 17748 (useVideoQuestPlayerAnalytics)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import QuestContent from "QuestContent" /* 6277 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9902 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
 import AdDataUtils from "AdDataUtils" /* 9950 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 10103 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17564 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17576 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17612 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17624 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 
 require = fn;
 const AppState = fn(17).AppState;
@@ -78,7 +78,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
               closure_131_1 = undefined;
               closure_131_2 = undefined;
               closure_131_3 = undefined;
-              const VIDEO_MODAL_MOBILE = closure_0(6276).QuestContent.VIDEO_MODAL_MOBILE;
+              const VIDEO_MODAL_MOBILE = closure_0(6277).QuestContent.VIDEO_MODAL_MOBILE;
               closure_131_1 = VIDEO_MODAL_MOBILE;
               c6 = 1;
               closure_131_2 = getQuestImpressionId();

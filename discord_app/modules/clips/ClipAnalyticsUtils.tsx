@@ -1,14 +1,14 @@
-// === Module 15665: ClipAnalyticsUtils ===
+// === Module 15717: ClipAnalyticsUtils ===
 
-// Module 15665 (ClipAnalyticsUtils)
+// Module 15717 (ClipAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef1415 from "module_1415" /* 1415 */;
-import VideoQualityStats from "VideoQualityStats" /* 5814 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import VideoQualityStats from "VideoQualityStats" /* 5815 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
 
 require = fn;
@@ -139,7 +139,7 @@ function getPostSaveClipAnalytics(arg0, framesEncodedByEncoder) {
   ({ audioTrackCount: obj2.audio_track_count, savedAt: obj2.saved_at } = framesEncodedByEncoder);
   return obj;
 }
-const ClipsConstants = fn(6739);
+const ClipsConstants = fn(6740);
 ({ ClipSignalTypes: closure_8, CLIP_RUNTIME: closure_9 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

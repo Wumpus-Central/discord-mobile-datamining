@@ -1,17 +1,17 @@
-// === Module 6254: StageBoostingActionSheet ===
+// === Module 6255: StageBoostingActionSheet ===
 
-// Module 6254 (StageBoostingActionSheet)
+// Module 6255 (StageBoostingActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6258 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6259 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
 require = fn;
-const STAGE_BOOSTING_SHEET_KEY = fn(6242).STAGE_BOOSTING_SHEET_KEY;
+const STAGE_BOOSTING_SHEET_KEY = fn(6243).STAGE_BOOSTING_SHEET_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, BoostedGuildTiers: closure_8, GuildFeatures: closure_9, MAX_STAGE_VIDEO_USER_LIMIT_TIER2: closure_10, MAX_STAGE_VIDEO_USER_LIMIT_UNCAPPED: closure_11 } = Constants);
 const PremiumConstants = fn(1394);
@@ -101,10 +101,10 @@ export default function StageBoostingActionSheet(channel) {
       AnalyticsUtilsDefault.track(constants.BOOSTING_UPSELL_CLICKED, { guild_id: channel.guild_id, type: constants4.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, action: constants3.DISMISS });
     }
     const string3Result1 = string3(t1.pqPQL0);
-    dependencyMap = tmp(6255).useActualStageSpeakerCount(channel.id);
-    const tmpResult3 = tmp(6255);
-    useReducedMotion = tmp(6255).useStageParticipantsCount(channel.id, tmp(6249).StageChannelParticipantNamedIndex.AUDIENCE);
-    stateFromStores2(5934)(() => {
+    dependencyMap = tmp(6256).useActualStageSpeakerCount(channel.id);
+    const tmpResult3 = tmp(6256);
+    useReducedMotion = tmp(6256).useStageParticipantsCount(channel.id, tmp(6250).StageChannelParticipantNamedIndex.AUDIENCE);
+    stateFromStores2(5935)(() => {
       AnalyticsUtilsDefault.track(constants.BOOSTING_UPSELL_VIEWED, { guild_id: channel.guild_id, type: constants4.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, listener_count: closure_2 + closure_3 });
     });
     if (tmp9) {
@@ -119,14 +119,14 @@ export default function StageBoostingActionSheet(channel) {
         BoostingActionCreators.openApplyBoostModal(channel.guild_id);
         AnalyticsUtilsDefault.track(constants.BOOSTING_UPSELL_CLICKED, { guild_id: channel.guild_id, type: constants4.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, action: constants3.BOOST });
       };
-      const items5 = [closure_14(tmp(5939).Button, obj4), ];
+      const items5 = [closure_14(tmp(5940).Button, obj4), ];
       const obj5 = { variant: "secondary", size: "lg", text: null, onPress: null };
       const intl7 = tmp(1114).intl;
       obj5.text = intl7.string(tmp(1114).t.f3Pet9);
       obj5.onPress = handleClose;
-      items5[1] = closure_14(tmp(5939).Button, obj5);
+      items5[1] = closure_14(tmp(5940).Button, obj5);
       obj3.children = items5;
-      let tmp24Result = closure_15(tmp(6257).ButtonGroup, obj3);
+      let tmp24Result = closure_15(tmp(6258).ButtonGroup, obj3);
       let tmp24 = closure_14;
     } else {
       tmp24 = closure_14;
@@ -142,15 +142,15 @@ export default function StageBoostingActionSheet(channel) {
         obj7.text = intl4.string(tmp(1114).t["NX+WJN"]);
         obj7.onPress = handleClose;
       }
-      tmp24Result = tmp24(tmp(5939).Button, obj7);
+      tmp24Result = tmp24(tmp(5940).Button, obj7);
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: null, actions: null };
     if (tmp9) {
-      let tmp24Result2 = tmp24(tmp(15645).HoldingGemSpotIllustration, { accessible: false });
+      let tmp24Result2 = tmp24(tmp(15697).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: tmp22(15649) };
-      tmp24Result2 = tmp24(tmp22(6121), obj9);
-      const tmp22Result = tmp22(6121);
+      const obj9 = { source: tmp22(15701) };
+      tmp24Result2 = tmp24(tmp22(6122), obj9);
+      const tmp22Result = tmp22(6122);
     }
     obj8.illustration = tmp24Result2;
     obj8.actions = tmp24Result;

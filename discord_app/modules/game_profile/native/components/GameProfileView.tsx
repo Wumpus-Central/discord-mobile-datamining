@@ -2,8 +2,8 @@
 
 // Module 9639 (GameProfileView)
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import useGameProfileInvite from "useGameProfileInvite" /* 9641 */;
 import GameProfileHeaderDefault from "GameProfileHeader" /* 9642 */;
 import GameProfileMediaDefault from "GameProfileMedia" /* 9650 */;

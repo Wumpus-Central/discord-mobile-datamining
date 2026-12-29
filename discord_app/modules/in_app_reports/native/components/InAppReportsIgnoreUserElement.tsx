@@ -1,8 +1,8 @@
-// === Module 15502: InAppReportsIgnoreUserElement ===
+// === Module 15556: InAppReportsIgnoreUserElement ===
 
-// Module 15502 (InAppReportsIgnoreUserElement)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+// Module 15556 (InAppReportsIgnoreUserElement)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

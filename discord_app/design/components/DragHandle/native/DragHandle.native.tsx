@@ -1,10 +1,10 @@
-// === Module 7026: DragHandle ===
+// === Module 7027: DragHandle ===
 
-// Module 7026 (DragHandle)
+// Module 7027 (DragHandle)
 import apply from "apply" /* 12 */;
 import util from "util" /* 1114 */;
-import BaseIconButton from "BaseIconButton" /* 7027 */;
-import DragIcon from "DragIcon" /* 7028 */;
+import BaseIconButton from "BaseIconButton" /* 7028 */;
+import DragIcon from "DragIcon" /* 7029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

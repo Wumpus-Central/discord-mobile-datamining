@@ -1,6 +1,6 @@
-// === Module 6269: AutocompleteUtils ===
+// === Module 6270: AutocompleteUtils ===
 
-// Module 6269 (AutocompleteUtils)
+// Module 6270 (AutocompleteUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -9,38 +9,38 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import RegexUtilsDefault from "RegexUtils" /* 5972 */;
-import StickersTypes from "StickersTypes" /* 6326 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6798 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
-import isSoundValidDefault from "isSoundValid" /* 6909 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7935 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12448 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15585 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import RegexUtilsDefault from "RegexUtils" /* 5973 */;
+import StickersTypes from "StickersTypes" /* 6327 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6799 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
+import isSoundValidDefault from "isSoundValid" /* 6910 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7936 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12524 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15637 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6323 */;
-import StickersStore from "StickersStore" /* 6324 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6324 */;
+import StickersStore from "StickersStore" /* 6325 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import FrecencyStore from "FrecencyStore" /* 6332 */;
+import FrecencyStore from "FrecencyStore" /* 6333 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 
 const require = globalThis.__r;
 
@@ -125,13 +125,13 @@ function getRecordSearchNames(item10021, toLocaleLowerCaseResult) {
     const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
     items = [stripDiacriticsResult, ];
     let normalizeResult = stripDiacriticsResult;
-    if (!obj4.test(stripDiacriticsResult)) {
+    if (!obj3.test(stripDiacriticsResult)) {
       const normalizer = StringUtils;
       normalizeResult = normalizer.normalize(stripDiacriticsResult);
     }
     items[1] = normalizeResult;
-    const obj2 = { name: toLocaleLowerCaseResult, variants: items };
-    const result = weakMap.set(item10021, obj2);
+    const obj4 = { name: toLocaleLowerCaseResult, variants: items };
+    const result = weakMap.set(item10021, obj4);
     return items;
   }
 }
@@ -534,7 +534,7 @@ function getCategoryName(parent_id, arg1) {
     return tmp2;
   }
 }
-const InAppNavigationRecord = fn(6270);
+const InAppNavigationRecord = fn(6271);
 ({ InAppNavigationRecord: hasOwnProperty, InAppNavigationType: closure_6 } = InAppNavigationRecord);
 const ChannelRecord = fn(5253);
 ({ ChannelRecordBase: map1, isGuildChannelType: closure_14, isGuildSelectableChannelType: closure_15, isGuildVocalChannelType: closure_16, isThread: closure_17, PrivateChannelRecord: closure_18, UnknownChannelRecord: closure_19 } = ChannelRecord);
@@ -546,18 +546,18 @@ let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6795).AutocompleterResultTypes;
+fn(6796).AutocompleterResultTypes;
 const StaticChannelId = fn(5256).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6796).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6796).default.MENTION_HERE;
-const MENTION_GAME = fn(6796).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6796).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6796).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6797).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6797).default.MENTION_HERE;
+const MENTION_GAME = fn(6797).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6797).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6797).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({ lastFrecencyVersion: null, lastRelationshipVersion: null, lastPrivateChannelsVersion: null, cache: null });
@@ -1530,16 +1530,16 @@ export default {
                 const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
                 variants = [stripDiacriticsResult, ];
                 let normalizeResult = stripDiacriticsResult;
-                if (!obj5.test(stripDiacriticsResult)) {
+                if (!obj3.test(stripDiacriticsResult)) {
                   const normalizer = StringUtils;
                   normalizeResult = normalizer.normalize(stripDiacriticsResult);
                 }
                 variants[1] = normalizeResult;
-                const obj2 = { name: toLocaleLowerCaseResult, variants };
-                const result = weakMap.set(item, obj2);
-                obj5 = /^[ -~]*$/;
+                const obj4 = { name: toLocaleLowerCaseResult, variants };
+                const result = weakMap.set(item, obj4);
+                obj3 = /^[ -~]*$/;
               }
-              [tmp7, tmp8] = variants;
+              [tmp10, tmp11] = variants;
               if (!mentionable) {
                 mentionable = flag;
               }
@@ -1547,22 +1547,22 @@ export default {
                 mentionable = flag7;
               }
               if (mentionable) {
-                let tmp13 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp7);
-                if (!tmp13) {
-                  let tmp14 = tmp8 !== tmp7;
-                  if (tmp14) {
-                    tmp14 = fuzzysearchDefault(c9, tmp8);
+                let tmp16 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp10);
+                if (!tmp16) {
+                  let tmp17 = tmp11 !== tmp10;
+                  if (tmp17) {
+                    tmp17 = fuzzysearchDefault(c9, tmp11);
                   }
-                  tmp13 = tmp14;
+                  tmp16 = tmp17;
                 }
-                if (!tmp13) {
-                  let tmp16 = allowSnowflake;
+                if (!tmp16) {
+                  let tmp19 = allowSnowflake;
                   if (allowSnowflake) {
-                    tmp16 = formatted === id;
+                    tmp19 = formatted === id;
                   }
-                  tmp13 = tmp16;
+                  tmp16 = tmp19;
                 }
-                mentionable = tmp13;
+                mentionable = tmp16;
               }
               if (mentionable) {
                 mentionable = id !== SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
@@ -1583,16 +1583,16 @@ export default {
                 const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
                 variants = [stripDiacriticsResult, ];
                 let normalizeResult = stripDiacriticsResult;
-                if (!obj5.test(stripDiacriticsResult)) {
+                if (!obj3.test(stripDiacriticsResult)) {
                   const normalizer = StringUtils;
                   normalizeResult = normalizer.normalize(stripDiacriticsResult);
                 }
                 variants[1] = normalizeResult;
-                const obj2 = { name: toLocaleLowerCaseResult, variants };
-                const result = weakMap.set(item, obj2);
-                obj5 = /^[ -~]*$/;
+                const obj4 = { name: toLocaleLowerCaseResult, variants };
+                const result = weakMap.set(item, obj4);
+                obj3 = /^[ -~]*$/;
               }
-              [tmp7, tmp8] = variants;
+              [tmp10, tmp11] = variants;
               if (!mentionable) {
                 mentionable = flag;
               }
@@ -1600,22 +1600,22 @@ export default {
                 mentionable = flag7;
               }
               if (mentionable) {
-                let tmp13 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp7);
-                if (!tmp13) {
-                  let tmp14 = tmp8 !== tmp7;
-                  if (tmp14) {
-                    tmp14 = fuzzysearchDefault(c9, tmp8);
+                let tmp16 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp10);
+                if (!tmp16) {
+                  let tmp17 = tmp11 !== tmp10;
+                  if (tmp17) {
+                    tmp17 = fuzzysearchDefault(c9, tmp11);
                   }
-                  tmp13 = tmp14;
+                  tmp16 = tmp17;
                 }
-                if (!tmp13) {
-                  let tmp16 = allowSnowflake;
+                if (!tmp16) {
+                  let tmp19 = allowSnowflake;
                   if (allowSnowflake) {
-                    tmp16 = formatted === id;
+                    tmp19 = formatted === id;
                   }
-                  tmp13 = tmp16;
+                  tmp16 = tmp19;
                 }
-                mentionable = tmp13;
+                mentionable = tmp16;
               }
               if (mentionable) {
                 mentionable = id !== SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
@@ -1641,15 +1641,15 @@ export default {
                           const stripDiacriticsResult = channel(flag7[33]).stripDiacritics(toLocaleLowerCaseResult);
                           variants = [stripDiacriticsResult, ];
                           let normalizeResult = stripDiacriticsResult;
-                          if (!obj4.test(stripDiacriticsResult)) {
+                          if (!obj3.test(stripDiacriticsResult)) {
                             const normalizer = channel(flag7[33]);
                             normalizeResult = normalizer.normalize(stripDiacriticsResult);
                           }
                           variants[1] = normalizeResult;
-                          const obj2 = { name: toLocaleLowerCaseResult, variants };
-                          const result = weakMap.set(name, obj2);
-                          const obj3 = channel(flag7[33]);
-                          obj4 = /^[ -~]*$/;
+                          const obj4 = { name: toLocaleLowerCaseResult, variants };
+                          const result = weakMap.set(name, obj4);
+                          const obj2 = channel(flag7[33]);
+                          obj3 = /^[ -~]*$/;
                         }
                         return variants[1];
                       }
@@ -2044,11 +2044,11 @@ export default {
         const _RegExp = RegExp;
         let obj2 = toLocaleLowerCaseResult(2162);
         const _HermesInternal = HermesInternal;
-        const regExp = new RegExp("^" + nextResult(5972).escape(stripDiacriticsResult), "i");
+        const regExp = new RegExp("^" + nextResult(5973).escape(stripDiacriticsResult), "i");
         const _RegExp2 = RegExp;
-        const obj3 = nextResult(5972);
+        const obj3 = nextResult(5973);
         const _HermesInternal2 = HermesInternal;
-        const regExp1 = new RegExp("" + nextResult(5972).escape(stripDiacriticsResult), "i");
+        const regExp1 = new RegExp("" + nextResult(5973).escape(stripDiacriticsResult), "i");
         const stickerMetadataArrays = StickersStore.getStickerMetadataArrays();
         let item = stickerMetadataArrays.forEach((arr) => {
           const item = arr.forEach((item, index) => {
@@ -2071,12 +2071,12 @@ export default {
                     } else if (regex.test(value)) {
                       num4 = 7 * tmp9;
                     } else {
-                      let tmp18 = tmp7 !== flag(6326).StickerMetadataTypes.GUILD_NAME;
+                      let tmp18 = tmp7 !== flag(6327).StickerMetadataTypes.GUILD_NAME;
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6326).StickerMetadataTypes.PACK_NAME;
+                        tmp18 = tmp7 !== flag(6327).StickerMetadataTypes.PACK_NAME;
                       }
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6326).StickerMetadataTypes.STICKER_NAME;
+                        tmp18 = tmp7 !== flag(6327).StickerMetadataTypes.STICKER_NAME;
                       }
                       if (!tmp18) {
                         tmp18 = !regex2.test(value);
@@ -2113,11 +2113,11 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11664);
+              obj2 = flag(11663);
             }
           });
         });
-        const obj4 = nextResult(5972);
+        const obj4 = nextResult(5973);
       }
     }
     let iter2 = items[Symbol.iterator]();

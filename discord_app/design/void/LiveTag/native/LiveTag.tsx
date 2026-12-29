@@ -1,9 +1,9 @@
-// === Module 16608: LiveTag ===
+// === Module 16659: LiveTag ===
 
-// Module 16608 (LiveTag)
+// Module 16659 (LiveTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

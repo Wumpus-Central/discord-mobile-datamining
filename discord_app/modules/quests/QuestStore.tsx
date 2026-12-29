@@ -5,7 +5,7 @@ import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6280 */;
 import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
 import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9905 */;
 import QuestExpirationUtils from "QuestExpirationUtils" /* 9906 */;
@@ -173,7 +173,7 @@ function _startExpirationChecker() {
   }
   _runExpirationCheck();
 }
-const QuestsExperimentLocations = fn(6271).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6272).QuestsExperimentLocations;
 new Map();
 let c34 = null;
 let c35 = null;
@@ -432,7 +432,7 @@ const questStore = new QuestStore(DispatcherDefault, {
       let obj5 = mapped(9906);
       let result1 = map1.set(nextResult.id, obj5.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6274).QuestContent.QUEST_BAR)) {
+      if (targetedContent.includes(mapped(6275).QuestContent.QUEST_BAR)) {
         let tmp13Result = tmp13(9907);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp13Result.getQuestLogger(obj4);

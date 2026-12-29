@@ -1,8 +1,8 @@
-// === Module 17026: ProfileEditNitroSubLabel ===
+// === Module 17074: ProfileEditNitroSubLabel ===
 
-// Module 17026 (ProfileEditNitroSubLabel)
+// Module 17074 (ProfileEditNitroSubLabel)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import noop from "module_19" /* 19 */;
 

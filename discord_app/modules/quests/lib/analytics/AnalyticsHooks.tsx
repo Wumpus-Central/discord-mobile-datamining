@@ -1,10 +1,10 @@
-// === Module 17634: AnalyticsHooks ===
+// === Module 17682: AnalyticsHooks ===
 
-// Module 17634 (AnalyticsHooks)
+// Module 17682 (AnalyticsHooks)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import QuestDataUtils from "QuestDataUtils" /* 9943 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
@@ -205,7 +205,7 @@ export function useQuestHomeEntrypointAnalyticsEvents(questHomeHero) {
   questHomeHero = questHomeHero.questHomeHero;
   const shouldShowQuestHomeHeroContent = questHomeHero.shouldShowQuestHomeHeroContent;
   let memo;
-  const QuestContent = questHomeHero(6274).QuestContent;
+  const QuestContent = questHomeHero(6275).QuestContent;
   const tmp = shouldShowQuestHomeHeroContent ? QuestContent.QUEST_HOME_ENTRYPOINT_THEMED : QuestContent.QUEST_HOME_ENTRYPOINT;
   dependencyMap = tmp;
   items = [tmp];

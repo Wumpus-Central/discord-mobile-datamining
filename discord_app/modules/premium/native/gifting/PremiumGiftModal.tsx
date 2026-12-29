@@ -2,7 +2,7 @@
 
 // Module 10679 (PremiumGiftModal)
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
 import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 10680 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -156,7 +156,7 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(7861).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(7862).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
           analyticsLocation(10678).openGiftModal(obj2);
         }

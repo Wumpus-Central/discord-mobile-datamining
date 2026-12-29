@@ -1,9 +1,9 @@
-// === Module 7031: Pressables ===
+// === Module 7032: Pressables ===
 
-// Module 7031 (Pressables)
+// Module 7032 (Pressables)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import StyleSheetUtilsDefault from "StyleSheetUtils" /* 7032 */;
+import StyleSheetUtilsDefault from "StyleSheetUtils" /* 7033 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,7 +90,7 @@ function PressableBase(androidRippleConfig) {
   }, items1)} style={memo} ref={innerRef} />;
 }
 const Pressable = fn(17).Pressable;
-const IOS_POINTER_STYLE = fn(5948).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5949).IOS_POINTER_STYLE;
 const getThemedRippleConfig = fn(1193).getThemedRippleConfig;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

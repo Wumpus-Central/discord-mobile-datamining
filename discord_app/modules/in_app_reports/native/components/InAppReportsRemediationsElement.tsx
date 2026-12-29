@@ -1,9 +1,9 @@
-// === Module 15498: InAppReportsRemediationsElement ===
+// === Module 15552: InAppReportsRemediationsElement ===
 
-// Module 15498 (InAppReportsRemediationsElement)
+// Module 15552 (InAppReportsRemediationsElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,11 +1,11 @@
-// === Module 12357: socialLayerStorefrontEmbedPrice ===
+// === Module 12433: socialLayerStorefrontEmbedPrice ===
 
-// Module 12357 (socialLayerStorefrontEmbedPrice)
-import IAPStoreDefault from "IAPStore" /* 6204 */;
+// Module 12433 (socialLayerStorefrontEmbedPrice)
+import IAPStoreDefault from "IAPStore" /* 6205 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 10332 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 
 const require = globalThis.__r;
 

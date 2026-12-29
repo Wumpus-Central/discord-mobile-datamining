@@ -1,6 +1,6 @@
-// === Module 20467: useTransitionToConnectedActivityInVoice ===
+// === Module 20491: useTransitionToConnectedActivityInVoice ===
 
-// Module 20467 (useTransitionToConnectedActivityInVoice)
+// Module 20491 (useTransitionToConnectedActivityInVoice)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -64,7 +64,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 closure_129_3 = undefined;
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "formatToPlainString", done: true };
               }
             } else {
               if (1 === tmp5) {
@@ -78,12 +78,12 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 } else {
                   embeddedActivityLocationChannelId = handler(5320).getEmbeddedActivityLocationChannelId(_location2);
                   if (null != embeddedActivityLocationChannelId) {
-                    if (closure_2_1(11235)(embeddedActivityLocationChannelId)) {
+                    if (closure_2_1(11234)(embeddedActivityLocationChannelId)) {
                       if (voiceChannelId.getVoiceChannelId() !== embeddedActivityLocationChannelId) {
                         const obj5 = { channelId: embeddedActivityLocationChannelId };
                         c3 = 2;
                         c4 = 1;
-                        const obj6 = { value: closure_2_1(11236)(obj5), done: false };
+                        const obj6 = { value: closure_2_1(11235)(obj5), done: false };
                         return obj6;
                       }
                     }

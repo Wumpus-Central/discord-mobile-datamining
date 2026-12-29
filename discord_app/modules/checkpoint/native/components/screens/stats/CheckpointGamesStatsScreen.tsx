@@ -1,24 +1,24 @@
-// === Module 13396: CheckpointGamesStatsScreen ===
+// === Module 13468: CheckpointGamesStatsScreen ===
 
-// Module 13396 (CheckpointGamesStatsScreen)
+// Module 13468 (CheckpointGamesStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointScreen from "CheckpointScreen" /* 13348 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13352 */;
-import _modDef13353 from "module_13353" /* 13353 */;
-import _modDef13354 from "module_13354" /* 13354 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13358 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13378 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13379 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13385 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 13387 */;
-import CheckpointGameCard from "CheckpointGameCard" /* 13397 */;
+import CheckpointScreen from "CheckpointScreen" /* 13420 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13424 */;
+import _modDef13425 from "module_13425" /* 13425 */;
+import _modDef13426 from "module_13426" /* 13426 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13430 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13450 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13451 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13457 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 13459 */;
+import CheckpointGameCard from "CheckpointGameCard" /* 13469 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -138,7 +138,7 @@ function GlobalGames(gameStats) {
   obj.containerStyle = items;
   let obj2 = { style: tmp.header, children: null };
   let obj3 = { style: tmp.globalHeading, children: null };
-  let obj4 = { animatedUri: _modDef13353, staticUri: _modDef13354, style: tmp.globe };
+  let obj4 = { animatedUri: _modDef13425, staticUri: _modDef13426, style: tmp.globe };
   let items1 = [closure_8(CheckpointApngPlayerDefault, obj4), ];
   const obj5 = { isStepHeading: true, children: null };
   let intl = gameStats(1114).intl;

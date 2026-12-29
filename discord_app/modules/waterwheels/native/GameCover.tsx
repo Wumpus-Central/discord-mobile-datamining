@@ -1,9 +1,9 @@
-// === Module 15776: GameCover ===
+// === Module 15828: GameCover ===
 
-// Module 15776 (GameCover)
+// Module 15828 (GameCover)
 import nativeDefault from "native" /* 575 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 15761 */;
-import useCoverColor from "useCoverColor" /* 15777 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 15813 */;
+import useCoverColor from "useCoverColor" /* 15829 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,7 +51,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(15777)(gameId, iconURL1);
+  const tmp13 = tmp4(15829)(gameId, iconURL1);
   let tmp14 = !compact;
   if (!compact) {
     tmp14 = tmp11;
@@ -81,7 +81,7 @@ function NoCover(arg0) {
     const obj4 = { uri: iconURL };
     obj3.source = obj4;
     obj3.style = tmp6.texture;
-    tmp20 = React5(tmp4(6121), obj3);
+    tmp20 = React5(tmp4(6122), obj3);
   }
   const items2 = [tmp20, , , ];
   let tmp22 = tmp14;
@@ -97,7 +97,7 @@ function NoCover(arg0) {
     obj6.onError = function onError() {
       return closure_2(iconURL);
     };
-    obj5.children = React5(tmp4(6121), obj6);
+    obj5.children = React5(tmp4(6122), obj6);
     tmp22 = React5(timestampProducer, obj5);
   }
   items2[1] = tmp22;
@@ -114,7 +114,7 @@ function NoCover(arg0) {
     obj8.onError = function onError() {
       return closure_2(iconURL);
     };
-    tmp11 = React5(tmp4(6121), obj8);
+    tmp11 = React5(tmp4(6122), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;
@@ -137,9 +137,9 @@ function NoCover(arg0) {
       num3 = 2;
     }
     obj11.maxLines = num3;
-    obj10.children = React5(tmp4(15778), obj11);
+    obj10.children = React5(tmp4(15830), obj11);
     tmp26Result = React5(timestampProducer, obj10);
-    const tmp4Result = tmp4(15778);
+    const tmp4Result = tmp4(15830);
   }
   items2[3] = tmp26Result;
   obj2.children = items2;
@@ -278,12 +278,12 @@ function GameCoverImage(gameId) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const TILE_ASPECT_RATIO = fn(15760).TILE_ASPECT_RATIO;
+const TILE_ASPECT_RATIO = fn(15812).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 const PX_8 = nativeDefault.space.PX_8;
-const TextVariantsFlat = fn(5926).TextVariantsFlat;
+const TextVariantsFlat = fn(5927).TextVariantsFlat;
 const found = TextVariantsFlat.find((name) => "body-xs/semibold" === name.name);
 let num;
 if (found != null) {
@@ -307,7 +307,7 @@ let obj4 = { flex: 1, justifyContent: "center", alignItems: "center", gap: nativ
 obj2.icon = { borderRadius: nativeDefault.radii.xs };
 let obj6 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj6.opacity = fn(15777).COVER_TEXTURE_OPACITY;
+obj6.opacity = fn(15829).COVER_TEXTURE_OPACITY;
 obj2.texture = obj6;
 const rect = { position: "absolute", top: 0, left: 0, right: 0, overflow: "hidden", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.art = rect;

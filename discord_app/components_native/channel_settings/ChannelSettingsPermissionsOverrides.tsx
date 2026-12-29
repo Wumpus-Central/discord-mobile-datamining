@@ -1,16 +1,16 @@
-// === Module 20181: ChannelSettingsPermissionsOverrides ===
+// === Module 20206: ChannelSettingsPermissionsOverrides ===
 
-// Module 20181 (ChannelSettingsPermissionsOverrides)
+// Module 20206 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12670 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19781 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12746 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19819 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20182 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20207 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -80,9 +80,9 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let obj2 = channelId(504);
-  const appChannelApplication = channelId(7906).useAppChannelApplication(stateFromStores);
-  let obj3 = channelId(7906);
-  const appChannelBotUserId = channelId(12670).useAppChannelBotUserId(stateFromStores);
+  const appChannelApplication = channelId(7907).useAppChannelApplication(stateFromStores);
+  let obj3 = channelId(7907);
+  const appChannelBotUserId = channelId(12746).useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
     tmp9 = appChannelApplication;
@@ -204,7 +204,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
             const intl4 = channelId(section[30]).intl;
             obj6.confirmText = intl4.string(channelId(section[30]).t.psXQHP);
             obj6.onConfirm = function onConfirm() {
-              const obj = id(6113);
+              const obj = id(6114);
               obj.openURL(id(2198).getArticleURL(constants.PERMISSIONS_TUTORIAL));
             };
             id(section[29]).show(obj6);
@@ -282,9 +282,9 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     }
   }, items3);
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: null };
-  let obj4 = channelId(12670);
-  obj5.children = channelId(6022).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
-  const tmp12 = closure_20(channelId(5925).Text, obj5);
+  let obj4 = channelId(12746);
+  obj5.children = channelId(6023).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
+  const tmp12 = closure_20(channelId(5926).Text, obj5);
   if (channelId.type === constants.MEMBER) {
     let obj6 = { userId: id, guildId: stateFromStores.guild_id, start: true, end: true, trailing: tmp12 };
     let tmp11Result = closure_20(tmp5(10922), obj6);
@@ -298,7 +298,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
       str = "";
     }
     let obj7 = { end: true, label: str, start: true, trailing: tmp12 };
-    tmp11Result = closure_20(tmp2(7022).TableRow, obj7);
+    tmp11Result = closure_20(tmp2(7023).TableRow, obj7);
   }
   const obj8 = { style: tmp.container, contentContainerStyle: null, children: null };
   const items4 = [tmp.containerContent, { paddingBottom: tmp.containerContent.paddingBottom + id(1637)().bottom }];
@@ -328,28 +328,28 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
       children: permissions.map((description, index) => {
         ({ title, flag } = description);
         const tmp = closure_1_8(flag);
-        const obj = { variant: "body-xs/medium", color: "text-subtle", children: channelId(19785).renderDescription(description.description) };
-        items = [closure_2_20(channelId(5925).Text, obj), ];
+        const obj = { variant: "body-xs/medium", color: "text-subtle", children: channelId(19823).renderDescription(description.description) };
+        items = [closure_2_20(channelId(5926).Text, obj), ];
         let tmp5Result = null;
         if (false !== tmp) {
           tmp5Result = null;
           if ("" !== tmp) {
             const obj3 = { variant: "body-xs/medium", color: "text-feedback-critical", children: tmp };
-            tmp5Result = closure_2_20(channelId(5925).Text, obj3);
+            tmp5Result = closure_2_20(channelId(5926).Text, obj3);
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(19785);
+        const obj2 = channelId(19823);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
         const tmp6Result = channelId(1383);
         const obj4 = { accessible: channelId(1383).isAndroid() || undefined, disabled: false !== tmp, label: title, subLabel: tmp3Result, trailing: null };
         const obj5 = { channelId, overwriteId, flag, permissionTitle: title, savedValue: null, disabled: null, onValueChange: null };
         const tmp10 = channelId(1383).isAndroid() || undefined;
-        obj5.savedValue = channelId(20183).getChannelPermissionOverwriteValue(permissionOverwrites.permissionOverwrites[overwriteId], flag);
+        obj5.savedValue = channelId(20208).getChannelPermissionOverwriteValue(permissionOverwrites.permissionOverwrites[overwriteId], flag);
         obj5.disabled = false !== tmp;
         obj5.onValueChange = onValueChange;
         obj4.trailing = closure_2_20(closure_2_24, obj5);
-        return closure_2_20(channelId(7022).TableRow, obj4, "row-" + index);
+        return closure_2_20(channelId(7023).TableRow, obj4, "row-" + index);
       })
     });
     return nativeID(metroImportDefault, obj, "section-" + index);

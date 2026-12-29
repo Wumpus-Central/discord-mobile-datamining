@@ -1,19 +1,19 @@
-// === Module 18360: BalanceWidgetMenu ===
+// === Module 18374: BalanceWidgetMenu ===
 
-// Module 18360 (BalanceWidgetMenu)
+// Module 18374 (BalanceWidgetMenu)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5956 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import TableRow from "TableRow" /* 7022 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5957 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import TableRow from "TableRow" /* 7023 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import _mod9753 from "module_9753" /* 9753 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11907 */;
-import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 17527 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
+import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 17575 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -58,7 +58,7 @@ class OrbsOnboardingMenuDismissibleContent {
           const obj2 = QuestUtils;
           obj2.openQuestHome({ filter: constants3.VIRTUAL_CURRENCY, fromContent: QuestTypes.QuestContent.MOBILE_ORBS_ONBOARDING_DC });
         };
-        obj.trailing = closure_11(closure_1(18361), {});
+        obj.trailing = closure_11(closure_1(18375), {});
         return closure_11(closure_12, obj);
       } else {
         return null;
@@ -71,7 +71,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
   let str;
   str = str(9753).useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
   let obj = str(9753);
-  const isOrbWalletEntrypointEnabled = str(17527).useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
+  const isOrbWalletEntrypointEnabled = str(17575).useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   items = [str, isOrbWalletEntrypointEnabled];
   const callback = noop.useCallback(() => {
     AnalyticsUtilsDefault.track(constants.USER_PROFILE_ACTION, { profile_action: "ORBS_BALANCE_PRESSED" });
@@ -81,14 +81,14 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     obj4.buttonText = intl.string(util.t.WrzJBf);
     obj4.onButtonPress = function onButtonPress() {
       const obj = isOrbWalletEntrypointEnabled(1259);
-      obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance });
-      const obj2 = { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance };
-      isOrbWalletEntrypointEnabled(5834).hideActionSheet();
-      const obj3 = isOrbWalletEntrypointEnabled(5834);
+      obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance });
+      const obj2 = { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance };
+      isOrbWalletEntrypointEnabled(5835).hideActionSheet();
+      const obj3 = isOrbWalletEntrypointEnabled(5835);
       const obj5 = { analyticsLocations: null, analyticsSource: null, screen: null };
-      items = [isOrbWalletEntrypointEnabled(7861).COLLECTIBLES_SHOP];
+      items = [isOrbWalletEntrypointEnabled(7862).COLLECTIBLES_SHOP];
       obj5.analyticsLocations = items;
-      obj5.analyticsSource = isOrbWalletEntrypointEnabled(7861).COLLECTIBLES_SHOP;
+      obj5.analyticsSource = isOrbWalletEntrypointEnabled(7862).COLLECTIBLES_SHOP;
       obj5.screen = constants2.ORBS;
       const result = str(8524).openCollectiblesShopMobile(obj5);
     };
@@ -98,12 +98,12 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     obj5.buttonText = intl2.string(util.t.SymzJC);
     obj5.onButtonPress = function onButtonPress() {
       const obj = isOrbWalletEntrypointEnabled(1259);
-      obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance });
-      const obj2 = { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance };
-      isOrbWalletEntrypointEnabled(5834).hideActionSheet();
-      const obj3 = isOrbWalletEntrypointEnabled(5834);
+      obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance });
+      const obj2 = { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance };
+      isOrbWalletEntrypointEnabled(5835).hideActionSheet();
+      const obj3 = isOrbWalletEntrypointEnabled(5835);
       const obj4 = str(9929);
-      obj4.openQuestHome({ mergeExistingRoutes: true, filter: constants3.VIRTUAL_CURRENCY, fromContent: str(6274).QuestContent.ORBS_BALANCE_MENU });
+      obj4.openQuestHome({ mergeExistingRoutes: true, filter: constants3.VIRTUAL_CURRENCY, fromContent: str(6275).QuestContent.ORBS_BALANCE_MENU });
     };
     obj3.secondaryButtonConfig = obj5;
     obj3.source = AnalyticsLocationDefault.YOU_SCREEN;
@@ -111,11 +111,11 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     obj3.openCtaObject = AnalyticsLocationDefault.ORB_WALLET_OPEN_FROM_PROFILE;
     let result = useOrbBalanceEntrypoint.openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, obj3);
   }, items);
-  str(17527);
+  str(17575);
   if (isOrbWalletEntrypointEnabled) {
     let obj3 = { ref: orbWalletEntryRowRef.orbWalletEntryRowRef, collapsable: false, children: null };
     let obj4 = { balance: str, notificationType: tmp6, onPress: callback };
-    obj3.children = jsx(tmp(18362).OrbWalletEntryRow, { balance: str, notificationType: tmp6, onPress: callback });
+    obj3.children = jsx(tmp(18376).OrbWalletEntryRow, { balance: str, notificationType: tmp6, onPress: callback });
     let tmp7Result = <View ref={orbWalletEntryRowRef.orbWalletEntryRowRef} collapsable={false}>{null}</View>;
   } else {
     let intl = tmp(1114).intl;
@@ -142,7 +142,7 @@ const Constants = fn(1071);
 let closure_7 = fn(1073).CollectiblesMobileShopScreen;
 const DismissibleContentConstants = fn(5245);
 ({ ContentDismissActionType: closure_8, DismissibleContentGroupName: closure_9 } = DismissibleContentConstants);
-const RewardFilterTypes = fn(6271).RewardFilterTypes;
+const RewardFilterTypes = fn(6272).RewardFilterTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/native/BalanceWidgetMenu.tsx");
@@ -174,9 +174,9 @@ export { OrbsOnboardingMenuDismissibleContent };
 export function useOpenOrbWalletFromYouScreen() {
   balance = balance(9753).useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
   const obj = balance(9753);
-  const isOrbWalletEntrypointEnabled = balance(17527).useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
+  const isOrbWalletEntrypointEnabled = balance(17575).useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   items = [balance, isOrbWalletEntrypointEnabled];
-  const obj2 = balance(17527);
+  const obj2 = balance(17575);
   return {
     balance,
     isOrbchievementsEnabled: isOrbWalletEntrypointEnabled,
@@ -188,14 +188,14 @@ export function useOpenOrbWalletFromYouScreen() {
       obj4.buttonText = intl.string(util.t.WrzJBf);
       obj4.onButtonPress = function onButtonPress() {
         const obj = isOrbWalletEntrypointEnabled(1259);
-        obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance });
-        const obj2 = { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance };
-        isOrbWalletEntrypointEnabled(5834).hideActionSheet();
-        const obj3 = isOrbWalletEntrypointEnabled(5834);
+        obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance });
+        const obj2 = { type: "GO_TO_SHOP", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance };
+        isOrbWalletEntrypointEnabled(5835).hideActionSheet();
+        const obj3 = isOrbWalletEntrypointEnabled(5835);
         const obj5 = { analyticsLocations: null, analyticsSource: null, screen: null };
-        items = [isOrbWalletEntrypointEnabled(7861).COLLECTIBLES_SHOP];
+        items = [isOrbWalletEntrypointEnabled(7862).COLLECTIBLES_SHOP];
         obj5.analyticsLocations = items;
-        obj5.analyticsSource = isOrbWalletEntrypointEnabled(7861).COLLECTIBLES_SHOP;
+        obj5.analyticsSource = isOrbWalletEntrypointEnabled(7862).COLLECTIBLES_SHOP;
         obj5.screen = constants2.ORBS;
         const result = str(8524).openCollectiblesShopMobile(obj5);
       };
@@ -205,12 +205,12 @@ export function useOpenOrbWalletFromYouScreen() {
       obj5.buttonText = intl2.string(util.t.SymzJC);
       obj5.onButtonPress = function onButtonPress() {
         const obj = isOrbWalletEntrypointEnabled(1259);
-        obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance });
-        const obj2 = { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7861).YOU_SCREEN, balance };
-        isOrbWalletEntrypointEnabled(5834).hideActionSheet();
-        const obj3 = isOrbWalletEntrypointEnabled(5834);
+        obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance });
+        const obj2 = { type: "GO_TO_QUEST_HOME", source: isOrbWalletEntrypointEnabled(7862).YOU_SCREEN, balance };
+        isOrbWalletEntrypointEnabled(5835).hideActionSheet();
+        const obj3 = isOrbWalletEntrypointEnabled(5835);
         const obj4 = str(9929);
-        obj4.openQuestHome({ mergeExistingRoutes: true, filter: constants3.VIRTUAL_CURRENCY, fromContent: str(6274).QuestContent.ORBS_BALANCE_MENU });
+        obj4.openQuestHome({ mergeExistingRoutes: true, filter: constants3.VIRTUAL_CURRENCY, fromContent: str(6275).QuestContent.ORBS_BALANCE_MENU });
       };
       obj3.secondaryButtonConfig = obj5;
       obj3.source = AnalyticsLocationDefault.YOU_SCREEN;

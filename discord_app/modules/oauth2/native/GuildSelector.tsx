@@ -1,10 +1,10 @@
-// === Module 15547: GuildSelector ===
+// === Module 15599: GuildSelector ===
 
-// Module 15547 (GuildSelector)
+// Module 15599 (GuildSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -49,7 +49,7 @@ export default function GuildSelector(disabled) {
   let obj2 = { variant: "body-sm/medium", color: "text-default", children: null };
   let intl = selectedGuildId(1114).intl;
   obj2.children = intl.string(selectedGuildId(1114).t["1DXFFd"]);
-  const items1 = [closure_7(selectedGuildId(5925).Text, obj2), , , ];
+  const items1 = [closure_7(selectedGuildId(5926).Text, obj2), , , ];
   let tmp6Result = null;
   if (null != error) {
     tmp6Result = null;

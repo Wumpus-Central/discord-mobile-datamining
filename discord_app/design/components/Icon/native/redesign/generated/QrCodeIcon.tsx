@@ -1,8 +1,8 @@
-// === Module 17414: QrCodeIcon ===
+// === Module 17462: QrCodeIcon ===
 
-// Module 17414 (QrCodeIcon)
+// Module 17462 (QrCodeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10957 from "module_10957" /* 10957 */;
 import noop from "module_19" /* 19 */;
 

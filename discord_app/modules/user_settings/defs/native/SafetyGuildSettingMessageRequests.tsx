@@ -1,17 +1,17 @@
-// === Module 18619: SafetyGuildSettingMessageRequests ===
+// === Module 18633: SafetyGuildSettingMessageRequests ===
 
-// Module 18619 (SafetyGuildSettingMessageRequests)
+// Module 18633 (SafetyGuildSettingMessageRequests)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import common_AlertDefault from "common/Alert" /* 5957 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import common_AlertDefault from "common/Alert" /* 5958 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17343 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18612 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18620 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18621 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17391 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18626 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18634 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18635 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 require = fn;
@@ -44,10 +44,10 @@ function showMessageRequestRestrictionModal(arg0) {
   };
   AlertActionCreatorsDefault.show(obj2);
 }
-const UserSettingsSafetySelectedGuildStore = fn(18609);
+const UserSettingsSafetySelectedGuildStore = fn(18623);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(12316).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(12315);
+let closure_6 = fn(12394).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(12393);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

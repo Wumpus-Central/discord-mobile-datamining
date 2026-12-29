@@ -1,15 +1,15 @@
-// === Module 20417: useExternalPipParticipant ===
+// === Module 20442: useExternalPipParticipant ===
 
-// Module 20417 (useExternalPipParticipant)
-import participantHasVideo from "participantHasVideo" /* 12124 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20418 */;
+// Module 20442 (useExternalPipParticipant)
+import participantHasVideo from "participantHasVideo" /* 12123 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20443 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16190 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16240 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 
 require = fn;
 function getExternalPipSelectedParticipant(batchedStoreListener, selectedParticipantId1, speakerId) {
@@ -43,9 +43,9 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
     obj = closure_9;
   }
 }
-const ParticipantTypes = fn(5592).ParticipantTypes;
-const VoicePanelModes = fn(12119).VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: 25 };
+const ParticipantTypes = fn(5593).ParticipantTypes;
+const VoicePanelModes = fn(12118).VoicePanelModes;
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "FRIEND_REQUEST_ACCEPTED" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");

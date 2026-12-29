@@ -1,12 +1,12 @@
-// === Module 19604: useConjureProfileWidgetAction ===
+// === Module 19636: useConjureProfileWidgetAction ===
 
-// Module 19604 (useConjureProfileWidgetAction)
+// Module 19636 (useConjureProfileWidgetAction)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import noop from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7992 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;

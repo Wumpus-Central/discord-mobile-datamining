@@ -1,9 +1,9 @@
-// === Module 12745: canStreamWithSettings ===
+// === Module 12821: canStreamWithSettings ===
 
-// Module 12745 (canStreamWithSettings)
-import GoLiveAutoQualityExperiment from "GoLiveAutoQualityExperiment" /* 12746 */;
-import canUseStreamSettingDefault from "canUseStreamSetting" /* 12747 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5697 */;
+// Module 12821 (canStreamWithSettings)
+import GoLiveAutoQualityExperiment from "GoLiveAutoQualityExperiment" /* 12822 */;
+import canUseStreamSettingDefault from "canUseStreamSetting" /* 12823 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5698 */;
 import size from "module_2" /* 2 */;
 
 ({ ApplicationStreamSettingRequirements: c3, ApplicationStreamPresets: closure_4 } = StreamSettingsConstants);

@@ -1,11 +1,11 @@
-// === Module 19578: showConjurePublishSheet ===
+// === Module 19610: showConjurePublishSheet ===
 
-// Module 19578 (showConjurePublishSheet)
+// Module 19610 (showConjurePublishSheet)
 import useConjurePublishAction from "useConjurePublishAction" /* 11075 */;
-import publishConjureChanges from "publishConjureChanges" /* 19570 */;
+import publishConjureChanges from "publishConjureChanges" /* 19602 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 require = fn;
 function publishInProgress(projectId) {
@@ -57,7 +57,7 @@ let closure_10 = async function _showConjurePublishSheet(arg0) {
           closure_132_6 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

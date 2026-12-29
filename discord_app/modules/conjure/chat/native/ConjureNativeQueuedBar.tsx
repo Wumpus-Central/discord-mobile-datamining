@@ -1,18 +1,18 @@
-// === Module 19839: ConjureNativeQueuedBar ===
+// === Module 19875: ConjureNativeQueuedBar ===
 
-// Module 19839 (ConjureNativeQueuedBar)
+// Module 19875 (ConjureNativeQueuedBar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import FileIcon from "FileIcon" /* 11189 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12601 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13430 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14385 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19637 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12677 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13500 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14449 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19671 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -281,16 +281,16 @@ const jsxProd = fn(21);
 const createStyles = fn(5398);
 let obj2 = { bar: { borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, header: null, headerText: null, subtitle: null, scroller: null, row: null, rowSingle: null, rowExpanded: null, rowMain: null, rowMainExpanded: null, metaIconExpanded: null, contentBox: null, measure: null, attachmentBadge: null, actions: null, sendNowButton: null, removeButton: null };
 let obj3 = { borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
-obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12 };
-let obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12 };
+obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
+let obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.headerText = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
 obj2.subtitle = { flex: 1 };
 obj2.scroller = { maxHeight: 168 };
 let obj5 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
-obj2.row = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
+obj2.row = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.rowSingle = { borderTopWidth: 0 };
 obj2.rowExpanded = { alignItems: "flex-start" };
-let obj6 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
+let obj6 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.rowMain = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
 obj2.rowMainExpanded = { alignItems: "flex-start" };
 let obj7 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
@@ -302,8 +302,8 @@ obj2.attachmentBadge = { flexDirection: "row", alignItems: "center", gap: native
 let obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.actions = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 let obj10 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-obj2.sendNowButton = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.xs };
-let size = { alignItems: "center", justifyContent: "center", width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.xs };
+obj2.sendNowButton = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.round };
+let size = { alignItems: "center", justifyContent: "center", width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.round };
 obj2.removeButton = size;
 let closure_11 = createStyles.createStyles(obj2);
 size = fn(2);

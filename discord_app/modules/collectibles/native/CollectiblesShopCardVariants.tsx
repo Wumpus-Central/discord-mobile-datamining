@@ -2,7 +2,7 @@
 
 // Module 9766 (CollectiblesShopCardVariants)
 import nativeDefault from "native" /* 575 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7801 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7802 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 9063 */;
 import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9767 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;

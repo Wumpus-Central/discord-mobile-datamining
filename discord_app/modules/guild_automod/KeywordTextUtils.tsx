@@ -1,6 +1,6 @@
-// === Module 20932: KeywordTextUtils ===
+// === Module 20955: KeywordTextUtils ===
 
-// Module 20932 (KeywordTextUtils)
+// Module 20955 (KeywordTextUtils)
 import size from "module_2" /* 2 */;
 
 const re0 = /[\t\n,]/g;

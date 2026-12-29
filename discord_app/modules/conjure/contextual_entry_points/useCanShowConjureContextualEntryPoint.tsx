@@ -1,7 +1,7 @@
-// === Module 16222: useCanShowConjureContextualEntryPoint ===
+// === Module 16272: useCanShowConjureContextualEntryPoint ===
 
-// Module 16222 (useCanShowConjureContextualEntryPoint)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
+// Module 16272 (useCanShowConjureContextualEntryPoint)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/contextual_entry_points/useCanShowConjureContextualEntryPoint.tsx");

@@ -1,6 +1,6 @@
-// === Module 12714: handleMessagesTapGameMention ===
+// === Module 12790: handleMessagesTapGameMention ===
 
-// Module 12714 (handleMessagesTapGameMention)
+// Module 12790 (handleMessagesTapGameMention)
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import size from "module_2" /* 2 */;

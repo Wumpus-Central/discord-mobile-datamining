@@ -4,13 +4,13 @@
 import util from "util" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import StageChannelUpsellDefault from "StageChannelUpsell" /* 9394 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 
 require = fn;
 const View = fn(17).View;
@@ -33,7 +33,7 @@ export default function EditGuildEventChannelSelection(guild) {
   closure_6 = guild(9391).useGetEventChannelsByType(guild.id, channelType);
   let obj = guild(9391);
   guild(9377).useChannelsUserCanStartStageIn(guild);
-  const tmp6 = channel(6022)(channel);
+  const tmp6 = channel(6023)(channel);
   let obj2 = guild(9377);
   items = [closure_5];
   closure_8 = guild(504).useStateFromStores(items, () => PermissionStore.can(constants2.MANAGE_CHANNELS, guild));
@@ -42,14 +42,14 @@ export default function EditGuildEventChannelSelection(guild) {
   const items2 = [guildEventId];
   constants = guild(504).useStateFromStores(items1, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId), items2);
   if (null != channel) {
-    let channelIcon = tmp3(6920).getChannelIcon(channel);
-    const tmp3Result = tmp3(6920);
+    let channelIcon = tmp3(6921).getChannelIcon(channel);
+    const tmp3Result = tmp3(6921);
   } else {
     channelIcon = channel(9379);
   }
   if (null != channel) {
-    let LocationIcon = tmp3(6920).getChannelIconComponent(channel);
-    const tmp3Result2 = tmp3(6920);
+    let LocationIcon = tmp3(6921).getChannelIconComponent(channel);
+    const tmp3Result2 = tmp3(6921);
   } else {
     LocationIcon = tmp3(9380).LocationIcon;
   }
@@ -64,7 +64,7 @@ export default function EditGuildEventChannelSelection(guild) {
   const obj5 = { style: null, children: null };
   const items3 = [tmp.container, guild.style];
   obj5.style = items3;
-  const items4 = [closure_11(guild(5925).Heading, { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult }), ];
+  const items4 = [closure_11(guild(5926).Heading, { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult }), ];
   const obj7 = { start: true, end: true, accessibilityLabel: stringResult, accessibilityHint: null, accessibilityValue: null, accessibilityRole: "button", onPress: null, icon: null, label: null, trailing: null, arrow: false };
   const intl2 = tmp3(1114).intl;
   obj7.accessibilityHint = intl2.string(guild(1114).t.AaXbMD);
@@ -109,8 +109,8 @@ export default function EditGuildEventChannelSelection(guild) {
         if (null != found) {
           closure_1_4(found);
         }
-        channel(5834).hideActionSheet();
-        const obj = channel(5834);
+        channel(5835).hideActionSheet();
+        const obj = channel(5835);
       },
       selectedItem: null,
       hasIcons: false
@@ -130,11 +130,11 @@ export default function EditGuildEventChannelSelection(guild) {
     tmp11Result = closure_11(tmp3(1189).Icon, obj8);
   }
   obj7.icon = tmp11Result;
-  obj7.label = closure_11(guild(5925).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 });
+  obj7.label = closure_11(guild(5926).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 });
   let obj4 = guild(504);
   const obj6 = { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult };
   obj7.trailing = closure_11(guild(1189).Icon, { source: channel(9376) });
-  items4[1] = closure_11(guild(7022).TableRow, obj7);
+  items4[1] = closure_11(guild(7023).TableRow, obj7);
   obj5.children = items4;
   return closure_12(View, obj5);
 };

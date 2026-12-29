@@ -1,8 +1,8 @@
-// === Module 8012: withTraceGrant ===
+// === Module 8013: withTraceGrant ===
 
-// Module 8012 (withTraceGrant)
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 8013 */;
-import frameLaunchTracing from "frameLaunchTracing" /* 8014 */;
+// Module 8013 (withTraceGrant)
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 8014 */;
+import frameLaunchTracing from "frameLaunchTracing" /* 8015 */;
 import size from "module_2" /* 2 */;
 
 const TRACE_GRANT_PARAM = FrameTraceGrantConstants.TRACE_GRANT_PARAM;

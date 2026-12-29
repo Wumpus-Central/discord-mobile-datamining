@@ -1,12 +1,12 @@
-// === Module 19826: ConjureUsageSheet ===
+// === Module 19863: ConjureUsageSheet ===
 
-// Module 19826 (ConjureUsageSheet)
+// Module 19863 (ConjureUsageSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 8043 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 
 require = fn;
 function RoleRow(arg0) {
@@ -47,7 +47,7 @@ export default function ConjureUsageSheet(projectId) {
     const obj3 = { title: null };
     const intl = tmp2(1114).intl;
     obj3.title = intl.string(_modDef4499.p5EGzq);
-    obj2.header = closure_5(tmp2(7817).BottomSheetTitleHeader, obj3);
+    obj2.header = closure_5(tmp2(7818).BottomSheetTitleHeader, obj3);
     const obj4 = { children: null };
     const obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_12, children: null };
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: null };
@@ -57,7 +57,7 @@ export default function ConjureUsageSheet(projectId) {
     const tmp2Result10 = tmp2(8043);
     obj7.mp = tmp2(8043).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
     obj6.children = intl2.formatToPlainString(_modDef4499.gMuw5d, obj7);
-    const items2 = [closure_5(tmp2(5925).Text, obj6), , ];
+    const items2 = [closure_5(tmp2(5926).Text, obj6), , ];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: null };
     const obj9 = { label: null, usage: null };
     const intl3 = tmp2(1114).intl;
@@ -88,26 +88,26 @@ export default function ConjureUsageSheet(projectId) {
     obj13.usage = tmp2(8043).usageOrEmpty(stateFromStores.image);
     items3[4] = closure_5(RoleRow, obj13);
     obj8.children = items3;
-    items2[1] = closure_6(tmp2(5924).Stack, obj8);
+    items2[1] = closure_6(tmp2(5925).Stack, obj8);
     const obj14 = { style: tmp.row, children: null };
     const obj15 = { style: tmp.label, children: null };
     const obj16 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl8 = tmp2(1114).intl;
     obj16.children = intl8.string(_modDef4499["8OUg09"]);
-    obj15.children = closure_5(tmp2(5925).Text, obj16);
+    obj15.children = closure_5(tmp2(5926).Text, obj16);
     const items4 = [closure_5(View, obj15), ];
     const obj17 = { variant: "body-sm/medium", color: "text-default", children: null };
     const _Math = Math;
     const tmp2Result13 = tmp2(8043);
     const _HermesInternal = HermesInternal;
     obj17.children = "" + Math.round(100 * tmp2(8043).cacheHitRate(sumTokenUsageResult1)) + "%";
-    items4[1] = closure_5(tmp2(5925).Text, obj17);
+    items4[1] = closure_5(tmp2(5926).Text, obj17);
     obj14.children = items4;
     items2[2] = closure_6(View, obj14);
     obj5.children = items2;
-    obj4.children = closure_6(tmp2(5924).Stack, obj5);
+    obj4.children = closure_6(tmp2(5925).Stack, obj5);
     obj2.children = closure_5(View, obj4);
-    return closure_5(tmp2(7876).ActionSheet, obj2);
+    return closure_5(tmp2(7877).ActionSheet, obj2);
   }
   const obj = projectId(504);
 };

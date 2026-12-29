@@ -1,16 +1,16 @@
-// === Module 15464: UserProfileApplicationWidgetFieldUtils ===
+// === Module 15518: UserProfileApplicationWidgetFieldUtils ===
 
-// Module 15464 (UserProfileApplicationWidgetFieldUtils)
+// Module 15518 (UserProfileApplicationWidgetFieldUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileApplicationWidgetSkeletons = TextSkeleton(15465);
-const ApplicationWidgetMarkupUtils = TextSkeleton(15466);
+const UserProfileApplicationWidgetSkeletons = TextSkeleton(15519);
+const ApplicationWidgetMarkupUtils = TextSkeleton(15520);
 require = fn;
 function getPlainText(surrogate) {
   if (Array.isArray(surrogate)) {

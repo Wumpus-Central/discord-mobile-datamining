@@ -3,8 +3,8 @@
 // Module 11075 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
 import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
@@ -18,10 +18,10 @@ import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7992 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
 import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 8052 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 
@@ -517,11 +517,11 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
                     return ok;
                   } else {
                     if (ok.code === closure_0(11077).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                      project = closure_0(7986).getProject(projectId);
+                      project = closure_0(7987).getProject(projectId);
                       project.catch(() => {
 
                       });
-                      const tmp8Result = closure_0(7986);
+                      const tmp8Result = closure_0(7987);
                     }
                     const conjurePublishWorkerError = new closure_0(11051).ConjurePublishWorkerError(closure_1(11077)(ok));
                     throw conjurePublishWorkerError;
@@ -605,11 +605,11 @@ let closure_24 = async function _startPublish(arg0, arg1, arg2, arg3) {
                     return ok;
                   } else {
                     if (ok.code === closure_0(11077).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                      project = closure_0(7986).getProject(projectId);
+                      project = closure_0(7987).getProject(projectId);
                       project.catch(() => {
 
                       });
-                      const tmp8Result = closure_0(7986);
+                      const tmp8Result = closure_0(7987);
                     }
                     const conjurePublishWorkerError = new closure_0(11051).ConjurePublishWorkerError(closure_1(11077)(ok));
                     throw conjurePublishWorkerError;
@@ -794,7 +794,7 @@ let closure_31 = async function _runConjurePublishAction(arg0) {
           closure_134_9 = undefined;
           c10 = 1;
           c11 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {
@@ -1035,15 +1035,15 @@ let closure_33 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f145148 = requestConsent;
+                f145487 = requestConsent;
                 if (requestConsent == null) {
-                  f145148 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f145487 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 setPreparingPublish(closure_0, true);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f145148(closure_0), done: false };
+                const obj4 = { value: f145487(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_21(closure_133_0, closure_133_4);

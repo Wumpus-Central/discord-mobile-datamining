@@ -1,14 +1,14 @@
-// === Module 18949: GuildMFAWarning ===
+// === Module 18963: GuildMFAWarning ===
 
-// Module 18949 (GuildMFAWarning)
+// Module 18963 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef18950 from "module_18950" /* 18950 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef18964 from "module_18964" /* 18964 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -90,7 +90,7 @@ const result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildMFA
 export default function GuildMFAWarning() {
   const tmp = closure_7();
   const obj = { accessibilityRole: "button", style: tmp.MFAWarning, onPress: handlePress, children: null };
-  const obj2 = { style: tmp.MFAWarningIcon, source: _modDef18950 };
+  const obj2 = { style: tmp.MFAWarningIcon, source: _modDef18964 };
   items = [hasOwnProperty(FastImageDefault, obj2), ];
   const obj3 = { variant: "body-xs/medium", color: "text-default", children: null };
   const intl = util.intl;

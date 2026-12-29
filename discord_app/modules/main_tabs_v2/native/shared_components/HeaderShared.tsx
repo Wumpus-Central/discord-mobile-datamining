@@ -5,13 +5,13 @@ import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9288 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9300 */;
 import ChannelActionsDefault from "ChannelActions" /* 9305 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 15151 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 15205 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

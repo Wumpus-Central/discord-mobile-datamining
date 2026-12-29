@@ -1,6 +1,6 @@
-// === Module 20359: useGiftingPromotionAssetsReady ===
+// === Module 20384: useGiftingPromotionAssetsReady ===
 
-// Module 20359 (useGiftingPromotionAssetsReady)
+// Module 20384 (useGiftingPromotionAssetsReady)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

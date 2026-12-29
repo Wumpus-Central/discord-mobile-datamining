@@ -1,12 +1,12 @@
-// === Module 11334: ConjureProgressCard ===
+// === Module 11333: ConjureProgressCard ===
 
-// Module 11334 (ConjureProgressCard)
+// Module 11333 (ConjureProgressCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleXIcon from "CircleXIcon" /* 7145 */;
-import ActionSheetContextDefault from "ActionSheetContext" /* 7821 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11304 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleXIcon from "CircleXIcon" /* 7146 */;
+import ActionSheetContextDefault from "ActionSheetContext" /* 7822 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11303 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -51,7 +51,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result = null;
   if (null != context) {
     let obj4 = { onPress: context.close };
-    tmp6Result = closure_6(tmp7(7877).ActionSheetCloseButton, obj4);
+    tmp6Result = closure_6(tmp7(7878).ActionSheetCloseButton, obj4);
   }
   items[2] = tmp6Result;
   obj2.children = items;
@@ -110,7 +110,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp6Result2 = closure_6(tmp7(5925).Text, obj6);
+    tmp6Result2 = closure_6(tmp7(5926).Text, obj6);
   }
   items2[2] = tmp6Result2;
   obj.children = items2;

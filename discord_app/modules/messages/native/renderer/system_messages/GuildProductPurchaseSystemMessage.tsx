@@ -4,7 +4,7 @@
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
-import useMessageAuthor from "useMessageAuthor" /* 6711 */;
+import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import createCommonMessageDefault from "createCommonMessage" /* 8651 */;

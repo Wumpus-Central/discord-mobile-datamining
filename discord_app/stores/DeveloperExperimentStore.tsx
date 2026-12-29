@@ -8,7 +8,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const ExperimentBuckets = fn(5824).ExperimentBuckets;
+const ExperimentBuckets = fn(5825).ExperimentBuckets;
 const Environments = fn(1409).Environments;
 let tmp2 = "production" === Environments.DEVELOPMENT;
 if (!tmp2) {

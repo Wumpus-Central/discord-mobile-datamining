@@ -1,9 +1,9 @@
-// === Module 12967: subscribeGuildMembers ===
+// === Module 13039: subscribeGuildMembers ===
 
-// Module 12967 (subscribeGuildMembers)
+// Module 13039 (subscribeGuildMembers)
 import applyDefault from "apply" /* 12 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6250 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6251 */;
 
 const require = fn;
 let c5 = false;
@@ -11,10 +11,10 @@ const size = fn(2);
 const result = size.fileFinishedImporting("lib/guild/subscribeGuildMembers.tsx");
 
 export const MAX_GUILD_MEMBER_SUBSCRIPTIONS = 50;
-export function useSubscribeGuildMembers(memo, AddMembersActionSheet) {
+export function useSubscribeGuildMembers(memo, ConjureOtherActiveUsers) {
   closure_0 = memo;
-  closure_1 = AddMembersActionSheet;
-  items = [memo, AddMembersActionSheet];
+  closure_1 = ConjureOtherActiveUsers;
+  items = [memo, ConjureOtherActiveUsers];
   const effect = noop.useEffect(() => {
     let item = applyDefault.forEach(closure_0, (userIds, guildId) => {
       let tmp = !c5;
@@ -29,8 +29,8 @@ export function useSubscribeGuildMembers(memo, AddMembersActionSheet) {
         reason(1245).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
         const obj = reason(1245);
       }
-      closure_0(12634).subscribeMembers(guildId, userIds);
-      const obj4 = closure_0(12634);
+      closure_0(12710).subscribeMembers(guildId, userIds);
+      const obj4 = closure_0(12710);
     });
     return () => {
       const item = reason(12).forEach(guild_id, (userIds, guildId) => closure_1_0(closure_1_2[4]).unsubscribeMembers(guildId, userIds));
@@ -71,8 +71,8 @@ export function useEnsureHydratedGuildUsers(guild_id, items1) {
         reason(1245).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
         const obj = reason(1245);
       }
-      closure_0(12634).subscribeMembers(guildId, userIds);
-      const obj4 = closure_0(12634);
+      closure_0(12710).subscribeMembers(guildId, userIds);
+      const obj4 = closure_0(12710);
     });
     return () => {
       const item = reason(12).forEach(guild_id, (userIds, guildId) => closure_1_0(closure_1_2[4]).unsubscribeMembers(guildId, userIds));

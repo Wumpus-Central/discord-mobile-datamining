@@ -1,13 +1,13 @@
-// === Module 17428: FamilyCenterTopServersBottomSheet ===
+// === Module 17476: FamilyCenterTopServersBottomSheet ===
 
-// Module 17428 (FamilyCenterTopServersBottomSheet)
+// Module 17476 (FamilyCenterTopServersBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import ActionSheet from "ActionSheet" /* 7876 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import ActionSheet from "ActionSheet" /* 7877 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 
 require = fn;
@@ -23,7 +23,7 @@ function GuildRow(guildActivity) {
     const obj2 = { label: stateFromStores.name, subLabel: topUserOrGuildDescription, icon: null };
     const obj3 = { guild: stateFromStores, style: tmp.guildIcon };
     obj2.icon = closure_4(GuildIconDefault, obj3);
-    return closure_4(tmp2(7022).TableRow, obj2);
+    return closure_4(tmp2(7023).TableRow, obj2);
   }
   const obj = guildActivity(504);
 }

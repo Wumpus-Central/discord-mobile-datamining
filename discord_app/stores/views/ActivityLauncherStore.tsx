@@ -1,10 +1,10 @@
-// === Module 12309: ActivityLauncherStore ===
+// === Module 12387: ActivityLauncherStore ===
 
-// Module 12309 (ActivityLauncherStore)
+// Module 12387 (ActivityLauncherStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocalActivityStore from "LocalActivityStore" /* 7974 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
+import LocalActivityStore from "LocalActivityStore" /* 7975 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
 
 const require = fn;
 function handleActivityStateChanged(COMPLETE, JOIN, type) {

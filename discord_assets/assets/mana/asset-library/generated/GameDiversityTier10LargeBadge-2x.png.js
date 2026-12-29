@@ -1,6 +1,6 @@
-// === Module 16355: ? ===
+// === Module 16406: ? ===
 
-// Module 16355
+// Module 16406
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameDiversityTier10LargeBadge-2x.png.js");

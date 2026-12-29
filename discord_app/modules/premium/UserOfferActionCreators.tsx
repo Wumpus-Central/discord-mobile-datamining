@@ -6,8 +6,8 @@ import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8812 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6225 */;
-import UserOfferStore from "UserOfferStore" /* 6221 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
+import UserOfferStore from "UserOfferStore" /* 6222 */;
 
 const require = globalThis.__r;
 
@@ -78,7 +78,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_137_12 = undefined;
           c13 = 1;
           c14 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

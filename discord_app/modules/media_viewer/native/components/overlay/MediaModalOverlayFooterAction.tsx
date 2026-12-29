@@ -1,13 +1,13 @@
-// === Module 15204: MediaModalOverlayFooterAction ===
+// === Module 15258: MediaModalOverlayFooterAction ===
 
-// Module 15204 (MediaModalOverlayFooterAction)
+// Module 15258 (MediaModalOverlayFooterAction)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9137 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15197 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15251 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

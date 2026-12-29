@@ -2,7 +2,7 @@
 
 // Module 9336 (NUFVoiceChannelsTemplate)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9329 */;
 import NUFTemplateDefault from "NUFTemplate" /* 9337 */;
 import _modDef9338 from "module_9338" /* 9338 */;

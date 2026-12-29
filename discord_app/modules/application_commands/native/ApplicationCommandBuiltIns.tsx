@@ -1,13 +1,13 @@
 // === Module 10178: application_commands/ApplicationCommandBuiltIns ===
 
 // Module 10178 (application_commands/ApplicationCommandBuiltIns)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
-let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2126).ApplicationCommandType.CHAT, inputType: fn(8488).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6895).BuiltInSectionId.BUILT_IN };
+let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2126).ApplicationCommandType.CHAT, inputType: fn(8488).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6896).BuiltInSectionId.BUILT_IN };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
     const intl = require("util").intl;
@@ -29,10 +29,10 @@ obj.predicate = function predicate(channel) {
 obj.execute = function execute(arg0, channel) {
   channel = channel.channel;
   if (null != channel) {
-    const channelName = channel(6022).computeChannelName(channel, UserStore, RelationshipStore);
+    const channelName = channel(6023).computeChannelName(channel, UserStore, RelationshipStore);
     const intl5 = channel(1114).intl;
     let obj2 = { name: channelName };
-    const obj5 = channel(6022);
+    const obj5 = channel(6023);
     const intl6 = channel(1114).intl;
     const obj3 = { name: channelName };
     const formatToPlainStringResult = intl5.formatToPlainString(channel(1114).t.hJ5Ap4, obj2);

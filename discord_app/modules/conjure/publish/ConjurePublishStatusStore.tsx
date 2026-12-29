@@ -1,10 +1,10 @@
-// === Module 7999: ConjurePublishStatusStore ===
+// === Module 8000: ConjurePublishStatusStore ===
 
-// Module 7999 (ConjurePublishStatusStore)
+// Module 8000 (ConjurePublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 8000 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8001 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;

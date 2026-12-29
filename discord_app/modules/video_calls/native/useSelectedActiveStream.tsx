@@ -1,8 +1,8 @@
-// === Module 15117: useSelectedActiveStream ===
+// === Module 15172: useSelectedActiveStream ===
 
-// Module 15117 (useSelectedActiveStream)
+// Module 15172 (useSelectedActiveStream)
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 
 const require = globalThis.__r;
 

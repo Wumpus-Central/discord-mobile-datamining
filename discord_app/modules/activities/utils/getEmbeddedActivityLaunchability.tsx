@@ -1,13 +1,13 @@
-// === Module 13440: getEmbeddedActivityLaunchability ===
+// === Module 13510: getEmbeddedActivityLaunchability ===
 
-// Module 13440 (getEmbeddedActivityLaunchability)
+// Module 13510 (getEmbeddedActivityLaunchability)
 import util from "util" /* 1114 */;
-import AgeGateUtils from "AgeGateUtils" /* 6068 */;
+import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10158 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

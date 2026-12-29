@@ -1,6 +1,6 @@
-// === Module 18588: useSecureFramesUserVerifiedKeys ===
+// === Module 18602: useSecureFramesUserVerifiedKeys ===
 
-// Module 18588 (useSecureFramesUserVerifiedKeys)
+// Module 18602 (useSecureFramesUserVerifiedKeys)
 import applyDefault from "apply" /* 12 */;
 import VerifiedKeyStore from "VerifiedKeyStore" /* 9530 */;
 

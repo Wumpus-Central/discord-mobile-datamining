@@ -2,10 +2,10 @@
 
 // Module 8757 (ChangeLogUtils)
 import _modDef2077 from "module_2077" /* 2077 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6901 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6917 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6918 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6902 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6918 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6919 */;
 
 const require = globalThis.__r;
 

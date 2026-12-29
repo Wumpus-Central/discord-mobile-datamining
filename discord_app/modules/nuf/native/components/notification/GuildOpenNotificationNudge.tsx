@@ -1,22 +1,22 @@
-// === Module 19439: GuildOpenNotificationNudge ===
+// === Module 19462: GuildOpenNotificationNudge ===
 
-// Module 19439 (GuildOpenNotificationNudge)
+// Module 19462 (GuildOpenNotificationNudge)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7640 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13845 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19440 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7641 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13913 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19463 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13838 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13906 */;
 
 require = fn;
-const PermissionPromptType = fn(13838).PermissionPromptType;
-const NotificationPermissionConstants = fn(13843);
+const PermissionPromptType = fn(13906).PermissionPromptType;
+const NotificationPermissionConstants = fn(13911);
 ({ EventActionLocation: closure_11, NotificationNudgeSurface: closure_12 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ UserNotificationSettings: map1, ZERO_STRING_GUILD_ID: closure_14 } = Constants);
@@ -64,9 +64,9 @@ export function useGuildOpenNudge() {
     return guildId;
   });
   let obj = stateFromStores(504);
-  let obj2 = stateFromStores3(18125);
-  const canSeePushNotificationNudge = stateFromStores(13844).useCanSeePushNotificationNudge();
-  let obj3 = stateFromStores(13844);
+  let obj2 = stateFromStores3(18139);
+  const canSeePushNotificationNudge = stateFromStores(13912).useCanSeePushNotificationNudge();
+  let obj3 = stateFromStores(13912);
   const items1 = [UserGuildSettingsStore];
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => {
     let isMutedResult = null == stateFromStores;
@@ -167,7 +167,7 @@ export function useGuildOpenNudge() {
     if (tmp2) {
       const result = PushNotificationActionCreators.setPushPermissionReactivationSeen(PermissionPromptType.GUILD_OPEN_BOTTOM_SHEET);
       const obj3 = { guildId: stateFromStores, markAsDismissed };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19439, dependencyMap.paths), c16, obj3);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19462, dependencyMap.paths), c16, obj3);
     }
   }, items6);
   const tmpResult2 = stateFromStores(9917);

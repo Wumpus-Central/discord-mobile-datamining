@@ -1,6 +1,6 @@
-// === Module 12371: MessagesRenderer ===
+// === Module 12447: MessagesRenderer ===
 
-// Module 12371 (MessagesRenderer)
+// Module 12447 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
@@ -8,24 +8,24 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
-import CodedLink from "CodedLink" /* 6027 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 6035 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import Client from "Client" /* 6724 */;
+import CodedLink from "CodedLink" /* 6028 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import Client from "Client" /* 6725 */;
 import QuestActionCreators from "QuestActionCreators" /* 9935 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11966 */;
-import computeScrollData from "computeScrollData" /* 12008 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12009 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12011 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12013 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12355 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12372 */;
-import MessagesHandlers from "MessagesHandlers" /* 12385 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12444 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12699 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13453 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 13454 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11965 */;
+import computeScrollData from "computeScrollData" /* 12007 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12008 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12010 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12012 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12431 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12448 */;
+import MessagesHandlers from "MessagesHandlers" /* 12461 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12520 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12775 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13523 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 13524 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

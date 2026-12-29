@@ -1,13 +1,13 @@
-// === Module 19817: useConjureMakePersonal ===
+// === Module 19854: useConjureMakePersonal ===
 
-// Module 19817 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import conjureChangeRows from "conjureChangeRows" /* 18970 */;
+// Module 19854 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import conjureChangeRows from "conjureChangeRows" /* 18986 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 
@@ -129,17 +129,17 @@ export default function useConjureMakePersonal(id) {
             dependencyMap(null);
             const obj5 = { target: conjureRemoveTarget, hasPreviewBuild: stateFromStores };
             noop(obj5);
-            const result = user(11324).startConjureMoveSettling(user.id);
+            const result = user(11323).startConjureMoveSettling(user.id);
             dependencyMap = 1;
-            const obj8 = user(11324);
+            const obj8 = user(11323);
             c3 = 2;
             c4 = 1;
-            const obj6 = { value: user(7986).makeConjureProjectPersonal(user.id), done: false };
+            const obj6 = { value: user(7987).makeConjureProjectPersonal(user.id), done: false };
             return obj6;
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
-          const result1 = user(11324).cancelConjureMoveSettling(closure_129_0.id);
+          const result1 = user(11323).cancelConjureMoveSettling(closure_129_0.id);
           const intl2 = user(1114).intl;
           closure_129_2(intl2.string(tmp3(4499)["d+wTRF"]));
           closure_129_5(null);
@@ -157,7 +157,7 @@ export default function useConjureMakePersonal(id) {
         } else {
           dependencyMap = 0;
           closure_129_1(false);
-          tmp3(11325)(closure_129_0, "removed");
+          tmp3(11324)(closure_129_0, "removed");
           integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
           let prop;
           if (integrationStatus != null) {

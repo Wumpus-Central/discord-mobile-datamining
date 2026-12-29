@@ -1,21 +1,21 @@
-// === Module 15409: UserProfileAddGameActionSheet ===
+// === Module 15463: UserProfileAddGameActionSheet ===
 
-// Module 15409 (UserProfileAddGameActionSheet)
+// Module 15463 (UserProfileAddGameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TableRow from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TableRow from "TableRow" /* 7023 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8393 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
 import _mod9883 from "module_9883" /* 9883 */;
 import WidgetUtils from "WidgetUtils" /* 11033 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13812 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15408 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13880 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15462 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

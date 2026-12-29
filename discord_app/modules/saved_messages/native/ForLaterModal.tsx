@@ -1,14 +1,14 @@
-// === Module 12038: ForLaterModal ===
+// === Module 12037: ForLaterModal ===
 
-// Module 12038 (ForLaterModal)
+// Module 12037 (ForLaterModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import native from "native" /* 5431 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import ForLaterScreenDefault from "ForLaterScreen" /* 12039 */;
+import ForLaterScreenDefault from "ForLaterScreen" /* 12038 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,7 +46,7 @@ function ForLaterModalContent(type) {
   tmp4Result = require("PlatformUtils");
   obj3.headerLeft = require("NavigatorHeader").getHeaderCloseButton(ModalActionCreatorsDefault.pop);
   ({ headerLeftContainer: obj2.headerLeftContainerStyle, headerRightContainer: obj2.headerRightContainerStyle, header: obj2.headerStyle } = tmp);
-  items = [closure_4(require("module_7057").Header, obj3), ];
+  items = [closure_4(require("module_7058").Header, obj3), ];
   const obj4 = { type, onClose: null };
   const tmp4Result2 = require("NavigatorHeader");
   obj4.onClose = ModalActionCreatorsDefault.pop;

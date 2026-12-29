@@ -1,6 +1,6 @@
-// === Module 15421: UserProfileWidgetEditOptionsActionSheet ===
+// === Module 15475: UserProfileWidgetEditOptionsActionSheet ===
 
-// Module 15421 (UserProfileWidgetEditOptionsActionSheet)
+// Module 15475 (UserProfileWidgetEditOptionsActionSheet)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -118,32 +118,32 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
           } else if (constants2.REORDER_GAMES === key) {
             if (obj.isGameWidget(widget)) {
               closure_3.current = false;
-              closure_1_1(5834).hideActionSheet(label(15420).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
-              let obj2 = closure_1_1(5834);
+              closure_1_1(5835).hideActionSheet(label(15474).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+              let obj2 = closure_1_1(5835);
               const tmp11 = closure_1_6(widget.type);
-              const openLazy = closure_1_1(5834).openLazy;
+              const openLazy = closure_1_1(5835).openLazy;
               const tmp4Result = label(2128);
               if (tmp11) {
                 const obj3 = { widgetType: widget.type, returnFocusRef };
-                openLazy(tmp4Result(15422, dependencyMap.paths), "UserProfileWidgetGameDetailsReorderActionSheet", obj3);
+                openLazy(tmp4Result(15476, dependencyMap.paths), "UserProfileWidgetGameDetailsReorderActionSheet", obj3);
               } else {
                 const obj4 = { widgetType: widget.type, returnFocusRef };
-                openLazy(tmp4Result(15451, dependencyMap.paths), "UserProfileWidgetGameCoverGridReorderActionSheet", obj4);
+                openLazy(tmp4Result(15505, dependencyMap.paths), "UserProfileWidgetGameCoverGridReorderActionSheet", obj4);
               }
-              const tmp12 = closure_1_1(5834);
+              const tmp12 = closure_1_1(5835);
             }
             obj = label(8031);
           } else if (constants2.COPY_APP_ID === key) {
             if (null != applicationId) {
-              label(7868).copy(tmp2, label(6115).presentIdCopied);
-              const obj9 = label(7868);
-              closure_1_1(5834).hideActionSheet(label(15420).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
-              const obj10 = closure_1_1(5834);
+              label(7869).copy(tmp2, label(6116).presentIdCopied);
+              const obj9 = label(7869);
+              closure_1_1(5835).hideActionSheet(label(15474).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+              const obj10 = closure_1_1(5835);
             }
           } else if (constants2.REMOVE === key) {
             closure_3.current = false;
-            closure_1_1(5834).hideActionSheet(label(15420).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
-            const obj6 = closure_1_1(5834);
+            closure_1_1(5835).hideActionSheet(label(15474).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+            const obj6 = closure_1_1(5835);
             const obj8 = {
               widgetName: widgetTitle,
               onConfirm() {
@@ -157,11 +157,11 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
                   AccessibilityAnnouncer.announce(intl.string(profileEditAnalyticsOptions(1114).t.zzsK7h));
                 },
               onDismissWithoutRemoving() {
-                  return profileEditAnalyticsOptions(5918).setAccessibilityFocus({ ref, delay: 100 });
+                  return profileEditAnalyticsOptions(5919).setAccessibilityFocus({ ref, delay: 100 });
                 }
             };
-            label(14074).confirmRemoveWidget(obj8);
-            const obj7 = label(14074);
+            label(14142).confirmRemoveWidget(obj8);
+            const obj7 = label(14142);
           }
         }
       };
@@ -178,32 +178,32 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
           } else if (constants2.REORDER_GAMES === key) {
             if (obj.isGameWidget(widget)) {
               closure_3.current = false;
-              closure_1_1(5834).hideActionSheet(label(15420).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
-              let obj2 = closure_1_1(5834);
+              closure_1_1(5835).hideActionSheet(label(15474).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+              let obj2 = closure_1_1(5835);
               const tmp11 = closure_1_6(widget.type);
-              const openLazy = closure_1_1(5834).openLazy;
+              const openLazy = closure_1_1(5835).openLazy;
               const tmp4Result = label(2128);
               if (tmp11) {
                 const obj3 = { widgetType: widget.type, returnFocusRef };
-                openLazy(tmp4Result(15422, dependencyMap.paths), "UserProfileWidgetGameDetailsReorderActionSheet", obj3);
+                openLazy(tmp4Result(15476, dependencyMap.paths), "UserProfileWidgetGameDetailsReorderActionSheet", obj3);
               } else {
                 const obj4 = { widgetType: widget.type, returnFocusRef };
-                openLazy(tmp4Result(15451, dependencyMap.paths), "UserProfileWidgetGameCoverGridReorderActionSheet", obj4);
+                openLazy(tmp4Result(15505, dependencyMap.paths), "UserProfileWidgetGameCoverGridReorderActionSheet", obj4);
               }
-              const tmp12 = closure_1_1(5834);
+              const tmp12 = closure_1_1(5835);
             }
             obj = label(8031);
           } else if (constants2.COPY_APP_ID === key) {
             if (null != applicationId) {
-              label(7868).copy(tmp2, label(6115).presentIdCopied);
-              const obj9 = label(7868);
-              closure_1_1(5834).hideActionSheet(label(15420).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
-              const obj10 = closure_1_1(5834);
+              label(7869).copy(tmp2, label(6116).presentIdCopied);
+              const obj9 = label(7869);
+              closure_1_1(5835).hideActionSheet(label(15474).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+              const obj10 = closure_1_1(5835);
             }
           } else if (constants2.REMOVE === key) {
             closure_3.current = false;
-            closure_1_1(5834).hideActionSheet(label(15420).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
-            const obj6 = closure_1_1(5834);
+            closure_1_1(5835).hideActionSheet(label(15474).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+            const obj6 = closure_1_1(5835);
             const obj8 = {
               widgetName: widgetTitle,
               onConfirm() {
@@ -217,11 +217,11 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
                   AccessibilityAnnouncer.announce(intl.string(profileEditAnalyticsOptions(1114).t.zzsK7h));
                 },
               onDismissWithoutRemoving() {
-                  return profileEditAnalyticsOptions(5918).setAccessibilityFocus({ ref, delay: 100 });
+                  return profileEditAnalyticsOptions(5919).setAccessibilityFocus({ ref, delay: 100 });
                 }
             };
-            label(14074).confirmRemoveWidget(obj8);
-            const obj7 = label(14074);
+            label(14142).confirmRemoveWidget(obj8);
+            const obj7 = label(14142);
           }
         }
       }, label.key);

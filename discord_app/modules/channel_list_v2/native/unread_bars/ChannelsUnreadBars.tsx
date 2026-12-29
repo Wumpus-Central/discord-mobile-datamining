@@ -1,11 +1,11 @@
-// === Module 18931: ChannelsUnreadBars ===
+// === Module 18945: ChannelsUnreadBars ===
 
-// Module 18931 (ChannelsUnreadBars)
+// Module 18945 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import FastList from "FastList" /* 7608 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import FastList from "FastList" /* 7609 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -14,7 +14,7 @@ import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 
 const require = globalThis.__r;
 
@@ -202,8 +202,8 @@ function findNearestUnreadItem(c0, c1, headerHeight, youBarTotalHeight) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const getScaledChannelRowHeight = fn(5962).getScaledChannelRowHeight;
-const UnreadSetting = fn(6266).UnreadSetting;
+const getScaledChannelRowHeight = fn(5963).getScaledChannelRowHeight;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5398);

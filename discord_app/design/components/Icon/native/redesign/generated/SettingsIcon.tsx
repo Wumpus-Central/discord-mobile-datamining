@@ -2,7 +2,7 @@
 
 // Module 10949 (SettingsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10950 from "module_10950" /* 10950 */;
 import noop from "module_19" /* 19 */;
 

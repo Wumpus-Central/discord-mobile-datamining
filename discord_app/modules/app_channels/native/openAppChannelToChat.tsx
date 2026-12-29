@@ -1,7 +1,7 @@
-// === Module 14282: openAppChannelToChat ===
+// === Module 14350: openAppChannelToChat ===
 
-// Module 14282 (openAppChannelToChat)
-import transitionToChannel from "transitionToChannel" /* 5965 */;
+// Module 14350 (openAppChannelToChat)
+import transitionToChannel from "transitionToChannel" /* 5966 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9311 */;
 import size from "module_2" /* 2 */;
 

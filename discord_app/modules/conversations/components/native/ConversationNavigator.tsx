@@ -1,13 +1,13 @@
-// === Module 12491: ConversationNavigator ===
+// === Module 12567: ConversationNavigator ===
 
-// Module 12491 (ConversationNavigator)
+// Module 12567 (ConversationNavigator)
 import Link from "Link" /* 1510 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12486 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12562 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12487 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12347 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12563 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12425 */;
 
 require = fn;
 const jsxProd = fn(21);

@@ -2,7 +2,7 @@
 
 // Module 10195 (PremiumFeatureUtils)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
-import UploadLimits from "UploadLimits" /* 6771 */;
+import UploadLimits from "UploadLimits" /* 6772 */;
 import EclairExperiment2 from "EclairExperiment" /* 10196 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
 
@@ -22,7 +22,7 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === timestampProducer.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6737);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6738);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);

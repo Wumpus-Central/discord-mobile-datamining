@@ -1,9 +1,9 @@
-// === Module 17749: VideoQuestModalReward ===
+// === Module 17763: VideoQuestModalReward ===
 
-// Module 17749 (VideoQuestModalReward)
+// Module 17763 (VideoQuestModalReward)
 import nativeDefault from "native" /* 575 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17732 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17746 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,8 +28,8 @@ export default noop.memo(function VideoQuestModalReward(style) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = style);
-  quest = quest(17727).useVideoQuestModalContext().quest;
-  const obj = quest(17727);
+  quest = quest(17741).useVideoQuestModalContext().quest;
+  const obj = quest(17741);
   items = [quest.id];
   const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
   const callback = noop.useCallback(() => {
@@ -44,18 +44,18 @@ export default noop.memo(function VideoQuestModalReward(style) {
     const intl = tmp3(1114).intl;
     const obj7 = { questName: quest.config.messages.questName };
     obj6.children = intl.formatToPlainString(tmp3(1114).t.EAYZAr, obj7);
-    tmp = closure_4(tmp3(5925).Text, obj6);
+    tmp = closure_4(tmp3(5926).Text, obj6);
   }
   const items2 = [tmp, ];
   if (tmp9Result) {
     const obj8 = { variant: "heading-xs/medium", color: "text-subtle", children: null };
     const intl2 = tmp3(1114).intl;
     obj8.children = intl2.string(tmp3(1114).t["1Wvve2"]);
-    tmp9Result = closure_4(tmp3(5925).Text, obj8);
+    tmp9Result = closure_4(tmp3(5926).Text, obj8);
   }
   items2[1] = tmp9Result;
   obj5.children = items2;
-  items1[1] = closure_5(quest(5924).Stack, obj5);
+  items1[1] = closure_5(quest(5925).Stack, obj5);
   obj3.children = items1;
-  return closure_5(quest(5924).Stack, obj3);
+  return closure_5(quest(5925).Stack, obj3);
 });

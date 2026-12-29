@@ -1,15 +1,15 @@
-// === Module 19127: HomeDrawerGuildRow ===
+// === Module 19150: HomeDrawerGuildRow ===
 
-// Module 19127 (HomeDrawerGuildRow)
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11353 */;
-import BellZIcon from "BellZIcon" /* 12058 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 19132 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 19133 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 19134 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 19136 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 19137 */;
+// Module 19150 (HomeDrawerGuildRow)
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11352 */;
+import BellZIcon from "BellZIcon" /* 12057 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 19155 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 19156 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 19157 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 19159 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 19160 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -18,7 +18,7 @@ import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -297,7 +297,7 @@ const View = fn(17).View;
 const isThread = fn(5253).isThread;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_15, NOOP: closure_16 } = Constants);
-const UnreadSetting = fn(6266).UnreadSetting;
+const UnreadSetting = fn(6267).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const HomeDrawerActiveHook = { STREAMING: "streaming", VOICE: "voice", MENTION: "mention", TYPING: "typing", UNREAD: "unread", NONE: "none" };
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16470).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16521).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

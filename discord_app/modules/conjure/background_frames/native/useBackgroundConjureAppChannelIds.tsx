@@ -1,18 +1,16 @@
-// === Module 20078: useBackgroundConjureAppChannelIds ===
+// === Module 20103: useBackgroundConjureAppChannelIds ===
 
-// Module 20078 (useBackgroundConjureAppChannelIds)
+// Module 20103 (useBackgroundConjureAppChannelIds)
 import initialize from "initialize" /* 504 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19929 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 12171 */;
 import size from "module_2" /* 2 */;
 
 function getChannelIds() {
   const floatableFrames = conjureAppPictureInPictureFrames.getFloatableFrames();
-  const found = floatableFrames.filter((surface) => !conjurePreviewSurface.isConjurePreviewSurface(surface.surface));
-  const mapped = found.map((surface) => getChannelIdForEmbeddedSurfaceDefault(surface.surface));
-  const found1 = mapped.filter((item) => null != item);
-  return found1.sort();
+  const mapped = floatableFrames.map((surface) => getChannelIdForEmbeddedSurfaceDefault(surface.surface));
+  const found = mapped.filter((item) => null != item);
+  return found.sort();
 }
 const result = size.fileFinishedImporting("modules/conjure/background_frames/native/useBackgroundConjureAppChannelIds.tsx");
 

@@ -1,41 +1,47 @@
-// === Module 16945: setRunsInBackground ===
+// === Module 16993: setRunsInBackground ===
 
-// Module 16945 (setRunsInBackground)
+// Module 16993 (setRunsInBackground)
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16867 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 12159 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
 import FramesStore from "FramesStore" /* 5579 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
-const Constants = fn(6083);
+const Constants = fn(6084);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const FrameIntent = fn(5580).FrameIntent;
 const obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16874);
+const CONTEXT_MENU_ICON_NAMES = fn(16922);
 const obj3 = {
   scope: null,
   handler(args) {
     const enabled = args.args.enabled;
     const frame = validateConjureAppFrameDefault(args.socket).frame;
     const result = FramesActionCreatorsDefault.setFrameRunsInBackground(frame.id, enabled);
-    let tmp4 = enabled;
+    let tmpResultResult = enabled;
     if (!enabled) {
-      tmp4 = frame.intent !== FrameIntent.INLINE;
+      tmpResultResult = frameRunsInBackgroundDefault(FramesStore.getFrame(frame.id), UnsyncedUserSettingsStore);
+      const tmpResult = frameRunsInBackgroundDefault;
     }
-    if (!tmp4) {
-      tmp4 = frame.data.activityPanelMode !== ActivityPanelModes.PIP;
+    if (!tmpResultResult) {
+      tmpResultResult = frame.intent !== FrameIntent.INLINE;
     }
-    if (!tmp4) {
+    if (!tmpResultResult) {
+      tmpResultResult = frame.data.activityPanelMode !== ActivityPanelModes.PIP;
+    }
+    if (!tmpResultResult) {
       const mainFrame = FramesStore.getMainFrame();
       let id;
       if (mainFrame != null) {
         id = mainFrame.id;
       }
-      tmp4 = id !== frame.id;
+      tmpResultResult = id !== frame.id;
     }
-    if (!tmp4) {
+    if (!tmpResultResult) {
       FramesActionCreatorsDefault.demoteMainFrame(frame.id);
-      const tmpResult = FramesActionCreatorsDefault;
+      const tmpResult2 = FramesActionCreatorsDefault;
     }
     return { enabled };
   }

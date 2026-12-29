@@ -1,7 +1,7 @@
-// === Module 13500: useAppLauncherOnboardingContent ===
+// === Module 13569: useAppLauncherOnboardingContent ===
 
-// Module 13500 (useAppLauncherOnboardingContent)
-import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13506 */;
+// Module 13569 (useAppLauncherOnboardingContent)
+import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -26,10 +26,10 @@ export default function useAppLauncherOnboardingContent(channelId) {
     const DismissibleContent = tmp(5234).DismissibleContent;
     if ((function useHasUsedActivities(channel) {
       channel = channel.channel;
-      let result = channelId(7931).useIsDismissibleContentDismissed_UNSAFE(channelId(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
-      const obj = channelId(7931);
-      const result1 = channelId(7931).useIsDismissibleContentDismissed_UNSAFE(channelId(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
-      const obj2 = channelId(7931);
+      let result = channelId(7932).useIsDismissibleContentDismissed_UNSAFE(channelId(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
+      const obj = channelId(7932);
+      const result1 = channelId(7932).useIsDismissibleContentDismissed_UNSAFE(channelId(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
+      const obj2 = channelId(7932);
       items = [ApplicationFrecencyStore];
       const stateFromStores = channelId(504).useStateFromStores(items, () => applicationFrecencyWithoutLoadingLatest.getApplicationFrecencyWithoutLoadingLatest());
       let guild_id;
@@ -42,7 +42,7 @@ export default function useAppLauncherOnboardingContent(channelId) {
         result = result1;
       }
       obj4.fetchesShelf = !result;
-      const activityApplications = channelId(13501).useActivityApplications(obj4);
+      const activityApplications = channelId(13570).useActivityApplications(obj4);
       let flag = false;
       for (const item10042 of activityApplications) {
         if (null != stateFromStores.getEntry(item10042.id)) {
@@ -53,7 +53,7 @@ export default function useAppLauncherOnboardingContent(channelId) {
         let obj5 = { hasUsedActivities: flag };
         return obj5;
       }
-      const tmpResult = channelId(13501);
+      const tmpResult = channelId(13570);
     })(obj).hasUsedActivities) {
       push(DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
     } else {

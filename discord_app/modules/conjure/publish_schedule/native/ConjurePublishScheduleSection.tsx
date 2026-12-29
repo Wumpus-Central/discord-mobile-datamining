@@ -1,10 +1,10 @@
-// === Module 11297: ConjurePublishScheduleSection ===
+// === Module 11296: ConjurePublishScheduleSection ===
 
-// Module 11297 (ConjurePublishScheduleSection)
+// Module 11296 (ConjurePublishScheduleSection)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 11298 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 11297 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,13 +32,13 @@ export default function ConjurePublishScheduleSection(projectId) {
     let obj2 = { variant: "heading-sm/semibold", children: null };
     let intl = projectId(1114).intl;
     obj2.children = intl.string(tmp(4499).ptzKKH);
-    items = [closure_3(projectId(5925).Heading, obj2), , , , , ];
+    items = [closure_3(projectId(5926).Heading, obj2), , , , , ];
     let tmp8Result = null;
     if (tmp3.loading) {
       const obj3 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: null };
       let intl2 = tmp7(1114).intl;
       obj3.children = intl2.string(tmp(4499)["71yzD9"]);
-      tmp8Result = closure_3(tmp7(5925).Text, obj3);
+      tmp8Result = closure_3(tmp7(5926).Text, obj3);
     }
     items[1] = tmp8Result;
     let tmp6Result = null;
@@ -49,9 +49,9 @@ export default function ConjurePublishScheduleSection(projectId) {
         const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: null };
         let intl3 = tmp7(1114).intl;
         obj5.children = intl3.string(tmp(4499).ubcNP7);
-        const items1 = [closure_3(tmp7(5925).Text, obj5), ];
+        const items1 = [closure_3(tmp7(5926).Text, obj5), ];
         const obj6 = { spacing: tmp(575).space.PX_8, children: null };
-        const result = tmp7(11301).publishScheduleDetails(tmp3.saved);
+        const result = tmp7(11300).publishScheduleDetails(tmp3.saved);
         const items2 = [result.map((children, index) => closure_1_3(projectId(dependencyMap[5]).Text, { variant: "body-sm/normal", children }, index)), ];
         const obj7 = { variant: "secondary", text: null, disabled: null, onPress: null };
         const intl4 = tmp7(1114).intl;
@@ -68,25 +68,25 @@ export default function ConjurePublishScheduleSection(projectId) {
           obj2.onConfirm = remove.remove;
           AlertModal.showConfirmModal(obj2);
         };
-        items2[1] = closure_3(tmp7(5939).Button, obj7);
+        items2[1] = closure_3(tmp7(5940).Button, obj7);
         obj6.children = items2;
-        items1[1] = closure_4(tmp7(5924).Stack, obj6);
+        items1[1] = closure_4(tmp7(5925).Stack, obj6);
         obj4.children = items1;
         tmp6Result = closure_4(closure_5, obj4);
-        const tmp7Result = tmp7(11301);
+        const tmp7Result = tmp7(11300);
       }
     }
     items[2] = tmp6Result;
     let tmp8Result4 = null;
     if (null != tmp3.error) {
       const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", accessibilityLiveRegion: "assertive", children: tmp3.error };
-      tmp8Result4 = closure_3(tmp7(5925).Text, obj8);
+      tmp8Result4 = closure_3(tmp7(5926).Text, obj8);
     }
     items[3] = tmp8Result4;
     let tmp8Result5 = null;
     if (null != tmp3.status) {
       const obj9 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: tmp3.status };
-      tmp8Result5 = closure_3(tmp7(5925).Text, obj9);
+      tmp8Result5 = closure_3(tmp7(5926).Text, obj9);
     }
     items[4] = tmp8Result5;
     let tmp8Result6 = null;
@@ -97,12 +97,12 @@ export default function ConjurePublishScheduleSection(projectId) {
         const intl5 = tmp7(1114).intl;
         obj10.text = intl5.string(tmp(4499).iLTcFU);
         obj10.onPress = tmp3.retry;
-        tmp8Result6 = closure_3(tmp7(5939).Button, obj10);
+        tmp8Result6 = closure_3(tmp7(5940).Button, obj10);
       }
     }
     items[5] = tmp8Result6;
     obj.children = items;
-    tmp6Result2 = closure_4(projectId(5924).Stack, obj);
+    tmp6Result2 = closure_4(projectId(5925).Stack, obj);
   }
   return tmp4;
 };

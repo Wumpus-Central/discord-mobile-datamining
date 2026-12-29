@@ -7,7 +7,7 @@ import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 525
 import _modDef8442 from "module_8442" /* 8442 */;
 import _modDef9473 from "module_9473" /* 9473 */;
 import _modDef9474 from "module_9474" /* 9474 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import size from "module_2" /* 2 */;
 
 ({ isGuildEventEnded: c3, isGuildScheduledEventActive: closure_4 } = GuildScheduledEventStore);

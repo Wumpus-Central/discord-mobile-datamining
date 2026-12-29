@@ -1,12 +1,12 @@
-// === Module 20017: SmartSearchFeedback ===
+// === Module 20042: SmartSearchFeedback ===
 
-// Module 20017 (SmartSearchFeedback)
+// Module 20042 (SmartSearchFeedback)
 import nativeDefault from "native" /* 575 */;
 import _modDef4723 from "module_4723" /* 4723 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12397 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12416 */;
-import SmartSearchActionCreators from "SmartSearchActionCreators" /* 12442 */;
-import IconActionButtonDefault from "IconActionButton" /* 15131 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12473 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12492 */;
+import SmartSearchActionCreators from "SmartSearchActionCreators" /* 12518 */;
+import IconActionButtonDefault from "IconActionButton" /* 15185 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -41,12 +41,12 @@ export function SmartSearchFeedback(smartSearchQuery) {
       stringResult = string(_modDef4723.uij9Dy);
     }
     const obj4 = { variant: "body-sm/medium", color: "text-muted", children: stringResult };
-    const items3 = [closure_6(tmp2(5925).Text, obj4), ];
+    const items3 = [closure_6(tmp2(5926).Text, obj4), ];
     let tmp7Result = null === stateFromStores;
     if (tmp7Result) {
       const obj5 = { style: tmp.buttonContainer, children: null };
       const obj6 = {
-        IconComponent: tmp2(12497).ThumbsUpIcon,
+        IconComponent: tmp2(12573).ThumbsUpIcon,
         onPress() {
               const obj = SmartSearchActionCreators;
               obj.setResultFeedback({ smartSearchQuery, hasPositiveFeedback: true, SearchSessionAnalyticsManager: SearchSessionAnalyticsManagerDefault });
@@ -57,7 +57,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
       obj6.accessibilityLabel = intl2.string(_modDef4723["x/H32X"]);
       const items4 = [closure_6(IconActionButtonDefault, obj6), ];
       const obj7 = { IconComponent: null, noMargin: true, onPress: null, accessibilityLabel: null };
-      obj7.IconComponent = tmp2(12499).ThumbsDownIcon;
+      obj7.IconComponent = tmp2(12575).ThumbsDownIcon;
       obj7.onPress = function onPress() {
         const obj = SmartSearchActionCreators;
         obj.setResultFeedback({ smartSearchQuery, hasPositiveFeedback: false, SearchSessionAnalyticsManager: SearchSessionAnalyticsManagerDefault });

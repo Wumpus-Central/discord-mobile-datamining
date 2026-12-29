@@ -1,12 +1,12 @@
-// === Module 14669: UserSettingsGiftingBadgeProgress ===
+// === Module 14733: UserSettingsGiftingBadgeProgress ===
 
-// Module 14669 (UserSettingsGiftingBadgeProgress)
+// Module 14733 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3031 from "module_3031" /* 3031 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
 import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10704 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10705 */;
@@ -207,7 +207,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     }
     let items1 = [tmp13, , ];
     const obj9 = { style: tmp.progressTitleText, variant: "body-md/medium", color: "text-strong", children: formatToPlainStringResult };
-    items1[1] = closure_9(tmp7(5925).Text, obj9);
+    items1[1] = closure_9(tmp7(5926).Text, obj9);
     let tmp15Result = null != giftingBadgeTierIconUrl1;
     if (tmp15Result) {
       const obj10 = { icon: giftingBadgeTierIconUrl1, size: 36, style: { margin: 4 } };
@@ -240,7 +240,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj17 = { variant: "body-xs/normal", color: "text-subtle", children: null };
     obj16.count = tmp19;
     obj17.children = intl3.format(tmp4(3031).iIpfQe, obj16);
-    obj15.children = closure_9(tmp7(5925).Text, obj17);
+    obj15.children = closure_9(tmp7(5926).Text, obj17);
     items4[1] = closure_9(closure_6, obj15);
     obj11.children = items4;
     items2[1] = closure_10(closure_6, obj11);
@@ -248,13 +248,13 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const items5 = [closure_10(closure_6, obj6), , , , ];
     const obj18 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
     const obj19 = { size: "sm", color: tmp4(575).unsafe_rawColors.WHITE };
-    obj18.icon = closure_9(tmp7(13092).GiftIcon, obj19);
+    obj18.icon = closure_9(tmp7(13164).GiftIcon, obj19);
     const intl4 = tmp7(1114).intl;
     obj18.text = intl4.string(tmp4(3031).DZnomS);
     obj18.onPress = function onPress() {
       utils_openGiftModal.openGiftModal({ analyticsLocation, analyticsLocations });
     };
-    items5[1] = closure_9(tmp7(5939).Button, obj18);
+    items5[1] = closure_9(tmp7(5940).Button, obj18);
     const obj20 = { style: tmp.divider };
     items5[2] = closure_9(closure_6, obj20);
     const obj21 = {
@@ -267,11 +267,11 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj22 = { variant: "body-sm/medium", color: "text-strong", children: null };
     const intl5 = tmp7(1114).intl;
     obj22.children = intl5.string(tmp4(3031).WZ4cXA);
-    const items6 = [closure_9(tmp7(5925).Text, obj22), ];
+    const items6 = [closure_9(tmp7(5926).Text, obj22), ];
     if (tmp11Result) {
-      let ChevronSmallDownIcon = tmp7(14385).ChevronSmallUpIcon;
+      let ChevronSmallDownIcon = tmp7(14449).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(13430).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(13500).ChevronSmallDownIcon;
     }
     const obj23 = { color: tmp4(575).colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);
@@ -319,7 +319,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
       const obj26 = { style: tmp.footerText, variant: "body-xs/normal", color: "text-muted", children: null };
       const intl6 = tmp7(1114).intl;
       obj26.children = intl6.string(tmp4(3031)["4Yp0mI"]);
-      items7[1] = closure_9(tmp7(5925).Text, obj26);
+      items7[1] = closure_9(tmp7(5926).Text, obj26);
       obj24.children = items7;
       tmp11Result = closure_10(closure_11, obj24);
     }

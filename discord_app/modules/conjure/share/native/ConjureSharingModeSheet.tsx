@@ -1,16 +1,16 @@
 // === Module 11139: ConjureSharingModeSheet ===
 
 // Module 11139 (ConjureSharingModeSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRadioGroup from "TableRadioGroup" /* 7111 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet from "ActionSheet" /* 7876 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRadioGroup from "TableRadioGroup" /* 7112 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
+import ActionSheet from "ActionSheet" /* 7877 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 const ConjureSharingModeSheet = "ConjureSharingModeSheet";
-let obj = { collaborators: fn(6985).LockIcon, link: fn(6130).LinkIcon, public: fn(9422).GlobeEarthIcon };
+let obj = { collaborators: fn(6986).LockIcon, link: fn(6131).LinkIcon, public: fn(9422).GlobeEarthIcon };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureSharingModeSheet.tsx");
 
@@ -37,9 +37,9 @@ export default function ConjureSharingModeSheet(onChange) {
       onChange: callback,
       hasIcons: true,
       children: options.map((value) => {
-        obj = { value: value.value, icon: jsx(value(7034).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
+        obj = { value: value.value, icon: jsx(value(7035).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
         ({ label: obj.label, description: obj.subLabel } = value);
-        return jsx(value(7114).TableRadioRow, { value: value.value, icon: jsx(value(7034).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
+        return jsx(value(7115).TableRadioRow, { value: value.value, icon: jsx(value(7035).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
       })
     })
   };
@@ -50,9 +50,9 @@ export default function ConjureSharingModeSheet(onChange) {
       onChange: callback,
       hasIcons: true,
       children: options.map((value) => {
-        obj = { value: value.value, icon: jsx(value(7034).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
+        obj = { value: value.value, icon: jsx(value(7035).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null };
         ({ label: obj.label, description: obj.subLabel } = value);
-        return jsx(value(7114).TableRadioRow, { value: value.value, icon: jsx(value(7034).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
+        return jsx(value(7115).TableRadioRow, { value: value.value, icon: jsx(value(7035).TableRowIcon, { IconComponent: dependencyMap[value.value] }), label: null, subLabel: null }, value.value);
       })
     })
   });

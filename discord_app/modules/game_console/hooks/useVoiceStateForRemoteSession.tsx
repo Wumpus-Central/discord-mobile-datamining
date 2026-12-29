@@ -1,10 +1,10 @@
-// === Module 14805: useVoiceStateForRemoteSession ===
+// === Module 14864: useVoiceStateForRemoteSession ===
 
-// Module 14805 (useVoiceStateForRemoteSession)
+// Module 14864 (useVoiceStateForRemoteSession)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 
 require = fn;
 const size = fn(2);

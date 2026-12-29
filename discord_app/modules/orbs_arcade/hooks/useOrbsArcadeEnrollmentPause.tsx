@@ -1,9 +1,9 @@
-// === Module 17665: useOrbsArcadeEnrollmentPause ===
+// === Module 17713: useOrbsArcadeEnrollmentPause ===
 
-// Module 17665 (useOrbsArcadeEnrollmentPause)
+// Module 17713 (useOrbsArcadeEnrollmentPause)
 import DurationsDefault from "Durations" /* 1088 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import useIntervalDefault from "useInterval" /* 6216 */;
+import useIntervalDefault from "useInterval" /* 6217 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

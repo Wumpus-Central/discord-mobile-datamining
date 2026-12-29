@@ -1,6 +1,6 @@
-// === Module 6918: MarkupSubtextRule ===
+// === Module 6919: MarkupSubtextRule ===
 
-// Module 6918 (MarkupSubtextRule)
+// Module 6919 (MarkupSubtextRule)
 import _mod2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 

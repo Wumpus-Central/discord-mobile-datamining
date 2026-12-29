@@ -5,10 +5,10 @@ import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import useNavigation from "useNavigation" /* 1509 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import DomainVerifyUtils from "DomainVerifyUtils" /* 8154 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -330,7 +330,7 @@ export default function DomainVerifyModal(arg0) {
     const obj2 = { headerTitle: null, headerLeft: null, render: null };
     const intl = onClose(1114).intl;
     obj2.headerTitle = intl.string(onClose(1114).t["7lo8+e"]);
-    obj2.headerLeft = onClose(7050).getHeaderBackButton(onClose);
+    obj2.headerLeft = onClose(7051).getHeaderBackButton(onClose);
     obj2.render = function render() {
       return React5(DomainScreen, { onClose });
     };
@@ -338,8 +338,8 @@ export default function DomainVerifyModal(arg0) {
     const obj4 = { headerTitle: null, headerLeft: null, render: null };
     const intl2 = onClose(1114).intl;
     obj4.headerTitle = intl2.string(onClose(1114).t["7lo8+e"]);
-    const obj3 = onClose(7050);
-    obj4.headerLeft = onClose(7050).getHeaderBackButton(onClose);
+    const obj3 = onClose(7051);
+    obj4.headerLeft = onClose(7051).getHeaderBackButton(onClose);
     obj4.render = function render(domain) {
       return React5(DNSProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
@@ -347,8 +347,8 @@ export default function DomainVerifyModal(arg0) {
     const obj6 = { headerTitle: null, headerLeft: null, render: null };
     const intl3 = onClose(1114).intl;
     obj6.headerTitle = intl3.string(onClose(1114).t["7lo8+e"]);
-    const obj5 = onClose(7050);
-    obj6.headerLeft = onClose(7050).getHeaderBackButton(onClose);
+    const obj5 = onClose(7051);
+    obj6.headerLeft = onClose(7051).getHeaderBackButton(onClose);
     obj6.render = function render(domain) {
       return React5(HTTPProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
@@ -356,6 +356,6 @@ export default function DomainVerifyModal(arg0) {
     const obj8 = { screens: obj, initialRouteName: constants2.DOMAIN, headerBackTitle: null };
     const intl4 = onClose(1114).intl;
     obj8.headerBackTitle = intl4.string(onClose(1114).t["13/7kX"]);
-    return closure_8(onClose(7534).Navigator, obj8);
+    return closure_8(onClose(7535).Navigator, obj8);
   }
 };

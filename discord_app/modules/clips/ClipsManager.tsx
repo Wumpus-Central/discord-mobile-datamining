@@ -1,27 +1,27 @@
-// === Module 21383: clips/ClipsManager ===
+// === Module 21405: clips/ClipsManager ===
 
-// Module 21383 (clips/ClipsManager)
+// Module 21405 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import isClipsEnabled from "isClipsEnabled" /* 16013 */;
-import ClipsExperiment from "ClipsExperiment" /* 16014 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21385 */;
-import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 21386 */;
-import isVoiceRecordingAllowedForUser from "isVoiceRecordingAllowedForUser" /* 21387 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import isClipsEnabled from "isClipsEnabled" /* 16065 */;
+import ClipsExperiment from "ClipsExperiment" /* 16066 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21407 */;
+import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 21408 */;
+import isVoiceRecordingAllowedForUser from "isVoiceRecordingAllowedForUser" /* 21409 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 import UserStore from "UserStore" /* 1392 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 const StreamKeyUtilsAll = StreamKeyUtils;
 
@@ -145,13 +145,13 @@ let closure_26 = async function _probeHardware() {
   closure_131_6 = closure_2;
   return { classification: closure_132_0(closure_132_3[15]).classifyClipsHardware(closure_131_6, closure_131_4), gpuModels: closure_131_5, videoEncoders: closure_131_6 };
 };
-const getSystemAnalyticsInfo = fn(5617).getSystemAnalyticsInfo;
-const ClipsConstants = fn(6739);
+const getSystemAnalyticsInfo = fn(5618).getSystemAnalyticsInfo;
+const ClipsConstants = fn(6740);
 ({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: closure_15, CLIPS_DEFAULT_SETTINGS_VERSION: closure_16, ClipsHardwareClassification: closure_17, ClipsLogger: closure_18, CLIP_RUNTIME: closure_19 } = ClipsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, RTCConnectionStates: closure_21 } = Constants);
-const StreamTypes = fn(5983).StreamTypes;
-const Features = fn(5602).Features;
+const StreamTypes = fn(5984).StreamTypes;
+const Features = fn(5603).Features;
 class ClipsManager extends tmp4 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

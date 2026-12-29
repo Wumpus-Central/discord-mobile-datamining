@@ -1,11 +1,11 @@
-// === Module 15008: useModalPanGesture ===
+// === Module 15067: useModalPanGesture ===
 
-// Module 15008 (useModalPanGesture)
+// Module 15067 (useModalPanGesture)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { code: "(function useModalPanGestureTsx1(){let[onStart,scheduleOnRN,start,translateY]=this.__closure;if(onStart!=null){scheduleOnRN(onStart);}start.set({y:translateY.get()});})" };

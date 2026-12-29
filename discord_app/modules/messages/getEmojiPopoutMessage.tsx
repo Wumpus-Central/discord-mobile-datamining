@@ -1,11 +1,11 @@
-// === Module 11609: getEmojiPopoutMessage ===
+// === Module 11608: getEmojiPopoutMessage ===
 
-// Module 11609 (getEmojiPopoutMessage)
+// Module 11608 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef4755 from "module_4755" /* 4755 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6874 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6875 */;
 import size from "module_2" /* 2 */;
 
 const EmojiSourceDataTypes = ExpressionSourceRecord.EmojiSourceDataTypes;

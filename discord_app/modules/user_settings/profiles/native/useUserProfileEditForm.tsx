@@ -1,6 +1,6 @@
-// === Module 17046: useUserProfileEditForm ===
+// === Module 17094: useUserProfileEditForm ===
 
-// Module 17046 (useUserProfileEditForm)
+// Module 17094 (useUserProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -91,7 +91,7 @@ export default function useUserProfileEditForm() {
               const obj5 = { avatarDecoration: pendingChanges.pendingAvatarDecoration };
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: tmp5(7521).saveProfileAndAccountChanges(obj5), done: false };
+              const obj6 = { value: tmp5(7522).saveProfileAndAccountChanges(obj5), done: false };
               return obj6;
             }
           }
@@ -105,8 +105,8 @@ export default function useUserProfileEditForm() {
             ok = closure_128_0.ok;
           }
           if (ok) {
-            const result = tmp5(7521).resetPendingAccountChanges();
-            const obj = tmp5(7521);
+            const result = tmp5(7522).resetPendingAccountChanges();
+            const obj = tmp5(7522);
           }
         }
         c3 = 3;

@@ -1,8 +1,8 @@
-// === Module 17142: TryItOutEditableTileBannerImageButton ===
+// === Module 17190: TryItOutEditableTileBannerImageButton ===
 
-// Module 17142 (TryItOutEditableTileBannerImageButton)
+// Module 17190 (TryItOutEditableTileBannerImageButton)
 import useDisplayProfileDefault from "useDisplayProfile" /* 9001 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 17080 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 17128 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
@@ -39,7 +39,7 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   const obj6 = { displayProfile: tmp, bannerChange: tryItOutBanner, bannerColor: userProfileBannerColor, accessibilityValue: null, onPress: null };
   const obj4 = user(9082);
   const obj5 = { userId: user.id, image: tryItOutAvatar };
-  obj6.accessibilityValue = user(17070).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
+  obj6.accessibilityValue = user(17118).getBannerAccessibleValue(tryItOutBanner, currentProfileBanner);
   obj6.onPress = user.onPress;
   return <tmp4 displayProfile={tmp} bannerChange={tryItOutBanner} bannerColor={userProfileBannerColor} accessibilityValue={null} onPress={null} />;
 };

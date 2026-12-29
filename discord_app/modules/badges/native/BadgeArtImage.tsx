@@ -1,9 +1,9 @@
-// === Module 14404: BadgeArtImage ===
+// === Module 14468: BadgeArtImage ===
 
-// Module 14404 (BadgeArtImage)
+// Module 14468 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
-import TimeUtils from "TimeUtils" /* 5606 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import TimeUtils from "TimeUtils" /* 5607 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

@@ -1,6 +1,6 @@
-// === Module 18138: EmailTrackingNoticeExperiment ===
+// === Module 18152: EmailTrackingNoticeExperiment ===
 
-// Module 18138 (EmailTrackingNoticeExperiment)
+// Module 18152 (EmailTrackingNoticeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -704,7 +704,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                   if (tmp37) {
                     obj4.guild_id = guild_id;
                   }
-                  yield closure_2_0(7986).updateProjectSettings(closure_0, obj4);
+                  yield closure_2_0(7987).updateProjectSettings(closure_0, obj4);
                   const obj = { savedFlags: closure_130_0, savedShareLinks: null };
                   if (closure_1_36) {
                     const tmp11 = share_links_enabled;

@@ -1,8 +1,8 @@
-// === Module 17404: FamilyCenterInlineWarningNotice ===
+// === Module 17452: FamilyCenterInlineWarningNotice ===
 
-// Module 17404 (FamilyCenterInlineWarningNotice)
+// Module 17452 (FamilyCenterInlineWarningNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import WarningIcon from "WarningIcon" /* 8274 */;
 import noop from "module_19" /* 19 */;
 

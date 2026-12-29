@@ -1,18 +1,18 @@
-// === Module 20277: PlayableCoachmark ===
+// === Module 20302: PlayableCoachmark ===
 
-// Module 20277 (PlayableCoachmark)
+// Module 20302 (PlayableCoachmark)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import _modDef4947 from "module_4947" /* 4947 */;
 import PlayableTypes from "PlayableTypes" /* 10062 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 12853 */;
-import _modDef20278 from "module_20278" /* 20278 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12174 */;
+import _modDef20303 from "module_20303" /* 20303 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import PlayableStore from "PlayableStore" /* 17683 */;
+import PlayableStore from "PlayableStore" /* 12195 */;
 
 require = fn;
 function SelectedCoachmark(frameId) {
@@ -49,7 +49,7 @@ function SelectedCoachmark(frameId) {
     obj.buttonLabel = intl3.string(_modDef4947.sf26RQ);
     obj.onButtonPress = onDismiss;
     obj.onDismiss = onDismiss;
-    const obj2 = { type: "image", src: { uri: _modDef20278 }, aspectRatio: "16/9" };
+    const obj2 = { type: "image", src: { uri: _modDef20303 }, aspectRatio: "16/9" };
     obj.graphic = obj2;
     return obj;
   }, items2);

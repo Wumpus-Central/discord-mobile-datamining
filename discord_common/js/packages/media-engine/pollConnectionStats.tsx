@@ -1,6 +1,6 @@
-// === Module 5633: pollConnectionStats ===
+// === Module 5634: pollConnectionStats ===
 
-// Module 5633 (pollConnectionStats)
+// Module 5634 (pollConnectionStats)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
-// === Module 14289: VoiceChannelAppActionCreators ===
+// === Module 12168: VoiceChannelAppActionCreators ===
 
-// Module 14289 (VoiceChannelAppActionCreators)
+// Module 12168 (VoiceChannelAppActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
-import voiceChannelAppSession from "voiceChannelAppSession" /* 11244 */;
+import voiceChannelAppSession from "voiceChannelAppSession" /* 11243 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_channel_apps/VoiceChannelAppActionCreators.tsx");
 
-export function toggleVoiceChannelAppSurface(id) {
-  DispatcherDefault.dispatch({ type: "VOICE_CHANNEL_APP_SURFACE_TOGGLE", channelId: id });
+export function toggleVoiceChannelAppSurface(channelId) {
+  DispatcherDefault.dispatch({ type: "VOICE_CHANNEL_APP_SURFACE_TOGGLE", channelId });
 }
 export function closeVoiceChannelApp(channelId) {
   const framesForSurface = FramesStore.getFramesForSurface(voiceChannelAppSession.voiceChannelAppSurface(channelId));

@@ -1,6 +1,6 @@
-// === Module 17977: useHexagonCampaignFontPickerSection ===
+// === Module 17991: useHexagonCampaignFontPickerSection ===
 
-// Module 17977 (useHexagonCampaignFontPickerSection)
+// Module 17991 (useHexagonCampaignFontPickerSection)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -20,8 +20,8 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
     flag = false;
   }
   let visibleFontOrder;
-  visibleFontOrder = visibleFontOrder(17974).useVisibleFontOrder({ includeCampaignFonts: true });
-  const obj2 = visibleFontOrder(17974);
+  visibleFontOrder = visibleFontOrder(17988).useVisibleFontOrder({ includeCampaignFonts: true });
+  const obj2 = visibleFontOrder(17988);
   const hexagonCampaignPerkAvailability = visibleFontOrder(5427).useHexagonCampaignPerkAvailability(constants.DISPLAY_NAME_STYLE, DisplayNameStylesFontPickerSheet);
   let hasItem = hexagonCampaignPerkAvailability === constants2.SELECTABLE;
   if (!hasItem) {
@@ -41,8 +41,8 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
   if (hasItem) {
     tmp7 = !isTryItOut;
   }
-  const trackHexagonCampaignContentViewed = visibleFontOrder(17048).useTrackHexagonCampaignContentViewed(tmp(6274).QuestContent.DISPLAY_NAME_STYLES_SETTINGS, tmp(17048).HexagonCampaignContentSurface.FONT_PICKER, tmp7);
+  const trackHexagonCampaignContentViewed = visibleFontOrder(17096).useTrackHexagonCampaignContentViewed(tmp(6275).QuestContent.DISPLAY_NAME_STYLES_SETTINGS, tmp(17096).HexagonCampaignContentSurface.FONT_PICKER, tmp7);
   items = [visibleFontOrder];
-  const tmpResult = visibleFontOrder(17048);
+  const tmpResult = visibleFontOrder(17096);
   return { visibleFontOrder, gridFontOrder: noop.useMemo(() => visibleFontOrder.filter((item) => !closure_1_6.includes(item)), items), showCampaignSection: hasItem };
 }

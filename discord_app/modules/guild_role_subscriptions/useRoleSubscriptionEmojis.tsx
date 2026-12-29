@@ -1,8 +1,8 @@
-// === Module 21332: useRoleSubscriptionEmojis ===
+// === Module 21354: useRoleSubscriptionEmojis ===
 
-// Module 21332 (useRoleSubscriptionEmojis)
+// Module 21354 (useRoleSubscriptionEmojis)
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 
 const require = globalThis.__r;
 

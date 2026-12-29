@@ -3,7 +3,7 @@
 // Module 8435 (FormText)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import LegacyTokens from "LegacyTokens" /* 6268 */;
+import LegacyTokens from "LegacyTokens" /* 6269 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

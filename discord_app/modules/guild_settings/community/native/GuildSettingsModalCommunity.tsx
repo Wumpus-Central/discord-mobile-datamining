@@ -1,10 +1,10 @@
-// === Module 21189: GuildSettingsModalCommunity ===
+// === Module 21211: GuildSettingsModalCommunity ===
 
-// Module 21189 (GuildSettingsModalCommunity)
+// Module 21211 (GuildSettingsModalCommunity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
 import noop from "module_19" /* 19 */;
@@ -17,7 +17,7 @@ import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 
 require = fn;
 let closure_6 = fn(5329).GUILD_SELECTABLE_CHANNELS_KEY;
-const calculateLocaleOptions = fn(19393).calculateLocaleOptions;
+const calculateLocaleOptions = fn(19416).calculateLocaleOptions;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, GuildFeatures: map1, GuildSettingsSections: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);
@@ -189,7 +189,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       onClose(9448).updateGuild({ rulesChannelId });
       const obj = onClose(9448);
       const obj2 = { rulesChannelId };
-      onClose(5834).hideActionSheet();
+      onClose(5835).hideActionSheet();
     };
     let id;
     if (rulesChannel != null) {
@@ -216,7 +216,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       onClose(9448).updateGuild({ publicUpdatesChannelId });
       const obj = onClose(9448);
       const obj2 = { publicUpdatesChannelId };
-      onClose(5834).hideActionSheet();
+      onClose(5835).hideActionSheet();
     };
     let id;
     if (publicUpdatesChannel != null) {
@@ -239,7 +239,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       onClose(9448).updateGuild({ safetyAlertsChannelId });
       const obj = onClose(9448);
       const obj2 = { safetyAlertsChannelId };
-      onClose(5834).hideActionSheet();
+      onClose(5835).hideActionSheet();
     };
     let id;
     if (safetyAlertsChannel != null) {

@@ -3,8 +3,8 @@
 // Module 9813 (LoginHandoffSource)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import LinkUtils from "LinkUtils" /* 5970 */;
-import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6281 */;
+import LinkUtils from "LinkUtils" /* 5971 */;
+import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6282 */;
 import size from "module_2" /* 2 */;
 
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;

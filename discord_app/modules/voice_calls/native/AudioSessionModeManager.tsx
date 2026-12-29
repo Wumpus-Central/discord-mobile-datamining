@@ -1,17 +1,17 @@
-// === Module 20696: AudioSessionModeManager ===
+// === Module 20719: AudioSessionModeManager ===
 
-// Module 20696 (AudioSessionModeManager)
-import VoicePermissionManager from "VoicePermissionManager" /* 20697 */;
+// Module 20719 (AudioSessionModeManager)
+import VoicePermissionManager from "VoicePermissionManager" /* 20720 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 function handleAVAudioSessionMode() {

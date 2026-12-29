@@ -3,7 +3,7 @@
 // Module 9236 (GameSearchSession)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtils from "AnalyticsUtils" /* 1259 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6999 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7000 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsUtilsDefault = AnalyticsUtils;

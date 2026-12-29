@@ -1,9 +1,9 @@
-// === Module 13807: DiceRollBar ===
+// === Module 13875: DiceRollBar ===
 
-// Module 13807 (DiceRollBar)
+// Module 13875 (DiceRollBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -12,7 +12,7 @@ const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(13457).useDiceRollState;
+const useDiceRollState = fn(13527).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -135,7 +135,7 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13808).getBarText(flag, tmp2.results);
+    const barText = tmp3(13876).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;
@@ -143,7 +143,7 @@ export default function DiceRollBar(channelId) {
     const obj7 = { style: tmp23, children: closure_7(tmp3(8957).DiceIcon, { size: "md" }) };
     const items8 = [closure_7(_modDef1662.View, obj7), ];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: barText };
-    items8[1] = closure_7(tmp3(5925).Text, obj8);
+    items8[1] = closure_7(tmp3(5926).Text, obj8);
     obj6.children = items8;
     obj5.children = closure_8(c4, obj6);
     return closure_7(_modDef1662.View, obj5);

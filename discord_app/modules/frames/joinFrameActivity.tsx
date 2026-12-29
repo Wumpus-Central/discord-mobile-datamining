@@ -1,12 +1,12 @@
-// === Module 11239: joinFrameActivity ===
+// === Module 11238: joinFrameActivity ===
 
-// Module 11239 (joinFrameActivity)
+// Module 11238 (joinFrameActivity)
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11245 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11244 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 require = fn;
 let closure_12 = async function _joinFrameActivity(arg0) {
@@ -67,7 +67,7 @@ let closure_12 = async function _joinFrameActivity(arg0) {
             };
             c9 = 1;
             c10 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         break;
         case 1:

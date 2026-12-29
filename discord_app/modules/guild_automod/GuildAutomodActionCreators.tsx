@@ -1,10 +1,10 @@
-// === Module 13037: GuildAutomodActionCreators ===
+// === Module 13109: GuildAutomodActionCreators ===
 
-// Module 13037 (GuildAutomodActionCreators)
+// Module 13109 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DataUtils from "DataUtils" /* 13038 */;
+import DataUtils from "DataUtils" /* 13110 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -328,7 +328,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
             return obj3;
           } else {
             const obj4 = { feedback_type: tmp2(8609).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
-            tmp2(5785).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
+            tmp2(5786).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
             const HTTP = tmp2(1289).HTTP;
             const obj6 = { url: closure_1_8.GUILD_AUTOMOD_CLEAR_MENTION_RAID(_require), rejectWithError: true };
             c1 = 1;

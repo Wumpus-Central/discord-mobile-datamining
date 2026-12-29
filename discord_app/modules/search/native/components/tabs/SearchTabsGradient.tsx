@@ -1,9 +1,9 @@
-// === Module 20061: SearchTabsGradient ===
+// === Module 20086: SearchTabsGradient ===
 
-// Module 20061 (SearchTabsGradient)
+// Module 20086 (SearchTabsGradient)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import TabsGradientDefault from "TabsGradient" /* 14259 */;
+import TabsGradientDefault from "TabsGradient" /* 14327 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/search/native/components/tabs
 
 export default function SearchTabsGradient(state) {
   let token;
-  token = token(5916).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  token = token(5917).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   items = [token];
   colors = noop.useMemo(() => {
     items = [token, ColorUtils.hexWithOpacity(token, 0)];

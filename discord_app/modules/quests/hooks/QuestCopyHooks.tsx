@@ -1,12 +1,12 @@
-// === Module 15019: QuestCopyHooks ===
+// === Module 15074: QuestCopyHooks ===
 
-// Module 15019 (QuestCopyHooks)
+// Module 15074 (QuestCopyHooks)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import NumberUtils from "NumberUtils" /* 2034 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
@@ -15,9 +15,9 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import QuestType from "QuestType" /* 9948 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 10058 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14738 */;
-import SponsoredQuestUtils from "SponsoredQuestUtils" /* 15020 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 15021 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 12231 */;
+import SponsoredQuestUtils from "SponsoredQuestUtils" /* 15075 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 15076 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -438,7 +438,7 @@ function useQuestsInstructionsToWinReward(arg0) {
   obj7.needsToConnect = false === inGameQuestConnectState;
   return _getQuestsInstructionsToWinReward(obj7);
 }
-const QuestConstants = fn(6271);
+const QuestConstants = fn(6272);
 ({ QuestsExperimentLocations: closure_8, ORBS_INTRO_QUEST_ID: closure_9, QuestVariants: closure_10 } = QuestConstants);
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const PremiumTypes = fn(1394).PremiumTypes;

@@ -1,6 +1,6 @@
-// === Module 17755: VideoQuestTranscriptActionSheet ===
+// === Module 17769: VideoQuestTranscriptActionSheet ===
 
-// Module 17755 (VideoQuestTranscriptActionSheet)
+// Module 17769 (VideoQuestTranscriptActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import QuestActionCreators from "QuestActionCreators" /* 9935 */;
@@ -70,7 +70,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   const obj2 = { title: null };
   const intl = quest(1114).intl;
   obj2.title = intl.string(quest(1114).t["1YS80z"]);
-  obj.header = closure_7(quest(7817).BottomSheetTitleHeader, obj2);
+  obj.header = closure_7(quest(7818).BottomSheetTitleHeader, obj2);
   const obj3 = { contentContainerStyle: { paddingBottom: useSafeAreaInsetsDefault().bottom }, children: null };
   const obj4 = { spacing: 16, style: tmp.content, children: null };
   let fetchStatus;
@@ -84,7 +84,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   }
   const items2 = [tmp7Result, memo.length > 0 && memo.map((children, index) => closure_1_7(quest(dependencyMap[14]).Text, { variant: "heading-sm/medium", color: "text-muted", children }, index))];
   obj4.children = items2;
-  obj3.children = closure_8(quest(5924).Stack, obj4);
-  obj.children = closure_7(quest(7161).BottomSheetScrollView, obj3);
-  return closure_7(quest(7876).ActionSheet, obj);
+  obj3.children = closure_8(quest(5925).Stack, obj4);
+  obj.children = closure_7(quest(7162).BottomSheetScrollView, obj3);
+  return closure_7(quest(7877).ActionSheet, obj);
 };

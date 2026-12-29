@@ -3,7 +3,7 @@
 // Module 10921 (InstantInviteCreator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
 import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 10922 */;
 import noop from "module_19" /* 19 */;
 

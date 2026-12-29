@@ -1,9 +1,9 @@
-// === Module 7989: conjureBotPermissions ===
+// === Module 7990: conjureBotPermissions ===
 
-// Module 7989 (conjureBotPermissions)
+// Module 7990 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7990 */;
+import permissions from "permissions" /* 7991 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// === Module 15181: MosaicMediaType ===
+// === Module 15235: MosaicMediaType ===
 
-// Module 15181 (MosaicMediaType)
+// Module 15235 (MosaicMediaType)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12630 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12706 */;
 import size from "module_2" /* 2 */;
 
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;

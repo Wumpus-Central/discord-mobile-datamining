@@ -6,8 +6,8 @@ import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10131 */;
 import StatusBarDefault from "StatusBar" /* 10137 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10139 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 
 const require = globalThis.__r;
 

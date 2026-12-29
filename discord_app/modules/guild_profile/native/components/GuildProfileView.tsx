@@ -7,15 +7,15 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import themes from "themes" /* 5420 */;
 import native from "native" /* 5431 */;
-import useToken from "useToken" /* 5916 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import useToken from "useToken" /* 5917 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9585 */;
 import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9586 */;
 import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9587 */;
 import GuildProfileGamesDefault from "GuildProfileGames" /* 9600 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15075 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15130 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -106,7 +106,7 @@ export default function GuildProfileView(disableNameNavigation) {
   }
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = closure_7(guildProfile(5925).Text, obj4);
+    tmp7Result = closure_7(guildProfile(5926).Text, obj4);
   }
   const items2 = [tmp7Result, closure_7(GuildProfileGamesDefault, { profile: guildProfile }), closure_7(GuildProfileTraitsDefault, { profile: guildProfile })];
   obj3.children = items2;

@@ -2,7 +2,7 @@
 
 // Module 9789 (PlaystationNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9790 from "module_9790" /* 9790 */;
 import noop from "module_19" /* 19 */;
 

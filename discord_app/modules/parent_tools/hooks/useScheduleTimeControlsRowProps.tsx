@@ -1,10 +1,10 @@
-// === Module 17442: useScheduleTimeControlsRowProps ===
+// === Module 17490: useScheduleTimeControlsRowProps ===
 
-// Module 17442 (useScheduleTimeControlsRowProps)
+// Module 17490 (useScheduleTimeControlsRowProps)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

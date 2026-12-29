@@ -1,14 +1,14 @@
-// === Module 20121: YouScreenContainer ===
+// === Module 20146: YouScreenContainer ===
 
-// Module 20121 (YouScreenContainer)
+// Module 20146 (YouScreenContainer)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12492 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18768 */;
-import YouScreenDefault from "YouScreen" /* 20122 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12568 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18782 */;
+import YouScreenDefault from "YouScreen" /* 20147 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

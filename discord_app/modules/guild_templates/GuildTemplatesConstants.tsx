@@ -1,6 +1,6 @@
-// === Module 6232: GuildTemplatesConstants ===
+// === Module 6233: GuildTemplatesConstants ===
 
-// Module 6232 (GuildTemplatesConstants)
+// Module 6233 (GuildTemplatesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_templates/GuildTemplatesConstants.tsx");

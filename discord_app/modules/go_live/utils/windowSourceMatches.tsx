@@ -1,6 +1,6 @@
-// === Module 5988: windowSourceMatches ===
+// === Module 5989: windowSourceMatches ===
 
-// Module 5988 (windowSourceMatches)
+// Module 5989 (windowSourceMatches)
 import _slicedToArray from "module_32" /* 32 */;
 
 const size = fn(2);

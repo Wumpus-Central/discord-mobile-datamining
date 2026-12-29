@@ -1,6 +1,6 @@
-// === Module 16203: PrivateChannelReadStateStore ===
+// === Module 16253: PrivateChannelReadStateStore ===
 
-// Module 16203 (PrivateChannelReadStateStore)
+// Module 16253 (PrivateChannelReadStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FunctionUtils from "FunctionUtils" /* 2170 */;

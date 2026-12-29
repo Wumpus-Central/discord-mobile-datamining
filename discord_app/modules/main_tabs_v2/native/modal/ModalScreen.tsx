@@ -1,10 +1,10 @@
-// === Module 20226: modal/ModalScreen ===
+// === Module 20251: modal/ModalScreen ===
 
-// Module 20226 (modal/ModalScreen)
+// Module 20251 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
-import useAppFrameDefault from "useAppFrame" /* 12493 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
+import useAppFrameDefault from "useAppFrame" /* 12569 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,8 +36,8 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === params.presentation;
   }
   if (!isIpadOSResult) {
-    isIpadOSResult = modal(20227).shouldExcludeSafeAreaForModalKey(modal.key);
-    const obj2 = modal(20227);
+    isIpadOSResult = modal(20252).shouldExcludeSafeAreaForModalKey(modal.key);
+    const obj2 = modal(20252);
   }
   ({ insets, styles } = useAppFrameDefault({ enabled: !isIpadOSResult }));
   const tmp7 = closure_11(insets.left, insets.right);
@@ -49,7 +49,7 @@ export default function Modal(route) {
   const obj3 = { enabled: !isIpadOSResult };
   const tmp6 = useAppFrameDefault({ enabled: !isIpadOSResult });
   const callback = noop.useCallback(() => {
-    closure_1(5973).pop();
+    closure_1(5974).pop();
   }, []);
   const obj4 = { type: null, name: null, properties: null };
   const tmp9 = _objectWithoutProperties(props, closure_3);
@@ -89,7 +89,7 @@ export default function Modal(route) {
   items[1] = containerWithPadding;
   items[2] = styles.container;
   if (modal.closable) {
-    let pop = tmp(5973).pop;
+    let pop = tmp(5974).pop;
   } else {
     pop = NOOP;
   }
@@ -117,7 +117,7 @@ export default function Modal(route) {
   const items4 = [closure_10(closure_6, obj7), ];
   const tmpResult = useTrackImpressionDefault;
   const tmp12Result = modal(1383);
-  items4[1] = modal(1383).isIOS() && closure_9(modal(19605).PortalKeyboardRenderer, { portal: false });
-  obj6.children = closure_10(modal(17012).SafeAreaProvider, { children: items4 });
+  items4[1] = modal(1383).isIOS() && closure_9(modal(19637).PortalKeyboardRenderer, { portal: false });
+  obj6.children = closure_10(modal(17060).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 };

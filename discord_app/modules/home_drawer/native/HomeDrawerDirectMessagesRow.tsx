@@ -1,14 +1,14 @@
-// === Module 19122: HomeDrawerDirectMessagesRow ===
+// === Module 19145: HomeDrawerDirectMessagesRow ===
 
-// Module 19122 (HomeDrawerDirectMessagesRow)
+// Module 19145 (HomeDrawerDirectMessagesRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16470 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19118 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16521 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19141 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 require = fn;

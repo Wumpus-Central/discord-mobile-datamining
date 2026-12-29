@@ -1,17 +1,17 @@
-// === Module 20208: ChannelSettingsChangeRTCRegion ===
+// === Module 20233: ChannelSettingsChangeRTCRegion ===
 
-// Module 20208 (ChannelSettingsChangeRTCRegion)
+// Module 20233 (ChannelSettingsChangeRTCRegion)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import TableRadioGroup from "TableRadioGroup" /* 7111 */;
-import TableRadioRow from "TableRadioRow" /* 7114 */;
+import TableRadioGroup from "TableRadioGroup" /* 7112 */;
+import TableRadioRow from "TableRadioRow" /* 7115 */;
 import Form from "Form" /* 8423 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RegionStore from "RegionStore" /* 20156 */;
+import RegionStore from "RegionStore" /* 20181 */;
 
 require = fn;
 const jsx = fn(21).jsx;

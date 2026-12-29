@@ -1,7 +1,7 @@
-// === Module 7522: safetyScannedUploadSurfaces ===
+// === Module 7523: safetyScannedUploadSurfaces ===
 
-// Module 7522 (safetyScannedUploadSurfaces)
-import ImageCroppingConstants from "ImageCroppingConstants" /* 7523 */;
+// Module 7523 (safetyScannedUploadSurfaces)
+import ImageCroppingConstants from "ImageCroppingConstants" /* 7524 */;
 import size from "module_2" /* 2 */;
 
 const UploadTypes = ImageCroppingConstants.UploadTypes;

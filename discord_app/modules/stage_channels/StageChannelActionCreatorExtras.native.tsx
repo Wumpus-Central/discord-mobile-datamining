@@ -4,12 +4,12 @@
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8421 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12078 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
 import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 
 require = fn;
@@ -35,7 +35,7 @@ function openStageChannel(channel) {
   }
 }
 const setIsOnStartStageScreen = fn(8183).setIsOnStartStageScreen;
-const StageChannelsConstants = fn(6242);
+const StageChannelsConstants = fn(6243);
 ({ START_STAGE_CHANNEL_EVENT_SHEET_KEY: hasOwnProperty, STAGE_BLOCKED_USERS_SHEET_KEY: closure_6, STAGE_SETTINGS_SHEET_KEY: metroImportDefault, EXPLICIT_END_STAGE_SHEET_KEY: closure_8 } = StageChannelsConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const size = fn(2);
@@ -54,7 +54,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
   ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8422, dependencyMap.paths), metroImportDefault, { channelId, onOpenRTCDebugOverlay });
 }
 export function openEndStageModal(channel) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15513, dependencyMap.paths), React5, { channel });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15565, dependencyMap.paths), React5, { channel });
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

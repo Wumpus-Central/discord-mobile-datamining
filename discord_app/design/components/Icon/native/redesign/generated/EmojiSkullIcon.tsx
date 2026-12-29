@@ -1,9 +1,9 @@
-// === Module 18030: EmojiSkullIcon ===
+// === Module 18044: EmojiSkullIcon ===
 
-// Module 18030 (EmojiSkullIcon)
+// Module 18044 (EmojiSkullIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod18031 from "module_18031" /* 18031 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod18045 from "module_18045" /* 18045 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiSkullIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18031, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18045, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

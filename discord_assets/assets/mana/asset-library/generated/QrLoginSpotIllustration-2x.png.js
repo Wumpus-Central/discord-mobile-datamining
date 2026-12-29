@@ -1,6 +1,6 @@
-// === Module 15699: ? ===
+// === Module 15751: ? ===
 
-// Module 15699
+// Module 15751
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/QrLoginSpotIllustration-2x.png.js");

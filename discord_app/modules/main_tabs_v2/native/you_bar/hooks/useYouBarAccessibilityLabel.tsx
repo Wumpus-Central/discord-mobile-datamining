@@ -1,19 +1,19 @@
-// === Module 19187: useYouBarAccessibilityLabel ===
+// === Module 19210: useYouBarAccessibilityLabel ===
 
-// Module 19187 (useYouBarAccessibilityLabel)
+// Module 19210 (useYouBarAccessibilityLabel)
 import util from "util" /* 1114 */;
-import UserUtils from "UserUtils" /* 5598 */;
+import UserUtils from "UserUtils" /* 5599 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
 import isGameActivityDefault from "isGameActivity" /* 10840 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarAccessibilityLabel.tsx");
 
 export function useYouBarAccessibilityLabel(stateFromStores) {
-  _require = id(5598).useName(stateFromStores);
+  _require = id(5599).useName(stateFromStores);
   id = undefined;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -34,7 +34,7 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   if (setting != null) {
     text = setting.text;
   }
-  let obj = id(5598);
+  let obj = id(5599);
   let tmp6 = null;
   if ("" !== text) {
     tmp6 = text;

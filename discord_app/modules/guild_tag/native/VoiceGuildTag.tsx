@@ -1,6 +1,6 @@
-// === Module 18880: VoiceGuildTag ===
+// === Module 18894: VoiceGuildTag ===
 
-// Module 18880 (VoiceGuildTag)
+// Module 18894 (VoiceGuildTag)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -51,7 +51,7 @@ export default function VoiceGuildTagChiplet(userId) {
       obj5.size = GuildTagBadgeSize.SIZE_12;
       const items2 = [closure_5(tmp2(9579).GuildTagBadge, obj5), ];
       const obj7 = { variant: "body-xs/semibold", color: "text-default", style: tmp.tag, children: tag };
-      items2[1] = closure_5(tmp2(5925).Text, obj7);
+      items2[1] = closure_5(tmp2(5926).Text, obj7);
       obj4.children = items2;
       obj3.children = closure_6(View, obj4);
       return closure_5(View, obj3);

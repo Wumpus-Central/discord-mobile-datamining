@@ -1,10 +1,10 @@
-// === Module 6745: AttachmentFile ===
+// === Module 6746: AttachmentFile ===
 
-// Module 6745 (AttachmentFile)
+// Module 6746 (AttachmentFile)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import UploadPlatform from "UploadPlatform" /* 6735 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
+import UploadPlatform from "UploadPlatform" /* 6736 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

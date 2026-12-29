@@ -1,6 +1,6 @@
-// === Module 15410: useUserProfileWidgets ===
+// === Module 15464: useUserProfileWidgets ===
 
-// Module 15410 (useUserProfileWidgets)
+// Module 15464 (useUserProfileWidgets)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import WidgetStore from "WidgetStore" /* 11032 */;

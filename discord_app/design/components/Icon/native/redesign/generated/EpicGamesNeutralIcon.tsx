@@ -2,7 +2,7 @@
 
 // Module 9620 (EpicGamesNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9621 from "module_9621" /* 9621 */;
 import noop from "module_19" /* 19 */;
 

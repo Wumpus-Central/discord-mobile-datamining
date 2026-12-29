@@ -6,13 +6,13 @@ import FlagUtils from "FlagUtils" /* 1410 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import UserUtils from "UserUtils" /* 5598 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import UserUtils from "UserUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
@@ -101,8 +101,8 @@ class NUFChannelsManager extends tmp2 {
       value = Storage.get(closure_1_11);
       let isNewUserResult = !value;
       if (!value) {
-        isNewUserResult = applyArgumentsResult(5598).isNewUser(currentUser.getCurrentUser());
-        const tmpResult = applyArgumentsResult(5598);
+        isNewUserResult = applyArgumentsResult(5599).isNewUser(currentUser.getCurrentUser());
+        const tmpResult = applyArgumentsResult(5599);
       }
       return isNewUserResult;
     };

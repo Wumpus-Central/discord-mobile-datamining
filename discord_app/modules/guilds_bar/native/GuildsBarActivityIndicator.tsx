@@ -1,23 +1,23 @@
-// === Module 19141: GuildsBarActivityIndicator ===
+// === Module 19164: GuildsBarActivityIndicator ===
 
-// Module 19141 (GuildsBarActivityIndicator)
+// Module 19164 (GuildsBarActivityIndicator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import useToken from "useToken" /* 5916 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import _modDef6925 from "module_6925" /* 6925 */;
-import StageIcon from "StageIcon" /* 6987 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
-import AppsIcon from "AppsIcon" /* 6996 */;
+import useToken from "useToken" /* 5917 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import _modDef6926 from "module_6926" /* 6926 */;
+import StageIcon from "StageIcon" /* 6988 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
+import AppsIcon from "AppsIcon" /* 6997 */;
 import _modDef8442 from "module_8442" /* 8442 */;
 import _modDef9473 from "module_9473" /* 9473 */;
 import CalendarIcon from "CalendarIcon" /* 9475 */;
 import ScreenIcon from "ScreenIcon" /* 9787 */;
-import VideoIcon from "VideoIcon" /* 11404 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19140 */;
-import _modDef19142 from "module_19142" /* 19142 */;
-import _modDef19143 from "module_19143" /* 19143 */;
-import _modDef19144 from "module_19144" /* 19144 */;
+import VideoIcon from "VideoIcon" /* 11403 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19163 */;
+import _modDef19165 from "module_19165" /* 19165 */;
+import _modDef19166 from "module_19166" /* 19166 */;
+import _modDef19167 from "module_19167" /* 19167 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,18 +29,18 @@ function getMediaIcon(activeEvent) {
     const obj3 = { icon: StageIcon.StageIcon, source: _modDef8442 };
     tmp6 = obj3;
   } else if (tmp3) {
-    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef19142 };
+    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef19165 };
     tmp6 = obj4;
   } else if (tmp2) {
-    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef19143 };
+    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef19166 };
     tmp6 = obj5;
   } else if (tmp) {
-    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef19144 };
+    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef19167 };
     tmp6 = obj6;
   } else {
     tmp6 = null;
     if (tmp5) {
-      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6925 };
+      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6926 };
       tmp6 = obj;
     }
   }

@@ -1,10 +1,10 @@
-// === Module 14666: GiftPurchaseButton ===
+// === Module 14730: GiftPurchaseButton ===
 
-// Module 14666 (GiftPurchaseButton)
+// Module 14730 (GiftPurchaseButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import IAPStore from "IAPStore" /* 6205 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -61,7 +61,7 @@ export default function GiftPurchaseButton(style) {
     obj7.title = intl.string(planId(1114).t.R0RpRX);
     const intl2 = planId(1114).intl;
     obj7.body = intl2.string(planId(1114).t.CKsXk3);
-    tmp3(5833).show(obj7);
+    tmp3(5834).show(obj7);
   }), items3);
   const obj9 = { style: obj, basePlanId: planId, isCurrentPlan: tmp13, isGift: true, product: stateFromStores2, priceString: null };
   let priceString;

@@ -1,12 +1,12 @@
-// === Module 7951: SpotifyActionCreators ===
+// === Module 7952: SpotifyActionCreators ===
 
-// Module 7951 (SpotifyActionCreators)
+// Module 7952 (SpotifyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
-import GameUtilsDefault from "GameUtils" /* 7953 */;
+import GameUtilsDefault from "GameUtils" /* 7954 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7952 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7953 */;
 
 require = fn;
 function apiRequest(fn, arg1, arg2, arg3) {
@@ -76,10 +76,10 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95676 */ function() { ... }).catch(/* F95677 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95831 */ function() { ... }).catch(/* F95832 */ function() { ... });
                 }).then((result) => {
                   closure_0 = result;
-                  return new Promise(/* F144004 */ function() { ... });
+                  return new Promise(/* F144341 */ function() { ... });
                 });
                 let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
@@ -90,7 +90,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95676 */ function() { ... }).catch(/* F95677 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95831 */ function() { ... }).catch(/* F95832 */ function() { ... });
                 });
               }
             }
@@ -141,10 +141,10 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95676 */ function() { ... }).catch(/* F95677 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95831 */ function() { ... }).catch(/* F95832 */ function() { ... });
                 }).then((result) => {
                   closure_0 = result;
-                  return new Promise(/* F144004 */ function() { ... });
+                  return new Promise(/* F144341 */ function() { ... });
                 });
                 let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
@@ -155,7 +155,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F95676 */ function() { ... }).catch(/* F95677 */ function() { ... });
+                  return closure_1_0(obj).then(/* F95831 */ function() { ... }).catch(/* F95832 */ function() { ... });
                 });
               }
             }
@@ -286,7 +286,7 @@ let closure_12 = async function _getAccessToken() {
   closure_130_1(closure_130_2[8]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId: closure_129_0, accessToken: access_token });
   return closure_129_1;
 };
-const SpotifyConstants = fn(7950);
+const SpotifyConstants = fn(7951);
 ({ SPOTIFY_APP_PROTOCOL: hasOwnProperty, SpotifyEndpoints: closure_6 } = SpotifyConstants);
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, Endpoints: closure_8, PlatformTypes: closure_9 } = Constants);

@@ -1,10 +1,10 @@
-// === Module 17434: FamilyCenterActivityGiftRowUtils ===
+// === Module 17482: FamilyCenterActivityGiftRowUtils ===
 
-// Module 17434 (FamilyCenterActivityGiftRowUtils)
+// Module 17482 (FamilyCenterActivityGiftRowUtils)
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import PriceUtils from "PriceUtils" /* 6193 */;
+import PriceUtils from "PriceUtils" /* 6194 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityGiftRowUtils.tsx");

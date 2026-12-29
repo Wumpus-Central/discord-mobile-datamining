@@ -1,9 +1,9 @@
-// === Module 13929: openGuildPowerupsModal ===
+// === Module 13997: openGuildPowerupsModal ===
 
-// Module 13929 (openGuildPowerupsModal)
+// Module 13997 (openGuildPowerupsModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const guild_powerups_modal_key = "guild_powerups_modal_key";
@@ -27,6 +27,6 @@ export default function openGuildPowerupsModal(navigationParams) {
   const obj3 = {};
   const merged1 = Object.assign(merged);
   obj3.modalKey = tmp3;
-  obj2.pushLazy(asyncRequireImpl(13930, dependencyMap.paths), obj3, tmp3, navigationParams.navigationParams);
-  const tmp12 = asyncRequireImpl(13930, dependencyMap.paths);
+  obj2.pushLazy(asyncRequireImpl(13998, dependencyMap.paths), obj3, tmp3, navigationParams.navigationParams);
+  const tmp12 = asyncRequireImpl(13998, dependencyMap.paths);
 };

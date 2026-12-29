@@ -1,23 +1,23 @@
-// === Module 20067: SearchAutocompleteStore ===
+// === Module 20092: SearchAutocompleteStore ===
 
-// Module 20067 (SearchAutocompleteStore)
+// Module 20092 (SearchAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1415 from "module_1415" /* 1415 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6269 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6270 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import UserSearchManagerDefault from "UserSearchManager" /* 9231 */;
-import SearchUtils from "SearchUtils" /* 12401 */;
-import SearchTokens from "SearchTokens" /* 12402 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12405 */;
+import SearchUtils from "SearchUtils" /* 12477 */;
+import SearchTokens from "SearchTokens" /* 12478 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12481 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12404 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12480 */;
 
 const SearchTokensDefault = SearchTokens;
 
@@ -53,16 +53,16 @@ function handleUserSearchResults(searchContext, results) {
               break;
             } else {
               user = user.getUser(tmp2.id);
-              let obj3 = user;
+              let obj = user;
               if (null != user) {
-                if (!obj3.isNonUserBot()) {
-                  let obj = UserUtilsDefault;
-                  let userTag = obj.getUserTag(obj3);
+                if (!obj.isNonUserBot()) {
+                  let obj2 = UserUtilsDefault;
+                  let userTag = obj2.getUserTag(obj);
                   if (null != userTag) {
-                    let obj2 = { text: null, user: null };
-                    obj2.text = tmp8;
-                    obj2.user = obj3;
-                    let arr = items.push(obj2);
+                    let obj3 = { text: null, user: null };
+                    obj3.text = tmp11;
+                    obj3.user = obj;
+                    let arr = items.push(obj3);
                   }
                 }
               }
@@ -74,7 +74,7 @@ function handleUserSearchResults(searchContext, results) {
         })(results.results, num);
         ({ mode, tokens } = value3);
         ({ query, cursorScope } = value3);
-        let tmp10 = getAutocompleteList(searchContext, mode, tokens);
+        const tmp10 = getAutocompleteList(searchContext, mode, tokens);
         const searchContextId1 = SearchUtils.getSearchContextId(searchContext);
         let value4 = map1.get(searchContextId1);
         if (value4 == null) {
@@ -129,13 +129,13 @@ function getAutocompleteList(searchContext, autocompleteMode, tokens) {
             const results = value.results;
             let arr3 = results;
             if (null != results) {
-              let tmp20 = null != filter;
-              if (tmp20) {
-                tmp20 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
-                const tmp19 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
+              let tmp21 = null != filter;
+              if (tmp21) {
+                tmp21 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
+                const tmp20 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
               }
               arr3 = results;
-              if (tmp20) {
+              if (tmp21) {
                 arr3 = results;
                 if (tmp6Result2.isMeAutcompleteAnswer(str)) {
                   currentUser = UserStore.getCurrentUser();
@@ -157,27 +157,27 @@ function getAutocompleteList(searchContext, autocompleteMode, tokens) {
                 tmp6Result2 = SearchTokens;
               }
             }
-            let tmp25 = null;
+            let tmp26 = null;
             if (null != arr3) {
-              tmp25 = null;
+              tmp26 = null;
               if (0 !== arr3.length) {
-                const obj5 = { group: filter, results: arr3 };
-                tmp25 = obj5;
+                const obj6 = { group: filter, results: arr3 };
+                tmp26 = obj6;
               }
             }
-            tmp4 = tmp25;
+            tmp4 = tmp26;
             const tmp6Result = SearchUtils;
           }
         }
       }
-      const tmp15 = SearchTokensDefault[filter];
+      const tmp16 = SearchTokensDefault[filter];
       let getAutocompletions;
-      if (tmp15 != null) {
-        getAutocompletions = tmp15.getAutocompletions;
+      if (tmp16 != null) {
+        getAutocompletions = tmp16.getAutocompletions;
       }
       if (null != getAutocompletions) {
-        const obj6 = { query: str, searchContext, maxResults: num, tokens };
-        let autocompletions = getAutocompletions(obj6);
+        const obj7 = { query: str, searchContext, maxResults: num, tokens };
+        let autocompletions = getAutocompletions(obj7);
       } else {
         autocompletions = [];
       }
@@ -185,11 +185,11 @@ function getAutocompleteList(searchContext, autocompleteMode, tokens) {
     }
     if (null != tmp4) {
       items = [tmp4];
-      let tmp26 = items;
+      let tmp27 = items;
     } else {
-      tmp26 = closure_15;
+      tmp27 = closure_15;
     }
-    return tmp26;
+    return tmp27;
   } else {
     return closure_15;
   }
@@ -221,7 +221,7 @@ function rebuildAutocompleteResults(c14) {
 const Constants = fn(1071);
 ({ SearchPopoutModes: closure_10, SearchTokenTypes } = Constants);
 const ME = Constants.ME;
-fn(6795).AutocompleterResultTypes;
+fn(6796).AutocompleterResultTypes;
 let c14 = null;
 let closure_15 = [];
 const map = new Map();

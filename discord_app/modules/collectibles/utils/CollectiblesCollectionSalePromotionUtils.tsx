@@ -1,7 +1,7 @@
 // === Module 8973: CollectiblesCollectionSalePromotionUtils ===
 
 // Module 8973 (CollectiblesCollectionSalePromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import StorefrontTypes from "StorefrontTypes" /* 7927 */;
 import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8934 */;
 import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8965 */;
 import size from "module_2" /* 2 */;

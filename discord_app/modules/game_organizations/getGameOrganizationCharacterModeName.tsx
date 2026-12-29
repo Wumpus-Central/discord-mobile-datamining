@@ -1,9 +1,9 @@
-// === Module 12024: getGameOrganizationCharacterModeName ===
+// === Module 12023: getGameOrganizationCharacterModeName ===
 
-// Module 12024 (getGameOrganizationCharacterModeName)
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12018 */;
+// Module 12023 (getGameOrganizationCharacterModeName)
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12017 */;
 
-let closure_1 = fn(12015).GameOrganizationCharacterMode;
+let closure_1 = fn(12014).GameOrganizationCharacterMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationCharacterModeName.tsx");
 

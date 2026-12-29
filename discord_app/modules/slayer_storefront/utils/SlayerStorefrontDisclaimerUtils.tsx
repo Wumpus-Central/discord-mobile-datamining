@@ -4,7 +4,7 @@
 import util from "util" /* 1114 */;
 import _modDef4369 from "module_4369" /* 4369 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7922 */;
 
 require = fn;
 const MarketingURLs = fn(1071).MarketingURLs;

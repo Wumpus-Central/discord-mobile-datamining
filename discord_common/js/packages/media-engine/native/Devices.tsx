@@ -1,8 +1,8 @@
-// === Module 5694: Devices ===
+// === Module 5695: Devices ===
 
-// Module 5694 (Devices)
+// Module 5695 (Devices)
 import formatDefault from "format" /* 1359 */;
-import Constants from "Constants" /* 5625 */;
+import Constants from "Constants" /* 5626 */;
 import size from "module_2" /* 2 */;
 
 ({ DEFAULT_DEVICE_ID: c3, DeviceTypes: closure_4 } = Constants);

@@ -1,15 +1,15 @@
-// === Module 18546: FeaturedCategorySubblock ===
+// === Module 18560: FeaturedCategorySubblock ===
 
-// Module 18546 (FeaturedCategorySubblock)
+// Module 18560 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18541 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18555 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 
-const FastImageDefault = tmp12(6121);
+const FastImageDefault = tmp12(6122);
 require = fn;
 let closure_4 = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
@@ -47,8 +47,8 @@ export default function _default(subblock) {
     const _Date = Date;
     date = new Date(unpublishedAt);
   }
-  let obj6 = { onChange: subblock(18537).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
-  let obj5 = subblock(18537);
+  let obj6 = { onChange: subblock(18551).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
+  let obj5 = subblock(18551);
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, activeOpacity: 0.8, androidRippleConfig: null, hitSlop: 8, onPress: null, style: null, children: null };
   const intl = tmp2(1114).intl;
   obj7.accessibilityLabel = intl.formatToPlainString(subblock(1114).t.FNtLb3, { category: subblock.name });
@@ -125,6 +125,6 @@ export default function _default(subblock) {
   }
   items1[1] = result;
   obj7.children = items1;
-  obj6.children = closure_8(subblock(7031).PressableOpacity, obj7);
+  obj6.children = closure_8(subblock(7032).PressableOpacity, obj7);
   return closure_7(tmp13, obj6);
 };

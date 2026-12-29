@@ -3,11 +3,11 @@
 // Module 8758 (utils/ChangeLogUtils)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5412 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 7015 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 7016 */;
 import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8760 */;
 import noop from "module_19" /* 19 */;
-import CustomMarkup from "CustomMarkup" /* 5958 */;
+import CustomMarkup from "CustomMarkup" /* 5959 */;
 
 require = fn;
 function ChangeLogLink(arg0) {
@@ -79,7 +79,7 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5925).Text;
+    Paragraph = output(5926).Text;
   }
   const result = output(8759).splitParagraphAtImages(node.content);
   if (true !== state.changelogImagesDisabled) {
@@ -162,8 +162,8 @@ let closure_6 = createStyles.createStyles((arg0) => {
   return { link };
 });
 createStyles = fn(5398);
-let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6268).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
-const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6268).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
+let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6269).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
+const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6269).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
 obj3.text = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };
 let closure_7 = createStyles.createStyles(obj3);
 const rules = CustomMarkup.createRules({});

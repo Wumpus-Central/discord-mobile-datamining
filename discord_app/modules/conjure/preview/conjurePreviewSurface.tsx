@@ -1,8 +1,8 @@
-// === Module 8002: conjurePreviewSurface ===
+// === Module 8003: conjurePreviewSurface ===
 
-// Module 8002 (conjurePreviewSurface)
+// Module 8003 (conjurePreviewSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8003 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;
@@ -122,9 +122,6 @@ export function setConjureBuilderPreviewShownFrame(arg0, frameSurface, id1) {
   }
   const merged1 = Object.assign(tmp8);
 }
-export function getConjureBuilderPreviewShownFrameId(applicationId) {
-  return map.get(applicationId);
-}
 export function getConjureBuilderPreviewFrame(prop) {
   const allFrames = FramesStore.getAllFrames();
   const found = allFrames.filter((applicationId) => {
@@ -161,4 +158,50 @@ export function isConjurePreviewOverlayFrame(frameByIframeId) {
 }
 export function getConjureBuilderPreviewOverlayFrame(prop) {
   return FramesStore.getFrame(React4(prop, obj2));
+}
+export function getConjurePreviewActivityFrame(previewApplicationId) {
+  closure_129_0 = previewApplicationId;
+  const allFrames = FramesStore.getAllFrames();
+  const found = allFrames.filter((applicationId) => {
+    let tmp = applicationId.applicationId === closure_0;
+    if (tmp) {
+      const surface = applicationId.surface;
+      let tmp4 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
+      if (!tmp4) {
+        tmp4 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
+      }
+      if (tmp4) {
+        tmp4 = surface.channelId === c5;
+      }
+      tmp = tmp4;
+    }
+    return tmp;
+  });
+  closure_0 = map.get(previewApplicationId);
+  let found1 = found.find((id) => id.id === closure_0);
+  if (found1 == null) {
+    found1 = found.find(closure_3);
+  }
+  if (found1 == null) {
+    found1 = found[0];
+  }
+  if (closure_3(found1)) {
+    return found1;
+  } else {
+    let frame = FramesStore.getFrame(closure_4(previewApplicationId, obj2));
+    if (!closure_3(frame)) {
+      const allFrames1 = FramesStore.getAllFrames();
+      frame = allFrames1.find((applicationId) => {
+        let tmp = React3(applicationId);
+        if (tmp) {
+          tmp = applicationId.applicationId === closure_0;
+        }
+        if (tmp) {
+          tmp = applicationId.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN;
+        }
+        return tmp;
+      });
+    }
+    return frame;
+  }
 }

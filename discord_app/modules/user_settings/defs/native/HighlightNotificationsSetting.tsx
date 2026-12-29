@@ -1,6 +1,6 @@
-// === Module 18150: HighlightNotificationsSetting ===
+// === Module 18164: HighlightNotificationsSetting ===
 
-// Module 18150 (HighlightNotificationsSetting)
+// Module 18164 (HighlightNotificationsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
@@ -11,7 +11,7 @@ function useHighlightNotifications() {
   items = [GuildStore];
   return initialize.useStateFromStores(items, () => guildCount.getGuildCount() > 0);
 }
-let SettingBuilders = fn(12315);
+let SettingBuilders = fn(12393);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -30,7 +30,7 @@ const route = SettingBuilders.createRoute({
     }
   }
 });
-SettingBuilders = fn(12315);
+SettingBuilders = fn(12393);
 const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
@@ -41,7 +41,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3395.yHrluZ);
 };
-obj4.parent = fn(18130).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
+obj4.parent = fn(18144).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/HighlightNotificationsSetting.tsx");

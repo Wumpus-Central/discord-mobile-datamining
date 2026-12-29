@@ -6,19 +6,103 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5583 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5586 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5584 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
-function computeMuted(poolVisibility, userMuted) {
-  return "hidden" === poolVisibility || userMuted || muted;
+function reconcileAudioBackgroundTimer(surface) {
+  set = surface;
+  let tmp3 = surface.surface.type !== audible(5581).EmbeddedSurfaceType.DEMO;
+  if (tmp3) {
+    tmp3 = set.surface.type !== tmp(5581).EmbeddedSurfaceType.OVERLAY;
+  }
+  if (tmp3) {
+    tmp3 = id4(5583)(set.applicationId);
+  }
+  if (tmp3) {
+    audible = set.data.audible;
+    if (audible !== set.data.audioRunsInBackground) {
+      value = map2.get(set.id);
+      let target;
+      if (value != null) {
+        target = value.target;
+      }
+      if (target !== audible) {
+        const id3 = set.id;
+        const value4 = map2.get(id3);
+        if (null != value4) {
+          const _clearTimeout = clearTimeout;
+          clearTimeout(value4.timer);
+          map2.delete(id3);
+        }
+        id4 = set.id;
+        const _setTimeout = setTimeout;
+        set = map2.set;
+        const obj4 = {
+          target: audible,
+          timer: setTimeout(() => {
+                  map2.delete(id4);
+                  const tmp3 = React3(map.get(id4));
+                  let tmp4 = null != tmp3;
+                  if (tmp4) {
+                    tmp4 = tmp3.data.audible === audible;
+                  }
+                  if (tmp4) {
+                    tmp4 = tmp3.data.audioRunsInBackground !== audible;
+                  }
+                  if (tmp4) {
+                    const obj2 = {};
+                    const merged = Object.assign(tmp3);
+                    const obj3 = {};
+                    const merged1 = Object.assign(tmp3.data);
+                    obj3.audioRunsInBackground = audible;
+                    obj2.data = obj3;
+                    const result = map.set(id4, obj2);
+                    framesStoreClass.emitChange();
+                  }
+                }, audible ? closure_5 : closure_4)
+        };
+        let result = set(id4, obj4);
+      }
+    } else {
+      const id2 = set.id;
+      const value5 = map2.get(id2);
+      if (null != value5) {
+        const _clearTimeout3 = clearTimeout;
+        clearTimeout(value5.timer);
+        map2.delete(id2);
+      }
+    }
+  } else {
+    const id = set.id;
+    const value6 = map2.get(id);
+    if (null != value6) {
+      const _clearTimeout2 = clearTimeout;
+      clearTimeout(value6.timer);
+      map2.delete(id);
+    }
+  }
+  tmp = audible;
+}
+function computeMuted(poolVisibility, allowHiddenAudio, userMuted) {
+  let tmp = "hidden" === poolVisibility;
+  if (tmp) {
+    tmp = !allowHiddenAudio;
+  }
+  if (!tmp) {
+    tmp = userMuted;
+  }
+  if (!tmp) {
+    tmp = muted;
+  }
+  return tmp;
 }
 function findFrameByIframeId(iframeId) {
   const values = map.values();
   for (const item10009 of values) {
-    if (React5(item10009)) {
+    if (refs(item10009)) {
       if (item10009.data.iframeId === arg0) {
         obj.return();
         return item10009;
@@ -27,21 +111,22 @@ function findFrameByIframeId(iframeId) {
     continue;
   }
 }
-({ asLaunched: c3, FRAME_HOST_STATE_MAX_AGE_MS: closure_4, FrameIntent: hasOwnProperty, FrameLayoutModes: closure_6, getFrameIntentForSurface: metroImportDefault, isLaunched: closure_8, makeFrameId: closure_9 } = FramesConstants);
+({ asLaunched: c3, AUDIO_BACKGROUND_SILENCE_GRACE_MS: closure_4, AUDIO_BACKGROUND_START_DELAY_MS: hasOwnProperty, FRAME_HOST_STATE_MAX_AGE_MS: closure_6, FrameIntent: metroImportDefault, FrameLayoutModes: closure_8, getFrameIntentForSurface: closure_9, isLaunched: closure_10, makeFrameId: closure_11 } = FramesConstants);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 const NOOP_TRUE = Constants.NOOP_TRUE;
 const map = new Map();
-let closure_13 = { audible: false };
+let closure_15 = { audible: false };
 let frameId = null;
 const map1 = new Map();
 let muted = false;
+const map2 = new Map();
 const Store = initializeDefault.Store;
 class FramesStoreClass extends Store {
 }
 const prototype = FramesStoreClass.prototype;
 prototype["isPageLoaded"] = function isPageLoaded(frameId, iframeId) {
   value = map.get(frameId);
-  let pageLoaded = React5(value);
+  let pageLoaded = refs(value);
   if (pageLoaded) {
     pageLoaded = value.data.iframeId === iframeId;
   }
@@ -57,7 +142,7 @@ prototype["getFrame"] = function getFrame(arg0) {
 };
 prototype["isFramePooled"] = function isFramePooled(frameId) {
   value = map.get(frameId);
-  let tmp2 = React5(value);
+  let tmp2 = refs(value);
   if (tmp2) {
     tmp2 = "unpooled" !== value.data.poolVisibility;
   }
@@ -65,7 +150,7 @@ prototype["isFramePooled"] = function isFramePooled(frameId) {
 };
 prototype["isFrameVisible"] = function isFrameVisible(id) {
   value = map.get(id);
-  const tmp2 = React5(value);
+  const tmp2 = refs(value);
   let tmp3 = !tmp2;
   if (tmp2) {
     tmp3 = "hidden" !== value.data.poolVisibility;
@@ -103,11 +188,11 @@ prototype["getFrameByEmbeddedContext"] = function getFrameByEmbeddedContext(cont
   }
 };
 prototype["getFrameBySurface"] = function getFrameBySurface(arg0, arg1) {
-  return map.get(React6(arg0, arg1));
+  return map.get(closure_1_11(arg0, arg1));
 };
 prototype["getFramesForSurface"] = function getFramesForSurface(arg0) {
   closure_0 = arg0;
-  return Array.from(map.values()).filter((applicationId) => React6(applicationId.applicationId, closure_0) === applicationId.id);
+  return Array.from(map.values()).filter((applicationId) => closure_2_11(applicationId.applicationId, closure_0) === applicationId.id);
 };
 prototype["getFramesForChannel"] = function getFramesForChannel(id) {
   closure_0 = id;
@@ -118,16 +203,22 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
   FRAME_LAUNCH_START: function handleFrameLaunchStart(arg0) {
     ({ frameId, surface, hostWindowKey } = arg0);
     ({ applicationId, launch, invite, launchRequestId } = arg0);
-    const obj = { id: frameId, applicationId, intent: metroImportDefault(surface), surface, state: "loading", data: null, hostWindowKey: null, launch: null, invite: null, launchRequestId: null };
+    value = map2.get(frameId);
+    if (null != value) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value.timer);
+      map2.delete(frameId);
+    }
+    const obj2 = { id: frameId, applicationId, intent: React6(surface), surface, state: "loading", data: null, hostWindowKey: null, launch: null, invite: null, launchRequestId: null };
     if (hostWindowKey == null) {
       hostWindowKey = null;
     }
-    obj.hostWindowKey = hostWindowKey;
-    obj.launch = launch;
-    obj.invite = invite;
-    obj.launchRequestId = launchRequestId;
-    const result = map.set(frameId, obj);
-    const tmp = metroImportDefault(surface);
+    obj2.hostWindowKey = hostWindowKey;
+    obj2.launch = launch;
+    obj2.invite = invite;
+    obj2.launchRequestId = launchRequestId;
+    const result = map.set(frameId, obj2);
+    const tmp = React6(surface);
   },
   FRAME_LAUNCH: function handleFrameLaunch(arg0) {
     ({ frameId, launch, hostWindowKey, launchRequestId } = arg0);
@@ -156,32 +247,38 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           }
         } else {
           const applicationId = value.applicationId;
-          const obj2 = { id: value.id, applicationId, intent: null, surface: null, launchRequestId: null, state: "launched", data: null };
-          ({ intent: obj3.intent, surface: obj3.surface, launchRequestId: obj3.launchRequestId } = value);
-          const obj4 = { url: tmp6, connectedSince: null, layoutMode: null, activityPanelMode: null, proxyTicket: null, proxyTicketRefreshing: false, proxyTicketRequestId: null, proxyTicketForRefresh: null, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted: null, userMuted: false };
-          const _Date2 = Date;
-          obj4.connectedSince = Date.now();
-          obj4.layoutMode = constants2.FOCUSED;
-          obj4.activityPanelMode = ActivityPanelModes.PANEL;
-          obj4.proxyTicket = proxyTicket;
-          const value2 = map1.get(applicationId);
-          let tmp9 = null != value2;
-          if (tmp9) {
-            const _Date = Date;
-            tmp9 = Date.now() - value2 < React4;
+          ({ id, intent, surface } = value);
+          const value3 = map2.get(frameId);
+          if (null != value3) {
+            const _clearTimeout = clearTimeout;
+            clearTimeout(value3.timer);
+            map2.delete(frameId);
           }
-          obj4.proxyTicketForRefresh = tmp9;
-          obj4.muted = muted;
-          const merged = Object.assign(closure_13);
-          obj4.iframeId = null;
-          obj4.pageLoaded = false;
+          const obj2 = { id, applicationId, intent, surface, launchRequestId: value.launchRequestId, state: "launched", data: null };
+          const obj3 = { url: tmp6, connectedSince: null, layoutMode: null, activityPanelMode: null, proxyTicket: null, proxyTicketRefreshing: false, proxyTicketRequestId: null, proxyTicketForRefresh: null, orientationLock: null, pipOrientationLock: null, runsInBackground: false, audioRunsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", allowHiddenAudio: false, muted: null, userMuted: false };
+          const _Date = Date;
+          obj3.connectedSince = Date.now();
+          obj3.layoutMode = constants2.FOCUSED;
+          obj3.activityPanelMode = ActivityPanelModes.PANEL;
+          obj3.proxyTicket = proxyTicket;
+          const value4 = map1.get(applicationId);
+          let tmp16 = null != value4;
+          if (tmp16) {
+            const _Date2 = Date;
+            tmp16 = Date.now() - value4 < timestampProducer;
+          }
+          obj3.proxyTicketForRefresh = tmp16;
+          obj3.muted = muted;
+          const merged = Object.assign(closure_15);
+          obj3.iframeId = null;
+          obj3.pageLoaded = false;
           if (hostWindowKey == null) {
             hostWindowKey = null;
           }
-          obj4.hostWindowKey = hostWindowKey;
-          obj4.launch = launch;
-          obj4.invite = invite;
-          obj2.data = obj4;
+          obj3.hostWindowKey = hostWindowKey;
+          obj3.launch = launch;
+          obj3.invite = invite;
+          obj2.data = obj3;
           const result = map.set(frameId, obj2);
         }
       }
@@ -198,6 +295,12 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
       }
       tmp2 = null != launchRequestId && value.launchRequestId !== launchRequestId;
     }
+    const value2 = map2.get(frameId);
+    if (null != value2) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value2.timer);
+      map2.delete(frameId);
+    }
     map.delete(frameId);
     if (frameId === frameId) {
       frameId = null;
@@ -205,11 +308,17 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
   },
   FRAME_STOP: function handleFrameStop(frameId) {
     frameId = frameId.frameId;
+    value = map2.get(frameId);
+    if (null != value) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value.timer);
+      map2.delete(frameId);
+    }
     map.delete(frameId);
     if (frameId === frameId) {
       frameId = null;
     }
-    if (!arr.some(React5)) {
+    if (!arr.some(refs)) {
       muted = false;
     }
     arr = Array.from(map.values());
@@ -232,7 +341,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
+      let tmp5 = refs(value);
       if (tmp5) {
         let flag2 = tmp2(value.data);
         if (flag2) {
@@ -256,7 +365,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
+      let tmp5 = refs(value);
       if (tmp5) {
         let flag2 = tmp2(value.data);
         if (flag2) {
@@ -280,7 +389,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp4 = React5(value);
+      let tmp4 = refs(value);
       if (tmp4) {
         let flag2 = tmp(value.data);
         if (flag2) {
@@ -312,7 +421,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
+      let tmp5 = refs(value);
       if (tmp5) {
         let flag2 = tmp2(value.data);
         if (flag2) {
@@ -336,7 +445,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
+      let tmp5 = refs(value);
       if (tmp5) {
         let flag2 = tmp2(value.data);
         if (flag2) {
@@ -360,7 +469,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp6 = React5(value);
+      let tmp6 = refs(value);
       if (tmp6) {
         const tmp3Result = tmp3(value.data);
         if (!tmp3Result) {
@@ -391,7 +500,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp6 = React5(value);
+      let tmp6 = refs(value);
       if (tmp6) {
         let flag2 = tmp3(value.data);
         if (flag2) {
@@ -405,7 +514,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
             let tmp14 = null != value2;
             if (tmp14) {
               const _Date = Date;
-              tmp14 = Date.now() - value2 < React4;
+              tmp14 = Date.now() - value2 < timestampProducer;
             }
             refresh = tmp14;
           }
@@ -421,13 +530,21 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     return flag;
   },
   FRAME_POOL_VISIBILITY_UPDATE: function handleFramePoolVisibilityUpdate(arg0) {
-    ({ frameId, poolVisibility } = arg0);
+    ({ frameId, poolVisibility, allowHiddenAudio } = arg0);
+    if (allowHiddenAudio === undefined) {
+      allowHiddenAudio = false;
+    }
+    let userMuted = "hidden" === poolVisibility;
+    let tmp = userMuted;
+    if (userMuted) {
+      tmp = allowHiddenAudio;
+    }
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp4 = React5(value);
-      if (tmp4) {
-        let flag2 = tmp(value.data);
+      let tmp5 = refs(value);
+      if (tmp5) {
+        let flag2 = tmp2(value.data);
         if (flag2) {
           const obj2 = {};
           const merged = Object.assign(value);
@@ -435,14 +552,24 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(data);
           obj3.poolVisibility = poolVisibility;
-          obj3.muted = "hidden" === poolVisibility || data.userMuted || muted;
+          obj3.allowHiddenAudio = tmp;
+          if (userMuted) {
+            userMuted = !tmp;
+          }
+          if (!userMuted) {
+            userMuted = data.userMuted;
+          }
+          if (!userMuted) {
+            userMuted = muted;
+          }
+          obj3.muted = userMuted;
           obj2.data = obj3;
           const result = map.set(frameId, obj2);
           flag2 = true;
         }
-        tmp4 = flag2;
+        tmp5 = flag2;
       }
-      flag = tmp4;
+      flag = tmp5;
     }
     return flag;
   },
@@ -451,7 +578,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp3 = React5(value);
+      let tmp3 = refs(value);
       if (tmp3) {
         let flag2 = value.data.userMuted !== muted;
         if (flag2) {
@@ -461,7 +588,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(data);
           obj3.userMuted = muted;
-          obj3.muted = "hidden" === data.poolVisibility || muted || muted;
+          obj3.muted = "hidden" === data.poolVisibility && !data.allowHiddenAudio || muted || muted;
           obj2.data = obj3;
           const result = map.set(frameId, obj2);
           flag2 = true;
@@ -482,12 +609,12 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp4 = nextResult;
-        if (React5(nextResult)) {
+        if (refs(nextResult)) {
           let obj = {};
           let merged = Object.assign(nextResult);
           let obj2 = {};
           let merged1 = Object.assign(tmp4.data);
-          obj2.muted = computeMuted(tmp4.data.poolVisibility, tmp4.data.userMuted);
+          obj2.muted = computeMuted(tmp4.data.poolVisibility, tmp4.data.allowHiddenAudio, tmp4.data.userMuted);
           obj.data = obj2;
           let result = map.set(tmp4.id, obj);
         }
@@ -495,70 +622,86 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
       }
     }
   },
-  EMBEDDED_APP_SHIM_STATE_UPDATE: function handleEmbeddedAppShimStateUpdate(iframeId) {
-    const tmp = findFrameByIframeId(iframeId.iframeId);
-    let tmp2 = null != tmp;
-    if (tmp2) {
+  EMBEDDED_APP_SHIM_STATE_UPDATE: function handleEmbeddedAppShimStateUpdate(state) {
+    state = state.state;
+    const tmp = findFrameByIframeId(state.iframeId);
+    let flag = false;
+    if (null != tmp) {
       const id = tmp.id;
-      let flag = false;
+      let flag2 = false;
       if (null != id) {
         value = map.get(id);
-        let tmp6 = React5(value);
-        if (tmp6) {
-          let flag2 = tmp3(value.data);
-          if (flag2) {
+        let tmp5 = refs(value);
+        if (tmp5) {
+          let flag3 = tmp2(value.data);
+          if (flag3) {
             const obj2 = {};
-            const merged = Object.assign(value);
-            const obj3 = {};
-            const merged1 = Object.assign(value.data);
-            obj3.audible = iframeId.state.audible;
-            obj2.data = obj3;
+            const fn = (data) => {
+              const obj = {};
+              const merged = Object.assign(data);
+              obj.audible = state.audible;
+              return obj;
+            };
+            let merged = Object.assign(value);
+            obj2.data = fn(value.data);
             const result = map.set(id, obj2);
-            flag2 = true;
+            flag3 = true;
           }
-          tmp6 = flag2;
+          tmp5 = flag3;
         }
-        flag = tmp6;
+        flag2 = tmp5;
       }
-      tmp2 = flag;
+      const tmp12 = React3(map.get(tmp.id));
+      flag = flag2;
+      if (null != tmp12) {
+        reconcileAudioBackgroundTimer(tmp12);
+        flag = flag2;
+      }
     }
-    return tmp2;
+    return flag;
   },
   EMBEDDED_APP_SHIM_DISCONNECT: function handleEmbeddedAppShimDisconnect(iframeId) {
     const tmp = findFrameByIframeId(iframeId.iframeId);
-    let tmp2 = null != tmp;
-    if (tmp2) {
+    let flag = false;
+    if (null != tmp) {
       const id = tmp.id;
-      let flag = false;
+      let flag2 = false;
       if (null != id) {
         value = map.get(id);
-        let tmp6 = React5(value);
-        if (tmp6) {
-          let flag2 = tmp3(value.data);
-          if (flag2) {
+        let tmp5 = refs(value);
+        if (tmp5) {
+          let flag3 = tmp2(value.data);
+          if (flag3) {
             const obj2 = {};
-            const merged = Object.assign(value);
-            const obj3 = {};
-            const merged1 = Object.assign(value.data);
-            const merged2 = Object.assign(closure_13);
-            obj2.data = obj3;
+            const fn = (data) => {
+              const merged = Object.assign(data);
+              const merged1 = Object.assign(closure_1_15);
+              return {};
+            };
+            let merged = Object.assign(value);
+            obj2.data = fn(value.data);
             const result = map.set(id, obj2);
-            flag2 = true;
+            flag3 = true;
           }
-          tmp6 = flag2;
+          tmp5 = flag3;
         }
-        flag = tmp6;
+        flag2 = tmp5;
       }
-      tmp2 = flag;
+      const tmp12 = React3(map.get(tmp.id));
+      flag = flag2;
+      if (null != tmp12) {
+        reconcileAudioBackgroundTimer(tmp12);
+        flag = flag2;
+      }
     }
-    return tmp2;
+    return flag;
   },
   FRAME_PAGE_LOADED: function handleFramePageLoaded(arg0) {
     ({ frameId, demoStatus } = arg0);
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp4 = React5(value);
+      let tmp4 = refs(value);
       if (tmp4) {
         const data = value.data;
         let tmp5 = data.iframeId === tmp;
@@ -604,7 +747,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp3 = React5(value);
+      let tmp3 = refs(value);
       if (tmp3) {
         let flag2 = value.data.iframeId !== iframeId;
         if (flag2) {
@@ -616,7 +759,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           obj3.demoStatus = undefined;
           obj3.pageLoaded = false;
           obj3.pictureInPictureInteractive = false;
-          const merged2 = Object.assign(closure_13);
+          const merged2 = Object.assign(closure_15);
           obj2.data = obj3;
           const result = map.set(frameId, obj2);
           flag2 = true;
@@ -625,6 +768,12 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
       }
       flag = tmp3;
     }
+    if (flag) {
+      const tmp15 = React3(map.get(frameId));
+      if (null != tmp15) {
+        reconcileAudioBackgroundTimer(tmp15);
+      }
+    }
     return flag;
   },
   FRAME_IFRAME_UNMOUNT: function handleFrameIframeUnmount(frameId) {
@@ -632,7 +781,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp4 = React5(value);
+      let tmp4 = refs(value);
       if (tmp4) {
         let flag2 = value.data.iframeId === tmp;
         if (flag2) {
@@ -642,7 +791,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const merged1 = Object.assign(value.data);
           obj3.iframeId = null;
           obj3.pictureInPictureInteractive = false;
-          const merged2 = Object.assign(closure_13);
+          const merged2 = Object.assign(closure_15);
           obj2.data = obj3;
           const result = map.set(frameId, obj2);
           flag2 = true;
@@ -651,6 +800,12 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
       }
       flag = tmp4;
     }
+    if (flag) {
+      const tmp16 = React3(map.get(frameId));
+      if (null != tmp16) {
+        reconcileAudioBackgroundTimer(tmp16);
+      }
+    }
     return flag;
   },
   FRAME_HOST_WINDOW_MOUNT: function handleFrameHostWindowMount(frameId) {
@@ -658,7 +813,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
+      let tmp5 = refs(value);
       if (tmp5) {
         let flag2 = tmp2(value.data);
         if (flag2) {
@@ -682,7 +837,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp4 = React5(value);
+      let tmp4 = refs(value);
       if (tmp4) {
         let flag2 = value.data.hostWindowKey === tmp;
         if (flag2) {
@@ -705,7 +860,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     let flag = false;
     if (null != frameId) {
       value = map.get(frameId);
-      let tmp5 = React5(value);
+      let tmp5 = refs(value);
       if (tmp5) {
         let flag2 = tmp2(value.data);
         if (flag2) {

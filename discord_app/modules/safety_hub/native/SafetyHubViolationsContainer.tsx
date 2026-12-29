@@ -1,19 +1,19 @@
-// === Module 17265: SafetyHubViolationsContainer ===
+// === Module 17313: SafetyHubViolationsContainer ===
 
-// Module 17265 (SafetyHubViolationsContainer)
+// Module 17313 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8215 */;
 import SafetyHubModels from "SafetyHubModels" /* 8217 */;
 import WarningIcon from "WarningIcon" /* 8274 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13049 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13050 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13430 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14385 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13122 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13500 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14449 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8242 */;
@@ -161,7 +161,7 @@ function ClassificationDetail(classification) {
   let obj4 = {
     accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13047, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13119, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
     },
     children: null
   };

@@ -2,8 +2,8 @@
 
 // Module 10929 (InstantInviteUtils)
 import util from "util" /* 1114 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6269 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6039 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6270 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -287,7 +287,7 @@ export function generateRowsForQuery(arg0) {
       _require = undefined;
       importDefault = undefined;
       ({ rows: c0, counts: c1, query: query4, inviteTargetType: inviteTargetType2 } = obj10);
-      if (inviteTargetType2 === tmp39(6038).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType2 === tmp39(6039).InviteTargetTypes.EMBEDDED_APPLICATION) {
         const obj12 = { query: query4, limit: 3, guildId: "backgroundColor" };
         let item = AutocompleteUtilsDefault.queryChannels(obj12).forEach((record) => {
           obj = { type: obj.CHANNEL, item: record.record, isSuggested: false, score: record.score };

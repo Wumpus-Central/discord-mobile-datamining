@@ -2,7 +2,7 @@
 
 // Module 9517 (HeadphonesDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9518 from "module_9518" /* 9518 */;
 import noop from "module_19" /* 19 */;
 

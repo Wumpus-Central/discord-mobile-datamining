@@ -1,9 +1,9 @@
-// === Module 18673: RedesignSettingsCategoryDiscoveryHighlightsScreen ===
+// === Module 18687: RedesignSettingsCategoryDiscoveryHighlightsScreen ===
 
-// Module 18673 (RedesignSettingsCategoryDiscoveryHighlightsScreen)
-import SettingBuilders from "SettingBuilders" /* 12315 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18664 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18665 */;
+// Module 18687 (RedesignSettingsCategoryDiscoveryHighlightsScreen)
+import SettingBuilders from "SettingBuilders" /* 12393 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18678 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18679 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

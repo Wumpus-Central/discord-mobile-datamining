@@ -1,8 +1,8 @@
-// === Module 16396: maybeFetchContentInventoryOutbox ===
+// === Module 16447: maybeFetchContentInventoryOutbox ===
 
-// Module 16396 (maybeFetchContentInventoryOutbox)
+// Module 16447 (maybeFetchContentInventoryOutbox)
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16397 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16448 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9004 */;
 
 require = fn;

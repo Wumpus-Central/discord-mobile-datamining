@@ -1,13 +1,13 @@
-// === Module 15273: InlinePriceTag ===
+// === Module 15327: InlinePriceTag ===
 
-// Module 15273 (InlinePriceTag)
+// Module 15327 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
@@ -18,9 +18,9 @@ import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9
 import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9752 */;
 import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9763 */;
 import useProductDisableState from "useProductDisableState" /* 9770 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 15274 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 15328 */;
 import noop from "module_19" /* 19 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import IAPStore from "IAPStore" /* 6205 */;
 
 require = fn;
 function PriceTag(accessibilityLabel) {

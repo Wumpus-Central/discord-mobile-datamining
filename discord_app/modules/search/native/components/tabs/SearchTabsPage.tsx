@@ -1,19 +1,19 @@
-// === Module 19955: SearchTabsPage ===
+// === Module 19980: SearchTabsPage ===
 
-// Module 19955 (SearchTabsPage)
+// Module 19980 (SearchTabsPage)
 import _modDef38 from "module_38" /* 38 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9114 */;
-import GuildNSFWDefault from "GuildNSFW" /* 12114 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 12116 */;
-import RecentScreenDefault from "RecentScreen" /* 19956 */;
-import PeopleScreenDefault from "PeopleScreen" /* 20025 */;
-import MembersScreenDefault from "MembersScreen" /* 20027 */;
-import ChannelsScreenDefault from "ChannelsScreen" /* 20033 */;
-import MediaScreenDefault from "MediaScreen" /* 20034 */;
-import FilesScreenDefault from "FilesScreen" /* 20043 */;
-import LinksScreenDefault from "LinksScreen" /* 20045 */;
-import MessagesScreenDefault from "MessagesScreen" /* 20052 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 20056 */;
+import GuildNSFWDefault from "GuildNSFW" /* 12113 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 12115 */;
+import RecentScreenDefault from "RecentScreen" /* 19981 */;
+import PeopleScreenDefault from "PeopleScreen" /* 20050 */;
+import MembersScreenDefault from "MembersScreen" /* 20052 */;
+import ChannelsScreenDefault from "ChannelsScreen" /* 20058 */;
+import MediaScreenDefault from "MediaScreen" /* 20059 */;
+import FilesScreenDefault from "FilesScreen" /* 20068 */;
+import LinksScreenDefault from "LinksScreen" /* 20070 */;
+import MessagesScreenDefault from "MessagesScreen" /* 20077 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 20081 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -38,8 +38,8 @@ function SearchTabsPage(selectMediaTab) {
     return ChannelStore.getChannel(channelId);
   });
   const obj = searchContext(504);
-  const isChannelSpoilerGated = searchContext(6096).useIsChannelSpoilerGated(stateFromStores);
-  searchContext(6068);
+  const isChannelSpoilerGated = searchContext(6097).useIsChannelSpoilerGated(stateFromStores);
+  searchContext(6069);
   if (tmp2) {
     if (tab !== SearchTabs.MEMBERS) {
       if (searchContext.type === SearchTypes.GUILD_CHANNEL) {
@@ -75,7 +75,7 @@ function SearchTabsPage(selectMediaTab) {
       return jsx(LinksScreenDefault, { tab, searchContext, isFocused, width });
     } else if (SearchTabs.THREADS === tab) {
       const obj12 = { searchContext };
-      return jsx(searchContext(20046).SearchTabsThreadScreen, { searchContext });
+      return jsx(searchContext(20071).SearchTabsThreadScreen, { searchContext });
     } else if (SearchTabs.MESSAGES === tab) {
       const obj26 = { tab, searchContext, isFocused };
       return jsx(MessagesScreenDefault, { tab, searchContext, isFocused });
@@ -88,7 +88,7 @@ function SearchTabsPage(selectMediaTab) {
   } else {
     return null;
   }
-  const obj2 = searchContext(6096);
+  const obj2 = searchContext(6097);
 }
 const View = fn(17).View;
 const SearchTabs = fn(9308).SearchTabs;

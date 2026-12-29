@@ -1,24 +1,24 @@
-// === Module 17023: ChangeBannerActionSheet ===
+// === Module 17071: ChangeBannerActionSheet ===
 
-// Module 17023 (ChangeBannerActionSheet)
+// Module 17071 (ChangeBannerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13055 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 
-const TableRow = tmp4(7022);
-const TableRowGroup = tmp4(7113);
-const BottomSheetTitleHeader = tmp4(7817);
-const useAnalyticsLocations = tmp4(7834);
-const ActionSheet = tmp4(7876);
+const TableRow = tmp4(7023);
+const TableRowGroup = tmp4(7114);
+const BottomSheetTitleHeader = tmp4(7818);
+const useAnalyticsLocations = tmp4(7835);
+const ActionSheet = tmp4(7877);
 const Form = tmp4(8423);
 const NitroWheelIcon = tmp4(8919);
-const ProfileEditSheetNitroUpdatesExperiment = tmp4(17024);
+const ProfileEditSheetNitroUpdatesExperiment = tmp4(17072);
 require = fn;
 function ChangeBannerColorRow(arg0) {
   ({ user, showHexValue } = arg0);
@@ -76,10 +76,10 @@ function ChangeBannerColorRow(arg0) {
     obj8.label = closure_9(tmp2(8423).FormLabel, obj9);
     const obj10 = { style: tmp.selectedColor, children: null };
     const obj11 = { style: tmp.bannerColor, color: pendingAccentColor };
-    const items2 = [closure_9(tmp6(12985), obj11), , ];
+    const items2 = [closure_9(tmp6(13057), obj11), , ];
     const obj12 = { style: tmp.selectedColorHex, variant: "body-md/medium", color: "interactive-text-default", children: tmp2(1089).int2hex(pendingAccentColor) };
-    items2[1] = closure_9(tmp2(5925).Text, obj12);
-    const obj13 = { style: tmp.rowArrow, size: tmp2(1189).Icon.Sizes.CUSTOM, source: tmp6(17028) };
+    items2[1] = closure_9(tmp2(5926).Text, obj12);
+    const obj13 = { style: tmp.rowArrow, size: tmp2(1189).Icon.Sizes.CUSTOM, source: tmp6(17076) };
     items2[2] = closure_9(tmp2(1189).Icon, obj13);
     obj10.children = items2;
     obj8.trailing = closure_10(View, obj10);
@@ -91,7 +91,7 @@ function ChangeBannerColorRow(arg0) {
     const intl = tmp2(1114).intl;
     obj14.label = intl.string(tmp2(1114).t.xzNfPz);
     const obj15 = { style: tmp.bannerColor, color: pendingAccentColor };
-    obj14.trailing = closure_9(tmp6(12985), obj15);
+    obj14.trailing = closure_9(tmp6(13057), obj15);
     const obj16 = { text: tmp2(1089).int2hex(pendingAccentColor) };
     obj14.accessibilityValue = obj16;
     obj14.onPress = handleChangeColor;
@@ -163,11 +163,11 @@ export default function ChangeBannerActionSheet(isTryItOut) {
             closure_128_0 = undefined;
             let base64;
             let originalMd5;
-            tmp5(5834).hideActionSheet();
-            const obj4 = tmp5(5834);
+            tmp5(5835).hideActionSheet();
+            const obj4 = tmp5(5835);
             dependencyMap = 1;
             c3 = 1;
-            const obj6 = { value: tmp5(6746).openImagePicker(closure_1_8), done: false };
+            const obj6 = { value: tmp5(6747).openImagePicker(closure_1_8), done: false };
             return obj6;
           }
         } else if (dependencyMap === 1) {
@@ -182,9 +182,9 @@ export default function ChangeBannerActionSheet(isTryItOut) {
           base64 = closure_128_0.base64;
           originalMd5 = closure_128_0.originalMd5;
           if (null != base64) {
-            const obj8 = { assetOrigin: tmp2(7525).AssetOriginTypes.NEW_ASSET, imageUri: base64, description: "", originalAsset: "t", originalMd5 };
-            closure_129_0(tmp2(15744).createPendingImage(obj8));
-            const obj = tmp2(15744);
+            const obj8 = { assetOrigin: tmp2(7526).AssetOriginTypes.NEW_ASSET, imageUri: base64, description: "", originalAsset: "t", originalMd5 };
+            closure_129_0(tmp2(15796).createPendingImage(obj8));
+            const obj = tmp2(15796);
           }
           c3 = 3;
           return { value: "JSON", done: null };
@@ -225,7 +225,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       let obj = { text: null };
       const intl7 = util.intl;
       obj.text = intl7.string(util.t.TiLCgw);
-      const tmp9Result = closure_9(tmp2(17026), obj);
+      const tmp9Result = closure_9(tmp2(17074), obj);
       let obj2 = { value: analyticsLocations2, children: null };
       let obj3 = { title: null };
       const intl8 = util.intl;
@@ -288,10 +288,10 @@ export default function ChangeBannerActionSheet(isTryItOut) {
         t1.subLabel = string3(util.t.OFNrmu);
         t1.analyticsObject = constants.EDIT_PROFILE_BANNER;
         t1.skipRoadblock = tmp8;
-        closure_9(tmp2(17027), t1);
-        const tmp2Result4 = tmp2(17027);
+        closure_9(tmp2(17075), t1);
+        const tmp2Result4 = tmp2(17075);
       }
-      const tmp2Result3 = tmp2(17026);
+      const tmp2Result3 = tmp2(17074);
     } else {
       const obj11 = { value: analyticsLocations2, children: null };
       const obj12 = { title: null, trailing: null, titleWrapperStyle: null, titleContainerStyle: null };
@@ -345,7 +345,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
       if (!flag) {
         const obj19 = { style: tmp.upsellButton, children: null };
         const obj20 = { analyticsObject: constants.EDIT_PROFILE_BANNER };
-        obj19.children = closure_9(tmp2(17025), obj20);
+        obj19.children = closure_9(tmp2(17073), obj20);
         tmp9Result16 = closure_9(View, obj19);
       }
       const obj21 = { children: null };

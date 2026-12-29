@@ -3,7 +3,7 @@
 // Module 10268 (ScheduledMessagesIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import AttachmentIcon from "AttachmentIcon" /* 10263 */;
 import CalendarPlusIcon from "CalendarPlusIcon" /* 10266 */;
 import ScheduleMessageSpotIllustration from "ScheduleMessageSpotIllustration" /* 10269 */;

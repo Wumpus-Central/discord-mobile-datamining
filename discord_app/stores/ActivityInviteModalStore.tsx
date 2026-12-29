@@ -1,14 +1,14 @@
-// === Module 16191: ActivityInviteModalStore ===
+// === Module 16241: ActivityInviteModalStore ===
 
-// Module 16191 (ActivityInviteModalStore)
+// Module 16241 (ActivityInviteModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import sortByMatchScore from "sortByMatchScore" /* 9228 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import LocalActivityStore from "LocalActivityStore" /* 7974 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import LocalActivityStore from "LocalActivityStore" /* 7975 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5574 */;
@@ -269,8 +269,8 @@ const activityInviteModalStoreClass = new ActivityInviteModalStoreClass(Dispatch
       const userId = channelId.userId;
       if (null != channelId) {
         const obj2 = { channelId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
-        let obj = userId(11243);
-        userId(11243).sendActivityInvite(obj2).then(() => {
+        let obj = userId(11242);
+        userId(11242).sendActivityInvite(obj2).then(() => {
           items = [];
           items[HermesBuiltin.arraySpread(items, 0)] = channelId;
           mapped = mapped.map((type) => {
@@ -286,10 +286,10 @@ const activityInviteModalStoreClass = new ActivityInviteModalStoreClass(Dispatch
           closure_18 = withSameGameSection(mapped);
           activityInviteModalStoreClass.emitChange();
         });
-        const sendActivityInviteResult = userId(11243).sendActivityInvite(obj2);
+        const sendActivityInviteResult = userId(11242).sendActivityInvite(obj2);
       } else if (null != userId) {
         const obj4 = { userId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
-        const result = userId(11243).sendActivityInviteUser(obj4);
+        const result = userId(11242).sendActivityInviteUser(obj4);
         result.then(() => {
           items = [];
           items[HermesBuiltin.arraySpread(items, 0)] = userId;
@@ -306,7 +306,7 @@ const activityInviteModalStoreClass = new ActivityInviteModalStoreClass(Dispatch
           closure_18 = withSameGameSection(mapped);
           activityInviteModalStoreClass.emitChange();
         });
-        const obj3 = userId(11243);
+        const obj3 = userId(11242);
       }
       return false;
     }

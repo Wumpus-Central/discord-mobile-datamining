@@ -1,14 +1,14 @@
-// === Module 19023: useGuildActionRows ===
+// === Module 19046: useGuildActionRows ===
 
-// Module 19023 (useGuildActionRows)
-import useIsNewMemberDefault from "useIsNewMember" /* 7938 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12448 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13795 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13957 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18977 */;
-import useShowConjureChannelDefault from "useShowConjureChannel" /* 19024 */;
+// Module 19046 (useGuildActionRows)
+import useIsNewMemberDefault from "useIsNewMember" /* 7939 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12524 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13863 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14025 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 19000 */;
+import useShowConjureChannelDefault from "useShowConjureChannel" /* 19047 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7937 */;
 
 const require = globalThis.__r;
 

@@ -4,9 +4,9 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3719 from "module_3719" /* 3719 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7506 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7507 */;
 import ModalScreen from "ModalScreen" /* 8218 */;
 import ModalContent from "ModalContent" /* 8220 */;
 import noop from "module_19" /* 19 */;

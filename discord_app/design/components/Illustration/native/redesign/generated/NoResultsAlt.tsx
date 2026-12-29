@@ -2,7 +2,7 @@
 
 // Module 9440 (NoResultsAlt)
 import shared from "shared" /* 5405 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _mod9441 from "module_9441" /* 9441 */;
 import noop from "module_19" /* 19 */;
 
@@ -22,7 +22,7 @@ export function getNoResultsAltSource(theme) {
       return require("module_9443");
     },
     light() {
-      return require("module_7590");
+      return require("module_7591");
     }
   });
 }
@@ -36,7 +36,7 @@ export function useNoResultsAltSource() {
       return require("module_9443");
     },
     light() {
-      return require("module_7590");
+      return require("module_7591");
     }
   });
 }
@@ -50,7 +50,7 @@ export function NoResultsAlt(arg0) {
       return require("module_9443");
     },
     light() {
-      return require("module_7590");
+      return require("module_7591");
     }
   });
   const obj4 = {};
@@ -62,7 +62,7 @@ export function NoResultsAlt(arg0) {
       return require("module_9443");
     },
     light() {
-      return require("module_7590");
+      return require("module_7591");
     }
   };
   const merged = Object.assign(arg0);

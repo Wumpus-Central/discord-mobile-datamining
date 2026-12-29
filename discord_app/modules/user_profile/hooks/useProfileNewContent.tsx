@@ -1,6 +1,6 @@
-// === Module 16400: useProfileNewContent ===
+// === Module 16451: useProfileNewContent ===
 
-// Module 16400 (useProfileNewContent)
+// Module 16451 (useProfileNewContent)
 import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8037 */;
 import ProfileReadStateSection from "ProfileReadStateSection" /* 8038 */;
 import WishlistStore from "WishlistStore" /* 8989 */;

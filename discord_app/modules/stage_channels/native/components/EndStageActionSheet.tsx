@@ -1,16 +1,16 @@
-// === Module 15513: EndStageActionSheet ===
+// === Module 15565: EndStageActionSheet ===
 
-// Module 15513 (EndStageActionSheet)
+// Module 15565 (EndStageActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
 import CallsUtils from "CallsUtils" /* 9502 */;
-import ScrollHandlingActionSheetDefault from "ScrollHandlingActionSheet" /* 15090 */;
+import ScrollHandlingActionSheetDefault from "ScrollHandlingActionSheet" /* 15145 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(6242).EXPLICIT_END_STAGE_SHEET_KEY;
+let closure_4 = fn(6243).EXPLICIT_END_STAGE_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);
@@ -31,7 +31,7 @@ export default function EndStageActionSheet(channel) {
   const obj4 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: null };
   const intl2 = channel(1114).intl;
   obj4.children = intl2.string(channel(1114).t.mT7jwN);
-  items[1] = closure_5(channel(5925).Text, obj4);
+  items[1] = closure_5(channel(5926).Text, obj4);
   const obj5 = { style: tmp.cancelButton, children: null };
   const obj6 = { variant: "secondary", text: null, onPress: null };
   const intl3 = channel(1114).intl;
@@ -40,7 +40,7 @@ export default function EndStageActionSheet(channel) {
     ActionSheetActionCreatorsDefault.hideActionSheet(closure_4);
     CallsUtils.handleDisconnect(channel);
   };
-  obj5.children = closure_5(channel(5939).Button, obj6);
+  obj5.children = closure_5(channel(5940).Button, obj6);
   items[2] = closure_5(View, obj5);
   const obj7 = { style: tmp.confirmButton, children: null };
   const obj8 = { variant: "destructive", text: null, onPress: null };
@@ -51,7 +51,7 @@ export default function EndStageActionSheet(channel) {
     ActionSheetActionCreatorsDefault.hideActionSheet(closure_4);
     CallsUtils.handleDisconnect(channel);
   };
-  obj7.children = closure_5(channel(5939).Button, obj8);
+  obj7.children = closure_5(channel(5940).Button, obj8);
   items[3] = closure_5(View, obj7);
   obj2.children = items;
   obj.children = closure_6(View, obj2);

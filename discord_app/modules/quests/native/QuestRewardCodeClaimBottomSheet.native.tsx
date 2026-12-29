@@ -1,11 +1,11 @@
-// === Module 15017: QuestRewardCodeClaimBottomSheet ===
+// === Module 15072: QuestRewardCodeClaimBottomSheet ===
 
-// Module 15017 (QuestRewardCodeClaimBottomSheet)
+// Module 15072 (QuestRewardCodeClaimBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 9899 */;
@@ -98,8 +98,8 @@ function QuestRewardCodeClaimBottomSheet(quest) {
         const obj2 = { text: null, icon: null };
         const intl = quest(1114).intl;
         obj2.text = intl.string(quest(1114).t.MSaeTe);
-        obj2.icon = quest(6134).CopyIcon;
-        rewardCode(6116).open("TOAST_QUEST_REWARD_CODE_COPIED", obj2);
+        obj2.icon = quest(6135).CopyIcon;
+        rewardCode(6117).open("TOAST_QUEST_REWARD_CODE_COPIED", obj2);
       });
     }
   }, items4);
@@ -195,7 +195,7 @@ function QuestRewardCodeClaimBottomSheet(quest) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const REWARD_CODE_PLACEHOLDER = fn(6271).REWARD_CODE_PLACEHOLDER;
+const REWARD_CODE_PLACEHOLDER = fn(6272).REWARD_CODE_PLACEHOLDER;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

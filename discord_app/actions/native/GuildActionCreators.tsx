@@ -1,6 +1,6 @@
-// === Module 21100: actions/GuildActionCreators ===
+// === Module 21122: actions/GuildActionCreators ===
 
-// Module 21100 (actions/GuildActionCreators)
+// Module 21122 (actions/GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

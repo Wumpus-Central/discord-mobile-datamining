@@ -1,8 +1,8 @@
-// === Module 12008: computeScrollData ===
+// === Module 12007: computeScrollData ===
 
-// Module 12008 (computeScrollData)
-import Client from "Client" /* 6724 */;
-import NativeChatUtils from "NativeChatUtils" /* 12009 */;
+// Module 12007 (computeScrollData)
+import Client from "Client" /* 6725 */;
+import NativeChatUtils from "NativeChatUtils" /* 12008 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;

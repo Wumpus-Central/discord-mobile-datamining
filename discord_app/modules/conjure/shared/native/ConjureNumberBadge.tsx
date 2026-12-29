@@ -1,9 +1,9 @@
-// === Module 18971: ConjureNumberBadge ===
+// === Module 18994: ConjureNumberBadge ===
 
-// Module 18971 (ConjureNumberBadge)
+// Module 18994 (ConjureNumberBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

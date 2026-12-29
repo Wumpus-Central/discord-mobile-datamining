@@ -1,9 +1,9 @@
-// === Module 11373: ThreadNotificationSettings ===
+// === Module 11372: ThreadNotificationSettings ===
 
-// Module 11373 (ThreadNotificationSettings)
+// Module 11372 (ThreadNotificationSettings)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 
 const require = globalThis.__r;

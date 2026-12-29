@@ -1,29 +1,29 @@
-// === Module 5980: GatewayConnectionStore ===
+// === Module 5981: GatewayConnectionStore ===
 
-// Module 5980 (GatewayConnectionStore)
+// Module 5981 (GatewayConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 10064 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 16031 */;
-import ConnectionStateDefault from "ConnectionState" /* 16043 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16064 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 16074 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 16083 */;
+import ConnectionStateDefault from "ConnectionState" /* 16095 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16116 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 16126 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5981 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5982 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CallStore from "CallStore" /* 8205 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import RTCRegionStore from "RTCRegionStore" /* 5696 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import RTCRegionStore from "RTCRegionStore" /* 5697 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 
 require = fn;
 let closure_28 = async function _handleConnectionOpen(arg0) {
@@ -185,8 +185,8 @@ function handleLocalPresenceChange() {
 const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-const MediaEngineContextTypes = fn(5602).MediaEngineContextTypes;
-fn(16031).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+const MediaEngineContextTypes = fn(5603).MediaEngineContextTypes;
+fn(16083).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_22 = new LoggerDefault("ConnectionStore");
 let closure_23 = 0;
 let c24 = null;
@@ -526,13 +526,13 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
     if (socket.isSessionEstablished()) {
       if (!allowMultiple) {
         const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-        _require = allActiveStreamKeys.find((item) => closure_0(5987).decodeStreamKey(item).ownerId === id.getId());
+        _require = allActiveStreamKeys.find((item) => closure_0(5988).decodeStreamKey(item).ownerId === id.getId());
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(16031).socket;
+          const socket = closure_0(16083).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(16031).socket;
+            const socket2 = closure_0(16083).socket;
             socket2.streamDelete(item);
           }
         });

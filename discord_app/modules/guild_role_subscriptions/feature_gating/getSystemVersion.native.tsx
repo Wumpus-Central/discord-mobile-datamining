@@ -1,6 +1,6 @@
-// === Module 6322: getSystemVersion ===
+// === Module 6323: getSystemVersion ===
 
-// Module 6322 (getSystemVersion)
+// Module 6323 (getSystemVersion)
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;
 

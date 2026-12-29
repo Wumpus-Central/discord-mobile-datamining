@@ -2,7 +2,7 @@
 
 // Module 8960 (OrbsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8961 from "module_8961" /* 8961 */;
 import noop from "module_19" /* 19 */;
 

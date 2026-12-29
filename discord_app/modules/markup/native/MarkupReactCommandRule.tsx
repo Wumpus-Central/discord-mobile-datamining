@@ -1,12 +1,12 @@
-// === Module 12707: MarkupReactCommandRule ===
+// === Module 12783: MarkupReactCommandRule ===
 
-// Module 12707 (MarkupReactCommandRule)
+// Module 12783 (MarkupReactCommandRule)
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12712 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12788 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -114,7 +114,7 @@ function handleLongPressCommandMention(arg0, arg1) {
     const obj2 = { label: null, IconComponent: null, onPress: null };
     const intl2 = tmp(1114).intl;
     obj2.label = intl2.string(tmp(1114).t.oJ1Muw);
-    obj2.IconComponent = tmp(11911).IdIcon;
+    obj2.IconComponent = tmp(11910).IdIcon;
     obj2.onPress = function onPress() {
       ToastUtils.presentIdCopied();
       ClipboardUtils.copy(closure_1);
@@ -126,8 +126,8 @@ function handleLongPressCommandMention(arg0, arg1) {
 }
 const AppLauncherNativeConstants = fn(1508);
 ({ AppLauncherRouteName: hasOwnProperty, useAppLauncherNavigation: closure_6 } = AppLauncherNativeConstants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6895).SUB_COMMAND_KEY_SEPARATOR;
-const COMMAND_SENTINEL = fn(6896).COMMAND_SENTINEL;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6896).SUB_COMMAND_KEY_SEPARATOR;
+const COMMAND_SENTINEL = fn(6897).COMMAND_SENTINEL;
 const jsxs = fn(21).jsxs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/native/MarkupReactCommandRule.tsx");
@@ -135,7 +135,7 @@ let result = size.fileFinishedImporting("modules/markup/native/MarkupReactComman
 export default function MarkupReactCommandRule(node) {
   node = node.node;
   ({ output, state, style } = node);
-  closure_1 = null != noop.useContext(node(12710).AppLauncherContext);
+  closure_1 = null != noop.useContext(node(12786).AppLauncherContext);
   dependencyMap = closure_6();
   let obj = {
     style,
@@ -184,9 +184,9 @@ export default function MarkupReactCommandRule(node) {
     },
     children: null
   };
-  items = ["/", node(7015).smartOutput(node, output, state)];
+  items = ["/", node(7016).smartOutput(node, output, state)];
   obj.children = items;
-  return jsxs(node(5925).Text, {
+  return jsxs(node(5926).Text, {
     style,
     variant: "body-md/semibold",
     onPress() {

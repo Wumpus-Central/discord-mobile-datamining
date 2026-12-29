@@ -1,14 +1,14 @@
-// === Module 7905: ConjureUtils ===
+// === Module 7906: ConjureUtils ===
 
-// Module 7905 (ConjureUtils)
+// Module 7906 (ConjureUtils)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7906 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7907 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 require = fn;
 function conjureChannelAppId(channel) {

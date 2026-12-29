@@ -2,7 +2,7 @@
 
 // Module 9626 (RiotGamesNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9627 from "module_9627" /* 9627 */;
 import noop from "module_19" /* 19 */;
 

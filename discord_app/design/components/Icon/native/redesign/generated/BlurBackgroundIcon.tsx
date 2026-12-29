@@ -1,9 +1,9 @@
-// === Module 14906: BlurBackgroundIcon ===
+// === Module 14965: BlurBackgroundIcon ===
 
-// Module 14906 (BlurBackgroundIcon)
+// Module 14965 (BlurBackgroundIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
-import _mod14907 from "module_14907" /* 14907 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
+import _mod14966 from "module_14966" /* 14966 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BlurBackgroundIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14907, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14966, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

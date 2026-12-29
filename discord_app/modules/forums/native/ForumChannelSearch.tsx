@@ -1,6 +1,6 @@
-// === Module 15145: ForumChannelSearch ===
+// === Module 15199: ForumChannelSearch ===
 
-// Module 15145 (ForumChannelSearch)
+// Module 15199 (ForumChannelSearch)
 import Tracking from "Tracking" /* 8451 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
 import noop from "module_19" /* 19 */;
@@ -52,8 +52,8 @@ export const ForumChannelSearchInput = noop.memo(function SearchInput(channelId)
   channelId = channelId.channelId;
   ({ guildId: importDefault, placeholder } = channelId);
   const tmp = closure_8();
-  const canSearchForumPostsByChannelId = channelId(12257).useCanSearchForumPostsByChannelId(channelId);
-  let obj = channelId(12257);
+  const canSearchForumPostsByChannelId = channelId(12335).useCanSearchForumPostsByChannelId(channelId);
+  let obj = channelId(12335);
   items = [ForumSearchStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => {

@@ -1,11 +1,11 @@
-// === Module 15917: useGuildHeaderCounts ===
+// === Module 15969: useGuildHeaderCounts ===
 
-// Module 15917 (useGuildHeaderCounts)
+// Module 15969 (useGuildHeaderCounts)
 import apply from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
-import GuildHeaderCountsStore from "GuildHeaderCountsStore" /* 15918 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
+import GuildHeaderCountsStore from "GuildHeaderCountsStore" /* 15970 */;
 
 const require = globalThis.__r;
 

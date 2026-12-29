@@ -1,10 +1,10 @@
-// === Module 11490: BugReporterFeatureActionSheet ===
+// === Module 11489: BugReporterFeatureActionSheet ===
 
-// Module 11490 (BugReporterFeatureActionSheet)
+// Module 11489 (BugReporterFeatureActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,16 +31,16 @@ let closure_10 = noop.memo(function BugReporterFeature(item) {
   item = item.item;
   const setFeature = item.setFeature;
   ({ feature, start, end } = item);
-  const obj = { start, end, value: item(11452).getFeatureId(item), label: item.name, legacyCompat_selected: null, legacyCompat_onPress: null };
-  const obj2 = item(11452);
-  const featureId = item(11452).getFeatureId(item);
-  const obj3 = item(11452);
-  obj.legacyCompat_selected = featureId === item(11452).getFeatureId(feature);
+  const obj = { start, end, value: item(11451).getFeatureId(item), label: item.name, legacyCompat_selected: null, legacyCompat_onPress: null };
+  const obj2 = item(11451);
+  const featureId = item(11451).getFeatureId(item);
+  const obj3 = item(11451);
+  obj.legacyCompat_selected = featureId === item(11451).getFeatureId(feature);
   obj.legacyCompat_onPress = function legacyCompat_onPress() {
     setFeature(item);
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  return closure_6(item(7114).TableRadioRow, obj);
+  return closure_6(item(7115).TableRadioRow, obj);
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/bug_reporter/native/components/BugReporterFeatureActionSheet.tsx");

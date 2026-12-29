@@ -1,6 +1,6 @@
-// === Module 15190: ForwardFailedAlertModal ===
+// === Module 15244: ForwardFailedAlertModal ===
 
-// Module 15190 (ForwardFailedAlertModal)
+// Module 15244 (ForwardFailedAlertModal)
 import ForwardModalUtils from "ForwardModalUtils" /* 9220 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
-// === Module 17750: QuestGameLogotype ===
+// === Module 17764: QuestGameLogotype ===
 
-// Module 17750 (QuestGameLogotype)
+// Module 17764 (QuestGameLogotype)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(5942).springSlow);
+const merged = Object.assign(fn(5943).springSlow);
 obj.overshootClamping = true;
 const createStyles = fn(5398);
 const obj2 = { logo: { marginBottom: nativeDefault.space.PX_4 } };
@@ -36,7 +36,7 @@ export default noop.memo(function QuestGameLogotype(assetUrl) {
   const maxHeight = assetUrl.maxHeight;
   const onError = assetUrl.onError;
   let tmp = closure_9();
-  obj = require("module_7792");
+  obj = require("module_7793");
   items = [assetUrl];
   const tmp4 = maxWidth(obj.useRecyclingState(null, items), 2);
   const first = tmp4[0];

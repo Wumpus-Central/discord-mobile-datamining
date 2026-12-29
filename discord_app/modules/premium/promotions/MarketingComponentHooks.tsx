@@ -3,7 +3,7 @@
 // Module 10709 (MarketingComponentHooks)
 import initialize from "initialize" /* 504 */;
 import themes from "themes" /* 5420 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;

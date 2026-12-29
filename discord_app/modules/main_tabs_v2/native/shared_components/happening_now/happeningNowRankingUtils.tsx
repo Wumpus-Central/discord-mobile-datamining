@@ -1,15 +1,15 @@
-// === Module 18824: happeningNowRankingUtils ===
+// === Module 18838: happeningNowRankingUtils ===
 
-// Module 18824 (happeningNowRankingUtils)
+// Module 18838 (happeningNowRankingUtils)
 import apply from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const applyDefault = apply;
 
 require = fn;
-const HappeningNowConstants = fn(17933);
+const HappeningNowConstants = fn(17947);
 ({ HAPPENING_NOW_CARD_WIDTH_NORMAL_WITH_MARGIN: hasOwnProperty, HAPPENING_NOW_CARD_WIDTH_SMALL_WITH_MARGIN: closure_6, HAPPENING_NOW_CARD_WIDTH_XSMALL_WITH_MARGIN: metroImportDefault } = HappeningNowConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/happeningNowRankingUtils.tsx");

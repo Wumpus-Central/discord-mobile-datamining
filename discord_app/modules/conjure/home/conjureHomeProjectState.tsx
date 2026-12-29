@@ -1,16 +1,16 @@
-// === Module 15039: conjureHomeProjectState ===
+// === Module 15094: conjureHomeProjectState ===
 
-// Module 15039 (conjureHomeProjectState)
+// Module 15094 (conjureHomeProjectState)
 import _modDef4499 from "module_4499" /* 4499 */;
-import getTimestampString from "getTimestampString" /* 6349 */;
-import conjureUnread from "conjureUnread" /* 7992 */;
-import conjureProjectMute from "conjureProjectMute" /* 7993 */;
+import getTimestampString from "getTimestampString" /* 6350 */;
+import conjureUnread from "conjureUnread" /* 7993 */;
+import conjureProjectMute from "conjureProjectMute" /* 7994 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 const getTimestampStringDefault = getTimestampString;

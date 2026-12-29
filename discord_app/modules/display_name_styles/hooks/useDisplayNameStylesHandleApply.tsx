@@ -1,6 +1,6 @@
-// === Module 17973: useDisplayNameStylesHandleApply ===
+// === Module 17987: useDisplayNameStylesHandleApply ===
 
-// Module 17973 (useDisplayNameStylesHandleApply)
+// Module 17987 (useDisplayNameStylesHandleApply)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -107,8 +107,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                           closure_128_0 = undefined;
                           closure_128_1 = undefined;
                           if (closure_2_1) {
-                            const result = displayNameStyles(17047).saveHexagonCampaignPreviousDisplayNameStyles();
-                            const obj6 = displayNameStyles(17047);
+                            const result = displayNameStyles(17095).saveHexagonCampaignPreviousDisplayNameStyles();
+                            const obj6 = displayNameStyles(17095);
                           }
                           if (closure_1_10) {
                             closure_1_12.current = true;
@@ -127,7 +127,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             const obj4 = { displayNameStyles };
                             colors = 3;
                             c5 = 1;
-                            const obj5 = { value: displayNameStyles(7521).saveProfileAndAccountChanges(obj4), done: false };
+                            const obj5 = { value: displayNameStyles(7522).saveProfileAndAccountChanges(obj4), done: false };
                             return obj5;
                           } else if (closure_1_7) {
                             const result1 = tmp41(10641).setTryItOutDisplayNameStyles(displayNameStyles);
@@ -181,10 +181,10 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             const obj15 = { perks: null, content: null, contentSurface: null };
                             items = [constants2.DISPLAY_NAME_STYLE];
                             obj15.perks = items;
-                            obj15.content = displayNameStyles(6274).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
-                            obj15.contentSurface = displayNameStyles(17048).HexagonCampaignContentSurface.USER_PROFILE;
-                            const result2 = displayNameStyles(17048).trackHexagonCampaignPerkAction(obj15);
-                            const obj = displayNameStyles(17048);
+                            obj15.content = displayNameStyles(6275).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                            obj15.contentSurface = displayNameStyles(17096).HexagonCampaignContentSurface.USER_PROFILE;
+                            const result2 = displayNameStyles(17096).trackHexagonCampaignPerkAction(obj15);
+                            const obj = displayNameStyles(17096);
                           }
                           c3 = 0;
                           closure_1_12.current = false;
@@ -193,8 +193,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                       const obj16 = { font_name: displayNameStyles(1402).DisplayNameFont[closure_2], effect_name: displayNameStyles(1403).DisplayNameEffect[c3], colors, entry_point };
                       closure_2_1(1259).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                       if (closure_129_1) {
-                        const result3 = displayNameStyles(17047).markHexagonCampaignPerkApplied(constants2.DISPLAY_NAME_STYLE);
-                        const obj12 = displayNameStyles(17047);
+                        const result3 = displayNameStyles(17095).markHexagonCampaignPerkApplied(constants2.DISPLAY_NAME_STYLE);
+                        const obj12 = displayNameStyles(17095);
                       }
                       if (closure_1_8 != null) {
                         closure_1_8();

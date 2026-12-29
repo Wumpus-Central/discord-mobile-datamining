@@ -1,6 +1,6 @@
-// === Module 12816: ? ===
+// === Module 12892: ? ===
 
-// Module 12816
+// Module 12892
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-1x.png.js");

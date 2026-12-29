@@ -4,11 +4,11 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import PremiumImage from "PremiumImage" /* 10357 */;
 import _modDef10617 from "module_10617" /* 10617 */;
@@ -321,7 +321,7 @@ export function usePremiumPerkCard() {
   const obj22 = { uri: _modDef10617 };
   obj24.termsLink = HelpdeskUtilsDefault.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0);
   obj23.children = intl37.format(tmp(1114).t["9Wv+8h"], obj24);
-  obj21.bodyComponent = closure_9(tmp(5925).Text, obj23);
+  obj21.bodyComponent = closure_9(tmp(5926).Text, obj23);
   obj4.xboxGamePass = obj21;
   return obj4;
 }

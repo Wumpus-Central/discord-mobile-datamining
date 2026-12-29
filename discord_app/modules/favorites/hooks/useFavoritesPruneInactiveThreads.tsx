@@ -1,11 +1,11 @@
-// === Module 19085: useFavoritesPruneInactiveThreads ===
+// === Module 19108: useFavoritesPruneInactiveThreads ===
 
-// Module 19085 (useFavoritesPruneInactiveThreads)
+// Module 19108 (useFavoritesPruneInactiveThreads)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 
 const require = fn;
 const size = fn(2);

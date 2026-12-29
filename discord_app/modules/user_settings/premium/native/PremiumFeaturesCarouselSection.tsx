@@ -1,16 +1,16 @@
-// === Module 14532: PremiumFeaturesCarouselSection ===
+// === Module 14596: PremiumFeaturesCarouselSection ===
 
-// Module 14532 (PremiumFeaturesCarouselSection)
+// Module 14596 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14533 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14536 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14539 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14542 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14597 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14600 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14603 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14606 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,7 +51,7 @@ function PremiumFeaturesCarousel(arg0) {
   let mapped;
   noop = undefined;
   const tmp = closure_14();
-  const isScreenReaderEnabled = onEndReached(5908).useIsScreenReaderEnabled();
+  const isScreenReaderEnabled = onEndReached(5909).useIsScreenReaderEnabled();
   const tmp5 = mapped(noop.useState(0), 2);
   const currentIndex = tmp5[0];
   dependencyMap = tmp7;
@@ -145,7 +145,7 @@ function PremiumFeaturesCarousel(arg0) {
     obj2.children = items3;
     return closure_11(closure_6, obj2);
   }
-  let obj = onEndReached(5908);
+  let obj = onEndReached(5909);
   tmp19 = closure_10(closure_5, { style: tmp.carousel, contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 }, horizontal: true, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToOffsets: mapped.map((item, index) => index * c4), scrollEventThrottle: 100, onScroll: callback, children: mapped });
   tmp17 = closure_10;
   const obj5 = { style: tmp.carousel, contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 }, horizontal: true, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToOffsets: mapped.map((item, index) => index * c4), scrollEventThrottle: 100, onScroll: callback, children: mapped };
@@ -153,7 +153,7 @@ function PremiumFeaturesCarousel(arg0) {
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Gradients = fn(6207).Gradients;
+const Gradients = fn(6208).Gradients;
 const PremiumTypes = fn(1394).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -181,7 +181,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   first = undefined;
   dependencyMap = undefined;
   const tmp = closure_14();
-  const analyticsLocations = first(7834)().analyticsLocations;
+  const analyticsLocations = first(7835)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
   ({ width, ref, onLayout } = first(9069)());
   if (undefined === width) {
@@ -202,7 +202,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const obj4 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: null };
   const intl = analyticsLocations(1114).intl;
   obj4.children = intl.string(analyticsLocations(1114).t.RGadQR);
-  const items2 = [closure_10(analyticsLocations(5925).Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
+  const items2 = [closure_10(analyticsLocations(5926).Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
   obj3.children = items2;
   return closure_11(closure_6, obj3);
 };

@@ -2,7 +2,7 @@
 
 // Module 9312 (PhoneCallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9313 from "module_9313" /* 9313 */;
 import noop from "module_19" /* 19 */;
 

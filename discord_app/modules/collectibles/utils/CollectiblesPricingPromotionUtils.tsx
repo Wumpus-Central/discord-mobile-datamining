@@ -4,7 +4,7 @@
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8965 */;
 import CollectiblesSequencedOfferPromotionUtils from "CollectiblesSequencedOfferPromotionUtils" /* 8967 */;
-import SKUPricesStore from "SKUPricesStore" /* 7925 */;
+import SKUPricesStore from "SKUPricesStore" /* 7926 */;
 import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8933 */;
 import UserStore from "UserStore" /* 1392 */;
 

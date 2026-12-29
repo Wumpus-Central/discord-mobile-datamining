@@ -1,14 +1,14 @@
-// === Module 19472: ChangeSubscriptionCard ===
+// === Module 19495: ChangeSubscriptionCard ===
 
-// Module 19472 (ChangeSubscriptionCard)
+// Module 19495 (ChangeSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17856 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17870 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -41,7 +41,7 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = activeSubscription(1114).intl;
   obj6.children = intl.format(activeSubscription(1114).t.l3uCCX, { activeListingName: first });
-  const items1 = [closure_7(activeSubscription(5925).Text, obj6), closure_7(activeSubscription(1189).Spacer, { size: 16 }), , ];
+  const items1 = [closure_7(activeSubscription(5926).Text, obj6), closure_7(activeSubscription(1189).Spacer, { size: 16 }), , ];
   const obj7 = { variant: "body-sm/normal", color: "text-default", children: null };
   const intl2 = activeSubscription(1114).intl;
   const obj5 = { paddingBottom: 16 + useSafeAreaInsetsDefault().bottom };
@@ -49,7 +49,7 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const intl3 = activeSubscription(1114).intl;
   items2[2] = intl3.format(activeSubscription(1114).t.KIiWca, { emphasisHook });
   obj7.children = items2;
-  items1[2] = closure_8(activeSubscription(5925).Text, obj7);
+  items1[2] = closure_8(activeSubscription(5926).Text, obj7);
   let tmp7Result = null;
   if (activeSubscription.status !== SubscriptionStatusTypes.CANCELED) {
     const obj10 = { children: null };
@@ -58,11 +58,11 @@ export default function ChangeSubscriptionCard(activeSubscription) {
     const intl4 = tmp6(1114).intl;
     obj11.text = intl4.string(tmp6(1114).t.UwHVxr);
     obj11.onPress = function handleCancelSubscription() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19473, dependencyMap.paths), { subscriptionId: activeSubscription.id });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19496, dependencyMap.paths), { subscriptionId: activeSubscription.id });
       const obj2 = { subscriptionId: activeSubscription.id };
       ActionSheetActionCreatorsDefault.hideActionSheet();
     };
-    items3[1] = closure_7(tmp6(19465).ArrowButton, obj11);
+    items3[1] = closure_7(tmp6(19488).ArrowButton, obj11);
     obj10.children = items3;
     tmp7Result = closure_8(closure_9, obj10);
   }
@@ -70,5 +70,5 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const obj9 = { emphasisHook };
   items1[3] = tmp7Result;
   obj4.children = items1;
-  return closure_7(activeSubscription(7818).BottomSheet, { startExpanded: true, children: closure_8(View, obj4) });
+  return closure_7(activeSubscription(7819).BottomSheet, { startExpanded: true, children: closure_8(View, obj4) });
 };

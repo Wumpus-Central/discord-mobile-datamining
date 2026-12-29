@@ -5,7 +5,7 @@ import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
 import native from "native" /* 5431 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8393 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
-// === Module 20885: UserOfferManager ===
+// === Module 20908: UserOfferManager ===
 
-// Module 20885 (UserOfferManager)
+// Module 20908 (UserOfferManager)
 import UserStore from "UserStore" /* 1392 */;
-import UserOfferStore from "UserOfferStore" /* 6221 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import UserOfferStore from "UserOfferStore" /* 6222 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 let require = fn;
 const prototype = function UserOfferManager() {

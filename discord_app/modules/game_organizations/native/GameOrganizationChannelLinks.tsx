@@ -1,12 +1,12 @@
-// === Module 21167: GameOrganizationChannelLinks ===
+// === Module 21189: GameOrganizationChannelLinks ===
 
-// Module 21167 (GameOrganizationChannelLinks)
+// Module 21189 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TextControllerIcon from "TextControllerIcon" /* 6969 */;
-import Card from "Card" /* 7024 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TextControllerIcon from "TextControllerIcon" /* 6970 */;
+import Card from "Card" /* 7025 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -35,10 +35,10 @@ export default function GameOrganizationChannelLinks(links) {
           channelName,
           chatName,
           channelHook(children, arg1) {
-              return closure_1_3(closure_1_0(5925).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
+              return closure_1_3(closure_1_0(5926).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
             },
           chatHook(children, arg1) {
-              return closure_1_3(closure_1_0(5925).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
+              return closure_1_3(closure_1_0(5926).Text, { variant: "body-sm/medium", color: "text-strong", children }, arg1);
             }
         };
         obj3.children = intl.format(util.t.enMskr, obj4);

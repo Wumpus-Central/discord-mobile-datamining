@@ -1,6 +1,6 @@
-// === Module 16295: isOnMetaHorizon ===
+// === Module 16345: isOnMetaHorizon ===
 
-// Module 16295 (isOnMetaHorizon)
+// Module 16345 (isOnMetaHorizon)
 import Constants from "Constants" /* 2153 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
 import size from "module_2" /* 2 */;

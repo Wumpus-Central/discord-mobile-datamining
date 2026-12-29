@@ -1,6 +1,6 @@
-// === Module 6716: isMessageMentioned ===
+// === Module 6717: isMessageMentioned ===
 
-// Module 6716 (isMessageMentioned)
+// Module 6717 (isMessageMentioned)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,6 +1,6 @@
-// === Module 5728: getMediaPerformanceClass ===
+// === Module 5729: getMediaPerformanceClass ===
 
-// Module 5728 (getMediaPerformanceClass)
+// Module 5729 (getMediaPerformanceClass)
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;
 

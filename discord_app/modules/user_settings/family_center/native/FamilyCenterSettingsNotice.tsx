@@ -1,10 +1,10 @@
-// === Module 17339: FamilyCenterSettingsNotice ===
+// === Module 17387: FamilyCenterSettingsNotice ===
 
-// Module 17339 (FamilyCenterSettingsNotice)
+// Module 17387 (FamilyCenterSettingsNotice)
 import _modDef2935 from "module_2935" /* 2935 */;
 import LayerActionCreators from "LayerActionCreators" /* 8569 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10502 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17202 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17250 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default function FamilyCenterSettingsParentalControlsNotice() {
   obj2.labelHook = function handleMessageParentClick() {
     openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
       const intl = activeLinkUserIds(1114).intl;
-      return activeLinkUserIds(6115).presentFailedToast(intl.formatToPlainString(_modDef2935.D1BwNC, { count: length.length }));
+      return activeLinkUserIds(6116).presentFailedToast(intl.formatToPlainString(_modDef2935.D1BwNC, { count: length.length }));
     });
   };
   obj2.count = activeLinkUserIds.length;

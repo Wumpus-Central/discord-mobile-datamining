@@ -1,6 +1,6 @@
-// === Module 12247: PinotDraft ===
+// === Module 12325: PinotDraft ===
 
-// Module 12247 (PinotDraft)
+// Module 12325 (PinotDraft)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/PinotDraft.tsx");

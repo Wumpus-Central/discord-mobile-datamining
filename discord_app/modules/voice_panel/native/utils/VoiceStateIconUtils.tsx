@@ -5,7 +5,7 @@ import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 
 import util from "util" /* 1114 */;
 import useLocalSelfMuteDeaf from "useLocalSelfMuteDeaf" /* 9515 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

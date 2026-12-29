@@ -2,8 +2,8 @@
 
 // Module 10112 (_launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5587 */;
-import createProxyTicket from "createProxyTicket" /* 8018 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5588 */;
+import createProxyTicket from "createProxyTicket" /* 8019 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
 import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10113 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -69,7 +69,7 @@ let closure_15 = async function _launchFrame(arg0) {
             closure_130_17 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -141,21 +141,21 @@ let closure_15 = async function _launchFrame(arg0) {
                           closure_2 = tmp5;
                           closure_129_0 = closure_0;
                           closure_129_1 = undefined;
-                          const proxyTicketChannelId = closure_0(5587).getProxyTicketChannelId(tmp2);
+                          const proxyTicketChannelId = closure_0(5588).getProxyTicketChannelId(tmp2);
                           if (tmp2.type === closure_0(5581).EmbeddedSurfaceType.DEMO) {
-                            const obj6 = closure_0(8018);
+                            const obj6 = closure_0(8019);
                             c3 = 2;
                             c4 = 1;
                             const obj5 = { value: obj6.takeProxyTicket(closure_0, undefined, tmp2.type, undefined, closure_1_5), done: false };
                             return obj5;
                           } else {
-                            const obj4 = closure_0(8018);
+                            const obj4 = closure_0(8019);
                             c3 = 1;
                             c4 = 1;
                             const obj7 = { value: obj4.takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_7), done: false };
                             return obj7;
                           }
-                          const obj10 = closure_0(5587);
+                          const obj10 = closure_0(5588);
                         }
                       } else {
                         if (1 === tmp5) {
@@ -177,7 +177,7 @@ let closure_15 = async function _launchFrame(arg0) {
                         }
                         closure_129_1 = value;
                         if (closure_129_1.prefetched) {
-                          closure_129_0.setStatus(closure_0(8017).StepStatus.PREFETCHED);
+                          closure_129_0.setStatus(closure_0(8018).StepStatus.PREFETCHED);
                         }
                         c4 = 3;
                         const obj9 = { value: closure_129_1.ticket, done: true };
@@ -379,7 +379,7 @@ let closure_20 = async function _refreshProxyTicket(arg0) {
           closure_130_4 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

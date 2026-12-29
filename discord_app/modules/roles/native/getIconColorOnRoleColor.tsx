@@ -1,8 +1,8 @@
-// === Module 7883: getIconColorOnRoleColor ===
+// === Module 7884: getIconColorOnRoleColor ===
 
-// Module 7883 (getIconColorOnRoleColor)
+// Module 7884 (getIconColorOnRoleColor)
 import nativeDefault from "native" /* 575 */;
-import getHigherContrastColor from "getHigherContrastColor" /* 7884 */;
+import getHigherContrastColor from "getHigherContrastColor" /* 7885 */;
 
 require = fn;
 const WHITE = nativeDefault.unsafe_rawColors.WHITE;

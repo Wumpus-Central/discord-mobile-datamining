@@ -1,6 +1,6 @@
-// === Module 14026: useGameServerFeaturedGameNames ===
+// === Module 14094: useGameServerFeaturedGameNames ===
 
-// Module 14026 (useGameServerFeaturedGameNames)
+// Module 14094 (useGameServerFeaturedGameNames)
 import util from "util" /* 1114 */;
 import _modDef3555 from "module_3555" /* 3555 */;
 import useGame from "useGame" /* 9576 */;

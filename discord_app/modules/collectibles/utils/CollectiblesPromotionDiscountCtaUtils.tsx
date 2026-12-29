@@ -1,6 +1,6 @@
-// === Module 15293: CollectiblesPromotionDiscountCtaUtils ===
+// === Module 15347: CollectiblesPromotionDiscountCtaUtils ===
 
-// Module 15293 (CollectiblesPromotionDiscountCtaUtils)
+// Module 15347 (CollectiblesPromotionDiscountCtaUtils)
 import util from "util" /* 1114 */;
 import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8962 */;
 import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8966 */;

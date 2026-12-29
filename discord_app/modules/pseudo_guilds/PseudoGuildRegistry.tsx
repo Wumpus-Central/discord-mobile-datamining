@@ -1,9 +1,9 @@
-// === Module 21476: PseudoGuildRegistry ===
+// === Module 21498: PseudoGuildRegistry ===
 
-// Module 21476 (PseudoGuildRegistry)
+// Module 21498 (PseudoGuildRegistry)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
-import FavoritesPseudoGuild from "FavoritesPseudoGuild" /* 21477 */;
-import CapGuildDescriptor from "CapGuildDescriptor" /* 21478 */;
+import FavoritesPseudoGuild from "FavoritesPseudoGuild" /* 21499 */;
+import CapGuildDescriptor from "CapGuildDescriptor" /* 21500 */;
 import size from "module_2" /* 2 */;
 
 function getPseudoGuildRegistry() {

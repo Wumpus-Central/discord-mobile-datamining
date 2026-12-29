@@ -1,14 +1,14 @@
-// === Module 18614: useAuthorizedSlayerApplications ===
+// === Module 18628: useAuthorizedSlayerApplications ===
 
-// Module 18614 (useAuthorizedSlayerApplications)
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
+// Module 18628 (useAuthorizedSlayerApplications)
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7843 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const FetchState = fn(7774).FetchState;
+const FetchState = fn(7775).FetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/authorized_apps/useAuthorizedSlayerApplications.tsx");
 

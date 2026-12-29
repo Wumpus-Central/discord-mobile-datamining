@@ -1,12 +1,12 @@
-// === Module 17762: QuestBottomSheetHeader ===
+// === Module 17776: QuestBottomSheetHeader ===
 
-// Module 17762 (QuestBottomSheetHeader)
+// Module 17776 (QuestBottomSheetHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17718 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17732 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -34,9 +34,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   let isScreenReaderEnabled;
   let ref;
   let tmp = closure_9();
-  const questCreative = isScreenReaderEnabled(17722).useQuestCreative(quest);
-  let obj = isScreenReaderEnabled(17722);
-  let obj2 = isScreenReaderEnabled(17685);
+  const questCreative = isScreenReaderEnabled(17736).useQuestCreative(quest);
+  let obj = isScreenReaderEnabled(17736);
+  let obj2 = isScreenReaderEnabled(12197);
   closure_129_0 = quest;
   closure_129_1 = step;
   closure_129_2 = undefined;
@@ -52,14 +52,14 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   closure_129_12 = undefined;
   const userStatus = quest.userStatus;
   let completedAt;
-  ({ onPress, menuButtonRef } = isScreenReaderEnabled(17685).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway }));
+  ({ onPress, menuButtonRef } = isScreenReaderEnabled(12197).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway }));
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
   closure_129_2 = tmp7;
   const gameTitle = quest.config.messages.gameTitle;
   closure_129_3 = gameTitle;
-  const actionSheetPressHandlerWithFocus = isScreenReaderEnabled(17685).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway });
+  const actionSheetPressHandlerWithFocus = isScreenReaderEnabled(12197).useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway: onNavigateAway.onNavigateAway });
   const questTaskDetails = isScreenReaderEnabled(9932).useQuestTaskDetails(quest);
   const tmp2Result = isScreenReaderEnabled(9932);
   const hasWatchVideoTasksResult = isScreenReaderEnabled(9946).hasWatchVideoTasks(quest);
@@ -76,9 +76,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   const memo = noop.useMemo(() => QuestTaskUtils.hasStreamOnDesktopTask({ quest: isScreenReaderEnabled }), items);
   closure_129_8 = memo;
   const tmp2Result12 = isScreenReaderEnabled(9932);
-  const hasWatchVideoOnMobileTasks = isScreenReaderEnabled(17682).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks = isScreenReaderEnabled(12194).useHasWatchVideoOnMobileTasks(quest.config);
   closure_129_9 = hasWatchVideoOnMobileTasks;
-  const tmp2Result13 = isScreenReaderEnabled(17682);
+  const tmp2Result13 = isScreenReaderEnabled(12194);
   const items1 = [UserStore];
   const stateFromStores = isScreenReaderEnabled(504).useStateFromStores(items1, () => currentUser.getCurrentUser());
   const tmp2Result14 = isScreenReaderEnabled(504);
@@ -88,7 +88,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   const isSponsoredPlayQuestResult = isScreenReaderEnabled(9944).isSponsoredPlayQuest(quest);
   closure_129_11 = isSponsoredPlayQuestResult;
   const tmp2Result16 = isScreenReaderEnabled(9944);
-  const questJoinServerBarCopy = isScreenReaderEnabled(17763).useQuestJoinServerBarCopy(quest);
+  const questJoinServerBarCopy = isScreenReaderEnabled(17777).useQuestJoinServerBarCopy(quest);
   let title;
   if (questJoinServerBarCopy != null) {
     title = questJoinServerBarCopy.title;
@@ -145,8 +145,8 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
       return stringResult;
     }
   }, items2);
-  const tmp2Result17 = isScreenReaderEnabled(17763);
-  isScreenReaderEnabled = isScreenReaderEnabled(5908).useIsScreenReaderEnabled();
+  const tmp2Result17 = isScreenReaderEnabled(17777);
+  isScreenReaderEnabled = isScreenReaderEnabled(5909).useIsScreenReaderEnabled();
   ref = noop.useRef(null);
   const items3 = [isScreenReaderEnabled];
   const effect = noop.useEffect(() => {
@@ -177,7 +177,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
     items5[1] = titleWithActionSheet;
     obj4.style = items5;
     obj4.children = memo1;
-    tmp26Result = closure_7(tmp2(5925).Text, obj4);
+    tmp26Result = closure_7(tmp2(5926).Text, obj4);
   }
   const items6 = [tmp26Result, ];
   if (withActionSheet) {
@@ -188,7 +188,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
     obj5.style = tmp.actionSheetButton;
     let obj6 = { color: ref(575).colors.INTERACTIVE_TEXT_DEFAULT };
     obj5.children = closure_7(tmp2(8090).MoreHorizontalIcon, obj6);
-    withActionSheet = closure_7(tmp2(7031).PressableOpacity, obj5);
+    withActionSheet = closure_7(tmp2(7032).PressableOpacity, obj5);
   }
   items6[1] = withActionSheet;
   obj3.children = items6;

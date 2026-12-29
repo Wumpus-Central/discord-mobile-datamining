@@ -1,14 +1,14 @@
-// === Module 19302: useSoundboardSoundPlayer ===
+// === Module 19325: useSoundboardSoundPlayer ===
 
-// Module 19302 (useSoundboardSoundPlayer)
-import SoundboardUtils from "SoundboardUtils" /* 14885 */;
+// Module 19325 (useSoundboardSoundPlayer)
+import SoundboardUtils from "SoundboardUtils" /* 14944 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SoundOutputChannel = fn(5758).SoundOutputChannel;
+const SoundOutputChannel = fn(5759).SoundOutputChannel;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/useSoundboardSoundPlayer.native.tsx");
 

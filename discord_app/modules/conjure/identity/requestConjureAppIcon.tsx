@@ -1,6 +1,6 @@
-// === Module 19584: requestConjureAppIcon ===
+// === Module 19616: requestConjureAppIcon ===
 
-// Module 19584 (requestConjureAppIcon)
+// Module 19616 (requestConjureAppIcon)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;

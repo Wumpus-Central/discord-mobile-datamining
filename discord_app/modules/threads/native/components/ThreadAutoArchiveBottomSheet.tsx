@@ -1,7 +1,7 @@
-// === Module 20163: ThreadAutoArchiveBottomSheet ===
+// === Module 20188: ThreadAutoArchiveBottomSheet ===
 
-// Module 20163 (ThreadAutoArchiveBottomSheet)
-import TableRadioRow from "TableRadioRow" /* 7114 */;
+// Module 20188 (ThreadAutoArchiveBottomSheet)
+import TableRadioRow from "TableRadioRow" /* 7115 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

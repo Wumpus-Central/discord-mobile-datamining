@@ -1,8 +1,8 @@
 // === Module 9198: DiscoverFetchFailureTelemetry ===
 
 // Module 9198 (DiscoverFetchFailureTelemetry)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
 import DiscoverFetchFailureReason from "DiscoverFetchFailureReason" /* 9196 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// === Module 17957: MessagePreviewManager ===
+// === Module 17971: MessagePreviewManager ===
 
-// Module 17957 (MessagePreviewManager)
+// Module 17971 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import RemoteFetchData from "RemoteFetchData" /* 17958 */;
+import RemoteFetchData from "RemoteFetchData" /* 17972 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16164 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16214 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
 const isThread = fn(5253).isThread;
@@ -103,7 +103,7 @@ class MessagePreviewManager extends tmp3 {
               closure_131_4 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp4) {

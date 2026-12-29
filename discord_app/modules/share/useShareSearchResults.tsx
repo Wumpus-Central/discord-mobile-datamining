@@ -1,13 +1,13 @@
-// === Module 14299: useShareSearchResults ===
+// === Module 14363: useShareSearchResults ===
 
-// Module 14299 (useShareSearchResults)
+// Module 14363 (useShareSearchResults)
 import formatResultsDefault from "formatResults" /* 9226 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14300 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FrecencyStore from "FrecencyStore" /* 6332 */;
+import FrecencyStore from "FrecencyStore" /* 6333 */;
 
 require = fn;
 const ALLOWED_TYPES = fn(9242).ALLOWED_TYPES;

@@ -1,9 +1,9 @@
-// === Module 18990: ChannelItemEmbeddedActivities ===
+// === Module 19013: ChannelItemEmbeddedActivities ===
 
-// Module 18990 (ChannelItemEmbeddedActivities)
+// Module 19013 (ChannelItemEmbeddedActivities)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GameIcon from "GameIcon" /* 7844 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GameIcon from "GameIcon" /* 7845 */;
 import noop from "module_19" /* 19 */;
 
 const GameIconDefault = GameIcon;

@@ -2,7 +2,7 @@
 
 // Module 9628 (MinecraftNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9629 from "module_9629" /* 9629 */;
 import _mod9630 from "module_9630" /* 9630 */;
 import _mod9631 from "module_9631" /* 9631 */;

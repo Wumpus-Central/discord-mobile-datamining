@@ -1,11 +1,11 @@
-// === Module 19903: ConjureDebugAnalytics ===
+// === Module 19935: ConjureDebugAnalytics ===
 
-// Module 19903 (ConjureDebugAnalytics)
+// Module 19935 (ConjureDebugAnalytics)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19897 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19898 */;
-import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19902 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19929 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19930 */;
+import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19934 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

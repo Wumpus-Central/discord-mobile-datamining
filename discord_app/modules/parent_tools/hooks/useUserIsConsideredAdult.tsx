@@ -1,6 +1,6 @@
-// === Module 13046: useUserIsConsideredAdult ===
+// === Module 13118: useUserIsConsideredAdult ===
 
-// Module 13046 (useUserIsConsideredAdult)
+// Module 13118 (useUserIsConsideredAdult)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1392 */;
 

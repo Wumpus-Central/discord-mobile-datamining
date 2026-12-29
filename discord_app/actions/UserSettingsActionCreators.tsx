@@ -1,6 +1,6 @@
-// === Module 5793: UserSettingsActionCreators ===
+// === Module 5794: UserSettingsActionCreators ===
 
-// Module 5793 (UserSettingsActionCreators)
+// Module 5794 (UserSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import wrappers from "wrappers" /* 1229 */;

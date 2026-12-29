@@ -2,7 +2,7 @@
 
 // Module 9497 (DiscordTag)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import BotTagDefault from "BotTag" /* 9498 */;
 import noop from "module_19" /* 19 */;
 

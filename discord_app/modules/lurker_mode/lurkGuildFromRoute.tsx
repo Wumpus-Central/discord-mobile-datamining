@@ -1,8 +1,8 @@
-// === Module 12490: lurkGuildFromRoute ===
+// === Module 12566: lurkGuildFromRoute ===
 
-// Module 12490 (lurkGuildFromRoute)
+// Module 12566 (lurkGuildFromRoute)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,10 +1,10 @@
-// === Module 11514: UploaderBase ===
+// === Module 11513: UploaderBase ===
 
-// Module 11514 (UploaderBase)
+// Module 11513 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6744 */;
-import UploadTargets from "UploadTargets" /* 6783 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6745 */;
+import UploadTargets from "UploadTargets" /* 6784 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -78,7 +78,7 @@ class UploaderBase extends EventEmitter {
     };
     obj = closure_1(closure_2[5]);
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "code" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "round" };
     return tmp3;
   }
 }

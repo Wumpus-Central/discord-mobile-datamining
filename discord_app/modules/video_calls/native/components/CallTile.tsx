@@ -1,23 +1,23 @@
-// === Module 14974: CallTile ===
+// === Module 15033: CallTile ===
 
-// Module 14974 (CallTile)
+// Module 15033 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import _modDef8118 from "module_8118" /* 8118 */;
 import RevealProvider from "RevealProvider" /* 10130 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14975 */;
-import _modDef14984 from "module_14984" /* 14984 */;
-import _modDef14985 from "module_14985" /* 14985 */;
-import _modDef14986 from "module_14986" /* 14986 */;
-import _modDef14987 from "module_14987" /* 14987 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14988 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 15034 */;
+import _modDef15043 from "module_15043" /* 15043 */;
+import _modDef15044 from "module_15044" /* 15044 */;
+import _modDef15045 from "module_15045" /* 15045 */;
+import _modDef15046 from "module_15046" /* 15046 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 15047 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -45,17 +45,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14984;
+    let tmp3 = _modDef15043;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14985;
+      tmp3 = _modDef15044;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef8118;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14986;
+      tmp3 = _modDef15045;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14987;
+      tmp3 = _modDef15046;
     }
   }
   let tmp14 = null;
@@ -159,7 +159,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const ChannelCallStore = fn(10122);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5592);
+const CallConstants = fn(5593);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);

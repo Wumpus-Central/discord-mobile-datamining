@@ -3,7 +3,7 @@
 // Module 10808 (PremiumGiftCustomMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import TextArea from "TextArea" /* 7620 */;
+import TextArea from "TextArea" /* 7621 */;
 import NativeGiftContext from "NativeGiftContext" /* 10681 */;
 import noop from "module_19" /* 19 */;
 

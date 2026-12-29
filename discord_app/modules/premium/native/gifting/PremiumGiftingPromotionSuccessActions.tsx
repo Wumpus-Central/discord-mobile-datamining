@@ -1,6 +1,6 @@
-// === Module 14398: PremiumGiftingPromotionSuccessActions ===
+// === Module 14462: PremiumGiftingPromotionSuccessActions ===
 
-// Module 14398 (PremiumGiftingPromotionSuccessActions)
+// Module 14462 (PremiumGiftingPromotionSuccessActions)
 import nativeDefault from "native" /* 575 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10630 */;
 import PremiumGiftModal from "PremiumGiftModal" /* 10679 */;

@@ -1,18 +1,18 @@
-// === Module 13638: AppLauncherCommandOption ===
+// === Module 13706: AppLauncherCommandOption ===
 
-// Module 13638 (AppLauncherCommandOption)
+// Module 13706 (AppLauncherCommandOption)
 import nativeDefault from "native" /* 575 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6796 */;
-import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13639 */;
-import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13645 */;
-import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13647 */;
-import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13650 */;
-import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13652 */;
-import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13653 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13655 */;
-import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13658 */;
-import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13659 */;
-import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13665 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6797 */;
+import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13707 */;
+import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13713 */;
+import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13715 */;
+import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13718 */;
+import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13720 */;
+import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13721 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13723 */;
+import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13726 */;
+import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13727 */;
+import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13733 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -214,9 +214,9 @@ export default function AppLauncherCommandOption(option) {
             onPress() {
                       return onDismiss(name);
                     },
-            children: tmp13(tmp2(7145).CircleXIcon, { size: "md" })
+            children: tmp13(tmp2(7146).CircleXIcon, { size: "md" })
           };
-          items[1] = tmp13(tmp2(7031).PressableOpacity, obj9);
+          items[1] = tmp13(tmp2(7032).PressableOpacity, obj9);
           obj7.children = items;
           tmp62 = closure_6(View, obj7);
         }

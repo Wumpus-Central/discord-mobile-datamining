@@ -1,6 +1,6 @@
-// === Module 14675: getInitialFocusedActivityLayout ===
+// === Module 14739: getInitialFocusedActivityLayout ===
 
-// Module 14675 (getInitialFocusedActivityLayout)
+// Module 14739 (getInitialFocusedActivityLayout)
 import EmbeddedActivityFocusedLayout from "EmbeddedActivityFocusedLayout" /* 2156 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;

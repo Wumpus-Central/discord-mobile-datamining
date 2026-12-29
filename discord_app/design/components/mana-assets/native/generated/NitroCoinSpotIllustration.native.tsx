@@ -1,7 +1,7 @@
 // === Module 9740: NitroCoinSpotIllustration ===
 
 // Module 9740 (NitroCoinSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef9741 from "module_9741" /* 9741 */;
 import _modDef9742 from "module_9742" /* 9742 */;
 import _modDef9743 from "module_9743" /* 9743 */;

@@ -1,18 +1,18 @@
-// === Module 19209: ConjureYouBarButton ===
+// === Module 19232: ConjureYouBarButton ===
 
-// Module 19209 (ConjureYouBarButton)
+// Module 19232 (ConjureYouBarButton)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 15037 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15046 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15048 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15053 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19121 */;
-import YouBarButtonDefault from "YouBarButton" /* 19210 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15092 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15101 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15103 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15108 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19144 */;
+import YouBarButtonDefault from "YouBarButton" /* 19233 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const YOU_BAR_BUTTON_ICON_SIZE = fn(17691).YOU_BAR_BUTTON_ICON_SIZE;
+const YOU_BAR_BUTTON_ICON_SIZE = fn(12189).YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };

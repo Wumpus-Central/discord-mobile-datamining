@@ -1,14 +1,14 @@
-// === Module 15094: StartEventModal ===
+// === Module 15149: StartEventModal ===
 
-// Module 15094 (StartEventModal)
+// Module 15149 (StartEventModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef7624 from "module_7624" /* 7624 */;
-import GuildEventCardDefault from "GuildEventCard" /* 15093 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef7625 from "module_7625" /* 7625 */;
+import GuildEventCardDefault from "GuildEventCard" /* 15148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ function NavigationBar(onClose) {
   obj2.onPress = function onPress() {
     return onClose();
   };
-  obj2.children = application_id(native.Icon, { source: _modDef7624 });
+  obj2.children = application_id(native.Icon, { source: _modDef7625 });
   obj.children = application_id(Pressables.PressableOpacity, obj2);
   return application_id(View, obj);
 }

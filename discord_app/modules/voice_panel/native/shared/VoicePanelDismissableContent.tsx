@@ -1,9 +1,9 @@
-// === Module 20560: VoicePanelDismissableContent ===
+// === Module 20583: VoicePanelDismissableContent ===
 
-// Module 20560 (VoicePanelDismissableContent)
+// Module 20583 (VoicePanelDismissableContent)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11907 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -12,10 +12,10 @@ const require = globalThis.__r;
 
 require = fn;
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequireImpl(20561, dependencyMap.paths);
+  return asyncRequireImpl(20584, dependencyMap.paths);
 }
-const VoicePanelModes = fn(12119).VoicePanelModes;
-const isActivityParticipant = fn(5592).isActivityParticipant;
+const VoicePanelModes = fn(12118).VoicePanelModes;
+const isActivityParticipant = fn(5593).isActivityParticipant;
 const jsx = fn(21).jsx;
 let closure_10 = { code: "(function VoicePanelDismissableContentTsx1(){let[mode,workletVoicePanelModesPanel,focused]=this.__closure;var _focused$get;return mode.get()===workletVoicePanelModesPanel?(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id:undefined;})" };
 let closure_11 = { code: "(function VoicePanelDismissableContentTsx2(manualId,previousManualId){let[scheduleOnRN,handleFocusChange]=this.__closure;if(manualId!==previousManualId){scheduleOnRN(handleFocusChange,manualId);}})" };

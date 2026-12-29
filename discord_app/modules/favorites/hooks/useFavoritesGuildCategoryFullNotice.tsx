@@ -1,15 +1,15 @@
-// === Module 18862: useFavoritesGuildCategoryFullNotice ===
+// === Module 18876: useFavoritesGuildCategoryFullNotice ===
 
-// Module 18862 (useFavoritesGuildCategoryFullNotice)
+// Module 18876 (useFavoritesGuildCategoryFullNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import FavoritesHooks from "FavoritesHooks" /* 11003 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 
 require = fn;
-const FavoritesConstants = fn(5597);
+const FavoritesConstants = fn(5598);
 ({ FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: closure_4, FAVORITES_AUTO_ADDED_THREADS_CATEGORY_NAME: hasOwnProperty } = FavoritesConstants);
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

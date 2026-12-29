@@ -3,12 +3,12 @@
 // Module 10920 (InstantInviteCode)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import ClockIcon from "ClockIcon" /* 6143 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import TextIcon2 from "TextIcon" /* 6970 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import ClockIcon from "ClockIcon" /* 6144 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import TextIcon2 from "TextIcon" /* 6971 */;
 import CountDownDefault from "CountDown" /* 10908 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -75,12 +75,12 @@ export default function InstantInviteCode(invite) {
   const obj = { style: closure_10().flex, children: null };
   const memo = noop.useMemo(() => closure_5(invite.channel), items);
   const obj2 = { children: null };
-  const items1 = [closure_8(invite(5925).Text, { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code }), ];
+  const items1 = [closure_8(invite(5926).Text, { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code }), ];
   const obj3 = { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code };
   const tmp = closure_10();
   items1[1] = closure_8(InstantInviteDetails, { channel: memo, expiresAt: invite.getExpiresAt() });
   obj2.children = items1;
-  obj.children = closure_9(invite(5924).Stack, obj2);
+  obj.children = closure_9(invite(5925).Stack, obj2);
   return closure_8(View, obj);
 };
 export { InstantInviteDetails };

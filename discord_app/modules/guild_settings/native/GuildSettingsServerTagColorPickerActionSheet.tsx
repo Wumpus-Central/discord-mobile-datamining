@@ -1,10 +1,10 @@
-// === Module 21039: GuildSettingsServerTagColorPickerActionSheet ===
+// === Module 21061: GuildSettingsServerTagColorPickerActionSheet ===
 
-// Module 21039 (GuildSettingsServerTagColorPickerActionSheet)
+// Module 21061 (GuildSettingsServerTagColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12986 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 13058 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

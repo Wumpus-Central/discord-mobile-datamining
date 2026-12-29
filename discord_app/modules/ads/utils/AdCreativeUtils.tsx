@@ -1,7 +1,7 @@
-// === Module 17696: AdCreativeUtils ===
+// === Module 12204: AdCreativeUtils ===
 
-// Module 17696 (AdCreativeUtils)
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+// Module 12204 (AdCreativeUtils)
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/utils/AdCreativeUtils.tsx");

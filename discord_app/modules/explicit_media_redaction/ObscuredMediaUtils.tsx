@@ -3,14 +3,14 @@
 // Module 8848 (ObscuredMediaUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import findComponentMediaDefault from "findComponentMedia" /* 6729 */;
-import isForwardMessage from "isForwardMessage" /* 6793 */;
+import findComponentMediaDefault from "findComponentMedia" /* 6730 */;
+import isForwardMessage from "isForwardMessage" /* 6794 */;
 import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8851 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8853 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ExplicitMediaStore from "ExplicitMediaStore" /* 8849 */;
@@ -536,7 +536,7 @@ function getChannelIdAndAuthorIdFromMessage(message) {
     }
   }
 }
-const FAILOVER_SCAN_VERSION = fn(6728).FAILOVER_SCAN_VERSION;
+const FAILOVER_SCAN_VERSION = fn(6729).FAILOVER_SCAN_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ObscuredMediaUtils.tsx");
 function hasUnscannedMedia(message, enabledHarmTypesForMessage) {

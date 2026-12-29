@@ -1,7 +1,7 @@
 // === Module 10238: StickersSpotIllustration ===
 
 // Module 10238 (StickersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
 import _modDef10239 from "module_10239" /* 10239 */;
 import _modDef10240 from "module_10240" /* 10240 */;
 import _modDef10241 from "module_10241" /* 10241 */;

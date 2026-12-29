@@ -1,17 +1,17 @@
-// === Module 16107: ContentInventoryActivityStore ===
+// === Module 16157: ContentInventoryActivityStore ===
 
-// Module 16107 (ContentInventoryActivityStore)
+// Module 16157 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
 import utils from "utils" /* 8887 */;
 import matchUtils from "matchUtils" /* 9005 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9006 */;
 import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9201 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 9179 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 17299: ? ===
+// === Module 17347: ? ===
 
-// Module 17299
+// Module 17347
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PasskeysSpotIllustration-3x.png.js");

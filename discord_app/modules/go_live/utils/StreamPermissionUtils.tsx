@@ -1,14 +1,14 @@
-// === Module 6011: StreamPermissionUtils ===
+// === Module 6012: StreamPermissionUtils ===
 
-// Module 6011 (StreamPermissionUtils)
-import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 6012 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6051 */;
-import AgeGateUtils from "AgeGateUtils" /* 6068 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+// Module 6012 (StreamPermissionUtils)
+import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 6013 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6052 */;
+import AgeGateUtils from "AgeGateUtils" /* 6069 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = globalThis.__r;
 

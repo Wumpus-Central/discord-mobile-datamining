@@ -1,7 +1,7 @@
-// === Module 16209: PinotReadyLazy ===
+// === Module 16259: PinotReadyLazy ===
 
-// Module 16209 (PinotReadyLazy)
-import getPinotReadyAction from "getPinotReadyAction" /* 16210 */;
+// Module 16259 (PinotReadyLazy)
+import getPinotReadyAction from "getPinotReadyAction" /* 16260 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/PinotReadyLazy.tsx");

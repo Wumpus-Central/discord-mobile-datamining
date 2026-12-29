@@ -1,20 +1,20 @@
-// === Module 18474: UserSettingsDesignSystemNavigator ===
+// === Module 18488: UserSettingsDesignSystemNavigator ===
 
-// Module 18474 (UserSettingsDesignSystemNavigator)
+// Module 18488 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import ButtonGroup from "ButtonGroup" /* 6257 */;
-import TableRow from "TableRow" /* 7022 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import _mod7057 from "module_7057" /* 7057 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import Navigator from "Navigator" /* 7534 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import ButtonGroup from "ButtonGroup" /* 6258 */;
+import TableRow from "TableRow" /* 7023 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import _mod7058 from "module_7058" /* 7058 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import Navigator from "Navigator" /* 7535 */;
 import ModalScreen from "ModalScreen" /* 8218 */;
 import ModalContent from "ModalContent" /* 8220 */;
-import ModalFooter from "ModalFooter" /* 12795 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 16003 */;
+import ModalFooter from "ModalFooter" /* 12871 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 16055 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -33,7 +33,7 @@ function HomeScreen(navigation) {
   const obj2 = { title: "Header variants", description: "Each row opens a screen with a different header setup.", children: null };
   const obj3 = { style: closure_9().fullWidth, children: null };
   const tmp = closure_9();
-  obj3.children = closure_7(navigation(7113).TableRowGroup, {
+  obj3.children = closure_7(navigation(7114).TableRowGroup, {
     hasIcons: false,
     children: items.map((screen) => {
       screen = screen.screen;
@@ -57,7 +57,7 @@ function SimpleScreen(arg0) {
 }
 function FullscreenScreen() {
   const tmp = closure_9();
-  const headerHeight = _mod7057.useHeaderHeight();
+  const headerHeight = _mod7058.useHeaderHeight();
   const obj2 = { children: null };
   const obj3 = { style: null, children: metroImportDefault(DemoScreen, { title: obj5.FULLSCREEN, description: "Fullscreen screens draw under a transparent header, place their own content and skip the gradient." }) };
   items = [tmp.fill, { paddingTop: headerHeight }];
@@ -114,7 +114,7 @@ function DemoNavigator(arg0) {
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop),
       headerTitle() {
-        return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.HOME });
+        return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.HOME });
       },
       render(arg0, navigation) {
         return closure_1_7(closure_1_14, { navigation });
@@ -125,7 +125,7 @@ function DemoNavigator(arg0) {
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj4.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.SUBTITLE, subtitle: "A short supporting line" });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.SUBTITLE, subtitle: "A short supporting line" });
     };
     obj4.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.SUBTITLE, description: "The subtitle sits under the title." });
@@ -135,7 +135,7 @@ function DemoNavigator(arg0) {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18475).SparklesIcon, { size: "sm" }) });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18489).SparklesIcon, { size: "sm" }) });
     };
     obj7.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.ICON, description: "The icon sits before the title." });
@@ -144,10 +144,10 @@ function DemoNavigator(arg0) {
     const obj10 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj10.headerLeft = NavigatorHeader.getHeaderTextButton("Cancel", ModalActionCreatorsDefault.pop);
     obj10.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(8096).HeaderActionButton, { text: "Save", onPress: closure_1_1(5973).pop });
+      return closure_1_7(closure_1_0(8096).HeaderActionButton, { text: "Save", onPress: closure_1_1(5974).pop });
     };
     obj10.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.TEXT_BUTTONS });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.TEXT_BUTTONS });
     };
     obj10.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.TEXT_BUTTONS, description: "Text buttons replace the back and close icons. Both close the demo." });
@@ -156,10 +156,10 @@ function DemoNavigator(arg0) {
     const obj12 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj12.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj12.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(7050).HeaderSubmittingIndicator, {});
+      return closure_1_7(closure_1_0(7051).HeaderSubmittingIndicator, {});
     };
     obj12.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.SUBMITTING });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.SUBMITTING });
     };
     obj12.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.SUBMITTING, description: "Shown on the right while a request is running." });
@@ -176,7 +176,7 @@ function DemoNavigator(arg0) {
     obj17.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj17.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj17.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.FOOTER });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.FOOTER });
     };
     obj17.render = function render(arg0, navigation) {
       return closure_1_7(closure_1_17, { navigation });
@@ -186,7 +186,7 @@ function DemoNavigator(arg0) {
     obj20.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj20.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj20.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7050).NavigatorHeader, { title: constants.LONG_CONTENT });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.LONG_CONTENT });
     };
     obj20.render = function render() {
       return closure_1_7(closure_1_18, {});
@@ -227,7 +227,7 @@ export default function UserSettingsDesignSystemNavigator() {
   const obj2 = { spacing: first1(575).space.PX_16, style: closure_9().container, children: null };
   const tmp = closure_9();
   items = [
-    closure_7(value(7111).TableRadioGroup, {
+    closure_7(value(7112).TableRadioGroup, {
       title: "Gradient",
       value,
       onChange: tmp2[1],
@@ -241,10 +241,10 @@ export default function UserSettingsDesignSystemNavigator() {
 
   ];
   const obj4 = { title: "Title alignment", value: first1, onChange: tmp4[1], hasIcons: false, children: null };
-  items1 = [closure_7(value(7114).TableRadioRow, { label: "Center", value: "center" }), closure_7(value(7114).TableRadioRow, { label: "Left", value: "left" })];
+  items1 = [closure_7(value(7115).TableRadioRow, { label: "Center", value: "center" }), closure_7(value(7115).TableRadioRow, { label: "Left", value: "left" })];
   obj4.children = items1;
-  items[1] = closure_8(value(7111).TableRadioGroup, obj4);
-  items[2] = closure_7(value(5939).Button, {
+  items[1] = closure_8(value(7112).TableRadioGroup, obj4);
+  items[2] = closure_7(value(5940).Button, {
     onPress: function openNavigator() {
       let tmp2;
       if ("none" !== first) {
@@ -256,6 +256,6 @@ export default function UserSettingsDesignSystemNavigator() {
     text: "Show Navigator"
   });
   obj2.children = items;
-  obj.children = closure_8(value(5924).Stack, obj2);
+  obj.children = closure_8(value(5925).Stack, obj2);
   return closure_7(closure_5, obj);
 };

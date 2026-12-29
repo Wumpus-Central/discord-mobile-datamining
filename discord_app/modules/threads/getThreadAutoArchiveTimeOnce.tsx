@@ -1,6 +1,6 @@
-// === Module 6331: getThreadAutoArchiveTimeOnce ===
+// === Module 6332: getThreadAutoArchiveTimeOnce ===
 
-// Module 6331 (getThreadAutoArchiveTimeOnce)
+// Module 6332 (getThreadAutoArchiveTimeOnce)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;

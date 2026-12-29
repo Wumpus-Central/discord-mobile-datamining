@@ -1,8 +1,8 @@
-// === Module 21106: GuildSettingsRoleItem ===
+// === Module 21128: GuildSettingsRoleItem ===
 
-// Module 21106 (GuildSettingsRoleItem)
+// Module 21128 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ const jsxProd = fn(21);
 let c9 = "body-md/semibold";
 const createStyles = fn(5398);
 let obj = { row: { flexDirection: "row", gap: 4, alignItems: "center" }, everyone: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: 20, padding: 8 }, label: null, sparkleIcon: null, container: null, gradient: null };
-let prop = fn(5925).TextStyleSheet["body-md/semibold"];
+let prop = fn(5926).TextStyleSheet["body-md/semibold"];
 let num;
 if (prop != null) {
   num = prop.lineHeight;
@@ -127,7 +127,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                   } else if (closure_1_5) {
                     c1 = 1;
                     c2 = 1;
-                    const obj6 = { value: tmp2(12474).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
+                    const obj6 = { value: tmp2(12550).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
                     return obj6;
                   }
                 } else if (arg0 === 1) {
@@ -274,7 +274,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     }
     let tmp26Result = null;
     if (null != prop) {
-      const obj24 = { size: tmp5(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11566"), "aria-label": null, style: null };
+      const obj24 = { size: tmp5(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11565"), "aria-label": null, style: null };
       const intl7 = tmp5(onMoveUp[12]).intl;
       obj24["aria-label"] = intl7.string(tmp5(onMoveUp[12]).t.a2Ak8b);
       obj24.style = tmp4.sparkleIcon;

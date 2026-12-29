@@ -1,9 +1,9 @@
-// === Module 11962: ForumPostTagsActionSheet ===
+// === Module 11961: ForumPostTagsActionSheet ===
 
-// Module 11962 (ForumPostTagsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+// Module 11961 (ForumPostTagsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11963 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11962 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11507).useAppliedTags(thread);
+  let appliedTags = thread(11506).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11507);
+  let obj = thread(11506);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11507).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11506).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -69,8 +69,8 @@ export default function ForumPostTagsActionSheet(thread) {
   const intl2 = tmp4(1114).intl;
   obj3.subtitle = intl2.string(thread(1114).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
-  obj2.header = toggleTag(thread(7817).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11507);
+  obj2.header = toggleTag(thread(7818).BottomSheetTitleHeader, obj3);
+  const tmp4Result = thread(11506);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,
@@ -108,8 +108,8 @@ export default function ForumPostTagsActionSheet(thread) {
     }
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj5.children = toggleTag(thread(5939).Button, obj6);
+  obj5.children = toggleTag(thread(5940).Button, obj6);
   items[1] = toggleTag(closure_5, obj5);
   obj2.children = items;
-  return closure_8(thread(7876).ActionSheet, obj2);
+  return closure_8(thread(7877).ActionSheet, obj2);
 };

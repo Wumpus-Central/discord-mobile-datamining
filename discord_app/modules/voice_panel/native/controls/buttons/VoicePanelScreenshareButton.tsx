@@ -1,13 +1,13 @@
-// === Module 20610: VoicePanelScreenshareButton ===
+// === Module 20633: VoicePanelScreenshareButton ===
 
-// Module 20610 (VoicePanelScreenshareButton)
+// Module 20633 (VoicePanelScreenshareButton)
 import util from "util" /* 1114 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19235 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20595 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20596 */;
-import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20611 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19258 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20618 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20619 */;
+import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20634 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -59,9 +59,9 @@ function ScreenshareButtonInner(arg0) {
 const jsx = fn(21).jsx;
 const MetaQuestUtils = fn(1634);
 if (MetaQuestUtils.isMetaQuest()) {
-  let MobilePhoneShareIcon = fn(13978).ScreenArrowIcon;
+  let MobilePhoneShareIcon = fn(14046).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(19241).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(19264).MobilePhoneShareIcon;
 }
 const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" } });

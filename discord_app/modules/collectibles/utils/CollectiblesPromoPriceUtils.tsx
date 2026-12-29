@@ -2,10 +2,10 @@
 
 // Module 8965 (CollectiblesPromoPriceUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import StorefrontTypes from "StorefrontTypes" /* 7927 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SKUPricesStore from "SKUPricesStore" /* 7925 */;
+import SKUPricesStore from "SKUPricesStore" /* 7926 */;
 import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8933 */;
 
 require = fn;

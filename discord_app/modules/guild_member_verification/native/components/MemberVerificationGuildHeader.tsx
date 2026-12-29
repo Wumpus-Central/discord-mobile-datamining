@@ -1,16 +1,16 @@
-// === Module 6872: MemberVerificationGuildHeader ===
+// === Module 6873: MemberVerificationGuildHeader ===
 
-// Module 6872 (MemberVerificationGuildHeader)
+// Module 6873 (MemberVerificationGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import GuildBadgeDefault from "GuildBadge" /* 6877 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import GuildBadgeDefault from "GuildBadge" /* 6878 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -18,7 +18,7 @@ const GuildIconDefault = GuildIcon;
 
 require = fn;
 const View = fn(17).View;
-const MemberVerificationFormConstants = fn(6855);
+const MemberVerificationFormConstants = fn(6856);
 ({ AVATAR_BORDER_WIDTH, AVATAR_SIZE } = MemberVerificationFormConstants);
 ({ useBannerHeight: hasOwnProperty, SHEET_RADIUS } = MemberVerificationFormConstants);
 const jsxProd = fn(21);

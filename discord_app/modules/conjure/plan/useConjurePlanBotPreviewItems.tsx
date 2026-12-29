@@ -1,10 +1,10 @@
-// === Module 19776: useConjurePlanBotPreviewItems ===
+// === Module 19814: useConjurePlanBotPreviewItems ===
 
-// Module 19776 (useConjurePlanBotPreviewItems)
+// Module 19814 (useConjurePlanBotPreviewItems)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
-import conjurePlanBot from "conjurePlanBot" /* 19777 */;
+import conjurePlanBot from "conjurePlanBot" /* 19815 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -245,7 +245,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 ({ interactionName, messageType } = obj);
                 const StringResult = String(items.length + 1);
                 const obj3 = { channelId: id.id, content: bot, author: bot2, type: null };
-                const obj2 = projectId(6335);
+                const obj2 = projectId(6336);
                 if (messageType == null) {
                   messageType = constants2.DEFAULT;
                 }
@@ -256,7 +256,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 obj4.state = constants.SENT;
                 if (null != interactionName) {
                   const obj5 = { interaction: null };
-                  obj6 = { id: StringResult, name: interactionName, type: projectId(6342).InteractionTypes.APPLICATION_COMMAND, user: projectId(11218).userRecordToServer(currentUser) };
+                  obj6 = { id: StringResult, name: interactionName, type: projectId(6343).InteractionTypes.APPLICATION_COMMAND, user: projectId(11218).userRecordToServer(currentUser) };
                   obj5.interaction = obj6;
                   let obj7 = obj5;
                   const tmp2Result = projectId(11218);

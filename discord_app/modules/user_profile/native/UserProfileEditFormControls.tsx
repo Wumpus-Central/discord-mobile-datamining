@@ -1,15 +1,15 @@
-// === Module 17095: UserProfileEditFormControls ===
+// === Module 17143: UserProfileEditFormControls ===
 
-// Module 17095 (UserProfileEditFormControls)
+// Module 17143 (UserProfileEditFormControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
-import TableRowArrow from "TableRowArrow" /* 7035 */;
-import Input from "Input" /* 7136 */;
-import FormSwitch from "FormSwitch" /* 7880 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
+import TableRowArrow from "TableRowArrow" /* 7036 */;
+import Input from "Input" /* 7137 */;
+import FormSwitch from "FormSwitch" /* 7881 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -169,7 +169,7 @@ export function UserProfileEditFormSwitch(arg0) {
     closure_2(value);
   }, items);
   if (isAndroidResult) {
-    let PressableHighlight = tmp2(7031).PressableHighlight;
+    let PressableHighlight = tmp2(7032).PressableHighlight;
   } else {
     PressableHighlight = React4;
   }

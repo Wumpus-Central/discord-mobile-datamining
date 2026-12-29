@@ -1,6 +1,6 @@
-// === Module 5585: DeveloperActivityShelfStore ===
+// === Module 5586: DeveloperActivityShelfStore ===
 
-// Module 5585 (DeveloperActivityShelfStore)
+// Module 5586 (DeveloperActivityShelfStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5226 */;

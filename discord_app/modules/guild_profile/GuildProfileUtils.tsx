@@ -1,6 +1,6 @@
-// === Module 6039: GuildProfileUtils ===
+// === Module 6040: GuildProfileUtils ===
 
-// Module 6039 (GuildProfileUtils)
+// Module 6040 (GuildProfileUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;

@@ -1,6 +1,6 @@
-// === Module 19732: ? ===
+// === Module 19770: ? ===
 
-// Module 19732
+// Module 19770
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-1x.png.js");

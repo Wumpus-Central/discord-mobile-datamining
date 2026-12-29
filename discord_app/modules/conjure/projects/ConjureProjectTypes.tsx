@@ -13,8 +13,8 @@ export const MAX_PROJECT_NAME_LENGTH = 128;
 export const MAX_APP_DESCRIPTION_LENGTH = 400;
 export const MAX_PROJECT_COLLABORATOR_ROLES = 25;
 export const ConjureProjectFlags = frozen1;
-export function isProjectGuildCollaborationEnabled(stateFromStores) {
-  let num = stateFromStores.flags;
+export function isProjectGuildCollaborationEnabled(project) {
+  let num = project.flags;
   if (num == null) {
     num = 0;
   }
@@ -39,6 +39,27 @@ export function isProjectPublic(body) {
     num = 0;
   }
   return num & frozen1.PUBLIC;
+}
+export function getConjureOriginalOwnerId(project) {
+  let prop;
+  if (project != null) {
+    prop = project.original_owner_user_id;
+  }
+  if (prop == null) {
+    prop = null;
+  }
+  let tmp2 = null;
+  if (null != prop) {
+    let owner_user_id;
+    if (project != null) {
+      owner_user_id = project.owner_user_id;
+    }
+    tmp2 = null;
+    if (prop !== owner_user_id) {
+      tmp2 = prop;
+    }
+  }
+  return tmp2;
 }
 export function projectUsesAppChannels(project) {
   let supported_surfaces = project.supported_surfaces;

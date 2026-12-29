@@ -1,21 +1,21 @@
-// === Module 7946: ThreadHooks ===
+// === Module 7947: ThreadHooks ===
 
-// Module 7946 (ThreadHooks)
+// Module 7947 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6793 */;
 import useIsRemoteDefault from "useIsRemote" /* 10161 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12634 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12635 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12710 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12711 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import createExperiment from "createExperiment" /* 5822 */;
+import createExperiment from "createExperiment" /* 5823 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7947 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7948 */;
 
 const require = globalThis.__r;
 
@@ -566,8 +566,8 @@ export function useCanJoinThreadVoice(channel) {
   const tmp3Result = require("GameInvitesChannelUtils");
   let shouldAgeVerifyForAgeGate = require("shouldAgeVerifyForAgeGate").useShouldAgeVerifyForAgeGate();
   if (shouldAgeVerifyForAgeGate) {
-    shouldAgeVerifyForAgeGate = tmp3(6068).shouldShowAgeGateForChannelId(channel.id);
-    const tmp3Result4 = tmp3(6068);
+    shouldAgeVerifyForAgeGate = tmp3(6069).shouldShowAgeGateForChannelId(channel.id);
+    const tmp3Result4 = tmp3(6069);
   }
   let isVocalThreadResult = !tmp2;
   if (!tmp2) {

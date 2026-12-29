@@ -1,20 +1,20 @@
-// === Module 5982: StreamRTCConnectionStore ===
+// === Module 5983: StreamRTCConnectionStore ===
 
-// Module 5982 (StreamRTCConnectionStore)
+// Module 5983 (StreamRTCConnectionStore)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import StreamRTCConnection from "StreamRTCConnection" /* 5985 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import canSpectateDefault from "canSpectate" /* 6098 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import StreamRTCConnection from "StreamRTCConnection" /* 5986 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import canSpectateDefault from "canSpectate" /* 6099 */;
 import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9570 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const StreamRTCConnectionDefault = StreamRTCConnection;
@@ -22,7 +22,7 @@ const StreamRTCConnectionDefault = StreamRTCConnection;
 require = fn;
 const Constants = fn(1071);
 ({ RTCConnectionQuality: closure_9, StreamLayouts } = Constants);
-const StreamTypes = fn(5983).StreamTypes;
+const StreamTypes = fn(5984).StreamTypes;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};

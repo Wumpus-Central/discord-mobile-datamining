@@ -19,8 +19,8 @@ import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 
 require = fn;
 function createUserWidgetFromServer(data) {

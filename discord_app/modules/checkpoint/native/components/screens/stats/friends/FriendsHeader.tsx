@@ -1,15 +1,15 @@
-// === Module 13407: FriendsHeader ===
+// === Module 13479: FriendsHeader ===
 
-// Module 13407 (FriendsHeader)
+// Module 13479 (FriendsHeader)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3683 from "module_3683" /* 3683 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import FriendsIcon from "FriendsIcon" /* 6119 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13385 */;
+import FriendsIcon from "FriendsIcon" /* 6120 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13457 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

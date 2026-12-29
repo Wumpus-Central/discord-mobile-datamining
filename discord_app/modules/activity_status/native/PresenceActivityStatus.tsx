@@ -1,8 +1,8 @@
 // === Module 10841: PresenceActivityStatus ===
 
 // Module 10841 (PresenceActivityStatus)
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import AppsIcon from "AppsIcon" /* 6996 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import AppsIcon from "AppsIcon" /* 6997 */;
 import GameControllerIcon2 from "GameControllerIcon" /* 8101 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
 import ActivityStatusIconDefault from "ActivityStatusIcon" /* 10836 */;

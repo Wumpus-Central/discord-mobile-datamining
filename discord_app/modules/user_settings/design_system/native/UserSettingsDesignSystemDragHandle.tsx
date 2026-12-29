@@ -1,14 +1,14 @@
-// === Module 18504: UserSettingsDesignSystemDragHandle ===
+// === Module 18518: UserSettingsDesignSystemDragHandle ===
 
-// Module 18504 (UserSettingsDesignSystemDragHandle)
+// Module 18518 (UserSettingsDesignSystemDragHandle)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import TableRow from "TableRow" /* 7022 */;
-import Card from "Card" /* 7024 */;
-import DragHandle from "DragHandle" /* 7026 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import TableRow from "TableRow" /* 7023 */;
+import Card from "Card" /* 7025 */;
+import DragHandle from "DragHandle" /* 7027 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
 import noop from "module_19" /* 19 */;
 

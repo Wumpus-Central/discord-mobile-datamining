@@ -4,7 +4,7 @@
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureSettingsConnection from "conjureSettingsConnection" /* 11170 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 
 require = fn;
 const sendUserMessage = fn(8040).sendUserMessage;

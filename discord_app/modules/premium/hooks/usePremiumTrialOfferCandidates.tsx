@@ -1,9 +1,9 @@
-// === Module 15677: usePremiumTrialOfferCandidates ===
+// === Module 15729: usePremiumTrialOfferCandidates ===
 
-// Module 15677 (usePremiumTrialOfferCandidates)
+// Module 15729 (usePremiumTrialOfferCandidates)
 import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8810 */;
-import UserOfferStore from "UserOfferStore" /* 6221 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import UserOfferStore from "UserOfferStore" /* 6222 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 
 const require = globalThis.__r;
 

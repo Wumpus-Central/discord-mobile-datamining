@@ -2,9 +2,9 @@
 
 // Module 8276 (IconButton)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Button_BaseButton from "Button/BaseButton" /* 5947 */;
-import BaseIconButton from "BaseIconButton" /* 7027 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Button_BaseButton from "Button/BaseButton" /* 5948 */;
+import BaseIconButton from "BaseIconButton" /* 7028 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

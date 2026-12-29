@@ -1,17 +1,17 @@
-// === Module 20315: GiftingBadgesCoachmarkActionSheet ===
+// === Module 20340: GiftingBadgesCoachmarkActionSheet ===
 
-// Module 20315 (GiftingBadgesCoachmarkActionSheet)
+// Module 20340 (GiftingBadgesCoachmarkActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import BadgeId from "BadgeId" /* 8983 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10705 */;
-import _modDef20316 from "module_20316" /* 20316 */;
+import _modDef20341 from "module_20341" /* 20341 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
 
@@ -52,14 +52,14 @@ function HasBadgeCoachmark(markAsDismissed) {
     str = "";
   }
   obj7.children = intl.format(_modDef3031["a+jfuy"], { tierName: str });
-  const items3 = [closure_7(markAsDismissed(5925).Text, obj7), ];
+  const items3 = [closure_7(markAsDismissed(5926).Text, obj7), ];
   const obj8 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl2 = tmp2(1114).intl;
   if (giftCount == null) {
     giftCount = 0;
   }
   obj8.children = intl2.formatToPlainString(_modDef3031.QxRA6w, { giftCount });
-  items3[1] = closure_7(markAsDismissed(5925).Text, obj8);
+  items3[1] = closure_7(markAsDismissed(5926).Text, obj8);
   obj6.children = items3;
   items2[1] = closure_8(View, obj6);
   const obj9 = { style: tmp.footer, children: null };
@@ -67,11 +67,11 @@ function HasBadgeCoachmark(markAsDismissed) {
   const intl3 = tmp2(1114).intl;
   obj10.text = intl3.string(markAsDismissed(1114).t.RzWDqY);
   obj10.onPress = callback;
-  obj9.children = closure_7(markAsDismissed(5939).Button, obj10);
+  obj9.children = closure_7(markAsDismissed(5940).Button, obj10);
   items2[2] = closure_7(View, obj9);
   obj3.children = items2;
   obj2.children = closure_8(View, obj3);
-  return closure_7(markAsDismissed(7818).BottomSheet, obj2);
+  return closure_7(markAsDismissed(7819).BottomSheet, obj2);
 }
 function NewBadgeCoachmark(markAsDismissed) {
   markAsDismissed = markAsDismissed.markAsDismissed;
@@ -93,7 +93,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj2 = { style: tmp.container, children: null };
   let obj3 = { style: tmp.graphicContainer, children: null };
   const obj4 = { source: null, style: null };
-  const obj5 = { uri: _modDef20316 };
+  const obj5 = { uri: _modDef20341 };
   obj4.source = obj5;
   obj4.style = tmp.newBadgeImage;
   obj3.children = closure_7(FastImageDefault, obj4);
@@ -102,24 +102,24 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj7 = { style: tmp.text, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = markAsDismissed(1114).intl;
   obj7.children = intl.string(_modDef3031.Q2RQka);
-  const items3 = [closure_7(markAsDismissed(5925).Text, obj7), ];
+  const items3 = [closure_7(markAsDismissed(5926).Text, obj7), ];
   const obj8 = { style: tmp.text, variant: "body-sm/medium", color: "text-muted", children: null };
   const intl2 = markAsDismissed(1114).intl;
   obj8.children = intl2.string(_modDef3031["3EQnkg"]);
-  items3[1] = closure_7(markAsDismissed(5925).Text, obj8);
+  items3[1] = closure_7(markAsDismissed(5926).Text, obj8);
   obj6.children = items3;
   items2[1] = closure_8(View, obj6);
   const obj9 = { style: tmp.footer, children: null };
   const obj10 = { grow: true, text: null, icon: null, onPress: null };
   const intl3 = markAsDismissed(1114).intl;
   obj10.text = intl3.string(_modDef3031.DZnomS);
-  obj10.icon = closure_7(markAsDismissed(13092).GiftIcon, { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT });
+  obj10.icon = closure_7(markAsDismissed(13164).GiftIcon, { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT });
   obj10.onPress = callback;
-  obj9.children = closure_7(markAsDismissed(5939).Button, obj10);
+  obj9.children = closure_7(markAsDismissed(5940).Button, obj10);
   items2[2] = closure_7(View, obj9);
   obj2.children = items2;
   obj.children = closure_8(View, obj2);
-  return closure_7(markAsDismissed(7818).BottomSheet, obj);
+  return closure_7(markAsDismissed(7819).BottomSheet, obj);
 }
 const View = fn(17).View;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;

@@ -2,7 +2,7 @@
 
 // Module 10852 (XLargeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod10853 from "module_10853" /* 10853 */;
 import noop from "module_19" /* 19 */;
 

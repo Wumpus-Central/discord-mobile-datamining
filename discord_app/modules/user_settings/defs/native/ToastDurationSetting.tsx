@@ -1,9 +1,9 @@
-// === Module 18056: ToastDurationSetting ===
+// === Module 18070: ToastDurationSetting ===
 
-// Module 18056 (ToastDurationSetting)
+// Module 18070 (ToastDurationSetting)
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12434 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17950 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12510 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17964 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -14,7 +14,7 @@ function formatToastDuration(seconds) {
 }
 const Accessibility = fn(1071).Accessibility;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12315);
+const SettingBuilders = fn(12393);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;

@@ -1,6 +1,6 @@
-// === Module 21067: CommandPermissionLockout ===
+// === Module 21089: CommandPermissionLockout ===
 
-// Module 21067 (CommandPermissionLockout)
+// Module 21089 (CommandPermissionLockout)
 import util from "util" /* 1114 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;

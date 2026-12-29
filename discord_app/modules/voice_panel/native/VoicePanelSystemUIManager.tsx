@@ -1,9 +1,9 @@
-// === Module 20558: VoicePanelSystemUIManager ===
+// === Module 20581: VoicePanelSystemUIManager ===
 
-// Module 20558 (VoicePanelSystemUIManager)
+// Module 20581 (VoicePanelSystemUIManager)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10139 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -11,9 +11,9 @@ import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(12119).VoicePanelModes;
-const VoicePanelControlsModes = fn(12117).VoicePanelControlsModes;
-const ParticipantTypes = fn(5592).ParticipantTypes;
+const VoicePanelModes = fn(12118).VoicePanelModes;
+const VoicePanelControlsModes = fn(12116).VoicePanelControlsModes;
+const ParticipantTypes = fn(5593).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 let closure_12 = { code: "(function VoicePanelSystemUIManagerTsx1(){let[focused,mode,controlsSpecs,windowDimensions]=this.__closure;var _focused$get;return{focusedId:(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id,mode:mode.get(),controlsMode:controlsSpecs.get().mode,landscape:windowDimensions.get().landscape};})" };

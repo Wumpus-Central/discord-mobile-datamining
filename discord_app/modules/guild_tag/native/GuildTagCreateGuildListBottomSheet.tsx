@@ -1,15 +1,15 @@
-// === Module 15083: GuildTagCreateGuildListBottomSheet ===
+// === Module 15138: GuildTagCreateGuildListBottomSheet ===
 
-// Module 15083 (GuildTagCreateGuildListBottomSheet)
+// Module 15138 (GuildTagCreateGuildListBottomSheet)
 import util from "util" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet from "ActionSheet" /* 7876 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
+import ActionSheet from "ActionSheet" /* 7877 */;
 import Powerups from "Powerups" /* 8620 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13929 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13997 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 
 require = fn;
 function GuildRow(guild) {
@@ -27,8 +27,8 @@ function GuildRow(guild) {
   obj2.subLabel = formatToPlainStringResult;
   const obj4 = { guild, size: null };
   let obj = guild(504);
-  obj4.size = guild(6873).GuildIconSizes.SMALL_32;
-  obj2.icon = closure_4(analyticsLocation(6873), obj4);
+  obj4.size = guild(6874).GuildIconSizes.SMALL_32;
+  obj2.icon = closure_4(analyticsLocation(6874), obj4);
   obj2.onPress = function onPress() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = { guildId: guild.id, autoOpenPerkId: null, analyticsLocation: null };
@@ -36,7 +36,7 @@ function GuildRow(guild) {
     obj2.analyticsLocation = analyticsLocation;
     openGuildPowerupsModalDefault(obj2);
   };
-  return closure_4(guild(7022).TableRow, obj2);
+  return closure_4(guild(7023).TableRow, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);

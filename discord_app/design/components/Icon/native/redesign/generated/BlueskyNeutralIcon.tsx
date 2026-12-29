@@ -2,7 +2,7 @@
 
 // Module 9798 (BlueskyNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9799 from "module_9799" /* 9799 */;
 import noop from "module_19" /* 19 */;
 

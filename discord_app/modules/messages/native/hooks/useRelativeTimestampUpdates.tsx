@@ -1,10 +1,10 @@
-// === Module 12384: useRelativeTimestampUpdates ===
+// === Module 12460: useRelativeTimestampUpdates ===
 
-// Module 12384 (useRelativeTimestampUpdates)
+// Module 12460 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
-import MarkupTypes from "MarkupTypes" /* 5959 */;
-import TimestampUtils from "TimestampUtils" /* 6915 */;
-import useFormattedTimestamp from "useFormattedTimestamp" /* 11420 */;
+import MarkupTypes from "MarkupTypes" /* 5960 */;
+import TimestampUtils from "TimestampUtils" /* 6916 */;
+import useFormattedTimestamp from "useFormattedTimestamp" /* 11419 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -75,7 +75,7 @@ export default function useRelativeTimestampUpdates(isActive) {
   dependencyMap = noop.useRef({ first: -1, last: -1 });
   noop = noop.useRef(null);
   noop.useRef(undefined);
-  const tmp = chatManager(7510)(isActive.onRefresh);
+  const tmp = chatManager(7511)(isActive.onRefresh);
   closure_5 = tmp;
   function update() {
     clearTimeout(ref3.current);

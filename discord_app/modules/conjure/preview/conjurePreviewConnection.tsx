@@ -2,16 +2,16 @@
 
 // Module 8069 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7998 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8025 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7999 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8021 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8026 */;
 import conjureChatConnection from "conjureChatConnection" /* 8057 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11057 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15564 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15615 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -319,7 +319,7 @@ let closure_14 = async function _relayControlRequest(arg0) {
     closure_2_1.sendControlAck(user.id, "accepted");
     await v3(closure_1_2[5]).awaitConjurePreviewClaim(closure_2_0, user.id);
     return null != value;
-  }));
+  }), (failed) => closure_1_1.sendControlAck(user.id, failed));
   if (1 === tmp6) {
     c6 = 0;
     closure_131_1.sendControlAck(closure_131_2.id, "failed", undefined, "the client could not drive the preview frame");

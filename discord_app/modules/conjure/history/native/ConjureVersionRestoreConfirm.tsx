@@ -1,12 +1,12 @@
-// === Module 11273: ConjureVersionRestoreConfirm ===
+// === Module 11272: ConjureVersionRestoreConfirm ===
 
-// Module 11273 (ConjureVersionRestoreConfirm)
+// Module 11272 (ConjureVersionRestoreConfirm)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import useAlertStore from "useAlertStore" /* 5847 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
+import useAlertStore from "useAlertStore" /* 5848 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

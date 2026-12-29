@@ -1,6 +1,6 @@
-// === Module 17071: getDisplayNameStylesFontName ===
+// === Module 17119: getDisplayNameStylesFontName ===
 
-// Module 17071 (getDisplayNameStylesFontName)
+// Module 17119 (getDisplayNameStylesFontName)
 import _modDef3491 from "module_3491" /* 3491 */;
 import _modDef4883 from "module_4883" /* 4883 */;
 

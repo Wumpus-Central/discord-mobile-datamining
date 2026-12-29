@@ -1,6 +1,6 @@
-// === Module 14213: InviteRolesList ===
+// === Module 14281: InviteRolesList ===
 
-// Module 14213 (InviteRolesList)
+// Module 14281 (InviteRolesList)
 import GuildRoleUtils from "GuildRoleUtils" /* 5309 */;
 import RolePillDefault from "RolePill" /* 10995 */;
 import noop from "module_19" /* 19 */;
@@ -40,11 +40,11 @@ export default function InviteRolesList(invite) {
       const obj2 = { variant: "body-sm/semibold", color: "text-default", children: null };
       const intl = guild(1114).intl;
       obj2.children = intl.string(guild(1114).t.stcSfI);
-      const items1 = [closure_5(guild(5925).Text, obj2), ];
+      const items1 = [closure_5(guild(5926).Text, obj2), ];
       const obj3 = { style: tmp.rolesRow, children: memo.map((role) => hasOwnProperty(RolePillDefault, { role, guildId: guild.id }, role.id)) };
       items1[1] = closure_5(View, obj3);
       obj.children = items1;
-      tmp2 = closure_6(guild(5924).Stack, obj);
+      tmp2 = closure_6(guild(5925).Stack, obj);
     }
   }
   return tmp2;

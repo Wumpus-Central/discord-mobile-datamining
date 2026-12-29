@@ -1,10 +1,10 @@
-// === Module 14370: WishlistViewMoreCard ===
+// === Module 14434: WishlistViewMoreCard ===
 
-// Module 14370 (WishlistViewMoreCard)
+// Module 14434 (WishlistViewMoreCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14365 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14429 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -6,7 +6,7 @@ import isReadableChannel from "isReadableChannel" /* 9965 */;
 import isLimitedChannel from "isLimitedChannel" /* 9966 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 
 require = fn;
 function isSaveableChannel(item10025) {

@@ -3,7 +3,7 @@
 // Module 9021 (ProfileEffectSampleV2)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9020 */;
 import _modDef9022 from "module_9022" /* 9022 */;
 import ProfileEffectDefault from "ProfileEffect" /* 9023 */;

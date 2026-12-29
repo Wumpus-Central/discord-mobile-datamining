@@ -1,17 +1,17 @@
-// === Module 12926: FileUploadActionComponent ===
+// === Module 12998: FileUploadActionComponent ===
 
-// Module 12926 (FileUploadActionComponent)
+// Module 12998 (FileUploadActionComponent)
 import util from "util" /* 1114 */;
-import FileSizeUtils from "FileSizeUtils" /* 6084 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import TableRow from "TableRow" /* 7022 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
+import FileSizeUtils from "FileSizeUtils" /* 6085 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
+import TableRow from "TableRow" /* 7023 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
 import IconButton from "IconButton" /* 8276 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import AttachmentPreview from "AttachmentPreview" /* 11475 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11921 */;
-import FileUpIcon from "FileUpIcon" /* 12927 */;
+import AttachmentPreview from "AttachmentPreview" /* 11474 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
+import FileUpIcon from "FileUpIcon" /* 12999 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11922).hideMediaKeyboardActionSheet();
+        return InteractionModal(11921).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -291,7 +291,7 @@ export default function FileUploadActionComponent(maxValues) {
             item = item.item;
             const result = InteractionModal(customId[29]).hideMediaKeyboardActionSheet();
             if (item.isIncluded) {
-              const found = currentUploads.find((item) => InteractionModal(6744).doesImageMatchUpload(item.node.image, item));
+              const found = currentUploads.find((item) => InteractionModal(6745).doesImageMatchUpload(item.node.image, item));
               if (null != found) {
                 callback1(found.id);
               }
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11921);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11922).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11920);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11921).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

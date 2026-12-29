@@ -1,8 +1,8 @@
-// === Module 19460: useTrackRoleSubscriptionUpsellAnalytics ===
+// === Module 19483: useTrackRoleSubscriptionUpsellAnalytics ===
 
-// Module 19460 (useTrackRoleSubscriptionUpsellAnalytics)
+// Module 19483 (useTrackRoleSubscriptionUpsellAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5324 */;
 

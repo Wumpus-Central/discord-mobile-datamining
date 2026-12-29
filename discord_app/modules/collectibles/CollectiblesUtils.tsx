@@ -11,7 +11,7 @@ import NameplateRecord from "NameplateRecord" /* 2119 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import EntitlementTypes from "EntitlementTypes" /* 2182 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import PriceUtils from "PriceUtils" /* 6193 */;
+import PriceUtils from "PriceUtils" /* 6194 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8530 */;
 import ProfileEffectRecord from "ProfileEffectRecord" /* 8531 */;
 import ProfileFrameRecord from "ProfileFrameRecord" /* 8532 */;

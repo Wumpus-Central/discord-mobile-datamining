@@ -1,6 +1,6 @@
-// === Module 13126: CheckpointTransitionConstants ===
+// === Module 13198: CheckpointTransitionConstants ===
 
-// Module 13126 (CheckpointTransitionConstants)
+// Module 13198 (CheckpointTransitionConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { delay: 0, duration: 350 };

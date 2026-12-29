@@ -1,16 +1,16 @@
-// === Module 20090: FriendsScreen ===
+// === Module 20115: FriendsScreen ===
 
-// Module 20090 (FriendsScreen)
+// Module 20115 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import SendMessageIcon from "SendMessageIcon" /* 6132 */;
-import TableRow from "TableRow" /* 7022 */;
-import NoResultsDefault from "NoResults" /* 12430 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17710 */;
-import _modDef19356 from "module_19356" /* 19356 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import SendMessageIcon from "SendMessageIcon" /* 6133 */;
+import TableRow from "TableRow" /* 7023 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 12222 */;
+import NoResultsDefault from "NoResults" /* 12506 */;
+import _modDef19379 from "module_19379" /* 19379 */;
 import noop from "module_19" /* 19 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -80,7 +80,7 @@ export default function FriendsScreen() {
     }
     items = [];
     if (tmp2) {
-      const obj = { icon: _modDef19356, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
+      const obj = { icon: _modDef19379, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
       const intl = util.intl;
       obj.label = intl.string(util.t.fyA115);
       const intl2 = util.intl;
@@ -123,7 +123,7 @@ export default function FriendsScreen() {
       let v1IEawz = require;
       let obj9 = dependencyMap;
       let obj7 = { start: true, end: true, icon: null, trailing: null, label: null, subLabel: null, onPress: null };
-      const obj8 = { source: _modDef19356 };
+      const obj8 = { source: _modDef19379 };
       obj7.icon = metroImportDefault(TableRow.TableRow.Icon, obj8);
       obj7.trailing = metroImportDefault(TableRow.TableRow.Arrow, {});
       const intl5 = util.intl;

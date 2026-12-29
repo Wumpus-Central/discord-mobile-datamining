@@ -1,21 +1,21 @@
-// === Module 13498: AppLauncherKeyboard ===
+// === Module 13567: AppLauncherKeyboard ===
 
-// Module 13498 (AppLauncherKeyboard)
+// Module 13567 (AppLauncherKeyboard)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import native from "native" /* 5431 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5918 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12155 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13500 */;
-import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13509 */;
-import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13510 */;
-import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13544 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13547 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12233 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13569 */;
+import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13578 */;
+import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13579 */;
+import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13613 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13616 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(13499).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13568).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -160,20 +160,20 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(12710).AppLauncherBottomSheetExpandReason.KEYBOARD;
-        } else if (arg2 === trackWithMetadata(7161).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(12710).AppLauncherBottomSheetExpandReason.GESTURE;
-        } else if (arg2 !== trackWithMetadata(7161).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(12710).AppLauncherBottomSheetExpandReason.OTHER;
+          let current = trackWithMetadata(12786).AppLauncherBottomSheetExpandReason.KEYBOARD;
+        } else if (arg2 === trackWithMetadata(7162).ANIMATION_SOURCE.GESTURE) {
+          current = trackWithMetadata(12786).AppLauncherBottomSheetExpandReason.GESTURE;
+        } else if (arg2 !== trackWithMetadata(7162).ANIMATION_SOURCE.USER) {
+          current = trackWithMetadata(12786).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }
-        trackWithMetadata = trackWithMetadata(5785).trackWithMetadata;
+        trackWithMetadata = trackWithMetadata(5786).trackWithMetadata;
         APP_LAUNCHER_EXPANDED = AnalyticEvents.APP_LAUNCHER_EXPANDED;
         const obj = { reason: current };
         trackWithMetadata(APP_LAUNCHER_EXPANDED, obj);
         ref1.current = undefined;
-        const trackWithMetadataResult = trackWithMetadata(5785);
+        const trackWithMetadataResult = trackWithMetadata(5786);
       }
     }
   }, items8);

@@ -1,18 +1,18 @@
-// === Module 20284: PictureInPictureGlobal ===
+// === Module 20309: PictureInPictureGlobal ===
 
-// Module 20284 (PictureInPictureGlobal)
+// Module 20309 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import transitionToActivityDefault from "transitionToActivity" /* 10121 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
 import PictureInPictureDefault from "PictureInPicture" /* 10144 */;
-import isChannelFocused from "isChannelFocused" /* 11374 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20285 */;
+import isChannelFocused from "isChannelFocused" /* 11373 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20310 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -27,7 +27,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, TouchableOpacity: metroImportDefault } = get_ActivityIndicator);
 let closure_10 = fn(10141).useBestActiveChatInputContainerHeight;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
-const ParticipantTypes = fn(5592).ParticipantTypes;
+const ParticipantTypes = fn(5593).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
 const createStyles = fn(5398);

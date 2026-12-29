@@ -1,26 +1,26 @@
-// === Module 13374: CheckpointVoiceStatsScreen ===
+// === Module 13446: CheckpointVoiceStatsScreen ===
 
-// Module 13374 (CheckpointVoiceStatsScreen)
+// Module 13446 (CheckpointVoiceStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13348 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13352 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13358 */;
-import _modDef13375 from "module_13375" /* 13375 */;
-import _modDef13376 from "module_13376" /* 13376 */;
-import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 13377 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13378 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13380 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13420 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13424 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13430 */;
+import _modDef13447 from "module_13447" /* 13447 */;
+import _modDef13448 from "module_13448" /* 13448 */;
+import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 13449 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13450 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13452 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6338).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6339).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -88,7 +88,7 @@ export default function CheckpointVoiceStatsScreen() {
   if (stateFromStores != null) {
     prop = stateFromStores.totalVoiceMinutesPercentile;
   }
-  const checkpointTopPercent = stateFromStores1(6709).getCheckpointTopPercent(prop);
+  const checkpointTopPercent = stateFromStores1(6710).getCheckpointTopPercent(prop);
   const intl = tmp4(1114).intl;
   const string = intl.string;
   const tmp2Result = _modDef3715;
@@ -106,9 +106,9 @@ export default function CheckpointVoiceStatsScreen() {
     }
   }
   const obj4 = { animatedUri: null, staticUri: null, style: null };
-  const tmp4Result = stateFromStores1(6709);
-  obj4.animatedUri = _modDef13375;
-  obj4.staticUri = _modDef13376;
+  const tmp4Result = stateFromStores1(6710);
+  obj4.animatedUri = _modDef13447;
+  obj4.staticUri = _modDef13448;
   const items3 = [tmp.image, ];
   let tmp16 = wideText;
   if (wideText) {
@@ -143,7 +143,7 @@ export default function CheckpointVoiceStatsScreen() {
   }
   const obj11 = { style: items7, children: null };
   items7[1] = wideTitle;
-  const items8 = [closure_7(stateFromStores1(13140).MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY }), ];
+  const items8 = [closure_7(stateFromStores1(13212).MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY }), ];
   const obj13 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   const obj12 = { size: "xs", color: CHECKPOINT_PRIMARY };
   const tmp2Result6 = CheckpointScreenDefault;

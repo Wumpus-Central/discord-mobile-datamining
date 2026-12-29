@@ -2,7 +2,7 @@
 
 // Module 9475 (CalendarIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9476 from "module_9476" /* 9476 */;
 import noop from "module_19" /* 19 */;
 

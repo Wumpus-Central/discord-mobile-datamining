@@ -1,6 +1,6 @@
-// === Module 6085: AppliedGuildBoostError ===
+// === Module 6086: AppliedGuildBoostError ===
 
-// Module 6085 (AppliedGuildBoostError)
+// Module 6086 (AppliedGuildBoostError)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import DateUtils from "DateUtils" /* 5223 */;

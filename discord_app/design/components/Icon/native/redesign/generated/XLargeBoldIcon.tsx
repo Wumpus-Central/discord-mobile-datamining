@@ -2,7 +2,7 @@
 
 // Module 9565 (XLargeBoldIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9566 from "module_9566" /* 9566 */;
 import noop from "module_19" /* 19 */;
 

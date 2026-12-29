@@ -2,7 +2,7 @@
 
 // Module 9505 (useChannelVideoLimit)
 import GuildStore from "GuildStore" /* 5262 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 
 const require = globalThis.__r;
 

@@ -1,15 +1,15 @@
-// === Module 17535: OrbChallengeListItem ===
+// === Module 17583: OrbChallengeListItem ===
 
-// Module 17535 (OrbChallengeListItem)
+// Module 17583 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7888 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
 import OrbsIcon from "OrbsIcon" /* 8960 */;
 import _modDef10060 from "module_10060" /* 10060 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15016 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16188 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15071 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16238 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

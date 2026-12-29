@@ -1,19 +1,19 @@
-// === Module 12087: NewChannelFollower ===
+// === Module 12086: NewChannelFollower ===
 
-// Module 12087 (NewChannelFollower)
+// Module 12086 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import openChannelPickerDefault from "openChannelPicker" /* 12090 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 12091 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import openChannelPickerDefault from "openChannelPicker" /* 12089 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 12090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 
 const require = globalThis.__r;
 
@@ -92,9 +92,9 @@ export default function NewChannelFollower(targetChannelId) {
   });
   const tmp12 = require("useChannelName")(sourceChannel);
   if (tmp5Result.isThemeDark(tmp9)) {
-    let tmp8Result = require("module_12088");
+    let tmp8Result = require("module_12087");
   } else {
-    tmp8Result = require("module_12089");
+    tmp8Result = require("module_12088");
   }
   const obj4 = { handleDisabled: true, startExpanded: true, scrollable: true, ref: bottomSheetRef, children: null };
   const obj5 = { style: tmp.header, children: null };

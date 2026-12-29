@@ -1,9 +1,9 @@
-// === Module 19701: openConjureSetupAskForm ===
+// === Module 19739: openConjureSetupAskForm ===
 
-// Module 19701 (openConjureSetupAskForm)
+// Module 19739 (openConjureSetupAskForm)
 import ConjureSettingsSheetDefault from "ConjureSettingsSheet" /* 11062 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19644 */;
-import ConjureSecretsSheetDefault from "ConjureSecretsSheet" /* 19702 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19678 */;
+import ConjureSecretsSheetDefault from "ConjureSecretsSheet" /* 19740 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ export default function openConjureSetupAskForm(projectId, kind) {
     ({ keys: obj5.scopeKeys, note: obj5.note } = request);
     obj2.notifyAgent = null != askId;
     let fn;
-    const obj4 = askId(5834);
+    const obj4 = askId(5835);
     if (null != askId) {
       fn = () => conjureSettingsAsks.markSettingsRequestSaved(askId);
     }
@@ -31,8 +31,8 @@ export default function openConjureSetupAskForm(projectId, kind) {
     const obj6 = { content: null, key: null };
     const obj10 = { projectId, request: kind.request };
     obj6.content = jsx(ConjureSecretsSheetDefault, { projectId, request: kind.request });
-    obj6.key = askId(19702).CONJURE_SECRETS_SHEET_KEY;
-    askId(5834).showActionSheet(obj6);
-    const obj = askId(5834);
+    obj6.key = askId(19740).CONJURE_SECRETS_SHEET_KEY;
+    askId(5835).showActionSheet(obj6);
+    const obj = askId(5835);
   }
 };

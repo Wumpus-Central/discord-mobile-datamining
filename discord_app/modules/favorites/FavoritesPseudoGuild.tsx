@@ -1,13 +1,13 @@
-// === Module 21477: FavoritesPseudoGuild ===
+// === Module 21499: FavoritesPseudoGuild ===
 
-// Module 21477 (FavoritesPseudoGuild)
+// Module 21499 (FavoritesPseudoGuild)
 import util from "util" /* 1114 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19083 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19106 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 
 require = fn;
-let closure_3 = fn(19084).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5597);
+let closure_3 = fn(19107).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5598);
 ({ FAVORITES_GUILD_RECORD: closure_4, FAVORITES_RAW_GUILD_ID } = FavoritesConstants);
 const SearchTypes = fn(1071).SearchTypes;
 let obj = { identity: null, availability: null, navigation: null, channels: null, subscriptions: null };

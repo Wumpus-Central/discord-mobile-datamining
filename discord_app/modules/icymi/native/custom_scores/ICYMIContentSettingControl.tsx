@@ -1,19 +1,19 @@
-// === Module 19375: ICYMIContentSettingControl ===
+// === Module 19398: ICYMIContentSettingControl ===
 
-// Module 19375 (ICYMIContentSettingControl)
+// Module 19398 (ICYMIContentSettingControl)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import ICYMIUtils from "ICYMIUtils" /* 9189 */;
 import SegmentedControlState from "SegmentedControlState" /* 9483 */;
 import SegmentedControl from "SegmentedControl" /* 9484 */;
-import _modDef19376 from "module_19376" /* 19376 */;
-import _modDef19377 from "module_19377" /* 19377 */;
-import _modDef19378 from "module_19378" /* 19378 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19379 */;
+import _modDef19399 from "module_19399" /* 19399 */;
+import _modDef19400 from "module_19400" /* 19400 */;
+import _modDef19401 from "module_19401" /* 19401 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19402 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 
 require = fn;
@@ -25,7 +25,7 @@ function ContentSettingsControl(initialValue) {
   const obj = { label: null, id: "-1", icon: null, page: null };
   const intl = util.intl;
   obj.label = intl.string(util.t.rdt65I);
-  const obj2 = { source: _modDef19376, style: null };
+  const obj2 = { source: _modDef19399, style: null };
   items = [tmp.icon, ];
   let iconSelected = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.LESS) {
@@ -38,7 +38,7 @@ function ContentSettingsControl(initialValue) {
   const obj3 = { label: null, id: "0", icon: null, page: null };
   const intl2 = util.intl;
   obj3.label = intl2.string(util.t.SnrG00);
-  const obj4 = { source: _modDef19377, style: null };
+  const obj4 = { source: _modDef19400, style: null };
   const items2 = [tmp.icon, ];
   let iconSelected1 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.DEFAULT) {
@@ -51,7 +51,7 @@ function ContentSettingsControl(initialValue) {
   const obj5 = { label: null, id: "1", icon: null, page: null };
   const intl3 = util.intl;
   obj5.label = intl3.string(util.t.Rxe3jF);
-  const obj6 = { source: _modDef19378, style: null };
+  const obj6 = { source: _modDef19401, style: null };
   const items3 = [tmp.icon, ];
   let iconSelected2 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.MORE) {
@@ -152,11 +152,11 @@ export function GuildScoreSettings(guild) {
   let obj3 = { variant: "body-sm/semibold", color: "text-default", children: null };
   const intl = id(1114).intl;
   obj3.children = intl.string(id(1114).t.Clq6km);
-  const items3 = [closure_8(id(5925).Text, obj3), , , , ];
+  const items3 = [closure_8(id(5926).Text, obj3), , , , ];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: null };
   const intl2 = id(1114).intl;
   obj4.children = intl2.format(id(1114).t["0DhU2P"], { guildName: guild.name });
-  items3[1] = closure_8(id(5925).Text, obj4);
+  items3[1] = closure_8(id(5926).Text, obj4);
   let tmp11Result = null;
   if (!tmp5) {
     const obj6 = { style: tmp8.customScoreWrapper, children: null };
@@ -174,12 +174,12 @@ export function GuildScoreSettings(guild) {
   const obj10 = { value: !tmp5, onValueChange: callback, label: null, start: true, end: true };
   const intl3 = tmp(1114).intl;
   obj10.label = intl3.string(id(1114).t.oujX73);
-  obj9.children = closure_8(id(7879).TableSwitchRow, obj10);
+  obj9.children = closure_8(id(7880).TableSwitchRow, obj10);
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: null };
   const intl4 = tmp(1114).intl;
   obj11.children = intl4.string(id(1114).t.vRVs07);
-  items3[4] = closure_8(id(5925).Text, obj11);
+  items3[4] = closure_8(id(5926).Text, obj11);
   obj8.children = items3;
   return closure_9(View, obj8);
 }

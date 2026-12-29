@@ -1,13 +1,13 @@
-// === Module 19507: JoinRequestOtherApplications ===
+// === Module 19530: JoinRequestOtherApplications ===
 
-// Module 19507 (JoinRequestOtherApplications)
+// Module 19530 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleXIcon from "CircleXIcon" /* 7145 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19504 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleXIcon from "CircleXIcon" /* 7146 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19527 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ export default noop.memo(function JoinRequestOtherApplications(arg0) {
     let obj3 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: null };
     const intl = tmp2(1114).intl;
     obj3.children = intl.string(tmp2(1114).t["hxa+G3"]);
-    items = [closure_6(tmp2(5925).Text, obj3), ];
+    items = [closure_6(tmp2(5926).Text, obj3), ];
     let obj4 = {
       style: tmp.container,
       children: otherGuildJoinRequestsForUser.map((createdAt, index) => {

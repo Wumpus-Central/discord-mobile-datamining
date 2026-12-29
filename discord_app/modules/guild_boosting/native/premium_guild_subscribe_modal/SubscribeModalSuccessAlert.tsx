@@ -1,18 +1,18 @@
-// === Module 15640: SubscribeModalSuccessAlert ===
+// === Module 15692: SubscribeModalSuccessAlert ===
 
-// Module 15640 (SubscribeModalSuccessAlert)
+// Module 15692 (SubscribeModalSuccessAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import common_AlertDefault from "common/Alert" /* 5957 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6258 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15641 */;
-import _mod15642 from "module_15642" /* 15642 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import common_AlertDefault from "common/Alert" /* 5958 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6259 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15693 */;
+import _mod15694 from "module_15694" /* 15694 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -29,7 +29,7 @@ class PremiumPaymentGuildAnimation {
   }
 }
 const View = fn(17).View;
-const Gradients = fn(6207).Gradients;
+const Gradients = fn(6208).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -72,8 +72,8 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const intl = util.intl;
   obj2.confirmText = intl.string(util.t.YKxJCI);
   obj2.onConfirm = function onConfirm() {
-    closure_1(5833).close();
-    const obj = closure_1(5833);
+    closure_1(5834).close();
+    const obj = closure_1(5834);
     BoostingActionCreators.closeApplyBoostModal();
   };
   const items1 = [
@@ -111,9 +111,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const tmp14 = LinearGradientDefault;
   const tmp15 = FastImageDefault;
   if (tmp2Result.isThemeLight(tmp9)) {
-    let tmp8Result = tmp8(15643);
+    let tmp8Result = tmp8(15695);
   } else {
-    tmp8Result = tmp8(15644);
+    tmp8Result = tmp8(15696);
   }
   obj6.source = tmp8Result;
   obj5.children = closure_8(tmp15, obj6);

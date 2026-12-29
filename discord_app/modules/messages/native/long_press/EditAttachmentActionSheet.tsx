@@ -1,26 +1,26 @@
-// === Module 12580: EditAttachmentActionSheet ===
+// === Module 12656: EditAttachmentActionSheet ===
 
-// Module 12580 (EditAttachmentActionSheet)
+// Module 12656 (EditAttachmentActionSheet)
 import util from "util" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
-import TextArea from "TextArea" /* 7620 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet from "ActionSheet" /* 7876 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
+import TextArea from "TextArea" /* 7621 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
+import ActionSheet from "ActionSheet" /* 7877 */;
 import useBottomSheetRef from "useBottomSheetRef" /* 8912 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 
 require = fn;
 let closure_7 = fn(5403).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
-let maxLength = fn(11956).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+let maxLength = fn(11955).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);

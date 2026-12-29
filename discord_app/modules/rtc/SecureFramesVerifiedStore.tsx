@@ -3,11 +3,11 @@
 // Module 9528 (SecureFramesVerifiedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 import TransientKeyStore from "TransientKeyStore" /* 9529 */;
 import VerifiedKeyStore from "VerifiedKeyStore" /* 9530 */;
 

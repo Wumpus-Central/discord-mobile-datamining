@@ -1,8 +1,8 @@
-// === Module 17684: PlayableAnalytics ===
+// === Module 12196: PlayableAnalytics ===
 
-// Module 17684 (PlayableAnalytics)
-import QuestContent from "QuestContent" /* 6276 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+// Module 12196 (PlayableAnalytics)
+import QuestContent from "QuestContent" /* 6277 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import size from "module_2" /* 2 */;
 

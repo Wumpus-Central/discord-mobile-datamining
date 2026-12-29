@@ -1,16 +1,16 @@
-// === Module 12763: GuildIconUploader ===
+// === Module 12839: GuildIconUploader ===
 
-// Module 12763 (GuildIconUploader)
+// Module 12839 (GuildIconUploader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Pressables from "Pressables" /* 7031 */;
-import _modDef12764 from "module_12764" /* 12764 */;
-import _modDef12765 from "module_12765" /* 12765 */;
-import _modDef12766 from "module_12766" /* 12766 */;
-import _modDef12767 from "module_12767" /* 12767 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Pressables from "Pressables" /* 7032 */;
+import _modDef12840 from "module_12840" /* 12840 */;
+import _modDef12841 from "module_12841" /* 12841 */;
+import _modDef12842 from "module_12842" /* 12842 */;
+import _modDef12843 from "module_12843" /* 12843 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -51,9 +51,9 @@ prototype["renderIcon"] = function renderIcon() {
     obj4.style = items1;
     const tmp12 = FastImageDefault;
     if (obj6.isThemeDark(ThemeStore.theme)) {
-      let tmp10Result = _modDef12764;
+      let tmp10Result = _modDef12840;
     } else {
-      tmp10Result = _modDef12765;
+      tmp10Result = _modDef12841;
     }
     const obj = { source: tmp10Result };
     const items2 = [hasOwnProperty(tmp12, obj), ];
@@ -84,13 +84,13 @@ prototype["renderUpload"] = function renderUpload() {
     const obj6 = { tintColor: iconBackgroundColor };
     items1[1] = obj6;
     obj5.style = items1;
-    obj5.source = _modDef12766;
+    obj5.source = _modDef12842;
     obj4.children = hasOwnProperty(FastImageDefault, obj5);
     obj2.children = hasOwnProperty(View, obj4);
     let obj = obj2;
   } else {
     obj = { style: tmp.emptyIconWrapper, children: null };
-    const obj7 = { source: _modDef12767 };
+    const obj7 = { source: _modDef12843 };
     obj.children = hasOwnProperty(FastImageDefault, obj7);
   }
   return hasOwnProperty(View, obj);

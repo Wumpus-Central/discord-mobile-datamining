@@ -1,7 +1,7 @@
-// === Module 7945: GuildOfficialMessagesExperiment ===
+// === Module 7946: GuildOfficialMessagesExperiment ===
 
-// Module 7945 (GuildOfficialMessagesExperiment)
-import createExperiment from "module_5821" /* 5821 */;
+// Module 7946 (GuildOfficialMessagesExperiment)
+import createExperiment from "module_5822" /* 5822 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-03_guild_official_messages", label: "Guild Official Messages", defaultConfig: { enabled: false }, treatments: null };

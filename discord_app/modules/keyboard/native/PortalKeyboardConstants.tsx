@@ -1,7 +1,7 @@
-// === Module 13499: PortalKeyboardConstants ===
+// === Module 13568: PortalKeyboardConstants ===
 
-// Module 13499 (PortalKeyboardConstants)
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+// Module 13568 (PortalKeyboardConstants)
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import size from "module_2" /* 2 */;
 
 const keyboardAnimationConfigs = BottomSheetModal.getKeyboardAnimationConfigs("keyboard", 250);

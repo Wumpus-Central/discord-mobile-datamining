@@ -1,6 +1,6 @@
-// === Module 15812: ? ===
+// === Module 15864: ? ===
 
-// Module 15812
+// Module 15864
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/consoles/mobile_background.jpg.js");

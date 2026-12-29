@@ -1,12 +1,12 @@
-// === Module 15553: oauth2/Header ===
+// === Module 15605: oauth2/Header ===
 
-// Module 15553 (oauth2/Header)
+// Module 15605 (oauth2/Header)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import BotTagDefault from "BotTag" /* 9498 */;
 import noop from "module_19" /* 19 */;
 

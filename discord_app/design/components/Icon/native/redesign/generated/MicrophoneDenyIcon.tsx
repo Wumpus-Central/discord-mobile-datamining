@@ -2,7 +2,7 @@
 
 // Module 9521 (MicrophoneDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9522 from "module_9522" /* 9522 */;
 import noop from "module_19" /* 19 */;
 

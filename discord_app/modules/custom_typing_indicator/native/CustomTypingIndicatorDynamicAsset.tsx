@@ -1,7 +1,7 @@
-// === Module 13468: CustomTypingIndicatorDynamicAsset ===
+// === Module 13538: CustomTypingIndicatorDynamicAsset ===
 
-// Module 13468 (CustomTypingIndicatorDynamicAsset)
-import FastImageDefault from "FastImage" /* 6121 */;
+// Module 13538 (CustomTypingIndicatorDynamicAsset)
+import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -2,7 +2,7 @@
 
 // Module 10451 (UploadLimitBetaBadge)
 import nativeDefault from "native" /* 575 */;
-import Badge from "Badge" /* 7038 */;
+import Badge from "Badge" /* 7039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

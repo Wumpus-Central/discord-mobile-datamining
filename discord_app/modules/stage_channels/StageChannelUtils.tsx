@@ -4,12 +4,12 @@
 import apply from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 
 require = fn;
-const constants = fn(6242).RequestToSpeakPermissionStates;
+const constants = fn(6243).RequestToSpeakPermissionStates;
 const Permissions = fn(1071).Permissions;
 const RowType = fn(8189).RowType;
 const size = fn(2);

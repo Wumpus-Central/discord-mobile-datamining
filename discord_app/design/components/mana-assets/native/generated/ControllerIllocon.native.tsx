@@ -1,11 +1,11 @@
-// === Module 14168: ControllerIllocon ===
+// === Module 14236: ControllerIllocon ===
 
-// Module 14168 (ControllerIllocon)
-import FastImageDefault from "FastImage" /* 6121 */;
-import assetHelpers from "assetHelpers" /* 7122 */;
-import _modDef14169 from "module_14169" /* 14169 */;
-import _modDef14170 from "module_14170" /* 14170 */;
-import _modDef14171 from "module_14171" /* 14171 */;
+// Module 14236 (ControllerIllocon)
+import FastImageDefault from "FastImage" /* 6122 */;
+import assetHelpers from "assetHelpers" /* 7123 */;
+import _modDef14237 from "module_14237" /* 14237 */;
+import _modDef14238 from "module_14238" /* 14238 */;
+import _modDef14239 from "module_14239" /* 14239 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ControllerIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14169 }, 3: null };
-const obj2 = { uri: _modDef14169 };
-obj[2] = { uri: _modDef14170 };
-const obj3 = { uri: _modDef14170 };
-obj[3] = { uri: _modDef14171 };
+let obj = { 1: null, 2: { uri: _modDef14237 }, 3: null };
+const obj2 = { uri: _modDef14237 };
+obj[2] = { uri: _modDef14238 };
+const obj3 = { uri: _modDef14238 };
+obj[3] = { uri: _modDef14239 };
 ControllerIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerIllocon.native.tsx");

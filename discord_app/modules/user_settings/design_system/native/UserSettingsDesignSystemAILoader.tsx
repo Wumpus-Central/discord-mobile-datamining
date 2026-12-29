@@ -1,10 +1,10 @@
-// === Module 18506: UserSettingsDesignSystemAILoader ===
+// === Module 18520: UserSettingsDesignSystemAILoader ===
 
-// Module 18506 (UserSettingsDesignSystemAILoader)
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Card from "Card" /* 7024 */;
-import AILoader from "AILoader" /* 15944 */;
+// Module 18520 (UserSettingsDesignSystemAILoader)
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Card from "Card" /* 7025 */;
+import AILoader from "AILoader" /* 15996 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

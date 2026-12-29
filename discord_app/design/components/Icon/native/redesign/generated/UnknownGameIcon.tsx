@@ -2,7 +2,7 @@
 
 // Module 8393 (UnknownGameIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8394 from "module_8394" /* 8394 */;
 import noop from "module_19" /* 19 */;
 

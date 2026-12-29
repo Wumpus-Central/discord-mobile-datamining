@@ -1,12 +1,12 @@
-// === Module 5991: ChatInputUtils ===
+// === Module 5992: ChatInputUtils ===
 
-// Module 5991 (ChatInputUtils)
+// Module 5992 (ChatInputUtils)
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5992 */;
-import useKeyboardType from "useKeyboardType" /* 5993 */;
-import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5994 */;
+import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5993 */;
+import useKeyboardType from "useKeyboardType" /* 5994 */;
+import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5995 */;
 import size from "module_2" /* 2 */;
 
 function getHighestIndexForScreenIndexMap(map1) {

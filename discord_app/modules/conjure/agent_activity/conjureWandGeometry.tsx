@@ -1,6 +1,6 @@
-// === Module 15047: conjureWandGeometry ===
+// === Module 15102: conjureWandGeometry ===
 
-// Module 15047 (conjureWandGeometry)
+// Module 15102 (conjureWandGeometry)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/conjureWandGeometry.tsx");

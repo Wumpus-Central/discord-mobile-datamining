@@ -3,7 +3,7 @@
 // Module 8778 (transformNativeMarkupEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import MarkupTypes from "MarkupTypes" /* 5959 */;
+import MarkupTypes from "MarkupTypes" /* 5960 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupEmoji.tsx");

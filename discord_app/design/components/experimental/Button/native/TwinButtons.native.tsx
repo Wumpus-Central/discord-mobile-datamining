@@ -2,7 +2,7 @@
 
 // Module 9367 (TwinButtons)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

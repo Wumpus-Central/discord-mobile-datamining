@@ -1,8 +1,8 @@
-// === Module 19478: useGuildFeedBannerContentWidth ===
+// === Module 19501: useGuildFeedBannerContentWidth ===
 
-// Module 19478 (useGuildFeedBannerContentWidth)
-import useChatWidthDefault from "useChatWidth" /* 12350 */;
-import GuildFeedConstants from "GuildFeedConstants" /* 19477 */;
+// Module 19501 (useGuildFeedBannerContentWidth)
+import useChatWidthDefault from "useChatWidth" /* 12428 */;
+import GuildFeedConstants from "GuildFeedConstants" /* 19500 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = GuildFeedConstants.GUILD_FEED_CARD_MARGIN_HORIZONTAL;

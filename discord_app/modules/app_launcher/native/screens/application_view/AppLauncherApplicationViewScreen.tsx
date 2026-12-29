@@ -1,8 +1,8 @@
-// === Module 13594: AppLauncherApplicationViewScreen ===
+// === Module 13663: AppLauncherApplicationViewScreen ===
 
-// Module 13594 (AppLauncherApplicationViewScreen)
+// Module 13663 (AppLauncherApplicationViewScreen)
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
-import AppLauncherContext from "AppLauncherContext" /* 12710 */;
+import AppLauncherContext from "AppLauncherContext" /* 12786 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
 
@@ -49,7 +49,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const AppLauncherNativeConstants = fn(1508);
 ({ AppLauncherRouteName: metroImportDefault, SCREEN_BACKGROUND_COLOR } = AppLauncherNativeConstants);
-const BuiltInSectionId = fn(6895).BuiltInSectionId;
+const BuiltInSectionId = fn(6896).BuiltInSectionId;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles({ container: { backgroundColor: SCREEN_BACKGROUND_COLOR, flex: 1 } });

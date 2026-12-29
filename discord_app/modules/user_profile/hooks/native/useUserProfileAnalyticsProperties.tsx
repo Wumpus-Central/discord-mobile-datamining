@@ -1,6 +1,6 @@
-// === Module 16217: useUserProfileAnalyticsProperties ===
+// === Module 16267: useUserProfileAnalyticsProperties ===
 
-// Module 16217 (useUserProfileAnalyticsProperties)
+// Module 16267 (useUserProfileAnalyticsProperties)
 import noop from "module_19" /* 19 */;
 
 const UserProfileAnalyticsTypes = fn(8982).UserProfileAnalyticsTypes;

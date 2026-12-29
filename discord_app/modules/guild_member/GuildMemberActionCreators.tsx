@@ -1,9 +1,9 @@
-// === Module 7787: GuildMemberActionCreators ===
+// === Module 7788: GuildMemberActionCreators ===
 
-// Module 7787 (GuildMemberActionCreators)
+// Module 7788 (GuildMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6830 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6831 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 
 require = fn;

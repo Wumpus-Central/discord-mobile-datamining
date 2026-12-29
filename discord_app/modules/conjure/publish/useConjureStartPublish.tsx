@@ -1,10 +1,10 @@
-// === Module 19569: useConjureStartPublish ===
+// === Module 19601: useConjureStartPublish ===
 
-// Module 19569 (useConjureStartPublish)
+// Module 19601 (useConjureStartPublish)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 
 const require = globalThis.__r;
 

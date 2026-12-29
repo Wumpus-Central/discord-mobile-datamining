@@ -1,8 +1,8 @@
-// === Module 12400: isSupportedSearchContext ===
+// === Module 12476: isSupportedSearchContext ===
 
-// Module 12400 (isSupportedSearchContext)
+// Module 12476 (isSupportedSearchContext)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;

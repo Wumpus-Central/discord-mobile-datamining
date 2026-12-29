@@ -1,7 +1,7 @@
-// === Module 20137: DisplayNameStylesFlywheelProfileCoachmark ===
+// === Module 20162: DisplayNameStylesFlywheelProfileCoachmark ===
 
-// Module 20137 (DisplayNameStylesFlywheelProfileCoachmark)
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 20138 */;
+// Module 20162 (DisplayNameStylesFlywheelProfileCoachmark)
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 20163 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -62,6 +62,6 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
     }
   }), items2);
   const obj2 = markAsDismissed(2183);
-  const coachmark = visible(11985).useCoachmark(visible.targetRef, memo);
+  const coachmark = visible(11984).useCoachmark(visible.targetRef, memo);
   return null;
 };

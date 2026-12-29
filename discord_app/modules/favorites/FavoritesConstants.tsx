@@ -1,6 +1,6 @@
-// === Module 5597: FavoritesConstants ===
+// === Module 5598: FavoritesConstants ===
 
-// Module 5597 (FavoritesConstants)
+// Module 5598 (FavoritesConstants)
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 15228: MediaViewerItemPresenter ===
+// === Module 15282: MediaViewerItemPresenter ===
 
-// Module 15228 (MediaViewerItemPresenter)
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15208 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15225 */;
-import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 15230 */;
+// Module 15282 (MediaViewerItemPresenter)
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15262 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15279 */;
+import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 15284 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = tmp5(1662);

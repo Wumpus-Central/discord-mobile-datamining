@@ -1,13 +1,13 @@
-// === Module 21182: BansEmptyIllustration ===
+// === Module 21204: BansEmptyIllustration ===
 
-// Module 21182 (BansEmptyIllustration)
+// Module 21204 (BansEmptyIllustration)
 import noop from "module_19" /* 19 */;
-import "module_21183";
-import "module_21184";
-import "module_21185";
-import "module_21186";
-import "module_21187";
-import metadata from "module_21188" /* 21188 */;
+import "module_21205";
+import "module_21206";
+import "module_21207";
+import "module_21208";
+import "module_21209";
+import metadata from "module_21210" /* 21210 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
@@ -15,17 +15,17 @@ let obj = { dark: null, darker: null, light: null };
 obj.dark = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7122).getAssetSource(obj2);
+  return metadata(7123).getAssetSource(obj2);
 };
 obj.darker = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7122).getAssetSource(obj2);
+  return metadata(7123).getAssetSource(obj2);
 };
 obj.light = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7122).getAssetSource(obj2);
+  return metadata(7123).getAssetSource(obj2);
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/safety/native/BansEmptyIllustration.tsx");
@@ -35,7 +35,7 @@ export function BansEmptyIllustration(arg0) {
   const theme = obj.useThemeContext().theme;
   const obj2 = {};
   const merged = Object.assign(arg0);
-  const tmp5 = metadata(6121);
+  const tmp5 = metadata(6122);
   obj2.source = metadata(9441).getIllustrationSource(theme, obj);
   let num = 250;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {

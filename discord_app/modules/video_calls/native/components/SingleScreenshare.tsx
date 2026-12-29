@@ -1,8 +1,8 @@
-// === Module 14945: SingleScreenshare ===
+// === Module 15004: SingleScreenshare ===
 
-// Module 14945 (SingleScreenshare)
+// Module 15004 (SingleScreenshare)
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import noop from "module_19" /* 19 */;
 
 const ChannelCallStore = fn(10122);
@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting("modules/video_calls/native/components
 
 export default function SingleScreenshare(channel) {
   channel = channel.channel;
-  channel(5934)(() => {
+  channel(5935)(() => {
     closure_1_2();
   });
   const obj = {
@@ -36,7 +36,7 @@ export default function SingleScreenshare(channel) {
     stageStreamContainer = tmp.stageStreamContainer;
   }
   obj.containerStyle = stageStreamContainer;
-  return jsx(channel(14946), {
+  return jsx(channel(15005), {
     participant: channel.participant,
     onSingleTap() {
       closure_1_3();

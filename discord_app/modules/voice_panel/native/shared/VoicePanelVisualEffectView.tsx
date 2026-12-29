@@ -1,6 +1,6 @@
-// === Module 20592: VoicePanelVisualEffectView ===
+// === Module 20615: VoicePanelVisualEffectView ===
 
-// Module 20592 (VoicePanelVisualEffectView)
+// Module 20615 (VoicePanelVisualEffectView)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;

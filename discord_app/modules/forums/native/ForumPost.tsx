@@ -1,9 +1,9 @@
-// === Module 12940: ForumPost ===
+// === Module 13012: ForumPost ===
 
-// Module 12940 (ForumPost)
-import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12942 */;
-import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12946 */;
-import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12957 */;
+// Module 13012 (ForumPost)
+import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 13014 */;
+import ForumPostGridBodyDefault from "ForumPostGridBody" /* 13018 */;
+import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 13029 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -97,7 +97,7 @@ function ConnectedForumPost(arg0) {
   }
   const obj8 = require("initialize");
 }
-const useForumChannelStore = fn(12941).useForumChannelStore;
+const useForumChannelStore = fn(13013).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -127,14 +127,14 @@ export function ForumPostListDisabled(threadId) {
   const items1 = [ChannelStore];
   const stateFromStores1 = threadId(504).useStateFromStores(items1, () => ChannelStore.getChannel(stateFromStores.parent_id));
   const obj2 = threadId(504);
-  const firstForumPostMessage = threadId(12027).useFirstForumPostMessage(stateFromStores);
+  const firstForumPostMessage = threadId(12026).useFirstForumPostMessage(stateFromStores);
   ({ firstMessage, loaded } = firstForumPostMessage);
   threadId(9317);
   if (loaded) {
     const obj4 = { style, children: null };
     const obj5 = { thread: stateFromStores, parentChannel: stateFromStores1, firstMessage, messageContent: tmp10, media: localDeviceMedia, hasUnreads: true, isNew: false, firstMessageLoaded: loaded, isLocalDeviceMedia: true };
-    obj4.children = closure_6(tmp4(12964), obj5);
-    tmp5 = closure_6(tmp(12963).ForumPostDisabledContainer, obj4);
+    obj4.children = closure_6(tmp4(13036), obj5);
+    tmp5 = closure_6(tmp(13035).ForumPostDisabledContainer, obj4);
   }
   return tmp5;
 }

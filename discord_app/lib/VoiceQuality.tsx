@@ -1,14 +1,14 @@
-// === Module 5731: VoiceQuality ===
+// === Module 5732: VoiceQuality ===
 
-// Module 5731 (VoiceQuality)
+// Module 5732 (VoiceQuality)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import Histogram from "Histogram" /* 5732 */;
-import NetworkQualityDefault from "NetworkQuality" /* 5738 */;
-import SystemResourcesDefault from "SystemResources" /* 5740 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import Histogram from "Histogram" /* 5733 */;
+import NetworkQualityDefault from "NetworkQuality" /* 5739 */;
+import SystemResourcesDefault from "SystemResources" /* 5741 */;
 import _slicedToArray from "module_32" /* 32 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5626 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5627 */;
 
 require = fn;
 function explodePlayoutMetrics(obj) {
@@ -238,11 +238,11 @@ class VoiceQuality extends tmp2 {
     tmp5.sampleStats = function sampleStats(rtp) {
       if (null != rtp) {
         const networkQuality = num.networkQuality;
-        const result = networkQuality.incrementNetworkStats(num(5606).now());
+        const result = networkQuality.incrementNetworkStats(num(5607).now());
         const systemResources = num.systemResources;
         systemResources.takeSample();
         num = 0;
-        let obj3 = num(5606);
+        let obj3 = num(5607);
         let item = applyDefault.forEach(rtp.rtp.outbound, (type) => {
           if ("audio" === type.type) {
             num = type.bitrateTarget;
@@ -497,7 +497,7 @@ class VoiceQuality extends tmp2 {
                 prop = tmp67.bufferStats.audioJitterBufferHistogram;
               }
               if (prop == null) {
-                prop = new closure_0(5732).Histogram();
+                prop = new closure_0(5733).Histogram();
               }
               obj7.audioJitterBufferHistogram = prop;
               obj7.audioJitterTarget = type.audioJitterTarget;
@@ -506,7 +506,7 @@ class VoiceQuality extends tmp2 {
                 prop1 = tmp67.bufferStats.audioJitterTargetHistogram;
               }
               if (prop1 == null) {
-                prop1 = new closure_0(5732).Histogram();
+                prop1 = new closure_0(5733).Histogram();
               }
               obj7.audioJitterTargetHistogram = prop1;
               obj7.audioJitterDelay = type.audioJitterDelay;
@@ -515,7 +515,7 @@ class VoiceQuality extends tmp2 {
                 prop2 = tmp67.bufferStats.audioJitterDelayHistogram;
               }
               if (prop2 == null) {
-                prop2 = new closure_0(5732).Histogram();
+                prop2 = new closure_0(5733).Histogram();
               }
               obj7.audioJitterDelayHistogram = prop2;
               ({ relativeReceptionDelay: obj4.relativeReceptionDelay, relativePlayoutDelay: obj4.relativePlayoutDelay } = type);

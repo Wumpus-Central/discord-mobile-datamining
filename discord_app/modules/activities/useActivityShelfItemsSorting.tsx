@@ -1,6 +1,6 @@
-// === Module 13504: useActivityShelfItemsSorting ===
+// === Module 13573: useActivityShelfItemsSorting ===
 
-// Module 13504 (useActivityShelfItemsSorting)
+// Module 13573 (useActivityShelfItemsSorting)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

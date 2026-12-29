@@ -148,7 +148,7 @@ export function useMediaViewerSyncer(sources) {
       const derivedValue = c0(1662).useDerivedValue(useMediaViewerSyncerTsx10);
       let obj = c0(1662);
       const tmp = c4;
-      const items2 = [closure_2_19, closure_1_8, derivedValue, c0(5936).withSpring, c0(5942).Reanimated3DefaultSpringConfig, tmp, c0(1662).interpolate, closure_1_7, index];
+      const items2 = [closure_2_19, closure_1_8, derivedValue, c0(5937).withSpring, c0(5943).Reanimated3DefaultSpringConfig, tmp, c0(1662).interpolate, closure_1_7, index];
       c0 = undefined;
       c1 = undefined;
       dependencyMap = undefined;
@@ -353,7 +353,7 @@ export function useMediaViewerSyncer(sources) {
           return num;
         });
         const tmpResult4 = c0(1662);
-        const items14 = [closure_2_16, closure_1_5, c0(1662).interpolate, closure_1_7, mapped, mapped1, closure_1_8, c0(5936).withSpring, c0(5942).Reanimated3DefaultSpringConfig];
+        const items14 = [closure_2_16, closure_1_5, c0(1662).interpolate, closure_1_7, mapped, mapped1, closure_1_8, c0(5937).withSpring, c0(5943).Reanimated3DefaultSpringConfig];
         c0 = undefined;
         start = undefined;
         dependencyMap = undefined;

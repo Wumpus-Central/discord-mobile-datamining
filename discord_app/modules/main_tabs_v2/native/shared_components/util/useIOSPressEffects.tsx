@@ -1,6 +1,6 @@
-// === Module 7033: useIOSPressEffects ===
+// === Module 7034: useIOSPressEffects ===
 
-// Module 7033 (useIOSPressEffects)
+// Module 7034 (useIOSPressEffects)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import noop from "module_19" /* 19 */;

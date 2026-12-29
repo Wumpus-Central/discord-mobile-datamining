@@ -1,11 +1,11 @@
-// === Module 12253: PinotMemberNoticeBar ===
+// === Module 12331: PinotMemberNoticeBar ===
 
-// Module 12253 (PinotMemberNoticeBar)
+// Module 12331 (PinotMemberNoticeBar)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import PinotAnalytics from "PinotAnalytics" /* 12246 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import PinotAnalytics from "PinotAnalytics" /* 12324 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const hitSlop = { top: 8, bottom: 8, left: 8, right: 8 };
 const createStyles = fn(5398);
 let obj2 = { underlay: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, bar: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
-obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(12254).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
+obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(12332).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
 obj2.text = { flex: 1 };
 obj2.link = { textDecorationLine: "underline" };
 let closure_9 = createStyles.createStyles(obj2);
@@ -48,7 +48,7 @@ export function PinotMemberNoticeBar(channel) {
       return timestampProducer(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", style: link.link, accessibilityRole: "link", onPress: handleLearnMore, children }, arg1);
     }
   });
-  const items1 = [closure_6(channel(5925).Text, obj3), ];
+  const items1 = [closure_6(channel(5926).Text, obj3), ];
   const obj5 = { accessibilityRole: "button", accessibilityLabel: null, hitSlop: null, onPress: null, children: null };
   const intl2 = channel(1114).intl;
   obj5.accessibilityLabel = intl2.string(channel(1114).t.WAI6xu);
@@ -57,8 +57,8 @@ export function PinotMemberNoticeBar(channel) {
     const result = PinotAnalytics.trackPinotNoticeAction({ noticeType: "member_channel", channel }, "dismiss");
     onDismiss();
   };
-  obj5.children = closure_6(channel(7106).XSmallIcon, { size: "sm", color: "icon-muted" });
-  items1[1] = closure_6(channel(7031).PressableOpacity, obj5);
+  obj5.children = closure_6(channel(7107).XSmallIcon, { size: "sm", color: "icon-muted" });
+  items1[1] = closure_6(channel(7032).PressableOpacity, obj5);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
   return closure_6(View, obj);

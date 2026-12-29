@@ -1,10 +1,10 @@
-// === Module 15848: ServerTagPreviewActionSheet ===
+// === Module 15900: ServerTagPreviewActionSheet ===
 
-// Module 15848 (ServerTagPreviewActionSheet)
+// Module 15900 (ServerTagPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9420 */;
-import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15849 */;
+import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15901 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,26 +40,26 @@ export default function ServerTagPreviewActionSheet(guildId) {
     const obj4 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp2(1114).intl;
     obj4.children = intl.string(tmp2(1114).t.tmGHjc);
-    const items1 = [closure_6(tmp2(5925).Text, obj4), ];
+    const items1 = [closure_6(tmp2(5926).Text, obj4), ];
     const obj6 = { variant: "secondary", text: null, onPress: null };
     const intl2 = tmp2(1114).intl;
     obj6.text = intl2.string(tmp2(1114).t["5911Lb"]);
     obj6.onPress = function onPress() {
       return GuildProfileActionCreators.getGuildProfile(guildId, true);
     };
-    items1[1] = closure_6(tmp2(5939).Button, obj6);
+    items1[1] = closure_6(tmp2(5940).Button, obj6);
     obj3.children = items1;
     tmp7 = closure_7(View, obj3);
     tmp8 = closure_6;
   } else {
-    tmp7 = closure_6(tmp2(7574).SceneLoadingIndicator, {});
+    tmp7 = closure_6(tmp2(7575).SceneLoadingIndicator, {});
     tmp8 = closure_6;
   }
   const obj7 = { children: null };
   const obj13 = { title: null };
   const intl3 = tmp2(1114).intl;
   obj13.title = intl3.string(guildId(1114).t["2QmKZ2"]);
-  const items2 = [tmp8(guildId(7817).BottomSheetTitleHeader, obj13), tmp7];
+  const items2 = [tmp8(guildId(7818).BottomSheetTitleHeader, obj13), tmp7];
   obj7.children = items2;
-  return closure_7(guildId(7876).ActionSheet, obj7);
+  return closure_7(guildId(7877).ActionSheet, obj7);
 };

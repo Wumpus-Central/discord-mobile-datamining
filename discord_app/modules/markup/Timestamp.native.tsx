@@ -1,9 +1,9 @@
-// === Module 11419: Timestamp ===
+// === Module 11418: Timestamp ===
 
-// Module 11419 (Timestamp)
+// Module 11418 (Timestamp)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11420 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11419 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -34,7 +34,7 @@ export default function Timestamp(node) {
     obj2.style = timestamp2;
     obj2.onPress = fn;
     obj2.children = tmp3;
-    let tmp4Result = jsx(node(5925).Text, { variant, color: "none", style: null, onPress: null, children: null });
+    let tmp4Result = jsx(node(5926).Text, { variant, color: "none", style: null, onPress: null, children: null });
   } else {
     let timestamp = tmp.timestamp;
     if (timestamp == null) {

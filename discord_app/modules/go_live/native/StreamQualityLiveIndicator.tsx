@@ -1,6 +1,6 @@
-// === Module 14701: StreamQualityLiveIndicator ===
+// === Module 14765: StreamQualityLiveIndicator ===
 
-// Module 14701 (StreamQualityLiveIndicator)
+// Module 14765 (StreamQualityLiveIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumConstants = fn(1394);
 ({ PremiumTypes: closure_6, PremiumUpsellTypes: metroImportDefault } = PremiumConstants);
-const ResolutionTypes = fn(5602).ResolutionTypes;
+const ResolutionTypes = fn(5603).ResolutionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

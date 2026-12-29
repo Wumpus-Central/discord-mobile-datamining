@@ -1,6 +1,6 @@
-// === Module 11542: PortalKeyboardFooterIOS ===
+// === Module 11541: PortalKeyboardFooterIOS ===
 
-// Module 11542 (PortalKeyboardFooterIOS)
+// Module 11541 (PortalKeyboardFooterIOS)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -8,9 +8,9 @@ import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1651 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import useKeyboardType from "useKeyboardType" /* 5993 */;
-import Portal from "Portal" /* 5998 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import useKeyboardType from "useKeyboardType" /* 5994 */;
+import Portal from "Portal" /* 5999 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;

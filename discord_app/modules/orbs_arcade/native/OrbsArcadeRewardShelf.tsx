@@ -1,23 +1,23 @@
-// === Module 17674: OrbsArcadeRewardShelf ===
+// === Module 17722: OrbsArcadeRewardShelf ===
 
-// Module 17674 (OrbsArcadeRewardShelf)
+// Module 17722 (OrbsArcadeRewardShelf)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useCountdownDefault from "useCountdown" /* 6215 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useCountdownDefault from "useCountdown" /* 6216 */;
 import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9740 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17640 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17641 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17648 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17649 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17654 */;
-import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17657 */;
-import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17663 */;
-import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17675 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17688 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17689 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17696 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17697 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17702 */;
+import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17705 */;
+import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17711 */;
+import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17723 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17639 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17687 */;
 
 require = fn;
 function OrbsArcadeClaimableRewardsShelfContent(rewards) {
@@ -32,12 +32,12 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   }, items1);
   const obj2 = { children: null };
   const obj = rewards(504);
-  const items2 = [closure_9(rewards(14071).Pile, { "aria-label": memo, shape: rewards(9034).CutoutShape.Circle, size: v50, gap: 2, depthX: 0.28, children: rewards.map((reward) => closure_1_9(OrbsArcadePileReward, { reward, size }, reward.id)) }), ];
+  const items2 = [closure_9(rewards(14139).Pile, { "aria-label": memo, shape: rewards(9034).CutoutShape.Circle, size: v50, gap: 2, depthX: 0.28, children: rewards.map((reward) => closure_1_9(OrbsArcadePileReward, { reward, size }, reward.id)) }), ];
   const obj4 = { style: tmp.rewardShelfCopy, children: null };
   const obj5 = { variant: "heading-xs/semibold", color: "text-default", children: null };
   const intl = rewards(1114).intl;
   obj5.children = intl.string(rewards(1114).t.DCCcdz);
-  const items3 = [closure_9(rewards(5925).Text, obj5), closure_9(rewards(5925).Text, { variant: "heading-xs/semibold", color: "text-subtle", lineClamp: 2, children: memo })];
+  const items3 = [closure_9(rewards(5926).Text, obj5), closure_9(rewards(5926).Text, { variant: "heading-xs/semibold", color: "text-subtle", lineClamp: 2, children: memo })];
   obj4.children = items3;
   items2[1] = closure_10(closure_6, obj4);
   obj2.children = items2;
@@ -115,7 +115,7 @@ let c12 = 50;
 let items = [nativeDefault.unsafe_rawColors.TRANSPARENT, "rgba(16, 142, 77, 0.5)"];
 let createStyles = fn(5398);
 let obj2 = { rewardShelf: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, overflow: "hidden", paddingHorizontal: nativeDefault.space.PX_10, paddingVertical: nativeDefault.space.PX_6, minHeight: 74, borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, chevronIconWrapper: null, rewardShelfCopy: null, allRewardsClaimedShelf: null, rewardShelfGlowContainer: null, chestLogo: null, chestLogoMirrored: null };
-let size = { marginLeft: "auto", width: fn(5944).SMALL_BUTTON_HEIGHT, height: fn(5944).SMALL_BUTTON_HEIGHT, alignItems: "center", justifyContent: "center" };
+let size = { marginLeft: "auto", width: fn(5945).SMALL_BUTTON_HEIGHT, height: fn(5945).SMALL_BUTTON_HEIGHT, alignItems: "center", justifyContent: "center" };
 obj2.chevronIconWrapper = size;
 obj2.rewardShelfCopy = { flex: 1 };
 obj2.allRewardsClaimedShelf = { backgroundColor: "rgba(151, 151, 159, 0.08)" };

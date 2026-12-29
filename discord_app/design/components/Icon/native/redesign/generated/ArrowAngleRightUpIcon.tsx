@@ -2,7 +2,7 @@
 
 // Module 9283 (ArrowAngleRightUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6120 */;
+import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod9284 from "module_9284" /* 9284 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
-// === Module 16977: getVolumeForSound ===
+// === Module 17025: getVolumeForSound ===
 
-// Module 16977 (getVolumeForSound)
+// Module 17025 (getVolumeForSound)
 import UserSettings from "UserSettings" /* 5226 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5762 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5763 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;

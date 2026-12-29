@@ -1,9 +1,9 @@
-// === Module 16318: useUserProfileVoiceActivity ===
+// === Module 16368: useUserProfileVoiceActivity ===
 
-// Module 16318 (useUserProfileVoiceActivity)
+// Module 16368 (useUserProfileVoiceActivity)
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = fn;
 const size = fn(2);

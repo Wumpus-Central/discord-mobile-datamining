@@ -110,53 +110,114 @@ let closure_7 = async function _registerAgeSignalAttestKey() {
     return true === registered;
   })();
 };
-let closure_8 = async function _submitAgeSignal() {
-  closure_5 = tmp2;
-  closure_133_0 = closure_0;
-  closure_133_1 = closure_1;
-  let str = closure_2;
-  if (closure_2 === undefined) {
-    str = "app_start";
-  }
-  closure_133_2 = str;
-  closure_133_3 = closure_3;
-  await "formatToPlainString";
-  function toSubmitOutcome(body) {
-    let result;
-    if (body != null) {
-      result = body.result;
+let closure_8 = async function _submitAgeSignal(arg0) {
+  if (c8 === 2) {
+    c8 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
     }
-    if ("accepted" !== result) {
-      if ("skipped" !== result) {
-        let obj = closure_1_5;
+  } else {
+    try {
+      c8 = 2;
+      if (0 === c7) {
+        if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c8 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_6 = tmp5;
+          closure_5 = tmp2;
+          closure_133_2 = undefined;
+          closure_133_3 = undefined;
+          closure_133_0 = closure_0;
+          closure_133_1 = closure_1;
+          let str = closure_2;
+          if (closure_2 === undefined) {
+            str = "app_start";
+          }
+          closure_133_2 = str;
+          closure_133_3 = closure_3;
+          c7 = 1;
+          c8 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c8 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          function toSubmitOutcome(body) {
+            let result;
+            if (body != null) {
+              result = body.result;
+            }
+            if ("accepted" !== result) {
+              if ("skipped" !== result) {
+                let obj = closure_1_5;
+              }
+              return obj;
+            }
+            obj = { result, reason: null };
+            let reason;
+            if (body != null) {
+              reason = body.reason;
+            }
+            if (reason == null) {
+              reason = null;
+            }
+            obj.reason = reason;
+          }
+          const HTTP = closure_134_0(closure_134_1[2]).HTTP;
+          const request = { url: closure_134_3.AGE_SIGNAL, body: null, rejectWithError: true, failImmediatelyWhenRateLimited: true };
+          const obj5 = { platform: closure_133_0.platform, age_lower: closure_133_0.ageLower, age_upper: closure_133_0.ageUpper, google_age_signals_status: closure_133_0.googleAgeSignalsStatus, google_age_range_source: closure_133_0.googleAgeRangeSource, google_install_id: closure_133_0.googleInstallId, apple_verified_method: closure_133_0.appleVerifiedMethod, integrity_token: closure_133_1, attest_key_id: null, attest_assertion: null, source: null };
+          let keyId;
+          if (closure_133_3 != null) {
+            keyId = closure_133_3.keyId;
+          }
+          obj5.attest_key_id = keyId;
+          let assertion;
+          if (closure_133_3 != null) {
+            assertion = closure_133_3.assertion;
+          }
+          obj5.attest_assertion = assertion;
+          obj5.source = closure_133_2;
+          request.body = obj5;
+          c7 = 2;
+          c8 = 1;
+          const obj6 = { value: HTTP.post(request), done: false };
+          return obj6;
+        }
+      } else if (arg0 === 1) {
+        c8 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c8 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
+      } else {
+        c8 = 3;
+        let obj = { value: toSubmitOutcome(value.body), done: true };
+        return obj;
       }
-      return obj;
+    } catch (tmp15) {
+      c8 = tmp;
+      throw tmp15;
     }
-    obj = { result, reason: null };
-    let reason;
-    if (body != null) {
-      reason = body.reason;
-    }
-    if (reason == null) {
-      reason = null;
-    }
-    obj.reason = reason;
   }
-  const HTTP = closure_134_0(closure_134_1[2]).HTTP;
-  const request = { url: closure_134_3.AGE_SIGNAL, body: null, rejectWithError: true, failImmediatelyWhenRateLimited: true };
-  const obj5 = { platform: closure_133_0.platform, age_lower: closure_133_0.ageLower, age_upper: closure_133_0.ageUpper, google_age_signals_status: closure_133_0.googleAgeSignalsStatus, google_age_range_source: closure_133_0.googleAgeRangeSource, google_install_id: closure_133_0.googleInstallId, apple_verified_method: closure_133_0.appleVerifiedMethod, integrity_token: closure_133_1, attest_key_id: null, attest_assertion: null, source: null };
-  if (closure_133_3 != null) {
-    const keyId = closure_133_3.keyId;
-  }
-  obj5.attest_key_id = keyId;
-  if (closure_133_3 != null) {
-    const assertion = closure_133_3.assertion;
-  }
-  obj5.attest_assertion = assertion;
-  obj5.source = closure_133_2;
-  request.body = obj5;
-  await HTTP.post(request);
-  return toSubmitOutcome(value.body);
 };
 const Endpoints = fn(1071).Endpoints;
 let closure_5 = { result: "skipped", reason: null };
