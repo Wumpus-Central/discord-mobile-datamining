@@ -1,7 +1,7 @@
 // === Module 10897: processBarButtonItems ===
 
 // Module 10897 (processBarButtonItems)
-import ColorDefault from "Color" /* 7066 */;
+import ColorDefault from "Color" /* 7067 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
@@ -123,7 +123,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
     fontSize = tmp4.fontSize;
   }
   const tmp9 = _slicedToArray(colors(10898).processFonts(items3), 3);
-  const headerTitle1 = colors(7057).getHeaderTitle({ title, headerTitle }, route.name);
+  const headerTitle1 = colors(7058).getHeaderTitle({ title, headerTitle }, route.name);
   if ("color" in tmp6) {
     headerTintColor = tmp6.color;
   } else if (headerTintColor == null) {
@@ -176,10 +176,10 @@ export function useHeaderConfigProps(headerLargeTitle) {
     let obj7 = { tintColor: text, children: headerTitle1 };
     headerTitleResult = headerTitle(obj7);
   }
-  const isSearchBarAvailableForCurrentPlatform = colors(5853).isSearchBarAvailableForCurrentPlatform;
+  const isSearchBarAvailableForCurrentPlatform = colors(5854).isSearchBarAvailableForCurrentPlatform;
   let isSearchBarAvailableForCurrentPlatform2 = typeof isSearchBarAvailableForCurrentPlatform === "boolean";
   if (typeof isSearchBarAvailableForCurrentPlatform === "boolean") {
-    isSearchBarAvailableForCurrentPlatform2 = colors(5853).isSearchBarAvailableForCurrentPlatform;
+    isSearchBarAvailableForCurrentPlatform2 = colors(5854).isSearchBarAvailableForCurrentPlatform;
   }
   if (isSearchBarAvailableForCurrentPlatform2) {
     isSearchBarAvailableForCurrentPlatform2 = null != headerSearchBarOptions;
@@ -225,7 +225,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
     if ("center" === headerTitleAlign) {
       items5[1] = null;
       obj11.children = items5;
-      let tmp32Result = closure_12(colors(5853).ScreenStackHeaderLeftView, obj11);
+      let tmp32Result = closure_12(colors(5854).ScreenStackHeaderLeftView, obj11);
     } else {
       if (typeof headerTitle === "function") {
         const obj12 = { style: { flex: 1 }, children: headerTitleResult };
@@ -233,7 +233,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
       } else {
         obj13 = { style: { flex: 1 }, children: null };
         const obj14 = { tintColor: text, style: obj4, children: headerTitle1 };
-        obj13.children = closure_10(colors(7057).HeaderTitle, obj14);
+        obj13.children = closure_10(colors(7058).HeaderTitle, obj14);
       }
       closure_10(closure_9, obj13);
     }
@@ -241,16 +241,16 @@ export function useHeaderConfigProps(headerLargeTitle) {
     tmp32Result = null;
   }
   const items6 = [tmp32Result, ];
-  let tmp38Result = null;
+  let tmp40Result = null;
   if ("center" === headerTitleAlign) {
     if (typeof headerTitle !== "function") {
       const obj15 = { tintColor: text, style: obj4, children: headerTitle1 };
-      headerTitleResult = closure_10(colors(7057).HeaderTitle, obj15);
+      headerTitleResult = closure_10(colors(7058).HeaderTitle, obj15);
     }
     const obj16 = { children: headerTitleResult };
-    tmp38Result = closure_10(colors(5853).ScreenStackHeaderCenterView, obj16);
+    tmp40Result = closure_10(colors(5854).ScreenStackHeaderCenterView, obj16);
   }
-  items6[1] = tmp38Result;
+  items6[1] = tmp40Result;
   const items7 = [closure_12(closure_11, { children: items6 }), , , ];
   if (undefined !== headerBackIcon) {
     let source;
@@ -261,39 +261,39 @@ export function useHeaderConfigProps(headerLargeTitle) {
       source = headerBackImageSource;
     }
     const obj17 = { source };
-    let tmp40Result = closure_10(colors(5853).ScreenStackHeaderBackButtonImage, obj17);
+    let tmp42Result = closure_10(colors(5854).ScreenStackHeaderBackButtonImage, obj17);
   } else {
-    tmp40Result = null;
+    tmp42Result = null;
   }
-  items7[1] = tmp40Result;
-  let tmp42 = null;
+  items7[1] = tmp42Result;
+  let tmp44 = null;
   if (null != headerRightResult) {
     const obj18 = { hidesSharedBackground: true, children: headerRightResult };
-    tmp42 = closure_10(colors(5853).ScreenStackHeaderRightView, obj18);
+    tmp44 = closure_10(colors(5854).ScreenStackHeaderRightView, obj18);
   }
-  items7[2] = tmp42;
-  let tmp44 = null;
+  items7[2] = tmp44;
+  let tmp46 = null;
   if (isSearchBarAvailableForCurrentPlatform2) {
     const obj19 = { children: null };
     const obj20 = {};
     let merged = Object.assign(headerSearchBarOptions);
-    obj19.children = closure_10(colors(5853).SearchBar, obj20);
-    tmp44 = closure_10(colors(5853).ScreenStackHeaderSearchBarView, obj19);
+    obj19.children = closure_10(colors(5854).SearchBar, obj20);
+    tmp46 = closure_10(colors(5854).ScreenStackHeaderSearchBarView, obj19);
   }
-  items7[3] = tmp44;
-  const obj21 = { backButtonInCustomView: tmp24, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "getId", backTitleFontFamily: tmp10, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction: obj.useLocale().direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: true, largeTitle: true, largeTitleBackgroundColor: true, largeTitleColor: true, largeTitleFontFamily: true, largeTitleFontSize: true, largeTitleFontWeight: true, largeTitleHideShadow: "music", title: "Music", titleColor: "Boolean", titleFontFamily: "Number", titleFontSize: "Button", titleFontWeight: "backgroundColor", topInsetEnabled: "hash", disableTopInsetApplication: "index", disableLeftInsetApplication: null, disableRightInsetApplication: null, disableBottomInsetApplication: null, translucent: null, children: null, headerLeftBarButtonItems: "cover", headerRightBarButtonItems: 24, experimental_userInterfaceStyle: false };
-  let tmp50 = false === headerShadowVisible;
-  const tmpResult2 = colors(7057);
-  if (!tmp50) {
-    tmp50 = null != headerBackground;
+  items7[3] = tmp46;
+  const obj21 = { backButtonInCustomView: tmp24, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "getId", backTitleFontFamily: tmp10, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction: obj.useLocale().direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: true, largeTitle: true, largeTitleBackgroundColor: true, largeTitleColor: true, largeTitleFontFamily: true, largeTitleFontSize: true, largeTitleFontWeight: true, largeTitleHideShadow: "M9 4h1v5h-1v3h1v1h-1v1h-2v-1h-1v-1h1V9h-1V4h1v-1h2v1Zm-2 2h1v-1h-1v1Z", title: "#000", titleColor: "evenodd", titleFontFamily: "def", titleFontSize: "__b", titleFontWeight: "arrow_right", topInsetEnabled: "Array", disableTopInsetApplication: "xh", disableLeftInsetApplication: "throttle", disableRightInsetApplication: "t", disableBottomInsetApplication: "TYPING_INDICATOR_STYLE_REMOVED", translucent: "woman_detective_tone4", children: "CacheDirPath", headerLeftBarButtonItems: 255, headerRightBarButtonItems: 255, experimental_userInterfaceStyle: null };
+  let tmp52 = false === headerShadowVisible;
+  const tmpResult2 = colors(7058);
+  if (!tmp52) {
+    tmp52 = null != headerBackground;
   }
-  if (!tmp50) {
+  if (!tmp52) {
     if (headerTransparent) {
       headerTransparent = true !== headerShadowVisible;
     }
-    tmp50 = headerTransparent;
+    tmp52 = headerTransparent;
   }
-  obj21.hideShadow = tmp50;
+  obj21.hideShadow = tmp52;
   obj21.largeTitle = headerLargeTitleEnabled;
   obj21.largeTitleBackgroundColor = tmp8.backgroundColor;
   obj21.largeTitleColor = color;
@@ -312,38 +312,38 @@ export function useHeaderConfigProps(headerLargeTitle) {
     top = unstable_headerInsets.top;
   }
   if (undefined !== top) {
-    let tmp52 = !unstable_headerInsets.top;
+    let tmp54 = !unstable_headerInsets.top;
   } else {
-    tmp52 = !headerTopInsetEnabled;
+    tmp54 = !headerTopInsetEnabled;
   }
-  obj21.disableTopInsetApplication = tmp52;
+  obj21.disableTopInsetApplication = tmp54;
   let left;
   if (unstable_headerInsets != null) {
     left = unstable_headerInsets.left;
   }
-  let tmp54;
+  let tmp56;
   if (undefined !== left) {
-    tmp54 = !unstable_headerInsets.left;
+    tmp56 = !unstable_headerInsets.left;
   }
-  obj21.disableLeftInsetApplication = tmp54;
+  obj21.disableLeftInsetApplication = tmp56;
   let right;
   if (unstable_headerInsets != null) {
     right = unstable_headerInsets.right;
   }
-  let tmp56;
+  let tmp58;
   if (undefined !== right) {
-    tmp56 = !unstable_headerInsets.right;
+    tmp58 = !unstable_headerInsets.right;
   }
-  obj21.disableRightInsetApplication = tmp56;
+  obj21.disableRightInsetApplication = tmp58;
   let bottom;
   if (unstable_headerInsets != null) {
     bottom = unstable_headerInsets.bottom;
   }
-  let tmp58;
+  let tmp60;
   if (undefined !== bottom) {
-    tmp58 = !unstable_headerInsets.bottom;
+    tmp60 = !unstable_headerInsets.bottom;
   }
-  obj21.disableBottomInsetApplication = tmp58;
+  obj21.disableBottomInsetApplication = tmp60;
   obj21.translucent = true === tmp26;
   obj21.children = closure_12(closure_11, { children: items7 });
   if (typeof processBarButtonItems === "function") {
@@ -469,7 +469,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
       found = mapped.filter((item) => null != item);
     }
     obj21.headerLeftBarButtonItems = found;
-    if (typeof tmp59 === "function") {
+    if (typeof tmp61 === "function") {
       closure_129_0 = colors;
       closure_129_1 = fonts;
       let found1;

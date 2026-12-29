@@ -1,0 +1,73 @@
+// === Module 16837: ? ===
+
+// Module 16837
+import _mod16786 from "module_16786" /* 16786 */;
+import text from "text" /* 16795 */;
+import _mod16818 from "module_16818" /* 16818 */;
+import _mod16835 from "module_16835" /* 16835 */;
+import _mod16838 from "module_16838" /* 16838 */;
+
+const enumerable = "enumerable";
+const configurable = "configurable";
+const writable = "writable";
+if (_mod16786) {
+  if (_mod16838) {
+    defineProperty = function defineProperty(fn, arg1, value) {
+      _mod16835(fn);
+      const tmp2 = text(arg1);
+      _mod16835(value);
+      let tmp4 = value;
+      if (typeof fn === "function") {
+        tmp4 = value;
+        if ("prototype" === tmp2) {
+          tmp4 = value;
+          if ("value" in value) {
+            tmp4 = value;
+            if (writable in value) {
+              tmp4 = value;
+              if (!value[writable]) {
+                const tmp7 = getOwnPropertyDescriptor(fn, tmp2);
+                let tmp8 = tmp7;
+                if (tmp7) {
+                  tmp8 = tmp7[writable];
+                }
+                tmp4 = value;
+                if (tmp8) {
+                  fn[tmp2] = value.value;
+                  const obj = { configurable: configurable in value ? value[configurable] : tmp7[configurable], enumerable: enumerable in value ? value[enumerable] : tmp7[enumerable], writable: false };
+                }
+              }
+            }
+          }
+        }
+      }
+      return defineProperty(fn, tmp2, tmp4);
+    };
+  }
+  let defineProperty2 = defineProperty;
+} else {
+  defineProperty2 = function defineProperty(arg0, arg1, value) {
+    _mod16835(arg0);
+    const tmp2 = text(arg1);
+    _mod16835(value);
+    if (!_mod16818) {
+      if (!("get" in value)) {
+        if (!("set" in value)) {
+          if ("value" in value) {
+            arg0[tmp2] = value.value;
+          }
+          return arg0;
+        }
+      }
+      const tmp8 = new TypeError("Accessors not supported");
+      throw tmp8;
+    } else {
+      try {
+        return defineProperty(arg0, tmp2, value);
+      } catch (err) {
+      }
+    }
+  };
+}
+
+export const f = defineProperty2;

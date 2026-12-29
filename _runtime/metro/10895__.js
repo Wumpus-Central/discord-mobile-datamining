@@ -96,11 +96,11 @@ function SceneView(arg0) {
   const tmp5 = undefined !== sheetShouldOverflowTopInset && sheetShouldOverflowTopInset;
   const tmp6 = undefined === sheetResizeAnimationEnabled || sheetResizeAnimationEnabled;
   safeAreaInsets = num6(1640).useSafeAreaInsets();
-  const context = noop.useContext(num6(7057).HeaderShownContext);
-  let num5 = noop.useContext(num6(7057).HeaderHeightContext);
-  const context1 = noop.useContext(num6(7057).HeaderBackContext);
+  const context = noop.useContext(num6(7058).HeaderShownContext);
+  let num5 = noop.useContext(num6(7058).HeaderHeightContext);
+  const context1 = noop.useContext(num6(7058).HeaderBackContext);
   const obj2 = num6(1640);
-  const frameSize = num6(7057).useFrameSize((width) => width.width > width.height);
+  const frameSize = num6(7058).useFrameSize((width) => width.width > width.height);
   num6 = 0;
   if (!context) {
     let top;
@@ -112,18 +112,18 @@ function SceneView(arg0) {
       num6 = safeAreaInsets.top;
     }
   }
-  const obj4 = num6(7057);
-  const frameSize1 = num6(7057).useFrameSize((arg0) => 56 + num6);
-  const tmp8Result = num6(7057);
+  const obj4 = num6(7058);
+  const frameSize1 = num6(7058).useFrameSize((arg0) => 56 + num6);
+  const tmp8Result = num6(7058);
   let num7 = 2;
   const tmp8Result5 = num6(1510);
   [tmp17, tmp18] = noop.useState(frameSize1);
   dependencyMap = tmp18;
   const tmp16 = _slicedToArray(noop.useState(frameSize1), 2);
   const callback = obj3.useCallback(num6(10896).debounce(tmp18, 100), []);
-  let tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5853).compatibilityFlags;
+  let tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5854).compatibilityFlags;
   if (tmp21) {
-    tmp21 = true === tmp8(5853).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
+    tmp21 = true === tmp8(5854).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
   }
   _slicedToArray = 0;
   let num8 = 0;
@@ -149,8 +149,8 @@ function SceneView(arg0) {
   }
   set = tmp27;
   if (previousDescriptor) {
-    title = tmp8(7057).getHeaderTitle(previousDescriptor.options, previousDescriptor.route.name);
-    const tmp8Result7 = tmp8(7057);
+    title = tmp8(7058).getHeaderTitle(previousDescriptor.options, previousDescriptor.route.name);
+    const tmp8Result7 = tmp8(7058);
   } else if (context1 != null) {
     title = context1.title;
   }
@@ -374,12 +374,12 @@ function SceneView(arg0) {
   }
   const obj20 = { value: tmp47, children: null };
   const tmp8Result8 = num6(10897);
-  obj20.children = closure_10(num6(7057).HeaderBackContext.Provider, { value: memo1, children: descriptor.render() });
-  items5[2] = closure_10(num6(7057).HeaderShownContext.Provider, obj20);
+  obj20.children = closure_10(num6(7058).HeaderBackContext.Provider, { value: memo1, children: descriptor.render() });
+  items5[2] = closure_10(num6(7058).HeaderShownContext.Provider, obj20);
   obj13.children = items5;
-  obj12.children = closure_11(num6(7057).HeaderHeightContext.Provider, obj13);
+  obj12.children = closure_11(num6(7058).HeaderHeightContext.Provider, obj13);
   obj10.children = closure_10(num6(10899).AnimatedHeaderHeightContext.Provider, obj12);
-  obj9.children = closure_10(num6(5853).ScreenStackItem, obj10);
+  obj9.children = closure_10(num6(5854).ScreenStackItem, obj10);
   return closure_10(num6(1510).NavigationProvider, obj9);
 }
 const styles = StyleSheet.create({ container: { flex: 1 }, header: { zIndex: 1 }, absolute: { position: "absolute", top: 0, start: 0, end: 0 }, translucent: { position: "absolute", top: 0, start: 0, end: 0, zIndex: 1, elevation: 1 }, background: { overflow: "hidden" } });
@@ -510,5 +510,5 @@ export function NativeStackView(state) {
     }, key.key);
   });
   obj4.children = closure_10(require("enableScreens").ScreenStack, obj5);
-  return closure_10(require("module_7057").SafeAreaProviderCompat, obj4);
+  return closure_10(require("module_7058").SafeAreaProviderCompat, obj4);
 }

@@ -28,7 +28,7 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-let closure_9 = { value: "formatToPlainString", enumerable: null };
+let closure_9 = { value: "formatToPlainString", enumerable: true };
 let _Error = null;
 if ("captureStackTrace" in Error) {
   _Error = Error;

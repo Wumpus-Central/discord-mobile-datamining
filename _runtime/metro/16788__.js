@@ -1,12 +1,8 @@
 // === Module 16788: ? ===
 
 // Module 16788
-import _mod16735 from "module_16735" /* 16735 */;
-import _mod16769 from "module_16769" /* 16769 */;
-import _mod16786 from "module_16786" /* 16786 */;
+import _mod16789 from "module_16789" /* 16789 */;
+import _mod16793 from "module_16793" /* 16793 */;
 
 
-export default _mod16735 ? ((arg0, arg1, arg2) => _mod16786.f(arg0, arg1, _mod16769(1, arg2))) : ((arg0, arg1, arg2) => {
-  arg0[arg1] = arg2;
-  return arg0;
-});
+export default (arg0) => _mod16789(_mod16793(arg0));

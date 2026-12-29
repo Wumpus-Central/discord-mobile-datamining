@@ -1,7 +1,7 @@
 // === Module 21227: ? ===
 
 // Module 21227
-import _mod21228 from "module_21228" /* 21228 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default _mod21228("toUpperCase");
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/guild_settings/community_settings", width: 88, height: 80, scales: [2, 3], hash: "1c24dd3dd196a8ef2977a4e0d877d187", name: "safety_check", type: "png" });

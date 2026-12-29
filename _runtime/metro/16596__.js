@@ -1,7 +1,7 @@
 // === Module 16596: ? ===
 
 // Module 16596
-import registerAsset from "module_1120" /* 1120 */;
+import _mod16594 from "module_16594" /* 16594 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/status", width: 36, height: 24, scales: [2, 3], hash: "48a492306912f6e40271e3f606596ed0", name: "StatusVROnline", type: "png" });
+export default (arg0, arg1, arg2) => _mod16594(arg0, arg1, "<", arg2);

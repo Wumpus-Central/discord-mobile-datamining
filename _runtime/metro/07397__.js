@@ -1,52 +1,40 @@
 // === Module 7397: ? ===
 
 // Module 7397
-import ErrorMessages from "ErrorMessages" /* 7399 */;
-import FlashList from "FlashList" /* 7400 */;
-import _mod7420 from "module_7420" /* 7420 */;
-import _mod7421 from "module_7421" /* 7421 */;
-import _mod7459 from "module_7459" /* 7459 */;
-import RenderTargetOptions from "RenderTargetOptions" /* 7460 */;
-import _modDef7461 from "module_7461" /* 7461 */;
-import _mod7462 from "module_7462" /* 7462 */;
-import Cancellable from "Cancellable" /* 7463 */;
-import JSFPSMonitor from "JSFPSMonitor" /* 7464 */;
-import _mod7466 from "module_7466" /* 7466 */;
-import runScrollBenchmark from "runScrollBenchmark" /* 7467 */;
-import _mod7468 from "module_7468" /* 7468 */;
-import _mod7469 from "module_7469" /* 7469 */;
-import _modDef7470 from "module_7470" /* 7470 */;
-import LayoutCommitObserver from "LayoutCommitObserver" /* 7471 */;
-import get_ActivityIndicator from "module_7398" /* 7398 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import noop_mod from "module_19" /* 19 */;
 
-if (get_ActivityIndicator.isNewArch()) {
-  exports.FlashList = FlashList.FlashList;
-  exports.FlashListRef = _mod7459.FlashListRef;
-  exports.FlashListProps = RenderTargetOptions.FlashListProps;
-  exports.ListRenderItem = RenderTargetOptions.ListRenderItem;
-  exports.ListRenderItemInfo = RenderTargetOptions.ListRenderItemInfo;
-  exports.RenderTarget = RenderTargetOptions.RenderTarget;
-  exports.RenderTargetOptions = RenderTargetOptions.RenderTargetOptions;
-  exports.AnimatedFlashList = _modDef7461;
-  exports.useBenchmark = _mod7462.useBenchmark;
-  exports.BenchmarkParams = _mod7462.BenchmarkParams;
-  exports.BenchmarkResult = _mod7462.BenchmarkResult;
-  exports.useDataMultiplier = _mod7466.useDataMultiplier;
-  exports.useFlatListBenchmark = runScrollBenchmark.useFlatListBenchmark;
-  exports.FlatListBenchmarkParams = runScrollBenchmark.FlatListBenchmarkParams;
-  exports.useLayoutState = _mod7420.useLayoutState;
-  exports.useRecyclingState = _mod7468.useRecyclingState;
-  exports.useMappingHelper = _mod7469.useMappingHelper;
-  exports.JSFPSMonitor = JSFPSMonitor.JSFPSMonitor;
-  exports.JSFPSResult = JSFPSMonitor.JSFPSResult;
-  exports.autoScroll = Cancellable.autoScroll;
-  exports.Cancellable = Cancellable.Cancellable;
-  exports.ViewToken = _modDef7470;
-  exports.useFlashListContext = _mod7421.useFlashListContext;
-  exports.LayoutCommitObserver = LayoutCommitObserver.LayoutCommitObserver;
-  exports.LayoutCommitObserverProps = LayoutCommitObserver.LayoutCommitObserverProps;
-} else {
-  const _Error = Error;
-  const error = new Error(ErrorMessages.ErrorMessages.flashListV2OnlySupportsNewArchitecture);
-  throw error;
+let closure_2 = ["focusHook", "scrollEventsHandlersHook", "enableFooterMarginAdjustment"];
+let noop = fn(19);
+const forwardRef = noop.forwardRef;
+({ useMemo: closure_6, memo } = noop);
+let noop = noop_mod;
+const jsx = fn(21).jsx;
+try {
+  const FlashList = fn(7398);
+  const memoResult = memo(forwardRef((focusHook, ref) => {
+    focusHook = focusHook.focusHook;
+    const scrollEventsHandlersHook = focusHook.scrollEventsHandlersHook;
+    const enableFooterMarginAdjustment = focusHook.enableFooterMarginAdjustment;
+    closure_6(() => {
+      if (!FlashList) {
+        throw "You need to install FlashList first, `yarn install @shopify/flash-list`";
+      }
+    }, []);
+    items = [focusHook, scrollEventsHandlersHook, enableFooterMarginAdjustment];
+    const tmp = _objectWithoutProperties(focusHook, enableFooterMarginAdjustment);
+    let merged = Object.assign(tmp);
+    return <FlashList.FlashList ref={ref} renderScrollComponent={closure_6(() => forwardRef((arg0, ref) => {
+      const merged = Object.assign(arg0, Object.assign({ data: 0 }));
+      const obj = { ref };
+      const merged1 = Object.assign(merged);
+      obj.focusHook = focusHook;
+      obj.scrollEventsHandlersHook = scrollEventsHandlersHook;
+      obj.enableFooterMarginAdjustment = enableFooterMarginAdjustment;
+      return jsx(focusHook(scrollEventsHandlersHook[4]), { ref });
+    }), items)} />;
+  }));
+  exports.default = memoResult;
+  exports.BottomSheetFlashList = memoResult;
+} catch (err) {
 }

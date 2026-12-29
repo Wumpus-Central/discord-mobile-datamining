@@ -1,7 +1,8 @@
 // === Module 7475: ? ===
 
 // Module 7475
-import _modDef7476 from "module_7476" /* 7476 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export default _modDef7476;
+export const styles = StyleSheet.create({ container: {} });

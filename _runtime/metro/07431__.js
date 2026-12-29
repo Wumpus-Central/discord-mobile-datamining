@@ -1,13 +1,20 @@
 // === Module 7431: ? ===
 
 // Module 7431
+import _mod7416 from "module_7416" /* 7416 */;
+import _mod7432 from "module_7432" /* 7432 */;
 
-export default function _assertThisInitialized(arg0) {
-  if (undefined === arg0) {
-    const _ReferenceError = ReferenceError;
-    const referenceError = new ReferenceError("this hasn't been initialised - super() hasn't been called");
-    throw referenceError;
+
+export default function _possibleConstructorReturn(arg0, fn) {
+  if (fn) {
+    _mod7416;
+    return fn;
+  }
+  if (undefined !== fn) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Derived constructors may only return object or undefined");
+    throw typeError;
   } else {
-    return arg0;
+    return _mod7432(arg0);
   }
 };

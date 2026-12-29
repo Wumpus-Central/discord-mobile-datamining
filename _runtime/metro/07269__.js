@@ -1,14 +1,11 @@
 // === Module 7269: ? ===
 
 // Module 7269
-import RNGestureHandlerModuleDefault from "RNGestureHandlerModule" /* 7218 */;
+import noop from "module_19" /* 19 */;
 
-importDefault = arg2;
-const dependencyMap = arg6;
+({ useEffect, useRef } = noop);
+new Map();
 
-export function getModuleId() {
-  if (moduleId == null) {
-    moduleId = RNGestureHandlerModuleDefault.getModuleId();
-  }
-  return moduleId;
+export function useDetectorAttachmentGuard(tmp8Result5) {
+
 }

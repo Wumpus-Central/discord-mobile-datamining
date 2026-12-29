@@ -1,47 +1,39 @@
 // === Module 16817: ? ===
 
 // Module 16817
-import _typeof from "module_16818" /* 16818 */;
+import _mod16808 from "module_16808" /* 16808 */;
+import _mod16809 from "module_16809" /* 16809 */;
+import _mod16816 from "module_16816" /* 16816 */;
 
-if (_typeof) {
-  if (typeof _typeof === "object") {
-    let _default = _typeof;
-  }
-  let obj = globalThis;
-  const _Intl = Intl;
-  if (typeof Intl === "undefined") {
-    if (undefined !== global) {
-      obj = { PluralRules: _default.default };
-      global.Intl = obj;
-      _default = _default.default;
-      _default.polyfill = true;
-    } else {
-      const _window = window;
-      if (typeof window === "undefined") {
-        const self = this;
-        const obj2 = { PluralRules: _default.default };
-        this.Intl = obj2;
+
+export default (arg0, arg1) => {
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16809(toString)) {
+      const tmp4 = _mod16816(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
       }
+      tmpResult = _mod16808;
     }
-    obj = { PluralRules: _default.default };
-    obj.window.Intl = obj;
-  } else {
-    const _Intl5 = Intl;
-    if (Intl.PluralRules) {
-      const _Intl2 = Intl;
-      if (Intl.PluralRules.prototype.selectRange) {
-        const items = ["en", "es", "ru", "zh"];
-        const _Intl4 = Intl;
-        if (PluralRules.supportedLocalesOf(items).length < items.length) {
-          const _Intl6 = Intl;
-          Intl.PluralRules = _default.default;
-          _default.default.polyfill = true;
-        }
-      }
-    }
-    const _Intl3 = Intl;
-    Intl.PluralRules = _default.default;
-    _default.default.polyfill = true;
   }
-}
-_default = { default: _typeof };
+  const valueOf = arg0.valueOf;
+  if (_mod16809(valueOf)) {
+    const tmp8 = _mod16816(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+    tmp5Result = _mod16808;
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16809(toString2)) {
+      const tmp10 = _mod16816(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+      tmp5Result2 = _mod16808;
+    }
+  }
+  throw new TypeError("Can't convert object to primitive value");
+};

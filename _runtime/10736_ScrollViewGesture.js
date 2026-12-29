@@ -2,7 +2,7 @@
 
 // Module 10736 (ScrollViewGesture)
 import _mod1662 from "module_1662" /* 1662 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import DATA_LENGTH from "DATA_LENGTH" /* 10718 */;
 import _mod10724 from "module_10724" /* 10724 */;
 import dealWithAnimation from "dealWithAnimation" /* 10734 */;

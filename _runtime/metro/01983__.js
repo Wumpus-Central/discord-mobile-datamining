@@ -9,7 +9,7 @@ import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-function useGenericKeyboardHandler(ChannelListLegendListTsx1, items5) {
+function useGenericKeyboardHandler(ChannelListLegendListTsx1, items6) {
   NOOP.useKeyboardContext();
   const obj2 = _mod1662;
   items = [closure_5, ChannelListLegendListTsx1];
@@ -49,11 +49,11 @@ function useGenericKeyboardHandler(ChannelListLegendListTsx1, items5) {
   pnpm_indexTs1.__closure = items1;
   pnpm_indexTs1.__workletHash = 82243721795;
   pnpm_indexTs1.__initData = tmp;
-  closure_1 = _mod1662.useEvent(pnpm_indexTs1, ["onKeyboardMoveStart", "onKeyboardMove", "onKeyboardMoveEnd", "onKeyboardMoveInteractive"], obj2.useHandler(ChannelListLegendListTsx1, items5).doDependenciesDiffer);
+  closure_1 = _mod1662.useEvent(pnpm_indexTs1, ["onKeyboardMoveStart", "onKeyboardMove", "onKeyboardMoveEnd", "onKeyboardMoveInteractive"], obj2.useHandler(ChannelListLegendListTsx1, items6).doDependenciesDiffer);
   React3(() => {
     _undefined.setKeyboardHandlers(closure_1);
     return () => closure_0();
-  }, items5);
+  }, items6);
 }
 ({ useEffect: c2, useLayoutEffect: c3 } = noop);
 function useResizeMode() {
@@ -109,7 +109,7 @@ export () => {
   }
 }
 export { useGenericKeyboardHandler };
-export function useKeyboardHandler(ChannelListLegendListTsx1, items5) {
+export function useKeyboardHandler(ChannelListLegendListTsx1, items6) {
   if (typeof useResizeMode === "function") {
     React2(() => {
       let KeyboardController = _mod1981.KeyboardController;
@@ -119,7 +119,7 @@ export function useKeyboardHandler(ChannelListLegendListTsx1, items5) {
         return KeyboardController.setDefaultMode();
       };
     }, []);
-    useGenericKeyboardHandler(ChannelListLegendListTsx1, items5);
+    useGenericKeyboardHandler(ChannelListLegendListTsx1, items6);
   } else {
     throw new TypeError("Trying to call a non-function");
   }
