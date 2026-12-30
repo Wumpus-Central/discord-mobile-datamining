@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/LottieIcon/native/generated/lotties",
+  httpServerLocation: "/assets/images/native/avatars",
+  width: 161,
+  height: 160,
   scales: [1],
-  hash: "3b38f8bf8ac6605b344df2f05c37673a",
-  name: "NitroGem9",
-  type: "lottie",
+  hash: "b002cec8fdbd5414b4068fe272d35071",
+  name: "phibi_1",
+  type: "png",
 });

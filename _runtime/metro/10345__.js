@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "a55e771de04b13c26603a57cb2527fa8",
-  name: "BoostGemIcon",
+  hash: "26d707b294c340a6d911d79614dfcf77",
+  name: "UserSquareIcon",
   type: "png",
 });

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "d6f2100bc35d4631ec4aaba26d151036",
-  name: "LettersIcon",
+  hash: "c6597e29df99a6319981970d49c96987",
+  name: "MagicDoorIcon",
   type: "png",
 });

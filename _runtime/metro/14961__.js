@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 65.5,
-  height: 29.5,
-  scales: [2, 3],
-  hash: "51756b74b0b3dcb31f8ea83114627168",
-  name: "krisp_logo_light",
+  httpServerLocation: "/assets/design/components/Slider/native/images",
+  width: 130,
+  height: 130,
+  scales: [1],
+  hash: "b06c17e714dab1fee205f0ba204c94ba",
+  name: "SliderThumbDark",
   type: "png",
 });

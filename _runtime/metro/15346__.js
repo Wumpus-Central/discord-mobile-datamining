@@ -1,13 +1,12 @@
 // _runtime/metro/15346__.js
-import registerAsset from "01120__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/quests/images",
-  width: 435,
-  height: 218,
-  scales: [1],
-  hash: "66228f489a94d59154e4e17364f3144e",
-  name: "nitro_modal_header_background",
-  type: "webp",
-});
+export default function basePropertyOf(arg0) {
+  closure_0 = arg0;
+  return (arg0) => {
+    let tmp2;
+    if (null != closure_0) {
+      tmp2 = tmp[arg0];
+    }
+    return tmp2;
+  };
+}

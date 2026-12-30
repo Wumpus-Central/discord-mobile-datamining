@@ -1,11 +1,12 @@
 // _runtime/metro/08343__.js
+import _modDef8317 from "08317__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 
-const FePointLight = fn;
+const FeTile = arg1;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -24,12 +25,12 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-class FePointLight {
+class FeTile {
   constructor() {
     self = this;
-    tmp = c2(this, FePointLight);
+    tmp = c2(this, FeTile);
     tmp2 = closure_4;
-    obj = closure_4(FePointLight);
+    obj = closure_4(FeTile);
     tmp3 = closure_3;
     if (hasOwnProperty()) {
       tmp7 = globalThis;
@@ -44,17 +45,18 @@ class FePointLight {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FePointLight, fn(19).Component);
+_inherits(FeTile, _modDef8317);
 const entry = {
   key: "render",
   value: function render() {
-    const result = FePointLight(8295).warnUnimplementedFilter();
+    const result = FeTile(8292).warnUnimplementedFilter();
     return null;
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FePointLight, items);
-importDefaultResultResult.displayName = "FePointLight";
+const importDefaultResultResult = _createClass(FeTile, items);
+importDefaultResultResult.displayName = "FeTile";
+const merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
 importDefaultResultResult.defaultProps = {};
 
 export default importDefaultResultResult;

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_automod/images",
-  width: 32,
-  height: 32,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "79ca5b37bf20418829a2d304c77b786c",
-  name: "ic_blocked_chat_bubble_icon",
+  hash: "cc5db5ae696f6fff236bd5ec86149ea8",
+  name: "ClockWarningIcon",
   type: "png",
 });

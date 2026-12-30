@@ -83,8 +83,8 @@ export function VirtualDetector(children) {
             methods: tmp2.gesture.detectorCallbacks,
             viewRef: "Array",
             userSelect: "useDisplayNameStylesFont-native",
-            touchAction: "RouteManager.handleRouteChange: A route rewrite is replacing the current route",
-            enableContextMenu: null,
+            touchAction: "body-sm/normal",
+            enableContextMenu: "text-default",
           };
           ({
             userSelect: obj.userSelect,

@@ -3,11 +3,9 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/mfa/native/images",
-  width: 762,
-  height: 525,
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs",
   scales: [1],
-  hash: "b69fc6a5d63e56edc7ec5a1e4af96c20",
-  name: "img_register_header",
-  type: "webp",
+  hash: "5a2bc6869d662b6a68fce91294a99a63",
+  name: "de.messages.5a2bc6869d662b6a68fce91294a99a63.compiled.messages",
+  type: "jsona",
 });

@@ -1,4 +1,13 @@
 // _runtime/metro/16573__.js
-import _mod16571 from "16571__.js";
+import registerAsset from "01120__.js";
 
-export default (arg0, arg1) => _mod16571(arg0, arg1, true);
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "b3429e38ab32663de7a271eafbda6e13",
+  name: "ChannelListMagnifyingGlassIcon",
+  type: "png",
+});

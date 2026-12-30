@@ -1,30 +1,55 @@
 // _runtime/metro/09169__.js
-import colorPropType from "../09157_colorPropType.js";
-import _mod9165 from "09165__.js";
-import merged12 from "../09166_merged1.js";
-import merged22 from "../09167_merged2.js";
+import colorPropType from "../09154_colorPropType.js";
+import _mod9156 from "09156__.js";
+import _mod9170 from "09170__.js";
+import flattenStyle from "09159__.js";
 import emptyFunction_mod from "05560__.js";
 
-const obj = {};
-const size = Object.assign(_mod9165);
-const merged1 = Object.assign(merged12);
-const merged2 = Object.assign(merged22);
+const obj = {
+  ellipsizeMode: null,
+  numberOfLines: null,
+  textBreakStrategy: null,
+  onLayout: null,
+  onPress: null,
+  onLongPress: null,
+  pressRetentionOffset: null,
+  selectable: null,
+  selectionColor: null,
+  suppressHighlighting: null,
+  style: null,
+  testID: null,
+  nativeID: null,
+  allowFontScaling: null,
+  maxFontSizeMultiplier: null,
+  accessible: null,
+  adjustsFontSizeToFit: null,
+  minimumFontScale: null,
+  disabled: null,
+  dataDetectorType: null,
+};
+const module_9170 = flattenStyle(_mod9170);
 let emptyFunction = emptyFunction_mod;
-obj.resizeMode = emptyFunction.oneOf(["center", "contain", "cover", "repeat", "stretch"]);
+obj.ellipsizeMode = emptyFunction.oneOf(["head", "middle", "tail", "clip"]);
+obj.numberOfLines = emptyFunction.number;
 let emptyFunction = emptyFunction_mod;
-obj.backfaceVisibility = emptyFunction.oneOf(["visible", "hidden"]);
-obj.backgroundColor = colorPropType;
-obj.borderColor = colorPropType;
-obj.borderWidth = emptyFunction.number;
-obj.borderRadius = emptyFunction.number;
+obj.textBreakStrategy = emptyFunction.oneOf(["simple", "highQuality", "balanced"]);
+obj.onLayout = emptyFunction.func;
+obj.onPress = emptyFunction.func;
+obj.onLongPress = emptyFunction.func;
+obj.pressRetentionOffset = _mod9156;
+obj.selectable = emptyFunction.bool;
+obj.selectionColor = colorPropType;
+obj.suppressHighlighting = emptyFunction.bool;
+obj.style = module_9170;
+obj.testID = emptyFunction.string;
+obj.nativeID = emptyFunction.string;
+obj.allowFontScaling = emptyFunction.bool;
+obj.maxFontSizeMultiplier = emptyFunction.number;
+obj.accessible = emptyFunction.bool;
+obj.adjustsFontSizeToFit = emptyFunction.bool;
+obj.minimumFontScale = emptyFunction.number;
+obj.disabled = emptyFunction.bool;
 let emptyFunction = emptyFunction_mod;
-obj.overflow = emptyFunction.oneOf(["visible", "hidden"]);
-obj.tintColor = colorPropType;
-obj.opacity = emptyFunction.number;
-obj.overlayColor = emptyFunction.string;
-obj.borderTopLeftRadius = emptyFunction.number;
-obj.borderTopRightRadius = emptyFunction.number;
-obj.borderBottomLeftRadius = emptyFunction.number;
-obj.borderBottomRightRadius = emptyFunction.number;
+obj.dataDetectorType = emptyFunction.oneOf(["phoneNumber", "link", "email", "none", "all"]);
 
 export default obj;

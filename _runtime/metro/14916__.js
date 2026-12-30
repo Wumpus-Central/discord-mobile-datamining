@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "9bcd40cb62b748b314b1aa933da9be99",
-  name: "HandRequestDenyIcon",
+  hash: "da62561340ac0cea2169f7776825bdc0",
+  name: "ic_channel_arrow_collapsed_24px",
   type: "png",
 });

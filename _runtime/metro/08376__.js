@@ -1,10 +1,17 @@
 // _runtime/metro/08376__.js
 import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _classCallCheck_mod from "00041__classCallCheck.js";
+import appendTransformPropsDefault from "../08284_appendTransformProps.js";
+import extractPropsDefault from "../08291_extractProps.js";
+import extractFontDefault from "../08298_extractFont.js";
+import _modDef8300 from "08300__.js";
+import _modDef8379 from "08379__.js";
+import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
+import noop from "00019__.js";
 
+const Text = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -23,19 +30,20 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-let _classCallCheck = _classCallCheck_mod;
 _possibleConstructorReturnDefault;
-class Stop {
+_isNativeReflectConstruct = fn(8377);
+const jsx = fn(21).jsx;
+class Text {
   constructor() {
     self = this;
     items = [...arguments];
     closure_0 = undefined;
-    tmp = closure_0(this, Stop);
+    tmp = closure_3(this, Text);
     items1 = [...items];
-    tmp2 = c2;
-    obj = c2(Stop);
-    tmp3 = closure_1;
-    if (closure_3()) {
+    tmp2 = hasOwnProperty;
+    obj = hasOwnProperty(Text);
+    tmp3 = closure_4;
+    if (metroImportDefault()) {
       tmp5 = globalThis;
       _Reflect = Reflect;
       constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
@@ -44,25 +52,52 @@ class Stop {
     }
     tmp3Result = tmp3(self, constructResult);
     closure_0 = tmp3Result;
-    tmp3Result.setNativeProps = () => {
-      const parent = props.props.parent;
-      if (parent) {
-        parent.forceUpdate();
+    tmp3Result.setNativeProps = (matrix) => {
+      let tmp = matrix;
+      if (matrix) {
+        tmp = !matrix.matrix;
       }
+      if (tmp) {
+        tmp = appendTransformPropsDefault(matrix);
+      }
+      if (tmp) {
+        matrix.matrix = tmp;
+      }
+      const propsAndStylesResult = Text(8291).propsAndStyles(matrix);
+      const obj = Text(8291);
+      const merged = Object.assign(
+        propsAndStylesResult,
+        Text(8292).pickNotNil(extractFontDefault(propsAndStylesResult, true)),
+      );
+      if (closure_0.root) {
+        const root = closure_0.root;
+        root.setNativeProps(propsAndStylesResult);
+      }
+      const obj2 = Text(8292);
     };
     return tmp3Result;
   }
 }
-_classCallCheck = Stop;
-_inherits(Stop, fn(19).Component);
+_inherits(Text, _modDef8300);
 const entry = {
   key: "render",
   value: function render() {
-    return null;
+    const propsAndStylesResult = Text(8291).propsAndStyles(this.props);
+    const obj2 = {};
+    const obj = Text(8291);
+    const merged = Object.assign(propsAndStylesResult);
+    obj2.x = null;
+    obj2.y = null;
+    const tmp2Result = extractPropsDefault(obj2, this);
+    const merged1 = Object.assign(tmp2Result, extractFontDefault(propsAndStylesResult, true));
+    tmp2Result.ref = this.refMethod;
+    const obj3 = {};
+    const merged2 = Object.assign(tmp2Result);
+    return jsx(_modDef8379, {});
   },
 };
 let items = [entry];
-const importDefaultResultResult = _createClass(Stop, items);
-importDefaultResultResult.displayName = "Stop";
+const importDefaultResultResult = _createClass(Text, items);
+importDefaultResultResult.displayName = "Text";
 
 export default importDefaultResultResult;

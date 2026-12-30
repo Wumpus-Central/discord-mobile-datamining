@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/create_guild/native/images",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "fd49fb07fb819ce61e9240fd55fe1f4f",
-  name: "ic_mute_channel_24px",
+  hash: "4baba2bad08c08e75957838b804dc091",
+  name: "img_study",
   type: "png",
 });

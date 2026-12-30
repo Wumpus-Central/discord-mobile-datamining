@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 8,
-  height: 13,
+  httpServerLocation: "/assets/modules/video_calls/native/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "f22850e4ccd7b23bc996d7a6a44cbe21",
-  name: "ic_table_arrow_right",
+  hash: "4d2adea177cc0cf5fd8e4a93e093db12",
+  name: "mic",
   type: "png",
 });

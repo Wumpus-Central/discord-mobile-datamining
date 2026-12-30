@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/modules/notification_center/native/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "308384ec5f601de5c19058de1122cf7d",
-  name: "PaintbrushThinIcon",
+  hash: "eddc57dbd7f08c0177c22702cee18868",
+  name: "ic_highlight",
   type: "png",
 });

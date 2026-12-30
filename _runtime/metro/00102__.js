@@ -3,20 +3,20 @@ let closure_0 = { 0.75: "ldpi", 1: "mdpi", 1.5: "hdpi", 2: "xhdpi", 3: "xxhdpi",
 const set = new Set(["gif", "heic", "heif", "jpeg", "jpg", "ktx", "png", "webp", "xml"]);
 
 export default {
-  getAndroidResourceFolderName(asset, scrollLength) {
+  getAndroidResourceFolderName(asset, NumberResult) {
     if (set.has(asset.type)) {
-      if (scrollLength.toString() in closure_0) {
-        let text = closure_0[scrollLength.toString(scrollLength)];
+      if (NumberResult.toString() in closure_0) {
+        let text = closure_0[NumberResult.toString(NumberResult)];
       } else {
         const _Number = Number;
-        if (Number.isFinite(scrollLength)) {
-          if (scrollLength > 0) {
+        if (Number.isFinite(NumberResult)) {
+          if (NumberResult > 0) {
             const _Math = Math;
-            text = `${Math.round(160 * scrollLength)}dpi`;
+            text = `${Math.round(160 * NumberResult)}dpi`;
           }
         }
         const _Error = Error;
-        const error = new Error("no such scale " + scrollLength.toString());
+        const error = new Error("no such scale " + NumberResult.toString());
         throw error;
       }
       if (text) {
@@ -24,9 +24,9 @@ export default {
       } else {
         const _Error2 = Error;
         const _JSON = JSON;
-        const text1 = `Don't know which android drawable suffix to use for scale: ${scrollLength}`;
+        const text1 = `Don't know which android drawable suffix to use for scale: ${NumberResult}`;
         const _JSON2 = JSON;
-        const text2 = `${`Don't know which android drawable suffix to use for scale: ${scrollLength}`}
+        const text2 = `${`Don't know which android drawable suffix to use for scale: ${NumberResult}`}
     Asset: ${JSON.stringify(asset, null, "\t")}`;
         const error1 = new Error(text2 + "\nPossible scales are:" + JSON.stringify(closure_0, null, "\t"));
         throw error1;

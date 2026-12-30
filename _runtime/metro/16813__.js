@@ -1,11 +1,49 @@
 // _runtime/metro/16813__.js
-import _mod16794 from "16794__.js";
-import _mod16814 from "16814__.js";
+import emitUnicodeLanguageId from "../16814_emitUnicodeLanguageId.js";
+import compareKV from "../16815_compareKV.js";
+import likelySubtags from "../16818_likelySubtags.js";
+import _mod16819 from "16819__.js";
+import e_mod from "../01161_e.js";
 
-export default (arg0, arg1) => {
-  let tmp4;
-  if (!_mod16794(arg0[arg1])) {
-    tmp4 = _mod16814(tmp);
+const require = globalThis.__r;
+
+let e = e_mod;
+e.__exportStar(emitUnicodeLanguageId, exports);
+let e = e_mod;
+e.__exportStar(_mod16819, exports);
+let e = e_mod;
+e.__exportStar(likelySubtags, exports);
+
+export function getCanonicalLocales(items) {
+  if (undefined === items) {
+    items = [];
+  } else {
+    let arr3 = items;
+    if (typeof items === "string") {
+      const items1 = [items];
+      arr3 = items1;
+    }
+    const items2 = [];
+    let num3 = 0;
+    items = items2;
+    if (0 < arr3.length) {
+      do {
+        let emitUnicodeLocaleIdResult = emitUnicodeLanguageId.emitUnicodeLocaleId(
+          compareKV.CanonicalizeUnicodeLocaleId(require("16817__.js").parseUnicodeLocaleId(arr3[num3])),
+        );
+        if (items2.indexOf(emitUnicodeLocaleIdResult) < 0) {
+          let arr = items2.push(emitUnicodeLocaleIdResult);
+        }
+        num3 = num3 + 1;
+        items = items2;
+      } while (num3 < arr3.length);
+    }
   }
-  return tmp4;
-};
+  return items;
+}
+export const isStructurallyValidLanguageTag = require("16817__.js").isStructurallyValidLanguageTag;
+export const isUnicodeLanguageSubtag = require("16817__.js").isUnicodeLanguageSubtag;
+export const isUnicodeRegionSubtag = require("16817__.js").isUnicodeRegionSubtag;
+export const isUnicodeScriptSubtag = require("16817__.js").isUnicodeScriptSubtag;
+export const parseUnicodeLanguageId = require("16817__.js").parseUnicodeLanguageId;
+export const parseUnicodeLocaleId = require("16817__.js").parseUnicodeLocaleId;

@@ -1,6 +1,11 @@
 // _runtime/metro/16856__.js
 import _mod16857 from "16857__.js";
-import _mod16864 from "16864__.js";
 
-export const URL = _mod16857;
-export const URLSearchParams = _mod16864;
+export default (arg0) => {
+  if (_mod16857(arg0)) {
+    const tmp4 = new TypeError("Can't call method on " + arg0);
+    throw tmp4;
+  } else {
+    return arg0;
+  }
+};

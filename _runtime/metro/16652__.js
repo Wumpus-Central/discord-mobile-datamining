@@ -1,13 +1,11 @@
 // _runtime/metro/16652__.js
-import registerAsset from "01120__.js";
+import _mod16649 from "16649__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/status",
-  width: 16,
-  height: 16,
-  scales: [2, 3],
-  hash: "82f333ceda03bd515ab62e8f0d1ea043",
-  name: "StatusOnline",
-  type: "png",
-});
+export default (arg0, arg1) => {
+  const tmp = new _mod16649(arg0, arg1);
+  return new _mod16649(arg0, arg1).set.map((arr) => {
+    const mapped = arr.map((value) => value.value);
+    const str = mapped.join(" ");
+    return mapped.join(" ").trim().split(" ");
+  });
+};
