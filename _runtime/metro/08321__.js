@@ -2,7 +2,7 @@
 
 // Module 8321
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8320 from "module_8320" /* 8320 */;
+import _modDef8317 from "module_8317" /* 8317 */;
 import _modDef8322 from "module_8322" /* 8322 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
@@ -10,7 +10,7 @@ import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const FeColorMatrix = fn;
+const FeComposite = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -32,12 +32,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeColorMatrix {
+class FeComposite {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeColorMatrix);
+    tmp = closure_3(this, FeComposite);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeColorMatrix);
+    obj = hasOwnProperty(FeComposite);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -52,7 +52,7 @@ class FeColorMatrix {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeColorMatrix, _modDef8320);
+_inherits(FeComposite, _modDef8317);
 const entry = {
   key: "render",
   value: function render() {
@@ -62,23 +62,23 @@ const entry = {
         return self.refMethod(arg0);
       }
     };
-    const merged = Object.assign(FeColorMatrix(8319).extractFilter(this.props));
-    const obj2 = FeColorMatrix(8319);
-    const merged1 = Object.assign(FeColorMatrix(8319).extractIn(this.props));
-    const obj3 = FeColorMatrix(8319);
-    const merged2 = Object.assign(FeColorMatrix(8319).extractFeColorMatrix(this.props));
+    const merged = Object.assign(FeComposite(8316).extractFilter(this.props));
+    const obj2 = FeComposite(8316);
+    const merged1 = Object.assign(FeComposite(8316).extractFeComposite(this.props));
     return <tmp ref={function ref(arg0) {
       return self.refMethod(arg0);
     }} />;
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeColorMatrix, items);
-importDefaultResultResult.displayName = "FeColorMatrix";
+const importDefaultResultResult = _createClass(FeComposite, items);
+importDefaultResultResult.displayName = "FeComposite";
 let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-obj.type = "matrix";
-obj.values = "";
+obj.k1 = 0;
+obj.k2 = 0;
+obj.k3 = 0;
+obj.k4 = 0;
 importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;

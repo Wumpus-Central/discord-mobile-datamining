@@ -1411,7 +1411,7 @@ class BottomSheet {
     tmp131Result6 = tmp131(handleSnapToPosition, items45);
     closure_57 = tmp131Result6;
     tmp33Result31 = tmp33(tmp34[6]);
-    stableCallback1 = tmp33Result31.useStableCallback(function handleSetToIndex(arg0, scrollLength) {
+    stableCallback1 = tmp33Result31.useStableCallback(function handleSetToIndex(arg0, NumberResult) {
       value = _undefined8.get();
       if (derivedValue4.get()) {
         let tmp5 = arg0 >= -1;
@@ -1420,11 +1420,11 @@ class BottomSheet {
         }
         _modDef38(tmp5, `'index' was provided but out of the provided snap points range! expected value to be between -1, ${arr.length - 1}`);
         if (!sharedValue8.value) {
-          if (undefined !== scrollLength) {
+          if (undefined !== NumberResult) {
             const _Number = Number;
-            if (Number.isFinite(scrollLength)) {
+            if (Number.isFinite(NumberResult)) {
               const _Math = Math;
-              let bound = Math.max(0, scrollLength);
+              let bound = Math.max(0, NumberResult);
             }
             if (undefined !== bound) {
               sharedValue7.value = false;

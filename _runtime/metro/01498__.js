@@ -2,8 +2,8 @@
 
 // Module 1498
 
-export default (scrollLength, arg1, arg2, scrollLength) => {
-  c0 = scrollLength;
+export default (NumberResult, arg1, arg2, NumberResult) => {
+  c0 = NumberResult;
   let str = arg1;
   let str2 = arg2;
   if (!arg1) {
@@ -12,10 +12,10 @@ export default (scrollLength, arg1, arg2, scrollLength) => {
   if (!str2) {
     str2 = "=";
   }
-  if (null === scrollLength) {
+  if (null === NumberResult) {
     c0 = undefined;
   }
-  if (typeof scrollLength === "object") {
+  if (typeof NumberResult === "object") {
     const _Object = Object;
     const keys = Object.keys(tmp);
     let mapped = keys.map((item) => {
@@ -94,13 +94,13 @@ export default (scrollLength, arg1, arg2, scrollLength) => {
   } else {
     let str9 = "";
     str10 = "";
-    if (scrollLength) {
+    if (NumberResult) {
       let isFiniteResult = globalThis;
       const _encodeURIComponent = encodeURIComponent;
-      if ("string" !== typeof scrollLength) {
+      if ("string" !== typeof NumberResult) {
         if ("boolean" === tmp2) {
           let str6 = "false";
-          if (scrollLength) {
+          if (NumberResult) {
             str6 = "true";
           }
         } else if ("number" === tmp2) {

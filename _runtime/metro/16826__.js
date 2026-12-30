@@ -2,4 +2,6 @@
 
 // Module 16826
 
-export default ["constructor", "hasOwnProperty", "isPrototypeOf", "propertyIsEnumerable", "toLocaleString", "toString", "valueOf"];
+export function shouldPolyfill() {
+  return !("supportedValuesOf" in Intl);
+}

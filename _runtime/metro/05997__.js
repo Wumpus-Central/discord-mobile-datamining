@@ -117,11 +117,11 @@ export function devtools(arg0) {
               const merged = Object.assign(value);
               return obj3;
             } else {
-              const obj4 = { connection: connect.connect(name), stores: {} };
-              const result = store.set(name.name, obj4);
-              const obj5 = { type: "tracked", store };
-              const merged1 = Object.assign(obj4);
-              return obj5;
+              const obj = { connection: connect.connect(name), stores: {} };
+              const result = store.set(name.name, obj);
+              const obj4 = { type: "tracked", store };
+              const merged1 = Object.assign(obj);
+              return obj4;
             }
           }
         })(store, tmp5, tmp2);
@@ -526,7 +526,7 @@ export function persist(arg0, arg1) {
                       then(name) {
                             if (typeof mergeResult === "function") {
                               closure_0 = name;
-                              return (/* F92783 */ function() { ... })(closure_0);
+                              return (/* F92943 */ function() { ... })(closure_0);
                             } else {
                               throw new TypeError("Trying to call a non-function");
                             }
@@ -546,7 +546,7 @@ export function persist(arg0, arg1) {
                     catch(arg0) {
                         if (typeof mergeResult === "function") {
                           closure_0 = arg0;
-                          return (/* F92783 */ function() { ... })(closure_1);
+                          return (/* F92943 */ function() { ... })(closure_1);
                         } else {
                           throw new TypeError("Trying to call a non-function");
                         }
@@ -566,7 +566,7 @@ export function persist(arg0, arg1) {
                       then(name) {
                             if (typeof mergeResult === "function") {
                               closure_0 = name;
-                              return (/* F92783 */ function() { ... })(closure_0);
+                              return (/* F92943 */ function() { ... })(closure_0);
                             } else {
                               throw new TypeError("Trying to call a non-function");
                             }
@@ -586,7 +586,7 @@ export function persist(arg0, arg1) {
                     catch(arg0) {
                         if (typeof mergeResult === "function") {
                           closure_0 = arg0;
-                          return (/* F92783 */ function() { ... })(closure_1);
+                          return (/* F92943 */ function() { ... })(closure_1);
                         } else {
                           throw new TypeError("Trying to call a non-function");
                         }
@@ -632,7 +632,7 @@ export function persist(arg0, arg1) {
                       then(name) {
                             if (typeof mergeResult === "function") {
                               closure_0 = name;
-                              return (/* F92783 */ function() { ... })(closure_0);
+                              return (/* F92943 */ function() { ... })(closure_0);
                             } else {
                               throw new TypeError("Trying to call a non-function");
                             }
@@ -652,7 +652,7 @@ export function persist(arg0, arg1) {
                     catch(arg0) {
                         if (typeof mergeResult === "function") {
                           closure_0 = arg0;
-                          return (/* F92783 */ function() { ... })(closure_1);
+                          return (/* F92943 */ function() { ... })(closure_1);
                         } else {
                           throw new TypeError("Trying to call a non-function");
                         }
@@ -717,7 +717,7 @@ export function persist(arg0, arg1) {
                       then(name) {
                             if (typeof mergeResult === "function") {
                               closure_0 = name;
-                              return (/* F92783 */ function() { ... })(closure_0);
+                              return (/* F92943 */ function() { ... })(closure_0);
                             } else {
                               throw new TypeError("Trying to call a non-function");
                             }
@@ -737,7 +737,7 @@ export function persist(arg0, arg1) {
                     catch(arg0) {
                         if (typeof mergeResult === "function") {
                           closure_0 = arg0;
-                          return (/* F92783 */ function() { ... })(closure_1);
+                          return (/* F92943 */ function() { ... })(closure_1);
                         } else {
                           throw new TypeError("Trying to call a non-function");
                         }

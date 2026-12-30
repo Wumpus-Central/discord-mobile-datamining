@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stage_channels/native/images", width: 20, height: 20, scales: [2, 3], hash: "6e334eadf0da1a4dc612244c2a7c90d4", name: "ic_block", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stage_channels/native/images", width: 20, height: 20, scales: [2, 3], hash: "fa03ae7a5386d59bf063bb00d307a82a", name: "ic_minimize", type: "png" });

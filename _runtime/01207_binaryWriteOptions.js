@@ -176,11 +176,11 @@ const items = [
   },
   {
     key: "float",
-    value: function float(scrollLength) {
-      BinaryWriter(1208).assertFloat32(scrollLength);
+    value: function float(NumberResult) {
+      BinaryWriter(1208).assertFloat32(NumberResult);
       const uint8Array = new Uint8Array(4);
       const dataView = new DataView(uint8Array.buffer);
-      dataView.setFloat32(0, scrollLength, true);
+      dataView.setFloat32(0, NumberResult, true);
       return this.raw(uint8Array);
     }
   },
