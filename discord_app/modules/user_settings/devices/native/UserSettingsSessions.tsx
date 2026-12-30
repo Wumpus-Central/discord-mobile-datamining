@@ -1,22 +1,22 @@
 // discord_app/modules/user_settings/devices/native/UserSettingsSessions.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import UserSettingsModalActionCreatorsDefault from "../../../../actions/UserSettingsModalActionCreators.tsx";
-import _modDef15044 from "../../../../../_runtime/metro/15044__.js";
+import _modDef15064 from "../../../../../_runtime/metro/15064__.js";
 import AuthSessionsActionCreators from "../../../auth_sessions/AuthSessionsActionCreators.tsx";
-import _modDef17545 from "../../../../../_runtime/metro/17545__.js";
-import _modDef17546 from "../../../../../_runtime/metro/17546__.js";
+import _modDef17606 from "../../../../../_runtime/metro/17606__.js";
+import _modDef17607 from "../../../../../_runtime/metro/17607__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../stores/UserStore.tsx";
 import TextStyles from "../../../rebrand/native/TextStyles.tsx";
 
-const _modDef8097 = tmp10(8097);
+const _modDef8094 = tmp10(8094);
 require = fn;
 function UserSettingsSessions() {
   const tmp = closure_13();
-  let authSessions = otherSessions(17350).useAuthSessions();
+  let authSessions = otherSessions(17411).useAuthSessions();
   ({ currentSession, otherSessions } = authSessions);
-  const obj = otherSessions(17350);
+  const obj = otherSessions(17411);
   items = [UserStore];
   const stateFromStores = otherSessions(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   const obj2 = otherSessions(504);
@@ -129,24 +129,24 @@ function SessionInfo(session) {
         if ("ios" !== trimmed) {
           if ("android" !== trimmed) {
             if ("horizon os" === trimmed) {
-              const obj2 = { text: os, iconSource: _modDef15044, IconComponent: session(17547).VrHeadsetIcon };
+              const obj2 = { text: os, iconSource: _modDef15064, IconComponent: session(17608).VrHeadsetIcon };
               let tmp9 = session;
               let obj = obj2;
             } else {
-              obj = { text: os, iconSource: _modDef17546, IconComponent: session(9787).ScreenIcon };
+              obj = { text: os, iconSource: _modDef17607, IconComponent: session(9785).ScreenIcon };
               tmp9 = session;
             }
           }
         }
-        const obj3 = { text: os, iconSource: _modDef15044, IconComponent: session(7507).MobilePhoneIcon };
+        const obj3 = { text: os, iconSource: _modDef15064, IconComponent: session(7507).MobilePhoneIcon };
         tmp9 = session;
         obj = obj3;
       }
       let formatDateResult = null;
       ({ text, iconSource, IconComponent } = obj);
       if (!current) {
-        formatDateResult = tmp9(17350).formatDate(session.approx_last_used_time);
-        const tmp9Result = tmp9(17350);
+        formatDateResult = tmp9(17411).formatDate(session.approx_last_used_time);
+        const tmp9Result = tmp9(17411);
       }
       items = [text, platform];
       const found = items.filter(tmp9(1258).isNotNullish);
@@ -165,7 +165,7 @@ function SessionInfo(session) {
           return AuthSessionsActionCreators.logOutSessions(session.id_hash);
         };
         obj4.hitSlop = { top: 5, left: 5, bottom: 5, right: 5 };
-        const obj5 = { style: tmp.logoutButton, source: _modDef8097 };
+        const obj5 = { style: tmp.logoutButton, source: _modDef8094 };
         obj4.children = closure_10(tmp9(1189).Icon, obj5);
         tmp18 = closure_10(tmp9(7032).PressableOpacity, obj4);
       }
@@ -226,8 +226,8 @@ function SessionInfo(session) {
   const obj19 = { text: null, iconSource: null, IconComponent: null };
   const intl = session(1114).intl;
   obj19.text = intl.string(session(1114).t.cDHCNY);
-  obj19.iconSource = _modDef17546;
-  obj19.IconComponent = session(9787).ScreenIcon;
+  obj19.iconSource = _modDef17607;
+  obj19.IconComponent = session(9785).ScreenIcon;
   tmp9 = session;
   obj = obj19;
 }
@@ -235,7 +235,7 @@ function UnknownLegacySessionsInfo() {
   _require = require("useNavigation").useNavigation();
   const obj2 = { icon: null, label: null, subLabel: null };
   const obj = require("useNavigation");
-  obj2.icon = closure_10(require("TableRow").TableRow.Icon, { source: _modDef17545 });
+  obj2.icon = closure_10(require("TableRow").TableRow.Icon, { source: _modDef17606 });
   const intl = require("util").intl;
   obj2.label = intl.string(require("util").t.iUa0sn);
   const intl2 = require("util").intl;

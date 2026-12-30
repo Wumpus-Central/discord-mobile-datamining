@@ -44,15 +44,15 @@ export function useNavigationTTIRegionMeasurement(exclude, name) {
   str.useRef(str);
   str.useRef(false);
   items = [name, exclude];
-  const callback = str.useCallback((traceId, endMonotonicMs, scrollLength, scrollLength, measurementSource) => {
-    let isFiniteResult = scrollLength > 0 && scrollLength > 0;
+  const callback = str.useCallback((traceId, endMonotonicMs, NumberResult, NumberResult, measurementSource) => {
+    let isFiniteResult = NumberResult > 0 && NumberResult > 0;
     if (isFiniteResult) {
       const _Number = Number;
-      isFiniteResult = Number.isFinite(scrollLength);
+      isFiniteResult = Number.isFinite(NumberResult);
     }
     if (isFiniteResult) {
       const _Number2 = Number;
-      isFiniteResult = Number.isFinite(scrollLength);
+      isFiniteResult = Number.isFinite(NumberResult);
     }
     if (isFiniteResult) {
       const current = ref3.current;

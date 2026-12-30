@@ -1,8 +1,8 @@
 // discord_app/modules/rpc/server/commands/application.tsx
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import HTTPUtils from "../../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import RPCErrorDefault from "../../RPCError.tsx";
 import ApplicationFlagUtils from "../../../applications/utils/ApplicationFlagUtils.tsx";
+import RPCErrorDefault from "../../RPCError.tsx";
 import TestModeUtils from "../../../game_store/TestModeUtils.tsx";
 import RPCHelpers from "../../RPCHelpers.tsx";
 import createRpcJoiSchemaObjectDefault from "../../helpers/createRpcJoiSchemaObject.tsx";
@@ -77,8 +77,8 @@ export default {
       const id = socket.socket.application.id;
       if (null == id) {
         const obj = { errorCode: constants2.INVALID_COMMAND };
-        const tmp10 = new RPCErrorDefault(obj, "No application.");
-        throw tmp10;
+        const tmp7 = new RPCErrorDefault(obj, "No application.");
+        throw tmp7;
       } else {
         const HTTP = HTTPUtils.HTTP;
         const request = {

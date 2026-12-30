@@ -22,13 +22,13 @@ let obj = {
   CONTEXT_MENU_OPENED: "number_context_menu_opened",
 };
 let obj2 = {
-  guildId: "fileBytes",
+  guildId: "exports",
   channelId: "AnalyticEvents",
   channelType: "AnalyticEvents",
   numMediaItems: "t",
-  hasMediaOptions: "code",
-  source: false,
-  incrementableActions: false,
+  hasMediaOptions: "unicodeVersion",
+  source: null,
+  incrementableActions: null,
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

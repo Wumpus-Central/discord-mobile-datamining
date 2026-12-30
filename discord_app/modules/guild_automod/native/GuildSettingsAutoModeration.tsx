@@ -9,13 +9,13 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const AutomodStore = fn(20947);
+const AutomodStore = fn(20973);
 ({
   useAutomodRulesList: closure_4,
   useAutomodRulesLoadFailed: hasOwnProperty,
   useSyncAutomodRulesEffect: closure_6,
 } = AutomodStore);
-let closure_7 = fn(20949).useAutomodEditingRuleState;
+let closure_7 = fn(20975).useAutomodEditingRuleState;
 const Constants = fn(1071);
 ({ GuildSettingsSections: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);

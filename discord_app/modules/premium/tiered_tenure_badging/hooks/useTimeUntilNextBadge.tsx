@@ -12,9 +12,9 @@ export function computeDaysUntilNextBadgeDate(arg0, arg1) {
   return Math.max(0, _modDef2178(arg0).add(arg1, "months").add(1, "day").diff(_modDef2178(), "days"));
 }
 export function useTimeUntilNextBadge() {
-  nextTenureBadge = nextTenureBadge(14512).useNextTenureBadge();
-  let obj = nextTenureBadge(14512);
-  const premiumSince = nextTenureBadge(14509).usePremiumSince();
+  nextTenureBadge = nextTenureBadge(14530).useNextTenureBadge();
+  let obj = nextTenureBadge(14530);
+  const premiumSince = nextTenureBadge(14527).usePremiumSince();
   items = [nextTenureBadge, premiumSince];
   return useMemo(() => {
     if (null != nextTenureBadge) {

@@ -12,8 +12,8 @@ const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/conjure/experiments/ConjureMobileExperiment.tsx");
 
 export default apexExperiment;
-export function useIsConjureMobileEnabled(canConjureCustomWidget, ConjureAppChannelSheet, arg2) {
-  _require = canConjureCustomWidget;
+export function useIsConjureMobileEnabled(hasConjureGuild, ConjureAppChannelSheet, arg2) {
+  _require = hasConjureGuild;
   dependencyMap = ConjureAppChannelSheet;
   let obj = arg2;
   if (arg2 === undefined) {
@@ -24,7 +24,7 @@ export function useIsConjureMobileEnabled(canConjureCustomWidget, ConjureAppChan
     flag = true;
   }
   items = [require("ApexExperiment").ApexExperimentStore];
-  const items1 = [canConjureCustomWidget, ConjureAppChannelSheet, flag];
+  const items1 = [hasConjureGuild, ConjureAppChannelSheet, flag];
   return require("initialize").useStateFromStores(
     items,
     () => {

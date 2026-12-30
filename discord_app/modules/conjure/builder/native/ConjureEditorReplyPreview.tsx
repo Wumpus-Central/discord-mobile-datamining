@@ -7,7 +7,7 @@ import shared from "../../../../design/shared.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import conjureChatTurns from "../../chat/conjureChatTurns.tsx";
-import inlineStyles from "../../../../../_runtime/08279_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08276_inlineStyles.js";
 import conjureFileMentions from "../../chat/conjureFileMentions.tsx";
 import conjureMentions from "../../chat/conjureMentions.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";

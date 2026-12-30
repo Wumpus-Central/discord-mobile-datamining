@@ -55,6 +55,7 @@ const createStyles = fn(5398);
 let obj2 = { column: null, opaque: null, card: null, body: null };
 const rect = {
   position: "absolute",
+  zIndex: 10,
   top: nativeDefault.space.PX_8,
   right: nativeDefault.space.PX_12,
   left: nativeDefault.space.PX_12,
@@ -85,18 +86,51 @@ let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/ConjureChannelChatToasts.tsx");
 
-export default function ConjureChannelChatToasts(onOpenChat) {
-  onOpenChat = onOpenChat.onOpenChat;
-  const arr = useConjureChatToastMessagesDefault(onOpenChat.channelId, true);
-  let tmp2 = null;
-  if (0 !== arr.length) {
-    const obj = {
-      style: tmp.column,
-      pointerEvents: "box-none",
-      accessibilityLiveRegion: "polite",
-      children: arr.map((message) => hasOwnProperty(ChatToast, { message, onOpenChat }, message.id)),
-    };
-    tmp2 = closure_5(View, obj);
+export default function ConjureChannelChatToasts(topInset) {
+  let num = topInset.topInset;
+  if (num === undefined) {
+    num = 0;
   }
-  return tmp2;
+  let num2 = topInset.leftInset;
+  if (num2 === undefined) {
+    num2 = 0;
+  }
+  let num3 = topInset.rightInset;
+  if (num3 === undefined) {
+    num3 = 0;
+  }
+  const onOpenChat = topInset.onOpenChat;
+  const arr = useConjureChatToastMessagesDefault(topInset.channelId, true);
+  if (0 === arr.length) {
+    return null;
+  } else {
+    if (num <= 0) {
+      const obj2 = { style: null, pointerEvents: "box-none", accessibilityLiveRegion: "polite", children: null };
+      items = [tmp.column, tmp4];
+      obj2.style = items;
+      obj2.children = arr.map((message) => hasOwnProperty(ChatToast, { message, onOpenChat }, message.id));
+      return closure_5(View, obj2);
+    }
+    let tmp5;
+    if (num > 0) {
+      const obj = { top: num + nativeDefault.space.PX_8 };
+      tmp5 = obj;
+    }
+    const obj3 = {};
+    const merged = Object.assign(tmp5);
+    let tmp9;
+    if (num2 > 0) {
+      const obj4 = { left: num2 + nativeDefault.space.PX_12 };
+      tmp9 = obj4;
+    }
+    const merged1 = Object.assign(tmp9);
+    let tmp13;
+    if (num3 > 0) {
+      const obj5 = { right: num3 + nativeDefault.space.PX_12 };
+      tmp13 = obj5;
+    }
+    const merged2 = Object.assign(tmp13);
+    tmp4 = obj3;
+  }
+  tmp = closure_7();
 }

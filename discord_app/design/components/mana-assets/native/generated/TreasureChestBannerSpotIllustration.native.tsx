@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/TreasureChestBannerSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef14685 from "../../../../../../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-1x.png.js";
-import _modDef14686 from "../../../../../../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-2x.png.js";
-import _modDef14687 from "../../../../../../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-3x.png.js";
+import _modDef14703 from "../../../../../../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-1x.png.js";
+import _modDef14704 from "../../../../../../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-2x.png.js";
+import _modDef14705 from "../../../../../../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class TreasureChestBannerSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14685 }, 3: null };
-let obj2 = { uri: _modDef14685 };
-obj[2] = { uri: _modDef14686 };
-const obj3 = { uri: _modDef14686 };
-obj[3] = { uri: _modDef14687 };
+let obj = { 1: null, 2: { uri: _modDef14703 }, 3: null };
+let obj2 = { uri: _modDef14703 };
+obj[2] = { uri: _modDef14704 };
+const obj3 = { uri: _modDef14704 };
+obj[3] = { uri: _modDef14705 };
 TreasureChestBannerSpotIllustration.asset = { kind: "illustration", width: 173, height: 138 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

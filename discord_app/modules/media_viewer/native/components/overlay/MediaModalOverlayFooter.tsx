@@ -20,7 +20,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
 let obj2 = {
-  drawerContainer: { overflow: "hidden", backgroundColor: "color" },
+  drawerContainer: { overflow: "hidden", backgroundColor: "unicodeVersion" },
   drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 },
   drawerHeader: { backgroundColor: "isArray" },
   messagePreviewContainer: { marginLeft: 6 },
@@ -858,7 +858,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
     obj10.style = items28;
     const obj11 = { syncer };
-    obj10.children = tmp81(tmp53(15251), obj11);
+    obj10.children = tmp81(tmp53(15327), obj11);
     tmp81Result = tmp81(tmp53(1662).View, obj10);
   }
   const rect = { bottom: true, left: true, right: true, children: null };

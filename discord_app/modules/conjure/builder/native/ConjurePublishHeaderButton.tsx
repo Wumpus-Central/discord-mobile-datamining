@@ -31,22 +31,22 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const publishReviewStatus = project(19610).usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj = project(19610);
-  const conjurePublishStarting = project(19602).useConjurePublishStarting(project.id);
-  const obj2 = project(19602);
-  const conjurePublishChanges = project(19605).useConjurePublishChanges(project.id);
-  const obj3 = project(19605);
+  const publishReviewStatus = project(19650).usePublishReviewStatus((arg0) => arg0[project.id]);
+  const obj = project(19650);
+  const conjurePublishStarting = project(19645).useConjurePublishStarting(project.id);
+  const obj2 = project(19645);
+  const conjurePublishChanges = project(19646).useConjurePublishChanges(project.id);
+  const obj3 = project(19646);
   items = [ActionSheetStore];
   const stateFromStores = project(504).useStateFromStores(items, () => {
     key = key.getKey();
     return key === project(dependencyMap[8]).CONJURE_PUBLISH_CHANGES_SHEET_KEY;
   });
   const obj4 = project(504);
-  let preparingPublish = project(11075).usePreparingPublish(project.id);
+  let preparingPublish = project(11086).usePreparingPublish(project.id);
   const tmp9 = useMeasuredLayoutDefault();
   const tmp10 = closure_6(tmp9.width);
-  const obj5 = project(11075);
+  const obj5 = project(11086);
   project(5946);
   if (null == publish) {
     return null;
@@ -62,8 +62,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      listed = tmp3(19610).hasReviewableChanges(conjurePublishChanges);
-      const tmp3Result = tmp3(19610);
+      listed = tmp3(19650).hasReviewableChanges(conjurePublishChanges);
+      const tmp3Result = tmp3(19650);
     }
     let tmp15 = "primary" === variant || listed;
     if ("guild" !== project.install_scope) {
@@ -81,8 +81,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp17 = conjurePublishChanges.listed && publish.isUpdate;
     if (tmp17) {
-      tmp17 = !tmp3(11075).approvalPending(project.id);
-      const tmp3Result4 = tmp3(11075);
+      tmp17 = !tmp3(11086).approvalPending(project.id);
+      const tmp3Result4 = tmp3(11086);
     }
     if (tmp17) {
       tmp17 = !tmp16;
@@ -102,8 +102,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp20 = "guild" === project.install_scope;
     if (tmp20) {
-      tmp20 = "first_publish" === tmp3(12931).conjurePublishReviewReason(project, publish.status, null);
-      const tmp3Result5 = tmp3(12931);
+      tmp20 = "first_publish" === tmp3(12949).conjurePublishReviewReason(project, publish.status, null);
+      const tmp3Result5 = tmp3(12949);
     }
     let tmp21 = tmp20;
     if (tmp20) {

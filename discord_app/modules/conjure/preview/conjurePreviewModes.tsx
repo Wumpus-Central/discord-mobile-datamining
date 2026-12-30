@@ -96,12 +96,12 @@ export function profileWidgetState(installScope) {
   }
   return str;
 }
-export function resolvePreviewMode(mode, result2) {
+export function resolvePreviewMode(mode, memo2) {
   let defaultMode = mode;
   if (null == mode) {
-    defaultMode = result2.defaultMode;
+    defaultMode = memo2.defaultMode;
   } else {
-    const modes = result2.modes;
+    const modes = memo2.modes;
   }
   return defaultMode;
 }

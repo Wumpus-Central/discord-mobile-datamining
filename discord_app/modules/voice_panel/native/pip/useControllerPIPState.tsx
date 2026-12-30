@@ -13,9 +13,9 @@ import PIPSpeakerStore from "PIPSpeakerStore.tsx";
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20508);
+const useExternalPipSelectedTileDefault = tmp6(20533);
 require = fn;
-const VoicePanelModes = fn(12118).VoicePanelModes;
+const VoicePanelModes = fn(12136).VoicePanelModes;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const asLaunched = fn(5580).asLaunched;
 let closure_12 = {
@@ -40,7 +40,7 @@ export function useControllerPIPState(channelId) {
   let obj = require("../../../../../_runtime/metro/01662__.js");
   const sharedValue = obj.useSharedValue(require("VoicePanelPIPScaleCache").getVoicePanelPIPScaleCached());
   const ref = noop.useRef({
-    id: "fill",
+    id: "fileFinishedImporting",
     mode: "AnalyticEvents",
     width: false,
     height: null,

@@ -878,7 +878,7 @@ UnknownChannelRecord["fromServer"] = function fromServer(application_id, arg1) {
     originChannelId: null,
     ownerId: null,
     parent_id: null,
-    parentChannelThreadType: "getId",
+    parentChannelThreadType: "getGuild",
     permissionOverwrites_: true,
     position_: true,
     rateLimitPerUser_: true,

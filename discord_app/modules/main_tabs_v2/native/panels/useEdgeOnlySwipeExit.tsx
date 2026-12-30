@@ -8,8 +8,8 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useEdgeOnlySwipeExit.tsx");
 
-export default function useEdgeOnlySwipeExit(arg0) {
-  closure_0 = arg0;
+export default function useEdgeOnlySwipeExit(edgeSwipeOnlyActive) {
+  closure_0 = edgeSwipeOnlyActive;
   const edgeSwipeOnly = noop.useContext(MainTabsNavigatorPanelContextDefault).edgeSwipeOnly;
   const context = noop.useContext(MainTabsNavigatorPanelContext.MainTabsChannelScreenStackContext);
   let edgeSwipeOnly1;
@@ -19,7 +19,7 @@ export default function useEdgeOnlySwipeExit(arg0) {
   if (edgeSwipeOnly1 == null) {
     edgeSwipeOnly1 = null;
   }
-  items = [arg0, edgeSwipeOnly, edgeSwipeOnly1];
+  items = [edgeSwipeOnlyActive, edgeSwipeOnly, edgeSwipeOnly1];
   const effect = noop.useEffect(() => {
     if (closure_0) {
       let result = edgeSwipeOnly.set(true);

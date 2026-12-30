@@ -78,7 +78,7 @@ export function useActivityShelfData(guildId) {
       if (supported_platforms == null) {
         supported_platforms = [];
       }
-      const tmp = stateFromStores(11207);
+      const tmp = stateFromStores(11226);
       return supported_platforms.includes(tmp(guildId(1383).getOS()));
     });
     const found1 = found.filter((activity) => {

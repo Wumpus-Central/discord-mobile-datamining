@@ -52,16 +52,16 @@ export function useConjureNativeMediaUrl(projectId) {
       }
     }
   }, []);
-  const callback2 = noop.useCallback((scrollLength) => {
+  const callback2 = noop.useCallback((NumberResult) => {
     const current = ref3.current;
     ref3.current = null;
     let tmp = null;
     if (null != current) {
       tmp = null;
       if (current > 0) {
-        if (null != scrollLength) {
+        if (null != NumberResult) {
           const _Number = Number;
-          if (Number.isFinite(scrollLength)) {
+          if (Number.isFinite(NumberResult)) {
             tmp = null;
           }
         }

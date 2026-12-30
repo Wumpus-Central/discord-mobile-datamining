@@ -129,6 +129,9 @@ import ModalActionButton from "components/Modal/native/ModalActionButton.native.
 import CameraLottie from "components/LottieIcon/native/generated/CameraLottie.tsx";
 import Slider from "components/Slider/native/Slider.native.tsx";
 import ThemeContextProvider_RootThemeContextProvider from "components/ThemeContextProvider/native/RootThemeContextProvider.native.tsx";
+import AvatarPile from "components/Pile/native/AvatarPile.native.tsx";
+import AILoader from "visual-identities/ai/AILoader/AILoader.native.tsx";
+import AIShimmer from "visual-identities/ai/AIShimmer/AIShimmer.native.tsx";
 import useSortable from "components/DragAndDrop/native/useSortable.native.tsx";
 import SortableGestureDetector from "components/DragAndDrop/native/SortableGestureDetector.native.tsx";
 import RowGroup from "components/RowGroup/native/RowGroup.native.tsx";
@@ -137,8 +140,6 @@ import Menu from "components/Menu/native/Menu.tsx";
 import MenuGroup from "components/Menu/native/MenuGroup.tsx";
 import MenuItem from "components/Menu/native/MenuItem.tsx";
 import MenuPopout from "components/Menu/native/MenuPopout.tsx";
-import AILoader from "visual-identities/ai/AILoader/AILoader.native.tsx";
-import AIShimmer from "visual-identities/ai/AIShimmer/AIShimmer.native.tsx";
 import ActionSheetPresenter from "components/Sheet/native/ActionSheetPresenter.native.tsx";
 import MessagesTabLottie from "components/LottieIcon/native/generated/MessagesTabLottie.tsx";
 import ServerTabLottie from "components/LottieIcon/native/generated/ServerTabLottie.tsx";
@@ -170,7 +171,6 @@ import useAccessibilityNativeStackFocusTracking from "components/Navigator/nativ
 import createAccessibleNativeStackNavigator from "components/Navigator/native/createAccessibleNativeStackNavigator.native.tsx";
 import useFocusRefOnNavigationDefault from "components/Navigator/native/useFocusRefOnNavigation.tsx";
 import ModalDisclaimer from "components/Modal/native/ModalDisclaimer.native.tsx";
-import AvatarPile from "components/Pile/native/AvatarPile.native.tsx";
 import AvatarDuoPile from "components/Pile/native/AvatarDuoPile.native.tsx";
 import size from "../../_runtime/metro/00002__.js";
 

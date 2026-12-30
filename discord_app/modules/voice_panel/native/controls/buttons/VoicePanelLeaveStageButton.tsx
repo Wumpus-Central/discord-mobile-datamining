@@ -11,13 +11,13 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/controls/b
 export default function LeaveStageButton(arg0) {
   let stateFromStores;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = noop.useContext(stateFromStores(12117)).channelId;
+  const channelId = noop.useContext(stateFromStores(12135)).channelId;
   items = [ChannelStore];
   const items1 = [channelId];
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   const obj = channelId(504);
   const tmp = stateFromStores;
-  const voicePanelButtonStyles = channelId(20618).useVoicePanelButtonStyles(wrapperSpecs);
+  const voicePanelButtonStyles = channelId(20643).useVoicePanelButtonStyles(wrapperSpecs);
   let tmp6 = null;
   if (null != stateFromStores) {
     const element = {
@@ -33,8 +33,8 @@ export default function LeaveStageButton(arg0) {
     element.accessibilityLabel = intl.string(tmp3(1114).t.ezLpY6);
     element.style = voicePanelButtonStyles.iconBg;
     const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-    element.children = jsx(tmp3(14892).GroupArrowDownIcon, { color: voicePanelButtonStyles.iconFill.color });
-    tmp6 = jsx(tmp(20619), {
+    element.children = jsx(tmp3(14912).GroupArrowDownIcon, { color: voicePanelButtonStyles.iconFill.color });
+    tmp6 = jsx(tmp(20644), {
       onPress() {
         return StageChannelActionCreators.audienceAckRequestToSpeak(stateFromStores, true);
       },
@@ -43,7 +43,7 @@ export default function LeaveStageButton(arg0) {
       style: null,
       children: null,
     });
-    const tmpResult = tmp(20619);
+    const tmpResult = tmp(20644);
   }
   return tmp6;
 }

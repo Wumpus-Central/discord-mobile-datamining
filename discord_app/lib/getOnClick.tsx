@@ -280,7 +280,7 @@ const Constants = fn(1071);
 } = Constants);
 const CollectiblesShopConstants = fn(1073);
 ({ CollectibleShopTab: closure_16, CollectiblesMobileShopScreen: closure_17 } = CollectiblesShopConstants);
-const isGameShopPath = fn(7923).isGameShopPath;
+const isGameShopPath = fn(7925).isGameShopPath;
 let obj = { skipExtensionCheck: "t", analyticsLocations: [] };
 const size = fn(2);
 let result = size.fileFinishedImporting("lib/getOnClick.tsx");
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "getCurrentUser", skuId: "fileBytes" };
+            result = { applicationId: "channelId", skuId: "guildId" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -446,7 +446,7 @@ export default function getOnClick(url) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15582, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15657, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(url, analyticsLocations);
         });
         return true;
@@ -535,7 +535,7 @@ export default function getOnClick(url) {
           return true;
         };
       }
-      tmp2Result = tmp2(9924);
+      tmp2Result = tmp2(9922);
     }
   }
   if (null != findCodedLinkResult) {
@@ -673,7 +673,7 @@ export default function getOnClick(url) {
         return true;
       };
     }
-    tmp2Result6 = tmp2(8880);
+    tmp2Result6 = tmp2(8877);
   }
   const tmp2Result5 = require("LinkUtils");
 }

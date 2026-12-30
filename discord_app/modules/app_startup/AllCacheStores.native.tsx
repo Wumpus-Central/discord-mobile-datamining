@@ -3,6 +3,7 @@ import SaveableChannelsStore from "../app_database/modules/messages/SaveableChan
 import GatedChannelStore from "../channel/GatedChannelStore.tsx";
 import ClientThemesBackgroundStore from "../client_themes/ClientThemesBackgroundStore.tsx";
 import CustomThemeMobileStore from "../client_themes/native/CustomThemeMobileStore.tsx";
+import ConjurePinnedAppsStore from "../conjure/rail/ConjurePinnedAppsStore.tsx";
 import ExperimentStore from "../experiments/ExperimentStore.tsx";
 import MemberSafetyStore from "../guild_mod_dash_member_safety/MemberSafetyStore.tsx";
 import ChannelListStore from "../guild_sidebar/ChannelListStore.tsx";

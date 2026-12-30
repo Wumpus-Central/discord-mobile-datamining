@@ -117,7 +117,7 @@ let closure_8 = async function _importIntoProject(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(8040);
+const ConjureConnectionStore = fn(8052);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 const isProjectOwner = fn(5552).isProjectOwner;
 const size = fn(2);

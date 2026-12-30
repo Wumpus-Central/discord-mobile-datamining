@@ -78,7 +78,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(18983)(projectId);
+  arr = arr(15163)(projectId);
   items = [ConjureProjectStore];
   const items1 = [projectId];
   dependencyMap = projectId(504).useStateFromStores(
@@ -94,10 +94,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
     items1,
   );
   let obj = projectId(504);
-  const conjureAgentHiddenMode = projectId(7985).useConjureAgentHiddenMode(projectId);
-  const obj2 = projectId(7985);
-  const conjureAgentHiddenUpsellDismissed = projectId(7985).useConjureAgentHiddenUpsellDismissed();
-  const obj3 = projectId(7985);
+  const conjureAgentHiddenMode = projectId(7987).useConjureAgentHiddenMode(projectId);
+  const obj2 = projectId(7987);
+  const conjureAgentHiddenUpsellDismissed = projectId(7987).useConjureAgentHiddenUpsellDismissed();
+  const obj3 = projectId(7987);
   const items2 = [AccessibilityStore];
   const stateFromStores = projectId(504).useStateFromStores(items2, () => useReducedMotion.useReducedMotion);
   if (0 !== arr.length) {
@@ -107,10 +107,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
         substr = arr.slice(0, 2);
       }
       mapped = arr.map((item) => projectId(closure_2[10]).getName(item));
-      const listSummaryLabel = tmp4(14141).getListSummaryLabel(mapped, arr.length);
+      const listSummaryLabel = tmp4(14159).getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
-      const tmp4Result = tmp4(14141);
+      const tmp4Result = tmp4(14159);
       const intl2 = tmp4(1114).intl;
       const obj6 = {
         users: listSummaryLabel,
@@ -195,7 +195,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
       const obj12 = {
         style: tmp.closeButton,
         hitSlop: 8,
-        onPress: tmp4(7985).dismissConjureAgentHiddenUpsell,
+        onPress: tmp4(7987).dismissConjureAgentHiddenUpsell,
         accessibilityRole: "button",
         accessibilityLabel: null,
         testID: "conjure-collaborator-chat-bar-dismiss",

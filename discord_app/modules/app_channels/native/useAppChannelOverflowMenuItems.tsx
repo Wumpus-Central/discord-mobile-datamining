@@ -8,8 +8,8 @@ import ShieldIcon from "../../../design/components/Icon/native/redesign/generate
 import FlagIcon from "../../../design/components/Icon/native/redesign/generated/FlagIcon.tsx";
 import closeFrameDefault from "../../frames/closeFrame.tsx";
 import RefreshIcon from "../../../design/components/Icon/native/redesign/generated/RefreshIcon.tsx";
-import restartFrames from "../../frames/native/restartFrames.tsx";
 import StopIcon from "../../../design/components/Icon/native/redesign/generated/StopIcon.tsx";
+import restartFrames from "../../frames/native/restartFrames.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -29,7 +29,7 @@ function useAppChannelAppActions(channel) {
     }),
     items,
   );
-  const tmp5 = application_id(14353)(application_id, memo);
+  const tmp5 = application_id(14371)(application_id, memo);
   dependencyMap = tmp5;
   let tmp6 = null;
   if (null != application_id) {
@@ -44,9 +44,9 @@ function useAppChannelAppActions(channel) {
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp11 = application_id(15187)(application_id);
+  const tmp11 = application_id(15260)(application_id);
   closure_6 = tmp11;
-  const tmp12 = application_id(15188)(application_id).length > 0;
+  const tmp12 = application_id(15261)(application_id).length > 0;
   closure_7 = tmp12;
   const items1 = [application_id, bot, channel, tmp11, tmp5, tmp6, tmp12, isAppChannelClosed];
   return obj.useMemo(() => {
@@ -65,9 +65,9 @@ function useAppChannelAppActions(channel) {
         fn = null;
         if (null != closure_3) {
           fn = () => {
-            const appChannelLaunch = closure_0(14352).requestAppChannelLaunch(closure_1_3);
-            const obj = closure_0(14352);
-            const result = closure_0(9311).dismissChannelSecondaryViewChat(closure_0.id);
+            const appChannelLaunch = closure_0(14370).requestAppChannelLaunch(closure_1_3);
+            const obj = closure_0(14370);
+            const result = closure_0(9308).dismissChannelSecondaryViewChat(closure_0.id);
           };
         }
       }
@@ -89,7 +89,7 @@ function useAppChannelAppActions(channel) {
       if (null != appName) {
         fn4 = null;
         if (closure_7) {
-          fn4 = () => application_id(15190)({ applicationId, appName });
+          fn4 = () => application_id(15263)({ applicationId, appName });
         }
       }
     }
@@ -104,7 +104,7 @@ function useAppChannelAppActions(channel) {
     obj.appInfo = fn5;
     let fn6 = null;
     if (null != application_id) {
-      fn6 = () => application_id(15193)(applicationId, closure_0, "app_channel_header_mobile");
+      fn6 = () => application_id(15266)(applicationId, closure_0, "app_channel_header_mobile");
     }
     obj.report = fn6;
     return obj;

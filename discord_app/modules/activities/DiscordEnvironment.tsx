@@ -45,7 +45,7 @@ function getDiscordCustomTheme() {
   }
   return null;
 }
-const UIDensityConstants = fn(14807);
+const UIDensityConstants = fn(14825);
 ({
   RESPONSIVE_DENSITY_FALLBACK: hasOwnProperty,
   RESPONSIVE_DENSITY_MEDIA_QUERY: closure_6,
@@ -66,7 +66,7 @@ const frozen = Object.freeze({
 });
 let closure_9 = ["custom-theme-background", "custom-client-theme"];
 const items = ["--background-gradient-chat"];
-HermesBuiltin.arraySpread(fn(14808).GRADIENT_THEME_COLORS, 1);
+HermesBuiltin.arraySpread(fn(14826).GRADIENT_THEME_COLORS, 1);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/DiscordEnvironment.tsx");
 

@@ -1,0 +1,166 @@
+// discord_app/modules/conjure/settings/useConjureAppLauncherSetting.tsx
+import conjureViewPlacement from "../views/conjureViewPlacement.tsx";
+import ConjureViewsActionCreators from "../views/ConjureViewsActionCreators.tsx";
+import _slicedToArray from "../../../../_runtime/metro/00032__.js";
+import noop from "../../../../_runtime/metro/00019__.js";
+import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
+import ConjurePublishStatusStore from "../publish/ConjurePublishStatusStore.tsx";
+import ConjurePendingViewPlacementStore from "../views/ConjurePendingViewPlacementStore.tsx";
+
+const require = globalThis.__r;
+
+require = fn;
+const size = fn(2);
+let result = size.fileFinishedImporting("modules/conjure/settings/useConjureAppLauncherSetting.tsx");
+
+export default function useConjureAppLauncherSetting(arg0) {
+  _require = arg0;
+  items = [views1];
+  const items1 = [arg0];
+  const stateFromStores = require("initialize").useStateFromStores(
+    items,
+    () => {
+      const project = ConjureProjectStore.getProject(closure_0);
+      let install_scope;
+      if (project != null) {
+        install_scope = project.install_scope;
+      }
+      return install_scope;
+    },
+    items1,
+  );
+  let obj = require("initialize");
+  const tmp = _require;
+  let tmp2 = stateFromStores1;
+  const items2 = [ConjurePublishStatusStore];
+  const items3 = [arg0];
+  stateFromStores1 = require("initialize").useStateFromStores(
+    items2,
+    () => ConjurePublishStatusStore.getPublishStatus(closure_0),
+    items3,
+  );
+  let obj2 = require("initialize");
+  const items4 = [memo];
+  const items5 = [arg0];
+  const stateFromStores2 = require("initialize").useStateFromStores(
+    items4,
+    () => ConjurePendingViewPlacementStore.getPending(closure_0),
+    items5,
+  );
+  _slicedToArray = tmp6;
+  let views;
+  if (stateFromStores1 != null) {
+    views = stateFromStores1.views;
+  }
+  if (views == null) {
+    views = null;
+  }
+  views1 = undefined;
+  if (views != null) {
+    views1 = views.views;
+  }
+  if (views1 == null) {
+    views1 = null;
+  }
+  let isConjureLiveResult = null != stateFromStores1;
+  if (isConjureLiveResult) {
+    isConjureLiveResult = tmp(tmp2[6]).isConjureLive(stateFromStores1.publishState);
+    const tmpResult = tmp(tmp2[6]);
+  }
+  ConjurePublishStatusStore = isConjureLiveResult;
+  const items6 = [isConjureLiveResult, "user" === stateFromStores, stateFromStores1, views];
+  memo = views.useMemo(() => {
+    if (null != views) {
+      if (null != stateFromStores1) {
+        const obj2 = { personal, live: isConjureLiveResult, buildAppChannels: tmp2.previewAppChannels };
+        const result = conjureViewPlacement.initialConjureViewPlacement(views, obj2);
+        let result1 = result;
+        if (!personal) {
+          result1 = conjureViewPlacement.withConjureNewViewChannels(result, views);
+          const tmp3Result = conjureViewPlacement;
+        }
+        return result1;
+      }
+    }
+    return null;
+  }, items6);
+  let tmp11 = !tmp6;
+  if ("user" !== stateFromStores) {
+    tmp11 = null != memo;
+  }
+  if (tmp11) {
+    tmp11 = null != views1;
+  }
+  if (tmp11) {
+    tmp11 = views1.length > 0;
+  }
+  if (tmp11) {
+    tmp11 = memo.appChannels.length > 0;
+  }
+  if (null != stateFromStores2) {
+    let tmp12 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
+    const tmp15 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
+  } else {
+    if (isConjureLiveResult) {
+      if (null != views) {
+        tmp12 = null != views.mounts.activity || null != views.mounts.voiceChannel;
+        const tmp14 = null != views.mounts.activity || null != views.mounts.voiceChannel;
+      }
+    }
+    tmp12 = null != memo;
+    if (tmp12) {
+      tmp12 = null != memo.activity || null != memo.voiceChannel;
+      const tmp13 = null != memo.activity || null != memo.voiceChannel;
+    }
+  }
+  closure_7 = tmp12;
+  let obj3 = require("initialize");
+  [tmp17, closure_8] = views.useState(undefined);
+  let tmp18 = tmp17;
+  if (tmp17 == null) {
+    tmp18 = tmp12;
+  }
+  closure_9 = tmp18;
+  let tmp19 = tmp11;
+  if (tmp11) {
+    tmp19 = undefined !== tmp17;
+  }
+  if (tmp19) {
+    tmp19 = tmp17 !== tmp12;
+  }
+  closure_10 = tmp19;
+  const items7 = [tmp12];
+  const items8 = [tmp18, tmp19, memo, arg0, views1];
+  const callback = obj5.useCallback((arg0) => {
+    let tmp2;
+    if (arg0 !== closure_7) {
+      tmp2 = arg0;
+    }
+    return closure_1_8(tmp2);
+  }, items7);
+  const tmp16 = _slicedToArray(views.useState(undefined), 2);
+  return {
+    available: tmp11,
+    checked: tmp18,
+    hasEdit: tmp19,
+    onChange: callback,
+    submit: views.useCallback(() => {
+      if (closure_10) {
+        if (null != memo) {
+          if (null != views1) {
+            let obj4 = { activity: null, voiceChannel: null };
+            if (closure_9) {
+              obj4.activity = conjureViewPlacement.conjureViewForSurface("activity", memo, views1);
+              obj4.voiceChannel = conjureViewPlacement.conjureViewForSurface("voice_channel", memo, views1);
+              let tmp3 = obj4;
+            } else {
+              tmp3 = obj4;
+            }
+            obj4 = ConjureViewsActionCreators.setConjurePendingViewPlacement(closure_0, tmp3);
+            closure_1_8(undefined);
+          }
+        }
+      }
+    }, items8),
+  };
+}

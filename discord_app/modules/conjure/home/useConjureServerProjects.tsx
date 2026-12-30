@@ -34,20 +34,12 @@ export default function useConjureServerProjects(arg0) {
   );
   return obj;
 }
-export function conjureHomeYourProjectsTitle(guildId, name) {
+export function conjureHomeYourProjectsTitle(guildId) {
+  const intl = util.intl;
   if (null == guildId) {
-    const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4499.w9wAEy);
+    let H1PSOm = _modDef4499.w9wAEy;
   } else {
-    if (null != name) {
-      if ("" !== name) {
-        const intl2 = util.intl;
-        const obj = { server: name };
-        stringResult = intl2.formatToPlainString(_modDef4499["VwhCK/"], obj);
-      }
-    }
-    const intl = util.intl;
-    stringResult = intl.string(_modDef4499.edgGBJ);
+    H1PSOm = _modDef4499.H1PSOm;
   }
-  return stringResult;
+  return intl.string(H1PSOm);
 }

@@ -13,7 +13,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   let hasNeverWishlisted;
   _slicedToArray = undefined;
   let registerDismiss;
-  hasNeverWishlisted = hasNeverWishlisted(8980).useHasNeverWishlisted();
+  hasNeverWishlisted = hasNeverWishlisted(8977).useHasNeverWishlisted();
   items = [hasNeverWishlisted];
   const memo = registerDismiss.useMemo(() => {
     if (hasNeverWishlisted) {
@@ -24,13 +24,13 @@ export default function WishlistButtonCoachmark(anchorRef) {
     }
     return items1;
   }, items);
-  let obj = hasNeverWishlisted(8980);
-  const tmp3 = _slicedToArray(hasNeverWishlisted(9917).useSelectedDismissibleContent(memo), 2);
+  let obj = hasNeverWishlisted(8977);
+  const tmp3 = _slicedToArray(hasNeverWishlisted(9915).useSelectedDismissibleContent(memo), 2);
   dependencyMap = tmp4;
   const tmp5 = tmp3[0] === hasNeverWishlisted(5234).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
   _slicedToArray = tmp5;
-  const obj2 = hasNeverWishlisted(9917);
-  registerDismiss = hasNeverWishlisted(18550).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
+  const obj2 = hasNeverWishlisted(9915);
+  registerDismiss = hasNeverWishlisted(18605).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
   let items1 = [tmp5, registerDismiss, tmp3[1]];
   const effect = registerDismiss.useEffect(() => {
     if (closure_2) {
@@ -50,7 +50,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
     };
     return obj;
   }, items2);
-  const obj3 = hasNeverWishlisted(18550);
-  const coachmark = hasNeverWishlisted(11984).useCoachmark(anchorRef.anchorRef, memo1);
+  const obj3 = hasNeverWishlisted(18605);
+  const coachmark = hasNeverWishlisted(12002).useCoachmark(anchorRef.anchorRef, memo1);
   return null;
 }

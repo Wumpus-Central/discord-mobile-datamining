@@ -10,7 +10,7 @@ import utils_ChannelUtils from "../../../../../utils/native/ChannelUtils.tsx";
 import Pressables from "../../../../../design/void/Pressables/native/Pressables.tsx";
 import GroupDMAvatarDefault from "../../../../group_dm/native/GroupDMAvatar.tsx";
 import UsernameWithEffectsDefault from "../../../../display_name_styles/native/UsernameWithEffects.tsx";
-import _modDef12327 from "../../../../../../_runtime/metro/12327__.js";
+import _modDef12345 from "../../../../../../_runtime/metro/12345__.js";
 import GuildActionSheetMemberCount from "../../../../guild_action_sheet/native/components/GuildActionSheetMemberCount.tsx";
 import AppChannelIconDefault from "../../../../app_channels/native/AppChannelIcon.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
@@ -56,7 +56,7 @@ function TitleWrapper(headerAccessibilityLabel) {
 function ChannelTitleArrow() {
   const tmp = closure_11();
   return React5(native.Icon, {
-    source: _modDef12327,
+    source: _modDef12345,
     size: native.Icon.Sizes.REFRESH_SMALL_16,
     style: closure_11().arrowIcon,
   });

@@ -93,7 +93,7 @@ export default function UserProfileEditNote(userId) {
             if (closure_5 == null) {
               str = "";
             }
-            closure_1_1(15298)({
+            closure_1_1(15374)({
               hasUnsavedChanges: str !== closure_6,
               onReset() {
                 let str = closure_1_5;

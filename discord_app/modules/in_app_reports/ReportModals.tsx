@@ -70,7 +70,7 @@ let closure_11 = async function _submitReportForInappropriateConversationSafetyA
     return value;
   })();
 };
-let closure_8 = fn(8496).getVoiceCallMediaSessionId;
+let closure_8 = fn(8493).getVoiceCallMediaSessionId;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/ReportModals.tsx");
@@ -135,21 +135,21 @@ export function showStaffTestReportModalForGuild(guild_id, arg1, onSubmit) {
 export function showReportModalForVoiceCall(id, location) {
   const tmp = closure_8(id.id);
   if (null == VoiceCallReportStore.getReportId(tmp)) {
-    const obj = { channel_id: null, guild_id: null, media_session_id: null };
-    ({ id: obj.channel_id, guild_id: obj.guild_id } = id);
-    obj.media_session_id = tmp;
+    const obj2 = { channel_id: null, guild_id: null, media_session_id: null };
+    ({ id: obj4.channel_id, guild_id: obj4.guild_id } = id);
+    obj2.media_session_id = tmp;
     const obj3 = { report_type: MenuTypes.ReportNames.VOICE_CALL, location };
-    const merged = Object.assign(obj);
+    const merged = Object.assign(obj2);
     AppAnalyticsUtilsDefault.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, obj3);
   }
-  const obj4 = showReportModal;
-  obj4.showReportModal(
+  const obj = showReportModal;
+  obj.showReportModal(
     { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location },
     {},
     { isEligibleForFeedback: false, location },
   );
-  const obj5 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
-  const obj6 = { isEligibleForFeedback: false, location };
+  const obj10 = { isEligibleForFeedback: false, location };
+  const obj6 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
 }
 export function showReportModalForStageChannel(channel, onSubmit) {
   const stageInstanceByChannel = StageInstanceStore.getStageInstanceByChannel(channel.id);
@@ -298,7 +298,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "getCurrentUser", channel_id: "fileBytes" });
+  const merged = Object.assign({ message_id: "channelId", channel_id: "guildId" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, {
     report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE,
     location: "isArray",

@@ -7,7 +7,7 @@ import GuildStore from "../../../stores/GuildStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8619).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8616).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -144,7 +144,7 @@ export default function UserProfilePrimaryGuildEditButton(containerRef) {
     }
     function handleOpenSelectPrimaryGuild() {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(17141, dependencyMap.paths),
+        asyncRequireImpl(17202, dependencyMap.paths),
         "UserPrimaryGuildListBottomSheet",
         {
           availableGuilds: userAvailableGuildsWithTags,

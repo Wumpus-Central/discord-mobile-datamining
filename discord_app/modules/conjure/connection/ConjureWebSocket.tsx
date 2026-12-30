@@ -368,6 +368,20 @@ prototype["sendOverlayBackgroundBlur"] = function sendOverlayBackgroundBlur(enab
   const error = new Error("WebSocket not open");
   throw error;
 };
+prototype["sendPreviewSurfaceOrder"] = function sendPreviewSurfaceOrder(order) {
+  const self = this;
+  if (null != this.socket) {
+    const _WebSocket = WebSocket;
+    if (self.socket.readyState === WebSocket.OPEN) {
+      const socket = self.socket;
+      const _JSON = JSON;
+      const obj = { type: "set_preview_surface_order", order };
+      socket.send(JSON.stringify(obj));
+    }
+  }
+  const error = new Error("WebSocket not open");
+  throw error;
+};
 prototype["sendModelSettings"] = function sendModelSettings(settings) {
   const self = this;
   if (null != this.socket) {
@@ -614,7 +628,7 @@ prototype["sendControlAck"] = function sendControlAck(id, failed, response, mess
   if (null != this.socket) {
     const _WebSocket = WebSocket;
     if (self.socket.readyState === WebSocket.OPEN) {
-      const obj2 = { platform: ConjureAnalytics.clientPlatform(), build_number: "36120900000000" };
+      const obj2 = { platform: ConjureAnalytics.clientPlatform(), build_number: "36121000000000" };
       try {
         const socket = self.socket;
         const _JSON = JSON;

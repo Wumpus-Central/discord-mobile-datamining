@@ -50,7 +50,7 @@ export default function useStableParticipant(id, channelId, guildId) {
               userAvatarDecoration: null,
               streamId: "String",
               ringing: null,
-              hasVideo: "lte",
+              hasVideo: "CONJURE_CHAT_PROJECT_EVENT",
               isSelf: null,
             };
             id = AuthenticationStore.getId();

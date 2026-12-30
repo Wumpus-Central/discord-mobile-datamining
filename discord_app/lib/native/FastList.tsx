@@ -1014,7 +1014,7 @@ prototype2["getChunkIndexFromSectionItem"] = function getChunkIndexFromSectionIt
         iter.return();
       } else if (targetSection === tmp2.section) {
         obj = { startIndex: null, endIndex: null };
-        let tmp5 = globalThis;
+        let tmp4 = globalThis;
         let _Math = Math;
         obj.startIndex = Math.floor(tmp2.layoutStart / self.chunkSize);
         let _Math2 = Math;

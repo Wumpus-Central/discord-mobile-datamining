@@ -532,7 +532,7 @@ function User(participantId) {
     let tmp46Result = null;
     if (null != user1) {
       const obj8 = {
-        source: tmp3(9061).getCachedSourceFromURI(user1.getAvatarURL(guildId, 80, false)),
+        source: tmp3(9058).getCachedSourceFromURI(user1.getAvatarURL(guildId, 80, false)),
         size: null,
         avatarDecoration: null,
       };
@@ -544,7 +544,7 @@ function User(participantId) {
       }
       obj8.avatarDecoration = userAvatarDecoration;
       tmp46Result = closure_21(tmp3(1189).Avatar, obj8);
-      const tmp3Result12 = tmp3(9061);
+      const tmp3Result12 = tmp3(9058);
     }
     obj7.children = tmp46Result;
     items18[1] = closure_21(tmp6(6877), obj7);
@@ -555,7 +555,7 @@ function User(participantId) {
       tmp46Result2 = null;
       if (consumedRequestToRespondToSeriousThermalState) {
         const obj10 = { style: tmp.thermalAlertIconContainer, children: null };
-        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(13065), color: tmp.thermalAlertIcon.color };
+        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(13083), color: tmp.thermalAlertIcon.color };
         obj10.children = closure_21(tmp3(1189).Icon, obj11);
         tmp46Result2 = closure_21(tmp6(6877), obj10);
         const tmp6Result6 = tmp6(6877);
@@ -611,7 +611,7 @@ function Stream(participantId) {
   let callback2;
   ({ layoutTransition, onStreamReady } = participantId);
   let tmp = closure_23();
-  const mode = participantId(12128).usePIPState().mode;
+  const mode = participantId(12146).usePIPState().mode;
   closure_129_0 = transitionState;
   closure_129_1 = transitionCleanUp;
   items = [transitionState, transitionCleanUp];
@@ -645,9 +645,9 @@ function Stream(participantId) {
     }
   }, items);
   let tmp5 = transitionState === participantId(5431).TransitionStates.YEETED ? tmp.onTop : tmp.onBottom;
-  const context = obj2.useContext(mode(12117));
+  const context = obj2.useContext(mode(12135));
   ({ channelId: c2, layoutManager } = context);
-  let obj = participantId(12128);
+  let obj = participantId(12146);
   const items1 = [callback2];
   const stateFromStoresObject = participantId(563).useStateFromStoresObject(items1, () => {
     const participant = ChannelRTCStore.getParticipant(c2, participantId);
@@ -748,9 +748,9 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    let tmp24 = closure_21(tmp2(20597).StreamEnded, obj3);
+    let tmp23 = closure_21(tmp2(20622).StreamEnded, obj3);
   } else {
-    tmp24 = null;
+    tmp23 = null;
     if (stateFromStores !== tmp17.FAILED) {
       if (tmp15) {
         const obj4 = { style: tmp5, participantId, children: null };
@@ -770,14 +770,14 @@ function Stream(participantId) {
         obj5.onReady = onStreamReady;
         participantId = closure_21(VideoStream, obj5);
         obj4.children = participantId;
-        let tmp18Result = closure_21(AnimatedVideoWrapper, obj4);
+        let tmp24Result = closure_21(AnimatedVideoWrapper, obj4);
       } else {
         const obj6 = { participantId, layoutTransition };
-        tmp18Result = closure_21(User, obj6);
+        tmp24Result = closure_21(User, obj6);
       }
     }
   }
-  return tmp24;
+  return tmp23;
 }
 function getFocusedKey(id) {
   return id.id;
@@ -810,13 +810,13 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelModes = fn(12118).VoicePanelModes;
-const VoicePanelPIPModes = fn(20444).VoicePanelPIPModes;
+const VoicePanelModes = fn(12136).VoicePanelModes;
+const VoicePanelPIPModes = fn(20469).VoicePanelPIPModes;
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_16, ComponentActions: closure_17 } = Constants);
 const CallConstants = fn(5593);
 ({ ParticipantTypes: closure_18, isActivityParticipant: closure_19 } = CallConstants);
-const ActivityLayoutMode = fn(11198).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11217).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
 const createStyles = fn(5398);

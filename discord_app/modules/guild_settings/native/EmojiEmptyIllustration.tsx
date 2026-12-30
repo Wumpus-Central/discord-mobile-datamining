@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/native/EmojiEmptyIllustration.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
-import "module_21025";
-import "module_21026";
-import "module_21027";
-import "module_21028";
-import "module_21029";
+import "module_21051";
+import "module_21052";
+import "module_21053";
+import "module_21054";
+import "module_21055";
 import metadata from "../../../../discord_assets/assets/images/native/illustrations/empty_server_settings_emoji_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;
@@ -34,7 +34,7 @@ export function EmojiEmptyIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp5 = metadata(6122);
-  obj2.source = metadata(9441).getIllustrationSource(theme, obj);
+  obj2.source = metadata(9439).getIllustrationSource(theme, obj);
   let num = 181;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 272;

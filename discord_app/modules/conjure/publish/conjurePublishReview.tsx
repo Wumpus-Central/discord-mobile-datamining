@@ -1,11 +1,13 @@
 // discord_app/modules/conjure/publish/conjurePublishReview.tsx
 import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
+import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
 
+const isProjectOwner = ConjureProjectStore.isProjectOwner;
 let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4499.UnoAgo];
 let items1 = [items, , , , ,];
 let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4499["I88/iG"]];
@@ -47,14 +49,14 @@ export function conjureReviewComponents(supported_surfaces) {
     if (supported_surfaces.includes(require("ConjureProjectTypes").ConjureSupportedSurface.APPLICATION_COMMANDS)) {
       found1 = items1.filter((item) => {
         [tmp] = item;
-        return tmp === set(items2[0]).ConjureSupportedSurface.BOT;
+        return tmp === set(items2[1]).ConjureSupportedSurface.BOT;
       });
     }
   }
   return found1.map((item) => {
     [tmp, tmp2] = item;
     const obj = { surface: tmp, label: null };
-    const intl = set(items2[2]).intl;
+    const intl = set(items2[3]).intl;
     obj.label = intl.string(tmp2);
     return obj;
   });
@@ -118,7 +120,44 @@ export function conjurePublishReviewReason(project, stateFromStores, stateFromSt
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(11050);
+      obj = set(11057);
+    }
+  }
+  return tmp;
+}
+export function conjureNeedsAutoCoverReview(project, publishStatus, integrationStatus, arg3) {
+  let flag = arg3;
+  if (arg3 === undefined) {
+    flag = false;
+  }
+  let tmp = !flag;
+  if (!flag) {
+    tmp = null != publishStatus;
+  }
+  if (tmp) {
+    tmp = true !== publishStatus.safetyHold;
+  }
+  if (tmp) {
+    tmp = true !== publishStatus.coverCleared;
+  }
+  if (tmp) {
+    const isConjureLiveResult = ConjurePublishTypes.isConjureLive(publishStatus.publishState);
+    let tmp6 = !isConjureLiveResult;
+    if (isConjureLiveResult) {
+      tmp6 = !isProjectOwner(project);
+    }
+    if (tmp6) {
+      tmp = !tmp6;
+    } else {
+      let preview_cover_image;
+      if (integrationStatus != null) {
+        preview_cover_image = integrationStatus.preview_cover_image;
+      }
+      if (undefined !== preview_cover_image) {
+        let cover_image = integrationStatus.preview_cover_image;
+      } else if (integrationStatus != null) {
+        cover_image = integrationStatus.cover_image;
+      }
     }
   }
   return tmp;
@@ -188,7 +227,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
   } else {
     items2 = [];
   }
-  items1 = tmp10;
+  closure_3 = tmp10;
   const ConjureSupportedSurface = require("ConjureProjectTypes").ConjureSupportedSurface;
   if ("user" === preview_supported_surfaces.install_scope) {
     let APP_CHANNEL = ConjureSupportedSurface.ACTIVITY;
@@ -226,10 +265,10 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
       obj.creates = tmp6;
       return obj;
     });
-  } else if (items1.includes(tmp16(tmp15[0]).ConjureSupportedSurface.APP_CHANNEL)) {
+  } else if (items1.includes(tmp16(tmp15[1]).ConjureSupportedSurface.APP_CHANNEL)) {
     let obj = { key: "channel", icon: "app_channel", label: null, isNew: null, creates: null };
-    let intl = tmp16(tmp15[2]).intl;
-    obj.label = intl.string(found(tmp15[1]).xI4N6Q);
+    let intl = tmp16(tmp15[3]).intl;
+    obj.label = intl.string(found(tmp15[2]).xI4N6Q);
     obj.isNew = found.includes(APP_CHANNEL);
     let tmp18 = !tmp10;
     if (!tmp10) {
@@ -246,28 +285,28 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
   if (mapped.length > 0) {
     found1 = items1;
     if (tmp10) {
-      found1 = items1.filter((item) => item !== set(items2[0]).ConjureSupportedSurface.ACTIVITY);
+      found1 = items1.filter((item) => item !== set(items2[1]).ConjureSupportedSurface.ACTIVITY);
     }
   }
   closure_130_0 = found1;
-  const found2 = items1.filter((item) => {
+  const found2 = APP_CHANNEL.filter((item) => {
     [tmp] = item;
     return set.includes(tmp);
   });
   let found3 = found2;
   if (0 === found2.length) {
     found3 = found2;
-    if (found1.includes(tmp14(tmp13[0]).ConjureSupportedSurface.APPLICATION_COMMANDS)) {
-      found3 = items1.filter((item) => {
+    if (found1.includes(tmp14(tmp13[1]).ConjureSupportedSurface.APPLICATION_COMMANDS)) {
+      found3 = APP_CHANNEL.filter((item) => {
         [tmp] = item;
-        return tmp === set(items2[0]).ConjureSupportedSurface.BOT;
+        return tmp === set(items2[1]).ConjureSupportedSurface.BOT;
       });
     }
   }
   const mapped1 = found3.map((item) => {
     [tmp, tmp2] = item;
     const obj = { surface: tmp, label: null };
-    const intl = set(items2[2]).intl;
+    const intl = set(items2[3]).intl;
     obj.label = intl.string(tmp2);
     return obj;
   });

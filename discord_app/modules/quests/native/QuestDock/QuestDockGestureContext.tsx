@@ -5,7 +5,7 @@ import QuestDockStore from "QuestDockStore.tsx";
 
 const require = fn;
 const QuestDockMode = fn(6272).QuestDockMode;
-const height = fn(12154).QUEST_DOCK_COLLAPSED_HEIGHT;
+const height = fn(12172).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = {
   questDockWrapperSpecs: null,

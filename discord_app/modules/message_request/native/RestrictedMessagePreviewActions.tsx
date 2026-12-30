@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_6, RelationshipTypes: metroImportDefault } = Constants);
-let closure_8 = fn(12272).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_8 = fn(12290).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -70,7 +70,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   }, items5);
   const items7 = [user.id];
   const callback4 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12273, dependencyMap.paths), closure_8, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12291, dependencyMap.paths), closure_8, {
       userId: user.id,
       channelId: channel.id,
     });

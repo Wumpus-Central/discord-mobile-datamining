@@ -5,3 +5,4 @@ const result = size.fileFinishedImporting("modules/conjure/project_groups/Conjur
 
 export const CONJURE_COLLABORATING_GROUP_KEY = "collaborating";
 export const CONJURE_PERSONAL_GROUP_KEY = "personal";
+export const CONJURE_PROJECT_GROUP_PAGE_SIZE = 5;

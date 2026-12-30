@@ -116,7 +116,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8922)(previewSkuId);
+  const tmp2 = purchase(8919)(previewSkuId);
   const product = tmp2.product;
   c0 = product;
   purchase = tmp2.purchase;
@@ -140,7 +140,7 @@ function ProfileEffectSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  const items1 = [closure_9(purchase(9073), { user, guildId, profileEffect: memo, maxWidth: 250 })];
+  const items1 = [closure_9(purchase(9070), { user, guildId, profileEffect: memo, maxWidth: 250 })];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
@@ -150,7 +150,7 @@ function ProfileEffectSectionPreview(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const isProfileEffectRecord = fn(8531).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8528).isProfileEffectRecord;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
@@ -180,12 +180,12 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   if (str == null) {
     str = "";
   }
-  const tmp4Result = isTryItOut(9001)(str);
+  const tmp4Result = isTryItOut(8998)(str);
   dependencyMap = tmp4Result;
   const tmp6 = selectedProfileEffect(memo.useState(currentProfileEffect), 2);
   selectedProfileEffect = tmp6[0];
-  const tmp4 = isTryItOut(9001);
-  let obj = guildId(8912);
+  const tmp4 = isTryItOut(8998);
+  let obj = guildId(8909);
   const analyticsLocations = isTryItOut(7835)(tmp2(7862).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
   items = [guildId, tmp4Result];
   memo = memo.useMemo(() => {
@@ -289,7 +289,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   obj6.onApply = callback1;
   obj6.analyticsLocations = analyticsLocations;
   obj6.analyticsSource = isTryItOut(7862).EDIT_PROFILE_EFFECT_SHEET;
-  items3[1] = closure_9(isTryItOut(8921), obj6);
+  items3[1] = closure_9(isTryItOut(8918), obj6);
   obj3.children = items3;
   obj2.children = closure_10(guildId(7819).BottomSheet, obj3);
   return closure_9(guildId(7835).AnalyticsLocationProvider, obj2);

@@ -8,7 +8,7 @@ import BadgeDirectoryStore from "../../badges/BadgeDirectoryStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-let closure_5 = fn(9098).getSingleRequirementThreshold;
+let closure_5 = fn(9095).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 
@@ -79,10 +79,10 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     return flag;
   });
   const obj2 = stateFromStores(504);
-  const result = stateFromStores(7932).useIsDismissibleContentDismissed_UNSAFE(
+  const result = stateFromStores(7934).useIsDismissibleContentDismissed_UNSAFE(
     stateFromStores(5234).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
   );
-  const obj3 = stateFromStores(7932);
+  const obj3 = stateFromStores(7934);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () =>

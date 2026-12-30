@@ -15,7 +15,7 @@ const portrait = "portrait";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/VideoQuestUtils.tsx");
 
-export const getVideoQuestWatchCtaText = fn(10104).getVideoQuestWatchCtaText;
+export const getVideoQuestWatchCtaText = fn(10102).getVideoQuestWatchCtaText;
 export function sendVideoProgress(quest, currentTime) {
   let isQuestExpiredResult = QuestExpirationUtils.isQuestExpired(quest);
   if (!isQuestExpiredResult) {
@@ -99,10 +99,10 @@ export function formatVideoProgressRatio(maxVideoProgressSeconds, current) {
   }
   return num;
 }
-export function isValidDuration(scrollLength) {
-  let isFiniteResult = Number.isFinite(scrollLength);
+export function isValidDuration(NumberResult) {
+  let isFiniteResult = Number.isFinite(NumberResult);
   if (isFiniteResult) {
-    isFiniteResult = scrollLength > 0;
+    isFiniteResult = NumberResult > 0;
   }
   return isFiniteResult;
 }

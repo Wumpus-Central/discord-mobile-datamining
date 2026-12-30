@@ -1,12 +1,12 @@
 // discord_app/modules/game_console/native/getConsoleIcon.tsx
 import Constants from "../../../Constants.tsx";
 import CallConstants from "../../calls/CallConstants.tsx";
-import _modDef8118 from "../../../../_runtime/metro/08118__.js";
-import _modDef15045 from "../../../../_runtime/metro/15045__.js";
+import _modDef8115 from "../../../../_runtime/metro/08115__.js";
+import _modDef15065 from "../../../../_runtime/metro/15065__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const VoicePlatforms = CallConstants.VoicePlatforms;
-const obj = { [XBOX]: _modDef8118, [PLAYSTATION]: _modDef15045, [PLAYSTATION_STAGING]: _modDef15045 };
+const obj = { [XBOX]: _modDef8115, [PLAYSTATION]: _modDef15065, [PLAYSTATION_STAGING]: _modDef15065 };
 ({ XBOX, PLAYSTATION, PLAYSTATION_STAGING } = Constants.PlatformTypes);
 const result = size.fileFinishedImporting("modules/game_console/native/getConsoleIcon.tsx");
 
@@ -15,11 +15,11 @@ export default function getConsoleIcon(arg0) {
 }
 export function getConsoleIconForVoicePlatform(voicePlatform) {
   if (voicePlatform === VoicePlatforms.XBOX) {
-    let tmp2 = _modDef8118;
+    let tmp2 = _modDef8115;
   } else {
     tmp2 = null;
     if (voicePlatform === tmp.PLAYSTATION) {
-      tmp2 = _modDef15045;
+      tmp2 = _modDef15065;
     }
   }
   return tmp2;

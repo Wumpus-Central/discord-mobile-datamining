@@ -15,7 +15,7 @@ let items = [
     eventName: "keyCommandShowDevTools",
     discoverabilityTitle: "Open DevTools Panel",
     onKeyCommand() {
-      asyncRequireImpl(17062, dependencyMap.paths).then((navigateToDevTools) => {
+      asyncRequireImpl(17123, dependencyMap.paths).then((navigateToDevTools) => {
         navigateToDevTools.navigateToDevTools();
       });
       return true;
@@ -47,7 +47,7 @@ export default function DevToolsLazy() {
   const keyCommands = stateFromStores(5921).useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18695).default, {});
+      return jsx(tmp(18750).default, {});
     }
   }
   return null;

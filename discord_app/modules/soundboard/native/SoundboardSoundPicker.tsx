@@ -12,7 +12,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const ExpressionPickerStore = fn(19316);
+const ExpressionPickerStore = fn(19371);
 ({ setSearchQuery: closure_6, useExpressionPickerStore: metroImportDefault } = ExpressionPickerStore);
 let SoundboardPickerType = fn(6911).SoundboardPickerType;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
@@ -23,7 +23,7 @@ let obj = {
   title: { marginBottom: 8 },
   container: { flex: 1, alignItems: "center" },
   header: {
-    paddingHorizontal: fn(19317).SOUND_ROW_HORIZONTAL_PADDING,
+    paddingHorizontal: fn(19372).SOUND_ROW_HORIZONTAL_PADDING,
     padding: nativeDefault.space.PX_8,
     width: "100%",
   },
@@ -31,7 +31,7 @@ let obj = {
 };
 let closure_14 = createStyles.createStyles(obj);
 let obj3 = {
-  paddingHorizontal: fn(19317).SOUND_ROW_HORIZONTAL_PADDING,
+  paddingHorizontal: fn(19372).SOUND_ROW_HORIZONTAL_PADDING,
   padding: nativeDefault.space.PX_8,
   width: "100%",
 };

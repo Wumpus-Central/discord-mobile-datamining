@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/create/native/openConjureMakeYourOwn.tsx
-import openConjureProject from "../../projects/openConjureProject.tsx";
 import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
+import openConjureProject from "../../projects/openConjureProject.tsx";
 import conjureMakeYourOwnServerIdDefault from "../conjureMakeYourOwnServerId.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 

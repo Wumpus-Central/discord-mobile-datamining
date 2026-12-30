@@ -207,7 +207,7 @@ function ActivityInfo(activity) {
                   analyticsLocations: num3,
                 };
                 v3 = num3;
-                const obj7 = { value: v3(14803).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14821).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
@@ -262,7 +262,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6877);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20561), obj10);
+    obj9.children = closure_25(tmp2(20586), obj10);
     const items7 = [closure_25(tmp2(6877), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6877);
@@ -542,7 +542,7 @@ function PreJoinTransitioner(arg0) {
   VoicePanelPreJoinContentTsx4.__initData = tmp6;
   preJoinContentSize = undefined;
   const animatedStyle = preJoinContentSize(1662).useAnimatedStyle(VoicePanelPreJoinContentTsx4);
-  preJoinContentSize = obj.useContext(tmp3(12117)).preJoinContentSize;
+  preJoinContentSize = obj.useContext(tmp3(12135)).preJoinContentSize;
   let items2 = [preJoinContentSize];
   const callback = obj.useCallback((nativeEvent) => {
     const result = closure_0.set(roundToNearestPixelDefault(nativeEvent.nativeEvent.layout.height));
@@ -594,10 +594,10 @@ function RemoteControlsDrawerHost(channelId) {
   return tmp8;
 }
 function VoicePanelPreJoinTransitions() {
-  const context = noop.useContext(guildId(12117));
+  const context = noop.useContext(guildId(12135));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(19336)(channelId);
+  const tmp2 = guildId(19391)(channelId);
   dependencyMap = tmp2;
   items = [
     SortedVoiceStateStore,
@@ -647,23 +647,23 @@ function VoicePanelPreJoinTransitions() {
       }
     },
     items1,
-    channelId(20577).areVoicePanelPreJoinContentPropsEqual,
+    channelId(20602).areVoicePanelPreJoinContentPropsEqual,
   );
   return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
 }
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(12118).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(12121).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(12136).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(12139).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(16232).VoiceChannelWarningSurfaces;
+const constants4 = fn(16295).VoiceChannelWarningSurfaces;
 const Features = fn(5603).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
 const createStyles = fn(5398);
 let obj = {
   contentWrapper: {
-    paddingTop: EDGE_GUTTER + fn(12124).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+    paddingTop: EDGE_GUTTER + fn(12142).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
     gap: 24,
     paddingBottom: 16,
   },
@@ -679,7 +679,7 @@ let obj = {
   consolePreJoinPadding: null,
 };
 let obj3 = {
-  paddingTop: EDGE_GUTTER + fn(12124).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+  paddingTop: EDGE_GUTTER + fn(12142).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
   gap: 24,
   paddingBottom: 16,
 };

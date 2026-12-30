@@ -58,8 +58,8 @@ class RedesignNotificationModal {
   }
 }
 const View = fn(17).View;
-const PermissionStateType = fn(13906).PermissionStateType;
-const NotificationPermissionConstants = fn(13911);
+const PermissionStateType = fn(13924).PermissionStateType;
+const NotificationPermissionConstants = fn(13929);
 ({ EventActionLocation: closure_6, EventActionType: metroImportDefault } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;

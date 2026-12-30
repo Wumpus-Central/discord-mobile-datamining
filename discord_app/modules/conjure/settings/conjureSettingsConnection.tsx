@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/settings/conjureSettingsConnection.tsx
 import BackoffDefault from "../../../../discord_common/js/packages/backoff/Backoff.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import ConjurePreviewActionCreators from "../preview/ConjurePreviewActionCreators.tsx";
 import conjureWorkerFetch from "../connection/conjureWorkerFetch.tsx";
+import ConjurePreviewActionCreators from "../preview/ConjurePreviewActionCreators.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ConjureSettingsStore from "ConjureSettingsStore.tsx";
 
@@ -455,8 +455,8 @@ const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsConnection.tsx");
 
-export const ConjureSettingsSaveError = fn(11173).ConjureSettingsSaveError;
-export const conjureSettingsSaveErrorMessage = fn(11173).conjureSettingsSaveErrorMessage;
+export const ConjureSettingsSaveError = fn(11193).ConjureSettingsSaveError;
+export const conjureSettingsSaveErrorMessage = fn(11193).conjureSettingsSaveErrorMessage;
 export const settingsFrameHandlers = {
   settings(schema, projectId) {
     projectId = projectId.projectId;

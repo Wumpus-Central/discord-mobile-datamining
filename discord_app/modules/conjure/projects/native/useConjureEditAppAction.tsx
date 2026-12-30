@@ -20,7 +20,7 @@ export default function useConjureEditAppAction(entryPoint) {
   let obj = {};
   const merged1 = Object.assign(merged);
   obj.shouldFetch = flag;
-  const tmp2Result = onBeforeOpen(14123)(obj);
+  const tmp2Result = onBeforeOpen(14141)(obj);
   dependencyMap = tmp2Result;
   items = [entryPoint, onBeforeOpen, tmp2Result];
   onEdit = onEdit.useCallback(() => {

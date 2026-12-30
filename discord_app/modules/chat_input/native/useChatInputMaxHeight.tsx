@@ -26,15 +26,15 @@ function getChatInputMaxHeight() {
     ),
   );
 }
-const CHAT_INPUT_PILL_CONTENT_SIZE = fn(13530).CHAT_INPUT_PILL_CONTENT_SIZE;
+const CHAT_INPUT_PILL_CONTENT_SIZE = fn(13548).CHAT_INPUT_PILL_CONTENT_SIZE;
 const linear = fn(1662).Easing.linear;
 let items = [
   {
     code: "(function getChatInputMaxHeightWorklet_useChatInputMaxHeightTsx1(){let[getKeyboardStateWorklet,KEYBOARD_TYPE_SYSTEM,getWindowDimensionsWorklet,MAX_HEIGHT,MIN_HEIGHT]=this.__closure;const{keyboardHeight:keyboardHeightSystem,customKeyboardHeight:customKeyboardHeight,keyboardType:keyboardType}=getKeyboardStateWorklet();const keyboardHeight=keyboardType!==KEYBOARD_TYPE_SYSTEM?customKeyboardHeight:keyboardHeightSystem;const window=getWindowDimensionsWorklet({ignoreKeyboard:true});const windowHeightNoKeyboard=window.height-keyboardHeight;return Math.min(MAX_HEIGHT,Math.max(MIN_HEIGHT*2,windowHeightNoKeyboard-MAX_HEIGHT));})",
   },
-  fn(13565).getKeyboardStateWorklet,
+  fn(13583).getKeyboardStateWorklet,
   fn(1635).KeyboardTypes.SYSTEM,
-  fn(13566).getWindowDimensionsWorklet,
+  fn(13584).getWindowDimensionsWorklet,
   200,
   CHAT_INPUT_PILL_CONTENT_SIZE,
 ];

@@ -216,7 +216,7 @@ export function useConjureSetupAskBar(projectId, memo) {
                 c3 = 2;
                 c4 = 1;
                 const obj9 = {
-                  value: projectId(11171).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5),
+                  value: projectId(8034).fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj5),
                   done: false,
                 };
                 return obj9;
@@ -228,8 +228,8 @@ export function useConjureSetupAskBar(projectId, memo) {
               const obj10 = { text: null, variant: "critical" };
               const intl2 = projectId(1114).intl;
               obj10.text = intl2.string(tmp3(4499).FFdCVj);
-              tmp3(8072).showToast(obj10);
-              const obj6 = tmp3(8072);
+              tmp3(8069).showToast(obj10);
+              const obj6 = tmp3(8069);
             } else if (arg0 === 1) {
               c4 = 3;
               throw value;
@@ -246,9 +246,9 @@ export function useConjureSetupAskBar(projectId, memo) {
                 const obj12 = { text: null, variant: "success" };
                 const intl = projectId(1114).intl;
                 obj12.text = intl.string(tmp3(4499)["XXvWV+"]);
-                tmp3(8072).showToast(obj12);
+                tmp3(8069).showToast(obj12);
                 dependencyMap = 0;
-                const obj3 = tmp3(8072);
+                const obj3 = tmp3(8069);
               } else {
                 const _Error = Error;
                 const _HermesInternal = HermesInternal;

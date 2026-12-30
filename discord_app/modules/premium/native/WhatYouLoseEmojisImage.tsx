@@ -1,17 +1,17 @@
 // discord_app/modules/premium/native/WhatYouLoseEmojisImage.tsx
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef10533 from "../../../../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_emojis-2x.png.js";
-import _modDef10534 from "../../../../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_emojis-3x.png.js";
+import _modDef10531 from "../../../../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_emojis-2x.png.js";
+import _modDef10532 from "../../../../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_emojis-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10533 }, 3: null };
-const obj2 = { uri: _modDef10533 };
-obj[2] = { uri: _modDef10533 };
-const obj3 = { uri: _modDef10533 };
-obj[3] = { uri: _modDef10534 };
+let obj = { 1: null, 2: { uri: _modDef10531 }, 3: null };
+const obj2 = { uri: _modDef10531 };
+obj[2] = { uri: _modDef10531 };
+const obj3 = { uri: _modDef10531 };
+obj[3] = { uri: _modDef10532 };
 let closure_5 = { width: 180.5, height: 88 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseEmojisImage.tsx");

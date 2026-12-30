@@ -7,10 +7,10 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/header_bar/useChannelChatUnread.tsx");
 
-export function useChannelChatUnread(channelId) {
-  _require = channelId;
+export function useChannelChatUnread(id) {
+  _require = id;
   items = [ReadStateStore];
-  const items1 = [channelId];
+  const items1 = [id];
   return require("initialize").useStateFromStoresObject(
     items,
     () => {

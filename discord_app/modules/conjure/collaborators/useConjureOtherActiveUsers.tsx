@@ -153,12 +153,12 @@ export function formatConjureActiveUsersLabel(users) {
   }
   return listSummaryLabel;
 }
-export function formatConjureActiveUsersAriaLabel(arr) {
+export function formatConjureActiveUsersAriaLabel(arr2) {
   let listSummaryLabel = null;
-  if (arr.length > 0) {
+  if (arr2.length > 0) {
     listSummaryLabel = ListUtils.getListSummaryLabel(
-      arr.map((item) => require("UserUtils").getName(item)),
-      arr.length,
+      arr2.map((item) => require("UserUtils").getName(item)),
+      arr2.length,
     );
   }
   let combined = null;

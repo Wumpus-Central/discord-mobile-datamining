@@ -1,7 +1,6 @@
 // discord_app/modules/conjure/publish/native/useConjureMobilePublishReview.tsx
 import useConjurePublishReviewDefault from "../useConjurePublishReview.tsx";
 import requestConjureAppIconDefault from "../../identity/requestConjureAppIcon.tsx";
-import requestConjureAppCoverDefault from "../../identity/requestConjureAppCover.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -117,17 +116,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
       }
     }
   };
-  function handleConjureImage(arg0) {
-    const self = this;
-    const apply = closure_12.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      applyArgumentsResult = apply(self, arguments);
-    }
-    return applyArgumentsResult;
-  }
-  closure_12 = async function _handleConjureImage(arg0) {
+  closure_11 = async function _handleConjureImage(arg0) {
     if (c4 === 2) {
       c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -185,7 +174,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
       }
     }
   };
-  closure_13 = async function _handlePublish() {
+  closure_12 = async function _handlePublish() {
     if (dependencyMap === 2) {
       dependencyMap = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -283,14 +272,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
       closure_1_8.current = false;
     };
   }, items1);
-  let obj2 = {
-    review: tmp,
-    saveError: tmp2[0],
-    disabled: null,
-    handlePublish: null,
-    onConjureIcon: null,
-    onConjureCover: null,
-  };
+  let obj2 = { review: tmp, saveError: tmp2[0], disabled: null, handlePublish: null, onConjureIcon: null };
   let tmp9 = guildId.disabled || null != tmp.nameError;
   if (!tmp9) {
     const placement = tmp.placement;
@@ -303,7 +285,7 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
   obj2.disabled = tmp9;
   obj2.handlePublish = function handlePublish() {
     const self = this;
-    const apply = closure_13.apply;
+    const apply = closure_12.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
@@ -312,10 +294,16 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
     return applyArgumentsResult;
   };
   obj2.onConjureIcon = function onConjureIcon() {
-    return handleConjureImage(requestConjureAppIconDefault);
-  };
-  obj2.onConjureCover = function onConjureCover() {
-    return handleConjureImage(requestConjureAppCoverDefault);
+    return (function handleConjureImage(arg0) {
+      const self = this;
+      const apply = closure_1_11.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    })(requestConjureAppIconDefault);
   };
   return obj2;
 }

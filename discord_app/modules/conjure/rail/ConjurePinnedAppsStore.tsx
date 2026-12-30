@@ -1,222 +1,163 @@
 // discord_app/modules/conjure/rail/ConjurePinnedAppsStore.tsx
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import _slicedToArray from "../../../../_runtime/metro/00032__.js";
+import conjureLegacyPinnedApps from "conjureLegacyPinnedApps.tsx";
+import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.tsx";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
-function handleProjectUpdate(project) {
-  project = project.project;
-  let tmp3 = null != project;
-  if (tmp3) {
-    tmp3 = "user" !== project.install_scope;
-  }
-  if (tmp3) {
-    const id = project.id;
-    let id1 = AuthenticationStore.getId();
-    if (id1 == null) {
-      id1 = null;
-    }
-    let flag = false;
-    if (null != id1) {
-      flag = false;
-      if (null != found.projectIdsByUser[id1]) {
-        flag = false;
-        if (arr.includes(id)) {
-          found = arr.filter((item) => item !== projectId);
-          projectIdsByUser = {};
-          const merged = Object.assign(found.projectIdsByUser);
-          if (found.length > 0) {
-            projectIdsByUser[id1] = found;
+require = fn;
+function refreshSnapshot() {
+  arr = (function computePinnedProjectIds() {
+    id = id.getId();
+    if (null == id) {
+      return closure_1_4;
+    } else {
+      const conjure = settings.settings.conjure;
+      let pinnedProjectIds;
+      if (conjure != null) {
+        pinnedProjectIds = conjure.pinnedProjectIds;
+      }
+      if (pinnedProjectIds == null) {
+        pinnedProjectIds = closure_1_4;
+      }
+      const legacyPinnedProjectIds = conjureLegacyPinnedApps.getLegacyPinnedProjectIds(id);
+      if (0 === legacyPinnedProjectIds.length) {
+        return pinnedProjectIds;
+      } else {
+        items = [];
+        HermesBuiltin.arraySpread(pinnedProjectIds, 0);
+        for (const item10018 of legacyPinnedProjectIds) {
+          if (items.length >= conjureLegacyPinnedApps.MAX_PINNED_CONJURE_APPS) {
+            obj3.return();
+            break;
           } else {
-            delete tmp[tmp2];
+            let tmp10Result = conjureLegacyPinnedApps;
+            let isValidFixed64IdResult = tmp10Result.isValidFixed64Id(item10018);
+            if (isValidFixed64IdResult) {
+              isValidFixed64IdResult = !items.includes(item10018);
+            }
+            if (isValidFixed64IdResult) {
+              arr = items.push(item10018);
+            }
+            continue;
           }
-          found = { projectIdsByUser };
+          return items;
         }
       }
     }
-    tmp3 = flag;
+  })();
+  let flag = true;
+  if (arr !== arr) {
+    flag = false;
+    if (arr2.length === arr.length) {
+      let num2 = 0;
+      flag = true;
+      if (0 < arr2.length) {
+        flag = false;
+        while (arr2[num2] === arr[num2]) {
+          let sum = num2 + 1;
+          num2 = sum;
+          flag = true;
+          if (sum >= arr2.length) {
+            break;
+          }
+        }
+      }
+    }
   }
-  return tmp3;
+  let flag2 = !flag;
+  if (!flag) {
+    flag2 = true;
+  }
+  return flag2;
 }
-function handleAuthChange() {
-  return true;
-}
-let closure_2 = [];
-let projectIdsByUser = { projectIdsByUser: {} };
-let found = projectIdsByUser;
-const PersistedStore = initializeDefault.PersistedStore;
-class ConjurePinnedAppsStore extends PersistedStore {}
+let items = [];
+const Store = initializeDefault.Store;
+class ConjurePinnedAppsStore extends Store {}
 const prototype = ConjurePinnedAppsStore.prototype;
-prototype["initialize"] = function initialize(projectIdsByUser) {
-  this.waitFor(AuthenticationStore);
-  projectIdsByUser = undefined;
-  if (projectIdsByUser != null) {
-    projectIdsByUser = projectIdsByUser.projectIdsByUser;
-  }
-  if (null != projectIdsByUser) {
-    if (typeof projectIdsByUser === "object") {
-      projectIdsByUser = {};
-      const _Object = Object;
-      const entries = Object.entries(projectIdsByUser);
-      const tmp6 = entries[Symbol.iterator]();
-      while (tmp6 !== undefined) {
-        let tmp11 = _slicedToArray(tmp8, 2);
-        [tmp12, tmp13] = tmp11;
-        let _Array = Array;
-        if (Array.isArray(tmp13)) {
-          let _Set = Set;
-          let tmp15 = new.target;
-          let tmp16 = new.target;
-          set = new Set(
-            tmp13.filter((item) => {
-              let tmp = typeof item === "string";
-              if (typeof item === "string") {
-                tmp = item.length > 0;
-              }
-              return tmp;
-            }),
-          );
-          items = [];
-          let arraySpreadResult = HermesBuiltin.arraySpread(set, 0);
-          if (items.length > 0) {
-            projectIdsByUser[tmp12] = tmp21;
+prototype["initialize"] = function initialize() {
+  this.waitFor(AuthenticationStore, UserSettingsProtoStore);
+  arr = (function computePinnedProjectIds() {
+    id = id.getId();
+    if (null == id) {
+      return closure_1_4;
+    } else {
+      const conjure = settings.settings.conjure;
+      let pinnedProjectIds;
+      if (conjure != null) {
+        pinnedProjectIds = conjure.pinnedProjectIds;
+      }
+      if (pinnedProjectIds == null) {
+        pinnedProjectIds = closure_1_4;
+      }
+      const legacyPinnedProjectIds = conjureLegacyPinnedApps.getLegacyPinnedProjectIds(id);
+      if (0 === legacyPinnedProjectIds.length) {
+        return pinnedProjectIds;
+      } else {
+        items = [];
+        HermesBuiltin.arraySpread(pinnedProjectIds, 0);
+        for (const item10018 of legacyPinnedProjectIds) {
+          if (items.length >= conjureLegacyPinnedApps.MAX_PINNED_CONJURE_APPS) {
+            obj3.return();
+            break;
+          } else {
+            let tmp10Result = conjureLegacyPinnedApps;
+            let isValidFixed64IdResult = tmp10Result.isValidFixed64Id(item10018);
+            if (isValidFixed64IdResult) {
+              isValidFixed64IdResult = !items.includes(item10018);
+            }
+            if (isValidFixed64IdResult) {
+              arr = items.push(item10018);
+            }
+            continue;
+          }
+          return items;
+        }
+      }
+    }
+  })();
+  let flag = true;
+  if (arr !== arr) {
+    flag = false;
+    if (arr2.length === arr.length) {
+      let num2 = 0;
+      flag = true;
+      if (0 < arr2.length) {
+        flag = false;
+        while (arr2[num2] === arr[num2]) {
+          let sum = num2 + 1;
+          num2 = sum;
+          flag = true;
+          if (sum >= arr2.length) {
+            break;
           }
         }
-        continue;
       }
-      const obj2 = { projectIdsByUser };
-      found = obj2;
     }
   }
-  found = projectIdsByUser;
-};
-prototype["getState"] = function getState() {
-  return found;
 };
 prototype["getPinnedProjectIds"] = function getPinnedProjectIds() {
-  let id = AuthenticationStore.getId();
-  if (id == null) {
-    id = null;
-  }
-  if (null == id) {
-    let tmp3 = closure_2;
-  } else {
-    tmp3 = found.projectIdsByUser[id];
-    if (tmp3 == null) {
-      tmp3 = closure_2;
-    }
-  }
-  return tmp3;
+  return arr;
 };
 prototype["isPinned"] = function isPinned(arg0) {
-  if (null == arg0) {
-    return tmp;
-  } else {
-    let id = AuthenticationStore.getId();
-    if (id == null) {
-      id = null;
-    }
-    if (null == id) {
-      let obj = closure_2;
-    } else {
-      obj = found.projectIdsByUser[id];
-      if (obj == null) {
-        obj = closure_2;
-      }
-    }
-    const hasItem = obj.includes(arg0);
+  let hasItem = null != arg0;
+  if (hasItem) {
+    hasItem = arr.includes(arg0);
   }
+  return hasItem;
 };
 ConjurePinnedAppsStore.displayName = "ConjurePinnedAppsStore";
-ConjurePinnedAppsStore.persistKey = "ConjurePinnedApps";
 const conjurePinnedAppsStore = new ConjurePinnedAppsStore(DispatcherDefault, {
-  CONJURE_RAIL_APP_PIN: function handlePin(projectId) {
-    projectId = projectId.projectId;
-    let id = AuthenticationStore.getId();
-    if (id == null) {
-      id = null;
-    }
-    if (null == id) {
-      return false;
-    } else {
-      items = found.projectIdsByUser[id];
-      if (items == null) {
-        items = [];
-      }
-      const hasItem = items.includes(projectId);
-      let flag = !hasItem;
-      if (!hasItem) {
-        const obj = { projectIdsByUser: null };
-        const obj2 = {};
-        const merged = Object.assign(found.projectIdsByUser);
-        const items1 = [];
-        items1[HermesBuiltin.arraySpread(tmp4, 0)] = projectId;
-        obj2[id] = items1;
-        obj.projectIdsByUser = obj2;
-        found = obj;
-        flag = true;
-      }
-      return flag;
-    }
-  },
-  CONJURE_RAIL_APP_UNPIN: function handleUnpin(projectId) {
-    projectId = projectId.projectId;
-    let id = AuthenticationStore.getId();
-    if (id == null) {
-      id = null;
-    }
-    let flag = false;
-    if (null != id) {
-      flag = false;
-      if (null != found.projectIdsByUser[id]) {
-        flag = false;
-        if (arr.includes(projectId)) {
-          found = arr.filter((item) => item !== projectId);
-          projectIdsByUser = {};
-          const merged = Object.assign(found.projectIdsByUser);
-          if (found.length > 0) {
-            projectIdsByUser[id] = found;
-          } else {
-            delete tmp[tmp2];
-          }
-          found = { projectIdsByUser };
-        }
-      }
-    }
-    return flag;
-  },
-  CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDelete(projectId) {
-    projectId = projectId.projectId;
-    let id = AuthenticationStore.getId();
-    if (id == null) {
-      id = null;
-    }
-    let flag = false;
-    if (null != id) {
-      flag = false;
-      if (null != found.projectIdsByUser[id]) {
-        flag = false;
-        if (arr.includes(projectId)) {
-          found = arr.filter((item) => item !== projectId);
-          projectIdsByUser = {};
-          const merged = Object.assign(found.projectIdsByUser);
-          if (found.length > 0) {
-            projectIdsByUser[id] = found;
-          } else {
-            delete tmp[tmp2];
-          }
-          found = { projectIdsByUser };
-        }
-      }
-    }
-    return flag;
-  },
-  CONJURE_PROJECT_UPDATE: handleProjectUpdate,
-  CONJURE_PROJECT_UPDATE_SUCCESS: handleProjectUpdate,
-  CONNECTION_OPEN: handleAuthChange,
-  LOGOUT: handleAuthChange,
+  CACHE_LOADED: refreshSnapshot,
+  CONJURE_RAIL_LEGACY_PINS_UPDATED: refreshSnapshot,
+  CONNECTION_OPEN: refreshSnapshot,
+  LOGOUT: refreshSnapshot,
+  OVERLAY_INITIALIZE: refreshSnapshot,
+  USER_SETTINGS_PROTO_ENQUEUE_UPDATE: refreshSnapshot,
+  USER_SETTINGS_PROTO_UPDATE: refreshSnapshot,
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/rail/ConjurePinnedAppsStore.tsx");
 
 export default conjurePinnedAppsStore;
+export const MAX_PINNED_CONJURE_APPS = fn(7995).MAX_PINNED_CONJURE_APPS;

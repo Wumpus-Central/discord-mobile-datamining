@@ -170,7 +170,7 @@ let closure_15 = async function _launchFrame(arg0) {
                             closure_129_1 = undefined;
                             const proxyTicketChannelId = closure_0(5588).getProxyTicketChannelId(tmp2);
                             if (tmp2.type === closure_0(5581).EmbeddedSurfaceType.DEMO) {
-                              const obj6 = closure_0(8019);
+                              const obj6 = closure_0(8028);
                               c3 = 2;
                               c4 = 1;
                               const obj5 = {
@@ -179,7 +179,7 @@ let closure_15 = async function _launchFrame(arg0) {
                               };
                               return obj5;
                             } else {
-                              const obj4 = closure_0(8019);
+                              const obj4 = closure_0(8028);
                               c3 = 1;
                               c4 = 1;
                               const obj7 = {
@@ -210,7 +210,7 @@ let closure_15 = async function _launchFrame(arg0) {
                           }
                           closure_129_1 = value;
                           if (closure_129_1.prefetched) {
-                            closure_129_0.setStatus(closure_0(8018).StepStatus.PREFETCHED);
+                            closure_129_0.setStatus(closure_0(8027).StepStatus.PREFETCHED);
                           }
                           c4 = 3;
                           const obj9 = { value: closure_129_1.ticket, done: true };
@@ -385,7 +385,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(8027);
+    obj2 = obj2(8039);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -755,12 +755,6 @@ export { promoteFrame };
 export { updateFrameLayoutMode };
 export function setFrameRunsInBackground(id, enabled) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_RUNS_IN_BACKGROUND", frameId: id, enabled });
-}
-export function setFramePictureInPictureInteractive(frameId, enabled) {
-  DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled });
-}
-export function resetFrameGuestClaims(frameId) {
-  DispatcherDefault.dispatch({ type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled: false });
 }
 export function setFrameUserMuted(frameId, muted) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_USER_MUTED", frameId, muted });

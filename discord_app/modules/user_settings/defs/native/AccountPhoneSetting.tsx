@@ -8,13 +8,13 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 let closure_4 = fn(7580).PHONE_VERIFICATION_MODAL_KEY;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.dEYpSt);
   },
-  parent: fn(8661).MobileUserSettings.ACCOUNT,
+  parent: fn(8658).MobileUserSettings.ACCOUNT,
   useTrailing: function useAccountPhoneSettingTrailing() {
     items = [UserStore];
     return initialize.useStateFromStores(items, () => {

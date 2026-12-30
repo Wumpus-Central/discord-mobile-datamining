@@ -61,7 +61,7 @@ const View = fn(17).View;
 const GuildScheduledEventsConstants = fn(5255);
 ({ AGE_VERIFICATION_STAGE_CHANNEL_TYPES: closure_9, GuildScheduledEventEntityTypes: closure_10 } =
   GuildScheduledEventsConstants);
-const START_EVENT_MODAL_KEY = fn(9351).START_EVENT_MODAL_KEY;
+const START_EVENT_MODAL_KEY = fn(9349).START_EVENT_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5398);

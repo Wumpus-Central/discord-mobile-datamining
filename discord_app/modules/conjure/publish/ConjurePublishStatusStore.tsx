@@ -205,6 +205,10 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
     if (flag4 === undefined) {
       flag4 = false;
     }
+    let flag5 = previewDevicePermissions.coverCleared;
+    if (flag5 === undefined) {
+      flag5 = false;
+    }
     let deleteResult = !flag;
     if (!flag) {
       deleteResult = map1.delete(projectId);
@@ -279,21 +283,21 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
                           if (value.publishing === flag) {
                             if (value.patchNotesSent === patchNotesSent) {
                               if (value.newUiUnpublished === newUiUnpublished) {
-                                let flag5 = value.safetyHold;
-                                if (flag5 == null) {
-                                  flag5 = false;
+                                let flag6 = value.safetyHold;
+                                if (flag6 == null) {
+                                  flag6 = false;
                                 }
-                                if (flag5 === flag2) {
+                                if (flag6 === flag2) {
                                   let externalApp1 = value.externalApp;
                                   if (externalApp1 == null) {
                                     externalApp1 = null;
                                   }
                                   if (externalApp1 === externalApp) {
-                                    let flag6 = value.externalAppDisabled;
-                                    if (flag6 == null) {
-                                      flag6 = false;
+                                    let flag7 = value.externalAppDisabled;
+                                    if (flag7 == null) {
+                                      flag7 = false;
                                     }
-                                    if (flag6 === flag3) {
+                                    if (flag7 === flag3) {
                                       let externalAppTitle1 = value.externalAppTitle;
                                       if (externalAppTitle1 == null) {
                                         externalAppTitle1 = null;
@@ -319,12 +323,18 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
                                                 pendingChangesSummary,
                                               )
                                             ) {
-                                              let flag7 = value.pendingChangesSummaryLoading;
-                                              if (flag7 == null) {
-                                                flag7 = false;
+                                              let flag8 = value.pendingChangesSummaryLoading;
+                                              if (flag8 == null) {
+                                                flag8 = false;
                                               }
-                                              if (flag7 === flag4) {
-                                                return false;
+                                              if (flag8 === flag4) {
+                                                let flag9 = value.coverCleared;
+                                                if (flag9 == null) {
+                                                  flag9 = false;
+                                                }
+                                                if (flag9 === flag5) {
+                                                  return false;
+                                                }
                                               }
                                             }
                                             tmp28Result6 = discord_common_shallowEqual;
@@ -371,6 +381,7 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
       views,
       pendingChangesSummary,
       pendingChangesSummaryLoading: flag4,
+      coverCleared: flag5,
     });
   },
   CONJURE_PROJECT_PUBLISH_START: function handleProjectPublishStart(arg0) {

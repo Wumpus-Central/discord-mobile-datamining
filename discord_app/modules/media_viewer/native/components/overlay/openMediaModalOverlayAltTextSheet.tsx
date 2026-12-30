@@ -9,7 +9,7 @@ const result = size.fileFinishedImporting(
 
 export default function openMediaModalOverlayAltTextSheet(description) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12449, dependencyMap.paths),
+    asyncRequireImpl(12467, dependencyMap.paths),
     "MediaModalOverlayAltTextSheet",
     { description: description.description },
   );

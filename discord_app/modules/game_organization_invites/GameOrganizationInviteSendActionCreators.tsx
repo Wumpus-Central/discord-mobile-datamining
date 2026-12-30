@@ -2,7 +2,7 @@
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = fn;
-let closure_4 = fn(12014).GameOrganizationInviteSendFailureSteps;
+let closure_4 = fn(12032).GameOrganizationInviteSendFailureSteps;
 const Endpoints = fn(1071).Endpoints;
 const MessageSendLocation = fn(5403).MessageSendLocation;
 const size = fn(2);

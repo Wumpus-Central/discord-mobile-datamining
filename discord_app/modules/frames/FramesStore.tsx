@@ -301,7 +301,6 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
             pipOrientationLock: null,
             runsInBackground: false,
             audioRunsInBackground: false,
-            pictureInPictureInteractive: false,
             poolVisibility: "unpooled",
             allowHiddenAudio: false,
             muted: null,
@@ -481,30 +480,6 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(value.data);
           obj3.runsInBackground = tmp;
-          obj2.data = obj3;
-          const result = map.set(frameId, obj2);
-          flag2 = true;
-        }
-        tmp5 = flag2;
-      }
-      flag = tmp5;
-    }
-    return flag;
-  },
-  FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE: function handleSetPictureInPictureInteractive(frameId) {
-    frameId = frameId.frameId;
-    let flag = false;
-    if (null != frameId) {
-      value = map.get(frameId);
-      let tmp5 = refs(value);
-      if (tmp5) {
-        let flag2 = tmp2(value.data);
-        if (flag2) {
-          const obj2 = {};
-          const merged = Object.assign(value);
-          const obj3 = {};
-          const merged1 = Object.assign(value.data);
-          obj3.pictureInPictureInteractive = tmp;
           obj2.data = obj3;
           const result = map.set(frameId, obj2);
           flag2 = true;
@@ -809,7 +784,6 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           obj3.iframeId = iframeId;
           obj3.demoStatus = undefined;
           obj3.pageLoaded = false;
-          obj3.pictureInPictureInteractive = false;
           const merged2 = Object.assign(closure_15);
           obj2.data = obj3;
           const result = map.set(frameId, obj2);
@@ -841,7 +815,6 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(value.data);
           obj3.iframeId = null;
-          obj3.pictureInPictureInteractive = false;
           const merged2 = Object.assign(closure_15);
           obj2.data = obj3;
           const result = map.set(frameId, obj2);

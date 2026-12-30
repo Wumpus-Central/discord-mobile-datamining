@@ -7,8 +7,8 @@ import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";
 import KrispLogo2 from "KrispLogo.tsx";
-import _modDef14961 from "../../../../../_runtime/metro/14961__.js";
-import _modDef14962 from "../../../../../_runtime/metro/14962__.js";
+import _modDef14981 from "../../../../../_runtime/metro/14981__.js";
+import _modDef14982 from "../../../../../_runtime/metro/14982__.js";
 import SettingLayoutDefault from "../../../settings/native/renderer/SettingLayout.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
@@ -19,9 +19,9 @@ function KrispLogo() {
   const tmp = closure_12();
   const tmp4 = useThemeDefault();
   if (obj.isThemeLight(tmp4)) {
-    let tmp2Result = _modDef14961;
+    let tmp2Result = _modDef14981;
   } else {
-    tmp2Result = _modDef14962;
+    tmp2Result = _modDef14982;
   }
   const obj2 = { style: tmp.krisp, children: null };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: null };
@@ -58,7 +58,7 @@ function SystemProcessingSubLabel() {
   return tmp3;
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8661).MobileUserSettings;
+const MobileUserSettings = fn(8658).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);

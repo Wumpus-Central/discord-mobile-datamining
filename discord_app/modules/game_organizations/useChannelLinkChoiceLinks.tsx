@@ -6,7 +6,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_5 = fn(21159).GameOrganizationChannelLinkType;
+let closure_5 = fn(21185).GameOrganizationChannelLinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/useChannelLinkChoiceLinks.tsx");
 

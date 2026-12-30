@@ -346,7 +346,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
               obj.accessibilityRole = "button";
               const intl = userId(1114).intl;
               obj.accessibilityLabel = intl.string(userId(1114).t.xpSHSk);
-              obj.children = analyticsLocations(userId(8090).MoreHorizontalIcon, {
+              obj.children = analyticsLocations(userId(8087).MoreHorizontalIcon, {
                 size: "sm",
                 color: widget(575).colors.TEXT_MUTED,
               });

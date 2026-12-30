@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8452).DraftType;
+const DraftType = fn(8449).DraftType;
 const MessageSendLocation = fn(5403).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/useCreateThread.tsx");
@@ -26,7 +26,7 @@ export default function useCreateThread(arg0) {
     useDefaultThreadName,
   } = arg0);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  return analyticsLocations(10182).useCreateThreadCommon({
+  return analyticsLocations(10180).useCreateThreadCommon({
     parentChannel,
     parentMessageId,
     threadSettings,
@@ -66,7 +66,7 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11512)();
+      const obj7 = new analyticsLocations(11530)();
       closure_129_1 = obj7;
       const maxFileSizeResult = guildId(6743).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;
@@ -80,13 +80,13 @@ export function useCreateForumPost(parentChannel) {
             draftType: FirstThreadMessage.FirstThreadMessage,
             resetState: true,
           };
-          analyticsLocations(10185).setUploads(obj2);
+          analyticsLocations(10183).setUploads(obj2);
           const obj3 = { file: currentSize, maxSize: tmp, baseMaxSize, guildId: null, analyticsLocations: null };
-          const obj = analyticsLocations(10185);
+          const obj = analyticsLocations(10183);
           obj3.guildId = uploads.getGuildId();
           obj3.analyticsLocations = analyticsLocations;
-          analyticsLocations(10189)(obj3);
-          const tmp10 = analyticsLocations(10189);
+          analyticsLocations(10187)(obj3);
+          const tmp10 = analyticsLocations(10187);
         }
       });
       await obj7.uploadFiles(guildId);

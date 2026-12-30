@@ -12,14 +12,14 @@ let items = [
   },
 ];
 [tmp2] = items;
-function getRecapOrbCountFromPullProgress(arg0, scrollLength) {
-  if (scrollLength > 0) {
+function getRecapOrbCountFromPullProgress(arg0, NumberResult) {
+  if (NumberResult > 0) {
     const _Number = Number;
-    if (Number.isFinite(scrollLength)) {
+    if (Number.isFinite(NumberResult)) {
       const _Math = Math;
       const _Math2 = Math;
       const _Math3 = Math;
-      return Math.round(Math.min(1, Math.max(0, arg0)) * scrollLength);
+      return Math.round(Math.min(1, Math.max(0, arg0)) * NumberResult);
     }
   }
   return 0;

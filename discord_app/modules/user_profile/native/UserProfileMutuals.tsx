@@ -5,7 +5,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const UserProfileSections = fn(8982).UserProfileSections;
+const UserProfileSections = fn(8979).UserProfileSections;
 const DIVIDER_DOT = fn(7888).DIVIDER_DOT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -25,11 +25,11 @@ export default function UserProfileMutuals(user) {
   dependencyMap = undefined;
   c3 = undefined;
   const tmp = closure_10();
-  const userProfileAnalyticsContext = user(9096).useUserProfileAnalyticsContext();
+  const userProfileAnalyticsContext = user(9093).useUserProfileAnalyticsContext();
   ({ context: c2, trackUserProfileAction: c3 } = userProfileAnalyticsContext);
-  let obj = user(9096);
-  ({ mutualFriends, mutualGuilds } = guildId(12406)(user));
-  if (guildId(12405)(user)) {
+  let obj = user(9093);
+  ({ mutualFriends, mutualGuilds } = guildId(12424)(user));
+  if (guildId(12423)(user)) {
     let tmp7 = null != mutualFriends;
     if (tmp7) {
       tmp7 = mutualFriends.length > 0;
@@ -55,7 +55,7 @@ export default function UserProfileMutuals(user) {
           const MUTUAL_FRIENDS = UserProfileSections.MUTUAL_FRIENDS;
           _undefined2({ action: "PRESS_SECTION", section: MUTUAL_FRIENDS });
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(14131, dependencyMap.paths),
+            asyncRequireImpl(14149, dependencyMap.paths),
             "UserProfileMutualsActionSheet",
             {
               user,
@@ -70,8 +70,8 @@ export default function UserProfileMutuals(user) {
               },
               onPressMutualGuild(arg0) {
                 _undefined2({ action: "PRESS_MUTUAL_GUILD" });
-                user(9207).transitionToGuild(arg0);
-                const obj = user(9207);
+                user(9204).transitionToGuild(arg0);
+                const obj = user(9204);
                 guildId(5835).hideAllActionSheets();
               },
             },
@@ -92,8 +92,8 @@ export default function UserProfileMutuals(user) {
           ),
         ),
       };
-      items = [closure_6(tmp2(16056).AvatarPile, obj4)];
-      const obj5 = { variant, color, children: tmp5(12407)(mutualFriends.length) };
+      items = [closure_6(tmp2(15164).AvatarPile, obj4)];
+      const obj5 = { variant, color, children: tmp5(12425)(mutualFriends.length) };
       items[1] = closure_6(tmp2(5926).Text, obj5);
       obj3.children = items;
       tmp9Result = closure_7(tmp2(7032).PressableOpacity, obj3);
@@ -125,7 +125,7 @@ export default function UserProfileMutuals(user) {
           const MUTUAL_GUILDS = UserProfileSections.MUTUAL_GUILDS;
           _undefined2({ action: "PRESS_SECTION", section: MUTUAL_GUILDS });
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(14131, dependencyMap.paths),
+            asyncRequireImpl(14149, dependencyMap.paths),
             "UserProfileMutualsActionSheet",
             {
               user,
@@ -140,8 +140,8 @@ export default function UserProfileMutuals(user) {
               },
               onPressMutualGuild(arg0) {
                 _undefined2({ action: "PRESS_MUTUAL_GUILD" });
-                user(9207).transitionToGuild(arg0);
-                const obj = user(9207);
+                user(9204).transitionToGuild(arg0);
+                const obj = user(9204);
                 guildId(5835).hideAllActionSheets();
               },
             },
@@ -161,10 +161,10 @@ export default function UserProfileMutuals(user) {
             return closure_1_6(guildId(_undefined[20]), obj, guild.id);
           }),
         };
-        tmp21 = closure_6(tmp2(14138).GuildIconPile, obj8);
+        tmp21 = closure_6(tmp2(14156).GuildIconPile, obj8);
       }
       const items2 = [tmp21];
-      const obj9 = { variant, color, children: tmp5(12408)(mutualGuilds.length) };
+      const obj9 = { variant, color, children: tmp5(12426)(mutualGuilds.length) };
       items2[1] = closure_6(tmp2(5926).Text, obj9);
       obj7.children = items2;
       tmp9Result2 = closure_7(tmp2(7032).PressableOpacity, obj7);
@@ -175,5 +175,5 @@ export default function UserProfileMutuals(user) {
   } else {
     return null;
   }
-  const tmp6 = guildId(12406)(user);
+  const tmp6 = guildId(12424)(user);
 }

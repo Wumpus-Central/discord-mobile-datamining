@@ -114,14 +114,14 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   if (stateFromStores == null) {
     stateFromStores = null;
   }
-  const channelContentGate = flag(12107).useChannelContentGate(guildId, stateFromStores);
+  const channelContentGate = flag(12125).useChannelContentGate(guildId, stateFromStores);
   closure_12 = chatInputRef.useRef(channelId);
   chatInputRef.useRef(null);
   ref = chatInputRef.useRef(null);
   channelId(6885)(() => new channelId(isActive[15])());
-  const tmp10 = channelId(12130)(channelId);
+  const tmp10 = channelId(12148)(channelId);
   isResourceChannel = tmp10;
-  let obj3 = flag(12107);
+  let obj3 = flag(12125);
   const items3 = [MessageStore];
   const items4 = [channelId, tmp10];
   const stateFromStoresObject = flag(504).useStateFromStoresObject(
@@ -191,17 +191,17 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   let obj4 = { profile: null, children: null };
   const tmp16 = stateFromStores;
   const tmp3Result = flag(504);
-  obj4.profile = flag(12446).Profiles.ChatView;
+  obj4.profile = flag(12464).Profiles.ChatView;
   let setInterstitial = closure_9;
-  const items10 = [closure_9(channelId(14174), { channelId, guildId }), ,];
+  const items10 = [closure_9(channelId(14192), { channelId, guildId }), ,];
   let setInterstitialResult = null;
   if (!flag2) {
-    setInterstitialResult = setInterstitial(tmp9(10820), { absolute: true });
+    setInterstitialResult = setInterstitial(tmp9(10818), { absolute: true });
   }
   items10[1] = setInterstitialResult;
   if (null != channelContentGate) {
-    let result = tmp3(12107).renderChannelContentGate(channelContentGate);
-    const tmp3Result2 = tmp3(12107);
+    let result = tmp3(12125).renderChannelContentGate(channelContentGate);
+    const tmp3Result2 = tmp3(12125);
     tmp9(9).setInterstitial(channelContentGate.kind);
     const tmp9Result = tmp9(9);
   } else {
@@ -306,12 +306,12 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       setInterstitial("EmptyState");
     } else if (channel.isDirectory()) {
       let obj6 = { channel, guildId };
-      setInterstitialResult2 = setInterstitial(tmp9(14188), obj6);
+      setInterstitialResult2 = setInterstitial(tmp9(14206), obj6);
       tmp9(9).setInterstitial("GuildDirectory");
       const tmp9Result3 = tmp9(9);
     } else if (channel.isForumLikeChannel()) {
       let obj7 = { channel };
-      setInterstitialResult2 = setInterstitial(tmp9(14328), obj7);
+      setInterstitialResult2 = setInterstitial(tmp9(14346), obj7);
       tmp9(9).setInterstitial("ForumChannel");
       const tmp9Result4 = tmp9(9);
     } else {
@@ -320,5 +320,5 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   }
   items10[2] = result;
   obj4.children = items10;
-  return tmp16(channelId(12446), obj4);
+  return tmp16(channelId(12464), obj4);
 });

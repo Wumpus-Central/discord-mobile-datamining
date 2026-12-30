@@ -9,7 +9,7 @@ import ChannelStore from "../../../stores/ChannelStore.tsx";
 
 require = fn;
 const asLaunched = fn(5580).asLaunched;
-const MOBILE = fn(14822).ActivityPlatform.MOBILE;
+const MOBILE = fn(14839).ActivityPlatform.MOBILE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/buildEmbeddedContext.tsx");
 

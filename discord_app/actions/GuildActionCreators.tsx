@@ -831,7 +831,7 @@ export default {
               obj6(572).dispatch(obj10);
               const obj = obj6(572);
             }
-            const result = obj6(8206).checkGuildTemplateDirty(closure_132_0);
+            const result = obj6(8203).checkGuildTemplateDirty(closure_132_0);
             c6 = 0;
             c8 = 3;
             const obj11 = { value: body, done: true };
@@ -875,7 +875,7 @@ export default {
       request.rejectWithError = tmp5(1289).rejectWithMigratedError();
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = tmp2(8206).checkGuildTemplateDirty(closure_129_0);
+      const result = tmp2(8203).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -911,7 +911,7 @@ export default {
       };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(8206).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8203).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -929,7 +929,7 @@ export default {
       };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(8206).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8203).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },

@@ -107,9 +107,9 @@ export function getPreviewActivityButtonUrls(activity) {
   }
   return mapped;
 }
-export function useConjurePreviewPresences(id, previewAppId) {
+export function useConjurePreviewPresences(id, label) {
   _require = id;
-  closure_1 = previewAppId;
+  closure_1 = label;
   items = [memo];
   stateFromStores = require("initialize").useStateFromStores(items, () => memo.getId());
   let obj = require("initialize");
@@ -119,7 +119,7 @@ export function useConjurePreviewPresences(id, previewAppId) {
   );
   const obj2 = require("initialize");
   const items2 = [ConjurePreviewPresenceStore];
-  const items3 = [previewAppId];
+  const items3 = [label];
   const stateFromStores2 = require("initialize").useStateFromStores(
     items2,
     () => ConjurePreviewPresenceStore.getLocalActivity(closure_1),
@@ -127,7 +127,7 @@ export function useConjurePreviewPresences(id, previewAppId) {
   );
   const obj3 = require("initialize");
   const items4 = [ConjurePreviewPresenceStore];
-  const items5 = [previewAppId];
+  const items5 = [label];
   const stateFromStores3 = require("initialize").useStateFromStores(
     items4,
     () => ConjurePreviewPresenceStore.getLocalUpdatedAt(closure_1),

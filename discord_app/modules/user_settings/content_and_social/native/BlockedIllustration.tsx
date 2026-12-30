@@ -1,10 +1,10 @@
 // discord_app/modules/user_settings/content_and_social/native/BlockedIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_17369";
-import "module_17370";
-import "module_17371";
-import "module_17372";
-import "module_17373";
+import "module_17430";
+import "module_17431";
+import "module_17432";
+import "module_17433";
+import "module_17434";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/blocked_light-3x.png.js";
 
 const jsx = fn(21).jsx;
@@ -32,7 +32,7 @@ export function BlockedIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6122);
-  obj2.source = metadata(9441).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9439).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 433;
   obj2.height = 231.5;
   return <tmp />;

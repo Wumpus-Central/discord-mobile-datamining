@@ -15,12 +15,12 @@ const require = globalThis.__r;
 
 require = fn;
 let PixelRatio = fn(17).PixelRatio;
-const VoicePanelConstants = fn(12118);
+const VoicePanelConstants = fn(12136);
 let VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
-const VoicePanelControlsModes = fn(12116).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20444).VoicePanelPIPModes;
-const SCALE_PHYSICS = fn(12119).SCALE_PHYSICS;
+const VoicePanelControlsModes = fn(12134).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20469).VoicePanelPIPModes;
+const SCALE_PHYSICS = fn(12137).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const DCDVideoRenderer = module_1662.createAnimatedComponent(DCDVideoRendererDefault);
@@ -173,7 +173,7 @@ export default noop.memo(function VideoRenderer(id) {
       _undefined4(c0);
     }
   });
-  const onReady = tmp5(14758)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
+  const onReady = tmp5(14776)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
   c11 = onReady;
   useVideoSpinnerTimerDefault({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, loading: tmp13 });
   items = [onReady];
@@ -302,7 +302,7 @@ export default noop.memo(function VideoRenderer(id) {
   closure_130_19 = undefined;
   closure_130_20 = undefined;
   closure_130_21 = undefined;
-  const context1 = obj2.useContext(tmp5(12117));
+  const context1 = obj2.useContext(tmp5(12135));
   ({ windowDimensions: windowDimensions2, dismissToPIPGestureRef } = context1);
   closure_130_4 = dismissToPIPGestureRef;
   const setFocused = context1.setFocused;
@@ -1589,7 +1589,7 @@ export default noop.memo(function VideoRenderer(id) {
   const items74 = [c11(module_1662.View, obj9), ];
   if (tmp13) {
     const obj11 = { animate: true, style: tmp.spinner };
-    let tmp208Result = tmp208(tmp5(14760), obj11);
+    let tmp208Result = tmp208(tmp5(14778), obj11);
   } else {
     const obj12 = { style: animatedStyle1, layout: callback7, pointerEvents: "none" };
     tmp208Result = tmp208(tmp5(1662).View, obj12);

@@ -23,8 +23,7 @@ export default function useConjureNativeHomeCreate(guildId) {
     flag = true;
   }
   c7 = undefined;
-  const navigation = guildId(modelSettings[2]).useNavigation();
-  let obj = guildId(modelSettings[2]);
+  const context = onResetComposer.useContext(guildId(modelSettings[2]).NavigationContext);
   [tmp4, c7] = onCreated(onResetComposer.useState(false), 2);
   onResetComposer.useRef(false);
   onResetComposer.useRef(false);
@@ -37,22 +36,22 @@ export default function useConjureNativeHomeCreate(guildId) {
     closure_12.current = onResetComposer;
     closure_13.current = onRestoreComposer;
   }, items);
-  const items1 = [flag, navigation];
+  const items1 = [flag, context];
   const callback = onResetComposer.useCallback(() => {
     if (ref.current) {
       if (flag) {
-        if (navigation.isFocused()) {
+        if (null == context) {
           const result = conjurePendingNativeCreate.peekRestoredNativeHomeDraft();
-          let tmp7 = null != result;
-          if (tmp7) {
+          let tmp6 = null != result;
+          if (tmp6) {
             const current = ref6.current;
             let currentResult;
             if (current != null) {
               currentResult = current(result.prompt, result.files, result.onlyIfEmpty);
             }
-            tmp7 = currentResult;
+            tmp6 = currentResult;
           }
-          if (tmp7) {
+          if (tmp6) {
             const result1 = conjurePendingNativeCreate.clearRestoredNativeHomeDraft(result);
             const tmp3Result = conjurePendingNativeCreate;
           }
@@ -89,34 +88,44 @@ export default function useConjureNativeHomeCreate(guildId) {
       }
     };
   }, []);
-  const items2 = [navigation, callback1, callback];
+  const items2 = [context, callback1, callback];
   const effect1 = onResetComposer.useEffect(() => {
     callback();
     closure_0 = guildId(modelSettings[3]).subscribePendingNativeCreates(callback);
-    closure_1 = navigation.addListener("transitionEnd", () => {
-      let current = ref.current;
-      if (current) {
-        current = !focused.isFocused();
-      }
-      if (current) {
-        callback1();
-      }
-    });
-    closure_2 = navigation.addListener("focus", () => {
-      if (ref.current) {
-        callback1();
-      }
-      callback();
-    });
+    let addListenerResult;
+    if (context != null) {
+      addListenerResult = context.addListener("transitionEnd", () => {
+        let current = ref.current;
+        if (current) {
+          current = !focused.isFocused();
+        }
+        if (current) {
+          callback1();
+        }
+      });
+    }
+    modelSettings = addListenerResult;
+    if (context != null) {
+      context.addListener("focus", () => {
+        if (ref.current) {
+          callback1();
+        }
+        callback();
+      });
+    }
     return () => {
       closure_0();
-      closure_1();
-      closure_2();
+      if (addListenerResult != null) {
+        addListenerResult();
+      }
+      if (addListenerResult1 != null) {
+        addListenerResult1();
+      }
     };
   }, items2);
-  let obj2 = { sending: tmp4, handleSend: null };
+  let obj = { sending: tmp4, handleSend: null };
   const items3 = [guildId, modelSettings, onCreated, callback1];
-  obj2.handleSend = onResetComposer.useCallback((str, files) => {
+  obj.handleSend = onResetComposer.useCallback((str, files) => {
     if (ref2.current) {
       return Promise.resolve(false);
     } else {
@@ -139,5 +148,5 @@ export default function useConjureNativeHomeCreate(guildId) {
       return Promise.resolve(false);
     }
   }, items3);
-  return obj2;
+  return obj;
 }

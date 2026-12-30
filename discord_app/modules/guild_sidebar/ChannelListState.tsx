@@ -239,7 +239,7 @@ const ChannelRecord = fn(5253);
   isThread: closure_16,
   THREADED_CHANNEL_TYPES: closure_17,
 } = ChannelRecord);
-const ChannelListGuildActionRow = fn(10000).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9998).ChannelListGuildActionRow;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_30, GuildFeatures: closure_31 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;
@@ -285,7 +285,7 @@ class ChannelListImpl {
       rows: null,
       firstVoiceChannel: "t",
       allChannelsById: 0,
-      version: "&Atilde;",
+      version: "&Auml;",
     });
     merged.id = global;
     obj = closure_25;

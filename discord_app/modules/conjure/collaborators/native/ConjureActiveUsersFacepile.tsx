@@ -8,8 +8,8 @@ import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import UserUtils from "../../../../utils/UserUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import AnimatedPressableOpacityDefault from "../../shared/native/AnimatedPressableOpacity.tsx";
 import useConjureOtherActiveUsers from "../useConjureOtherActiveUsers.tsx";
+import AnimatedPressableOpacityDefault from "../../shared/native/AnimatedPressableOpacity.tsx";
 import ConjurePreviewActivityProfileCardDefault from "../../presence/native/ConjurePreviewActivityProfileCard.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -362,7 +362,7 @@ export default function ConjureActiveUsersFacepile(projectId) {
     num = 3;
   }
   let stateFromStores;
-  const tmp = stateFromStores(18983)(projectId, guildId);
+  const tmp = stateFromStores(15163)(projectId, guildId);
   items = [ConjurePreviewPresenceStore];
   const items1 = [projectId];
   stateFromStores = projectId(504).useStateFromStores(

@@ -424,7 +424,7 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(15077).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(15097).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
     adCreativeType: bounty(6279).AdCreativeType.BOUNTY,
     questContent: bounty(6277).QuestContent.VIDEO_MODAL_MOBILE,

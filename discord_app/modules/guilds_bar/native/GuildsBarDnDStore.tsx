@@ -16,17 +16,17 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileBytes",
+    overSpecs: "exports",
     dropSpecs: "AnalyticEvents",
     dragRegion: require("../../../../_runtime/metro/01662__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "handbag",
-    scrollPosition: "<string:1563557889>",
-    windowSize: "<string:3173187585>",
-    setStateShallow: "<string:3173122049>",
-    dropStart: "<string:3247046657>",
-    dropComplete: "<string:2052128769>",
+    listInsets: 5,
+    scrollPosition: 10,
+    windowSize: "context-not-initialized",
+    setStateShallow: "getGuild",
+    dropStart: true,
+    dropComplete: true,
   };
   let obj2 = require("../../../../_runtime/metro/01662__.js");
   obj.gestureState = require("../../../../_runtime/metro/01662__.js").makeMutable(obj);
@@ -124,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "fileBytes",
+          dragState: "exports",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,

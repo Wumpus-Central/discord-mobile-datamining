@@ -20,27 +20,27 @@ let result = size.fileFinishedImporting("modules/frames/useFrameLifecycle.tsx");
 
 export default function useFrameLifecycle(applicationId) {
   applicationId = applicationId.applicationId;
-  const surface = applicationId.surface;
+  ({ surface, launch } = applicationId);
   let callback;
   state = undefined;
   closure_129_0 = applicationId;
   closure_129_1 = surface;
   items = [applicationId, surface];
-  const memo = noop.useMemo(() => metroImportDefault(applicationId, memo1), items);
+  const memo = noop.useMemo(() => metroImportDefault(applicationId, launch), items);
   closure_129_2 = memo;
   const items1 = [memo];
-  const memo1 = noop.useMemo(() => memo1, items1);
-  const tmp3 = memo1(callback[5])(memo);
-  const tmp4 = memo1(callback[6])(memo);
-  const application = applicationId(callback[7]).useApplication(applicationId);
+  const memo1 = noop.useMemo(() => launch, items1);
+  const tmp3 = launch(memo1[5])(memo);
+  const tmp4 = launch(memo1[6])(memo);
+  const application = applicationId(memo1[7]).useApplication(applicationId);
   ({ data, isLoading } = application);
-  const obj2 = applicationId(callback[7]);
-  const result = applicationId(callback[8]).isEmbeddedApplication(data);
-  const obj3 = applicationId(callback[8]);
-  const tmp8 = state(noop.useState(null), 2);
+  const obj2 = applicationId(memo1[7]);
+  const result = applicationId(memo1[8]).isEmbeddedApplication(data);
+  const obj3 = applicationId(memo1[8]);
+  const tmp8 = callback(noop.useState(null), 2);
   closure_129_3 = tmp8[1];
   const items2 = [memo];
-  callback = noop.useCallback(() => state(callback), items2);
+  callback = noop.useCallback(() => callback(memo1), items2);
   if (closure_6(tmp3)) {
     if (tmp4) {
       const obj4 = { state: noop.RenderingElsewhere };
@@ -79,23 +79,23 @@ export default function useFrameLifecycle(applicationId) {
       }
     }
     state = obj10.state;
-    const items3 = [state, applicationId, memo1, callback];
+    const items3 = [state, applicationId, memo1, launch, callback];
     const effect = noop.useEffect(() => {
       closure_0 = async function _launch() {
         applicationId = tmp3;
-        let v0 = 1;
-        await closure_2_1(closure_2_2[4]).launchFrame({ applicationId, surface });
+        let surface = 1;
+        await closure_2_1(closure_2_2[4]).launchFrame({ applicationId, surface, launch });
         if (1 === tmp7) {
-          v0 = 0;
-          v0();
-          c3 = 3;
+          surface = 0;
+          v3();
+          v3 = 3;
         } else if (arg0 === 1) {
-          c3 = 3;
+          v3 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          v0 = 0;
+          surface = 0;
         }
-        v0 = 0;
+        surface = 0;
         return value;
       };
       if (state === AwaitingLaunch.AwaitingLaunch) {
@@ -113,6 +113,6 @@ export default function useFrameLifecycle(applicationId) {
     }, items3);
     return obj10;
   }
-  tmp7 = null != memo1(callback[9])(applicationId);
+  tmp7 = null != launch(memo1[9])(applicationId);
 }
 export { FrameLifecycleState };

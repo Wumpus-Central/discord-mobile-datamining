@@ -20,7 +20,7 @@ function SpendingLimitRow(teenId) {
     flag = true;
   }
   const tmp = closure_10();
-  const spendingLimitDisplayState = teenId(17488).useSpendingLimitDisplayState(teenId.cap);
+  const spendingLimitDisplayState = teenId(17549).useSpendingLimitDisplayState(teenId.cap);
   const tmp6 = useSubscriptionParentalConsentEnabledDefault();
   const kind = spendingLimitDisplayState.kind;
   if ("off" === kind) {
@@ -135,7 +135,7 @@ function SpendingLimitRow(teenId) {
   let fn;
   if (null != teenId) {
     fn = () => {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17485, dependencyMap.paths), { teenId }, hasOwnProperty, {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17546, dependencyMap.paths), { teenId }, hasOwnProperty, {
         animation: "slide_from_right",
       });
     };
@@ -238,10 +238,10 @@ function FamilyCenterSettingsTeenControls() {
 }
 function FamilyCenterSettingsParentalControls() {
   const tmp = closure_10();
-  selectedTeenUser = selectedTeenUser(17471).useSelectedTeenUser();
-  let obj = selectedTeenUser(17471);
-  const shouldLoadSettingsForSelectedTeenUser = selectedTeenUser(17471).useShouldLoadSettingsForSelectedTeenUser();
-  const obj2 = selectedTeenUser(17471);
+  selectedTeenUser = selectedTeenUser(17532).useSelectedTeenUser();
+  let obj = selectedTeenUser(17532);
+  const shouldLoadSettingsForSelectedTeenUser = selectedTeenUser(17532).useShouldLoadSettingsForSelectedTeenUser();
+  const obj2 = selectedTeenUser(17532);
   dependencyMap = selectedTeenUser(1509).useNavigation();
   let rules;
   if (selectedTeenUser != null) {
@@ -253,7 +253,7 @@ function FamilyCenterSettingsParentalControls() {
   if (rules == null) {
     rules = [];
   }
-  const ParentalControlledSpendingLimit = tmp2(17392).ParentalControlledSpendingLimit;
+  const ParentalControlledSpendingLimit = tmp2(17453).ParentalControlledSpendingLimit;
   let id;
   if (selectedTeenUser != null) {
     id = selectedTeenUser.id;
@@ -264,14 +264,14 @@ function FamilyCenterSettingsParentalControls() {
   if (selectedTeenUser != null) {
     id1 = selectedTeenUser.id;
   }
-  const showSubscriptionPurchasesRow = selectedTeenUser(17491).useShowSubscriptionPurchasesRow(id1);
-  const tmp2Result = selectedTeenUser(17491);
+  const showSubscriptionPurchasesRow = selectedTeenUser(17552).useShowSubscriptionPurchasesRow(id1);
+  const tmp2Result = selectedTeenUser(17552);
   let id2;
   if (selectedTeenUser != null) {
     id2 = selectedTeenUser.id;
   }
   let id3;
-  const hasLoadedSettingsForTeen = selectedTeenUser(17471).useHasLoadedSettingsForTeen(id2);
+  const hasLoadedSettingsForTeen = selectedTeenUser(17532).useHasLoadedSettingsForTeen(id2);
   if (selectedTeenUser != null) {
     id3 = selectedTeenUser.id;
   }
@@ -288,8 +288,8 @@ function FamilyCenterSettingsParentalControls() {
     }
     tmp3 = null != id && shouldLoadSettingsForSelectedTeenUser;
   }, items);
-  const tmp2Result2 = selectedTeenUser(17471);
-  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(17490)(rules));
+  const tmp2Result2 = selectedTeenUser(17532);
+  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(17551)(rules));
   const obj4 = { style: tmp.parentalControlsContainer, children: null };
   const obj5 = { variant: "body-sm/semibold", children: null };
   const intl = tmp2(1114).intl;
@@ -335,7 +335,7 @@ function FamilyCenterSettingsParentalControls() {
   let tmp18Result3 = null != id5 && showSubscriptionPurchasesRow;
   if (tmp18Result3) {
     const obj11 = { teenId: selectedTeenUser.id };
-    tmp18Result3 = closure_8(tmp15(17491), obj11);
+    tmp18Result3 = closure_8(tmp15(17552), obj11);
   }
   items2[3] = tmp18Result3;
   let id6;
@@ -371,7 +371,7 @@ function FamilyCenterSettingsParentalControls() {
   return closure_9(selectedTeenUser(5925).Stack, obj4);
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8520);
+const FamilyCenterConstants = fn(8517);
 ({ CHANGE_SPENDING_LIMIT_MODAL_KEY: hasOwnProperty, FamilyCenterSubPages: closure_6 } = FamilyCenterConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);

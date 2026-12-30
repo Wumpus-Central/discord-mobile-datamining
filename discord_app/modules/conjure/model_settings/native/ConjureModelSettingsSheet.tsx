@@ -86,7 +86,7 @@ const result = size.fileFinishedImporting("modules/conjure/model_settings/native
 export default function ConjureModelSettingsSheet(projectId) {
   projectId = projectId.projectId;
   items = [projectId];
-  const conjureAgentHiddenMode = projectId(7985).useConjureAgentHiddenMode(projectId);
+  const conjureAgentHiddenMode = projectId(7987).useConjureAgentHiddenMode(projectId);
   const callback = noop.useCallback(
     (arg0) => conjureAgentHiddenMessages.setConjureAgentHiddenMode(projectId, arg0),
     items,

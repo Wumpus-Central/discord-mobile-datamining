@@ -8,16 +8,16 @@ import FamilyCenterSaveErrorUtils from "../FamilyCenterSaveErrorUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let closure_3 = fn(8520).SHOW_SUBSCRIPTION_CONSENT_CONFIRMATION;
+let closure_3 = fn(8517).SHOW_SUBSCRIPTION_CONSENT_CONFIRMATION;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/SubscriptionPurchasesRow.tsx");
 
 export default function SubscriptionPurchasesRow(teenId) {
   teenId = teenId.teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(17392).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(17453).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  importDefault = teenId(17471).useSelectedTeenUser();
+  importDefault = teenId(17532).useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
     let obj2 = { label: null, subLabel: null, value: null, onValueChange: null };
@@ -56,8 +56,8 @@ export default function SubscriptionPurchasesRow(teenId) {
           obj3.cancelText = intl4.string(_modDef2935["DEz1/V"]);
           obj3.onConfirm = function onConfirm() {
             const ParentalControlledSubscriptionPurchasesAllowed =
-              teenId(17392).ParentalControlledSubscriptionPurchasesAllowed;
-            teenId(17396).showToastIfSaveFails(
+              teenId(17453).ParentalControlledSubscriptionPurchasesAllowed;
+            teenId(17457).showToastIfSaveFails(
               ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true),
             );
           };

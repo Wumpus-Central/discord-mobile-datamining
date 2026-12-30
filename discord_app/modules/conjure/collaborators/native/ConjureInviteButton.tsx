@@ -20,14 +20,14 @@ export default function ConjureInviteButton(projectId) {
     obj.icon = jsx(projectId(6125).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
     obj.onPress = function onPress() {
       return ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(19563, dependencyMap.paths),
+        asyncRequireImpl(19606, dependencyMap.paths),
         "ConjureInviteSheet",
         { projectId, guildId },
       );
     };
     const intl = projectId(1114).intl;
     obj.accessibilityLabel = intl.string(tmp(4499)["08CnFY"]);
-    tmp4 = jsx(projectId(8276).IconButton, {
+    tmp4 = jsx(projectId(8273).IconButton, {
       variant: "icon-only",
       icon: null,
       onPress: null,

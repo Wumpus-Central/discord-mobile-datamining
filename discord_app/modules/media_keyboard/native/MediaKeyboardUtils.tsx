@@ -227,7 +227,7 @@ function handleSelectKeyboardItem(channelId, node, isIncluded, createdUsingInApp
     UploadAttachmentActionCreatorsDefault.addFile(obj2);
   }
 }
-const DraftType = fn(8452).DraftType;
+const DraftType = fn(8449).DraftType;
 const MediaKeyboardConstants = fn(1633);
 ({ MediaKeyboardTarget: closure_9, InAppCameraUsedViews: closure_10 } = MediaKeyboardConstants);
 const Constants = fn(1071);
@@ -402,8 +402,8 @@ function handleViewAllDialog(arg0) {
                         tmp2 = someResult;
                       }
                       if (!tmp2) {
-                        c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                        const obj = c1(10185);
+                        c1(10183).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                        const obj = c1(10183);
                       }
                     });
                   }
@@ -758,13 +758,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F149176 */ function() { ... });
+                              someResult = assets.some(/* F149602 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10185);
+                            c1(10183).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10183);
                           }
                         });
                       }
@@ -1132,13 +1132,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F149176 */ function() { ... });
+                              someResult = assets.some(/* F149602 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10185);
+                            c1(10183).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10183);
                           }
                         });
                       }

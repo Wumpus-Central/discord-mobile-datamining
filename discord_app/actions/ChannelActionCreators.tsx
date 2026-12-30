@@ -630,8 +630,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(8206).checkGuildTemplateDirty(closure_128_2);
-        name(8206);
+        const result = name(8203).checkGuildTemplateDirty(closure_128_2);
+        name(8203);
       }
       return closure_128_1;
     })();

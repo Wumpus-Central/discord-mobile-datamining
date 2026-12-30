@@ -122,8 +122,8 @@ export default function ConjureEditorTabs(targets) {
   closure_5 = tmp;
   let previewTargetKeyResult = null;
   if (null != activeTarget) {
-    previewTargetKeyResult = targets(19557).previewTargetKey(activeTarget);
-    let obj = targets(19557);
+    previewTargetKeyResult = targets(8011).previewTargetKey(activeTarget);
+    let obj = targets(8011);
   }
   c6 = previewTargetKeyResult;
   flag.useRef(null);
@@ -244,13 +244,13 @@ export default function ConjureEditorTabs(targets) {
       style: tmp.track,
       children: targets.map((item) => {
         closure_0 = item;
-        const previewTargetKeyResult = targets(19557).previewTargetKey(item);
+        const previewTargetKeyResult = targets(8011).previewTargetKey(item);
         closure_1 = previewTargetKeyResult;
-        const obj = targets(19557);
-        const obj2 = targets(19648);
+        const obj = targets(8011);
+        const obj2 = targets(19686);
         items = [closure_5.tab];
         let tabActive = tmp4;
-        const previewTabIconResult = targets(19648).previewTabIcon(item);
+        const previewTabIconResult = targets(19686).previewTabIcon(item);
         if (previewTargetKeyResult === c6) {
           tabActive = closure_5.tabActive;
         }
@@ -297,7 +297,7 @@ export default function ConjureEditorTabs(targets) {
           color: previewTargetKeyResult === c6 ? colors.INTERACTIVE_ICON_ACTIVE : colors.TEXT_MUTED,
         };
         const tmp8 = AnimatedPressableOpacityDefault;
-        obj6.children = targets(19557).getPreviewTabLabel(item, closure_1);
+        obj6.children = targets(8011).getPreviewTabLabel(item, closure_1);
         items1[1] = ref(targets(5926).Text, obj6);
         obj3.children = items1;
         return first(tmp8, obj3, previewTargetKeyResult);

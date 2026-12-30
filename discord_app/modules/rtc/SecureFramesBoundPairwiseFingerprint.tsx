@@ -32,7 +32,7 @@ function memoizedPairwiseFingerprint(id, secureFramesRosterMapEntry1, arg2, secu
         return uint8Array;
       });
     } else {
-      const obj4 = joined(9531);
+      const obj4 = joined(9529);
       const _Uint8Array = Uint8Array;
       const uint8Array2 = new Uint8Array(secureFramesRosterMapEntry1);
       const _Uint8Array2 = Uint8Array;
@@ -134,7 +134,7 @@ let closure_11 = async function _computeBoundPairwiseFingerprint(arg0) {
     }
   }
 };
-let closure_7 = fn(9547).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
+let closure_7 = fn(9545).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
 const Features = fn(5603).Features;
 const map = new Map();
 const size = fn(2);

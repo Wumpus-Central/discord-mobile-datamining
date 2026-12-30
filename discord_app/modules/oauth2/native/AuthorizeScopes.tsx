@@ -90,7 +90,7 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(8073).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(8071).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
       hasItem = requestedScopes.includes(tmp5(6043).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }

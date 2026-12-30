@@ -66,7 +66,7 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
     items4.push(tmp2(5234).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
   const tmp2Result10 = channelId(504);
-  const tmp2Result11 = channelId(9917);
+  const tmp2Result11 = channelId(9915);
   const items5 = [AppLauncherOnboardingStore];
   const stateFromStoresObject = channelId(504).useStateFromStoresObject(items5, () => ({
     recentMessageMetadata: AppLauncherOnboardingStore.getRecentMessageMetadata(),
@@ -104,16 +104,16 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
     const applicationId = recentApplicationCommandMetadata.applicationId;
   }
   const tmp2Result13 = channelId(504);
-  result = channelId(7932).useIsDismissibleContentDismissed_UNSAFE(
+  result = channelId(7934).useIsDismissibleContentDismissed_UNSAFE(
     tmp2(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER,
   );
-  const tmp2Result14 = channelId(7932);
-  let result1 = channelId(7932).useIsDismissibleContentDismissed_UNSAFE(
+  const tmp2Result14 = channelId(7934);
+  let result1 = channelId(7934).useIsDismissibleContentDismissed_UNSAFE(
     tmp2(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER,
   );
-  const tmp2Result15 = channelId(7932);
+  const tmp2Result15 = channelId(7934);
   let tmp30 = null != stateFromStores4;
-  const result2 = channelId(7932).useIsDismissibleContentDismissed_UNSAFE(
+  const result2 = channelId(7934).useIsDismissibleContentDismissed_UNSAFE(
     tmp2(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER,
   );
   if (tmp30) {

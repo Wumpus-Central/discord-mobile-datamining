@@ -6,7 +6,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const useGuildInviteSendStates = fn(16289).useGuildInviteSendStates;
+const useGuildInviteSendStates = fn(16352).useGuildInviteSendStates;
 const InviteSendStates = fn(6038).InviteSendStates;
 const jsx = fn(21).jsx;
 const size = fn(2);

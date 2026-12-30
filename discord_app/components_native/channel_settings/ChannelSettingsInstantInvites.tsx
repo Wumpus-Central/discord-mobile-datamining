@@ -11,9 +11,9 @@ const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
 const FastestListDefault = tmp2(7592);
-const _modDef10997 = tmp2(10997);
-const _modDef10998 = tmp2(10998);
-const InstantInviteSelfMeasurerDefault = tmp2(20197);
+const _modDef10995 = tmp2(10995);
+const _modDef10996 = tmp2(10996);
+const InstantInviteSelfMeasurerDefault = tmp2(20222);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
@@ -117,7 +117,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }, items7);
   if (!loading) {
     if (0 === memo1.length) {
-      const obj5 = { lightSource: _modDef10997, darkSource: _modDef10998, title: null, body: null };
+      const obj5 = { lightSource: _modDef10995, darkSource: _modDef10996, title: null, body: null };
       const intl = tmpResult(1114).intl;
       obj5.title = intl.string(tmpResult(1114).t["+nLJkZ"]);
       const intl2 = tmpResult(1114).intl;

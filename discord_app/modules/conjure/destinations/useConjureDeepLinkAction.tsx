@@ -3,8 +3,8 @@ import discord_common_shallowEqualDefault from "../../../../discord_common/js/pa
 import util from "../../../intl/index.native.tsx";
 import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
-import useConjurePublishAction from "../publish/useConjurePublishAction.tsx";
 import conjurePinnableProject from "../rail/conjurePinnableProject.tsx";
+import useConjurePublishAction from "../publish/useConjurePublishAction.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";

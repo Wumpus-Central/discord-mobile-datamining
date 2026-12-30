@@ -16,9 +16,9 @@ import PlayIcon from "../../../../design/components/Icon/native/redesign/generat
 import ChannelActionCreatorsDefault from "../../../../actions/ChannelActionCreators.tsx";
 import UserProfileSharedStylesDefault from "../../../user_profile/native/UserProfileSharedStyles.tsx";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
+import conjurePausedPreviewViews from "../conjurePausedPreviewViews.tsx";
 import restartFrames from "../../../frames/native/restartFrames.tsx";
 import UserProfileApplicationWidgetCardDefault from "../../../user_profile/native/UserProfileApplicationWidgetCard.tsx";
-import conjurePausedPreviewViews from "../conjurePausedPreviewViews.tsx";
 import useEdgeOnlySwipeExitDefault from "../../../main_tabs_v2/native/panels/useEdgeOnlySwipeExit.tsx";
 import getInlineFramePresentationDefault from "../../../frames/native/getInlineFramePresentation.tsx";
 import useConjureAuthorizePreviewWidgetDefault from "../useConjureAuthorizePreviewWidget.tsx";
@@ -489,7 +489,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_26();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  const obj = applicationId(8986);
+  const obj = applicationId(8983);
   items = [AuthenticationStore];
   const stateFromStores = applicationId(504).useStateFromStores(items, () => id.getId());
   const items1 = [applicationId];
@@ -661,10 +661,10 @@ function PreviewBot(projectId) {
       disableGradient: true,
       hideSafeAreaBottom: true,
     };
-    const items8 = [closure_24(previewApplicationId(12106), obj7, stateFromStores.id)];
+    const items8 = [closure_24(previewApplicationId(12124), obj7, stateFromStores.id)];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_24(tmp7(19637).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_24(tmp7(19675).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -696,7 +696,7 @@ function PausedPreview(onResume) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19536);
+const conjureDesignFeedbackStore = fn(19591);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({

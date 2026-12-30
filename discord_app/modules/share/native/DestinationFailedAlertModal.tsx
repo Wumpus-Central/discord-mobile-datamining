@@ -58,9 +58,9 @@ function FailedUserRow(user) {
       status: true,
       isMobileOnline: null,
       isVROnline: null,
-      size: "updateConnectionMuteDeaf",
-      avatarDecoration: "updateVideo",
-      autoStatusCutout: "MediaEngineStore go live",
+      size: "2026-11-certified-device-store-removal",
+      avatarDecoration: "user",
+      autoStatusCutout: null,
     };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
@@ -98,11 +98,11 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(14355).GuildIconWithChannelType, {
+    closure_10(channel(14373).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(14355).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(14373).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
     closure_10(channel(5926).Text, {
       style: tmp.label,

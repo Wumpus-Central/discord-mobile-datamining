@@ -39,8 +39,8 @@ function getFocusedChannelId() {
       const paramsResult = NavigationRouteUtils;
     }
   }
-  if (tmp2 !== c9) {
-    return c9;
+  if (tmp2 !== c10) {
+    return c10;
   } else {
     const tmp20 = getInitialNavigationStateDefault();
     let routes2 = NavigationRouteUtils;
@@ -60,7 +60,7 @@ function getFocusedChannelId() {
     }
     let num3 = routes2.coerceMainRoute(tmp9);
     if (tmp2 == num3) {
-      c9 = tmp10;
+      c10 = tmp10;
     } else {
       routes2 = NavigationRouteUtils;
       if (!isChatLockedOpen) {
@@ -140,8 +140,9 @@ function getFocusedChannelId() {
     }
   }
 }
-const CHANNEL_PREFIX = fn(11374).CHANNEL_PREFIX;
-let c9 = null;
+let closure_5 = fn(9309).isAppChannelInlineChatOpen;
+const CHANNEL_PREFIX = fn(11393).CHANNEL_PREFIX;
+let c10 = null;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/isChannelFocused.native.tsx");
 
@@ -163,14 +164,14 @@ export function useIsChannelFocused() {
     function handleStateChange() {
       rootNavigationRef(null != getFocusedChannelId());
     }
-    const rootNavigationRef = closure_0(dependencyMap[7]).getRootNavigationRef();
+    const rootNavigationRef = closure_0(dependencyMap[8]).getRootNavigationRef();
     if (null != rootNavigationRef) {
       rootNavigationRef.addListener("state", handleStateChange);
       return () => {
         rootNavigationRef.removeListener("state", handleStateChange);
       };
     }
-    const obj = closure_0(dependencyMap[7]);
+    const obj = closure_0(dependencyMap[8]);
   }, []);
   return tmp[0];
 }
@@ -182,19 +183,24 @@ export function isChannelFocusedForReadStateAck(channelId, arg1) {
     if (state.isVoicePanelFullscreen()) {
       return false;
     } else if (hasSecondaryViewChatDefault(channelId)) {
+      if (closure_5(channelId)) {
+        if (getFocusedChannelId() === channelId) {
+          return true;
+        }
+      }
       const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
-      let tmp12 = null != rootNavigationRef && rootNavigationRef.isReady();
-      if (tmp12) {
+      let tmp14 = null != rootNavigationRef && rootNavigationRef.isReady();
+      if (tmp14) {
         const rootState = rootNavigationRef.getRootState();
         const result = NavigationRouteUtils.coerceChannelSecondaryViewChatRoute(rootState.routes[rootState.index]);
         channelId = undefined;
         if (result != null) {
           channelId = result.params.channelId;
         }
-        tmp12 = channelId === channelId;
-        const tmp10Result = NavigationRouteUtils;
+        tmp14 = channelId === channelId;
+        const tmp12Result = NavigationRouteUtils;
       }
-      return tmp12;
+      return tmp14;
     } else if (getFocusedChannelId() === channelId) {
       return true;
     } else {

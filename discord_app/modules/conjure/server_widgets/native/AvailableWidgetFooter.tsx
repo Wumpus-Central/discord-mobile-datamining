@@ -40,9 +40,9 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = creator(8648).useProcessColorStringsArray(colorStrings);
-  const tmpResult = creator(8648);
-  roleStyle = creator(8648).useIsRoleStyleAndRoleColorsEligibleForERC(
+  processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
+  const tmpResult = creator(8645);
+  roleStyle = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(
     guildId,
     creator.id,
     stateFromStores,

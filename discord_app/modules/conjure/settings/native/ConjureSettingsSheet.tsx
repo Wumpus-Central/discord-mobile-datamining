@@ -3,9 +3,9 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import asyncRequireImpl from "../../../../../_runtime/02128_asyncRequireImpl.js";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
+import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import askConjureToConnectAppDefault from "../../linked_apps/askConjureToConnectApp.tsx";
 import openConjureProject from "../../projects/openConjureProject.tsx";
-import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import ConjureHistorySheet from "../../history/native/ConjureHistorySheet.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -222,7 +222,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(11270, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
+      obj2.openLazy(asyncRequireImpl(11288, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
         projectId,
         initialTab: "database",
       });

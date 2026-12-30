@@ -5,7 +5,7 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let closure_4 = fn(14812).EMBEDDED_APP_FRAME_ELEMENT_ID;
+let closure_4 = fn(8070).EMBEDDED_APP_FRAME_ELEMENT_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/useEmbeddedAppShell.tsx");
 

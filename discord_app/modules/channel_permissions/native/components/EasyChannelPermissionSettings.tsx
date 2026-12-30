@@ -65,13 +65,13 @@ function ChannelPermissionSettingsBasicView(channel) {
             closure_1 = tmp5;
             closure_128_0 = undefined;
             accessPermissions = accessPermissions.accessPermissions;
-            const result = v2(9402).isPrivateGuildChannel(accessPermissions);
-            const obj9 = v2(9402);
+            const result = v2(9400).isPrivateGuildChannel(accessPermissions);
+            const obj9 = v2(9400);
             const tmp21 = v2;
-            closure_128_0 = v2(9402).flipEveryonePermission(accessPermissions, accessPermissions, result);
+            closure_128_0 = v2(9400).flipEveryonePermission(accessPermissions, accessPermissions, result);
             currentUser = currentUser.getCurrentUser();
             let tmp7 = ChannelSettingsPermissionsStore;
-            const obj10 = v2(9402);
+            const obj10 = v2(9400);
             if (!ChannelSettingsPermissionsStore) {
               tmp7 = null == currentUser;
             }
@@ -82,7 +82,7 @@ function ChannelPermissionSettingsBasicView(channel) {
               v2 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: tmp21(9402).grantUserChannelAccess(accessPermissions, accessPermissions),
+                value: tmp21(9400).grantUserChannelAccess(accessPermissions, accessPermissions),
                 done: false,
               };
               return obj4;
@@ -112,7 +112,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         items = [closure_128_0];
         v2 = 2;
         dependencyMap = 1;
-        const obj7 = { value: tmp2(9403).savePermissionUpdates(closure_129_0.id, items), done: false };
+        const obj7 = { value: tmp2(9401).savePermissionUpdates(closure_129_0.id, items), done: false };
         return obj7;
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -153,7 +153,7 @@ function ChannelPermissionSettingsBasicView(channel) {
                 c2 = 1;
                 dependencyMap = 1;
                 const obj6 = {
-                  value: tmp5(9404).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
+                  value: tmp5(9402).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
                     guild_id,
                     constants.VIEW_CHANNEL,
                   ),
@@ -394,7 +394,7 @@ function onBack() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const SettingMode = fn(8189).SettingMode;
+const SettingMode = fn(8186).SettingMode;
 const Constants = fn(1071);
 ({
   ChannelTypes: closure_18,

@@ -1,8 +1,8 @@
 // discord_app/modules/messages/native/renderer/row_data/SurveyIndication.tsx
 import util from "../../../../../intl/index.native.tsx";
 import PushNotificationConstants from "../../../../push_notifications/PushNotificationConstants.tsx";
-import _modDef15379 from "../../../../../../_runtime/metro/15379__.js";
-import _modDef15380 from "../../../../../../_runtime/metro/15380__.js";
+import _modDef15455 from "../../../../../../_runtime/metro/15455__.js";
+import _modDef15456 from "../../../../../../_runtime/metro/15456__.js";
 import size from "../../../../../../_runtime/metro/00002__.js";
 
 const NotificationTypes = PushNotificationConstants.NotificationTypes;
@@ -24,11 +24,11 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
   }
   const obj2 = { content: intl.formatToParts(GwWhce, { handleMessage: obj }), feedbackIconUrl: null };
   obj.notificationType = TOP_MESSAGE_PUSH;
-  const tmp2Result = tmp2(8623);
+  const tmp2Result = tmp2(8620);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    let tmp7Result = _modDef15379;
+    let tmp7Result = _modDef15455;
   } else {
-    tmp7Result = _modDef15380;
+    tmp7Result = _modDef15456;
   }
   obj2.feedbackIconUrl = tmp2Result.getAssetUriForEmbed(tmp7Result);
   return obj2;

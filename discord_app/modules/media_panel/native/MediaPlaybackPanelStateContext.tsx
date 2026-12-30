@@ -17,13 +17,13 @@ const obj = {
   wrapperOffset: null,
 };
 let ReanimatedHelperTypes = fn(7610);
-obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(17022).MediaPlaybackPanelModes.PIP);
+obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(17085).MediaPlaybackPanelModes.PIP);
 obj.setMode = function setMode() {
   const error = new Error("MediaPlaybackPanelModes.Provider.setMode: not called within a context provider");
   throw error;
 };
 ReanimatedHelperTypes = fn(7610);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12119).MorphablePanelModes.PIP);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12137).MorphablePanelModes.PIP);
 ReanimatedHelperTypes = fn(7610);
 obj.wrapperDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 });
 ReanimatedHelperTypes = fn(7610);

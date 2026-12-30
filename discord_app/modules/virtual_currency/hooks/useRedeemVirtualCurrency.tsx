@@ -94,7 +94,7 @@ export function useRedeemVirtualCurrency(arg0) {
               obj4.errorExtra = obj6;
               c7 = 1;
               v3 = 1;
-              const obj7 = { value: tmp64(obj4), done: false };
+              const obj7 = { value: tmp58(obj4), done: false };
               return obj7;
             }
           } else {
@@ -126,7 +126,7 @@ export function useRedeemVirtualCurrency(arg0) {
               if (3 === tmp8) {
                 v0 = 1;
                 const obj10 = { skuId: closure_131_0, loadId: closure_131_1, orderId: closure_131_3.order.id };
-                v0(tmp64, obj10);
+                v0(tmp58, obj10);
               } else if (arg0 === 1) {
                 v3 = 3;
                 throw value;
@@ -157,13 +157,13 @@ export function useRedeemVirtualCurrency(arg0) {
             }
             v0 = 0;
             v3(false);
-            throw tmp64;
+            throw tmp58;
           }
-        } catch (tmp64) {
+        } catch (tmp58) {
           if (tmp5 === v0) {
             v3 = tmp3;
-            throw tmp64;
-          } else if (tmp2 === tmp66) {
+            throw tmp58;
+          } else if (tmp2 === tmp60) {
             c7 = tmp;
           } else {
             c7 = tmp3;

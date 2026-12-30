@@ -44,7 +44,7 @@ function StreamingUserRow(user) {
       labelCallScreen = tmp2.labelCallScreen;
     }
     obj3.style = labelCallScreen;
-    obj2.subLabel = closure_12(tmp3(8423).FormSubLabel, obj3);
+    obj2.subLabel = closure_12(tmp3(8420).FormSubLabel, obj3);
     const items1 = [closure_12(closure_17, obj2)];
     let tmp10Result = user.id !== AuthenticationStore.getId();
     if (tmp10Result) {
@@ -70,9 +70,9 @@ function StreamingUserRow(user) {
           }
         },
       };
-      obj4.children = closure_12(channel(15034), obj5);
+      obj4.children = closure_12(channel(15054), obj5);
       tmp10Result = closure_12(closure_3, obj4);
-      const tmp20 = channel(15034);
+      const tmp20 = channel(15054);
     }
     const obj6 = { children: null };
     items1[1] = tmp10Result;
@@ -239,14 +239,14 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
       onPress: 0,
     }),
   );
-  let obj = user(9515);
-  const result = obj.withLocalSelfMuteDeaf(user.voiceState, user(9515).useLocalSelfMuteDeaf());
+  let obj = user(9513);
+  const result = obj.withLocalSelfMuteDeaf(user.voiceState, user(9513).useLocalSelfMuteDeaf());
   const tmp4 = closure_15();
   const tmp5 = closure_16();
   const id = AuthenticationStore.getId();
-  const obj2 = user(9515);
+  const obj2 = user(9513);
   const obj3 = { userId: user.id };
-  const tmp8 = channel(7970)({ userId: user.id });
+  const tmp8 = channel(7972)({ userId: user.id });
   items = [SoundboardStore];
   const stateFromStores = user(504).useStateFromStores(items, () => SoundboardStore.isUserPlayingSounds(user.id));
   const obj6 = user(504);
@@ -358,7 +358,7 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
       const obj11 = { style: tmp4.row, children: null };
       let tmp21Result = null;
       if (user.isSpectating) {
-        const obj12 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15171), style: tmp20 };
+        const obj12 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15244), style: tmp20 };
         tmp21Result = closure_12(tmp2(1189).Icon, obj12);
       }
       const items4 = [tmp21Result, , , ,];
@@ -366,7 +366,7 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
         items4[1] = null;
         let tmp21Result5 = null;
         if (tmp15) {
-          const obj13 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15168), style: tmp20 };
+          const obj13 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15241), style: tmp20 };
           tmp21Result5 = closure_12(tmp2(1189).Icon, obj13);
         }
         items4[2] = tmp21Result5;
@@ -384,21 +384,21 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
           if (localVideoDisabled) {
             const obj15 = {
               size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16,
-              source: channel(15169),
+              source: channel(15242),
               style: tmp4.voiceStatusIconMargin,
               disableColor: true,
             };
             let obj16 = obj15;
           } else {
-            obj16 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15170), style: tmp20 };
+            obj16 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15243), style: tmp20 };
           }
           closure_12(tmp2(1189).Icon, obj16);
         }
       } else {
         if (tmp2Result.isThemeDark(stateFromStores1)) {
-          let tmp7Result = channel(15166);
+          let tmp7Result = channel(15239);
         } else {
-          tmp7Result = channel(15167);
+          tmp7Result = channel(15240);
         }
         const obj17 = {
           size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16,
@@ -435,10 +435,10 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
     labelCallScreen = tmp5.labelCallScreen;
   }
   obj21.style = labelCallScreen;
-  obj18.label = closure_12(user(8423).FormRow.Label, obj21);
+  obj18.label = closure_12(user(8420).FormRow.Label, obj21);
   if (localVideoAutoDisabled) {
     const obj22 = { style: tmp4.autoDisabledVideo, children: null };
-    const obj23 = { source: channel(13065), size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const obj23 = { source: channel(13083), size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
     const items7 = [closure_12(tmp2(1189).Icon, obj23)];
     const obj24 = {
       variant: "body-xs/medium",
@@ -459,7 +459,7 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
     }
   }
   obj18.subLabel = stringResult;
-  return closure_12(user(8423).FormRow, obj18);
+  return closure_12(user(8420).FormRow, obj18);
 });
 let obj11 = {
   fontFamily: Fonts.PRIMARY_SEMIBOLD,
@@ -499,15 +499,15 @@ const memoResult = noop.memo(function DisconnectedUserRow(user) {
     leading: null,
     trailing: null,
   };
-  const canRing = id(8204).useCanRing(id);
+  const canRing = id(8201).useCanRing(id);
   const obj5 = { text: name, style: null };
   let labelCallScreen = null;
   if (isActionSheet) {
     labelCallScreen = tmp.labelCallScreen;
   }
   obj5.style = labelCallScreen;
-  obj4.label = closure_12(id(8423).FormRow.Label, obj5);
-  const obj3 = id(8204);
+  obj4.label = closure_12(id(8420).FormRow.Label, obj5);
+  const obj3 = id(8201);
   obj4.leading = closure_12(id(1189).Avatar, {
     user: id,
     guildId: id2.guild_id,
@@ -517,7 +517,7 @@ const memoResult = noop.memo(function DisconnectedUserRow(user) {
     obj4.trailing = null;
     const obj7 = {};
     const merged = Object.assign(obj4);
-    return closure_12(tmp2(8423).FormRow, obj7);
+    return closure_12(tmp2(8420).FormRow, obj7);
   } else {
     const obj8 = { channelId: null, userId: null, isActionSheet: null };
     id2 = id2.id;

@@ -8,9 +8,9 @@ import Navigator from "../design/components/Navigator/native/Navigator.native.ts
 import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate.tsx";
 import openMediaModal from "../modules/media_viewer/native/components/openMediaModal.tsx";
 import common_VideoDefault from "common/Video.tsx";
-import _modDef11673 from "../../_runtime/metro/11673__.js";
+import _modDef11691 from "../../_runtime/metro/11691__.js";
 import TouchableHitBoxDefault from "../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
-import _modDef18208 from "../../_runtime/metro/18208__.js";
+import _modDef18267 from "../../_runtime/metro/18267__.js";
 import noop from "../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -267,11 +267,11 @@ prototype["track"] = function track(arg0) {
   const self = this;
   const changeLog = this.props.changeLog;
   if (null != changeLog) {
-    const obj2 = { change_log_id: null };
+    const obj3 = { change_log_id: null };
     const _HermesInternal = HermesInternal;
-    obj2.change_log_id = "" + changeLog.date + ":" + changeLog.revision;
+    obj3.change_log_id = "" + changeLog.date + ":" + changeLog.revision;
     const merged = Object.assign(obj);
-    let tmp4 = obj2;
+    let tmp10 = obj3;
     if (arg0 === AnalyticEvents.CHANGE_LOG_CLOSED) {
       const obj4 = { seconds_open: null, max_scrolled_percentage: null };
       const _Math = Math;
@@ -280,10 +280,10 @@ prototype["track"] = function track(arg0) {
       const _parseInt = parseInt;
       const maxScrolledPercentage = self.maxScrolledPercentage;
       obj4.max_scrolled_percentage = 100 * parseInt(maxScrolledPercentage.toPrecision(4), 10);
-      const merged1 = Object.assign(obj2);
-      tmp4 = obj4;
+      const merged1 = Object.assign(obj3);
+      tmp10 = obj4;
     }
-    AnalyticsUtilsDefault.track(arg0, tmp4);
+    AnalyticsUtilsDefault.track(arg0, tmp10);
   }
 };
 prototype["renderVideo"] = function renderVideo() {
@@ -308,7 +308,7 @@ prototype["renderVideo"] = function renderVideo() {
         },
         useLocalHTML: true,
       };
-      items = [closure_7(_modDef18208, obj4)];
+      items = [closure_7(_modDef18267, obj4)];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -358,7 +358,7 @@ prototype["renderVideo"] = function renderVideo() {
     const obj10 = {
       accessibilityLabel: "Play Video",
       accessibilityRole: "button",
-      source: _modDef11673,
+      source: _modDef11691,
       onPress: self.playVideo,
       style: tmp.playButton,
       iconSize: tmp18(1189).IconSizes.CUSTOM,

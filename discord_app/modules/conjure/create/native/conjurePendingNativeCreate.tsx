@@ -225,7 +225,7 @@ let closure_21 = async function _runCreate(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(8040);
+const ConjureConnectionStore = fn(8052);
 ({ optimisticMessageId: metroImportDefault, sendUserMessage: closure_8 } = ConjureConnectionStore);
 let c9 = "pending:";
 const map = new Map();
@@ -262,7 +262,7 @@ export function isResolvedPendingNativeCreate(first3, projectId) {
 export function startPendingNativeCreate(prompt) {
   let obj2;
   ({ guildId, modelSettings, files } = prompt);
-  const nonce = obj2(11026).createNonce();
+  const nonce = obj2(11024).createNonce();
   const combined = "" + c9 + nonce;
   const timestamp = Date.now();
   const trimmed = prompt.prompt.trim();
@@ -297,7 +297,7 @@ export function startPendingNativeCreate(prompt) {
     cleanupTimer: null,
   };
   const result = map.set(combined, obj2);
-  let obj = obj2(11026);
+  let obj = obj2(11024);
   const obj4 = {
     type: "CONJURE_CHAT_MESSAGE_APPEND",
     projectId: combined,

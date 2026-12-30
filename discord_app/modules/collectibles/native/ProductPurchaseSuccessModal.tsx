@@ -8,7 +8,7 @@ import spring_spring from "../../../design/animation/reanimated/spring/spring.ts
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import _mod7058 from "../../../../_runtime/metro/07058__.js";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
-import tinycolorDefault from "../../../../_runtime/08535_tinycolor.js";
+import tinycolorDefault from "../../../../_runtime/08532_tinycolor.js";
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators.tsx";
 import useCollectiblesShopStylesDefault from "../useCollectiblesShopStyles.native.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -437,7 +437,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const obj8 = { style: tmp6.headerLeading, children: null };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance: tmp2Result22.useFetchVirtualCurrencyBalance().balance };
-      showOrbBalancePill = tmp40(tmp2(10648).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp40(tmp2(10646).BalanceWidgetPill, obj9);
     }
     obj8.children = showOrbBalancePill;
     const items11 = [tmp40(closure_7, obj8)];
@@ -478,7 +478,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         } = shopProductItems);
         obj14.previewAssets = product.previewAssets;
         obj14.targetSize = tmp34;
-        tmp39Result = tmp39(tmp4(9019), obj14);
+        tmp39Result = tmp39(tmp4(9016), obj14);
       }
       obj13.children = tmp39Result;
       let tmp39Result2 = tmp39(closure_7, obj13);
@@ -489,18 +489,18 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         avatarSource,
         animate: !stateFromStores,
       };
-      tmp39Result2 = tmp39(tmp4(9031), obj15);
+      tmp39Result2 = tmp39(tmp4(9028), obj15);
     } else if (tmp2(2121).CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(9073), obj16);
+      tmp39Result2 = tmp39(tmp4(9070), obj16);
     } else if (tmp2(2121).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(10667), obj17);
+      tmp39Result2 = tmp39(tmp4(10665), obj17);
     } else {
       tmp39Result2 = null;
       if (tmp2(2121).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(10668).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(10666).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;
@@ -517,7 +517,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       obj20.children = intl3.format(tmp2(1114).t.YNaxMp, obj21);
       const items16 = [tmp40(tmp2(5926).Heading, obj20)];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
-      let result = tmp2(8537).isPremiumCollectiblesProduct(product);
+      let result = tmp2(8534).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1114).intl;
       const format = intl4.format;
       const t = tmp2(1114).t;
@@ -533,7 +533,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       items16[1] = tmp40(tmp2(5926).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
-      const tmp2Result24 = tmp2(8537);
+      const tmp2Result24 = tmp2(8534);
     }
     obj19.children = renderMessagesResult;
     items14[1] = tmp40(tmp4(1662).View, obj19);

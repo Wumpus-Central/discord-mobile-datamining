@@ -24,7 +24,7 @@ function OptionDescription(option) {
               const obj = { analyticsLocations: null };
               items = [closure_1_1(7862).CHECKPOINT, closure_1_1(7862).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10452)(obj);
+              return closure_1_1(10450)(obj);
             },
             accessibilityRole: "link",
             children,

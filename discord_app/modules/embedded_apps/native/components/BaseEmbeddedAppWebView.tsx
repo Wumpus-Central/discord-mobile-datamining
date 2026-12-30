@@ -4,9 +4,10 @@ import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import URLUtilsDefault from "../../../../utils/URLUtils.tsx";
 import AlertActionCreatorsDefault from "../../../../actions/AlertActionCreators.tsx";
-import WebView from "../../../../../_runtime/08226_WebView.js";
+import WebView from "../../../../../_runtime/08223_WebView.js";
 import getPostMessageJavaScriptDefault from "../webview/getPostMessageJavaScript.tsx";
 import useEmbeddedAppCSPDefault from "../../csp/useEmbeddedAppCSP.tsx";
+import embeddedWebViewFocus from "../webview/embeddedWebViewFocus.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -43,7 +44,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   const context = safeAreasConfig.useContext(require("WebViewContext").WebViewContext);
   let tmp = c11();
   [tmp6, tmp7] = onInvalidUrl(safeAreasConfig.useState(false), 2);
-  const tmp9 = activityUrl(onActivityCrash[28])(tmp6);
+  const tmp9 = activityUrl(onActivityCrash[29])(tmp6);
   jsx = tmp6;
   c11 = tmp7;
   const logger = tmp9;
@@ -298,6 +299,19 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   const tmp8ResultResult = activityUrl(onActivityCrash[26])(obj5);
   closure_18 = tmp42;
   ref = obj2.useRef(null);
+  const items10 = [iframeId];
+  const effect3 = obj2.useEffect(
+    () =>
+      embeddedWebViewFocus.registerEmbeddedWebViewFocus(closure_0, () => {
+        const current = ref.current;
+        let focus;
+        if (current != null) {
+          focus = current.requestFocus();
+        }
+        return focus;
+      }),
+    items10,
+  );
   _require = isPipOrGridMode(function* (arg0) {
     closure_2 = tmp3;
     closure_129_0 = closure_0;
@@ -317,7 +331,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     }
     return value;
   });
-  const items10 = [memo];
+  const items11 = [memo];
   callback3 = obj2.useCallback(function () {
     const self = this;
     const apply = closure_0.apply;
@@ -327,19 +341,19 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       applyArgumentsResult = apply(self, arguments);
     }
     return applyArgumentsResult;
-  }, items10);
+  }, items11);
   const tmp8Result = activityUrl(onActivityCrash[26]);
-  let tmp45 = null;
+  let tmp46 = null;
   if (null != tmp8ResultResult) {
-    tmp45 = callback3;
+    tmp46 = callback3;
   }
   origin = undefined;
-  const syncIframeColorScheme = require("useEmbeddedAppShell").useSyncIframeColorScheme(str2, tmp45);
+  const syncIframeColorScheme = require("useEmbeddedAppShell").useSyncIframeColorScheme(str2, tmp46);
   if (memo1 != null) {
     origin = memo1.origin;
   }
-  const items11 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig, callback3];
-  const effect3 = obj2.useEffect(() => {
+  const items12 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig, callback3];
+  const effect4 = obj2.useEffect(() => {
     if (closure_18) {
       if (null != memo) {
         if (null != origin) {
@@ -465,10 +479,10 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
         }
       }
     }
-  }, items11);
-  let tmp49 = null;
+  }, items12);
+  let tmp50 = null;
   if (null != tmp8ResultResult) {
-    tmp49 = null;
+    tmp50 = null;
     if (null != tmp19) {
       const obj6 = { style: tmp.webView, ref, source: null };
       ({ html: obj13.html, url: obj13.baseUrl } = tmp19);
@@ -492,11 +506,11 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       obj6.minimumFontSize = 1;
       obj6.bounces = false;
       obj6.allowsProtectedMedia = true;
-      tmp49 = jsx(tmp2(tmp3[11]).WebView, { style: tmp.webView, ref, source: null });
+      tmp50 = jsx(tmp2(tmp3[11]).WebView, { style: tmp.webView, ref, source: null });
       const obj7 = { html: null, baseUrl: null };
     }
   }
-  return tmp49;
+  return tmp50;
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let jsx = fn(21).jsx;

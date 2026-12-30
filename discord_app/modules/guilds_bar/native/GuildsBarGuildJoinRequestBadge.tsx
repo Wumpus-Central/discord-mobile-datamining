@@ -2,10 +2,10 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import MemberVerificationTypes from "../../guild_member_verification/MemberVerificationTypes.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef13812 from "../../../../_runtime/metro/13812__.js";
-import _modDef19135 from "../../../../_runtime/metro/19135__.js";
-import _modDef19136 from "../../../../_runtime/metro/19136__.js";
-import _modDef19137 from "../../../../_runtime/metro/19137__.js";
+import _modDef13830 from "../../../../_runtime/metro/13830__.js";
+import _modDef19188 from "../../../../_runtime/metro/19188__.js";
+import _modDef19189 from "../../../../_runtime/metro/19189__.js";
+import _modDef19190 from "../../../../_runtime/metro/19190__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,15 +37,15 @@ export default function GuildsBarGuildJoinRequestBadge(joinRequestState) {
   joinRequestState = joinRequestState.joinRequestState;
   const tmp = closure_5();
   if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED === joinRequestState) {
-    let tmp4 = _modDef19135;
+    let tmp4 = _modDef19188;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED === joinRequestState) {
-    tmp4 = _modDef19136;
+    tmp4 = _modDef19189;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.STARTED === joinRequestState) {
-    tmp4 = _modDef19137;
+    tmp4 = _modDef19190;
   } else {
     tmp4 = null;
     if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED === joinRequestState) {
-      tmp4 = _modDef13812;
+      tmp4 = _modDef13830;
     }
   }
   let tmp9 = null;

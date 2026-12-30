@@ -67,6 +67,7 @@ const obj = {
   CommonTriggerPointManager: null,
   CommunicationDisabledManager: null,
   ConjureBackgroundFramesManager: null,
+  ConjurePinnedAppsMigrationManager: null,
   ConjureProjectReconnectManager: null,
   ConjureProjectRemovalManager: null,
   ConjureTurnNotificationManager: null,
@@ -298,6 +299,18 @@ obj.ConjureBackgroundFramesManager = {
   hasStoreChangeListeners: true,
   inlineRequire() {
     return require("ConjureBackgroundFramesManager").default;
+  },
+};
+obj.ConjurePinnedAppsMigrationManager = {
+  actions: [
+    "POST_CONNECTION_OPEN",
+    "USER_SETTINGS_PROTO_UPDATE",
+    "CONJURE_PROJECT_DELETE_SUCCESS",
+    "CONJURE_PROJECT_UPDATE",
+    "CONJURE_PROJECT_UPDATE_SUCCESS",
+  ],
+  inlineRequire() {
+    return require("ConjurePinnedAppsMigrationManager").default;
   },
 };
 obj.ConjureProjectReconnectManager = {

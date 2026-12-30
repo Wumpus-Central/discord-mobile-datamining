@@ -1060,18 +1060,18 @@ export default function ConjureEditorChatSheet(docked) {
     obj16.children = intl.string(tmp2(4499).ottGOH);
     const items47 = [c8(tmp13(5926).Text, obj16), , ,];
     const obj17 = { projectId, guildId, animate: tmp20 };
-    items47[1] = c8(tmp2(18987), obj17);
+    items47[1] = c8(tmp2(19040), obj17);
     const obj18 = { projectId };
-    items47[2] = c8(tmp2(19561), obj18);
+    items47[2] = c8(tmp2(19604), obj18);
     const obj19 = {
       variant: "icon-only",
-      icon: c8(tmp13(13500).ChevronSmallDownIcon, {}),
+      icon: c8(tmp13(13518).ChevronSmallDownIcon, {}),
       onPress: onClose,
       accessibilityLabel: null,
     };
     const intl2 = tmp13(1114).intl;
     obj19.accessibilityLabel = intl2.string(tmp13(1114).t.cpT0Cq);
-    items47[3] = c8(tmp13(8276).IconButton, obj19);
+    items47[3] = c8(tmp13(8273).IconButton, obj19);
     obj15.children = items47;
     obj14.children = tmp121(c7, obj15);
     items45[1] = c8(tmp2(1662).View, obj14);

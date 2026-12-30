@@ -3,12 +3,12 @@ import VoicePanelCardLayoutManagerDefault from "card/VoicePanelCardLayoutManager
 import VoicePanelPIPHandoffDefault from "pip/VoicePanelPIPHandoff.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const VoicePanelModes = fn(12118).VoicePanelModes;
-const VoicePanelControlsConstants = fn(12116);
+const VoicePanelModes = fn(12136).VoicePanelModes;
+const VoicePanelControlsConstants = fn(12134);
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
-  channelType: "getId",
+  channelType: "getGuild",
   connected: true,
   contentDimensions: true,
   controlsSpecs: true,
@@ -66,9 +66,9 @@ const obj = {
   sheetExitProgress: null,
   showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101",
   showFloatingCTA: null,
-  streamOutputSinkStack: "\u{1F422}",
-  windowDimensions: 6,
-  wrapperDimensions: 301,
+  streamOutputSinkStack: "\u{1F98E}",
+  windowDimensions: 9,
+  wrapperDimensions: 303,
   useReducedMotion: "/developers",
   wrapperOffset: null,
   pipHandoff: "/developers/teams",
@@ -160,7 +160,7 @@ obj.layoutManager = new VoicePanelCardLayoutManagerDefault("invalid");
 ReanimatedHelperTypes = fn(7610);
 obj.mode = ReanimatedHelperTypes.createFakeSharedValue(VoicePanelModes.PANEL);
 ReanimatedHelperTypes = fn(7610);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12119).MorphablePanelModes.PANEL);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12137).MorphablePanelModes.PANEL);
 const obj2 = {
   mode: VoicePanelControlsModes.FLOATING_DEFAULT,
   locked: false,

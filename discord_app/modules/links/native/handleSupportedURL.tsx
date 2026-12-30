@@ -56,11 +56,11 @@ const Constants = fn(1071);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
 const StreamTypes = fn(5984).StreamTypes;
 const NativePermissionTypes = fn(6748).NativePermissionTypes;
-let closure_22 = fn(12925).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_23 = fn(8520).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_22 = fn(12943).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_23 = fn(8517).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_24 = fn(6152).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15737).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8661).MobileUserSettings;
+const SHARE_SCREEN_MODAL_KEY = fn(15814).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8658).MobileUserSettings;
 let closure_27 = new LoggerDefault("SteamContactSync");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
@@ -237,7 +237,7 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       require("DiceRollActionCreators").startDiceRoll(channelId2, diceCount, diceSides);
-      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: 1090519387 };
+      let obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
       let obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[33])(obj25);
@@ -276,7 +276,7 @@ export default function handleSupportedURL(payload) {
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
                 tmp2(5974).popAll();
-                const tmp42 = tmp3(10754);
+                const tmp42 = tmp3(10752);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
@@ -287,7 +287,7 @@ export default function handleSupportedURL(payload) {
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10627).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10628).default()),
+                    value: tmp3(10625).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10626).default()),
                     done: false,
                   };
                   return obj4;
@@ -316,9 +316,9 @@ export default function handleSupportedURL(payload) {
             dependencyMap = 3;
             const obj6 = { value: undefined, done: true };
             return obj6;
-          } catch (tmp27) {
+          } catch (tmp23) {
             dependencyMap = tmp;
-            throw tmp27;
+            throw tmp23;
           }
         }
       }),
@@ -407,7 +407,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15748, dependencyMap.paths),
+                    asyncRequireImpl(15825, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -1333,8 +1333,8 @@ export default function handleSupportedURL(payload) {
                       sourceQuestContent: QuestContent.QuestContent.QUEST_EMBED_MOBILE,
                       properties: null,
                     };
-                    const obj3 = { referrer_id: closure_0.referrerId };
-                    obj2.properties = obj3;
+                    const obj4 = { referrer_id: closure_0.referrerId };
+                    obj2.properties = obj4;
                     AnalyticsActions.trackQuestEvent(obj2);
                   }
                   let sort;
@@ -1346,22 +1346,22 @@ export default function handleSupportedURL(payload) {
                     filter = closure_0.filter;
                   }
                   const obj5 = { scrollToQuestId: closure_0.questId, sort: null, filter: null, fromContent: null };
-                  let tmp9 = null;
+                  let tmp3 = null;
                   if (null != sort) {
-                    tmp9 = null;
+                    tmp3 = null;
                     if ("" !== sort) {
-                      tmp9 = sort;
+                      tmp3 = sort;
                     }
                   }
-                  obj5.sort = tmp9;
-                  let tmp10 = null;
+                  obj5.sort = tmp3;
+                  let tmp4 = null;
                   if (null != filter) {
-                    tmp10 = null;
+                    tmp4 = null;
                     if ("" !== filter) {
-                      tmp10 = filter;
+                      tmp4 = filter;
                     }
                   }
-                  obj5.filter = tmp10;
+                  obj5.filter = tmp4;
                   obj5.fromContent = QuestContent.QuestContent.QUEST_SHARE_LINK;
                   QuestUtils.openQuestHome(obj5);
                 });

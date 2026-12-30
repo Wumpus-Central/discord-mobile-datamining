@@ -32,7 +32,7 @@ import VideoHookDX12Experiment2 from "../modules/media_engine/VideoHookDX12Exper
 import UpscaleSmallCapturedFramesExperiment2 from "../modules/media_engine/UpscaleSmallCapturedFramesExperiment.tsx";
 import GlobalFramePoolLockExperiment from "../modules/media_engine/GlobalFramePoolLockExperiment.tsx";
 import AudioFidelityExperiment from "../modules/media_engine/AudioFidelityExperiment.tsx";
-import _modDef16555 from "../../_runtime/metro/16555__.js";
+import _modDef16618 from "../../_runtime/metro/16618__.js";
 import AudioEffectsExperimentDefault from "../modules/media_engine/AudioEffectsExperiment.tsx";
 import queryAudioEffectsDefault from "../modules/noise_cancellation/queryAudioEffects.tsx";
 import IOSAudioInterruptExperiment from "../modules/media_engine/IOSAudioInterruptExperiment.tsx";
@@ -247,7 +247,7 @@ function getSettings() {
       vadTrailing: 25,
       delay: 20,
       shortcut: [],
-      updatedAt: "Boolean",
+      updatedAt: "isArray",
     };
     obj2.modeOptions = modeOptions;
     obj2.localMutes = {};
@@ -451,7 +451,7 @@ function updateVideo() {
               if (tmp41 != null) {
                 release = tmp41.os.release;
               }
-              isWindowsResult = _modDef16555.satisfies(release, closure_1_30);
+              isWindowsResult = _modDef16618.satisfies(release, closure_1_30);
             }
             if (!isWindowsResult) {
               let isWindowsResult1 = PlatformUtils.isWindows();
@@ -510,7 +510,7 @@ function updateVideo() {
                 if (tmp59 != null) {
                   release1 = tmp59.os.release;
                 }
-                isMacResult = _modDef16555.satisfies(release1, closure_1_25);
+                isMacResult = _modDef16618.satisfies(release1, closure_1_25);
               }
               const obj9 = { desktopDescription: null, quality: null };
               obj7.allowScreenCaptureKit = isMacResult;
@@ -536,7 +536,7 @@ function updateVideo() {
                 if (tmp47 != null) {
                   release2 = tmp47.os.release;
                 }
-                isWindowsResult2 = _modDef16555.satisfies(release2, closure_1_28);
+                isWindowsResult2 = _modDef16618.satisfies(release2, closure_1_28);
               }
               const tmp68Result8 = PlatformUtils;
             }
@@ -712,12 +712,12 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   obj2 = { enabled: tmp7 };
   const tmp12 = defaultConfig.agc2Enabled ? closure_58 : { useAGC2: false };
   const tmp5 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId) || tmp2.noiseSuppression;
-  const tmp11ResultResult = tmp11(14958)(noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
+  const tmp11ResultResult = tmp11(14978)(noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   if (tmp11ResultResult !== noiseCancellation) {
     CertifiedDeviceStore.info("Falling back to system noise suppression.");
   }
   setEchoCancellation.setNoiseCancellation(tmp11ResultResult);
-  const tmp11Result3 = tmp11(16547);
+  const tmp11Result3 = tmp11(16610);
   if (tmp11ResultResult) {
     let defaultConfig2 = tmp11Result3.getConfig({ location: "setNoiseCancellation" });
   } else {
@@ -728,18 +728,18 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   );
   const tmpResult = getSettings();
   const inputDeviceId2 = tmpResult.inputDeviceId;
-  const tmp11Result = tmp11(14958);
+  const tmp11Result = tmp11(14978);
   const tmp22 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp23 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp11Result4 = tmp11(14958);
-  const tmp11Result2Result = tmp11(14958)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
+  const tmp11Result4 = tmp11(14978);
+  const tmp11Result2Result = tmp11(14978)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const voiceFidelityCaps = AudioFidelityExperiment.getVoiceFidelityCaps(
     { location: "updateVoiceFidelityCaps" },
     { krispEnabled: tmp11Result2Result, noiseSuppressionEnabled: tmp23, echoCancellationEnabled: tmp22 },
   );
   const result2 = result.setVoiceSampleRateCap(voiceFidelityCaps.maxSampleRateHz);
   const result3 = result.setVoiceChannelCountCap(voiceFidelityCaps.maxChannelCount);
-  if (tmp11(16554)()) {
+  if (tmp11(16617)()) {
     if (setEchoCancellation.context === MediaEngineContextTypes.DEFAULT) {
       const tmp32 = inputDevices[mediaEngineStore.getInputDeviceId(mediaEngineStore)];
       let windowsDeviceService;
@@ -836,7 +836,7 @@ function mergeSettings(arg0) {
       vadTrailing: 25,
       delay: 20,
       shortcut: [],
-      updatedAt: "Boolean",
+      updatedAt: "isArray",
     };
     obj2.modeOptions = modeOptions;
     obj2.localMutes = {};
@@ -1254,8 +1254,8 @@ function setLoopback() {
   };
   const tmp16 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp17 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp10Result = tmp10(14958);
-  const tmp10ResultResult = tmp10(14958)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
+  const tmp10Result = tmp10(14978);
+  const tmp10ResultResult = tmp10(14978)(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const voiceFidelityCaps = AudioFidelityExperiment.getVoiceFidelityCaps(
     { location: "updateVoiceFidelityCaps" },
     { krispEnabled: tmp10ResultResult, noiseSuppressionEnabled: tmp17, echoCancellationEnabled: tmp16 },
@@ -1676,7 +1676,7 @@ function setAudioSubsystem(arg0) {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -1758,7 +1758,7 @@ function setAudioSubsystem(arg0) {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj4.modeOptions = modeOptions;
       obj4.localMutes = {};
@@ -1877,7 +1877,7 @@ const NativePermissionConstants = fn(6748);
 ({ NativePermissionStates: items, NativePermissionTypes } = NativePermissionConstants);
 const UserSettingsConstants = fn(1081);
 ({ ProtoAudioSettingsContextTypes: closure_35, UserSettingsTypes: closure_36 } = UserSettingsConstants);
-const InputProfile = fn(16545).InputProfile;
+const InputProfile = fn(16608).InputProfile;
 Constants = fn(5603);
 ({
   AudioSubsystems: closure_38,
@@ -1959,9 +1959,9 @@ const inputDevices = {
     index: 0,
     name: "No Input Devices",
     disabled: true,
-    guid: "Boolean",
-    hardwareId: "fileBytes",
-    containerId: "AnalyticEvents",
+    guid: "unicodeVersion",
+    hardwareId: "enumerable",
+    containerId: "borderRadius",
   },
 };
 const outputDevices = {
@@ -1971,9 +1971,9 @@ const outputDevices = {
     index: 0,
     name: "No Output Devices",
     disabled: true,
-    guid: "code",
-    hardwareId: "trim",
-    containerId: "tag",
+    guid: "unicodeVersion",
+    hardwareId: "disabled",
+    containerId: "mode",
   },
 };
 let dependencyMap = {
@@ -1983,7 +1983,7 @@ let dependencyMap = {
     index: 0,
     name: "No Video Devices",
     disabled: true,
-    guid: "code",
+    guid: "unicodeVersion",
     hardwareId: "width",
     containerId: "AnalyticEvents",
   },
@@ -2095,7 +2095,7 @@ prototype["initialize"] = function initialize() {
       }
       setAttenuation.setExperimentFlag(closure_46.RESET_DECODER_ON_ERRORS, true);
       setAttenuation.setExperimentFlag(closure_46.SOFTWARE_FALLBACK_ON_CONSECUTIVE_ERRORS, true);
-      tmp9Result19 = tmp9(16600);
+      tmp9Result19 = tmp9(16663);
       if (obj6.getConfig({ location: "MediaEngineStore" }).swallowVolumeOnlySpeakingEvents) {
         setAttenuation.setExperimentFlag(closure_46.SWALLOW_VOLUME_ONLY_SPEAKING_EVENTS, true);
       }
@@ -2126,8 +2126,8 @@ prototype["initialize"] = function initialize() {
                 release = DiscordNative2.os.release;
               }
             }
-            satisfiesResult = closure_1(16555).satisfies(release, closure_39);
-            const tmp22Result = closure_1(16555);
+            satisfiesResult = closure_1(16618).satisfies(release, closure_39);
+            const tmp22Result = closure_1(16618);
           }
           setAttenuation.setExperimentFlag(closure_46.H265_DISABLE_ENCODE, !satisfiesResult);
         } else {
@@ -2161,8 +2161,8 @@ prototype["initialize"] = function initialize() {
         enabled = startsWithResult;
       }
       if (enabled) {
-        enabled = tmp9(16601).getWmfGpuEncode("MediaEngineStore").enabled;
-        const tmp9Result26 = tmp9(16601);
+        enabled = tmp9(16664).getWmfGpuEncode("MediaEngineStore").enabled;
+        const tmp9Result26 = tmp9(16664);
       }
       if (enabled) {
         setAttenuation.setExperimentFlag(closure_46.WMF_GPU_ENCODE, true);
@@ -2183,8 +2183,8 @@ prototype["initialize"] = function initialize() {
         enabled2 = 1 === closure_130;
       }
       if (enabled2) {
-        enabled2 = tmp9(16602).getWmfGpuEncodeIntel("MediaEngineStore").enabled;
-        const tmp9Result28 = tmp9(16602);
+        enabled2 = tmp9(16665).getWmfGpuEncodeIntel("MediaEngineStore").enabled;
+        const tmp9Result28 = tmp9(16665);
       }
       if (enabled2) {
         setAttenuation.setExperimentFlag(closure_46.WMF_GPU_ENCODE, true);
@@ -2206,8 +2206,8 @@ prototype["initialize"] = function initialize() {
         enabled3 = 1 === closure_130;
       }
       if (enabled3) {
-        enabled3 = tmp9(16603).getWmfCpuEncodeIntel("MediaEngineStore").enabled;
-        const tmp9Result30 = tmp9(16603);
+        enabled3 = tmp9(16666).getWmfCpuEncodeIntel("MediaEngineStore").enabled;
+        const tmp9Result30 = tmp9(16666);
       }
       if (enabled3) {
         setAttenuation.setExperimentFlag(closure_46.INTEL_GPU_DISABLE, true);
@@ -2222,13 +2222,13 @@ prototype["initialize"] = function initialize() {
         enabled4 = startsWithResult3;
       }
       if (enabled4) {
-        enabled4 = tmp9(16601).getWmfGpuEncode("MediaEngineStore").enabled;
-        const tmp9Result32 = tmp9(16601);
+        enabled4 = tmp9(16664).getWmfGpuEncode("MediaEngineStore").enabled;
+        const tmp9Result32 = tmp9(16664);
       }
       if (enabled4) {
         setAttenuation.setExperimentFlag(closure_46.WMF_GPU_ENCODE, true);
       }
-      const result2 = closure_71.setHasFullbandPerformance(closure_1(16604)());
+      const result2 = closure_71.setHasFullbandPerformance(closure_1(16667)());
       const result3 = setAttenuation.setRemoteAudioHistory(1000);
       const tmp5Result = closure_140(setAttenuation.context);
       const result4 = setAttenuation.setPostponeDecodeLevel(100);
@@ -2303,9 +2303,9 @@ prototype["initialize"] = function initialize() {
             if (closure_1_73 != null) {
               desktopSource1 = closure_1_73.desktopSource;
             }
-            const merged = Object.assign(closure_1_1(16061)(desktopSource1));
+            const merged = Object.assign(closure_1_1(16125)(desktopSource1));
             obj.track(constants.VIDEOHOOK_INITIALIZED, obj2);
-            const tmp15 = closure_1_1(16061);
+            const tmp15 = closure_1_1(16125);
           }
         },
       );
@@ -2781,7 +2781,7 @@ prototype["initialize"] = function initialize() {
       vadTrailing: 25,
       delay: 20,
       shortcut: [],
-      updatedAt: "Boolean",
+      updatedAt: "isArray",
     };
     obj2.localMutes = {};
     obj2.disabledLocalVideos = {};
@@ -2796,8 +2796,8 @@ prototype["initialize"] = function initialize() {
     obj2.videoHook = closure_1_71.supports(constants3.VIDEO_HOOK);
     obj.defaultsDeep(modeOptions, obj2);
     if (tmp6) {
-      modeOptions.modeOptions.shortcut = pollMetrics(16605).toCombo(modeOptions.modeOptions.shortcut);
-      const tmp2Result = pollMetrics(16605);
+      modeOptions.modeOptions.shortcut = pollMetrics(16668).toCombo(modeOptions.modeOptions.shortcut);
+      const tmp2Result = pollMetrics(16668);
     }
     let tmp7 = null != modeOptions.modeOptions;
     if (tmp7) {
@@ -3130,7 +3130,7 @@ prototype["initialize"] = function initialize() {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj5.modeOptions = obj6;
       obj5.localMutes = {};
@@ -3752,7 +3752,7 @@ prototype["supportsExperimentalSoundshare"] = function supportsExperimentalSound
     if (tmp4 != null) {
       release = tmp4.os.release;
     }
-    supportsResult = _modDef16555.satisfies(release, closure_1_32);
+    supportsResult = _modDef16618.satisfies(release, closure_1_32);
   }
   return supportsResult;
 };
@@ -3767,7 +3767,7 @@ prototype["supportsHookSoundshare"] = function supportsHookSoundshare() {
     if (tmp6 != null) {
       release = tmp6.os.release;
     }
-    isWindowsResult = _modDef16555.satisfies(release, state2);
+    isWindowsResult = _modDef16618.satisfies(release, state2);
   }
   return isWindowsResult;
 };
@@ -3855,7 +3855,7 @@ prototype["supportsScreenSoundshare"] = function supportsScreenSoundshare() {
       if (tmp12 != null) {
         release = tmp12.os.release;
       }
-      supportsResult = _modDef16555.satisfies(release, closure_1_26);
+      supportsResult = _modDef16618.satisfies(release, closure_1_26);
     }
     if (supportsResult) {
       let satisfiesResult = PlatformUtils.isMac() && result.supports(Features.SCREEN_CAPTURE_KIT);
@@ -3865,7 +3865,7 @@ prototype["supportsScreenSoundshare"] = function supportsScreenSoundshare() {
         if (tmp18 != null) {
           release1 = tmp18.os.release;
         }
-        satisfiesResult = _modDef16555.satisfies(release1, closure_1_25);
+        satisfiesResult = _modDef16618.satisfies(release1, closure_1_25);
       }
       supportsResult = satisfiesResult;
       const tmpResult = PlatformUtils;
@@ -4050,7 +4050,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
                 vadTrailing: 25,
                 delay: 20,
                 shortcut: [],
-                updatedAt: "Boolean",
+                updatedAt: "isArray",
               };
               obj2.modeOptions = modeOptions;
               obj2.localMutes = {};
@@ -4299,7 +4299,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
             vadTrailing: 25,
             delay: 20,
             shortcut: [],
-            updatedAt: "Boolean",
+            updatedAt: "isArray",
           };
           obj3.modeOptions = modeOptions;
           obj3.localMutes = {};
@@ -4408,7 +4408,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -4493,7 +4493,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -4583,7 +4583,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -4679,7 +4679,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           vadTrailing: 25,
           delay: 20,
           shortcut: [],
-          updatedAt: "Boolean",
+          updatedAt: "isArray",
         };
         obj2.modeOptions = obj3;
         obj2.localMutes = {};
@@ -4834,7 +4834,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           vadTrailing: 25,
           delay: 20,
           shortcut: [],
-          updatedAt: "Boolean",
+          updatedAt: "isArray",
         };
         obj4.modeOptions = obj5;
         obj4.localMutes = {};
@@ -4984,7 +4984,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           vadTrailing: 25,
           delay: 20,
           shortcut: [],
-          updatedAt: "Boolean",
+          updatedAt: "isArray",
         };
         obj8.modeOptions = obj9;
         obj8.localMutes = {};
@@ -5093,7 +5093,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           vadTrailing: 25,
           delay: 20,
           shortcut: [],
-          updatedAt: "Boolean",
+          updatedAt: "isArray",
         };
         obj2.modeOptions = obj3;
         obj2.localMutes = {};
@@ -5186,7 +5186,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = modeOptions;
       obj2.localMutes = {};
@@ -5276,7 +5276,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj3.modeOptions = obj4;
       obj3.localMutes = {};
@@ -5360,7 +5360,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj3.modeOptions = obj4;
       obj3.localMutes = {};
@@ -5443,7 +5443,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = modeOptions;
       obj2.localMutes = {};
@@ -5539,7 +5539,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -5640,7 +5640,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -5723,7 +5723,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -5812,7 +5812,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -5899,7 +5899,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -5984,7 +5984,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6076,7 +6076,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6163,7 +6163,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6259,7 +6259,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6369,7 +6369,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6467,7 +6467,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6549,7 +6549,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6631,7 +6631,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6714,7 +6714,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -6813,7 +6813,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = modeOptions;
       obj2.localMutes = {};
@@ -6851,9 +6851,9 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         index: 0,
         name: tmp5,
         disabled: true,
-        guid: "code",
-        hardwareId: "required",
-        containerId: "container",
+        guid: "fileFinishedImporting",
+        hardwareId: "y",
+        containerId: "AnalyticEvents",
       };
       obj2 = {};
       obj2[obj.id] = obj;
@@ -7043,9 +7043,9 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         index: 0,
         name: tmp21,
         disabled: true,
-        guid: "code",
-        hardwareId: "required",
-        containerId: "container",
+        guid: "fileFinishedImporting",
+        hardwareId: "y",
+        containerId: "AnalyticEvents",
       };
       const obj6 = {};
       obj6[obj3.id] = obj3;
@@ -7258,9 +7258,9 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         index: 0,
         name: tmp38,
         disabled: true,
-        guid: "code",
-        hardwareId: "required",
-        containerId: "container",
+        guid: "fileFinishedImporting",
+        hardwareId: "y",
+        containerId: "AnalyticEvents",
       };
       const obj8 = {};
       obj8[obj7.id] = obj7;
@@ -7520,7 +7520,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj3.modeOptions = obj4;
       obj3.localMutes = {};
@@ -7664,7 +7664,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj4.modeOptions = modeOptions;
       obj4.localMutes = {};
@@ -7764,7 +7764,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           vadTrailing: 25,
           delay: 20,
           shortcut: [],
-          updatedAt: "Boolean",
+          updatedAt: "isArray",
         };
         obj2.modeOptions = modeOptions;
         obj2.localMutes = {};
@@ -7956,7 +7956,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -8127,7 +8127,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = obj3;
       obj2.localMutes = {};
@@ -8211,7 +8211,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         vadTrailing: 25,
         delay: 20,
         shortcut: [],
-        updatedAt: "Boolean",
+        updatedAt: "isArray",
       };
       obj2.modeOptions = modeOptions;
       obj2.localMutes = {};
@@ -8255,7 +8255,7 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
           vadTrailing: 25,
           delay: 20,
           shortcut: [],
-          updatedAt: "Boolean",
+          updatedAt: "isArray",
         },
         vadUseKrispSettingVersion: 0,
         ncUseKrispSettingVersion: 0,
@@ -8465,8 +8465,8 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         if (tmpResult6 != null) {
           release = tmpResult6.os.release;
         }
-        isWindowsResult = _modDef16555.satisfies(release, closure_1_30);
-        const tmpResult5 = _modDef16555;
+        isWindowsResult = _modDef16618.satisfies(release, closure_1_30);
+        const tmpResult5 = _modDef16618;
       }
       obj8.useGraphicsCapture = isWindowsResult;
       obj8.useLoopback = mediaEngineStore.getExperimentalSoundshare();
@@ -8481,8 +8481,8 @@ const mediaEngineStore = new MediaEngineStore(DispatcherDefault, {
         if (tmpResult8 != null) {
           release1 = tmpResult8.os.release;
         }
-        isMacResult = _modDef16555.satisfies(release1, closure_1_25);
-        const tmpResult7 = _modDef16555;
+        isMacResult = _modDef16618.satisfies(release1, closure_1_25);
+        const tmpResult7 = _modDef16618;
       }
       const obj9 = {
         desktopDescription: null,
@@ -8556,7 +8556,7 @@ export function supportsWindowsGraphicsCapture() {
     if (tmp4 != null) {
       release = tmp4.os.release;
     }
-    isWindowsResult = _modDef16555.satisfies(release, closure_1_30);
+    isWindowsResult = _modDef16618.satisfies(release, closure_1_30);
   }
   return isWindowsResult;
 }

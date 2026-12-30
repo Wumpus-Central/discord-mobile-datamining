@@ -11,7 +11,7 @@ import WidgetRecord from "../records/WidgetRecord.tsx";
 
 require = fn;
 const OverlayWidgets = fn(1071).OverlayWidgets;
-const OverlayLayoutConstants = fn(16151);
+const OverlayLayoutConstants = fn(16215);
 const OVERLAY_LEGACY_LAYOUT_VERSION = OverlayLayoutConstants.OVERLAY_LEGACY_LAYOUT_VERSION;
 ({ OVERLAY_V3_LAYOUT_VERSION, CONJURE_OVERLAY_WIDGET_CHROME } = OverlayLayoutConstants);
 const migrated = "migrated";
@@ -20,9 +20,9 @@ obj[OverlayWidgets.GUILDS] = {
   resizeX: false,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "map" },
+    anchor: { left: 0.175, top: 0.05, bottom: "unicodeVersion", right: "pointerEvents" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -33,9 +33,9 @@ let obj2 = {
   resizeX: false,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "map" },
+    anchor: { left: 0.175, top: 0.05, bottom: "unicodeVersion", right: "pointerEvents" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -46,7 +46,7 @@ obj[OverlayWidgets.TEXT] = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
     anchor: { left: 0.26, top: 0.05, bottom: "_distance", right: "Map" },
     size: { width: 0.565, height: 0.65 },
@@ -59,7 +59,7 @@ let obj3 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
     anchor: { left: 0.26, top: 0.05, bottom: "_distance", right: "Map" },
     size: { width: 0.565, height: 0.65 },
@@ -72,9 +72,9 @@ obj[OverlayWidgets.VOICE] = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "fileFinishedImporting", right: "IconComponent" },
+    anchor: { left: 0.011, top: 0.011, bottom: "fileBytes", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -85,9 +85,9 @@ let obj4 = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "fileFinishedImporting", right: "IconComponent" },
+    anchor: { left: 0.011, top: 0.011, bottom: "fileBytes", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -98,7 +98,7 @@ obj[OverlayWidgets.GUILDS_TEXT] = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
   defaultSettings: {
     anchor: { left: "_desired", top: true, bottom: true, right: true },
     size: { width: 0.6, height: 0.45 },
@@ -111,7 +111,7 @@ let obj5 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
   defaultSettings: {
     anchor: { left: "_desired", top: true, bottom: true, right: true },
     size: { width: 0.6, height: 0.45 },
@@ -124,9 +124,9 @@ obj[OverlayWidgets.VOICE_V3] = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.35, bottom: "fileFinishedImporting", right: "IconComponent" },
+    anchor: { left: 0.01, top: 0.35, bottom: "fileBytes", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 24 },
@@ -137,9 +137,9 @@ const obj6 = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.35, bottom: "fileFinishedImporting", right: "IconComponent" },
+    anchor: { left: 0.01, top: 0.35, bottom: "fileBytes", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 24 },
@@ -150,7 +150,7 @@ obj[OverlayWidgets.VIDEO] = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
   defaultSettings: {
     anchor: { left: 0.01, top: "_desired", bottom: -515396076, right: 1631556730 },
     size: { fixed: true, width: 408, height: 128 },
@@ -163,7 +163,7 @@ const obj7 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
   defaultSettings: {
     anchor: { left: 0.01, top: "_desired", bottom: -515396076, right: 1631556730 },
     size: { fixed: true, width: 408, height: 128 },
@@ -176,9 +176,9 @@ obj[OverlayWidgets.GO_LIVE] = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
   defaultSettings: {
-    anchor: { left: "_distance", top: "gap", bottom: true, right: true },
+    anchor: { left: "_distance", top: "fork", bottom: true, right: true },
     size: { fixed: true, width: 256, height: 144 },
     pinned: false,
     minSize: { width: 276, height: 164 },
@@ -189,9 +189,9 @@ const obj8 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT,
   defaultSettings: {
-    anchor: { left: "_distance", top: "gap", bottom: true, right: true },
+    anchor: { left: "_distance", top: "fork", bottom: true, right: true },
     size: { fixed: true, width: 256, height: 144 },
     pinned: false,
     minSize: { width: 276, height: 164 },
@@ -202,9 +202,9 @@ obj[OverlayWidgets.QUICK_ACTIONS] = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.34, top: 0.02, bottom: "fileFinishedImporting", right: "start" },
+    anchor: { left: 0.34, top: 0.02, bottom: "fileBytes", right: "start" },
     size: { width: "auto", height: "auto" },
     pinned: false,
     minSize: { width: 216, height: 56 },
@@ -215,9 +215,9 @@ const obj9 = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.34, top: 0.02, bottom: "fileFinishedImporting", right: "start" },
+    anchor: { left: 0.34, top: 0.02, bottom: "fileBytes", right: "start" },
     size: { width: "auto", height: "auto" },
     pinned: false,
     minSize: { width: 216, height: 56 },
@@ -228,9 +228,9 @@ obj[OverlayWidgets.NOTIFICATIONS] = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.02, bottom: "fileFinishedImporting", right: "assign" },
+    anchor: { left: 0.01, top: 0.02, bottom: "fileBytes", right: "apply" },
     size: { height: "auto", width: "auto" },
     pinned: true,
     minSize: { width: 320, height: 100 },
@@ -241,9 +241,9 @@ const obj10 = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.02, bottom: "fileFinishedImporting", right: "assign" },
+    anchor: { left: 0.01, top: 0.02, bottom: "fileBytes", right: "apply" },
     size: { height: "auto", width: "auto" },
     pinned: true,
     minSize: { width: 320, height: 100 },
@@ -254,9 +254,9 @@ obj[OverlayWidgets.ACTIVITY] = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: "_desired", top: "dispatch", bottom: "dispatch", right: "dispatch" },
+    anchor: { left: "_desired", top: "disabled", bottom: "disabled", right: "disabled" },
     size: { height: "auto", width: "auto" },
     pinned: false,
     minSize: { width: 320, height: 100 },
@@ -267,9 +267,9 @@ const obj11 = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: "_desired", top: "dispatch", bottom: "dispatch", right: "dispatch" },
+    anchor: { left: "_desired", top: "disabled", bottom: "disabled", right: "disabled" },
     size: { height: "auto", width: "auto" },
     pinned: false,
     minSize: { width: 320, height: 100 },
@@ -280,7 +280,7 @@ obj[OverlayWidgets.TEXT_CHAT_V3] = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
     anchor: { left: "_desired", top: "paths", bottom: "Reflect", right: "has" },
     size: { fixed: true, height: 372, width: 500 },
@@ -293,7 +293,7 @@ const obj12 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
     anchor: { left: "_desired", top: "paths", bottom: "Reflect", right: "has" },
     size: { fixed: true, height: 372, width: 500 },
@@ -307,7 +307,7 @@ obj[OverlayWidgets.FRIENDS] = {
   resizeY: true,
   dragAnywhere: true,
   constrainAutoSizeToExplicitResizeEvents: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
     anchor: { left: "_oneway", top: "paths", bottom: "Reflect", right: "has" },
     size: { fixed: true, height: "auto", width: 350 },
@@ -321,7 +321,7 @@ const obj13 = {
   resizeY: true,
   dragAnywhere: true,
   constrainAutoSizeToExplicitResizeEvents: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.REQUIRED,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
     anchor: { left: "_oneway", top: "paths", bottom: "Reflect", right: "has" },
     size: { fixed: true, height: "auto", width: 350 },
@@ -334,9 +334,9 @@ obj[OverlayWidgets.CLICK_ZONE_DEBUG] = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.DEBUG,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.DEBUG,
   defaultSettings: {
-    anchor: { left: "_desired", top: "dispatch", bottom: "dispatch", right: "dispatch" },
+    anchor: { left: "_desired", top: "disabled", bottom: "disabled", right: "disabled" },
     size: { height: "auto", width: "auto" },
     pinned: true,
     minSize: { width: 50, height: 50 },
@@ -347,9 +347,9 @@ const obj14 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.DEBUG,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.DEBUG,
   defaultSettings: {
-    anchor: { left: "_desired", top: "dispatch", bottom: "dispatch", right: "dispatch" },
+    anchor: { left: "_desired", top: "disabled", bottom: "disabled", right: "disabled" },
     size: { height: "auto", width: "auto" },
     pinned: true,
     minSize: { width: 50, height: 50 },
@@ -360,7 +360,7 @@ obj[OverlayWidgets.PERFORMANCE_DEBUG] = {
   resizeX: false,
   resizeY: false,
   dragAnywhere: true,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.DEBUG,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.DEBUG,
   defaultSettings: {
     anchor: { left: "_desired", top: true, bottom: true, right: true },
     size: { height: "auto", width: "auto" },
@@ -373,12 +373,12 @@ const obj16 = {
   resizeX: true,
   resizeY: true,
   dragAnywhere: false,
-  layoutPolicy: fn(16152).OverlayWidgetLayoutPolicy.OPTIONAL,
+  layoutPolicy: fn(16216).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: null,
   version: OVERLAY_V3_LAYOUT_VERSION,
 };
 const obj17 = {
-  anchor: { left: 0.35, top: 0.2, bottom: "fileFinishedImporting", right: "Map" },
+  anchor: { left: 0.35, top: 0.2, bottom: "fileBytes", right: "Map" },
   size: null,
   pinned: false,
   minSize: null,

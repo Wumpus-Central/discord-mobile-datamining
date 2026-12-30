@@ -14,7 +14,7 @@ require = fn;
 let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
-  wishlistId: "default",
+  wishlistId: "data",
   wishlist: "app",
   updatedAt: "overlay",
   storedUpdatedAt: "profile_widget",

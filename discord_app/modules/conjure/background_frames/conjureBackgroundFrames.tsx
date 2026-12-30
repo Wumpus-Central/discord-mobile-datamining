@@ -1,6 +1,7 @@
 // discord_app/modules/conjure/background_frames/conjureBackgroundFrames.tsx
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import getChannelIdForEmbeddedSurfaceDefault from "../../embedded_apps/utils/getChannelIdForEmbeddedSurface.tsx";
+import conjureDMAppChannel from "../app_channel/conjureDMAppChannel.tsx";
 import leaveFrame from "../../frames/leaveFrame.tsx";
 import FramesActionCreatorsDefault from "../../frames/FramesActionCreators.native.tsx";
 import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame.tsx";
@@ -68,8 +69,9 @@ function closeBackgroundedConjureAppFrames(applicationId, arg1) {
   }
   obj = validateConjureAppFrame;
 }
+const ChannelTypes = fn(1071).ChannelTypes;
 const FramesConstants = fn(5580);
-({ FrameIntent: metroImportDefault, makeFrameId: closure_8 } = FramesConstants);
+({ FrameIntent: closure_8, makeFrameId: closure_9 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrames.tsx");
 
@@ -77,7 +79,7 @@ export default function useConjureFrameHandoff(arg0, arg1) {
   closure_0 = arg0;
   let tmp = null;
   if (null != arg1) {
-    tmp = closure_8(arg0, arg1);
+    tmp = closure_9(arg0, arg1);
   }
   closure_1 = tmp;
   items = [arg0, tmp];
@@ -115,36 +117,36 @@ export default function useConjureFrameHandoff(arg0, arg1) {
       return () => {
         frame = frame.getFrame(closure_1_1);
         if (null != frame) {
-          let result = closure_0(dependencyMap[5]).shouldRunInBackgroundOnRelease(frame);
+          let result = closure_0(dependencyMap[6]).shouldRunInBackgroundOnRelease(frame);
           if (result) {
-            result = !closure_0(dependencyMap[5]).isBuilderPreviewFrame(frame);
-            const tmp14Result = closure_0(dependencyMap[5]);
+            result = !closure_0(dependencyMap[6]).isBuilderPreviewFrame(frame);
+            const tmp14Result = closure_0(dependencyMap[6]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[6]).hasOwnPictureInPicture(frame);
-            const obj2 = closure_1(dependencyMap[6]);
+            result = !closure_1(dependencyMap[7]).hasOwnPictureInPicture(frame);
+            const obj2 = closure_1(dependencyMap[7]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[6]).isInHostWindow(frame);
-            const obj3 = closure_1(dependencyMap[6]);
+            result = !closure_1(dependencyMap[7]).isInHostWindow(frame);
+            const obj3 = closure_1(dependencyMap[7]);
           }
           if (result) {
-            result = !closure_1(dependencyMap[6]).isActivityPopoutOpen();
-            const obj4 = closure_1(dependencyMap[6]);
+            result = !closure_1(dependencyMap[7]).isActivityPopoutOpen();
+            const obj4 = closure_1(dependencyMap[7]);
           }
           const intent = frame.intent;
           if (result) {
             if (intent === constants.INLINE) {
-              closure_1(dependencyMap[7]).promoteFrame(closure_1_1);
-              const obj6 = closure_1(dependencyMap[7]);
+              closure_1(dependencyMap[8]).promoteFrame(closure_1_1);
+              const obj6 = closure_1(dependencyMap[8]);
             }
-            const result1 = closure_1(dependencyMap[6]).enterPictureInPicture(closure_1_1);
-            const obj7 = closure_1(dependencyMap[6]);
+            const result1 = closure_1(dependencyMap[7]).enterPictureInPicture(closure_1_1);
+            const obj7 = closure_1(dependencyMap[7]);
           } else if (intent === constants.MAIN) {
-            closure_1(dependencyMap[7]).demoteMainFrame(closure_1_1);
-            const obj5 = closure_1(dependencyMap[7]);
+            closure_1(dependencyMap[8]).demoteMainFrame(closure_1_1);
+            const obj5 = closure_1(dependencyMap[8]);
           }
-          const obj8 = closure_0(dependencyMap[5]);
+          const obj8 = closure_0(dependencyMap[6]);
         }
       };
     }
@@ -183,22 +185,30 @@ export function demoteStoppedMainSlotConjureFrame(id) {
 export { closeBackgroundedConjureAppFrames };
 export function returnToConjureFrameSurface(frame) {
   if (frame.intent === constants.INLINE) {
-    if (obj4.isConjureApplication(frame.applicationId)) {
+    if (obj6.isConjureApplication(frame.applicationId)) {
       const conjurePinnedUseModeProjectId = conjurePinnedUseModeFrame.getConjurePinnedUseModeProjectId(frame);
       if (null != conjurePinnedUseModeProjectId) {
         return conjureBackgroundFramePlatformDefault.openPinnedApp(conjurePinnedUseModeProjectId);
       } else {
         const channel = ChannelStore.getChannel(getChannelIdForEmbeddedSurfaceDefault(frame.surface));
-        let openSurfaceChannelResult = null != channel;
-        if (openSurfaceChannelResult) {
-          openSurfaceChannelResult = conjureBackgroundFramePlatformDefault.openSurfaceChannel(frame.surface, channel);
-          const tmp4Result = conjureBackgroundFramePlatformDefault;
+        if (null == channel) {
+          return false;
+        } else {
+          if (channel.type === ChannelTypes.DM) {
+            let instanceKey;
+            if ("instanceKey" in frame.surface) {
+              instanceKey = frame.surface.instanceKey;
+            }
+            const obj = { viewId: instanceKey };
+            conjureDMAppChannel.openDMAppChannel(channel.id, obj);
+            const tmp6Result2 = conjureDMAppChannel;
+          }
+          return conjureBackgroundFramePlatformDefault.openSurfaceChannel(frame.surface, channel);
         }
-        return openSurfaceChannelResult;
       }
-      const tmp8Result = conjurePinnedUseModeFrame;
+      const tmp6Result = conjurePinnedUseModeFrame;
     }
-    obj4 = validateConjureAppFrame;
+    obj6 = validateConjureAppFrame;
   }
   return false;
 }

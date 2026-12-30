@@ -1,7 +1,7 @@
 // discord_app/modules/emojis/UnicodeEmojis.tsx
 import applyDefault from "../../../_runtime/00012_apply.js";
 import EmojiTypes from "EmojiTypes.tsx";
-import _mod16526 from "../../../_runtime/metro/16526__.js";
+import _mod16589 from "../../../_runtime/metro/16589__.js";
 import defaultImageSrcGenerator from "../../../node_modules/.pnpm/@discordapp+twemoji@17.0.3/node_modules/@discordapp/twemoji/dist/twemoji.npm.js";
 
 const require = globalThis.__r;
@@ -472,7 +472,7 @@ export default {
     hasOwnProperty = Object.prototype.hasOwnProperty;
     const call = hasOwnProperty.call;
     if (typeof call === "unknown" ? hasOwnProperty(key10009) : call(tmp3, key10009)) {
-      str = _mod16526[key10009];
+      str = _mod16589[key10009];
     }
     let combined = str;
     if (flag) {

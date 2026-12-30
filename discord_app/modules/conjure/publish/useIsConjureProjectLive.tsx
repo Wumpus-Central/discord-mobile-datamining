@@ -49,7 +49,7 @@ export default function useIsConjureProjectLive(id) {
       stateFromStores = null;
     }
     if (null != stateFromStores) {
-      tmp2 = tmp2(11050);
+      tmp2 = tmp2(11057);
       isConjureLive = tmp2.isConjureLive;
       let isConjureLiveResult = isConjureLive(stateFromStores);
     } else {

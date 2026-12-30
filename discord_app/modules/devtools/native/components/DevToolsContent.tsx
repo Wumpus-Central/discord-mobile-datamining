@@ -4,10 +4,10 @@ import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.nativ
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
-import DevToolsNavigator from "DevToolsNavigator.tsx";
-import useSortedDevToolsScreens from "../useSortedDevToolsScreens.tsx";
 import ArrowSmallUpIcon from "../../../../design/components/Icon/native/redesign/generated/ArrowSmallUpIcon.tsx";
 import ArrowSmallDownIcon from "../../../../design/components/Icon/native/redesign/generated/ArrowSmallDownIcon.tsx";
+import DevToolsNavigator from "DevToolsNavigator.tsx";
+import useSortedDevToolsScreens from "../useSortedDevToolsScreens.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import BuildOverrideStore from "../../../build_overrides/BuildOverrideStore.tsx";

@@ -47,8 +47,8 @@ export default function GuildPowerupsLevelsSection(arg0) {
   obj2.title = intl.string(listings(2967)["TXY/b0"]);
   const intl2 = util.intl;
   obj2.description = intl2.string(listings(2967).aJv4PB);
-  const items1 = [closure_5(listings(14069), obj2)];
-  const tmp3 = listings(14069);
+  const items1 = [closure_5(listings(14087), obj2)];
+  const tmp3 = listings(14087);
   items1[1] = closure_5(MarketingCardsScroller.MarketingCardsScroller, {
     cardMarginRight: PX_16,
     cardWidth: 250,

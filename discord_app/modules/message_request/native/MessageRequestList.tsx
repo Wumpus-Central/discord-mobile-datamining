@@ -259,17 +259,17 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   let data;
   const tmp = closure_9();
   const bottom = data(1637)().bottom;
-  data = data(20261)();
-  dependencyMap = goToMessageRequestPreview(20263).useListHasSingleMessageRequest();
-  let obj = goToMessageRequestPreview(20263);
+  data = data(20286)();
+  dependencyMap = goToMessageRequestPreview(20288).useListHasSingleMessageRequest();
+  let obj = goToMessageRequestPreview(20288);
   const tmp2 = data;
-  const isRestricted = goToMessageRequestPreview(13955).useIsMessageRequestRestrictedViewer();
+  const isRestricted = goToMessageRequestPreview(13973).useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: null };
     const intl2 = tmp4(1114).intl;
     obj3.bodyText = intl2.string(tmp4(1114).t.SXrqTf);
-    let tmp9Result = closure_7(tmp2(20266), obj3);
-    const tmp2Result = tmp2(20266);
+    let tmp9Result = closure_7(tmp2(20291), obj3);
+    const tmp2Result = tmp2(20291);
   } else {
     items = [tmp.list];
     let num = 0;

@@ -24,5 +24,5 @@ export function TTIFirstContentfulPaint(checkFocusedScreen) {
     firstContentfulPaint.record(nativeEvent.nativeEvent.timestamp);
     PostTTIScheduler.notifyAboutTTI();
   }, items);
-  return jsx(checkFocusedScreen(12781).TTIMeasurementView, { onMeasurement });
+  return jsx(checkFocusedScreen(12799).TTIMeasurementView, { onMeasurement });
 }

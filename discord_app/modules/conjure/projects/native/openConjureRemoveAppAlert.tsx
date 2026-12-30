@@ -95,7 +95,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(13088), obj5);
+    tmp5Result = closure_6(tmp(13106), obj5);
   }
   items = [
     tmp5Result,
@@ -280,11 +280,11 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             importDefault(null);
-            const obj5 = tmp3(7987);
+            const obj5 = tmp3(7989);
             dependencyMap = 1;
             c3 = 1;
             const obj4 = {
-              value: tmp3(7987)
+              value: tmp3(7989)
                 .deleteProject(id.id)
                 .catch(() => null),
               done: false,
@@ -401,7 +401,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(13086).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(13104).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

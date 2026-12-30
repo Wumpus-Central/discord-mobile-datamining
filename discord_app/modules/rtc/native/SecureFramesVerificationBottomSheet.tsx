@@ -5,7 +5,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const SecureFramesConstants = fn(9547);
+const SecureFramesConstants = fn(9545);
 ({
   EPOCH_AUTHENTICATOR_CHUNK_SIZE: hasOwnProperty,
   EPOCH_AUTHENTICATOR_COLUMNS: closure_6,
@@ -37,7 +37,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   onShareClick = onShareClick.onShareClick;
   ({ title, subtitle, footer, epochAuthenticator } = onShareClick);
   const tmp = closure_10();
-  const readableSecureFramesFingerprint = onShareClick(9554).useReadableSecureFramesFingerprint({
+  const readableSecureFramesFingerprint = onShareClick(9552).useReadableSecureFramesFingerprint({
     fingerprintBase64: epochAuthenticator,
     chunkSize,
     desiredLength,
@@ -79,7 +79,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   const obj7 = { style: tmp.content, children: null };
   const obj8 = { spacing: 8, justify: "center", align: "center", direction: "vertical", children: null };
   const obj9 = { style: tmp.iconContainer, children: null };
-  const obj = onShareClick(9554);
+  const obj = onShareClick(9552);
   let obj2 = { fingerprintBase64: epochAuthenticator, chunkSize, desiredLength };
   const tmp2 = onShareClick;
   obj9.children = closure_8(onShareClick(6986).LockIcon, {
@@ -112,12 +112,12 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   let tmp7Result = null != readableSecureFramesFingerprint;
   if (tmp7Result) {
     const obj13 = { chunks: readableSecureFramesFingerprint };
-    tmp7Result = closure_8(tmp10(9562), obj13);
+    tmp7Result = closure_8(tmp10(9560), obj13);
   }
   obj12.trailing = tmp7Result;
   obj12.chunks = readableSecureFramesFingerprint;
   obj12.columns = columns;
-  items2[1] = closure_8(readableSecureFramesFingerprint(9559), obj12);
+  items2[1] = closure_8(readableSecureFramesFingerprint(9557), obj12);
   items2[2] = closure_8(tmp2(5926).Text, {
     style: tmp.footer,
     variant: "body-xs/normal",

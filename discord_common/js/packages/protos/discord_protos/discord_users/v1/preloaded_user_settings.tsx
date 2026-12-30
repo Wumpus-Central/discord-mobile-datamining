@@ -11546,15 +11546,16 @@ class ConjureSettings$Type extends MessageType55 {
         },
       },
     };
-    items = [];
+    items = [,];
     items[0] = obj;
+    items[1] = { no: 2, name: "pinned_project_ids", kind: "scalar", repeat: 1, T: 6 };
     tmp1 = new tmp("discord_protos.discord_users.v1.ConjureSettings", items, new.target);
     return tmp1;
   }
 }
 const prototype55 = ConjureSettings$Type.prototype;
 prototype55["create"] = function create(partialSettings) {
-  const obj = { projects: {} };
+  const obj = { projects: {}, pinnedProjectIds: [] };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -11576,6 +11577,22 @@ prototype55["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
         let binaryReadMap1Result = self.binaryReadMap1(obj.projects, pos, readUnknownField);
+      } else if (2 === tmp5) {
+        if (tmp6 === _mod1199.WireType.LengthDelimited) {
+          let sum1 = pos.int32() + pos.pos;
+          if (pos.pos < sum1) {
+            do {
+              let pinnedProjectIds = obj.pinnedProjectIds;
+              let str5 = pos.fixed64();
+              let arr = pinnedProjectIds.push(str5.toString());
+              pos = pos.pos;
+            } while (pos < sum1);
+          }
+        } else {
+          let pinnedProjectIds1 = obj.pinnedProjectIds;
+          let str4 = pos.fixed64();
+          let arr2 = pinnedProjectIds1.push(str4.toString());
+        }
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -11641,6 +11658,7 @@ prototype55["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   arg0[str] = obj;
 };
 prototype55["internalBinaryWrite"] = function internalBinaryWrite(projects, tag, writeUnknownFields) {
+  let length;
   const keys = Object.keys(projects.projects);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
@@ -11660,6 +11678,19 @@ prototype55["internalBinaryWrite"] = function internalBinaryWrite(projects, tag,
     let joined1 = joined.join();
     continue;
   }
+  if (projects.pinnedProjectIds.length) {
+    tag.tag(2, _mod1199.WireType.LengthDelimited).fork();
+    let num = 0;
+    if (0 < projects.pinnedProjectIds.length) {
+      do {
+        let fixed64Result1 = tag.fixed64(projects.pinnedProjectIds[num]);
+        num = num + 1;
+        length = projects.pinnedProjectIds.length;
+      } while (num < length);
+    }
+    const joined2 = tag.join();
+    const tagResult3 = tag.tag(2, _mod1199.WireType.LengthDelimited);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -11670,19 +11701,22 @@ prototype55["internalBinaryWrite"] = function internalBinaryWrite(projects, tag,
   }
   return tag;
 };
-const obj58 = {
-  no: 1,
-  name: "projects",
-  kind: "map",
-  K: 6,
-  V: {
-    kind: "message",
-    T() {
-      return conjureSettingsType;
+const items48 = [
+  {
+    no: 1,
+    name: "projects",
+    kind: "map",
+    K: 6,
+    V: {
+      kind: "message",
+      T() {
+        return conjureSettingsType;
+      },
     },
   },
-};
-const items48 = [obj58];
+];
+const obj59 = { no: 2, name: "pinned_project_ids", kind: "scalar", repeat: 1, T: 6 };
+items48[1] = obj59;
 const tmp62 = new "binaryReadMap12"(
   "discord_protos.discord_users.v1.ConjureSettings",
   items48,
@@ -11781,7 +11815,7 @@ const tmp62 = new "binaryReadMap12"(
   items48,
   new.target,
   exports,
-  obj58,
+  obj59,
   undefined,
   8,
   4,
@@ -11871,8 +11905,8 @@ prototype56["internalBinaryWrite"] = function internalBinaryWrite(muted, tag, wr
   return tag;
 };
 const items49 = [{ no: 1, name: "muted", kind: "scalar", T: 8 }];
-const obj59 = { no: 2, name: "sidebar_dismissed_at", kind: "scalar", T: 4 };
-items49[1] = obj59;
+const obj60 = { no: 2, name: "sidebar_dismissed_at", kind: "scalar", T: 4 };
+items49[1] = obj60;
 const conjureSettingsType = new ConjureSettings$Type(
   "discord_protos.discord_users.v1.ConjureProjectSettings",
   items49,
@@ -11971,7 +12005,7 @@ const conjureSettingsType = new ConjureSettings$Type(
   items49,
   new.target,
   exports,
-  obj59,
+  obj60,
   undefined,
   8,
   4,
@@ -12110,7 +12144,7 @@ prototype57["internalBinaryWrite"] = function internalBinaryWrite(labs, tag, wri
   }
   return tag;
 };
-const obj60 = {
+const obj61 = {
   no: 1,
   name: "labs",
   kind: "map",
@@ -12122,7 +12156,7 @@ const obj60 = {
     },
   },
 };
-const items50 = [obj60];
+const items50 = [obj61];
 const conjureSettingsType1 = new ConjureSettings$Type(
   "discord_protos.discord_users.v1.LabsSettings",
   items50,
@@ -12221,7 +12255,7 @@ const conjureSettingsType1 = new ConjureSettings$Type(
   conjureSettingsType,
   new.target,
   exports,
-  obj60,
+  obj61,
   undefined,
   8,
   4,
@@ -12305,8 +12339,8 @@ prototype58["internalBinaryWrite"] = function internalBinaryWrite(seenAt, tag, w
   return tag;
 };
 const items51 = [];
-const obj61 = { no: 1, name: "seen_at", kind: "scalar", T: 4 };
-items51[0] = obj61;
+const obj62 = { no: 1, name: "seen_at", kind: "scalar", T: 4 };
+items51[0] = obj62;
 const tmp65 = new "internalBinaryRead"(
   "discord_protos.discord_users.v1.LabSettings",
   items51,
@@ -12405,7 +12439,7 @@ const tmp65 = new "internalBinaryRead"(
   conjureSettingsType,
   conjureSettingsType1,
   exports,
-  obj61,
+  obj62,
   undefined,
   8,
   4,

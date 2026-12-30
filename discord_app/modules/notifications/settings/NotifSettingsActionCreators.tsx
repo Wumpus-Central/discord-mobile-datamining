@@ -491,9 +491,9 @@ export function updateNotifSettingToggleValue(CALLS, toggle) {
     },
   };
 }
-export function updateNotifSettingRadioValue(REACTIONS_CHOICE, scrollLength) {
-  const radio = scrollLength;
-  if (Number.isFinite(scrollLength)) {
+export function updateNotifSettingRadioValue(REACTIONS_CHOICE, NumberResult) {
+  const radio = NumberResult;
+  if (Number.isFinite(NumberResult)) {
     const result =
       DeclarativeNotificationSettingsRedesignExperiment.isDeclarativeNotificationSettingsRedesignEnabled(
         "updateNotifSettingRadioValue",

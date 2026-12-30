@@ -367,5 +367,5 @@ export default function ChannelSettingsEditForumTag(channelId) {
     tmp31 = tag;
     const tmp32 = tag(7799);
   }
-  tmp27Result4 = tmp27(tmp3(9725).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9723).ReactionIcon, {});
 }

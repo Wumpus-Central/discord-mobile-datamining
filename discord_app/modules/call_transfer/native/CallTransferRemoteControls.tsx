@@ -10,10 +10,10 @@ import _modDef6126 from "../../../../_runtime/metro/06126__.js";
 import _modDef6941 from "../../../../_runtime/metro/06941__.js";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import useStateFromSharedValueDefault from "../../reanimated/native/useStateFromSharedValue.tsx";
-import _modDef9315 from "../../../../_runtime/metro/09315__.js";
+import _modDef9313 from "../../../../_runtime/metro/09313__.js";
 import CallsUtils from "../../voice_calls/native/CallsUtils.tsx";
 import SoundboardActionCreators from "../../soundboard/SoundboardActionCreators.tsx";
-import _modDef14043 from "../../../../_runtime/metro/14043__.js";
+import _modDef14061 from "../../../../_runtime/metro/14061__.js";
 import useIsVoiceChannelFullDefault from "../../voice_calls/useIsVoiceChannelFull.tsx";
 import CallTransferActionCreators from "../CallTransferActionCreators.tsx";
 import useSoundboardConfig from "../../voice_panel/native/hooks/useSoundboardConfig.tsx";
@@ -48,8 +48,8 @@ function ToggleKey(pressed) {
 }
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
-const VoicePanelModes = fn(12118).VoicePanelModes;
-const VoicePanelDockConstants = fn(12142);
+const VoicePanelModes = fn(12136).VoicePanelModes;
+const VoicePanelDockConstants = fn(12160);
 ({ DOCK_TILE_SIZE, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -149,7 +149,7 @@ export function CallTransferRemoteControls(channel) {
   name = transferDevice.name;
   let intl = tmp2(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(_modDef3651.uWHJZf, { deviceName: name });
-  const context = noop.useContext(tmp6(12117));
+  const context = noop.useContext(tmp6(12135));
   ({ setMode: c9, safeArea, dockRowInset, isRemoteDrawerShown, dockSheetWidth } = context);
   let obj6 = noop;
   const tmp2Result = require("CallTransferDevices");
@@ -251,14 +251,14 @@ export function CallTransferRemoteControls(channel) {
   }
   obj14.pressed = tmp30;
   if (flag3) {
-    let MicrophoneSlashIcon = tmp2(9521).MicrophoneDenyIcon;
+    let MicrophoneSlashIcon = tmp2(9519).MicrophoneDenyIcon;
   } else {
     if (!tmp9) {
       if (!flag5) {
-        MicrophoneSlashIcon = tmp2(13212).MicrophoneIcon;
+        MicrophoneSlashIcon = tmp2(13230).MicrophoneIcon;
       }
     }
-    MicrophoneSlashIcon = tmp2(9523).MicrophoneSlashIcon;
+    MicrophoneSlashIcon = tmp2(9521).MicrophoneSlashIcon;
   }
   obj14.IconComponent = MicrophoneSlashIcon;
   obj14.onPress = function toggleMute() {
@@ -300,11 +300,11 @@ export function CallTransferRemoteControls(channel) {
   obj15.hint = formatToPlainStringResult;
   obj15.pressed = tmp10;
   if (flag4) {
-    let HeadphonesIcon = tmp2(9517).HeadphonesDenyIcon;
+    let HeadphonesIcon = tmp2(9515).HeadphonesDenyIcon;
   } else if (flag) {
-    HeadphonesIcon = tmp2(9519).HeadphonesSlashIcon;
+    HeadphonesIcon = tmp2(9517).HeadphonesSlashIcon;
   } else {
-    HeadphonesIcon = tmp2(14044).HeadphonesIcon;
+    HeadphonesIcon = tmp2(14062).HeadphonesIcon;
   }
   obj15.IconComponent = HeadphonesIcon;
   obj15.onPress = function toggleDeafen() {
@@ -337,7 +337,7 @@ export function CallTransferRemoteControls(channel) {
   const intl4 = tmp2(1114).intl;
   obj17.text = intl4.string(require("util").t.ABjMWI);
   obj17.collapseText = sharedValue;
-  obj17.icon = _modDef14043;
+  obj17.icon = _modDef14061;
   let tmp31 = !canChannelUseSoundboard;
   if (canChannelUseSoundboard) {
     tmp31 = tmp10;
@@ -441,7 +441,7 @@ export function CallTransferRemoteControls(channel) {
   const intl8 = tmp2(1114).intl;
   obj20.text = intl8.string(require("util").t["6vrfgt"]);
   obj20.collapseText = sharedValue;
-  obj20.icon = _modDef9315;
+  obj20.icon = _modDef9313;
   obj20.accessibilityHint = formatToPlainStringResult;
   obj20.onPress = function disconnect() {
     _undefined4(VoicePanelModes.PIP);

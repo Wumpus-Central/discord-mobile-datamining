@@ -12,7 +12,12 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
 
 export default function useConjureChannelProject(guild_id) {
-  const conjureChannelAppIdResult = require("ConjureUtils").conjureChannelAppId(guild_id);
+  const dMAppChannelApplicationId = require("conjureDMAppChannel").useDMAppChannelApplicationId(guild_id);
+  const obj = require("conjureDMAppChannel");
+  let conjureChannelAppIdResult = require("ConjureUtils").conjureChannelAppId(guild_id);
+  if (conjureChannelAppIdResult == null) {
+    conjureChannelAppIdResult = dMAppChannelApplicationId;
+  }
   require = conjureChannelAppIdResult;
   guild_id = undefined;
   if (guild_id != null) {
@@ -21,7 +26,7 @@ export default function useConjureChannelProject(guild_id) {
   if (guild_id == null) {
     guild_id = null;
   }
-  const obj = require("ConjureUtils");
+  const obj2 = require("ConjureUtils");
   items = [
     ConjureProjectStore,
     GuildStore,
